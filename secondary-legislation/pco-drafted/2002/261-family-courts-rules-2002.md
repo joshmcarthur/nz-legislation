@@ -10,9 +10,9 @@ gazetted: "2002-09-19"
 
 # Family Court Rules 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/261/en/2025-09-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/261/en/2025-10-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 September 2025
+**Version as at:** 17 October 2025
 
 **Former title:** Family Courts Rules 2002
 
@@ -320,7 +320,10 @@ A rule in the [District Court Rules 2014](../2014/179-district-courts-rules-2014
 
 **Registrar's list date**, in relation to a Registrar's list, means the date on which applications entered on that list will next be reviewed by the Registrar
 
-**Registrar's list of section 37 applications** means a list on which a Registrar, under [rule 355](#DLM149113), enters applications made under [section 37](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40295) of the Family Proceedings Act 1980 (that is, applications for an order dissolving a marriage or civil union)
+**Registrar’s list of applications for dissolution orders** means a list on which a Registrar enters applications for an order dissolving a marriage or civil union made under—
+
+- (a) [section 37](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40295) of the Family Proceedings Act 1980 (that is, applications for a dissolution order: irreconcilable breakdown); and
+- (b) [section 39A](../../../act/public/1980/94-family-proceedings-act-1980.md#LMS1532275)of the Family Proceedings Act 1980 (that is, applications for a dissolution order: protected person under protection order)
 
 **representative** means—
 
@@ -370,7 +373,8 @@ SR 1992/109 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - Rule 8(1) **Registrar**: replaced, on 1 July 2019, by [rule 47(2)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194098) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 8(1) **Registrar's list** paragraph (a): amended, on 1 November 2009, by [rule 4(2)](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374307) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
 - Rule 8(1) **Registrar's list date**: inserted, on 1 November 2009, by [rule 4(1)](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374307) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
-- Rule 8(1) **Registrar's list of section 37 applications**: amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Rule 8(1) **Registrar’s list of applications for dissolution orders**: inserted, on 17 October 2025, by [rule 4](../2025/205-family-court-amendment-rules-2025.md#LMS1508865) of the Family Court Amendment Rules 2025 (SL 2025/205).
+- Rule 8(1) **Registrar’s list of section 37 applications**: revoked, on 17 October 2025, by [rule 4](../2025/205-family-court-amendment-rules-2025.md#LMS1508865) of the Family Court Amendment Rules 2025 (SL 2025/205).
 - Rule 8(1) **representative**: replaced, on 1 March 2014, by [rule 4(4)](../2014/3-family-courts-amendment-rules-2014.md#DLM5883458) of the Family Courts Amendment Rules 2014 (LI 2014/3).
 - Rule 8(1) **representative** paragraph (ba): inserted, on 1 July 2019, by [rule 5(2)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS193973) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 8(1) **representative** paragraph (c): replaced, on 1 July 2019, by [rule 5(3)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS193973) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
@@ -706,7 +710,8 @@ For the purposes of [rule 20(1)(c)](#DLM144174),—
 - (d) applicants (and other parties) under the [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150) must, at least 10 working days before the hearing of the application, file an affidavit of financial means and their sources (*see* [rule 266(1)](#DLM147562)):
 - (e) applicants for a protection order or for a property order (as defined in [rule 304](#DLM148211)) under the [Family Violence Act 2018](../../../act/public/2018/46-family-violence-act-2018.md#DLM7159300) must file with the other documents to be filed to make their application an affidavit of the kind referred to in [rule 309(1)(b)](#DLM148222):
 - (f) applicants under the [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722) who make certain applications without notice must file with the other documents to be filed to make their application an affidavit in support (*see* [rule 336](#DLM148265)):
-- (g) applicants for an order dissolving a marriage or civil union, under [section 39](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40403) of the Family Proceedings Act 1980, may file with the other documents to be filed to make their application an accompanying affidavit (*see* [rule 337](#DLM148272)):
+- (g) applicants for a dissolution order: irreconcilable breakdown, under [section 39](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40403) of the Family Proceedings Act 1980, may file with the other documents to be filed to make their application an accompanying affidavit (*see* [rule 337](#DLM148272)):
+- (ga) applicants for a dissolution order: protected person under protection order, under [section 39A](../../../act/public/1980/94-family-proceedings-act-1980.md#LMS1532275) of the Family Proceedings Act 1980, must file with the other documents to be filed to make their application an accompanying affidavit (*see* [rule 337](#DLM148272)):
 - (h) applicants under the [Family Protection Act 1955](../../../act/public/1955/88-family-protection-act-1955.md#DLM291745) or the [Law Reform (Testamentary Promises) Act 1949](../../../act/public/1949/33-law-reform-testamentary-promises-act-1949.md#DLM258703) must, if their application is made without notice, file with the other documents to be filed to make their application an affidavit of the kind referred to in [rule 383](#DLM149167):
 - (i) applicants under the [Property (Relationships) Act 1976](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM440944) must file with the other documents to be filed to make their application an affidavit that includes the information specified in [rule 392](#DLM149192) and, if [rules 398](#DLM150101) and [399](#DLM150102) apply to their application, must also file and serve (within the time specified in [rule 398(1)](#DLM150101)) an affidavit of the kind referred to in rule 398(1)(a).
 
@@ -715,7 +720,8 @@ For the purposes of [rule 20(1)(c)](#DLM144174),—
 - Rule 21(c): revoked, on 1 July 2023, by [section 25](../../../act/public/2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825298) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Rule 21(e): replaced, on 1 July 2019, by [rule 9](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS193978) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 21(f): amended, on 31 March 2014, by [rule 9](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884217) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
-- Rule 21(g): amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Rule 21(g): amended, on 17 October 2025, by [rule 5(1)](../2025/205-family-court-amendment-rules-2025.md#LMS1508866) of the Family Court Amendment Rules 2025 (SL 2025/205).
+- Rule 21(ga): inserted, on 17 October 2025, by [rule 5(2)](../2025/205-family-court-amendment-rules-2025.md#LMS1508866) of the Family Court Amendment Rules 2025 (SL 2025/205).
 
 </details>
 
@@ -8187,15 +8193,13 @@ SR 1996/148 [r 93](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 In [rules 334 to 376](#DLM148261), unless the context otherwise requires,—
 
-**Acts** means the [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722) and [subpart 4](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317687) of Part 2 of the Care of Children Act 2004
-
-**Care of Children Act** means [subpart 4](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317687) of Part 2 of the Care of Children Act 2004
-
-**Family Proceedings Act** means the [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722).
+**Acts** means the [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722) and [subpart 4](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317687) of Part 2 of the Care of Children Act 2004.
 
 <details><summary>Amendment history</summary>
 
 - Rule 333: replaced, on 31 March 2014, by [rule 28](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884239) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 333 **Care of Children Act**: revoked, on 17 October 2025, by [rule 23](../2025/205-family-court-amendment-rules-2025.md#LMS1508890) of the Family Court Amendment Rules 2025 (SL 2025/205).
+- Rule 333 **Family Proceedings Act**: revoked, on 17 October 2025, by [rule 23](../2025/205-family-court-amendment-rules-2025.md#LMS1508890) of the Family Court Amendment Rules 2025 (SL 2025/205).
 
 </details>
 
@@ -8219,17 +8223,17 @@ In [rules 334 to 376](#DLM148261), unless the context otherwise requires,—
 
 (1) Applications under the following sections may be made and granted without notice:
 
-- (a) [section 76](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317664) of the Care of Children Act (authority to use faxed copy of warrant):
+- (a) [section 76](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317664) of the Care of Children Act 2004 (authority to use faxed copy of warrant):
 - (b) *\[Revoked\]*
-- (c) [section 76](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317664) of the Care of Children Act as applied by [section 119](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317944) of that Act (enforcing order under [section 105(2)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317928) of that Act for return of child):
+- (c) [section 76](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317664) of the Care of Children Act 2004 as applied by [section 119](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317944) of that Act (enforcing order under [section 105(2)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317928) of that Act for return of child):
 - (d) *\[Revoked\]*
 - (e) *\[Revoked\]*
-- (f) [section 147](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41803) of the Family Proceedings Act (provisional maintenance order):
-- (g) [section 174(2)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41865) of the Family Proceedings Act (order dispensing with security for appeal):
-- (h) [section 183](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41898) of the Family Proceedings Act (order restraining disposition):
-- (i) an application that relates to the enforcement of maintenance under [section 259](../../../act/public/1991/142-child-support-act-1991.md#DLM257735) of the Child Support Act 1991 and that is made under a section of the Family Proceedings Act referred to in [rule 373(1)](#DLM149150).
+- (f) [section 147](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41803) of the Family Proceedings Act 1980 (provisional maintenance order):
+- (g) [section 174(2)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41865) of the Family Proceedings Act 1980 (order dispensing with security for appeal):
+- (h) [section 183](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41898) of the Family Proceedings Act 1980 (order restraining disposition):
+- (i) an application that relates to the enforcement of maintenance under [section 259](../../../act/public/1991/142-child-support-act-1991.md#DLM257735) of the Child Support Act 1991 and that is made under a section of the [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722) referred to in [rule 373(1)](#DLM149150).
 
-(2) An application under the Family Proceedings Act may also be made without notice when [section 157](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41827) of that Act applies.
+(2) An application under the [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722) may also be made without notice when [section 157](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41827) of that Act applies.
 
 (3) Nothing in subclauses (1) and (2) prevents other applications being made without notice, if that is authorised by either of the Acts or these rules.
 
@@ -8240,10 +8244,17 @@ SR 1981/261 [rr 16(1)(2)(b), (6)](../1981/261-family-proceedings-rules-1981.md#D
 <details><summary>Amendment history</summary>
 
 - Rule 335(1)(a): replaced, on 1 July 2005, by [rule 23](../2005/101-family-courts-amendment-rules-2005.md#DLM326634) of the Family Courts Amendment Rules 2005 (SR 2005/101).
+- Rule 335(1)(a): amended, on 17 October 2025, by [rule 23](../2025/205-family-court-amendment-rules-2025.md#LMS1508890) of the Family Court Amendment Rules 2025 (SL 2025/205).
 - Rule 335(1)(b): revoked, on 31 March 2014, by [rule 29](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884247) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 - Rule 335(1)(c): replaced, on 1 July 2005, by [rule 23](../2005/101-family-courts-amendment-rules-2005.md#DLM326634) of the Family Courts Amendment Rules 2005 (SR 2005/101).
+- Rule 335(1)(c): amended, on 17 October 2025, by [rule 23](../2025/205-family-court-amendment-rules-2025.md#LMS1508890) of the Family Court Amendment Rules 2025 (SL 2025/205).
 - Rule 335(1)(d): revoked, on 31 March 2014, by [rule 29](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884247) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 - Rule 335(1)(e): revoked, on 31 March 2014, by [rule 29](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884247) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 335(1)(f): amended, on 17 October 2025, by [rule 23](../2025/205-family-court-amendment-rules-2025.md#LMS1508890) of the Family Court Amendment Rules 2025 (SL 2025/205).
+- Rule 335(1)(g): amended, on 17 October 2025, by [rule 23](../2025/205-family-court-amendment-rules-2025.md#LMS1508890) of the Family Court Amendment Rules 2025 (SL 2025/205).
+- Rule 335(1)(h): amended, on 17 October 2025, by [rule 23](../2025/205-family-court-amendment-rules-2025.md#LMS1508890) of the Family Court Amendment Rules 2025 (SL 2025/205).
+- Rule 335(1)(i): amended, on 17 October 2025, by [rule 23](../2025/205-family-court-amendment-rules-2025.md#LMS1508890) of the Family Court Amendment Rules 2025 (SL 2025/205).
+- Rule 335(2): amended, on 17 October 2025, by [rule 23](../2025/205-family-court-amendment-rules-2025.md#LMS1508890) of the Family Court Amendment Rules 2025 (SL 2025/205).
 
 </details>
 
@@ -8293,23 +8304,43 @@ SR 1981/261 [r 16(5)](../1981/261-family-proceedings-rules-1981.md#DLM76064)
 
 <a id="DLM148272"></a>
 
-#### 337 Accompanying affidavits may be filed to make applications for order dissolving marriage or civil union
+#### 337 Accompanying affidavits
 
-(1) Applicants for an order dissolving a marriage or civil union may file with the other documents to be filed to make the application (*see* [rule 20(1)(c)](#DLM144174)) an affidavit that, under [section 38(2)(d)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40299) of the Family Proceedings Act, accompanies the application.
+**Applications for dissolution order: irreconcilable breakdown**
+
+(1) An applicant for a dissolution order: irreconcilable breakdown under [section 37](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40295) of the Family Proceedings Act 1980 may file, with the other documents to be filed to make the application (*see* [rule 20(1)(c)](#DLM144174)), an affidavit that, under [section 38(2)(d)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40299) of that Act, accompanies the application.
 
 (2) That affidavit must be—
 
-- (a) in [form FP 12](#DLM2512610), if the application is in [form FP 11](#DLM2512609) (application by one party for order dissolving marriage or civil union):
-- (b) in [form FP 14](#DLM2512612), if the application is in [form FP 13](#DLM2512611) (joint application for order dissolving marriage or civil union).
+- (a) in [form FP 12](#DLM2512610), if the application is in [form FP 11](#DLM2512609) (application by one party for dissolution order: irreconcilable breakdown):
+- (b) in [form FP 14](#DLM2512612), if the application is in [form FP 13](#DLM2512611) (joint application for dissolution order: irreconcilable breakdown).
 
-SR 1981/261 [r 15(3A)](../1981/261-family-proceedings-rules-1981.md#DLM76051)
+**Applicants for dissolution order: protected person under protection order**
+
+(3) An applicant for a dissolution order: protected person under protection order under [section 39A](../../../act/public/1980/94-family-proceedings-act-1980.md#LMS1532275) of the Family Proceedings Act 1980 must file with the other documents to be filed to make the application (*see* [rule 20(1)(c)](#DLM144174)) an affidavit that accompanies the application.
+
+(4) That affidavit must be—
+
+- (a) in [form FP 14B](#LMS1535442), if the application is in [form FP 14A](#LMS1535441) (application by one party for dissolution order: protected person under protection order):
+- (b) in [form FP 14D](#LMS1535445), if the application is in [form FP 14C](#LMS1535444) (joint application for dissolution order: protected person under protection order).
 
 <details><summary>Amendment history</summary>
 
-- Rule 337 heading: amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Rule 337(1): amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Rule 337(2)(a): amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Rule 337(2)(b): amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Rule 337: replaced, on 17 October 2025, by [rule 6](../2025/205-family-court-amendment-rules-2025.md#LMS1508868) of the Family Court Amendment Rules 2025 (SL 2025/205).
+
+</details>
+
+<a id="LMS1532493"></a>
+
+#### 337A Copy of protection order must be filed with application for dissolution order: protected person under protection order
+
+(1) An applicant for a dissolution order: protected person under protection order must file a copy of the protection order with the other documents to be filed to make the application.
+
+(2) The copy of the protection order must be annexed to the affidavit in [form FP 14B](#LMS1535442) or [form FP 14D](#LMS1535445) (as the case may be) that accompanies the application.
+
+<details><summary>Amendment history</summary>
+
+- Rule 337A: inserted, on 17 October 2025, by [rule 7](../2025/205-family-court-amendment-rules-2025.md#LMS1508870) of the Family Court Amendment Rules 2025 (SL 2025/205).
 
 </details>
 
@@ -8317,7 +8348,7 @@ SR 1981/261 [r 15(3A)](../1981/261-family-proceedings-rules-1981.md#DLM76051)
 
 #### 338 Separation order or separation agreement
 
-If a copy of a separation order or separation agreement is to be used in support of an application under [section 37](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40295) of the Family Proceedings Act for an order dissolving a marriage or civil union, a copy of that order or agreement must,—
+If a copy of a separation order or separation agreement is to be used in support of an application under [section 37](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40295) of the Family Proceedings Act 1980 for a dissolution order: irreconcilable breakdown, a copy of that order or agreement must,—
 
 - (a) if the application is accompanied by an affidavit in [form FP 12](#DLM2512610) or [form FP 14](#DLM2512612), as the case may require, be annexed to that affidavit; or
 - (b) in any other case, be lodged in the office of the court—
@@ -8328,7 +8359,7 @@ SR 1981/261 [r 15(4)](../1981/261-family-proceedings-rules-1981.md#DLM76051)
 
 <details><summary>Amendment history</summary>
 
-- Rule 338: amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Rule 338: amended, on 17 October 2025, by [rule 8](../2025/205-family-court-amendment-rules-2025.md#LMS1508871) of the Family Court Amendment Rules 2025 (SL 2025/205).
 - Rule 338(b)(ii): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
@@ -8337,14 +8368,14 @@ SR 1981/261 [r 15(4)](../1981/261-family-proceedings-rules-1981.md#DLM76051)
 
 #### 339 Marriage or civil union certificate
 
-(1) The original or a certified copy of the certificate of a marriage or civil union to which an application under [section 37](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40295) of the Family Proceedings Act relates must,—
+(1) The original or a certified copy of the certificate of a marriage or civil union to which an application under [section 37](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40295) or [39A](../../../act/public/1980/94-family-proceedings-act-1980.md#LMS1532275) of the Family Proceedings Act 1980 relates must,—
 
-- (a) if the application is accompanied by an affidavit in [form FP 12](#DLM2512610) (affidavit to accompany application by one party for order dissolving marriage or civil union) or [form FP 14](#DLM2512612) (affidavit to accompany joint application for order dissolving marriage or civil union), as the case may require, be annexed to that affidavit; or
+- (a) if the application is accompanied by an affidavit, be annexed to that affidavit:
 - (b) in any other case, be lodged in the office of the court—
   - (i) at the time of the filing of the documents required to be filed to make the application (*see* [rule 20(1)(d)](#DLM144174)); or
   - (ii) at another time a Registrar may direct.
 
-(2) The original or a certified copy of the certificate of a marriage or civil union to which an application under [section 27](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40263) or [section 29](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40270) or [section 32](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40283) of the Family Proceedings Act relates must be lodged in the office of the court—
+(2) The original or a certified copy of the certificate of a marriage or civil union to which an application under [section 27](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40263) or [section 29](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40270) or [section 32](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40283) of the Family Proceedings Act 1980 relates must be lodged in the office of the court—
 
 - (a) at the time of the filing of the documents required to be filed to make the application (*see* [rule 20(1)(d)](#DLM144174)); or
 - (b) at another time a Registrar may direct.
@@ -8356,9 +8387,8 @@ SR 1981/261 [r 19](../1981/261-family-proceedings-rules-1981.md#DLM76083)
 <details><summary>Amendment history</summary>
 
 - Rule 339 heading: amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Rule 339(1): amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Rule 339(1)(a): amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Rule 339(1)(b)(ii): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 339(1): replaced, on 17 October 2025, by [rule 9](../2025/205-family-court-amendment-rules-2025.md#LMS1508872) of the Family Court Amendment Rules 2025 (SL 2025/205).
+- Rule 339(2): amended, on 17 October 2025, by [rule 23](../2025/205-family-court-amendment-rules-2025.md#LMS1508890) of the Family Court Amendment Rules 2025 (SL 2025/205).
 - Rule 339(2): amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Rule 339(2)(b): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 339(3): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
@@ -8371,8 +8401,8 @@ SR 1981/261 [r 19](../1981/261-family-proceedings-rules-1981.md#DLM76083)
 
 (1) The following applications may be filed in any office of the court:
 
-- (a) an application under [Part 4](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40259) of the Family Proceedings Act (which Part concerns proceedings relating to the status of marriage or civil union); and
-- (b) any other application under either of the Acts and that is filed with, or is filed in relation to, an application under [Part 4](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40259) of the Family Proceedings Act.
+- (a) an application under [Part 4](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40259) of the Family Proceedings Act 1980 (which Part concerns proceedings relating to the status of marriage or civil union); and
+- (b) any other application under either of the Acts and that is filed with, or is filed in relation to, an application under [Part 4](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40259) of the Family Proceedings Act 1980.
 
 (2) The Registrar of the office of the court in which an application under [Part 4](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40259) of the Family Proceedings Act 1980 is filed must transfer the application to the office of the court in paragraph (b)(i) or (ii) and notify the applicant of the transfer if—
 
@@ -8387,7 +8417,9 @@ SR 1981/261 [r 20(2)–(4)](../1981/261-family-proceedings-rules-1981.md#DLM7608
 <details><summary>Amendment history</summary>
 
 - Rule 340(1): amended, on 1 July 2019, by [rule 65(1)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194126) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 340(1)(a): amended, on 17 October 2025, by [rule 23](../2025/205-family-court-amendment-rules-2025.md#LMS1508890) of the Family Court Amendment Rules 2025 (SL 2025/205).
 - Rule 340(1)(a): amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Rule 340(1)(b): amended, on 17 October 2025, by [rule 23](../2025/205-family-court-amendment-rules-2025.md#LMS1508890) of the Family Court Amendment Rules 2025 (SL 2025/205).
 - Rule 340(2): replaced, on 1 July 2019, by [rule 65(2)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194126) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
@@ -8432,7 +8464,7 @@ SR 1981/261 [r 20(2)–(4)](../1981/261-family-proceedings-rules-1981.md#DLM7608
 
 #### 344 Affidavit of financial means and their sources
 
-(1) If an application for a maintenance order is made under any provision (except [Part 8](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41415)) of the Family Proceedings Act, both the applicant and the respondent must, before the hearing of the application,—
+(1) If an application for a maintenance order is made under any provision (except [Part 8](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41415)) of the [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722), both the applicant and the respondent must, before the hearing of the application,—
 
 - (a) file an affidavit in [form FP 18](#DLM2512617) (affidavit of financial means and their sources), setting out his or her financial means and their sources; and
 - (b) serve a copy of the affidavit on the other party.
@@ -8443,23 +8475,36 @@ SR 1981/261 [r 20(2)–(4)](../1981/261-family-proceedings-rules-1981.md#DLM7608
 
 SR 1981/261 [r 26](../1981/261-family-proceedings-rules-1981.md#DLM76096)
 
+<details><summary>Amendment history</summary>
+
+- Rule 344(1): amended, on 17 October 2025, by [rule 23](../2025/205-family-court-amendment-rules-2025.md#LMS1508890) of the Family Court Amendment Rules 2025 (SL 2025/205).
+
+</details>
+
 <a id="DLM148288"></a>
 
 #### 345 Notice of defence
 
 (1) A person served with an application under the Acts may, within the time specified in or under [rule 41](#DLM144708), file in the court and serve on the applicant, under [rule 40](#DLM144707), a notice of defence to the application.
 
-(2) If a respondent intends to claim relief under [section 168](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41855) of the Family Proceedings Act, the notice of defence must conclude with a request for that relief.
+(2) If a respondent intends to claim relief under [section 168](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41855) of the Family Proceedings Act 1980, the notice of defence must conclude with a request for that relief.
 
-(3) A notice of defence may, under [rule 79](#DLM144770) (amendment of application form, or notice of defence or intention to appear), be amended by the addition of a request for relief under [section 168](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41855) of the Family Proceedings Act.
+(3) A notice of defence may, under [rule 79](#DLM144770) (amendment of application form, or notice of defence or intention to appear), be amended by the addition of a request for relief under [section 168](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41855) of the Family Proceedings Act 1980.
 
 SR 1981/261 [r 27](../1981/261-family-proceedings-rules-1981.md#DLM76098)
+
+<details><summary>Amendment history</summary>
+
+- Rule 345(2): amended, on 17 October 2025, by [rule 23](../2025/205-family-court-amendment-rules-2025.md#LMS1508890) of the Family Court Amendment Rules 2025 (SL 2025/205).
+- Rule 345(3): amended, on 17 October 2025, by [rule 23](../2025/205-family-court-amendment-rules-2025.md#LMS1508890) of the Family Court Amendment Rules 2025 (SL 2025/205).
+
+</details>
 
 <a id="DLM148289"></a>
 
 #### 346 Request by respondent for appearance on application for dissolution of marriage or civil union
 
-If a respondent to an application for a dissolution of marriage or civil union requests an appearance, under [section 38(2)(c)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40299) of the Family Proceedings Act, the request must be in [form FP 19](#DLM2512618) (request for an appearance) and must be filed and served on the applicant, or on the applicant's lawyer,—
+If a respondent to an application for a dissolution of marriage or civil union requests an appearance, under [section 38(2)(c)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40299) of the Family Proceedings Act 1980, the request must be in [form FP 19](#DLM2512618) (request for an appearance) and must be filed and served on the applicant, or on the applicant's lawyer,—
 
 - (a) within 21 days after the service on the respondent of the documents relating to the application (including the notice to respondent in [form FP 16](#DLM2512615)); or
 - (b) if the respondent resides outside New Zealand, or is the subject of an order for substituted service, within the time that the court or Registrar must fix on an interlocutory application made by the applicant for the purpose.
@@ -8469,32 +8514,37 @@ SR 1981/261 [r 27C](../1981/261-family-proceedings-rules-1981.md#DLM76305)
 <details><summary>Amendment history</summary>
 
 - Rule 346 heading: amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Rule 346: amended, on 17 October 2025, by [rule 23](../2025/205-family-court-amendment-rules-2025.md#LMS1508890) of the Family Court Amendment Rules 2025 (SL 2025/205).
 - Rule 346: amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
 </details>
 
 <a id="DLM148292"></a>
 
-#### 347 Request for hearing before order dissolving marriage or civil union made
+#### 347 Request for hearing before dissolution order: irreconcilable breakdown made
 
-A party who, after the filing of an application for an order dissolving the marriage or civil union but before the order is made, seeks a hearing, under [section 38(3)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40299) of the Family Proceedings Act, must file in court a request for a hearing in [form FP 20](#DLM2512619).
+(1) This rule applies if—
+
+- (a) a party has filed an application under [section 37](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40295) of the Family Proceedings Act 1980 for a dissolution order: irreconcilable breakdown; and
+- (b) before the order has been made, the party seeks a hearing under [section 38(3)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40299) of that Act.
+
+(2) The party must file in court a request for a hearing in [form FP 20](#DLM2512619).
 
 SR 1981/261 [r 27D](../1981/261-family-proceedings-rules-1981.md#DLM76308)
 
 <details><summary>Amendment history</summary>
 
-- Rule 347 heading: amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Rule 347: amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Rule 347: replaced, on 17 October 2025, by [rule 10](../2025/205-family-court-amendment-rules-2025.md#LMS1508874) of the Family Court Amendment Rules 2025 (SL 2025/205).
 
 </details>
 
 <a id="DLM148295"></a>
 
-#### 348 Filing of request for appearance, or request for hearing by respondent, if application for dissolution of marriage or civil union by one party only
+#### 348 Filing of request for appearance, or request for hearing by respondent, if application for dissolution order: irreconcilable breakdown by one party only
 
 (1) Subclause (2) applies to a respondent who is served with—
 
-- (a) an application for an order dissolving a marriage or civil union made by one party to the marriage or civil union in [form FP 11](#DLM2512609), in which the applicant has indicated the applicant's consent to the order being made in his or her absence; and
+- (a) an application under [section 37](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40295) of the Family Proceedings Act 1980 for a dissolution order: irreconcilable breakdown made by one party to the marriage or civil union in [form FP 11](#DLM2512609), in which the applicant has indicated the applicant's consent to the order being made in his or her absence; and
 - (b) an affidavit to accompany the application, in [form FP 12](#DLM2512610); and
 - (c) a notice to the respondent in [form FP 16](#DLM2512615) or, if the respondent resides outside New Zealand, in [form FP 17](#DLM2512616).
 
@@ -8507,7 +8557,8 @@ SR 1981/261 [r 27E](../1981/261-family-proceedings-rules-1981.md#DLM76311)
 
 <details><summary>Amendment history</summary>
 
-- Rule 348 heading: amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Rule 348 heading: amended, on 17 October 2025, by [rule 11(1)](../2025/205-family-court-amendment-rules-2025.md#LMS1508875) of the Family Court Amendment Rules 2025 (SL 2025/205).
+- Rule 348(1)(a): amended, on 17 October 2025, by [rule 11(2)](../2025/205-family-court-amendment-rules-2025.md#LMS1508875) of the Family Court Amendment Rules 2025 (SL 2025/205).
 - Rule 348(1)(a): amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
 </details>
@@ -8564,7 +8615,7 @@ SR 1981/261 [r 27E](../1981/261-family-proceedings-rules-1981.md#DLM76311)
 
 #### 351 Restrictions on fixing date and time for hearing
 
-If an application is made under either of the Acts (other than under [section 32](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40283) or [37](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40295) of the Family Proceedings Act), then,—
+If an application is made under either of the Acts (other than under [section 32](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40283), [37](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40295), or [39A](../../../act/public/1980/94-family-proceedings-act-1980.md#LMS1532275) of the Family Proceedings Act 1980), then,—
 
 - (a) unless the court in a particular case orders otherwise, no date and time may be fixed by a Registrar for the hearing of the application before the time for filing a notice of defence, as specified in [rule 41](#DLM144708), has expired; and
 - (b) all parties must give a Registrar, without delay, all available information affecting any estimated length of the hearing.
@@ -8572,6 +8623,7 @@ If an application is made under either of the Acts (other than under [section 32
 <details><summary>Amendment history</summary>
 
 - Rule 351: replaced, on 31 March 2014, by [rule 33](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884251) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 351: amended, on 17 October 2025, by [rule 12](../2025/205-family-court-amendment-rules-2025.md#LMS1508876) of the Family Court Amendment Rules 2025 (SL 2025/205).
 - Rule 351(a): amended, on 2 May 2024, by [rule 88](../2024/35-family-court-amendment-rules-2024.md#LMS946808) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Rule 351(a): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 351(b): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
@@ -8582,7 +8634,7 @@ If an application is made under either of the Acts (other than under [section 32
 
 #### 352 Fixing date and time for hearing: notice of defence filed
 
-(1) This rule applies where a respondent has filed a notice of defence to an application under either of the Acts (except an application under [section 32](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40283) or [37](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40295) of the Family Proceedings Act 1980).
+(1) This rule applies where a respondent has filed a notice of defence to an application under either of the Acts (except an application under [section 32](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40283), [37](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40295), or [39A](../../../act/public/1980/94-family-proceedings-act-1980.md#LMS1532275) of the Family Proceedings Act 1980).
 
 (1A) Unless the court in a particular case orders otherwise, a Registrar must fix a date and time for the hearing of an application if there is filed in the court an application for a fixture in [form G 17](#DLM2512095) signed by or on behalf of all parties.
 
@@ -8601,6 +8653,7 @@ SR 1981/261 [r 32A](../1981/261-family-proceedings-rules-1981.md#DLM76324)
 <details><summary>Amendment history</summary>
 
 - Rule 352(1): replaced, on 27 May 2010, by [rule 11](../2010/97-family-courts-amendment-rules-2010.md#DLM2912061) of the Family Courts Amendment Rules 2010 (SR 2010/97).
+- Rule 352(1): amended, on 17 October 2025, by [rule 13](../2025/205-family-court-amendment-rules-2025.md#LMS1508877) of the Family Court Amendment Rules 2025 (SL 2025/205).
 - Rule 352(1A): inserted, on 27 May 2010, by [rule 11](../2010/97-family-courts-amendment-rules-2010.md#DLM2912061) of the Family Courts Amendment Rules 2010 (SR 2010/97).
 - Rule 352(1A): amended, on 2 May 2024, by [rule 89](../2024/35-family-court-amendment-rules-2024.md#LMS946809) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Rule 352(1A): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
@@ -8615,7 +8668,7 @@ SR 1981/261 [r 32A](../1981/261-family-proceedings-rules-1981.md#DLM76324)
 
 #### 353 Fixing date and time for hearing: no notice of defence filed
 
-If no respondent has filed a notice of defence to an application made under either of the Acts (other than an application made under [section 32](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40283) or [37](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40295) of the Family Proceedings Act),—
+If no respondent has filed a notice of defence to an application made under either of the Acts (other than an application made under [section 32](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40283), [37](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40295), or [39A](../../../act/public/1980/94-family-proceedings-act-1980.md#LMS1532275) of the Family Proceedings Act 1980),—
 
 - (a) the date and time for the hearing of the application must be fixed by a Registrar; and
 - (b) the Registrar must give notice of the date and time fixed for the hearing of the application—
@@ -8625,6 +8678,7 @@ If no respondent has filed a notice of defence to an application made under eith
 <details><summary>Amendment history</summary>
 
 - Rule 353: replaced, on 31 March 2014, by [rule 35](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884254) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 353: amended, on 17 October 2025, by [rule 14](../2025/205-family-court-amendment-rules-2025.md#LMS1508878) of the Family Court Amendment Rules 2025 (SL 2025/205).
 - Rule 353(a): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
@@ -8633,13 +8687,13 @@ If no respondent has filed a notice of defence to an application made under eith
 
 #### 354 Fixing date and time for hearing of application for declaration or order dissolving marriage or civil union
 
-(1) If an application under [section 32](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40283) of the Family Proceedings Act (that is, an application for an order declaring that the other party to the marriage or civil union is presumed to be dead and that the marriage or civil union is dissolved) is made in the court, a Registrar of the court must, on the filing in the court of the application, fix the date and time for the hearing of the application.
+(1) If an application under [section 32](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40283) of the Family Proceedings Act 1980 (that is, an application for an order declaring that the other party to the marriage or civil union is presumed to be dead and that the marriage or civil union is dissolved) is made in the court, a Registrar of the court must, on the filing in the court of the application, fix the date and time for the hearing of the application.
 
-(2) If an application under [section 37](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40295) of the Family Proceedings Act (that is, an application for an order dissolving a marriage or civil union) is made in the court, a Registrar of the court must, on the filing in the court of the application, fix the date and time for the hearing of the application if, at the time that the application is filed,—
+(2) If an application under [section 37](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40295) of the Family Proceedings Act 1980 (that is, an application for a dissolution order: irreconcilable breakdown) is made in the court, a Registrar of the court must, on the filing in the court of the application, fix the date and time for the hearing of the application if, at the time that the application is filed,—
 
 - (a) in the case of a joint application, both applicants do not consent to the order being made in their absence; or
 - (b) in the case of an application other than a joint application, the applicant does not consent to the order being made in his or her absence; or
-- (c) [section 38(2)(d)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40299) of the Family Proceedings Act (which requires that the application be accompanied by an affidavit stating certain matters) is not complied with.
+- (c) [section 38(2)(d)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40299) of the Family Proceedings Act 1980 (which requires that the application be accompanied by an affidavit stating certain matters) is not complied with.
 
 (3) The Registrar may, by telephone or any other means a Registrar thinks fit,—
 
@@ -8651,37 +8705,39 @@ SR 1981/261 [r 32C](../1981/261-family-proceedings-rules-1981.md#DLM76328)
 <details><summary>Amendment history</summary>
 
 - Rule 354 heading: amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Rule 354(1): amended, on 17 October 2025, by [rule 23](../2025/205-family-court-amendment-rules-2025.md#LMS1508890) of the Family Court Amendment Rules 2025 (SL 2025/205).
 - Rule 354(1): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 354(1): amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Rule 354(2): amended, on 17 October 2025, by [rule 15](../2025/205-family-court-amendment-rules-2025.md#LMS1508879) of the Family Court Amendment Rules 2025 (SL 2025/205).
 - Rule 354(2): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
-- Rule 354(2): amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Rule 354(2)(c): amended, on 17 October 2025, by [rule 23](../2025/205-family-court-amendment-rules-2025.md#LMS1508890) of the Family Court Amendment Rules 2025 (SL 2025/205).
 - Rule 354(3): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
 <a id="DLM149113"></a>
 
-#### 355 Registrar's list of section 37 applications (for order dissolving marriage or civil union)
+#### 355 Registrar’s list of applications for dissolution orders: irreconcilable breakdown
 
-(1) If an application under [section 37](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40295) of the Family Proceedings Act is made in the court, a Registrar of the court must, instead of fixing a date and time for the hearing of the application, enter the application on the Registrar's list of section 37 applications if, at the time that the application is filed,—
+(1) If an application under [section 37](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40295) of the Family Proceedings Act 1980 is made in the court, a Registrar of the court must, instead of fixing a date and time for the hearing of the application, enter the application on the Registrar’s list of applications for dissolution orders if, at the time that the application is filed,—
 
-- (a) in the case of a joint application,—
+- (a) in the case of an application other than a joint application,—
+  - (i) the applicant consents to the order being made in the applicant’s absence; and
+  - (ii) the application is accompanied by the affidavit required by [section 38(2)(d)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40299) of that Act, namely an affidavit in [form FP 12](#DLM2512610); and
+- (b) in the case of a joint application,—
   - (i) both applicants consent to the order being made in their absence; and
-  - (ii) the application is accompanied by the affidavit required by [section 38(2)(d)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40299) of the Family Proceedings Act, namely an affidavit in [form FP 14](#DLM2512612) (affidavit to accompany joint application for order dissolving marriage or civil union); or
-- (b) in the case of an application other than a joint application,—
-  - (i) the applicant consents to the order being made in his or her absence; and
-  - (ii) the application is accompanied by the affidavit required by [section 38(2)(d)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40299) of the Family Proceedings Act, namely an affidavit in [form FP 12](#DLM2512610) (affidavit to accompany application by one party for order dissolving marriage or civil union).
+  - (ii) the application is accompanied by the affidavit required by [section 38(2)(d)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40299) of that Act, namely an affidavit in [form FP 14](#DLM2512612).
 
-(2) A Registrar may make an order dissolving a marriage or civil union to which an application on the Registrar's list of [section 37](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40295) applications relates if—
+(2) A Registrar may make a dissolution order: irreconcilable breakdown to which an application on the Registrar’s list of applications for dissolution orders relates if—
 
 - (a) the respondent does not file a notice of defence to the application within the time specified in or under [rule 41](#DLM144708); and
-- (b) the respondent does not file a request for an appearance in relation to the application within the time specified by or under [rule 346](#DLM148289); and
-- (c) by the time at which the Registrar processes the list of [section 37](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40295) applications on which the application appears, the Registrar has not received a request for a hearing in [form FP 20](#DLM2512619).
+- (b) the respondent does not file a request for an appearance in relation to the application within the time specified in or under [rule 346](#DLM148289); and
+- (c) by the time at which the Registrar processes the list of applications on which the application appears, the Registrar has not received a request for a hearing in [form FP 20](#DLM2512619).
 
-(3) A Registrar must not make an order dissolving a marriage or civil union to which an application on the Registrar's list of [section 37](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40295) applications relates if—
+(3) A Registrar must not make an dissolution order: irreconcilable breakdown to which an application on the Registrar’s list of applications for dissolution orders relates if—
 
-- (a) the respondent files a notice of defence to the application on the Registrar's list of [section 37](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40295) applications within the time specified in or under [rule 41](#DLM144708); or
-- (b) the respondent files a request for an appearance in relation to the application on the Registrar's list of [section 37](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40295) applications within the time specified by or under [rule 346](#DLM148289); or
+- (a) the respondent files a notice of defence to the application within the time specified in or under [rule 41](#DLM144708); or
+- (b) the respondent files a request for an appearance in relation to the application for the order within the time specified in or under [rule 346](#DLM148289); or
 - (c) by the time at which the Registrar processes the list on which the application appears, the Registrar has received a request for a hearing in [form FP 20](#DLM2512619).
 
 (4) If subclause (3) applies, the Registrar must—
@@ -8695,42 +8751,62 @@ SR 1981/261 [r 32D](../1981/261-family-proceedings-rules-1981.md#DLM76331)
 
 <details><summary>Amendment history</summary>
 
-- Rule 355 heading: amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Rule 355(1): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
-- Rule 355(1)(a)(ii): amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Rule 355(1)(b)(ii): amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Rule 355(2): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
-- Rule 355(2): amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Rule 355(3): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
-- Rule 355(3): amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Rule 355(5): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 355: replaced, on 17 October 2025, by [rule 16](../2025/205-family-court-amendment-rules-2025.md#LMS1508882) of the Family Court Amendment Rules 2025 (SL 2025/205).
+
+</details>
+
+<a id="LMS1532545"></a>
+
+#### 355A Registrar’s list of applications for dissolution orders: protected person under protection order
+
+(1) If an application under [section 39A](../../../act/public/1980/94-family-proceedings-act-1980.md#LMS1532275) of the Family Proceedings Act 1980 is made in the court, a Registrar of the court must, instead of fixing a date and time for the hearing of the application, enter the application on the Registrar’s list of applications for dissolution orders if, at the time that the application is filed,—
+
+- (a) in the case of a joint application, the application is accompanied by the affidavit, namely an affidavit in [form FP 14D](#LMS1535445):
+- (b) in the case of an application other than a joint application, the application is accompanied by the affidavit, namely an affidavit in [form FP 14B](#LMS1535442).
+
+(2) A Registrar may make a dissolution order: protected person under protection order to which an application on the Registrar’s list of applications for dissolution orders relates if the respondent does not file a notice of defence within the time specified in or under [rule 41](#DLM144708).
+
+(3) A Registrar must not make a dissolution order: protected person under protection order which an application on the Registrar’s list of applications for dissolution orders relates if the respondent files a notice of defence to the application within the time specified in or under [rule 41](#DLM144708).
+
+(4) If subclause (3) applies, the Registrar must—
+
+- (a) fix a date and time for the hearing of the application; and
+- (b) give the parties notice of the date and time fixed for the hearing of the application.
+
+(5) A Registrar may, by telephone or any other means the Registrar thinks fit, change, to a later date, the date fixed for the hearing under subclause (4).
+
+<details><summary>Amendment history</summary>
+
+- Rule 355A: inserted, on 17 October 2025, by [rule 16](../2025/205-family-court-amendment-rules-2025.md#LMS1508882) of the Family Court Amendment Rules 2025 (SL 2025/205).
 
 </details>
 
 <a id="DLM149116"></a>
 
-#### 356 Request for hearing after order dissolving marriage or civil union made and before it takes effect as final order
+#### 356 Request for hearing after dissolution order: irreconcilable breakdown made and before it takes effect as final order
 
-(1) A party who, after an order dissolving a marriage or civil union is made and before the order takes effect as a final order, seeks a hearing under [section 38(3)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40299) of the Family Proceedings Act must file in the court a request for a hearing in [form FP 20](#DLM2512619).
+(1) This rule applies if—
 
-(2) If subclause (1) applies, a Registrar must—
+- (a) a party has filed an application under [section 37](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40295) of the Family Proceedings Act 1980 for a dissolution order: irreconcilable breakdown; and
+- (b) before the order has been made, the party seeks a hearing under [section 38(3)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40299) of that Act.
+
+(2) The party must file in court a request for a hearing in [form FP 20](#DLM2512619).
+
+(3) If this rule applies, a Registrar must—
 
 - (a) fix a date and time for the hearing; and
 - (b) issue for service on the other party a copy of the request for a hearing.
 
-(3) A Registrar may, by telephone or any other means the Registrar thinks fit,—
+(4) A Registrar may, by telephone or any other means the Registrar thinks fit,—
 
-- (a) change, to a later date, the date fixed, under subclause (2), for the hearing of the application; and
+- (a) change, to a later date, the date fixed under subclause (3) for the hearing of the application; and
 - (b) authorise the party who seeks a hearing to make corresponding alterations in the documents to be served on the other party.
 
 SR 1981/261 [r 32E](../1981/261-family-proceedings-rules-1981.md#DLM76334)
 
 <details><summary>Amendment history</summary>
 
-- Rule 356 heading: amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Rule 356(1): amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Rule 356(2): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
-- Rule 356(3): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 356: replaced, on 17 October 2025, by [rule 17](../2025/205-family-court-amendment-rules-2025.md#LMS1508884) of the Family Court Amendment Rules 2025 (SL 2025/205).
 
 </details>
 
@@ -8740,9 +8816,10 @@ SR 1981/261 [r 32E](../1981/261-family-proceedings-rules-1981.md#DLM76334)
 
 (1) This rule applies to an application if it is—
 
-- (a) an application under [section 27](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40263) of the Family Proceedings Act (for a declaration whether a marriage or civil union is valid or a marriage or civil union has been validly dissolved); or
-- (b) an application under [section 29](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40270) of the Family Proceedings Act (for an order declaring a marriage or civil union to be void *ab initio*); or
-- (c) an application under [section 37](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40295) of the Family Proceedings Act (for an order dissolving a marriage or civil union) and that is not on the Registrar's list of section 37 applications.
+- (a) an application under [section 27](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40263) of the Family Proceedings Act 1980 (for a declaration whether a marriage or civil union is valid or a marriage or civil union has been validly dissolved); or
+- (b) an application under [section 29](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40270) of the Family Proceedings Act 1980 (for an order declaring a marriage or civil union to be void *ab initio*); or
+- (c) an application under [section 37](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40295) of the Family Proceedings Act 1980 (for a dissolution order: irreconcilable breakdown) and is not on the Registrar’s list of applications for dissolution orders; or
+- (d) an application under [section 39A](../../../act/public/1980/94-family-proceedings-act-1980.md#LMS1532275) of the Family Proceedings Act 1980 (for a dissolution order: protected person under protection order) and is not on the Registrar’s list of applications for dissolution orders.
 
 (2) A Judge may hear the application only if it is satisfied that—
 
@@ -8758,9 +8835,12 @@ SR 1981/261 [r 44](../1981/261-family-proceedings-rules-1981.md#DLM76356)
 
 <details><summary>Amendment history</summary>
 
+- Rule 357(1)(a): amended, on 17 October 2025, by [rule 23](../2025/205-family-court-amendment-rules-2025.md#LMS1508890) of the Family Court Amendment Rules 2025 (SL 2025/205).
 - Rule 357(1)(a): amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Rule 357(1)(b): amended, on 17 October 2025, by [rule 23](../2025/205-family-court-amendment-rules-2025.md#LMS1508890) of the Family Court Amendment Rules 2025 (SL 2025/205).
 - Rule 357(1)(b): amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Rule 357(1)(c): amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Rule 357(1)(c): replaced, on 17 October 2025, by [rule 18](../2025/205-family-court-amendment-rules-2025.md#LMS1508885) of the Family Court Amendment Rules 2025 (SL 2025/205).
+- Rule 357(1)(d): inserted, on 17 October 2025, by [rule 18](../2025/205-family-court-amendment-rules-2025.md#LMS1508885) of the Family Court Amendment Rules 2025 (SL 2025/205).
 - Rule 357(2): amended, on 2 May 2024, by [rule 90](../2024/35-family-court-amendment-rules-2024.md#LMS946810) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Rule 357(2)(a): amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Rule 357(2)(e): amended, on 1 July 2004, by [rule 5](../2004/165-family-courts-amendment-rules-2004.md#DLM264704) of the Family Courts Amendment Rules 2004 (SR 2004/165).
@@ -8769,9 +8849,9 @@ SR 1981/261 [r 44](../1981/261-family-proceedings-rules-1981.md#DLM76356)
 
 <a id="DLM149122"></a>
 
-#### 358 Proof of service of applications on Registrar's list of section 37 applications
+#### 358 Proof of service of applications on Registrar’s list of applications for dissolution orders
 
-A Registrar must not make an order dissolving a marriage or civil union to which an application on the Registrar's list of [section 37](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40295) applications relates unless the Registrar is satisfied that—
+A Registrar must not make an order dissolving a marriage or civil union to which an application on the Registrar’s list of applications for dissolution orders relates unless the Registrar is satisfied that—
 
 - (a) the application is a joint application; or
 - (b) service on the respondent has been altogether dispensed with; or
@@ -8783,6 +8863,8 @@ SR 1981/261 [r 44A](../1981/261-family-proceedings-rules-1981.md#DLM76359)
 
 <details><summary>Amendment history</summary>
 
+- Rule 358 heading: amended, on 17 October 2025, by [rule 19(1)](../2025/205-family-court-amendment-rules-2025.md#LMS1508886) of the Family Court Amendment Rules 2025 (SL 2025/205).
+- Rule 358: amended, on 17 October 2025, by [rule 19(2)](../2025/205-family-court-amendment-rules-2025.md#LMS1508886) of the Family Court Amendment Rules 2025 (SL 2025/205).
 - Rule 358: amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Rule 358(e): amended, on 2 May 2024, by [rule 91](../2024/35-family-court-amendment-rules-2024.md#LMS946811) of the Family Court Amendment Rules 2024 (SL 2024/35).
 
@@ -8792,16 +8874,18 @@ SR 1981/261 [r 44A](../1981/261-family-proceedings-rules-1981.md#DLM76359)
 
 #### 359 Intervention in proceedings relating to status of marriage or civil union
 
-(1) If the Attorney-General is requested, under [section 161](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41839) of the Family Proceedings Act, to appear in proceedings under [Part 4](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40259) of that Act, these rules apply as if the Attorney-General were a party to the proceedings unless the court directs otherwise.
+(1) If the Attorney-General is requested, under [section 161](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41839) of the Family Proceedings Act 1980, to appear in proceedings under [Part 4](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40259) of that Act, these rules apply as if the Attorney-General were a party to the proceedings unless the court directs otherwise.
 
-(2) A copy of an affidavit filed by the Attorney-General under [section 161](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41839) of the Family Proceedings Act must be served by a Registrar on every other party to the proceedings as soon as practicable after it is filed.
+(2) A copy of an affidavit filed by the Attorney-General under [section 161](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41839) of the Family Proceedings Act 1980 must be served by a Registrar on every other party to the proceedings as soon as practicable after it is filed.
 
 SR 1981/261 [r 57](../1981/261-family-proceedings-rules-1981.md#DLM76384)
 
 <details><summary>Amendment history</summary>
 
 - Rule 359 heading: amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Rule 359(1): amended, on 17 October 2025, by [rule 23](../2025/205-family-court-amendment-rules-2025.md#LMS1508890) of the Family Court Amendment Rules 2025 (SL 2025/205).
 - Rule 359(1): amended, on 2 May 2024, by [rule 92](../2024/35-family-court-amendment-rules-2024.md#LMS946812) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 359(2): amended, on 17 October 2025, by [rule 23](../2025/205-family-court-amendment-rules-2025.md#LMS1508890) of the Family Court Amendment Rules 2025 (SL 2025/205).
 - Rule 359(2): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
@@ -8815,7 +8899,7 @@ SR 1981/261 [r 57](../1981/261-family-proceedings-rules-1981.md#DLM76384)
 - (a) seal an order dissolving a marriage or civil union made in defended proceedings at the expiration of 1 month after the date on which the order was made; and
 - (b) take all reasonable steps to serve a copy of the order on the parties.
 
-(2) However, subclause (1) does not apply if [section 42(2) or (3)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40414) of the Family Proceedings Act requires that the order not take effect as a final order (for example, because an appeal against the order is pending).
+(2) However, subclause (1) does not apply if [section 42(2) or (3)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40414) of the Family Proceedings Act 1980 requires that the order not take effect as a final order (for example, because an appeal against the order is pending).
 
 SR 1981/261 [r 58(1)](../1981/261-family-proceedings-rules-1981.md#DLM76386)
 
@@ -8824,6 +8908,7 @@ SR 1981/261 [r 58(1)](../1981/261-family-proceedings-rules-1981.md#DLM76386)
 - Rule 360 heading: amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Rule 360(1): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 360(1)(a): amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Rule 360(2): amended, on 17 October 2025, by [rule 23](../2025/205-family-court-amendment-rules-2025.md#LMS1508890) of the Family Court Amendment Rules 2025 (SL 2025/205).
 
 </details>
 
@@ -8850,12 +8935,15 @@ SR 1981/261 [r 58(2)](../1981/261-family-proceedings-rules-1981.md#DLM76386)
 
 #### 362 Sealing and service of order dissolving marriage or civil union: order made by Registrar
 
-(1) This rule applies to an order dissolving a marriage or civil union made by a Registrar.
+(1) This rule applies to the following orders made by a Registrar:
+
+- (a) a dissolution order: irreconcilable breakdown:
+- (b) a dissolution order: protected person under protection order.
 
 (2) The Registrar must notify each party of—
 
 - (a) the date on which the order was made; and
-- (b) the provisions of [section 38(3)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40299) of the Family Proceedings Act (which relates to a party seeking a hearing before the order takes effect as a final order).
+- (b) in the case of a dissolution order: irreconcilable breakdown, the provisions of [section 38(3)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40299) of the Family Proceedings Act 1980 (which relates to a party seeking a hearing before the order takes effect as a final order).
 
 (3) The notice required under subclause (2) must be given—
 
@@ -8868,14 +8956,16 @@ SR 1981/261 [r 58(2)](../1981/261-family-proceedings-rules-1981.md#DLM76386)
 - (a) seal the order at the expiration of 1 month from the date on which the order was made; and
 - (b) serve a copy of the order on the parties, whether or not the respondent has filed an address for service.
 
-(5) However, subclause (4) does not apply if [section 42(4)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40414) of the Family Proceedings Act requires that the order not take effect as a final order.
+(5) However, subclause (4) does not apply if [section 42(4)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40414) of the Family Proceedings Act 1980 requires that the order not take effect as a final order.
 
 SR 1981/261 [r 58(3)](../1981/261-family-proceedings-rules-1981.md#DLM76386)
 
 <details><summary>Amendment history</summary>
 
 - Rule 362 heading: amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Rule 362(1): amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Rule 362(1): replaced, on 17 October 2025, by [rule 20](../2025/205-family-court-amendment-rules-2025.md#LMS1508887) of the Family Court Amendment Rules 2025 (SL 2025/205).
+- Rule 362(2): replaced, on 17 October 2025, by [rule 20](../2025/205-family-court-amendment-rules-2025.md#LMS1508887) of the Family Court Amendment Rules 2025 (SL 2025/205).
+- Rule 362(5): amended, on 17 October 2025, by [rule 23](../2025/205-family-court-amendment-rules-2025.md#LMS1508890) of the Family Court Amendment Rules 2025 (SL 2025/205).
 
 </details>
 
@@ -8895,7 +8985,7 @@ SR 1981/261 [r 58(3)](../1981/261-family-proceedings-rules-1981.md#DLM76386)
 
 #### 363 Registration of orders made in Commonwealth or designated countries
 
-(1) A certified copy of an order is registered under [section 136](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41419) of the Family Proceedings Act by a Registrar entering the particulars in the records of the court.
+(1) A certified copy of an order is registered under [section 136](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41419) of the Family Proceedings Act 1980 by a Registrar entering the particulars in the records of the court.
 
 (2) The Registrar must—
 
@@ -8906,6 +8996,7 @@ SR 1981/261 [r 60](../1981/261-family-proceedings-rules-1981.md#DLM76395)
 
 <details><summary>Amendment history</summary>
 
+- Rule 363(1): amended, on 17 October 2025, by [rule 23](../2025/205-family-court-amendment-rules-2025.md#LMS1508890) of the Family Court Amendment Rules 2025 (SL 2025/205).
 - Rule 363(1): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 363(2)(a): amended, on 1 July 2019, by [rule 66](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194127) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
@@ -8915,7 +9006,7 @@ SR 1981/261 [r 60](../1981/261-family-proceedings-rules-1981.md#DLM76395)
 
 #### 364 Notice of registration of orders made in Commonwealth or designated countries
 
-(1) A Registrar of the court in which an order is registered under [section 136](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41419) of the Family Proceedings Act must cause notice of the registration in [form FP 21](#DLM2512620) to be served on the respondent.
+(1) A Registrar of the court in which an order is registered under [section 136](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41419) of the Family Proceedings Act 1980 must cause notice of the registration in [form FP 21](#DLM2512620) to be served on the respondent.
 
 (2) However, a failure to serve a notice of the registration does not affect—
 
@@ -8926,6 +9017,7 @@ SR 1981/261 [r 61](../1981/261-family-proceedings-rules-1981.md#DLM76396)
 
 <details><summary>Amendment history</summary>
 
+- Rule 364(1): amended, on 17 October 2025, by [rule 23](../2025/205-family-court-amendment-rules-2025.md#LMS1508890) of the Family Court Amendment Rules 2025 (SL 2025/205).
 - Rule 364(1): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
@@ -8939,7 +9031,7 @@ SR 1981/261 [r 61](../1981/261-family-proceedings-rules-1981.md#DLM76396)
 - (a) a copy of the confirming order, if the provisional order has been confirmed (with or without modifications); or
 - (b) in any other case, a copy of the decision.
 
-(2) If the provisional order has been confirmed (with or without modification), the copy of the confirming order must be accompanied by a copy of any order under [section 138(9)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41421) of the Family Proceedings Act for the payment of a sum for past maintenance.
+(2) If the provisional order has been confirmed (with or without modification), the copy of the confirming order must be accompanied by a copy of any order under [section 138(9)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41421) of the Family Proceedings Act 1980 for the payment of a sum for past maintenance.
 
 (3) A decision that the provisional order not be confirmed must give the reasons for the decision.
 
@@ -8951,6 +9043,7 @@ SR 1981/261 [r 66](../1981/261-family-proceedings-rules-1981.md#DLM76503)
 
 - Rule 365(1): replaced, on 1 July 2019, by [rule 67](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194128) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 365(1): amended, on 2 May 2024, by [rule 93](../2024/35-family-court-amendment-rules-2024.md#LMS946813) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 365(2): amended, on 17 October 2025, by [rule 23](../2025/205-family-court-amendment-rules-2025.md#LMS1508890) of the Family Court Amendment Rules 2025 (SL 2025/205).
 
 </details>
 
@@ -8958,20 +9051,26 @@ SR 1981/261 [r 66](../1981/261-family-proceedings-rules-1981.md#DLM76503)
 
 #### 366 Payments under registered or confirmed order
 
-(1) Subclause (2) applies to all payments due under an order registered or confirmed under the Family Proceedings Act (except an order confirmed under [section 139](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41425) of that Act).
+(1) Subclause (2) applies to all payments due under an order registered or confirmed under the [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722) (except an order confirmed under [section 139](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41425) of that Act).
 
 (2) The payments must, unless the person to whom any money is payable in accordance with the order elects otherwise under [section 70](../../../act/public/1991/142-child-support-act-1991.md#DLM254328) of the Child Support Act 1991, be paid to the Commissioner of Inland Revenue in accordance with that Act.
 
 SR 1981/261 [r 67](../1981/261-family-proceedings-rules-1981.md#DLM76504)
 
+<details><summary>Amendment history</summary>
+
+- Rule 366(1): amended, on 17 October 2025, by [rule 23](../2025/205-family-court-amendment-rules-2025.md#LMS1508890) of the Family Court Amendment Rules 2025 (SL 2025/205).
+
+</details>
+
 <a id="DLM149143"></a>
 
-#### 367 Joinder of other parent in proceedings under Family Proceedings Act
+#### 367 Joinder of other parent in proceedings under Family Proceedings Act 1980
 
-(1) If, on the application of one parent or on a Judge’s own initiative, another parent is joined as a respondent under [section 145H](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41487) of the Family Proceedings Act (which relates to maintenance orders in respect of children in Convention countries), the court may adjourn the hearing for a time, and on any terms, the court considers appropriate to enable the party who has been joined to be served with—
+(1) If, on the application of one parent or on a Judge’s own initiative, another parent is joined as a respondent under [section 145H](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41487) of the Family Proceedings Act 1980 (which relates to maintenance orders in respect of children in Convention countries), the court may adjourn the hearing for a time, and on any terms, the court considers appropriate to enable the party who has been joined to be served with—
 
 - (a) a notice to respondent in [form FP 16](#DLM2512615), which applies with all necessary modifications; and
-- (b) a copy of the application under [section 145E](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41477) of the Family Proceedings Act (that is, for a maintenance order in respect of a child in a Convention country).
+- (b) a copy of the application under [section 145E](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41477) of the Family Proceedings Act 1980 (that is, for a maintenance order in respect of a child in a Convention country).
 
 (2) However, a Judge may dispense with service of the notice and of a copy of the application if—
 
@@ -8983,7 +9082,10 @@ SR 1981/261 [r 54](../1981/261-family-proceedings-rules-1981.md#DLM76376)
 
 <details><summary>Amendment history</summary>
 
+- Rule 367 heading: amended, on 17 October 2025, by [rule 23](../2025/205-family-court-amendment-rules-2025.md#LMS1508890) of the Family Court Amendment Rules 2025 (SL 2025/205).
+- Rule 367(1): amended, on 17 October 2025, by [rule 23](../2025/205-family-court-amendment-rules-2025.md#LMS1508890) of the Family Court Amendment Rules 2025 (SL 2025/205).
 - Rule 367(1): amended, on 2 May 2024, by [rule 94(1)](../2024/35-family-court-amendment-rules-2024.md#LMS946814) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 367(1)(b): amended, on 17 October 2025, by [rule 23](../2025/205-family-court-amendment-rules-2025.md#LMS1508890) of the Family Court Amendment Rules 2025 (SL 2025/205).
 - Rule 367(2): amended, on 2 May 2024, by [rule 94(2)](../2024/35-family-court-amendment-rules-2024.md#LMS946814) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Rule 367(2)(c): amended, on 2 May 2024, by [rule 94(3)](../2024/35-family-court-amendment-rules-2024.md#LMS946814) of the Family Court Amendment Rules 2024 (SL 2024/35).
 
@@ -8993,13 +9095,20 @@ SR 1981/261 [r 54](../1981/261-family-proceedings-rules-1981.md#DLM76376)
 
 #### 368 Provisional orders for confirmation overseas
 
-(1) A provisional maintenance order under [section 147](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41803) of the Family Proceedings Act must be in [form FP 22](#DLM2512621).
+(1) A provisional maintenance order under [section 147](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41803) of the Family Proceedings Act 1980 must be in [form FP 22](#DLM2512621).
 
-(2) Subclause (3) applies to a statement under [section 147(6)(c)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41803) of the Family Proceedings Act of the grounds on which the making of the provisional maintenance order might have been opposed if the respondent had been duly served with notice of the application for the order and had appeared at the hearing.
+(2) Subclause (3) applies to a statement under [section 147(6)(c)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41803) of the Family Proceedings Act 1980 of the grounds on which the making of the provisional maintenance order might have been opposed if the respondent had been duly served with notice of the application for the order and had appeared at the hearing.
 
 (3) The statement may be in the form of a certificate signed by the Judge hearing the application for the order.
 
 SR 1981/261 [r 62](../1981/261-family-proceedings-rules-1981.md#DLM76397)
+
+<details><summary>Amendment history</summary>
+
+- Rule 368(1): amended, on 17 October 2025, by [rule 23](../2025/205-family-court-amendment-rules-2025.md#LMS1508890) of the Family Court Amendment Rules 2025 (SL 2025/205).
+- Rule 368(2): amended, on 17 October 2025, by [rule 23](../2025/205-family-court-amendment-rules-2025.md#LMS1508890) of the Family Court Amendment Rules 2025 (SL 2025/205).
+
+</details>
 
 <a id="DLM149145"></a>
 
@@ -9073,26 +9182,41 @@ SR 1981/261 [r 76](../1981/261-family-proceedings-rules-1981.md#DLM76523)
 
 A Registrar must, no later than the 28th day after the day on which they are made, send to the Commissioner of Inland Revenue a certified or sealed copy of the following orders:
 
-- (a) any maintenance order or interim maintenance order made under [Part 6](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40476) of the Family Proceedings Act that provides for payment to be made at an annual rate of $520 or more:
-- (b) any maintenance order made against any person by any court in a Commonwealth or designated country that is registered in accordance with [rule 363](#DLM149139) or confirmed in New Zealand under the Family Proceedings Act (other than an order confirmed under [section 139](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41425) of that Act):
-- (c) any order made under [section 78](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40865) or [section 81](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40878) of the Family Proceedings Act:
-- (d) any order made under [Part 6](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40476) or [Part 8](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41415) of the Family Proceedings Act in respect of an application under [section 145](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41459) of that Act.
+- (a) any maintenance order or interim maintenance order made under [Part 6](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40476) of the Family Proceedings Act 1980 that provides for payment to be made at an annual rate of $520 or more:
+- (b) any maintenance order made against any person by any court in a Commonwealth or designated country that is registered in accordance with [rule 363](#DLM149139) or confirmed in New Zealand under the [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722) (other than an order confirmed under [section 139](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41425) of that Act):
+- (c) any order made under [section 78](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40865) or [section 81](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40878) of the Family Proceedings Act 1980:
+- (d) any order made under [Part 6](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40476) or [Part 8](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41415) of the Family Proceedings Act 1980 in respect of an application under [section 145](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41459) of that Act.
 
 SR 1981/261 [r 76A](../1981/261-family-proceedings-rules-1981.md#DLM76526)
+
+<details><summary>Amendment history</summary>
+
+- Rule 371(a): amended, on 17 October 2025, by [rule 23](../2025/205-family-court-amendment-rules-2025.md#LMS1508890) of the Family Court Amendment Rules 2025 (SL 2025/205).
+- Rule 371(b): amended, on 17 October 2025, by [rule 23](../2025/205-family-court-amendment-rules-2025.md#LMS1508890) of the Family Court Amendment Rules 2025 (SL 2025/205).
+- Rule 371(c): amended, on 17 October 2025, by [rule 23](../2025/205-family-court-amendment-rules-2025.md#LMS1508890) of the Family Court Amendment Rules 2025 (SL 2025/205).
+- Rule 371(d): amended, on 17 October 2025, by [rule 23](../2025/205-family-court-amendment-rules-2025.md#LMS1508890) of the Family Court Amendment Rules 2025 (SL 2025/205).
+
+</details>
 
 <a id="DLM149149"></a>
 
 #### 372 Enforcement of maintenance under section 259 of Child Support Act 1991
 
-These rules, as supplemented or modified by [rules 373 to 376](#DLM149150), apply in respect of the enforcement, under [section 259](../../../act/public/1991/142-child-support-act-1991.md#DLM257735) of the Child Support Act 1991, of the liability of a person to pay maintenance under the Family Proceedings Act which is due but unpaid at the close of 30 June 1992.
+These rules, as supplemented or modified by [rules 373 to 376](#DLM149150), apply in respect of the enforcement, under [section 259](../../../act/public/1991/142-child-support-act-1991.md#DLM257735) of the Child Support Act 1991, of the liability of a person to pay maintenance under the [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722) which is due but unpaid at the close of 30 June 1992.
 
 SR 1981/261 [r 81](../1981/261-family-proceedings-rules-1981.md#DLM76535)
+
+<details><summary>Amendment history</summary>
+
+- Rule 372: amended, on 17 October 2025, by [rule 23](../2025/205-family-court-amendment-rules-2025.md#LMS1508890) of the Family Court Amendment Rules 2025 (SL 2025/205).
+
+</details>
 
 <a id="DLM149150"></a>
 
 #### 373 Applications without notice
 
-(1) Applications under the following sections of the Family Proceedings Act may, under [rule 335(1)(i)](#DLM148263), be made and granted without notice:
+(1) Applications under the following sections of the [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722) may, under [rule 335(1)(i)](#DLM148263), be made and granted without notice:
 
 - (a) [section 109](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41261) (variation, suspension, or discharge of attachment order):
 - (b) [section 114](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41273) (variation or discharge of deduction notice):
@@ -9100,11 +9224,18 @@ SR 1981/261 [r 81](../1981/261-family-proceedings-rules-1981.md#DLM76535)
 - (d) [section 121](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41287) (receiving order, where a copy of the charging order has been served on the respondent):
 - (e) [section 134](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41413) (arrest of absconding respondent).
 
-(2) An application without notice under [section 134](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41413) of the Family Proceedings Act must be in [form FP 41](#DLM2512643).
+(2) An application without notice under [section 134](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41413) of the Family Proceedings Act 1980 must be in [form FP 41](#DLM2512643).
 
 (3) [Rule 335(4)](#DLM148263) (which relates to applications to vary or rescind an order made on an application without notice) applies to an order made on an application referred to in subclause (1).
 
 SR 1981/261 [r 82](../1981/261-family-proceedings-rules-1981.md#DLM76537)
+
+<details><summary>Amendment history</summary>
+
+- Rule 373(1): amended, on 17 October 2025, by [rule 23](../2025/205-family-court-amendment-rules-2025.md#LMS1508890) of the Family Court Amendment Rules 2025 (SL 2025/205).
+- Rule 373(2): amended, on 17 October 2025, by [rule 23](../2025/205-family-court-amendment-rules-2025.md#LMS1508890) of the Family Court Amendment Rules 2025 (SL 2025/205).
+
+</details>
 
 <a id="DLM149151"></a>
 
@@ -9137,15 +9268,21 @@ SR 1981/261 [r 83](../1981/261-family-proceedings-rules-1981.md#DLM76539); SR 19
 
 #### 375 Application of rule 369
 
-In its application to the enforcement, under [section 259](../../../act/public/1991/142-child-support-act-1991.md#DLM257735) of the Child Support Act 1991, of the liability of a person to pay maintenance under the Family Proceedings Act which is due but unpaid at the close of 30 June 1992, [rule 369](#DLM149145) applies subject to [sections 127(3)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41299) and [128(6)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41401) of the Family Proceedings Act.
+In its application to the enforcement, under [section 259](../../../act/public/1991/142-child-support-act-1991.md#DLM257735) of the Child Support Act 1991, of the liability of a person to pay maintenance under the [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722) that is due but unpaid at the close of 30 June 1992, [rule 369](#DLM149145) applies subject to [sections 127(3)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41299) and [128(6)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41401) of that Act.
 
 SR 1981/261 [r 84](../1981/261-family-proceedings-rules-1981.md#DLM76541)
+
+<details><summary>Amendment history</summary>
+
+- Rule 375: amended, on 17 October 2025, by [rule 23](../2025/205-family-court-amendment-rules-2025.md#LMS1508890) of the Family Court Amendment Rules 2025 (SL 2025/205).
+
+</details>
 
 <a id="DLM149153"></a>
 
 #### 376 Bond by receiver
 
-A person appointed under [section 121](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41287) of the Family Proceedings Act as a receiver of property to which a respondent is entitled must, before acting as receiver, give security for the due administration of the receivership to a Registrar’s satisfaction unless the person is—
+A person appointed under [section 121](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41287) of the Family Proceedings Act 1980 as a receiver of property to which a respondent is entitled must, before acting as receiver, give security for the due administration of the receivership to a Registrar’s satisfaction unless the person is—
 
 - (a) Public Trust (as defined in [section 4](../../../act/public/2001/100-public-trust-act-2001.md#DLM123406) of the Public Trust Act 2001); or
 - (b) the Māori Trustee; or
@@ -9155,6 +9292,7 @@ SR 1981/261 [r 85](../1981/261-family-proceedings-rules-1981.md#DLM76543); SR 19
 
 <details><summary>Amendment history</summary>
 
+- Rule 376: amended, on 17 October 2025, by [rule 23](../2025/205-family-court-amendment-rules-2025.md#LMS1508890) of the Family Court Amendment Rules 2025 (SL 2025/205).
 - Rule 376: amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 376(b): amended, on 1 July 2009, pursuant to [section 30(2)(a)](../../../act/public/2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 
@@ -11977,7 +12115,7 @@ If you do not file a notice of defence to the application (*or* a notice of inte
 
 **or**
 
-\[*If the application is for an order dissolving a marriage or civil union*.\]
+\[*If the application is for a dissolution order: irreconcilable breakdown*.\]
 
 If you do not file at least 1 of the following documents, the case may proceed without you being heard:
 
@@ -11985,15 +12123,22 @@ If you do not file at least 1 of the following documents, the case may proceed w
 - a request for an appearance, on or before \[*date*\]:
 - a request for a hearing, on or before \[*date*\].
 
+**or**
+
+\[*If the application is for a dissolution order: protected person under protection order*.\]
+
+If you do not file a notice of defence, on or before \[*date*\], the case may proceed without you being heard.
+
 \_\_\_\_ <br>Registrar<br> \_\_\_\_ <br>Date
 
 Any person knowing the whereabouts of \[*full name*\] is asked to bring this notice to his (*or* her) attention.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 form G 10: amended, on 17 October 2025, by [rule 21(1)](../2025/205-family-court-amendment-rules-2025.md#LMS1508888) of the Family Court Amendment Rules 2025 (SL 2025/205).
+- Schedule 1 form G 10: amended, on 17 October 2025, by [rule 21(2)](../2025/205-family-court-amendment-rules-2025.md#LMS1508888) of the Family Court Amendment Rules 2025 (SL 2025/205).
 - Schedule 1 form G 10: amended, on 1 July 2019, by [rule 45](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194089) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Schedule 1 form G 10: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
-- Schedule 1 form G 10: amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
 </details>
 
@@ -17746,7 +17891,7 @@ A marriage or civil union certificate must, at the time of filing this applicati
 
 <a id="DLM2512609"></a>
 
-### FP 11 Application by one party for order dissolving marriage or civil union
+### FP 11 Application by one party for order dissolving marriage or civil union on ground of irreconcilable breakdown
 
 [r 334](#DLM148261)
 
@@ -17814,9 +17959,9 @@ I say:
 
 I appoint \[*date*\] at \[*time*\] at the Family Court at \[*place*\] for the hearing of this application.
 
-###### \*Registrar's list of section 37 applications
+###### \*Registrar’s list of applications for dissolution orders
 
-I have entered this application on the Registrar's list of section 37 applications. I will make an order dissolving the marriage or civil union on \[*date*\] if the requirements of the [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722) and these rules are satisfied on that date.
+I have entered this application on the Registrar’s list of applications for dissolution orders. I will make an order dissolving the marriage or civil union on \[*date*\] if the requirements of the [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722) and these rules are satisfied on that date.
 
 |  |
 | --- |
@@ -17832,7 +17977,7 @@ A duly completed information sheet ([form G 7](#DLM2512085)) must accompany this
 
 ###### Consent to order being made in absence
 
-If you consent to the order being made in your absence (*see* paragraph 1), you must file an affidavit in [form FP 12](#DLM2512610) with your application. Your application is then entered on the Registrar's list of [section 37](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40295) applications. This allows the Registrar to make an order dissolving the marriage or civil union, if the requirements of the [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722) and these rules are satisfied, without your having to appear before the Family Court.
+If you consent to the order being made in your absence (*see* paragraph 1), you must file an affidavit in [form FP 12](#DLM2512610) with your application. Your application is then entered on the Registrar’s list of applications for dissolution orders. This allows the Registrar to make an order dissolving the marriage or civil union, if the requirements of the [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722) and these rules are satisfied, without your having to appear before the Family Court.
 
 ###### Documents to be lodged
 
@@ -17857,7 +18002,10 @@ However, if there is a change of circumstances between the time of the filing of
 
 <details><summary>Amendment history</summary>
 
+- Schedule 6 form FP 11 heading: amended, on 17 October 2025, by [rule 22(1)(a)](../2025/205-family-court-amendment-rules-2025.md#LMS1508889) of the Family Court Amendment Rules 2025 (SL 2025/205).
 - Schedule 6 form FP 11 heading: amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Schedule 6 form FP 11: amended, on 17 October 2025, by [rule 22(1)(b)](../2025/205-family-court-amendment-rules-2025.md#LMS1508889) of the Family Court Amendment Rules 2025 (SL 2025/205).
+- Schedule 6 form FP 11: amended, on 17 October 2025, by [rule 22(1)(c)](../2025/205-family-court-amendment-rules-2025.md#LMS1508889) of the Family Court Amendment Rules 2025 (SL 2025/205).
 - Schedule 6 form FP 11: amended, on 1 July 2005, by [rule 37(4)(a)](../2005/101-family-courts-amendment-rules-2005.md#DLM326655) of the Family Courts Amendment Rules 2005 (SR 2005/101).
 - Schedule 6 form FP 11: amended, on 1 July 2005, by [rule 37(4)(b)](../2005/101-family-courts-amendment-rules-2005.md#DLM326655) of the Family Courts Amendment Rules 2005 (SR 2005/101).
 - Schedule 6 form FP 11: amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
@@ -17867,7 +18015,7 @@ However, if there is a change of circumstances between the time of the filing of
 
 <a id="DLM2512610"></a>
 
-### FP 12 Affidavit to accompany application by one party for order dissolving marriage or civil union
+### FP 12 Affidavit to accompany application by one party for order dissolving marriage or civil union on ground of irreconcilable breakdown
 
 [rr 337(2)(a)](#DLM148272), [355(1)(b)(ii)](#DLM149113)
 
@@ -17877,7 +18025,7 @@ However, if there is a change of circumstances between the time of the filing of
 
 I, \[*full name*\], of \[*address*\], \[*occupation*\], **swear** (*or* **affirm**) that:
 
-- (1) I am the applicant for an order dissolving a marriage or civil union.
+- (1) I am the applicant for an order dissolving a marriage or civil union on the ground that the marriage or civil union has broken down irreconcilably.
 - (2) I am domiciled in New Zealand.
 
 ***or***
@@ -17887,7 +18035,7 @@ I, \[*full name*\], of \[*address*\], \[*occupation*\], **swear** (*or* **affirm
 ***or***
 
 - (2) My spouse (*or* partner) and I are both domiciled in New Zealand.
-- (3) My spouse (*or* partner) and I were married on \[*date*\] at \[*place*\], \[*name of city or town, etc*\].
+- (3) My spouse (*or* partner) and I were married or entered into a civil union on \[*date*\] at \[*place*\], \[*name of city or town, etc*\].
 - (4) A copy of our marriage or civil union certificate is annexed to this affidavit and marked with the letter A.
 - (5) We are living apart.
 - (6) We will, at the filing of the application, have been living apart for the period of 2 years immediately preceding the filing of this application.
@@ -17954,7 +18102,10 @@ When you have completed this affidavit, these are the documents you must file:
 
 <details><summary>Amendment history</summary>
 
+- Schedule 6 form FP 12 heading: amended, on 17 October 2025, by [rule 22(2)(a)](../2025/205-family-court-amendment-rules-2025.md#LMS1508889) of the Family Court Amendment Rules 2025 (SL 2025/205).
 - Schedule 6 form FP 12 heading: amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Schedule 6 form FP 12: amended, on 17 October 2025, by [rule 22(2)(b)](../2025/205-family-court-amendment-rules-2025.md#LMS1508889) of the Family Court Amendment Rules 2025 (SL 2025/205).
+- Schedule 6 form FP 12: amended, on 17 October 2025, by [rule 22(2)(c)](../2025/205-family-court-amendment-rules-2025.md#LMS1508889) of the Family Court Amendment Rules 2025 (SL 2025/205).
 - Schedule 6 form FP 12: amended, on 19 August 2013, by [rule 5(1)](../2013/300-family-courts-amendment-rules-no-2-2013.md#DLM5350809) of the Family Courts Amendment Rules (No 2) 2013 (SR 2013/300).
 - Schedule 6 form FP 12: amended, on 1 July 2005, by [rule 37(5)(a)](../2005/101-family-courts-amendment-rules-2005.md#DLM326655) of the Family Courts Amendment Rules 2005 (SR 2005/101).
 - Schedule 6 form FP 12: amended, on 1 July 2005, by [rule 37(5)(b)](../2005/101-family-courts-amendment-rules-2005.md#DLM326655) of the Family Courts Amendment Rules 2005 (SR 2005/101).
@@ -17965,7 +18116,7 @@ When you have completed this affidavit, these are the documents you must file:
 
 <a id="DLM2512611"></a>
 
-### FP 13 Joint application for order dissolving marriage or civil union
+### FP 13 Joint application for order dissolving marriage or civil union on ground of irreconcilable breakdown
 
 [r 337(2)(b)](#DLM148272)
 
@@ -18029,9 +18180,9 @@ We say:
 
 I appoint \[*date*\] at \[*time*\] at the Family Court at \[*place*\] for the hearing of this application.
 
-###### \*Registrar's list of section 37 applications
+###### \*Registrar’s list of applications for dissolution orders
 
-I have entered this application on the Registrar's list of [section 37](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40295) applications. I will make an order dissolving the marriage or civil union on \[*date*\] if the requirements of the [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722) and these rules are satisfied on that date.
+I have entered this application on the Registrar’s list of applications for dissolution orders. I will make an order dissolving the marriage or civil union on \[*date*\] if the requirements of the [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722) and these rules are satisfied on that date.
 
 |  |
 | --- |
@@ -18047,7 +18198,7 @@ A duly completed information sheet ([form G 7](#DLM2512085)) must accompany this
 
 ###### Consent to order being made in absence
 
-If you consent to the order being made in your absence (*see* paragraph 1), you must file an affidavit in [form FP 14](#DLM2512612) with your application. Your application is then entered on the Registrar's list of [section 37](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40295) applications. This allows the Registrar to make an order dissolving the marriage or civil union, if the requirements of the [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722) and these rules are satisfied, without your having to appear before the Family Court.
+If you consent to the order being made in your absence (*see* paragraph 1), you must file an affidavit in [form FP 14](#DLM2512612) with your application. Your application is then entered on the Registrar’s list of applications for dissolution orders. This allows the Registrar to make an order dissolving the marriage or civil union, if the requirements of the [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722) and these rules are satisfied, without your having to appear before the Family Court.
 
 ###### Documents to be lodged
 
@@ -18066,7 +18217,10 @@ However, if there is a change of circumstances between the time of the filing of
 
 <details><summary>Amendment history</summary>
 
+- Schedule 6 form FP 13 heading: amended, on 17 October 2025, by [rule 22(3)(a)](../2025/205-family-court-amendment-rules-2025.md#LMS1508889) of the Family Court Amendment Rules 2025 (SL 2025/205).
 - Schedule 6 form FP 13 heading: amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Schedule 6 form FP 13: amended, on 17 October 2025, by [rule 22(3)(b)](../2025/205-family-court-amendment-rules-2025.md#LMS1508889) of the Family Court Amendment Rules 2025 (SL 2025/205).
+- Schedule 6 form FP 13: amended, on 17 October 2025, by [rule 22(3)(c)](../2025/205-family-court-amendment-rules-2025.md#LMS1508889) of the Family Court Amendment Rules 2025 (SL 2025/205).
 - Schedule 6 form FP 13: amended, on 1 July 2005, by [rule 37(6)(a)](../2005/101-family-courts-amendment-rules-2005.md#DLM326655) of the Family Courts Amendment Rules 2005 (SR 2005/101).
 - Schedule 6 form FP 13: amended, on 1 July 2005, by [rule 37(6)(b)](../2005/101-family-courts-amendment-rules-2005.md#DLM326655) of the Family Courts Amendment Rules 2005 (SR 2005/101).
 - Schedule 6 form FP 13: amended, on 1 July 2005, by [rule 37(6)(c)](../2005/101-family-courts-amendment-rules-2005.md#DLM326655) of the Family Courts Amendment Rules 2005 (SR 2005/101).
@@ -18076,7 +18230,7 @@ However, if there is a change of circumstances between the time of the filing of
 
 <a id="DLM2512612"></a>
 
-### FP 14 Affidavit to accompany joint application for order dissolving marriage or civil union
+### FP 14 Affidavit to accompany joint application for order dissolving marriage or civil union on ground of irreconcilable breakdown
 
 [rr 337(2)(b)](#DLM148272), [355(1)(a)(ii)](#DLM149113)
 
@@ -18086,13 +18240,13 @@ However, if there is a change of circumstances between the time of the filing of
 
 I, \[*full name*\], of \[*address*\], \[*occupation*\], and I, \[*full name*\], of \[*address*\], \[*occupation*\], **swear** (*or* **affirm**) that:
 
-- (1) We are the applicants for an order dissolving a marriage or civil union.
+- (1) We are the applicants for an order dissolving a marriage or civil union on the ground that the marriage or civil union has broken down irreconcilably.
 - (2) \[*Full name of one of the marriage or civil union partners*\] is domiciled in New Zealand.
 
 ***or***
 
 - (2) We are both domiciled in New Zealand.
-- (3) We were married on \[*date*\] at \[*place*\], \[*name of city or town etc*\].
+- (3) We were married or entered into a civil union on \[*date*\] at \[*place*\], \[*name of city or town etc*\].
 - (4) A copy of our marriage or civil union certificate is annexed to this affidavit and marked with the letter A.
 - (5) We are living apart.
 - (6) We will, at the filing of the application, have been living apart for the period of 2 years immediately preceding the filing of this application.
@@ -18159,12 +18313,353 @@ When you have completed this affidavit, these are the documents you must file:
 
 <details><summary>Amendment history</summary>
 
+- Schedule 6 form FP 14 heading: amended, on 17 October 2025, by [rule 22(4)(a)](../2025/205-family-court-amendment-rules-2025.md#LMS1508889) of the Family Court Amendment Rules 2025 (SL 2025/205).
 - Schedule 6 form FP 14 heading: amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Schedule 6 form FP 14: amended, on 17 October 2025, by [rule 22(4)(b)](../2025/205-family-court-amendment-rules-2025.md#LMS1508889) of the Family Court Amendment Rules 2025 (SL 2025/205).
+- Schedule 6 form FP 14: amended, on 17 October 2025, by [rule 22(4)(c)](../2025/205-family-court-amendment-rules-2025.md#LMS1508889) of the Family Court Amendment Rules 2025 (SL 2025/205).
 - Schedule 6 form FP 14: amended, on 19 August 2013, by [rule 5(2)](../2013/300-family-courts-amendment-rules-no-2-2013.md#DLM5350809) of the Family Courts Amendment Rules (No 2) 2013 (SR 2013/300).
 - Schedule 6 form FP 14: amended, on 1 July 2005, by [rule 37(7)(a)](../2005/101-family-courts-amendment-rules-2005.md#DLM326655) of the Family Courts Amendment Rules 2005 (SR 2005/101).
 - Schedule 6 form FP 14: amended, on 1 July 2005, by [rule 37(7)(b)](../2005/101-family-courts-amendment-rules-2005.md#DLM326655) of the Family Courts Amendment Rules 2005 (SR 2005/101).
 - Schedule 6 form FP 14: amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Schedule 6 form FP 14: amended, on 26 April 2005, by [section 8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+
+</details>
+
+<a id="LMS1535441"></a>
+
+### FP 14A Application by one party for dissolution order: protected person under protection order
+
+[r 337(4)(a)](#DLM148272)
+
+[Section 39A](../../../act/public/1980/94-family-proceedings-act-1980.md#LMS1532275), Family Proceedings Act 1980
+
+###### (Front page—Form G 1)
+
+I, \[*full name*\], apply for an order dissolving the marriage or civil union between my spouse (*or* partner) and me.
+
+This application is made on the ground that I am a protected person under a protection order made against my spouse or civil union partner that is in force at the date of filing this application.
+
+I say—
+
+- (1) I am domiciled in New Zealand.
+
+***or***
+
+- (1) My spouse (*or* partner) is domiciled in New Zealand.
+
+***or***
+
+- (1) My spouse (*or* partner) and I are both domiciled in New Zealand.
+- (2) I am a protected person under a protection order made against my spouse (*or* partner) and the protection order is in force at the date of filing this application.
+- (3) There are no children of the marriage or civil union.
+
+***or***
+
+- (3) If an order dissolving the marriage or civil union is made, I propose to make the following arrangements for the day-to-day care, maintenance, and welfare of the children of the marriage or civil union:
+
+  Day-to-day care: \[*give details*\]:
+
+  Maintenance: \[*give details*\]:
+
+  Other aspects of welfare, such as schooling or any special needs: \[*give details*\].
+
+***or***
+
+- (3) It is impracticable for me to make any arrangements for the day-to-day care, maintenance, and welfare of the children of the marriage or civil union because \[*give reasons*\].
+
+Date:
+
+Signature:
+
+(Applicant)
+
+###### \*Date of hearing
+
+I appoint \[*date*\] at \[*time*\] at the Family Court at \[*place*\] for the hearing of this application.
+
+###### \*Registrar’s list of applications for dissolution orders
+
+I have entered this application on the Registrar's list of applications for dissolution orders. I will make an order dissolving the marriage or civil union on \[*date*\] if the requirements of the [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722) and these rules are satisfied on that date.
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+Date:
+
+Signature:
+
+(Registrar)
+
+###### Notes
+
+###### Information sheet
+
+A duly completed information sheet ([form G 7](#DLM2512085)) must accompany this application.
+
+###### Documents to be filed
+
+You must file an affidavit in [form FP 14B](#LMS1535442). Your application is then entered on the Registrar’s list of applications for dissolution orders. This allows the Registrar to make an order dissolving the marriage or civil union, if the requirements of the [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722) and these rules are satisfied, without your having to appear before the Family Court.
+
+###### When order takes effect as final order
+
+If an order dissolving a marriage or civil union is made by the Family Court in undefended proceedings, it takes effect as a final order on being made.
+
+If an order dissolving a marriage or civil union is made by the Family Court in defended proceedings, it takes effect as a final order at the expiration of 1 month from the date on which it is made.
+
+However, one party may appeal to the High Court against the making of the order. If that happens, the order does not take effect while the appeal is pending. If, before the expiration of 1 month from the date on which the order is made, the appeal is withdrawn, abandoned, or dismissed, or the order is confirmed by the High Court, the order takes effect as a final order at the expiration of 1 month from the date on which it is made. If, after the expiration of 1 month from the date on which the order is made, the appeal is withdrawn, abandoned, or dismissed or the order is confirmed by the High Court, the order takes effect as a final order on the withdrawal, abandonment, or dismissal of the appeal or on the confirmation of the order of the High Court. If the order is set aside or quashed by the High Court, the order does not take effect as a final order.
+
+If an order dissolving a marriage or civil union is made by the Family Court in defended proceedings and one party dies within 1 month of the order being made, the order does not take effect as a final order.
+
+If an order dissolving a marriage or civil union is made by the Registrar, it takes effect as a final order at the expiration of 1 month from the date on which it is made.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 form FP 14A: inserted, on 17 October 2025, by [rule 22(5)](../2025/205-family-court-amendment-rules-2025.md#LMS1508889) of the Family Court Amendment Rules 2025 (SL 2025/205).
+
+</details>
+
+<a id="LMS1535442"></a>
+
+### FP 14B Affidavit to accompany application by one party for dissolution order: protected person under protection order
+
+[rr 337(4)(a)](#DLM148272), [337A(2)](#LMS1532493), [355A(1)(b)](#LMS1532545)
+
+[Section 39A](../../../act/public/1980/94-family-proceedings-act-1980.md#LMS1532275), Family Proceedings Act 1980
+
+###### (Front page—Form G 1)
+
+I, \[*full name*\], of \[*address*\], \[*occupation*\], **swear** (*or* **affirm**) that—
+
+- (1) I am the applicant for an order dissolving a marriage or civil union.
+- (2) I am domiciled in New Zealand.
+
+***or***
+
+- (2) My spouse (*or* partner) is domiciled in New Zealand.
+
+***or***
+
+- (2) My spouse (*or* partner) and I are both domiciled in New Zealand.
+- (3) My spouse (*or* partner) and I were married or entered into a civil union on \[*date*\] at \[*place*\], \[*name of city or town, etc*\].
+- (4) A copy of our marriage or civil union certificate is annexed to this affidavit and marked with the letter A.
+- (5) I am a protected person under a protection order made against my spouse (*or* partner) and the protection order is in force at the date of filing this application.
+- (6) Any appeal rights in respect of the protection order have been exhausted or have expired.
+- (7) A copy of the final protection order is annexed to this affidavit and marked with the letter B.
+
+***or***
+
+- (7) A copy of the foreign protection order is annexed to this affidavit and marked with the letter B and evidence of registration of that foreign protection order is annexed and marked with the letter C.
+- (\*8) Satisfactory arrangements, or arrangements that are the best that can be devised in the circumstances, have been made for the day-to-day care, maintenance, and other aspects of the welfare of every child of the marriage or civil union. The arrangements relate to every child who is under 16 years. They also relate to every child who is 16 years or over and who, because of special circumstances, requires arrangements to be made.
+- (\*9) The arrangements referred to in paragraph 8 of this affidavit are as follows:
+
+  Day-to-day care: \[*give details*\]:
+
+  Maintenance: \[*give details*\]:
+
+  Other aspects of welfare, such as schooling or any special needs \[*give details*\].
+
+|  |
+| --- |
+| \*Include if there are children of the marriage or civil union. |
+
+Signature:
+
+(Deponent)
+
+\***Sworn** (*or* **Affirmed**) at \[*place*\], \[*date*\], before me:
+
+Signature:
+
+(Registrar/Justice of the Peace/Solicitor of the High Court\*)
+
+|  |
+| --- |
+| \*Select one. |
+
+###### Notes
+
+###### Documents
+
+When you have completed this affidavit, you must file the following documents:
+
+- an application by one party for an order dissolving a marriage or civil union: protected person under protection order ([form FP 14A](#LMS1535441)):
+- an information sheet ([form G 7](#DLM2512085)):
+- your marriage or civil union certificate (the original or a certified copy), annexed to this affidavit and marked with the letter A:
+- a copy of the protection order annexed to this affidavit and marked with the letter B and, if it is a foreign protection order, evidence of registration annexed to this affidavit and marked with the letter C.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 form FP 14B: inserted, on 17 October 2025, by [rule 22(5)](../2025/205-family-court-amendment-rules-2025.md#LMS1508889) of the Family Court Amendment Rules 2025 (SL 2025/205).
+
+</details>
+
+<a id="LMS1535444"></a>
+
+### FP 14C Joint application for dissolution order: protected person under protection order
+
+[r 337(4)(b)](#DLM148272)
+
+[Section 39A](../../../act/public/1980/94-family-proceedings-act-1980.md#LMS1532275), Family Proceedings Act 1980
+
+###### (Front page—Form G 1)
+
+We, \[*full name*\] and \[*full name*\], jointly apply for an order dissolving our marriage or civil union.
+
+This application is made on the ground that both applicants are protected persons under protection orders made against the other party and the protection orders are in force at the date of filing this application.
+
+- (1) \[*Full name of one of the applicants*\] is domiciled in New Zealand.
+
+***or***
+
+- (1) We are both domiciled in New Zealand.
+- (2) My spouse (*or* partner) and I are protected persons under protection orders made against the other party and the protection orders are in force at the date of filing this application.
+- (3) There are no children of the marriage or civil union.
+
+***or***
+
+- (3) If an order dissolving the marriage or civil union is made, we propose to make the following arrangements for the day-to-day care, maintenance, and welfare of the children of the marriage or civil union:
+
+  Day-to-day care: \[*give details*\]:
+
+  Maintenance: \[*give details*\]:
+
+  Other aspects of welfare, such as schooling or any special needs: \[*give details*\].
+
+***or***
+
+- (3) It is impracticable for us to make any arrangements for the day-to-day care, maintenance, and welfare of the children of the marriage or civil union because \[*give reasons*\].
+
+Date:
+
+Signature:
+
+(Applicant(s))
+
+###### \*Date of hearing
+
+I appoint \[*date*\] at \[*time*\] at the Family Court at \[*place*\] for the hearing of this application.
+
+###### \*Registrar's list of applications for dissolution orders
+
+I have entered this application on the Registrar’s list of applications for dissolution orders. I will make an order dissolving the marriage or civil union on \[*date*\] if the requirements of the [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722) and these rules are satisfied on that date.
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+Date:
+
+Signature:
+
+(Registrar)
+
+###### Notes
+
+###### Information sheet
+
+A duly completed information sheet ([form G 7](#DLM2512085)) must accompany this application.
+
+###### Documents to be filed
+
+You must file an affidavit in [form FP 14D](#LMS1535445). Your application is then entered on the Registrar’s list of applications for dissolution orders. This allows the Registrar to make an order dissolving the marriage or civil union, if the requirements of the [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722) and these rules are satisfied, without your having to appear before the Family Court.
+
+###### When order takes effect as final order
+
+If an order dissolving a marriage or civil union is made by the Family Court on this application, it takes effect as a final order on being made.
+
+If an order dissolving a marriage or civil union is made by the Registrar on this application, it takes effect as a final order at the expiration of 1 month from the date on which it is made.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 form FP 14C: inserted, on 17 October 2025, by [rule 22(5)](../2025/205-family-court-amendment-rules-2025.md#LMS1508889) of the Family Court Amendment Rules 2025 (SL 2025/205).
+
+</details>
+
+<a id="LMS1535445"></a>
+
+### FP 14D Affidavit to accompany joint application for dissolution order: protected person under protection order
+
+[rr 337(4)(b)](#DLM148272), [337A(2)](#LMS1532493), [339(1)(b)](#DLM148277), [355A(1)(a)](#LMS1532545)
+
+[Section 39A](../../../act/public/1980/94-family-proceedings-act-1980.md#LMS1532275), Family Proceedings Act 1980
+
+###### (Front page—Form G 1)
+
+I, \[*full name*\], of \[*address*\], \[*occupation*\], and I, \[*full name*\], of \[*address*\], \[*occupation*\], **swear** (*or* **affirm**) that—
+
+- (1) We are the applicants for an order dissolving a marriage or civil union.
+- (2) \[*Full name of one of the marriage or civil union partners*\] is domiciled in New Zealand.
+
+***or***
+
+- (2) We are both domiciled in New Zealand.
+- (3) We were married or entered into a civil union on \[*date*\] at \[*place*\], \[*name of city or town, etc*\].
+- (4) A copy of our marriage or civil union certificate is annexed to this affidavit and marked with the letter A.
+- (5) \[*Full name of one of the marriage or civil union partners*\] is a protected person under a final protection order made on \[*date*\].
+
+  ***or***
+
+- (5) \[*Full name of one of the marriage or civil union partners*\] is a protected person under a foreign protection order registered on \[*date*\].
+- (6) Any appeal rights in respect of the protection order have been exhausted or have expired.
+- (7) A copy of the final protection order is annexed to this affidavit and marked with the letter B.
+
+  ***or***
+
+- (7) A copy of the foreign protection order and evidence of its registration is annexed to this affidavit and marked with the letter B.
+- (8) \[*Full name of the other of the marriage or civil union partners*\] is a protected person under a final protection order made on \[*date*\].
+
+  ***or***
+
+- (8) \[*Full name of the other of the marriage or civil union partners*\] is a protected person under a foreign protection order registered on \[*date*\].
+- (9) Any appeal rights in respect of the protection order have been exhausted or have expired.
+- (10) A copy of the final protection order is annexed to this affidavit and marked with the letter C.
+
+  ***or***
+
+- (10) A copy of the foreign protection order and evidence of its registration is annexed to this affidavit and marked with the letter C.
+- (\*11) Satisfactory arrangements, or arrangements that are the best that may be devised in the circumstances, have been made for the day-to-day care, maintenance, and other aspects of the welfare of every child of the marriage or civil union. The arrangements relate to every child who is under 16 years. They also relate to every child who is 16 years or over and who, because of special circumstances, requires arrangements to be made.
+- (\*12) The arrangements referred to in paragraph 11 of this affidavit are as follows:
+
+  Day-to-day care: \[*give details*\]:
+
+  Maintenance: \[*give details*\]:
+
+  Other aspects of welfare, such as schooling or any special needs: \[*give details*\].
+
+Signature:
+
+(Deponent)
+
+Signature:
+
+(Deponent)
+
+Severally **sworn** (*or* **affirmed**) at \[*place*\] by both the above-named deponents this \[*date*\] before me:
+
+Signature:
+
+(Registrar/Justice of the Peace/Solicitor of the High Court\*)
+
+|  |
+| --- |
+| \*Select one |
+
+###### Notes
+
+###### Documents
+
+When you have completed this affidavit, you must file the following documents:
+
+- a joint application for an order dissolving a marriage or civil union ([form FP 14C](#LMS1535444)):
+- an information sheet ([form G 7](#DLM2512085)):
+- this affidavit ([form FP 14D](#LMS1535445)):
+- your marriage or civil union certificate (the original or a certified copy), annexed to this affidavit and marked with the letter A:
+- a copy of the first party to the application’s protection order (and, if that protection order is a foreign protection order, evidence of registration of that protection order) annexed to this affidavit and marked with the letter B and the second party to the application’s protection order (and, if that protection order is a foreign protection order, evidence of registration of that protection order) annexed to this affidavit and marked with the letter C.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 form FP 14D: inserted, on 17 October 2025, by [rule 22(5)](../2025/205-family-court-amendment-rules-2025.md#LMS1508889) of the Family Court Amendment Rules 2025 (SL 2025/205).
 
 </details>
 
@@ -18286,7 +18781,7 @@ A lawyer will prepare a notice of defence for you. If you want a lawyer but thin
 
 This note applies if—
 
-- (a) the application is for an order dissolving the marriage or civil union; and
+- (a) the application is for an order dissolving the marriage or civil union on the ground that the marriage or civil union has broken down irreconcilably; and
 - (b) the applicant has indicated in the application that the applicant consents to the order being made in his or her absence.
 
 If you do not consent to the order being made in your absence, you may file, in this office of the court, a request for an appearance.
@@ -18333,6 +18828,7 @@ The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Friday
 <details><summary>Amendment history</summary>
 
 - Schedule 6 form FP 16 heading: amended, on 31 March 2014, by [rule 44(3)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884348) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Schedule 6 form FP 16: amended, on 17 October 2025, by [rule 22(6)](../2025/205-family-court-amendment-rules-2025.md#LMS1508889) of the Family Court Amendment Rules 2025 (SL 2025/205).
 - Schedule 6 form FP 16: amended, on 2 May 2024, by [rule 137(1)](../2024/35-family-court-amendment-rules-2024.md#LMS946868) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Schedule 6 form FP 16: amended, on 3 August 2009, by [rule 15(1)](../2009/185-family-courts-amendment-rules-2009.md#DLM2167032) of the Family Courts Amendment Rules 2009 (SR 2009/185).
 - Schedule 6 form FP 16: amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
@@ -18383,7 +18879,7 @@ If you do not file and serve a notice of defence, the case may proceed without f
 
 This note applies if—
 
-- (a) the application is for an order dissolving the marriage or civil union; and
+- (a) the application is for an order dissolving the marriage or civil union on the ground that the marriage or civil union has broken down irreconcilably; and
 - (b) the applicant has indicated in the application that the applicant consents to the order being made in his or her absence.
 
 If you do not consent to the order being made in your absence, you may, within \[*number*\] days of receiving this notice, file in this office of the court a request for an appearance.
@@ -18442,6 +18938,7 @@ If you are served in Australia and under [section 13](../../../act/public/2010/1
 <details><summary>Amendment history</summary>
 
 - Schedule 6 form FP 17 heading: amended, on 31 March 2014, by [rule 44(4)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884348) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Schedule 6 form FP 17: amended, on 17 October 2025, by [rule 22(7)](../2025/205-family-court-amendment-rules-2025.md#LMS1508889) of the Family Court Amendment Rules 2025 (SL 2025/205).
 - Schedule 6 form FP 17: amended, on 2 May 2024, by [rule 137(2)](../2024/35-family-court-amendment-rules-2024.md#LMS946868) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Schedule 6 form FP 17: amended, on 31 March 2014, by [rule 44(5)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884348) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 - Schedule 6 form FP 17: amended, on 11 October 2013, by [rule 20](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499161) of the Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/347).
@@ -18534,7 +19031,7 @@ I request an appearance when the application is heard by the Family Court.
 
 <a id="DLM2512619"></a>
 
-### FP 20 Request for hearing
+### FP 20 Request for hearing in relation to dissolution order: irreconcilable breakdown
 
 [rr 347](#DLM148292), [356(1)](#DLM149116)
 
@@ -18546,11 +19043,11 @@ I request an appearance when the application is heard by the Family Court.
 
 Family Court at \[*place*\]
 
-- (1) I, \[*full name*\], am a party to a marriage or civil union in relation to which an application for an order dissolving a marriage or civil union was filed on \[*date*\]. The order has not been made.
+- (1) I, \[*full name*\], am a party to a marriage or civil union in relation to which an application for a dissolution order: irreconcilable breakdown was filed on \[*date*\]. The order has not been made.
 
 ***or***
 
-- (1) I, \[*full name*\], am a party to a marriage or civil union that was dissolved by an order made by the Registrar on \[*date*\]. The order will take effect on \[*date*\].
+- (1) I, \[*full name*\], am a party to a marriage or civil union that was dissolved by a dissolution order: irreconcilable breakdown made by the Registrar on \[*date*\]. The order will take effect on \[*date*\].
 - (2) I request a hearing.
 - (3) This request is made on the ground that there has been the following change of circumstances since the time of the filing of the application for the order: \[*set out sufficient information to inform the court of the facts relied on in support of the request*\].
 - (4) I estimate that the duration of the hearing will be \[*specify period*\] because \[*set out all available information affecting the estimated length of the hearing*\].
@@ -18565,6 +19062,9 @@ I appoint \[*date*\] at \[*time*\] at the Family Court at \[*place*\] for the he
 
 <details><summary>Amendment history</summary>
 
+- Schedule 6 form FP 20 heading: amended, on 17 October 2025, by [rule 22(8)(a)](../2025/205-family-court-amendment-rules-2025.md#LMS1508889) of the Family Court Amendment Rules 2025 (SL 2025/205).
+- Schedule 6 form FP 20: amended, on 17 October 2025, by [rule 22(8)(b)](../2025/205-family-court-amendment-rules-2025.md#LMS1508889) of the Family Court Amendment Rules 2025 (SL 2025/205).
+- Schedule 6 form FP 20: amended, on 17 October 2025, by [rule 22(8)(c)](../2025/205-family-court-amendment-rules-2025.md#LMS1508889) of the Family Court Amendment Rules 2025 (SL 2025/205).
 - Schedule 6 form FP 20: amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
 </details>
@@ -19235,7 +19735,7 @@ To the extent that this order relates to the maintenance of the applicant and ha
 
 [r 334](#DLM148261)
 
-[Section 39](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40403), Family Proceedings Act 1980
+[Section 39](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40403) or [39A](../../../act/public/1980/94-family-proceedings-act-1980.md#LMS1532275), Family Proceedings Act 1980
 
 ###### (General heading—Form G 2)
 
@@ -19245,6 +19745,7 @@ The Family Court (*or* The Registrar of the Family Court), by this order, dissol
 
 <details><summary>Amendment history</summary>
 
+- Schedule 6 form FP 38 heading: amended, on 17 October 2025, by [rule 22(9)](../2025/205-family-court-amendment-rules-2025.md#LMS1508889) of the Family Court Amendment Rules 2025 (SL 2025/205).
 - Schedule 6 form FP 38 heading: amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Schedule 6 form FP 38: amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
@@ -23417,6 +23918,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Family Court Amendment Rules 2025](../2025/205-family-court-amendment-rules-2025.md#LMS1508856) (SL 2025/205)
 
 Adoption Amendment Act 2025 (2025 No 49): [sections 19–20](../../../act/public/2025/49-adoption-amendment-act-2025.md#LMS1513896)
 
