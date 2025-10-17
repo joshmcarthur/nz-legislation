@@ -1,5 +1,5 @@
 ---
-title: "Family Courts Fees Regulations 2009"
+title: "Family Court (Fees) Regulations 2009"
 work: "secondary-legislation/pco-drafted/2009/88"
 number: "SR 2009/88"
 made: "2009-04-06"
@@ -8,11 +8,13 @@ gazetted: "2009-04-09"
 
 <a id="DLM1847800"></a>
 
-# Family Courts Fees Regulations 2009
+# Family Court (Fees) Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/88-family-courts-fees-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/88-family-courts-fees-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/88-family-courts-fees-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/88/en/2025-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/88-family-courts-fees-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/88-family-courts-fees-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/88-family-courts-fees-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/88/en/2025-10-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2025
+**Version as at:** 17 October 2025
+
+**Former title:** Family Courts Fees Regulations 2009
 
 Anand Satyanand, Governor-General
 
@@ -28,7 +30,19 @@ Note 4 at the end of this version provides a list of the amendments included in 
 
 These regulations are administered by the Ministry of Justice.
 
-Pursuant to [section 16B(1)](../../../act/public/1980/161-family-courts-act-1980.md#DLM2061227) of the [Family Courts Act 1980](../../../act/public/1980/161-family-courts-act-1980.md#DLM42253) and [section 187](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM42205) of the [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+<details><summary>Amendment history</summary>
+
+- Regulation title: amended, on 17 October 2025, by [regulation 4](../2025/206-family-court-fees-amendment-regulations-2025.md#LMS1513104) of the Family Court (Fees) Amendment Regulations 2025 (SL 2025/206).
+
+</details>
+
+Pursuant to [section 16B(1)](../../../act/public/1980/161-family-courts-act-1980.md#DLM2061227) of the [Family Court Act 1980](../../../act/public/1980/161-family-courts-act-1980.md#DLM42253) and [section 187](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM42205) of the [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+
+<details><summary>Amendment history</summary>
+
+- Enacting statement: amended, on 17 October 2025, by [regulation 5](../2025/206-family-court-fees-amendment-regulations-2025.md#LMS1513105) of the Family Court (Fees) Amendment Regulations 2025 (SL 2025/206).
+
+</details>
 
 **Regulations**
 
@@ -36,7 +50,13 @@ Pursuant to [section 16B(1)](../../../act/public/1980/161-family-courts-act-1980
 
 #### 1 Title
 
-These regulations are the Family Courts Fees Regulations 2009.
+These regulations are the Family Court (Fees) Regulations 2009.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 1: amended, on 17 October 2025, by [regulation 4](../2025/206-family-court-fees-amendment-regulations-2025.md#LMS1513104) of the Family Court (Fees) Amendment Regulations 2025 (SL 2025/206).
+
+</details>
 
 <a id="DLM1847805"></a>
 
@@ -263,10 +283,13 @@ Rules 421 to 423 of the [Family Courts Rules 2002](../2002/261-family-courts-rul
 | 1 | Filing an application under [section 27](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40263) (for a declaration whether, according to the law of New Zealand, a marriage or civil union is valid or a marriage or civil union has been validly dissolved) | 242 |
 | 2 | Filing an application under [section 29](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40270) (for an order declaring a marriage or civil union to be void *ab initio*) | 242 |
 | 3 | Filing an application under [section 32](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40283) (for an order declaring that the other party to a marriage or civil union is presumed to be dead and that the marriage or civil union is dissolved) | 242 |
-| 4 | Filing an application under [section 37](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40295) (for an order dissolving a marriage or civil union) | 242 |
+| 4 | Filing an application under [section 37](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40295) (for a dissolution order: irreconcilable breakdown) | 242 |
+| 5 | Filing an application under [section 39A](../../../act/public/1980/94-family-proceedings-act-1980.md#LMS1532275) (for a dissolution order: protected person under protection order) | 242 |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 table: amended, on 17 October 2025, by [regulation 6(1)](../2025/206-family-court-fees-amendment-regulations-2025.md#LMS1513107) of the Family Court (Fees) Amendment Regulations 2025 (SL 2025/206).
+- Schedule 1 table: amended, on 17 October 2025, by [regulation 6(2)](../2025/206-family-court-fees-amendment-regulations-2025.md#LMS1513107) of the Family Court (Fees) Amendment Regulations 2025 (SL 2025/206).
 - Schedule 1 table: amended, on 1 July 2025, by [regulation 4](../2025/102-family-courts-fees-amendment-regulations-2025.md#LMS1437004) of the Family Courts Fees Amendment Regulations 2025 (SL 2025/102).
 
 </details>
@@ -346,6 +369,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Family Court (Fees) Amendment Regulations 2025](../2025/206-family-court-fees-amendment-regulations-2025.md#LMS1513098) (SL 2025/206)
 
 [Family Courts Fees Amendment Regulations 2025](../2025/102-family-courts-fees-amendment-regulations-2025.md#LMS1436998) (SL 2025/102)
 
