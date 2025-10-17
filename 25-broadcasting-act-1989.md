@@ -9,9 +9,9 @@ assent: "1989-05-27"
 
 # Broadcasting Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/25-broadcasting-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/25-broadcasting-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/25-broadcasting-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/25/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/25-broadcasting-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/25-broadcasting-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/25-broadcasting-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/25/en/2025-10-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 April 2022
+**Version as at:** 17 October 2025
 
 **Assent:** 27 May 1989
 
@@ -2663,43 +2663,13 @@ If the Electoral Commission believes that any person has committed an offence ag
 
 #### 81 Advertising hours
 
-(1) Subject to subsection (4), no broadcaster shall broadcast advertising programmes on television—
-
-- (a) during the hours between 6 am and noon on—
-  - (i) Sunday; or
-  - (ii) Anzac Day; or
-- (b) on—
-  - (i) Christmas Day; or
-  - (ii) Good Friday; or
-  - (iii) Easter Sunday.
-
-(2) Subject to subsection (4), no broadcaster shall broadcast advertising programmes on sound radio on—
-
-- (a) Christmas Day; or
-- (b) Good Friday; or
-- (c) Easter Sunday.
-
-(3) Every person commits an offence and is liable on conviction to a fine not exceeding $100,000 who contravenes subsection (1) or subsection (2).
-
-(4) Nothing in this section prevents the inclusion in any programme broadcast on television or sound radio of a credit in respect of a sponsorship or underwriting arrangement entered into in relation to that programme.
-
-(5) Nothing in this section applies to any programme broadcast on television, where the signal for that programme—
-
-- (a) originates outside New Zealand; and
-- (b) is produced and transmitted simultaneously to both New Zealand audiences and audiences outside New Zealand; and
-- (c) is targeted primarily at audiences outside New Zealand.
-
-(6) Nothing in this section prevents the broadcasting of advertising programmes on any broadcasting service that is primarily directed at persons temporarily resident in holiday accommodation.
-
-1976 No 132 s 73A; 1985 No 61 s 6
-
 <details><summary>Amendment history</summary>
 
-- Section 81(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 81(5): added, on 8 July 1993, by [section 20](../1993/69-broadcasting-amendment-act-1993.md#DLM304205) of the Broadcasting Amendment Act 1993 (1993 No 69).
-- Section 81(6): added, on 8 July 1993, by [section 20](../1993/69-broadcasting-amendment-act-1993.md#DLM304205) of the Broadcasting Amendment Act 1993 (1993 No 69).
+- Section 81: repealed, on 17 October 2025, by [section 4](../2025/55-broadcasting-repeal-of-advertising-restrictions-amendment-act-2025.md#LMS1016063) of the Broadcasting (Repeal of Advertising Restrictions) Amendment Act 2025 (2025 No 55).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM158918"></a>
 
@@ -3229,6 +3199,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Broadcasting (Repeal of Advertising Restrictions) Amendment Act 2025](../2025/55-broadcasting-repeal-of-advertising-restrictions-amendment-act-2025.md#LMS1016055) (2025 No 55)
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
