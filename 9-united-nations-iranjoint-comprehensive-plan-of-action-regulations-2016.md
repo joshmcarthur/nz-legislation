@@ -10,9 +10,9 @@ gazetted: "2016-02-18"
 
 # United Nations (Iran—Joint Comprehensive Plan of Action) Regulations 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/9-united-nations-iranjoint-comprehensive-plan-of-action-regulations-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/9-united-nations-iranjoint-comprehensive-plan-of-action-regulations-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/9-united-nations-iranjoint-comprehensive-plan-of-action-regulations-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/9/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/9-united-nations-iranjoint-comprehensive-plan-of-action-regulations-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/9-united-nations-iranjoint-comprehensive-plan-of-action-regulations-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/9-united-nations-iranjoint-comprehensive-plan-of-action-regulations-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/9/en/2025-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 April 2025
+**Version as at:** 18 October 2025
 
 Jerry Mateparae, Governor-General
 
@@ -27,6 +27,12 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Foreign Affairs and Trade.
+
+<details><summary>Amendment history</summary>
+
+- United Nations (Iran—Joint Comprehensive Plan of Action) Regulations 2016: revoked on 18 October 2025, pursuant to [regulation 3(3)](#DLM6730306).
+
+</details>
 
 These regulations are made under [section 2](../../../act/public/1946/7-united-nations-act-1946.md#DLM240510) of the [United Nations Act 1946](../../../act/public/1946/7-united-nations-act-1946.md#DLM240501)—
 
