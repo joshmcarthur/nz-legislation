@@ -10,9 +10,9 @@ gazetted: "1995-08-24"
 
 # Health and Safety in Employment Regulations 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/167-health-and-safety-in-employment-regulations-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/167-health-and-safety-in-employment-regulations-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/167-health-and-safety-in-employment-regulations-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/167/en/2017-05-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/167-health-and-safety-in-employment-regulations-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/167-health-and-safety-in-employment-regulations-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/167-health-and-safety-in-employment-regulations-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/167/en/2025-10-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 May 2017
+**Version as at:** 20 October 2025
 
 Catherine A Tizard, Governor-General
 
@@ -22,13 +22,13 @@ At Wellington this 21st day of August 1995
 
 Present:<br>Her Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
-Pursuant to [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Health and Safety in Employment Act 1992, Her Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, on the recommendation of the Minister of Labour, hereby makes the following regulations.
+Pursuant to [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the [Health and Safety in Employment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md), Her Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, on the recommendation of the Minister of Labour, hereby makes the following regulations.
 
 **Regulations**
 
@@ -48,23 +48,14 @@ In these regulations, unless the context otherwise requires,—
 
 **Act** means the [Health and Safety at Work Act 2015](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976602)
 
-**advanced scaffolding** includes—
+**advanced scaffolding** means scaffolding that includes 1 or more of the following elements:
 
-- (a) basic scaffolding:
-- (b) suspended scaffolding:
-- (c) a barrow ramp:
-- (d) a bracket scaffold for tank work and formwork:
-- (e) a cantilevered scaffold:
-- (f) a catch net:
-- (g) a hoist that is cantilevered from a scaffold, has a load limit not exceeding 250 kilograms, and is used for no purpose other than the support of material:
-- (h) hung scaffolding, including scaffolding hung from a chain, tube, or wire rope:
-- (i) a load platform cantilevered from a scaffold:
-- (j) a mast climber:
-- (k) a safety net for public protection:
-- (l) scaffolding associated with a perimeter safety screen or shutter:
-- (m) a sloping platform:
-- (n) a spurred scaffold:
-- (o) tube and coupler scaffolding, including a covered way or gantry made of tube and coupler scaffolding
+- (a) bracket scaffolding for tank work and formwork:
+- (b) cantilevered scaffolding:
+- (c) hung scaffolding, including scaffolding hung from a chain, tube, or wire rope:
+- (d) a load platform that is cantilevered from scaffolding:
+- (e) a safety net for protection of the public:
+- (f) scaffolding specified in a relevant safe work instrument
 
 **agricultural work**—
 
@@ -76,14 +67,6 @@ In these regulations, unless the context otherwise requires,—
 - (d) does not include any work on any marine or freshwater farm
 
 **alluvial mining operation** has the meaning given to it in the Act
-
-**basic scaffolding** includes—
-
-- (a) a fall arrest system:
-- (b) a free-standing modular scaffolding system:
-- (c) a gin wheel:
-- (d) a rope:
-- (e) a static line
 
 **breast bench** means a machine that is—
 
@@ -112,6 +95,37 @@ In these regulations, unless the context otherwise requires,—
 **current**, in relation to a certificate of competence, means a certificate of competence that has been issued under [regulation 38](#DLM202783) and has not expired or been cancelled or suspended under [regulation 41](#DLM202786)
 
 **diving** means diving under water where the diver breathes gases at greater than atmospheric pressure; and **diver** has a corresponding meaning
+
+**elementary scaffolding** means scaffolding that—
+
+- (a) includes 1 or more of the following elements:
+  - (i) basic falsework:
+  - (ii) facade scaffolding:
+  - (iii) a fall arrest system:
+  - (iv) a free-standing modular scaffolding system:
+  - (v) a gin wheel:
+  - (vi) a rope:
+  - (vii) a static line:
+  - (viii) tower scaffolding not exceeding 33 metres in height:
+  - (ix) tube and coupler scaffolding:
+  - (x) scaffolding specified in a relevant safe work instrument; and
+- (b) does not include any element of intermediate scaffolding or advanced scaffolding
+
+**intermediate scaffolding** means scaffolding that—
+
+- (a) includes 1 or more of the following elements:
+  - (i) a barrow ramp:
+  - (ii) a catch net:
+  - (iii) a hoist that—
+    - (A) is cantilevered from scaffolding; and
+    - (B) has a load limit not exceeding 250 kilograms; and
+    - (C) is used only to support material:
+  - (iv) a mast climber:
+  - (v) scaffolding associated with a perimeter safety screen or shutter:
+  - (vi) spurred scaffolding:
+  - (vii) a sloping platform:
+  - (viii) scaffolding specified in a relevant safe work instrument; and
+- (b) does not include any element of advanced scaffolding
 
 **logging**—
 
@@ -144,22 +158,30 @@ In these regulations, unless the context otherwise requires,—
 
 **plant** means plant that is to be used or is used in a workplace
 
+**proprietary system suspended scaffolding** means scaffolding that includes 1 or more of the following elements:
+
+- (a) a boatswain’s chair (hand-hauled or mechanical):
+- (b) a fall arrest system:
+- (c) a gin wheel:
+- (d) a rope:
+- (e) scaffolding incorporating a suspended platform that is capable of being raised and lowered when in use:
+- (f) a static line:
+- (g) a swinging stage (hand-hauled or mechanical):
+- (h) scaffolding specified in a relevant safe work instrument
+
 **quarrying operation** has the meaning given to it in the Act
+
+**safe work instrument** means a safe work instrument made under [section 227](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977229) of the Act
 
 **scaffolding**—
 
-- (a) means any advanced scaffolding, basic scaffolding, or suspended scaffolding or any framework or structure, of a temporary nature, used or intended to be used—
+- (a) means any advanced scaffolding, intermediate scaffolding, elementary scaffolding, or proprietary system suspended scaffolding or any framework or structure, of a temporary nature, used or intended to be used—
   - (i) for the support or protection of persons carrying out construction work or work connected with construction work, for the purpose of carrying out that work; or
   - (ii) for the support of materials used in connection with any such work; and
 - (b) includes any scaffolding constructed as such and not dismantled, whether or not it is being used as scaffolding; and
 - (c) includes any coupling, device, fastening, fitting, or plank used in connection with the construction, erection, or use of scaffolding
 
 **shoring** means any material that is or can be used to provide effective support for the exposed face of an excavation; and **shored** has a corresponding meaning
-
-**suspended scaffolding** includes—
-
-- (a) a boatswain's chair, whether hand-hauled or mechanical:
-- (b) a swinging stage, whether hand-hauled or mechanical
 
 **tree-felling** means felling trees by manual or mechanical means for any purpose—
 
@@ -176,17 +198,25 @@ In these regulations, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Regulation 2 **Act**: replaced, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Regulation 2 **advanced scaffolding**: replaced, on 20 October 2025, by [regulation 4(2)](../2025/200-health-and-safety-in-employment-scaffolding-amendment-regulations-2025.md#LMS1468244) of the Health and Safety in Employment (Scaffolding) Amendment Regulations 2025 (SL 2025/200).
 - Regulation 2 **alluvial mining operation**: inserted, on 16 December 2013, by [regulation 235(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md) of the Health and Safety in Employment (Mining Operations and Quarrying Operations) Regulations 2013 (SR 2013/483).
+- Regulation 2 **basic scaffolding**: revoked, on 20 October 2025, by [regulation 4(1)](../2025/200-health-and-safety-in-employment-scaffolding-amendment-regulations-2025.md#LMS1468244) of the Health and Safety in Employment (Scaffolding) Amendment Regulations 2025 (SL 2025/200).
+- Regulation 2 **elementary scaffolding**: inserted, on 20 October 2025, by [regulation 4(3)](../2025/200-health-and-safety-in-employment-scaffolding-amendment-regulations-2025.md#LMS1468244) of the Health and Safety in Employment (Scaffolding) Amendment Regulations 2025 (SL 2025/200).
+- Regulation 2 **intermediate scaffolding**: inserted, on 20 October 2025, by [regulation 4(3)](../2025/200-health-and-safety-in-employment-scaffolding-amendment-regulations-2025.md#LMS1468244) of the Health and Safety in Employment (Scaffolding) Amendment Regulations 2025 (SL 2025/200).
 - Regulation 2 **mine**: revoked, on 16 December 2013, by [regulation 235(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md) of the Health and Safety in Employment (Mining Operations and Quarrying Operations) Regulations 2013 (SR 2013/483).
 - Regulation 2 **mining operation**: inserted, on 16 December 2013, by [regulation 235(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md) of the Health and Safety in Employment (Mining Operations and Quarrying Operations) Regulations 2013 (SR 2013/483).
 - Regulation 2 **notifiable work** paragraph (a): amended, on 14 January 1999, by [regulation 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/443-health-and-safety-in-employment-asbestos-regulations-1998.md) of the Health and Safety in Employment (Asbestos) Regulations 1998 (SR 1998/443).
 - Regulation 2 **plant**: amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Regulation 2 **proprietary system suspended scaffolding**: inserted, on 20 October 2025, by [regulation 4(3)](../2025/200-health-and-safety-in-employment-scaffolding-amendment-regulations-2025.md#LMS1468244) of the Health and Safety in Employment (Scaffolding) Amendment Regulations 2025 (SL 2025/200).
 - Regulation 2 **protective clothing**: revoked, on 15 May 2017, by [regulation 4](../2017/64-health-and-safety-in-employment-amendment-regulations-2017.md#DLM7193508) of the Health and Safety in Employment Amendment Regulations 2017 (LI 2017/64).
 - Regulation 2 **protective equipment**: revoked, on 15 May 2017, by [regulation 4](../2017/64-health-and-safety-in-employment-amendment-regulations-2017.md#DLM7193508) of the Health and Safety in Employment Amendment Regulations 2017 (LI 2017/64).
 - Regulation 2 **quarry**: revoked, on 16 December 2013, by [regulation 235(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md) of the Health and Safety in Employment (Mining Operations and Quarrying Operations) Regulations 2013 (SR 2013/483).
 - Regulation 2 **quarrying operation**: inserted, on 16 December 2013, by [regulation 235(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md) of the Health and Safety in Employment (Mining Operations and Quarrying Operations) Regulations 2013 (SR 2013/483).
 - Regulation 2 **registered engineer**: revoked, on 1 January 2004, by [section 76](../../../act/public/2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM145126) of the Chartered Professional Engineers of New Zealand Act 2002 (2002 No 17).
+- Regulation 2 **safe work instrument**: inserted, on 20 October 2025, by [regulation 4(3)](../2025/200-health-and-safety-in-employment-scaffolding-amendment-regulations-2025.md#LMS1468244) of the Health and Safety in Employment (Scaffolding) Amendment Regulations 2025 (SL 2025/200).
+- Regulation 2 **scaffolding** paragraph (a): amended, on 20 October 2025, by [regulation 4(4)](../2025/200-health-and-safety-in-employment-scaffolding-amendment-regulations-2025.md#LMS1468244) of the Health and Safety in Employment (Scaffolding) Amendment Regulations 2025 (SL 2025/200).
 - Regulation 2 **supplier**: revoked, on 15 May 2017, by [regulation 4](../2017/64-health-and-safety-in-employment-amendment-regulations-2017.md#DLM7193508) of the Health and Safety in Employment Amendment Regulations 2017 (LI 2017/64).
+- Regulation 2 **suspended scaffolding**: revoked, on 20 October 2025, by [regulation 4(1)](../2025/200-health-and-safety-in-employment-scaffolding-amendment-regulations-2025.md#LMS1468244) of the Health and Safety in Employment (Scaffolding) Amendment Regulations 2025 (SL 2025/200).
 - Regulation 2 **tunnel**: revoked, on 16 December 2013, by [regulation 235(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md) of the Health and Safety in Employment (Mining Operations and Quarrying Operations) Regulations 2013 (SR 2013/483).
 - Regulation 2 **wholesome**: revoked, on 15 May 2017, by [regulation 4](../2017/64-health-and-safety-in-employment-amendment-regulations-2017.md#DLM7193508) of the Health and Safety in Employment Amendment Regulations 2017 (LI 2017/64).
 
@@ -700,14 +730,19 @@ that—
 
 (5) A certificate of competence as a scaffolder shall authorise the holder to erect, maintain, repair, or dismantle 1, some, or all of the following types of scaffolding:
 
-- (a) basic scaffolding:
-- (b) advanced scaffolding:
-- (c) suspended scaffolding.
+- (a) elementary scaffolding:
+- (b) intermediate scaffolding:
+- (c) advanced scaffolding:
+- (d) proprietary system suspended scaffolding.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 27(1)(b): revoked, on 16 October 2003, by [regulation 3](../2003/257-health-and-safety-in-employment-amendment-regulations-2003.md#DLM212572) of the Health and Safety in Employment Amendment Regulations 2003 (SR 2003/257).
 - Regulation 27(3): revoked, on 16 October 2003, by [regulation 3](../2003/257-health-and-safety-in-employment-amendment-regulations-2003.md#DLM212572) of the Health and Safety in Employment Amendment Regulations 2003 (SR 2003/257).
+- Regulation 27(5)(a): replaced, on 20 October 2025, by [regulation 5](../2025/200-health-and-safety-in-employment-scaffolding-amendment-regulations-2025.md#LMS1468245) of the Health and Safety in Employment (Scaffolding) Amendment Regulations 2025 (SL 2025/200).
+- Regulation 27(5)(b): replaced, on 20 October 2025, by [regulation 5](../2025/200-health-and-safety-in-employment-scaffolding-amendment-regulations-2025.md#LMS1468245) of the Health and Safety in Employment (Scaffolding) Amendment Regulations 2025 (SL 2025/200).
+- Regulation 27(5)(c): replaced, on 20 October 2025, by [regulation 5](../2025/200-health-and-safety-in-employment-scaffolding-amendment-regulations-2025.md#LMS1468245) of the Health and Safety in Employment (Scaffolding) Amendment Regulations 2025 (SL 2025/200).
+- Regulation 27(5)(d): inserted, on 20 October 2025, by [regulation 5](../2025/200-health-and-safety-in-employment-scaffolding-amendment-regulations-2025.md#LMS1468245) of the Health and Safety in Employment (Scaffolding) Amendment Regulations 2025 (SL 2025/200).
 
 </details>
 
@@ -812,12 +847,36 @@ An applicant for a certificate of competence as a powder-actuated tool operator 
 
 #### 35 Requirements of scaffolder
 
-An applicant for a certificate of competence as a scaffolder shall—
+(1) An applicant for a certificate of competence as a scaffolder shall—
 
 - (a) have a thorough knowledge of the use or uses to which the type or types of scaffolding in respect of which the applicant seeks a certificate may be put; and
 - (b) have a thorough knowledge of the erection, maintenance, repair, and dismantling of the type or types of scaffolding in respect of which the applicant seeks a certificate; and
 - (c) have a thorough knowledge of the practices that must be followed to enable scaffolding of the type or types in respect of which the applicant seeks a certificate to be used, erected, maintained, repaired, and dismantled safely; and
 - (d) have had suitable recent training, including suitable recent experience, in the use, erection, maintenance, repair, and dismantling of scaffolding of the type or types in respect of which the applicant seeks a certificate.
+
+(2) An applicant for a certificate of competence in relation to elementary scaffolding must have the knowledge and training referred to in subclause (1) in relation to all elements set out in paragraph (a) of the definition of elementary scaffolding in [regulation 2](#DLM202261).
+
+(3) An applicant for a certificate of competence in relation to intermediate scaffolding must have the knowledge and training referred to in subclause (1) in relation to—
+
+- (a) all elements set out in paragraph (a) of the definition of elementary scaffolding in [regulation 2](#DLM202261); and
+- (b) all elements set out in paragraph (a) of the definition of intermediate scaffolding in [regulation 2](#DLM202261).
+
+(4) An applicant for a certificate of competence in relation to advanced scaffolding must have the knowledge and training referred to in subclause (1) in relation to—
+
+- (a) all elements set out in paragraph (a) of the definition of elementary scaffolding in [regulation 2](#DLM202261); and
+- (b) all elements set out in paragraph (a) of the definition of intermediate scaffolding in [regulation 2](#DLM202261); and
+- (c) all elements of the definition of advanced scaffolding in [regulation 2](#DLM202261).
+
+(5) An applicant for a certificate of competence in relation to proprietary system suspended scaffolding must have the knowledge and training referred to in subclause (1) in relation to all elements set out in the definition of proprietary system suspended scaffolding in [regulation 2](#DLM202261).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 35(2): inserted, on 20 October 2025, by [regulation 6](../2025/200-health-and-safety-in-employment-scaffolding-amendment-regulations-2025.md#LMS1468246) of the Health and Safety in Employment (Scaffolding) Amendment Regulations 2025 (SL 2025/200).
+- Regulation 35(3): inserted, on 20 October 2025, by [regulation 6](../2025/200-health-and-safety-in-employment-scaffolding-amendment-regulations-2025.md#LMS1468246) of the Health and Safety in Employment (Scaffolding) Amendment Regulations 2025 (SL 2025/200).
+- Regulation 35(4): inserted, on 20 October 2025, by [regulation 6](../2025/200-health-and-safety-in-employment-scaffolding-amendment-regulations-2025.md#LMS1468246) of the Health and Safety in Employment (Scaffolding) Amendment Regulations 2025 (SL 2025/200).
+- Regulation 35(5): inserted, on 20 October 2025, by [regulation 6](../2025/200-health-and-safety-in-employment-scaffolding-amendment-regulations-2025.md#LMS1468246) of the Health and Safety in Employment (Scaffolding) Amendment Regulations 2025 (SL 2025/200).
+
+</details>
 
 <a id="DLM202781"></a>
 
@@ -1146,15 +1205,20 @@ Notwithstanding anything in [regulation 48](#DLM203100), every employer must, so
 
 (1) Every employer must, so far as is reasonably practicable, ensure that every employee who, in the course of carrying out construction work, erects, maintains, repairs, or dismantles scaffolding (being scaffolding any part of which is 5 metres or more above the ground) is the holder of a current certificate of competence with respect to—
 
-- (a) basic scaffolding, where the scaffolding being erected, maintained, repaired, or dismantled is basic scaffolding; or
-- (b) advanced scaffolding, where the scaffolding being erected, maintained, repaired, or dismantled is advanced scaffolding; or
-- (c) suspended scaffolding, where the scaffolding being erected, maintained, repaired, or dismantled is suspended scaffolding.
+- (a) elementary scaffolding, where the scaffolding being erected, maintained, repaired, or dismantled is elementary scaffolding; or
+- (b) intermediate scaffolding, where the scaffolding being erected, maintained, repaired, or dismantled is intermediate scaffolding; or
+- (c) advanced scaffolding, where the scaffolding being erected, maintained, repaired, or dismantled is advanced scaffolding; or
+- (d) proprietary system suspended scaffolding, where the scaffolding being erected, maintained, repaired, or dismantled is proprietary system suspended scaffolding.
 
 (2) Nothing in this regulation prevents an employee training to become the holder of a certificate of competence as a scaffolder from erecting, maintaining, repairing, or dismantling scaffolding (being scaffolding any part of which is 5 metres or more above the ground), in the course of carrying out construction work, under the direct supervision of the holder of such a certificate, being a current certificate that authorises the holder to erect, maintain, repair, or dismantle scaffolding of the type that the employee is erecting, maintaining, repairing, or dismantling.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 53(1): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Regulation 53(1)(a): replaced, on 20 October 2025, by [regulation 7](../2025/200-health-and-safety-in-employment-scaffolding-amendment-regulations-2025.md#LMS1468247) of the Health and Safety in Employment (Scaffolding) Amendment Regulations 2025 (SL 2025/200).
+- Regulation 53(1)(b): replaced, on 20 October 2025, by [regulation 7](../2025/200-health-and-safety-in-employment-scaffolding-amendment-regulations-2025.md#LMS1468247) of the Health and Safety in Employment (Scaffolding) Amendment Regulations 2025 (SL 2025/200).
+- Regulation 53(1)(c): replaced, on 20 October 2025, by [regulation 7](../2025/200-health-and-safety-in-employment-scaffolding-amendment-regulations-2025.md#LMS1468247) of the Health and Safety in Employment (Scaffolding) Amendment Regulations 2025 (SL 2025/200).
+- Regulation 53(1)(d): inserted, on 20 October 2025, by [regulation 7](../2025/200-health-and-safety-in-employment-scaffolding-amendment-regulations-2025.md#LMS1468247) of the Health and Safety in Employment (Scaffolding) Amendment Regulations 2025 (SL 2025/200).
 
 </details>
 
@@ -1578,25 +1642,29 @@ Notwithstanding anything in [regulation 48](#DLM203100), every employer must, so
 
 Bob MacFarlane,<br>Acting for Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 24 August 1995.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Health and Safety in Employment Regulations 1995 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Health and Safety in Employment Regulations 1995 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+[Health and Safety in Employment (Scaffolding) Amendment Regulations 2025](../2025/200-health-and-safety-in-employment-scaffolding-amendment-regulations-2025.md#LMS1468224) (SL 2025/200)
 
 [Health and Safety in Employment Amendment Regulations 2017](../2017/64-health-and-safety-in-employment-amendment-regulations-2017.md#DLM7193500) (LI 2017/64)
 
