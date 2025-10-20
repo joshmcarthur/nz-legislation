@@ -9,9 +9,9 @@ assent: "2018-09-28"
 
 # Social Security Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/32-social-security-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/32-social-security-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/32-social-security-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/32/en/2025-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/32-social-security-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/32-social-security-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/32-social-security-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/32/en/2025-10-20B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2025
+**Version as at:** 20 October 2025
 
 **Assent:** 28 September 2018
 
@@ -2412,12 +2412,13 @@ MSD must not require a person who receives a supported living payment on the gro
 
 #### 119 Person who fails to comply with requirement to undergo work ability assessment is subject to sanction
 
-A person (**P**) is subject to a sanction under [section 236](#DLM6783630), [236A](#LMS1444297), [236B](#LMS1444299), [237](#DLM6783632), or [238](#DLM6783634) if MSD is satisfied that **P** has, without a good and sufficient reason, failed to comply with a requirement under [section 118](#DLM6783348) to attend and participate in a work ability assessment or reassessment.
+A person (**P**) is subject to a sanction under [section 236](#DLM6783630), [236A](#LMS1444297), [236B](#LMS1444299), [236E](#LMS1551667), [236H](#LMS1551799), [237](#DLM6783632), or [238](#DLM6783634) if MSD is satisfied that **P** has, without a good and sufficient reason, failed to comply with a requirement under [section 118](#DLM6783348) to attend and participate in a work ability assessment or reassessment.
 
 1964 No 136 [s 116B(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
 <details><summary>Amendment history</summary>
 
+- Section 119: amended, on 20 October 2025, by [section 6(2)](../2025/25-social-security-amendment-act-2025.md#LMS1014301) of the Social Security Amendment Act 2025 (2025 No 25).
 - Section 119: amended, on 26 May 2025, by [section 6(1)](../2025/25-social-security-amendment-act-2025.md#LMS1014301) of the Social Security Amendment Act 2025 (2025 No 25).
 
 </details>
@@ -2520,12 +2521,13 @@ A person to whom this section applies must, as required by MSD from time to time
 
 #### 126 Person who fails to comply with work-preparation obligation subject to sanction
 
-A person (**P**) is subject to a sanction under [section 236](#DLM6783630), [236A](#LMS1444297), [237](#DLM6783632), or [238](#DLM6783634) if MSD is satisfied that P has, without a good and sufficient reason, failed to comply with a work-preparation obligation.
+A person (**P**) is subject to a sanction under [section 236](#DLM6783630), [236A](#LMS1444297), [236H](#LMS1551799), [237](#DLM6783632), or [238](#DLM6783634) if MSD is satisfied that P has, without a good and sufficient reason, failed to comply with a work-preparation obligation.
 
 1964 No 136 [s 116B(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
 <details><summary>Amendment history</summary>
 
+- Section 126: amended, on 20 October 2025, by [section 7(2)](../2025/25-social-security-amendment-act-2025.md#LMS1014302) of the Social Security Amendment Act 2025 (2025 No 25).
 - Section 126: amended, on 26 May 2025, by [section 7(1)](../2025/25-social-security-amendment-act-2025.md#LMS1014302) of the Social Security Amendment Act 2025 (2025 No 25).
 
 </details>
@@ -2657,7 +2659,7 @@ A person to whom this section applies must, as required by MSD,—
 
 #### 136 Person who fails to comply with obligations in relation to dependent children is subject to sanction
 
-(1) A person (**P**) is subject to a sanction under [section 236](#DLM6783630), [236A](#LMS1444297), [236B](#LMS1444299), [237](#DLM6783632), or [238](#DLM6783634) if MSD is satisfied that P has, without a good and sufficient reason, failed to comply with an obligation in relation to dependent children under [sections 131 to 135](#DLM6783366).
+(1) A person (**P**) is subject to a sanction under [section 236](#DLM6783630), [236A](#LMS1444297), [236B](#LMS1444299), [236E](#LMS1551667), [236H](#LMS1551799), [237](#DLM6783632), or [238](#DLM6783634) if MSD is satisfied that P has, without a good and sufficient reason, failed to comply with an obligation in relation to dependent children under [sections 131 to 135](#DLM6783366).
 
 (2) However, P is not subject to a sanction under [section 233(c)](#DLM6783618) if imposition of a sanction is precluded by [section 243AAA](#LMS1444427), [243](#DLM6783643), or [255](#DLM6783665).
 
@@ -2665,6 +2667,7 @@ A person to whom this section applies must, as required by MSD,—
 
 <details><summary>Amendment history</summary>
 
+- Section 136(1): amended, on 20 October 2025, by [section 8(2)](../2025/25-social-security-amendment-act-2025.md#LMS1014303) of the Social Security Amendment Act 2025 (2025 No 25).
 - Section 136(1): amended, on 26 May 2025, by [section 8(1)](../2025/25-social-security-amendment-act-2025.md#LMS1014303) of the Social Security Amendment Act 2025 (2025 No 25).
 - Section 136(2): amended, on 26 May 2025, by [section 8(3)](../2025/25-social-security-amendment-act-2025.md#LMS1014303) of the Social Security Amendment Act 2025 (2025 No 25).
 
@@ -3513,7 +3516,12 @@ In [sections 177 to 179](#DLM6783471), **rate**, in relation to an overseas pens
 
 (1) This section applies if a person (**P**)—
 
-- (a) is doing work as part of a job search activity in accordance with P’s work-test obligations or under [section 261](#DLM6783679) or [324](#DLM6783799); or
+- (a) is doing work as part of a job-search activity—
+  - (i) in accordance with P’s work-test obligations; or
+  - (ii) under [section 236E](#LMS1551667) (sanction for first failure: report job search: general); or
+  - (iii) under [section 261](#DLM6783679) (how person recomplies after failure to comply with obligation); or
+  - (iv) under [section 261C](#LMS1551706) (how person recomplies after failure that resulted in imposition of report job search); or
+  - (v) under [section 324](#DLM6783799) (effect of participation in certain activities on non-entitlement period); or
 - (b) is a beneficiary and is doing work as part of—
   - (i) an employment-related activity arranged by MSD; or
   - (ii) an activity in the community arranged by MSD.
@@ -3529,6 +3537,7 @@ In [sections 177 to 179](#DLM6783471), **rate**, in relation to an overseas pens
 
 <details><summary>Amendment history</summary>
 
+- Section 181(1)(a): replaced, on 20 October 2025, by [section 9(1)](../2025/25-social-security-amendment-act-2025.md#LMS1025330) of the Social Security Amendment Act 2025 (2025 No 25).
 - Section 181(1)(b): replaced, on 26 May 2025, by [section 9(2)](../2025/25-social-security-amendment-act-2025.md#LMS1025330) of the Social Security Amendment Act 2025 (2025 No 25).
 
 </details>
@@ -4547,7 +4556,7 @@ For the purposes of this section and [sections 225 to 228](#DLM6783595),—
 
 - (a) a non-entitlement period; or
 - (b) a stand down under [section 316](#DLM6783788) (start and calculation of stand-down period); or
-- (ba) a reduction of the rate of a main benefit to zero under [section 236](#DLM6783630), [236A](#LMS1444297), or [236C](#LMS1444300); or
+- (ba) a reduction of the rate of a main benefit to zero under [section 236](#DLM6783630), [236A](#LMS1444297), [236C](#LMS1444300), [236F](#LMS1551796), or [236I](#LMS1551800); or
 - (c) a sanction of suspension of 100% of a benefit under [section 237](#DLM6783632), [270](#DLM6783715), or [280](#DLM6783728).
 
 (2) The person is not entitled to receive—
@@ -4565,6 +4574,7 @@ For the purposes of this section and [sections 225 to 228](#DLM6783595),—
 <details><summary>Amendment history</summary>
 
 - Section 230(1)(ba): inserted, on 26 May 2025, by [section 12(1)](../2025/25-social-security-amendment-act-2025.md#LMS1436681) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 230(1)(ba): amended, on 20 October 2025, by [section 12(2)](../2025/25-social-security-amendment-act-2025.md#LMS1436681) of the Social Security Amendment Act 2025 (2025 No 25).
 
 </details>
 
@@ -4599,7 +4609,7 @@ This Part sets out—
 
 (2) The sanction is 1 of the following (in accordance with [section 234](#DLM6783620)):
 
-- (a) reduction of the rate of a main benefit or imposition of a non-financial sanction in accordance with [sections 236](#DLM6783630), [236A](#LMS1444297), and [236B](#LMS1444299):
+- (a) reduction of the rate of a main benefit or imposition of a non-financial sanction in accordance with [sections 236](#DLM6783630), [236A](#LMS1444297), [236B](#LMS1444299), [236E](#LMS1551667), and [236H](#LMS1551799):
 - (b) suspension of a main benefit:
 - (c) cancellation of a main benefit.
 
@@ -4612,6 +4622,7 @@ This Part sets out—
 <details><summary>Amendment history</summary>
 
 - Section 232(2)(a): replaced, on 26 May 2025, by [section 13(1)](../2025/25-social-security-amendment-act-2025.md#LMS1014311) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 232(2)(a): amended, on 20 October 2025, by [section 13(2)](../2025/25-social-security-amendment-act-2025.md#LMS1014311) of the Social Security Amendment Act 2025 (2025 No 25).
 - Section 232(3): inserted, on 26 May 2025, by [section 13(3)](../2025/25-social-security-amendment-act-2025.md#LMS1014311) of the Social Security Amendment Act 2025 (2025 No 25).
 - Section 232(4): inserted, on 26 May 2025, by [section 13(3)](../2025/25-social-security-amendment-act-2025.md#LMS1014311) of the Social Security Amendment Act 2025 (2025 No 25).
 
@@ -4655,11 +4666,12 @@ The obligations referred to in [section 232(1)](#DLM6783617) are the following:
 
 (2) On cancellation under this section of P’s main benefit, to be again entitled to a main benefit under this Act, P must apply for the benefit and establish that P is eligible for it.
 
-(3) This section is subject to [sections 236D(3)(d)](#LMS1444301) and [245 to 248](#DLM6783645).
+(3) This section is subject to [sections 236D(3)(d)](#LMS1444301), [236G(3)(d)](#LMS1551797), [236J(3)(d)](#LMS1551801), and [245 to 248](#DLM6783645).
 
 <details><summary>Amendment history</summary>
 
 - Section 233A: inserted, on 26 May 2025, by [section 14(1)](../2025/25-social-security-amendment-act-2025.md#LMS1014313) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 233A(3): amended, on 20 October 2025, by [section 14(2)](../2025/25-social-security-amendment-act-2025.md#LMS1014313) of the Social Security Amendment Act 2025 (2025 No 25).
 
 </details>
 
@@ -4671,7 +4683,7 @@ The obligations referred to in [section 232(1)](#DLM6783617) are the following:
 
 The sanction that MSD must impose under [section 232(1)](#DLM6783617) (subject to section 232(3) and (4)) is,—
 
-- (a) for a first failure, reduction of the rate of a main benefit or imposition of a non-financial sanction in accordance with [sections 236](#DLM6783630), [236A](#LMS1444297), and [236B](#LMS1444299):
+- (a) for a first failure, reduction of the rate of a main benefit or imposition of a non-financial sanction in accordance with [sections 236](#DLM6783630), [236A](#LMS1444297), [236B](#LMS1444299), [236E](#LMS1551667), and [236H](#LMS1551799):
 - (b) for a second failure, suspension of a main benefit:
 - (c) for a third failure, cancellation of a main benefit.
 
@@ -4681,6 +4693,7 @@ The sanction that MSD must impose under [section 232(1)](#DLM6783617) (subject t
 
 - Section 234: amended, on 26 May 2025, by [section 15(1)](../2025/25-social-security-amendment-act-2025.md#LMS1014314) of the Social Security Amendment Act 2025 (2025 No 25).
 - Section 234(a): replaced, on 26 May 2025, by [section 15(2)](../2025/25-social-security-amendment-act-2025.md#LMS1014314) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 234(a): amended, on 20 October 2025, by [section 15(3)](../2025/25-social-security-amendment-act-2025.md#LMS1014314) of the Social Security Amendment Act 2025 (2025 No 25).
 
 </details>
 
@@ -4730,10 +4743,12 @@ In this subpart,—
 
 (1) This section applies to a person (**P**) if P has a first failure, and either—
 
-- (a) P does not meet the eligibility requirements in [sections 236A(1)(b)](#LMS1444297) and [236B(1)(b)](#LMS1444299) because—
-  - (i) P is not subject to active case management by MSD; and
-  - (ii) P does not have 1 or more dependent children; or
-- (b) P does meet the eligibility requirements in [sections 236A(1)(b)](#LMS1444297) and [236B(1)(b)](#LMS1444299), and MSD does not impose a non-financial sanction for P’s first failure.
+- (a) P is ineligible for a non-financial sanction because P does not meet the eligibility requirements in any of the following provisions:
+  - (i) [section 236A(1)(b)](#LMS1444297):
+  - (ii) [section 236B(1)(b) to (e)](#LMS1444299):
+  - (iii) [section 236E(1)(b) to (e)](#LMS1551667):
+  - (iv) [section 236H(1)(b) to (d)](#LMS1551799); or
+- (b) P is eligible for a non-financial sanction because P meets the eligibility requirements in all or any of the provisions specified in paragraph (a)(i) to (iv), and MSD does not impose a non-financial sanction for P’s first failure.
 
 **Imposition**
 
@@ -4741,10 +4756,7 @@ In this subpart,—
 
 **Effect**
 
-(3) If the rate of P’s main benefit is reduced by half under this section, MSD must not, for the first failure of P, do the following:
-
-- (a) impose money management; or
-- (b) impose community work experience.
+(3) If the rate of P’s main benefit is reduced by half under this section, MSD must not, for the first failure of P, impose a non-financial sanction.
 
 (4) If P fails to recomply within 4 weeks after the initial reduction under this section takes effect, MSD must reduce the rate of P’s main benefit to zero until the earlier of the following events:
 
@@ -4758,6 +4770,9 @@ In this subpart,—
 <details><summary>Amendment history</summary>
 
 - Section 236: replaced, on 26 May 2025, by [section 17](../2025/25-social-security-amendment-act-2025.md#LMS1014337) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 236(1)(a): replaced, on 20 October 2025, by [section 18(1)](../2025/25-social-security-amendment-act-2025.md#LMS1025583) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 236(1)(b): replaced, on 20 October 2025, by [section 18(1)](../2025/25-social-security-amendment-act-2025.md#LMS1025583) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 236(3): replaced, on 20 October 2025, by [section 18(2)](../2025/25-social-security-amendment-act-2025.md#LMS1025583) of the Social Security Amendment Act 2025 (2025 No 25).
 
 </details>
 
@@ -4997,6 +5012,330 @@ In this subpart,—
 
 </details>
 
+<a id="LMS1551667"></a>
+
+#### 236E Sanction for first failure: report job search: general
+
+**Eligibility**
+
+(1) This section applies to a person (**P**) if—
+
+- (a) P has a first failure; and
+- (b) either—
+  - (i) P is subject to active case management by MSD; or
+  - (ii) P has 1 or more dependent children; and
+- (c) P’s first failure is not a failure to comply with a drug-testing obligation; and
+- (d) P has—
+  - (i) work-test obligations under either or both of [sections 144](#DLM6783383) and [146](#DLM6783387); and
+  - (ii) no currently-in-force deferrals of, or exemptions from, those work-test obligations; and
+- (e) P’s first failure does not involve either or both of the following:
+  - (i) more than 1 failure of the same obligation:
+  - (ii) a failure of more than 1 obligation; and
+- (f) MSD is satisfied—
+  - (i) that it is appropriate in the circumstances to impose report job search on P; and
+  - (ii) that it is more appropriate to impose that sanction than any other sanction that can be imposed for P’s first failure.
+
+**Imposition**
+
+(2) If this section applies to P, MSD must, for the first failure of P, impose report job search—
+
+- (a) under [section 232(2)(a)](#DLM6783617) and this section; and
+- (b) only if, in the 5 working days from the giving of the section 252 notice, P discusses with MSD, in an appointment with MSD, P’s failure to comply.
+
+**Effect: general**
+
+(3) If report job search is imposed on P, MSD must not, for the first failure of P, do the following (except under [section 236G](#LMS1551797)):
+
+- (a) reduce the rate of P’s main benefit by half under [section 236(2)](#DLM6783630); or
+- (b) impose a non-financial sanction other than report job search.
+
+(4) If report job search is imposed on P,—
+
+- (a) P must within the prescribed period (starting when the sanction takes effect under subsection (5)(a)) undertake at least the prescribed minimum number of job-search activities per week (*see* regulations made under [section 418(1)(ie)](#DLM6783988)); and
+- (b) P must, by the end of each week of that period, report to MSD, to MSD’s satisfaction, about the job-search activities that P has in that week undertaken to satisfy the requirements of paragraph (a), and about the nature of those activities; and
+- (c) P must provide MSD with supporting evidence of all of the job-search activities that P has reported under this section,—
+  - (i) only to the extent that the evidence is of a kind that it is reasonable in the circumstances for P to provide; and
+  - (ii) in a way that MSD decides, and advises P when MSD requires the evidence, is appropriate in the circumstances; and
+  - (iii) promptly after MSD requires the evidence, and in any case within 5 days after the prescribed period.
+
+**Duration**
+
+(5) Report job search that is imposed on P has effect—
+
+- (a) from the date stated in the notice of non-financial sanction under [section 252A(2)(c)](#LMS1444465); and
+- (b) until whichever occurs first of the following:
+  - (i) P recomplies after report job search is imposed on P (*see* [section 261C](#LMS1551706)):
+  - (ii) the rate of P’s main benefit is reduced to zero under [section 236F](#LMS1551796):
+  - (iii) a replacement sanction imposed under [section 236G](#LMS1551797) takes effect.
+
+**Relationship with other legislation**
+
+(6) This section is subject to [sections 236F](#LMS1551796), [236G](#LMS1551797), [243AAA](#LMS1444427), [243](#DLM6783643), [245 to 248](#DLM6783645), and [320 to 322](#DLM6783793).
+
+(7) This section does not limit any regulations made under [section 432(1)](#DLM6784003) that require a person to undertake 1 or more stated pre-benefit activities that are or include reporting on the progress of job-search activities.
+
+<details><summary>Amendment history</summary>
+
+- Section 236E: inserted, on 20 October 2025, by [section 19](../2025/25-social-security-amendment-act-2025.md#LMS1025584) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
+
+<a id="LMS1551796"></a>
+
+#### 236F Sanction for first failure: report job search: failure without good and sufficient reason to meet requirements
+
+**When this section applies**
+
+(1) This section applies if, after report job search that is imposed on P has effect,—
+
+- (a) P has not met the requirements that apply to P under [section 236E(4)](#LMS1551667) (*see* subsections (2) and (3)); and
+- (b) P has not satisfied MSD within the reasonable period specified in subsection (4) that a good and sufficient reason existed as to why P failed to meet those requirements.
+
+**When P has not met requirements that apply to P**
+
+(2) For the purposes of subsection (1)(a) and of [section 236G(1)(a)](#LMS1551797), P has not met the requirements that apply to P under [section 236E(4)](#LMS1551667) if MSD has not been provided with supporting evidence that has satisfied MSD of P’s compliance with those requirements by the end of 5 days after the prescribed period for the purposes of [section 236E(4)](#LMS1551667) (*see* regulations made under [section 418(1)(ie)](#DLM6783988)).
+
+(3) Subsection (2) does not limit the generality of subsection (1)(a) or of [section 236G(1)(a)](#LMS1551797).
+
+**Reasonable period**
+
+(4) The reasonable period mentioned in subsection (1)(b) and in [section 236G(1)(b)](#LMS1551797) must be one that—
+
+- (a) MSD considers reasonable in the circumstances of P; and
+- (b) ends no later than the end of the prescribed period for the purposes of [section 236E(4)](#LMS1551667) (*see* regulations made under [section 418(1)(ie)](#DLM6783988)).
+
+**MSD must reduce rate of P’s main benefit to zero**
+
+(5) MSD must reduce the rate of P’s main benefit to zero with effect—
+
+- (a) starting on the first day of the week of P’s non-compliance or, if MSD is unable to determine the date of P’s non-compliance,—
+  - (i) starting on the first day after the prescribed period for the purposes of [section 236E(4)](#LMS1551667) (*see* regulations made under [section 418(1)(ie)](#DLM6783988)), if P has not in that period contacted MSD about P’s non-compliance; or
+  - (ii) starting on the first day of the prescribed period for the purposes of [section 236E(4)](#LMS1551667) (*see* regulations made under [section 418(1)(ie)](#DLM6783988)), if—
+    - (A) P has in or after that period contacted MSD about P’s non-compliance; and
+    - (B) MSD has not been provided with supporting evidence that satisfies MSD of the date of P’s non-compliance; and
+- (b) ending on whichever occurs first of the following events:
+  - (i) P recomplies under [section 261C(3) and (4)](#LMS1551706):
+  - (ii) MSD cancels P’s main benefit under [section 233A](#LMS1444277).
+
+**Exception to general rule about when reduction to zero takes effect**
+
+(6) However, if P satisfies MSD within a period that complies with subsection (4)(a), but that does not also comply with subsection (4)(b), that a good and sufficient reason existed as to why P failed to meet the requirements that apply to P under [section 236E(4)](#LMS1551667), then MSD must reduce the rate of P’s main benefit to zero under subsection (5) with effect on and after the first day after the prescribed period for the purposes of [section 236E(4)](#LMS1551667) (*see* regulations made under [section 418(1)(ie)](#DLM6783988)).
+
+**Consequences of rate of P’s main benefit being reduced to zero**
+
+(7) If the rate of P’s main benefit is reduced to zero under subsection (5),—
+
+- (a) P is no longer required to meet the requirements that apply to P under [section 236E(4)](#LMS1551667); and
+- (b) P recomplies under [section 261C(3) and (4)](#LMS1551706); and
+- (c) the 13-week period in [section 233A(1)(b)](#LMS1444277) starts when the report job search imposed on P takes effect.
+
+**Relationship with other sections**
+
+(8) This section is subject to [sections 243AAA](#LMS1444427), [243](#DLM6783643), [245 to 248](#DLM6783645), and [320 to 322](#DLM6783793).
+
+<details><summary>Amendment history</summary>
+
+- Section 236F: inserted, on 20 October 2025, by [section 19](../2025/25-social-security-amendment-act-2025.md#LMS1025584) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
+
+<a id="LMS1551797"></a>
+
+#### 236G Sanction for first failure: report job search: replacement sanction if good and sufficient reason why cannot meet requirements
+
+**When this section applies**
+
+(1) This section applies if, at any time after report job search that is imposed on P has effect,—
+
+- (a) P has not met the requirements that apply to P under [section 236E(4)](#LMS1551667) (*see also* [section 236F(2) and (3)](#LMS1551796)); and
+- (b) P has satisfied MSD within the reasonable period specified in [section 236F(4)](#LMS1551796) that a good and sufficient reason existed as to why P could not meet those requirements.
+
+**MSD must impose replacement sanction**
+
+(2) MSD must impose on P, without giving a [section 252](#DLM6783658) notice, a replacement sanction under [section 236(2)](#DLM6783630) that is to reduce the rate of P’s main benefit by half until P recomplies, and that starts to take effect at whichever occurs first of the following:
+
+- (a) P satisfies MSD that the good and sufficient reason existed:
+- (b) the date on which the rate of P’s main benefit is reduced to zero under [section 236F(5)(a)](#LMS1551796) within the prescribed period for the purposes of [section 236E(4)](#LMS1551667) (*see* regulations made under [section 418(1)(ie)](#DLM6783988)).
+
+**Consequences of replacement sanction**
+
+(3) If a replacement sanction under [section 236(2)](#DLM6783630) is imposed under subsection (2),—
+
+- (a) P is no longer required to meet the requirements that apply to P under [section 236E(4)](#LMS1551667); and
+- (b) the replacement sanction under [section 236(2)](#DLM6783630) operates in the same way as any other reduction of the rate of P’s main benefit by half under section 236(2); and
+- (c) P recomplies under [section 261](#DLM6783679) (*see* [section 261(3)(ba)](#DLM6783679)); but
+- (d) for the purposes of the 13-week period in [section 233A(1)(b)](#LMS1444277), the replacement sanction must be treated as if it takes effect when report job search that it replaces takes effect.
+
+**Relationship with other sections**
+
+(4) This section is subject to [sections 243AAA](#LMS1444427), [243](#DLM6783643), [245 to 248](#DLM6783645), and [320 to 322](#DLM6783793).
+
+<details><summary>Amendment history</summary>
+
+- Section 236G: inserted, on 20 October 2025, by [section 19](../2025/25-social-security-amendment-act-2025.md#LMS1025584) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 236G(1)(b): editorial change made by the PCO, on 10 February 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(iii)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
+
+<a id="LMS1551799"></a>
+
+#### 236H Sanction for first failure: upskilling: general
+
+**Eligibility**
+
+(1) This section applies to a person (**P**) if—
+
+- (a) P has a first failure; and
+- (b) either—
+  - (i) P is subject to active case management by MSD; or
+  - (ii) P has 1 or more dependent children; and
+- (c) P’s first failure is not a failure to comply with a drug-testing obligation; and
+- (d) P’s first failure does not involve either or both of the following:
+  - (i) more than 1 failure of the same obligation:
+  - (ii) a failure of more than 1 obligation; and
+- (e) MSD is satisfied—
+  - (i) that it is appropriate in the circumstances to impose upskilling on P; and
+  - (ii) that it is more appropriate to impose that sanction than any other sanction that can be imposed for P’s first failure.
+
+**Imposition**
+
+(2) If this section applies to P, MSD must, for the first failure of P, impose upskilling—
+
+- (a) under [section 232(2)(a)](#DLM6783617) and this section; and
+- (b) only if, in the 5 working days from the giving of the section 252 notice, P discusses with MSD, in an appointment with MSD, P’s failure to comply.
+
+**Effect: general**
+
+(3) If upskilling is imposed on P, MSD must not, for the first failure of P, do the following (except under [section 236J](#LMS1551801)):
+
+- (a) reduce the rate of P’s main benefit by half under [section 236(2)](#DLM6783630); or
+- (b) impose a non-financial sanction other than upskilling.
+
+(4) If upskilling is imposed on P,—
+
+- (a) P must within the prescribed period (starting when the sanction takes effect under subsection (5)(a)) attend and participate in for at least the prescribed minimum number of hours per week (*see* regulations made under [section 418(1)(if)](#DLM6783988)) 1 or more employment-related training programmes or courses that MSD considers are suitable; and
+- (b) P must, by the end of each week of that period, report to MSD, to MSD’s satisfaction, about the programmes or courses of that kind that P has in that week attended and participated in to satisfy the requirements of paragraph (a), and about the nature of those programmes or courses; and
+- (c) P must provide MSD with supporting evidence of all of the programmes or courses that P has reported under this section,—
+  - (i) only to the extent that the evidence is of a kind that it is reasonable in the circumstances for P to provide; and
+  - (ii) in a way that MSD decides, and advises P when MSD requires the evidence, is appropriate in the circumstances; and
+  - (iii) promptly after MSD requires the evidence, and in any case within 5 days after the prescribed period.
+
+**Duration**
+
+(5) Upskilling that is imposed on P has effect—
+
+- (a) from the date stated in the notice of non-financial sanction under [section 252A(2)(c)](#LMS1444465); and
+- (b) until whichever occurs first of the following:
+  - (i) P recomplies after upskilling is imposed on P (*see* [section 261D](#LMS1551803)):
+  - (ii) the rate of P’s main benefit is reduced to zero under [section 236I](#LMS1551800):
+  - (iii) a replacement sanction imposed under [section 236J](#LMS1551801) takes effect.
+
+**Relationship with other legislation**
+
+(6) This section is subject to [sections 236I](#LMS1551800), [236J](#LMS1551801), [243AAA](#LMS1444427), [243](#DLM6783643), [245 to 248](#DLM6783645), and [320 to 322](#DLM6783793).
+
+<details><summary>Amendment history</summary>
+
+- Section 236H: inserted, on 20 October 2025, by [section 19](../2025/25-social-security-amendment-act-2025.md#LMS1025584) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
+
+<a id="LMS1551800"></a>
+
+#### 236I Sanction for first failure: upskilling: failure without good and sufficient reason to meet requirements
+
+**When this section applies**
+
+(1) This section applies if, after upskilling that is imposed on P has effect,—
+
+- (a) P has not met the requirements that apply to P under [section 236H(4)](#LMS1551799) (*see* subsections (2) and (3)); and
+- (b) P has not satisfied MSD in the reasonable period specified in subsection (4) that a good and sufficient reason existed as to why P failed to meet those requirements.
+
+**When P has not met requirements that apply to P**
+
+(2) For the purposes of subsection (1)(a) and of [section 236J(1)(a)](#LMS1551801), P has not met the requirements that apply to P under [section 236H(4)](#LMS1551799) if MSD has not been provided with supporting evidence that has satisfied MSD of P’s compliance by the end of 5 days after the prescribed period for the purposes of section 236H(4) (*see* regulations made under [section 418(1)(if)](#DLM6783988)).
+
+(3) Subsection (2) does not limit the generality of subsection (1)(a) or of [section 236J(1)(a)](#LMS1551801).
+
+**Reasonable period**
+
+(4) The reasonable period mentioned in subsection (1)(b) and in [section 236J(1)(b)](#LMS1551801) must be one that—
+
+- (a) MSD considers reasonable in the circumstances of P; and
+- (b) ends no later than the end of the prescribed period for the purposes of [section 236H(4)](#LMS1551799) (*see* regulations made under [section 418(1)(if)](#DLM6783988)).
+
+**MSD must reduce rate of P’s main benefit to zero**
+
+(5) MSD must reduce the rate of P’s main benefit to zero with effect—
+
+- (a) starting on the first day of the week of P’s non-compliance or, if MSD is unable to determine the date of P’s non-compliance,—
+  - (i) starting on the first day after the prescribed period for the purposes of [section 236H(4)](#LMS1551799) (*see* regulations made under [section 418(1)(if)](#DLM6783988)), if P has not in that period contacted MSD about P’s non-compliance; or
+  - (ii) starting on the first day of the prescribed period for the purposes of [section 236H(4)](#LMS1551799) (*see* regulations made under [section 418(1)(if)](#DLM6783988)), if—
+    - (A) P has in or after that period contacted MSD about P’s non-compliance; and
+    - (B) MSD has not been provided with supporting evidence that satisfies MSD of the date of P’s non-compliance; and
+- (b) ending on whichever occurs first of the following events:
+  - (i) P recomplies (*see* [section 261D(3) and (4)](#LMS1551803)):
+  - (ii) MSD cancels P’s main benefit under [section 233A](#LMS1444277).
+
+**Exception to general rule about when reduction to zero takes effect**
+
+(6) However, if P satisfies MSD within a period that complies with subsection (4)(a), but that does not also comply with subsection (4)(b), that a good and sufficient reason existed as to why P failed to meet the requirements that apply to P under [section 236H(4)](#LMS1551799), then MSD must reduce the rate of P’s main benefit to zero under subsection (5) with effect on and after the first day after the prescribed period for the purposes of section 236H(4) (*see* regulations made under [section 418(1)(if)](#DLM6783988)).
+
+**Consequences of rate of P’s main benefit being reduced to zero**
+
+(7) If the rate of P’s main benefit is reduced to zero under subsection (5),—
+
+- (a) P is no longer required to meet the requirements that apply to P under [section 236H(4)](#LMS1551799); and
+- (b) P recomplies under [section 261D(3) and (4)](#LMS1551803); and
+- (c) the 13-week period in [section 233A(1)(b)](#LMS1444277) starts when upskilling imposed on P takes effect.
+
+**Relationship with other sections**
+
+(8) This section is subject to [sections 243AAA](#LMS1444427), [243](#DLM6783643), [245 to 248](#DLM6783645), and [320 to 322](#DLM6783793).
+
+<details><summary>Amendment history</summary>
+
+- Section 236I: inserted, on 20 October 2025, by [section 19](../2025/25-social-security-amendment-act-2025.md#LMS1025584) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
+
+<a id="LMS1551801"></a>
+
+#### 236J Sanction for first failure: upskilling: replacement sanction if good and sufficient reason why cannot meet requirements
+
+**When this section applies**
+
+(1) This section applies if, at any time after upskilling that is imposed on P has effect,—
+
+- (a) P has not met the requirements that apply to P under [section 236H(4)](#LMS1551799) (*see also* [section 236I(2) and (3)](#LMS1551800)); and
+- (b) P has satisfied MSD in the reasonable period specified in [section 236I(4)](#LMS1551800) that a good and sufficient reason existed as to why P could not meet those requirements.
+
+**MSD must impose replacement sanction**
+
+(2) MSD must impose on P, without giving a section 252 notice, a replacement sanction under [section 236(2)](#DLM6783630) that is to reduce the rate of P’s main benefit by half until P recomplies, and that starts to take effect at whichever occurs first of the following:
+
+- (a) P satisfies MSD that the good and sufficient reason existed:
+- (b) the date on which the rate of P’s main benefit is reduced to zero under [section 236I(5)(a)](#LMS1551800) within the prescribed period for the purposes of [section 236H(4)](#LMS1551799) (*see* regulations made under [section 418(1)(if)](#DLM6783988)).
+
+**Consequences of replacement sanction**
+
+(3) If a replacement sanction under [section 236(2)](#DLM6783630) is imposed under subsection (2),—
+
+- (a) P is no longer required to meet the requirements that apply to P under [section 236E(4)](#LMS1551667); and
+- (b) the replacement sanction under [section 236(2)](#DLM6783630) operates in the same way as any other reduction of the rate of P’s main benefit by half under section 236(2); and
+- (c) P recomplies under [section 261](#DLM6783679) (*see* [section 261(3)(bb)](#DLM6783679)); but
+- (d) for the purposes of the 13-week period in [section 233A(1)(b)](#LMS1444277), the replacement sanction must be treated as if it takes effect when upskilling that it replaces takes effect.
+
+**Relationship with other sections**
+
+(4) This section is subject to [sections 243AAA](#LMS1444427), [243](#DLM6783643), [245 to 248](#DLM6783645), and [320 to 322](#DLM6783793).
+
+<details><summary>Amendment history</summary>
+
+- Section 236J: inserted, on 20 October 2025, by [section 19](../2025/25-social-security-amendment-act-2025.md#LMS1025584) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
+
 <a id="DLM6783632"></a>
 
 #### 237 Sanction for second failure: suspension of main benefit
@@ -5045,6 +5384,8 @@ In this subpart,—
   - (i) the rate of P’s specified benefit is reduced under [section 236](#DLM6783630); or
   - (ii) money management imposed on P has effect (*see* [section 236A](#LMS1444297)); or
   - (iii) community work experience imposed on P has effect (*see* [section 236B](#LMS1444299)); or
+  - (iiia) report job search imposed on P has effect (*see* [section 236E](#LMS1551667)); or
+  - (iiib) upskilling imposed on P has effect (*see* [section 236H](#LMS1551799)); or
   - (iv) P’s specified benefit is suspended under [section 237](#DLM6783632); and
 - (b) P is regranted a specified benefit under [section 336](#DLM6783819).
 
@@ -5056,6 +5397,8 @@ In this subpart,—
 <details><summary>Amendment history</summary>
 
 - Section 239: replaced, on 26 May 2025, by [section 21(1)](../2025/25-social-security-amendment-act-2025.md#LMS1014341) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 239(1)(a)(iiia): inserted, on 20 October 2025, by [section 21(2)](../2025/25-social-security-amendment-act-2025.md#LMS1014341) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 239(1)(a)(iiib): inserted, on 20 October 2025, by [section 21(2)](../2025/25-social-security-amendment-act-2025.md#LMS1014341) of the Social Security Amendment Act 2025 (2025 No 25).
 
 </details>
 
@@ -5188,14 +5531,14 @@ In [sections 245 to 248](#DLM6783645), **default amount of main benefit payable*
 (1) This section applies if—
 
 - (a) a main benefit is payable at a work-test couple rate; and
-- (b) the rate of the benefit is reduced (by half or to zero), or the benefit is money managed, suspended, or cancelled, under any 1 or more of [sections 227](#DLM6783597), [232](#DLM6783617), [233A](#LMS1444277), [236](#DLM6783630), [236A](#LMS1444297), [236C](#LMS1444300), and [236D](#LMS1444301); and
+- (b) the rate of the benefit is reduced (by half or to zero), or the benefit is money managed, suspended, or cancelled, under any 1 or more of [sections 227](#DLM6783597), [232](#DLM6783617), [233A](#LMS1444277), [236](#DLM6783630), [236A](#LMS1444297), [236C](#LMS1444300), [236D](#LMS1444301), [236F](#LMS1551796), [236G](#LMS1551797), [236I](#LMS1551800), and [236J](#LMS1551801); and
 - (c) the reduction of the rate of benefit (by half or to zero), or the money management, suspension, or cancellation of the benefit, results from—
   - (i) the failure of one spouse or partner (**P**) to comply with 1 or more specified obligations under this Act; or
   - (ii) the application to one spouse or partner (**P**) of [section 227](#DLM6783597).
 
 **Reduction (by half or to zero) of rate of benefit, or money management, suspension, or cancellation of benefit**
 
-(2) For the period that the rate of benefit is reduced (by half or to zero), or the benefit is money managed, suspended, or cancelled, under any 1 or more of [sections 227](#DLM6783597), [232](#DLM6783617), [233A](#LMS1444277), [236](#DLM6783630), [236A](#LMS1444297), [236C](#LMS1444300), and [236D](#LMS1444301),—
+(2) For the period that the rate of benefit is reduced (by half or to zero), or the benefit is money managed, suspended, or cancelled, under any 1 or more of [sections 227](#DLM6783597), [232](#DLM6783617), [233A](#LMS1444277), [236](#DLM6783630), [236A](#LMS1444297), [236C](#LMS1444300), [236D](#LMS1444301), [236F](#LMS1551796), [236G](#LMS1551797), [236I](#LMS1551800), and [236J](#LMS1551801),—
 
 - (a) the reduction of the rate of benefit (by half or to zero), or the money management, suspension, or cancellation, applies only to any default amount of main benefit payable to P; and
 - (b) the other spouse or partner is entitled to receive any default amount of main benefit payable to them.
@@ -5205,6 +5548,8 @@ In [sections 245 to 248](#DLM6783645), **default amount of main benefit payable*
 <details><summary>Amendment history</summary>
 
 - Section 245: replaced, on 26 May 2025, by [section 24(1)](../2025/25-social-security-amendment-act-2025.md#LMS1436707) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 245(1)(b): amended, on 20 October 2025, by [section 24(2)](../2025/25-social-security-amendment-act-2025.md#LMS1436707) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 245(2): amended, on 20 October 2025, by [section 24(2)](../2025/25-social-security-amendment-act-2025.md#LMS1436707) of the Social Security Amendment Act 2025 (2025 No 25).
 
 </details>
 
@@ -5217,10 +5562,10 @@ In [sections 245 to 248](#DLM6783645), **default amount of main benefit payable*
 (1) This section applies if—
 
 - (a) a main benefit is payable at a work-test couple rate; and
-- (b) the benefit or the rate of the benefit is, under any 1 or more of [sections 227](#DLM6783597), [232](#DLM6783617), [233A](#LMS1444277), [236](#DLM6783630), [236A](#LMS1444297), [236C](#LMS1444300), and [236D](#LMS1444301), subject to a reduction (by half or to zero), money management, a suspension, or cancellation (**sanction A**) because of—
+- (b) the benefit or the rate of the benefit is, under any 1 or more of [sections 227](#DLM6783597), [232](#DLM6783617), [233A](#LMS1444277), [236](#DLM6783630), [236A](#LMS1444297), [236C](#LMS1444300), [236D](#LMS1444301), [236F](#LMS1551796), [236G](#LMS1551797), [236I](#LMS1551800), and [236J](#LMS1551801), subject to a reduction (by half or to zero), money management, a suspension, or cancellation (**sanction A**) because of—
   - (i) the failure of one spouse or partner (**P**) to comply with 1 or more specified obligations under this Act; or
   - (ii) the application to one spouse or partner (**P**) of [section 227](#DLM6783597); and
-- (c) the benefit or the rate of the benefit is, under any 1 or more of [sections 227](#DLM6783597), [232](#DLM6783617), [233A](#LMS1444277), [236](#DLM6783630), [236A](#LMS1444297), [236C](#LMS1444300), and [236D](#LMS1444301), subject to a reduction (by half or to zero), money management, a suspension, or cancellation (**sanction B**) because of—
+- (c) the benefit or the rate of the benefit is, under any 1 or more of [sections 227](#DLM6783597), [232](#DLM6783617), [233A](#LMS1444277), [236](#DLM6783630), [236A](#LMS1444297), [236C](#LMS1444300), [236D](#LMS1444301), [236F](#LMS1551796), [236G](#LMS1551797), [236I](#LMS1551800), and [236J](#LMS1551801), subject to a reduction (by half or to zero), money management, a suspension, or cancellation (**sanction B**) because of—
   - (i) the failure of the other spouse or partner to comply with 1 or more specified obligations under this Act; or
   - (ii) the application to the other spouse or partner of [section 227](#DLM6783597); and
 - (d) the couple have no dependent children.
@@ -5237,6 +5582,8 @@ In [sections 245 to 248](#DLM6783645), **default amount of main benefit payable*
 <details><summary>Amendment history</summary>
 
 - Section 246: replaced, on 26 May 2025, by [section 24(1)](../2025/25-social-security-amendment-act-2025.md#LMS1436707) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 246(1)(b): amended, on 20 October 2025, by [section 24(2)](../2025/25-social-security-amendment-act-2025.md#LMS1436707) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 246(1)(c): amended, on 20 October 2025, by [section 24(2)](../2025/25-social-security-amendment-act-2025.md#LMS1436707) of the Social Security Amendment Act 2025 (2025 No 25).
 
 </details>
 
@@ -5250,14 +5597,14 @@ In [sections 245 to 248](#DLM6783645), **default amount of main benefit payable*
 
 - (a) a main benefit is payable at a work-test couple rate; and
 - (b) either—
-  - (i) the benefit or the rate of the benefit is, under any 1 or more of [sections 227](#DLM6783597), [232](#DLM6783617), [233A](#LMS1444277), [236](#DLM6783630), [236A](#LMS1444297), [236C](#LMS1444300), and [236D](#LMS1444301), subject to a reduction (by half or to zero), money management, a suspension, or cancellation (**sanction A**) because of—
+  - (i) the benefit or the rate of the benefit is, under any 1 or more of [sections 227](#DLM6783597), [232](#DLM6783617), [233A](#LMS1444277), [236](#DLM6783630), [236A](#LMS1444297), [236C](#LMS1444300), [236D](#LMS1444301), [236F](#LMS1551796), [236G](#LMS1551797), [236I](#LMS1551800), and [236J](#LMS1551801), subject to a reduction (by half or to zero), money management, a suspension, or cancellation (**sanction A**) because of—
     - (A) the failure of one spouse or partner (**P**) to comply with 1 or more specified obligations under this Act; or
     - (B) the application to one spouse or partner (**P**) of [section 227](#DLM6783597); or
   - (ii) under [sections 225](#DLM6783595) and [227](#DLM6783597), one spouse or partner (**P**)—
     - (A) has not been granted a main benefit; and
     - (B) is not entitled for a period of 13 weeks (**non-entitlement period A**) to a work-tested benefit that would be payable at the work-test couple rate; and
 - (c) either—
-  - (i) the benefit or the rate of the benefit is, under any 1 or more of [sections 227](#DLM6783597), [232](#DLM6783617), [233A](#LMS1444277), [236](#DLM6783630), [236A](#LMS1444297), [236C](#LMS1444300), and [236D](#LMS1444301), subject to a reduction (by half or to zero), money management, a suspension, or cancellation (**sanction B**) because of—
+  - (i) the benefit or the rate of the benefit is, under any 1 or more of [sections 227](#DLM6783597), [232](#DLM6783617), [233A](#LMS1444277), [236](#DLM6783630), [236A](#LMS1444297), [236C](#LMS1444300), [236D](#LMS1444301), [236F](#LMS1551796), [236G](#LMS1551797), [236I](#LMS1551800), and [236J](#LMS1551801), subject to a reduction (by half or to zero), money management, a suspension, or cancellation (**sanction B**) because of—
     - (A) the failure of the other spouse or partner to comply with 1 or more specified obligations under this Act; or
     - (B) the application to the other spouse or partner of [section 227](#DLM6783597); or
   - (ii) under [sections 225](#DLM6783595) and [227](#DLM6783597), the other spouse or partner—
@@ -5281,6 +5628,8 @@ In [sections 245 to 248](#DLM6783645), **default amount of main benefit payable*
 <details><summary>Amendment history</summary>
 
 - Section 247: replaced, on 26 May 2025, by [section 24(1)](../2025/25-social-security-amendment-act-2025.md#LMS1436707) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 247(1)(b)(i): amended, on 20 October 2025, by [section 24(2)](../2025/25-social-security-amendment-act-2025.md#LMS1436707) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 247(1)(c)(i): amended, on 20 October 2025, by [section 24(2)](../2025/25-social-security-amendment-act-2025.md#LMS1436707) of the Social Security Amendment Act 2025 (2025 No 25).
 
 </details>
 
@@ -5292,7 +5641,7 @@ In [sections 245 to 248](#DLM6783645), **default amount of main benefit payable*
 
 (1) This section applies if,—
 
-- (a) under any 1 or more of [sections 227](#DLM6783597), [232](#DLM6783617), [233A](#LMS1444277), [236](#DLM6783630), [236A](#LMS1444297), [236C](#LMS1444300), and [236D](#LMS1444301), for a main benefit of a person (**P**) who is a sole parent, the rate of the benefit is reduced to zero, or the benefit is suspended or cancelled; or
+- (a) under any 1 or more of [sections 227](#DLM6783597), [232](#DLM6783617), [233A](#LMS1444277), [236](#DLM6783630), [236A](#LMS1444297), [236C](#LMS1444300), [236D](#LMS1444301), [236F](#LMS1551796), [236G](#LMS1551797), [236I](#LMS1551800), and [236J](#LMS1551801), for a main benefit of a person (**P**) who is a sole parent, the rate of the benefit is reduced to zero, or the benefit is suspended or cancelled; or
 - (b) under [sections 225](#DLM6783595) and [227](#DLM6783597), a sole parent (**P**)—
   - (i) has not been granted a main benefit; and
   - (ii) is not entitled for a period of 13 weeks to a work-tested benefit.
@@ -5307,6 +5656,7 @@ In [sections 245 to 248](#DLM6783645), **default amount of main benefit payable*
 <details><summary>Amendment history</summary>
 
 - Section 248: replaced, on 26 May 2025, by [section 24(1)](../2025/25-social-security-amendment-act-2025.md#LMS1436707) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 248(1)(a): amended, on 20 October 2025, by [section 24(2)](../2025/25-social-security-amendment-act-2025.md#LMS1436707) of the Social Security Amendment Act 2025 (2025 No 25).
 
 </details>
 
@@ -5371,11 +5721,11 @@ A good and sufficient reason for failure to comply with an obligation under [sec
 - (f) state that P has 5 working days from the giving of the notice to dispute the reduction, suspension, or cancellation; and
 - (g) advise P to contact MSD if P wants to dispute or discuss the decision to reduce the rate of, suspend, or cancel the benefit; and
 - (ga) advise P that MSD may, instead of reducing the rate of the benefit, impose a non-financial sanction on P, but only if—
-  - (i) P is eligible for a non-financial sanction (*see* [sections 236A(1)](#LMS1444297) and [236B(1)](#LMS1444299)); and
+  - (i) P is eligible for a non-financial sanction (*see* sections [236A(1)](#LMS1444297), [236B(1)](#LMS1444299), [236E(1)](#LMS1551667), and [236H(1)](#LMS1551799)); and
   - (ii) in the 5 working days from the giving of the notice, P discusses with MSD, in an appointment with MSD, P’s failure to comply; and
 - (h) contain a clear statement of P's right, under [section 391](#DLM6783930), to apply for a review of the decision, and of the procedure for applying for a review.
 
-(3) No section 252 notice is required for a replacement sanction imposed under [section 236D](#LMS1444301).
+(3) No section 252 notice is required for a replacement sanction imposed under [section 236D](#LMS1444301), [236G](#LMS1551797), or [236J](#LMS1551801).
 
 1964 No 136 [s 113(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
@@ -5385,7 +5735,9 @@ A good and sufficient reason for failure to comply with an obligation under [sec
 - Section 252(2)(c): replaced, on 26 May 2025, by [section 25(2)](../2025/25-social-security-amendment-act-2025.md#LMS1014349) of the Social Security Amendment Act 2025 (2025 No 25).
 - Section 252(2)(g): amended, on 26 May 2025, by [section 25(3)](../2025/25-social-security-amendment-act-2025.md#LMS1014349) of the Social Security Amendment Act 2025 (2025 No 25).
 - Section 252(2)(ga): inserted, on 26 May 2025, by [section 25(4)](../2025/25-social-security-amendment-act-2025.md#LMS1014349) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 252(2)(ga)(i): amended, on 20 October 2025, by [section 25(5)](../2025/25-social-security-amendment-act-2025.md#LMS1014349) of the Social Security Amendment Act 2025 (2025 No 25).
 - Section 252(3): inserted, on 26 May 2025, by [section 25(6)](../2025/25-social-security-amendment-act-2025.md#LMS1014349) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 252(3): amended, on 20 October 2025, by [section 25(7)](../2025/25-social-security-amendment-act-2025.md#LMS1014349) of the Social Security Amendment Act 2025 (2025 No 25).
 
 </details>
 
@@ -5400,12 +5752,14 @@ A good and sufficient reason for failure to comply with an obligation under [sec
 - (a) the non-financial sanction that is to be, or has been, imposed on P; and
 - (b) that sanction’s requirements (including, without limitation, what P must do while P is subject to that sanction); and
 - (c) the date (which must be after the 5 working days from the giving of the related section 252 notice) on which that sanction takes effect; and
-- (d) the duration of that sanction (*see* [sections 236A(6)](#LMS1444297) and [236B(5)](#LMS1444299)); and
-- (e) how P recomplies with an obligation if the failure to comply with it resulted in that non-financial sanction being imposed and taking effect (*see* [section 261](#DLM6783679), [261A](#LMS1444485), or [261B](#LMS1445458)).
+- (d) the duration of that sanction (*see* sections [236A(6)](#LMS1444297), [236B(5)](#LMS1444299), [236E(5)](#LMS1551667), and [236H(5)](#LMS1551799)); and
+- (e) how P recomplies with an obligation if the failure to comply with it resulted in that non-financial sanction being imposed and taking effect (*see* [section 261](#DLM6783679), [261A](#LMS1444485), [261B](#LMS1445458), [261C](#LMS1551706), or [261D](#LMS1551803)).
 
 <details><summary>Amendment history</summary>
 
 - Section 252A: inserted, on 26 May 2025, by [section 26(1)](../2025/25-social-security-amendment-act-2025.md#LMS1014353) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 252A(2)(d): amended, on 20 October 2025, by [section 26(2)](../2025/25-social-security-amendment-act-2025.md#LMS1014353) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 252A(2)(e): amended, on 20 October 2025, by [section 26(3)](../2025/25-social-security-amendment-act-2025.md#LMS1014353) of the Social Security Amendment Act 2025 (2025 No 25).
 
 </details>
 
@@ -5459,7 +5813,11 @@ MSD must not give a person (**P**) a section 252 notice in relation to a failure
 
 (1) A sanction (including, without limitation, a non-financial sanction) under [section 232](#DLM6783617) must not take effect before the close of the 5 working days specified in the section 252 notice in accordance with [section 252(2)(f)](#DLM6783658).
 
-(2) However, a replacement sanction imposed under [section 236D](#LMS1444301) starts to take effect as specified in section 236D(2).
+(2) However,—
+
+- (a) a replacement sanction imposed under [section 236D](#LMS1444301) starts to take effect as specified in section 236D(2); and
+- (b) a replacement sanction imposed under [section 236G](#LMS1551797) starts to take effect as specified in section 236G(2); and
+- (c) a replacement sanction imposed under [section 236J](#LMS1551801) starts to take effect as specified in section 236J(2).
 
 1964 No 136 [s 113(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
@@ -5467,7 +5825,7 @@ MSD must not give a person (**P**) a section 252 notice in relation to a failure
 
 - Section 256 heading: amended, on 26 May 2025, by [section 28(1)](../2025/25-social-security-amendment-act-2025.md#LMS1014355) of the Social Security Amendment Act 2025 (2025 No 25).
 - Section 256(1): amended, on 26 May 2025, by [section 28(2)](../2025/25-social-security-amendment-act-2025.md#LMS1014355) of the Social Security Amendment Act 2025 (2025 No 25).
-- Section 256(2): inserted, on 26 May 2025, by [section 28(3)](../2025/25-social-security-amendment-act-2025.md#LMS1014355) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 256(2): replaced, on 20 October 2025, by [section 28(4)](../2025/25-social-security-amendment-act-2025.md#LMS1014355) of the Social Security Amendment Act 2025 (2025 No 25).
 
 </details>
 
@@ -5546,6 +5904,8 @@ Failure of an evidential drug test that is requested by a person under [section 
 
 - (a) an obligation, if a failure to comply with it resulted in money management being imposed and taking effect (*see* [section 261A](#LMS1444485)):
 - (b) an obligation, if a failure to comply with it resulted in community work experience being imposed and taking effect (*see* [section 261B](#LMS1445458)), unless a replacement sanction is imposed (*see* [section 236D](#LMS1444301)):
+- (ba) an obligation, if a failure to comply with it resulted in report job search being imposed and taking effect (*see* [section 261C](#LMS1551706)), unless a replacement sanction is imposed (*see* [section 236G](#LMS1551797)):
+- (bb) an obligation, if a failure to comply with it resulted in upskilling being imposed and taking effect (*see* [section 261D](#LMS1551803)), unless a replacement sanction is imposed (*see* [section 236J](#LMS1551801)):
 - (c) a drug-testing obligation (*see* [section 263](#DLM6783683)).
 
 1964 No 136 [s 122(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
@@ -5553,6 +5913,8 @@ Failure of an evidential drug test that is requested by a person under [section 
 <details><summary>Amendment history</summary>
 
 - Section 261(3): replaced, on 26 May 2025, by [section 29(1)](../2025/25-social-security-amendment-act-2025.md#LMS1014356) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 261(3)(ba): inserted, on 20 October 2025, by [section 29(2)](../2025/25-social-security-amendment-act-2025.md#LMS1014356) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 261(3)(bb): inserted, on 20 October 2025, by [section 29(2)](../2025/25-social-security-amendment-act-2025.md#LMS1014356) of the Social Security Amendment Act 2025 (2025 No 25).
 
 </details>
 
@@ -5608,6 +5970,54 @@ Failure of an evidential drug test that is requested by a person under [section 
 <details><summary>Amendment history</summary>
 
 - Section 261B: inserted, on 26 May 2025, by [section 30](../2025/25-social-security-amendment-act-2025.md#LMS1014361) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
+
+<a id="LMS1551706"></a>
+
+#### 261C How person recomplies after failure that resulted in report job search being imposed and taking effect
+
+(1) This section sets out how a person (**P**) recomplies after a failure—
+
+- (a) to comply with an obligation; and
+- (b) that resulted in report job search being imposed on P and taking effect.
+
+(2) P recomplies if P meets the requirements of report job search that apply to P under [section 236E(4)](#LMS1551667).
+
+(3) However, subsection (4) applies instead of subsection (2) if MSD has—
+
+- (a) reduced the rate of P’s main benefit to zero under [section 236F](#LMS1551796); but
+- (b) not yet cancelled P’s main benefit under [section 233A](#LMS1444277).
+
+(4) P recomplies if P remedies P’s failure under [section 261](#DLM6783679).
+
+<details><summary>Amendment history</summary>
+
+- Section 261C: inserted, on 20 October 2025, by [section 31](../2025/25-social-security-amendment-act-2025.md#LMS1025655) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
+
+<a id="LMS1551803"></a>
+
+#### 261D How person recomplies after failure that resulted in upskilling being imposed and taking effect
+
+(1) This section sets out how a person (**P**) recomplies after a failure—
+
+- (a) to comply with an obligation; and
+- (b) that resulted in upskilling being imposed on P and taking effect.
+
+(2) P recomplies if P meets the requirements of upskilling that apply to P under [section 236H(4)](#LMS1551799).
+
+(3) However, subsection (4) applies instead of subsection (2) if MSD has—
+
+- (a) reduced the rate of P’s main benefit to zero under [section 236I](#LMS1551800); but
+- (b) not yet cancelled P’s main benefit under [section 233A](#LMS1444277).
+
+(4) P recomplies if P remedies P’s failure under [section 261](#DLM6783679).
+
+<details><summary>Amendment history</summary>
+
+- Section 261D: inserted, on 20 October 2025, by [section 31](../2025/25-social-security-amendment-act-2025.md#LMS1025655) of the Social Security Amendment Act 2025 (2025 No 25).
 
 </details>
 
@@ -6826,7 +7236,7 @@ The winter energy payment commences in accordance with [section 74](#LMS4446).
 
 #### 320 Effect of no longer being subject to work-test or young person obligations
 
-(1) This section applies to a person whose benefit has been suspended, or whose rate of benefit has been reduced (by half or to zero), or who is subject to a non-financial sanction, or who is subject to a 13-week period of non-entitlement to a main benefit, under [section 225](#DLM6783595), [236](#DLM6783630), [236A](#LMS1444297), [236B](#LMS1444299), [237](#DLM6783632), [270](#DLM6783715), or [280](#DLM6783728), if the person—
+(1) This section applies to a person whose benefit has been suspended, or whose rate of benefit has been reduced (by half or to zero), or who is subject to a non-financial sanction, or who is subject to a 13-week period of non-entitlement to a main benefit, under [section 225](#DLM6783595), [236](#DLM6783630), [236A](#LMS1444297), [236B](#LMS1444299), [236E](#LMS1551667), [236H](#LMS1551799), [237](#DLM6783632), [270](#DLM6783715), or [280](#DLM6783728), if the person—
 
 - (a) ceases to be a work-tested beneficiary (other than because of the imposition of that suspension, reduction, non-financial sanction, or 13-week period); or
 - (b) ceases to be a beneficiary who is required to comply with obligations under [section 162](#DLM6783420), [164](#DLM6783433), [166](#DLM6783439), or [167](#DLM6783441) (other than because of the imposition of that suspension, reduction, non-financial sanction, or 13-week period); or
@@ -6846,6 +7256,7 @@ The winter energy payment commences in accordance with [section 74](#LMS4446).
 
 <details><summary>Amendment history</summary>
 
+- Section 320(1): amended, on 20 October 2025, by [section 46(3)](../2025/25-social-security-amendment-act-2025.md#LMS1014381) of the Social Security Amendment Act 2025 (2025 No 25).
 - Section 320(1): amended, on 26 May 2025, by [section 46(1)](../2025/25-social-security-amendment-act-2025.md#LMS1014381) of the Social Security Amendment Act 2025 (2025 No 25).
 - Section 320(1): amended, on 26 May 2025, by [section 46(2)](../2025/25-social-security-amendment-act-2025.md#LMS1014381) of the Social Security Amendment Act 2025 (2025 No 25).
 - Section 320(1)(a): amended, on 26 May 2025, by [section 46(4)](../2025/25-social-security-amendment-act-2025.md#LMS1014381) of the Social Security Amendment Act 2025 (2025 No 25).
@@ -6861,7 +7272,7 @@ The winter energy payment commences in accordance with [section 74](#LMS4446).
 
 (1) This section applies to a sanction imposed on a person—
 
-- (a) under [section 236](#DLM6783630), [236A](#LMS1444297), [236B](#LMS1444299), [237](#DLM6783632), or [238](#DLM6783634) (as applied by [section 136](#DLM6783372)); and
+- (a) under [section 236](#DLM6783630), [236A](#LMS1444297), [236B](#LMS1444299), [236E](#LMS1551667), [236H](#LMS1551799), [237](#DLM6783632), or [238](#DLM6783634) (as applied by [section 136](#DLM6783372)); and
 - (b) in respect of an obligation that the person had under any of [sections 131 to 135](#DLM6783366).
 
 (2) The sanction ceases to apply to the person on the person ceasing to have that obligation.
@@ -6870,6 +7281,7 @@ The winter energy payment commences in accordance with [section 74](#LMS4446).
 
 <details><summary>Amendment history</summary>
 
+- Section 321(1)(a): amended, on 20 October 2025, by [section 47(2)](../2025/25-social-security-amendment-act-2025.md#LMS1014382) of the Social Security Amendment Act 2025 (2025 No 25).
 - Section 321(1)(a): amended, on 26 May 2025, by [section 47(1)](../2025/25-social-security-amendment-act-2025.md#LMS1014382) of the Social Security Amendment Act 2025 (2025 No 25).
 
 </details>
@@ -6880,7 +7292,7 @@ The winter energy payment commences in accordance with [section 74](#LMS4446).
 
 (1) This section applies to a sanction imposed on a person—
 
-- (a) under [section 236](#DLM6783630), [236A](#LMS1444297), [236B](#LMS1444299), [237](#DLM6783632), or [238](#DLM6783634) (as applied by [section 126](#DLM6783359)); and
+- (a) under [section 236](#DLM6783630), [236A](#LMS1444297), [236B](#LMS1444299), [236E](#LMS1551667), [236H](#LMS1551799), [237](#DLM6783632), or [238](#DLM6783634) (as applied by [section 126](#DLM6783359)); and
 - (b) in respect of—
   - (i) a general obligation of the person under [section 124](#DLM6783357); or
   - (ii) an obligation of the person under [section 123](#DLM6783356) or [125](#DLM6783358) to comply with a requirement under section 125.
@@ -6891,6 +7303,7 @@ The winter energy payment commences in accordance with [section 74](#LMS4446).
 
 <details><summary>Amendment history</summary>
 
+- Section 322(1)(a): amended, on 20 October 2025, by [section 48(2)](../2025/25-social-security-amendment-act-2025.md#LMS1014383) of the Social Security Amendment Act 2025 (2025 No 25).
 - Section 322(1)(a): amended, on 26 May 2025, by [section 48(1)](../2025/25-social-security-amendment-act-2025.md#LMS1014383) of the Social Security Amendment Act 2025 (2025 No 25).
 
 </details>
@@ -9064,6 +9477,8 @@ This Part contains provisions on the following matters:
 - (ib) [section 236A(5) and (6)(b)](#LMS1444297) (money management: prescribed period starting when the sanction takes effect under section 236A(6)(a) within which P must recomply and until the end of which money management has effect):
 - (ic) [sections 236B(4)](#LMS1444299) and [236C](#LMS1444300) (community work experience: prescribed search period starting when the sanction takes effect under section 236B(5)(a) for finding 1 or more positions that comply with section 236B(4)(a)):
 - (id) [sections 236B(4)](#LMS1444299) and [236C](#LMS1444300) (community work experience: prescribed minimum number of hours per week for prescribed minimum number of weeks (that start as specified in section 236B(4)(b)(ii))):
+- (ie) [sections 236E(4)](#LMS1551667) and [236F(2) and (4)](#LMS1551796) (report job search: prescribed period starting when the sanction takes effect under section 236E(5)(a) and prescribed minimum number of job-search activities per week):
+- (if) [sections 236H(4)](#LMS1551799) and [236I(2) and (4)](#LMS1551800) (upskilling: prescribed period starting when the sanction takes effect under section 236H(5)(a) and prescribed minimum number of hours per week of attendance at and participation in 1 or more employment-related training programmes or courses):
 
 **Part 5—Enforcement: sanctions and offences**
 
@@ -9110,6 +9525,8 @@ This Part contains provisions on the following matters:
 - Section 418(1)(ib): inserted, on 26 May 2025, by [section 59(1)](../2025/25-social-security-amendment-act-2025.md#LMS1014399) of the Social Security Amendment Act 2025 (2025 No 25).
 - Section 418(1)(ic): inserted, on 26 May 2025, by [section 59(1)](../2025/25-social-security-amendment-act-2025.md#LMS1014399) of the Social Security Amendment Act 2025 (2025 No 25).
 - Section 418(1)(id): inserted, on 26 May 2025, by [section 59(1)](../2025/25-social-security-amendment-act-2025.md#LMS1014399) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 418(1)(ie): inserted, on 20 October 2025, by [section 59(2)](../2025/25-social-security-amendment-act-2025.md#LMS1014399) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 418(1)(if): inserted, on 20 October 2025, by [section 59(2)](../2025/25-social-security-amendment-act-2025.md#LMS1014399) of the Social Security Amendment Act 2025 (2025 No 25).
 - Subpart 418(1)(ja): inserted, on 1 July 2023, by [section 35(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825329) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Section 418(1)(jb): inserted, on 26 May 2025, by [section 59(3)](../2025/25-social-security-amendment-act-2025.md#LMS1014399) of the Social Security Amendment Act 2025 (2025 No 25).
 - Section 418(1)(l): amended, on 26 May 2025, by [section 61](../2025/25-social-security-amendment-act-2025.md#LMS1014401) of the Social Security Amendment Act 2025 (2025 No 25).
@@ -10527,12 +10944,6 @@ A power in this Part to make any Orders in Council is not limited by any power o
 (8) An order under this section must also be confirmed by an Act (*see* [subpart 3](../2019/58-legislation-act-2019.md#DLM7298438) of Part 5 of the Legislation Act 2019).
 
 1964 No 136 [s 61H(1), (1A), (2), (7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), Schedule 32, [cl 3(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
-
-2026-07-01
-
-[Social Security (Rates of Benefits and Allowances) Order 2025](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/9-social-security-rates-of-benefits-and-allowances-order-2025.md)
-
-The order must be confirmed by an Act before the close of 30 June 2026. If not confirmed it will be revoked on the close of that date.
 
 **Example**
 
@@ -12724,7 +13135,7 @@ In this Act, unless the context otherwise requires,—
 
 **drug test failure** is defined in [section 263(1)](#DLM6783683) for the purposes of section 263
 
-**drug-testing obligation**, in sections [236B](#LMS1444299), [250](#DLM6783653), [261](#DLM6783679), [261A](#LMS1444485), [263](#DLM6783683), and [418(1)(j)](#DLM6783988), means an obligation under [section 146(1)(e)](#DLM6783387) (*see also* [sections 265](#DLM6783689) and [411](#DLM6783974))
+**drug-testing obligation**, in sections [236B](#LMS1444299), [236E](#LMS1551667), [236H](#LMS1551799), [250](#DLM6783653), [261](#DLM6783679), [261A](#LMS1444485), [263](#DLM6783683), and [418(1)(j)](#DLM6783988), means an obligation under [section 146(1)(e)](#DLM6783387) (*see also* [sections 265](#DLM6783689) and [411](#DLM6783974))
 
 **employee** is defined in [clause 20(5)](#DLM6784936) of Schedule 6 for the purposes of clause 20 of Schedule 6
 
@@ -12925,7 +13336,10 @@ In this Act, unless the context otherwise requires,—
 
 **institutional care** is defined in [section 40(3)](#DLM6783188) for the purposes of [subpart 4](#DLM6783173) of Part 2 (supported living payment)
 
-**job-search activity** means an activity undertaken by a work-tested beneficiary for the purpose of seeking or obtaining employment
+**job-search activity**, for a person (**P**), means an activity undertaken by P—
+
+- (a) as a work-tested beneficiary, or under [section 261](#DLM6783679), [261C](#LMS1551706), or [324](#DLM6783799); and
+- (b) to seek or obtain employment (including, without limitation, to help to comply with P’s work-test obligation under [section 144(a)](#DLM6783383) to be available for, and take reasonable steps to obtain, suitable employment)
 
 **jobseeker profile** is defined in [section 183A(4)](#LMS1444236) for the purposes of [sections 183A to 183D](#LMS1444236)
 
@@ -13004,10 +13418,12 @@ In this Act, unless the context otherwise requires,—
 - (d) failed to comply with an obligation under [section 162](#DLM6783420) (obligations of young person granted youth support payment) or [166](#DLM6783439) or [167](#DLM6783441) (obligations of young person who is spouse or partner of specified beneficiary); or
 - (e) failed to comply with an obligation under [section 164](#DLM6783433) (obligations of young person granted young parent payment)
 
-**non-financial sanction** means a sanction that is either of the following:
+**non-financial sanction** means a sanction that is any of the following:
 
 - (a) money management:
-- (b) community work experience
+- (b) community work experience:
+- (c) report job search:
+- (d) upskilling
 
 **nurse** is defined in [clause 1(4)](#DLM6784963) of Schedule 9 for the purposes of clause 1(3)(b) of Schedule 9
 
@@ -13167,6 +13583,8 @@ In this Act, unless the context otherwise requires,—
 
 **relevant payment date** is defined in [section 71](#LMS4443) for the purposes of [subpart 11](#LMS4449) of Part 2 (winter energy payment), [section 220](#LMS4643), and [Part 8](#LMS4728) of Schedule 4
 
+**report job search** means the non-financial sanction with that name imposed under [sections 232(2)(a)](#DLM6783617) and [236E](#LMS1551667)
+
 **requested institution** is defined in [section 382](#DLM6783897) for the purposes of [subpart 7](#DLM6783892) of Part 6
 
 **requesting institution** is defined in [section 382](#DLM6783897) for the purposes of [subpart 7](#DLM6783202) of Part 6
@@ -13322,6 +13740,8 @@ In this Act, unless the context otherwise requires,—
 
 **unresolved warrant notice** is defined in [section 211](#DLM6783562) for the purposes of [sections 209](#DLM6783555) and [212](#DLM6783564)
 
+**upskilling** means the non-financial sanction with that name imposed under [sections 232(2)(a)](#DLM6783617) and [236H](#LMS1551799)
+
 **veteran’s pension** means a veteran’s pension payable under [Part 6](../2014/56-veterans-support-act-2014.md#DLM5537987) of the Veterans’ Support Act 2014
 
 **violence** is defined in [section 193(2)](#DLM6783510) for the purposes of section 193(1)(c)
@@ -13444,6 +13864,7 @@ The person’s obligation under [section 147(1)](#DLM6783388) to undertake and p
 - Schedule 2 **deemed receipt**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 2 **default amount of main benefit payable**: inserted, on 26 May 2025, by [section 63(1)](../2025/25-social-security-amendment-act-2025.md#LMS1014414) of the Social Security Amendment Act 2025 (2025 No 25).
 - Schedule 2 **disruption**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Schedule 2 **drug-testing obligation**: amended, on 20 October 2025, by [section 63(3)](../2025/25-social-security-amendment-act-2025.md#LMS1014414) of the Social Security Amendment Act 2025 (2025 No 25).
 - Schedule 2 **drug-testing obligation**: amended, on 26 May 2025, by [section 63(2)(a)](../2025/25-social-security-amendment-act-2025.md#LMS1014414) of the Social Security Amendment Act 2025 (2025 No 25).
 - Schedule 2 **drug-testing obligation**: amended, on 26 May 2025, by [section 63(2)(b)](../2025/25-social-security-amendment-act-2025.md#LMS1014414) of the Social Security Amendment Act 2025 (2025 No 25).
 - Schedule 2 **earner levies**: repealed, on 22 February 2024, by [section 7(1)](../2024/3-social-security-benefits-adjustment-and-income-tax-minimum-family-tax-credit.md#LMS937104) of the Social Security (Benefits Adjustment) and Income Tax (Minimum Family Tax Credit) Amendment Act 2024 (2024 No 3).
@@ -13466,6 +13887,7 @@ The person’s obligation under [section 147(1)](#DLM6783388) to undertake and p
 - Schedule 2 **income-tested benefit**: repealed, on 30 March 2021, by [section 142](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352696) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Schedule 2 **information-matching programme**: repealed, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Schedule 2 **information share child support payment**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Schedule 2 **job-search activity**: replaced, on 20 October 2025, by [section 63(4)](../2025/25-social-security-amendment-act-2025.md#LMS1014414) of the Social Security Amendment Act 2025 (2025 No 25).
 - Schedule 2 **jobseeker profile**: inserted, on 26 May 2025, by [section 63(1)](../2025/25-social-security-amendment-act-2025.md#LMS1014414) of the Social Security Amendment Act 2025 (2025 No 25).
 - Schedule 2 **liable parent**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 2 **main benefit under this Act** or **main benefit**: replaced, on 30 March 2021, by [section 142](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352696) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
@@ -13474,13 +13896,14 @@ The person’s obligation under [section 147(1)](#DLM6783388) to undertake and p
 - Schedule 2 **money management manner of payment**: repealed, on 26 May 2025, by [section 63(7)](../2025/25-social-security-amendment-act-2025.md#LMS1014414) of the Social Security Amendment Act 2025 (2025 No 25).
 - Schedule 2 **MSD** paragraph (b)(ii): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Schedule 2 **NCEA level 2**: amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
-- Schedule 2 **non-financial sanction**: inserted, on 26 May 2025, by [section 63(1)](../2025/25-social-security-amendment-act-2025.md#LMS1014414) of the Social Security Amendment Act 2025 (2025 No 25).
+- Schedule 2 **non-financial sanction**: replaced, on 20 October 2025, by [section 63(5)](../2025/25-social-security-amendment-act-2025.md#LMS1014414) of the Social Security Amendment Act 2025 (2025 No 25).
 - Schedule 2 **offset child support payment**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 2 **prescribed circumstances**: replaced, on 1 July 2025, by [section 63(8)](../2025/25-social-security-amendment-act-2025.md#LMS1014414) of the Social Security Amendment Act 2025 (2025 No 25).
 - Schedule 2 **principal temporary caregiver**: inserted, on 1 July 2021, by [section 6](../2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md#LMS475448) of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
 - Schedule 2 **receiving carer**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 2 **residential care services** paragraph (g): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Schedule 2 **responsible department** paragraph (b): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Schedule 2 **report job search**: inserted, on 20 October 2025, by [section 63(6)](../2025/25-social-security-amendment-act-2025.md#LMS1014414) of the Social Security Amendment Act 2025 (2025 No 25).
 - Schedule 2 **section 252A notice**: inserted, on 26 May 2025, by [section 63(1)](../2025/25-social-security-amendment-act-2025.md#LMS1014414) of the Social Security Amendment Act 2025 (2025 No 25).
 - Schedule 2 **specified abatement exemptions**: inserted, on 26 November 2022, by [section 8](../2022/65-social-security-accommodation-supplement-amendment-act-2022.md#LMS787972) of the Social Security (Accommodation Supplement) Amendment Act 2022 (2022 No 65).
 - Schedule 2 **specified approved information sharing agreement**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
@@ -13492,6 +13915,7 @@ The person’s obligation under [section 147(1)](#DLM6783388) to undertake and p
 - Schedule 2 **student allowance**: amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Schedule 2 **temporary OB or UCB caregiver**: inserted, on 1 July 2021, by [section 6](../2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md#LMS475448) of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
 - Schedule 2 **UCB beneficiary**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Schedule 2 **upskilling**: inserted, on 20 October 2025, by [section 63(6)](../2025/25-social-security-amendment-act-2025.md#LMS1014414) of the Social Security Amendment Act 2025 (2025 No 25).
 - Schedule 2 **working day** paragraph (a)(i): amended, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 - Schedule 2 **youth money management manner of payment**: inserted, on 26 May 2025, by [section 63(1)](../2025/25-social-security-amendment-act-2025.md#LMS1014414) of the Social Security Amendment Act 2025 (2025 No 25).
 
