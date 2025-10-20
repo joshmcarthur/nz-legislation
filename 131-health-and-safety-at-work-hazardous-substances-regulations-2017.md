@@ -10,9 +10,9 @@ gazetted: "2017-06-29"
 
 # Health and Safety at Work (Hazardous Substances) Regulations 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/131-health-and-safety-at-work-hazardous-substances-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/131-health-and-safety-at-work-hazardous-substances-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/131-health-and-safety-at-work-hazardous-substances-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/131/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/131-health-and-safety-at-work-hazardous-substances-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/131-health-and-safety-at-work-hazardous-substances-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/131-health-and-safety-at-work-hazardous-substances-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/131/en/2025-10-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 April 2025
+**Version as at:** 20 October 2025
 
 Patsy Reddy, Governor-General
 
@@ -6442,7 +6442,7 @@ A separation distance of less than 3 m is permitted under [regulation 11.23(2)](
 
 - (a) the substance is—
   - (i) available for retail sale; and
-  - (ii) contained in closed packages of a capacity of not more than 10 L; and
+  - (ii) contained in closed packages of a capacity of not more than 10 L, except that paint may be opened briefly for tinting; and
 - (b) the quantities of the substance are not more than the quantities specified in [table 4](#DLM7311234) in Schedule 9.
 
 (2) *\[Revoked\]*
@@ -6454,6 +6454,7 @@ A separation distance of less than 3 m is permitted under [regulation 11.23(2)](
 - Regulation 11.32 heading: amended, on 5 January 2022, by [regulation 23(1)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576438) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
 - Regulation 11.32(1): amended, on 5 January 2022, by [regulation 23(2)(a)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576438) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
 - Regulation 11.32(1): amended, on 5 January 2022, by [regulation 23(2)(b)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576438) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+- Regulation 11.32(1)(a)(ii): amended, on 20 October 2025, by [regulation 4](../2025/199-health-and-safety-at-work-hazardous-substances-amendment-regulations-2025.md#LMS1468382) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2025 (SL 2025/199).
 - Regulation 11.32(2): revoked, on 5 January 2022, by [regulation 23(3)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576438) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
 - Regulation 11.32(3): revoked, on 5 January 2022, by [regulation 23(3)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576438) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
 
@@ -6473,6 +6474,23 @@ A separation distance of less than 3 m is permitted under [regulation 11.23(2)](
   - (ii) a wall that has a fire-resistance rating of at least 240/240/240 minutes and maintains a minimum separation distance of 3 m (this distance being measured around the wall); and
 - (e) that, if it has a wall in common with another building, the common wall has a fire-resistance rating of at least 240/240/240 minutes and maintains a minimum separation distance of 3 m (this distance being measured around the wall).
 
+(1A) In subclause (1)(d), the reference to a protected place that is external to the retail shop does not include an external place (for example, a garden centre, a timber yard, a sales yard, or a café) that is—
+
+- (a) situated on the same retail site as the retail shop; and
+- (b) an integral part of the business or undertaking of the retail shop.
+
+(1B) In subclause (1)(e), the reference to another building that shares a common wall with the retail shop does not include a building (for example, a garden centre, a timber yard, a sales yard, or a café) that is—
+
+- (a) situated on the same retail site as the retail shop; and
+- (b) an integral part of the business or undertaking of the retail shop.
+
+(1C) For the purposes of subclauses (1A)(a) and (1B)(a), an external place or a building is treated as being situated on the same retail site as the retail shop regardless of whether the external place or other building is under a roof or outdoors.
+
+(1D) For the purposes of subclauses (1A)(b) and (1B)(b), an external place or a building is treated as being an integral part of the business or undertaking of the retail shop regardless of whether—
+
+- (a) the external place or other building is under the management or control of the same PCBU as the retail shop or a different PCBU; or
+- (b) the business or undertaking conducted in the external place or other building is conducted by the same PCBU as the business or undertaking in the retail shop or a different PCBU.
+
 (2) Despite this subpart, the separation distance from and within the building may be zero if—
 
 - (a) all containers of classes 3.1B and 3.1C flammable liquids are closed, except that paint may be opened briefly for tinting; and
@@ -6488,6 +6506,10 @@ A separation distance of less than 3 m is permitted under [regulation 11.23(2)](
 <details><summary>Amendment history</summary>
 
 - Regulation 11.33(1)(a): replaced, on 5 January 2022, by [regulation 24(1)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576439) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+- Regulation 11.33(1A): inserted, on 20 October 2025, by [regulation 5](../2025/199-health-and-safety-at-work-hazardous-substances-amendment-regulations-2025.md#LMS1468383) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2025 (SL 2025/199).
+- Regulation 11.33(1B): inserted, on 20 October 2025, by [regulation 5](../2025/199-health-and-safety-at-work-hazardous-substances-amendment-regulations-2025.md#LMS1468383) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2025 (SL 2025/199).
+- Regulation 11.33(1C): inserted, on 20 October 2025, by [regulation 5](../2025/199-health-and-safety-at-work-hazardous-substances-amendment-regulations-2025.md#LMS1468383) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2025 (SL 2025/199).
+- Regulation 11.33(1D): inserted, on 20 October 2025, by [regulation 5](../2025/199-health-and-safety-at-work-hazardous-substances-amendment-regulations-2025.md#LMS1468383) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2025 (SL 2025/199).
 - Regulation 11.33(2): amended, on 5 January 2022, by [regulation 24(2)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576439) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
 - Regulation 11.33(2)(c): amended, on 5 January 2022, by [regulation 24(3)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576439) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
 - Regulation 11.33(3): revoked, on 5 January 2022, by [regulation 24(4)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576439) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
@@ -19929,6 +19951,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Health and Safety at Work (Hazardous Substances) Amendment Regulations 2025](../2025/199-health-and-safety-at-work-hazardous-substances-amendment-regulations-2025.md#LMS1468376) (SL 2025/199)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
