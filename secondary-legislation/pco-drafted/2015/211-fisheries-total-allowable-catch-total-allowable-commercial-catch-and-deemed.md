@@ -10,9 +10,9 @@ gazetted: "2015-09-17"
 
 # Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Notice 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/211/en/2025-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/211/en/2025-10-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 September 2025
+**Version as at:** 20 October 2025
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -1102,7 +1102,7 @@ See cl 9(2)
 | DSU1, DSU2, DSU3, DSU4, DSU5, DSU7, DSU8, DSU9 |  | ≤100% |  | Basic annual DVR |
 |  | \>100% |  | 0.84 |  |
 | **Blue (English) mackerel** |  |  |  |  |
-| EMA7 |  | \>10% and ≤50% |  | Basic Annual DVR |
+| EMA7 |  | ≤50% |  | Basic Annual DVR |
 |  |  | \>50% and ≤100% |  | 0.34 |
 |  |  | \>100% |  | 0.39 |
 | **Green-lipped mussel** |  |  |  |  |
@@ -1197,7 +1197,7 @@ See cl 9(2)
 |  | \>60% and ≤80% |  | 2.10 |  |
 |  | \>80% and ≤100% |  | 2.40 |  |
 |  | \>100% |  | 2.70 |  |
-| SKI3, SKI7 |  | \>10% and ≤50% |  | Basic Annual DVR |
+| SKI3, SKI7 |  | ≤50% |  | Basic Annual DVR |
 |  |  | \>50% and ≤100% |  | 0.94 |
 |  |  | \>100% |  | 1.08 |
 | **Snapper** |  |  |  |  |
@@ -1250,7 +1250,9 @@ See cl 9(2)
 <details><summary>Amendment history</summary>
 
 - Schedule 2 Blue (English) mackerel: inserted, on 30 September 2025, by [clause 6(1)](../2025/219-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1519146) (and see [clause 3](../2025/219-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1519118) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2025 (SL 2025/219).
+- Schedule 2 Blue (English) mackerel EMA7: amended (with effect on 30 September 2025), on 20 October 2025, by [clause 5](../2025/231-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1529403) (and see [clause 3](../2025/231-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1529401) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 3) 2025 (SL 2025/231).
 - Schedule 2 Gemfish SKI3, SKI7: inserted, on 30 September 2025, by [clause 6(2)](../2025/219-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1519146) (and see [clause 3](../2025/219-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1519118) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2025 (SL 2025/219).
+- Schedule 2 Gemfish SKI3, SKI7: amended (with effect on 30 September 2025), on 20 October 2025, by [clause 5](../2025/231-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1529403) (and see [clause 3](../2025/231-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1529401) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 3) 2025 (SL 2025/231).
 - Schedule 2 Snapper SNA7: revoked, on 30 September 2023, by [clause 6](../2023/271-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS904828) (and see [clause 3](../2023/271-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS904825) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2023 (SL 2023/271).
 - Schedule 2 Silver warehou SWA3, SWA4: replaced, on 30 September 2024, by [clause 6](../2024/206-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS993567) (and see [clause 3](../2024/206-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS993562) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2024 (SL 2024/206).
 
@@ -1293,6 +1295,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 3) 2025](../2025/231-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1529396) (SL 2025/231)
 
 [Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2025](../2025/219-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1519113) (SL 2025/219)
 
