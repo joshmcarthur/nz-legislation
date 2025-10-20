@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2025-08-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2025-10-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 August 2025
+**Version as at:** 20 October 2025
 
 **Assent:** 22 July 1991
 
@@ -90,7 +90,7 @@ An Act to restate and reform the law relating to the use of land, air, and water
   - (i) for the purposes of a review of consent conditions, the consent holder; or
   - (ii) for any matter described in [section 39(1)](#DLM233065) except for section 39(1)(c), the person who initiates the matter:
 - (b) in [section 96](#DLM234329), means the person who—
-  - (i) initiates a matter described in [section 39(1)(b)](#DLM233065) or (d); or
+  - (i) initiates a matter described in [section 39(1)(b) or (d)](#DLM233065); or
   - (ii) holds a resource consent referred to in [section 39(1)(c)](#DLM233065); or
   - (iii) initiates a requirement for a designation:
 - (c) in [Part 6AA](#DLM2418625), has the meaning given in [section 141](#DLM235293)
@@ -742,7 +742,7 @@ and **production** has a corresponding meaning
 
 **Treaty of Waitangi (Te Tiriti o Waitangi)** has the same meaning as the word Treaty as defined in [section 2](../1975/114-treaty-of-waitangi-act-1975.md#DLM435375) of the Treaty of Waitangi Act 1975
 
-**Treaty settlement**, in [sections 86H](#LMS1494570), 88BA, and [123B](#LMS1494586), has the meaning given to it by [section 4(1)](../2024/56-fast-track-approvals-act-2024.md#LMS943260) of the Fast-track Approvals Act 2024
+**Treaty settlement**, in [sections 86H](#LMS1494570), [88BA](#LMS1532920), and [123B](#LMS1494586), has the meaning given to it by [section 4(1)](../2024/56-fast-track-approvals-act-2024.md#LMS943260) of the Fast-track Approvals Act 2024
 
 **unit** has the same meaning as in [section 5(1)](../2010/22-unit-titles-act-2010.md#DLM1160448) of the Unit Titles Act 2010; and includes a future development unit (also defined in section 5(1) of the Unit Titles Act 2010)
 
@@ -1003,7 +1003,7 @@ and **production** has a corresponding meaning
 - Section 2(1) **spat catching**: repealed, on 1 January 2005, by [section 4(1)](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323789) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
 - Section 2(1) **specified energy activity**: inserted, on 21 August 2025, by [section 4](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1014973) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
 - Section 2(1) **specified territorial authority**: inserted, on 21 December 2021, by [section 4](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566093) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
-- Section 2(2) **State highway**: amended, on 1 August 2008 , by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(2) **State highway**: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) **stormwater environmental performance standard**: inserted, on 27 August 2025, by [section 69(3)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463494) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 2(1) **structure**: amended, on 7 July 1993, by [section 2(18)](../1993/65-resource-management-amendment-act-1993.md#DLM302699) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 2(1) **submission**: replaced, on 1 October 2009, by [section 4(23)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
@@ -3349,6 +3349,8 @@ Any party to a joint management agreement may terminate that agreement by giving
 
 (1A) However, a consent authority must not, under subsection (1), waive or extend a time period for the purpose of providing more time for a pre-request aquaculture agreement to be negotiated under [section 186ZM](../1996/88-fisheries-act-1996.md#DLM4075831) of the Fisheries Act 1996.
 
+(1B) A consent authority must not extend, under subsection (1)(a), the time period for processing and deciding an application for a resource consent for a wood processing activity or specified energy activity (*see* [section 88BA](#LMS1532920)).
+
 (2) If a person is required to provide information under this Act, regulations, or a plan and the information is inaccurate or omitted, or a procedural requirement is omitted, the consent authority or local authority may—
 
 - (a) waive compliance with the requirement; or
@@ -3358,6 +3360,7 @@ Any party to a joint management agreement may terminate that agreement by giving
 
 - Section 37: replaced, on 1 August 2003, by [section 17](../2003/23-resource-management-amendment-act-2003.md#DLM195951) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 37(1A): inserted, on 1 October 2011, by [section 13](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959735) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 37(1B): inserted, on 20 October 2025, by [section 11](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1014989) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
 
 </details>
 
@@ -4892,7 +4895,7 @@ A national environmental standard or national policy statement may incorporate m
 
 #### 52 Consideration of recommendations and approval or withdrawal of statement
 
-(1) In the case of a national policy statement,  the Minister—
+(1) In the case of a national policy statement, the Minister—
 
 - (a) first, must consider a report and any recommendations made under [section 46A(1)(c)](#DLM233349); and
 - (b) secondly, may—
@@ -7686,7 +7689,7 @@ Section 79AA repealed
 - (c) after the public hearing of submissions is concluded, the freshwater hearings panel must make recommendations to the regional council on the freshwater planning instrument:
 - (d) the regional council may accept or reject any recommendation. However,—
   - (i) the regional council must provide reasons for rejecting a recommendation; and
-  - (ii) a person who made a submission on the freshwater planning instrument may make an appeal in accordance with subpart 2 of Part 4 of Schedule 1.
+  - (ii) a person who made a submission on the freshwater planning instrument may make an appeal in accordance with [subpart 2](#LMS378167) of Part 4 of Schedule 1.
 
 (6) For the purpose of this subpart the following provisions of [Schedule 1](#DLM240686) apply:
 
@@ -9555,6 +9558,10 @@ The consent authority that would have determined the application had the Environ
 - (b) include the information relating to the activity, including an assessment of the activity’s effects on the environment, that is required by [Schedule 4](#DLM242008).
 - (c) *\[Repealed\]*
 
+(2AA) An applicant must ensure that information required by subsection (2)(b) is provided at a level of detail that is proportionate to the scale and significance of the effects that the activity may have on the environment.
+
+(2AB) A consent authority may accept an application that does not fully comply with subsection (2)(b) if the authority is satisfied that the information provided by the applicant is proportionate to the scale and significance of the effects that the activity may have on the environment.
+
 (2A) An application for a coastal permit to undertake an aquaculture activity must include a copy for the Ministry of Fisheries.
 
 (3) A consent authority may, within 10 working days after an application was first lodged, determine that the application is incomplete if the application does not—
@@ -9588,6 +9595,8 @@ The consent authority that would have determined the application had the Environ
 - Section 88(2): replaced, on 3 March 2015, by [section 92(1)](../2013/63-resource-management-amendment-act-2013.md#DLM5463719) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 88(2)(b): replaced, on 1 July 2020, by [section 25(1)](../2020/30-resource-management-amendment-act-2020.md#LMS259121) of the Resource Management Amendment Act 2020 (2020 No 30).
 - Section 88(2)(c): repealed, on 1 July 2020, by [section 25(1)](../2020/30-resource-management-amendment-act-2020.md#LMS259121) of the Resource Management Amendment Act 2020 (2020 No 30).
+- Section 88(2AA): inserted, on 20 October 2025, by [section 32](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015032) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+- Section 88(2AB): inserted, on 20 October 2025, by [section 32](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015032) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
 - Section 88(2A): inserted, on 1 October 2011, by [section 21](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959744) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 - Section 88(3): replaced, on 3 March 2015, by [section 92(2)](../2013/63-resource-management-amendment-act-2013.md#DLM5463719) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 88(3)(b): replaced, on 18 October 2017, by [section 136(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669413) of the Resource Legislation Amendment Act 2017 (2017 No 15).
@@ -9661,6 +9670,50 @@ The consent authority that would have determined the application had the Environ
 - Section 88B(3): amended, on 30 September 2020, by [section 26(3)](../2020/30-resource-management-amendment-act-2020.md#LMS259122) of the Resource Management Amendment Act 2020 (2020 No 30).
 - Section 88B(3): amended, on 30 September 2020, by [section 26(4)](../2020/30-resource-management-amendment-act-2020.md#LMS259122) of the Resource Management Amendment Act 2020 (2020 No 30).
 - Section 88B(4): inserted, on 7 August 2020, by [section 300](../2020/42-urban-development-act-2020.md#LMS291480) of the Urban Development Act 2020 (2020 No 42).
+
+</details>
+
+<a id="LMS1532920"></a>
+
+#### 88BA Certain consents must be processed and decided no later than 1 year after lodgement
+
+(1) The time period within which a consent authority must process and decide an application for a resource consent for a specified energy activity or wood processing activity (the **time period**) is 1 year after the date the application is lodged.
+
+(2) An extension of the time period for a further period not exceeding 1 year—
+
+- (a) must be granted by the consent authority if—
+  - (i) the extension is requested by the applicant; or
+  - (ii) the application is for the establishment of a hydro-electricity activity or geothermal activity and the extension is requested under subsection (4); and
+- (b) may be granted by the consent authority no more than once in relation to any other activity if the extension is requested under subsection (4).
+
+(3) When deciding a request for an extension to which subsection (2)(b) applies, the consent authority must—
+
+- (a) consider all requests of that kind received before the expiry of the time period; and
+- (b) if the time period has been extended under subsection (2)(a), consider all requests for extension from the applicant received before the expiry of the extended time period.
+
+(4) The following groups may request an extension of the time period for the purpose of recognising or providing for a Treaty settlement or other arrangement:
+
+- (a) iwi authorities:
+- (b) post-settlement governance entities:
+- (c) ngā hapū o Ngāti Porou as defined in [section 10](../2019/19-nga-rohe-moana-o-nga-hapu-o-ngati-porou-act-2019.md#LMS16771) of the Ngā Rohe Moana o Ngā Hāpu o Ngāti Porou Act 2019:
+- (d) iwi or hapū who are party to a Mana Whakahono a Rohe or joint management agreement that applies in the region:
+- (e) customary marine title groups (within the meaning of the [Marine and Coastal Area (Takutai Moana) Act 2011](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213102)):
+- (f) protected customary rights groups (within the meaning of the [Marine and Coastal Area (Takutai Moana) Act 2011](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213102)):
+- (g) applicant groups (within the meaning of the [Marine and Coastal Area (Takutai Moana) Act 2011](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213102)).
+
+(5) A request for extension must be made to the consent authority before the expiry of the time period or extended time period and may be made more than once.
+
+(6) If the time period is extended, the total time within which a consenting authority must process and decide an application under this section must not exceed 2 years after the date the application is lodged.
+
+(7) The processing and deciding of an application must be paused by the consent authority at the applicant’s request.
+
+(8) The time during which processing and deciding of an application is paused under subsection (7) does not count towards the time period or extended time period.
+
+(9) This section applies despite [sections 88B](#DLM233869), [88C](#DLM233872), and [88E to 88I](#DLM2416141).
+
+<details><summary>Amendment history</summary>
+
+- Section 88BA: inserted, on 20 October 2025, by [section 33](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015036) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
 
 </details>
 
@@ -10176,6 +10229,11 @@ then the authority may hear and decide the application as if the application rel
 
 (2A) However, a consent authority must not request further information nor commission a report on clause 1.3(5) or 2.1 of the NPSFM 2020 (which relates to the hierarchy of obligations in the NPSFM 2020).
 
+(2B) Before requesting further information, a consent authority must consider whether—
+
+- (a) it needs the information for the purpose of [section 104](#DLM234355); and
+- (b) any information that it seeks is proportionate to the scale and significance of the effects that the activity may have on the environment.
+
 (3) The consent authority must notify the applicant, in writing, of its reasons for—
 
 - (a) requesting further information under subsection (1); or
@@ -10199,6 +10257,7 @@ then the authority may hear and decide the application as if the application rel
 - Section 92(1): amended, on 10 August 2005, by [section 52(2)](../2005/87-resource-management-amendment-act-2005.md#DLM360107) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 92(2): replaced, on 10 August 2005, by [section 52(3)](../2005/87-resource-management-amendment-act-2005.md#DLM360107) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 92(2A): inserted, on 25 October 2024, by [section 22](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962923) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
+- Section 92(2B): inserted, on 20 October 2025, by [section 34](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015037) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
 - Section 92(3): replaced, on 10 August 2005, by [section 52(3)](../2005/87-resource-management-amendment-act-2005.md#DLM360107) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 92(3A): inserted, on 10 August 2005, by [section 52(3)](../2005/87-resource-management-amendment-act-2005.md#DLM360107) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 92(3B): inserted, on 1 October 2009, by [section 73(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2231300) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
@@ -10221,7 +10280,7 @@ then the authority may hear and decide the application as if the application rel
 - (a) set a reasonable time within which the applicant must provide the information; and
 - (b) tell the applicant in a written notice the date by which the applicant must provide the information.
 
-(3) The consent authority must consider the application under [section 104](#DLM234355) even if the applicant—
+(3) The consent authority may consider the application under [section 104](#DLM234355) even if the applicant—
 
 - (a) does not respond to the request; or
 - (b) agrees to provide the information under subsection (1)(b) but does not do so; or
@@ -10237,9 +10296,38 @@ then the authority may hear and decide the application as if the application rel
 
 - Section 92A: inserted, on 10 August 2005, by [section 53](../2005/87-resource-management-amendment-act-2005.md#DLM360108) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 92A(3): replaced, on 1 October 2009, by [section 74](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218617) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 92A(3): amended, on 20 October 2025, by [section 35](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015038) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
 - Section 92A(4): repealed, on 1 October 2009, by [section 74](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218617) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 92A(5): repealed, on 1 October 2009, by [section 74](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218617) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 92A(6): repealed, on 1 October 2009, by [section 74](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218617) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+
+</details>
+
+<a id="LMS1532925"></a>
+
+#### 92AA Consequences of applicant’s failure to respond to requests, etc
+
+(1) A consent authority may determine an application for a resource consent is incomplete if—
+
+- (a) the applicant was required to provide one of the following responses:
+  - (i) to provide further information in response to a request under [section 92(1)](#DLM233884)—
+    - (A) within 15 working days under [section 92A(1)(a)](#DLM233895); or
+    - (B) within the time set by the consent authority under [section 92A(2)](#DLM233895); or
+  - (ii) to tell the consent authority in a written notice whether the applicant agrees to the commissioning of a report within 15 working days under [section 92B(1)](#DLM233897) (after receiving notification under [section 92(2)(b)](#DLM233884)); or
+  - (iii) to pay an additional charge to the consent authority required under [section 36(5)](#DLM233023) and specified in a written notice by an agreed date; or
+  - (iv) to give the consent authority written approval for a proposed activity under [section 95E(3)(a)](#DLM2416413) by an agreed date; and
+- (b) 3 months after the expiry of the applicable time frame specified in paragraph (a), the applicant has not provided the required response; and
+- (c) the consent authority has notified the applicant, by a method specified in [section 352(1)](#DLM239099), of its intention to return the application.
+
+(2) After determining an application as incomplete under this section, the consent authority may return the application to the applicant with written reasons for the determination.
+
+(3) If, after an application has been returned as incomplete under this section, that application is lodged again with the consent authority, that application is to be treated as a new application.
+
+(4) In this section, **agreed date** means a date agreed between the applicant and the consent authority.
+
+<details><summary>Amendment history</summary>
+
+- Section 92AA: inserted, on 20 October 2025, by [section 36](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015041) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
 
 </details>
 
@@ -11467,6 +11555,44 @@ and that it is consistent with the purpose of this Act to do so.
 
 - Section 107F: inserted, on 1 October 2011, by [section 26](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959750) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 - Section 107F(3)(a): amended, on 3 March 2015, by [section 103](../2013/63-resource-management-amendment-act-2013.md#DLM5463742) of the Resource Management Amendment Act 2013 (2013 No 63).
+
+</details>
+
+<a id="LMS1532937"></a>
+
+#### 107G Review of draft conditions of consent
+
+(1) An applicant for a resource consent—
+
+- (a) may request the consent authority to provide them with any draft conditions of the resource consent; and
+- (b) must make the request before whichever of the following the consent authority does first:
+  - (i) the authority issues its decision on the application; or
+  - (ii) the authority provides a report under [section 42A](#DLM233096) in accordance with section 42A(3); but
+- (c) may make the request only once.
+
+(2) If a request is made, a consent authority—
+
+- (a) must provide the draft conditions to the applicant and, if the application was notified, to submitters; and
+- (b) may suspend the time frame that applies to the processing of the application to allow the applicant and any submitters to consider the draft conditions.
+
+(3) Subsection (2)(b)—
+
+- (a) does not prevent a consent authority from continuing to process the application while the time frame is suspended; and
+- (b) may be applied only once during an application process.
+
+(4) An applicant and any submitters must provide their comments on the draft conditions to the consent authority within a reasonable time specified by the consent authority.
+
+(5) A consent authority may take those comments into account only to the extent they cover technical or minor matters.
+
+(6) A consent authority may provide draft conditions to the persons specified in subsection (2)(a)—
+
+- (a) more than once; and
+- (b) whether or not the applicant requests the draft conditions under subsection (1); and
+- (c) whether or not the time frame that applies to the processing of the application is suspended under subsection (2)(b).
+
+<details><summary>Amendment history</summary>
+
+- Section 107G: inserted, on 20 October 2025, by [section 41](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015051) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
 
 </details>
 
@@ -20583,7 +20709,7 @@ In this Part, unless the context otherwise requires,—
 
 **freshwater farm plan** means a freshwater farm plan required under [section 217D](#LMS375849)
 
-**horticultural land use**  means the use of land to grow food or beverage crops for human consumption (other than arable crops), or flowers for commercial supply
+**horticultural land use** means the use of land to grow food or beverage crops for human consumption (other than arable crops), or flowers for commercial supply
 
 **pastoral land use** means the use of land for the grazing of livestock
 
@@ -24156,7 +24282,7 @@ In this Part,—
 - (a) adversely affects the environment; and
 - (b) does not relate to trade competition or the effects of trade competition.
 
-(3) Failure to comply with the limits on submissions set in [section 149E](#DLM2417771) or [149O](#DLM2417783) or  [Schedule 1](#DLM240686) is a contravention of this Part.
+(3) Failure to comply with the limits on submissions set in [section 149E](#DLM2417771) or [149O](#DLM2417783) or [Schedule 1](#DLM240686) is a contravention of this Part.
 
 <details><summary>Amendment history</summary>
 
@@ -29200,7 +29326,7 @@ that permit or authorisation shall not be deemed to be a resource consent but th
 
 - (a) there is in force—
   - (i) any licence, permit, Order in Council, or approval which is deemed by [section 384(1)](#DLM239857) to be a coastal permit; or
-  - (ii) any lease described in [section 425(1)](#DLM240659) ; and
+  - (ii) any lease described in [section 425(1)](#DLM240659); and
 - (b) any activity was or was proposed to be carried out by or on behalf of the holder of that coastal permit, lease, or licence and such activity could have been lawfully commenced and continued in the coastal marine area under section 90 or section 102A(1) or section 108 of the Town and Country Planning Act 1977—
 
 such activity may be continued or commenced at any time after the date of commencement of this Act and continued until—
@@ -34549,11 +34675,14 @@ If Auckland Council withdraws all or part of Plan Change 78 in accordance with [
 
 #### 1 Information must be specified in sufficient detail
 
-Any information required by this schedule, including an assessment under [clause 2(1)(f) or (g)](#DLM242018), must be specified in sufficient detail to satisfy the purpose for which it is required.
+(1) Any information required by this schedule, including an assessment under [clause 2(1)(f) or (g)](#DLM242018), must be specified in sufficient detail to satisfy the purpose for which it is required.
+
+(2) However, the requirements in this schedule are subject to [section 88(2), (2AA), and (2AB)](#DLM233858).
 
 <details><summary>Amendment history</summary>
 
 - Schedule 4 clause 1: replaced, on 3 March 2015, by [section 125](../2013/63-resource-management-amendment-act-2013.md#DLM5463770) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Schedule 4 clause 1(2): inserted, on 20 October 2025, by [section 89](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015139) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
 
 </details>
 
