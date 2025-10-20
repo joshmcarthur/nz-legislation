@@ -10,9 +10,9 @@ gazetted: "2018-10-18"
 
 # Social Security Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2025-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2025-10-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2025
+**Version as at:** 20 October 2025
 
 Patsy Reddy, Governor-General
 
@@ -3780,12 +3780,16 @@ SR 2013/249 [r 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (a) deals with sanctions and offences; and
 - (aa) prescribes a proportion and a period for the non-financial sanction called money management; and
 - (ab) prescribes a search period, and a minimum number of hours per week for a minimum number of weeks, for the non-financial sanction called community work experience; and
+- (ac) prescribes a period, and a minimum number of job-search activities per week, for the non-financial sanction called report job search; and
+- (ad) prescribes a period, and a minimum number of hours per week of attendance at and participation in 1 or more employment-related training programmes or courses that MSD considers are suitable, for the non-financial sanction called upskilling; and
 - (b) prescribes a ground on which a beneficiary may have a good and sufficient reason for failures to comply with the drug-testing regime.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 163(aa): inserted, on 26 May 2025, by [section 65(1)](../../../act/public/2025/25-social-security-amendment-act-2025.md#LMS1014417) of the Social Security Amendment Act 2025 (2025 No 25).
 - Regulation 163(ab): inserted, on 26 May 2025, by [section 65(1)](../../../act/public/2025/25-social-security-amendment-act-2025.md#LMS1014417) of the Social Security Amendment Act 2025 (2025 No 25).
+- Regulation 163(ac): inserted, on 20 October 2025, by [section 65(2)](../../../act/public/2025/25-social-security-amendment-act-2025.md#LMS1014417) of the Social Security Amendment Act 2025 (2025 No 25).
+- Regulation 163(ad): inserted, on 20 October 2025, by [section 65(2)](../../../act/public/2025/25-social-security-amendment-act-2025.md#LMS1014417) of the Social Security Amendment Act 2025 (2025 No 25).
 
 </details>
 
@@ -3817,6 +3821,34 @@ SR 2013/249 [r 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 <details><summary>Amendment history</summary>
 
 - Regulation 163B: inserted, on 26 May 2025, by [section 66](../../../act/public/2025/25-social-security-amendment-act-2025.md#LMS1014420) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
+
+<a id="LMS1532796"></a>
+
+#### 163C Report job search: prescribed period and prescribed minimum number of job-search activities per week
+
+(1) For the purposes of sections 236E(4) and 236F(2) and (4) of the Act, the prescribed period (starting when the sanction takes effect under section 236E(5)(a) of the Act) is 4 weeks.
+
+(2) For the purposes of section 236E(4) of the Act, the prescribed minimum number of job-search activities per week is 3.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 163C: inserted, on 20 October 2025, by [section 67](../../../act/public/2025/25-social-security-amendment-act-2025.md#LMS1025680) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
+
+<a id="LMS1532840"></a>
+
+#### 163D Upskilling: prescribed period and prescribed minimum number of hours per week of attendance at, and participation in, 1 or more employment-related training programmes or courses
+
+(1) For the purposes of sections 236H(4) and 236I(2) and (4) of the Act, the prescribed period (starting when the sanction takes effect under section 236H(5)(a) of the Act) is 4 weeks.
+
+(2) For the purposes of section 236H(4) of the Act, the prescribed minimum number of hours per week of attendance at, and participation in, 1 or more employment-related training programmes or courses that MSD considers are suitable is 5.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 163D: inserted, on 20 October 2025, by [section 67](../../../act/public/2025/25-social-security-amendment-act-2025.md#LMS1025680) of the Social Security Amendment Act 2025 (2025 No 25).
 
 </details>
 
