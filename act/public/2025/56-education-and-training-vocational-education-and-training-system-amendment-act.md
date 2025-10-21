@@ -9,7 +9,7 @@ assent: "2025-10-21"
 
 # Education and Training (Vocational Education and Training System) Amendment Act 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/56/en/2025-10-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/56/en/2025-10-21B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 21 October 2025
 
@@ -27,9 +27,19 @@ This Act is the Education and Training (Vocational Education and Training System
 
 #### 2 Commencement
 
-(1) This Act comes into force on the day after Royal assent.
+(1) This Act comes into force on 22 October 2025.
 
-(2) However, [Parts 3 to 6](#LMS1439160)of Schedule 6 come into force on a date or dates set by Order in Council.
+(2) However, [Parts 3 to 6](#LMS1439160) of Schedule 6 come into force on a date or dates set by Order in Council.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Provisions commenced by Order in Council** |  |  |
+| **Provisions** | **Commencement date** | **Order in Council** |
+| [Parts 5](#LMS1439181) and [6](#LMS1439184) of Schedule 6 | 1 January 2026 | [Clause 2](../../../secondary-legislation/pco-drafted/2025/301-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1547679) of the Education and Training (Vocational Education and Training System) Amendment Act 2025 Commencement Order 2025 |
+|  |  |  |
+| *This note is not part of the Act.* |  |  |
 
 (3) Any part of [Part 3](#LMS1439160) or [4](#LMS1439169) of Schedule 6 that has not come into force by 1 April 2027 comes into force then.
 
@@ -46,6 +56,12 @@ This Act is the Education and Training (Vocational Education and Training System
 | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1): editorial change made by the PCO, on 24 October 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(m)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS1438723"></a>
 
@@ -1727,11 +1743,11 @@ Parts 1 and 2 of Schedule 6 come into force on day after royal assent. See secti
 
 Parts 3 and 4 of Schedule 6 come into force on 1 April 2027 unless earlier brought into force by OIC. See section 2(2) and (3).
 
-2027-01-01
+OIC SL 2025/301 2026-01-01
 
 [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983) [Plumbers, Gasfitters, and Drainlayers Act 2006](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM396777) [Public Audit Act 2001](../2001/10-public-audit-act-2001.md#DLM88540) [Real Estate Agents Act 2008](../2008/66-real-estate-agents-act-2008.md#DLM1151900) [Support Workers (Pay Equity) Settlements Act 2017](../2017/24-care-and-support-workers-pay-equity-settlement-act-2017.md#DLM7269103) [Taratahi Agricultural Training Centre (Wairarapa) Act 1969](../1969/138-wairarapa-cadet-training-farm-act-1969.md#DLM394056) [Real Estate Agents (Licensing) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/282-real-estate-agents-licensing-regulations-2009.md#DLM2377615)
 
-Parts 5 and 6 of Schedule 6 come into force on 1 January 2027 unless earlier brought into force by OIC. See section 2(2) and (4).
+Parts 5 and 6 of Schedule 6 come into force on 1 January 2027 unless earlier brought into force by OIC. See section 2(2) and (4). Parts 5 and 6 of Schedule 6 brought into force by SL 2025/301 made 1 December 2025
 
 <a id="LMS1438900"></a>
 
