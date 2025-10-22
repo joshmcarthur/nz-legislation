@@ -9,9 +9,9 @@ assent: "1981-10-03"
 
 # Public Works Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/35-public-works-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/35-public-works-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/35-public-works-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/35/en/2025-08-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/35-public-works-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/35-public-works-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/35-public-works-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/35/en/2025-10-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 August 2025
+**Version as at:** 22 October 2025
 
 **Assent:** 3 October 1981
 
@@ -75,6 +75,7 @@ In this Act, unless the context otherwise requires,—
 - (b) any of the following as constituted, established, or continued by the [Education and Training Act 2020](../2020/38-education-and-training-act-2020.md#LMS170674):
   - (i) a board:
   - (ii) the council of a university:
+  - (iia) a polytechnic:
   - (iii) a wānanga:
   - (iv) Te Pūkenga—New Zealand Institute of Skills and Technology or any of its subsidiaries that provide education or training (or both):
 - (c) *\[Repealed\]*
@@ -105,7 +106,7 @@ In this Act, unless the context otherwise requires,—
 - (a) every Government work or local work that the Crown or any local authority is authorised to construct, undertake, establish, manage, operate, or maintain, and every use of land for any Government work or local work which the Crown or any local authority is authorised to construct, undertake, establish, manage, operate, or maintain by or under this or any other Act; and include anything required directly or indirectly for any such Government work or local work or use:
 - (b) every Government work or local work constructed, undertaken, established, managed, operated, or maintained by any board (as defined in [section 10(1)](../2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020) and every use of land for any Government work or local work that the board constructs, undertakes, establishes, manages, operates, or maintains, and includes anything required (whether directly or indirectly) for any such Government work or local work or use:
 - (c) any Government work or local work that is, or is required, for—
-  - (i) a university or wānanga as defined in [section 10(1)](../2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020; or
+  - (i) a university, polytechnic, or wānanga as defined in [section 10(1)](../2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020; or
   - (ii) the New Zealand Institute of Skills and Technology (as continued by that Act) or any of its subsidiaries that provide education or training (or both)
 
 **railway** includes—
@@ -161,6 +162,7 @@ In this Act, unless the context otherwise requires,—
 - Section 2 **intellectual property**: amended, on 1 January 1995, by [section 236(1)](../1994/143-copyright-act-1994.md#DLM347117) of the Copyright Act 1994 (1994 No 143).
 - Section 2 **local authority**: replaced, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 2 **local authority** paragraph (a): amended, on 27 August 2025, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 2 **local authority** paragraph (b)(iia): inserted, on 22 October 2025, by [section 51](../2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438899) of the Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56).
 - Section 2 **local authority** paragraph (b)(iv): amended, on 25 September 2020, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
 - Section 2 **local authority** paragraph (c): repealed, on 5 April 2025, by [section 483(3)](../2023/10-civil-aviation-act-2023.md#LMS497663) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 2 **local SPV work**: inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
@@ -174,6 +176,7 @@ In this Act, unless the context otherwise requires,—
 - Section 2 **public work** and **work**: substituted, on 31 March 1987, by section 2(5) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
 - Section 2 **public work** and **work** paragraph (b): replaced, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 2 **public work** and **work** paragraph (c): replaced, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Section 2 **public work** and **work** paragraph (c)(i): amended, on 22 October 2025, by [section 51](../2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438899) of the Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56).
 - Section 2 **railway** paragraph (b): substituted, on 31 March 1987, by section 2(6) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
 - Section 2 **Registrar-General of Land**: inserted, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 2 **responsible infrastructure authority**: inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
@@ -7744,6 +7747,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56): [section 51](../2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438899)
 
 [Public Works (Critical Infrastructure) Amendment Act 2025](../2025/46-public-works-critical-infrastructure-amendment-act-2025.md#LMS1438583) (2025 No 46)
 
