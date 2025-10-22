@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2025-09-24B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2025-10-22B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 September 2025
+**Version as at:** 22 October 2025
 
 **Assent:** 1 November 2007
 
@@ -11490,7 +11490,7 @@ business, Commissioner, company, employee, employment, normal retiring age
 
 For the purposes of [section CW 26C](#LMS32492), **share** means, for a company whose shares are made available under an exempt ESS, a fully paid ordinary share that ranks equally with, and has the same designation as, an existing ordinary voting share in the company.
 
-company, exempt ESSshare
+company, exempt ESS, share
 
 <details><summary>Amendment history</summary>
 
@@ -11504,7 +11504,7 @@ company, exempt ESSshare
 
 For the purposes of [section CW 26C](#LMS32492), **trustee** means a group of persons appointed to administer an exempt ESS of a company that employs an employee, and to hold shares under that scheme on trust for the employee during any period of restriction described in section CW 26C(7).
 
-company, employee, exempt ESSgroup of persons, share, trustee
+company, employee, exempt ESS, group of persons, share, trustee
 
 <details><summary>Amendment history</summary>
 
@@ -12701,6 +12701,22 @@ amount, company, exempt income, income, market value circumstance, market value 
 <details><summary>Amendment history</summary>
 
 - Section CW 55BA: replaced (with effect on 1 July 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by [section 86(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391627) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+
+</details>
+
+<a id="LMS1535590"></a>
+
+#### CW 55BAA Federation of Polytechnics Committee and industry skills boards
+
+(1) An amount of income derived by the Federation of Polytechnics Committee established under [section 325](../2020/38-education-and-training-act-2020.md#LMS267753) of the Education and Training Act 2020 is exempt income if the Committee is not carried on for the private pecuniary profit of any individual.
+
+(2) An amount of income derived by an industry skills board established under [section 362](../2020/38-education-and-training-act-2020.md#LMS253763) of the Education and Training Act 2020 is exempt income if the board is not carried on for the private pecuniary profit of any individual.
+
+amount, exempt income, income
+
+<details><summary>Amendment history</summary>
+
+- Section CW 55BAA: inserted, on 22 October 2025, by [section 41](../2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438883) of the Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56).
 
 </details>
 
@@ -49659,7 +49675,7 @@ life insurance, life insurance policy
 
 (5) [Subpart HE](#DLM1517458) (Mutual associations) does not apply to the business of providing life insurance of the association, body, or trustee.
 
-business, full reinsurance, income year, life insurance, life insurance policy, life insurer, Lloyd’s of Londonpremium, trustee
+business, full reinsurance, income year, life insurance, life insurance policy, life insurer, Lloyd’s of London, premium, trustee
 
 2004 No 35 s [EY 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -79720,7 +79736,7 @@ amount, asset, charitable purpose, current market value, day of final decision, 
 
 (4) In this section, underwriters of Lloyd’s of London has the same meaning as Lloyd’s of London.
 
-income, income tax liability, income year, Lloyd’s of LondonNew Zealand, return of income, tax year, taxable income
+income, income tax liability, income year, Lloyd’s of London, New Zealand, return of income, tax year, taxable income
 
 <details><summary>Amendment history</summary>
 
@@ -145035,6 +145051,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56): [section 41](../2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438883)
 
 [Income Tax (FamilyBoost) Amendment Act 2025](../2025/50-income-tax-familyboost-amendment-act-2025.md#LMS1469385) (2025 No 50)
 
