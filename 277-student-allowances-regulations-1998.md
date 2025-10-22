@@ -10,9 +10,9 @@ gazetted: "1998-09-24"
 
 # Student Allowances Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/277/en/2025-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/277/en/2025-10-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2025
+**Version as at:** 22 October 2025
 
 Michael Hardie Boys, Governor-General
 
@@ -340,7 +340,7 @@ Pursuant to [sections 303](https://github.com/joshmcarthur/nz-legislation/blob/g
 
 **taxable income** has the same meaning as in [section YA 1](../../../act/public/2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
-**tertiary provider** means a university, the New Zealand Institute of Skills and Technology and its Crown entity subsidiaries, a wānanga, a private training establishment, or any other education provider approved by the chief executive of the Ministry of Education for the purpose
+**tertiary provider** means a university, a polytechnic, the New Zealand Institute of Skills and Technology and its Crown entity subsidiaries, a wānanga, a private training establishment, or any other education provider approved by the chief executive of the Ministry of Education for the purpose
 
 **value** means amount payable per week before tax
 
@@ -485,6 +485,7 @@ SR 1991/295 r 2
 - Regulation 2(1) **tax year**: inserted, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Regulation 2(1) **tax year**: amended, on 1 April 2008 (effective only for 2008–09 income year and later), by [section ZA 2(1)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Regulation 2(1) **taxable income**: amended, on 1 April 2008 (effective only for 2008–09 income year and later), by [section ZA 2(1)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Regulation 2(1) **tertiary provider**: amended, on 22 October 2025, by [section 51](../../../act/public/2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438899) of the Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56).
 - Regulation 2(1) **tertiary provider**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Regulation 2(1) **tertiary provider**: amended, on 1 April 2020, by [section 78(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
 - Regulation 2(1) **weekly parental income**: added, on 7 October 2004, by [regulation 3(5)](../2004/299-student-allowances-amendment-regulations-no-2-2004.md#DLM286420) of the Student Allowances Amendment Regulations (No 2) 2004 (SR 2004/299).
@@ -619,7 +620,7 @@ SR 1991/295 r 15
 
 #### 5 Reassessment of parental income
 
-(1) The chief executive may reassess the annual parental income of any student exceeding the amount specified in [clause 3(3) or (4)](#LMS827667) of Schedule 2 multiplied by 52 if, in any year during that student's course of study, that income decreases by not less than 25%.
+(1) The chief executive may reassess the annual parental income of any student exceeding the amount specified in [clause 3(3) or (4)](#LMS671987) of Schedule 2 multiplied by 52 if, in any year during that student's course of study, that income decreases by not less than 25%.
 
 (2) A decrease in the parental income of any student may not be taken into account unless it is of a percentage to which subclause (1) applies.
 
@@ -735,7 +736,7 @@ SR 1991/295 r 20
 
 - (aa) students who are applicable persons in respect of social housing (as the terms applicable person and social housing are defined in [section 2](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM269435) of the Public and Community Housing Management Act 1992):
 - (a) students who live in a parental home if neither the student nor his or her spouse or partner (if any) have any supported children:
-- (b) married or partnered students living with a spouse or partner whose combined income before tax for the relevant week is more than the amount of combined income for the week specified in [clause 2(1)](#LMS827662) of Schedule 2.
+- (b) married or partnered students living with a spouse or partner whose combined income before tax for the relevant week is more than the amount of combined income for the week specified in [clause 2(1)](#LMS671983) of Schedule 2.
 
 (3) Where a student without supported children who receives an accommodation benefit begins living in a parental home or a married or partnered student begins living with a spouse or partner in circumstances where subclause 2(b) applies,—
 
@@ -1038,9 +1039,9 @@ SR 1991/295 r 24
 
 #### 18 Amount of allowances to be paid to students
 
-(1) Every student who is eligible for a basic grant or an independent circumstances grant, and has not lost that eligibility, must be paid the appropriate amount calculated under [Schedule 2](#LMS827672), unless that schedule provides that the grant is not payable to the student.
+(1) Every student who is eligible for a basic grant or an independent circumstances grant, and has not lost that eligibility, must be paid the appropriate amount calculated under [Schedule 2](#DLM260819), unless that schedule provides that the grant is not payable to the student.
 
-(1A) The rates in [Schedule 2](#LMS827672) (as amended by [regulation 15](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184420) and the [Schedule](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184422) of the Student Allowances Amendment Regulations (No 2) 2010) must be used for any payment on or after 1 October 2010 of an allowance continued by [regulation 3](#DLM259987) (regardless of whether the allowance is one awarded in respect of a course of study commencing before, on, or after 1 October 2010).
+(1A) The rates in [Schedule 2](#DLM260819) (as amended by [regulation 15](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184420) and the [Schedule](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184422) of the Student Allowances Amendment Regulations (No 2) 2010) must be used for any payment on or after 1 October 2010 of an allowance continued by [regulation 3](#DLM259987) (regardless of whether the allowance is one awarded in respect of a course of study commencing before, on, or after 1 October 2010).
 
 (2) *\[Revoked\]*
 
@@ -1885,7 +1886,7 @@ SR 1991/295 r 52
 
 #### 2 Amendments apply to courses of study commencing before, on, or after 1 January 2018
 
-(1) This clause applies to the rates in [Schedule 2](#LMS827672) as amended by [regulation 5(2)](../2017/294-student-allowances-increase-for-2018-amendment-regulations-2017.md#DLM7496002) of the Student Allowances (Increase for 2018) Amendment Regulations 2017.
+(1) This clause applies to the rates in [Schedule 2](#DLM260819) as amended by [regulation 5(2)](../2017/294-student-allowances-increase-for-2018-amendment-regulations-2017.md#DLM7496002) of the Student Allowances (Increase for 2018) Amendment Regulations 2017.
 
 (2) Those rates must be used for any payment on or after 1 January 2018 of an allowance—
 
@@ -2016,7 +2017,7 @@ SR 1991/295 r 52
 
 </details>
 
-<a id="LMS827672"></a>
+<a id="DLM260819"></a>
 
 ## Schedule 2 Amounts of certain grants
 
@@ -2028,7 +2029,7 @@ SR 1991/295 r 52
 
 </details>
 
-<a id="LMS827669"></a>
+<a id="LMS671989"></a>
 
 ## Part 1 Basic grant
 
@@ -2038,7 +2039,7 @@ SR 1991/295 r 52
 
 </details>
 
-<a id="LMS827663"></a>
+<a id="LMS671984"></a>
 
 ### Subpart 1 Married and partnered students
 
@@ -2048,7 +2049,7 @@ SR 1991/295 r 52
 
 </details>
 
-<a id="LMS827660"></a>
+<a id="LMS671981"></a>
 
 #### 1 Combined income not more than $552.22 for week
 
@@ -2077,7 +2078,7 @@ SR 1991/295 r 52
 
 </details>
 
-<a id="LMS827662"></a>
+<a id="LMS671983"></a>
 
 #### 2 Combined income between $552.22 and $1,150 for week
 
@@ -2109,7 +2110,7 @@ SR 1991/295 r 52
 
 </details>
 
-<a id="LMS827668"></a>
+<a id="LMS671988"></a>
 
 ### Subpart 2 Single students
 
@@ -2119,7 +2120,7 @@ SR 1991/295 r 52
 
 </details>
 
-<a id="LMS827667"></a>
+<a id="LMS671987"></a>
 
 #### 3 Basic grant for week for single students
 
@@ -2157,7 +2158,7 @@ SR 1991/295 r 52
 
 </details>
 
-<a id="LMS827671"></a>
+<a id="LMS671991"></a>
 
 ## Part 2 Independent circumstances grant
 
@@ -2167,7 +2168,7 @@ SR 1991/295 r 52
 
 </details>
 
-<a id="LMS827670"></a>
+<a id="LMS671990"></a>
 
 #### 4 Independent circumstances grant for week
 
@@ -2390,6 +2391,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56): [section 51](../../../act/public/2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438899)
 
 [Student Allowances Amendment Regulations 2025](../2025/11-student-allowances-amendment-regulations-2025.md#LMS1025948) (SL 2025/11)
 
