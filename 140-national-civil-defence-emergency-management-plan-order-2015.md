@@ -10,9 +10,9 @@ gazetted: "2015-06-04"
 
 # National Civil Defence Emergency Management Plan Order 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/140-national-civil-defence-emergency-management-plan-order-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/140-national-civil-defence-emergency-management-plan-order-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/140-national-civil-defence-emergency-management-plan-order-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/140/en/2025-08-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/140-national-civil-defence-emergency-management-plan-order-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/140-national-civil-defence-emergency-management-plan-order-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/140-national-civil-defence-emergency-management-plan-order-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/140/en/2025-10-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 August 2025
+**Version as at:** 22 October 2025
 
 Jerry Mateparae, Governor-General
 
@@ -2412,7 +2412,7 @@ Each agency with roles and responsibilities under this plan should—
 
 (2) Mechanisms for the provision of capability development to persons in CDEM roles include—
 
-- (a) CDEM-focused or CDEM-related training and courses delivered by the NEMA, CDEM Groups, local authorities, and education providers (for example, Te Pūkenga—New Zealand Institute of Skills and Technology and its Crown entity subsidiaries, universities, or private training establishments); and
+- (a) CDEM-focused or CDEM-related training and courses delivered by the NEMA, CDEM Groups, local authorities, and education providers (for example, Te Pūkenga—New Zealand Institute of Skills and Technology and its Crown entity subsidiaries, universities, polytechnics, or private training establishments); and
 - (b) on-the-job learning and assessment (for example, supervision, mentoring, and employer-sponsored visits or study nationally and internationally); and
 - (c) opportunities that support CDEM knowledge and performance (for example, standards-based delivery, planning sessions, internal communications, organisational training, exercises, and staff development programmes); and
 - (d) CDEM theme-based exchanges (for example, workshops, seminars, and conferences); and
@@ -2422,6 +2422,7 @@ Each agency with roles and responsibilities under this plan should—
 
 <details><summary>Amendment history</summary>
 
+- Schedule clause 102(2)(a): amended, on 22 October 2025, by [section 51](../../../act/public/2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438899) of the Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56).
 - Schedule clause 102(2)(a): amended, on 25 September 2020, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
 - Schedule clause 102(2)(a): amended, on 1 April 2020, by [section 78(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
 - Schedule clause 102(2)(a): amended, on 1 December 2019, by [clause 5](../2019/277-national-civil-defence-emergency-management-plan-amendment-order-2019.md#LMS284019) of the National Civil Defence Emergency Management Plan Amendment Order 2019 (LI 2019/277).
@@ -3662,6 +3663,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56): [section 51](../../../act/public/2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438899)
 
 Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43): [section 6](../../../act/public/2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463245)
 
