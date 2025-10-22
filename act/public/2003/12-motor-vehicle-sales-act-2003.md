@@ -9,9 +9,9 @@ assent: "2003-04-09"
 
 # Motor Vehicle Sales Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/12/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/12/en/2025-10-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 April 2022
+**Version as at:** 22 October 2025
 
 **Assent:** 9 April 2003
 
@@ -94,6 +94,18 @@ In this Act,—
 #### 5 Act binds the Crown
 
 This Act binds the Crown.
+
+<a id="LMS1537265"></a>
+
+#### 5A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS1537269) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 5A: inserted, on 22 October 2025, by [section 139](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS945275) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
 
 <a id="DLM188114"></a>
 
@@ -783,10 +795,10 @@ In determining whether or not to recommend the making of an order under [section
 
 #### 31 Application: general
 
-(1) An application for registration must be made to the Registrar in the prescribed form and must be signed,—
+(1) An application for registration must be made to the Registrar in the prescribed form.
 
-- (a) if the application is made by an individual, by that person; or
-- (b) if the application is made by a company, by any person concerned in the management of the company.
+- (a) *\[Repealed\]*
+- (b) *\[Repealed\]*
 
 (2) An application must be accompanied by—
 
@@ -798,6 +810,14 @@ In determining whether or not to recommend the making of an order under [section
 
 (3) A statutory declaration must state that the person making the declaration is not disqualified from registration as a motor vehicle trader in his or her own right.
 
+<details><summary>Amendment history</summary>
+
+- Section 31(1): amended, on 22 October 2025, by [section 140(1)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS563347) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 31(1)(a): repealed, on 22 October 2025, by [section 140(2)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS563347) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 31(1)(b): repealed, on 22 October 2025, by [section 140(2)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS563347) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
+
 <a id="DLM188582"></a>
 
 #### 32 Content of application
@@ -806,24 +826,38 @@ In determining whether or not to recommend the making of an order under [section
 
 - (a) if the application is made by an individual,—
   - (i) the full name, residential address, date of birth, and occupation of that person; and
+  - (ia) evidence that satisfies the Registrar of the identity of that person (for example, a certified copy of that person’s driver licence or passport); and
   - (ii) the proposed trading name of the applicant's motor vehicle trading business; and
   - (iii) any further information and other material that may be prescribed:
 - (b) if the application is made by a company,—
   - (i) the name of the company, the date of its incorporation, the address of its registered office, and its principal type of business; and
   - (ii) the unique number assigned to the company on its incorporation; and
   - (iii) the full name, residential address, date of birth, and occupation of each person concerned in the management of the company; and
+  - (iiia) evidence that satisfies the Registrar of the identity of each person concerned in the management of the company (for example, a certified copy of each person’s driver licence or passport); and
   - (iv) the proposed trading name of the applicant's motor vehicle trading business; and
   - (v) any further information and other material that may be prescribed.
+
+(1A) For the purposes of subsection (1), **full name** has the meaning given in [section 6(1)](#DLM188116), but the application must include the person’s full name as stated on their driver licence or passport.
 
 (2) The application must also—
 
 - (a) state the address for service of the applicant, which address—
   - (i) must identify the place by reference to its location in a street or road; and
-  - (ii) must include, if available, the applicant's fax number and email address; and
-  - (iii) must not be that of a Post Office box, a document exchange, or a rural delivery; and
+  - (ii) must include the applicant’s email address; and
+  - (iii) must not be that of a Post Office box or a document exchange; and
 - (b) contain a statutory declaration that verifies the matters referred to in this section and is made by,—
   - (i) if the application is made by an individual, that person; or
   - (ii) if the application is made by a company, any person concerned in the management of that company.
+
+<details><summary>Amendment history</summary>
+
+- Section 32(1)(a)(ia): inserted, on 22 October 2025, by [section 141(1)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS926299) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 32(1)(b)(iiia): inserted, on 22 October 2025, by [section 141(2)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS926299) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 32(1A): inserted, on 22 October 2025, by [section 141(3)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS926299) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 32(2)(a)(ii): replaced, on 22 October 2025, by [section 141(4)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS926299) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 32(2)(a)(iii): replaced, on 22 October 2025, by [section 141(5)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS926299) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
 
 ### Acceptance or refusal of application
 
@@ -901,6 +935,7 @@ The registration of a motor vehicle trader—
 - (a) set out (with any necessary modifications) all the information specified in [section 32(1)](#DLM188582) and (2)(a); and
 - (b) be accompanied by the prescribed fee (which is the same as the fee for registration under [section 31(2)(b)](#DLM188581), unless a separate fee is prescribed); and
 - (c) be accompanied by the levy imposed under [section 143](#DLM188941) (if any); and
+- (ca) include the applicant’s New Zealand Transport Agency customer number; and
 - (d) include a certificate that confirms the matters identified in subsection (1B) and is signed by,—
   - (i) if the application is made by an individual, that person; or
   - (ii) if the application is made by a company, any person concerned in the management of the company.
@@ -919,12 +954,16 @@ The registration of a motor vehicle trader—
 
 (3) If an application for renewal of registration has been made but not determined before the date on which the registration would otherwise expire, the registration continues in force until the application is determined.
 
+(4) In this section, **New Zealand Transport Agency customer number** means the number assigned to an individual or a company making an application for registration by the New Zealand Transport Agency established by [section 93](118-land-transport-management-act-2003.md#DLM228044) of the Land Transport Management Act 2003.
+
 <details><summary>Amendment history</summary>
 
 - Section 39(1A): inserted, on 1 October 2010, by [section 9](../2010/112-motor-vehicle-sales-amendment-act-2010.md#DLM2061918) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+- Section 39(1A)(ca): inserted, on 22 October 2025, by [section 142(1)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS926298) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 - Section 39(1B): inserted, on 1 October 2010, by [section 9](../2010/112-motor-vehicle-sales-amendment-act-2010.md#DLM2061918) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
 - Section 39(1C): inserted, on 1 October 2010, by [section 9](../2010/112-motor-vehicle-sales-amendment-act-2010.md#DLM2061918) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
 - Section 39(2): substituted, on 1 October 2010, by [section 9](../2010/112-motor-vehicle-sales-amendment-act-2010.md#DLM2061918) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+- Section 39(4): inserted, on 22 October 2025, by [section 142(2)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS926298) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 
 </details>
 
@@ -968,13 +1007,16 @@ The registration of a motor vehicle trader—
 - (a) a person becomes concerned in the management of a company that is registered under this Act as a motor vehicle trader; and
 - (b) the person was not concerned in the management of the company at the time the company last applied for registration or renewal of registration under this Act.
 
-(2) Within 30 working days of the person becoming concerned in the management of the company, the motor vehicle trader must notify the Registrar that a new person has become concerned in the management of the company.
+(2) Within 20 working days of the person becoming concerned in the management of the company, the motor vehicle trader must notify the Registrar that a new person has become concerned in the management of the company.
 
 (3) The notification must be in writing and must—
 
-- (a) set out the full name, residential address, date of birth, and occupation of the new person; and
+- (a) set out the full name, residential address, email address, date of birth, and occupation of the new person; and
+- (aa) include evidence that satisfies the Registrar of the identity of the new person (for example, a certified copy of that person’s driver licence or passport); and
 - (b) include a statutory declaration by the new person that states that he or she is not disqualified from registration as a motor vehicle trader in his or her own right; and
 - (c) include the prescribed fee (if any) for notification under this section.
+
+(3A) For the purposes of subsection (3), **full name** has the meaning given in [section 6(1)](#DLM188116), but the notification must include the person’s full name as stated on their driver licence or passport.
 
 (4) If the new person ordinarily spends fewer than 300 days each calendar year in New Zealand, the notification need not include the statutory declaration required by subsection (3)(b), but must instead include a certificate signed by the new person stating that he or she is not disqualified from registration as a motor vehicle trader in his or her own right.
 
@@ -983,6 +1025,10 @@ The registration of a motor vehicle trader—
 <details><summary>Amendment history</summary>
 
 - Section 40A: inserted, on 1 October 2010, by [section 12](../2010/112-motor-vehicle-sales-amendment-act-2010.md#DLM2061922) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+- Section 40A(2): amended, on 22 October 2025, by [section 143(1)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS655362) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 40A(3)(a): replaced, on 22 October 2025, by [section 143(2)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS655362) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 40A(3)(aa): inserted, on 22 October 2025, by [section 143(3)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS655362) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 40A(3A): inserted, on 22 October 2025, by [section 143(4)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS655362) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 
 </details>
 
@@ -1151,18 +1197,25 @@ The purpose of the register is—
 
 The register must contain all of the following information:
 
-- (a) in the case of a motor vehicle trader who applied for registration as an individual, the full name, residential address, date of birth, and occupation of that person:
+- (a) in the case of a motor vehicle trader who applied for registration as an individual, the full name, residential address, and occupation of that person:
 - (b) in the case of a motor vehicle trader who applied for registration as a company,—
   - (i) the name of the company; and
   - (ii) the address of the company's registered office; and
   - (iii) the unique number assigned to the company on its incorporation; and
-  - (iv) the full name, residential address, date of birth, and occupation of each person concerned in the management of the company:
+  - (iv) the full name, residential address, and occupation of each person concerned in the management of the company:
 - (c) the registration number or other unique identifier provided to the motor vehicle trader on registration under [section 36](#DLM188588):
 - (d) the address for service of the motor vehicle trader:
 - (e) the name stated in the motor vehicle trader's application for registration as the trading name of that motor vehicle trader's business or any other name subsequently notified to the Registrar as the trading name that the motor vehicle trader wishes to use for that business (including, in the case of a motor vehicle trader who has several trading names for that motor vehicle trader's business, those names):
 - (f) the date of registration of the motor vehicle trader and the date of each renewal of registration:
 - (g) if applicable, the date on which the cancellation or surrender of the motor vehicle trader's registration took effect:
 - (h) any other particulars that may be prescribed.
+
+<details><summary>Amendment history</summary>
+
+- Section 54(a): amended, on 22 October 2025, by [section 144](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS655366) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 54(b)(iv): amended, on 22 October 2025, by [section 144](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS655366) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
 
 <a id="DLM188817"></a>
 
@@ -1191,6 +1244,7 @@ The register may be searched only by reference to the following criteria:
   - (i) the name of the motor vehicle trader:
   - (ii) the residential address of the motor vehicle trader:
   - (iii) the name and residential address of the motor vehicle trader:
+  - (iv) the email address of the motor vehicle trader:
 - (b) in the case of a motor vehicle trader who applied for registration as a company,—
   - (i) the name of the company:
   - (ii) the address of the company's registered office:
@@ -1199,9 +1253,17 @@ The register may be searched only by reference to the following criteria:
   - (v) the name of a person concerned in the management of the company:
   - (vi) the residential address of a person concerned in the management of the company:
   - (vii) the name and residential address of a person concerned in the management of the company:
+  - (viii) the email address of a person concerned in the management of the company:
 - (c) the registration number or other unique identifier provided to the motor vehicle trader on registration under [section 36](#DLM188588):
 - (d) the trading name of the motor vehicle trader's business:
 - (e) any prescribed criteria.
+
+<details><summary>Amendment history</summary>
+
+- Section 57(a)(iv): inserted, on 22 October 2025, by [section 145(1)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS655433) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 57(b)(viii): inserted, on 22 October 2025, by [section 145(2)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS655433) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
 
 <a id="DLM188821"></a>
 
@@ -1533,18 +1595,25 @@ The purpose of the list is—
 
 The list must contain all of the following information about every banned person:
 
-- (a) in the case of an individual, the full name, last known residential address, and date of birth of that person:
+- (a) in the case of an individual, the full name, last known residential address, last known email address, and date of birth of that person:
 - (b) in the case of a company,—
   - (i) the name of the company; and
   - (ii) the address of the company's registered office; and
   - (iii) the unique number assigned to the company on its incorporation; and
-  - (iv) the full name, residential address, and date of birth of each person concerned in the management of the company:
+  - (iv) the full name, last known residential address, last known email address, and date of birth of each person concerned in the management of the company:
 - (c) if applicable, the registration number or other unique identifier provided to the person on registration under [section 36](#DLM188588):
 - (d) if applicable, the trading name of the person's motor vehicle trading business:
 - (e) the period of the ban:
 - (f) the reason for the ban:
 - (g) in the case of a person who is banned under [section 69](#DLM188839), any terms or conditions imposed by the District Court or, as the case may be, the High Court:
 - (h) any other particulars that may be prescribed.
+
+<details><summary>Amendment history</summary>
+
+- Section 75(a): amended, on 22 October 2025, by [section 146(1)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS655527) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 75(b)(iv): amended, on 22 October 2025, by [section 146(2)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS655527) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
 
 <a id="DLM188847"></a>
 
@@ -1591,18 +1660,29 @@ The list may be searched only by reference to the following criteria:
   - (ii) the last known residential address of the person:
   - (iii) the name and last known residential address of the person:
   - (iv) the name and date of birth of the person:
+  - (v) the last known email address of the person:
 - (b) in the case of a banned person that is a company,—
   - (i) the name of the company:
   - (ii) the address of the company's registered office:
   - (iii) the name of the company and the address of its registered office:
   - (iv) the unique number assigned to the company on its incorporation:
   - (v) the name of a person concerned in the management of the company:
-  - (vi) the residential address of a person concerned in the management of the company:
-  - (vii) the name and residential address of a person concerned in the management of the company:
+  - (vi) the last known residential address of a person concerned in the management of the company:
+  - (vii) the name and last known residential address of a person concerned in the management of the company:
   - (viii) the name and date of birth of a person concerned in the management of the company:
+  - (ix) the last known email address of a person concerned in the management of the company:
 - (c) if applicable, the registration number or other unique identifier provided to the banned person on registration under [section 36](#DLM188588):
 - (d) if applicable, the trading name of the banned person's motor vehicle trading business:
 - (e) any prescribed criteria.
+
+<details><summary>Amendment history</summary>
+
+- Section 79(a)(v): inserted, on 22 October 2025, by [section 147(1)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS655528) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 79(b)(vi): amended, on 22 October 2025, by [section 147(2)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS655528) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 79(b)(vii): amended, on 22 October 2025, by [section 147(2)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS655528) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 79(b)(ix): inserted, on 22 October 2025, by [section 147(3)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS655528) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
 
 <a id="DLM188852"></a>
 
@@ -2643,7 +2723,7 @@ A person must not communicate to any person any information acquired in the cour
 
 (2) However, the car auctioneer—
 
-- (a) must comply with the rules about the conduct of auctions as set out in sections 36Y to 36ZF of the Fair Trading Act 1986; and
+- (a) must comply with the rules about the conduct of auctions as set out in [sections 36Y to 36ZF](../1986/121-fair-trading-act-1986.md#DLM6156666) of the Fair Trading Act 1986; and
 - (b) may apply for registration under the [Auctioneers Act 2013](../2013/148-auctioneers-act-2013.md#DLM5788503) as a registered auctioneer.
 
 <details><summary>Amendment history</summary>
@@ -2662,14 +2742,15 @@ A person must not communicate to any person any information acquired in the cour
 
 - (a) in the case of an applicant for registration or a motor vehicle trader registered under this Act, the notice or document is—
   - (i) delivered to the person at the person's address for service stated in accordance with [section 32(2)](#DLM188582); or
-  - (ii) sent by fax or email to the person's fax number or email address, as the case may be, stated in accordance with [section 32(2)](#DLM188582); or
+  - (ii) sent by email to the person’s email address, stated in accordance with [section 32(2)](#DLM188582); or
   - (iii) posted in a letter addressed to the person at the person's address for service stated in accordance with [section 32(2)](#DLM188582); or
 - (b) in any other case, the notice or document is—
   - (i) delivered to the person; or
   - (ii) left at the person's usual or last known place of residence or business in New Zealand; or
+  - (iia) sent by email to the person’s email address; or
   - (iii) posted in a letter addressed to the person at the person's place of residence or business in New Zealand.
 
-(2) A notice or document that is sent to a person at a fax number or an email address must be treated as received by that person not later than 2 days after the date on which it is sent.
+(2) A notice or document that is sent to a person at an email address must be treated as received by that person not later than 2 days after the date on which it is sent.
 
 (3) A notice or document that is posted to a person must be treated as received by that person not later than 7 days after the date on which it is posted.
 
@@ -2677,9 +2758,18 @@ A person must not communicate to any person any information acquired in the cour
 
 (5) An infringement notice sent to a person by post under subsection (1) must be treated as having been served on the person on the date that it was posted.
 
+(6) Subsection (1)(b)(iia) does not apply to an infringement notice issued under [section 113](#DLM188902).
+
+(7) This section does not apply to a witness summons issued under [clause 9D](#LMS279668) of Schedule 1.
+
 <details><summary>Amendment history</summary>
 
+- Section 142(1)(a)(ii): amended, on 22 October 2025, by [section 148(1)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS655388) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 142(1)(b)(iia): inserted, on 22 October 2025, by [section 148(2)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS655388) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 142(2): amended, on 22 October 2025, by [section 148(3)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS655388) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 - Section 142(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 142(6): inserted, on 22 October 2025, by [section 148(4)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS655388) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 142(7): inserted, on 22 October 2025, by [section 148(4)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS655388) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 
 </details>
 
@@ -3030,6 +3120,42 @@ The Crown is not liable to make a payment to, or otherwise compensate, any perso
 </details>
 
 *\[Repealed\]*
+
+<a id="LMS1537269"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[s 5A](#LMS1537265)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 22 October 2025, by [section 149](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS662151) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
+
+<a id="LMS1537268"></a>
+
+## Part 1 Provision relating to Regulatory Systems (Economic Development) Amendment Act 2025
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 1: inserted, on 22 October 2025, by [section 149](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS662151) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
+
+<a id="LMS1537267"></a>
+
+#### 1 Transitional provision relating to time frame for notification that new person has become concerned in management of motor vehicle trader under section 40A
+
+(1) This clause applies if [section 40A](#DLM3276326) applies to a motor vehicle trader.
+
+(2) If, before the commencement of this clause, a person becomes concerned in the management of a company that is registered under the Act as a motor vehicle trader, [section 40A(2)](#DLM3276326) applies to the motor vehicle trader as if it had not been amended by [section 143](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS655362) of the Regulatory Systems (Economic Development) Amendment Act 2025.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 1: inserted, on 22 October 2025, by [section 149](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS662151) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
 
 <a id="DLM188976"></a>
 
@@ -3642,6 +3768,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11): [Part 15](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS563348)
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
