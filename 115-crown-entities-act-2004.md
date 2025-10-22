@@ -9,9 +9,9 @@ assent: "2004-12-21"
 
 # Crown Entities Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/115-crown-entities-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/115-crown-entities-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/115-crown-entities-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/115/en/2025-08-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/115-crown-entities-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/115-crown-entities-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/115-crown-entities-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/115/en/2025-10-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 August 2025
+**Version as at:** 22 October 2025
 
 **Assent:** 21 December 2004
 
@@ -146,7 +146,7 @@ The purpose of this Act is to reform the law relating to Crown entities to provi
 
   | **What are they?** | **Definition** |
   | --- | --- |
-  | These are tertiary institutions (for example, universities, Te Pūkenga—New Zealand Institute of Skills and Technology, or wānanga) that are bodies corporate established or continued under the [Education and Training Act 2020](../2020/38-education-and-training-act-2020.md#LMS170674) | An institution established or continued under [subparts 3](../2020/38-education-and-training-act-2020.md#LMS202419) or [4](../2020/38-education-and-training-act-2020.md#LMS252012) of Part 4 of the Education and Training Act 2020, excluding an institution that is a wānanga that is not a Crown entity |
+  | These are tertiary institutions (for example, universities, polytechnics, Te Pūkenga—New Zealand Institute of Skills and Technology, or wānanga) that are bodies corporate established or continued under the [Education and Training Act 2020](../2020/38-education-and-training-act-2020.md#LMS170674) | An institution established or continued under [subparts 3](../2020/38-education-and-training-act-2020.md#LMS202419) or [4](../2020/38-education-and-training-act-2020.md#LMS252012) of Part 4 of the Education and Training Act 2020, excluding an institution that is a wānanga that is not a Crown entity |
 
 (1A) Despite [section 5(3)](../1993/105-companies-act-1993.md#DLM319999) of the Companies Act 1993, a Crown entity subsidiary must be a company incorporated under that Act.
 
@@ -157,6 +157,7 @@ The purpose of this Act is to reform the law relating to Crown entities to provi
 - Section 7(1)(c): amended, on 18 July 2013, by [section 4(1)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326910) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 7(1)(d): replaced, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 7(1)(e): replaced, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Section 7(1)(e): amended, on 22 October 2025, by [section 51](../2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438899) of the Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56).
 - Section 7(1)(e): amended, on 23 August 2023, by [section 41](../2023/45-education-and-training-amendment-act-2023.md#LMS823973) of the Education and Training Amendment Act 2023 (2023 No 45).
 - Section 7(1)(e): amended, on 25 September 2020, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
 - Section 7(1A): inserted, on 18 July 2013, by [section 4(2)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326910) of the Crown Entities Amendment Act 2013 (2013 No 51).
@@ -5296,6 +5297,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56): [section 51](../2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438899)
 
 Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43): [section 111(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582)
 
