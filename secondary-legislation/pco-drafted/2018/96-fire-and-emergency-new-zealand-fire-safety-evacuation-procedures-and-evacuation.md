@@ -10,9 +10,9 @@ gazetted: "2018-05-31"
 
 # Fire and Emergency New Zealand (Fire Safety, Evacuation Procedures, and Evacuation Schemes) Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/96-fire-and-emergency-new-zealand-fire-safety-evacuation-procedures-and-evacuation.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/96-fire-and-emergency-new-zealand-fire-safety-evacuation-procedures-and-evacuation.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/96-fire-and-emergency-new-zealand-fire-safety-evacuation-procedures-and-evacuation.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/96/en/2023-04-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/96-fire-and-emergency-new-zealand-fire-safety-evacuation-procedures-and-evacuation.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/96-fire-and-emergency-new-zealand-fire-safety-evacuation-procedures-and-evacuation.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/96-fire-and-emergency-new-zealand-fire-safety-evacuation-procedures-and-evacuation.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/96/en/2025-10-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 April 2023
+**Version as at:** 22 October 2025
 
 Patsy Reddy, Governor-General
 
@@ -776,7 +776,7 @@ The buildings in respect of which [Part 1](#LMS46426) applies are as follows:
 - (10) hotels, motels, hostels, halls of residence, holiday cabins, groups of pensioner flats, boarding houses, guest houses, and other premises providing accommodation for the public:
 - (11) hospitals, whether public or private, and rest homes:
 - (12) medical and dental surgeries, and medical and paramedical and other primary health care centres:
-- (13) educational institutions, including public and private primary, intermediate, and secondary schools, universities, Te Pūkenga—New Zealand Institute of Skills and Technology and its Crown entity subsidiaries, and other tertiary institutions:
+- (13) educational institutions, including public and private primary, intermediate, and secondary schools, universities, polytechnics, Te Pūkenga—New Zealand Institute of Skills and Technology and its Crown entity subsidiaries, and other tertiary institutions:
 - (14) libraries, museums, art galleries, and other cultural institutions:
 - (15) churches, chapels, and other places of public worship:
 - (16) places of assembly, including auditoriums, theatres, cinemas, halls, sports stadiums, conference facilities, clubrooms, recreation centres, and swimming baths:
@@ -794,6 +794,7 @@ The buildings in respect of which [Part 1](#LMS46426) applies are as follows:
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 paragraph (13): amended, on 22 October 2025, by [section 51](../../../act/public/2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438899) of the Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56).
 - Schedule 2 paragraph (13): amended, on 25 September 2020, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
 - Schedule 2 paragraph (13): amended, on 1 April 2020, by [section 78(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
 
@@ -919,6 +920,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56): [section 51](../../../act/public/2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438899)
 
 Statutes Amendment Act 2022 (2022 No 75): [sections 53–56](../../../act/public/2022/75-statutes-amendment-act-2022.md#LMS600116)
 
