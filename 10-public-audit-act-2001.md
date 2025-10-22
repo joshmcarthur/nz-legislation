@@ -9,9 +9,9 @@ assent: "2001-04-06"
 
 # Public Audit Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/10-public-audit-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/10-public-audit-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/10-public-audit-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/10/en/2025-08-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/10-public-audit-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/10-public-audit-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/10-public-audit-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/10/en/2025-10-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 August 2025
+**Version as at:** 22 October 2025
 
 **Assent:** 6 April 2001
 
@@ -1075,6 +1075,8 @@ Educational bodies funded under the [Education and Training Act 2020](../2020/38
 
 Energy companies which are public entities under [section 45(1)](../1992/56-energy-companies-act-1992.md#DLM267772) of the Energy Companies Act 1992.
 
+Industry skills boards established under [section 362](../2020/38-education-and-training-act-2020.md#LMS253763) of the Education and Training Act 2020
+
 Intelligence and security departments as defined by [section 2(1)](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989.
 
 Licensing trusts constituted by [section 234](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339731) of the Sale and Supply of Alcohol Act 2012 or specified in [Schedule 1](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3340037) of that Act.
@@ -1117,6 +1119,7 @@ Water organisations as defined in [section 4](../2025/42-local-government-water-
 - Schedule 1 Departments of the public service: repealed, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Schedule 1 Educational bodies: amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Schedule 1 Electricity trusts: repealed, on 8 August 2001, by [section 22(1)](40-electricity-amendment-act-2001.md#DLM97748) of the Electricity Amendment Act 2001 (2001 No 40).
+- Schedule 1 Industry skills boards established under section 362 of the Education and Training Act 2020: inserted, on 22 October 2025, by [section 47](../2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438892) of the Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56).
 - Schedule 1 Intelligence and security departments: inserted, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Schedule 1 Licensing trusts constituted by section 185 of the Sale of Liquor Act 1989: repealed, on 18 December 2013, by [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 - Schedule 1 Licensing trusts constituted by section 234 of the Sale and Supply of Alcohol Act 2012: inserted, on 18 December 2013, by [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
@@ -1159,6 +1162,8 @@ Electrical Workers Registration Board
 Engineering Associates Registration Board
 
 Export Guarantee Office
+
+Federation of Polytechnics Committee established under [section 325](../2020/38-education-and-training-act-2020.md#LMS267753) of the Education and Training Act 2020
 
 Fishing Industry Board
 
@@ -1244,7 +1249,7 @@ West Coast Development Trust
 
 Winston Churchill Memorial Trust
 
-Workforce development councils established under [section 363](../2020/38-education-and-training-act-2020.md#LMS253764) of the Education and Training Act 2020
+Workforce development councils continued for the time being under [clause 170](../2020/38-education-and-training-act-2020.md#LMS1538294) of Schedule 1 of the Education and Training Act 2020
 
 <details><summary>Amendment history</summary>
 
@@ -1256,6 +1261,7 @@ Workforce development councils established under [section 363](../2020/38-educat
 - Schedule 2 Chartered Professional Engineers Council: inserted, on 1 July 2002, by [section 69(2)](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM145116) of the Chartered Professional Engineers of New Zealand Act 2002 (2002 No 17).
 - Schedule 2 Electricity Ashburton Limited: repealed, on 8 August 2001, by [section 22(2)(a)](40-electricity-amendment-act-2001.md#DLM97748) of the Electricity Amendment Act 2001 (2001 No 40).
 - Schedule 2 Engineers Registration Board: repealed, on 1 January 2004, by [section 75(4)](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM145125) of the Chartered Professional Engineers of New Zealand Act 2002 (2002 No 17).
+- Schedule 2 Federation of Polytechnics Committee established under section 325 of the Education and Training Act 2020: inserted, on 22 October 2025, by [section 48](../2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438893) of the Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56).
 - Schedule 2 Game Animal Council: inserted, on 28 November 2013, by [section 41(2)](../2013/98-game-animal-council-act-2013.md#DLM4105502) of the Game Animal Council Act 2013 (2013 No 98).
 - Schedule 2 Heritage New Zealand Pouhere Taonga: inserted, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Schedule 2 Māori Health Authority: repealed, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
@@ -1281,7 +1287,8 @@ Workforce development councils established under [section 363](../2020/38-educat
 - Schedule 2 Veterans’ Medical Research Trust Fund: inserted, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
 - Schedule 2 War Pensions Advisory Board: repealed, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
 - Schedule 2 West Coast Development Trust: inserted, on 21 March 2002, by [clause 3](../../../secondary-legislation/pco-drafted/2002/17-public-audit-west-coast-development-trust-order-2002.md#DLM109398) of the Public Audit (West Coast Development Trust) Order 2002 (SR 2002/17).
-- Schedule 2 Workforce development councils established under section 363 of the Education and Training Act 2020: inserted, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Schedule 2 Workforce development councils continued for the time being under clause 170 of Schedule 1 of the Education and Training Act 2020: inserted, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Schedule 2 Workforce development councils continued for the time being under clause 170 of Schedule 1 of the Education and Training Act 2020: amended, on 22 October 2025, by [section 51](../2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438899) of the Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56).
 
 </details>
 
@@ -2083,6 +2090,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56): [sections 47](../2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438892), [48](../2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438893), [51](../2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438899)
 
 Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43): [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775)
 
