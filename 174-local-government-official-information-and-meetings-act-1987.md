@@ -9,9 +9,9 @@ assent: "1987-07-17"
 
 # Local Government Official Information and Meetings Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/174/en/2025-08-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/174/en/2025-10-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 August 2025
+**Version as at:** 22 October 2025
 
 **Assent:** 17 July 1987
 
@@ -1888,6 +1888,8 @@ Conservation boards
 
 Councils of institutions established under [subpart 3](../2020/38-education-and-training-act-2020.md#LMS202419) of Part 4 of the Education and Training Act 2020
 
+Councils of polytechnics established under [subpart 4](../2020/38-education-and-training-act-2020.md#LMS252012) of Part 4 of the Education and Training Act 2020
+
 Fish and game councils
 
 Provincial Patriotic Councils
@@ -1896,6 +1898,7 @@ Regional Co-ordinating Committees established under section 22 of the Noxious Pl
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 Part 1: amended, on 22 October 2025, by [section 43](../2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438886) of the Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56).
 - Schedule 2 Part 1: amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Schedule 2 Part 1: amended, on 1 April 2000, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/141-childrens-health-camps-board-dissolution-act-1999.md) of the Children's Health Camps Board Dissolution Act 1999 (1999 No 141).
 - Schedule 2 Part 1: amended, on 1 July 1993, by [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) of the Health Sector (Transfers) Act 1993 (1993 No 23).
@@ -2255,6 +2258,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56): [section 43](../2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438886)
 
 Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43): [sections 111(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582), [172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775)
 
