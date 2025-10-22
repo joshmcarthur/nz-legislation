@@ -10,7 +10,9 @@ gazetted: "2023-08-24"
 
 # Education (Domestic Tertiary Student and International Student Contract Dispute Resolution Scheme) Rules 2023
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/199-education-domestic-tertiary-student-and-international-student-contract-dispute.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/199-education-domestic-tertiary-student-and-international-student-contract-dispute.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2023/199-education-domestic-tertiary-student-and-international-student-contract-dispute.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/199/en/2023-08-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/199-education-domestic-tertiary-student-and-international-student-contract-dispute.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/199-education-domestic-tertiary-student-and-international-student-contract-dispute.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2023/199-education-domestic-tertiary-student-and-international-student-contract-dispute.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/199/en/2025-10-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 22 October 2025
 
 Cindy Kiro, Governor-General
 
@@ -19,6 +21,12 @@ Cindy Kiro, Governor-General
 At Wellington this 21st day of August 2023
 
 Present:<br>Her Excellency the Governor-General in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These rules are administered by the Ministry of Education.
 
 These rules are made under [section 539](../../../act/public/2020/38-education-and-training-act-2020.md#LMS267821) of the [Education and Training Act 2020](../../../act/public/2020/38-education-and-training-act-2020.md#LMS170674)—
 
@@ -641,7 +649,7 @@ SL 2021/369 [r 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (2) The annual report must include, without limitation, the following information relating to the year in question:
 
-- (a) the number and nature of each of the following (broken down in each category by types of provider, that is, schools, private training establishments, wānanga, Te Pūkenga—New Zealand Institute of Skills and Technology and its Crown entity subsidiaries, and universities):
+- (a) the number and nature of each of the following (broken down in each category by types of provider, that is, schools, private training establishments, polytechnics, wānanga, Te Pūkenga—New Zealand Institute of Skills and Technology and its Crown entity subsidiaries, and universities):
   - (i) disputes accepted:
   - (ii) disputes not accepted:
   - (iii) disputes not accepted that are referred to other agencies (for example, to a quality assurance agency, TEC, or back to the student claimant’s provider):
@@ -667,6 +675,12 @@ SL 2021/369 [r 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 (4) The DRS operator must make a copy of its annual report available in te reo Māori and in a range of formats that are accessible for disabled people and people for whom English is not their preferred language.
 
 SL 2021/369 [r 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/369-education-domestic-tertiary-student-contract-dispute-resolution-scheme-rules.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 36(2)(a): amended, on 22 October 2025, by [section 51](../../../act/public/2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438899) of the Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56).
+
+</details>
 
 <a id="LMS880000"></a>
 
@@ -739,21 +753,26 @@ In this Part,—
 
 Rachel Hayward,<br>Clerk of the Executive Council.
 
-<a id="LMS880015"></a>
-
-## Explanatory note
-
-**This note is not part of the rules, but is intended to indicate their general effect.**
-
-These rules, which come into force on 1 January 2024, apply to the resolution of disputes under the scheme established under [section 536](../../../act/public/2020/38-education-and-training-act-2020.md#LMS267818) of the Education and Training Act 2020. The rules provide for the functioning and administration of the scheme for resolving disputes—
-
-- between domestic tertiary students (and former and prospective domestic tertiary students) and providers; and
-- between international students (and former and prospective international students) and providers.
-
-These rules revoke and replace the [Education (Domestic Tertiary Student Contract Dispute Resolution Scheme) Rules 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/369-education-domestic-tertiary-student-contract-dispute-resolution-scheme-rules.md) and [International Student Contract Dispute Resolution Scheme Rules 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/42-international-student-contract-dispute-resolution-scheme-rules-2016.md) with a single set of rules for both domestic tertiary students and international students.
-
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 24 August 2023.
 
-These rules are administered by the Ministry of Education.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Education (Domestic Tertiary Student and International Student Contract Dispute Resolution Scheme) Rules 2023 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56): [section 51](../../../act/public/2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438899)
