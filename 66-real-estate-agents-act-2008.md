@@ -9,9 +9,9 @@ assent: "2008-09-16"
 
 # Real Estate Agents Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/66-real-estate-agents-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/66-real-estate-agents-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/66-real-estate-agents-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/66/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/66-real-estate-agents-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/66-real-estate-agents-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/66-real-estate-agents-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/66/en/2025-10-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 22 October 2025
 
 **Assent:** 16 September 2008
 
@@ -255,12 +255,12 @@ This section establishes the Real Estate Agents Authority.
 
 (2) The Authority may, where it considers it appropriate to do so, consult with representatives of the real estate industry about any matter that relates to the functions of the Authority.
 
-(3) To avoid doubt, nothing in subsection (1) affects the role of a workforce development council established under [section 363](../2020/38-education-and-training-act-2020.md#LMS253764) of the Education and Training Act 2020 for the real estate industry.
+(3) To avoid doubt, nothing in subsection (1) affects the role of an industry skills board established under [section 362](../2020/38-education-and-training-act-2020.md#LMS253763) of the Education and Training Act 2020 or a workforce development council continued for the time being under [clause 170](../2020/38-education-and-training-act-2020.md#LMS1538294) of Schedule 1 of that Act (as applicable) for the real estate industry.
 
 <details><summary>Amendment history</summary>
 
 - Section 12(3): replaced, on 1 April 2020, by [section 78(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
-- Section 12(3): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Section 12(3): amended, on 22 October 2025, by [section 51](../2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438899) of the Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56).
 
 </details>
 
@@ -3318,11 +3318,11 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56): [section 51](../2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438899)
+
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
-
-Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
 Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
