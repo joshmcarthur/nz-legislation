@@ -9,9 +9,9 @@ assent: "2004-08-24"
 
 # Building Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2025-10-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2025-10-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 October 2025
+**Version as at:** 23 October 2025
 
 **Assent:** 24 August 2004
 
@@ -17740,7 +17740,13 @@ Any building work in respect of which the territorial authority or regional auth
 - (c) does not contain sanitary facilities or facilities for the storage of potable water; and
 - (d) does not include sleeping accommodation, unless the building is used in connection with a dwelling and does not contain any cooking facilities.
 
-(2) However, subclause (1) does not include building work in connection with a building that is closer than the measure of its own height to any residential building or to any legal boundary.
+(2) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 3(2): repealed, on 23 October 2025, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2025/216-building-exempt-roof-mounted-solar-panel-arrays-and-building-work-order-2025.md#LMS1512501) of the Building (Exempt Roof-mounted Solar Panel Arrays and Building Work) Order 2025 (SL 2025/216).
+
+</details>
 
 <a id="LMS408994"></a>
 
@@ -17755,13 +17761,14 @@ Any building work in respect of which the territorial authority or regional auth
 - (e) does not include sleeping accommodation, unless the building is used in connection with a dwelling and does not contain any cooking facilities; and
 - (f) if it includes sleeping accommodation, has smoke alarms installed.
 
-(2) However, subclause (1) does not include building work in connection with a building that is closer than the measure of its own height to any residential building or to any legal boundary.
+(2) However, subclause (1) does not include building work in connection with a building that is closer than 1 metre to any residential building or to any legal boundary.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 3A: inserted, on 31 August 2020, by [clause 5](../../../secondary-legislation/pco-drafted/2020/171-building-exempt-building-work-order-2020.md#LMS375347) of the Building (Exempt Building Work) Order 2020 (LI 2020/171).
 - Schedule 1 clause 3A heading: amended, on 7 September 2022, by [section 99(4)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308293) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 - Schedule 1 clause 3A(1)(c): amended, on 7 September 2022, by [section 99(5)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308293) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
+- Schedule 1 clause 3A(2): replaced, on 23 October 2025, by [clause 4(2)](../../../secondary-legislation/pco-drafted/2025/216-building-exempt-roof-mounted-solar-panel-arrays-and-building-work-order-2025.md#LMS1512501) of the Building (Exempt Roof-mounted Solar Panel Arrays and Building Work) Order 2025 (SL 2025/216).
 
 </details>
 
@@ -17779,11 +17786,12 @@ Any building work in respect of which the territorial authority or regional auth
   - (iv) does not include sleeping accommodation, unless the building is used in connection with a dwelling and does not contain any cooking facilities; and
   - (v) if it includes sleeping accommodation, has smoke alarms installed.
 
-(2) However, subclause (1) does not include building work in connection with a building that is closer than the measure of its own height to any residential building or to any legal boundary.
+(2) However, subclause (1) does not include building work in connection with a building that is closer than 1 metre to any residential building or to any legal boundary.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 3B: inserted, on 31 August 2020, by [clause 5](../../../secondary-legislation/pco-drafted/2020/171-building-exempt-building-work-order-2020.md#LMS375347) of the Building (Exempt Building Work) Order 2020 (LI 2020/171).
+- Schedule 1 clause 3B(2): replaced, on 23 October 2025, by [clause 4(3)](../../../secondary-legislation/pco-drafted/2025/216-building-exempt-roof-mounted-solar-panel-arrays-and-building-work-order-2025.md#LMS1512501) of the Building (Exempt Roof-mounted Solar Panel Arrays and Building Work) Order 2025 (SL 2025/216).
 
 </details>
 
@@ -18248,6 +18256,25 @@ Building work in connection with a ground-mounted solar panel array if—
 
 </details>
 
+<a id="LMS1537845"></a>
+
+#### 28D Roof-mounted solar panel arrays of less than 40 square metres
+
+Building work in connection with 1 or more solar panel arrays mounted on a roof if—
+
+- (a) the array does not, or, if there is more than 1 array mounted on the roof, the arrays in total area do not, exceed 40 square metres; and
+- (b) the array is, or, if there is more than 1 array mounted on the roof, the arrays are each, supported by a frame or structure; and
+- (c) the frame or structure is attached to the roof with structural fixings; and
+- (d) either—
+  - (i) the design wind speeds do not exceed 44 metres per second (calculated using Verification Method B1/VM1); or
+  - (ii) the array is located in a wind zone no greater than high (as defined in Acceptable Solution B1/AS1).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 28D: inserted, on 23 October 2025, by [clause 5(1)](../../../secondary-legislation/pco-drafted/2025/216-building-exempt-roof-mounted-solar-panel-arrays-and-building-work-order-2025.md#LMS1512505) of the Building (Exempt Roof-mounted Solar Panel Arrays and Building Work) Order 2025 (SL 2025/216).
+
+</details>
+
 ### Network utility operators or other similar organisations
 
 <a id="DLM5770997"></a>
@@ -18416,13 +18443,14 @@ Building work in connection with playground equipment if the work is for a gover
   - (iv) does not include sleeping accommodation, unless the building is used in connection with a dwelling and does not contain any cooking facilities; and
   - (v) if it includes sleeping accommodation, has smoke alarms installed.
 
-(2) However, subclause (1) does not include building work in connection with a building that is closer than the measure of its own height to any residential building or to any legal boundary.
+(2) However, subclause (1) does not include building work in connection with a building that is closer than 1 metre to any residential building or to any legal boundary.
 
 (3) The product manufacturer or supplier (as defined in [section 14G](#DLM5766663)) must have had the design of the building carried out or reviewed by a chartered professional engineer.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 43: replaced, on 31 August 2020, by [clause 15](../../../secondary-legislation/pco-drafted/2020/171-building-exempt-building-work-order-2020.md#LMS375373) of the Building (Exempt Building Work) Order 2020 (LI 2020/171).
+- Schedule 1 clause 43(2): replaced, on 23 October 2025, by [clause 4(4)](../../../secondary-legislation/pco-drafted/2025/216-building-exempt-roof-mounted-solar-panel-arrays-and-building-work-order-2025.md#LMS1512501) of the Building (Exempt Roof-mounted Solar Panel Arrays and Building Work) Order 2025 (SL 2025/216).
 
 </details>
 
@@ -18512,6 +18540,24 @@ Building work in connection with a ground-mounted solar panel array outside a ru
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 48: inserted, on 31 August 2020, by [clause 15](../../../secondary-legislation/pco-drafted/2020/171-building-exempt-building-work-order-2020.md#LMS375373) of the Building (Exempt Building Work) Order 2020 (LI 2020/171).
+
+</details>
+
+<a id="LMS1537859"></a>
+
+#### 48A Roof-mounted solar panel arrays of more than 40 square metres or where design wind speeds exceed 44 metres per second
+
+Building work in connection with 1 or more solar panel arrays mounted on a roof if—
+
+- (a) the array is, or, if there is more than 1 array mounted on the roof, the arrays are each, supported by a frame or structure; and
+- (b) the frame or structure is attached to the roof with structural fixings; and
+- (c) either—
+  - (i) the array exceeds, or, if there is more than 1 array mounted on the roof, the arrays in total area exceed, 40 square metres; or
+  - (ii) the design wind speeds exceed 44 metres per second (calculated using Verification Method B1/VM1).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 48A: inserted, on 23 October 2025, by [clause 5(2)](../../../secondary-legislation/pco-drafted/2025/216-building-exempt-roof-mounted-solar-panel-arrays-and-building-work-order-2025.md#LMS1512505) of the Building (Exempt Roof-mounted Solar Panel Arrays and Building Work) Order 2025 (SL 2025/216).
 
 </details>
 
@@ -19346,6 +19392,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56): [section 51](../2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438899)
+
+[Building (Exempt Roof-mounted Solar Panel Arrays and Building Work) Order 2025](../../../secondary-legislation/pco-drafted/2025/216-building-exempt-roof-mounted-solar-panel-arrays-and-building-work-order-2025.md#LMS1512494) (SL 2025/216)
 
 [Building (Overseas Building Products, Standards, and Certification Schemes) Amendment Act 2025](../2025/19-building-overseas-building-products-standards-and-certification-schemes.md#LMS986752) (2025 No 19)
 
