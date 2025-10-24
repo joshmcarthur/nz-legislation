@@ -9,7 +9,7 @@ assent: "2025-10-24"
 
 # Marine and Coastal Area (Takutai Moana) (Customary Marine Title) Amendment Act 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/58-marine-and-coastal-area-takutai-moana-customary-marine-title-amendment-act-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/58-marine-and-coastal-area-takutai-moana-customary-marine-title-amendment-act-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/58-marine-and-coastal-area-takutai-moana-customary-marine-title-amendment-act-2025.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/58/en/2025-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/58-marine-and-coastal-area-takutai-moana-customary-marine-title-amendment-act-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/58-marine-and-coastal-area-takutai-moana-customary-marine-title-amendment-act-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/58-marine-and-coastal-area-takutai-moana-customary-marine-title-amendment-act-2025.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/58/en/2025-10-24B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 24 October 2025
 
@@ -53,7 +53,13 @@ This Act is the Marine and Coastal Area (Takutai Moana) (Customary Marine Title)
 
 #### 2 Commencement
 
-This Act comes into force on the day after Royal assent.
+This Act comes into force on 25 October 2025.
+
+<details><summary>Amendment history</summary>
+
+- Section 2: editorial change made by the PCO, on 27 November 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(m)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS993647"></a>
 
