@@ -9,7 +9,7 @@ assent: "2025-10-24"
 
 # Responding to Abuse in Care Legislation Amendment Act 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/57/en/2025-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/57/en/2025-10-24B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 24 October 2025
 
@@ -29,9 +29,9 @@ This Act is the Responding to Abuse in Care Legislation Amendment Act 2025.
 
 (1) [Part 1](#LMS1005902) and [Part 3](#LMS1005966) (except [sections 16](#LMS1005913), [21](#LMS1005939), and [31](#LMS1005965)) come into force on a date or dates set by Order in Council.
 
-(2) Any part of [Part 1](#LMS1005902) or [Part 3](#LMS1005966) (except [sections 16](#LMS1005913), [21](#LMS1005939), and [31](#LMS1005965)) that has not come into force 12 months after Royal assent comes into force then.
+(2) Any part of [Part 1](#LMS1005902) or [Part 3](#LMS1005966) (except [sections 16](#LMS1005913), [21](#LMS1005939), and [31](#LMS1005965)) that has not come into force on 24 October 2026 comes into force then.
 
-(3) The rest of this Act comes into force on the day after Royal assent.
+(3) The rest of this Act comes into force on 25 October 2025.
 
 (4) An Order in Council made under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -44,6 +44,13 @@ This Act is the Responding to Abuse in Care Legislation Amendment Act 2025.
 | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 2(2): editorial change made by the PCO, on 11 December 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(m) and (q)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 2(3): editorial change made by the PCO, on 11 December 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(m)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS1005902"></a>
 
