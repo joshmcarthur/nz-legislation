@@ -9,7 +9,7 @@ assent: "2025-10-24"
 
 # Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/59/en/2025-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/59/en/2025-10-24B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 24 October 2025
 
@@ -29,9 +29,18 @@ This Act is the Building and Construction (Small Stand-alone Dwellings) Amendmen
 
 (1) This Act comes into force on a date set by Order in Council.
 
-(2) However, [sections 4](#LMS1442182), [14(2)](#LMS1442194), [25](#LMS1442208), [40](#LMS1442231), [43](#LMS1442236), [44](#LMS1442237), and [45](#LMS1442238) come into force on the day after Royal assent.
+**Example**
 
-(3) Any part of the Act that has not come into force 2 years after Royal assent comes into force then.
+|  |  |  |
+| --- | --- | --- |
+| **Provisions commenced by Order in Council** |  |  |
+| **Provisions** | **Commencement date** | **Order in Council** |
+| [Sections 5 to 13](#LMS1442183); [section 14(1) and (3)](#LMS1442194); [sections 15 to 24](#LMS1442198); [sections 26 to 38](#LMS1442209); [section 41](#LMS1442232); [section 42](#LMS1442233); and [sections 47 to 62](#LMS1442242) | 15 January 2026 | [Clause 2](../../../secondary-legislation/pco-drafted/2025/321-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1553666) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 Commencement Order 2025 |
+| *This note is not part of the Act.* |  |  |
+
+(2) However, [sections 4](#LMS1442182), [14(2)](#LMS1442194), [25](#LMS1442208), [40](#LMS1442231), [43](#LMS1442236), [44](#LMS1442237), and [45](#LMS1442238) come into force on 25 October 2025.
+
+(3) Any part of the Act that has not come into force before 24 October 2027 comes into force then.
 
 (4) An Order in Council made under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -44,6 +53,13 @@ This Act is the Building and Construction (Small Stand-alone Dwellings) Amendmen
 | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 2(2): editorial change made by the PCO, on 24 December 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(m)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 2(3): editorial change made by the PCO, on 24 December 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(m) and (q)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS1442210"></a>
 
@@ -317,7 +333,7 @@ In [section 177(3)](../2004/72-building-act-2004.md#DLM307374), before paragraph
 
 #### 20 Section 216 amended (Territorial authority must keep information about buildings)
 
-(1) In [section 216(2)(b)(iva)](../2004/72-building-act-2004.md#DLM307859), replace “section 88(1)(a)” with “section 88”.
+(1) In [section 216(2)(b)(iva)](../2004/72-building-act-2004.md#DLM307859), replace “88(1)(a)” with “88”.
 
 (2) After [section 216(2)(b)](../2004/72-building-act-2004.md#DLM307859), insert:
 
@@ -328,6 +344,12 @@ In [section 177(3)](../2004/72-building-act-2004.md#DLM307374), before paragraph
 >   - (iv) the set of final design plans for the building, plumbing, and drainlaying work; and
 >   - (v) any certificate of work provided under section 45AA; and
 >   - (vi) the project information memorandum issued in respect of the building work to be carried out on the dwelling; and
+
+<details><summary>Amendment history</summary>
+
+- Section 20(1): editorial changes made by the PCO, on 3 February 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(i) and (iv)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS1442205"></a>
 
