@@ -9,9 +9,9 @@ assent: "1989-05-27"
 
 # Oranga Tamariki Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2025-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2025-10-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2025
+**Version as at:** 25 October 2025
 
 **Other title:** Children’s and Young People’s Well-being Act 1989
 
@@ -12034,7 +12034,7 @@ Subject to [sections 368](#DLM154333) and [370](#DLM154337) and to any regulatio
 
 #### 370 Time limits on detention in secure care
 
-(1) Subject to subsection (2), no child or young person shall be kept in secure care for a continuous period of more than 72 hours, or on more than 3 consecutive days (whether continuously or not), unless an approval has been granted under [section 376](#DLM154347).
+(1) Subject to subsection (2), no child or young person shall be kept in secure care on more than 3 consecutive days (whether continuously or not) commencing on the day on which the child or young person is first placed in secure care, unless an approval has been granted under [section 376](#DLM154347).
 
 (2) Notwithstanding anything in subsection (1), no child or young person (being a child or young person who is placed in the custody of the chief executive pursuant to [section 42](#DLM150010) or [section 235](#DLM152943)) shall be kept in secure care for a continuous period of more than 24 hours unless an approval has been granted under [section 376](#DLM154347).
 
@@ -12047,6 +12047,8 @@ Subject to [sections 368](#DLM154333) and [370](#DLM154337) and to any regulatio
 
 <details><summary>Amendment history</summary>
 
+- Section 370(1): amended, on 25 October 2025, by [section 16(a)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005913) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
+- Section 370(1): amended, on 25 October 2025, by [section 16(b)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005913) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
 - Section 370(2): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 370(3)(a): amended, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 - Section 370(3)(ab): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
@@ -12389,11 +12391,6 @@ For the purposes of [sections 384B to 384K](#DLM154393),—
 
 **scanner search** means a search of a child or young person by means of an electronic device passed over the clothed body of the person being searched and that does not include any touching (except any accidental touching) of the person being searched
 
-**strip search** means a search where the person conducting the search may require the child or young person being searched—
-
-- (a) to undress, or to remove any specified items of clothing and underclothing, and be visually examined; and
-- (b) to have the child’s or young person’s clothing searched
-
 **unauthorised item** means any article, drug, or substance—
 
 - (a) that is a harmful item; or
@@ -12408,7 +12405,7 @@ For the purposes of [sections 384B to 384K](#DLM154393),—
 - Section 384A **pat down search** paragraph (c)(ii): amended, on 14 July 2017, by [section 137](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287367) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 384A **pat down search** paragraph (c)(iii): amended, on 14 July 2017, by [section 137](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287367) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 384A **pat down search** paragraph (c)(iv): amended, on 14 July 2017, by [section 137](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287367) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
-- Section 384A **strip search** paragraph (b): amended, on 14 July 2017, by [section 137](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287367) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 384A **strip search**: repealed, on 25 October 2025, by [section 31(1)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005965) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
 
 </details>
 
@@ -12480,30 +12477,24 @@ The manager may cause to be inspected, in accordance with the regulations, any m
 
 #### 384E Child or young person may be strip searched
 
-(1) A member of staff may, if that member of staff believes on reasonable grounds that a child or young person has in their possession a harmful item, conduct a strip search of that child or young person for the purposes of detecting the harmful item—
-
-- (a) if that member believes on reasonable grounds that a strip search is necessary in order to detect the item; and
-- (b) if a scanner search or a pat down search of the child or young person has already been carried out for that purpose.
-
-(2) A child or young person required to undress or remove any clothing and underclothing under subsection (1) may be required to remain undressed or partly undressed only as long as is reasonably necessary for the purposes of the search.
-
 <details><summary>Amendment history</summary>
 
-- Section 384E: inserted, on 25 June 2001, by [section 4](../2001/3-children-young-persons-and-their-families-amendment-act-2001.md#DLM85915) of the Children, Young Persons, and Their Families Amendment Act 2001 (2001 No 3).
-- Section 384E(1): amended, on 14 July 2017, by [section 137](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287367) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 384E: repealed, on 25 October 2025, by [section 21](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005939) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM154501"></a>
 
 #### 384F Explanation of purpose and consequences of inspections and searches
 
-(1) Before any mail is inspected under [section 384B](#DLM154393) or a search is carried out under [section 384C](#DLM154395) or [section 384E](#DLM154399), the member of staff who is to conduct the inspection or search must explain to the child or young person—
+(1) Before any mail is inspected under [section 384B](#DLM154393) or a search is carried out under [section 384C](#DLM154395), the member of staff who is to conduct the inspection or search must explain to the child or young person—
 
 - (a) that the purpose of the inspection or search is,—
   - (i) in the case of an inspection, to detect any item of the kinds referred to in [section 384B](#DLM154393); or
-  - (ii) in the case of a search carried out under [section 384C](#DLM154395), to ensure the safety of the child or young person by detecting any harmful item, or to detect any article, drug, or substance that may not be lawfully possessed by the child or young person in the residence; or
-  - (iii) in the case of a search carried out under [section 384E](#DLM154399), to ensure the safety of the child or young person and the safety of others by detecting any harmful item; and
+  - (ii) in the case of a search carried out under [section 384C](#DLM154395), to ensure the safety of the child or young person by detecting any harmful item, or to detect any article, drug, or substance that may not be lawfully possessed by the child or young person in the residence; and
+  - (iii) *\[Repealed\]*
 - (b) that any item seized during the inspection or search will, after consultation with the child or young person, be dealt with in the ways provided for by the regulations; and
 - (c) that any item seized during the inspection or search and subsequently handed to a constable in accordance with the regulations may be used as evidence in criminal proceedings against the child or young person.
 
@@ -12512,6 +12503,9 @@ The manager may cause to be inspected, in accordance with the regulations, any m
 <details><summary>Amendment history</summary>
 
 - Section 384F: inserted, on 25 June 2001, by [section 4](../2001/3-children-young-persons-and-their-families-amendment-act-2001.md#DLM85915) of the Children, Young Persons, and Their Families Amendment Act 2001 (2001 No 3).
+- Section 384F(1): amended, on 25 October 2025, by [section 31(1)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005965) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
+- Section 384F(1)(a)(ii): amended, on 25 October 2025, by [section 31(1)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005965) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
+- Section 384F(1)(a)(iii): repealed, on 25 October 2025, by [section 31(1)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005965) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
 - Section 384F(1)(c): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -12520,27 +12514,32 @@ The manager may cause to be inspected, in accordance with the regulations, any m
 
 #### 384G Restrictions on searches
 
-(1) A member of staff must consult with the manager or a senior member of staff before carrying out a search under [section 384C](#DLM154395) or [section 384E](#DLM154399) unless consultation would, in the circumstances, be impracticable.
+(1) A member of staff must consult with the manager or a senior member of staff before carrying out a search under [section 384C](#DLM154395) unless consultation would, in the circumstances, be impracticable.
 
-(2) A pat down search or a strip search of a child or young person must be carried out by a member of staff who is of the same sex as the child or young person being searched.
+(2) A pat down search of a child or young person must be carried out by a member of staff who is of the same sex as the child or young person being searched.
 
-(3) A pat down search or a strip search must not be carried out in view of—
+(3) A pat down search must not be carried out in view of—
 
 - (a) a person who is not of the same sex as the child or young person, unless the person is a parent or guardian (other than the chief executive) of the child or young person or a person who would otherwise have the care of the child or young person:
 - (b) another child or young person in the residence.
 
-(4) A pat down search or a strip search must not be conducted unless one of the following persons is also present:
+(4) A pat down search must not be conducted unless one of the following persons is also present:
 
 - (a) another member of staff:
 - (b) a constable:
 - (c) a parent or guardian (other than the chief executive) of the child or young person or a person who would otherwise have the care of the child or young person.
 
-(5) A person who conducts a pat down search or a strip search must conduct the search with decency and sensitivity and in a manner that affords the child or young person being searched the greatest degree of privacy and dignity consistent with the purpose of the search.
+(5) A person who conducts a pat down search must conduct the search with decency and sensitivity and in a manner that affords the child or young person being searched the greatest degree of privacy and dignity consistent with the purpose of the search.
 
 <details><summary>Amendment history</summary>
 
 - Section 384G: inserted, on 25 June 2001, by [section 4](../2001/3-children-young-persons-and-their-families-amendment-act-2001.md#DLM85915) of the Children, Young Persons, and Their Families Amendment Act 2001 (2001 No 3).
+- Section 384G(1): amended, on 25 October 2025, by [section 31(1)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005965) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
+- Section 384G(2): amended, on 25 October 2025, by [section 31(1)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005965) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
+- Section 384G(3): amended, on 25 October 2025, by [section 31(1)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005965) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
+- Section 384G(4): amended, on 25 October 2025, by [section 31(1)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005965) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
 - Section 384G(4)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 384G(5): amended, on 25 October 2025, by [section 31(1)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005965) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
 
 </details>
 
@@ -12548,13 +12547,14 @@ The manager may cause to be inspected, in accordance with the regulations, any m
 
 #### 384H Use of force in carrying out search
 
-(1) A member of staff may not use physical force in carrying out a search authorised by [section 384C](#DLM154395) or [section 384E](#DLM154399) unless that member of staff has reasonable grounds for believing that the use of force is reasonably necessary to avoid or mitigate a serious and immediate risk to the safety of the child or young person or of any other person.
+(1) A member of staff may not use physical force in carrying out a search authorised by [section 384C](#DLM154395) unless that member of staff has reasonable grounds for believing that the use of force is reasonably necessary to avoid or mitigate a serious and immediate risk to the safety of the child or young person or of any other person.
 
 (2) A member of staff who uses force for the purpose referred to in subsection (1) must use no more than the minimum amount of force that is reasonably necessary in the circumstances.
 
 <details><summary>Amendment history</summary>
 
 - Section 384H: inserted, on 25 June 2001, by [section 4](../2001/3-children-young-persons-and-their-families-amendment-act-2001.md#DLM85915) of the Children, Young Persons, and Their Families Amendment Act 2001 (2001 No 3).
+- Section 384H(1): amended, on 25 October 2025, by [section 31(1)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005965) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
 
 </details>
 
@@ -12564,12 +12564,14 @@ The manager may cause to be inspected, in accordance with the regulations, any m
 
 The manager must ensure that a record is made in the daily log kept in accordance with the regulations of—
 
-- (a) the details of any inspection or search carried out under any of [sections 384B](#DLM154393), [384C](#DLM154395), and [384E](#DLM154399), including the grounds on which the inspection or search was carried out; and
-- (b) in the case of a search carried out under [section 384C](#DLM154395) or [section 384E](#DLM154399), the details of any physical force used for the purpose of carrying out the search, and of the circumstances giving rise to the use of force.
+- (a) the details of any inspection or search carried out under [sections 384B](#DLM154393) and [384C](#DLM154395),including the grounds on which the inspection or search was carried out; and
+- (b) in the case of a search carried out under [section 384C](#DLM154395), the details of any physical force used for the purpose of carrying out the search, and of the circumstances giving rise to the use of force.
 
 <details><summary>Amendment history</summary>
 
 - Section 384I: inserted, on 25 June 2001, by [section 4](../2001/3-children-young-persons-and-their-families-amendment-act-2001.md#DLM85915) of the Children, Young Persons, and Their Families Amendment Act 2001 (2001 No 3).
+- Section 384I(a): amended, on 25 October 2025, by [section 31(1)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005965) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
+- Section 384I(b): amended, on 25 October 2025, by [section 31(1)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005965) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
 
 </details>
 
@@ -12577,11 +12579,12 @@ The manager must ensure that a record is made in the daily log kept in accordanc
 
 #### 384J Child or young person may make complaint
 
-A child or young person who has had their mail inspected under [section 384B](#DLM154393) or has been searched under [section 384C](#DLM154395) or [section 384E](#DLM154399) may make a complaint about that inspection or search in accordance with the regulations.
+A child or young person who has had their mail inspected under [section 384B](#DLM154393) or has been searched under [section 384C](#DLM154395) may make a complaint about that inspection or search in accordance with the regulations.
 
 <details><summary>Amendment history</summary>
 
 - Section 384J: inserted, on 25 June 2001, by [section 4](../2001/3-children-young-persons-and-their-families-amendment-act-2001.md#DLM85915) of the Children, Young Persons, and Their Families Amendment Act 2001 (2001 No 3).
+- Section 384J: amended, on 25 October 2025, by [section 31(1)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005965) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
 - Section 384J: amended, on 14 July 2017, by [section 137](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287367) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
@@ -12595,8 +12598,8 @@ A child or young person who has had their mail inspected under [section 384B](#D
 (2) The member of staff of the residence referred to in subsection (1) is,—
 
 - (a) in the case of an inspection carried out under [section 384B](#DLM154393), the member of staff conducting the inspection; or
-- (b) in the case of a search carried out under [section 384C](#DLM154395), the member of staff who is conducting the search; or
-- (c) in the case of a search carried out under [section 384E](#DLM154399), the member of staff who is conducting the search.
+- (b) in the case of a search carried out under [section 384C](#DLM154395), the member of staff who is conducting the search.
+- (c) *\[Repealed\]*
 
 (3) Any unauthorised item seized must be dealt with in accordance with the regulations.
 
@@ -12605,6 +12608,7 @@ A child or young person who has had their mail inspected under [section 384B](#D
 <details><summary>Amendment history</summary>
 
 - Section 384K: inserted, on 25 June 2001, by [section 4](../2001/3-children-young-persons-and-their-families-amendment-act-2001.md#DLM85915) of the Children, Young Persons, and Their Families Amendment Act 2001 (2001 No 3).
+- Section 384K(2)(c): repealed, on 25 October 2025, by [section 31(1)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005965) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
 
 </details>
 
@@ -14509,7 +14513,7 @@ Any warrant issued under any provision of this Act may be issued or executed at 
 - (a) providing for the management and inspection of residences established pursuant to [section 364](#DLM154320):
 - (b) defining the rights of children and young persons placed in any residence established pursuant to [section 364](#DLM154320):
 - (c) limiting the powers of the staff of any residence established pursuant to [section 364](#DLM154320) to punish or discipline the children or young persons placed in the residence:
-- (ca) regulating searches conducted under [sections 384C](#DLM154395) and [384E](#DLM154399) and the inspection of incoming and outgoing mail under [section 384B](#DLM154393) including, without limitation,—
+- (ca) regulating searches conducted under [sections 384C](#DLM154395) and the inspection of incoming and outgoing mail under [section 384B](#DLM154393) including, without limitation,—
   - (i) prescribing the manner in which the searches and inspections may be carried out:
   - (ii) prescribing the powers that may be exercised when conducting a search or inspection:
   - (iii) providing for the seizure, disposal, safe keeping, or return of any article, drug, or substance found during a search or inspection:
@@ -14590,6 +14594,7 @@ Any warrant issued under any provision of this Act may be issued or executed at 
 - Section 447(1)(ac): inserted, on 1 November 1999, by [section 5](../1999/116-children-young-persons-and-their-families-trans-tasman-transfer-of-protection.md#DLM43939) of the Children, Young Persons, and Their Families (Trans-Tasman Transfer of Protection Orders and Proceedings) Amendment Act 1999 (1999 No 116).
 - Section 447(1)(ad): inserted, on 1 October 2010, by [section 53](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM2581889) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
 - Section 447(1)(ca): inserted, on 25 June 2001, by [section 5](../2001/3-children-young-persons-and-their-families-amendment-act-2001.md#DLM85948) of the Children, Young Persons, and Their Families Amendment Act 2001 (2001 No 3).
+- Section 447(1)(ca): amended, on 25 October 2025, by [section 31(1)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005965) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
 - Section 447(1)(cb): inserted, on 14 July 2017, by [section 134(1)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064718) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 447(1)(cc): inserted, on 14 July 2017, by [section 134(1)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064718) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 447(1)(da): inserted, on 14 July 2017, by [section 134(2)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064718) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
@@ -15928,6 +15933,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57): [Part 3](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005966)
 
 Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34): [section 25](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002891)
 
