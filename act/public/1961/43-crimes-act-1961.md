@@ -9,9 +9,9 @@ assent: "1961-11-01"
 
 # Crimes Act 1961
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2025-07-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2025-10-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 July 2025
+**Version as at:** 25 October 2025
 
 **Assent:** 1 November 1961
 
@@ -191,7 +191,7 @@ An Act to consolidate and amend the Crimes Act 1908 and certain other enactments
 
 **unlawful act** means a breach of any legislation
 
-**vulnerable adult**, for the purposes of [sections 151](#DLM329292), [195](#DLM329384), and [195A](#DLM4360818), means a person unable, by reason of detention, age, sickness, mental impairment, or any other cause, to withdraw himself or herself from the care or charge of another person.
+**vulnerable adult**, for the purposes of [sections 151](#DLM329292), [195](#DLM329384), and [195A](#DLM4360818), means a person unable, by reason of detention, age, sickness, disability, mental impairment, or any other cause, to withdraw himself or herself from the care or charge of another person.
 
 (1A) For the purposes of paragraph (a) of the definition in subsection (1) of sexual connection, introduction to the slightest degree is enough to effect a connection.
 
@@ -245,6 +245,7 @@ An Act to consolidate and amend the Crimes Act 1908 and certain other enactments
 - Section 2(1) **unlawful act**: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) **valuable security**: repealed, on 1 October 2003, by [section 4(4)](../2003/39-crimes-amendment-act-2003.md#DLM199774) of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 2(1) **vulnerable adult**: inserted, on 19 March 2012, by [section 4(1)](../2011/79-crimes-amendment-act-no-3-2011.md#DLM3650013) of the Crimes Amendment Act (No 3) 2011 (2011 No 79).
+- Section 2(1) **vulnerable adult**: amended, on 25 October 2025, by [section 12](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005905) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
 - Section 2(1A): inserted, on 20 May 2005, by [section 3(2)](../2005/41-crimes-amendment-act-2005.md#DLM346161) of the Crimes Amendment Act 2005 (2005 No 41).
 - Section 2(1B): inserted, on 20 May 2005, by [section 3(2)](../2005/41-crimes-amendment-act-2005.md#DLM346161) of the Crimes Amendment Act 2005 (2005 No 41).
 - Section 2(2): repealed, on 1 July 2013, by [section 6](../2011/85-crimes-amendment-act-no-4-2011.md#DLM4057909) of the Crimes Amendment Act (No 4) 2011 (2011 No 85).
@@ -10731,6 +10732,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57): [section 12](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005905)
 
 Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39): [Part 2](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991413)
 
