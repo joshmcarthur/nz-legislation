@@ -9,9 +9,9 @@ assent: "2011-03-31"
 
 # Marine and Coastal Area (Takutai Moana) Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/3/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/3/en/2025-10-25B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 April 2025
+**Version as at:** 25 October 2025
 
 **Assent:** 31 March 2011
 
@@ -21,11 +21,13 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Office for Māori Crown Relations—Te Arawhiti.
+This Act is administered by the Office of Treaty Settlements and Takutai Moana—Te Tari Whakatau.
 
 <a id="DLM3213133"></a>
 
 ## Preamble
+
+#### Background to Act as enacted
 
 (1) In June 2003, the Court of Appeal held in *Attorney-General v Ngāti Apa* \[2003\] 3 NZLR 643 that the Māori Land Court had jurisdiction to determine claims of customary ownership to areas of the foreshore and seabed. The [Foreshore and Seabed Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) (the **2004 Act**) was enacted partly in response to the Court of Appeal’s decision:
 
@@ -34,6 +36,45 @@ This Act is administered by the Office for Māori Crown Relations—Te Arawhiti.
 (3) In 2009, a Ministerial Review Panel was set up to provide independent advice on the 2004 Act. It, too, viewed the Act as severely discriminatory against whānau, hapū, and iwi. The Panel proposed the repeal of the 2004 Act and engagement with Māori and the public about their interests in the foreshore and seabed, recommending that new legislation be enacted to reflect the Treaty of Waitangi and to recognise and provide for the interests of whānau, hapū, and iwi and for public interests in the foreshore and seabed:
 
 (4) This Act takes account of the intrinsic, inherited rights of iwi, hapū, and whānau, derived in accordance with tikanga and based on their connection with the foreshore and seabed and on the principle of manaakitanga. It translates those inherited rights into legal rights and interests that are inalienable, enduring, and able to be exercised so as to sustain all the people of New Zealand and the coastal marine environment for future generations:
+
+#### Background to amendments made by CMT Amendment Act
+
+(5) In 2023, in *Whakatōhea Kotahitanga Waka (Edwards) v Te Kāhui and Whakatōhea Māori Trust Board* \[2023\] NZCA 504, \[2023\] 3 NZLR 252, the Court of Appeal interpreted provisions of this Act about the requirements for recognition of customary marine title:
+
+(6) The Court of Appeal’s interpretation of those provisions changed the effect that Parliament intends them to have, and materially reduced those requirements (for example, that an applicant group must prove exclusive use and occupation of a specified area from the start to the end of the applicable period without substantial interruption):
+
+(7) In 2024, in *Whakatōhea Kotahitanga Waka (Edwards) v Te Kāhui Takutai Moana o Ngā Whānau Me Ngā Hapū o Te Whakatōhea* \[2024\] NZSC 164, \[2024\] 1 NZLR 857, the Supreme Court allowed an appeal by the Attorney-General against the Court of Appeal’s decision:
+
+(8) The Supreme Court stated its interpretation of those provisions, and held that the Court of Appeal was incorrect in its interpretation of them:
+
+(9) In 2025, in *Whakatōhea Kotahitanga Waka (Edwards) v Ngāti Ira o Waioweka, Ngāti Patumoana, Ngāti Ruatākenga and Ngāi Tamahaua (Te Kāhui Takutai Moana o Ngā Whānau Me Ngā Hapū o Te Whakatōhea)* \[2025\] NZSC 104, the Supreme Court decided the remaining issues under the appeals before it, and applied its interpretation of those provisions:
+
+(10) Amendments to those provisions are still needed, however, to ensure that they have the effect, and maintain the balance, that Parliament intends:
+
+(11) In particular, amendments to those provisions are still needed to—
+
+- (a) define more strictly the requirements for exclusive use and occupation:
+- (b) require inferences by a decision maker (including the Court) to be based on evidence of physical use and occupation:
+- (c) clarify that, in the case of an application for, or to vary or cancel, a recognition order, the applicant group must prove that the group both—
+  - (i) holds the specified area in accordance with tikanga; and
+  - (ii) had exclusive use and occupation of the specified area from the start to the end of the applicable period without substantial interruption:
+
+(12) The enactment of the Marine and Coastal Area (Takutai Moana) (Customary Marine Title) Amendment Act 2025 makes those amendments:
+
+<details><summary>Amendment history</summary>
+
+- Preamble recital (1) heading: inserted, on 25 October 2025, by [section 4(1)](../2025/58-marine-and-coastal-area-takutai-moana-customary-marine-title-amendment-act-2025.md#LMS993620) of the Marine and Coastal Area (Takutai Moana) (Customary Marine Title) Amendment Act 2025 (2025 No 58).
+- Preamble recital (5) heading: inserted, on 25 October 2025, by [section 4(2)](../2025/58-marine-and-coastal-area-takutai-moana-customary-marine-title-amendment-act-2025.md#LMS993620) of the Marine and Coastal Area (Takutai Moana) (Customary Marine Title) Amendment Act 2025 (2025 No 58).
+- Preamble recital (5): inserted, on 25 October 2025, by [section 4(2)](../2025/58-marine-and-coastal-area-takutai-moana-customary-marine-title-amendment-act-2025.md#LMS993620) of the Marine and Coastal Area (Takutai Moana) (Customary Marine Title) Amendment Act 2025 (2025 No 58).
+- Preamble recital (6): inserted, on 25 October 2025, by [section 4(2)](../2025/58-marine-and-coastal-area-takutai-moana-customary-marine-title-amendment-act-2025.md#LMS993620) of the Marine and Coastal Area (Takutai Moana) (Customary Marine Title) Amendment Act 2025 (2025 No 58).
+- Preamble recital (7): inserted, on 25 October 2025, by [section 4(2)](../2025/58-marine-and-coastal-area-takutai-moana-customary-marine-title-amendment-act-2025.md#LMS993620) of the Marine and Coastal Area (Takutai Moana) (Customary Marine Title) Amendment Act 2025 (2025 No 58).
+- Preamble recital (8): inserted, on 25 October 2025, by [section 4(2)](../2025/58-marine-and-coastal-area-takutai-moana-customary-marine-title-amendment-act-2025.md#LMS993620) of the Marine and Coastal Area (Takutai Moana) (Customary Marine Title) Amendment Act 2025 (2025 No 58).
+- Preamble recital (9): inserted, on 25 October 2025, by [section 4(2)](../2025/58-marine-and-coastal-area-takutai-moana-customary-marine-title-amendment-act-2025.md#LMS993620) of the Marine and Coastal Area (Takutai Moana) (Customary Marine Title) Amendment Act 2025 (2025 No 58).
+- Preamble recital (10): inserted, on 25 October 2025, by [section 4(2)](../2025/58-marine-and-coastal-area-takutai-moana-customary-marine-title-amendment-act-2025.md#LMS993620) of the Marine and Coastal Area (Takutai Moana) (Customary Marine Title) Amendment Act 2025 (2025 No 58).
+- Preamble recital (11): inserted, on 25 October 2025, by [section 4(2)](../2025/58-marine-and-coastal-area-takutai-moana-customary-marine-title-amendment-act-2025.md#LMS993620) of the Marine and Coastal Area (Takutai Moana) (Customary Marine Title) Amendment Act 2025 (2025 No 58).
+- Preamble recital (12): inserted, on 25 October 2025, by [section 4(2)](../2025/58-marine-and-coastal-area-takutai-moana-customary-marine-title-amendment-act-2025.md#LMS993620) of the Marine and Coastal Area (Takutai Moana) (Customary Marine Title) Amendment Act 2025 (2025 No 58).
+
+</details>
 
 The Parliament of New Zealand therefore enacts as follows:
 
@@ -184,6 +225,12 @@ To avoid doubt, this Act does not affect—
   - (ii) customary marine title; and
 - (b) brought into effect under [section 96](#DLM3597409)
 
+**applicable period**, for a determination of whether customary marine title exists in a specified area of the common marine and coastal area (*see* [sections 57A](#LMS1539488), [57B](#LMS1539490), [58](#DLM3597250), [59](#DLM3213373), [95](#DLM3213431), [98](#DLM3213435), and [106](#DLM3597411)), means the period specified (as applicable)—
+
+- (a) in [section 58(1)(b)(i)](#DLM3597250) (from 1840 to the present day); or
+- (b) in [section 58(3)(c)(ii)](#DLM3597250) and for the purposes of section 58(1)(b)(ii) (from 1840 to the time of a customary transfer); or
+- (c) in [section 58(3)(d)(ii)](#DLM3597250) and for the purposes of section 58(1)(b)(ii) (from the time of a customary transfer to the present day)
+
 **applicant group**—
 
 - (a) means 1 or more iwi, hapū, or whānau groups that seek recognition under [Part 4](#DLM3213426) of their protected customary rights or customary marine title by—
@@ -194,6 +241,10 @@ To avoid doubt, this Act does not affect—
 **aquaculture activities** has the meaning given in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
 
 **chief executive** means the chief executive of Land Information New Zealand
+
+**CMT Amendment Act** means the [Marine and Coastal Area (Takutai Moana) (Customary Marine Title) Amendment Act 2025](../2025/58-marine-and-coastal-area-takutai-moana-customary-marine-title-amendment-act-2025.md#LMS993605)
+
+**CMT amendments** means this Act’s provisions as amended, inserted, or replaced by the CMT Amendment Act
 
 **coastal permit** has the meaning given in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
 
@@ -268,6 +319,8 @@ To avoid doubt, this Act does not affect—
 - (b) in the case of an agreement entered into under [section 95](#DLM3213431), the date on which the agreement is brought into effect under [section 96(1)](#DLM3597409)
 
 **environment** has the meaning given in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
+
+**exclusive use and occupation** has the meaning given in [section 57A](#LMS1539488)
 
 **infrastructure** has the meaning given in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
 
@@ -361,6 +414,8 @@ To avoid doubt, this Act does not affect—
 - (a) has the meaning given in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991; and
 - (b) includes any breakwater, groyne, mole, or other such structure that is made by people and fixed to land
 
+**substantial interruption** has the meaning given in [section 57B](#LMS1539490)
+
 **taonga tūturu** has the meaning given in [section 2(1)](../1975/41-antiquities-act-1975.md#DLM432125) of the Protected Objects Act 1975
 
 **territorial authority** has the meaning given in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002
@@ -377,11 +432,15 @@ To avoid doubt, this Act does not affect—
 
 <details><summary>Amendment history</summary>
 
+- Section 9(1) **applicable period**: inserted, on 25 October 2025, by [section 5](../2025/58-marine-and-coastal-area-takutai-moana-customary-marine-title-amendment-act-2025.md#LMS993631) of the Marine and Coastal Area (Takutai Moana) (Customary Marine Title) Amendment Act 2025 (2025 No 58).
 - Section 9(1) **aquaculture activities**: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 9(1) **CMT Amendment Act**: inserted, on 25 October 2025, by [section 5](../2025/58-marine-and-coastal-area-takutai-moana-customary-marine-title-amendment-act-2025.md#LMS993631) of the Marine and Coastal Area (Takutai Moana) (Customary Marine Title) Amendment Act 2025 (2025 No 58).
+- Section 9(1) **CMT amendments**: inserted, on 25 October 2025, by [section 5](../2025/58-marine-and-coastal-area-takutai-moana-customary-marine-title-amendment-act-2025.md#LMS993631) of the Marine and Coastal Area (Takutai Moana) (Customary Marine Title) Amendment Act 2025 (2025 No 58).
 - Section 9(1) **coastal permit**: replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 9(1) **consent authority**: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 9(1) **environment**: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 9(1) **environmental limit**: repealed, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 9(1) **exclusive use and occupation**: inserted, on 25 October 2025, by [section 5](../2025/58-marine-and-coastal-area-takutai-moana-customary-marine-title-amendment-act-2025.md#LMS993631) of the Marine and Coastal Area (Takutai Moana) (Customary Marine Title) Amendment Act 2025 (2025 No 58).
 - Section 9(1) **High Court Rules**: repealed, on 18 October 2016, by [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Section 9(1) **infrastructure**: replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 9(1) **kaitiakitanga**: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
@@ -405,6 +464,7 @@ To avoid doubt, this Act does not affect—
 - Section 9(1) **RMA permission right**: repealed, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 9(1) **specified freehold land** paragraph (c): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 9(1) **structure** paragraph (a): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 9(1) **substantial interruption**: inserted, on 25 October 2025, by [section 5](../2025/58-marine-and-coastal-area-takutai-moana-customary-marine-title-amendment-act-2025.md#LMS993631) of the Marine and Coastal Area (Takutai Moana) (Customary Marine Title) Amendment Act 2025 (2025 No 58).
 - Section 9(1) **target**: repealed, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 9(1) **te Oranga o te Taiao**: repealed, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 9(1) **wāhi tapu** and **wāhi tapu area**: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
@@ -423,6 +483,72 @@ To avoid doubt, this Act does not affect—
 </details>
 
 *\[Repealed\]*
+
+<a id="LMS1539384"></a>
+
+#### 9A Customary marine title amendments: purposes and application
+
+**Purposes**
+
+(1) The purposes of the CMT amendments (for example, [sections 57A](#LMS1539488), [57B](#LMS1539490), [58](#DLM3597250), [59](#DLM3213373), and [106](#DLM3597411)) are—
+
+- (a) to define the applicable requirements for recognising customary marine title (namely, requirements for, and for proof of, exclusive use and occupation of a specified area from the start to the end of the applicable period without substantial interruption); and
+- (b) in particular, consistent with [recitals (5) to (12)](#DLM3213133) of the Preamble of this Act, to alter aspects of the law that are—
+  - (i) specified in [section 59A](#LMS1539485); and
+  - (ii) in reasoning and conclusions expressed in judgments given under this Act that include, for example, the judgments specified in [section 59B](#LMS1539491).
+
+**Application**
+
+(2) The customary marine title decisions, agreements, and orders to which the CMT amendments apply are specified in [Part 1](#LMS1539461) of Schedule 1AA.
+
+<details><summary>Amendment history</summary>
+
+- Section 9A: inserted, on 25 October 2025, by [section 6](../2025/58-marine-and-coastal-area-takutai-moana-customary-marine-title-amendment-act-2025.md#LMS993636) of the Marine and Coastal Area (Takutai Moana) (Customary Marine Title) Amendment Act 2025 (2025 No 58).
+
+</details>
+
+<a id="LMS1539389"></a>
+
+#### 9B Customary marine title amendments: interpretation and overriding effect
+
+**Provisions to which duty applies**
+
+(1) This section applies to—
+
+- (a) the CMT amendments; and
+- (b) in particular, [sections 57A](#LMS1539488), [57B](#LMS1539490), [58](#DLM3597250), [59](#DLM3213373), and [106](#DLM3597411) of this Act.
+
+**Duty to interpret provisions to promote their purposes and application**
+
+(2) A decision maker (including the Court) must interpret the CMT amendments in a way that promotes their purposes and application (as stated in [section 9A](#LMS1539384)).
+
+**Overriding effect**
+
+(3) This section prevails over—
+
+- (a) [section 4](#DLM3213143) (purpose) (including, without limitation, that purpose as given effect to through sections 4(2)(a) and (c) and 6(1)):
+- (b) [section 7](#DLM3213144) (Treaty of Waitangi (te Tiriti o Waitangi)):
+- (c) the reasoning and conclusions (about the requirements for recognition of customary marine title, and aspects of the law specified in [section 59A](#LMS1539485)) that are expressed in the judgments given under this Act that are specified in [section 59B](#LMS1539491), and any reasoning and conclusions that are—
+  - (i) to the same effect, or to materially similar effect, in substance; and
+  - (ii) expressed in any other judgment given under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 9B: inserted, on 25 October 2025, by [section 6](../2025/58-marine-and-coastal-area-takutai-moana-customary-marine-title-amendment-act-2025.md#LMS993636) of the Marine and Coastal Area (Takutai Moana) (Customary Marine Title) Amendment Act 2025 (2025 No 58).
+
+</details>
+
+<a id="LMS1539390"></a>
+
+#### 9C Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in Schedule 1AA have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 9C: inserted, on 25 October 2025, by [section 6](../2025/58-marine-and-coastal-area-takutai-moana-customary-marine-title-amendment-act-2025.md#LMS993636) of the Marine and Coastal Area (Takutai Moana) (Customary Marine Title) Amendment Act 2025 (2025 No 58).
+
+</details>
 
 <a id="DLM3213279"></a>
 
@@ -1310,7 +1436,7 @@ If the Director-General is advised by iwi, hapū, or whānau and accepts, or det
 
 - (a) has been exercised since 1840; and
 - (b) continues to be exercised in a particular part of the common marine and coastal area in accordance with tikanga by the applicant group, whether it continues to be exercised in exactly the same or a similar way, or evolves over time; and
-- (c) is not extinguished as a matter of law.
+- (c) has not been extinguished as a matter of law.
 
 (2) A **protected customary right** does not include an activity—
 
@@ -1328,6 +1454,7 @@ If the Director-General is advised by iwi, hapū, or whānau and accepts, or det
 
 <details><summary>Amendment history</summary>
 
+- Section 51(1)(c): amended, on 25 October 2025, by [section 7](../2025/58-marine-and-coastal-area-takutai-moana-customary-marine-title-amendment-act-2025.md#LMS1469349) of the Marine and Coastal Area (Takutai Moana) (Customary Marine Title) Amendment Act 2025 (2025 No 58).
 - Section 51(2)(e): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
@@ -1336,7 +1463,7 @@ If the Director-General is advised by iwi, hapū, or whānau and accepts, or det
 
 #### 52 Scope and effect of protected customary rights
 
-(1) A protected customary right may be exercised under a protected customary rights order or an agreement without a resource consent, despite any prohibition, restriction, or imposition that would otherwise apply in or under sections 12 to 17 of the Resource Management Act 1991.
+(1) A protected customary right may be exercised under a protected customary rights order or an agreement without a resource consent, despite any prohibition, restriction, or imposition that would otherwise apply in or under [sections 12 to 17](../1991/69-resource-management-act-1991.md#DLM231949) of the Resource Management Act 1991.
 
 (2) In exercising a protected customary right, a protected customary rights group is not liable for—
 
@@ -1480,6 +1607,63 @@ If the Director-General is advised by iwi, hapū, or whānau and accepts, or det
 
 ### Subpart 3 Customary marine title
 
+### Interpretation matters
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 25 October 2025, by [section 8](../2025/58-marine-and-coastal-area-takutai-moana-customary-marine-title-amendment-act-2025.md#LMS993642) of the Marine and Coastal Area (Takutai Moana) (Customary Marine Title) Amendment Act 2025 (2025 No 58).
+
+</details>
+
+<a id="LMS1539488"></a>
+
+#### 57A Meaning of exclusive use and occupation
+
+(1) This section applies to a group or its members that is or are—
+
+- (a) an applicant group; or
+- (b) making a customary transfer; or
+- (c) a group or members of a group to whom a customary transfer was made.
+
+(2) This section defines whether, for the purposes of this Act, the group or its members has, had, or have exclusive use and occupation of a specified area of the common marine and coastal area from the start to the end of the applicable period without substantial interruption.
+
+(3) The group or its members has, had, or have **exclusive use and occupation** of the area from the start to the end of the applicable period without substantial interruption only if the group or its members had both the intention and the ability to control the area, to the exclusion of others, from the start to the end of the applicable period without substantial interruption.
+
+<details><summary>Amendment history</summary>
+
+- Section 57A: inserted, on 25 October 2025, by [section 8](../2025/58-marine-and-coastal-area-takutai-moana-customary-marine-title-amendment-act-2025.md#LMS993642) of the Marine and Coastal Area (Takutai Moana) (Customary Marine Title) Amendment Act 2025 (2025 No 58).
+
+</details>
+
+<a id="LMS1539490"></a>
+
+#### 57B Meaning of substantial interruption
+
+In this Act, **substantial interruption**, to a group’s exclusive use and occupation of a specified area of the common marine and coastal area,—
+
+- (a) means any 1 or more substantial interruptions to one or both of the following:
+  - (i) the group’s use and occupation of that area:
+  - (ii) the exclusivity of the group’s use and occupation of that area:
+- (b) requires a decision maker (including the Court) to consider the nature, extent, duration, and cause of any interruption to the group’s exclusive use and occupation of the specified area:
+- (c) can be caused (without limiting paragraph (a)) by use and occupation carried out, or an activity (including, without limitation, an activity that is or includes fishing or navigation) carried out,—
+  - (i) wholly or partly in that area; and
+  - (ii) by a person, or persons, who did not belong to the group; and
+  - (iii) with authorisation by or under legislation or otherwise lawfully:
+- (d) can be caused (without limiting paragraph (a)) by changes to the use and occupation carried out, or to an activity carried out,—
+  - (i) wholly or partly in that area; and
+  - (ii) by a person, or persons, who did belong to the group; and
+  - (iii) with authorisation by or under legislation or otherwise lawfully:
+- (e) can be caused (without limiting paragraphs (a) to (d)) by the combined or cumulative effects of, or of changes to, 2 or more activities of the kind described in paragraph (c) or (d):
+- (f) has not occurred (despite paragraphs (a) to (e)) only because, in relation to that area, an activity is carried out wholly or partly in that area under a resource consent granted at any time between—
+  - (i) the commencement of this Act; and
+  - (ii) the effective date.
+
+<details><summary>Amendment history</summary>
+
+- Section 57B: inserted, on 25 October 2025, by [section 8](../2025/58-marine-and-coastal-area-takutai-moana-customary-marine-title-amendment-act-2025.md#LMS993642) of the Marine and Coastal Area (Takutai Moana) (Customary Marine Title) Amendment Act 2025 (2025 No 58).
+
+</details>
+
 ### Determination of whether customary marine title exists
 
 <a id="DLM3597250"></a>
@@ -1493,10 +1677,12 @@ If the Director-General is advised by iwi, hapū, or whānau and accepts, or det
   - (i) exclusively used and occupied it from 1840 to the present day without substantial interruption; or
   - (ii) received it, at any time after 1840, through a customary transfer in accordance with subsection (3).
 
-(2) For the purpose of subsection (1)(b), there is no substantial interruption to the exclusive use and occupation of a specified area of the common marine and coastal area if, in relation to that area, a resource consent for an activity to be carried out wholly or partly in that area is granted at any time between—
+(1A) In considering whether the requirements of subsection (1)(b)(i), (3)(c)(ii), or (3)(d)(ii) are met, no inference may be drawn about all or any of the geographic scope, continuity, or exclusivity of a group’s use and occupation of a specified area in a period unless that inference—
 
-- (a) the commencement of this Act; and
-- (b) the effective date.
+- (a) is based on evidence of a physical activity, or of a use, related to natural and physical resources (within the meaning of [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991) in all or part of the area, by the group in that period; and
+- (b) is not based on a spiritual or cultural association with all or part of the area unless that association is manifested in a physical activity, or in a use, related to natural and physical resources (within the meaning stated in paragraph (a)) in all or part of the area, by the group in that period.
+
+(2) *\[Repealed\]*
 
 (3) For the purposes of subsection (1)(b)(ii), a transfer is a customary transfer if—
 
@@ -1511,24 +1697,56 @@ If the Director-General is advised by iwi, hapū, or whānau and accepts, or det
   - (i) held the specified area in accordance with tikanga; and
   - (ii) exclusively used and occupied the specified area from the time of the transfer to the present day without substantial interruption.
 
-(4) Without limiting subsection (2), customary marine title does not exist if that title is extinguished as a matter of law.
+(4) Customary marine title does not exist if the applicant group’s customary interest proposed to be recognised in that title has been extinguished as a matter of law.
+
+(5) For the purposes of subsection (4), the applicant group’s customary interest proposed to be recognised in customary marine title has been extinguished as a matter of law if, in relation to a specified area of the common marine and coastal area,—
+
+- (a) legal title was vested, before 17 January 2005, in a legal person or a group, other than the applicant group, by any means, including—
+  - (i) Crown grants made by or under any lawful authority, including ordinances, statutes, or the prerogative; or
+  - (ii) the common law; or
+  - (iii) a statutory vesting; or
+  - (iv) administrative action; or
+- (b) an interest has been established before, on, or after 17 January 2005 that is legally inconsistent with exclusive use and occupation of the area by the applicant group.
+
+(6) Subsection (5)(a) or (b) applies even if the person is the Crown or a local authority and is, under [section 11(3)](#DLM3213282), divested of that title as owner, because—
+
+- (a) [section 11(3)](#DLM3213282) does not revive customary interests in any part of the common marine and coastal area that existed before any vesting of title, or establishment of an interest, divested under section 11(3); and
+- (b) section 6 only restores and gives legal expression in accordance with this Act to customary interests in the common marine and coastal area that were extinguished by the [Foreshore and Seabed Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md).
+
+(7) Subsection (4)—
+
+- (a) does not limit [section 57B](#LMS1539490) (which sets out the requirements for determining whether substantial interruption has occurred to an applicant group’s exclusive use and occupation); and
+- (b) is not limited by subsections (5) and (6) (which state some ways, but not the only ways, that the applicant group’s customary interest proposed to be recognised in customary marine title has been extinguished as a matter of law for the purposes of subsection (4)).
+
+<details><summary>Amendment history</summary>
+
+- Section 58(1A): inserted, on 25 October 2025, by [section 9(1)](../2025/58-marine-and-coastal-area-takutai-moana-customary-marine-title-amendment-act-2025.md#LMS993643) of the Marine and Coastal Area (Takutai Moana) (Customary Marine Title) Amendment Act 2025 (2025 No 58).
+- Section 58(2): repealed, on 25 October 2025, by [section 9(2)](../2025/58-marine-and-coastal-area-takutai-moana-customary-marine-title-amendment-act-2025.md#LMS993643) of the Marine and Coastal Area (Takutai Moana) (Customary Marine Title) Amendment Act 2025 (2025 No 58).
+- Section 58(4): replaced, on 25 October 2025, by [section 9(3)](../2025/58-marine-and-coastal-area-takutai-moana-customary-marine-title-amendment-act-2025.md#LMS993643) of the Marine and Coastal Area (Takutai Moana) (Customary Marine Title) Amendment Act 2025 (2025 No 58).
+- Section 58(5): inserted, on 25 October 2025, by [section 9(3)](../2025/58-marine-and-coastal-area-takutai-moana-customary-marine-title-amendment-act-2025.md#LMS993643) of the Marine and Coastal Area (Takutai Moana) (Customary Marine Title) Amendment Act 2025 (2025 No 58).
+- Section 58(6): inserted, on 25 October 2025, by [section 9(3)](../2025/58-marine-and-coastal-area-takutai-moana-customary-marine-title-amendment-act-2025.md#LMS993643) of the Marine and Coastal Area (Takutai Moana) (Customary Marine Title) Amendment Act 2025 (2025 No 58).
+- Section 58(7): inserted, on 25 October 2025, by [section 9(3)](../2025/58-marine-and-coastal-area-takutai-moana-customary-marine-title-amendment-act-2025.md#LMS993643) of the Marine and Coastal Area (Takutai Moana) (Customary Marine Title) Amendment Act 2025 (2025 No 58).
+
+</details>
 
 <a id="DLM3213373"></a>
 
 #### 59 Matters relevant to whether customary marine title exists
 
-(1) Matters that may be taken into account in determining whether customary marine title exists in a specified area of the common marine and coastal area include—
+(1) Matters to which a decision maker (including the Court) must have particular regard in determining whether customary marine title exists in a specified area of the common marine and coastal area include whether the applicant group or any of its members—
 
-- (a) whether the applicant group or any of its members—
-  - (i) own land abutting all or part of the specified area and have done so, without substantial interruption, from 1840 to the present day:
-  - (ii) exercise non-commercial customary fishing rights in the specified area, and have done so from 1840 to the present day; and
-- (b) if paragraph (a) applies, the extent to which there has been such ownership or exercise of fishing rights in the specified area.
+- (a) own land abutting all or part of the specified area and have done so, without substantial interruption, for all of the applicable period:
+- (b) exercise non-commercial customary fishing rights in all or part of the specified area, and have done so for all of the applicable period:
+- (c) exercise non-commercial customary fishing rights in named fishing grounds in all or part of the specified area, and have done so for all of the applicable period:
+- (d) have marae near all or part of the specified area.
 
-(2) To avoid doubt, [section 10](../1992/121-treaty-of-waitangi-fisheries-claims-settlement-act-1992.md#DLM281461) of the Treaty of Waitangi (Fisheries Claims) Settlement Act 1992 does not limit subsection (1)(a)(ii).
+(2) To avoid doubt, [section 10](../1992/121-treaty-of-waitangi-fisheries-claims-settlement-act-1992.md#DLM281461) of the Treaty of Waitangi (Fisheries Claims) Settlement Act 1992 does not limit subsection (1)(b).
 
-(3) The use at any time, by persons who are not members of an applicant group, of a specified area of the common marine and coastal area for fishing or navigation does not, of itself, preclude the applicant group from establishing the existence of customary marine title.
+(2A) In complying with subsection (1)(a), (b), or (c), the decision maker must also have particular regard to the extent to which there has been such ownership, or such exercise of fishing rights in the specified area, for all of the applicable period.
 
-(4) For the purpose of subsection (1)(a)(i), **land abutting all or part of the specified area** means—
+(3) The use at any time, by persons who are not members of an applicant group, of a specified area of the common marine and coastal area for fishing or navigation does not, of itself, preclude the applicant group from establishing the existence of customary marine title, unless that use causes or contributes to substantial interruption under [section 57B](#LMS1539490).
+
+(4) For the purpose of subsection (1)(a), **land abutting all or part of the specified area** means—
 
 - (a) land that directly abuts the specified area; or
 - (b) land that does not directly abut the specified area, but does directly abut any of the following:
@@ -1541,7 +1759,68 @@ If the Director-General is advised by iwi, hapū, or whānau and accepts, or det
 
 <details><summary>Amendment history</summary>
 
+- Section 59(1): replaced, on 25 October 2025, by [section 10(1)](../2025/58-marine-and-coastal-area-takutai-moana-customary-marine-title-amendment-act-2025.md#LMS993644) of the Marine and Coastal Area (Takutai Moana) (Customary Marine Title) Amendment Act 2025 (2025 No 58).
+- Section 59(2): replaced, on 25 October 2025, by [section 10(1)](../2025/58-marine-and-coastal-area-takutai-moana-customary-marine-title-amendment-act-2025.md#LMS993644) of the Marine and Coastal Area (Takutai Moana) (Customary Marine Title) Amendment Act 2025 (2025 No 58).
+- Section 59(2A): inserted, on 25 October 2025, by [section 10(1)](../2025/58-marine-and-coastal-area-takutai-moana-customary-marine-title-amendment-act-2025.md#LMS993644) of the Marine and Coastal Area (Takutai Moana) (Customary Marine Title) Amendment Act 2025 (2025 No 58).
+- Section 59(3): amended, on 25 October 2025, by [section 10(2)](../2025/58-marine-and-coastal-area-takutai-moana-customary-marine-title-amendment-act-2025.md#LMS993644) of the Marine and Coastal Area (Takutai Moana) (Customary Marine Title) Amendment Act 2025 (2025 No 58).
+- Section 59(4): amended, on 25 October 2025, by [section 10(3)](../2025/58-marine-and-coastal-area-takutai-moana-customary-marine-title-amendment-act-2025.md#LMS993644) of the Marine and Coastal Area (Takutai Moana) (Customary Marine Title) Amendment Act 2025 (2025 No 58).
 - Section 59(4)(b)(ii): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+
+</details>
+
+<a id="LMS1539485"></a>
+
+#### 59A Outline of aspects of law altered by CMT Amendment Act
+
+The altered aspects of the law referred to in [section 9A(1)(b)](#LMS1539384) include alterations made by provisions that—
+
+- (a) define a group’s exclusive use and occupation of a specified area of the common marine and coastal area from the start to the end of the applicable period:
+- (b) require the group’s use and occupation of the area to be exclusive in that the group has had both the intention and the ability to control that area, to the exclusion of others, from the start to the end of the applicable period:
+- (c) require that no substantial interruption has occurred to the group’s exclusive use and occupation of that area from the start to the end of the applicable period:
+- (d) define substantial interruption to the group’s exclusive use and occupation of that area as meaning any 1 or more substantial interruptions to one or both of the following:
+  - (i) the group’s use and occupation of that area:
+  - (ii) the exclusivity of the group’s use and occupation of that area:
+- (e) clarify how substantial interruption to the group’s exclusive use and occupation of that area can be caused, and when it has not occurred:
+- (f) clarify what inferences are permitted, and require particular regard to be had to specified matters, in determining whether the group has had exclusive use and occupation of that area from the start to the end of the applicable period without substantial interruption:
+- (g) clarify when the applicant group’s customary interest proposed to be recognised in customary marine title has been extinguished as a matter of law by a vesting of a title as owner to any part of the common marine and coastal area:
+- (h) clarify what the group must prove in an application for the recognition of customary marine title in that area.
+
+<details><summary>Amendment history</summary>
+
+- Section 59A: inserted, on 25 October 2025, by [section 16](../2025/58-marine-and-coastal-area-takutai-moana-customary-marine-title-amendment-act-2025.md#LMS993650) of the Marine and Coastal Area (Takutai Moana) (Customary Marine Title) Amendment Act 2025 (2025 No 58).
+
+</details>
+
+<a id="LMS1539491"></a>
+
+#### 59B Judgments given under this Act referred to in sections 9A and 9B
+
+**Examples of judgments altered and overridden**
+
+(1) The judgments referred to in [sections 9A(1)(b)](#LMS1539384) and [9B(3)(c)](#LMS1539389) as being altered and overridden include, for example, the following judgments (to the extent that they express reasoning and conclusions about the requirements for recognition of customary marine title, and aspects of the law specified in [section 59A](#LMS1539485)):
+
+- (a) *Colin Francis Reeder and Ngā Pōtiki ā Tamapāhore Trust on behalf of Ngā Pōtiki* \[2021\] NZHC 2726, \[2022\] 3 NZLR 304 (12 October 2021):
+- (b) *Ngāti Pāhauwera and others* \[2021\] NZHC 3599 (22 December 2021):
+- (c) *Whakatōhea Kotahitanga Waka (Edwards) v Te Kāhui and Whakatōhea Māori Trust Board* \[2023\] NZCA 504, \[2023\] 3 NZLR 252 (18 October 2023):
+- (d) *Ngāi Tūmapūhia-ā-Rangi Hapū Inc on behalf of Ngā Uri o Ngāi Tūmapūhia ā Rangi Hapū and others* \[2024\] NZHC 309 (26 February 2024):
+- (e) *Ngā Hapū o Tokomaru Ākau and others* \[2024\] NZHC 682 (25 March 2024; reissued redacted version 1 May 2024):
+- (f) *Muriwai Maggie Jones on behalf of Ngāi Tai Iwi and the Uri of Ngāi Tai Iwi* \[2024\] NZHC 1373 (28 May 2024; reissued 29 May 2024):
+- (g) *Re Papa* \[2024\] NZHC 3610 (29 November 2024):
+- (h) *Whakatōhea Kotahitanga Waka (Edwards) v Te Kāhui Takutai Moana o Ngā Whānau Me Ngā Hapū o Te Whakatōhea* \[2024\] NZSC 164, \[2024\] 1 NZLR 857 (2 December 2024):
+- (i) *Re Te Hika o Pāpāuma Mandated Iwi Authority* \[2024\] NZHC 3745 (10 December 2024) and *Re application for orders recognising Customary Marine Title and Protected Customary Rights* \[2025\] NZHC 1523 (11 June 2025):
+- (j) *Re Taueki (Ngāti Tamarangi)* \[2025\] NZHC 1488 (9 June 2025):
+- (k) *Whakatōhea Kotahitanga Waka (Edwards) v Ngāti Ira o Waioweka, Ngāti Patumoana, Ngāti Ruatākenga and Ngāi Tamahaua (Te Kāhui Takutai Moana o Ngā Whānau Me Ngā Hapū o Te Whakatōhea)* \[2025\] NZSC 104 (15 August 2025):
+- (l) *Re Application by Hutchinson (on behalf of Landowners of Ruapuke Island Group)* \[2025\] NZHC 2400 (22 August 2025).
+
+**Examples of judgments containing decision, order, or both, that must be taken to have no legal effect, and never to have had legal effect**
+
+(2) The judgments specified in subsection (1)(g), (i), (j), and (l) are examples of judgments that contain a CMT decision, a customary marine title order, or both, that must under [clause 4(1) and (3)](#LMS1539458) of Schedule 1AA be taken to have no legal effect, and never to have had legal effect.
+
+(3) Subsection (2) does not limit [clause 4](#LMS1539458) of Schedule 1AA.
+
+<details><summary>Amendment history</summary>
+
+- Section 59B: inserted, on 25 October 2025, by [section 16](../2025/58-marine-and-coastal-area-takutai-moana-customary-marine-title-amendment-act-2025.md#LMS993650) of the Marine and Coastal Area (Takutai Moana) (Customary Marine Title) Amendment Act 2025 (2025 No 58).
 
 </details>
 
@@ -1743,9 +2022,9 @@ In this section and in [sections 64](#DLM3597268) and [65](#DLM3597270),—
   - (ii) an existing wildlife sanctuary:
   - (iii) an existing marine mammal sanctuary:
   - (iv) an existing concession:
-> - (e) an activity carried out under a coastal permit granted under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) to permit existing aquaculture activities to continue to be carried out in a specified part of the common marine and coastal area,—
->   - (i) regardless of when the application is lodged or whether there is any change in the species farmed or in the method of marine farming; but
->   - (ii) provided that there is no increase in the area, or change of location, of the coastal space occupied by the aquaculture activities for which the existing coastal permit was granted:
+- (e) an activity carried out under a coastal permit granted under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) to permit existing aquaculture activities to continue to be carried out in a specified part of the common marine and coastal area,—
+  - (i) regardless of when the application is lodged or whether there is any change in the species farmed or in the method of marine farming; but
+  - (ii) provided that there is no increase in the area, or change of location, of the coastal space occupied by the aquaculture activities for which the existing coastal permit was granted:
 - (f) an emergency activity:
 - (g) scientific research or monitoring that is undertaken or funded by—
   - (i) the Crown:
@@ -2685,14 +2964,18 @@ In hearing an application for a recognition order, the Court may receive as evid
 - (a) has been exercised in the specified area; and
 - (b) continues to be exercised by that group in the same area in accordance with tikanga.
 
-(2) In the case of an application for the recognition of customary marine title in a specified area of the common marine and coastal area, the applicant group must prove that the specified area—
+(2) In the case of an application for the recognition of customary marine title in a specified area of the common marine and coastal area, the applicant group must prove that the group—
 
-- (a) is held in accordance with tikanga; and
-- (b) has been used and occupied by the applicant group, either—
-  - (i) from 1840 to the present day; or
-  - (ii) from the time of a customary transfer to the present day.
+- (a) holds the specified area in accordance with tikanga, as required by section 58(1)(a); and
+- (b) had exclusive use and occupation of the specified area from the start to the end of the applicable period without substantial interruption, as required by [section 58(1)(b)(i) or (ii)](#DLM3597250).
 
 (3) In the case of every application for a recognition order, it is presumed, in the absence of proof to the contrary, that a customary interest has not been extinguished.
+
+<details><summary>Amendment history</summary>
+
+- Section 106(2): replaced, on 25 October 2025, by [section 11](../2025/58-marine-and-coastal-area-takutai-moana-customary-marine-title-amendment-act-2025.md#LMS993645) of the Marine and Coastal Area (Takutai Moana) (Customary Marine Title) Amendment Act 2025 (2025 No 58).
+
+</details>
 
 <a id="DLM3213447"></a>
 
@@ -3206,6 +3489,208 @@ The enactments specified in [Schedule 3](#DLM3213527)are amended in the manner s
 </details>
 
 *\[Repealed\]*
+
+<a id="LMS1539462"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[ss 9A](#LMS1539384), [9C](#LMS1539390), [59B](#LMS1539491)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 25 October 2025, by [section 12](../2025/58-marine-and-coastal-area-takutai-moana-customary-marine-title-amendment-act-2025.md#LMS993646) of the Marine and Coastal Area (Takutai Moana) (Customary Marine Title) Amendment Act 2025 (2025 No 58).
+
+</details>
+
+<a id="LMS1539461"></a>
+
+## Part 1 Provisions relating to CMT Amendment Act
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 1: inserted, on 25 October 2025, by [section 12](../2025/58-marine-and-coastal-area-takutai-moana-customary-marine-title-amendment-act-2025.md#LMS993646) of the Marine and Coastal Area (Takutai Moana) (Customary Marine Title) Amendment Act 2025 (2025 No 58).
+
+</details>
+
+<a id="LMS1539455"></a>
+
+#### 1 Definitions
+
+In this Part, unless the context otherwise requires,—
+
+**announcement time** means midnight on 25 July 2024
+
+**commencement** means the commencement of the CMT Amendment Act
+
+**CMT Amendment Act** has the meaning given in [section 9(1)](#DLM3213146)
+
+**CMT amendments** has the meaning given in [section 9(1)](#DLM3213146)
+
+**CMT decision** means a decision relating to whether customary marine title exists in a specified area of the common marine and coastal area and that is—
+
+- (a) a decision made by the responsible Minister on behalf of the Crown relating to a notice of intention (*see* [section 95](#DLM3213431))—
+  - (i) to seek an agreement recognising customary marine title; and
+  - (ii) given by an applicant group; or
+- (b) a decision made by the Court (as defined in this clause) relating to an application (*see* [sections 98](#DLM3213435) and [100](#DLM3213439))—
+  - (i) for a recognition order recognising customary marine title; and
+  - (ii) made by an applicant group
+
+**decision made by the Court**, for the purposes of paragraph (b) of the definition of CMT decision, includes, but is not limited to, each of the following done, made, or issued by or on behalf of the Court:
+
+- (a) an interlocutory decision (for example, a direction, minute, or order) of any kind:
+- (b) any consideration or any hearing, of any kind, in part or in full, of one or both of—
+  - (i) an interlocutory matter:
+  - (ii) a substantive matter:
+- (c) a substantive decision (for example, a direction, minute, or order) of any kind
+
+**interim period** means the period that—
+
+- (a) starts at the announcement time; and
+- (b) ends on the commencement
+
+**old law** means the following provisions (as in force before the announcement time, and as interpreted by courts before, at, or after that time):
+
+- (a) [subpart 3](#DLM3213370) (customary marine title) of Part 3 (customary interests):
+- (b) provisions of this Act that relate to that subpart (for example, related definitions in [section 9](#DLM3213146) and related provisions in [section 106](#DLM3597411) (burden of proof)).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 1: inserted, on 25 October 2025, by [section 12](../2025/58-marine-and-coastal-area-takutai-moana-customary-marine-title-amendment-act-2025.md#LMS993646) of the Marine and Coastal Area (Takutai Moana) (Customary Marine Title) Amendment Act 2025 (2025 No 58).
+
+</details>
+
+<a id="LMS1539456"></a>
+
+#### 2 CMT amendments do not apply to CMT decision made at announcement time
+
+**Main rule**
+
+(1) The CMT amendments do not apply to or affect a CMT decision made—
+
+- (a) before or at the announcement time; and
+- (b) under the old law.
+
+(2) The CMT amendments also do not apply to or affect the following, made before the announcement time, that give effect to a CMT decision of a kind specified in subclause (1):
+
+- (a) an agreement made and entered into under [section 95](#DLM3213431) that recognises and provides for customary marine title:
+- (b) a customary marine title order made under [section 98(1)](#DLM3213435) that recognises customary marine title.
+
+**Related interlocutory applications, appeals, or rehearings**
+
+(3) The old law continues to apply to any interlocutory application, appeal, or rehearing related to a CMT decision of a kind specified in subclause (1).
+
+**If CMT decision not given effect to in agreement or order**
+
+(4) This clause applies even if, at the announcement time, a CMT decision of a kind specified in subclause (1) is not given effect to in—
+
+- (a) an agreement made and entered into under [section 95](#DLM3213431) that recognises and provides for customary marine title; or
+- (b) a customary marine title order made under [section 98(1)](#DLM3213435) that recognises customary marine title.
+
+(5) A CMT decision to which subclause (4) applies may, after the announcement time, be given effect to in an agreement or an order specified in subclause (4)(a) or (b).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 2: inserted, on 25 October 2025, by [section 12](../2025/58-marine-and-coastal-area-takutai-moana-customary-marine-title-amendment-act-2025.md#LMS993646) of the Marine and Coastal Area (Takutai Moana) (Customary Marine Title) Amendment Act 2025 (2025 No 58).
+
+</details>
+
+<a id="LMS1539457"></a>
+
+#### 3 CMT amendments apply to CMT decision made after announcement time
+
+**Main rule**
+
+(1) The CMT amendments apply to a CMT decision made after the announcement time.
+
+**Related interlocutory applications, appeals, or rehearings**
+
+(2) The CMT amendments apply to any interlocutory application, appeal, or rehearing related to a CMT decision of a kind specified in subclause (1).
+
+**Effect of consideration, without decision, at announcement time**
+
+(3) This clause applies even if, at the announcement time,—
+
+- (a) the Crown has considered, but has not decided, whether the applicant group has satisfied the Crown that the group has satisfied the requirements of the old law; or
+- (b) the Court has considered, but has not decided, whether the applicant group has satisfied the Court that the group meets the requirements of the old law.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 3: inserted, on 25 October 2025, by [section 12](../2025/58-marine-and-coastal-area-takutai-moana-customary-marine-title-amendment-act-2025.md#LMS993646) of the Marine and Coastal Area (Takutai Moana) (Customary Marine Title) Amendment Act 2025 (2025 No 58).
+
+</details>
+
+<a id="LMS1539458"></a>
+
+#### 4 Certain CMT decisions made in interim period, and related agreements and orders made, have no legal effect and never have had legal effect
+
+**CMT decisions based on old law (as in force in interim period)**
+
+(1) A CMT decision must be taken to have no legal effect, and never to have had legal effect, if it was made—
+
+- (a) in the interim period; and
+- (b) in accordance with the old law (as in force in the interim period).
+
+**Related agreements**
+
+(2) An agreement must be taken to have no legal effect, and never to have had legal effect,—
+
+- (a) if it was made and entered into—
+  - (i) in the interim period; and
+  - (ii) under [section 95](#DLM3213431); and
+- (b) to the extent that it gives effect to a CMT decision to which subclause (1) applies.
+
+**Related customary marine title orders**
+
+(3) A customary marine title order (whether or not sealed under [section 113](#DLM3597415)) must be taken to have no legal effect, and never to have had legal effect, if it—
+
+- (a) was made—
+  - (i) in the interim period; and
+  - (ii) under [section 98(1)](#DLM3213435); and
+- (b) gives effect to a CMT decision to which subclause (1) applies.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 4: inserted, on 25 October 2025, by [section 12](../2025/58-marine-and-coastal-area-takutai-moana-customary-marine-title-amendment-act-2025.md#LMS993646) of the Marine and Coastal Area (Takutai Moana) (Customary Marine Title) Amendment Act 2025 (2025 No 58).
+
+</details>
+
+<a id="LMS1539459"></a>
+
+#### 5 Court may continue to hear, or rehear, affected applications
+
+**Application to which clause applies**
+
+(1) This clause applies to an applicant group’s application for a recognition order for customary marine title if, at the announcement time, the Court has considered, but has not decided, whether the group has satisfied the Court that the group meets the requirements of the old law.
+
+(2) Subclause (1) applies whether or not the Court in the interim period makes in respect of the application one or both of the following:
+
+- (a) a CMT decision to which [clause 4(1)](#LMS1539458) applies:
+- (b) a customary marine title order to which [clause 4(3)](#LMS1539458) applies.
+
+**Court may continue to hear, or rehear, all, or any part of, application**
+
+(3) The Court may, after the commencement, and in a way that complies with [clause 3](#LMS1539457),—
+
+- (a) continue to hear or rehear, all, or any part of, the application; and
+- (b) invite and consider related further submissions from all or any parties to, or other participants in, the application.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 5: inserted, on 25 October 2025, by [section 12](../2025/58-marine-and-coastal-area-takutai-moana-customary-marine-title-amendment-act-2025.md#LMS993646) of the Marine and Coastal Area (Takutai Moana) (Customary Marine Title) Amendment Act 2025 (2025 No 58).
+
+</details>
+
+<a id="LMS1539460"></a>
+
+#### 6 No entitlement to compensation
+
+A person is not entitled to compensation of any kind on account of the operation of the CMT amendments.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 6: inserted, on 25 October 2025, by [section 12](../2025/58-marine-and-coastal-area-takutai-moana-customary-marine-title-amendment-act-2025.md#LMS993646) of the Marine and Coastal Area (Takutai Moana) (Customary Marine Title) Amendment Act 2025 (2025 No 58).
+
+</details>
 
 <a id="DLM3213506"></a>
 
@@ -4344,6 +4829,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Marine and Coastal Area (Takutai Moana) (Customary Marine Title) Amendment Act 2025](../2025/58-marine-and-coastal-area-takutai-moana-customary-marine-title-amendment-act-2025.md#LMS993605) (2025 No 58)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
