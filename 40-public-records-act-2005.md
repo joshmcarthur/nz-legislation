@@ -9,9 +9,9 @@ assent: "2005-04-20"
 
 # Public Records Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/40-public-records-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/40-public-records-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/40-public-records-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/40/en/2025-10-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/40-public-records-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/40-public-records-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/40-public-records-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/40/en/2025-10-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 October 2025
+**Version as at:** 25 October 2025
 
 **Assent:** 20 April 2005
 
@@ -817,10 +817,18 @@ Standards issued by the Chief Archivist may include (without limitation) all or 
 
 (2) Subsection (1)—
 
-- (a) permits the Chief Archivist to view the system of a public office or local authority for maintaining its public records or local authority records and local authority archives, as the case may be, and the conditions for their storage; but
+- (a) permits the Chief Archivist to view the systems and processes of a public office or a local authority for maintaining its public records or local authority records and local authority archives (as the case may be), including its systems, processes, and conditions for—
+  - (i) creating and maintaining the records or archives; and
+  - (ii) storing the records or archives; but
 - (b) does not permit the Chief Archivist to inspect public records or local authority records and local authority archives that carry security classifications or are restricted by other legislation without the consent of the administrative head of the controlling public office or controlling local authority, as the case may be.
 
 (3) In this section, **security classifications** means the classifications assigned in accordance with the Security in Government Sector manual issued from time to time by the Government.
+
+<details><summary>Amendment history</summary>
+
+- Section 29(2)(a): replaced, on 25 October 2025, by [section 33](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005968) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
+
+</details>
 
 <a id="DLM345751"></a>
 
@@ -843,7 +851,10 @@ The Chief Archivist may give notice in writing directing the administrative head
 
 #### 32 Annual report on recordkeeping
 
-(1) The Chief Archivist must make an annual report to the Minister on the state of recordkeeping within public offices.
+(1) The Chief Archivist must make an annual report to the Minister on the state of recordkeeping within public offices, including (without limitation) a report on—
+
+- (a) any action plan required to be prepared by a public office under [section 35A](#LMS1539330); and
+- (b) any performance notice issued to a public office under [section 35B](#LMS1539334).
 
 (2) *\[Repealed\]*
 
@@ -851,6 +862,7 @@ The Chief Archivist may give notice in writing directing the administrative head
 
 <details><summary>Amendment history</summary>
 
+- Section 32(1): replaced, on 25 October 2025, by [section 34](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1027286) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
 - Section 32(2): repealed, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
@@ -866,7 +878,16 @@ The Chief Archivist may give notice in writing directing the administrative head
 - (a) cover the aspects of recordkeeping practices specified for the purpose of the audit by the Chief Archivist; and
 - (b) be based on criteria developed by the Chief Archivist.
 
-(3) Further audits must be conducted at intervals of not less than 5 years and not more than 10 years after the date of the previous audit (but it is not necessary to conduct an audit of all public offices in the same year).
+(3) Further audits must be conducted at intervals as directed by the Chief Archivist and not more than 10 years after the date of the previous audit (but it is not necessary to conduct an audit of all public offices in the same year).
+
+(4) An audit under this section may be carried out by an employee of the department or another person engaged by the Chief Archivist.
+
+<details><summary>Amendment history</summary>
+
+- Section 33(3): amended, on 25 October 2025, by [section 35(1)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005969) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
+- Section 33(4): inserted, on 25 October 2025, by [section 35(2)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005969) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
+
+</details>
 
 <a id="DLM345755"></a>
 
@@ -898,6 +919,58 @@ As soon as is reasonably practicable after the end of the financial year in whic
 - (a) the Chief Archivist must prepare a report to the Minister on the audits conducted under [section 33](#DLM345754); and
 - (b) the Minister must prepare a report on the audit conducted under [section 34](#DLM345755); and
 - (c) in each case, the Minister must present the report to the House of Representatives.
+
+<a id="LMS1539330"></a>
+
+#### 35A Action plans
+
+(1) The Chief Archivist may, by written notice to a public office, require the public office to prepare and carry out an action plan relating to any of its recordkeeping practices.
+
+(2) A notice given under subsection (1) must specify—
+
+- (a) the recordkeeping practice (or practices) that the action plan must address; and
+- (b) the outcomes sought; and
+- (c) the time within which a draft action plan must be prepared.
+
+(3) A public office that receives a notice under subsection (1) must comply with it by preparing a draft action plan within the time specified in the notice and submitting it to the Chief Archivist for approval.
+
+(4) When the Chief Archivist has approved an action plan, the public office must—
+
+- (a) implement it in accordance with its terms, unless or until the Chief Archivist directs otherwise; and
+- (b) make the plan available on an internet site maintained by or on behalf of the public office.
+
+2020 No 38 [s 174](../2020/38-education-and-training-act-2020.md#LMS266201)
+
+<details><summary>Amendment history</summary>
+
+- Section 35A: inserted, on 25 October 2025, by [section 36](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005972) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
+
+</details>
+
+<a id="LMS1539334"></a>
+
+#### 35B Performance notice
+
+(1) The Chief Archivist may, by written notice to a public office, issue a performance notice requiring the public office to carry out a specified action relating to its recordkeeping practices by a specified date.
+
+(2) The Chief Archivist may also require, in the notice, that the public office provide the Chief Archivist with a report or reports (for example, a progress report and a final report) on the action taken—
+
+- (a) at a specified time (or times); or
+- (b) at specified intervals; or
+- (c) both.
+
+(3) A public office that receives a notice under subsection (1) must—
+
+- (a) take the action by the date specified in the notice; and
+- (b) provide a report (or reports) to the Chief Archivist at the time, or intervals, specified in the notice.
+
+2020 No 38 [s 177](../2020/38-education-and-training-act-2020.md#LMS177772)
+
+<details><summary>Amendment history</summary>
+
+- Section 35B: inserted, on 25 October 2025, by [section 36](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005972) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
+
+</details>
 
 <a id="DLM345757"></a>
 
@@ -1666,6 +1739,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57): [Part 4](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005973)
 
 Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56): [section 50](../2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438897)
 
