@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Crown Minerals Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/70-crown-minerals-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/70-crown-minerals-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/70-crown-minerals-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/70/en/2025-09-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/70-crown-minerals-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/70-crown-minerals-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/70-crown-minerals-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/70/en/2025-10-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 September 2025
+**Version as at:** 25 October 2025
 
 **Assent:** 22 July 1991
 
@@ -9330,6 +9330,30 @@ The following scenic reserves:
 - (a) Kaikoura Island Scenic Reserve in Auckland City (*Gazette* 2004, p 3688):
 - (b) Rakitu Island Scenic Reserve (*Gazette* 1995, p 4265).
 
+<a id="LMS1538170"></a>
+
+#### 15
+
+All high protection areas declared by [section 20](../2025/54-hauraki-gulf-tikapa-moana-marine-protection-act-2025.md#LMS882805) of the Hauraki Gulf / Tīkapa Moana Marine Protection Act 2025.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 item 15: inserted, on 25 October 2025, by [section 78](../2025/54-hauraki-gulf-tikapa-moana-marine-protection-act-2025.md#LMS882886) of the Hauraki Gulf / Tīkapa Moana Marine Protection Act 2025 (2025 No 54).
+
+</details>
+
+<a id="LMS1538178"></a>
+
+#### 16
+
+All seafloor protection areas declared by [section 16](../2025/54-hauraki-gulf-tikapa-moana-marine-protection-act-2025.md#LMS882800) of the Hauraki Gulf / Tīkapa Moana Marine Protection Act 2025.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 item 16: inserted, on 25 October 2025, by [section 78](../2025/54-hauraki-gulf-tikapa-moana-marine-protection-act-2025.md#LMS882886) of the Hauraki Gulf / Tīkapa Moana Marine Protection Act 2025 (2025 No 54).
+
+</details>
+
 <a id="DLM5239546"></a>
 
 ## Schedule 5 Thresholds for Tier 1 and Tier 2 activities
@@ -9375,6 +9399,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Hauraki Gulf / Tīkapa Moana Marine Protection Act 2025 (2025 No 54): [section 78](../2025/54-hauraki-gulf-tikapa-moana-marine-protection-act-2025.md#LMS882886)
 
 [Crown Minerals Amendment Act 2025](../2025/40-crown-minerals-amendment-act-2025.md#LMS993428) (2025 No 40)
 
