@@ -9,9 +9,9 @@ assent: "2006-12-04"
 
 # Plumbers, Gasfitters, and Drainlayers Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/74/en/2025-10-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/74/en/2025-10-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 October 2025
+**Version as at:** 25 October 2025
 
 **Assent:** 4 December 2006
 
@@ -176,11 +176,15 @@ In this Act, unless the context otherwise requires,—
   - (i) transported by means of being loaded onto a vehicle; and
   - (ii) used for camping whether or not it is loaded onto a vehicle
 
+**non-consented small stand-alone dwelling** has the same meaning as in [section 7(1)](../2004/72-building-act-2004.md#DLM306054) of the Building Act 2004
+
 **owner**, in relation to a motor vehicle, has the same meaning as in [section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998
 
 **pipe** includes tubes, hoses, and associated fittings
 
 **practising licence** means a practising licence issued under [subpart 1](#DLM397106) of Part 2
+
+**prescribed sanitary plumbing or drainlaying** means sanitary plumbing or drainlaying for which a registered person or a provisional licence holder must provide a record of work under [section 27A](#LMS1539614)
 
 **provisional licence** means a provisional licence issued under [section 38](#DLM397120)
 
@@ -233,7 +237,9 @@ In this Act, unless the context otherwise requires,—
 
 - Section 4 **Minister**: replaced, on 6 December 2023, by [section 45(2)](../2023/24-self-contained-motor-vehicles-legislation-act-2023.md#LMS737589) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
 - Section 4 **motor vehicle**: inserted, on 6 December 2023, by [section 45(1)](../2023/24-self-contained-motor-vehicles-legislation-act-2023.md#LMS737589) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
+- Section 4 **non-consented small stand-alone dwelling**: inserted, on 25 October 2025, by [section 40](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442231) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
 - Section 4 **owner**: inserted, on 6 December 2023, by [section 45(1)](../2023/24-self-contained-motor-vehicles-legislation-act-2023.md#LMS737589) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
+- Section 4 **prescribed sanitary plumbing or drainlaying**: inserted, on 25 October 2025, by [section 40](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442231) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
 - Section 4 **register**: replaced, on 6 December 2023, by [section 45(3)](../2023/24-self-contained-motor-vehicles-legislation-act-2023.md#LMS737589) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
 - Section 4 **self-containment certification authority**: inserted, on 6 December 2023, by [section 45(1)](../2023/24-self-contained-motor-vehicles-legislation-act-2023.md#LMS737589) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
 - Section 4 **serious harm** paragraph (d): replaced, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
@@ -700,6 +706,33 @@ A person may do, or assist in doing, any drainlaying if—
 (1) Work done under [sections 13 to 25](#DLM397085) must be done within the limits prescribed by regulations (if any).
 
 (2) An exemption under [sections 13 to 25](#DLM397085) does not apply if subsection (1) is not complied with.
+
+### Each registered person and provisional licence holder to provide record of work in respect of prescribed sanitary plumbing or drainlaying
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 25 October 2025, by [section 43](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442236) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
+
+</details>
+
+<a id="LMS1539614"></a>
+
+#### 27A Each registered person and provisional licence holder to provide record of work in respect of prescribed sanitary plumbing or drainlaying
+
+(1) This section applies to each registered person and provisional licence holder who carries out or supervises prescribed sanitary plumbing or drainlaying.
+
+(2) The person must, on completion of the prescribed sanitary plumbing or drainlaying, provide the owner of the dwelling with a record of work, in the prescribed form (if any), stating what sanitary plumbing or drainlaying work the registered person or provisional licence holder carried out or supervised.
+
+(3) A record of work given under subsection (2) does not, of itself,—
+
+- (a) create any liability in relation to any matter to which the record of work relates; or
+- (b) give rise to any civil liability to the owner that would not otherwise exist if the registered person or provisional licence holder were not required to provide the record of work.
+
+<details><summary>Amendment history</summary>
+
+- Section 27A: inserted, on 25 October 2025, by [section 43](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442236) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
+
+</details>
 
 <a id="DLM397105"></a>
 
@@ -2756,9 +2789,16 @@ For the purposes of this subpart, a person to whom this subpart applies is guilt
   - (i) purposely concealing inferior work or inferior appliances, pipes, drains, sanitary fixtures, or fittings used; or
   - (ii) making any false or misleading statement (whether in writing or not) to that person; or
 - (f) to have failed to provide any return required under any enactment relating to sanitary plumbing, gasfitting, or drainlaying work or to have provided a false or misleading return; or
+- (fa) to have failed to provide, without good reason, in respect of the prescribed sanitary plumbing or drainlaying that they have carried out or supervised, a record of work in the prescribed form (if any) on the completion of that work to the owner of the dwelling, in accordance with [section 27A](#LMS1539614); or
 - (g) to have employed, directed, or permitted any unauthorised person to do any sanitary plumbing, gasfitting, or drainlaying work; or
 - (h) to have been convicted of an offence relating to sanitary plumbing, gasfitting, or drainlaying against this Act or the former Act or the [Health Act 1956](../1956/65-health-act-1956.md#DLM305839), or against any regulations made under this Act or either of those Acts or under the [Gas Act 1992](../1992/124-gas-act-1992.md#DLM285411); or
 - (i) to be guilty of improper or incompetent conduct in performing that person’s work, or in charging for it, that renders that person unfit to be registered or licensed under [Part 2](#DLM397105).
+
+<details><summary>Amendment history</summary>
+
+- Section 89(fa): inserted, on 25 October 2025, by [section 44](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442237) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
+
+</details>
 
 ### Complaints
 
@@ -4267,6 +4307,8 @@ Subject to any order of the court, every decision, direction, or order of the Bo
 - (e) prescribing the limits or scope of work which any registered persons or any person to whom any of the provisions of [sections 12 to 25](#DLM397084) applies may do or assist in doing:
 - (f) restricting and regulating the performance of particular kinds of sanitary plumbing, gasfitting, or drainlaying, whether by reference to the nature of the work or by reference to the kind of premises, operations, equipment, materials, or substances involved, or otherwise:
 - (g) prohibiting or restricting persons (whether or not they are registered persons), or any specified class of persons, or persons not possessing specified qualifications or not belonging to a specified class, from performing any specified kinds of sanitary plumbing, gasfitting, or drainlaying work:
+- (ga) prescribing sanitary plumbing and drainlaying for which a registered person or provisional licence holder must provide a record of work under [section 27A](#LMS1539614):
+- (gb) prescribing 1 or more forms for a record of work under [section 27A](#LMS1539614):
 - (h) regulating the procedure of the Board:
 - (i) prescribing infringement offences:
 - (j) setting the infringement fee for each infringement offence, which,—
@@ -4300,6 +4342,8 @@ Subject to any order of the court, every decision, direction, or order of the Bo
 
 <details><summary>Amendment history</summary>
 
+- Section 172(1)(ga): inserted, on 25 October 2025, by [section 45](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442238) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
+- Section 172(1)(gb): inserted, on 25 October 2025, by [section 45](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442238) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
 - Section 172(1)(m): replaced, on 7 June 2023, by [section 52(1)](../2023/24-self-contained-motor-vehicles-legislation-act-2023.md#LMS737660) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
 - Section 172(1A): inserted, on 7 June 2023, by [section 52(2)](../2023/24-self-contained-motor-vehicles-legislation-act-2023.md#LMS737660) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
 - Section 172(2): amended, on 7 June 2023, by [section 52(3)](../2023/24-self-contained-motor-vehicles-legislation-act-2023.md#LMS737660) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
@@ -5108,6 +5152,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59): [sections 40–45](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442231)
 
 Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56): [section 51](../2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438899)
 
