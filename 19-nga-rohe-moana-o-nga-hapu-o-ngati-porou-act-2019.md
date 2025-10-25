@@ -9,9 +9,9 @@ assent: "2019-05-29"
 
 # Ngā Rohe Moana o Ngā Hapū o Ngāti Porou Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/19-nga-rohe-moana-o-nga-hapu-o-ngati-porou-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/19-nga-rohe-moana-o-nga-hapu-o-ngati-porou-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/19-nga-rohe-moana-o-nga-hapu-o-ngati-porou-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/19/en/2024-10-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/19-nga-rohe-moana-o-nga-hapu-o-ngati-porou-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/19-nga-rohe-moana-o-nga-hapu-o-ngati-porou-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/19-nga-rohe-moana-o-nga-hapu-o-ngati-porou-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/19/en/2025-10-25B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 October 2024
+**Version as at:** 25 October 2025
 
 **Assent:** 29 May 2019
 
@@ -21,7 +21,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Ministry of Justice.
+This Act is administered by the Office of Treaty Settlements and Takutai Moana—Te Tari Whakatau.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -2137,6 +2137,29 @@ The responsible Minister must, as soon as practicable after a notice is publishe
 
 ### Subpart 3 Recognition of customary marine title
 
+<a id="LMS1539474"></a>
+
+#### 110A Subpart unaffected by CMT amendments and later amendments to 2011 Act
+
+(1) For the purposes of this subpart, the 2011 Act (as referred to in, and applied by, this subpart) continues to apply—
+
+- (a) as it was in force immediately before the commencement of the CMT Amendment Act; and therefore
+- (b) as if the CMT amendments, and any amendments made to it after that commencement, were not made.
+
+(2) A reference in any other section of this subpart to a provision of the 2011 Act is therefore a reference to that provision as in force immediately before the commencement of the CMT Amendment Act.
+
+(3) In this section,—
+
+**2011 Act** means the [Marine and Coastal Area (Takutai Moana) Act 2011](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213102)
+
+**CMT Amendment Act** and **CMT amendments** have the meanings given in [section 9(1)](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213146) of the 2011 Act (as amended by that Amendment Act).
+
+<details><summary>Amendment history</summary>
+
+- Section 110A: inserted, on 25 October 2025, by [section 14](../2025/58-marine-and-coastal-area-takutai-moana-customary-marine-title-amendment-act-2025.md#LMS1461644) of the Marine and Coastal Area (Takutai Moana) (Customary Marine Title) Amendment Act 2025 (2025 No 58).
+
+</details>
+
 <a id="LMS16950"></a>
 
 #### 111 Recognition of customary marine title by the Crown
@@ -2954,6 +2977,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Marine and Coastal Area (Takutai Moana) (Customary Marine Title) Amendment Act 2025 (2025 No 58): [section 14](../2025/58-marine-and-coastal-area-takutai-moana-customary-marine-title-amendment-act-2025.md#LMS1461644)
 
 Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43): [section 32](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS994799)
 
