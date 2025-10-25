@@ -9,9 +9,9 @@ assent: "1957-10-24"
 
 # Summary Proceedings Act 1957
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2025-08-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2025-10-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 August 2025
+**Version as at:** 25 October 2025
 
 **Assent:** 24 October 1957
 
@@ -126,6 +126,7 @@ Title
 - (if) [section 50E](../1989/18-trade-in-endangered-species-act-1989.md#LMS149514) of the Trade in Endangered Species Act 1989; or
 - (ig) [section 31I](../1977/111-wild-animal-control-act-1977.md#LMS149281) of the Wild Animal Control Act 1977; or
 - (ih) [section 70W](../1953/31-wildlife-act-1953.md#LMS149786) of the Wildlife Act 1953; or
+- (ii) [section 58](../2025/54-hauraki-gulf-tikapa-moana-marine-protection-act-2025.md#LMS882858) of the Hauraki Gulf / Tīkapa Moana Marine Protection Act 2025; or
 - (j) [section 357](../2003/51-gambling-act-2003.md#DLM210713) of the Gambling Act 2003; or
 - (jaa) [section 235A](../2000/24-employment-relations-act-2000.md#DLM6803822) of the Employment Relations Act 2000; or
 - (ja) [section 74](../2013/53-psychoactive-substances-act-2013.md#DLM5043105) of the Psychoactive Substances Act 2013; or
@@ -199,6 +200,7 @@ Title
 - Section 2(1) **infringement notice** paragraph (if): inserted, on 21 December 2018, by [section 72](../2018/61-conservation-infringement-system-act-2018.md#DLM7116435) of the Conservation (Infringement System) Act 2018 (2018 No 61).
 - Section 2(1) **infringement notice** paragraph (ig): inserted, on 21 December 2018, by [section 72](../2018/61-conservation-infringement-system-act-2018.md#DLM7116435) of the Conservation (Infringement System) Act 2018 (2018 No 61).
 - Section 2(1) **infringement notice** paragraph (ih): inserted, on 21 December 2018, by [section 72](../2018/61-conservation-infringement-system-act-2018.md#DLM7116435) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+- Section 2(1) **infringement notice** paragraph (ii): inserted, on 25 October 2025, by [section 78](../2025/54-hauraki-gulf-tikapa-moana-marine-protection-act-2025.md#LMS882886) of the Hauraki Gulf / Tīkapa Moana Marine Protection Act 2025 (2025 No 54).
 - Section 2(1) **infringement notice** paragraph (j): inserted, on 9 October 2006, by [section 4](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372259) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 2(1) **infringement notice** paragraph (jaa): inserted (as paragraph (ja)), on 1 April 2016, by [section 39](../2016/9-employment-relations-amendment-act-2016.md#DLM6774246) of the Employment Relations Amendment Act 2016 (2016 No 9).
 - Section 2(1) **infringement notice** paragraph (ja): inserted, on 18 July 2013, by [section 110(1)](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
@@ -2064,7 +2066,7 @@ Where a document is served on any person who is a Maori within the meaning of [T
 - (a) a security agreement (within the meaning of [section 16(1)](../1999/126-personal-property-securities-act-1999.md#DLM45928) of the Personal Property Securities Act 1999) other than a lease; and
 - (b) a mortgage (within the meaning of [section 4](../2007/91-property-law-act-2007.md#DLM968969) of the Property Law Act 2007)
 
-**substituted sentence** means a warrant of commitment issued under [section 83(2)(a)](#DLM311891) or [88AE(1)(b)](#DLM4290130) or any sentence imposed under [section 88AE(1)(c) to (e)](#DLM4290130)
+**substituted sentence** means a warrant of commitment issued under [section 83(2)(b)](#DLM311891) or [88AE(1)(b)](#DLM4290130) or any sentence imposed under [section 88AE(1)(c) to (e)](#DLM4290130)
 
 **traffic fine** means a fine payable in respect of a traffic offence
 
@@ -2120,6 +2122,7 @@ Where a document is served on any person who is a Maori within the meaning of [T
 - Section 79(1) **secured party**: replaced, on 14 November 2018, by [section 55(6)](../2018/50-courts-matters-act-2018.md#DLM7371719) of the Courts Matters Act 2018 (2018 No 50).
 - Section 79(1) **security agreement**: replaced, on 14 November 2018, by [section 55(6)](../2018/50-courts-matters-act-2018.md#DLM7371719) of the Courts Matters Act 2018 (2018 No 50).
 - Section 79(1) **security interest**: replaced, on 14 November 2018, by [section 55(6)](../2018/50-courts-matters-act-2018.md#DLM7371719) of the Courts Matters Act 2018 (2018 No 50).
+- Section 79(1) **substituted sentence**: editorial change made by the PCO, on 17 March 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(iii)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 79(1) **traffic offence** paragraph (a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 79(1) **traffic offence** paragraph (a): amended, on 26 March 2015, by [section 6](../2015/35-summary-proceedings-amendment-act-2015.md#DLM6404904) of the Summary Proceedings Amendment Act 2015 (2015 No 35).
 - Section 79(1) **traffic offence** paragraph (b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
@@ -8000,6 +8003,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Hauraki Gulf / Tīkapa Moana Marine Protection Act 2025 (2025 No 54): [section 78](../2025/54-hauraki-gulf-tikapa-moana-marine-protection-act-2025.md#LMS882886)
 
 Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43): [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775)
 
