@@ -9,9 +9,9 @@ assent: "2004-08-24"
 
 # Building Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2025-10-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2025-10-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 October 2025
+**Version as at:** 25 October 2025
 
 **Assent:** 24 August 2004
 
@@ -397,6 +397,8 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 - (b) includes steel tubes, adjustable steel props, proprietary frames, or other means used to support a permanent structure until it becomes self-supporting; but
 - (c) does not include scaffolding or cranes used for support
 
+**final design plans**, in relation to a completed small stand-alone dwelling, means the final drawings and specifications to which the small stand-alone dwelling was constructed
+
 **fire hazard** means the danger of potential harm and degree of exposure arising from—
 
 - (a) the start and spread of fire; and
@@ -510,6 +512,8 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 - (d) undertakes or proposes to undertake the distribution of water for supply (including irrigation); or
 - (e) undertakes or proposes to undertake a drainage or sewerage system
 
+**non-consented small stand-alone dwelling** means a small stand-alone dwelling that an owner builds, or intends to build, without obtaining a building consent
+
 **notice to fix** has the meaning given to it by [section 164(2)](#DLM307354)
 
 **NUO system** means a system owned or controlled by a network utility operator
@@ -578,6 +582,8 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 
 - (a) is safe to drink; and
 - (b) complies with the drinking water standards
+
+**preliminary design plans**, in relation to a small stand-alone dwelling, means the preliminary design drawings (including a site plan, elevations, and basic sections) to which the dwelling is proposed to be constructed
 
 **prescribed** means prescribed by regulations made under this Act
 
@@ -671,6 +677,8 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 - (a) has a water surface area of 5 m<sup>2</sup> or less; and
 - (b) is designed for therapeutic or recreational use
 
+**small stand-alone dwelling** has the meaning set out in clause 1 of Schedule 1A
+
 **specialised accommodation** means a building that is declared by the Governor-General, by Order in Council, to be specialised accommodation for the purposes of this Act (*see* subsection (2))
 
 **specified intended life** has the meaning given to it by [section 113(3)](#DLM306877)
@@ -697,7 +705,7 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 **supervise**, in relation to building work, means provide control or direction and oversight of the building work to an extent that is sufficient to ensure that the building work—
 
 - (a) is performed competently; and
-- (b) complies with the building consent under which it is carried out
+- (b) complies with the building consent (if any) under which it is carried out
 
 **territorial authority**—
 
@@ -776,6 +784,7 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 - Section 7(1) **EPB register**: inserted, on 1 July 2017, by [section 6](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616110) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
 - Section 7(1) **estimated value**: amended, on 15 March 2008, by [section 6(2)](../2008/4-building-amendment-act-2008.md#DLM1149749) of the Building Amendment Act 2008 (2008 No 4).
 - Section 7(1) **falsework** paragraph (a): amended, on 7 September 2022, by [section 6(5)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS307751) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
+- Section 7(1) **final design plans**: inserted, on 25 October 2025, by [section 4(1)](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442182) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
 - Section 7(1) **gasfitting**: amended, on 1 April 2010, by [section 185](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397798) of the Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74).
 - Section 7(1) **heritage building**: replaced, on 17 December 2019, by [section 5](../2019/27-building-amendment-act-2019.md#LMS73640) of the Building Amendment Act 2019 (2019 No 27).
 - Section 7(1) **heritage building** paragraph (a)(iv): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
@@ -801,6 +810,7 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 - Section 7(1) **modular component design**: inserted, on 7 September 2022, by [section 6(2)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS307751) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 - Section 7(1) **national multiple-use approval**: inserted, on 1 February 2010, by [section 5](../2009/25-building-amendment-act-2009.md#DLM1524719) of the Building Amendment Act 2009 (2009 No 25).
 - Section 7(1) **network utility operator** paragraph (a): amended, on 1 October 2008, by [section 17](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382846) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 7(1) **non-consented small stand-alone dwelling**: inserted, on 25 October 2025, by [section 4(1)](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442182) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
 - Section 7(1) **NZ Standards Organisation**: inserted, on 8 April 2025, by [section 4](../2025/19-building-overseas-building-products-standards-and-certification-schemes.md#LMS986771) of the Building (Overseas Building Products, Standards, and Certification Schemes) Amendment Act 2025 (2025 No 19).
 - Section 7(1) **outbuilding**: inserted, on 28 November 2013, by [section 4(6)](../2013/100-building-amendment-act-2013.md#DLM3957243) of the Building Amendment Act 2013 (2013 No 100).
 - Section 7(1) **overseas standards organisation**: inserted, on 8 April 2025, by [section 4](../2025/19-building-overseas-building-products-standards-and-certification-schemes.md#LMS986771) of the Building (Overseas Building Products, Standards, and Certification Schemes) Amendment Act 2025 (2025 No 19).
@@ -814,6 +824,7 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 - Section 7(1) **pool**: inserted, on 1 January 2017, by [section 5](../2016/71-building-pools-amendment-act-2016.md#DLM6581319) of the Building (Pools) Amendment Act 2016 (2016 No 71).
 - Section 7(1) **pool operator**: inserted, on 1 January 2017, by [section 5](../2016/71-building-pools-amendment-act-2016.md#DLM6581319) of the Building (Pools) Amendment Act 2016 (2016 No 71).
 - Section 7(1) **potable water**: inserted, on 15 November 2021, by [section 206](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
+- Section 7(1) **preliminary design plans**: inserted, on 25 October 2025, by [section 4(1)](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442182) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
 - Section 7(1) **prescribed**: inserted, on 13 March 2012, by [section 6(4)](../2012/23-building-amendment-act-2012.md#DLM3387719) of the Building Amendment Act 2012 (2012 No 23).
 - Section 7(1) **prescribed fee**: inserted, on 15 March 2008, by [section 6(5)](../2008/4-building-amendment-act-2008.md#DLM1149749) of the Building Amendment Act 2008 (2008 No 4).
 - Section 7(1) **priority building**: inserted, on 1 July 2017, by [section 6](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616110) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
@@ -837,12 +848,14 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 - Section 7(1) **scaffolding used in the course of the construction process**: amended, on 7 September 2022, by [section 6(9)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS307751) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 - Section 7(1) **seismic work**: replaced, on 26 November 2024, by [section 4(2)](../2024/49-building-earthquake-prone-building-deadlines-and-other-matters-amendment-act.md#LMS982077) of the Building (Earthquake-prone Building Deadlines and Other Matters) Amendment Act 2024 (2024 No 49).
 - Section 7(1) **small heated pool**: inserted, on 1 January 2017, by [section 5](../2016/71-building-pools-amendment-act-2016.md#DLM6581319) of the Building (Pools) Amendment Act 2016 (2016 No 71).
+- Section 7(1) **small stand-alone dwelling**: inserted, on 25 October 2025, by [section 4(1)](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442182) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
 - Section 7(1) **specialised accommodation**: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 7(1) **specified system** paragraph (a)(i): replaced, on 13 March 2012, by [section 6(11)](../2012/23-building-amendment-act-2012.md#DLM3387719) of the Building Amendment Act 2012 (2012 No 23).
 - Section 7(1) **specified system** paragraph (a)(iii): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 7(1) **stand-alone building consent authority**: inserted, on 26 November 2024, by [section 4(1)](../2024/49-building-earthquake-prone-building-deadlines-and-other-matters-amendment-act.md#LMS982077) of the Building (Earthquake-prone Building Deadlines and Other Matters) Amendment Act 2024 (2024 No 49).
 - Section 7(1) **standards certification organisation**: inserted, on 8 April 2025, by [section 4](../2025/19-building-overseas-building-products-standards-and-certification-schemes.md#LMS986771) of the Building (Overseas Building Products, Standards, and Certification Schemes) Amendment Act 2025 (2025 No 19).
 - Section 7(1) **standards certification scheme**: inserted, on 8 April 2025, by [section 4](../2025/19-building-overseas-building-products-standards-and-certification-schemes.md#LMS986771) of the Building (Overseas Building Products, Standards, and Certification Schemes) Amendment Act 2025 (2025 No 19).
+- Section 7(1) **supervise** paragraph (b): amended, on 25 October 2025, by [section 4(2)](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442182) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
 - Section 7(1) **territorial authority**: replaced, on 13 March 2012, by [section 6(6)](../2012/23-building-amendment-act-2012.md#DLM3387719) of the Building Amendment Act 2012 (2012 No 23).
 - Section 7(1) **territorial authority** paragraph (a)(ii): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 7(1) **verification method**: replaced, on 28 November 2013, by [section 4(5)](../2013/100-building-amendment-act-2013.md#DLM3957243) of the Building Amendment Act 2013 (2013 No 100).
@@ -2315,6 +2328,7 @@ If a project information memorandum contains information previously supplied to 
 (2) The Governor-General may, by Order in Council, amend [Schedule 1](#DLM5770963) by—
 
 - (a) adding any building work or class of building work to [Schedule 1](#DLM5770963) as being building work for which a building consent is not required:
+- (aa) removing any building work or class of building work from [Schedule 1](#DLM5770963) as being building work for which a building consent is not required:
 - (b) extending or clarifying the scope of any building work or class of building work listed in [Schedule 1](#DLM5770963) as building work for which a building consent is not required:
 - (c) restating, for the purpose of clarity, any building work or class of building work listed in [Schedule 1](#DLM5770963).
 
@@ -2340,6 +2354,7 @@ If a project information memorandum contains information previously supplied to 
 - Section 41(1)(cc): inserted, on 17 December 2019, by [section 9](../2019/27-building-amendment-act-2019.md#LMS73644) of the Building Amendment Act 2019 (2019 No 27).
 - Section 41(1)(f): inserted, on 7 September 2022, by [section 20](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS307885) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 - Section 41(2): replaced, on 28 November 2013, by [section 17(2)](../2013/100-building-amendment-act-2013.md#DLM3957274) of the Building Amendment Act 2013 (2013 No 100).
+- Section 41(2)(aa): inserted, on 25 October 2025, by [section 14(2)](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442194) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
 - Section 41(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -16162,7 +16177,7 @@ Any civil proceedings against a building consent authority in respect of the per
 
 #### 401B Order in Council declaring work to be restricted building work
 
-(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, declare any kind of building work (other than building work for which a building consent is not required) or any kind of design work to be restricted building work.
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, declare any kind of building work (including building work for a non-consented small stand-alone dwelling but excluding other building work for which a building consent is not required) or any kind of design work to be restricted building work.
 
 (2) An order under subsection (1) may apply to any kind of building work or design work generally, or may apply to building work or design work in relation to particular types or categories of buildings or to particular parts of buildings.
 
@@ -16185,6 +16200,7 @@ Any civil proceedings against a building consent authority in respect of the per
 <details><summary>Amendment history</summary>
 
 - Section 401B: inserted, on 13 March 2012, by [section 82](../2012/23-building-amendment-act-2012.md#DLM4330818) of the Building Amendment Act 2012 (2012 No 23).
+- Section 401B(1): amended, on 25 October 2025, by [section 25](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442208) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
 - Section 401B(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -19390,6 +19406,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59): [Part 1](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442210)
 
 Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56): [section 51](../2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438899)
 
