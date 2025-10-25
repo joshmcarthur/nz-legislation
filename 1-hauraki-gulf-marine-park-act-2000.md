@@ -9,9 +9,9 @@ assent: "2000-02-27"
 
 # Hauraki Gulf Marine Park Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/1-hauraki-gulf-marine-park-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/1-hauraki-gulf-marine-park-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/1-hauraki-gulf-marine-park-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/1/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/1-hauraki-gulf-marine-park-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/1-hauraki-gulf-marine-park-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/1-hauraki-gulf-marine-park-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/1/en/2025-10-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 25 October 2025
 
 **Assent:** 27 February 2000
 
@@ -579,7 +579,9 @@ The purposes of the Hauraki Gulf Marine Park are—
 - (g) all mataitai reserves and taiapure-local fisheries included in the Park in accordance with [section 36](#DLM53177):
 - (h) all land—
   - (i) included in the Park to give effect to legislation settling historical claims of iwi and hapū under the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) (being claims relating to acts or omissions of the Crown before 21 September 1992); and
-  - (ii) described in [Schedule 5](#DLM6230002).
+  - (ii) described in [Schedule 5](#DLM6230002):
+- (i) all high protection areas declared by [section 20](../2025/54-hauraki-gulf-tikapa-moana-marine-protection-act-2025.md#LMS882805) of the Hauraki Gulf / Tīkapa Moana Marine Protection Act 2025:
+- (j) all seafloor protection areas declared by [section 16](../2025/54-hauraki-gulf-tikapa-moana-marine-protection-act-2025.md#LMS882800) of the Hauraki Gulf / Tīkapa Moana Marine Protection Act 2025.
 
 (3) The inclusion of seawater in the Hauraki Gulf Marine Park is to give effect to the purposes of the Park and does not—
 
@@ -606,6 +608,8 @@ The purposes of the Hauraki Gulf Marine Park are—
 
 - Section 33(2)(c): amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 33(2)(h): inserted, on 1 August 2014, by [section 164(2)](../2014/52-nga-mana-whenua-o-tamaki-makaurau-collective-redress-act-2014.md#DLM5322753) of the Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014 (2014 No 52).
+- Section 33(2)(i): inserted, on 25 October 2025, by [section 78](../2025/54-hauraki-gulf-tikapa-moana-marine-protection-act-2025.md#LMS882886) of the Hauraki Gulf / Tīkapa Moana Marine Protection Act 2025 (2025 No 54).
+- Section 33(2)(j): inserted, on 25 October 2025, by [section 78](../2025/54-hauraki-gulf-tikapa-moana-marine-protection-act-2025.md#LMS882886) of the Hauraki Gulf / Tīkapa Moana Marine Protection Act 2025 (2025 No 54).
 
 </details>
 
@@ -653,7 +657,7 @@ If, in the opinion of the Minister, the inclusion of a taiapure-local fishery or
 
 #### 37 Effect of Park
 
-(1) Any person holding, controlling, or administering land, foreshore, seabed, marine reserve, a taiapure-local fishery, or a mataitai reserve in the Hauraki Gulf Marine Park must recognise and give effect to the purpose of the Park.
+(1) Any person holding, controlling, or administering land, foreshore, seabed, a marine reserve, a high protection area, a seafloor protection area, a taiapure-local fishery, or a mataitai reserve in the Hauraki Gulf Marine Park must recognise and give effect to the purpose of the Park.
 
 (2) Nothing in this Part—
 
@@ -663,6 +667,12 @@ If, in the opinion of the Minister, the inclusion of a taiapure-local fishery or
 - (d) limits the powers and functions of a regional council in the coastal marine area.
 
 (3) Despite subsection (1), land included in the Park in accordance with [section 33(2)(a), (b), (c), or (e)](#DLM53174) continues to be held, managed, or administered in accordance with the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609), or any Act in [Schedule 1](../1987/65-conservation-act-1987.md#DLM107200) of that Act, if any of those Acts applies to that land.
+
+<details><summary>Amendment history</summary>
+
+- Section 37(1): amended, on 25 October 2025, by [section 78](../2025/54-hauraki-gulf-tikapa-moana-marine-protection-act-2025.md#LMS882886) of the Hauraki Gulf / Tīkapa Moana Marine Protection Act 2025 (2025 No 54).
+
+</details>
 
 ### Removal of land, foreshore, seabed, waters, or fisheries from Park
 
@@ -730,8 +740,15 @@ If, in the opinion of the Minister, the inclusion of a taiapure-local fishery or
 The Minister may, by notice in the *Gazette*, and after considering the purpose of the Park,—
 
 - (a) remove any foreshore or seabed or reclamation from the Park; or
+- (aa) remove any seafloor protection area or high protection area from the Park; or
 - (b) remove any land of the Crown within a wetland from the Park; or
 - (c) with the consent of the local authority, remove any open space or building owned by a local authority and managed to protect its natural or historic values from the Park.
+
+<details><summary>Amendment history</summary>
+
+- Section 40(aa): inserted, on 25 October 2025, by [section 78](../2025/54-hauraki-gulf-tikapa-moana-marine-protection-act-2025.md#LMS882886) of the Hauraki Gulf / Tīkapa Moana Marine Protection Act 2025 (2025 No 54).
+
+</details>
 
 <a id="DLM53183"></a>
 
@@ -919,6 +936,8 @@ Biosecurity Act 1993 ([Part 5](../1993/95-biosecurity-act-1993.md#DLM315367))
 
 [Harbour Boards Dry Land Endowment Revesting Act 1991](../1991/104-harbour-boards-dry-land-endowment-revesting-act-1991.md#DLM248777)
 
+[Hauraki Gulf / Tīkapa Moana Marine Protection Act 2025](../2025/54-hauraki-gulf-tikapa-moana-marine-protection-act-2025.md#LMS882684)
+
 [Heritage New Zealand Pouhere Taonga Act 2014](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005402)
 
 [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531)
@@ -955,6 +974,7 @@ Marine Farming Act 1971
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 25 October 2025, by [section 78](../2025/54-hauraki-gulf-tikapa-moana-marine-protection-act-2025.md#LMS882886) of the Hauraki Gulf / Tīkapa Moana Marine Protection Act 2025 (2025 No 54).
 - Schedule 1: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Schedule 1: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Schedule 1: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
@@ -1074,6 +1094,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Hauraki Gulf / Tīkapa Moana Marine Protection Act 2025 (2025 No 54): [section 78](../2025/54-hauraki-gulf-tikapa-moana-marine-protection-act-2025.md#LMS882886)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
