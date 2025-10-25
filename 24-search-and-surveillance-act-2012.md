@@ -9,9 +9,9 @@ assent: "2012-04-05"
 
 # Search and Surveillance Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2025-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2025-10-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2025
+**Version as at:** 25 October 2025
 
 **Assent:** 5 April 2012
 
@@ -2931,7 +2931,7 @@ A rub-down search may include a visual examination (whether or not facilitated b
 - (a) may require the foreign enforcement authority to supply any information about the matters referred to in subsection (1); and
 - (b) may rely on any information supplied by the foreign enforcement authority about those matters unless the constable knows that the information is false.
 
-(3) Subsection (1) is subject to [subpart 4](#DLM2136761).
+(3) Subsection (1) is subject to [subpart 4](#LMS1528181).
 
 <details><summary>Amendment history</summary>
 
@@ -2993,7 +2993,7 @@ A rub-down search may include a visual examination (whether or not facilitated b
 - (c) there are substantial grounds for believing that the request has been made with a view to prosecuting or punishing a person for an offence of a political character; or
 - (d) granting the application would prejudice the sovereignty, security, or national interests of New Zealand.
 
-(3) This section is subject to [subpart 4](#DLM2136646).
+(3) This section is subject to [subpart 4](#LMS1528181).
 
 <details><summary>Amendment history</summary>
 
@@ -9624,6 +9624,9 @@ A reference in new [section 79E](#LMS1528019) to an offence that it is suspected
 |  |  | [93](../2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md#LMS958180) |  | Carrying out search powers |  | [Sections 106](#DLM2136798), [111 to 114](#DLM3330247), [115(1)(b) and (3)](#DLM2136807), [116 to 117](#DLM2136809), [120 to 130](#DLM2136816), [131(1) to (6)](#DLM2136838), and [132 to 135](#DLM3330253) |
 |  |  | [94](../2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md#LMS958186) |  | Disposal of property seized under search warrant |  | [Subparts 1](#DLM2136771), [5](#DLM2136842), [6](#DLM2136860), [7](#DLM2136877), [9](#DLM2136888), and [10](#DLM2136896) |
 |  |  | [95](../2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md#LMS958209) |  | Retention of documents |  | [Section 101](#DLM2136792) |
+| [Hauraki Gulf / Tīkapa Moana Marine Protection Act 2025](../2025/54-hauraki-gulf-tikapa-moana-marine-protection-act-2025.md#LMS882684) |  | [46(2)](../2025/54-hauraki-gulf-tikapa-moana-marine-protection-act-2025.md#LMS882842) |  | Ranger may, for the purposes of monitoring compliance with the [Hauraki Gulf / Tīkapa Moana Marine Protection Act 2025](../2025/54-hauraki-gulf-tikapa-moana-marine-protection-act-2025.md#LMS882684) and any requirements imposed by that Act, require a person to stop, or to stop any vehicle, vessel, or conveyance in that person’s control, to answer any questions reasonably necessary to establish whether the person is complying with that Act, and to produce certain documents |  | All (except [subpart 3](#DLM2136781)) |
+|  |  | [47(2) and (3)](../2025/54-hauraki-gulf-tikapa-moana-marine-protection-act-2025.md#LMS882843) |  | Ranger may stop, enter, and search any vehicle, vessel, aircraft, or structure, or open and search any parcel, package, container, or luggage, in the control of a person, and may exercise certain powers of seizure, if the ranger reasonably believes that the person has committed an offence against the [Hauraki Gulf / Tīkapa Moana Marine Protection Act 2025](../2025/54-hauraki-gulf-tikapa-moana-marine-protection-act-2025.md#LMS882684) |  | All (except [subpart 3](#DLM2136781)) |
+|  |  | [48(2) and (4)](../2025/54-hauraki-gulf-tikapa-moana-marine-protection-act-2025.md#LMS882844) |  | Ranger may exercise certain seizure powers in relation to fish, aquatic life, seaweed, or natural material if the ranger sights or finds any fish, aquatic life, seaweed, or natural material that the ranger believes on reasonable grounds was removed from a protected area in contravention of the [Hauraki Gulf / Tīkapa Moana Marine Protection Act 2025](../2025/54-hauraki-gulf-tikapa-moana-marine-protection-act-2025.md#LMS882684) |  | All (except [subpart 3](#DLM2136781)) |
 | [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221) |  | [119(1)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384930) |  | Enforcement officer may obtain and execute search warrant to search for evidence of any substance or organism or related thing involved in offence against [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221) |  | All (except that [sections 118](#DLM2136813) and [119](#DLM2136815) apply to constables only) |
 | [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602) |  | [169(2)](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977153) |  | Inspector may obtain and execute search warrant to enter a home (or part of a home) and exercise [section 168](#DLM2136882) powers if satisfied that there are reasonable grounds for believing that the home is a workplace or has a workplace within it, or that the home is the only practicable means through which the inspector may enter the workplace |  | [Subpart 3](#DLM2136781) |
 |  |  | [172(1)](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977157) |  | Inspector who has entered a workplace or a former workplace under [section 168](#DLM2136882) or [169](#DLM2136884) may take or remove sample of any material, substance, or thing for analysis, or seize and retain any material, substance, or thing for specified purposes |  | [Sections 154](#DLM2136866), [155](#DLM2136867), and [159](#DLM2136872) |
@@ -9742,6 +9745,7 @@ A reference in new [section 79E](#LMS1528019) to an offence that it is suspected
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2: amended, on 25 October 2025, by [section 78](../2025/54-hauraki-gulf-tikapa-moana-marine-protection-act-2025.md#LMS882886) of the Hauraki Gulf / Tīkapa Moana Marine Protection Act 2025 (2025 No 54).
 - Schedule 2: amended, on 1 October 2025, by [section 26(3)](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991252) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
 - Schedule 2: amended, on 29 September 2025, by [section 63](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS822806) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 - Schedule 2: amended, on 31 July 2025, by [section 26(2)](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991252) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
@@ -9811,6 +9815,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Hauraki Gulf / Tīkapa Moana Marine Protection Act 2025 (2025 No 54): [section 78](../2025/54-hauraki-gulf-tikapa-moana-marine-protection-act-2025.md#LMS882886)
 
 Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39): Part 1 [subpart 1](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991254)
 
