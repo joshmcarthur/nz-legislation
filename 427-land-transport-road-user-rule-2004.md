@@ -10,9 +10,9 @@ gazetted: "2004-12-16"
 
 # Land Transport (Road User) Rule 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/427/en/2024-10-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/427/en/2025-10-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 October 2024
+**Version as at:** 25 October 2025
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -2552,6 +2552,7 @@ SR 1976/227 [r 37(2), (6), (8), (10)](../1976/227-traffic-regulations-1976.md#DL
   - (i) a customs officer (as defined in [section 5(1)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018) to exercise a power to stop conferred on the officer under [section 231](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039523) of that Act; or
   - (ii) a fishery officer (as defined in [section 2(1)](../../../act/public/1996/88-fisheries-act-1996.md#DLM394199) of the Fisheries Act 1996) to exercise a power to stop conferred on the officer under [section 199](../../../act/public/1996/88-fisheries-act-1996.md#DLM398609) of that Act; or
   - (iii) a ranger (as defined in [section 2](../../../act/public/1971/15-marine-reserves-act-1971.md#DLM397843) of the Marine Reserves Act 1971) to exercise a power to stop conferred on the ranger under [section 18](../../../act/public/1971/15-marine-reserves-act-1971.md#DLM398166) of that Act; or
+  - (iv) a ranger (as defined in [section 5](../../../act/public/2025/54-hauraki-gulf-tikapa-moana-marine-protection-act-2025.md#LMS882789) of the Hauraki Gulf / Tīkapa Moana Marine Protection Act 2025) to exercise a power to stop conferred on the ranger under [section 46](../../../act/public/2025/54-hauraki-gulf-tikapa-moana-marine-protection-act-2025.md#LMS882842) or [47](../../../act/public/2025/54-hauraki-gulf-tikapa-moana-marine-protection-act-2025.md#LMS882843) of that Act; or
 - (b) a red beacon fitted to an emergency vehicle that is being operated in an emergency; or
 - (c) a green beacon fitted to a vehicle operated by a registered medical practitioner or registered nurse or registered midwife while on urgent medical service; or
 - (d) a white forward-facing beacon fitted to an emergency vehicle being operated in an emergency and that is also operating a red beacon or a blue beacon or both a red beacon and a blue beacon; or
@@ -2586,6 +2587,7 @@ SR 1976/227 [r 67](../1976/227-traffic-regulations-1976.md#DLM51568)
 
 - Clause 8.5(1)(ab): inserted, on 1 November 2009, by [clause 31](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2257002) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
 - Clause 8.5(1)(ab)(i): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Clause 8.5(1)(ab)(iv): inserted, on 25 October 2025, by [section 78](../../../act/public/2025/54-hauraki-gulf-tikapa-moana-marine-protection-act-2025.md#LMS882886) of the Hauraki Gulf / Tīkapa Moana Marine Protection Act 2025 (2025 No 54).
 - Clause 8.5(1)(e): amended, on 1 June 2019, by [clause 15](../2019/83-land-transport-road-user-amendment-rule-2019.md#LMS136252) of the Land Transport (Road User) Amendment Rule 2019 (LI 2019/83).
 - Clause 8.5(1A): inserted, on 1 June 2013, by [clause 8](../2013/101-land-transport-road-user-amendment-rule-2013.md#DLM5102740) of the Land Transport (Road User) Amendment Rule 2013 (SR 2013/101).
 - Clause 8.5(1B): inserted, on 1 June 2013, by [clause 8](../2013/101-land-transport-road-user-amendment-rule-2013.md#DLM5102740) of the Land Transport (Road User) Amendment Rule 2013 (SR 2013/101).
@@ -3261,6 +3263,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Hauraki Gulf / Tīkapa Moana Marine Protection Act 2025 (2025 No 54): [section 78](../../../act/public/2025/54-hauraki-gulf-tikapa-moana-marine-protection-act-2025.md#LMS882886)
 
 [Land Transport (Road User) Amendment Rule 2024](../2024/220-land-transport-road-user-amendment-rule-2024.md#LMS998377) (SL 2024/220)
 
