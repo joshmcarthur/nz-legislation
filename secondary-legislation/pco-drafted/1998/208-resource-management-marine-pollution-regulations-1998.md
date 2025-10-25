@@ -10,9 +10,9 @@ gazetted: "1998-07-23"
 
 # Resource Management (Marine Pollution) Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/208-resource-management-marine-pollution-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/208-resource-management-marine-pollution-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/208-resource-management-marine-pollution-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/208/en/2017-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/208-resource-management-marine-pollution-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/208-resource-management-marine-pollution-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/208-resource-management-marine-pollution-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/208/en/2025-10-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 September 2017
+**Version as at:** 25 October 2025
 
 Michael Hardie Boys, Governor-General
 
@@ -22,11 +22,11 @@ At Wellington this 20th day of July 1998
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
-These regulations are administered by the Ministry for the Environment.
+These regulations are administered by the Ministry for Cities, Environment, Regions, and Transport.
 
 Pursuant to [section 360(1)(a) and (ha) to (hh)](../../../act/public/1991/69-resource-management-act-1991.md#DLM239372) of the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, makes the following regulations.
 
@@ -272,7 +272,8 @@ Any person may, in the coastal marine area, discharge from any ship carrying in 
 - (b) more than 500 metres (0.27 nautical miles) from a marine farm; and
 - (c) in water depths greater than 5 metres; and
 - (d) more than 200 metres (0.108 nautical miles) from a marine reserve, except the marine reserve constituted by the [Marine Reserve (Kermadec Islands) Order 1990](../1990/305-marine-reserve-kermadec-islands-order-1990.md#DLM142809); and
-- (e) more than 500 metres (0.27 nautical miles) from an area that the Minister of Fisheries has declared by notice in the *Gazette* to be a mataitai reserve under regulations made under [section 186](../../../act/public/1996/88-fisheries-act-1996.md#DLM397972) of the Fisheries Act 1996.
+- (e) more than 500 metres (0.27 nautical miles) from an area that the Minister of Fisheries has declared by notice in the *Gazette* to be a mataitai reserve under regulations made under [section 186](../../../act/public/1996/88-fisheries-act-1996.md#DLM397972) of the Fisheries Act 1996; and
+- (f) more than 200 metres (0.108 nautical miles) from a high protection area declared by [section 20](../../../act/public/2025/54-hauraki-gulf-tikapa-moana-marine-protection-act-2025.md#LMS882805) of the Hauraki Gulf / Tīkapa Moana Marine Protection Act 2025.
 
 (3) A rule may only be included in a regional coastal plan or a proposed regional coastal plan relating to the discharges under this regulation if—
 
@@ -284,6 +285,8 @@ Any person may, in the coastal marine area, discharge from any ship carrying in 
 - Regulation 11(2)(c): amended, on 1 July 2002, by [regulation 5(1)](../2002/99-resource-management-marine-pollution-amendment-regulations-2002.md#DLM121491) of the Resource Management (Marine Pollution) Amendment Regulations 2002 (SR 2002/99).
 - Regulation 11(2)(d): added, on 1 July 2002, by [regulation 5(1)](../2002/99-resource-management-marine-pollution-amendment-regulations-2002.md#DLM121491) of the Resource Management (Marine Pollution) Amendment Regulations 2002 (SR 2002/99).
 - Regulation 11(2)(e): added, on 1 July 2002, by [regulation 5(1)](../2002/99-resource-management-marine-pollution-amendment-regulations-2002.md#DLM121491) of the Resource Management (Marine Pollution) Amendment Regulations 2002 (SR 2002/99).
+- Regulation 11(2)(f): inserted, on 25 October 2025, by [section 78](../../../act/public/2025/54-hauraki-gulf-tikapa-moana-marine-protection-act-2025.md#LMS882886) of the Hauraki Gulf / Tīkapa Moana Marine Protection Act 2025 (2025 No 54).
+- Regulation 11(2)(f): editorial change made by the PCO, on 12 March 2026, under [sections 86(1)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(iv)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Regulation 11(3)(a): amended, 1 July 2002, by [regulation 5(2)](../2002/99-resource-management-marine-pollution-amendment-regulations-2002.md#DLM121491) of the Resource Management (Marine Pollution) Amendment Regulations 2002 (SR 2002/99).
 
 </details>
@@ -691,25 +694,29 @@ Any treatment system described in the first 5 columns of the table of treatment 
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 23 July 1998.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Resource Management (Marine Pollution) Regulations 1998 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Resource Management (Marine Pollution) Regulations 1998 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Hauraki Gulf / Tīkapa Moana Marine Protection Act 2025 (2025 No 54): [section 78](../../../act/public/2025/54-hauraki-gulf-tikapa-moana-marine-protection-act-2025.md#LMS882886)
 
 [Resource Management (Marine Pollution) Amendment Regulations 2014](../2014/248-resource-management-marine-pollution-amendment-regulations-2014.md#DLM6198745) (LI 2014/248)
 
