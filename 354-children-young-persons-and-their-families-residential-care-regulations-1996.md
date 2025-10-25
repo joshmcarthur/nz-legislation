@@ -10,9 +10,9 @@ gazetted: "1996-12-05"
 
 # Oranga Tamariki (Residential Care) Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/354-children-young-persons-and-their-families-residential-care-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/354-children-young-persons-and-their-families-residential-care-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/354-children-young-persons-and-their-families-residential-care-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/354/en/2025-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/354-children-young-persons-and-their-families-residential-care-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/354-children-young-persons-and-their-families-residential-care-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/354-children-young-persons-and-their-families-residential-care-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/354/en/2025-10-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2025
+**Version as at:** 25 October 2025
 
 **Former title:** Children, Young Persons, and Their Families (Residential Care) Regulations 1996
 
@@ -318,7 +318,7 @@ In these regulations, unless the context otherwise requires,—
 
 #### 7 Right to personal privacy
 
-(1) Subject to [section 384E](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154399) of the Act, no child or young person in a residence shall be required to be naked in the presence of any member of staff of the residence or any other person for any purposes other than—
+(1) No child or young person in a residence shall be required to be naked in the presence of any member of staff of the residence or any other person for any purposes other than—
 
 - (a) to undergo an examination by a medical practitioner or a nurse; or
 - (b) to enable that member of staff or other person to assist the child or young person to wash, perform bodily functions, and generally attend to the daily needs of that child or young person, where that child or young person is unable to attend to those matters unaided.
@@ -337,7 +337,7 @@ In these regulations, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Regulation 7(1): amended, on 18 July 2002, by [regulation 5](../2002/171-children-young-persons-and-their-families-residential-care-amendment.md#DLM131707) of the Children, Young Persons, and Their Families (Residential Care) Amendment Regulations 2002 (SR 2002/171).
+- Regulation 7(1): amended, on 25 October 2025, by [section 31(2)](../../../act/public/2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005965) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
 - Regulation 7(1)(a): amended, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 
 </details>
@@ -688,7 +688,7 @@ No member of staff of a residence shall discipline or treat or speak to any chil
 - (b) to prevent that child or young person from damaging any property; or
 - (c) to prevent that child or young person from leaving the residence if not authorised to do so; or
 - (d) to secure the containment of that child or young person in secure care; or
-- (e) subject to [section 384H](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154505) of the Act, for the purpose of carrying out any search authorised by [section 384C](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154395) or [section 384E](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154399) of the Act.
+- (e) subject to [section 384H](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154505) of the Act, for the purpose of carrying out any search authorised by [section 384C](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154395) of the Act.
 
 (2) Any person who uses physical force for any of the purposes referred to in subclause (1) shall—
 
@@ -700,6 +700,7 @@ No member of staff of a residence shall discipline or treat or speak to any chil
 <details><summary>Amendment history</summary>
 
 - Regulation 22(1)(e): substituted, on 18 July 2002, by [regulation 8(1)](../2002/171-children-young-persons-and-their-families-residential-care-amendment.md#DLM131710) of the Children, Young Persons, and Their Families (Residential Care) Amendment Regulations 2002 (SR 2002/171).
+- Regulation 22(1)(e): amended, on 25 October 2025, by [section 31(2)](../../../act/public/2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005965) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
 - Regulation 22(2)(a): amended, on 18 July 2002, by [regulation 8(2)](../2002/171-children-young-persons-and-their-families-residential-care-amendment.md#DLM131710) of the Children, Young Persons, and Their Families (Residential Care) Amendment Regulations 2002 (SR 2002/171).
 
 </details>
@@ -1162,7 +1163,7 @@ A community liaison committee shall have the following functions:
 
 #### 45 Power to seize articles, etc, found on search or examination
 
-(1) Any article, drug, or substance found during any search or examination conducted under [sections 384C](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154395) or [384E](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154399) of the Act may be seized under [section 384K(1)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154511) of the Act by a member of staff of the residence referred to in that section if either or both of the conditions set out in subclause (3)(a) or (b) applies to that article, drug, or substance.
+(1) Any article, drug, or substance found during any search or examination conducted under [section 384C](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154395) of the Act may be seized under [section 384K(1)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154511) of the Act by a member of staff of the residence referred to in that section if either or both of the conditions set out in subclause (3)(a) or (b) applies to that article, drug, or substance.
 
 (2) *\[Revoked\]*
 
@@ -1191,6 +1192,7 @@ A community liaison committee shall have the following functions:
 <details><summary>Amendment history</summary>
 
 - Regulation 45(1): substituted, on 18 July 2002, by [regulation 12(1)](../2002/171-children-young-persons-and-their-families-residential-care-amendment.md#DLM131714) of the Children, Young Persons, and Their Families (Residential Care) Amendment Regulations 2002 (SR 2002/171).
+- Regulation 45(1): amended, on 25 October 2025, by [section 31(2)](../../../act/public/2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005965) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
 - Regulation 45(2): revoked, on 18 July 2002, by [regulation 12(2)](../2002/171-children-young-persons-and-their-families-residential-care-amendment.md#DLM131714) of the Children, Young Persons, and Their Families (Residential Care) Amendment Regulations 2002 (SR 2002/171).
 - Regulation 45(4)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
@@ -1610,6 +1612,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57): [section 31(2)](../../../act/public/2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005965)
 
 Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34): [section 25](../../../act/public/2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002891)
 
