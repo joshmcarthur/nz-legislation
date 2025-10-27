@@ -10,9 +10,9 @@ gazetted: "2010-08-12"
 
 # Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/2025-09-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/2025-10-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 September 2025
+**Version as at:** 27 October 2025
 
 Anand Satyanand, Governor-General
 
@@ -1335,6 +1335,7 @@ To avoid doubt, a person may hold 2 or more ETAs of the same type, or 2 or more 
   - (vi) the details of their passport or United Nations laissez-passer, including the passport or laissez-passer number, the issuing country (if applicable), the issue date, and the expiry date:
   - (vii) their national identity number (if applicable):
   - (viii) whether they hold a current permanent residence visa (including a resident return visa) issued by the Government of Australia:
+  - (viiia) whether they hold a visa of a class specified in Part 2 of [Schedule 2](#DLM3148162):
   - (ix) whether they have previously travelled to New Zealand:
   - (x) whether they have previously applied for a New Zealand visa:
   - (xi) their address, phone number, and email address (if any):
@@ -1358,6 +1359,7 @@ To avoid doubt, a person may hold 2 or more ETAs of the same type, or 2 or more 
 <details><summary>Amendment history</summary>
 
 - Regulation 23I: inserted, on 1 October 2019, by [regulation 5](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210041) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
+- Regulation 23I(1)(b)(viiia): inserted, on 27 October 2025, by [regulation 4](../2025/204-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#LMS1513224) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 2) 2025 (SL 2025/204).
 - Regulation 23I(1)(b)(xviii): replaced, on 24 October 2024, by [regulation 6](../2024/196-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#LMS983494) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 4) 2024 (SL 2024/196).
 
 </details>
@@ -2249,6 +2251,66 @@ A person applying for employer accreditation under Accredited Employer immigrati
 
 </details>
 
+<a id="LMS1539692"></a>
+
+## Part 5 Provisions relating to Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 2) 2025
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 5: inserted, on 27 October 2025, by [regulation 5(a)](../2025/204-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#LMS1513225) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 2) 2025 (SL 2025/204).
+
+</details>
+
+<a id="LMS1539690"></a>
+
+#### 7 Interpretation
+
+In [clause 8](#LMS1539691),—
+
+**amendment regulations** means the [Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 2) 2025](../2025/204-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#LMS1513218)
+
+**Pacific Islands Forum country** means any one of the following:
+
+- (a) Federated States of Micronesia:
+- (b) Fiji:
+- (c) Kiribati:
+- (d) Nauru:
+- (e) Niue:
+- (f) Palau:
+- (g) Papua New Guinea:
+- (h) Republic of the Marshall Islands:
+- (i) Samoa:
+- (j) Solomon Islands:
+- (k) Tonga:
+- (l) Tuvalu:
+- (m) Vanuatu.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 7: inserted, on 27 October 2025, by [regulation 5(a)](../2025/204-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#LMS1513225) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 2) 2025 (SL 2025/204).
+
+</details>
+
+<a id="LMS1539691"></a>
+
+#### 8 Application of certain provisions respecting ETAs as of 27 October 2025
+
+(1) This clause applies to a person who is—
+
+- (a) a citizen of a Pacific Islands Forum country or the People’s Republic of China; and
+- (b) required to hold a traveller ETA to qualify, on or after 3 November 2025, for a waiver, under [regulation 18](#DLM3148141), of the requirement to hold a visa.
+
+(2) The person may, starting on 27 October 2025, request a traveller ETA and, in that case,—
+
+- (a) these regulations as amended by the amendment regulations apply in relation to the request and the issued ETA; and
+- (b) the period of validity of the ETA begins on the date on which it is issued.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 8: inserted, on 27 October 2025, by [regulation 5(a)](../2025/204-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#LMS1513225) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 2) 2025 (SL 2025/204).
+
+</details>
+
 <a id="LMS261948"></a>
 
 ## Schedule 1 People to whom waiver of requirement for transit visa applies
@@ -2351,6 +2413,7 @@ A citizen of any of the following countries:
 - (l) Panama:
 - (m) Papua New Guinea:
 - (n) Paraguay:
+- (na) People’s Republic of China:
 - (o) Peru:
 - (p) Philippines:
 - (q) Republic of the Marshall Islands:
@@ -2366,6 +2429,7 @@ A citizen of any of the following countries:
 <details><summary>Amendment history</summary>
 
 - Schedule 1 item 12(ga): inserted, on 4 September 2024, by [regulation 4](../2024/146-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2024.md#LMS978634) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2024 (SL 2024/146).
+- Schedule 1 item 12(na): inserted, on 27 October 2025, by [regulation 6](../2025/204-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#LMS1513226) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 2) 2025 (SL 2025/204).
 
 </details>
 
@@ -2758,7 +2822,6 @@ Citizens of the following countries, but only if the person concerned is seeking
 | [10(1) and (2)(f)(i)](#DLM3148131) | Temporary entry class visa application—limited visa: any other category | 325 | 195 | 325 |
 | *Transit visa* |  |  |  |  |
 | [15(1AA) and (1)(d)(iia)](#DLM3148137) | Transit visa application | 235 | 195 | 235 |
-| [15(1AA) and (1)(d)(iia)](#DLM3148137) | Transit visa application—group Chinese nationals per person | 145 | - | 145 |
 | *Electronic travel authority (ETA)* |  |  |  |  |
 | [23I(1)(c)](#LMS261804) | Request for traveller ETA or transit ETA made on internet site | 23 | 23 | 23 |
 | [23I(1)(c)](#LMS261804) | Request for traveller ETA or transit ETA made using software application on mobile device | 17 | 17 | 17 |
@@ -2791,6 +2854,7 @@ Citizens of the following countries, but only if the person concerned is seeking
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4: amended, on 27 October 2025, by [regulation 8](../2025/204-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#LMS1513233) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 2) 2025 (SL 2025/204).
 - Schedule 4: amended, on 29 September 2025, by [regulation 5(2)](../2025/180-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2025.md#LMS1468939) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2025 (SL 2025/180).
 - Schedule 4: amended, on 29 September 2025, by [regulation 5(4)](../2025/180-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2025.md#LMS1468939) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2025 (SL 2025/180).
 
@@ -3007,6 +3071,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 2) 2025](../2025/204-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#LMS1513218) (SL 2025/204)
 
 [Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2025](../2025/180-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2025.md#LMS1468928) (SL 2025/180)
 
