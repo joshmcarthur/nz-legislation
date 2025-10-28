@@ -10,7 +10,7 @@ gazetted: "2025-10-29"
 
 # Russia Sanctions Amendment Regulations (No 5) 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/235-russia-sanctions-amendment-regulations-no-5-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2025/235-russia-sanctions-amendment-regulations-no-5-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2025/235-russia-sanctions-amendment-regulations-no-5-2025.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/235/en/2025-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/235-russia-sanctions-amendment-regulations-no-5-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2025/235-russia-sanctions-amendment-regulations-no-5-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2025/235-russia-sanctions-amendment-regulations-no-5-2025.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/235/en/2025-10-28B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 Cindy Kiro, Governor-General
 
@@ -119,7 +119,6 @@ In [Schedule 6](../2022/74-russia-sanctions-regulations-2022.md#LMS1449907), tab
 > | 9253325 |
 > | 9255660 |
 > | 9257022 |
-> | 9258868 |
 > | 9258882 |
 > | 9259197 |
 > | 9259991 |
@@ -169,6 +168,12 @@ In [Schedule 6](../2022/74-russia-sanctions-regulations-2022.md#LMS1449907), tab
 > | 9544281 |
 > | 9599341 |
 > | 9901037 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2: editorial change made by the PCO, on 4 February 2026, under [sections 86(1)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(i)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 Rachel Hayward,<br>Clerk of the Executive Council.
 
