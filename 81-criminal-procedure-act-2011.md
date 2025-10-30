@@ -9,9 +9,9 @@ assent: "2011-10-17"
 
 # Criminal Procedure Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/81-criminal-procedure-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/81/en/2025-06-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/81-criminal-procedure-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/81/en/2025-10-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 June 2025
+**Version as at:** 30 October 2025
 
 **Assent:** 17 October 2011
 
@@ -4668,11 +4668,33 @@ For the purposes of this subpart, **publication** means publication in the conte
 
 (6) When determining whether to make an order or further order under subsection (1) that is to have effect permanently, a court must take into account any views of a victim of the offence conveyed in accordance with [section 16B](../2002/39-victims-rights-act-2002.md#DLM157890) of the Victims' Rights Act 2002.
 
+(7) Subsections (8) and (9) apply—
+
+- (a) in the case of an adult who is convicted of an offence against any of [sections 128 to 142A](../1961/43-crimes-act-1961.md#DLM329051) or [section 144A](../1961/43-crimes-act-1961.md#DLM329264) of the Crimes Act 1961 or any other offence against a person that the court determines is of a sexual nature; and
+- (b) to any order made under subsection (1) other than an interim order.
+
+(8) The court may make an order under subsection (1) without the agreement of the complainant only if the court is satisfied that the complainant—
+
+- (a) is unable or unwilling to engage with the matter; or
+- (b) despite all reasonable efforts, cannot be contacted.
+
+(9) If the case specified in subsection (7)(a) involves more than 1 complainant,—
+
+- (a) the court may make an order under subsection (1) only in respect of the complainants who—
+  - (i) have agreed to the making of the order; or
+  - (ii) are described in subsection (8)(a) or (b); and
+- (b) the order—
+  - (i) must provide that nothing may be published that could identify the complainants who agreed to the making of the order or who are described in subsection (8)(a) or (b), including (without limitation) the charges involved in the case; and
+  - (ii) must not prevent the identification of the person convicted or the offence for which the person was convicted in relation to any complainant who disagreed with the making of the order.
+
 1985 No 120 [s 140(1), (4A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 200(6): amended, on 13 December 2022, by [section 46](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS474845) of the Rights for Victims of Insane Offenders Act 2021 (2021 No 55).
+- Section 200(7): inserted, on 30 October 2025, by [section 7](../2025/36-victims-of-sexual-violence-strengthening-legal-protections-legislation-act-2025.md#LMS1025888) of the Victims of Sexual Violence (Strengthening Legal Protections) Legislation Act 2025 (2025 No 36).
+- Section 200(8): inserted, on 30 October 2025, by [section 7](../2025/36-victims-of-sexual-violence-strengthening-legal-protections-legislation-act-2025.md#LMS1025888) of the Victims of Sexual Violence (Strengthening Legal Protections) Legislation Act 2025 (2025 No 36).
+- Section 200(9): inserted, on 30 October 2025, by [section 7](../2025/36-victims-of-sexual-violence-strengthening-legal-protections-legislation-act-2025.md#LMS1025888) of the Victims of Sexual Violence (Strengthening Legal Protections) Legislation Act 2025 (2025 No 36).
 
 </details>
 
@@ -4682,7 +4704,7 @@ For the purposes of this subpart, **publication** means publication in the conte
 
 (1) This section applies if a person is accused or convicted of an offence against [section 130](../1961/43-crimes-act-1961.md#DLM329081) or [131](../1961/43-crimes-act-1961.md#DLM329085) of the Crimes Act 1961.
 
-(2) The purpose of this section is to protect the complainant.
+(2) The purpose of this section is to protect the complainant’s privacy and support the complainant’s autonomy in connection with the publication of the details of a person accused or convicted of an offence referred to in subsection (1).
 
 (3) No person may publish the name, address, or occupation of a person accused or convicted of an offence mentioned in subsection (1) unless the court, by order, permits that publication.
 
@@ -4690,9 +4712,11 @@ For the purposes of this subpart, **publication** means publication in the conte
 
 - (a) the complainant (or, if there were 2 or more complainants, each complainant)—
   - (i) is aged 18 years or older (whether or not he or she was aged 18 years or older when the offence was, or is alleged to have been, committed); and
-  - (ii) applies to the court for such an order; and
+  - (ii) applies to the court for such an order in accordance with the [Criminal Procedure Rules 2012](../../../secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md#DLM4914716); and
 - (b) the court is satisfied that the complainant (or, as the case requires, each complainant) understands the nature and effect of his or her decision to apply to the court for the order; and
 - (c) no order or further order has been made under [section 200](#DLM3360346) prohibiting publication of the identity of the person convicted of the offence.
+
+(4A) The court, when determining whether to make an order under subsection (3), must take into account any views of the complainant (or, if there were 2 or more complainants, each complainant) in respect of the publication of the details of the person accused or convicted of an offence referred to in subsection (1).
 
 (5) An order made under subsection (4) ceases to have effect if—
 
@@ -4700,6 +4724,14 @@ For the purposes of this subpart, **publication** means publication in the conte
 - (b) the court makes the order or further order under [section 200](#DLM3360346).
 
 1985 No 120 [s 139(1AA), (2), (2A), (2B)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 201(2): replaced, on 30 October 2025, by [section 8(1)](../2025/36-victims-of-sexual-violence-strengthening-legal-protections-legislation-act-2025.md#LMS876556) of the Victims of Sexual Violence (Strengthening Legal Protections) Legislation Act 2025 (2025 No 36).
+- Section 201(4)(a)(ii): replaced, on 30 October 2025, by [section 8(2)](../2025/36-victims-of-sexual-violence-strengthening-legal-protections-legislation-act-2025.md#LMS876556) of the Victims of Sexual Violence (Strengthening Legal Protections) Legislation Act 2025 (2025 No 36).
+- Section 201(4A): inserted, on 30 October 2025, by [section 8(3)](../2025/36-victims-of-sexual-violence-strengthening-legal-protections-legislation-act-2025.md#LMS876556) of the Victims of Sexual Violence (Strengthening Legal Protections) Legislation Act 2025 (2025 No 36).
+
+</details>
 
 <a id="DLM3360349"></a>
 
@@ -4728,11 +4760,11 @@ For the purposes of this subpart, **publication** means publication in the conte
 
 <a id="DLM3360350"></a>
 
-#### 203 Automatic suppression of identity of complainant in specified sexual cases
+#### 203 Automatic suppression of identity of complainant in sexual cases
 
-(1) This section applies if a person is accused or convicted of an offence against any of [sections 128 to 142A](../1961/43-crimes-act-1961.md#DLM329051) or [144A](../1961/43-crimes-act-1961.md#DLM329264) of the Crimes Act 1961.
+(1) This section applies if a person is accused or convicted of an offence against any of [sections 128 to 142A](../1961/43-crimes-act-1961.md#DLM329051) or [144A](../1961/43-crimes-act-1961.md#DLM329264) of the Crimes Act 1961 or any other offence against a person that the court determines is of a sexual nature.
 
-(2) The purpose of this section is to protect the complainant.
+(2) The purpose of this section is to protect the complainant’s privacy and support the complainant’s autonomy in connection with the publication of their details.
 
 (3) No person may publish the name, address, or occupation of the complainant, unless—
 
@@ -4743,9 +4775,11 @@ For the purposes of this subpart, **publication** means publication in the conte
 
 - (a) the complainant—
   - (i) is aged 18 years or older (whether or not he or she was aged 18 years or older when the offence was, or is alleged to have been, committed); and
-  - (ii) applies to the court for such an order; and
+  - (ii) applies to the court for such an order in accordance with the [Criminal Procedure Rules 2012](../../../secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md#DLM4914716); and
 - (b) the court is satisfied that the complainant understands the nature and effect of his or her decision to apply to the court for the order; and
 - (c) in any case where publication of the identity of the complainant may lead to the identification of the person who is charged with or convicted of the offence, no order or further order has been made under [section 200](#DLM3360346) prohibiting publication of the identity of that person.
+
+(4A) The court, when determining whether to make an order under subsection (3), must take into account any views of the complainant in respect of the publication of their details.
 
 (5) An order made under subsection (3)(b) ceases to have effect if—
 
@@ -4754,6 +4788,16 @@ For the purposes of this subpart, **publication** means publication in the conte
 - (c) the court makes the order or further order under [section 200](#DLM3360346).
 
 1985 No 120 [s 139(1AA), (1), (1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 203 heading: amended, on 30 October 2025, by [section 9(1)](../2025/36-victims-of-sexual-violence-strengthening-legal-protections-legislation-act-2025.md#LMS876557) of the Victims of Sexual Violence (Strengthening Legal Protections) Legislation Act 2025 (2025 No 36).
+- Section 203(1): amended, on 30 October 2025, by [section 9(2)](../2025/36-victims-of-sexual-violence-strengthening-legal-protections-legislation-act-2025.md#LMS876557) of the Victims of Sexual Violence (Strengthening Legal Protections) Legislation Act 2025 (2025 No 36).
+- Section 203(2): replaced, on 30 October 2025, by [section 9(3)](../2025/36-victims-of-sexual-violence-strengthening-legal-protections-legislation-act-2025.md#LMS876557) of the Victims of Sexual Violence (Strengthening Legal Protections) Legislation Act 2025 (2025 No 36).
+- Section 203(4)(a)(ii): replaced, on 30 October 2025, by [section 9(4)](../2025/36-victims-of-sexual-violence-strengthening-legal-protections-legislation-act-2025.md#LMS876557) of the Victims of Sexual Violence (Strengthening Legal Protections) Legislation Act 2025 (2025 No 36).
+- Section 203(4A): inserted, on 30 October 2025, by [section 9(5)](../2025/36-victims-of-sexual-violence-strengthening-legal-protections-legislation-act-2025.md#LMS876557) of the Victims of Sexual Violence (Strengthening Legal Protections) Legislation Act 2025 (2025 No 36).
+
+</details>
 
 <a id="DLM3360352"></a>
 
@@ -18085,6 +18129,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Victims of Sexual Violence (Strengthening Legal Protections) Legislation Act 2025 (2025 No 36): [Part 2](../2025/36-victims-of-sexual-violence-strengthening-legal-protections-legislation-act-2025.md#LMS876558)
 
 Sentencing (Reinstating Three Strikes) Amendment Act 2024 (2024 No 54): Part 2 [subpart 1](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS970184)
 
