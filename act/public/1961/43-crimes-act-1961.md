@@ -9,9 +9,9 @@ assent: "1961-11-01"
 
 # Crimes Act 1961
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2025-10-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2025-10-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 October 2025
+**Version as at:** 30 October 2025
 
 **Assent:** 1 November 1961
 
@@ -3157,9 +3157,15 @@ There is no presumption of law that a person is incapable of sexual connection b
 - (a) the particular circumstances of the person convicted; and
 - (b) the particular circumstances of the offence, including the nature of the conduct constituting it.
 
+(4) This section does not apply if—
+
+- (a) person B (as described in [section 128](#DLM329051)) is under the age of 12 years; or
+- (b) it cannot be established whether person B was under or over the age of 12 years.
+
 <details><summary>Amendment history</summary>
 
 - Section 128B: replaced, on 20 May 2005, by [section 7](../2005/41-crimes-amendment-act-2005.md#DLM346175) of the Crimes Amendment Act 2005 (2005 No 41).
+- Section 128B(4): inserted, on 30 October 2025, by [section 4](../2025/36-victims-of-sexual-violence-strengthening-legal-protections-legislation-act-2025.md#LMS876552) of the Victims of Sexual Violence (Strengthening Legal Protections) Legislation Act 2025 (2025 No 36).
 
 </details>
 
@@ -3344,7 +3350,7 @@ There is no presumption of law that a person is incapable of sexual connection b
 
 #### 132 Sexual conduct with child under 12
 
-(1) Every one who has sexual connection with a child is liable to imprisonment for a term not exceeding 14 years.
+(1) Every one who has sexual connection with a child is liable to imprisonment for a term not exceeding 20 years.
 
 (2) Every one who attempts to have sexual connection with a child is liable to imprisonment for a term not exceeding 10 years.
 
@@ -3356,12 +3362,16 @@ There is no presumption of law that a person is incapable of sexual connection b
 
 (6) In this section,—
 
-- (a) **child** means a person under the age of 12 years; and
+- (a) **child**—
+  - (i) means a person under the age of 12 years; and
+  - (ii) for the purposes of subsection (1), includes person B (as described in [section 128](#DLM329051)) if it cannot be established whether person B was under or over the age of 12 years; and
 - (b) doing an indecent act on a child includes indecently assaulting the child.
 
 <details><summary>Amendment history</summary>
 
 - Section 132: replaced, on 20 May 2005, by [section 7](../2005/41-crimes-amendment-act-2005.md#DLM346175) of the Crimes Amendment Act 2005 (2005 No 41).
+- Section 132(1): amended, on 30 October 2025, by [section 5(1)](../2025/36-victims-of-sexual-violence-strengthening-legal-protections-legislation-act-2025.md#LMS876553) of the Victims of Sexual Violence (Strengthening Legal Protections) Legislation Act 2025 (2025 No 36).
+- Section 132(6)(a) **child**: replaced, on 30 October 2025, by [section 5(2)](../2025/36-victims-of-sexual-violence-strengthening-legal-protections-legislation-act-2025.md#LMS876553) of the Victims of Sexual Violence (Strengthening Legal Protections) Legislation Act 2025 (2025 No 36).
 
 </details>
 
@@ -10736,6 +10746,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57): [section 12](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005905)
 
 Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39): [Part 2](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991413)
+
+Victims of Sexual Violence (Strengthening Legal Protections) Legislation Act 2025 (2025 No 36): [Part 1](../2025/36-victims-of-sexual-violence-strengthening-legal-protections-legislation-act-2025.md#LMS876554)
 
 [Crimes (Theft by Employer) Amendment Act 2025](../2025/8-crimes-theft-by-employer-amendment-act-2025.md#LMS830251) (2025 No 8)
 
