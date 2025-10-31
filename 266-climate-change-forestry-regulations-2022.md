@@ -10,9 +10,9 @@ gazetted: "2022-09-29"
 
 # Climate Change (Forestry) Regulations 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/266-climate-change-forestry-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/266-climate-change-forestry-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/266-climate-change-forestry-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/266/en/2025-03-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/266-climate-change-forestry-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/266-climate-change-forestry-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/266-climate-change-forestry-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/266/en/2025-10-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 March 2025
+**Version as at:** 31 October 2025
 
 Cindy Kiro, Governor-General
 
@@ -479,6 +479,8 @@ SR 2008/355 [r 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (4) A participant who complies with a guideline or standard is to be treated as complying with the requirements of these regulations to which the guideline or standard relates.
 
+(4A) This regulation does not affect the application of [regulations 49A to 49D](#LMS1540352).
+
 (5) Guidelines or standards issued under this regulation are secondary legislation (*see* [Part 3](../../../act/public/2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 SR 2008/355 [r 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md)
@@ -492,6 +494,12 @@ SR 2008/355 [r 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../../../act/public/2019/58-legislation-act-2019.md#DLM7298429) |
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../../../act/public/2019/58-legislation-act-2019.md#DLM7298431), [116](../../../act/public/2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the secondary legislation.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14(4A): inserted, on 31 October 2025, by [regulation 4](../2025/230-climate-change-forestry-amendment-regulations-no-2-2025.md#LMS1524996) of the Climate Change (Forestry) Amendment Regulations (No 2) 2025 (SL 2025/230).
+
+</details>
 
 ### Fees, charges, and costs
 
@@ -1248,16 +1256,18 @@ SR 2008/355 [r 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 - (a) definitions of the carbon accounting area or areas:
 - (b) a declaration, in the prescribed form, as to the matters set out in [section 182C(1)(c)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS808355) (which relate to compliance with the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) and any pest management plan under the [Biosecurity Act 1993](../../../act/public/1993/95-biosecurity-act-1993.md#DLM314622)):
-- (c) if [section 182A(1)(a)(ii) or (b)(ii)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS808350) of the Act applies (because of [section 182C(5)(a)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS808355)), the written agreement described in that subparagraph:
+- (c) if [section 182A(1)(a)(ii) or (b)(ii)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS808350) of the Act applies (because of [section 182C(5)(a)(i)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS808355)), the written agreement described in that subparagraph:
 - (d) evidence—
-  - (i) of whether the forest species on the land is predominantly naturally regenerated tree weeds; and
-  - (ii) if it is, that the risk of tree weed spread from the land is low.
+  - (i) of whether the forest species on the land is predominantly naturally regenerated tree weeds and, if it is, that the risk of tree weed spread from the land is low; and
+  - (ii) that the land meets the requirements in [section 182C(5)(a)(ii)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS808355) of the Act.
 
 (3) *See also* [regulation 48](#LMS709705) and [Schedule 7](#LMS709940), which require geospatial mapping information about each carbon accounting area to be included with the application.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 46(2)(b): amended, on 23 December 2023, by [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Regulation 46(2)(c): amended, on 31 October 2025, by [regulation 5(1)](../2025/230-climate-change-forestry-amendment-regulations-no-2-2025.md#LMS1524997) of the Climate Change (Forestry) Amendment Regulations (No 2) 2025 (SL 2025/230).
+- Regulation 46(2)(d): replaced, on 31 October 2025, by [regulation 5(2)](../2025/230-climate-change-forestry-amendment-regulations-no-2-2025.md#LMS1524997) of the Climate Change (Forestry) Amendment Regulations (No 2) 2025 (SL 2025/230).
 
 </details>
 
@@ -1327,6 +1337,85 @@ SR 2008/355 [r 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 (4) The rules specified in [regulation 52](#LMS709713) apply for the purposes of subclause (2).
 
 SR 2008/355 [r 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md)
+
+<a id="LMS1540352"></a>
+
+#### 49A Methodology for property-scale assessment of land use capability classification
+
+If a person uses a property-scale assessment to identify land, described in a record of title, with reference to its land use capability classification, the assessment must be undertaken in line with—
+
+- (a) the most recent version of the *Land Use Capability Survey Handbook* published by the New Zealand Institute for Bioeconomy Science Limited and the New Zealand Institute for Earth Science Limited; and
+- (b) the most recent version of the *New Zealand Soil Mapping Protocols and Guidelines* published by the New Zealand Institute for Bioeconomy Science Limited.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 49A: inserted, on 31 October 2025, by [regulation 6](../2025/230-climate-change-forestry-amendment-regulations-no-2-2025.md#LMS1525002) of the Climate Change (Forestry) Amendment Regulations (No 2) 2025 (SL 2025/230).
+
+</details>
+
+<a id="LMS1540353"></a>
+
+#### 49B EPA may issue mapping standards specifying how land assessed through property-scale assessment must be mapped
+
+(1) The EPA may issue mapping standards specifying how land that is to be assessed through property-scale assessment must be mapped.
+
+(2) Standards issued under this regulation are secondary legislation (*see* [Part 3](../../../act/public/2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this regulation** |  |  |
+| **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../2021/246-legislation-publication-regulations-2021.md#LMS470228) | LA19 [s 74(1)(aa)](../../../act/public/2019/58-legislation-act-2019.md#LMS260122) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../../../act/public/2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../../../act/public/2019/58-legislation-act-2019.md#DLM7298431), [116](../../../act/public/2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the secondary legislation.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Regulation 49B: inserted, on 31 October 2025, by [regulation 6](../2025/230-climate-change-forestry-amendment-regulations-no-2-2025.md#LMS1525002) of the Climate Change (Forestry) Amendment Regulations (No 2) 2025 (SL 2025/230).
+
+</details>
+
+<a id="LMS1540354"></a>
+
+#### 49C EPA may issue mapping standards specifying how land must be mapped in relation to certain provisions
+
+(1) The EPA may issue mapping standards specifying how land must be mapped for any purpose in relation to [section 182AB](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS1540395), [182C(5)(a)(ii)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS808355), or 182C(5A), or to [sections 182CA to 182CD](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS1540400), or to [subpart 4A](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS1540426) or 4B of Part 5 of the Act.
+
+(2) Standards issued under this regulation are secondary legislation (*see* [Part 3](../../../act/public/2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this regulation** |  |  |
+| **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../2021/246-legislation-publication-regulations-2021.md#LMS470228) | LA19 [s 74(1)(aa)](../../../act/public/2019/58-legislation-act-2019.md#LMS260122) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../../../act/public/2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../../../act/public/2019/58-legislation-act-2019.md#DLM7298431), [116](../../../act/public/2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the secondary legislation.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Regulation 49C: inserted, on 31 October 2025, by [regulation 6](../2025/230-climate-change-forestry-amendment-regulations-no-2-2025.md#LMS1525002) of the Climate Change (Forestry) Amendment Regulations (No 2) 2025 (SL 2025/230).
+
+</details>
+
+<a id="LMS1540355"></a>
+
+#### 49D Applicant to provide mapping information in accordance with mapping standard issued by EPA
+
+For the purpose of determining whether the criteria in [section 182AB](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS1540395) or [182C(5)(a)(ii)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS808355) of the Act are met, an applicant must provide the EPA with mapping information in accordance with any mapping standard issued by the EPA under [regulation 49C](#LMS1540354) when the applicant is applying—
+
+- (a) to be registered under [section 57](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662487) of the Act as a participant in respect of an activity of standard forestry or permanent forestry; or
+- (b) to add a carbon accounting area or areas under [section 182C(3)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS808355) of the Act; or
+- (c) to offset land for land in 1 or more carbon accounting areas (averaging) under [section 192A](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS809818) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 49D: inserted, on 31 October 2025, by [regulation 6](../2025/230-climate-change-forestry-amendment-regulations-no-2-2025.md#LMS1525002) of the Climate Change (Forestry) Amendment Regulations (No 2) 2025 (SL 2025/230).
+
+</details>
 
 <a id="LMS709714"></a>
 
@@ -2711,6 +2800,7 @@ A term used but not defined in this subpart has the meaning given by [section 18
   - (ii) the forest type and age of new trees that are expected to be planted; and
   - (iii) the size of each area of trees:
 - (c) geospatial mapping information about each CAA2 and about each sub-area described in paragraph (b):
+- (ca) evidence that the land meets the requirements in [section 182C(5)(a)(ii)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS808355) of the Act:
 - (d) the dates on which each area of land in each CAA2 was, if applicable,—
   - (i) planted, as first rotation forest:
   - (ii) cleared, ending the first rotation:
@@ -2723,6 +2813,12 @@ A term used but not defined in this subpart has the meaning given by [section 18
 
 - (a) [section 192A(2)(a)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS809818) of the Act, which requires the application to specify the CAA1s (which are already defined):
 - (b) [section 192A(2)(d)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS809818) of the Act, which requires the application to include a new unit balance report that, under [section 185(1)(a)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662777) of the Act, defines the CAA2s.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 95(2)(ca): inserted, on 31 October 2025, by [regulation 8](../2025/230-climate-change-forestry-amendment-regulations-no-2-2025.md#LMS1525021) of the Climate Change (Forestry) Amendment Regulations (No 2) 2025 (SL 2025/230).
+
+</details>
 
 <a id="LMS709844"></a>
 
@@ -4266,6 +4362,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Climate Change (Forestry) Amendment Regulations (No 2) 2025](../2025/230-climate-change-forestry-amendment-regulations-no-2-2025.md#LMS1524990) (SL 2025/230)
 
 [Climate Change (Forestry) Amendment Regulations (No 2) 2024](../2024/271-climate-change-forestry-amendment-regulations-no-2-2024.md#LMS1014494) (SL 2024/271)
 
