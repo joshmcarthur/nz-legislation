@@ -9,9 +9,9 @@ assent: "2002-11-18"
 
 # Climate Change Response Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/40-climate-change-response-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/40-climate-change-response-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/40-climate-change-response-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/40/en/2025-09-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/40-climate-change-response-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/40-climate-change-response-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/40-climate-change-response-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/40/en/2025-10-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 September 2025
+**Version as at:** 31 October 2025
 
 **Assent:** 18 November 2002
 
@@ -8438,6 +8438,7 @@ Every person to whom [section 99(1)](#DLM1662665) applies who knowingly acts in 
   - (i) under [section 67](#DLM1662497) or [86D](#DLM2643109); or
   - (ii) *\[Repealed\]*
   - (iii) by the pre-1990 forest land allocation plan; or
+- (ea) knowingly fails to keep records as required by [section 182CD](#LMS1540407) or 190KP; or
 - (f) knowingly provides altered, false, incomplete, or misleading information (including emissions returns) to the Minister or the EPA or any other person in respect of any matter in the ETS participant provisions; or
 - (g) wilfully obstructs, hinders, resists, or deceives a person exercising a power conferred on that person under the ETS participant provisions; or
 - (h) wilfully interferes with any survey, investigation, test, or measurement carried out by an enforcement officer or a person assisting an enforcement officer under [section 100](#DLM1662666); or
@@ -8458,6 +8459,7 @@ Every person to whom [section 99(1)](#DLM1662665) applies who knowingly acts in 
 - Section 132(1)(e): substituted, on 8 December 2009, by [section 43(1)](../2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595533) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 132(1)(e)(ii): repealed, on 23 June 2020, by [section 117(2)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257331) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 132(1)(e)(iii): amended, on 23 June 2020, by [section 117(3)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257331) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 132(1)(ea): inserted (except to the extent that it relates to LUC class 6 land permits), on 31 October 2025, by [section 8](../2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md#LMS1434746) (and see [section 2(3)](../2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md#LMS1434652) for exceptions) of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
 - Section 132(1)(f): amended, on 23 June 2020, by [section 117(4)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257331) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 132(1)(f): amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 132(1)(f): amended, on 8 December 2009, by [section 43(2)](../2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595533) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
@@ -8479,6 +8481,7 @@ Every person to whom [section 99(1)](#DLM1662665) applies who knowingly acts in 
   - (i) under [section 67](#DLM1662497) or [86D](#DLM2643109); or
   - (ii) *\[Repealed\]*
   - (iii) by the pre-1990 forest land allocation plan; or
+- (ca) fails to keep records as required by [section 182CD](#LMS1540407) or 190KP; or
 - (d) fails to provide information to the EPA or any other person when required to do so under the ETS participant provisions; or
 - (e) provides altered, false, incomplete, or misleading information (including emissions returns) to the Minister or the EPA or any other person in respect of a matter in the ETS participant provisions.
 
@@ -8497,6 +8500,7 @@ Every person to whom [section 99(1)](#DLM1662665) applies who knowingly acts in 
 - Section 133(1)(c): substituted, on 8 December 2009, by [section 44(1)](../2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595534) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 133(1)(c)(ii): repealed, on 23 June 2020, by [section 118(2)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257334) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 133(1)(c)(iii): amended, on 23 June 2020, by [section 118(3)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257334) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 133(1)(ca): inserted (except to the extent that it relates to LUC class 6 land permits), on 31 October 2025, by [section 9](../2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md#LMS1434747) (and see [section 2(3)](../2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md#LMS1434652) for exceptions) of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
 - Section 133(1)(d): amended, on 23 June 2020, by [section 118(4)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257334) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 133(1)(d): amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 133(1)(e): amended, on 23 June 2020, by [section 118(5)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257334) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
@@ -10878,7 +10882,7 @@ where—
 - (a) prescribing a methodology or methodologies for making a property-scale assessment of the land use capability classification of land described in a record of title:
 - (b) authorising the EPA to issue mapping standards specifying—
   - (i) how land that is to be assessed through property-scale assessment must be mapped; and
-  - (ii) how land must be mapped for any other purpose in relation to section 182AB, 182C(5)(a)(ii), 182C(5A), or 182CA to 182CD, or to subpart 4A or 4B of Part 5.
+  - (ii) how land must be mapped for any other purpose in relation to [section 182AB](#LMS1540395), [182C(5)(a)(ii)](#LMS808355), 182C(5A), or [182CA to 182CD](#LMS1540400), or to [subpart 4A](#LMS1540426) or 4B of Part 5.
 
 (2) Regulations made under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -11915,7 +11919,7 @@ In this subpart,—
 
 **Participant criteria**
 
-- (f) each person who will be a participant in respect of land in area 2 would be eligible to be a participant under [section 57](#DLM1662487) if the person were carrying out an activity listed in [Part 1](#DLM1662865) of Schedule 4 on that land; and
+- (f) each person who will be a participant in respect of land in area 2 would be eligible to be a participant under [section 57](#DLM1662487) (but need not comply with the restriction under [section 182AB](#LMS1540395)) if the person were carrying out an activity listed in [Part 1](#DLM1662865) of Schedule 4 on that land; and
 
 **P90 offset release criteria**
 
@@ -11928,6 +11932,7 @@ In this subpart,—
 <details><summary>Amendment history</summary>
 
 - Section 181B: inserted, on 1 January 2023, by [section 272](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS326391) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 181B(2)(f): amended, on 31 October 2025, by [section 12](../2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md#LMS1459154) of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
 
 </details>
 
@@ -12682,6 +12687,18 @@ where—
 
 </details>
 
+<a id="LMS1540395"></a>
+
+#### 182AB Restriction on registration as participant in relation to restricted forest land
+
+A person may not be registered as a participant under [section 57](#DLM1662487) in respect of an activity of standard forestry or permanent forestry in relation to restricted forest land, except in accordance with [subpart 4A](#LMS1540426) or 4B.
+
+<details><summary>Amendment history</summary>
+
+- Section 182AB: inserted (except to the extent that it relates to LUC class 6 land permits), on 31 October 2025, by [section 14](../2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md#LMS1434756) (and see [section 2(3)](../2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md#LMS1434652) for exceptions) of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
+
+</details>
+
 <a id="LMS808354"></a>
 
 #### 182B EPA to give public notice of criteria for assessing risk of tree weed spread
@@ -12724,8 +12741,18 @@ The EPA must give public notice of the criteria for assessing the risk of tree w
 
 (5) The EPA may (under this section) add a carbon accounting area to the post-1989 forest land in respect of which a person is recorded as a participant only if—
 
-- (a) the EPA is satisfied that the person would (if appropriate) qualify to be registered as a participant in respect of that land under [section 182A](#LMS808350); and
+- (a) the EPA is satisfied that—
+  - (i) the person would (if appropriate) qualify to be registered as a participant in respect of the carbon accounting area under [section 182A](#LMS808350); and
+  - (ii) the carbon accounting area—
+    - (A) is not restricted forest land; or
+    - (B) for restricted forest land, is permitted to be registered in accordance with [subpart 4A](#LMS1540426) or 4B; or
+    - (C) meets subsubparagraphs (A) and (B); and
 - (b) where the forest species on that land is predominantly naturally regenerated tree weeds, the EPA is satisfied that the risk of tree weed spread from the land is low.
+
+(5A) If an applicant identifies land in an application with reference to the land use capability class, the applicant must do so using only 1 of the following for the entire application:
+
+- (a) the NZLRI map; or
+- (b) a property-scale assessment undertaken in accordance with any methodology specified in regulations.
 
 (6) If the EPA—
 
@@ -12742,6 +12769,68 @@ The EPA must give public notice of the criteria for assessing the risk of tree w
 
 - Section 182C: inserted, on 1 January 2023, by [section 272](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS326391) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 182C(1)(c)(i): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 182C(5): replaced, except to the extent that it relates to LUC class 6 land permits, on 31 October 2025, by [section 15](../2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md#LMS1434757) (and see [section 2(3)](../2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md#LMS1434652) for exceptions) of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
+- Section 182C(5A): inserted, on 31 October 2025, by [section 15](../2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md#LMS1434757) of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
+
+</details>
+
+<a id="LMS1540400"></a>
+
+#### 182CA Further requirements for ETS application in respect of LUC class 1–6 unfarmed land
+
+(1) This section applies to an ETS application in respect of LUC class 1–6 land that is unfarmed land.
+
+(2) The application must, in addition to any other requirements, be accompanied by a statutory declaration in the prescribed form that, to the best of the applicant’s knowledge, the land is unfarmed land.
+
+<details><summary>Amendment history</summary>
+
+- Section 182CA: inserted, on 31 October 2025, by [section 16](../2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md#LMS1434762) of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
+
+</details>
+
+<a id="LMS1540405"></a>
+
+#### 182CB Further requirements for ETS application in respect of mapped land other than LUC class 1–6 land
+
+(1) This section applies to an ETS application in respect of mapped land other than LUC class 1–6 land.
+
+(2) The application must, in addition to any other requirements, identify the land to which the application applies by reference to the applicable land use capability classification shown—
+
+- (a) on the NZLRI map; or
+- (b) in a property-scale assessment undertaken in accordance with any methodology specified in regulations.
+
+<details><summary>Amendment history</summary>
+
+- Section 182CB: inserted, on 31 October 2025, by [section 16](../2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md#LMS1434762) of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
+
+</details>
+
+<a id="LMS1540406"></a>
+
+#### 182CC Further requirements for ETS application if property-scale assessment of land used
+
+(1) This section applies to an ETS application if—
+
+- (a) this Act requires the applicant to identify the land use capability classification of the land to which the application applies; and
+- (b) the applicant relies on a property-scale assessment of the land to identify the land use capability classification.
+
+(2) The application must, in addition to any other requirements, be accompanied by a statement by the person who undertook the property-scale assessment of the land that the assessment has been carried out in accordance with any methodology specified in regulations.
+
+<details><summary>Amendment history</summary>
+
+- Section 182CC: inserted, on 31 October 2025, by [section 16](../2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md#LMS1434762) of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
+
+</details>
+
+<a id="LMS1540407"></a>
+
+#### 182CD Retention of property-scale assessment records
+
+An applicant must keep records of property-scale assessment of the land use capability classification of land described in a record of title for 20 years if the applicant has used them in an ETS application.
+
+<details><summary>Amendment history</summary>
+
+- Section 182CD: inserted, on 31 October 2025, by [section 16](../2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md#LMS1434762) of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
 
 </details>
 
@@ -14519,6 +14608,118 @@ where—
 
 </details>
 
+<a id="LMS1540426"></a>
+
+### Subpart 4A The 25% allowance for restricted forest land
+
+<details><summary>Amendment history</summary>
+
+- Subpart 4A: inserted, on 31 October 2025, by [section 17](../2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md#LMS1434803) of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
+
+</details>
+
+<a id="LMS1540421"></a>
+
+#### 190KA Further requirements for registration as participant in relation to restricted forest land
+
+(1) A person may apply to be registered under [section 57](#DLM1662487) as a participant in respect of an activity of standard forestry or permanent forestry in relation to restricted forest land relying on the 25% allowance.
+
+(2) A person who is a participant in standard forestry or permanent forestry may apply to the EPA to add any carbon accounting area or areas that include restricted forest land relying on the 25% allowance.
+
+(3) An application under subsection (1) or (2) must, in addition to any other requirements,—
+
+- (a) identify the record or records of title that comprise the individual farm to which the application applies; and
+- (b) identify the restricted forest land for each individual farm to which the application applies by reference to the applicable land use capability class shown—
+  - (i) on the NZLRI map; or
+  - (ii) in a property-scale assessment undertaken in accordance with any methodology specified in regulations; and
+- (c) be accompanied by a statutory declaration made by the applicant, in the prescribed form, that the restricted forest land identified has not knowingly been submitted relying on the 25% allowance before, unless—
+  - (i) the application is submitted in accordance with [section 190KB](#LMS1540422); or
+  - (ii) any earlier application that relied on the 25% allowance was not accepted.
+
+(4) If an application under subsection (1) or (2) is made in respect of an activity of standard forestry or permanent forestry that relates to holding a registered forestry right or being the leaseholder under a registered lease, the application must also include the written consent of the landowner, which must state—
+
+- (a) the record or records of title for the individual farm to which the landowner’s consent relates; and
+- (b) that the landowner consents to the inclusion of that land in the 25% allowance for that individual farm.
+
+(5) The EPA may register a person as a participant under [section 57](#DLM1662487) in relation to an activity of standard forestry or permanent forestry relying on the 25% allowance only if the EPA is satisfied that the registration would not exceed the 25% allowance for the individual farm.
+
+(6) The EPA may update a participant’s record to reflect the addition of a carbon accounting area relying on the 25% allowance only if the EPA is satisfied that updating the record would not exceed the 25% allowance for the individual farm.
+
+(7) If the EPA has accepted an application under subsection (1) or (2), the records of title that make up the individual farm that was the subject of that application may not be varied, or included in an application under this section in relation to any other individual farm.
+
+<details><summary>Amendment history</summary>
+
+- Section 190KA: inserted, on 31 October 2025, by [section 17](../2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md#LMS1434803) of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
+
+</details>
+
+<a id="LMS1540422"></a>
+
+#### 190KB More than one 25% allowance application permitted
+
+A person may make more than 1 application under [section 190KA](#LMS1540421) unless—
+
+- (a) the combined area of restricted forest land identified in all the applications for registration would exceed the 25% allowance; or
+- (b) since the first application in respect of an individual farm,—
+  - (i) the ownership of the record or records of title has changed; or
+  - (ii) the farm boundary has changed.
+
+<details><summary>Amendment history</summary>
+
+- Section 190KB: inserted, on 31 October 2025, by [section 17](../2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md#LMS1434803) of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
+
+</details>
+
+<a id="LMS1540423"></a>
+
+#### 190KC Notification of 25% allowance to be recorded against record of title
+
+(1) If the EPA registers a person as a participant under [section 57](#DLM1662487) in relation to an activity of standard forestry or permanent forestry relying on the 25% allowance, the EPA must—
+
+- (a) notify the Registrar-General that the registration relying on the 25% allowance has occurred in respect of the individual farm; and
+- (b) include in the notification the details of each record of title comprising the individual farm.
+
+(2) If the EPA updates a participant’s record to include a carbon accounting area relying on the 25% allowance, the EPA must—
+
+- (a) notify the Registrar-General that the update relying on the 25% allowance has occurred in respect of the individual farm; and
+- (b) include in the notification the details of each record of title comprising the individual farm.
+
+(3) The Registrar-General must record a notice under subsection (1) or (2) against the record or records of title of the individual farm.
+
+(4) If land described in a record of title is subdivided and the record of title has a notice under this section recorded against it, the notice must be recorded against all records of title resulting from the subdivision.
+
+(5) If land described in a record of title is merged with another record of title and either record of title has a notice under this section recorded against it, the notice or notices must be recorded against the merged record of title.
+
+<details><summary>Amendment history</summary>
+
+- Section 190KC: inserted, on 31 October 2025, by [section 17](../2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md#LMS1434803) of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
+
+</details>
+
+<a id="LMS1540424"></a>
+
+#### 190KD The 25% allowance is in addition to LUC class 6 land permit
+
+The 25% allowance is in addition to any LUC class 6 land that may be registered using a LUC class 6 land permit issued in respect of the same individual farm.
+
+<details><summary>Amendment history</summary>
+
+- Section 190KD: inserted, on 31 October 2025, by [section 17](../2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md#LMS1434803) of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
+
+</details>
+
+<a id="LMS1540425"></a>
+
+#### 190KE The 25% allowance is not increased if LUC class 1–6 land area increases
+
+If the landowner of an individual farm becomes the landowner of LUC class 1–6 land adjacent to the individual farm, the 25% allowance for the individual farm does not increase.
+
+<details><summary>Amendment history</summary>
+
+- Section 190KE: inserted, on 31 October 2025, by [section 17](../2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md#LMS1434803) of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
+
+</details>
+
 <a id="LMS370257"></a>
 
 ### Subpart 5 Averaging accounting methodology
@@ -14939,7 +15140,7 @@ In this subpart,—
 
 - (f) the participant in respect of each CAA2 would, if the land in the CAA2 were forest land,—
   - (i) if they are not already registered as a participant in the activity, qualify to be registered under [section 57](#DLM1662487); and
-  - (ii) qualify under [section 182A](#LMS808350) to be registered as a participant in respect of the CAA2; and
+  - (ii) qualify under [sections 182A](#LMS808350) and [182AB](#LMS1540395) to be registered as a participant in respect of the CAA2; and
 
 **P89 offset release criteria**
 
@@ -14952,6 +15153,7 @@ In this subpart,—
 <details><summary>Amendment history</summary>
 
 - Section 192B: inserted, on 1 January 2023, by [section 272](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS326391) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 192B(2)(f)(ii): amended, on 31 October 2025, by [section 18](../2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md#LMS1459155) of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
 
 </details>
 
@@ -19739,6 +19941,104 @@ In this Part,—
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA clause 45: inserted, on 26 November 2024, by [section 32(2)(a)](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967636) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
+
+</details>
+
+<a id="LMS1540479"></a>
+
+## Part 5 Provisions relating to Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 5: inserted, on 31 October 2025, by [section 19(a)](../2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md#LMS1434805) of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
+
+</details>
+
+<a id="LMS1540476"></a>
+
+#### 46 Interpretation
+
+In this Part,—
+
+**amendment Act** means the [Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025](../2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md#LMS1434644)
+
+**clear interest**, in relation to land, means—
+
+- (a) ownership of the land; or
+- (b) a registered lease or a registered forestry right, or an agreement to obtain a lease or a forestry right; or
+- (c) a conditional or unconditional sale and purchase agreement for the purchase of the land; or
+- (d) a written offer to purchase the land and—
+  - (i) a written indication of the seller’s intention to negotiate further; or
+  - (ii) a written acceptance of the offer
+
+**commencement date** means 31 October 2025
+
+**ETS applicant** means a person who has made an application (and **ETS application** has a corresponding meaning)—
+
+- (a) under [section 57](#DLM1662487) to be registered as a participant in respect of an activity of standard forestry or permanent forestry; or
+- (b) under [section 182C(3)](#LMS808355) to add any carbon accounting area or areas to the post-1989 forest land in respect of which the person is recorded as a participant
+
+**qualifying forestry investment** means any of the following:
+
+- (a) an emissions ruling under [section 107](#DLM1662674) that land is eligible to be post-1989 forest land has been applied for or has been made by the EPA:
+- (b) in relation to the establishment of a forest,—
+  - (i) a resource consent has been applied for or has been granted under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):
+  - (ii) a notice has been given under the [Resource Management (National Environmental Standards for Commercial Forestry) Regulations 2017](../../../secondary-legislation/pco-drafted/2017/174-resource-management-national-environmental-standards-for-plantation-forestry.md#DLM7373516) to a local authority in relation to a permitted activity:
+  - (iii) a notice has been given under [section 87BB(1)(d)](../1991/69-resource-management-act-1991.md#DLM7471367) of the Resource Management Act 1991:
+- (c) investment in preparation for afforestation has been made, for example, ordering seedlings or undertaking land preparation for forestry:
+- (d) a recognised local or central government grant to afforest land has been received:
+- (e) a third party has been contracted to undertake due diligence for the purpose of afforesting land.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 46: inserted, on 31 October 2025, by [section 19(a)](../2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md#LMS1434805) of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
+
+</details>
+
+<a id="LMS1540477"></a>
+
+#### 47 Amendment Act does not apply to ETS applications received before commencement date
+
+(1) The EPA must apply this Act to an ETS application received before the commencement date as if the amendment Act had not been enacted.
+
+(2) If an ETS application received by the EPA before the commencement date is the subject of any of the following (commenced either before or after the commencement date), they must be undertaken as if the amendment Act had not been enacted:
+
+- (a) a review under [section 144](#DLM1662716):
+- (b) an appeal under [section 145](#DLM1662717):
+- (c) an appeal under [section 146](#DLM1662718).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 47: inserted, on 31 October 2025, by [section 19(a)](../2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md#LMS1434805) of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
+
+</details>
+
+<a id="LMS1540478"></a>
+
+#### 48 Transitional exemptions for LUC class 1–6 land
+
+(1) The EPA must determine that LUC class 1–6 land is not restricted forest land if it is satisfied that an ETS applicant has submitted a complete ETS application by 31 December 2027 that includes evidence that the applicant—
+
+- (a) had a clear interest in the LUC class 1–6 land before 4 December 2024; and
+- (b) has made or obtained 1 or more qualifying forestry investments in relation to the LUC class 1–6 land in the period from 1 January 2021 to 4 December 2024.
+
+(2) The EPA may determine that LUC class 1–6 land is not restricted forest land if it is satisfied that—
+
+- (a) an ETS applicant has submitted a complete ETS application by 31 December 2027 that includes evidence that the applicant—
+  - (i) had a clear interest in the LUC class 1–6 land before 4 December 2024; and
+  - (ii) has made or obtained 1 or more qualifying forestry investments in relation to the LUC class 1–6 land before 1 January 2021; and
+- (b) the ETS applicant was not able to make an ETS application at an earlier date due to circumstances beyond their control.
+
+(3) The EPA may determine that LUC class 1–6 land is not restricted forest land if it is satisfied that—
+
+- (a) an ETS applicant has submitted a complete ETS application by 31 December 2030 that includes evidence that the applicant—
+  - (i) had a clear interest in the LUC class 1–6 land before 4 December 2024; and
+  - (ii) has made or obtained 1 or more qualifying forestry investments in relation to the LUC class 1–6 land in the period from 1 January 2021 to 4 December 2024; and
+- (b) the ETS applicant was not able to make an ETS application at an earlier date due to circumstances beyond their control.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 48: inserted, on 31 October 2025, by [section 19(a)](../2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md#LMS1434805) of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
 
 </details>
 
