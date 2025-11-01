@@ -10,9 +10,9 @@ gazetted: "2018-06-26"
 
 # Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Notice 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/101-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/101-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/101-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/101/en/2024-12-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/101-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/101-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/101-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/101/en/2025-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 December 2024
+**Version as at:** 1 November 2025
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -110,7 +110,7 @@ Part 1 expires and is revoked (see clause 3(2)) (PJ 26/6/18)
 
 2026-12-31
 
-[Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2018](#LMS52465)
+[Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Notice 2018](#LMS52465)
 
 Part 1 expires and is revoked (see clause 3(2)) (CV 06/01/25)
 
@@ -169,7 +169,7 @@ Part 2 expires and is revoked (see clause 3(2)) (PJ 26/6/18)
 
 2026-12-31
 
-[Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2018](#LMS52465)
+[Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Notice 2018](#LMS52465)
 
 Part 2 expires and is revoked (see clause 3(2)) (CV 06/01/25)
 
@@ -274,7 +274,7 @@ Part 3 expires and is revoked (see clause 3(2)) (PJ 26/6/18)
 
 2026-12-31
 
-[Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2018](#LMS52465)
+[Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Notice 2018](#LMS52465)
 
 Part 3 expires and is revoked (see clause 3(2)) (CV 06/01/25)
 
@@ -330,7 +330,7 @@ Part 4 expires and is revoked (see clause 3(2)) (PJ 26/6/18)
 
 2026-12-31
 
-[Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2018](#LMS52465)
+[Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Notice 2018](#LMS52465)
 
 Part 4 expires and is revoked (see clause 3(2)) (CV 06/01/25)
 
@@ -410,7 +410,7 @@ Part 5 expires and is revoked (see clause 3(2)) (PJ 26/6/18)
 
 2026-12-31
 
-[Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2018](#LMS52465)
+[Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Notice 2018](#LMS52465)
 
 Part 5 expires and is revoked (see clause 3(2)) (CV 06/01/25)
 
@@ -520,7 +520,7 @@ Part 6 expires and is revoked (see clause 3(2)) (PJ 26/6/18)
 
 2026-12-31
 
-[Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2018](#LMS52465)
+[Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Notice 2018](#LMS52465)
 
 Part 6 expires and is revoked (see clause 3(2)) (CV 06/01/25)
 
@@ -568,7 +568,7 @@ Part 7 expires and is revoked (see clause 3(2)) (PJ 26/6/18)
 
 2026-12-31
 
-[Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2018](#LMS52465)
+[Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Notice 2018](#LMS52465)
 
 Part 7 expires and is revoked (see clause 3(2)) (CV 06/01/25)
 
@@ -628,7 +628,7 @@ Part 8 expires and is revoked (see clause 3(2)) (PJ 26/6/18)
 
 2026-12-31
 
-[Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2018](#LMS52465)
+[Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Notice 2018](#LMS52465)
 
 Part 8 expires and is revoked (see clause 3(2)) (CV 06/01/25)
 
@@ -702,7 +702,7 @@ Part 9 expires and is revoked (see clause 3(2)) (PJ 26/6/18)
 
 2026-12-31
 
-[Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2018](#LMS52465)
+[Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Notice 2018](#LMS52465)
 
 Part 9 expires and is revoked (see clause 3(2)) (CV 06/01/25)
 
@@ -777,7 +777,7 @@ Part 10 expires and is revoked (see clause 3(2)) (PJ 26/6/18)
 
 2026-12-31
 
-[Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2018](#LMS52465)
+[Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Notice 2018](#LMS52465)
 
 Part 10 expires and is revoked (see clause 3(2)) (CV 06/01/25)
 
@@ -842,7 +842,7 @@ Part 11 expires and is revoked (see clause 3(2)) (PJ 26/6/18)
 
 2026-12-31
 
-[Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2018](#LMS52465)
+[Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Notice 2018](#LMS52465)
 
 Part 11 expires and is revoked (see clause 3(2)) (CV 06/01/25)
 
@@ -890,7 +890,7 @@ Part 12 expires and is revoked (see clause 3(2)) (PJ 26/6/18)
 
 2026-12-31
 
-[Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2018](#LMS52465)
+[Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Notice 2018](#LMS52465)
 
 Part 12 expires and is revoked (see clause 3(2)) (CV 06/01/25)
 
@@ -954,7 +954,7 @@ Part 13 expires and is revoked (see clause 3(2)) (PJ 26/6/18)
 
 2026-12-31
 
-[Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2018](#LMS52465)
+[Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Notice 2018](#LMS52465)
 
 Part 13 expires and is revoked (see clause 3(2)) (CV 06/01/25)
 
@@ -1048,7 +1048,7 @@ Part 13 expires and is revoked (see clause 3(2)) (CV 06/01/25)
 
 - (6) This exemption expires at the close of 31 December 2026.
 
-2026-12-31
+2027-01-01
 
 [Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Notice 2018](#LMS52465)
 
@@ -1172,9 +1172,9 @@ Part 14 expires and is revoked (see clause 3(2)) (CV 06/01/25)
 
 - (8) This exemption expires at the close of 31 December 2026.
 
-2026-12-31
+2027-01-01
 
-[Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2018](#LMS52465)
+[Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Notice 2018](#LMS52465)
 
 Part 15 expires and is revoked (see clause 3(2)) (CV 06/01/25)
 
@@ -1646,6 +1646,113 @@ Part 19 expires at the close of 31 December 2028 and is revoked (see clause 3(2)
 
 </details>
 
+<a id="LMS1550343"></a>
+
+## Part 20 Fraud Intelligence Exchange (FIX) Ecosystem
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 20: inserted, on 1 November 2025, by [clause 4](../2025/244-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS1534745) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2025 (SL 2025/244).
+
+</details>
+
+- (1) As the Associate Minister of Justice, and under [section 157](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141066) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (the **Act**), I exempt those reporting entities that are approved participants in the Ecosystem from the following sections of the Act:
+  - (a) [sections 37(1)(e)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140885) (disclosing possibility of making suspicious activity report):
+  - (b) [section 46(2) and (8)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140899) (prohibiting certain disclosures of information):
+  - (c) [section 48C](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM7325025) (applying [sections 43 to 48](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140896) to prescribed transactions) to the extent that it prohibits the disclosure of PTR information.
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 20 clause 1: inserted, on 1 November 2025, by [clause 4](../2025/244-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS1534745) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2025 (SL 2025/244).
+
+</details>
+
+- (2) For the purposes of this exemption,—
+
+  **Ecosystem** means the Fraud Intelligence Exchange (FIX) Ecosystem, a contractual alliance whose purpose is to fight fraud and scam activity
+
+  **GVL**  means GetVerified Limited, a company incorporated in New Zealand
+
+  **fraud and scam activity** means activity related to, or potentially related to, a crime involving dishonesty within the meaning of [section 2(1)](../../../act/public/1961/43-crimes-act-1961.md#DLM327394) of the Crimes Act 1961
+
+  **participants** means those persons that have entered into a participation agreement with GVL, and any future persons that enter into a participation agreement with GVL, having met GVL’s admission criteria and been approved by GVL’s Board
+
+  **PTR information** means the information described in [section 46(1)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140899) of the Act, as modified by [section 48C](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM7325025) of the Act, relating to prescribed transaction reports submitted under [section 48A](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM7325023) of the Act
+
+  **SAR information** means the information described in [section 46(1)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140899) of the Act relating to suspicious activity reports.
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 20 clause 2: inserted, on 1 November 2025, by [clause 4](../2025/244-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS1534745) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2025 (SL 2025/244).
+
+</details>
+
+- (3) This exemption applies only to the sharing of SAR information and PTR information in relation to actual or potential fraud and scam activity.
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 20 clause 3: inserted, on 1 November 2025, by [clause 4](../2025/244-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS1534745) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2025 (SL 2025/244).
+
+</details>
+
+- (4) This exemption is subject to the following conditions:
+  - (a) participants may only disclose SAR information and PTR information to other participants and service providers and only for law enforcement purposes:
+  - (b) participants must consider compliance with the relevant aspects of the exemption as part of their AML/CFT programmes:
+  - (c) GVL must consult the Ministry of Justice before admitting additional participants into the Ecosystem:
+  - (d) GVL must notify the Ministry of Justice of any other changes affecting the exemption within 10 working days after the changes occur.
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 20 clause 4: inserted, on 1 November 2025, by [clause 4](../2025/244-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS1534745) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2025 (SL 2025/244).
+
+</details>
+
+- (5) To avoid doubt, nothing in this exemption restricts other obligations held by the participants under the Act (including the obligations to report PTR information and SAR information) or any other legislation (including the [Privacy Act 2020](../../../act/public/2020/31-privacy-act-2020.md#LMS23193)).
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 20 clause 5: inserted, on 1 November 2025, by [clause 4](../2025/244-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS1534745) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2025 (SL 2025/244).
+
+</details>
+
+- (6) This exemption has been granted for the following reasons:
+  - (a) it will enhance the detection and deterrence of money laundering by enabling greater detection and prevention of fraud and scams:
+  - (b) the AML/CTF risks associated with the exemption are considered low because—
+    - (i) the exemption allows participants in the Ecosystem to share relevant PTR information and SAR information only with other participants and for limited purposes:
+    - (ii) participants must consider compliance with the relevant aspects of the exemption (for example, the disclosure of PTR information and SAR information) as part of their AML/CFT programmes:
+    - (iii) participants remain obligated to report PTR information and SAR information to the Police as appropriate, and to fulfil all other relevant obligations:
+  - (c) GVL must consult the Ministry of Justice before admitting additional participants into the Ecosystem.
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 20 clause 6: inserted, on 1 November 2025, by [clause 4](../2025/244-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS1534745) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2025 (SL 2025/244).
+
+</details>
+
+- (7) This exemption comes into force on 1 November 2025.
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 20 clause 7: inserted, on 1 November 2025, by [clause 4](../2025/244-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS1534745) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2025 (SL 2025/244).
+- Schedule Part 20 clause 7 clause number: editorial change made by the PCO, on 12 March 2026, under [sections 86(1)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(iii) and (iv)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
+
+- (8) This exemption expires on 1 November 2030.
+
+2030-11-01
+
+[Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Notice 2018](#LMS52465)
+
+Part 20 expires on 1 November 2030 and is revoked (see clause 3(2)).
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 20 clause 8: inserted, on 1 November 2025, by [clause 4](../2025/244-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS1534745) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2025 (SL 2025/244).
+- Schedule Part 20 clause 8 clause number: editorial change made by the PCO, on 12 March 2026, under [sections 86(1)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(iii) and (iv)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
+
 Dated at Wellington this 21st day of June 2018.
 
 Hon Aupito William Sio,<br>Associate Minister of Justice.
@@ -1671,6 +1778,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2025](../2025/244-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS1534739) (SL 2025/244)
 
 [Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2024](../2024/249-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS1008721) (SL 2024/249)
 
