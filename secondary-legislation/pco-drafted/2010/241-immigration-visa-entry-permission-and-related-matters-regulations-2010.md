@@ -10,9 +10,9 @@ gazetted: "2010-08-12"
 
 # Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/2025-10-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/2025-11-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 October 2025
+**Version as at:** 3 November 2025
 
 Anand Satyanand, Governor-General
 
@@ -1335,7 +1335,7 @@ To avoid doubt, a person may hold 2 or more ETAs of the same type, or 2 or more 
   - (vi) the details of their passport or United Nations laissez-passer, including the passport or laissez-passer number, the issuing country (if applicable), the issue date, and the expiry date:
   - (vii) their national identity number (if applicable):
   - (viii) whether they hold a current permanent residence visa (including a resident return visa) issued by the Government of Australia:
-  - (viiia) whether they hold a visa of a class specified in Part 2 of [Schedule 2](#DLM3148162):
+  - (viiia) whether they hold a visa of a class specified in [Part 2](#LMS1541702) of Schedule 2:
   - (ix) whether they have previously travelled to New Zealand:
   - (x) whether they have previously applied for a New Zealand visa:
   - (xi) their address, phone number, and email address (if any):
@@ -2458,6 +2458,16 @@ A citizen of any of the following countries:
 
 </details>
 
+<a id="LMS1541704"></a>
+
+### Part 1 Classes of person
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 1: inserted, on 3 November 2025, by [regulation 7(1)](../2025/204-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#LMS1513232) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 2) 2025 (SL 2025/204).
+
+</details>
+
 <a id="DLM3148163"></a>
 
 #### 1
@@ -2698,6 +2708,99 @@ Citizens of the following countries, but only if the person concerned is seeking
 - Schedule 2 item 8(47): revoked, on 21 November 2016, by [regulation 4(3)](../2016/237-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2016.md#DLM6970521) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2016 (LI 2016/237).
 
 </details>
+
+<a id="LMS1541698"></a>
+
+#### 9
+
+People who are travelling from Australia to New Zealand, but only if—
+
+- (a) the person concerned is travelling on a passport issued by one of the following countries:
+  - (i) Federated States of Micronesia:
+  - (ii) Fiji:
+  - (iii) Kiribati:
+  - (iv) Nauru:
+  - (v) Niue:
+  - (vi) Palau:
+  - (vii) Papua New Guinea:
+  - (viii) Republic of the Marshall Islands:
+  - (ix) Samoa:
+  - (x) Solomon Islands:
+  - (xi) Tonga:
+  - (xii) Tuvalu:
+  - (xiii) Vanuatu; and
+- (b) the person holds an Australian visa of a class specified in [Part 2](#LMS1541702); and
+- (c) the visa is valid at the time at which the person checks in for departure to New Zealand; and
+- (d) the person is seeking a New Zealand temporary visa that is current for no more than 3 months; and
+- (e) the purpose of the visit to New Zealand does not include medical consultation or treatment.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 item 9: inserted, on 3 November 2025, by [regulation 7(2)](../2025/204-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#LMS1513232) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 2) 2025 (SL 2025/204).
+
+</details>
+
+<a id="LMS1541736"></a>
+
+#### 10
+
+People who are travelling from Australia to New Zealand on a passport issued by the People’s Republic of China, but only if—
+
+- (a) the person concerned holds an Australian visa of a class specified in [Part 2](#LMS1541702); and
+- (b) the visa is valid at the time at which the person checks in for departure to New Zealand; and
+- (c) the person is seeking a New Zealand temporary visa that is current for no more than 3 months; and
+- (d) the purpose of the visit to New Zealand does not include medical consultation or treatment.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 item 10: inserted, on 3 November 2025, by [regulation 7(2)](../2025/204-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#LMS1513232) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 2) 2025 (SL 2025/204).
+
+</details>
+
+<a id="LMS1541702"></a>
+
+### Part 2 Classes of Australian visa
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 2: inserted, on 3 November 2025, by [regulation 7(3)](../2025/204-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#LMS1513232) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 2) 2025 (SL 2025/204).
+
+</details>
+
+| **Australian visa class** | **Subclass** | **Description** |
+| --- | --- | --- |
+| UR | 160 | Business owner (provisional) |
+| UR | 161 | Senior executive (provisional) |
+| UR | 162 | Investor (provisional) |
+| UR | 163 | State/Territory-sponsored business owner (provisional) |
+| UR | 164 | State/Territory-sponsored senior executive (provisional) |
+| UR | 165 | State/Territory-sponsored investor (provisional) |
+| UT | 173 | Contributory parent (temporary) |
+| EB | 188 | Business innovation and investment (provisional) |
+| TO | 300 | Prospective marriage |
+| UF | 309 | Partner (provisional) |
+| GA | 400 | Temporary work (short stay specialist) |
+| UY | 405 | Investor retirement |
+| GF | 407 | Training |
+| TQ | 410 | Retirement |
+| TZ | 417 | Working holiday |
+| TK | 445 | Dependent child |
+| UC | 457 | Business (long stay) |
+| UP | 461 | New Zealand citizen family relationship |
+| US | 462 | Work and holiday |
+| VF | 476 | Skilled—recognised graduate |
+| GK | 482 | Skills in demand |
+| VC | 485 | Temporary graduate |
+| SP | 489 | Skilled regional (provisional) |
+| PS | 491 | Skilled work regional (provisional) |
+| PE | 494 | Skilled employer-sponsored regional (provisional) |
+| TU | 500 | Student |
+| TU | 590 | Student guardian |
+| FA | 600 | Visitor |
+| TV | 651 | eVisitor |
+| UK | 820 | Partner (temporary) |
+| GH | 870 | Sponsored parent |
+| UU | 884 | Contributory aged parent |
 
 <a id="DLM6376702"></a>
 
