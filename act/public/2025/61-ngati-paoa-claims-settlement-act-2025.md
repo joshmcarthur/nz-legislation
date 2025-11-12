@@ -9,7 +9,7 @@ assent: "2025-11-12"
 
 # Ngāti Pāoa Claims Settlement Act 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/61-ngati-paoa-claims-settlement-act-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/61-ngati-paoa-claims-settlement-act-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/61-ngati-paoa-claims-settlement-act-2025.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/61/en/2025-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/61-ngati-paoa-claims-settlement-act-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/61-ngati-paoa-claims-settlement-act-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/61-ngati-paoa-claims-settlement-act-2025.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/61/en/2025-11-12B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 12 November 2025
 
@@ -27,7 +27,13 @@ This Act is the Ngāti Pāoa Claims Settlement Act 2025.
 
 #### 2 Commencement
 
-This Act comes into force on the day after the date on which it receives the Royal assent.
+This Act comes into force on 13 November 2025.
+
+<details><summary>Amendment history</summary>
+
+- Section 2: editorial change made by the PCO, on 24 December 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(m)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS797663"></a>
 
@@ -3571,7 +3577,7 @@ On the commencement of this Act, the [Point England Development Enabling Act 201
 
 > - (a) hunt or kill, take for any purpose, molest, capture, disturb, harry, or worry any living creature in the sanctuary, but the descendants of Marutūāhu, Hako, and Hei may hunt or kill the young of the grey-faced petrel (*Pterodroma macroptera*) under a permit or notice referred to in clause 4(b):
 
-2025-11-13
+The day after the vesting of Ruamāhua as per section 70
 
 [Wildlife Sanctuary (Aldermen Islands) Order 1965](../../../secondary-legislation/pco-drafted/1965/181-wildlife-sanctuary-aldermen-islands-order-1965.md#DLM22334)
 
