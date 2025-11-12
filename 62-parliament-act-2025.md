@@ -9,7 +9,7 @@ assent: "2025-11-12"
 
 # Parliament Act 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/62-parliament-act-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/62-parliament-act-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/62-parliament-act-2025.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/62/en/2025-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/62-parliament-act-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/62-parliament-act-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/62-parliament-act-2025.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/62/en/2025-11-12B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 12 November 2025
 
@@ -27,12 +27,19 @@ This Act is the Parliament Act 2025.
 
 #### 2 Commencement
 
-(1) This Act comes into force on the day after Royal assent.
+(1) This Act comes into force on 13 November 2025.
 
-(2) However, the following sections come into force 6 months after Royal assent:
+(2) However, the following sections come into force on 12 May 2026:
 
 - (a) [sections 135 to 138](#LMS803957) and [140](#LMS803964):
 - (b) [Part 7](#LMS838810).
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1): editorial change made by the PCO, on 24 December 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(m)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 2(2): editorial change made by the PCO, on 24 December 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(m) and (q)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS803895"></a>
 
@@ -624,24 +631,36 @@ This Part does not limit or affect any laws relating to absolute privilege or qu
 
 #### 30 House of Representatives cannot imprison for contempt
 
-(1) The House of Representatives has no power to order that any person be imprisoned for a contempt of the House determined by the House to have been committed by that person.
+(1) The House of Representatives has no power to order that any person be imprisoned for a contempt of the House of Representatives determined by the House of Representatives to have been committed by that person.
 
 (2) This section—
 
 - (a) does not limit or affect [Part 7](#LMS838810):
 - (b) applies despite any other legislation or rule of law.
 
+<details><summary>Amendment history</summary>
+
+- Section 30(1): editorial change made by the PCO, on 12 March 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(i)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
+
 ### House of Representatives cannot expel member
 
 <a id="LMS804166"></a>
 
-#### 31 House cannot expel member
+#### 31 House of Representatives cannot expel member
 
 (1) The House of Representatives has no power to make a member’s seat become vacant by expelling them from membership of the House of Representatives (whether to discipline or punish them, to protect the House of Representatives by removing an unfit member, or for any other purpose or reason).
 
 (2) This section applies despite any other legislation or rule of law to the contrary.
 
 2014 No 58 [s 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/58-parliamentary-privilege-act-2014.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 31 heading: editorial change made by the PCO, on 12 March 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(i)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 ### Parliamentary witnesses
 
@@ -3424,7 +3443,7 @@ A parliamentary security officer who makes a request under [section 176(3)](#LMS
 
 **Instead of detaining person, parliamentary security officer may refer person to Police**
 
-(3) However, if the parliamentary security officer considers that the person’s conduct would more appropriately be referred to a Police officer, the officer may—
+(3) However, if the parliamentary security officer considers that the person’s conduct would more appropriately be referred to a Police officer, the parliamentary security officer may—
 
 - (a) ask the person to give the parliamentary security officer the person’s full name, address, and date of birth (the **requested information**); and
 - (b) contact the Police to report the person’s conduct.
@@ -3435,6 +3454,12 @@ A parliamentary security officer who makes a request under [section 176(3)](#LMS
 - (b) if the person still does not give the officer the requested information, exercise the powers in [sections 180](#LMS918283) and [181](#LMS918284).
 
 1999 No 115 [ss 19](../1999/115-courts-security-act-1999.md#DLM43428), [19A](../1999/115-courts-security-act-1999.md#LMS188817)
+
+<details><summary>Amendment history</summary>
+
+- Section 179(3): editorial change made by the PCO, on 12 March 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(i)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS918283"></a>
 
