@@ -9,9 +9,9 @@ assent: "1989-07-26"
 
 # Public Finance Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2025-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2025-11-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2025
+**Version as at:** 13 November 2025
 
 **Assent:** 26 July 1989
 
@@ -68,7 +68,7 @@ Title
   - (ii) the Government's management of its assets and liabilities; and
 - (b) establishes lines of responsibility for effective and efficient management of public financial resources; and
 - (c) specifies the principles for responsible fiscal management in the conduct of fiscal policy and requires regular reporting on the extent to which the Government's fiscal policy is consistent with those principles; and
-- (d) specifies the minimum financial and non-financial reporting obligations of Ministers, departments (including departmental agencies, interdepartmental executive boards, and interdepartmental ventures), Offices of Parliament, Schedule 4 organisations, and Schedule 4A companies; and
+- (d) specifies the minimum financial and non-financial reporting obligations of Ministers, departments (including departmental agencies, interdepartmental executive boards, and interdepartmental ventures), Offices of Parliament, parliamentary agencies, Schedule 4 organisations, and Schedule 4A companies; and
 - (e) provides for the application of financial management incentives and for the accountability of Schedule 4 organisations and Schedule 4A companies; and
 - (ea) places limits on the ownership of the companies named in [Schedule 5](#DLM163652); and
 - (f) safeguards public assets by providing statutory authority and control for the—
@@ -82,6 +82,7 @@ Title
 <details><summary>Amendment history</summary>
 
 - Section 1A: inserted, on 25 January 2005, by [section 4](../2004/113-public-finance-amendment-act-2004.md#DLM327276) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 1A(2)(d): amended, on 13 November 2025, by [section 4](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518775) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 - Section 1A(2)(d): amended, on 7 August 2020, by [section 4](../2020/41-public-finance-amendment-act-2020.md#LMS378255) of the Public Finance Amendment Act 2020 (2020 No 41).
 - Section 1A(2)(d): amended, on 18 July 2013, by [section 4(2)](../2013/50-public-finance-amendment-act-2013.md#DLM5326012) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 1A(2)(e): amended, on 18 July 2013, by [section 4(3)](../2013/50-public-finance-amendment-act-2013.md#DLM5326012) of the Public Finance Amendment Act 2013 (2013 No 50).
@@ -101,12 +102,13 @@ Title
 **appropriation administrator**,—
 
 - (a) in relation to an appropriation made to the Crown, means the department that administers the appropriation on behalf of the appropriation Minister; and
-- (b) in relation to an appropriation made to an Office of Parliament, means that Office of Parliament
+- (b) in relation to an appropriation made to an Office of Parliament, means that Office of Parliament; and
+- (c) in relation to an appropriation made to a parliamentary agency, means that parliamentary agency
 
 **appropriation Minister**,—
 
 - (a) in relation to an appropriation made to an Office of Parliament, means the Speaker; and
-- (b) in relation to an appropriation administered by the Office of the Clerk of the House of Representatives or the Parliamentary Service, means the Speaker; and
+- (b) in relation to an appropriation administered by a parliamentary agency, means the Speaker; and
 - (c) in relation to any other appropriation, means the Minister responsible for that appropriation
 
 **asset** means an asset that is defined, recognised, and measured in accordance with generally accepted accounting practice
@@ -145,7 +147,8 @@ Title
 - (ab) in the case of an interdepartmental executive board, the board selected under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157):
 - (ac) in the case of an interdepartmental venture, the board constituted in accordance with the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157):
 - (b) in the case of a Crown entity, the chief executive officer of the Crown entity:
-- (c) in the case of an Office of Parliament, the head of the Office concerned
+- (c) in the case of an Office of Parliament, the head of the Office concerned:
+- (d) in the case of a parliamentary agency, the head (as defined in [section 5](../2025/62-parliament-act-2025.md#LMS803880) of the Parliament Act 2025) of the agency
 
 **class of outputs** or **class** means a grouping of similar outputs
 
@@ -159,6 +162,7 @@ Title
 - (b) includes all Ministers of the Crown and all departments; but
 - (c) does not include—
   - (i) an Office of Parliament; or
+  - (ia) a parliamentary agency; or
   - (ii) a Crown entity; or
   - (iii) a State enterprise named in [Schedule 1](../1986/124-state-owned-enterprises-act-1986.md#DLM98444) of the State-Owned Enterprises Act 1986; or
   - (iv) a Schedule 4 organisation; or
@@ -180,23 +184,24 @@ Title
   - (ii) the New Zealand Defence Force; or
   - (iii) the New Zealand Police; or
   - (iv) *\[Repealed\]*
-  - (v) the Parliamentary Counsel Office; or
-  - (vi) the Office of the Clerk of the House of Representatives; or
-  - (vii) the Parliamentary Service; but
+  - (v) the Parliamentary Counsel Office; but
+  - (vi) *\[Repealed\]*
+  - (vii) *\[Repealed\]*
 - (b) does not include—
   - (i) a body corporate or other legal entity that has the power to contract; or
-  - (ii) an Office of Parliament
+  - (ii) an Office of Parliament; or
+  - (iii) a parliamentary agency
 
 **departmental**,—
 
-- (a) in relation to expenses, means expenses incurred by a department or an Office of Parliament; and
-- (b) in relation to capital expenditure, means capital expenditure incurred by a department or an Office of Parliament
+- (a) in relation to expenses, means expenses incurred by a department, an Office of Parliament, or a parliamentary agency; and
+- (b) in relation to capital expenditure, means capital expenditure incurred by a department, an Office of Parliament, or a parliamentary agency
 
 **departmental agency** has the meaning given in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020
 
 **Departmental Bank Account** means any of the bank accounts opened, maintained, and operated under [section 65S](#DLM162945)
 
-**departmental revenue** means revenue generated by a department or an Office of Parliament resulting from the supply by the department or Office of goods, services, rights, or money to other parties, including the Crown
+**departmental revenue** means revenue generated by a department, an Office of Parliament, or a parliamentary agency resulting from the supply by the department, Office of Parliament, or parliamentary agency of goods, services, rights, or money to other parties, including the Crown
 
 **derivative**—
 
@@ -264,14 +269,14 @@ Title
 
 **non-departmental**,—
 
-- (a) in relation to expenses, means expenses incurred on behalf of the Crown, other than by a department or an Office of Parliament; and
-- (b) in relation to capital expenditure, means capital expenditure incurred on behalf of the Crown, other than by a department or an Office of Parliament
+- (a) in relation to expenses, means expenses incurred on behalf of the Crown, other than by a department, an Office of Parliament, or a parliamentary agency; and
+- (b) in relation to capital expenditure, means capital expenditure incurred on behalf of the Crown, other than by a department, an Office of Parliament, or a parliamentary agency
 
 **Office of Parliament** means the Parliamentary Commissioner for the Environment (and that Commissioner's office), the Office of Ombudsmen, and the Auditor-General
 
 **operating surplus** means the amount by which departmental revenue exceeds the expenses of a department
 
-**other expenses** means any expenses incurred by the Crown, a department, or an Office of Parliament that are other than—
+**other expenses** means any expenses incurred by the Crown, a department, an Office of Parliament, or a parliamentary agency that are other than—
 
 - (a) output expenses; or
 - (b) benefits or related expenses; or
@@ -284,8 +289,10 @@ Title
 
 **outputs**—
 
-- (a) means goods or services that are supplied by a department, Crown entity, Office of Parliament, or other person or body; and
-- (b) includes goods or services that a department, Crown entity, Office of Parliament, or other person or body has agreed or contracted to supply on a contingent basis, but that have not been supplied
+- (a) means goods or services that are supplied by a department, Crown entity, Office of Parliament, parliamentary agency, or other person or body; and
+- (b) includes goods or services that a department, Crown entity, Office of Parliament, parliamentary agency, or other person or body has agreed or contracted to supply on a contingent basis, but that have not been supplied
+
+**parliamentary agency** has the meaning given to it by [section 5](../2025/62-parliament-act-2025.md#LMS803880) of the Parliament Act 2025
 
 **permanent legislative authority**,—
 
@@ -294,7 +301,7 @@ Title
 
 **principles of responsible fiscal management** has the meaning given to it by [section 26G(1)](#DLM161668)
 
-**public money** means all money received by or on behalf of the Crown, including the proceeds of all loans raised on behalf of the Crown, and any other money that the Minister or the Secretary directs to be paid into a Crown Bank Account or Departmental Bank Account and any money held by an Office of Parliament; but does not include money held in trust as trust money
+**public money** means all money received by or on behalf of the Crown, including the proceeds of all loans raised on behalf of the Crown, and any other money that the Minister or the Secretary directs to be paid into a Crown Bank Account or Departmental Bank Account and any money held by an Office of Parliament or a parliamentary agency; but does not include money held in trust as trust money
 
 **public security** means any security issued under [section 63](#DLM162787) or any provision of any other Act; and includes any loan or credit agreement, guarantee, indemnity, bond, note, debenture, bill of exchange, Treasury bill, Government stock, and any other security representing part of the public debt of New Zealand
 
@@ -314,8 +321,8 @@ Title
 
 **responsible Minister** means,—
 
-- (a) in relation to an Office of Parliament, to the Office of the Clerk of the House of Representatives, or to the Parliamentary Service, the Speaker:
-- (b) in relation to any other department, the Minister for the time being responsible for the financial performance of the department:
+- (a) in relation to an Office of Parliament or to a parliamentary agency, the Speaker:
+- (b) in relation to a department, the Minister for the time being responsible for the financial performance of the department:
 - (c) in relation to a Schedule 4 organisation, the Minister for the time being responsible for the financial performance of the organisation:
 - (d) in relation to a Schedule 4A company, the Minister and the other shareholding Minister or Ministers
 
@@ -360,8 +367,8 @@ Title
 - (a) the responsibility of a designated Minister or Ministers and administered by 1 department (*but see* subsection (2)); or
 - (b) the responsibility of the Speaker and administered by—
   - (i) an Office of Parliament; or
-  - (ii) the Office of the Clerk of the House of Representatives; or
-  - (iii) the Parliamentary Service
+  - (ii) a parliamentary agency
+  - (iii) *\[Repealed\]*
 
 **working day** means any day except—
 
@@ -388,7 +395,9 @@ Title
 - Section 2(1) **annual financial statements of the Crown**: repealed, on 25 January 2005, by [section 5(1)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **annual financial statements of the Government**: inserted, on 25 January 2005, by [section 5(1)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **appropriation administrator**: inserted, on 18 July 2013, by [section 5(1)](../2013/50-public-finance-amendment-act-2013.md#DLM5326013) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 2(1) **appropriation administrator** paragraph (c): inserted, on 13 November 2025, by [section 5(1)](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518793) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 - Section 2(1) **appropriation Minister**: inserted, on 18 July 2013, by [section 5(1)](../2013/50-public-finance-amendment-act-2013.md#DLM5326013) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 2(1) **appropriation Minister** paragraph (b): amended, on 13 November 2025, by [section 5(2)](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518793) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 - Section 2(1) **asset**: inserted, on 25 January 2005, by [section 5(1)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **Audit Office**: repealed, on 25 January 2005, by [section 5(1)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **Auditor-General**: inserted, on 25 January 2005, by [section 5(1)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
@@ -405,12 +414,14 @@ Title
 - Section 2(1) **chief executive** paragraph (aa): replaced, on 7 August 2020, by [section 5(1)](../2020/41-public-finance-amendment-act-2020.md#LMS378273) of the Public Finance Amendment Act 2020 (2020 No 41).
 - Section 2(1) **chief executive** paragraph (ab): inserted, on 7 August 2020, by [section 5(1)](../2020/41-public-finance-amendment-act-2020.md#LMS378273) of the Public Finance Amendment Act 2020 (2020 No 41).
 - Section 2(1) **chief executive** paragraph (ac): inserted, on 7 August 2020, by [section 5(1)](../2020/41-public-finance-amendment-act-2020.md#LMS378273) of the Public Finance Amendment Act 2020 (2020 No 41).
+- Section 2(1) **chief executive** paragraph (d): inserted, on 13 November 2025, by [section 5(3)](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518793) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 - Section 2(1) **company**: replaced, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2(1) **contingent liability**: repealed, on 25 January 2005, by [section 5(5)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **cost**: repealed, on 25 January 2005, by [section 5(5)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **Crown** or **Her Majesty**: repealed, on 25 January 2005, by [section 5(6)(a)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **Crown** or **the Sovereign**: inserted, on 25 January 2005, by [section 5(6)(a)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **Crown** or **the Sovereign** paragraph (a): amended, on 25 January 2005, by [section 5(6)(b)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 2(1) **Crown** or **the Sovereign** paragraph (c)(ia): inserted, on 13 November 2025, by [section 5(4)](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518793) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 - Section 2(1) **Crown** or **the Sovereign** paragraph (c)(iii): amended, on 18 July 2013, by [section 5(3)](../2013/50-public-finance-amendment-act-2013.md#DLM5326013) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 2(1) **Crown** or **the Sovereign** paragraph (c)(iv): inserted, on 18 July 2013, by [section 5(4)](../2013/50-public-finance-amendment-act-2013.md#DLM5326013) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 2(1) **Crown** or **the Sovereign** paragraph (c)(v): inserted, on 18 July 2013, by [section 5(4)](../2013/50-public-finance-amendment-act-2013.md#DLM5326013) of the Public Finance Amendment Act 2013 (2013 No 50).
@@ -427,10 +438,19 @@ Title
 - Section 2(1) **department** paragraph (a)(ib): inserted, on 7 August 2020, by [section 5(2)](../2020/41-public-finance-amendment-act-2020.md#LMS378273) of the Public Finance Amendment Act 2020 (2020 No 41).
 - Section 2(1) **department** paragraph (a)(ic): inserted, on 7 August 2020, by [section 5(2)](../2020/41-public-finance-amendment-act-2020.md#LMS378273) of the Public Finance Amendment Act 2020 (2020 No 41).
 - Section 2(1) **department** paragraph (a)(iv): repealed, on 28 September 2017, by [section 322](../2017/10-intelligence-and-security-act-2017.md#DLM6921459) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 2(1) **department** paragraph (a)(v): replaced, on 13 November 2025, by [section 5(5)](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518793) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
+- Section 2(1) **department** paragraph (a)(vi): repealed, on 13 November 2025, by [section 5(5)](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518793) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
+- Section 2(1) **department** paragraph (a)(vii): repealed, on 13 November 2025, by [section 5(5)](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518793) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
+- Section 2(1) **department** paragraph (b)(ii): replaced, on 13 November 2025, by [section 5(6)](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518793) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
+- Section 2(1) **department** paragraph (b)(iii): inserted, on 13 November 2025, by [section 5(6)](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518793) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 - Section 2(1) **departmental**: inserted, on 18 July 2013, by [section 5(6)](../2013/50-public-finance-amendment-act-2013.md#DLM5326013) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 2(1) **departmental** paragraph (a): amended, on 13 November 2025, by [section 5(7)](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518793) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
+- Section 2(1) **departmental** paragraph (b): amended, on 13 November 2025, by [section 5(7)](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518793) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 - Section 2(1) **departmental agency**: inserted, on 18 July 2013, by [section 5(6)](../2013/50-public-finance-amendment-act-2013.md#DLM5326013) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 2(1) **departmental agency**: amended, on 7 August 2020, by [section 5(3)](../2020/41-public-finance-amendment-act-2020.md#LMS378273) of the Public Finance Amendment Act 2020 (2020 No 41).
 - Section 2(1) **Departmental Bank Account**: substituted, on 25 January 2005, by [section 5(10)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 2(1) **departmental revenue**: amended, on 13 November 2025, by [section 5(8)(a)](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518793) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
+- Section 2(1) **departmental revenue**: amended, on 13 November 2025, by [section 5(8)(b)](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518793) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 - Section 2(1) **derivative**: inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 2(1) **derivative transaction**: repealed, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 2(1) **Estimates**: substituted, on 25 January 2005, by [section 5(12)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
@@ -456,16 +476,23 @@ Title
 - Section 2(1) **multi-category appropriation**: inserted, on 1 July 2014, by [section 58(8)](../2013/50-public-finance-amendment-act-2013.md#DLM5328546) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 2(1) **multi-class output expense appropriation**: repealed, on 1 July 2014, by [section 58(4)](../2013/50-public-finance-amendment-act-2013.md#DLM5328546) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 2(1) **non-departmental**: inserted, on 18 July 2013, by [section 5(6)](../2013/50-public-finance-amendment-act-2013.md#DLM5326013) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 2(1) **non-departmental** paragraph (a): amended, on 13 November 2025, by [section 5(9)](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518793) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
+- Section 2(1) **non-departmental** paragraph (b): amended, on 13 November 2025, by [section 5(9)](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518793) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 - Section 2(1) **Office of Parliament**: amended, on 25 January 2005, by [section 5(18)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **Office of Parliament**: amended, on 1 July 2001, by [section 53](../2001/10-public-audit-act-2001.md#DLM88957) of the Public Audit Act 2001 (2001 No 10).
 - Section 2(1) **other expenses**: substituted, on 25 January 2005, by [section 5(19)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 2(1) **other expenses**: amended, on 13 November 2025, by [section 5(10)](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518793) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 - Section 2(1) **other expenses** paragraph (b): replaced, on 1 July 2014, by [section 58(5)](../2013/50-public-finance-amendment-act-2013.md#DLM5328546) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 2(1) **outcome**: repealed, on 1 July 2014, by [section 58(6)](../2013/50-public-finance-amendment-act-2013.md#DLM5328546) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 2(1) **output expenses**: inserted, on 25 January 2005, by [section 5(20)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **outputs**: substituted, on 25 January 2005, by [section 5(20)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 2(1) **outputs** paragraph (a): amended, on 13 November 2025, by [section 5(11)](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518793) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
+- Section 2(1) **outputs** paragraph (b): amended, on 13 November 2025, by [section 5(11)](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518793) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
+- Section 2(1) **parliamentary agency**: inserted, on 13 November 2025, by [section 5(12)](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518793) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 - Section 2(1) **permanent legislative authority**: inserted, on 18 July 2013, by [section 5(6)](../2013/50-public-finance-amendment-act-2013.md#DLM5326013) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 2(1) **permanent legislative authority**: amended, on 1 July 2014, by [section 58(9)](../2013/50-public-finance-amendment-act-2013.md#DLM5328546) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 2(1) **principles of responsible fiscal management**: inserted, on 25 January 2005, by [section 5(20)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 2(1) **public money**: amended, on 13 November 2025, by [section 5(13)](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518793) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 - Section 2(1) **public money**: amended, on 18 July 2013, by [section 5(7)(a)](../2013/50-public-finance-amendment-act-2013.md#DLM5326013) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 2(1) **public money**: amended, on 18 July 2013, by [section 5(7)(b)](../2013/50-public-finance-amendment-act-2013.md#DLM5326013) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 2(1) **public security**: amended, on 25 January 2005, by [section 5(21)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
@@ -474,6 +501,8 @@ Title
 - Section 2(1) **relevant department**: inserted, on 7 August 2020, by [section 5(4)](../2020/41-public-finance-amendment-act-2020.md#LMS378273) of the Public Finance Amendment Act 2020 (2020 No 41).
 - Section 2(1) **remeasurements**: inserted, on 25 January 2005, by [section 5(23)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **responsible Minister**: replaced, on 18 July 2013, by [section 5(8)](../2013/50-public-finance-amendment-act-2013.md#DLM5326013) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 2(1) **responsible Minister** paragraph (a): amended, on 13 November 2025, by [section 5(14)(a)](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518793) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
+- Section 2(1) **responsible Minister** paragraph (b): amended, on 13 November 2025, by [section 5(14)(b)](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518793) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 - Section 2(1) **Schedule 4 organisation**: inserted, on 18 July 2013, by [section 5(9)](../2013/50-public-finance-amendment-act-2013.md#DLM5326013) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 2(1) **Schedule 4A company**: inserted, on 18 July 2013, by [section 5(9)](../2013/50-public-finance-amendment-act-2013.md#DLM5326013) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 2(1) **specified agency**: inserted, on 7 August 2020, by [section 5(4)](../2020/41-public-finance-amendment-act-2020.md#LMS378273) of the Public Finance Amendment Act 2020 (2020 No 41).
@@ -485,6 +514,8 @@ Title
 - Section 2(1) **type**: amended, on 1 July 2014, by [section 58(7)](../2013/50-public-finance-amendment-act-2013.md#DLM5328546) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 2(1) **Vote**: substituted, on 25 January 2005, by [section 5(28)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **Vote**: amended, on 7 August 2020, by [section 5(6)](../2020/41-public-finance-amendment-act-2020.md#LMS378273) of the Public Finance Amendment Act 2020 (2020 No 41).
+- Section 2(1) **Vote** paragraph (b)(ii): replaced, on 13 November 2025, by [section 5(15)](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518793) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
+- Section 2(1) **Vote** paragraph (b)(iii): repealed, on 13 November 2025, by [section 5(15)](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518793) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 - Section 2(1) **working day**: added, on 25 January 2005, by [section 5(29)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **working day** paragraph (a): replaced, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 - Section 2(1) **working day** paragraph (ab): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
@@ -535,7 +566,7 @@ This Act shall bind the Crown.
 (1) The Governor-General may, by Order in Council made on the recommendation of the Minister, amend [Schedule 4](#DLM163544)—
 
 - (a) to add the name or description of—
-  - (i) any body, office (except an Office of Parliament), or officer established by or under an Act; or
+  - (i) any body, office (except an Office of Parliament or a parliamentary agency), or officer established by or under an Act; or
   - (ii) any trust that is created by the Crown by deed of trust or in respect of which the Crown has appointed, or has the power to appoint, a majority of the trustees:
 - (b) to apply to an organisation any provision of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) that appears in [Schedule 4](#DLM163544) (other than [section 165](../2004/115-crown-entities-act-2004.md#DLM330571) of that Act):
 - (c) to disapply to an organisation any provision of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) that appears in [Schedule 4](#DLM163544):
@@ -565,6 +596,7 @@ This Act shall bind the Crown.
 <details><summary>Amendment history</summary>
 
 - Section 3A: replaced, on 18 July 2013, by [section 7](../2013/50-public-finance-amendment-act-2013.md#DLM5326050) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 3A(1)(a)(i): amended, on 13 November 2025, by [section 6](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518794) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 - Section 3A(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -712,7 +744,7 @@ This Act shall bind the Crown.
 
 #### 4 Expenses or capital expenditure must not be incurred unless in accordance with appropriation or statutory authority
 
-(1) The Crown or an Office of Parliament must not incur expenses or capital expenditure, except as expressly authorised by an appropriation, or other authority, by or under an Act.
+(1) The Crown, an Office of Parliament, or a parliamentary agency must not incur expenses or capital expenditure, except as expressly authorised by an appropriation, or other authority, by or under an Act.
 
 (2) In this section, **expense** does not include an expense that results from—
 
@@ -729,6 +761,7 @@ This Act shall bind the Crown.
 <details><summary>Amendment history</summary>
 
 - Section 4: substituted, on 25 January 2005, by [section 7](../2004/113-public-finance-amendment-act-2004.md#DLM328140) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 4(1): amended, on 13 November 2025, by [section 7](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518795) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 - Section 4(2)(b)(ia): inserted, on 18 July 2013, by [section 8](../2013/50-public-finance-amendment-act-2013.md#DLM5326053) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 4(2)(b)(ii): replaced, on 18 July 2013, by [section 8](../2013/50-public-finance-amendment-act-2013.md#DLM5326053) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 4(2)(b)(iia): inserted, on 30 June 2012, by [section 7](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538220) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
@@ -753,11 +786,12 @@ This Act shall bind the Crown.
 
 #### 5 Public money must not be spent unless in accordance with statutory authority
 
-The Crown or an Office of Parliament must not spend public money, except as expressly authorised by or under an Act (including this Act).
+The Crown, an Office of Parliament, or a parliamentary agency must not spend public money, except as expressly authorised by or under an Act (including this Act).
 
 <details><summary>Amendment history</summary>
 
 - Section 5: substituted, on 25 January 2005, by [section 7](../2004/113-public-finance-amendment-act-2004.md#DLM328140) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 5: amended, on 13 November 2025, by [section 8](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518796) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 
 </details>
 
@@ -769,12 +803,14 @@ Public money may be spent, without further authority than this section, for the 
 
 - (a) meeting expenses or capital expenditure incurred in accordance with an appropriation or other authority by or under an Act; and
 - (b) the payment of goods and services tax in relation to those expenses or capital expenditure; and
-- (c) the repayment of debt of the Crown or an Office of Parliament; and
-- (d) the settlement of liabilities of the Crown or an Office of Parliament.
+- (c) the repayment of debt of the Crown, an Office of Parliament, or a parliamentary agency; and
+- (d) the settlement of liabilities of the Crown, an Office of Parliament, or a parliamentary agency.
 
 <details><summary>Amendment history</summary>
 
 - Section 6: substituted, on 25 January 2005, by [section 7](../2004/113-public-finance-amendment-act-2004.md#DLM328140) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 6(c): amended, on 13 November 2025, by [section 9](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518797) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
+- Section 6(d): amended, on 13 November 2025, by [section 9](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518797) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 
 </details>
 
@@ -838,7 +874,7 @@ A multi-category appropriation described in [section 7A(1)(g)](#DLM6183316)—
 
 #### 7C Responsibility for, and administration and use of, appropriations
 
-(1) An appropriation is made to the Crown or an Office of Parliament.
+(1) An appropriation is made to the Crown, an Office of Parliament, or a parliamentary agency.
 
 (2) In the case of an appropriation made to the Crown,—
 
@@ -848,18 +884,22 @@ A multi-category appropriation described in [section 7A(1)(g)](#DLM6183316)—
   - (i) at the direction of the appropriation Minister; or
   - (ii) with the agreement of the appropriation administrator.
 
-(3) Despite subsection (2)(a), the Speaker is responsible for any appropriation administered by the Office of the Clerk of the House of Representatives or the Parliamentary Service.
+(3) *\[Repealed\]*
 
-(4) In the case of an appropriation made to an Office of Parliament,—
+(4) In the case of an appropriation made to an Office of Parliament or a parliamentary agency,—
 
 - (a) the Speaker is responsible for the appropriation; and
-- (b) the appropriation must be administered by that Office of Parliament.
+- (b) the appropriation must be administered by that Office of Parliament or parliamentary agency.
 
 (5) The reference to department in subsection (2)(b) does not include a departmental agency that, under [Part 2](../2020/40-public-service-act-2020.md#LMS207453) of Schedule 2 of the Public Service Act 2020, is not empowered to manage assets or liabilities.
 
 <details><summary>Amendment history</summary>
 
 - Section 7C: inserted, on 18 July 2013, by [section 10](../2013/50-public-finance-amendment-act-2013.md#DLM5326056) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 7C(1): amended, on 13 November 2025, by [section 10(1)](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518798) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
+- Section 7C(3): repealed, on 13 November 2025, by [section 10(2)](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518798) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
+- Section 7C(4): amended, on 13 November 2025, by [section 10(3)(a)](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518798) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
+- Section 7C(4)(b): amended, on 13 November 2025, by [section 10(3)(b)](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518798) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 - Section 7C(5): inserted, on 7 August 2020, by [section 6](../2020/41-public-finance-amendment-act-2020.md#LMS378274) of the Public Finance Amendment Act 2020 (2020 No 41).
 
 </details>
@@ -985,7 +1025,7 @@ Except as otherwise provided by a resolution of the House of Representatives, th
 
 #### 12A Capital injections must be authorised
 
-(1) The Crown must not make a capital injection to a department (other than an intelligence and security department) or an Office of Parliament unless the capital injection is authorised under an Appropriation Act.
+(1) The Crown must not make a capital injection to a department (other than an intelligence and security department), an Office of Parliament, or a parliamentary agency unless the capital injection is authorised under an Appropriation Act.
 
 (2) The authority to make the capital injection—
 
@@ -995,6 +1035,7 @@ Except as otherwise provided by a resolution of the House of Representatives, th
 <details><summary>Amendment history</summary>
 
 - Section 12A: inserted, on 1 July 2014, by [section 62](../2013/50-public-finance-amendment-act-2013.md#DLM5328568) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 12A(1): amended, on 13 November 2025, by [section 11](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518799) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 
 </details>
 
@@ -1177,16 +1218,18 @@ Except as otherwise provided by a resolution of the House of Representatives, th
   - (ii) by a department if, in accordance with a direction under [section 7C(2)(c)(i)](#DLM5467903), the resources from that appropriation are used by that department only; or
   - (iii) by the appropriation administrator, in any other case; and
 - (b) for an appropriation described in subsection (3), by the appropriation Minister; and
-- (c) for any other appropriation, by a department, a functional chief executive, an Office of Parliament, a Crown entity, a Schedule 4 organisation (but not including a Reserves Board (as described in [Schedule 4](#DLM163544))), or a Schedule 4A company.
+- (c) for any other appropriation, by a department, a functional chief executive, an Office of Parliament, a parliamentary agency, a Crown entity, a Schedule 4 organisation (but not including a Reserves Board (as described in [Schedule 4](#DLM163544))), or a Schedule 4A company.
 
-(3) Subsection (2)(b) applies in respect of an appropriation for non-departmental expenses, or non-departmental capital expenditure, from which resources will be provided to a person or an entity other than a department, a functional chief executive, an Office of Parliament, a Crown entity, a Schedule 4 organisation (but not including a Reserves Board (as described in [Schedule 4](#DLM163544))), or a Schedule 4A company.
+(3) Subsection (2)(b) applies in respect of an appropriation for non-departmental expenses, or non-departmental capital expenditure, from which resources will be provided to a person or an entity other than a department, a functional chief executive, an Office of Parliament, a parliamentary agency, a Crown entity, a Schedule 4 organisation (but not including a Reserves Board (as described in [Schedule 4](#DLM163544))), or a Schedule 4A company.
 
 <details><summary>Amendment history</summary>
 
 - Section 15C: inserted, on 1 July 2014, by [section 64](../2013/50-public-finance-amendment-act-2013.md#DLM5328573) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 15C(2)(a): replaced, on 24 October 2019, by [section 114](../2019/56-statutes-amendment-act-2019.md#LMS59058) of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 15C(2)(c): amended, on 13 November 2025, by [section 12(1)](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518800) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 - Section 15C(2)(c): amended, on 7 August 2020, by [section 8(1)](../2020/41-public-finance-amendment-act-2020.md#LMS378276) of the Public Finance Amendment Act 2020 (2020 No 41).
 - Section 15C(2)(c): amended, on 8 September 2018, by [section 81](../2018/27-statutes-amendment-act-2018.md#DLM7227174) of the Statutes Amendment Act 2018 (2018 No 27).
+- Section 15C(3): amended, on 13 November 2025, by [section 12(2)](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518800) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 - Section 15C(3): amended, on 7 August 2020, by [section 8(2)](../2020/41-public-finance-amendment-act-2020.md#LMS378276) of the Public Finance Amendment Act 2020 (2020 No 41).
 - Section 15C(3): amended, on 8 September 2018, by [section 81](../2018/27-statutes-amendment-act-2018.md#DLM7227174) of the Statutes Amendment Act 2018 (2018 No 27).
 
@@ -1200,7 +1243,7 @@ Except as otherwise provided by a resolution of the House of Representatives, th
 
 (2) The Minister may grant an exemption from the end-of-year performance information requirements in respect of an appropriation for non-departmental expenses or non-departmental capital expenditure, or a category of non-departmental expenses or non-departmental capital expenditure within a multi-category appropriation, if the Minister is satisfied that—
 
-- (a) the appropriation or category is one from which resources will be provided to a person or an entity other than a department, a functional chief executive, an Office of Parliament, or a Crown entity; and
+- (a) the appropriation or category is one from which resources will be provided to a person or an entity other than a department, a functional chief executive, an Office of Parliament, a parliamentary agency, or a Crown entity; and
 - (b) 1 of the following applies:
   - (i) key performance information relevant to the appropriation or category will be otherwise readily available to the House of Representatives:
   - (ii) end-of-year performance information for the appropriation or category is not likely to be informative in the light of the nature of the transaction or causal event giving rise to the expenses or capital expenditure:
@@ -1231,6 +1274,7 @@ Except as otherwise provided by a resolution of the House of Representatives, th
 <details><summary>Amendment history</summary>
 
 - Section 15D: inserted, on 1 July 2014, by [section 64](../2013/50-public-finance-amendment-act-2013.md#DLM5328573) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 15D(2)(a): amended, on 13 November 2025, by [section 13](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518801) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 - Section 15D(2)(a): amended, on 7 August 2020, by [section 9](../2020/41-public-finance-amendment-act-2020.md#LMS378277) of the Public Finance Amendment Act 2020 (2020 No 41).
 - Section 15D(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
@@ -1463,7 +1507,7 @@ The Minister may, in addition to the information referred to in [sections 15 to 
 
 #### 19A Provision of end-of-year performance information other than by Ministers
 
-(1) This section applies to the department, functional chief executive, Office of Parliament, Crown entity, Schedule 4 organisation, or Schedule 4A company (**performance reporter**) most recently identified in the supporting information for an Appropriation Act as providing end-of-year performance information on an appropriation for a financial year.
+(1) This section applies to the department, functional chief executive, Office of Parliament, parliamentary agency, Crown entity, Schedule 4 organisation, or Schedule 4A company (**performance reporter**) most recently identified in the supporting information for an Appropriation Act as providing end-of-year performance information on an appropriation for a financial year.
 
 (2) As soon as practicable after the end of each financial year, the performance reporter must prepare the information that is required by [section 19C](#DLM6184290).
 
@@ -1480,6 +1524,7 @@ The Minister may, in addition to the information referred to in [sections 15 to 
 <details><summary>Amendment history</summary>
 
 - Section 19A: inserted, on 1 July 2014, by [section 69](../2013/50-public-finance-amendment-act-2013.md#DLM5328606) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 19A(1): amended, on 13 November 2025, by [section 14](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518802) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 - Section 19A(1): amended, on 7 August 2020, by [section 11](../2020/41-public-finance-amendment-act-2020.md#LMS378279) of the Public Finance Amendment Act 2020 (2020 No 41).
 - Section 19A(1): amended, on 8 September 2018, by [section 82](../2018/27-statutes-amendment-act-2018.md#DLM7227175) of the Statutes Amendment Act 2018 (2018 No 27).
 
@@ -1912,7 +1957,74 @@ Section 19BA is repealed at the close of 30 June 2021
 
 <details><summary>Amendment history</summary>
 
-- Section 26E: replaced, on 1 July 2014, by section 77 of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 26E: replaced, on 1 July 2014, by [section 77](../2013/50-public-finance-amendment-act-2013.md#DLM5328621) of the Public Finance Amendment Act 2013 (2013 No 50).
+
+</details>
+
+### Application of this Part to parliamentary agencies
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 13 November 2025, by [section 15](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518806) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
+
+</details>
+
+<a id="LMS1556346"></a>
+
+#### 26EA How this Part applies to appropriations administered by parliamentary agencies
+
+(1) Subsection (2) applies to an appropriation made to the Crown that—
+
+- (a) is in a Vote administered by the Parliamentary Service; and
+- (b) provides authority to incur one or both of the following:
+  - (i) non-departmental capital expenditure in respect of Crown assets managed or controlled by the Parliamentary Service:
+  - (ii) non-departmental other expenses for the depreciation or write-off of those Crown assets.
+
+(2) This Part (apart from [section 26EB](#LMS1556341)) applies to the appropriation—
+
+- (a) as if the Parliamentary Service were a department rather than a parliamentary agency; and
+- (b) with any other necessary modifications.
+
+(3) [Section 26EB](#LMS1556341) applies to every other appropriation in a Vote administered by a parliamentary agency.
+
+<details><summary>Amendment history</summary>
+
+- Section 26EA: inserted, on 13 November 2025, by [section 15](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518806) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
+
+</details>
+
+<a id="LMS1556341"></a>
+
+#### 26EB House of Representatives may commend estimates or capital injection in relation to parliamentary agencies
+
+(1) Before an appropriation in a Vote administered by a parliamentary agency may be included in an Appropriation Bill for a financial year, the chief executive of the parliamentary agency must prepare and submit to the House of Representatives the following information:
+
+- (a) an estimate of expenses and capital expenditure to be incurred for—
+  - (i) each proposed appropriation; and
+  - (ii) each proposed category of expenses or non-departmental capital expenditure within a multi-category appropriation; and
+- (b) the revenue of the parliamentary agency (including the revenue associated with each proposed expenses appropriation and each proposed category of expenses within a multi-category appropriation).
+
+(2) Before an authorisation for a capital injection to be made to a parliamentary agency may be included in an Appropriation Bill for a financial year, the chief executive of the parliamentary agency must submit to the House of Representatives the amount of the proposed capital injection.
+
+(3) The chief executive of the parliamentary agency must consult the Secretary before submitting information under subsection (1) or (2).
+
+(4) The House of Representatives, after considering the information provided under subsections (1) and (2), may for each parliamentary agency commend to the Governor-General, by way of an address,—
+
+- (a) the estimates referred to in subsection (1)(a); and
+- (b) the capital injection referred to in subsection (2).
+
+(5) The House of Representatives may, in that address, request that the estimates be included in a Vote, and the capital injection be authorised, in an Appropriation Bill for that year.
+
+(6) If the Vote or authorisation is included in an Appropriation Bill for that year, this Part applies to the Vote or authorisation—
+
+- (a) as if a reference to a department were a reference to a parliamentary agency; and
+- (b) with any other necessary modifications.
+
+(7) An alteration to the Vote or authorisation during that year is subject to this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 26EB: inserted, on 13 November 2025, by [section 15](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518806) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 
 </details>
 
@@ -2661,7 +2773,7 @@ The Minister may arrange for the following to be published in advance of their b
   - (ii) a statement of unappropriated expenses and capital expenditure and unauthorised capital injections (excluding any capital injection to an intelligence and security department):
   - (iii) a statement of emergency expenses and capital expenditure incurred under [section 25](#DLM161646) and emergency capital injections (excluding any capital injection to an intelligence and security department) made under [section 25A](#DLM6184504):
   - (iiia) a statement of expenses and capital expenditure incurred under [section 25C](#LMS1456255):
-  - (iv) a statement of trust money administered by departments and Offices of Parliament:
+  - (iv) a statement of trust money administered by departments, Offices of Parliament, and parliamentary agencies:
   - (v) any additional information and explanations needed to fairly reflect the consolidated financial operations of the Government reporting entity for the financial year and its consolidated financial position at the end of that year.
 
 (3) The annual financial statements of the Government must include the Government reporting entity's interests in—
@@ -2673,6 +2785,7 @@ The Minister may arrange for the following to be published in advance of their b
 - (bb) all legal entities named or described in [Schedule 6](#DLM163731):
 - (c) all State enterprises named in [Schedule 1](../1986/124-state-owned-enterprises-act-1986.md#DLM98444) of the State-Owned Enterprises Act 1986:
 - (d) all Offices of Parliament:
+- (da) all parliamentary agencies:
 - (e) the Reserve Bank of New Zealand:
 - (f) any other entity whose financial statements must be consolidated into the financial statements of the Government reporting entity to comply with generally accepted accounting practice.
 
@@ -2684,10 +2797,12 @@ The Minister may arrange for the following to be published in advance of their b
 - Section 27(2)(c)(ii): replaced, on 1 July 2014, by [section 78](../2013/50-public-finance-amendment-act-2013.md#DLM5328623) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 27(2)(c)(iii): replaced, on 1 July 2014, by [section 78](../2013/50-public-finance-amendment-act-2013.md#DLM5328623) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 27(2)(c)(iiia): inserted, on 1 July 2025, by [section 492](../2023/35-deposit-takers-act-2023.md#LMS706998) of the Deposit Takers Act 2023 (2023 No 35).
+- Section 27(2)(c)(iv): amended, on 13 November 2025, by [section 16(1)](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518807) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 - Section 27(3)(ab): inserted, on 18 July 2013, by [section 16](../2013/50-public-finance-amendment-act-2013.md#DLM5326065) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 27(3)(b): replaced, on 18 July 2013, by [section 16](../2013/50-public-finance-amendment-act-2013.md#DLM5326065) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 27(3)(ba): inserted, on 30 June 2012, by [section 8](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538221) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 - Section 27(3)(bb): inserted, on 28 July 2014, by [section 15(2)](../2014/51-te-urewera-act-2014.md#DLM6183711) of the Te Urewera Act 2014 (2014 No 51).
+- Section 27(3)(da): inserted, on 13 November 2025, by [section 16(2)](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518807) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 
 </details>
 
@@ -3115,15 +3230,13 @@ The chief executive of a department is responsible for—
 - (a) the information is presented in a document that includes other information; and
 - (b) that other Minister is responsible for presenting that other information.
 
-(7) Information presented to the House of Representatives under subsection (4) must be accompanied by a statement signed by the responsible Minister stating,—
-
-- (a) in the case of the Office of the Clerk of the House of Representatives or the Parliamentary Service, that the information is consistent with the policies and performance expectations of the responsible Minister; or
-- (b) in the case of any other department, that the information is consistent with the policies and performance expectations of the Government.
+(7) Information presented to the House of Representatives under subsection (4) must be accompanied by a statement, signed by the responsible Minister, that the information is consistent with the policies and performance expectations of the Government.
 
 <details><summary>Amendment history</summary>
 
 - Section 39: replaced, on 1 July 2014, by [section 80](../2013/50-public-finance-amendment-act-2013.md#DLM5328625) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 39(3): amended, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 39(7): replaced, on 13 November 2025, by [section 17](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518808) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 
 </details>
 
@@ -3775,11 +3888,30 @@ Section 45DA is repealed at the close of 30 June 2021
 - (c) [section 40(2)(d)](#DLM162418) must be read as if an Office of Parliament were not required to comply with the requirement for the information on strategic intentions to set out and explain any other matters that may be specified by the Minister or responsible Minister, but were instead required to have regard to those matters in the preparation of that information; and
 - (d) [section 41](#DLM162420) must be read as if the references in that section to the Minister were references to the Speaker.
 
-(2) [Section 39(7)(b)](#DLM162412) (which requires the information on strategic intentions to be accompanied by a statement that the information is consistent with the policy and performance expectations of the Government) does not apply to an Office of Parliament.
+(2) [Section 39(7)](#DLM162412) (which requires the information on strategic intentions to be accompanied by a statement that the information is consistent with the policy and performance expectations of the Government) does not apply to an Office of Parliament.
 
 <details><summary>Amendment history</summary>
 
 - Section 45F: replaced, on 1 July 2014, by [section 90](../2013/50-public-finance-amendment-act-2013.md#DLM5328646) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 45F(2): amended, on 13 November 2025, by [section 18](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518809) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
+
+</details>
+
+<a id="LMS1556375"></a>
+
+#### 45FA Application of this Part to parliamentary agencies
+
+(1) This Part applies to a parliamentary agency, subject to subsection (2) and with the following (and any other necessary) modifications:
+
+- (a) references to a department must be read as references to a parliamentary agency; and
+- (b) [section 40(2)(d)](#DLM162418) must be read as if a parliamentary agency were not required to comply with the requirement for the information on strategic intentions to set out and explain any other matters that may be specified by the Minister or responsible Minister, but were instead required to have regard to those matters in preparing that information; and
+- (c) [section 41](#DLM162420) must be read as if the references in that section to the Minister were references to the Speaker.
+
+(2) [Section 39(7)](#DLM162412) (which requires the information on strategic intentions to be accompanied by a statement that the information is consistent with the policies and performance expectations of the Government) does not apply to a parliamentary agency.
+
+<details><summary>Amendment history</summary>
+
+- Section 45FA: inserted, on 13 November 2025, by [section 19](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518811) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 
 </details>
 
@@ -5414,22 +5546,30 @@ A bank at which public money is kept must send to the Treasury or the Auditor-Ge
 
 <a id="DLM162964"></a>
 
-#### 65ZB Application of this subpart to Offices of Parliament
+#### 65ZB Application of this subpart to Offices of Parliament and parliamentary agencies
 
-(1) Despite [section 65S](#DLM162945), an Office of Parliament may open, maintain, and operate a Departmental Bank Account at a bank or banks that may be agreed between the Office and the Treasury.
+(1) Despite [section 65S](#DLM162945), an Office of Parliament or a parliamentary agency may open, maintain, and operate a Departmental Bank Account at a bank or banks that may be agreed between the Office of Parliament or parliamentary agency and the Treasury.
 
-(2) Despite [section 65U](#DLM162950), an Office of Parliament may pay receipts from borrowings into a Departmental Bank Account that it operates.
+(2) Despite [section 65U](#DLM162950), an Office of Parliament or a parliamentary agency may pay receipts from borrowings into a Departmental Bank Account that it operates.
 
 (3) This subpart, if the context requires, applies to that Departmental Bank Account as if—
 
-- (a) references to a department were references to an Office of Parliament; and
-- (b) the money disbursed by the Treasury under [section 65U(2)(a)](#DLM162950) were disbursed on a basis agreed between the chief executive of the Office concerned and the Secretary; and
+- (a) references to a department were references to an Office of Parliament or a parliamentary agency; and
+- (b) the money disbursed by the Treasury under [section 65U(2)(a)](#DLM162950) were disbursed on a basis agreed between the chief executive of the Office of Parliament or the parliamentary agency concerned and the Secretary; and
 - (c) the powers of the Minister or the Treasury under [section 65W](#DLM162954) in respect of a Departmental Bank Account were to be exercised on a basis agreed between the Minister and the Speaker; and
-- (d) the investment of money held in a Departmental Bank Account operated by an Office of Parliament, in accordance with [section 65I](#DLM162921), were on a basis agreed between the Treasury and the Office concerned.
+- (d) the investment of money held in a Departmental Bank Account operated by an Office of Parliament or a parliamentary agency, in accordance with [section 65I](#DLM162921), were on a basis agreed between the Treasury and the Office of Parliament or the parliamentary agency concerned.
 
 <details><summary>Amendment history</summary>
 
 - Section 65ZB: inserted, on 25 January 2005, by [section 16](../2004/113-public-finance-amendment-act-2004.md#DLM328421) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 65ZB heading: amended, on 13 November 2025, by [section 20(1)](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518812) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
+- Section 65ZB(1): amended, on 13 November 2025, by [section 20(2)(a)](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518812) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
+- Section 65ZB(1): amended, on 13 November 2025, by [section 20(2)(b)](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518812) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
+- Section 65ZB(2): amended, on 13 November 2025, by [section 20(3)](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518812) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
+- Section 65ZB(3)(a): amended, on 13 November 2025, by [section 20(4)(a)](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518812) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
+- Section 65ZB(3)(b): amended, on 13 November 2025, by [section 20(4)(b)](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518812) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
+- Section 65ZB(3)(d): amended, on 13 November 2025, by [section 20(4)(a)](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518812) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
+- Section 65ZB(3)(d): amended, on 13 November 2025, by [section 20(4)(b)](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518812) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 
 </details>
 
@@ -5923,7 +6063,7 @@ and may from time to time sell or convert into money any such securities.
 
 #### 73 Payment of fines to local authorities and other organisations that conduct prosecutions
 
-(1) Subject to subsection (2) and any other provision of any Act, where a local authority, or other organisation (other than a department, an Office of Parliament, a Crown entity, a Schedule 4 organisation, or a Schedule 4A company) that is specifically empowered to do so by any Act, or any person on behalf thereof, prosecutes a person in a court of law in respect of an offence and the prosecution results in the imposition of a fine, the amount of the fine recovered shall be paid to the local authority or other organisation.
+(1) Subject to subsection (2) and any other provision of any Act, where a local authority, or other organisation (other than a department, an Office of Parliament, a parliamentary agency, a Crown entity, a Schedule 4 organisation, or a Schedule 4A company) that is specifically empowered to do so by any Act, or any person on behalf thereof, prosecutes a person in a court of law in respect of an offence and the prosecution results in the imposition of a fine, the amount of the fine recovered shall be paid to the local authority or other organisation.
 
 (2) There shall be deducted from every amount payable to a local authority or other organisation under subsection (1) a sum equal to 14% thereof, and this sum shall be credited to the Crown Bank Account or a Departmental Bank Account:
 
@@ -5933,6 +6073,7 @@ provided that, where any money awarded by a court in respect of any loss or dama
 
 <details><summary>Amendment history</summary>
 
+- Section 73(1): amended, on 13 November 2025, by [section 21](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518813) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 - Section 73(1): amended, on 18 July 2013, by [section 42](../2013/50-public-finance-amendment-act-2013.md#DLM5326317) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 73(1): amended, on 25 January 2005, by [section 21](../2004/113-public-finance-amendment-act-2004.md#DLM328845) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 73(2): amended, on 1 July 2024, by [section 4](../2024/20-public-finance-fines-collection-costsbudget-measures-amendment-act-2024.md#LMS964274) of the Public Finance (Fines Collection Costs—Budget Measures) Amendment Act 2024 (2024 No 20).
@@ -5944,11 +6085,11 @@ provided that, where any money awarded by a court in respect of any loss or dama
 
 #### 74 Unclaimed money
 
-(1) Unless otherwise provided in any Act, at the end of each financial year any money in any bank account of a department, Office of Parliament, Crown entity, Schedule 4 organisation, or Schedule 4A company that has remained unclaimed for a period of 6 years from the date it was payable to the person entitled thereto, shall be deposited with the Treasury.
+(1) Unless otherwise provided in any Act, at the end of each financial year any money in any bank account of a department, Office of Parliament, parliamentary agency, Crown entity, Schedule 4 organisation, or Schedule 4A company that has remained unclaimed for a period of 6 years from the date it was payable to the person entitled thereto, shall be deposited with the Treasury.
 
 (2) Notwithstanding [section 66](#DLM162982), all money deposited with the Treasury under subsection (1) shall be public money and be paid into the Crown Bank Account.
 
-(3) When money is deposited with the Treasury under subsection (1), the department, Office of Parliament, Crown entity, organisation, or company concerned shall supply the Treasury with such particulars concerning the money as the Treasury requires.
+(3) When money is deposited with the Treasury under subsection (1), the department, Office of Parliament, parliamentary agency, Crown entity, organisation, or company concerned shall supply the Treasury with such particulars concerning the money as the Treasury requires.
 
 (4) No person shall have any right of action against the Treasury or the Crown in respect of any investment or non-investment of any money to which this section relates.
 
@@ -5960,8 +6101,10 @@ provided that, where any money awarded by a court in respect of any loss or dama
 
 <details><summary>Amendment history</summary>
 
+- Section 74(1): amended, on 13 November 2025, by [section 22(1)](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518814) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 - Section 74(1): amended, on 18 July 2013, by [section 43(1)](../2013/50-public-finance-amendment-act-2013.md#DLM5326318) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 74(1): amended, on 25 January 2005, by [section 22](../2004/113-public-finance-amendment-act-2004.md#DLM328846) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 74(3): amended, on 13 November 2025, by [section 22(2)](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518814) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 - Section 74(3): amended, on 18 July 2013, by [section 43(2)](../2013/50-public-finance-amendment-act-2013.md#DLM5326318) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
@@ -6085,25 +6228,28 @@ Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-a
 
 #### 80 Treasury instructions
 
-(1) The Treasury may issue instructions to departments for all or any of the purposes specified in [section 81(1)(a), (ab), (b), (bc), (bd), and (c) to (e)](#DLM163155).
+(1) The Treasury may issue instructions for all or any of the purposes specified in [section 81(1)(a), (ab), (b), (bc), (bd), and (c) to (e)](#DLM163155) to—
 
-(1A) Subsection (1) is subject to the provisions of this Act and of any regulations made under this Act.
+- (a) departments; and
+- (b) the Parliamentary Service, but only in respect of any appropriation it administers to which [section 26EA](#LMS1556346) applies.
 
-(2) A chief executive of a department must comply with any instructions issued under this section to the extent that the instructions apply to that department.
+(2) Subsection (1) is subject to the provisions of this Act and of any regulations made under this Act.
 
-(3) Despite subsections (1) and (2), the Treasury may issue instructions under this section to an intelligence and security department—
+(3) The following persons must comply with instructions issued under this section:
 
-- (a) only if the Secretary and the chief executive of that department agree and only to the extent of that agreement; or
+- (a) the chief executive of a department, to the extent that the instructions apply to that department:
+- (b) the chief executive of the Parliamentary Service, to the extent that the instructions apply to the Parliamentary Service.
+
+(4) Despite subsections (1) and (3), the Treasury may issue instructions under this section to an intelligence and security department or to the Parliamentary Service—
+
+- (a) only if the Secretary and the chief executive of the department or the Parliamentary Service, as applicable, agree and only to the extent of that agreement; or
 - (b) if there is no agreement under paragraph (a), only if the Minister and the responsible Minister jointly decide that the Treasury may issue the instructions.
 
-(4) The Treasury must publish the instructions on the Internet as soon as practicable after issuing them.
+(5) The Treasury must publish the instructions on an Internet site maintained by or on behalf of the Treasury as soon as practicable after issuing them.
 
 <details><summary>Amendment history</summary>
 
-- Section 80: substituted, on 25 January 2005, by [section 25](../2004/113-public-finance-amendment-act-2004.md#DLM328849) of the Public Finance Amendment Act 2004 (2004 No 113).
-- Section 80(1): replaced, on 7 August 2020, by [section 35(1)](../2020/41-public-finance-amendment-act-2020.md#LMS378310) of the Public Finance Amendment Act 2020 (2020 No 41).
-- Section 80(1A): inserted, on 7 August 2020, by [section 35(1)](../2020/41-public-finance-amendment-act-2020.md#LMS378310) of the Public Finance Amendment Act 2020 (2020 No 41).
-- Section 80(2): amended, on 7 August 2020, by [section 35(2)](../2020/41-public-finance-amendment-act-2020.md#LMS378310) of the Public Finance Amendment Act 2020 (2020 No 41).
+- Section 80: replaced, on 13 November 2025, by [section 23](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518816) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 
 </details>
 
@@ -6125,11 +6271,12 @@ Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-a
   - (i) a department; or
   - (ia) *\[Repealed\]*
   - (ii) an Office of Parliament; or
+  - (iia) a parliamentary agency; or
   - (iii) a Schedule 4 organisation; or
   - (iv) a Schedule 4A company; and
 - (b) for all or any of the purposes specified in [section 81(1)(a), (b), or (c)](#DLM163155), to an entity referred to in [section 27(3)(a) to (f)](#DLM162017).
 
-(4) A chief executive of a department, an Office of Parliament, a Schedule 4 organisation, a Schedule 4A company, or any other entity referred to in [section 27(3)](#DLM162017) must comply with any instructions issued under this section to the extent that the instructions apply to that department, Office, organisation, company, or entity.
+(4) A chief executive of a department, an Office of Parliament, a parliamentary agency, a Schedule 4 organisation, a Schedule 4A company, or any other entity referred to in [section 27(3)](#DLM162017) must comply with any instructions issued under this section to the extent that the instructions apply to that department, Office, agency, organisation, company, or entity.
 
 (5) Any instructions issued under this section for the purposes of [section 81(1)(ba)](#DLM163155) must be consistent, in the opinion of the Minister, with generally accepted accounting practice and any reporting standard imposed by or under any other Act, to the extent that those matters are relevant to those instructions.
 
@@ -6153,11 +6300,13 @@ Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-a
 
 - Section 80A: inserted, on 25 January 2005, by [section 25](../2004/113-public-finance-amendment-act-2004.md#DLM328849) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 80A(3)(a)(ia): repealed, on 7 August 2020, by [section 36(1)](../2020/41-public-finance-amendment-act-2020.md#LMS378311) of the Public Finance Amendment Act 2020 (2020 No 41).
+- Section 80A(3)(a)(iia): inserted, on 13 November 2025, by [section 24(1)](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518817) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 - Section 80A(3)(a)(iii): replaced, on 18 July 2013, by [section 47(2)](../2013/50-public-finance-amendment-act-2013.md#DLM5326322) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 80A(3)(a)(iv): inserted, on 18 July 2013, by [section 47(2)](../2013/50-public-finance-amendment-act-2013.md#DLM5326322) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 80A(4): replaced, on 18 July 2013, by [section 47(3)](../2013/50-public-finance-amendment-act-2013.md#DLM5326322) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 80A(4): amended, on 13 November 2025, by [section 24(2)(a)](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518817) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
+- Section 80A(4): amended, on 13 November 2025, by [section 24(2)(b)](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518817) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 - Section 80A(4): amended, on 7 August 2020, by [section 36(2)](../2020/41-public-finance-amendment-act-2020.md#LMS378311) of the Public Finance Amendment Act 2020 (2020 No 41).
-- Section 80A(4): amended, on 7 August 2020, by [section 36(3)](../2020/41-public-finance-amendment-act-2020.md#LMS378311) of the Public Finance Amendment Act 2020 (2020 No 41).
 - Section 80A(6): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 80A(7): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
@@ -6171,9 +6320,9 @@ Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-a
 
 - (a) requiring information to be supplied to the Treasury by departments and any entities referred to in [section 27(3)(a) to (f)](#DLM162017) to enable the Treasury to properly fulfil the functions imposed on it by the Government or any Act:
 - (ab) prescribing the processes and data standards to be used when supplying the information required under paragraph (a):
-- (ac) prescribing minimum requirements concerning the publication of information that departments, Offices of Parliament, Schedule 4 organisations, and Schedule 4A companies must publish under this Act:
-- (b) prescribing particular accounting policies and financial statement representations that Ministers, departments, Offices of Parliament, Crown entities, Schedule 4 organisations, or Schedule 4A companies must apply in their financial reporting:
-- (ba) prescribing the non-financial reporting standards that Ministers, departments, Offices of Parliament, Schedule 4 organisations, or Schedule 4A companies must apply and the form in which they must provide the information they are required to present to the House of Representatives under this Act:
+- (ac) prescribing minimum requirements concerning the publication of information that departments, Offices of Parliament, parliamentary agencies, Schedule 4 organisations, and Schedule 4A companies must publish under this Act:
+- (b) prescribing particular accounting policies and financial statement representations that Ministers, departments, Offices of Parliament, parliamentary agencies, Crown entities, Schedule 4 organisations, or Schedule 4A companies must apply in their financial reporting:
+- (ba) prescribing the non-financial reporting standards that Ministers, departments, Offices of Parliament, parliamentary agencies, Schedule 4 organisations, or Schedule 4A companies must apply and the form in which they must provide the information they are required to present to the House of Representatives under this Act:
 - (bb) specifying the types of guarantees or indemnities that may be given by departments on behalf of or in the name of the Crown under [section 65ZE](#DLM162973):
 - (bc) prescribing the terms and conditions that must apply to those guarantees or indemnities referred to in paragraph (bb):
 - (bd) prescribing any other matters relating to those guarantees or indemnities referred to in paragraph (bb):
@@ -6213,10 +6362,13 @@ Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-a
 - Section 81(1)(a): amended, on 25 January 2005, by [section 26(2)](../2004/113-public-finance-amendment-act-2004.md#DLM328852) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 81(1)(ab): inserted, on 25 January 2005, by [section 26(3)](../2004/113-public-finance-amendment-act-2004.md#DLM328852) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 81(1)(ac): replaced, on 18 July 2013, by [section 48(2)](../2013/50-public-finance-amendment-act-2013.md#DLM5326323) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 81(1)(ac): amended, on 13 November 2025, by [section 25](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518818) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 - Section 81(1)(ac): amended, on 7 August 2020, by [section 37(2)](../2020/41-public-finance-amendment-act-2020.md#LMS378312) of the Public Finance Amendment Act 2020 (2020 No 41).
 - Section 81(1)(b): substituted, on 25 January 2005, by [section 26(4)](../2004/113-public-finance-amendment-act-2004.md#DLM328852) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 81(1)(b): amended, on 13 November 2025, by [section 25](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518818) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 - Section 81(1)(b): amended, on 18 July 2013, by [section 48(3)](../2013/50-public-finance-amendment-act-2013.md#DLM5326323) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 81(1)(ba): replaced, on 18 July 2013, by [section 48(4)](../2013/50-public-finance-amendment-act-2013.md#DLM5326323) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 81(1)(ba): amended, on 13 November 2025, by [section 25](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518818) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 - Section 81(1)(ba): amended, on 7 August 2020, by [section 37(2)](../2020/41-public-finance-amendment-act-2020.md#LMS378312) of the Public Finance Amendment Act 2020 (2020 No 41).
 - Section 81(1)(bb): inserted, on 25 January 2005, by [section 26(4)](../2004/113-public-finance-amendment-act-2004.md#DLM328852) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 81(1)(bc): inserted, on 25 January 2005, by [section 26(4)](../2004/113-public-finance-amendment-act-2004.md#DLM328852) of the Public Finance Amendment Act 2004 (2004 No 113).
@@ -6234,7 +6386,7 @@ Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-a
 (1) This section applies to—
 
 - (a) any regulations that are proposed to be made under [section 81(1)(ba)](#DLM163155) or any instructions that are proposed to be issued by the Minister to departments, Schedule 4 organisations, or Schedule 4A companies, under [section 80A](#DLM163153), for the purposes of section 81(1)(ba); and
-- (b) any regulations that are proposed to be made under [section 81(1)(ac) or (ba)](#DLM163155) in relation to Offices of Parliament or any instructions that are proposed to be issued by the Minister to Offices of Parliament, under [section 80A](#DLM163153), for the purposes of section 81(1)(ac) or (ba).
+- (b) any regulations that are proposed to be made under [section 81(1)(ac) or (ba)](#DLM163155) in relation to Offices of Parliament or parliamentary agencies or any instructions that are proposed to be issued by the Minister to Offices of Parliament or parliamentary agencies, under [section 80A](#DLM163153), for the purposes of section 81(1)(ac) or (ba).
 
 (2) The Minister must prepare and submit to the Speaker a draft of any regulations or instructions to which this section applies.
 
@@ -6253,6 +6405,7 @@ Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-a
 - Section 82: substituted, on 25 January 2005, by [section 27](../2004/113-public-finance-amendment-act-2004.md#DLM328853) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 82(1)(a): amended, on 7 August 2020, by [section 38](../2020/41-public-finance-amendment-act-2020.md#LMS378313) of the Public Finance Amendment Act 2020 (2020 No 41).
 - Section 82(1)(a): amended, on 18 July 2013, by [section 49](../2013/50-public-finance-amendment-act-2013.md#DLM5326324) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 82(1)(b): amended, on 13 November 2025, by [section 26](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518819) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 - Section 82(6): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -6612,6 +6765,98 @@ This Part is repealed 4 years after the commencement date.
 
 </details>
 
+<a id="LMS1556723"></a>
+
+## Part 5 Provisions relating to Parliament (Repeals and Amendments) Act 2025
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 5: inserted, on 13 November 2025, by [section 27(a)](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518820) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
+
+</details>
+
+<a id="LMS1556720"></a>
+
+#### 12 Interpretation
+
+In this Part,—
+
+**2025/26 financial year** means the financial year commencing on 1 July 2025 and ending with 30 June 2026
+
+**2026/27 financial year** means the financial year commencing on 1 July 2026 and ending with 30 June 2027
+
+**amendment Act** means the [Parliament (Repeals and Amendments) Act 2025](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518769)
+
+**multi-year appropriation** has the meaning given to it by [section 15D(5)](#DLM6184216)
+
+**specified person** means—
+
+- (a) the House of Representatives:
+- (b) the Speaker:
+- (c) the Minister:
+- (d) the chief executive of a parliamentary agency:
+- (e) the Secretary.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 12: inserted, on 13 November 2025, by [section 27(a)](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518820) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
+
+</details>
+
+<a id="LMS1556721"></a>
+
+#### 13 Application of amendment Act until end of 2025/26 financial year
+
+(1) This clause applies until the end of the 2025/26 financial year.
+
+(2) The amendments made to this Act by the amendment Act apply only to the extent that is necessary or desirable to enable a specified person to perform a function or duty or exercise a power for the purpose of ensuring that, in the 2026/27 financial year, the following comply with the requirements of this Act as amended by the amendment Act:
+
+- (a) an appropriation in a Vote administered by a parliamentary agency:
+- (b) a capital injection to a parliamentary agency:
+- (c) a supplementary Appropriation Bill for the 2025/26 financial year, to the extent that it relates to a multi-year appropriation that lapses after 30 June 2026:
+- (d) an Imprest Supply Bill for the 2026/27 financial year:
+- (e) the main Appropriation Bill for the 2026/27 financial year:
+- (f) the Estimates and supporting information that the Minister, in accordance with [section 13](#DLM161607), presents to the House of Representatives in connection with that main Appropriation Bill:
+- (g) the Supplementary Estimates and supporting information that the Minister, in accordance with [section 16](#DLM161621), presents to the House of Representatives in connection with a supplementary Appropriation Bill.
+
+(3) Except to the extent provided in subclause (2), this Act continues to apply as if it had not been amended by the amendment Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 13: inserted, on 13 November 2025, by [section 27(a)](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518820) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
+
+</details>
+
+<a id="LMS1556722"></a>
+
+#### 14 Transitional arrangements for multi-year appropriations administered by Parliamentary Service
+
+**How to treat multi-year appropriation to which section 26EA would apply**
+
+(1) Subclause (2) applies to a multi-year appropriation—
+
+- (a) that is made to the Crown and included in Vote Parliamentary Service in an Appropriation Act that comes into force before 1 July 2026; and
+- (b) that lapses on or after 1 July 2026; and
+- (c) to which [section 26EA](#LMS1556346) would apply if the multi-year appropriation were made after 1 July 2026.
+
+(2) On and after 1 July 2026, the Parliamentary Service must, in relation to that multi-year appropriation, be treated as if it were part of the Crown.
+
+**How to treat multi-year appropriation to which section 26EB would apply**
+
+(3) Subclause (4) applies to a multi-year appropriation—
+
+- (a) that is made to the Crown and included in Vote Parliamentary Service in an Appropriation Act that comes into force before 1 July 2026; and
+- (b) that lapses on or after 1 July 2026; and
+- (c) to which [section 26EB](#LMS1556341) would apply if the multi-year appropriation were made after 1 July 2026.
+
+(4) On and after 1 July 2026, the multi-year appropriation must be treated as if it were made to the Parliamentary Service.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 14: inserted, on 13 November 2025, by [section 27(a)](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518820) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
+
+</details>
+
 <a id="DLM163540"></a>
 
 ## Schedule 2 Enactments repealed
@@ -6931,6 +7176,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Parliament (Repeals and Amendments) Act 2025 (2025 No 63): [Part 1](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518821)
 
 [Public Finance (Schedule 4A) Amendment Order (No 2) 2025](../../../secondary-legislation/pco-drafted/2025/77-public-finance-schedule-4a-amendment-order-no-2-2025.md#LMS1426992) (SL 2025/77)
 
