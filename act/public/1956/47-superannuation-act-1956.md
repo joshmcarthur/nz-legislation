@@ -9,9 +9,9 @@ assent: "1956-10-24"
 
 # Government Superannuation Fund Act 1956
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/47-superannuation-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/47-superannuation-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/47-superannuation-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/47/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/47-superannuation-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/47-superannuation-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/47-superannuation-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/47/en/2025-11-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2022
+**Version as at:** 13 November 2025
 
 **Former title:** Superannuation Act 1956
 
@@ -6374,11 +6374,11 @@ For the purposes of applying this Act to a person who holds office as an Associa
 
 (1) In this Part, unless the context otherwise requires,—
 
-**member** means a member of the House of Representatives; and includes any person who is for the time being receiving a salary fixed by a determination made under [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013
+**member** means a member of the House of Representatives; and includes any person who is for the time being receiving a salary fixed by a determination made under [section 71](../2025/62-parliament-act-2025.md#LMS804055) of the Parliament Act 2025
 
-**ordinary member** means a member of the House of Representatives who holds no other office in respect of which a salary is payable under the [Members of Parliament (Remuneration and Services) Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md)
+**ordinary member** means a member of the House of Representatives who holds no other office in respect of which a salary is payable under [Part 4](../2025/62-parliament-act-2025.md#LMS804095) of the Parliament Act 2025
 
-**salary**, in relation to a member, means the salary payable to that member under the [Members of Parliament (Remuneration and Services) Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md)
+**salary**, in relation to a member, means the salary payable to that member under [Part 4](../2025/62-parliament-act-2025.md#LMS804095) of the Parliament Act 2025
 
 **year** means a period of 12 months ending with 31 December.
 
@@ -6390,9 +6390,9 @@ For the purposes of applying this Act to a person who holds office as an Associa
 <details><summary>Amendment history</summary>
 
 - Section 82: replaced (with effect on 1 April 1987), on 29 October 1987, by [section 2](../1987/187-government-superannuation-fund-amendment-act-1987.md#DLM125347) of the Government Superannuation Fund Amendment Act 1987 (1987 No 187).
-- Section 82(1) **member**: amended, on 16 December 2013, by [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
-- Section 82(1) **ordinary member**: amended, on 16 December 2013, by [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
-- Section 82(1) **salary**: amended, on 16 December 2013, by [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
+- Section 82(1) **member**: amended, on 13 November 2025, by [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
+- Section 82(1) **ordinary member**: amended, on 13 November 2025, by [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
+- Section 82(1) **salary**: amended, on 13 November 2025, by [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 
 </details>
 
@@ -8665,7 +8665,7 @@ Notwithstanding anything to the contrary in [Part 2](#DLM446395) or [Part 3](#DL
 
 (1) During each financial year the Minister of Finance shall pay into the Fund out of public money, without further appropriation than this Act, the amount by which the amounts of the benefits estimated to be payable out of the Fund during that year in respect of contributors who are—
 
-- (a) employees or former employees of departments, Crown entities, or Offices of Parliament (as those terms are defined in the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808)); or
+- (a) employees or former employees of departments, Crown entities, Offices of Parliament, or parliamentary agencies (as those terms are defined in the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808)); or
 - (b) employees or former employees of such other entities as the Minister may direct—
 
 exceeds the sum of the proportion of those benefits certified by the Authority, after receiving advice from an actuary, as having been provided by the contributions paid in respect of those benefits and the amounts estimated to be paid into the Fund during that year under subsection (2).
@@ -8688,6 +8688,7 @@ provided that, if the Minister of Finance so directs, the amount to be paid into
 - Section 95: replaced, on 1 August 1990, by [section 11(1)](../1990/77-government-superannuation-fund-amendment-act-no-2-1990.md#DLM214622) of the Government Superannuation Fund Amendment Act (No 2) 1990 (1990 No 77).
 - Section 95 heading: amended, on 8 September 2018, by [section 57](../2018/27-statutes-amendment-act-2018.md#DLM7227133) of the Statutes Amendment Act 2018 (2018 No 27).
 - Section 95(1): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 95(1)(a): amended, on 13 November 2025, by [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 - Section 95(1)(a): amended, on 21 December 1992, by [section 42](../1992/142-public-finance-amendment-act-1992.md#DLM289849) of the Public Finance Amendment Act 1992 (1992 No 142).
 - Section 95(2): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 95(2): amended, on 2 October 2001, by [section 21](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98877) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
@@ -12427,6 +12428,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Parliament (Repeals and Amendments) Act 2025 (2025 No 63): [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868)
+
 Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
@@ -12448,8 +12451,6 @@ Senior Courts Act 2016 (2016 No 48): [section 183(b)](../2016/48-senior-courts-a
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
-
-Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93): [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md)
 
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
