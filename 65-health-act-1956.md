@@ -9,9 +9,9 @@ assent: "1956-10-24"
 
 # Health Act 1956
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/65-health-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/65-health-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/65-health-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/65/en/2025-08-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/65-health-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/65-health-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/65-health-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/65/en/2025-11-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 August 2025
+**Version as at:** 13 November 2025
 
 **Assent:** 25 October 1956
 
@@ -3255,7 +3255,7 @@ The local authority shall cause printed copies of all its bylaws under this Act 
 (1A) A notice under paragraph (la), (m), (n), (o), or (p) of subsection (1) does not apply to—
 
 - (a) any premises that are, or any part of any premises that is, used solely as a private dwellinghouse; or
-- (b) any premises within the parliamentary precincts (within the meaning of [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/17-parliamentary-service-act-2000.md) of the Parliamentary Service Act 2000); or
+- (b) any premises within the parliamentary precincts (within the meaning of [section 5](../2025/62-parliament-act-2025.md#LMS803880) of the Parliament Act 2025); or
 - (c) any premises whose principal or only use is as a courtroom or judge's chambers, or a court registry; or
 - (d) any premises that are, or are part of, a prison (within the meaning of [section 3(1)](../2004/50-corrections-act-2004.md#DLM294857) of the Corrections Act 2004).
 
@@ -3314,6 +3314,7 @@ The local authority shall cause printed copies of all its bylaws under this Act 
 - Section 70(1)(p): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 70(1A): inserted, on 19 December 2006, by [section 5(8)](../2006/86-health-amendment-act-2006.md#DLM404629) of the Health Amendment Act 2006 (2006 No 86).
 - Section 70(1A): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 70(1A)(b): amended, on 13 November 2025, by [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 - Section 70(1B): inserted, on 19 December 2006, by [section 5(8)](../2006/86-health-amendment-act-2006.md#DLM404629) of the Health Amendment Act 2006 (2006 No 86).
 - Section 70(1B): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 70(1C): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
@@ -9141,6 +9142,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Parliament (Repeals and Amendments) Act 2025 (2025 No 63): [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868)
 
 Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43): [section 111(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582)
 
