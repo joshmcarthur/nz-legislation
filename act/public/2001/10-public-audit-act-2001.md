@@ -9,9 +9,9 @@ assent: "2001-04-06"
 
 # Public Audit Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/10-public-audit-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/10-public-audit-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/10-public-audit-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/10/en/2025-10-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/10-public-audit-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/10-public-audit-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/10-public-audit-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/10/en/2025-11-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 October 2025
+**Version as at:** 13 November 2025
 
 **Assent:** 6 April 2001
 
@@ -70,6 +70,7 @@ In this Act, unless the context otherwise requires,—
 - (b) includes all Ministers of the Crown and all departments; but
 - (c) does not include—
   - (i) an Office of Parliament; or
+  - (ia) a parliamentary agency; or
   - (ii) a Crown entity; or
   - (iii) a State enterprise named in [Schedule 1](../1986/124-state-owned-enterprises-act-1986.md#DLM98444) of the State-Owned Enterprises Act 1986
 
@@ -97,6 +98,8 @@ In this Act, unless the context otherwise requires,—
 
 **office of Parliament** has the same meaning as in [section 2(1)](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989
 
+**parliamentary agency** has the meaning given to it by [section 5](../2025/62-parliament-act-2025.md#LMS803880) of the Parliament Act 2025
+
 **public entity** has the meaning set out in [section 5](#DLM88578)
 
 **State enterprise** means an entity that is a State enterprise within the meaning of [section 2](../1986/124-state-owned-enterprises-act-1986.md#DLM97382) of the State-Owned Enterprises Act 1986
@@ -114,11 +117,13 @@ In this Act, unless the context otherwise requires,—
 - Section 4 **Auditor-General**: amended, on 27 October 2024, by [section 49(2)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479807) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 4 **climate reporting entity**: inserted, on 27 October 2024, by [section 49(1)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479807) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 4 **Crown**: editorial change made by the PCO, on 15 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 4 **Crown** paragraph (c)(ia): inserted, on 13 November 2025, by [section 47(1)](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518863) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 - Section 4 **department**: inserted, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 4 **financial reporting standard**: replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 4 **FMC reporting entity**: inserted, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 4 **issuer**: repealed, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 4 **local authority**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 4 **parliamentary agency**: inserted, on 13 November 2025, by [section 47(2)](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518863) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 - Section 4 **subsidiary** paragraph (b): amended, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
 
 </details>
@@ -131,6 +136,7 @@ In this Act, unless the context otherwise requires,—
 
 - (a) the Crown:
 - (b) each office of Parliament, except where another auditor has been appointed for that office under [section 45F(1)(b)](../1989/44-public-finance-act-1989.md#DLM162702) of the Public Finance Act 1989:
+- (ba) each parliamentary agency:
 - (c) an entity of a class described in [Schedule 1](#DLM88974):
 - (d) an entity listed in [Schedule 2](#DLM88987):
 - (e) an entity in respect of which the Auditor-General is the auditor under any other enactment (other than [section 19](#DLM88902)):
@@ -151,6 +157,7 @@ In this Act, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 5(1)(b): amended, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 5(1)(ba): inserted, on 13 November 2025, by [section 48](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518864) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 - Section 5(2)(b): amended, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
 
 </details>
@@ -247,7 +254,7 @@ The provisions set out in [Schedule 3](#DLM89103) apply to the Auditor-General, 
 
 (1) The Auditor-General must from time to time audit the financial statements, accounts, and other information that a public entity is required to have audited.
 
-(2) In the case of an audit of a department (within the meaning of [section 2(1)](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989) or an Office of Parliament, the Auditor-General must also audit the appropriations administered by the department or Office.
+(2) In the case of an audit of a department, an Office of Parliament, or a parliamentary agency, the Auditor-General must also audit the appropriations administered by the department, Office, or agency.
 
 (3) In the case of an audit of an FMC reporting entity carried out under this Act, the Auditor-General must (at a minimum) comply with the auditing and assurance standards that apply to the audit.
 
@@ -255,7 +262,7 @@ The provisions set out in [Schedule 3](#DLM89103) apply to the Auditor-General, 
 
 <details><summary>Amendment history</summary>
 
-- Section 15(2): added, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 15(2): replaced, on 13 November 2025, by [section 49](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518865) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 - Section 15(3): added, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
 - Section 15(3): amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 15(4): inserted, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
@@ -1199,15 +1206,11 @@ Ngāti Whakaue Education Endowment Trust Board
 
 Nursing Council of New Zealand
 
-Office of the Clerk of the House of Representatives
-
 Otago Museum Trust Board
 
 Pacific Islands Polynesian Education Foundation
 
 Parliamentary Counsel Office
-
-Parliamentary Service
 
 Plumbers, Gasfitters, and Drainlayers Board
 
@@ -1272,8 +1275,10 @@ Workforce development councils continued for the time being under [clause 170](.
 - Schedule 2 New Zealand Historic Places Trust: repealed, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Schedule 2 New Zealand Maori Arts and Crafts Institute: repealed, on 25 July 2020, by [section 17(c)](../2020/37-new-zealand-maori-arts-and-crafts-institute-vesting-act-2020.md#LMS119052) of the New Zealand Māori Arts and Crafts Institute Vesting Act 2020 (2020 No 37).
 - Schedule 2 New Zealand Registered Architects’ Board: inserted, on 1 July 2005, by [section 82(2)](../2005/38-registered-architects-act-2005.md#DLM344094) of the Registered Architects Act 2005 (2005 No 38).
+- Schedule 2 Office of the Clerk of the House of Representatives: repealed, on 13 November 2025, by [section 50(a)](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518866) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 - Schedule 2 Otago Power Limited: repealed, on 8 August 2001, by [section 22(2)(b)](40-electricity-amendment-act-2001.md#DLM97748) of the Electricity Amendment Act 2001 (2001 No 40).
 - Schedule 2 Overseas Investment Commission: repealed, on 25 August 2005, by [section 75](../2005/82-overseas-investment-act-2005.md#DLM358540) of the Overseas Investment Act 2005 (2005 No 82).
+- Schedule 2 Parliamentary Service: repealed, on 13 November 2025, by [section 50(b)](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518866) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 - Schedule 2 Patriotic and Canteen Funds Board: repealed, on 17 May 2005, by [section 22](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348934) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
 - Schedule 2 Regenerate Christchurch: repealed, on the close of 30 June 2020, by [section 18(2)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312453) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
 - Schedule 2 Royal New Zealand Foundation for the Blind: repealed, on 30 April 2003, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/2002/3-royal-new-zealand-foundation-of-the-blind-act-2002.md) of the Royal New Zealand Foundation of the Blind Act 2002 (2002 No 3 (P)).
@@ -2090,6 +2095,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Parliament (Repeals and Amendments) Act 2025 (2025 No 63): Part 3 [subpart 2](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518867)
 
 Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56): [sections 47](../2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438892), [48](../2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438893), [51](../2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438899)
 
