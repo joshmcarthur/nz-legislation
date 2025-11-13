@@ -10,9 +10,9 @@ gazetted: "2017-08-31"
 
 # Members of Parliament (Former Prime Ministers Travel Services) Determination 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/261-members-of-parliament-former-prime-ministers-travel-services-determination-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/261-members-of-parliament-former-prime-ministers-travel-services-determination-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/261-members-of-parliament-former-prime-ministers-travel-services-determination-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/261/en/2024-04-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/261-members-of-parliament-former-prime-ministers-travel-services-determination-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/261-members-of-parliament-former-prime-ministers-travel-services-determination-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/261-members-of-parliament-former-prime-ministers-travel-services-determination-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/261/en/2025-11-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 April 2024
+**Version as at:** 13 November 2025
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -44,7 +44,7 @@ This determination comes into force on 24 September 2017.
 
 (1) In this determination,—
 
-**Act** means the [Members of Parliament (Remuneration and Services) Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md)
+**Act** means the [Parliament Act 2025](../../../act/public/2025/62-parliament-act-2025.md#LMS803778)
 
 **former Prime Minister** means a Prime Minister who—
 
@@ -56,6 +56,12 @@ This determination comes into force on 24 September 2017.
 (2) In this determination, unless the context otherwise requires, terms that are not defined in this determination but that are defined in the Act have the same meaning as in the Act.
 
 (3) In this determination, travel on scheduled ferry services includes carriage of a motor vehicle on vehicular ferries.
+
+<details><summary>Amendment history</summary>
+
+- Clause 3(1) **Act**: amended, on 13 November 2025, by [section 51](../../../act/public/2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
+
+</details>
 
 <a id="DLM7418431"></a>
 
@@ -85,7 +91,13 @@ This determination comes into force on 24 September 2017.
 
 #### 5 Determination of issues
 
-If an issue arises about the interpretation, application, or operation of this determination, [section 44(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Act provides that the issue is to be determined by the Remuneration Authority.
+If an issue arises about the interpretation, application, or operation of this determination, [section 83](../../../act/public/2025/62-parliament-act-2025.md#LMS804066) of the Act provides that the issue is to be determined by the Remuneration Authority.
+
+<details><summary>Amendment history</summary>
+
+- Clause 5: amended, on 13 November 2025, by [section 51](../../../act/public/2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
+
+</details>
 
 <a id="DLM7418433"></a>
 
@@ -136,10 +148,17 @@ A former Prime Minister may travel by chauffeur-driven cars if—
 
 (1) The spouse or partner of a former Prime Minister is to be provided with travel services in accordance with [clauses 11](#DLM7418407) and [12](#DLM7418409).
 
-(2) [Section 44(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Act provides that, if a former Prime Minister predeceases his or her spouse or partner,—
+(2) [Section 74](../../../act/public/2025/62-parliament-act-2025.md#LMS804058) of the Act provides that, if a former Prime Minister predeceases his or her spouse or partner,—
 
-- (a) the spouse or partner continues to be entitled to travel services in accordance with determinations made under [section 44(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Act; and
+- (a) the spouse or partner continues to be entitled to travel services in accordance with determinations made under [section 74](../../../act/public/2025/62-parliament-act-2025.md#LMS804058) of the Act; and
 - (b) the continued entitlement applies whether or not the spouse or partner remarries or repartners.
+
+<details><summary>Amendment history</summary>
+
+- Clause 10(2): amended, on 13 November 2025, by [section 51](../../../act/public/2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
+- Clause 10(2)(a): amended, on 13 November 2025, by [section 51](../../../act/public/2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
+
+</details>
 
 <a id="DLM7418407"></a>
 
@@ -260,5 +279,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Parliament (Repeals and Amendments) Act 2025 (2025 No 63): [section 51](../../../act/public/2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868)
 
 [Members of Parliament (Former Prime Ministers Travel Services) Amendment Determination 2024](../2024/48-members-of-parliament-former-prime-ministers-travel-services-amendment.md#LMS952822) (SL 2024/48)
