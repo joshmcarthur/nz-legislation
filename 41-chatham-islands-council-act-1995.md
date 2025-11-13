@@ -9,9 +9,9 @@ assent: "1995-07-29"
 
 # Chatham Islands Council Act 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/41-chatham-islands-council-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/41-chatham-islands-council-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/41-chatham-islands-council-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/41/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/41-chatham-islands-council-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/41-chatham-islands-council-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/41-chatham-islands-council-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/41/en/2025-11-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 13 November 2025
 
 **Assent:** 29 July 1995
 
@@ -205,10 +205,16 @@ Where the Chatham Islands Council adopts a report under [section 10](#DLM368007)
   - (ii) at a reasonable charge; and
 - (c) shall, within 20 working days after its adoption, send copies of that plan and report to—
   - (i) the Secretary for Local Government; and
-  - (ii) the Controller and Auditor-General; and
-  - (iii) the Parliamentary Library.
+  - (ii) the Controller and Auditor-General.
+  - (iii) *\[Repealed\]*
 
 1974 No 66 [ss 223D(7)](../1974/66-local-government-act-1974.md#DLM419605), [223E(9)](../1974/66-local-government-act-1974.md#DLM419610); 1989 No 29 [s 24(1)](../1989/29-local-government-amendment-act-no-2-1989.md#DLM159238); 1991 No 49 [s 17(2)](../1989/29-local-government-amendment-act-no-2-1989.md#DLM159229)
+
+<details><summary>Amendment history</summary>
+
+- Section 12(c)(iii): repealed, on 13 November 2025, by [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
+
+</details>
 
 ### Financial systems
 
@@ -654,7 +660,7 @@ The Chatham Islands Council—
 - (b) shall have and may exercise, and shall be responsible for, all liabilities, obligations, engagements, and contracts which previously were, or which would have been, the responsibility of the former council had it not been dissolved; and
 - (c) shall have and may exercise, and shall be responsible for, all of the actions, suits, and proceedings pending by or against the former council, or which would have been the responsibility of the former council had it not been dissolved.
 
-1974 No 66 Schedule 3B [cl 12](../1974/66-local-government-act-1974.md#DLM425489); 1989 No 29 [s 45(1)](../1989/29-local-government-amendment-act-no-2-1989.md#DLM159271)
+1974 No 66 Schedule 3B cl 12; 1989 No 29 [s 45(1)](../1989/29-local-government-amendment-act-no-2-1989.md#DLM159271)
 
 <a id="DLM368059"></a>
 
@@ -664,7 +670,7 @@ The Chatham Islands Council—
 
 (2) Unless otherwise specified in this Act or any other Act, the chief executive of the Chatham Islands Council has and may exercise the duties, functions, and powers of the principal administrative officer of the former council.
 
-1974 No 66 Schedule 3B [cl 13](../1974/66-local-government-act-1974.md#DLM425490); 1989 No 29 [s 45(1)](../1989/29-local-government-amendment-act-no-2-1989.md#DLM159271)
+1974 No 66 Schedule 3B cl 13; 1989 No 29 [s 45(1)](../1989/29-local-government-amendment-act-no-2-1989.md#DLM159271)
 
 <details><summary>Amendment history</summary>
 
@@ -698,7 +704,7 @@ The first meeting of the Chatham Islands Council—
 
 All property, real and personal, vested in the corporation of the former council as at the close of 31 October 1995 is hereby vested in the corporation of the Chatham Islands Council, subject to all existing encumbrances.
 
-1974 No 66 Schedule 3B [cl 14](../1974/66-local-government-act-1974.md#DLM425491); 1989 No 29 [s 45(1)](../1989/29-local-government-amendment-act-no-2-1989.md#DLM159271)
+1974 No 66 Schedule 3B cl 14; 1989 No 29 [s 45(1)](../1989/29-local-government-amendment-act-no-2-1989.md#DLM159271)
 
 <a id="DLM368065"></a>
 
@@ -738,7 +744,7 @@ Notwithstanding [section 10(7)](#DLM368007), the report that, under [section 223
 
 All rates, dues, or other money that would have been payable to the former council if it had not been dissolved shall be due and payable to the Chatham Islands Council.
 
-1974 No 66 Schedule 3B [cl 17(1)](../1974/66-local-government-act-1974.md#DLM425494); 1989 No 29 [s 45(1)](../1989/29-local-government-amendment-act-no-2-1989.md#DLM159271)
+1974 No 66 Schedule 3B cl 17(1); 1989 No 29 [s 45(1)](../1989/29-local-government-amendment-act-no-2-1989.md#DLM159271)
 
 <a id="DLM368070"></a>
 
@@ -746,7 +752,7 @@ All rates, dues, or other money that would have been payable to the former counc
 
 The valuation rolls, electoral rolls, and rate records in force, as at the close of 31 October 1995, in the district of the Chatham Islands County Council shall continue in force in that district until new rolls or records are made by the Chatham Islands Council.
 
-1974 No 66 Schedule 3B [cl 20](../1974/66-local-government-act-1974.md#DLM425497); 1989 No 29 [s 45(1)](../1989/29-local-government-amendment-act-no-2-1989.md#DLM159271)
+1974 No 66 Schedule 3B cl 20; 1989 No 29 [s 45(1)](../1989/29-local-government-amendment-act-no-2-1989.md#DLM159271)
 
 <a id="DLM368071"></a>
 
@@ -801,6 +807,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Parliament (Repeals and Amendments) Act 2025 (2025 No 63): [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
