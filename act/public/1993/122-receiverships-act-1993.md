@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Receiverships Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/122-receiverships-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/122-receiverships-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/122-receiverships-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/122/en/2025-08-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/122-receiverships-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/122-receiverships-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/122-receiverships-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/122/en/2025-11-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 August 2025
+**Version as at:** 13 November 2025
 
 **Assent:** 28 September 1993
 
@@ -1667,9 +1667,15 @@ The general duties imposed on receivers by [section 18](#DLM327725) are subject 
 
 (2) If the receiver prepares a report under [section 23](#DLM327730) or [section 24](#DLM327731), the receiver must make that report available for public inspection at the offices and libraries of the relevant local authority and must make copies of any such report available to the public free of charge or at a reasonable charge.
 
-(3) [Section 26(1)](#DLM327733) applies as if it required the receiver to send a copy of every report prepared under [section 23](#DLM327730) or [section 24](#DLM327731) to the Secretary for Local Government, the Controller and Auditor-General, and the Parliamentary Library.
+(3) [Section 26(1)](#DLM327733) applies as if it required the receiver to send a copy of every report prepared under [section 23](#DLM327730) or [section 24](#DLM327731) to the Secretary for Local Government and the Controller and Auditor-General.
 
 1974 No 123 [s 122ZM(2)(j)–(l)](../1974/66-local-government-act-1974.md#DLM418725)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 11(3): amended, on 13 November 2025, by [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
+
+</details>
 
 <a id="DLM328303"></a>
 
@@ -1746,6 +1752,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Parliament (Repeals and Amendments) Act 2025 (2025 No 63): [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868)
 
 Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43): [Part 7](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463484)
 
