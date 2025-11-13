@@ -9,9 +9,9 @@ assent: "2019-10-28"
 
 # Legislation Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/58-legislation-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/58-legislation-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/58-legislation-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/58/en/2025-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/58-legislation-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/58-legislation-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/58-legislation-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/58/en/2025-11-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2025
+**Version as at:** 13 November 2025
 
 **Assent:** 28 October 2019
 
@@ -126,8 +126,6 @@ This Act is the Legislation Act 2019.
 
 **applicable publication requirements** has the meaning set out in [section 74](#LMS260122)
 
-**central government entity**, in [Part 4](#DLM7298399), has the meaning set out in [section 102](#DLM7298401)
-
 **chief executive**, in relation to an administering agency, means the chief executive of the administering agency
 
 **Chief Parliamentary Counsel** means the person who holds that office under [section 135](#DLM7298466)
@@ -204,6 +202,7 @@ The ABC Act 2018 enables the Governor-General, by Order in Council, either to ma
 
 <details><summary>Amendment history</summary>
 
+- Section 5(1) **central government entity**: repealed, on 13 November 2025, by [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 - Section 5(1) **disallowance exemption**: inserted, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 5(1) **secondary legislation** paragraph (b): amended, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
 
@@ -1948,22 +1947,27 @@ The purpose of this Part is to—
 
 In this Part, unless the context otherwise requires,—
 
-**central government entity** means—
-
-- (a) a department (within the meaning of [section 2(1)](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989):
-- (b) the Reserve Bank of New Zealand:
-- (c) a Crown entity that is a statutory entity (as those terms are defined in [section 7(1)](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004)
-
 **legislative guidelines or standards** means guidelines or standards relating to the process or content of legislation that are identified in a notice under [section 107(2)(a)(ii)](#DLM7298419)
 
 **legislative quality procedures** means processes, practices, or procedures that have the purpose or effect of promoting, or facilitating the preparation of, quality legislation
 
 **relevant policy agency** means,—
 
-- (a) in relation to any Government Bill, Government amendment, or secondary legislation made by the Governor-General or a Minister, the central government entity that is primarily involved in developing the legislation (excluding the PCO, unless the PCO is also the administering agency); and
+- (a) in relation to any Government Bill, Government amendment, or secondary legislation made by the Governor-General or a Minister, whichever of the following that is primarily involved in developing the legislation (excluding the PCO, unless the PCO is also the administering agency):
+  - (i) a department (within the meaning of [section 2(1)](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989):
+  - (ii) a parliamentary agency (within the meaning of [section 5](../2025/62-parliament-act-2025.md#LMS803880) of the Parliament Act 2025):
+  - (iii) the Reserve Bank of New Zealand:
+  - (iv) a Crown entity that is a statutory entity (as those terms are defined in [section 7(1)](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004); and
 - (b) in relation to any other secondary legislation, the maker
 
 **responsible Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is responsible for the administration of this Part.
+
+<details><summary>Amendment history</summary>
+
+- Section 102 **central government entity**: repealed, on 13 November 2025, by [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
+- Section 102 **relevant policy agency**: replaced, on 13 November 2025, by [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
+
+</details>
 
 <a id="DLM7298414"></a>
 
@@ -3620,22 +3624,22 @@ A failure to comply with this schedule does not invalidate secondary legislation
 | **Local Government (Water Services Preliminary Arrangements) Act 2024** |  |  |  |
 | [Section 42](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS964494) |  | Exemption applies | Exemption applies |
 | [Section 46](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS973098) |  | Exemption applies | Exemption applies |
-| **Members of Parliament (Remuneration and Services) Act 2013** |  |  |  |
-| [Section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) |  | Exemption applies | Exemption applies |
-| [Section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) |  | Exemption applies | Exemption applies |
-| [Section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) |  |  | Exemption applies |
-| [Section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) |  |  | Exemption applies |
-| [Section 32(4), (6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) |  | Exemption applies | Exemption applies |
-| [Section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) |  | Exemption applies | Exemption applies |
-| [Section 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) |  | Exemption applies | Exemption applies |
 | **Misuse of Drugs Act 1975** |  |  |  |
 | [Section 4(1), (1B)](../1975/116-misuse-of-drugs-act-1975.md#DLM436192) |  |  | Exemption applies |
 | **Ombudsmen Act 1975** |  |  |  |
 | [Section 15](../1975/9-ombudsmen-act-1975.md#DLM431127) |  | Exemption applies | *See* [s 115(a)](#DLM7298431) |
 | **Organic Products and Production Act 2023** |  |  |  |
 | [Section 143](../2023/14-organic-products-and-production-act-2023.md#LMS512871) (for the purpose of [section 63](../2023/14-organic-products-and-production-act-2023.md#LMS312796)) | The relevant chief executive considers that compliance would result in 1 or more of the following:<br>- (a) disclosure of commercially sensitive information:<br>- (b) disclosure of a trade secret:<br>- (c) prejudice to New Zealand’s position in current or future negotiations for overseas market access:<br>- (d) prejudice to the international relations of New Zealand. | Exemption applies if exemption ground is met | Exemption applies |
-| **Parliamentary Service Act 2000** |  |  |  |
-| [Section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/17-parliamentary-service-act-2000.md) |  | Exemption applies | *See* [s 115(a)](#DLM7298431) |
+| **Parliament Act 2025** |  |  |  |
+| [Section 53](../2025/62-parliament-act-2025.md#LMS803885) |  | Exemption applies | *See* [s 115(a)](#DLM7298431) |
+| [Section 71](../2025/62-parliament-act-2025.md#LMS804055) |  | Exemption applies | Exemption applies |
+| [Section 72](../2025/62-parliament-act-2025.md#LMS804056) |  | Exemption applies | Exemption applies |
+| [Section 73](../2025/62-parliament-act-2025.md#LMS804057) |  | Exemption applies | Exemption applies |
+| [Section 74](../2025/62-parliament-act-2025.md#LMS804058) |  | Exemption applies | Exemption applies |
+| [Section 85](../2025/62-parliament-act-2025.md#LMS1437314) |  |  | Exemption applies |
+| [Section 86](../2025/62-parliament-act-2025.md#LMS1027419) |  |  | Exemption applies |
+| [Section 87](../2025/62-parliament-act-2025.md#LMS804080) |  |  | Exemption applies |
+| [Section 94](../2025/62-parliament-act-2025.md#LMS804089) |  |  | Exemption applies |
 | **Remuneration Authority Act 1977** |  |  |  |
 | [Section 12B(1), (2)](../1977/110-higher-salaries-commission-act-1977.md#DLM16119) |  | Exemption applies | Exemption applies |
 | **Takeovers Act 1993** |  |  |  |
@@ -3682,8 +3686,11 @@ A failure to comply with this schedule does not invalidate secondary legislation
 - Schedule 3 Civil Aviation Act 1990: repealed, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Schedule 3 Civil Aviation Act 2023: inserted, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Schedule 3 Local Government (Water Services Preliminary Arrangements) Act 2024: inserted, on 1 July 2025, by [section 117](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS975443) of the Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31).
+- Schedule 3 Members of Parliament (Remuneration and Services) Act 2013: repealed, on 13 November 2025, by [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 - Schedule 3 Natural and Built Environment Act 2023: repealed, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Schedule 3 Organic Products and Production Act 2023: inserted, on 6 April 2023, by [section 163(2)](../2023/14-organic-products-and-production-act-2023.md#LMS538135) of the Organic Products and Production Act 2023 (2023 No 14).
+- Schedule 3 Parliament Act 2025: inserted, on 13 November 2025, by [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
+- Schedule 3 Parliamentary Service Act 2000: repealed, on 13 November 2025, by [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 
 </details>
 
@@ -3798,6 +3805,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Parliament (Repeals and Amendments) Act 2025 (2025 No 63): [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868)
 
 Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31): [section 117](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS975443)
 
