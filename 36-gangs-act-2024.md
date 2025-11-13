@@ -9,9 +9,9 @@ assent: "2024-09-23"
 
 # Gangs Act 2024
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/36-gangs-act-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2024/36-gangs-act-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2024/36-gangs-act-2024.md) · [Official version](https://www.legislation.govt.nz/act/public/2024/36/en/2025-02-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/36-gangs-act-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2024/36-gangs-act-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2024/36-gangs-act-2024.md) · [Official version](https://www.legislation.govt.nz/act/public/2024/36/en/2025-11-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 February 2025
+**Version as at:** 13 November 2025
 
 **Assent:** 23 September 2024
 
@@ -118,7 +118,7 @@ In this Act, unless the context otherwise requires,—
 **public place** has the meaning given by [section 2(1) and (2)](../1981/113-summary-offences-act-1981.md#DLM53353) of the Summary Offences Act 1981, but does not include—
 
 - (a) any publicly accessible online place (for example, an internet site or an online application or similar):
-- (b) for the purposes of [Part 2](#LMS939385)or [subpart 1](#LMS939400) of Part 3, the parliamentary precincts (within the meaning of [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/17-parliamentary-service-act-2000.md) of the Parliamentary Service Act 2000)
+- (b) for the purposes of [Part 2](#LMS939385)or [subpart 1](#LMS939400) of Part 3, the parliamentary precincts (within the meaning of [section 5](../2025/62-parliament-act-2025.md#LMS803880) of the Parliament Act 2025)
 
 **qualified constable** means a constable who is of or above the level of position of sergeant
 
@@ -140,6 +140,12 @@ In this Act, unless the context otherwise requires,—
     - (B) an offence under the law of another jurisdiction that, if committed in New Zealand, would be a serious offence.
 
 2012 No 24 [s 18A](../2012/24-search-and-surveillance-act-2012.md#LMS833180); 2013 No 56 [s 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/56-prohibition-of-gang-insignia-in-government-premises-act-2013.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 4 **public place** paragraph (b): amended, on 13 November 2025, by [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
+
+</details>
 
 <a id="LMS939380"></a>
 
@@ -836,5 +842,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Parliament (Repeals and Amendments) Act 2025 (2025 No 63): [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868)
 
 [Gangs (Identified Gangs) Order 2024](../../../secondary-legislation/pco-drafted/2024/270-gangs-identified-gangs-order-2024.md#LMS1016807) (SL 2024/270)
