@@ -10,7 +10,13 @@ gazetted: "2024-06-07"
 
 # Parliamentary Salaries and Allowances Determination 2024
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/121-parliamentary-salaries-and-allowances-determination-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2024/121-parliamentary-salaries-and-allowances-determination-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2024/121-parliamentary-salaries-and-allowances-determination-2024.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2024/121/en/2024-06-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/121-parliamentary-salaries-and-allowances-determination-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2024/121-parliamentary-salaries-and-allowances-determination-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2024/121-parliamentary-salaries-and-allowances-determination-2024.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2024/121/en/2025-11-13B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 13 November 2025
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This determination (to which is appended an explanatory memorandum) is made by the Remuneration Authority under [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the [Members of Parliament (Remuneration and Services) Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) and the [Remuneration Authority Act 1977](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM15636).
 
@@ -34,9 +40,11 @@ This determination is deemed to have come into force on 15 October 2023.
 
 This determination expires at the end of the polling day for the next general election.
 
-This determination expires at the end of the polling day for the next general election. Put in 1 September 2026 as a date when we should know when the election will occur (latest possible date is 19 December 2026). 2026-09-01
+2026-11-08
 
 [Parliamentary Salaries and Allowances Determination 2024](#LMS966029)
+
+Polling day is 7 November 2026 (see https://vote.nz/2026-general-election/about/overview/key-dates)
 
 <a id="LMS966039"></a>
 
@@ -55,7 +63,7 @@ In this determination,—
 
 #### 5 Salaries
 
-(1) The salaries payable under [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013 are as follows:
+(1) The salaries payable under [section 71](../../../act/public/2025/62-parliament-act-2025.md#LMS804055) of the Parliament Act 2025 are as follows:
 
 - (a) for the period beginning on 15 October 2023 and ending on 30 June 2024, the salaries set out in [Part 1](#LMS966044) of Schedule 1:
 - (b) for the period beginning on 1 July 2024 and ending on 30 June 2025, the salaries set out in [Part 2](#LMS966046) of Schedule 1:
@@ -64,20 +72,26 @@ In this determination,—
 
 (2) No member of Parliament may be paid more than 1 salary at any one time under any of the provisions of [Schedule 1](#LMS966051) and, if a member holds 2 or more offices, the salary payable to that member is that payable for the office for which the highest salary is payable.
 
+<details><summary>Amendment history</summary>
+
+- Clause 5(1): amended, on 13 November 2025, by [section 51](../../../act/public/2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
+
+</details>
+
 <a id="LMS966041"></a>
 
 #### 6 Allowances
 
-(1) The basic expense allowances payable under [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013 are as follows:
+(1) The basic expense allowances payable under [section 71](../../../act/public/2025/62-parliament-act-2025.md#LMS804055) of the Parliament Act 2025 are as follows:
 
 - (a) for the period beginning on 15 October 2023 and ending on 30 June 2024, the allowances set out in [subpart 1](#LMS966053) of Part 1 of Schedule 2:
 - (b) for the period beginning on 1 July 2024 and ending on 30 June 2025, the allowances set out in [subpart 2](#LMS966055) of Part 1 of Schedule 2:
 - (c) for the period beginning 1 July 2025 and ending on 30 June 2026, the allowances set out in [subpart 3](#LMS966057) of Part 1 of Schedule 2:
 - (d) for the period beginning on 1 July 2026 and ending on polling day for the next general election, the allowances set out in [subpart 4](#LMS966059) of Part 1 of Schedule 2.
 
-(2) A basic expense allowance is paid to the recipient for the purpose of reimbursing the recipient for modest out-of-pocket expenses that arise from that recipient’s official and parliamentary duties, or activities associated with a parliamentary purpose, and that are not otherwise covered by other determinations made under the [Members of Parliament (Remuneration and Services) Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md).
+(2) A basic expense allowance is paid to the recipient for the purpose of reimbursing the recipient for modest out-of-pocket expenses that arise from that recipient’s official and parliamentary duties, or activities associated with a parliamentary purpose, and that are not otherwise covered by other determinations made under the [Parliament Act 2025](../../../act/public/2025/62-parliament-act-2025.md#LMS803778).
 
-(3) The office-holder allowance payable under [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013 is as follows:
+(3) The office-holder allowance payable under [section 71](../../../act/public/2025/62-parliament-act-2025.md#LMS804055) of the Parliament Act 2025 is as follows:
 
 - (a) for the period beginning on 15 October 2023 and ending on 30 June 2024, the allowance set out in [subpart 1](#LMS966062) of Part 2 of Schedule 2:
 - (b) for the period beginning on 1 July 2024 and ending on 30 June 2025, the allowance set out in [subpart 2](#LMS966064) of Part 2 of Schedule 2:
@@ -86,11 +100,25 @@ In this determination,—
 
 (4) An office-holder allowance is paid to the recipient in recognition of duties performed as part of the recipient’s parliamentary duties while acting as an office holder. The office-holder allowance is paid as a daily allowance in addition to the salary that the office holder receives under [clause 5](#LMS966040) of this determination.
 
+<details><summary>Amendment history</summary>
+
+- Clause 6(1): amended, on 13 November 2025, by [section 51](../../../act/public/2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
+- Clause 6(2): amended, on 13 November 2025, by [section 51](../../../act/public/2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
+- Clause 6(3): amended, on 13 November 2025, by [section 51](../../../act/public/2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
+
+</details>
+
 <a id="LMS966051"></a>
 
-## Schedule 1 Salaries payable under section 8 of Members of Parliament (Remuneration and Services) Act 2013
+## Schedule 1 Salaries payable under section 71 of Parliament Act 2025
 
 [cl 5(1)](#LMS966040)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 heading: amended, on 13 November 2025, by [section 51](../../../act/public/2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
+
+</details>
 
 <a id="LMS966044"></a>
 
@@ -366,13 +394,25 @@ In this determination,—
 
 <a id="LMS966070"></a>
 
-## Schedule 2 Allowances payable under section 8 of Members of Parliament (Remuneration and Services) Act 2013
+## Schedule 2 Allowances payable under section 71 of Parliament Act 2025
 
 [cl 6](#LMS966041)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 heading: amended, on 13 November 2025, by [section 51](../../../act/public/2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
+
+</details>
+
 <a id="LMS966060"></a>
 
-### Part 1 Basic expense allowances payable under section 8 of Members of Parliament (Remuneration and Services) Act 2013 for periods specified in clause 6(1)
+### Part 1 Basic expense allowances payable under section 71 of Parliament Act 2025 for periods specified in clause 6(1)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 1 heading: amended, on 13 November 2025, by [section 51](../../../act/public/2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
+
+</details>
 
 <a id="LMS966053"></a>
 
@@ -416,7 +456,13 @@ In this determination,—
 
 <a id="LMS966069"></a>
 
-### Part 2 Office-holder allowances payable under section 8 of Members of Parliament (Remuneration and Services) Act 2013 for periods specified in clause 6(3)
+### Part 2 Office-holder allowances payable under section 71 of Parliament Act 2025 for periods specified in clause 6(3)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 2 heading: amended, on 13 November 2025, by [section 51](../../../act/public/2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
+
+</details>
 
 <a id="LMS966062"></a>
 
@@ -602,3 +648,23 @@ As required under the Act, this determination is deemed to be effective from 15 
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 7 June 2024.
+
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Parliamentary Salaries and Allowances Determination 2024 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Parliament (Repeals and Amendments) Act 2025 (2025 No 63): [section 51](../../../act/public/2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868)
