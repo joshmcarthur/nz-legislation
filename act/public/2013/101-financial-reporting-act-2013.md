@@ -9,9 +9,9 @@ assent: "2013-12-03"
 
 # Financial Reporting Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/101-financial-reporting-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/101-financial-reporting-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/101-financial-reporting-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/101/en/2025-09-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/101-financial-reporting-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/101-financial-reporting-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/101-financial-reporting-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/101/en/2025-11-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 September 2025
+**Version as at:** 13 November 2025
 
 **Assent:** 3 December 2013
 
@@ -176,7 +176,7 @@ The purpose of this Act is to—
 - (d) a scheme or fund:
 - (e) a retirement village (within the meaning of the [Retirement Villages Act 2003](../2003/112-retirement-villages-act-2003.md#DLM220364)):
 - (f) a society or a branch of a society registered or deemed to be registered under the [Friendly Societies and Credit Unions Act 1982](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731):
-- (g) the Crown, a department, or an office of Parliament (within the meaning of those terms in [section 2(1)](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989) or an organisation named or described in [Schedule 4](../1989/44-public-finance-act-1989.md#DLM163544) of that Act:
+- (g) the Crown, a department, an office of Parliament, or a parliamentary agency (within the meaning of those terms in [section 2(1)](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989) or an organisation named or described in [Schedule 4](../1989/44-public-finance-act-1989.md#DLM163544) of that Act:
 - (h) a Crown entity (within the meaning of [section 7](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004):
 - (i) a local authority (within the meaning of [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002)
 
@@ -248,6 +248,7 @@ The purpose of this Act is to—
 - Section 5(1) **climate standard**: inserted, on 28 October 2021, by [section 35(2)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479780) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 5(1) **climate statements**: inserted, on 28 October 2021, by [section 35(2)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479780) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 5(1) **entity** paragraph (f): amended, on 1 April 2019, by [section 57(2)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223529) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+- Section 5(1) **entity** paragraph (g): amended, on 13 November 2025, by [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 - Section 5(1) **group climate statements**: inserted, on 28 October 2021, by [section 35(2)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479780) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 5(1) **Institute**: inserted, on 1 July 2015, by [section 4](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188165) of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Section 5(1) **qualified statutory accountant**: inserted, on 1 July 2015, by [section 4](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188165) of the Financial Reporting Amendment Act 2014 (2014 No 64).
@@ -2305,6 +2306,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Parliament (Repeals and Amendments) Act 2025 (2025 No 63): [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868)
 
 Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11): [Part 10](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS563310)
 
