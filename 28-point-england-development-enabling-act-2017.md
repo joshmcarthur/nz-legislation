@@ -9,11 +9,25 @@ assent: "2017-06-28"
 
 # Point England Development Enabling Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/28-point-england-development-enabling-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/28-point-england-development-enabling-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/28-point-england-development-enabling-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/28/en/2017-06-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/28-point-england-development-enabling-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/28-point-england-development-enabling-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/28-point-england-development-enabling-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/28/en/2025-11-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 13 November 2025
 
 **Assent:** 28 June 2017
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Ministry of Housing and Urban Development.
+
+<details><summary>Amendment history</summary>
+
+- Point England Development Enabling Act 2017: repealed, on 13 November 2025, by [section 167](../2025/61-ngati-paoa-claims-settlement-act-2025.md#LMS798021) of the Ngāti Pāoa Claims Settlement Act 2025 (2025 No 61).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -169,20 +183,22 @@ Nothing in this Act, other than [section 10](#DLM7276200), affects any interest 
 
 There are no transitional, savings, or related provisions relating to this Act as enacted.
 
-**Legislative history**
+**Notes**
 
-2016-12-07 Introduction (Bill 223–1)
+### 1 General
 
-2016-12-13 First reading and referral to Local Government and Environment Committee
+This is a consolidation of the Point England Development Enabling Act 2017 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2017-04-13 Reported from Local Government and Environment Committee
+### 2 Legal status
 
-2017-05-23 Second reading
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-2017-06-21 Committee of the whole House (Bill 223–2)
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-2017-06-27 Third reading
+### 3 Editorial and format changes
 
-2017-06-28 Royal assent
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-This Act is administered by the Ministry of Housing and Urban Development.
+### 4 Amendments incorporated in this consolidation
+
+Ngāti Pāoa Claims Settlement Act 2025 (2025 No 61): [section 167](../2025/61-ngati-paoa-claims-settlement-act-2025.md#LMS798021)
