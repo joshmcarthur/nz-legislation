@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Crown Minerals Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/70-crown-minerals-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/70-crown-minerals-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/70-crown-minerals-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/70/en/2025-10-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/70-crown-minerals-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/70-crown-minerals-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/70-crown-minerals-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/70/en/2025-11-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 October 2025
+**Version as at:** 13 November 2025
 
 **Assent:** 22 July 1991
 
@@ -630,7 +630,7 @@ This Act shall bind the Crown.
 
 #### 4 Treaty of Waitangi
 
-All persons exercising functions and powers under this Act shall have regard to the principles of the [Treaty of Waitangi (Te Tiriti o Waitangi)](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834).
+All persons exercising functions and powers under this Act shall have regard to the principles of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) ([Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)).
 
 ### Functions, powers, and duties of Minister and chief executive
 
@@ -1240,7 +1240,10 @@ The Minister must notify every person who made a submission on the draft program
 
 (5) A permit must not be granted under this Part if a monetary deposit or bond that is required by the Minister as security for compliance with the conditions of the permit has not been deposited with the chief executive.
 
-(6) The Minister must not grant an exploration permit or a mining permit in respect of privately owned minerals, except as provided for by [section 84](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3597400) of the Marine and Coastal Area (Takutai Moana) Act 2011.
+(6) The Minister must not grant an exploration permit or a mining permit in respect of privately owned minerals, except as provided for by—
+
+- (a) [section 84](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3597400) of the Marine and Coastal Area (Takutai Moana) Act 2011:
+- (b) [section 130](../2025/61-ngati-paoa-claims-settlement-act-2025.md#LMS797949) of the Ngāti Pāoa Claims Settlement Act 2025.
 
 (7) If an existing privilege exists, the Minister must not grant a permit in respect of all or part of the land and the mineral to which the privilege relates without the consent of the current holder of the privilege.
 
@@ -1251,6 +1254,7 @@ The Minister must notify every person who made a submission on the draft program
 - Section 25: replaced, on 24 May 2013, by [section 21](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756207) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 25(2A): repealed, on 6 August 2025, by [section 16(1)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993465) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 - Section 25(3)(e): amended, on 25 September 2025, by [section 16(2)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993465) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 25(6): replaced, on 13 November 2025, by [section 169(2)](../2025/61-ngati-paoa-claims-settlement-act-2025.md#LMS1459602) of the Ngāti Pāoa Claims Settlement Act 2025 (2025 No 61).
 
 </details>
 
@@ -1612,7 +1616,11 @@ Every permit holder shall be the owner of all minerals lawfully obtained by or o
 - (a) an exploration permit shall be deemed to be an exploration permit and a prospecting permit; and
 - (b) a mining permit shall be deemed to be a mining permit and an exploration permit and a prospecting permit.
 
-(7) The Minister may not grant an exploration permit or a mining permit under this section in respect of minerals that are privately owned except in the case of minerals owned by customary marine title groups, as provided for in [section 83(2)](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213410) of the Marine and Coastal Area (Takutai Moana) Act 2011 and subject to [section 84](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3597400) of that Act.
+(7) The Minister may not grant an exploration permit or a mining permit under this section in respect of minerals that are privately owned except in the case of minerals owned by—
+
+- (a) customary marine title groups, as provided for in [section 83(2)](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213410) of the Marine and Coastal Area (Takutai Moana) Act 2011 and subject to [section 84](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3597400) of that Act:
+- (b) the persons or body referred to in [section 129(1)(a) to (d)](../2025/61-ngati-paoa-claims-settlement-act-2025.md#LMS797947) of the Ngāti Pāoa Claims Settlement Act 2025, subject to [section 130](../2025/61-ngati-paoa-claims-settlement-act-2025.md#LMS797949) of that Act:
+- (c) in relation to Ruamāhua, the registered owners, subject to [section 130](../2025/61-ngati-paoa-claims-settlement-act-2025.md#LMS797949) of the Ngāti Pāoa Claims Settlement Act 2025, if [section 136](../2025/61-ngati-paoa-claims-settlement-act-2025.md#LMS797960) of that Act applies.
 
 (8) A permit that is the subject of an application for a subsequent permit under this section continues in force until the Minister determines the application.
 
@@ -1631,8 +1639,7 @@ Every permit holder shall be the owner of all minerals lawfully obtained by or o
 - Section 32(5): replaced, on 24 May 2013, by [section 25(4)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756217) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 32(5A): inserted, on 24 May 2013, by [section 25(4)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756217) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 32(5A): amended, on 2 December 2021, by [section 9](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508562) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
-- Section 32(7): added, on 28 September 1993, by section 6(4) of the Crown Minerals Amendment Act 1993 (1993 No 139).
-- Section 32(7): amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 32(7): replaced, on 13 November 2025, by [section 169(3)](../2025/61-ngati-paoa-claims-settlement-act-2025.md#LMS1459602) of the Ngāti Pāoa Claims Settlement Act 2025 (2025 No 61).
 - Section 32(8): inserted, on 24 May 2013, by [section 25(5)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756217) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 32(9): inserted, on 6 August 2025, by [section 22(2)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993473) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 
@@ -3115,9 +3122,9 @@ No right reserved to the Crown, by virtue of any enactment, to enter any land fo
 
 #### 49 Entry on land for minimum impact activity
 
-(1) Notwithstanding [section 8](#DLM246306), but subject to [sections 50](#DLM246397), [51](#DLM246398), and [62](#DLM246725), any person employed by the Crown and authorised either specially or generally for that purpose, and any person authorised specifically in writing by the Minister for that purpose, may during the daytime enter on any land, with such assistance as he or she thinks fit, and carry out minimum impact activity.
+(1) Notwithstanding [section 8](#DLM246306), but subject to sections [49A](#LMS1554752), [50](#DLM246397), [51](#DLM246398), and [62](#DLM246725), any person employed by the Crown and authorised either specially or generally for that purpose, and any person authorised specifically in writing by the Minister for that purpose, may during the daytime enter on any land, with such assistance as he or she thinks fit, and carry out minimum impact activity.
 
-(2) Subject to [sections 8](#DLM246306), [50](#DLM246397), [51](#DLM246398), and [62](#DLM246725), a permit holder (and employees, agents, and contractors of a permit holder authorised for that purpose) may enter land to which the permit relates and carry out minimum impact activity.
+(2) Subject to [sections 8](#DLM246306), [49A](#LMS1554752), [50](#DLM246397), [51](#DLM246398), and [62](#DLM246725), a permit holder (and employees, agents, and contractors of a permit holder authorised for that purpose) may enter land to which the permit relates and carry out minimum impact activity.
 
 (3) Notwithstanding subsections (1) and (2), no person may enter on land under either of those subsections without the written consent of each owner and occupier, and any customary marine title group unless at least 10 working days' notice has been given to each person or group whose consent is required of—
 
@@ -3131,8 +3138,29 @@ No right reserved to the Crown, by virtue of any enactment, to enter any land fo
 
 <details><summary>Amendment history</summary>
 
+- Section 49(1): amended, on 13 November 2025, by [section 169(4)](../2025/61-ngati-paoa-claims-settlement-act-2025.md#LMS1459602) of the Ngāti Pāoa Claims Settlement Act 2025 (2025 No 61).
+- Section 49(2): amended, on 13 November 2025, by [section 169(5)](../2025/61-ngati-paoa-claims-settlement-act-2025.md#LMS1459602) of the Ngāti Pāoa Claims Settlement Act 2025 (2025 No 61).
 - Section 49(3): amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 49(4): amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+
+</details>
+
+<a id="LMS1554752"></a>
+
+#### 49A Entry on to Schedule 6 land for minimum impact activity
+
+(1) This section applies to the land described in [Schedule 6](#LMS1554768) (**Schedule 6 land**).
+
+(2) If a permit holder or any person authorised under [section 49](#DLM246396) seeks to enter any Schedule 6 land for the purpose of carrying out a minimum impact activity, before entry is made the permit holder or person must—
+
+- (a) comply with [section 49](#DLM246396); and
+- (b) ensure that reasonable efforts have been made to consult the person or body in whom, or to which, the minerals are vested or transferred by or under an Act referred to in subsection (3), as long as the Schedule 6 land concerned continues to be owned by the person or body.
+
+(3) The Act is the [Ngāti Pāoa Claims Settlement Act 2025](../2025/61-ngati-paoa-claims-settlement-act-2025.md#LMS797516).
+
+<details><summary>Amendment history</summary>
+
+- Section 49A: inserted, on 13 November 2025, by [section 169(6)](../2025/61-ngati-paoa-claims-settlement-act-2025.md#LMS1459602) of the Ngāti Pāoa Claims Settlement Act 2025 (2025 No 61).
 
 </details>
 
@@ -9382,6 +9410,20 @@ In this schedule,—
 
 **platinum group metals** means iridium, osmium, palladium, platinum, rhodium, and ruthenium.
 
+<a id="LMS1554768"></a>
+
+## Schedule 6 Schedule 6 land
+
+[s 49A](#LMS1554752)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6: inserted, on 13 November 2025, by [section 169(7)](../2025/61-ngati-paoa-claims-settlement-act-2025.md#LMS1459602) of the Ngāti Pāoa Claims Settlement Act 2025 (2025 No 61).
+
+</details>
+
+The land described in [section 129(1)](../2025/61-ngati-paoa-claims-settlement-act-2025.md#LMS797947) of the Ngāti Pāoa Claims Settlement Act 2025.
+
 **Notes**
 
 ### 1 General
@@ -9399,6 +9441,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Ngāti Pāoa Claims Settlement Act 2025 (2025 No 61): [section 169](../2025/61-ngati-paoa-claims-settlement-act-2025.md#LMS1459602)
 
 Hauraki Gulf / Tīkapa Moana Marine Protection Act 2025 (2025 No 54): [section 78](../2025/54-hauraki-gulf-tikapa-moana-marine-protection-act-2025.md#LMS882886)
 
