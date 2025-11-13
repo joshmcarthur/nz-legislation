@@ -9,11 +9,25 @@ assent: "2010-12-20"
 
 # Parliamentary Service Amendment Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/138-parliamentary-service-amendment-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/138-parliamentary-service-amendment-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/138-parliamentary-service-amendment-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/138/en/2010-12-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/138-parliamentary-service-amendment-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/138-parliamentary-service-amendment-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/138-parliamentary-service-amendment-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/138/en/2025-11-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 13 November 2025
 
 **Assent:** 20 December 2010
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Parliamentary Service.
+
+<details><summary>Amendment history</summary>
+
+- Parliamentary Service Amendment Act 2010: repealed, on 13 November 2025, pursuant to [section 52(c)](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518871) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -47,8 +61,6 @@ The following heading is inserted above [section 3](https://github.com/joshmcart
 
 > ### Interpretation
 
-.
-
 <a id="DLM3130808"></a>
 
 #### 5 Interpretation
@@ -72,8 +84,6 @@ The following heading is inserted above [section 3](https://github.com/joshmcart
 > **regulated period**, in relation to a general election, has the meaning given to it by section 3B(2) and (3) of the Electoral Act 1993 (as inserted by section 5 of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010)
 >
 > **regulated period**, in relation to a government initiated referendum, means the period (if any) specified in an enactment as being the regulated period for the referendum
-
-.
 
 <a id="DLM3130823"></a>
 
@@ -158,8 +168,6 @@ The following heading is inserted above [section 4](https://github.com/joshmcart
 
 > ### Purposes
 
-.
-
 <a id="DLM3381607"></a>
 
 #### 8 New heading and section 35A inserted
@@ -174,20 +182,22 @@ The following heading and section are inserted after [section 35](https://github
 >
 > (2) If this section applies, the Parliamentary Service may recover from the person or recognised party, as a debt due to the Parliamentary Service, the amount paid.
 
-**Legislative history**
+**Notes**
 
-2010-07-29 Introduction (Bill 186–1)
+### 1 General
 
-2010-08-03 First reading and referral to Electoral Legislation Committee
+This is a consolidation of the Parliamentary Service Amendment Act 2010 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2010-11-22 Reported from Electoral Legislation Committee (Bill 186–2)
+### 2 Legal status
 
-2010-12-07 Second reading
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-2010-12-14 Committee of the whole House
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-2010-12-15 Third reading
+### 3 Editorial and format changes
 
-2010-12-20 Royal assent
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-This Act is administered by the Parliamentary Service.
+### 4 Amendments incorporated in this consolidation
+
+Parliament (Repeals and Amendments) Act 2025 (2025 No 63): [section 52(c)](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518871)
