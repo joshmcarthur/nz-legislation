@@ -9,9 +9,9 @@ assent: "2000-08-19"
 
 # Employment Relations Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2025-08-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2025-11-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 August 2025
+**Version as at:** 13 November 2025
 
 **Assent:** 19 August 2000
 
@@ -12790,13 +12790,15 @@ Employees who provide the following services in the specified sectors, facilitie
   - (iii) excluding services carried out by any of the following persons:
     - (A) an appointed court security officer (as defined in [section 2](../1999/115-courts-security-act-1999.md#DLM43069) of the Courts Security Act 1999):
     - (B) an officer (as defined in [section 3(1)](../2004/50-corrections-act-2004.md#DLM294857) of the Corrections Act 2004) other than a person appointed or engaged under [section 17(2)](../2004/50-corrections-act-2004.md#DLM295415) of that Act to undertake escort duties or courtroom custodial duties:
-    - (C) a Police employee (as defined in [section 4](../2008/72-policing-act-2008.md#DLM1102132) of the Policing Act 2008).
+    - (C) a Police employee (as defined in [section 4](../2008/72-policing-act-2008.md#DLM1102132) of the Policing Act 2008):
+    - (D) a parliamentary security officer (as defined in [section 5](../2025/62-parliament-act-2025.md#LMS803880) of the Parliament Act 2025).
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1A paragraph (d): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Schedule 1A paragraph (f): amended, on 4 April 2016, by [section 12](../2015/73-employment-relations-amendment-act-2015.md#DLM6565321) of the Employment Relations Amendment Act 2015 (2015 No 73).
 - Schedule 1A paragraph (g): inserted, on 1 July 2021, by [clause 4](../../../secondary-legislation/pco-drafted/2021/58-employment-relations-extending-part-6a-protections-to-security-officers-order.md#LMS465052) (and see [clause 3](../../../secondary-legislation/pco-drafted/2021/58-employment-relations-extending-part-6a-protections-to-security-officers-order.md#LMS465051) for transitional provisions) of the Employment Relations (Extending Part 6A Protections to Security Officers) Order 2021 (LI 2021/58).
+- Schedule 1A paragraph (g)(iii)(D): inserted, on 13 November 2025, by [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 
 </details>
 
@@ -14883,6 +14885,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Parliament (Repeals and Amendments) Act 2025 (2025 No 63): [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868)
 
 [Employment Relations (Employee Remuneration Disclosure) Amendment Act 2025](../2025/45-employment-relations-employee-remuneration-disclosure-amendment-act-2025.md#LMS945868) (2025 No 45)
 
