@@ -9,9 +9,9 @@ assent: "1977-12-23"
 
 # Remuneration Authority Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/110-higher-salaries-commission-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/110/en/2025-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/110-higher-salaries-commission-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/110/en/2025-11-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2025
+**Version as at:** 13 November 2025
 
 **Former title:** Higher Salaries Commission Act 1977
 
@@ -311,7 +311,7 @@ There shall from time to time be appointed by the chief executive of the Departm
 (1) The functions of the Authority shall be—
 
 - (a) to consider and determine the following matters:
-  - (i) the salaries and allowances of members of the House of Representatives, being the salaries and allowances required to be fixed by the Authority pursuant to the [Members of Parliament (Remuneration and Services) Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md):
+  - (i) the salaries and allowances of members of the House of Representatives, being the salaries and allowances required to be fixed by the Authority pursuant to [Part 4](../2025/62-parliament-act-2025.md#LMS804095) of the Parliament Act 2025:
   - (ii) *\[Repealed\]*
   - (iii) *\[Repealed\]*
   - (iv) *\[Repealed\]*
@@ -343,7 +343,7 @@ There shall from time to time be appointed by the chief executive of the Departm
 - Section 12: replaced, on 1 April 1988, by section 4 of the Higher Salaries Commission Amendment Act 1988 (1988 No 24).
 - Section 12 heading: amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 12(1): amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
-- Section 12(1)(a)(i): amended, on 16 December 2013, by [section 60(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
+- Section 12(1)(a)(i): amended, on 13 November 2025, by [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 - Section 12(1)(a)(i): amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 12(1)(a)(ii): repealed, on 8 December 2009, by [section 6](../2009/65-remuneration-authority-amendment-act-2009.md#DLM2337715) of the Remuneration Authority Amendment Act 2009 (2009 No 65).
 - Section 12(1)(a)(iii): repealed, on 19 December 1989, by [section 32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
@@ -616,7 +616,7 @@ SR 1974/143 r 23(5)
   - (iv) the Chief Executive of the Parliamentary Service; and
 - (b) by publishing it in the *Gazette* not later than 14 days after the date on which a copy of it is given to the Prime Minister.
 
-(2) *See* [section 8(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013 (which provides that a determination under [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of that Act is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements)).
+(2) *See* [section 71(5)](../2025/62-parliament-act-2025.md#LMS804055) of the Parliament Act 2025 (which provides that a determination under section 71 of that Act is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements)).
 
 <details><summary>Amendment history</summary>
 
@@ -626,6 +626,7 @@ SR 1974/143 r 23(5)
 - Section 16(1)(a)(iv): inserted, on 16 December 2013, by [section 61(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
 - Section 16(1)(a)(iv): amended, on 24 October 2019, by [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547) of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 16(2): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 16(2): amended, on 13 November 2025, by [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 
 </details>
 
@@ -664,18 +665,21 @@ SR 1974/143 r 23(5)
 
 Before making a determination under [section 12(1)(a)(i)](#DLM15697), the Authority must—
 
-- (a) consult the Speaker of the House of Representatives and the Minister who is, with the authority of the Prime Minister, for the time being responsible for Ministerial Services about the services for which they have jurisdiction, including, for the purposes of [section 16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013, about—
+- (a) consult the Speaker of the House of Representatives and the Minister who is, with the authority of the Prime Minister, for the time being responsible for Ministerial Services about the services for which they have jurisdiction, including, for the purposes of [sections 92](../2025/62-parliament-act-2025.md#LMS804085) and [98](../2025/62-parliament-act-2025.md#LMS804092) of the Parliament Act 2025, about—
   - (i) whether any element of personal benefit or potential personal benefit for members of Parliament, Ministers, or their family members arises under an entitlement to a service; and
-  - (ii) in the case of any such benefit arising under directions issued by the Speaker under [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) or [34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of that Act or a determination made by the Minister Responsible for Ministerial Services under [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of that Act, the value of any such benefit assessed by the Speaker or the Minister; and
+  - (ii) in the case of any such benefit arising under determinations made by the Speaker under [section 85(1)](../2025/62-parliament-act-2025.md#LMS1437314) or [87(1)](../2025/62-parliament-act-2025.md#LMS804080) of that Act or a determination made by the Minister Responsible for Ministerial Services under [section 94](../2025/62-parliament-act-2025.md#LMS804089) of that Act, the value of any such benefit assessed by the Speaker or the Minister; and
 - (b) consult the Commissioner of Inland Revenue—
   - (i) about the taxation consequences of the Authority's proposed determination; and
-  - (ii) as required under [section 16(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services Act 2013).
+  - (ii) as required under [section 80(2)](../2025/62-parliament-act-2025.md#LMS804063) of the Parliament Act 2025.
 
 <details><summary>Amendment history</summary>
 
 - Section 17A: inserted, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 17A(a): replaced, on 16 December 2013, by [section 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
+- Section 17A(a): amended, on 13 November 2025, by [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
+- Section 17A(a)(ii): amended, on 13 November 2025, by [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 - Section 17A(b): replaced, on 16 December 2013, by [section 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
+- Section 17A(b)(ii): amended, on 13 November 2025, by [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 
 </details>
 
@@ -880,7 +884,7 @@ Section 19A and schedule 4A are repealed on 31 January 2021 — see section 19A(
 
 (1) Where any position is subject to the determination of the Authority under [section 12(1)(a)](#DLM15697) or [section 12B](#DLM16119) and the remuneration for that position is determined by the Authority at a rate that is lower than that being lawfully received by the holder of that position, his remuneration shall not be reduced as a result of that determination.
 
-(2) This principle does not apply to any change in remuneration arising from the [Remuneration Authority (Members of Parliament) Amendment Act 2002](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167436) or [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) or [17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013.
+(2) This principle does not apply to any change in remuneration arising from the [Remuneration Authority (Members of Parliament) Amendment Act 2002](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167436) or [section 69](../2025/62-parliament-act-2025.md#LMS804047) or [72](../2025/62-parliament-act-2025.md#LMS804056) of the Parliament Act 2025.
 
 SR 1974/143 r 29
 
@@ -891,6 +895,7 @@ SR 1974/143 r 29
 - Section 24(1): amended (with effect on 1 April 1985), on 29 October 1985, by [section 9(1)](../1985/135-higher-salaries-commission-amendment-act-no-2-1985.md#DLM81011) of the Higher Salaries Commission Amendment Act (No 2) 1985 (1985 No 135).
 - Section 24(1): amended, on 11 November 1982, by section 4 of the Higher Salaries Commission Amendment Act 1982 (1982 No 40).
 - Section 24(2): inserted, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
+- Section 24(2): amended, on 13 November 2025, by [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 - Section 24(2): amended, on 16 December 2013, by [section 63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
 
 </details>
@@ -1305,7 +1310,7 @@ The Chief of Navy
 
 The Chief Parliamentary Counsel
 
-The Clerk of the House of Representatives and the Deputy Clerk of the House of Representatives
+The Clerk of the House of Representatives
 
 The Commissioner of Police and the Deputy Commissioner of Police
 
@@ -1383,6 +1388,7 @@ The Solicitor-General
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4: amended, on 13 November 2025, by [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 - Schedule 4: amended, on 1 August 2025, by [section 14](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002866) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
 - Schedule 4: amended, on 1 August 2025, by [section 25](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002891) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
 - Schedule 4: amended, on 26 January 2025, by [section 56](../2023/42-inspector-general-of-defence-act-2023.md#LMS717728) of the Inspector-General of Defence Act 2023 (2023 No 42).
@@ -1576,6 +1582,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Parliament (Repeals and Amendments) Act 2025 (2025 No 63): [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868)
 
 Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34): [sections 14](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002866), [25](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002891)
 
