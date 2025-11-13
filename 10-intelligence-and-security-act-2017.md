@@ -9,9 +9,9 @@ assent: "2017-03-28"
 
 # Intelligence and Security Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/10-intelligence-and-security-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/10-intelligence-and-security-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/10-intelligence-and-security-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/10/en/2025-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/10-intelligence-and-security-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/10-intelligence-and-security-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/10-intelligence-and-security-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/10/en/2025-11-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2025
+**Version as at:** 13 November 2025
 
 **Assent:** 28 March 2017
 
@@ -3405,13 +3405,20 @@ No proceeding, report, or finding of the Inspector-General may be challenged, re
 
 (6) In this section,—
 
-**communication** has the meaning given to it by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/58-parliamentary-privilege-act-2014.md) of the Parliamentary Privilege Act 2014
+**communication** has the meaning given to it by [section 12](../2025/62-parliament-act-2025.md#LMS804131) of the Parliament Act 2025
 
-**proceedings in Parliament** has the meaning given to it by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/58-parliamentary-privilege-act-2014.md) of the Parliamentary Privilege Act 2014
+**proceedings in Parliament** has the meaning given to it by [section 13](../2025/62-parliament-act-2025.md#LMS804135) of the Parliament Act 2025
 
 **relevant Minister** means the Minister responsible for the intelligence and security agency to which the complaint or inquiry relates.
 
 1996 No 47 [s 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 191(6) **communication**: amended, on 13 November 2025, by [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
+- Section 191(6) **proceedings in Parliament**: amended, on 13 November 2025, by [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
+
+</details>
 
 <a id="DLM6921214"></a>
 
@@ -3542,11 +3549,25 @@ The Committee must not transact any business until the required number of nomina
 
 #### 199 Privilege
 
-(1) The proceedings of the Committee are proceedings in Parliament for the purposes of Article 9 of the [Bill of Rights 1688](../../imperial/1688/2-bill-of-rights-1688.md#DLM10992) and the [Parliamentary Privilege Act 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/58-parliamentary-privilege-act-2014.md).
+(1) The proceedings of the Committee are proceedings in Parliament for the purposes of Article 9 of the [Bill of Rights 1688](../../imperial/1688/2-bill-of-rights-1688.md#DLM10992) and [Part 2](../2025/62-parliament-act-2025.md#LMS804184) of the Parliament Act 2025.
 
-(2) Anything said, any information supplied, or any document, paper, or thing produced by any person in the course of any inquiry or proceedings of the Committee under this Act is privileged as proceedings in Parliament (as defined in [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/58-parliamentary-privilege-act-2014.md) of the Parliamentary Privilege Act 2014).
+(2) Anything said, any information supplied, or any document, paper, or thing produced by any person in the course of any inquiry or proceedings of the Committee under this Act is privileged as proceedings in Parliament.
+
+(3) In this section,—
+
+**Article 9 of the Bill of Rights 1688** has the meaning given to it by [section 12](../2025/62-parliament-act-2025.md#LMS804131) of the Parliament Act 2025
+
+**proceedings in Parliament** has the meaning given to it by [section 13](../2025/62-parliament-act-2025.md#LMS804135) of the Parliament Act 2025.
 
 1996 No 46 [s 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/46-intelligence-and-security-committee-act-1996.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 199(1): amended, on 13 November 2025, by [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
+- Section 199(2): amended, on 13 November 2025, by [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
+- Section 199(3): inserted, on 13 November 2025, by [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
+
+</details>
 
 <a id="DLM6921223"></a>
 
@@ -4095,9 +4116,9 @@ A ministerial policy statement—
 
 **broadcast** includes cause or allow to be broadcast
 
-**communication** has the meaning given to it by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/58-parliamentary-privilege-act-2014.md) of the Parliamentary Privilege Act 2014
+**communication** has the meaning given to it by [section 12](../2025/62-parliament-act-2025.md#LMS804131) of the Parliament Act 2025
 
-**proceedings in Parliament** has the meaning given to it by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/58-parliamentary-privilege-act-2014.md) of the Parliamentary Privilege Act 2014
+**proceedings in Parliament** has the meaning given to it by [section 13](../2025/62-parliament-act-2025.md#LMS804135) of the Parliament Act 2025
 
 **publish** includes cause or allow to be published
 
@@ -4109,6 +4130,13 @@ A ministerial policy statement—
 - (b) in the case of a body corporate, to a fine not exceeding $20,000.
 
 1969 No 24 [s 13A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 227(4) **communication**: amended, on 13 November 2025, by [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
+- Section 227(4) **proceedings in Parliament**: amended, on 13 November 2025, by [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
+
+</details>
 
 ### False or misleading representations about employment and identity
 
@@ -6688,6 +6716,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Parliament (Repeals and Amendments) Act 2025 (2025 No 63): [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868)
 
 Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39): [section 57](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991397)
 
