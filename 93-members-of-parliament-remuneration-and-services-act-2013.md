@@ -9,9 +9,9 @@ assent: "2013-11-18"
 
 # Members of Parliament (Remuneration and Services) Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/93/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/93/en/2025-11-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 13 November 2025
 
 **Assent:** 18 November 2013
 
@@ -22,6 +22,12 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Parliamentary Service and Department of Internal Affairs.
+
+<details><summary>Amendment history</summary>
+
+- Members of Parliament (Remuneration and Services) Act 2013: repealed, on 13 November 2025, by [section 52(d)](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518871) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -389,7 +395,7 @@ Despite anything in this Part, if a person receives a salary as head of mission 
   - (ii) determined in a way that is consistent with the objectives of efficient and effective delivery of services; and
   - (iii) simple to administer.
 
-(2) If an entitlement to a service under a determination made by the Remuneration Authority under [section 17](#DLM4034282), directions issued by the Speaker under[section 23](#DLM4034290), or a determination made by the Speaker under [section 34](#DLM4034299) or by the Minister Responsible for Ministerial Services under [section 27](#DLM5224500), results in an element of personal benefit or potential personal benefit for members of Parliament, Ministers, or their family members,—
+(2) If an entitlement to a service under a determination made by the Remuneration Authority under [section 17](#DLM4034282), directions issued by the Speaker under [section 23](#DLM4034290), or a determination made by the Speaker under [section 34](#DLM4034299) or by the Minister Responsible for Ministerial Services under [section 27](#DLM5224500), results in an element of personal benefit or potential personal benefit for members of Parliament, Ministers, or their family members,—
 
 - (a) the Remuneration Authority, the Speaker, or the Minister Responsible for Ministerial Services, as the case may be, must—
   - (i) consult the Commissioner of Inland Revenue about the taxation consequences of that entitlement; and
@@ -1713,6 +1719,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Parliament (Repeals and Amendments) Act 2025 (2025 No 63): [section 52(d)](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518871)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
