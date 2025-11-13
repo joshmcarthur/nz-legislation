@@ -9,9 +9,9 @@ assent: "2017-05-11"
 
 # Fire and Emergency New Zealand Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/17/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/17/en/2025-11-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2024
+**Version as at:** 13 November 2025
 
 **Assent:** 11 May 2017
 
@@ -52,7 +52,7 @@ This Act is the Fire and Emergency New Zealand Act 2017.
 (4) The following provisions come into force on 1 July 2018:
 
 - (a) [sections 65 to 68](#DLM7072957) (which relate to the removal of things that increase fire risk):
-- (b) [section 200](#DLM7073053) (which repeals certain provisions of the Local Government Act 2002):
+- (b) [section 200](#DLM7073053) (which repeals certain provisions of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)):
 - (c) [clause 39](#DLM7073068) of Schedule 1 (which relates to transitional provisions concerning the removal of fire hazards).
 
 (5) [Sections 80 to 140](#DLM6888261) (which relate to levies) come into force on 1 July 2026 unless earlier brought into force on a date appointed by the Governor-General by Order in Council.
@@ -167,6 +167,7 @@ In this Act, unless the context otherwise requires,—
 - (b) includes all Ministers of the Crown and all departments; but
 - (c) does not include—
   - (i) an Office of Parliament; or
+  - (ia) a parliamentary agency within the meaning of [section 5](../2025/62-parliament-act-2025.md#LMS803880) of the Parliament Act 2025; or
   - (ii) a Crown entity; or
   - (iii) a State enterprise named in [Schedule 1](../1986/124-state-owned-enterprises-act-1986.md#DLM98444) of the State-Owned Enterprises Act 1986; or
   - (iv) an organisation named in [Schedule 4](../1989/44-public-finance-act-1989.md#DLM163544) of the Public Finance Act 1989; or
@@ -370,6 +371,7 @@ In this Act, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 6 **contract of fire insurance**: replaced, on 6 April 2023, by [section 5](../2023/15-fire-and-emergency-new-zealand-levy-amendment-act-2023.md#LMS756117) of the Fire and Emergency New Zealand (Levy) Amendment Act 2023 (2023 No 15).
+- Section 6 **Crown** paragraph (c)(ia): inserted, on 13 November 2025, by [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 - Section 6 **fire in open air** paragraph (a): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 6 **relevant fire safety legislation** paragraph (a) replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 6 **relevant fire safety legislation** paragraph (b) amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
@@ -477,7 +479,7 @@ The principal objectives of FENZ are—
 - (a) perform and exercise the functions, duties, and powers conferred or imposed on FENZ as a main function by or under this Act and any other enactment; and
 - (b) perform any other functions conferred on FENZ as a main function by the Minister in accordance with [section 112](../2004/115-crown-entities-act-2004.md#DLM330360) of the Crown Entities Act 2004.
 
-(4) Subsection (3)(a) is subject to section 12.
+(4) Subsection (3)(a) is subject to [section 12](#DLM6678625).
 
 1975 No 42 [s 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md)
 
@@ -5610,6 +5612,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Parliament (Repeals and Amendments) Act 2025 (2025 No 63): [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
