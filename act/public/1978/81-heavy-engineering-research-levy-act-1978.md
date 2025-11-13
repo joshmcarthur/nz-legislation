@@ -9,9 +9,9 @@ assent: "1978-10-17"
 
 # Heavy Engineering Research Levy Act 1978
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/81-heavy-engineering-research-levy-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/81-heavy-engineering-research-levy-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/81-heavy-engineering-research-levy-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/81/en/2025-06-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/81-heavy-engineering-research-levy-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/81-heavy-engineering-research-levy-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/81-heavy-engineering-research-levy-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/81/en/2025-11-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 June 2025
+**Version as at:** 13 November 2025
 
 **Assent:** 18 October 1978
 
@@ -743,13 +743,16 @@ The provisions of [sections 14 to 16](#DLM25963) shall apply to the Association 
 | **73.08** |  |  | **Structures (excluding prefabricated buildings of heading 94.06) and parts of structures (for example, bridges and bridge-sections, lock-gates, towers, lattice masts, roofs, roofing frame-works, doors and windows and their frames and thresholds for doors, shutters, balustrades, pillars and columns), of iron or steel; plates, rods, angles, shapes, sections, tubes and the like, prepared for use in structures, of iron or steel:** |  |  |  |  |  |  |  |  |
 | 7308.10.00 |  | 00H | – | Bridges and bridge-sections |  |  |  |  |  |  |  |
 |  |  |  | – | Other |  |  |  |  |  |  |  |
+| 7308.90.05 |  | 00J | – | – | Parts specially designed for wind turbine towers |  |  |  |  |  |  |
 | 7308.90.90 |  |  | – | – | Other |  |  |  |  |  |  |
 |  |  | 10C | . | . | . | Channels, joists, girders, beams and columns |  |  |  |  |  |
 |  |  | 15D | . | . | . | Tubes and the like, prepared for use in structures |  |  |  |  |  |
-|  |  | 29D | . | . | . | Other |  |  |  |  |  |
+|  |  | 31F | . | . | . | Other |  |  |  |  |  |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2: amended, on 13 November 2025, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2025/224-heavy-engineering-research-levy-act-amendment-order-2025.md#LMS1525107) of the Heavy Engineering Research Levy Act Amendment Order 2025 (SL 2025/224).
+- Schedule 2: amended, on 13 November 2025, by [clause 4(2)](../../../secondary-legislation/pco-drafted/2025/224-heavy-engineering-research-levy-act-amendment-order-2025.md#LMS1525107) of the Heavy Engineering Research Levy Act Amendment Order 2025 (SL 2025/224).
 - Schedule 2: amended, on 29 June 2025, by [section 132](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS563326) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 
 </details>
@@ -917,6 +920,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Heavy Engineering Research Levy Act Amendment Order 2025](../../../secondary-legislation/pco-drafted/2025/224-heavy-engineering-research-levy-act-amendment-order-2025.md#LMS1525101) (SL 2025/224)
 
 Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11): [Part 13](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS563327)
 
