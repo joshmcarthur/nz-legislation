@@ -9,9 +9,9 @@ assent: "2014-08-07"
 
 # Parliamentary Privilege Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/58-parliamentary-privilege-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/58-parliamentary-privilege-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/58-parliamentary-privilege-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/58/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/58-parliamentary-privilege-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/58-parliamentary-privilege-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/58-parliamentary-privilege-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/58/en/2025-11-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 13 November 2025
 
 **Assent:** 7 August 2014
 
@@ -22,6 +22,12 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Office of the Clerk of the House of Representatives.
+
+<details><summary>Amendment history</summary>
+
+- Parliamentary Privilege Act 2014: repealed, on 13 November 2025, by [section 52(e)](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518871) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -53,8 +59,8 @@ This Act comes into force on the day after the date on which it receives the Roy
 (2) The subsidiary purposes of this Act, to help it to achieve its main purposes, are to—
 
 - (a) reaffirm generally in a single Act and clarify the purpose and certain other aspects of, but avoid comprehensive codification of, parliamentary privilege; and
-- (b) provide for Article 9 of the Bill of Rights 1688 to be taken to have, for the avoidance of doubt, a specified effect (in addition to any other operation, and subject to specified overriding offence provisions); and
-- (c) define, for the avoidance of doubt, “proceedings in Parliament” for the purposes of Article 9 of the Bill of Rights 1688, and in particular to alter the law in the decision in *Attorney-General v Leigh* \[2011\] NZSC 106, \[2012\] 2 NZLR 713 (SC); and
+- (b) provide for Article 9 of the [Bill of Rights 1688](../../imperial/1688/2-bill-of-rights-1688.md#DLM10992) to be taken to have, for the avoidance of doubt, a specified effect (in addition to any other operation, and subject to specified overriding offence provisions); and
+- (c) define, for the avoidance of doubt, “proceedings in Parliament” for the purposes of Article 9 of the [Bill of Rights 1688](../../imperial/1688/2-bill-of-rights-1688.md#DLM10992), and in particular to alter the law in the decision in *Attorney-General v Leigh* \[2011\] NZSC 106, \[2012\] 2 NZLR 713 (SC); and
 - (d) abolish and prohibit evidence being offered or received, questions being asked, or statements, submissions, or comments made, concerning proceedings in Parliament, to inform or support “effective repetition” claims and liabilities in proceedings in a court or tribunal and exemplified by the decision in *Buchanan v Jennings* \[2004\] UKPC 36, \[2005\] 2 All ER 273 (PC); and
 - (e) replace with modern legislation the law formerly contained in the [Legislature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/101-legislature-act-1908.md), the [Legislature Amendment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/106-legislature-amendment-act-1992.md), and certain provisions of the [Defamation Act 1992](../1992/105-defamation-act-1992.md#DLM280686).
 
@@ -127,9 +133,9 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 **exercisable**, for privileges, immunities, or powers and for a House, its committees, or its members, means that the privileges, immunities, or powers are held, enjoyed, and exercised by the House, its committees, or its members
 
-**House** means the House of Representatives continued by section 10 of the Constitution Act 1986
+**House** means the House of Representatives continued by [section 10](../1986/114-constitution-act-1986.md#DLM94231) of the Constitution Act 1986
 
-**member** means a member of the House known, in accordance with [section 10(4)](../1986/114-constitution-act-1986.md#DLM94231) of the Constitution Act 1986 and section 27 of the Electoral Act 1993, as a member of Parliament
+**member** means a member of the House known, in accordance with [section 10(4)](../1986/114-constitution-act-1986.md#DLM94231) of the Constitution Act 1986 and [section 27](../1993/87-electoral-act-1993.md#DLM308182) of the Electoral Act 1993, as a member of Parliament
 
 **officer**,—
 
@@ -165,7 +171,7 @@ This Act comes into force on the day after the date on which it receives the Roy
 - (a) do not limit that provision; and
 - (b) may extend the operation of that provision.
 
-(3) A reference in this Act or in an enactment it amends to article 9 of the Bill of Rights 1688 is a reference to the ninth article of section 1 of the Bill of Rights 1688 so far as that article is part of the laws of New Zealand under [section 3(1)](../1988/112-imperial-laws-application-act-1988.md#DLM135084) and [Schedule 1](../1988/112-imperial-laws-application-act-1988.md#DLM135091) of the Imperial Laws Application Act 1988.
+(3) A reference in this Act or in an enactment it amends to article 9 of the [Bill of Rights 1688](../../imperial/1688/2-bill-of-rights-1688.md#DLM10992) is a reference to the ninth article of section 1 of the Bill of Rights 1688 so far as that article is part of the laws of New Zealand under [section 3(1)](../1988/112-imperial-laws-application-act-1988.md#DLM135084) and [Schedule 1](../1988/112-imperial-laws-application-act-1988.md#DLM135091) of the Imperial Laws Application Act 1988.
 
 <details><summary>Amendment history</summary>
 
@@ -232,7 +238,7 @@ The privileges, immunities, and powers exercisable in accordance with the rest o
 
 #### 9 Article 9 to be taken to have specified effect
 
-Article 9 of the Bill of Rights 1688 must be taken to have, in addition to any other operation, the effect required by this subpart, unless a different effect is required for prosecution of an offence related to proceedings in Parliament and against any of the following provisions of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381):
+Article 9 of the [Bill of Rights 1688](../../imperial/1688/2-bill-of-rights-1688.md#DLM10992) must be taken to have, in addition to any other operation, the effect required by this subpart, unless a different effect is required for prosecution of an offence related to proceedings in Parliament and against any of the following provisions of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381):
 
 - (a) [section 102](../1961/43-crimes-act-1961.md#DLM328746) (corruption and bribery of Minister of the Crown):
 - (b) [section 103](../1961/43-crimes-act-1961.md#DLM328748) (corruption and bribery of member of Parliament):
@@ -246,7 +252,7 @@ Article 9 of the Bill of Rights 1688 must be taken to have, in addition to any o
 
 #### 10 Proceedings in Parliament defined
 
-(1) **Proceedings in Parliament**, for the purposes of Article 9 of the Bill of Rights 1688, and for the purposes of this Act, means all words spoken and acts done in the course of, or for purposes of or incidental to, the transacting of the business of the House or of a committee.
+(1) **Proceedings in Parliament**, for the purposes of Article 9 of the [Bill of Rights 1688](../../imperial/1688/2-bill-of-rights-1688.md#DLM10992), and for the purposes of this Act, means all words spoken and acts done in the course of, or for purposes of or incidental to, the transacting of the business of the House or of a committee.
 
 (2) The definition in subsection (1) must be taken to include the following:
 
@@ -321,23 +327,23 @@ Parliamentary Privileges Act 1987 s 16(5)(b) (Aust)
 
 #### 14 Operation of Parts 3 and 4
 
-Neither this subpart nor the Bill of Rights 1688 prevents or restricts proceedings in Parliament being used for the purposes of [Parts 3](#DLM6136737) and [4](#DLM6136741).
+Neither this subpart nor the [Bill of Rights 1688](../../imperial/1688/2-bill-of-rights-1688.md#DLM10992) prevents or restricts proceedings in Parliament being used for the purposes of [Parts 3](#DLM6136737) and [4](#DLM6136741).
 
 **Example**
 
 **Examples**
 
-A court’s or tribunal’s presiding judicial officer under section 17(4) determining whether a Speaker’s certificate granted under section 17 (and to which section 31 applies) covers communications related to claims or charges in civil or criminal proceedings in the court or tribunal.
+A court’s or tribunal’s presiding judicial officer under [section 17(4)](#DLM6052087) determining whether a Speaker’s certificate granted under section 17 (and to which [section 31](#DLM6136756) applies) covers communications related to claims or charges in civil or criminal proceedings in the court or tribunal.
 
-A court or tribunal under section 30, if the certificate or order is presented to it, giving effect to a Speaker’s certificate granted under section 27 or 29 (and to which section 31 applies) or an order of the House made under section 29.
+A court or tribunal under [section 30](#DLM6136754), if the certificate or order is presented to it, giving effect to a Speaker’s certificate granted under [section 27](#DLM6136751) or [29](#DLM6136753) (and to which [section 31](#DLM6136756) applies) or an order of the House made under section 29.
 
 <a id="DLM6136734"></a>
 
 #### 15 Use of proceedings to establish, without impeaching or questioning, historical events or other facts
 
-(1) In relation to proceedings in a court or tribunal, neither this subpart nor the Bill of Rights 1688 prevents or restricts evidence being offered or received, questions being asked, or statements, submissions, or comments made, concerning proceedings in Parliament, by way of, or for the purpose of, establishing with no impeaching or questioning of the proceedings in Parliament a relevant historical event or other fact.
+(1) In relation to proceedings in a court or tribunal, neither this subpart nor the [Bill of Rights 1688](../../imperial/1688/2-bill-of-rights-1688.md#DLM10992) prevents or restricts evidence being offered or received, questions being asked, or statements, submissions, or comments made, concerning proceedings in Parliament, by way of, or for the purpose of, establishing with no impeaching or questioning of the proceedings in Parliament a relevant historical event or other fact.
 
-(2) This section is explanatory only, and does not limit or affect the prohibition in Article 9 of the Bill of Rights 1688 (operating as this subpart requires, or independently) on impeaching or questioning proceedings in Parliament.
+(2) This section is explanatory only, and does not limit or affect the prohibition in Article 9 of the [Bill of Rights 1688](../../imperial/1688/2-bill-of-rights-1688.md#DLM10992) (operating as this subpart requires, or independently) on impeaching or questioning proceedings in Parliament.
 
 ### Subpart is declaratory, and prospective only
 
@@ -345,7 +351,7 @@ A court or tribunal under section 30, if the certificate or order is presented t
 
 #### 16 Subpart is for avoidance of doubt, and does not apply to existing court or tribunal proceedings
 
-(1) This subpart declares and enacts, for the avoidance of doubt, the effect that Article 9 of the Bill of Rights 1688 had, on its true construction, before this Act's commencement.
+(1) This subpart declares and enacts, for the avoidance of doubt, the effect that Article 9 of the [Bill of Rights 1688](../../imperial/1688/2-bill-of-rights-1688.md#DLM10992) had, on its true construction, before this Act's commencement.
 
 (2) However (in accordance with [section 32](#DLM6052110)) this subpart does not apply to proceedings—
 
@@ -453,7 +459,7 @@ The following communications are protected by qualified immunity:
 
 (1) This Act does not limit or affect any laws relating to absolute privilege or qualified privilege.
 
-(2) Those laws include, without limitation, sections 13 to 19 of the Defamation Act 1992.
+(2) Those laws include, without limitation, [sections 13 to 19](../1992/105-defamation-act-1992.md#DLM281224) of the Defamation Act 1992.
 
 1992 No 105 [ss 15](../1992/105-defamation-act-1992.md#DLM281226), [16(3)](../1992/105-defamation-act-1992.md#DLM281228)
 
@@ -475,11 +481,11 @@ The following communications are protected by qualified immunity:
 
 **Enforcement**
 
-(2) A fine imposed on a person under subsection (1) is payable and enforceable under [Part 3](../1957/87-summary-proceedings-act-1957.md#DLM311863) (and all other relevant provisions) of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) as if it were a fine (as defined in [section 79(1)](../1957/87-summary-proceedings-act-1957.md#DLM311866) of that Act) that is, or is a part of, an amount of money that the person is obliged to pay under an order imposed by a court for a contempt of court.
+(2) A fine imposed on a person under subsection (1) is payable and enforceable under [Part 3](../1957/87-summary-proceedings-act-1957.md#DLM311863) (and all other relevant provisions) of the Summary Proceedings Act 1957 as if it were a fine (as defined in [section 79(1)](../1957/87-summary-proceedings-act-1957.md#DLM311866) of that Act) that is, or is a part of, an amount of money that the person is obliged to pay under an order imposed by a court for a contempt of court.
 
 (3) The Clerk of the House must ensure a copy of a resolution under subsection (1) is sent to the Registrar of the District Court at Wellington—
 
-- (a) for service on the person under the Summary Proceedings Act 1957 (as if it contained the same information, except appeals information, as a notice of fine under section 84(2) of that Act); and
+- (a) for service on the person under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) (as if it contained the same information, except appeals information, as a notice of fine under [section 84(2)](../1957/87-summary-proceedings-act-1957.md#DLM312202) of that Act); and
 - (b) for enforcement against the person under that Act.
 
 **Power to fine is exclusive, but other penalty powers unaffected**
@@ -787,6 +793,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Parliament (Repeals and Amendments) Act 2025 (2025 No 63): [section 52(e)](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518871)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
