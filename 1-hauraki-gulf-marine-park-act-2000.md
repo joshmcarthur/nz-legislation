@@ -9,9 +9,9 @@ assent: "2000-02-27"
 
 # Hauraki Gulf Marine Park Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/1-hauraki-gulf-marine-park-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/1-hauraki-gulf-marine-park-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/1-hauraki-gulf-marine-park-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/1/en/2025-10-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/1-hauraki-gulf-marine-park-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/1-hauraki-gulf-marine-park-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/1-hauraki-gulf-marine-park-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/1/en/2025-11-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 October 2025
+**Version as at:** 13 November 2025
 
 **Assent:** 27 February 2000
 
@@ -71,7 +71,7 @@ The purpose of this Act is to—
 
 In this Act, unless the context otherwise requires,—
 
-**administering body** has the same meaning as in section 2 of the Reserves Act 1977
+**administering body** has the same meaning as in [section 2](../1977/66-reserves-act-1977.md#DLM444310) of the Reserves Act 1977
 
 **catchment** means any area of land where the surface water drains into the Hauraki Gulf
 
@@ -129,7 +129,7 @@ In this Act, unless the context otherwise requires,—
 
 **marine mammal sanctuary** has the same meaning as in the [Marine Mammals Protection Act 1978](../1978/80-marine-mammals-protection-act-1978.md#DLM25110)
 
-**marine reserve** has the same meaning as in the Marine Reserves Act 1971
+**marine reserve** has the same meaning as in the [Marine Reserves Act 1971](../1971/15-marine-reserves-act-1971.md#DLM397837)
 
 **mataitai reserve** means a mataitai reserve declared by notice in the *Gazette* in accordance with the [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191) and regulations made under that Act
 
@@ -139,13 +139,13 @@ In this Act, unless the context otherwise requires,—
 
 **regional park** means a regional park created under the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531)
 
-**reserve** has the same meaning as in the Reserves Act 1977 or in any corresponding former Act; and includes any reserve established by any other Act
+**reserve** has the same meaning as in the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) or in any corresponding former Act; and includes any reserve established by any other Act
 
 **taiapure-local fishery** means a taiapure-local fishery established under [Part 9](../1996/88-fisheries-act-1996.md#DLM397957) of the Fisheries Act 1996
 
 **territorial authority** means a territorial authority within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)
 
-**wildlife refuge** has the same meaning as in the Wildlife Act 1953
+**wildlife refuge** has the same meaning as in the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813)
 
 **wildlife sanctuary** has the same meaning as in the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813).
 
@@ -167,13 +167,13 @@ This Act binds the Crown.
 
 #### 6 Treaty of Waitangi (Te Tiriti o Waitangi)
 
-(1) Subject to subsections (2) and (4), the provisions of [Part 3](#DLM53172) relating to the Park must be so interpreted and administered as to give effect to the principles of the [Treaty of Waitangi (Te Tiriti o Waitangi)](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834).
+(1) Subject to subsections (2) and (4), the provisions of [Part 3](#DLM53172) relating to the Park must be so interpreted and administered as to give effect to the principles of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) ([Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)).
 
 (2) Subsection (1) does not apply in respect of any area of the Park that is foreshore, seabed, private land, taiapure-local fishery, or mataitai.
 
-(3) When carrying out its functions under [Part 2](#DLM53151), the Forum must have regard to the principles of the [Treaty of Waitangi (Te Tiriti o Waitangi)](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834).
+(3) When carrying out its functions under [Part 2](#DLM53151), the Forum must have regard to the principles of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) ([Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)).
 
-(4) Nothing in [Part 1](#DLM53130) or [Part 3](#DLM53172) or [Part 4](#DLM53192) limits, affects, or extends the obligations any person has in respect of the principles of the [Treaty of Waitangi (Te Tiriti o Waitangi)](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) under any of the Acts listed in [Schedule 1](#DLM53199), and those obligations must be fulfilled in accordance with those Acts.
+(4) Nothing in [Part 1](#DLM53130) or [Part 3](#DLM53172) or [Part 4](#DLM53192) limits, affects, or extends the obligations any person has in respect of the principles of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) ([Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)) under any of the Acts listed in [Schedule 1](#DLM53199), and those obligations must be fulfilled in accordance with those Acts.
 
 <a id="DLM53130"></a>
 
@@ -1064,6 +1064,12 @@ The land described as Motukaraka in [Schedule 1](../2018/18-ngai-tai-ki-tamaki-c
 
 The land described as Ororopupu in [Schedule 1](../2018/18-ngai-tai-ki-tamaki-claims-settlement-act-2018.md#DLM7396403) of the Ngāi Tai ki Tāmaki Claims Settlement Act 2018, with effect on and from the settlement date, as defined in [section 12(1)](../2018/18-ngai-tai-ki-tamaki-claims-settlement-act-2018.md#DLM7396031) of that Act.
 
+The land described as Pāoa Ururoa in [Part 1](../2025/61-ngati-paoa-claims-settlement-act-2025.md#LMS798039) of Schedule 1 of the Ngāti Pāoa Claims Settlement Act 2025, with effect on and from the settlement date, as defined in [section 12](../2025/61-ngati-paoa-claims-settlement-act-2025.md#LMS797635) of that Act.
+
+The land described as Pāoa Ururua in [Part 1](../2025/61-ngati-paoa-claims-settlement-act-2025.md#LMS798039) of Schedule 1 of the Ngāti Pāoa Claims Settlement Act 2025, with effect on and from the settlement date, as defined in [section 12](../2025/61-ngati-paoa-claims-settlement-act-2025.md#LMS797635) of that Act.
+
+The land described as Pōkai Wāwāhi Ika in [Part 1](../2025/61-ngati-paoa-claims-settlement-act-2025.md#LMS798039) of Schedule 1 of the Ngāti Pāoa Claims Settlement Act 2025, with effect on and from the settlement date, as defined in [section 12](../2025/61-ngati-paoa-claims-settlement-act-2025.md#LMS797635) of that Act.
+
 The land described as Te Matuku-Ngāi Tai in [Schedule 1](../2018/18-ngai-tai-ki-tamaki-claims-settlement-act-2018.md#DLM7396403) of the Ngāi Tai ki Tāmaki Claims Settlement Act 2018, with effect on and from the settlement date, as defined in [section 12(1)](../2018/18-ngai-tai-ki-tamaki-claims-settlement-act-2018.md#DLM7396031) of that Act.
 
 The land described as Te Rae-o-Kahu Pā in [Schedule 1](../2018/18-ngai-tai-ki-tamaki-claims-settlement-act-2018.md#DLM7396403) of the Ngāi Tai ki Tāmaki Claims Settlement Act 2018, with effect on and from the settlement date, as defined in [section 12(1)](../2018/18-ngai-tai-ki-tamaki-claims-settlement-act-2018.md#DLM7396031) of that Act.
@@ -1072,6 +1078,7 @@ The land described as Te Tauroa in [Schedule 1](../2018/18-ngai-tai-ki-tamaki-cl
 
 <details><summary>Amendment history</summary>
 
+- Schedule 5: amended, on 13 November 2025, by [section 68](../2025/61-ngati-paoa-claims-settlement-act-2025.md#LMS797764) of the Ngāti Pāoa Claims Settlement Act 2025 (2025 No 61).
 - Schedule 5: amended, on 17 January 2019, by [section 164(3)](../2014/52-nga-mana-whenua-o-tamaki-makaurau-collective-redress-act-2014.md#DLM5322753) of the Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014 (2014 No 52).
 - Schedule 5: amended, on 5 July 2018, by [section 72](../2018/18-ngai-tai-ki-tamaki-claims-settlement-act-2018.md#DLM7396239) of the Ngāi Tai ki Tāmaki Claims Settlement Act 2018 (2018 No 18).
 
@@ -1094,6 +1101,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Ngāti Pāoa Claims Settlement Act 2025 (2025 No 61): [section 68](../2025/61-ngati-paoa-claims-settlement-act-2025.md#LMS797764)
 
 Hauraki Gulf / Tīkapa Moana Marine Protection Act 2025 (2025 No 54): [section 78](../2025/54-hauraki-gulf-tikapa-moana-marine-protection-act-2025.md#LMS882886)
 
