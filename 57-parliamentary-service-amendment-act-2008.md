@@ -9,11 +9,25 @@ assent: "2008-08-12"
 
 # Parliamentary Service Amendment Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/57-parliamentary-service-amendment-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/57-parliamentary-service-amendment-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/57-parliamentary-service-amendment-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/57/en/2008-08-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/57-parliamentary-service-amendment-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/57-parliamentary-service-amendment-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/57-parliamentary-service-amendment-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/57/en/2025-11-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 13 November 2025
 
 **Assent:** 12 August 2008
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Parliamentary Service.
+
+<details><summary>Amendment history</summary>
+
+- Parliamentary Service Amendment Act 2008: repealed, on 13 November 2025, pursuant to [section 52(c)](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518871) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -102,20 +116,22 @@ The following sections are inserted after [section 9](https://github.com/joshmca
 >
 > (2) In giving directions under section 9B(1), the Speaker must take into account any relevant advice and any relevant recommendation given or made by the Parliamentary Service Commission under subsection (1).
 
-**Legislative history**
+**Notes**
 
-2008-05-13 Introduction (Bill 211–1)
+### 1 General
 
-2008-05-20 First reading and referral to Standing Orders Committee
+This is a consolidation of the Parliamentary Service Amendment Act 2008 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2008-07-07 Reported from Standing Orders Committee (Bill 211–2)
+### 2 Legal status
 
-2008-08-05 Second reading
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-2008-08-06 Committee of the whole House
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-2008-08-07 Third reading
+### 3 Editorial and format changes
 
-2008-08-12 Royal assent
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-This Act is administered by the Parliamentary Service.
+### 4 Amendments incorporated in this consolidation
+
+Parliament (Repeals and Amendments) Act 2025 (2025 No 63): [section 52(c)](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518871)
