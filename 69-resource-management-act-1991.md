@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2025-10-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2025-11-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 October 2025
+**Version as at:** 13 November 2025
 
 **Assent:** 22 July 1991
 
@@ -35916,6 +35916,8 @@ Where an esplanade strip is created for public recreational use, the instrument 
 
 [Ngāti Pāhauwera Treaty Claims Settlement Act 2012](../2012/30-ngati-pahauwera-treaty-claims-settlement-act-2012.md#DLM3562500)
 
+[Ngāti Pāoa Claims Settlement Act 2025](../2025/61-ngati-paoa-claims-settlement-act-2025.md#LMS797516)
+
 [Ngati Porou Claims Settlement Act 2012](../2012/31-ngati-porou-claims-settlement-act-2012.md#DLM3548700)
 
 [Ngāti Pūkenga Claims Settlement Act 2017](../2017/39-ngati-pukenga-claims-settlement-act-2017.md#DLM6745601)
@@ -36015,6 +36017,7 @@ Where an esplanade strip is created for public recreational use, the instrument 
 - Schedule 11 Ngāti Maru (Taranaki) Claims Settlement Act 2022: inserted, on 31 March 2022, by [section 42(2)](../2022/9-ngati-maru-taranaki-claims-settlement-act-2022.md#LMS493702) of the Ngāti Maru (Taranaki) Claims Settlement Act 2022 (2022 No 9).
 - Schedule 11 Ngāti Mutunga Claims Settlement Act 2006: inserted, on 22 November 2006, by [section 62](../2006/61-ngati-mutunga-claims-settlement-act-2006.md#DLM391771) of the Ngāti Mutunga Claims Settlement Act 2006 (2006 No 61).
 - Schedule 11 Ngāti Pāhauwera Treaty Claims Settlement Act 2012: inserted, on 6 April 2012, by [section 79](../2012/30-ngati-pahauwera-treaty-claims-settlement-act-2012.md#DLM3562785) of the Ngāti Pāhauwera Treaty Claims Settlement Act 2012 (2012 No 30).
+- Schedule 11 Ngāti Pāoa Claims Settlement Act 2025: inserted, on 13 November 2025, by [section 114(2)](../2025/61-ngati-paoa-claims-settlement-act-2025.md#LMS797869) of the Ngāti Pāoa Claims Settlement Act 2025 (2025 No 61).
 - Schedule 11 Ngati Porou Claims Settlement Act 2012: inserted, on 6 April 2012, by [section 56](../2012/31-ngati-porou-claims-settlement-act-2012.md#DLM3548996) of the Ngati Porou Claims Settlement Act 2012 (2012 No 31).
 - Schedule 11 Ngāti Pūkenga Claims Settlement Act 2017: inserted, on 15 August 2017, by [section 41(2)](../2017/39-ngati-pukenga-claims-settlement-act-2017.md#DLM6745774) of the Ngāti Pūkenga Claims Settlement Act 2017 (2017 No 39).
 - Schedule 11 Ngāti Rangi Claims Settlement Act 2019: inserted, on 1 August 2019, by [section 39(2)](../2019/40-ngati-rangi-claims-settlement-act-2019.md#LMS48177) of the Ngāti Rangi Claims Settlement Act 2019 (2019 No 40).
@@ -37853,6 +37856,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Ngāti Pāoa Claims Settlement Act 2025 (2025 No 61): [section 114](../2025/61-ngati-paoa-claims-settlement-act-2025.md#LMS797869)
 
 Public Works (Critical Infrastructure) Amendment Act 2025 (2025 No 46): [sections 11](../2025/46-public-works-critical-infrastructure-amendment-act-2025.md#LMS1456833), [12](../2025/46-public-works-critical-infrastructure-amendment-act-2025.md#LMS1438660)
 
