@@ -10,9 +10,9 @@ gazetted: "2010-04-01"
 
 # Gas (Safety and Measurement) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/76/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/76/en/2025-11-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 13 November 2025
 
 Anand Satyanand, Governor-General
 
@@ -182,7 +182,7 @@ These regulations are the Gas (Safety and Measurement) Regulations 2010.
 
 (3) A term used in connection with a particular standard has the meaning used in that standard, unless the term is defined in the Act or these regulations, in which case it has that meaning.
 
-(4) In these regulations, gas codes of practice (**GCPs**) and official standards are referred to by the abbreviations listed in [Schedule 1](#DLM2359682).
+(4) In these regulations, gas codes of practice (**GCPs**) and official standards are referred to by the abbreviations listed in [Schedule 1](#DLM2359682) and include the modifications set out in that schedule.
 
 (5) If an official standard is referred to in any other official standard by an abbreviation listed in the first column of [Schedule 1](#DLM2359682), the abbreviation must be taken to refer to the appropriate official standard listed in column 2 of Schedule 1.
 
@@ -216,6 +216,7 @@ These regulations are the Gas (Safety and Measurement) Regulations 2010.
 - Regulation 3(1) **reasonably practicable**: inserted, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Regulation 3(1) **safety management system**: replaced, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Regulation 3(1) **specified caravan or boat**: inserted, on 1 July 2013, by [regulation 4(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751338) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+- Regulation 3(4): amended, on 13 November 2025, by [regulation 4](../2025/226-gas-safety-and-measurement-amendment-regulations-2025.md#LMS1525333) of the Gas (Safety and Measurement) Amendment Regulations 2025 (SL 2025/226).
 
 </details>
 
@@ -333,6 +334,26 @@ In these regulations, unless the context otherwise requires,—
 - Regulation 5A(2)(b)(ii): amended, on 31 July 2014, by [regulation 5(2)](../2014/205-gas-safety-and-measurement-amendment-regulations-2014.md#DLM6153559) of the Gas (Safety and Measurement) Amendment Regulations 2014 (LI 2014/205).
 - Regulation 5A(2)(b)(vi): amended, on 31 July 2014, by [regulation 5(3)](../2014/205-gas-safety-and-measurement-amendment-regulations-2014.md#DLM6153559) of the Gas (Safety and Measurement) Amendment Regulations 2014 (LI 2014/205).
 - Regulation 5A(2)(b)(vii): replaced, on 31 July 2014, by [regulation 5(4)](../2014/205-gas-safety-and-measurement-amendment-regulations-2014.md#DLM6153559) of the Gas (Safety and Measurement) Amendment Regulations 2014 (LI 2014/205).
+
+</details>
+
+### Transitional, savings, and related provisions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 13 November 2025, by [regulation 5](../2025/226-gas-safety-and-measurement-amendment-regulations-2025.md#LMS1525336) of the Gas (Safety and Measurement) Amendment Regulations 2025 (SL 2025/226).
+
+</details>
+
+<a id="LMS1547063"></a>
+
+#### 5B Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS1548936) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5B: inserted, on 13 November 2025, by [regulation 5](../2025/226-gas-safety-and-measurement-amendment-regulations-2025.md#LMS1525336) of the Gas (Safety and Measurement) Amendment Regulations 2025 (SL 2025/226).
 
 </details>
 
@@ -838,7 +859,7 @@ SR 1993/76 [r 10(5), (6)](https://github.com/joshmcarthur/nz-legislation/blob/gu
 
 (1) Every operator of a distribution system or of a part of a distribution system must keep records and plans of all aspects of that system or part that would enable the owner and operator to readily identify and locate the system or any part of the system.
 
-(2) Compliance with either Part 3 of NZS 5258 (to the extent that that Part relates to records or plans of distribution systems), or Part 1 of AS/NZS 4645, in relation to that system or part of a system, is deemed to be compliance with subclause (1).
+(2) Compliance with Part 1 of AS/NZS 4645, in relation to that system or part of a system, is deemed to be compliance with subclause (1).
 
 (3) Every person commits an offence and is liable on conviction to a level 1 penalty who fails to keep records and plans in accordance with this regulation.
 
@@ -846,6 +867,7 @@ SR 1993/76 [r 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 
 <details><summary>Amendment history</summary>
 
+- Regulation 25(2): amended, on 13 November 2025, by [regulation 6](../2025/226-gas-safety-and-measurement-amendment-regulations-2025.md#LMS1525337) of the Gas (Safety and Measurement) Amendment Regulations 2025 (SL 2025/226).
 - Regulation 25(3): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 25(3): amended, on 1 July 2013, by [regulation 8(2)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 
@@ -857,9 +879,9 @@ SR 1993/76 [r 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 
 (1) Every owner and every operator of a distribution system or of a part of a distribution system must ensure, so far as is reasonably practicable, that the system or part is designed, constructed, maintained, and operated in a manner that, as far as practicable, achieves continuity of supply and safety of the distribution system.
 
-(2) Compliance with Part 1 (network management) of AS/NZS 4645, or compliance with Part 3 of NZS 5258, is deemed to be compliance with subclause (1).
+(2) Compliance with AS/NZS 4645 is deemed to be compliance with subclause (1).
 
-(3) Compliance with Part 2 (steel pipe systems) and Part 3 (plastic pipe systems) of AS/NZS 4645 is also deemed to be compliance with subclause (1).
+(3) *\[Revoked\]*
 
 (4) Every person commits an offence and is liable on conviction to a level 2 penalty who, being the owner or operator of a distribution system or of a part of a distribution system, fails to ensure, so far as is reasonably practicable, that the distribution system or part is designed, constructed, maintained, and operated in a manner that, as far as practicable, achieves continuity of supply and safety.
 
@@ -868,6 +890,8 @@ SR 1993/76 [r 7(1), (3)](https://github.com/joshmcarthur/nz-legislation/blob/gui
 <details><summary>Amendment history</summary>
 
 - Regulation 26(1): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Regulation 26(2): amended, on 13 November 2025, by [regulation 7(1)](../2025/226-gas-safety-and-measurement-amendment-regulations-2025.md#LMS1525338) of the Gas (Safety and Measurement) Amendment Regulations 2025 (SL 2025/226).
+- Regulation 26(3): revoked, on 13 November 2025, by [regulation 7(2)](../2025/226-gas-safety-and-measurement-amendment-regulations-2025.md#LMS1525338) of the Gas (Safety and Measurement) Amendment Regulations 2025 (SL 2025/226).
 - Regulation 26(4): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Regulation 26(4): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Section 26(4): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
@@ -883,7 +907,7 @@ SR 1993/76 [r 7(1), (3)](https://github.com/joshmcarthur/nz-legislation/blob/gui
 - (a) competent to perform the tasks assigned to them; and
 - (b) competent to ensure that the work carried out will be consistent with the ongoing safe operation of the distribution system.
 
-(2) Compliance with NZS 5258 or AS/NZS 4645 is deemed to be compliance with this regulation.
+(2) Compliance with AS/NZS 4645 is deemed to be compliance with this regulation.
 
 (3) This regulation does not limit [regulation 26](#DLM2359674).
 
@@ -894,6 +918,7 @@ SR 1993/76 [r 7(2)–(4)](https://github.com/joshmcarthur/nz-legislation/blob/gu
 <details><summary>Amendment history</summary>
 
 - Regulation 27(1): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Regulation 27(2): amended, on 13 November 2025, by [regulation 8](../2025/226-gas-safety-and-measurement-amendment-regulations-2025.md#LMS1525339) of the Gas (Safety and Measurement) Amendment Regulations 2025 (SL 2025/226).
 - Regulation 27(4): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 27(4): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 
@@ -994,8 +1019,14 @@ Every safety management system must provide for the following:
 - (c) the steps that must be taken to eliminate, isolate, or minimise hazards (both generally and with respect to particular hazards), and to mitigate risks from those hazards; and
 - (d) the assessment of the effectiveness of steps taken to eliminate, isolate, or minimise hazards and to mitigate risks from hazards; and
 - (e) the investigation of accidents that involve or affect the gas supply system or the part of the gas supply system in which the safety management system operator is involved; and
-- (f) how the safety management system operator proposes to enhance continuously the safety performance of the gas supply system, including performance measurement through key performance indicators as specified in NZS 5258, internal audits, management reviews, and incident reviews; and
+- (f) how the safety management system operator proposes to enhance continuously the safety performance of the gas supply system, including performance measurement through key performance indicators as specified in Part 1 of AS/NZS 4645, internal audits, management reviews, and incident reviews; and
 - (g) an audit programme setting out the intervals at which audits must be carried out.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 33(f): amended, on 13 November 2025, by [regulation 9](../2025/226-gas-safety-and-measurement-amendment-regulations-2025.md#LMS1525340) of the Gas (Safety and Measurement) Amendment Regulations 2025 (SL 2025/226).
+
+</details>
 
 <a id="DLM2359664"></a>
 
@@ -1230,7 +1261,9 @@ SR 1993/76 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 
 (5) For the purposes of subclauses (1) to (3),—
 
-- (a) despite anything to the contrary in AS/NZS 5601.1, a gas installation that has a design capacity to consume 60 000 megajoules or more of gas per hour need not meet the requirements of paragraph 8 of clause 2.6.2, or paragraph 7 of clause 2.6.6, of AS/NZS 5601.1; and
+- (a) despite anything to the contrary in AS/NZS 5601.1, a gas installation that has a design capacity to consume 60,000 megajoules or more of gas per hour need not meet the requirements of—
+  - (i) paragraph 8 of clause 2.6.2, or paragraph 7 of clause 2.6.6, of AS/NZS 5601.1:2013; or
+  - (ii) paragraph 8 of clause 2.2.5.2, or paragraph 7 of clause 2.2.5.5, of AS/NZS 5601.1:2022; and
 - (b) despite anything to the contrary in AS/NZS 5601.2, a gas installation does not fail to be a gas installation to which AS/NZS 5601.2 applies by reason only that it receives gas at a supply pressure of more than 3 kilopascals.
 
 (6) Every person who breaches the requirements of subclause (1), (2), or (3) is liable on conviction to a level 2 penalty.
@@ -1239,6 +1272,7 @@ SR 1993/76 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 
 - Regulation 44: replaced, on 1 July 2013, by [regulation 13](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751391) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 - Regulation 44(5): replaced, on 31 July 2014, by [regulation 9](../2014/205-gas-safety-and-measurement-amendment-regulations-2014.md#DLM6153568) of the Gas (Safety and Measurement) Amendment Regulations 2014 (LI 2014/205).
+- Regulation 44(5)(a): replaced, on 13 November 2025, by [regulation 10](../2025/226-gas-safety-and-measurement-amendment-regulations-2025.md#LMS1525341) of the Gas (Safety and Measurement) Amendment Regulations 2025 (SL 2025/226).
 - Regulation 44(6): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 
 </details>
@@ -1781,11 +1815,12 @@ For the purpose of identifying on a certified design, certificate of compliance,
 
 #### 53A Certain electric blankets deemed to be safe
 
-A fitting that is an electric blanket that is designed to heat LPG cylinders is deemed to be safe if it complies with UL 499, UL 130, or CSA 22.2.46:2013.
+A fitting that is an electric blanket that is designed to heat LPG cylinders is deemed to be safe if it complies with UL 499, UL 130, or CSA C22.2 No.46.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 53A: inserted, on 31 July 2014, by [regulation 16](../2014/205-gas-safety-and-measurement-amendment-regulations-2014.md#DLM6153574) of the Gas (Safety and Measurement) Amendment Regulations 2014 (LI 2014/205).
+- Regulation 53A: amended, on 13 November 2025, by [regulation 11](../2025/226-gas-safety-and-measurement-amendment-regulations-2025.md#LMS1525342) of the Gas (Safety and Measurement) Amendment Regulations 2025 (SL 2025/226).
 
 </details>
 
@@ -2543,7 +2578,7 @@ SR 1993/76 [r 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
   - (i) plus or minus 2% immediately after calibration, and a further plus or minus 1% at subsequent times while in service, for quantities over 5 kilograms; or
   - (ii) plus or minus 0.1 kilograms immediately after calibration, and a further plus or minus 0.05 kilograms at subsequent times while in service, for quantities of 5 kilograms or less.
 
-(3) Compliance with Division 3.3 of NZS 5425.3 is deemed to be compliance with subclause (2).
+(3) Compliance with NZS 5425.3.3 is deemed to be compliance with subclause (2).
 
 (4) Every person who owns a gas measurement system used to measure the supply of gas to consumers must ensure that adequate records are kept so that the accuracy requirements of subclause (2) are met in relation to that system.
 
@@ -2555,6 +2590,7 @@ SR 1993/76 [r 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 
 <details><summary>Amendment history</summary>
 
+- Regulation 76(3): amended, on 13 November 2025, by [regulation 12](../2025/226-gas-safety-and-measurement-amendment-regulations-2025.md#LMS1525343) of the Gas (Safety and Measurement) Amendment Regulations 2025 (SL 2025/226).
 - Regulation 76(6): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 76(6): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 
@@ -3285,6 +3321,90 @@ An exemption given by the Secretary under [regulation 30](https://github.com/jos
 
 The revocation of the [Gas Regulations 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md) does not affect the validity of any certificate of compliance issued under those regulations.
 
+<a id="LMS1548936"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[r 5B](#LMS1547063)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 13 November 2025, by [regulation 13](../2025/226-gas-safety-and-measurement-amendment-regulations-2025.md#LMS1525344) of the Gas (Safety and Measurement) Amendment Regulations 2025 (SL 2025/226).
+
+</details>
+
+<a id="LMS1548935"></a>
+
+## Part 1 Provisions relating to Gas (Safety and Measurement) Amendment Regulations 2025
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 1: inserted, on 13 November 2025, by [regulation 13](../2025/226-gas-safety-and-measurement-amendment-regulations-2025.md#LMS1525344) of the Gas (Safety and Measurement) Amendment Regulations 2025 (SL 2025/226).
+
+</details>
+
+<a id="LMS1548932"></a>
+
+#### 1 Transitional period for complying with new standards
+
+(1) This clause applies to any provision in these regulations that—
+
+- (a) requires compliance with an official standard; or
+- (b) provides that compliance with an official standard is proof of compliance with a provision of these regulations.
+
+(2) Until the close of 12 November 2026, a person is treated as complying with the provision if they comply with the applicable official standard (if any) referred to in these regulations as in force immediately before 13 November 2025.
+
+(3) If there is no applicable official standard referred to in these regulations as in force immediately before 13 November 2025, a person need not comply with a provision referred to in subclause (1)(a) until after the close of 12 November 2026.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 1: inserted, on 13 November 2025, by [regulation 13](../2025/226-gas-safety-and-measurement-amendment-regulations-2025.md#LMS1525344) of the Gas (Safety and Measurement) Amendment Regulations 2025 (SL 2025/226).
+
+</details>
+
+<a id="LMS1548933"></a>
+
+#### 2 Transitional period for certification bodies
+
+(1) Until the close of 12 November 2026, the following bodies may certify gas appliances and specified fittings for the purposes of [regulation 54(3)](#DLM2816539) (in addition to the bodies specified in [clause 1](#DLM6228818) of Schedule 2A):
+
+- (a) a body that is working within the certification regime of EU Directive 2009/142/EC:
+- (b) for appliances that are not covered by EU Directive 2009/142/EC, a body that is working within the certification regime of EU Directive 90/396/ECC.
+
+(2) [Clause 2](#DLM6228819) of Schedule 2A applies to a certification body referred to in subclause (1)(a) or (b).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 2: inserted, on 13 November 2025, by [regulation 13](../2025/226-gas-safety-and-measurement-amendment-regulations-2025.md#LMS1525344) of the Gas (Safety and Measurement) Amendment Regulations 2025 (SL 2025/226).
+
+</details>
+
+<a id="LMS1548934"></a>
+
+#### 3 Existing and in-process distribution systems, gas installations, fittings, and gas appliances
+
+(1) This clause applies to distribution systems, gas installations, fittings, and gas appliances that, immediately before 13 November 2025, were—
+
+- (a) installed, for sale, or in use in New Zealand; or
+- (b) under construction or being installed in New Zealand; or
+- (c) in transit to New Zealand; or
+- (d) the subject of an irrevocable purchasing order by a person in New Zealand.
+
+(2) Despite anything to the contrary in these regulations (but subject to subclause (3)),—
+
+- (a) the distribution systems, gas installations, fittings, and gas appliances may continue to be constructed, installed, sold, used, or maintained provided that they—
+  - (i) are not unsafe; and
+  - (ii) complied immediately before 13 November 2025, and continue to comply, with the requirements of these regulations as in force immediately before 13 November 2025; and
+- (b) the gas installations that meet the requirements in paragraph (a)(ii) may be tested, certified, or inspected in accordance with the requirements of these regulations as in force immediately before 13 November 2025.
+
+(3) However, if a fitting or gas appliance is certified for the purpose of [regulation 54](#DLM2816539) after 12 November 2026, it must be certified in accordance with [Schedule 2A](#DLM4169213) as amended by the [Gas (Safety and Measurement) Amendment Regulations 2025](../2025/226-gas-safety-and-measurement-amendment-regulations-2025.md#LMS1525327).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 3: inserted, on 13 November 2025, by [regulation 13](../2025/226-gas-safety-and-measurement-amendment-regulations-2025.md#LMS1525344) of the Gas (Safety and Measurement) Amendment Regulations 2025 (SL 2025/226).
+
+</details>
+
 <a id="DLM2359682"></a>
 
 ## Schedule 1 List of gas codes of practice and official standards
@@ -3310,33 +3430,51 @@ The revocation of the [Gas Regulations 1993](https://github.com/joshmcarthur/nz-
 
 ### Official standards
 
-| **Abbreviations used in regulations** | **Full title** |
-| --- | --- |
-| AS/NZS 4645 | New Zealand Standard known as AS/NZS 4645:2008 (Gas distribution networks Parts 1, 2, and 3) including Amendments 1, 2, and A |
-| AS/NZS 5601.1–2013 | New Zealand Standard known as AS/NZS 5601.1:2013 (Gas installations—Part 1: General installations) |
-| AS/NZS 5601.2–2013 | New Zealand Standard known as AS/NZS5601.2:2013 (Gas installations—Part 2: LP Gas installations in caravans and boats for non-propulsive purposes) |
-| AS/NZS 60079.10.1:2009 | New Zealand Standard known as AS/NZS 60079.10.1:2009 (Explosive atmospheres—Classification of areas—Explosive gas atmospheres) including amendment 1 |
-| AS/NZS 60079.10.2:2011 | New Zealand Standard known as AS/NZS 60079.10.2:2011 (Explosive atmospheres—Classification of areas—Combustible dust atmospheres) |
-| ISO/IEC Guide 67:2004 | International Organization for Standardization Standard known as ISO/IEC Guide 67:2004 (Conformity assessment—Fundamentals of product certification) |
-| AS/NZS ISO/IEC 17020 | International Organization for Standardization Standard known as ISO/IEC 17020:2013 (Conformity assessment—Requirements for the operation of various types of bodies performing inspection) |
-| AS/NZS ISO/IEC 17025 | International Organization for Standardization Standard known as ISO/IEC 17025:2005 (General requirements for the competence of testing and calibration laboratories) |
-| NZS 5255 | New Zealand Standard known as NZS 5255:2014 (Safety verification of existing gas installations) |
-| NZS 5256 | New Zealand Standard known as NZS 5256:2014 (Verification of safety of gas appliances) |
-| NZS 5258 | New Zealand Standard known as NZS 5258:2003 (Gas distribution networks) subject to the variation that references in this standard to AS/NZS 1596:2002 (Storage and handling of LP gas) must be read as references to AS/NZS 1596:2008 (Storage and handling of LP gas) |
-| NZS 5259 | New Zealand Standard known as NZS 5259:2004 (Gas measurement) |
-| NZS 5263 | New Zealand Standard known as NZS 5263:2003 (Gas detection and odorisation) |
-| NZS 5266 | New Zealand Standard known as NZS 5266 (Int):2012 (Safety of gas appliances) |
-| NZS 5425.1 | New Zealand Standard known as NZS 5425.1:1994 (Code of practice for CNG compressor and refuelling stations—on site storage and location of equipment) |
-| NZS 5425.2 | New Zealand Standard known as NZS 5425.2:1996 (Code of practice for CNG compressor and refuelling stations—compressor equipment) |
-| NZS 5425.3 | New Zealand Standard known as NZS 5425.3 (Code of practice for CNG compressor and refuelling stations—metering devices) |
-| NZS 5425.4 | New Zealand Standard known as NZS 5425.4:1994 (Code of practice for CNG compressor and refuelling stations—CNG trickle-fill stations on commercial and industrial premises) |
-| NZS 5435 | New Zealand Standard known as NZS 5435:1996 (Specification for liquefied petroleum gas (LPG)) |
-| NZS 5442 | New Zealand Standard known as NZS 5442:2008 (Specification for reticulated natural gas) |
-| NZS 7901 | New Zealand Standard known as NZS 7901:2008 (Electricity and gas industries—safety management systems for public safety) |
-| NZS/AS 3645 | New Zealand Standard known as NZS/AS 3645:2012 (Essential requirements for gas equipment Part 1 and Part 2) |
-| CSA 22.2.46:2013 | Canadian Standards Association standard known as CSA 22.2.46:2013 (Electric air heaters) |
-| UL 499 Ed.13 (2005) | UL Standard known as UL 499 Ed.13(2005)—Safety Electric Heating Appliances |
-| UL 130 Ed.13 (2011) | UL Standard known as UL 130 Ed.13 (2011)—Standard for Electric Heating Pads |
+| **Abbreviations used in regulations** |  | **Full title (and any modifications)** |
+| --- | --- | --- |
+| AS/NZS 4645 |  | AS/NZS 4645.1:2018 Gas distribution networks—Part 1: Network management, AS/NZS 4645.2:2018 Gas distribution networks—Part 2: Steel pipe systems, and AS/NZS 4645.3:2018 Gas distribution networks—Part 3: Plastics pipe systems |
+| AS/NZS 5601.1 |  | AS/NZS 5601.1:2022 Gas installations—Part 1: General installations, including Amendments 1 and 2, subject to the following modification: |
+|  | 1. In clause 6.6.5, final paragraph, after “*certified*”, insert “or endorsed” |  |
+|  | **or** |  |
+|  | AS/NZS 5601.1:2013 Gas installations—Part 1: General installations, including Amendments 1, 2, 3, and 4, subject to the following modifications: |  |
+|  | 1. In clause 4.7.3, delete “compression joints, union joints,” |  |
+|  | 2. Delete clause 5.1.8 |  |
+|  | 3. In clause 6.6.5, final paragraph, after “*certified*”, insert “or endorsed” |  |
+| AS/NZS 5601.2 |  | AS/NZS 5601.2:2020 Gas installations—Part 2: LP Gas installations in caravans and boats for non-propulsive purposes, including Amendments 1 and 2, subject to the following modifications: |
+|  | 1. Delete clause 2.13.2 |  |
+|  | 2. In clause 2.13.3.3(a), replace “2.75” with “3.5” |  |
+|  | 3. In clause 5.2.9, first paragraph, delete “compression joints, union joints,” |  |
+|  |  | 4. Delete section 10 |
+| AS/NZS 60079.10.1 |  | AS/NZS 60079.10.1:2009 Explosive atmospheres—Part 10.1: Classification of areas—Explosive gas atmospheres, including Amendment 1 |
+|  | **or** |  |
+|  | AS/NZS IEC 60079.10.1:2022 Explosive atmospheres—Part 10.1: Classification of areas—Explosive gas atmospheres |  |
+|  | **or** |  |
+|  | AS/NZS IEC 60079.10.1:2022 Explosive atmospheres—Part 10.1: Classification of areas—Explosive gas atmospheres, in conjunction with AS/NZS IEC 60079.10.1:2022 Sup 1:2022 Explosive atmospheres—Part 10.1: Classification of areas—Explosive gas atmospheres—Commentary (Supplement 1 to AS/NZS IEC 60079.10.1:2022) |  |
+| AS/NZS 60079.10.2 |  | AS/NZS 60079.10.2:2016 Explosive atmospheres—Part 10.2: Classification of areas—Explosive dust atmospheres |
+| CSA C22.2 No.46 |  | CSA C22.2 No. 46-13 (R2018) Electric air-heaters |
+| ISO 17020 |  | AS/NZS ISO/IEC 17020:2013 Conformity assessment—Requirements for the operation of various types of bodies performing inspection |
+| ISO 17025 |  | NZS ISO/IEC 17025:2018 General requirements for the competence of testing and calibration laboratories |
+| NZS 5255 |  | NZS 5255:2014 Safety verification of existing gas installations, including Amendment 1 |
+| NZS 5256 |  | NZS 5256:2014 Verification of the safety of gas appliances |
+| NZS 5259 |  | NZS 5259:2015 Gas measurement |
+| NZS 5263 |  | NZS 5263:2003 Gas detection and odorization, including Amendment 1 |
+| NZS 5266 |  | NZS 5266:2014 Safety of gas appliances |
+| NZS 5425.1 |  | NZS 5425.1:1994 Code of practice for CNG compressor and refuelling stations—Part 1: On site storage and location of equipment, including Amendment 1 |
+| NZS 5425.2 |  | NZS 5425.2:1996 Code of practice for CNG compressor and refuelling stations—Part 2: Compressor equipment |
+| NZS 5425.3.3 |  | NZS 5425.3.3:1984 Code of practice for CNG compressor and refuelling stations—Part 3: Metering devices—Division 3.3: Requirements for type approval of on-line metering devices, including Amendment 1 |
+| NZS 5425.4 |  | NZS 5425.4:1994 Code of practice for CNG compressor and refuelling stations—Part 4: CNG trickle fill stations on commercial and industrial premises, including Amendment 1 |
+| NZS 5435 |  | NZS 5435:1996 Specification for liquefied petroleum gas (LPG), including Amendment 1 |
+| NZS 5442 |  | NZS 5442:2008 Specification for reticulated natural gas |
+| NZS 7901 |  | NZS 7901:2014 Electricity and gas industries—Safety management systems for public safety |
+| NZS/AS 3645.2 |  | NZS/AS 3645.2:2012 Essential requirements for gas equipment—Part 2: Certification |
+| UL 130 |  | UL 130 Ed.13 (2015) Standard for Electric Heating Pads |
+| UL 499 |  | UL 499 Ed.14 (2023) Electric Heating Appliances |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 table: replaced, on 13 November 2025, by [regulation 14](../2025/226-gas-safety-and-measurement-amendment-regulations-2025.md#LMS1525345) of the Gas (Safety and Measurement) Amendment Regulations 2025 (SL 2025/226).
+
+</details>
 
 <a id="DLM2359687"></a>
 
@@ -3582,34 +3720,43 @@ Further information about infringement offences and fees is contained in [sectio
 
 #### 1 Bodies that may certify gas appliances and specified fittings
 
-The following bodies may certify gas appliances and specified fittings for the purposes of regulation 54(3):
+The following bodies may certify gas appliances and specified fittings for the purposes of [regulation 54(3)](#DLM2816539):
 
 - (a) a body that is working within either of the following certification regimes:
-  - (i) EU Directive 2009/142/EC:
-  - (ii) for appliances that are not overed by EU Directive 2009/142/EC, EU Directive 90/396/ECC:
+  - (i) Regulation (EU) 2016/426 of the European Parliament and of the Council of the European Union:
+  - (ii) Gas Appliances (Enforcement) and Miscellaneous Amendments Regulations 2018 (UK):
 - (b) Canadian Standards Association:
 - (c) Underwriters Laboratories:
 - (d) SAI Global Certification Services Pty Ltd (trading as SAI Global):
 - (e) IAPMO R & T Oceana Pty Ltd:
 - (f) Australian Gas Association:
 - (g) Global-Mark Pty Ltd:
-- (h) a body accredited by the Joint Accreditation System of Australia and New Zealand (JAS-ANZ) and with a scope that includes NZS/AS 3645:2010 Part 2.
+- (ga) BSI Group ANZ Holdings Pty Ltd:
+- (h) a body accredited by the Joint Accreditation System of Australia and New Zealand (JAS-ANZ) and with a scope that includes NZS/AS 3645.2.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2A clause 1(a): replaced, on 13 November 2025, by [regulation 15](../2025/226-gas-safety-and-measurement-amendment-regulations-2025.md#LMS1525346) of the Gas (Safety and Measurement) Amendment Regulations 2025 (SL 2025/226).
+- Schedule 2A clause 1(ga): inserted, on 13 November 2025, by [regulation 15](../2025/226-gas-safety-and-measurement-amendment-regulations-2025.md#LMS1525346) of the Gas (Safety and Measurement) Amendment Regulations 2025 (SL 2025/226).
+- Schedule 2A clause 1(h): amended, on 13 November 2025, by [regulation 15](../2025/226-gas-safety-and-measurement-amendment-regulations-2025.md#LMS1525346) of the Gas (Safety and Measurement) Amendment Regulations 2025 (SL 2025/226).
+
+</details>
 
 <a id="DLM6228819"></a>
 
-#### 2 Standards and conditions applying to certification by bodies working within EU Directive 2009/142/EC or EU Directive 90/396/ECC
+#### 2 Standards and conditions applying to certification by bodies working within Regulation (EU) 2016/426 or Gas Appliances (Enforcement) and Miscellaneous Amendments Regulations 2018 (UK)
 
 (1) This clause applies to a gas appliance or specified fittings certified by a body that is working within the certification regime of—
 
-- (a) EU Directive 2009/142/EC; or
-- (b) EU Directive 90/396/ECC, in the case of appliances not covered by EU Directive 2009/142/EC.
+- (a) Regulation (EU) 2016/426 of the European Parliament and of the Council of the European Union; or
+- (b) Gas Appliances (Enforcement) and Miscellaneous Amendments Regulations 2018 (UK).
 
 (2) The appliance or fittings must be certified to the standard specified in subclause (7), subject to the following conditions:
 
 - (a) an appliance incorporating electrical equipment with a low voltage external supply must be tested for gas safety compliance using a supply of 230 volts, 50 Hz (nominal):
 - (b) an LPG appliance, other than an appliance for use with non-refillable cartridges, must be certified to Category I<sub>3B/P</sub> 30 or I<sub>3B/P</sub> 28-30:
-- (c) a natural gas appliance must be certified to Category I<sub>2H</sub>:
-- (d) a cabinet heater must be fitted with a label and notice that complies with Appendices 1 and 2 of NZS/AS 3645.
+- (c) a natural gas appliance must be certified to Category I<sub>2E</sub> or I<sub>2H</sub>:
+- (d) a cabinet heater must be fitted with a label and notice that complies with Figure A1 and Figure A2 in Appendix A of NZS/AS 3645.2.
 
 (3) An appliance is deemed to have been certified to an EN standard specified in subclause (7) if the appliance has been certified to a published national standard.
 
@@ -3622,57 +3769,75 @@ The following bodies may certify gas appliances and specified fittings for the p
 
 (6) In subclause (7),—
 
-**standard A** means EN 30-1-1:2008 + A3:2013 Domestic cooking appliances burning gas. Safety. General
+**standard A** means EN 30-1-1:2021 + A1:2023 Domestic cooking appliances burning gas—Part 1-1: Safety—General
 
-**standard B** means EN 203-1:2005 + A1:2008 Gas heated catering equipment. General safety rules.
+**standard B** means EN 203-1:2021 + A1:2023 Gas heated catering equipment—Part 1: General safety requirements.
 
 (7) The applicable standards are as follows:
 
 | **Appliance and/or fittings type** |  | **Applicable standard** |
 | --- | --- | --- |
-| Absorption refrigerators |  | EN 732:1998 Specifications for dedicated liquefied petroleum gas appliances—Absorption refrigerators |
-| Appliances having a glass ceramic hotplate |  | Standard A in conjunction with EN 30-1-3:2003 Domestic cooking appliances burning gas. Safety. Appliances having a glass ceramic hotplate |
-|  | EN 30-1-3:2003 + A1:2006 Domestic cooking appliances burning gas—Part 1-3: Safety—Appliances having a glass ceramic hotplate |  |
-| Appliances having forced-convection ovens and/or grills |  | Standard A in conjunction with EN 30-1-2:2012 Domestic cooking appliances burning gas. Safety. Appliances having forced-convection ovens and/or grills |
-| Appliances having 1 or more burners with an automatic burner control system |  | Standard A in conjunction with EN 30-1-4:2012 Domestic cooking appliances burning gas. Safety. Appliances having one or more burners with an automatic burner control system |
-| Gas-fired instantaneous water heaters |  | EN 26:1997 Gas-fired instantaneous water heaters for the production of domestic hot water, fitted with atmospheric burners |
-| Gas-fired storage water heaters |  | EN 89:1999 Gas-fired storage water heaters for the production of domestic hot water |
-| Boiling pans |  | Standard B in conjunction with EN 203-2-3:2005 Gas heated catering equipment Part 2.3. Specific requirements–Boiling pans |
-| Brat pans and paella cookers |  | Standard B in conjunction with EN 203-2-8:2005 Gas heated catering equipment Part 2.8. Specific requirements–Brat pans and paella cookers |
-| Chargrills |  | Standard B in conjunction with EN 203-2-10:2007 Gas heated catering equipment Part 2.10. Specific requirements–Chargrills |
-| Decorative fuel-effect gas appliances |  | EN 509:1999 Decorative fuel-effect gas appliances |
-| Dedicated liquefied petroleum gas appliances |  | EN 497:1997 Specification for dedicated liquefied petroleum gas appliances. Multi-purpose boiling burners for outdoor use |
-| Domestic combination hot water and central heating boilers |  | EN 625:1995 Gas-fired central heating boilers. Specific requirements for the domestic hot water operation of combination boilers of nominal heat input not exceeding 70 kW |
-| Dedicated liquefied petroleum gas appliances |  | EN 498:2012 or, until 30 June 2016, the 1997 standard. Specification for dedicated liquefied petroleum gas appliances |
-| Domestic flueless space heaters, including cabinet heaters |  | EN 449:2002 + A1:2007 Specification for dedicated liquefied petroleum gas appliances. Domestic flueless space heaters (including diffusive catalytic combustion heaters) |
-| Fryers |  | Standard B in conjunction with EN 203-2-4:2005 Gas heated catering equipment. Specific requirements. Fryers |
-| Fuel cell gas heating appliances |  | EN 50465:2008 Gas appliances. Fuel cell gas heating appliance. Fuel cell gas heating appliance of nominal heat input inferior or equal to 70 kW |
-| Gas-fired absorption and adsorption air-conditioning and/or heat pump appliances |  | EN 12309-1:1999 Gas-fired absorption and adsorption air-conditioning and/or heat pump appliances with a net heat input not exceeding 70 kW. Safety |
-| Gas-fired central heating boilers of nominal heat input exceeding 70 kW, but not exceeding 300 kW |  | EN 656:1999 A1:2006 Gas-fired central heating boilers. Type B boilers of nominal heat input exceeding 70 kW, but not exceeding 300 kW |
-|  | EN 15502-2-1:2012 |  |
-| Gas-fired central heating boilers of nominal heat input not exceeding 70 kW |  | EN 483:1999 + A4:2007 Gas-fired central heating boilers. Type C boilers of nominal heat input not exceeding 70 kW |
-| Gas-fired central heating boilers with a nominal heat input not exceeding 70 kW |  | EN 677:1998 Gas-fired central heating boilers. Specific requirements for condensing boilers with a nominal heat input not exceeding 70 kW |
-| Gas-fired overhead luminous radiant heaters |  | EN 419-1:2009 Non-domestic gas-fired overhead luminous radiant heaters. Safety |
-| Gas-fired type B tumble dryers |  | EN 12752-1:1999 Gas-fired type B tumble dryers of nominal heat input not exceeding 20 kW. Safety |
-| General domestic cooking appliances |  | EN 30-1-1:2008 + A3:2013 Domestic cooking appliances burning gas—Part 1-1: Safety—General |
-| General gas heated catering equipment |  | EN 203-1:2005 + A1:2008 Gas heated catering equipment—Part 1: General safety rules |
-| Hot water heaters for beverage |  | Standard B in conjunction with EN 203-2-6:2005 Gas heated catering equipment. Specific requirements |
+| Absorption refrigerators |  | EN 732:1999 Specifications for dedicated liquefied petroleum gas appliances—Absorption refrigerators |
+| Appliances having a glass ceramic hotplate |  | Standard A in conjunction with EN 30-1-3:2003 + A1:2006 Domestic cooking appliances burning gas—Part 1-3: Safety—Appliances having a glass ceramic hotplate |
+| Appliances having forced-convection ovens and/or grills |  | Standard A in conjunction with EN 30-1-2:2023 Domestic cooking appliances burning gas—Part 1-2: Safety—Appliances having forced-convection ovens |
+| Appliances having 1 or more burners with an automatic burner control system |  | Standard A in conjunction with EN 30-1-4:2012 Domestic cooking appliances burning gas—Safety: Part 1-4—Appliances having one or more burners with an automatic burner control system |
+| Barbecues for outdoor use contact grills included |  | EN 498:2012 Specification for dedicated liquefied petroleum gas appliances—Barbecues for outdoor use contact grills included |
+| Boiling pans |  | Standard B in conjunction with EN 203-2-3:2015 Gas heated catering equipment—Part 2-3: Specific requirements—Boiling pans |
+| Brat pans and paella cookers |  | Standard B in conjunction with EN 203-2-8:2016 Gas heated catering equipment—Part 2-8: Specific requirements—Brat pans and paella cookers |
+| Chargrills |  | Standard B in conjunction with EN 203-2-10:2007 Gas heated catering equipment—Part 2-10: Specific requirements—Chargrills |
+| Decorative fuel-effect gas appliances |  | EN 509:1999 + A1:2003 + A2:2004 Decorative fuel-effect gas appliances |
+| Domestic combination hot water and central heating boilers |  | EN 15502-1:2021 + A1:2023 Gas-fired heating boilers—Part 1: General requirements and tests, in conjunction with EN 15502-2-1:2022 Gas-fired central heating boilers—Part 2-1: Specific standard for type C appliances and type B2, B3 and B5 appliances of a nominal heat input not exceeding 1 000 kW |
+|  | **or** |  |
+|  | EN 15502-1:2021 + A1:2023 Gas-fired heating boilers—Part 1: General requirements and tests, in conjunction with EN 15502-2-2:2014 Gas-fired central heating boilers—Part 2-2: Specific standard for type B1 appliances |  |
+| Domestic combination hot water and central heating boilers: hybrid units combining a gas-fired boiler and an electrical heat pump in a product |  | EN 15502-1:2021 + A1:2023 Gas-fired heating boilers—Part 1: General requirements and tests, in conjunction with EN 15502-2-3:2023 Gas-fired central heating boilers—Part 2-3: Specific standard for hybrid units combining a gas-fired boiler and an electrical heat pump in a product |
+| Domestic flueless space heaters, including cabinet heaters |  | EN 449:2002 + A1:2007 Specification for dedicated liquefied petroleum gas appliances—Domestic flueless space heaters (including diffusive catalytic combustion heaters) |
+| Forced draught burners for gaseous fuels |  | EN 676:2020 Forced draught burners for gaseous fuels, subject to the variation that the appliance must be assessed and installed, prior to commissioning, to meet the requirements of clause A2.2(a), (b), and (c) of NZS 5266 |
+| Fryers |  | Standard B in conjunction with EN 203-2-4:2021 Gas heated catering equipment—Part 2-4: Specific requirements—Fryers |
+| Fuel cell gas heating appliances |  | EN 62282-3-400:2016 Fuel cell technologies—Part 3-400: Stationary fuel cell power systems—Small stationary fuel cell power system with combined heat and power output, in conjunction with IEC 62282-2:2012 Fuel cell technologies—Part 2: Fuel cell modules and IEC 62282-3-201:2013 Fuel cell technologies—Part 3-201: Stationary fuel cell power systems—Performance test methods for small fuel cell power systems |
+| Gas-fired absorption and adsorption air-conditioning and/or heat pump appliances |  | EN 12309-1:2023 Gas-fired sorption appliances for heating and/or cooling with a net heat input not exceeding 70 kW—Terms and definitions, in conjunction with EN 12309-2:2015/AC:2015 Gas-fired sorption appliances for heating and/or cooling with a net heat input not exceeding 70 kW—Part 2: Safety |
+| Gas fired central heating boilers: Type B boilers of nominal heat input exceeding 300 kW, but not exceeding 1,000 kW |  | EN 13836:2006 Gas fired central heating boilers—Type B boilers of nominal heat input exceeding 300 kW, but not exceeding 1 000 kW |
+| Gas-fired central heating boilers of nominal heat input exceeding 70 kW, but not exceeding 300 kW |  | EN 15502-2-1:2022 Gas-fired central heating boilers—Part 2-1: Specific standard for type C appliances and type B2, B3 and B5 appliances of a nominal heat input not exceeding 1 000 kW, in conjunction with EN 15502-1:2021 + A1:2023 Gas-fired heating boilers—Part 1: General requirements and tests |
+|  | **or** |  |
+|  | EN 15502-1:2021 + A1:2023 Gas-fired heating boilers—Part 1: General requirements and tests, in conjunction with EN 15502-2-2:2014 Gas-fired central heating boilers—Part 2-2: Specific standard for type B1 appliances |  |
+| Gas-fired central heating boilers of nominal heat input not exceeding 70 kW |  | EN 15502-2-1:2022 Gas-fired central heating boilers—Part 2-1: Specific standard for type C appliances and type B2, B3 and B5 appliances of a nominal heat input not exceeding 1 000 kW, in conjunction with EN 15502-1:2021 + A1:2023 Gas-fired heating boilers—Part 1: General requirements and tests |
+|  | **or** |  |
+|  | EN 15502-1:2021 + A1:2023 Gas-fired heating boilers—Part 1: General requirements and tests, in conjunction with EN 15502-2-2:2014 Gas-fired central heating boilers—Part 2-2: Specific standard for type B1 appliances |  |
+| Gas-fired instantaneous water heaters |  | EN 26:2023 Gas-fired instantaneous water heaters for the production of domestic hot water |
+| Gas-fired overhead luminous radiant heaters |  | EN 419:2019 Gas-fired overhead luminous radiant heaters for non-domestic use—Safety and energy efficiency |
+| Gas-fired storage water heaters |  | EN 89:2015/PRA1:2016 Gas-fired storage water heaters for the production of domestic hot water |
+| Gas-fired type B tumble dryers |  | EN 12752-1:1999 Gas-fired type B tumble dryers of nominal heat input not exceeding 20 kW—Part 1: Safety |
+| General domestic cooking appliances |  | Standard A |
+| General gas heated catering equipment |  | Standard B |
+| Hot water heaters for beverage |  | Standard B in conjunction with EN 203-2-6:2005 Gas heated catering equipment—Part 2-6: Specific requirements—Hot water heaters for beverage |
 | Independent gas-fired convection heaters |  | EN 1266:2002 Independent gas-fired convection heaters incorporating a fan to assist transportation of combustion air and/or flue gases |
+|  | **and** |  |
+|  | EN 613:2021 Independent closed-fronted gas-fired type B11, type C11, type C31 and type C91 heaters |  |
 | Independent gas-fired flueless space heaters |  | EN 14829:2007 Independent gas-fired flueless space heaters for nominal heat input not exceeding 6 kW |
-| Independent gas-fired convection heaters |  | EN 613:2000 Independent gas-fired convection heaters |
-| Independent hotplates, including those incorporating a grill for outdoor use |  | EN 484:1997 Specification for dedicated liquefied petroleum gas appliances. Independent hotplates, including those incorporating a grill for outdoor use |
-| Mobile and portable non-domestic forced convection direct fired air heaters |  | EN 1596:1998 Specification for dedicated liquefied petroleum gas appliances. Mobile and portable non-domestic forced convection direct fired air heaters |
-| Non-domestic direct gas-fired forced convection air heaters for space heating |  | EN 525:2009 Non-domestic direct gas-fired forced convection air heaters for space heating not exceeding a net heat input of 300 kW |
-| Open burners and wok burners |  | Standard B in conjunction with EN 203-2-1:2005 Gas heated catering equipment. Specific requirements. Open burners and wok burners |
-| Ovens |  | Standard B in conjunction with EN 203-2-2:2006 Gas heated catering equipment. Specific requirements. Ovens |
-| Parasol patio heaters. Flueless radiant heaters for outdoor or amply ventilated area use |  | EN 14543:2005 + A1:2007 Specification for dedicated liquefied petroleum gas appliances. Parasol patio heaters. Flueless radiant heaters for outdoor or amply ventilated area use |
-| Pasta cookers |  | Standard B in conjunction with EN 203-2-11:2006 Gas heated catering equipment. Specific requirements. Pasta cookers |
-| Portable vapour pressure liquefied petroleum gas appliances |  | EN 521:2006 Specifications for dedicated liquefied petroleum gas appliances. Portable vapour pressure liquefied petroleum gas appliances |
+| Independent hotplates, including those incorporating a grill for outdoor use |  | EN 484:2019/AC:2020 Specification for dedicated liquefied petroleum gas appliances—Independent stoves, including those incorporating a grill for outdoor use |
+| Mobile and portable non-domestic forced convection direct fired air heaters |  | EN 1596:1998/A1:2004 Specification for dedicated liquefied petroleum gas appliances—Mobile and portable non-domestic forced convection direct fired air heaters |
+| Multi-purpose boiling burners for outdoor use |  | EN 497:2022 Specification for dedicated liquefied petroleum gas appliances—Multi purpose boiling burners for outdoor use—Cooking vessels with a diameter greater than 300 mm |
+| Non-domestic direct gas-fired forced convection air heaters for space heating |  | EN 17082:2019 Domestic and non-domestic gas-fired forced convection air heaters for space heating not exceeding a net heat input of 300 kW |
+| Open burners and wok burners |  | Standard B in conjunction with EN 203-2-1:2021 Gas heated catering equipment—Part 2-1: Specific requirements—Open burners and wok burners |
+| Ovens |  | Standard B in conjunction with EN 203-2-2:2021 Gas heated catering equipment—Part 2-2: Specific requirements—Ovens |
+| Parasol patio heaters—Flueless radiant heaters for outdoor or amply ventilated area use |  | EN 14543:2017 Specification for dedicated liquefied petroleum gas appliances—Parasol patio heaters—Flueless radiant heaters for outdoor or amply ventilated area use |
+| Pasta cookers |  | Standard B in conjunction with EN 203-2-11:2006 Gas heated catering equipment—Part 2-11: Specific requirements—Pasta cookers |
+| Portable vapour pressure liquefied petroleum gas appliances |  | Standard A in conjunction with EN 521:2019 + AC:2019 Specifications for dedicated liquefied petroleum gas appliances—Portable vapour pressure liquefied petroleum gas appliances |
 | Room sealed LPG space heating equipment for installation in vehicles and boats |  | EN 624:2011 Specification for dedicated LPG appliances—Room sealed LPG space heating equipment for installation in vehicles and boats |
-| Room sealed storage water heaters for the production of sanitary hot water using LPG for vehicles and boats |  | EN 15033:2006 Room sealed storage water heaters for the production of sanitary hot water using LPG for vehicles and boats |
-| Salamanders and rotisseries |  | Standard B in conjunction with EN 203-2-7:2007 Gas heated catering equipment. Specific requirements. Salamanders and rotisseries |
-| Single burner gas-fired overhead radiant tube heaters |  | EN 416-1:2009 Single burner gas-fired overhead radiant tube heaters for non-domestic use. Safety |
-| Solid tops, warming plates, and griddles |  | Standard B in conjunction with EN 203-2-9:2005 Gas heated catering equipment. Specific requirements. Solid tops, warming plates and griddles |
+| Room sealed storage water heaters for the production of sanitary hot water using LPG for vehicles and boats |  | EN 15033:2006/AC:2008 Room sealed storage water heaters for the production of sanitary hot water using LPG for vehicles and boats |
+| Salamanders and rotisseries |  | Standard B in conjunction with EN 203-2-7:2014 Gas heated catering equipment—Part 2-7: Specific requirements—Salamanders and rotisseries |
+| Single burner gas-fired overhead radiant tube heaters |  | EN 416:2019 Gas-fired overhead radiant tube heaters and radiant tube heater systems for non-domestic use—Safety and energy efficiency |
+| Solid tops, warming plates, and griddles |  | Standard B in conjunction with EN 203-2-9:2005 Gas heated catering equipment—Part 2-9: Specific requirements—Solid tops, warming plates and griddles |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2A clause 2 heading: amended, on 13 November 2025, by [regulation 15](../2025/226-gas-safety-and-measurement-amendment-regulations-2025.md#LMS1525346) of the Gas (Safety and Measurement) Amendment Regulations 2025 (SL 2025/226).
+- Schedule 2A clause 2(1): replaced, on 13 November 2025, by [regulation 15](../2025/226-gas-safety-and-measurement-amendment-regulations-2025.md#LMS1525346) of the Gas (Safety and Measurement) Amendment Regulations 2025 (SL 2025/226).
+- Schedule 2A clause 2(2)(c): replaced, on 13 November 2025, by [regulation 15](../2025/226-gas-safety-and-measurement-amendment-regulations-2025.md#LMS1525346) of the Gas (Safety and Measurement) Amendment Regulations 2025 (SL 2025/226).
+- Schedule 2A clause 2(2)(d): replaced, on 13 November 2025, by [regulation 15](../2025/226-gas-safety-and-measurement-amendment-regulations-2025.md#LMS1525346) of the Gas (Safety and Measurement) Amendment Regulations 2025 (SL 2025/226).
+- Schedule 2A clause 2(6): replaced, on 13 November 2025, by [regulation 15](../2025/226-gas-safety-and-measurement-amendment-regulations-2025.md#LMS1525346) of the Gas (Safety and Measurement) Amendment Regulations 2025 (SL 2025/226).
+- Schedule 2A clause 2(7) table: replaced, on 13 November 2025, by [regulation 15](../2025/226-gas-safety-and-measurement-amendment-regulations-2025.md#LMS1525346) of the Gas (Safety and Measurement) Amendment Regulations 2025 (SL 2025/226).
+
+</details>
 
 <a id="DLM6228826"></a>
 
@@ -3694,153 +3859,106 @@ The following bodies may certify gas appliances and specified fittings for the p
 
 (3) The applicable standards are as follows:
 
-| **Appliance and/or fittings type** |  | **Applicable standard** |
-| --- | --- | --- |
-| Gas clothes dryers |  | ANSI Z21.5.1-2006/CSA 7.1-2006 American National Standard/CSA Standard For Gas Clothes Dryers, Volume I Type 1 Clothes Dryers, including ANSI Z21.5.1a-2007/CSA 7.1a-2007 |
-| Gas-fired low-intensity infrared heaters |  | ANSI Z83.20-2008/CSA 2.34-2008 American National Standard/CSA Standard For Gas-Fired Low-Intensity Infrared Heaters, including ANSI Z83.20a-2010/CSA 2.34a-2010 and ANSI Z83.20b-2011/CSA 2.34b-2011 Gas-fired low intensity infrared heaters |
-| Gas-fired low pressure steam and hot water boilers |  | ANSI Z21.13-2010/CSA 4.9-2010 American National Standard/CSA Standard For Gas-Fired Low Pressure Steam And Hot Water Boilers, including ANSI Z21.13a-2010/CSA 4.9a-2010, and ANSI Z83.20b-2011/CSA 2.34b-2011 |
-| Gas-fired outdoor infrared patio heaters |  | ANSI Z83.26-2007/CSA 2.37-2007 American National Standard/CSA Standard For Gas-Fired Outdoor Infrared Patio Heaters, including ANSI Z83.26a-2008/CSA 2.37a-2008 |
-| Gas storage water heaters with input ratings above 75,000 BTU per hour |  | ANSI Z21.10.3-2013/ CSA 4.3-2013 Gas Water Heaters—Volume III, Storage Water Heaters With Input Ratings Above 75,000 Btu Per Hour, Circulating and Instantaneous |
-| Gas storage water heaters with input ratings of 75,000 BTU per hour or less |  | ANSI Z21.10.1-2013/CSA 4.1-2013 American National Standard/CSA Standard for Gas Water Heaters With Input Ratings of 75,000 BTU Per Hour or Less |
-|  | Or, until 30 June 2016: ANSI Z21.10.1-2009/CSA 4.1-2009 American National Standard/CSA Standard for Gas Water Heaters, Volume I, Storage Water Heaters With Input Ratings Of 75,000 BTU Per Hour Or Less, including ANSI Z21.10.1a-2009/CSA 4.1a-2009 |  |
-| Gas-fired unvented room heaters |  | ANSI Z21.11.2-2011 American National Standard for Gas-Fired Room Heaters, Volume II, Unvented Room Heaters |
-|  | Or, until 30 June 2016: ANSI Z21.11.2-2007 American National Standard for Gas-fired Room Heaters, Volume II, Unvented Room Heaters, including ANSI Z21.11.2a-2008 and ANSI Z21.11.2b-2010 |  |
-| Gas-fired waterless toilets |  | CGA 5.2-1971 Gas-fired waterless toilets |
-| Gas food service equipment |  | ANSI Z83.11-2006/CSA 1.8-2006 American National Standard/CSA Standard For Gas Food Service Equipment, including ANSI Z83.11a-2007/CSA 1.8a-2007 and ANSI Z83.11b-2009/CSA 1.8b-2009 |
-| Household cooking gas appliances |  | ANSI Z21.1-2010 American National Standard For Household Cooking Gas Appliances, including ANSI Z21.1a-2011, and |
-|  | ANSI Z21.1b-2012 Household cooking gas appliances |  |
-| Outdoor cooking gas appliances |  | ANSI Z21.58-2007/CSA 1.6-2007 American National Standard/CSA Standard For Outdoor Cooking Gas Appliances, including ANSI Z21.58a-2008/CSA 1.6a-2008, and |
-|  | ANSI Z21.58b-2012/CSA 1.6b-2012 Outdoor cooking gas appliances |  |
-| Outdoor cooking specialty gas appliances |  | ANSI Z21.89-2007/CSA 1.18-2007 American National Standard/CSA Standard For Outdoor Cooking Specialty Gas Appliances, including ANSI Z21.89a-2008/CSA 1.18a-2008, and |
-|  | ANSI Z21.89b-2012/CSA 1.18b-2012 Outdoor cooking specialty gas appliances |  |
-| Outdoor decorative gas appliances |  | ANSI Z21.97-2010 Outdoor Decorative Gas Appliances |
-| Portable type gas camp stoves |  | ANSI Z21.72-2011/CSA 11.2-2011 American National Standard/CSA Standard For Portable Type Gas Camp Stoves |
-| Portable type gas camp heaters |  | ANSI Z21.63/CSA 11.3 2011 Portable Type Gas Camp Heaters |
-| Portable type gas camp lights |  | ANSI Z21.73-2011/CSA 11.1-2011 American National Standard/CSA Standard For Portable Type Gas Camp Lights |
-|  | ANSI Z21.73-2000/CSA 11.1-2000 |  |
-|  | Or, until 30 June 2016:<br>American National Standard/CSA Standard For Portable Type Gas Camp Lights, including ANSI Z21.73a-2001/CSA 11.1a-2001 and ANSI Z21.73b-2002/CSA 11.1b-2002 |  |
-| Vented gas fireplace heaters |  | ANSI Z21.88-2009/CSA 2.33-2009 Vented gas fireplace heaters |
-| Vented gas fireplaces |  | ANSI Z21.50-2012/CSA 2.22-2012 American National Standard/CSA Standard For Vented Gas Fireplaces |
-|  | Or, until 30 June 2016:<br>American National Standard/CSA Standard For Vented Gas Fireplaces, including ANSI Z21.50a-2008/CSA 2.22a-2008 and ANSI Z21.50b-2009/CSA 2.22b-2009 |  |
-|  | ANSI Z21.50-2007/CSA 2.22-2007 |  |
-| Vented gas-fired space heating appliances |  | ANSI Z21.86-2008/CSA 2.32-2008 American National Standard/CSA Standard For Vented Gas-Fired Space Heating Appliances |
+| **Appliance and/or fittings type** | **Applicable standard** |
+| --- | --- |
+| Gas clothes dryers | CSA/ANSI Z21.5.1-22/CSA 7.1-2022 Gas clothes dryers, volume I, type 1 clothes dryers |
+| Gas-fired low-intensity infrared heaters | ANSI Z83.20-2016/CSA 2.34-2016 (R2021) Gas-fired tubular and low-intensity infrared heaters |
+| Gas-fired low pressure steam and hot water boilers | CSA/ANSI Z21.13-22/CSA 4.9-2022 Gas-fired low-pressure steam and hot water boilers |
+| Gas-fired outdoor infrared patio heaters | CSA/ANSI Z83.26-20/CSA 2.37-2020 Gas-fired outdoor infrared patio heaters |
+| Gas-fired unvented room heaters | CSA/ANSI Z21.11.2-2019 Gas-fired room heaters, volume II, unvented room heaters |
+| Gas-fired waterless toilets | CSA CGA 5.2:71 (R2019) Gas-Fired Waterless Toilets |
+| Gas food service equipment | CSA ANSI Z83.11-2016 (R2021)/CSA 1.8-2016 (R2021) Gas food service equipment |
+| Gas storage water heaters with input ratings above 75,000 Btu per hour | CSA/ANSI Z21.10.3-19/CSA 4.3-2019 Gas-fired water heaters, volume III, storage water heaters with input ratings above 75,000 Btu per hour, circulating and instantaneous |
+| Gas storage water heaters with input ratings of 75,000 Btu per hour or less | CSA/ANSI Z21.10.1-19/CSA 4.1-2019 Gas water heaters, volume I, storage water heaters with input ratings of 75,000 Btu per hour or less |
+| Household cooking gas appliances | CSA/ANSI Z21.1-2018/CSA 1.1-2018 Household cooking gas appliances |
+| Outdoor cooking gas appliances | CSA/ANSI Z21.58-22/CSA 1.6-2022 Outdoor cooking gas appliances |
+| Outdoor cooking specialty gas appliances | CSA/ANSI Z21.89-23/CSA 1.18-2023 Outdoor cooking specialty gas appliances |
+| Outdoor decorative gas appliances | CSA ANSI Z21.97-2017 (R2022)/CSA 2.41-2017 (R2022) Outdoor decorative gas appliances |
+| Portable type gas camp stoves | CSA/ANSI Z21.72-19/CSA 11.2-2019 Portable type gas camp stoves |
+| Portable type gas camp heaters | CSA/ANSI Z21.63-19/CSA 11.3-2019 Portable type gas camp heaters |
+| Portable type gas camp lights | ANSI Z21.73-2017/CSA 11.1-2017 Portable type gas camp lights |
+| Vented gas fireplace heaters | CSA/ANSI Z21.88-19/CSA 2.33-2019 Vented gas fireplace heaters |
+| Vented gas fireplaces | CSA/ANSI Z21.50-19/CSA 2.22-2019 Vented decorative gas appliances |
+| Vented gas-fired space heating appliances | ANSI Z21.86-2016/CSA 2.32-2016 Vented gas-fired space heating appliances |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2A clause 3(3) table: replaced, on 13 November 2025, by [regulation 15](../2025/226-gas-safety-and-measurement-amendment-regulations-2025.md#LMS1525346) of the Gas (Safety and Measurement) Amendment Regulations 2025 (SL 2025/226).
+
+</details>
 
 <a id="DLM6228828"></a>
 
-#### 4 Standards and conditions applying to certification by SAI Global, IAPMO R & T Oceana, or Australian Gas Association, or Global-Mark Pty Ltd
+#### 4 Standards and conditions applying to certification by SAI Global, IAPMO R & T Oceana, Australian Gas Association, Global-Mark, or BSI Group ANZ Holdings
 
 (1) This clause applies to a gas appliance or specified fittings certified by any one of the following bodies:
 
 - (a) SAI Global Certification Services Pty Ltd (trading as SAI Global):
 - (b) IAPMO R & T Oceana Pty Ltd:
 - (c) Australian Gas Association:
-- (d) Global-Mark Pty Ltd.
+- (d) Global-Mark Pty Ltd:
+- (e) BSI Group ANZ Holdings Pty Ltd.
 
 (2) The appliance or fittings must be certified to the standard specified in subclause (3), subject to the condition that an LPG appliance, other than an appliance for use with a non-refillable cartridge, must be certified as a universal LPG appliance or a New Zealand LPG appliance.
 
 (3) The applicable standards are as follows:
 
-| **Appliance and/or fittings type** |  | **Applicable standard** |
-| --- | --- | --- |
-| Atmospheric steamers |  | AS 4563-2004 Commercial catering gas equipment |
-|  | Or, until 30 June 2016: AS 4563-2003 Commercial catering gas equipment |  |
-| Balanced flue convection heaters |  | AS 4553-2008 Gas space heating appliances, including AS 4553-2008/Amdt 1-2011 Gas space heating appliances |
-|  | Or NZS/AS 4553(Int).1:2013 Gas space heating appliances—Part 1: Essential safety |  |
-|  | Or, until 30 June 2016: AS 4553-2000 Gas space heating appliances |  |
-| Barbecues, charbroilers and rotisseries |  | AS 4563-2004 Commercial catering gas equipment |
-|  | Or, until 30 June 2016: AS 4563-2003 Commercial catering gas equipment |  |
-| Boilers (central heating and/or water heating) |  | AS 4552-2005 Gas-fired water heaters for hot water supply and/or central heating |
-|  | Or, until 30 June 2016: AS 4552-2000 Gas-fired water heaters for hot water supply and/or central heating |  |
-| Boiling tables (open and closed top) |  | AS 4563-2004 Commercial catering gas equipment |
-|  | Or, until 30 June 2016: AS 4563-2003 Commercial catering gas equipment |  |
-| Boiling water units |  | AS 4563-2004 Commercial catering gas equipment |
-|  | Or, until 30 June 2016: AS 4563-2003 Commercial catering gas equipment |  |
-| Built-in cookers and ovens |  | AS 4551-2008 Domestic gas cooking appliances, including AS 4551-2008/Amdt 1-2009 and AS 4551-2008/Amdt 2-2012 |
-|  | Or, until 30 June 2016: AS 4551-2000 Domestic gas cooking appliances |  |
-| Camping lanterns |  | AS 2658-2008 LP Gas—portable and mobile appliances, including AS 2658-2008/Amdt 1-2009, AS 2658-2008/Amdt 2-2011, and AS 2658-2008/Amdt 3 |
-|  | Or, until 30 June 2016: AS 2658-2003 LP Gas—portable and mobile appliances |  |
-| Caravan and marine cookers |  | AS 4551-2008 Domestic gas cooking appliances |
-|  | Or, until 30 June 2016: AS 4551-2000 Domestic gas cooking appliances |  |
-| Chinese cooking tables |  | AS 4563-2004 Commercial catering gas equipment |
-|  | Or, until 30 June 2016: AS 4563-2003 Commercial catering gas equipment |  |
-| Cookers and barbecues |  | AS 2658-2008 LP Gas—portable and mobile appliances, including AS 2658-2008/Amdt 1-2009, AS 2658-2008/Amdt 2-2011, and AS 2658-2008/Amdt 3 |
-|  | Or, until 30 June 2016: AS 2658-2003 LP Gas—portable and mobile appliances |  |
-| Counter top cookers |  | AS 4551-2008 Domestic gas cooking appliances |
-|  | Or, until 30 June 2016: AS 4551-2000 Domestic gas cooking appliances |  |
-| Domestic gas refrigerators |  | AS 4555-2002 (AG-105-2002) Domestic gas refrigerators, including AS 4555-2002 (AG 105-2002)/Amdt 1-2011 |
-| Domestic outdoor gas barbecues |  | AS 4557-2004 Domestic outdoor gas barbecues, including AS 4557-2004/Amdt 1-2009 and AS 4557-2004/Amdt 2-2012 |
-|  | Or NZS/AS 4557(Int): 2013 Domestic outdoor gas barbecues |  |
-|  | Or, until 30 June 2016: AS 4557-2001 Domestic outdoor gas barbecues |  |
-| Ducted heaters |  | AS 4556-2011 Indirect gas-fired ducted air-heaters |
-|  | Or, until 30 June 2016: AS 4556-2000/AG 106-2000 Indirect gas-fired ducted air-heaters |  |
-| Duct and unit heaters |  | AS 4556-2011 Indirect gas-fired ducted air-heaters |
-|  | Or, until 30 June 2016: AS 4556-2000/ AG 106-2000 Indirect gas-fired ducted air-heaters |  |
-| Elevated cookers |  | AS 4551-2008 Domestic gas cooking appliances |
-|  | Or, until 30 June 2016: AS 4551-2000 Domestic gas cooking appliances |  |
-| Equipment for use with refillable cylinders |  | AS 2658-2008 LP Gas—portable and mobile appliances, including AS 2658-2008/Amdt 1-2009, AS 2658-2008/Amdt 2-2011, and AS 2658-2008/Amdt 3 |
-|  | Or, until 30 June 2016: AS 2658-2003 LP Gas—portable and mobile appliances |  |
-| Exterior gas lights |  | AS 4558-2011 Decorative gas log and other fuel effect fires |
-|  | Or NZS/AS 4558(Int):2013 Decorative gas log and other fuel effect fires |  |
-|  | Or, until 30 June 2016: AS 4558-2000/AG108-2000 Decorative gas log and other fuel effect fires |  |
-| Flueless convection heaters |  | AS 4553-2008 Gas space heating appliances |
-|  | Or NZS/AS 4553(Int).1:2013 Gas space heating appliances—Part 1: Essential safety |  |
-|  | Or, until 30 June 2016: AS 4553-2000 Gas space heating appliances |  |
-| Flued radiant/convection heaters |  | AS 4553-2008 Gas space heating appliances |
-|  | Or NZS/AS 4553(Int).1:2013 Gas space heating appliances—Part 1: Essential safety |  |
-|  | Or, until 30 June 2016: AS 4553-2000 Gas space heating appliances |  |
-| Flueless radiant/convection heaters |  | AS 4553-2008 Gas space heating appliances |
-|  | Or NZS/AS 4553(Int).1:2013 Gas space heating appliances—Part 1: Essential safety |  |
-|  | Or, until 30 June 2016: AS 4553-2000 Gas space heating appliances |  |
-| Food warmers including bains marie |  | AS 4563-2004 Commercial catering gas equipment |
-|  | Or, until 30 June 2016: AS 4563-2003 Commercial catering gas equipment |  |
-| Freestanding cookers |  | AS 4551-2008 Domestic gas cooking appliances |
-|  | Or, until 30 June 2016: AS 4551-2000 Domestic gas cooking appliances |  |
-| Fryers |  | AS 4563-2004 Commercial catering gas equipment |
-|  | Or, until 30 June 2016: AS 4563-2003 Commercial catering gas equipment |  |
-| Gas boosted solar water heaters |  | AS 4552-2005 Gas-fired water heaters for hot water supply and/or central heating |
-|  | Or, until 30 June 2016: AS 4552-2000 Gas-fired water heaters for hot water supply and/or central heating |  |
-| Gas laundry dryers |  | AS 4554-2005 Gas laundry dryers |
-|  | Or, until 30 June 2016: AS 4554-2002 Gas laundry dryers |  |
-| Gas log fires |  | AS 4558-2011 Decorative gas log and other fuel effect fires |
-|  | NZS/AS 4558(Int):2013 Decorative gas log and other fuel effect fires |  |
-|  | Or, until 30 June 2016: AS 4558-2000/AG108-2000 Decorative gas log and other fuel effect fires |  |
-| Gas pool heaters |  | AS 4560-2004 Gas pool heaters, including AS 4560-2004/Amdt 1-2009 Gas pool heaters |
-| Hotplates |  | AS 4551-2008 Domestic gas cooking appliances |
-|  | Or, until 30 June 2016: AS 4551-2000 Domestic gas cooking appliances |  |
-| Indoor gas lights |  | AS 4558-2011 Decorative gas log and other fuel effect fires |
-|  | Or NZS/AS 4558(Int):2013 Decorative gas log and other fuel effect fires |  |
-|  | Or, until 30 June 2016: AS 4558-2000/AG108-2000 Decorative gas log and other fuel effect fires |  |
-| Industrial and commercial gas-fired appliances |  | AS 3814-2009 Industrial and commercial gas-fired appliances |
-|  | Or, until 30 June 2016: AS 3814-2002/AG 108-2000 Industrial and commercial gas-fired appliances |  |
-| Instantaneous water heaters |  | AS 4552-2005 Gas-fired water heaters for hot water supply and/or central heating |
-|  | Or, until 30 June 2016: AS 4552-2000 Gas-fired water heaters for hot water supply and/or central heating |  |
-| LPG mobile industrial direct-fired air heaters |  | AS 5262-2011 LP Gas mobile industrial direct-fired air heaters |
-|  | Or, until 30 June 2016: AG 404-1998 Approval requirements for LPG mobile industrial direct-fired air heaters |  |
-| Miscellaneous heaters |  | AS 4553-2008 Gas space heating appliances |
-|  | Or NZS/AS 4553(Int).1:2013 Gas space heating appliances—Part 1: Essential safety |  |
-|  | Or, until 30 June 2016: AS 4553-2000 Gas space heating appliances |  |
-| Ovens |  | AS 4563-2004 Commercial catering gas equipment |
-|  | Or, until 30 June 2016: AS 4563-2003 Commercial catering gas equipment |  |
-| Overhead radiant tube gas heaters |  | AS 4643-2007 Overhead radiant tube gas heaters |
-| Pasta cookers and rethermalisers |  | AS 4563-2004 Commercial catering gas equipment |
-|  | Or, until 30 June 2016: AS 4563-2003 Commercial catering gas equipment |  |
-| Radiant gas heaters for outdoor and non-residential indoor use |  | AS 4565-2004 Radiant gas heaters for outdoor and non-residential indoor use, including AS 4565-2004/Amdt 1-2011 Radiant gas heaters for outdoor and non-residential indoor use |
-|  |  | Or, until 30 June 2016: AS 4565-2001 Outdoor radiant gas heaters |
-| Ranges |  | AS 4563-2004 Commercial catering gas equipment |
-|  | Or, until 30 June 2016: AS 4563-2003 Commercial catering gas equipment |  |
-| Salamanders, grillers and griddles |  | AS 4563-2004 Commercial catering gas equipment |
-|  | Or, until 30 June 2016: AS 4563-2003 Commercial catering gas equipment |  |
-| Space heaters |  | AS 2658-2008 LP Gas—portable and mobile appliances, including AS 2658-2008/Amdt 1-2009, AS 2658-2008/Amdt 2-2011, and AS 2658-2008/Amdt 3 |
-|  | Or, until 30 June 2016: AS 2658-2003 LP Gas—portable and mobile appliances |  |
-| Stockpots and brat pans |  | AS 4563-2004 Commercial catering gas equipment |
-|  | Or, until 30 June 2016: AS 4563-2003 Commercial catering gas equipment |  |
-| Storage water heaters |  | AS 4552-2005 Gas-fired water heaters for hot water supply and/or central heating |
-|  | Or, until 30 June 2016: AS 4552-2000 Gas-fired water heaters for hot water supply and/or central heating |  |
-| Wall furnaces |  | AS 4553-2008 Gas space heating appliances |
-|  | Or NZS/AS 4553(Int).1:2013 Gas space heating appliances—Part 1: Essential safety |  |
-|  | Or, until 30 June 2016: AS 4553-2000 Gas space heating appliances |  |
-| Wall ovens |  | AS 4551-2008 Domestic gas cooking appliances |
-|  | Or, until 30 June 2016: AS 4551-2000 Domestic gas cooking appliances |  |
+| **Appliance and/or fittings type** | **Applicable standard** |
+| --- | --- |
+| Atmospheric steamers | AS 4563:2022 Commercial catering gas equipment, including Amendment 1 |
+| Balanced flue convection heaters | AS/NZS 5263.1.3:2021 Gas appliances—Part 1.3: Gas space heating appliances, including Amendment 1, in conjunction with AS/NZS 5263.0:2023 Gas appliances—Part 0: General requirements |
+| Barbecues, charbroilers and rotisseries | AS 4563:2022 Commercial catering gas equipment, including Amendment 1 |
+| Boilers (central heating and/or water heating) | AS/NZS 5263.1.2:2020 Gas appliances—Part 1.2: Gas fired water heaters for hot water supply and/or central heating, in conjunction with AS/NZS 5263.0:2023 Gas appliances—Part 0: General requirements |
+| Boiling tables (open and closed top) | AS 4563:2022 Commercial catering gas equipment, including Amendment 1 |
+| Boiling water units | AS 4563:2022 Commercial catering gas equipment, including Amendment 1 |
+| Built-in cookers and ovens | AS/NZS 5263.1.1:2020 Gas appliances—Part 1.1: Domestic gas cooking appliances, in conjunction with AS/NZS 5263.0:2023 Gas appliances—Part 0: General requirements |
+| Camping lanterns | AS/NZS 2658:2022 LP Gas—Portable and mobile appliances |
+| Caravan and marine cookers | AS/NZS 5263.1.1:2020 Gas appliances—Part 1.1: Domestic gas cooking appliances, in conjunction with AS/NZS 5263.0:2023 Gas appliances—Part 0: General requirements |
+| Chinese cooking tables | AS 4563:2022 Commercial catering gas equipment, including Amendment 1 |
+| Cookers and barbecues | AS/NZS 2658:2022 LP Gas—Portable and mobile appliances |
+| Counter top cookers | AS/NZS 5263.1.1:2020 Gas appliances—Part 1.1: Domestic gas cooking appliances, in conjunction with AS/NZS 5263.0:2023 Gas appliances—Part 0: General requirements |
+| Domestic gas refrigerators | AS/NZS 5263.1.5:2019 Gas appliances—Part 1.5: Domestic gas refrigerators, in conjunction with AS/NZS 5263.0:2023 Gas appliances—Part 0: General requirements |
+| Domestic outdoor gas barbecues | AS/NZS 5263.1.1:2020 Gas appliances—Part 1.1: Domestic gas cooking appliances, in conjunction with AS/NZS 5263.0:2023 Gas appliances—Part 0: General requirements |
+| Duct and unit heaters | AS/NZS 5263.1.6:2020 Gas appliances—Part 1.6: Indirect gas-fired ducted air heaters, in conjunction with AS/NZS 5263.0:2023 Gas appliances—Part 0: General requirements |
+| Ducted heaters | AS/NZS 5263.1.6:2020 Gas appliances—Part 1.6: Indirect gas-fired ducted air heaters, in conjunction with AS/NZS 5263.0:2023 Gas appliances—Part 0: General requirements |
+| Elevated cookers | AS/NZS 5263.1.6:2020 Gas appliances—Part 1.6: Indirect gas-fired ducted air heaters, in conjunction with AS/NZS 5263.0:2023 Gas appliances—Part 0: General requirements |
+| Equipment for use with refillable cylinders | AS/NZS 2658:2022 LP Gas—Portable and mobile appliances |
+| Exterior gas lights | AS/NZS 5263.1.8:2021 Gas appliances—Part 1.8: Decorative effect gas appliances, including Amendment 1, in conjunction with AS/NZS 5263.0:2023 Gas appliances—Part 0: General requirements |
+| Flued radiant/convection heaters | AS/NZS 5263.1.3:2021 Gas appliances—Part 1.3: Gas space heating appliances, including Amendment 1, in conjunction with AS/NZS 5263.0:2023 Gas appliances—Part 0: General requirements |
+| Flueless convection heaters | AS/NZS 5263.1.3:2021 Gas appliances—Part 1.3: Gas space heating appliances, including Amendment 1, in conjunction with AS/NZS 5263.0:2023 Gas appliances—Part 0: General requirements |
+| Flueless radiant/convection heaters | AS/NZS 5263.1.3:2021 Gas appliances—Part 1.3: Gas space heating appliances, including Amendment 1, in conjunction with AS/NZS 5263.0:2023 Gas appliances—Part 0: General requirements |
+| Food warmers including bains marie | AS/NZS 5263.1.3:2021 Gas appliances—Part 1.3: Gas space heating appliances, including Amendment 1, in conjunction with AS/NZS 5263.0:2023 Gas appliances—Part 0: General requirements |
+| Freestanding cookers | AS/NZS 5263.1.1:2020 Gas appliances—Part 1.1: Domestic gas cooking appliances, in conjunction with AS/NZS 5263.0:2023 Gas appliances—Part 0: General requirements |
+| Fryers | AS 4563:2022 Commercial catering gas equipment, including Amendment 1 |
+| Gas boosted solar water heaters | AS/NZS 5263.1.2:2020 Gas appliances—Part 1.2: Gas fired water heaters for hot water supply and/or central heating, in conjunction with AS/NZS 5263.0:2023 Gas appliances—Part 0: General requirements |
+| Gas laundry dryers | AS/NZS 5263.1.9:2019 Gas appliances—Part 1.9: Gas laundry dryers, in conjunction with AS/NZS 5263.0:2023 Gas appliances—Part 0: General requirements |
+| Gas log fires | AS/NZS 5263.1.8:2021 Gas appliances—Part 1.8: Decorative effect gas appliances, including Amendment 1, in conjunction with AS/NZS 5263.0:2023 Gas appliances—Part 0: General requirements |
+| Gas pool heaters | AS/NZS 5263.1.12 Gas appliances—Part 1.12: Gas pool heaters |
+| Hotplates | AS/NZS 5263.1.1:2020 Gas appliances—Part 1.1: Domestic gas cooking appliances, in conjunction with AS/NZS 5263.0:2023 Gas appliances—Part 0: General requirements |
+| Indoor gas lights | AS/NZS 5263.1.8:2021 Gas appliances—Part 1.8: Decorative effect gas appliances, including Amendment 1, in conjunction with AS/NZS 5263.0:2023 Gas appliances—Part 0: General requirements |
+| Industrial and commercial gas-fired appliances | AS 3814:2018 Industrial and commercial gas-fired appliances |
+| Instantaneous water heaters | AS/NZS 5263.1.2:2020 Gas appliances—Part 1.2: Gas fired water heaters for hot water supply and/or central heating, in conjunction with AS/NZS 5263.0:2023 Gas appliances—Part 0: General requirements |
+| LPG mobile industrial direct-fired air heaters | AS/NZS 5263.1.10:2019 Gas appliances—Part 1.10: Gas direct fired air heaters, in conjunction with AS/NZS 5263.0:2023 Gas appliances—Part 0: General requirements |
+| Miscellaneous heaters | AS/NZS 5263.1.3:2021 Gas appliances—Part 1.3: Gas space heating appliances, including Amendment 1, in conjunction with AS/NZS 5263.0:2023 Gas appliances—Part 0: General requirements |
+| Ovens | AS 4563:2022 Commercial catering gas equipment, including Amendment 1 |
+| Overhead radiant tube gas heaters | AS/NZS 5263.1.4:2017 Gas Appliances—Part 1.4: Radiant gas heaters, including Amendment 1, in conjunction with AS/NZS 5263.0:2023 Gas appliances—Part 0: General requirements |
+| Pasta cookers and rethermalisers | AS 4563:2022 Commercial catering gas equipment, including Amendment 1 |
+| Radiant gas heaters for outdoor and non-residential indoor use | AS/NZS 5263.1.4:2017 Gas Appliances—Part 1.4: Radiant gas heaters, including Amendment 1, in conjunction with AS/NZS 5263.0:2023 Gas appliances—Part 0: General requirements |
+| Ranges | AS 4563:2022 Commercial catering gas equipment, including Amendment 1 |
+| Salamanders, grillers and griddles | AS 4563:2022 Commercial catering gas equipment, including Amendment 1 |
+| Space heaters | AS/NZS 2658:2022 LP Gas—Portable and mobile appliances |
+| Stockpots and brat pans | AS 4563:2022 Commercial catering gas equipment, including Amendment 1 |
+| Storage water heaters | AS/NZS 5263.1.2:2020 Gas appliances—Part 1.2: Gas fired water heaters for hot water supply and/or central heating, in conjunction with AS/NZS 5263.0:2023 Gas appliances—Part 0: General requirements |
+| Wall furnaces | AS/NZS 5263.1.3:2021 Gas appliances—Part 1.3: Gas space heating appliances, including Amendment 1, in conjunction with AS/NZS 5263.0:2023 Gas appliances—Part 0: General requirements |
+| Wall ovens | AS/NZS 5263.1.1:2020 Gas appliances—Part 1.1: Domestic gas cooking appliances, in conjunction with AS/NZS 5263.0:2023 Gas appliances—Part 0: General requirements |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2A clause 4 heading: amended, on 13 November 2025, by [regulation 15](../2025/226-gas-safety-and-measurement-amendment-regulations-2025.md#LMS1525346) of the Gas (Safety and Measurement) Amendment Regulations 2025 (SL 2025/226).
+- Schedule 2A clause 4(1)(e): inserted, on 13 November 2025, by [regulation 15](../2025/226-gas-safety-and-measurement-amendment-regulations-2025.md#LMS1525346) of the Gas (Safety and Measurement) Amendment Regulations 2025 (SL 2025/226).
+- Schedule 2A clause 4(3) table: replaced, on 13 November 2025, by [regulation 15](../2025/226-gas-safety-and-measurement-amendment-regulations-2025.md#LMS1525346) of the Gas (Safety and Measurement) Amendment Regulations 2025 (SL 2025/226).
+
+</details>
 
 <a id="DLM2359690"></a>
 
@@ -3929,7 +4047,7 @@ Date:
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 1 April 2010.
 
@@ -4008,6 +4126,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Gas (Safety and Measurement) Amendment Regulations 2025](../2025/226-gas-safety-and-measurement-amendment-regulations-2025.md#LMS1525327) (SL 2025/226)
 
 Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248): [sections 93–98](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS526116)
 
