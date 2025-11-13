@@ -9,9 +9,9 @@ assent: "2002-10-17"
 
 # Crown Organisations (Criminal Liability) Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/37-crown-organisations-criminal-liability-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/37-crown-organisations-criminal-liability-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/37-crown-organisations-criminal-liability-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/37/en/2024-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/37-crown-organisations-criminal-liability-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/37-crown-organisations-criminal-liability-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/37-crown-organisations-criminal-liability-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/37/en/2025-11-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 June 2024
+**Version as at:** 13 November 2025
 
 **Assent:** 17 October 2002
 
@@ -235,12 +235,13 @@ No person is immune from prosecution for an offence referred to in [section 6](#
 
 #### 12 Appropriation
 
-(1) Any reparation, compensation, fine, or costs imposed by a court on a department or Office of Parliament as a consequence of the prosecution of that organisation for an offence referred to in [section 6](#DLM156462) may be paid by that organisation out of its funds without further appropriation than this section.
+(1) Any reparation, compensation, fine, or costs imposed by a court on a department, an Office of Parliament, the Office of the Clerk of the House of Representatives, or the Parliamentary Service as a consequence of the prosecution of that organisation for an offence referred to in [section 6](#DLM156462) may be paid by that organisation out of its funds without further appropriation than this section.
 
 (2) In subsection (1), **department** has the same meaning as in [section 2(1)](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989.
 
 <details><summary>Amendment history</summary>
 
+- Section 12(1): amended, on 13 November 2025, by [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 - Section 12(1): amended, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 
 </details>
@@ -402,6 +403,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Parliament (Repeals and Amendments) Act 2025 (2025 No 63): [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868)
 
 Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5): [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877)
 
