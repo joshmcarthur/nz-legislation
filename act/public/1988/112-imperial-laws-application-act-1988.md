@@ -9,9 +9,9 @@ assent: "1988-07-28"
 
 # Imperial Laws Application Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/112-imperial-laws-application-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/112-imperial-laws-application-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/112-imperial-laws-application-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/112/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/112-imperial-laws-application-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/112-imperial-laws-application-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/112-imperial-laws-application-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/112/en/2025-11-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 13 November 2025
 
 **Assent:** 28 July 1988
 
@@ -178,7 +178,7 @@ The English Laws Act 1908 is hereby repealed.
 
 (1627) 3 Cha 1, c 1—Petition of Right.
 
-(1688) 1 Will and Mar, Sess 2, c 2—[Bill of Rights 1688](../../imperial/1688/2-bill-of-rights-1688.md#DLM10992): the Title and Preamble, [section 1](../../imperial/1688/2-bill-of-rights-1688.md#DLM11115) \[the ninth article of which must be taken to have, in addition to any other operation, the effect specified in [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/58-parliamentary-privilege-act-2014.md) of the Parliamentary Privilege Act 2014, and as amended by section 62 of the Juries Act 1825 (6 Geo 4, c 50) and [section 10](../2013/149-royal-succession-act-2013.md#DLM5025822) of the Royal Succession Act 2013\], and [section 2](../../imperial/1688/2-bill-of-rights-1688.md#DLM11119).
+(1688) 1 Will and Mar, Sess 2, c 2—[Bill of Rights 1688](../../imperial/1688/2-bill-of-rights-1688.md#DLM10992): the Title and Preamble, [section 1](../../imperial/1688/2-bill-of-rights-1688.md#DLM11115) \[the ninth article of which must be taken to have, in addition to any other operation, the effect specified in [section 17](../2025/62-parliament-act-2025.md#LMS804143) of the Parliament Act 2025, and as amended by section 62 of the Juries Act 1825 (6 Geo 4, c 50) and [section 10](../2013/149-royal-succession-act-2013.md#DLM5025822) of the Royal Succession Act 2013\], and [section 2](../../imperial/1688/2-bill-of-rights-1688.md#DLM11119).
 
 (1700) 12 and 13 Will 3, c 2—[Act of Settlement 1700](../../imperial/1700/2-act-of-settlement-1700.md#DLM11130): the Title and Preamble (as amended by [section 11(a)](../2013/149-royal-succession-act-2013.md#DLM5025823) of the Royal Succession Act 2013), [section 1](../../imperial/1700/2-act-of-settlement-1700.md#DLM11137), [section 2](../../imperial/1700/2-act-of-settlement-1700.md#DLM11138) \[as amended by the [Accession Declaration Act 1910](../../imperial/1910/29-accession-declaration-act-1910.md#DLM12649) (10 Edw 7 and 1 Geo 5, c 29) (and [section 11(b)](../2013/149-royal-succession-act-2013.md#DLM5025823) of the Royal Succession Act 2013)\], and [section 3](../../imperial/1700/2-act-of-settlement-1700.md#DLM11140) \[omitting all the words after the words “the Church of England as by law established”\].
 
@@ -248,6 +248,7 @@ The English Laws Act 1908 is hereby repealed.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Constitutional enactments: (1688) 1 Will and Mar, Sess 2, c 2—Bill of Rights 1688: amended, on 13 November 2025, by [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 - Schedule 1 Constitutional enactments: (1688) 1 Will and Mar, Sess 2, c 2—Bill of Rights 1688: amended, at 1 pm on 26 March 2015, by [section 13(2)(a)](../2013/149-royal-succession-act-2013.md#DLM5025825) of the Royal Succession Act 2013 (2013 No 149).
 - Schedule 1 Constitutional enactments: (1688) 1 Will and Mar, Sess 2, c 2—Bill of Rights 1688: amended, on 8 August 2014, by [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/58-parliamentary-privilege-act-2014.md) of the Parliamentary Privilege Act 2014 (2014 No 58).
 - Schedule 1 Constitutional enactments: (1700) 12 and 13 Will 3, c 2—Act of Settlement 1700: amended, at 1 pm on 26 March 2015, by [section 13(2)(b)(i)](../2013/149-royal-succession-act-2013.md#DLM5025825) of the Royal Succession Act 2013 (2013 No 149).
@@ -394,9 +395,11 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Parliament (Repeals and Amendments) Act 2025 (2025 No 63): [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868)
+
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
-Legislation (Repeals and Amendments) Act 2019 (2019 No 59): [sections 8](../2021/7-secondary-legislation-act-2021.md#LMS268932), [9](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265617)
+Legislation (Repeals and Amendments) Act 2019 (2019 No 59): [sections 8](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265611), [9](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265617)
 
 Parliamentary Privilege Act 2014 (2014 No 58): [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/58-parliamentary-privilege-act-2014.md)
 
