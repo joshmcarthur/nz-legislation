@@ -9,9 +9,9 @@ assent: "2010-09-20"
 
 # Private Security Personnel and Private Investigators Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/115/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/115/en/2025-11-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 13 November 2025
 
 **Assent:** 20 September 2010
 
@@ -74,7 +74,7 @@ In this Act, unless the context otherwise requires,—
 
 **crowd controller employee** has the meaning given to it in [section 19](#DLM2840725)
 
-**Crown** has the meaning given to it in[section 2(1)](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989
+**Crown** has the meaning given to it in [section 2(1)](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989
 
 **debt-collecting agency** means a person, or an association of persons whether incorporated or unincorporated, who, for valuable consideration, recovers or attempts to recover for a person any money owing to that person by another person
 
@@ -458,14 +458,26 @@ Except as provided in [section 22](#DLM1594521), this Act binds the Crown.
 
 #### 22 Application of Act in certain cases
 
-Nothing in this Act—
+(1) Nothing in this Act—
 
 - (a) requires any Police employee to hold a licence or certificate of approval in respect of any act performed in the course of his or her employment by the Commissioner of Police; or
 - (b) requires the Commissioner of Police to hold a licence or certificate of approval; or
 - (c) requires any employee of the Crown to hold a licence or certificate of approval in respect of—
   - (i) any act performed in the course of his or her employment by the Crown; or
   - (ii) any act performed by any other employee of the Crown in the course of his or her employment by the Crown; or
+- (ca) requires any employee of a parliamentary agency to hold a licence or certificate of approval in respect of—
+  - (i) any act performed in the course of their employment by the parliamentary agency; or
+  - (ii) any act performed by any other employee of the parliamentary agency in the course of their employment by the parliamentary agency; or
 - (d) requires any person to hold a licence or certificate of approval in respect of the carrying on by that person of an occupation or business in accordance with a practising certificate, licence, permit, or other authority, granted or issued to him or her under any other enactment.
+
+(2) In this section, **parliamentary agency** has the meaning given to it in [section 5](../2025/62-parliament-act-2025.md#LMS803880) of the Parliament Act 2025.
+
+<details><summary>Amendment history</summary>
+
+- Section 22(1)(ca): inserted, on 13 November 2025, by [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
+- Section 22(2): inserted, on 13 November 2025, by [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
+
+</details>
 
 <a id="DLM1594522"></a>
 
@@ -1687,7 +1699,7 @@ A licensee or certificate holder or person who employs or engages any repossessi
 
 (6) The complainant must, within 5 working days after filing the complaint with a Licensing Authority, serve a copy of the complaint on the certificate holder.
 
-1974 No 48 s 59
+1974 No 48 [s 59](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/48-private-investigators-and-security-guards-act-1974.md)
 
 <details><summary>Amendment history</summary>
 
@@ -2133,7 +2145,7 @@ For the purposes of any proceedings under this Part, a certificate containing th
 
 (2) A person commits an offence if he or she fails without reasonable excuse to comply with subsection (1).
 
-1974 No 48 s 62
+1974 No 48 [s 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/48-private-investigators-and-security-guards-act-1974.md)
 
 <details><summary>Amendment history</summary>
 
@@ -2148,7 +2160,7 @@ For the purposes of any proceedings under this Part, a certificate containing th
 
 Nothing in this Part limits the jurisdiction of any court, or limits or affects any other provisions in this Act relating to the punishment of offences.
 
-1974 No 48 s 63
+1974 No 48 [s 63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/48-private-investigators-and-security-guards-act-1974.md)
 
 <a id="DLM1594617"></a>
 
@@ -3304,6 +3316,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Parliament (Repeals and Amendments) Act 2025 (2025 No 63): [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
