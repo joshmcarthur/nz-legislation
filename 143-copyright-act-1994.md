@@ -9,9 +9,9 @@ assent: "1994-12-15"
 
 # Copyright Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/143-copyright-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/143-copyright-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/143-copyright-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/143/en/2023-05-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/143-copyright-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/143-copyright-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/143-copyright-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/143/en/2025-11-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 May 2023
+**Version as at:** 13 November 2025
 
 **Assent:** 15 December 1994
 
@@ -1583,7 +1583,7 @@ Copyright is not infringed by anything done for the purposes of an examination, 
 **prescribed library** means—
 
 - (a) the National Library; or
-- (b) the Parliamentary Library; or
+- (b) the Parliamentary Service, to the extent that it provides library, information, research, and reference services under [section 123(1)(e)](../2025/62-parliament-act-2025.md#LMS803934) of the Parliament Act 2025; or
 - (c) every law library provided and maintained under [section 375(1)](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367882) of the Lawyers and Conveyancers Act 2006 or provided and maintained by the New Zealand Law Society; or
 - (d) a library maintained by an educational establishment, government department, or local authority; or
 - (e) a library of any other class of library prescribed by regulations made under this Act, not being a library conducted for profit.
@@ -1597,6 +1597,7 @@ Copyright, Designs and Patents Act 1988 s 37(6) (UK)
 - Section 50(1): amended, on 31 October 2008, by [section 30](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122572) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
 - Section 50(1) **archive** paragraph (a)(i): substituted, on 21 April 2005, by [section 67(1)](../2005/40-public-records-act-2005.md#DLM346105) of the Public Records Act 2005 (2005 No 40).
 - Section 50(1) **archive** paragraph (b): substituted, on 21 April 2005, by [section 67(1)](../2005/40-public-records-act-2005.md#DLM346105) of the Public Records Act 2005 (2005 No 40).
+- Section 50(1) **prescribed library** paragraph (b): replaced, on 13 November 2025, by [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 - Section 50(1) **prescribed library** paragraph (c): substituted, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 - Section 50(1) **prescribed library** paragraph (c): amended, on 7 July 2010, by [section 4](../2010/55-copyright-amendment-act-2010.md#DLM3040905) of the Copyright Amendment Act 2010 (2010 No 55).
 - Section 50(2): amended, on 31 October 2008, by [section 30](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122572) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
@@ -1864,20 +1865,25 @@ the payment required is no more than a reasonable contribution towards the maint
 
 <a id="DLM345992"></a>
 
-#### 58 Copying by Parliamentary Library for members of Parliament
+#### 58 Copying by Parliamentary Service for members of Parliament
 
-(1) An officer of the Parliamentary Library may, if the conditions contained in subsection (3) are complied with, supply to any member of Parliament a copy of a literary or dramatic work, and any artistic work included in that work, without infringing copyright in that literary, dramatic, or artistic work or the typographical arrangement of a published edition.
+(1) An employee of the Parliamentary Service may, if the conditions contained in subsection (3) are complied with, supply to any member of Parliament a copy of a literary or dramatic work, and any artistic work included in that work, without infringing copyright in that literary, dramatic, or artistic work or the typographical arrangement of a published edition.
 
-(2) An officer of the Parliamentary Library may, if the conditions contained in subsection (3) are complied with, supply to any member of Parliament a recording of a communication work or a transcript of a recording of the communication work, without infringing copyright in the communication work or any work included in that communication work.
+(2) An employee of the Parliamentary Service may, if the conditions contained in subsection (3) are complied with, supply to any member of Parliament a recording of a communication work or a transcript of a recording of the communication work, without infringing copyright in the communication work or any work included in that communication work.
 
 (3) The conditions referred to in subsections (1) and (2) are—
 
+- (aaa) that the employee of the Parliamentary Service is engaged in supplying the library, information, research, and reference services provided by the Parliamentary Service under [section 123(1)(e)](../2025/62-parliament-act-2025.md#LMS803934) of the Parliament Act 2025; and
 - (a) that no member of Parliament is supplied on the same occasion with more than 1 copy or recording or transcript, as the case may be, of the same material; and
 - (b) that the copy or recording or transcript is required by that member of Parliament for the purposes of performing his or her duties as such a member.
 
 <details><summary>Amendment history</summary>
 
+- Section 58 heading: replaced, on 13 November 2025, by [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
+- Section 58(1): amended, on 13 November 2025, by [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
+- Section 58(2): amended, on 13 November 2025, by [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 - Section 58(2): amended, on 31 October 2008, by [section 38](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122599) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+- Section 58(3)(aaa): inserted, on 13 November 2025, by [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 
 </details>
 
@@ -2968,7 +2974,7 @@ it shall be treated as an infringing copy—
 - (j) [section 55](#DLM345988) (which relates to copying by librarians or archivists to replace copies of works):
 - (k) [section 56](#DLM345989) (which relates to copying by librarians or archivists of certain unpublished works):
 - (l) [sections 56A to 56C](#DLM1704632) (which relate to access to and copying of works in digital format):
-- (m) [section 58](#DLM345992) (which relates to copying by the Parliamentary Library for members of Parliament):
+- (m) [section 58](#DLM345992) (which relates to copying by the Parliamentary Service for members of Parliament):
 - (n) [sections 69A](#LMS303111) and [69B](#LMS303127) (which relate to accessible format copies):
 - (o) [section 80A](#DLM1704652) (which relates to the decompilation of computer programs):
 - (p) [section 80B](#DLM1704654) (which relates to copying or adapting computer programs if necessary for lawful use):
@@ -2989,6 +2995,7 @@ Copyright, Designs and Patents Act 1988 ss 32(5), 35(3), 36(5) (UK)
 <details><summary>Amendment history</summary>
 
 - Section 93(2): substituted, on 31 October 2008, by [section 54](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122659) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+- Section 93(2)(m): amended, on 13 November 2025, by [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 - Section 93(2)(n): replaced, on 4 January 2020, by [section 6](../2019/43-copyright-marrakesh-treaty-implementation-amendment-act-2019.md#LMS110876) of the Copyright (Marrakesh Treaty Implementation) Amendment Act 2019 (2019 No 43).
 
 </details>
@@ -10819,6 +10826,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Parliament (Repeals and Amendments) Act 2025 (2025 No 63): [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868)
 
 United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59): [Part 1](../2022/59-united-kingdom-free-trade-agreement-legislation-act-2022.md#LMS701522)
 
