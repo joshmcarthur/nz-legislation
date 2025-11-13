@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2025-10-22B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2025-11-13B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 October 2025
+**Version as at:** 13 November 2025
 
 **Assent:** 1 November 2007
 
@@ -11664,17 +11664,25 @@ exempt income, New Zealand, pay, tax
 An amount is exempt income of a person to the extent that it is income of the person and is not exempt income of the person under another provision of subpart CW, if the amount is—
 
 - (a) travel, accommodation, or communication services, and is—
-  - (i) paid under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md), [23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md), [27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md), [31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md), [34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md), or [35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013; and
-  - (ii) provided to a member of Parliament (including in his or her capacity as a member of the Executive), a qualifying electoral candidate, or a family member of one of those persons:
-- (b) the travel entitlements of a former member of Parliament (including the travel entitlements that apply in respect of a former member's spouse or partner) and is paid under [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013 after 30 June 2014:
-- (c) the travel entitlements of a former Prime Minister (including the travel entitlements that apply in respect of a former Prime Minister's spouse or partner) and is paid under [section 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013:
+  - (i) paid under [section 72](../2025/62-parliament-act-2025.md#LMS804056), [85](../2025/62-parliament-act-2025.md#LMS1437314), [87](../2025/62-parliament-act-2025.md#LMS804080), or [94](../2025/62-parliament-act-2025.md#LMS804089) or [clauses 15](../2025/62-parliament-act-2025.md#LMS923956) and [16](../2025/62-parliament-act-2025.md#LMS923957) of Schedule 3 of the Parliament Act 2025; and
+  - (ii) provided to a member of Parliament (including in his or her capacity as a member of the Executive), an eligible candidate, or a family member of one of those persons:
+- (b) the travel rebates of a former member of Parliament (including the travel rebates that apply in respect of a former member’s spouse or partner) and is paid—
+  - (i) under [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013 after 30 June 2014 but before the day specified in [section 2(1)](../2025/62-parliament-act-2025.md#LMS803783) of the Parliament Act 2025:
+  - (ii) under [clause 23](../2025/62-parliament-act-2025.md#LMS804524) or [24](../2025/62-parliament-act-2025.md#LMS804525) of Schedule 3 of the Parliament Act 2025 on and after the date on which that schedule came into force:
+- (c) the travel expenses of a former Prime Minister (including the travel expenses that apply in respect of a former Prime Minister’s spouse or partner) and is paid in accordance with a determination made under [section 74](../2025/62-parliament-act-2025.md#LMS804058) of the Parliament Act 2025:
 - (d) international travel, international accommodation, or communications services provided to a member of the Executive.
 
-exempt income, family member, pay, qualifying electoral candidate
+exempt income, eligible candidate, family member, pay
 
 <details><summary>Amendment history</summary>
 
 - CW 31: replaced, on 16 December 2013, by [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
+- Section CW 31(a)(i): amended, on 13 November 2025, by [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
+- Section CW 31(a)(ii): amended, on 13 November 2025, by [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
+- Section CW 31(b): replaced, on 13 November 2025, by [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
+- Section CW 31(c): replaced, on 13 November 2025, by [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
+- Section CW 31 list of defined terms **eligible candidate**: inserted, on 13 November 2025, by [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
+- Section CW 31 list of defined terms **qualifying electoral candidate**: repealed, on 13 November 2025, by [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 
 </details>
 
@@ -14254,14 +14262,14 @@ arrangement, associated person, employee, employer, fringe benefit
 
 #### CX 33B Benefits for members of Parliament
 
-Reasonable estimates may be used to determine, for the purposes of the FBT rules, what benefit provided under the [Members of Parliament (Remuneration and Services) Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) to a member of Parliament is a fringe benefit, or excluded from being a fringe benefit, or valued at zero.
+Reasonable estimates may be used to determine, for the purposes of the FBT rules, what benefit provided under the [Parliament Act 2025](../2025/62-parliament-act-2025.md#LMS803778) to a member of Parliament is a fringe benefit, or excluded from being a fringe benefit, or valued at zero.
 
 FBT rules, fringe benefit
 
 <details><summary>Amendment history</summary>
 
 - Section CX 33B: inserted (with effect on 1 July 2013), on 17 July 2013, by [section 22](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256218) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
-- Section CX 33B: amended, on 16 December 2013, by [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
+- Section CX 33B: amended, on 13 November 2025, by [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 
 </details>
 
@@ -115675,6 +115683,8 @@ In this Act, unless the context requires otherwise,—
 
 **electronic format** means the format and the electronic means by which a return or particulars that are filed electronically are provided
 
+**eligible candidate** means an eligible candidate as defined in [section 67](../2025/62-parliament-act-2025.md#LMS923013) of the Parliament Act 2025
+
 **eligible hedge** is defined in [section EM 8](#DLM5502567) (Some definitions) for the purposes of [subpart EM](#DLM5502523) (Hedging of currency movements in Australian non-attributing shares and attributing FDR method interests)
 
 **eligible research and development expenditure** is defined in [section LY 5](#LMS199242) (Eligible research and development expenditure)
@@ -116019,7 +116029,7 @@ In this Act, unless the context requires otherwise,—
 
 **family credit abatement** is defined in [section MA 8](#DLM1518423) (Some definitions for family scheme) for the purposes of [subparts MA to MG](#DLM1518406) and [MZ](#DLM1518621) (which relate to tax credits for families)
 
-**family member** means a family member as defined in [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013
+**family member** means a family member as defined in [section 68](../2025/62-parliament-act-2025.md#LMS923018) of the Parliament Act 2025
 
 **family plus**
 
@@ -118848,7 +118858,7 @@ In this Act, unless the context requires otherwise,—
 - (e) a debenture issued by a forestry company for capitalised interest derived from a debenture described in paragraph (b) or (d); or
 - (f) a debenture issued by a Maori investment company to a shareholder of the company or a trustee for a shareholder
 
-**qualifying electoral candidate** means a qualifying electoral candidate as defined in [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013
+**qualifying electoral candidate**
 
 **qualifying event**
 
@@ -120735,6 +120745,7 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **election day worker** paragraph (c): amended, on 1 April 2022, by [section 171(16)(b)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544192) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section YA 1 **elective attributing CFC**: inserted (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by [section 154(8)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 **elective attributing FIF**: inserted (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by [section 154(8)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section YA 1 **eligible candidate**: inserted, on 13 November 2025, by [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 - Section YA 1 **eligible hedge**: inserted, on 17 July 2013, by [section 98(16)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **eligible research and development expenditure**: inserted, on 1 April 2019, by [section 21(7)](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110327) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
 - Section YA 1 **emergency event**: inserted, on 1 April 2025, by [section 134(28)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS963810) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
@@ -120845,6 +120856,7 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **FamilyBoost tax credit**: inserted, on 1 July 2024, by [section 16(4)](../2024/19-taxation-budget-measures-act-2024.md#LMS964778) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
 - Section YA 1 **family credit abatement**: amended, on 1 July 2018, by [section 23(11)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512362) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section YA 1 **family member**: inserted, on 16 December 2013, by [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
+- Section YA 1 **family member**: amended, on 13 November 2025, by [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 - Section YA 1 **family plus**: repealed, on 1 April 2008, by [section 550(17)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **family scheme**: replaced, on 1 July 2018, by [section 23(12)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512362) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section YA 1 **family scheme income**: amended, on 1 July 2018, by [section 23(13)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512362) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
@@ -121565,7 +121577,7 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **QCP transitional process**: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 132(37)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **QCST transitional process**: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 132(38)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **qualifying debenture** paragraph (a): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 242(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391965) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
-- Section YA 1 **qualifying electoral candidate**: inserted, on 16 December 2013, by [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
+- Section YA 1 **qualifying electoral candidate**: repealed, on 13 November 2025, by [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 - Section YA 1 **qualifying event**: repealed, on 6 October 2009, by [section 557(173)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **qualifying non-transaction shares**: inserted (with effect on 1 July 2022), on 28 March 2024, by [section 118(38)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844368) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section YA 1 **qualifying resident foreign trustee**: repealed, on 30 March 2025, by [section 134(47)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS963810) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
@@ -145051,6 +145063,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Parliament (Repeals and Amendments) Act 2025 (2025 No 63): [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868)
 
 Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56): [section 41](../2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438883)
 
