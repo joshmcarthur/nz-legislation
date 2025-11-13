@@ -9,9 +9,9 @@ assent: "2006-12-18"
 
 # Epidemic Preparedness Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/85-epidemic-preparedness-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/85-epidemic-preparedness-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/85-epidemic-preparedness-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/85/en/2021-11-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/85-epidemic-preparedness-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/85-epidemic-preparedness-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/85-epidemic-preparedness-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/85/en/2025-11-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 November 2021
+**Version as at:** 13 November 2025
 
 **Assent:** 18 December 2006
 
@@ -359,7 +359,7 @@ The transitional, savings, and related provisions set out in [Schedule 1](#LMS35
   - (i) to release a person from custody or detention; or
   - (ii) to have any person’s detention reviewed by a court, Judge, or Registrar; or
 - (b) a modification of a restriction on keeping a person in custody or detention; or
-- (c) a modification of a requirement or restriction imposed by the [Bill of Rights 1688](../../imperial/1688/2-bill-of-rights-1688.md#DLM10992), the [Constitution Act 1986](../1986/114-constitution-act-1986.md#DLM94203), the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518), the [Judicial Review Procedure Act 2016](../2016/50-judicial-review-procedure-act-2016.md#DLM6942104), the [New Zealand Bill of Rights Act 1990](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224791), or the [Parliamentary Privilege Act 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/58-parliamentary-privilege-act-2014.md), or by this Act.
+- (c) a modification of a requirement or restriction imposed by the [Bill of Rights 1688](../../imperial/1688/2-bill-of-rights-1688.md#DLM10992), the [Constitution Act 1986](../1986/114-constitution-act-1986.md#DLM94203), the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518), the [Judicial Review Procedure Act 2016](../2016/50-judicial-review-procedure-act-2016.md#DLM6942104), the [New Zealand Bill of Rights Act 1990](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224791), or [Part 2](../2025/62-parliament-act-2025.md#LMS804184) of the Parliament Act 2025, or by this Act.
 
 (4) Subsection (3) does not prevent the modification of a procedural requirement or restriction relating to a person in custody or detention, even if the effect (direct or indirect) of the modification is that the person stays in custody or detention longer than he or she otherwise would have stayed.
 
@@ -386,6 +386,7 @@ The transitional, savings, and related provisions set out in [Schedule 1](#LMS35
 
 <details><summary>Amendment history</summary>
 
+- Section 12(3)(c): amended, on 13 November 2025, by [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 - Section 12(3)(c): amended, on 1 March 2017, by [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157) of the Judicial Review Procedure Act 2016 (2016 No 50).
 - Section 12(3)(c): amended, on 8 August 2014, by [section 35(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/58-parliamentary-privilege-act-2014.md) of the Parliamentary Privilege Act 2014 (2014 No 58).
 - Section 12(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
@@ -465,7 +466,7 @@ A modification made by a prospective modification order—
   - (i) to release a person from custody or detention; or
   - (ii) to have any person’s detention reviewed by a court, Judge, or Registrar; or
 - (b) a modification of a restriction on keeping a person in custody or detention; or
-- (c) a modification of a requirement or restriction imposed by the [Bill of Rights 1688](../../imperial/1688/2-bill-of-rights-1688.md#DLM10992), the [Constitution Act 1986](../1986/114-constitution-act-1986.md#DLM94203), the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518), the [Judicial Review Procedure Act 2016](../2016/50-judicial-review-procedure-act-2016.md#DLM6942104), the [New Zealand Bill of Rights Act 1990](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224791), or the [Parliamentary Privilege Act 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/58-parliamentary-privilege-act-2014.md), or by this Act.
+- (c) a modification of a requirement or restriction imposed by the [Bill of Rights 1688](../../imperial/1688/2-bill-of-rights-1688.md#DLM10992), the [Constitution Act 1986](../1986/114-constitution-act-1986.md#DLM94203), the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518), the [Judicial Review Procedure Act 2016](../2016/50-judicial-review-procedure-act-2016.md#DLM6942104), the [New Zealand Bill of Rights Act 1990](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224791), or [Part 2](../2025/62-parliament-act-2025.md#LMS804184) of the Parliament Act 2025, or by this Act.
 
 (4) Subsection (3) does not prevent the modification of a procedural requirement or restriction relating to a person in custody or detention, even if the effect (direct or indirect) of the modification is that the person stays in custody or detention longer than he or she otherwise would have.
 
@@ -492,6 +493,7 @@ A modification made by a prospective modification order—
 
 <details><summary>Amendment history</summary>
 
+- Section 15(3)(c): amended, on 13 November 2025, by [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 - Section 15(3)(c): amended, on 1 March 2017, by [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157) of the Judicial Review Procedure Act 2016 (2016 No 50).
 - Section 15(3)(c): amended, on 8 August 2014, by [section 35(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/58-parliamentary-privilege-act-2014.md) of the Parliamentary Privilege Act 2014 (2014 No 58).
 - Section 15(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
@@ -810,6 +812,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Parliament (Repeals and Amendments) Act 2025 (2025 No 63): [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868)
 
 COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42): Schedule 6 [Part 3](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558253)
 
