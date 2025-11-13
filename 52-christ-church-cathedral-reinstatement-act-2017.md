@@ -9,9 +9,9 @@ assent: "2017-12-21"
 
 # Christ Church Cathedral Reinstatement Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/52-christ-church-cathedral-reinstatement-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/52-christ-church-cathedral-reinstatement-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/52-christ-church-cathedral-reinstatement-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/52/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/52-christ-church-cathedral-reinstatement-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/52-christ-church-cathedral-reinstatement-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/52-christ-church-cathedral-reinstatement-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/52/en/2025-11-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 13 November 2025
 
 **Assent:** 21 December 2017
 
@@ -243,12 +243,18 @@ If the Minister makes a recommendation under [section 8](#DLM7504634), the Minis
   - (i) release a person from custody or detention; or
   - (ii) have any person’s detention reviewed by a court, Judge, or Registrar; or
 - (b) grant an exemption from or modify a restriction on keeping a person in custody or detention; or
-- (c) grant an exemption from or modify a requirement or restriction imposed by the [Bill of Rights 1688](../../imperial/1688/2-bill-of-rights-1688.md#DLM10992), the [Constitution Act 1986](../1986/114-constitution-act-1986.md#DLM94203), the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518), the [Judicial Review Procedure Act 2016](../2016/50-judicial-review-procedure-act-2016.md#DLM6942104), the [New Zealand Bill of Rights Act 1990](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224791), or the [Parliamentary Privilege Act 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/58-parliamentary-privilege-act-2014.md); or
+- (c) grant an exemption from or modify a requirement or restriction imposed by the [Bill of Rights 1688](../../imperial/1688/2-bill-of-rights-1688.md#DLM10992), the [Constitution Act 1986](../1986/114-constitution-act-1986.md#DLM94203), the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518), the [Judicial Review Procedure Act 2016](../2016/50-judicial-review-procedure-act-2016.md#DLM6942104), the [New Zealand Bill of Rights Act 1990](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224791), or [Part 2](../2025/62-parliament-act-2025.md#LMS804184) of the Parliament Act 2025; or
 - (d) contain any provision that has the effect of amending a provision of this Act.
 
 (2) Subsection (1)(d) does not limit [section 19](#DLM7504651).
 
 2016 No 102 [s 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/102-hurunui-kaikoura-earthquakes-recovery-act-2016.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 12(1)(c): amended, on 13 November 2025, by [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
+
+</details>
 
 ### Christ Church Cathedral Reinstatement Review Panel
 
@@ -581,6 +587,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Parliament (Repeals and Amendments) Act 2025 (2025 No 63): [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
