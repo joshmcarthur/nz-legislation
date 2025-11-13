@@ -9,9 +9,9 @@ assent: "1992-11-26"
 
 # Defamation Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/105-defamation-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/105-defamation-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/105-defamation-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/105/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/105-defamation-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/105-defamation-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/105-defamation-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/105/en/2025-11-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 April 2022
+**Version as at:** 13 November 2025
 
 **Assent:** 26 November 1992
 
@@ -209,7 +209,7 @@ In any proceedings for defamation in which the defendant relies on a defence of 
 - (c) the publication, by or under the authority of the House of Representatives, or under the authority of any enactment, of an official or authorised report of proceedings in Parliament:
 - (d) the publication of a correct copy of any document or record to which paragraph (a) or paragraph (c) applies.
 
-(4) **Proceedings in Parliament**, in this section, has the same meaning as in [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/58-parliamentary-privilege-act-2014.md) of the Parliamentary Privilege Act 2014.
+(4) **Proceedings in Parliament**, in this section, has the same meaning as in [section 13](../2025/62-parliament-act-2025.md#LMS804135) of the Parliament Act 2025.
 
 1954 No 46 ss 18, 19
 
@@ -220,6 +220,7 @@ In any proceedings for defamation in which the defendant relies on a defence of 
 - Section 13(2): amended, on 8 August 2014, by [section 34(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/58-parliamentary-privilege-act-2014.md) of the Parliamentary Privilege Act 2014 (2014 No 58).
 - Section 13(3)(c): amended, on 8 August 2014, by [section 34(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/58-parliamentary-privilege-act-2014.md) of the Parliamentary Privilege Act 2014 (2014 No 58).
 - Section 13(4): inserted, on 8 August 2014, by [section 34(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/58-parliamentary-privilege-act-2014.md) of the Parliamentary Privilege Act 2014 (2014 No 58).
+- Section 13(4): amended, on 13 November 2025, by [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 
 </details>
 
@@ -1164,6 +1165,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Parliament (Repeals and Amendments) Act 2025 (2025 No 63): [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868)
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
