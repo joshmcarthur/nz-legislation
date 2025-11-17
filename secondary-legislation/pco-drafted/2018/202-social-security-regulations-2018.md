@@ -10,9 +10,9 @@ gazetted: "2018-10-18"
 
 # Social Security Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2025-10-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2025-11-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 October 2025
+**Version as at:** 17 November 2025
 
 Patsy Reddy, Governor-General
 
@@ -81,6 +81,11 @@ These regulations are the Social Security Regulations 2018.
 
 **Emergency Housing Grants Programme** means the Emergency Housing Grants Programme approved and established under [section 101](../../../act/public/2018/32-social-security-act-2018.md#DLM6783311) of the Act
 
+**Employment and Work Readiness Assistance Programme** means the Employment and Work Readiness Assistance Programme—
+
+- (a) approved and established under [section 124(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 on 6 March 2014; and
+- (b) saved by [clause 21](../../../act/public/2018/32-social-security-act-2018.md#DLM6784321) of Schedule 1 of the Social Security Act 2018 as if it were approved and established under [section 101](../../../act/public/2018/32-social-security-act-2018.md#DLM6783311) of that Act
+
 **family violence** includes, but is not limited to, family violence as that term is defined in [section 9](../../../act/public/2018/46-family-violence-act-2018.md#LMS112966) of the Family Violence Act 2018
 
 **foster child** means a child (except a dependent child) placed in a person’s charge under [section 362](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154313) of the Oranga Tamariki Act 1989
@@ -108,6 +113,8 @@ These regulations are the Social Security Regulations 2018.
 - (b) saved by [clause 21](../../../act/public/2018/32-social-security-act-2018.md#DLM6784321) of Schedule 1 of the Social Security Act 2018 as if it were approved and established under [section 101](../../../act/public/2018/32-social-security-act-2018.md#DLM6783311) of that Act; and
 - (c) as in force (as amended under [section 101](../../../act/public/2018/32-social-security-act-2018.md#DLM6783311) of that Act with effect) on or after 30 March 2020
 
+**Training Incentive Allowance Programme** means the Training Incentive Allowance Programme approved and established under [section 101](../../../act/public/2018/32-social-security-act-2018.md#DLM6783311) of the Act on 24 May 2021
+
 **transitional housing contribution** means an amount that—
 
 - (a) is a contribution to the cost of transitional housing funded partly or wholly by assistance paid by the Ministry of Housing and Urban Development; and
@@ -120,9 +127,11 @@ These regulations are the Social Security Regulations 2018.
 - Regulation 3(1) **emergency housing contribution**: inserted, on 30 March 2020, by [regulation 4](../2020/20-social-security-emergency-housing-and-transitional-housing-amendment.md#LMS311273) of the Social Security (Emergency Housing and Transitional Housing) Amendment Regulations 2020 (LI 2020/20).
 - Regulation 3(1) **emergency housing contribution** paragraph (a): amended, on 26 August 2024, by [regulation 4(1)](../2024/137-social-security-emergency-housing-amendment-regulations-2024.md#LMS973601) of the Social Security (Emergency Housing) Amendment Regulations 2024 (SL 2024/137).
 - Regulation 3(1) **Emergency Housing Grants Programme**: inserted, on 26 August 2024, by [regulation 4(2)](../2024/137-social-security-emergency-housing-amendment-regulations-2024.md#LMS973601) of the Social Security (Emergency Housing) Amendment Regulations 2024 (SL 2024/137).
+- Regulation 3(1) **Employment and Work Readiness Assistance Programme**: inserted, on 17 November 2025, by [regulation 4](../2025/223-social-security-youth-money-management-amendment-regulations-2025.md#LMS1525843) of the Social Security (Youth Money Management) Amendment Regulations 2025 (SL 2025/223).
 - Regulation 3(1) **family violence**: amended, on 1 July 2019, by [regulation 4](../2019/99-social-security-family-violence-amendment-regulations-2019.md#LMS193938) of the Social Security (Family Violence) Amendment Regulations 2019 (LI 2019/99).
 - Regulation 3(1) **public transport service**: inserted, on 10 October 2022, by [regulation 4](../2022/251-social-security-amendment-regulations-no-2-2022.md#LMS741995) of the Social Security Amendment Regulations (No 2) 2022 (SL 2022/251).
 - Regulation 3(1) **Special Needs Grants Programme**: inserted, on 30 March 2020, by [regulation 4](../2020/20-social-security-emergency-housing-and-transitional-housing-amendment.md#LMS311273) of the Social Security (Emergency Housing and Transitional Housing) Amendment Regulations 2020 (LI 2020/20).
+- Regulation 3(1) **Training Incentive Allowance Programme**: inserted, on 17 November 2025, by [regulation 4](../2025/223-social-security-youth-money-management-amendment-regulations-2025.md#LMS1525843) of the Social Security (Youth Money Management) Amendment Regulations 2025 (SL 2025/223).
 - Regulation 3(1) **transitional housing contribution**: inserted, on 30 March 2020, by [regulation 4](../2020/20-social-security-emergency-housing-and-transitional-housing-amendment.md#LMS311273) of the Social Security (Emergency Housing and Transitional Housing) Amendment Regulations 2020 (LI 2020/20).
 
 </details>
@@ -1825,7 +1834,7 @@ SR 2005/334 [r 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (d) the Special Transfer Allowance Programme 2000:
 - (e) *\[Revoked\]*
 - (f) the Families Package (Transitional Assistance) Programme:
-- (g) the Employment Readiness and Work Assistance Programme:
+- (g) the Employment and Work Readiness Assistance Programme:
 - (h) the Income Support Package (Transitional Assistance) Programme:
 - (i) the Abatement Threshold Increase (Transitional Assistance) Programme 2021:
 - (j) the Benefit Rate Increase (Transitional Assistance) Programme 2021:
@@ -1844,6 +1853,7 @@ SR 2005/334 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/gui
 - Regulation 69(3)(h): revoked, on 1 July 2023, by [section 52(2)](../../../act/public/2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825434) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Regulation 69(5): amended, on 4 September 2023, by [regulation 5(1)](../2023/208-social-security-temporary-additional-supportnorth-island-weather-events-taa.md#LMS882109) of the Social Security (Temporary Additional Support—North Island Weather Events TAA Programme) Amendment Regulations 2023 (SL 2023/208).
 - Regulation 69(5)(e): revoked, on 4 September 2023, by [regulation 5(2)](../2023/208-social-security-temporary-additional-supportnorth-island-weather-events-taa.md#LMS882109) of the Social Security (Temporary Additional Support—North Island Weather Events TAA Programme) Amendment Regulations 2023 (SL 2023/208).
+- Regulation 69(5)(g): amended, on 17 November 2025, by [regulation 5](../2025/223-social-security-youth-money-management-amendment-regulations-2025.md#LMS1525844) of the Social Security (Youth Money Management) Amendment Regulations 2025 (SL 2025/223).
 - Regulation 69(5)(h): inserted, on 1 April 2020, by [regulation 5](../2020/15-social-security-amendment-regulations-2020.md#LMS312260) of the Social Security Amendment Regulations 2020 (LI 2020/15).
 - Regulation 69(5)(i): inserted, on 1 April 2021, by [regulation 5](../2021/17-social-security-amendment-regulations-2021.md#LMS452791) of the Social Security Amendment Regulations 2021 (LI 2021/17).
 - Regulation 69(5)(j): inserted, on 1 July 2021, by [regulation 7](../2021/121-social-security-amendment-regulations-no-2-2021.md#LMS486931) of the Social Security Amendment Regulations (No 2) 2021 (LI 2021/121).
@@ -3828,9 +3838,9 @@ SR 2013/249 [r 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 163C Report job search: prescribed period and prescribed minimum number of job-search activities per week
 
-(1) For the purposes of sections 236E(4) and 236F(2) and (4) of the Act, the prescribed period (starting when the sanction takes effect under section 236E(5)(a) of the Act) is 4 weeks.
+(1) For the purposes of [sections 236E(4)](../../../act/public/2018/32-social-security-act-2018.md#LMS1551667) and [236F(2) and (4)](../../../act/public/2018/32-social-security-act-2018.md#LMS1551796) of the Act, the prescribed period (starting when the sanction takes effect under section 236E(5)(a) of the Act) is 4 weeks.
 
-(2) For the purposes of section 236E(4) of the Act, the prescribed minimum number of job-search activities per week is 3.
+(2) For the purposes of [section 236E(4)](../../../act/public/2018/32-social-security-act-2018.md#LMS1551667) of the Act, the prescribed minimum number of job-search activities per week is 3.
 
 <details><summary>Amendment history</summary>
 
@@ -3842,9 +3852,9 @@ SR 2013/249 [r 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 163D Upskilling: prescribed period and prescribed minimum number of hours per week of attendance at, and participation in, 1 or more employment-related training programmes or courses
 
-(1) For the purposes of sections 236H(4) and 236I(2) and (4) of the Act, the prescribed period (starting when the sanction takes effect under section 236H(5)(a) of the Act) is 4 weeks.
+(1) For the purposes of [sections 236H(4)](../../../act/public/2018/32-social-security-act-2018.md#LMS1551799) and [236I(2) and (4)](../../../act/public/2018/32-social-security-act-2018.md#LMS1551800) of the Act, the prescribed period (starting when the sanction takes effect under section 236H(5)(a) of the Act) is 4 weeks.
 
-(2) For the purposes of section 236H(4) of the Act, the prescribed minimum number of hours per week of attendance at, and participation in, 1 or more employment-related training programmes or courses that MSD considers are suitable is 5.
+(2) For the purposes of [section 236H(4)](../../../act/public/2018/32-social-security-act-2018.md#LMS1551799) of the Act, the prescribed minimum number of hours per week of attendance at, and participation in, 1 or more employment-related training programmes or courses that MSD considers are suitable is 5.
 
 <details><summary>Amendment history</summary>
 
@@ -4473,11 +4483,11 @@ Each of the following paragraphs prescribes circumstances in which under [sectio
 (1) A specified benefit must not be regranted to a person to whom [section 336](../../../act/public/2018/32-social-security-act-2018.md#DLM6783819) of the Act applies unless—
 
 - (a) MSD has received—
-  - (i) a reapplication form (provided by MSD for the purpose) completed to MSD’s satisfaction by or on behalf of the beneficiary and the beneficiary’s spouse or partner who is included in the beneficiary’s specified benefit (if any) (in this regulation, and in [regulations 190B](#LMS1454747) to [190G](#LMS1454753), called any **included spouse or partner**); and
+  - (i) a reapplication form (provided by MSD for the purpose) completed to MSD’s satisfaction by or on behalf of the beneficiary and the beneficiary’s spouse or partner who is included in the beneficiary’s specified benefit (if any) (in this regulation, and in [regulations 190B to 190G](#LMS1454747), called any **included spouse or partner**); and
   - (ii) any supporting evidence reasonably required by MSD; and
 - (b) the beneficiary and the beneficiary’s work-tested spouse or partner (if they are an included spouse or partner) have participated, to the satisfaction of MSD, in a comprehensive work assessment of a kind specified by MSD.
 
-(2) Subclause (1) is subject to subclause (3) and to [regulations 190B](#LMS1454747) to [190G](#LMS1454753).
+(2) Subclause (1) is subject to subclause (3) and to [regulations 190B to 190G](#LMS1454747).
 
 (3) For the purposes of this regulation, a failure of a beneficiary’s work-tested spouse or partner to participate in a comprehensive work assessment in accordance with subclause (1)(b)—
 
@@ -5038,7 +5048,7 @@ SR 2012/207 [rr 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (c) thirdly, by paying to or on account of the young person the in-hand allowance up to the amount specified in clause 7 of [Part 6](../../../act/public/2018/32-social-security-act-2018.md#DLM6784867) of Schedule 4 of the Act:
 - (d) fourthly, unless subclause (2) applies, by crediting such amount as MSD thinks reasonable in the circumstances of the young person to a payment card, voucher, or device that enables the young person to obtain goods or services from a participating supplier.
 
-(2) Subclause (1) is subject to [section 282(3)(c)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783732) of the Act.
+(2) Subclause (1) is subject to [regulation 195](#LMS96740) and [section 282(3)(c)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783732) of the Act.
 
 (3) In the case of the supply of goods or services to a young person by a non-participating supplier, MSD may pay the amount that would have been paid under subclause (1)(d) either—
 
@@ -5049,15 +5059,23 @@ SR 2012/207 [rr 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 SR 2012/207 [r 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/207-social-security-criteria-for-incentive-payments-and-money-management.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 194(2): amended, on 17 November 2025, by [regulation 6](../2025/223-social-security-youth-money-management-amendment-regulations-2025.md#LMS1525845) of the Social Security (Youth Money Management) Amendment Regulations 2025 (SL 2025/223).
+
+</details>
+
 <a id="LMS96740"></a>
 
-#### 195 Other payments that may be paid to young person or on account of young person
+#### 195 Payments that may be paid to young person or on account of young person
 
 (1) MSD may pay all or part of the following payments to or on account of a young person to whom [regulation 194](#LMS96739) applies:
 
 - (a) any disability allowance or child disability allowance:
 - (b) any special assistance under [section 101(1)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783311) of the Act that is not of an ongoing kind:
-- (c) any payments of training incentive allowance under the employment readiness and work assistance programme, payments under the course participation assistance programme, or payments under the sole parent study assistance programme, established under [section 101(1)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783311) of the Act:
+- (c) any payments under the course participation assistance programme established under [section 101(1)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783311) of the Act:
+- (ca) any flexible childcare assistance under the Employment and Work Readiness Assistance Programme:
+- (cb) any payment under the Training Incentive Allowance Programme:
 - (d) any advance payment of all or part of 1 or more instalments of a benefit under [section 347](../../../act/public/2018/32-social-security-act-2018.md#DLM6783833) of the Act.
 
 (2) Subclause (1) is subject to subclause (3).
@@ -5065,6 +5083,16 @@ SR 2012/207 [r 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 (3) MSD may only make a payment under subclause (1)(b) to (d) after first consulting the young person’s contracted service provider, if there is one.
 
 SR 2012/207 [r 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/207-social-security-criteria-for-incentive-payments-and-money-management.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 195 heading: amended, on 17 November 2025, by [regulation 7(1)](../2025/223-social-security-youth-money-management-amendment-regulations-2025.md#LMS1525846) of the Social Security (Youth Money Management) Amendment Regulations 2025 (SL 2025/223).
+- Regulation 195(1)(c): amended, on 17 November 2025, by [regulation 7(2)(a)](../2025/223-social-security-youth-money-management-amendment-regulations-2025.md#LMS1525846) of the Social Security (Youth Money Management) Amendment Regulations 2025 (SL 2025/223).
+- Regulation 195(1)(c): amended, on 17 November 2025, by [regulation 7(2)(b)](../2025/223-social-security-youth-money-management-amendment-regulations-2025.md#LMS1525846) of the Social Security (Youth Money Management) Amendment Regulations 2025 (SL 2025/223).
+- Regulation 195(1)(ca): inserted, on 17 November 2025, by [regulation 7(3)](../2025/223-social-security-youth-money-management-amendment-regulations-2025.md#LMS1525846) of the Social Security (Youth Money Management) Amendment Regulations 2025 (SL 2025/223).
+- Regulation 195(1)(cb): inserted, on 17 November 2025, by [regulation 7(3)](../2025/223-social-security-youth-money-management-amendment-regulations-2025.md#LMS1525846) of the Social Security (Youth Money Management) Amendment Regulations 2025 (SL 2025/223).
+
+</details>
 
 <a id="LMS96741"></a>
 
@@ -8566,10 +8594,13 @@ For a payment to which [clause 8(1), (3), or (5)](#LMS97030) applies, the **spec
 
 #### 10 Lump sum payments made under Programme
 
-This clause applies to a lump sum payment made under the Employment and Work Readiness Assistance Programme—
+This clause applies to a lump sum payment made under the Employment and Work Readiness Assistance Programme.
 
-- (a) established and approved by the Minister for Social Development under [section 124(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 on 6 March 2014; and
-- (b) saved under [clause 21](../../../act/public/2018/32-social-security-act-2018.md#DLM6784321) of Schedule 1 of the Act.
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 10: replaced, on 17 November 2025, by [regulation 8](../2025/223-social-security-youth-money-management-amendment-regulations-2025.md#LMS1525848) of the Social Security (Youth Money Management) Amendment Regulations 2025 (SL 2025/223).
+
+</details>
 
 <a id="LMS97039"></a>
 
@@ -9773,6 +9804,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Social Security (Youth Money Management) Amendment Regulations 2025](../2025/223-social-security-youth-money-management-amendment-regulations-2025.md#LMS1525833) (SL 2025/223)
 
 [Social Security (Cash Assets and Income Exemptions—Lake Alice Compensation or Ex Gratia Payments) Amendment Regulations 2025](../2025/157-social-security-cash-assets-and-income-exemptionslake-alice-compensation-or-ex.md#LMS1455348) (SL 2025/157)
 
