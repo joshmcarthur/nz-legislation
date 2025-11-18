@@ -9,7 +9,7 @@ assent: "2025-11-18"
 
 # Companies (Address Information) Amendment Act 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/67-companies-address-information-amendment-act-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/67-companies-address-information-amendment-act-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/67-companies-address-information-amendment-act-2025.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/67/en/2025-11-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/67-companies-address-information-amendment-act-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/67-companies-address-information-amendment-act-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/67-companies-address-information-amendment-act-2025.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/67/en/2025-11-18B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 18 November 2025
 
@@ -29,7 +29,7 @@ This Act is the Companies (Address Information) Amendment Act 2025.
 
 (1) This Act comes into force on a single date set by Order in Council.
 
-(2) If the Act has not come into force by the first anniversary of Royal assent, it comes into force then.
+(2) If the Act has not come into force by 18 November 2026, it comes into force then.
 
 (3) An Order in Council made under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
@@ -42,6 +42,12 @@ This Act is the Companies (Address Information) Amendment Act 2025.
 | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 2(2): editorial change made by the PCO, on 21 November 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(m)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS937465"></a>
 
