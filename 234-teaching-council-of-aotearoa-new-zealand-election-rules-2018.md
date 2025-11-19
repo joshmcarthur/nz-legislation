@@ -10,13 +10,13 @@ gazetted: "2018-11-15"
 
 # Teaching Council of Aotearoa New Zealand Election Rules 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/234-teaching-council-of-aotearoa-new-zealand-election-rules-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/234-teaching-council-of-aotearoa-new-zealand-election-rules-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/234-teaching-council-of-aotearoa-new-zealand-election-rules-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/234/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/234-teaching-council-of-aotearoa-new-zealand-election-rules-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/234-teaching-council-of-aotearoa-new-zealand-election-rules-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/234-teaching-council-of-aotearoa-new-zealand-election-rules-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/234/en/2025-11-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2020
+**Version as at:** 19 November 2025
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These rules are administered by the Teaching Council of Aotearoa New Zealand.
 
@@ -61,7 +61,7 @@ In these rules, unless the context otherwise requires,—
 - (a) the early childhood education teacher elected to the Teaching Council by early childhood education teachers; or
 - (b) the primary teacher elected to the Teaching Council by primary teachers; or
 - (c) the secondary teacher elected to the Teaching Council by secondary teachers; or
-- (d) the teacher educator elected to the Teaching Council by teachers working in the fields of initial and ongoing teacher education; or
+- (d) *\[Revoked\]*
 - (e) the primary principal elected to the Teaching Council by primary principals; or
 - (f) the secondary principal elected to the Teaching Council by secondary principals; or
 - (g) the early childhood education service leader elected to the Teaching Council by early childhood education leaders
@@ -95,11 +95,6 @@ In these rules, unless the context otherwise requires,—
 
 **single transferable voting electoral system** means the electoral system using the New Zealand method of counting single transferable votes
 
-**teacher educator**  means a registered teacher who teaches or delivers, or assists in the teaching or delivery of, a programme of either or both of the following:
-
-- (a) study approved by the Teaching Council as suitable for people who want to teach (which is known as the field of initial teacher education):
-- (b) professional learning and development for teachers (which is known as the field of ongoing teacher education)
-
 **Teaching Council’s Internet site** means an Internet site maintained by or on behalf of the Teaching Council
 
 **voting document** means a document prepared under [rule 23](#LMS121433) for a person entitled to vote to use to indicate preferences, whether the document is—
@@ -122,6 +117,8 @@ SR 2002/192 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 - Rule 3 **Act**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Rule 3 **currently authorised person**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Rule 3 **elected member** paragraph (d): revoked, on 19 November 2025, by [section 35](../../../act/public/2025/65-education-and-training-amendment-act-2025.md#LMS1426342) of the Education and Training Amendment Act 2025 (2025 No 65).
+- Rule 3 **teacher educator**: revoked, on 19 November 2025, by [section 35](../../../act/public/2025/65-education-and-training-amendment-act-2025.md#LMS1426342) of the Education and Training Amendment Act 2025 (2025 No 65).
 
 </details>
 
@@ -235,7 +232,7 @@ SR 2002/192 [r 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (a) early childhood education teachers elect 1 member; and
 - (b) primary teachers elect 1 member; and
 - (c) secondary teachers elect 1 member; and
-- (d) teacher educators elect 1 member; and
+- (d) *\[Revoked\]*
 - (e) primary principals elect 1 member; and
 - (f) secondary principals elect 1 member; and
 - (g) early childhood education service leaders elect 1 member.
@@ -247,8 +244,15 @@ SR 2002/192 [r 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (3) For the purposes of subclause (2)(b),—
 
-- (a) a person who works in more than 1 sector may vote only in 1 sector and must choose the sector in which to vote before making the declaration specified in [rule 7(2)](#LMS121414):
-- (b) a teacher educator must confirm, when making the declaration under [rule 7(2)](#LMS121414), that the teacher educator is currently employed in the field of initial teacher education or the field of ongoing teacher education, or both.
+- (a) a person who works in more than 1 sector may vote only in 1 sector and must choose the sector in which to vote before making the declaration specified in [rule 7(2)](#LMS121414).
+- (b) *\[Revoked\]*
+
+<details><summary>Amendment history</summary>
+
+- Rule 8(1)(d): revoked, on 19 November 2025, by [section 35](../../../act/public/2025/65-education-and-training-amendment-act-2025.md#LMS1426342) of the Education and Training Amendment Act 2025 (2025 No 65).
+- Rule 8(3)(b): revoked, on 19 November 2025, by [section 35](../../../act/public/2025/65-education-and-training-amendment-act-2025.md#LMS1426342) of the Education and Training Amendment Act 2025 (2025 No 65).
+
+</details>
 
 <a id="LMS121416"></a>
 
@@ -276,9 +280,7 @@ SR 2002/192 [r 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (a) in respect of the early childhood education sector, the primary education sector, the secondary education sector, the primary education principals sector, and the secondary education principals sector, be a teacher who will—
   - (i) be a registered teacher and hold a current practising certificate; or
   - (ii) be a currently authorised person; or
-- (b) in respect of the teacher educator sector, be a teacher who will—
-  - (i) be a registered teacher; and
-  - (ii) be working in the field of initial teacher education or the field of ongoing teacher education, or both; or
+- (b) *\[Revoked\]*
 - (c) in respect of the early childhood education service leaders sector, be an early childhood education service leader who will be a registered teacher and hold a current practising certificate.
 
 (7) For the purposes of subclause (6)(a), a person is to be treated as not holding a current practising certificate on the cut-off date or election day if the person’s practising certificate is subject to an interim suspension under [section 498](../../../act/public/2020/38-education-and-training-act-2020.md#LMS172237) of the Act.
@@ -289,6 +291,7 @@ SR 2002/192 [rr 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 <details><summary>Amendment history</summary>
 
+- Rule 9(6)(b): revoked, on 19 November 2025, by [section 35](../../../act/public/2025/65-education-and-training-amendment-act-2025.md#LMS1426342) of the Education and Training Amendment Act 2025 (2025 No 65).
 - Rule 9(7): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 
 </details>
@@ -826,24 +829,28 @@ Dated at Wellington this 13th day of November 2018.
 
 Barbara Ala’alatoa, <br>Chairperson, Teaching Council of Aotearoa New Zealand.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 15 November 2018.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Teaching Council of Aotearoa New Zealand Election Rules 2018 that incorporates all the amendments to those rules as at the date of the last amendment to them.
+This is a consolidation of the Teaching Council of Aotearoa New Zealand Election Rules 2018 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Education and Training Amendment Act 2025 (2025 No 65): [section 35](../../../act/public/2025/65-education-and-training-amendment-act-2025.md#LMS1426342)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713)
