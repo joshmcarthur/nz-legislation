@@ -10,7 +10,9 @@ gazetted: "2023-06-29"
 
 # Education (School Planning and Reporting) Regulations 2023
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/155-education-school-planning-and-reporting-regulations-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/155-education-school-planning-and-reporting-regulations-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2023/155-education-school-planning-and-reporting-regulations-2023.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/155/en/2023-06-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/155-education-school-planning-and-reporting-regulations-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/155-education-school-planning-and-reporting-regulations-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2023/155-education-school-planning-and-reporting-regulations-2023.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/155/en/2025-11-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 19 November 2025
 
 Cindy Kiro, Governor-General
 
@@ -19,6 +21,12 @@ Cindy Kiro, Governor-General
 At Wellington this 26th day of June 2023
 
 Present:<br>The Hon Carmel Sepuloni presiding in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Ministry of Education.
 
 These regulations are made under [section 639](../../../act/public/2020/38-education-and-training-act-2020.md#LMS172994) of the [Education and Training Act 2020](../../../act/public/2020/38-education-and-training-act-2020.md#LMS170674) on the advice and with the consent of the Executive Council.
 
@@ -93,14 +101,21 @@ The transitional, savings, and related provisions (if any) set out in [Schedule 
 (1) If a board has a charter in effect for the 2022 year, the board must prepare—
 
 - (a) the second strategic plan for its school to be effective from 1 January 2024; and
-- (b) its third strategic plan to be effective from 1 January 2026.
+- (b) its third strategic plan to be effective from 1 January 2027.
 
 (2) Any other board must prepare—
 
 - (a) the first strategic plan for its school to be effective from 1 January 2024; and
-- (b) its second strategic plan to be effective from 1 January 2026.
+- (b) its second strategic plan to be effective from 1 January 2027.
 
 (3) After the strategic plan referred to in subclause (1)(b) or (2)(b) (whichever is relevant), the board must prepare a strategic plan to be effective from 1 January of every year following an election year or to be effective from an earlier date determined by the Secretary.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5(1)(b): amended, on 19 November 2025, by [section 34](../../../act/public/2025/65-education-and-training-amendment-act-2025.md#LMS1461183) of the Education and Training Amendment Act 2025 (2025 No 65).
+- Regulation 5(2)(b): amended, on 19 November 2025, by [section 34](../../../act/public/2025/65-education-and-training-amendment-act-2025.md#LMS1461183) of the Education and Training Amendment Act 2025 (2025 No 65).
+
+</details>
 
 <a id="LMS858874"></a>
 
@@ -115,17 +130,17 @@ A board must submit a strategic plan to the Secretary and publish it before 1 Ma
 (1) A board’s strategic plan must include—
 
 - (a) the board’s vision for its school:
-- (b) the board’s strategic goals, as developed in consultation with the school community, for meeting the board’s primary objectives as set out in [section 127](../../../act/public/2020/38-education-and-training-act-2020.md#LMS274508) of the Act:
+- (b) the board’s strategic goals, as developed in consultation with the school community, for meeting the board’s objectives as set out in [section 127](../../../act/public/2020/38-education-and-training-act-2020.md#LMS274508) of the Act:
 - (c) information relating to how the board has prioritised its strategic goals:
 - (d) information relating to the link between the board’s strategic goals and—
-  - (i) the statement of national education and learning priorities issued by the Minister under [section 5](../../../act/public/2020/38-education-and-training-act-2020.md#LMS261289) of the Act; and
-  - (ii) any other relevant national education strategies or plans, including Ka Hikitia, the Action Plan for Pacific Education, and the oranga tamariki action plan; and
+  - (i) *\[Revoked\]*
+  - (ii) any relevant national education strategies or plans, including Ka Hikitia, the Action Plan for Pacific Education, and the oranga tamariki action plan; and
   - (iii) the foundation curriculum policy statements and national curriculum statements made under [section 90](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171470) of the Act:
 - (e) the board’s strategies for achieving or making progress towards its strategic goals based on the identities, needs, and aspirations of its school community, including, without limitation, strategies for identifying and catering to students whose needs have not yet been well met:
-- (f) the board’s strategies for giving effect to Te Tiriti o Waitangi, including strategies for—
-  - (i) working to ensure that its plans, policies, and local curriculum reflect local tikanga Māori, mātauranga Māori, and te ao Māori; and
-  - (ii) achieving equitable outcomes for Māori students; and
-  - (iii) taking all reasonable steps to make instruction available in tikanga Māori and te reo Māori:
+- (f) the board’s strategies for—
+  - (i) seeking to achieve equitable outcomes for Māori students; and
+  - (ii) taking all reasonable steps to provide for students to be taught, and to learn, in te reo Māori on request of their parents or immediate caregivers; and
+  - (iii) taking reasonable steps to ensure that the policies and practices for the school reflect New Zealand’s cultural diversity:
 - (g) information describing the measures, evidence, and processes the board intends to use to evaluate its progress towards achieving the strategic goals.
 
 (2) In addition, if a board is—
@@ -137,6 +152,15 @@ A board must submit a strategic plan to the Secretary and publish it before 1 Ma
 
 - (a) the requirement in subclause (1)(f) does not apply; and
 - (b) the board’s strategic plan must instead include a general statement about how the kaupapa of the board’s school reflects Te Tiriti o Waitangi.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7(1)(b): amended, on 19 November 2025, by [section 35](../../../act/public/2025/65-education-and-training-amendment-act-2025.md#LMS1426342) of the Education and Training Amendment Act 2025 (2025 No 65).
+- Regulation 7(1)(d)(i): revoked, on 19 November 2025, by [section 35](../../../act/public/2025/65-education-and-training-amendment-act-2025.md#LMS1426342) of the Education and Training Amendment Act 2025 (2025 No 65).
+- Regulation 7(1)(d)(ii): amended, on 19 November 2025, by [section 35](../../../act/public/2025/65-education-and-training-amendment-act-2025.md#LMS1426342) of the Education and Training Amendment Act 2025 (2025 No 65).
+- Regulation 7(1)(f): replaced, on 19 November 2025, by [section 35](../../../act/public/2025/65-education-and-training-amendment-act-2025.md#LMS1426342) of the Education and Training Amendment Act 2025 (2025 No 65).
+
+</details>
 
 ### Annual implementation plans
 
@@ -158,12 +182,20 @@ A board must prepare and publish its annual implementation plan for each year be
 - (d) information describing the measures and evidence the board intends to use to evaluate its progress towards achieving the annual targets:
 - (e) information regarding the board’s performance in meeting its annual targets from the previous year and, if relevant, a plan setting out how the board will address any annual targets from the previous year that were not achieved:
 - (f) information regarding the teaching and learning strategies and programmes of the board’s school, with a particular emphasis on literacy and mathematics, and te reo matatini and pāngarau, and including information on how the teaching and learning strategies and programmes will address the needs of students whose needs have not yet been well met:
-- (g) information describing how the annual targets and intended actions will support the board to give effect to Te Tiriti o Waitangi.
+- (g) *\[Revoked\]*
 
 (2) If the board is a specified kura board,—
 
-- (a) the requirement in subclause (1)(g) does not apply; and
-- (b) the board’s annual implementation plan must instead include a general description of how the kaupapa of the kura reflects Te Tiriti o Waitangi.
+- (a) *\[Revoked\]*
+- (b) the board’s annual implementation plan must include a general description of how the kaupapa of the kura reflects Te Tiriti o Waitangi.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9(1)(g): revoked, on 19 November 2025, by [section 35](../../../act/public/2025/65-education-and-training-amendment-act-2025.md#LMS1426342) of the Education and Training Amendment Act 2025 (2025 No 65).
+- Regulation 9(2)(a): revoked, on 19 November 2025, by [section 35](../../../act/public/2025/65-education-and-training-amendment-act-2025.md#LMS1426342) of the Education and Training Amendment Act 2025 (2025 No 65).
+- Regulation 9(2)(b): amended, on 19 November 2025, by [section 35](../../../act/public/2025/65-education-and-training-amendment-act-2025.md#LMS1426342) of the Education and Training Amendment Act 2025 (2025 No 65).
+
+</details>
 
 ### Annual reports
 
@@ -174,9 +206,15 @@ A board must prepare and publish its annual implementation plan for each year be
 (1) For the purposes of [section 134(2)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS262217) of the Act, a board’s annual report must include—
 
 - (a) an evaluation and analysis in plain language of the school’s students’ progress and achievement as assessed against expectations across any foundation curriculum policy statements and national curriculum statements issued under [section 90](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171470) of the Act, and based on good quality assessment or aromatawai information, including an evaluation and analysis in plain language of the progress and achievement of students whose needs have not yet been well met:
-- (b) a report in plain language on how the board has given effect to Te Tiriti o Waitangi, including the progress and achievement of Māori students and the progress made towards making instruction available in tikanga and te reo Māori.
+- (b) *\[Revoked\]*
 
 (2) In subclause (1)(a), **good quality**, in relation to assessment or aromatawai information, means that the information draws on a range of evidence to evaluate the progress and achievement of each student and build a comprehensive picture of that student’s learning.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10(1)(b): revoked, on 19 November 2025, by [section 35](../../../act/public/2025/65-education-and-training-amendment-act-2025.md#LMS1426342) of the Education and Training Amendment Act 2025 (2025 No 65).
+
+</details>
 
 <a id="LMS858883"></a>
 
@@ -232,37 +270,26 @@ There are no transitional, savings, or related provisions relating to these regu
 
 Diana Hawker,<br>Acting Clerk of the Executive Council.
 
-<a id="LMS858891"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations, but is intended to indicate their general effect.**
-
-These regulations, which come into force on 1 August 2023, provide details relating to several planning and reporting requirements of school boards under the [Education and Training Act 2020](../../../act/public/2020/38-education-and-training-act-2020.md#LMS170674) (the **Act**).
-
-*[Clauses 5 to 7](#LMS858873)* relate to the strategic plans that boards must prepare in accordance with [section 139](../../../act/public/2020/38-education-and-training-act-2020.md#LMS262280) of the Act. These clauses set out when boards must prepare their first and subsequent strategic plans, when the plans must be submitted to the Secretary, and the content that should be included in the plans.
-
-*[Clauses 8](#LMS858877) and [9](#LMS858879)* provide for the timing and content of annual implementation plans, which boards are required to prepare in accordance with [section 143](../../../act/public/2020/38-education-and-training-act-2020.md#LMS262285) of the Act.
-
-*[Clause 10](#LMS858882)* sets out content that boards must include in annual reports that they are required to give to the Secretary in accordance with [section 134(1)(b)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS262217) of the Act. The annual reports must include, in accordance with [section 134(2)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS262217) of the Act, annual financial statements.
-
-*[Clause 11](#LMS858883)* sets out content that boards must include in those statements.
-
-*[Clause 12](#LMS858885)* sets out content that boards must include in the statements of variance that they are required to give to the Secretary under [section 134(1)(a)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS262217) of the Act.
-
-*[Clause 13](#LMS858887)* provides that boards have an obligation to make every effort to ensure that any strategic plan, annual implementation plan, annual report, or statement of variance is presented in a way that is understandable to their school communities.
-
-**Regulatory impact statement**
-
-The Ministry of Education produced a regulatory impact statement on 22 November 2022 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of this regulatory impact statement can be found at—
-
-- https://assets.education.govt.nz/public/Documents/our-work/information-releases/Advice-Seen-by-our-Ministers/October-2022/Regulatory-Impact-Statement-Regulations-for-school-planning-and-reporting.pdf
-- https://treasury.govt.nz/publications/informationreleases/ris
-
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 29 June 2023.
 
-These regulations are administered by the Ministry of Education.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Education (School Planning and Reporting) Regulations 2023 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Education and Training Amendment Act 2025 (2025 No 65): [sections 34](../../../act/public/2025/65-education-and-training-amendment-act-2025.md#LMS1461183), [35](../../../act/public/2025/65-education-and-training-amendment-act-2025.md#LMS1426342)
