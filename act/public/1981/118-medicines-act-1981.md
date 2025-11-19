@@ -9,9 +9,9 @@ assent: "1981-10-22"
 
 # Medicines Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/118-medicines-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/118-medicines-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/118-medicines-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/118/en/2025-09-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/118-medicines-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/118-medicines-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/118-medicines-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/118/en/2025-11-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 September 2025
+**Version as at:** 19 November 2025
 
 **Assent:** 23 October 1981
 
@@ -120,6 +120,8 @@ and includes the normal accessories and equipment of the container, when importe
 - (b) any activity carried on for reward by any person
 
 **carrier** includes every person engaged in carrying goods for hire or reward by any mode of transport, whether by land, water, or air
+
+**consent by verification** means consent granted under [section 22D](#LMS1555617) allowing the sale, distribution, and advertising of a new medicine
 
 **container**, in relation to a medicine or medical device, means the bottle, jar, box, packet, or other receptacle that contains or is to contain it, not being a capsule, cachet, or other article in which the medicine or device is or is to be administered; and where any such receptacle is or is to be contained in another such receptacle, includes the former but does not include the latter receptacle
 
@@ -323,6 +325,7 @@ and **sale** has a corresponding meaning
 - Section 2(1) **approved laboratory**: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) **associate coroner**: inserted, on 5 April 2023, by [section 36](../2023/8-coroners-amendment-act-2023.md#LMS737324) of the Coroners Amendment Act 2023 (2023 No 8).
 - Section 2(1) **authorised prescriber**: replaced, on 1 July 2014, by [section 4(1)](../2013/141-medicines-amendment-act-2013.md#DLM4096113) of the Medicines Amendment Act 2013 (2013 No 141).
+- Schedule 2(1) **consent by verification**: inserted, on 19 November 2025, by [section 4](../2025/66-medicines-amendment-act-2025.md#LMS1035403) of the Medicines Amendment Act 2025 (2025 No 66).
 - Section 2(1) **controlled drug**: inserted, on 22 October 2003, by [section 3(1)](../2003/84-medicines-amendment-act-no-3-2003.md#DLM217675) of the Medicines Amendment Act (No 3) 2003 (2003 No 84).
 - Section 2(1) **Coroner**: inserted, on 5 April 2023, by [section 36](../2023/8-coroners-amendment-act-2023.md#LMS737324) of the Coroners Amendment Act 2023 (2023 No 8).
 - Section 2(1) **Customs** or **the Customs**: inserted, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
@@ -629,32 +632,33 @@ This Act shall bind the Crown.
 
 (2) The Committee shall also consider and report to the Minister on such other matters in relation to any of the purposes of this Act as may from time to time be referred to it by the Minister.
 
-(3) The Committee shall consist of—
+(3) The Minister must appoint at least 7 members to the Committee.
 
-- (a) 2 persons, to be nominated by the New Zealand Medical Association:
-- (b) 2 persons, to be nominated by the Pharmaceutical Society of New Zealand:
-- (c) 2 persons, being officers of the Ministry of Health, one of whom shall be appointed as chairman.
+(3A) The Minister must not appoint a person to the Committee unless they are satisfied that the person is suitably qualified to be a member.
 
-(4) The members of the Committee shall hold office—
-
-- (a) in the case of any member appointed under subsection (3)(c), during the pleasure of the Minister:
-- (b) in the case of any other member, for a term of 3 years, subject to subsection (5), but any such member may be reappointed for 1 further term.
+(4) The members of the Committee hold office for a term of 3 years, subject to subsection (5), but any member may be reappointed for 1 further term.
 
 (5) Any member of the Committee may at any time be removed from office by the Minister for disability, neglect of duty, or misconduct proved to the satisfaction of the Minister, or may at any time resign his office by writing addressed to the Minister.
 
-(6) If any member of the Committee dies, resigns, or is removed from office, the vacancy so created shall be filled in the manner in which the appointment to the vacant office was originally made, and in the case of a vacancy in the office of a nominated member, every person so appointed shall be appointed for the residue of the term for which his predecessor was appointed.
+(6) The quorum for a meeting of the Committee is half of the membership of the Committee plus 1, rounded down to the nearest whole number.
 
-(7) Unless he sooner vacates his office under subsection (6), every nominated member of the Committee shall continue in office until his successor comes into office, notwithstanding that the term for which he was appointed may have expired.
+(7) *\[Repealed\]*
 
-(8) The powers of the Committee shall not be affected by any vacancy in its membership.
+(8) *\[Repealed\]*
 
-(9) At any meeting of the Committee, 4 members shall form a quorum.
+(9) *\[Repealed\]*
 
 1960 No 97 s 6; 1967 No 108 s 2; 1979 No 28 s 5(1)
 
 <details><summary>Amendment history</summary>
 
-- Section 9(3)(c): amended, on 1 July 1993, by [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) of the Health Sector (Transfers) Act 1993 (1993 No 23).
+- Section 9(3): replaced, on 19 November 2025, by [section 15](../2025/66-medicines-amendment-act-2025.md#LMS1035440) of the Medicines Amendment Act 2025 (2025 No 66).
+- Section 9(3A): inserted, on 19 November 2025, by [section 15](../2025/66-medicines-amendment-act-2025.md#LMS1035440) of the Medicines Amendment Act 2025 (2025 No 66).
+- Section 9(4): replaced, on 19 November 2025, by [section 15](../2025/66-medicines-amendment-act-2025.md#LMS1035440) of the Medicines Amendment Act 2025 (2025 No 66).
+- Section 9(6): replaced, on 19 November 2025, by [section 15](../2025/66-medicines-amendment-act-2025.md#LMS1035440) of the Medicines Amendment Act 2025 (2025 No 66).
+- Section 9(7): repealed, on 19 November 2025, by [section 15](../2025/66-medicines-amendment-act-2025.md#LMS1035440) of the Medicines Amendment Act 2025 (2025 No 66).
+- Section 9(8): repealed, on 19 November 2025, by [section 15](../2025/66-medicines-amendment-act-2025.md#LMS1035440) of the Medicines Amendment Act 2025 (2025 No 66).
+- Section 9(9): repealed, on 19 November 2025, by [section 15](../2025/66-medicines-amendment-act-2025.md#LMS1035440) of the Medicines Amendment Act 2025 (2025 No 66).
 
 </details>
 
@@ -905,7 +909,7 @@ otherwise than pursuant to any authority to do so expressly conferred by a licen
 - (b) distribute by way of gift or loan or sample or in any other way; or
 - (c) advertise the availability of—
 
-any medicine to which this section applies before the consent or provisional consent of the Minister to the distribution of the medicine has been given by notice, or otherwise than in accordance with such conditions as may be imposed by the Minister on giving his or her consent or provisional consent and set out in the notice.
+any medicine to which this section applies before the consent, consent by verification, or provisional consent of the Minister to the distribution of the medicine has been given by notice, or otherwise than in accordance with such conditions as may be imposed by the Minister on giving his or her consent, consent by verification, or provisional consent and set out in the notice.
 
 (3) No consent given under this section shall be deemed to warrant the safety or efficacy of the medicine to which the consent relates.
 
@@ -918,7 +922,7 @@ any medicine to which this section applies before the consent or provisional con
 
 (6) The provisions of this section are in addition to, and not in substitution for, the provisions of any other enactment prohibiting, regulating, or restricting the sale or distribution of medicines, and nothing in any such other enactment shall authorise any person to act in contravention of the provisions of this section; but in the event of any conflict, the provisions of this section shall prevail.
 
-(6A) The Minister, after having given consent or provisional consent to the distribution of any medicine in accordance with this Act, shall give written notification to the EPA of the consent or provisional consent and any condition attached to that consent.
+(6A) The Minister, after having given consent, consent by verification, or provisional consent to the distribution of any medicine in accordance with this Act, shall give written notification to the EPA of the consent, consent by verification, or provisional consent and any condition attached to that consent.
 
 (7) Any consent that was given in respect of any medicine by the Minister under section 12(2) of the Food and Drug Act 1969 and in force immediately before the commencement of this Act shall be deemed for the purposes of this section and [section 35](#DLM55443) to have been given under this section.
 
@@ -939,9 +943,11 @@ any medicine to which this section applies before the consent or provisional con
 
 <details><summary>Amendment history</summary>
 
+- Section 20(2): amended, on 19 November 2025, by [section 5(1)](../2025/66-medicines-amendment-act-2025.md#LMS1035404) of the Medicines Amendment Act 2025 (2025 No 66).
 - Section 20(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 20(4): substituted, on 19 May 1998, by [section 11](../1998/20-copyright-removal-of-prohibition-on-parallel-importing-amendment-act-1998.md#DLM426056) of the Copyright (Removal of Prohibition on Parallel Importing) Amendment Act 1998 (1998 No 20).
 - Section 20(6A): inserted, on 2 July 2001, by [section 149](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385160) of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
+- Section 20(6A): amended, on 19 November 2025, by [section 5(2)](../2025/66-medicines-amendment-act-2025.md#LMS1035404) of the Medicines Amendment Act 2025 (2025 No 66).
 - Section 20(6A): amended, on 1 July 2011, by [section 53(1)](../2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
 - Section 20(8): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
@@ -959,24 +965,21 @@ any medicine to which this section applies before the consent or provisional con
 - (ca) be accompanied by the prescribed fee:
 - (d) state, or be accompanied by a statement of, the particulars specified in subsection (2).
 
-(2) The particulars required by subsection (1)(d) are the following:
+(2) The following particulars are required:
 
-- (a) the business address of the person in whose name the application is made, and, where that person is not the manufacturer of the medicine and of each of the principal ingredients of the medicine, the true name and business address of each such manufacturer:
+- (a) the business address of the person in whose name the application is made:
 - (b) the name under which the medicine will be distributed:
 - (c) details of the method of manufacture of the medicine:
-- (d) a full statement of the ingredients named by the descriptive or non-proprietary names of the medicine, including details of the quantities in which they are present:
+- (d) qualitative and quantitative particulars of all ingredients of the medicine named by the descriptive or non-proprietary names of the ingredients:
 - (e) a description of the quality of the raw materials used in the manufacture of the medicine:
-- (f) a description of the form or forms of the medicine:
-- (g) the proposed or recommended dosage and frequency of dose, and the manner in which the medicine will be recommended to be administered, applied, or otherwise used:
-- (h) the purposes for which the medicine will be recommended to be used, and the claims or representations to be made in respect of its usefulness:
-- (i) reports of any tests made to establish the safety of the medicine for the purposes for which and in the manner in which it is intended to be used:
-- (j) reports of any tests made to control the strength, quality, purity, or safety of the medicine and of the method of testing:
-- (k) any reports relating to the efficacy of the medicine:
-- (l) a translation into English, authenticated in such manner as the Director-General may require, of any report referred to in paragraph (i) or paragraph (j) or paragraph (k) that is not in English:
-- (m) any evidence to show that the distribution in any country other than New Zealand of the medicine in the form and for the purposes that it is proposed to be distributed in New Zealand has been approved or consented to by the appropriate authorities in that country:
-- (n) the intended method of distribution of the medicine in New Zealand:
-- (o) a coloured specimen of every label and other descriptive matter proposed to be used on or included in, or to accompany, packages or containers containing the medicine:
-- (p) the name and address of the place or places where the manufacture, preparation, or packing is intended to be carried out.
+- (f) a description of the form or forms of the medicine, the dosage, and the method and route of administration:
+- (g) the indications for which the medicine may be administered:
+- (h) reports of toxicological, pharmacological, and clinical studies that support the application:
+- (i) reports of any tests made to control or monitor the quality of the medicine, including any tests that relate to its stability:
+- (j) a translation into English, authenticated in a manner required in writing by the Director-General, of any report referred to in paragraph (h) or (i) that is not in English:
+- (k) any evidence to show that the distribution in any country other than New Zealand of the medicine in the form and for the purposes that it is proposed to be distributed in New Zealand has been approved or consented to by the appropriate authorities in that country:
+- (l) an accurate copy of every label and other descriptive matter proposed to be used on or included in, or to accompany, packages or containers containing the medicine:
+- (m) the name and address of the place or places where the manufacture, preparation, or packing is intended to be carried out.
 
 (3) Notwithstanding anything in subsection (1), in the case of a medicine to which [section 20](#DLM55054) applies by virtue of subsection (1) of that section, the notice deposited with the Director-General under [section 24](#DLM55089) shall, subject to subsections (4) and (5), be a sufficient application for the consent of the Minister under the said section 20.
 
@@ -995,6 +998,7 @@ as the Director-General may specify in his notice.
 
 - Section 21(1)(a): repealed (without coming into force), on 8 March 1985, by section 2 of the Medicines Amendment Act 1985 (1985 No 29).
 - Section 21(1)(ca): inserted, on 8 August 1990, by section 2 of the Medicines Amendment Act (No 2) 1990 (1990 No 97).
+- Section 21(2): replaced, on 19 November 2025, by [section 6](../2025/66-medicines-amendment-act-2025.md#LMS1035405) of the Medicines Amendment Act 2025 (2025 No 66).
 - Section 21(4): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -1012,11 +1016,189 @@ as the Director-General may specify in his notice.
 
 (3) On receipt of the recommendation of the appropriate committee under subsection (2), the Minister shall, before making his decision, if the recommendation is to refuse consent to the distribution of the medicine, notify the applicant for consent of the terms of the recommendation, and of the reasons for it.
 
-(4) The applicant for consent may, within 28 days after being notified under subsection (3) of the recommendation of the appropriate committee, object to the recommendation in writing to the Minister.
+(4) The applicant for consent may, within 20 working days after being notified under subsection (3) of the recommendation of the appropriate committee, object to the recommendation in writing to the Minister.
 
 (5) On receipt of an objection under subsection (4), the Minister shall, before making his decision, refer the matter to the Medicines Review Committee, which shall convene such meeting or meetings as may be necessary for it to consider the matter, and shall report on it to the Minister with a recommendation as to the decision that the Minister should make.
 
 Medicines Act 1968 ss 20(3), 21 (UK)
+
+<details><summary>Amendment history</summary>
+
+- Section 22(4): amended, on 19 November 2025, by [section 15](../2025/66-medicines-amendment-act-2025.md#LMS1035440) of the Medicines Amendment Act 2025 (2025 No 66).
+
+</details>
+
+<a id="LMS1555614"></a>
+
+#### 22A Interpretation
+
+In this section and in [sections 22C to 22F](#LMS1555616), unless the context otherwise requires,—
+
+**full evaluation** does not include an evaluation that is abbreviated, abridged, made in reliance on another evaluation, or simplified in any way
+
+**full marketing authorisation**—
+
+- (a) means an authorisation that permits the sale, distribution, and advertising of a medicine that is based on a full evaluation of the medicine by a recognised regulatory authority; but
+- (b) does not include a provisional, conditional marketing, emergency, or export-only authorisation
+
+**recognised regulatory authority** means a person or body declared to be a recognised regulatory authority by notice given in accordance with [section 22B](#LMS1555615)
+
+**rules** means rules made by the Minister under [section 22E](#LMS1555618).
+
+<details><summary>Amendment history</summary>
+
+- Section 22A: inserted, on 19 November 2025, by [section 7](../2025/66-medicines-amendment-act-2025.md#LMS1035419) of the Medicines Amendment Act 2025 (2025 No 66).
+
+</details>
+
+<a id="LMS1555615"></a>
+
+#### 22B Recognised regulatory authorities
+
+(1) The Minister may, by notice in the *Gazette*, declare a person or body (whether in New Zealand or overseas) to be a recognised regulatory authority if the Minister is satisfied that the person or body—
+
+- (a) is a regulator of medicines; and
+- (b) operates in a regulatory framework similar to that provided under this Act and other legislation relevant to—
+  - (i) the matters that they must take into account in making decisions as a regulator; and
+  - (ii) the decision-making process; and
+- (c) has a formal framework for co-operation with the Director-General; and
+- (d) uses international guidelines and standards in relation to medicines consistent with those used under this Act; and
+- (e) conducts their business and releases reports in English.
+
+(2) The Minister may revoke a declaration under subsection (1) if the Minister is satisfied that the recognised regulatory authority no longer meets 1 or more of the criteria in subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 22B: inserted, on 19 November 2025, by [section 7](../2025/66-medicines-amendment-act-2025.md#LMS1035419) of the Medicines Amendment Act 2025 (2025 No 66).
+
+</details>
+
+<a id="LMS1555616"></a>
+
+#### 22C Application for Minister’s consent by verification
+
+(1) A person may apply for consent by verification by lodging the application with the Director-General.
+
+(2) Before the Minister considers an application under [section 22D](#LMS1555617), the Director-General must decide within the period specified in the rules whether an application for consent by verification complies with subsection (3).
+
+(3) An application must contain all the particulars and be in the form required by—
+
+- (a) [section 21(2)](#DLM55057); and
+- (b) the rules.
+
+(4) The Director-General may issue the applicant with 1 or more invoices for any fee payable under regulations in respect of the application.
+
+<details><summary>Amendment history</summary>
+
+- Section 22C: inserted, on 19 November 2025, by [section 7](../2025/66-medicines-amendment-act-2025.md#LMS1035419) of the Medicines Amendment Act 2025 (2025 No 66).
+
+</details>
+
+<a id="LMS1555617"></a>
+
+#### 22D Minister’s consent by verification
+
+(1) Despite [section 22](#DLM55060), the Minister may, by notice, consent to the sale, distribution, and advertising of a new medicine if the Minister is satisfied that—
+
+- (a) any fee payable under regulations in respect of the application has been paid; and
+- (b) the new medicine—
+  - (i) has a full marketing authorisation granted by 2 or more recognised regulatory authorities; and
+  - (ii) is identical in all material respects to the medicine that has full marketing authorisation granted by 2 or more recognised regulatory authorities; and
+  - (iii) meets the requirements for consent by verification set out in the rules; and
+  - (iv) meets the relevant requirements of the [Medicines Regulations 1984](../../../secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md#DLM95667); and
+  - (v) does not require independent assessment by the Director-General to contextualise the benefit-risk profile of the medicine due to local disease epidemiology, public health considerations, or New Zealand specific health risks; and
+  - (vi) is not pending deferral of full marketing authorisation, or has not had full marketing authorisation rejected or withdrawn, by a recognised regulatory authority for quality, safety, or efficacy reasons; and
+  - (vii) has not been subject to any regulatory action that may result or has resulted in a suspension or revocation of the market authorisation by a recognised regulatory authority.
+
+(2) A decision under subsection (1) may grant consent, refuse consent, or withdraw the application for resubmission as an assessment under [section 22](#DLM55060) or [23](#DLM55061).
+
+(3) A decision under subsection (1) may be made subject to any conditions that the Minister considers appropriate in the circumstances.
+
+(4) The Minister must make a decision under subsection (1) within the time period specified in the rules, which begins on the date the fee payable under regulations in respect of the application is paid.
+
+(5) The Minister may request an applicant to provide further information or to amend an application (or both) if the Minister considers that—
+
+- (a) further information is required to assess the new medicine under subsection (1); or
+- (b) the information provided indicates that the medicine may not be suitable for use in New Zealand.
+
+(6) If the Minister makes a request under subsection (5), the time period specified for decision making in the rules ceases to run from the date the request is made until the date on which the applicant complies with the request.
+
+(7) A consent given under this section does not warrant the safety or efficacy of the medicine to which the consent relates.
+
+(8) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228)<br>\[The Ministry of Foreign Affairs and Trade considers that the secondary legislation may have international transparency obligations under the CPTPP. As a result the maker may also have to comply with s 75 of the Legislation Act 2019\] | LA19 [s 74(1)(aa)](../2019/58-legislation-act-2019.md#LMS260122)<br>LA19 ss 74(2), 75 |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 22D: inserted, on 19 November 2025, by [section 7](../2025/66-medicines-amendment-act-2025.md#LMS1035419) of the Medicines Amendment Act 2025 (2025 No 66).
+
+</details>
+
+<a id="LMS1555618"></a>
+
+#### 22E Rules for Minister’s consent by verification
+
+(1) The Minister may make rules setting out requirements—
+
+- (a) relating to applications for consent by verification; and
+- (b) relating to medicines for which consent by verification is sought; and
+- (c) for lodging an application for consent by verification; and
+- (d) for processing an application for consent by verification.
+
+(2) Before making rules under this section, the Minister must consult the organisations or bodies that the Minister considers to be representative of persons likely to be substantially affected by the rules during a period of at least 8 weeks.
+
+(3) Subsection (2) does not apply if the Minister is satisfied that the rules make an amendment that is minor in effect or corrects a minor or technical error.
+
+(4) Rules made under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228) | LA19 [s 74(1)(aa)](../2019/58-legislation-act-2019.md#LMS260122) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 22E: inserted, on 19 November 2025, by [section 7](../2025/66-medicines-amendment-act-2025.md#LMS1035419) of the Medicines Amendment Act 2025 (2025 No 66).
+
+</details>
+
+<a id="LMS1555619"></a>
+
+#### 22F Powers of Minister after grant of consent
+
+(1) The Minister may request the holder of a consent by verification to provide further information in relation to that consent within a time frame specified in the request if the Minister has reason to believe that the medicine did not or may no longer meet the requirements in [section 22D(1)](#LMS1555617).
+
+(2) If the Minister has requested further information in relation to a consent, the Minister may suspend that consent for the period—
+
+- (a) starting on the date of the request; and
+- (b) ending no later than the close of the day on which the Minister decides whether to act under subsection (3).
+
+(3) The Minister may revoke the consent or impose conditions on the consent if,—
+
+- (a) having considered the further information provided by the holder of the consent, the Minister considers that there is reasonable doubt as to whether the medicine meets the requirements in [section 22D(1)](#LMS1555617); or
+- (b) the holder of the consent has not provided the information requested within the specified time frame.
+
+(4) The Minister may impose conditions on a consent by verification that the Minister considers appropriate in the circumstances at any time.
+
+<details><summary>Amendment history</summary>
+
+- Section 22F: inserted, on 19 November 2025, by [section 7](../2025/66-medicines-amendment-act-2025.md#LMS1035419) of the Medicines Amendment Act 2025 (2025 No 66).
+
+</details>
 
 <a id="DLM55061"></a>
 
@@ -1028,7 +1210,7 @@ Medicines Act 1968 ss 20(3), 21 (UK)
 
 - (a) be made in accordance with paragraphs (b) and (ca) of [section 21(1)](#DLM55057):
 - (b) be addressed to the Director-General:
-- (c) state, or be accompanied by a statement of, the particulars specified in paragraphs (a) to (h) of [section 21(2)](#DLM55057):
+- (c) state, or be accompanied by a statement of, the particulars specified in paragraphs (a) to (g) and (i) of [section 21(2)](#DLM55057):
 - (d) be determined by the Minister in accordance with [section 22](#DLM55060).
 
 (3) On giving his provisional consent under this section, the Minister may impose—
@@ -1065,6 +1247,7 @@ as he thinks fit.
 - Section 23(1): replaced, on 25 May 2021, by [section 4](../2021/16-medicines-amendment-act-2021.md#LMS496442) of the Medicines Amendment Act 2021 (2021 No 16).
 - Section 23(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 23(2)(a): amended, on 8 August 1990, by section 3 of the Medicines Amendment Act (No 2) 1990 (1990 No 97).
+- Section 23(2)(c): amended, on 19 November 2025, by [section 15](../2025/66-medicines-amendment-act-2025.md#LMS1035440) of the Medicines Amendment Act 2025 (2025 No 66).
 - Section 23(4): amended, on 23 February 1987, by section 2(1) of the Medicines Amendment Act 1987 (1987 No 9).
 - Section 23(4A): inserted, on 23 February 1987, by section 2(2) of the Medicines Amendment Act 1987 (1987 No 9).
 - Section 23(4A): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
@@ -1086,6 +1269,8 @@ In this section, and in [sections 23B](#DLM55085) and [23C](#DLM55087), unless t
 
 **application** means an application for the consent of the Minister under [section 20](#DLM55054), or for the provisional consent of the Minister under [section 23](#DLM55061), in relation to a medicine
 
+**application for consent by verification** means an application for consent to be granted under [section 22D](#LMS1555617) allowing the sale, distribution, and advertising of a new medicine
+
 **commencement date** means the date this section and [sections 23B](#DLM55085) and [23C](#DLM55087) come into force
 
 **confidential information** includes—
@@ -1096,7 +1281,7 @@ In this section, and in [sections 23B](#DLM55085) and [23C](#DLM55087), unless t
 **confidential supporting information** means confidential information given—
 
 - (a) in, or in relation to, an innovative medicine application; and
-- (b) about the medicine that is or was, as the case may be, the subject of that application
+- (b) about the medicine that is or was, as the case may be, the subject of that application or an application for consent by verification
 
 **ingredient** includes a chemical or biological entity
 
@@ -1128,16 +1313,26 @@ In this section, and in [sections 23B](#DLM55085) and [23C](#DLM55087), unless t
 
   - (ii) in any other case, on the date 5 years after the innovative medicine application to which that information related was received by the Minister
 
+**verification protected period** means, in relation to confidential supporting information relating to an application for consent by verification, a period—
+
+- (a) commencing on the date that information was received by the Minister; and
+- (b) ending on the date 5 years after the date of—
+  - (i) notification of consent; or
+  - (ii) refusal of consent
+
 **WTO country** means a country that is a party to the Agreement establishing the World Trade Organization adopted at Marrakesh on 15 April 1994.
 
 <details><summary>Amendment history</summary>
 
 - Section 23A: inserted, on 1 January 1995, by section 2 of the Medicines Amendment Act 1994 (1994 No 128).
+- Section 23A **application for consent by verification**: inserted, on 19 November 2025, by [section 8(1)](../2025/66-medicines-amendment-act-2025.md#LMS1035425) of the Medicines Amendment Act 2025 (2025 No 66).
 - Section 23A **confidential information**: replaced, on 8 November 2016, by [section 11](../2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md#DLM6554464) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
+- Section 23A **confidential supporting information** paragraph (b): amended, on 19 November 2025, by [section 8(2)](../2025/66-medicines-amendment-act-2025.md#LMS1035425) of the Medicines Amendment Act 2025 (2025 No 66).
 - Section 23A(a)(i)(A) **protected period**: replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 23A(a)(i)(B) **protected period**: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 23A(b)(i)(A) **protected period**: replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 23A(b)(i)(B) **protected period**: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 23A **verification protected period**: inserted, on 19 November 2025, by [section 8(1)](../2025/66-medicines-amendment-act-2025.md#LMS1035425) of the Medicines Amendment Act 2025 (2025 No 66).
 
 </details>
 
@@ -1156,11 +1351,26 @@ Where the Minister receives, or received not more than 5 years before the commen
 
 </details>
 
+<a id="LMS1555653"></a>
+
+#### 23BA Protection of confidential supporting information supplied in application for consent by verification
+
+If the Minister receives an application for consent by verification and confidential supporting information, the Minister must, during the verification protected period in relation to that confidential supporting information,—
+
+- (a) take reasonable steps to ensure that that confidential supporting information is kept confidential to the Minister; and
+- (b) not use that confidential supporting information for the purposes of determining whether to grant any other application.
+
+<details><summary>Amendment history</summary>
+
+- Section 23BA: inserted, on 19 November 2025, by [section 9](../2025/66-medicines-amendment-act-2025.md#LMS1035427) of the Medicines Amendment Act 2025 (2025 No 66).
+
+</details>
+
 <a id="DLM55087"></a>
 
-#### 23C Circumstances where protection under section 23B does not apply
+#### 23C Circumstances where protection under section 23B or 23BA does not apply
 
-(1) Notwithstanding [section 23B](#DLM55085), the Minister may, during the protected period in relation to confidential supporting information,—
+(1) Despite [sections 23B](#DLM55085) and [23BA](#LMS1555653), the Minister may, during the protected period or verification protected period in relation to confidential supporting information,—
 
 - (a) disclose that confidential supporting information, or use that confidential supporting information for the purposes of determining whether to grant any application other than the application to which it relates or related, as the case may be,—
   - (i) with the consent of the applicant who made the application to which the confidential supporting information relates or related; or
@@ -1187,6 +1397,9 @@ Where the Minister receives, or received not more than 5 years before the commen
 <details><summary>Amendment history</summary>
 
 - Section 23C: inserted, on 1 January 1995, by section 2 of the Medicines Amendment Act 1994 (1994 No 128).
+- Section 23C heading: amended, on 19 November 2025, by [section 10(1)](../2025/66-medicines-amendment-act-2025.md#LMS1035428) of the Medicines Amendment Act 2025 (2025 No 66).
+- Section 23C(1): amended, on 19 November 2025, by [section 10(2)](../2025/66-medicines-amendment-act-2025.md#LMS1035428) of the Medicines Amendment Act 2025 (2025 No 66).
+- Section 23C(1): amended, on 19 November 2025, by [section 10(3)](../2025/66-medicines-amendment-act-2025.md#LMS1035428) of the Medicines Amendment Act 2025 (2025 No 66).
 
 </details>
 
@@ -1211,9 +1424,9 @@ Where the Minister receives, or received not more than 5 years before the commen
 - (a) sell any medicine in respect of which there has been made a material change of which notice is required to be deposited with the Director-General under subsection (1); or
 - (b) supply any such medicine by way of gift or loan or sample, or in any other way—
 
-until after the expiry of at least 90 days after the date on which such notice is deposited with the Director-General.
+until after the expiry of at least 64 working days after the date on which such notice is deposited with the Director-General.
 
-(4) Within 45 days after the receipt of any notice in accordance with subsection (1), the Director-General may, by written notice to the importer or manufacturer, require the importer or manufacturer to supply such further information or particulars, or such samples, as the Director-General may require with respect to any matter set out in the importer's or manufacturer's notice.
+(4) Within 32 working days after the receipt of any notice in accordance with subsection (1), the Director-General may, by written notice to the importer or manufacturer, require the importer or manufacturer to supply such further information or particulars, or such samples, as the Director-General may require with respect to any matter set out in the importer's or manufacturer's notice.
 
 (5) If the Director-General, after considering the particulars, information, or samples required by or under subsection (1) or subsection (4), is of the opinion, at any time within the period specified in subsection (3),—
 
@@ -1241,6 +1454,8 @@ he shall refer the medicine to the Minister, and forthwith inform the importer o
 <details><summary>Amendment history</summary>
 
 - Section 24(1A): inserted, on 8 August 1990, by section 4 of the Medicines Amendment Act (No 2) 1990 (1990 No 97).
+- Section 24(3): amended, on 19 November 2025, by [section 15](../2025/66-medicines-amendment-act-2025.md#LMS1035440) of the Medicines Amendment Act 2025 (2025 No 66).
+- Section 24(4): amended, on 19 November 2025, by [section 15](../2025/66-medicines-amendment-act-2025.md#LMS1035440) of the Medicines Amendment Act 2025 (2025 No 66).
 - Section 24(7): added, on 19 May 1998, by [section 12](../1998/20-copyright-removal-of-prohibition-on-parallel-importing-amendment-act-1998.md#DLM426057) of the Copyright (Removal of Prohibition on Parallel Importing) Amendment Act 1998 (1998 No 20).
 
 </details>
@@ -1474,23 +1689,87 @@ Medicines Act 1968 ss 12, 56 (UK)
 
 <a id="DLM55428"></a>
 
-#### 29 Exemption for medicine required by medical practitioner
+#### 29 Exemption for medicine required by specified practitioners
 
-(1) Neither [section 20](#DLM55054) nor [section 24](#DLM55089) shall prevent—
+(1) [Sections 20](#DLM55054) and [24](#DLM55089) do not prevent—
 
-- (a) the supply by any person to any medical practitioner, on the medical practitioner's request, of any medicine required by that medical practitioner for the treatment of a particular patient currently under that medical practitioner's care; or
-- (b) the administration by any medical practitioner of any such medicine to any such patient.
+- (a) a person supplying to a specified practitioner, on the request of the specified practitioner, any medicine that the specified practitioner requires for the treatment of a patient currently under their care; or
+- (b) a person supplying to a pharmacy practice a medicine described in paragraph (a) for dispensing by the pharmacy practice to the patient; or
+- (c) a specified practitioner administering a medicine described in paragraph (a) to the patient.
 
-(2) Every person who, for the purposes of subsection (1), sells or supplies to any practitioner any medicine that is a new medicine by virtue of paragraph (a) of the definition of the term new medicine in [section 3(3)](#DLM54687) before the consent of the Minister to the distribution of that medicine has been published under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104) shall, as soon as practicable after the end of every month in which he has so sold or supplied any such medicine, report that sale or supply to the Director-General in writing, naming the practitioner and patient, describing the medicine, and identifying the occasion when and the place where the medicine was so sold or supplied.
+(2) In this section,—
 
-(3) Without limiting [section 48](#DLM55471), if any person fails to comply with subsection (2), the Minister may, in the manner prescribed in that section but without complying with subsection (2) of that section, prohibit that person from selling and supplying any new medicine to which subsection (2) applies before the consent of the Minister to the distribution of that medicine has been published under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104).
+**pharmacist prescriber** means a pharmacist who is a designated prescriber under the [Medicines (Designated Pharmacist Prescribers) Regulations 2013](../../../secondary-legislation/pco-drafted/2013/237-medicines-designated-pharmacist-prescribers-regulations-2013.md#DLM5229300)
+
+**specified practitioner** means—
+
+- (a) a medical practitioner; or
+- (b) a nurse practitioner; or
+- (c) a pharmacist prescriber.
+
+(3) *\[Repealed\]*
 
 1969 No 7 s 16
 
 <details><summary>Amendment history</summary>
 
-- Section 29(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
-- Section 29(3): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 29 heading: amended, on 19 November 2025, by [section 11(1)](../2025/66-medicines-amendment-act-2025.md#LMS1035430) of the Medicines Amendment Act 2025 (2025 No 66).
+- Section 29(1): replaced, on 19 November 2025, by [section 11(2)](../2025/66-medicines-amendment-act-2025.md#LMS1035430) of the Medicines Amendment Act 2025 (2025 No 66).
+- Section 29(2): replaced, on 19 November 2025, by [section 11(2)](../2025/66-medicines-amendment-act-2025.md#LMS1035430) of the Medicines Amendment Act 2025 (2025 No 66).
+- Section 29(3): repealed, on 19 November 2025, by [section 11(2)](../2025/66-medicines-amendment-act-2025.md#LMS1035430) of the Medicines Amendment Act 2025 (2025 No 66).
+
+</details>
+
+<a id="LMS1555671"></a>
+
+#### 29A Exemption for funded alternative medicine
+
+(1) [Sections 20](#DLM55054) and [24](#DLM55089) do not prevent—
+
+- (a) a person supplying to an authorised prescriber, on the authorised prescriber’s request, a funded alternative medicine required by that authorised prescriber for the treatment of a particular patient currently under that authorised prescriber’s care; or
+- (b) a person supplying to a pharmacy practice a medicine described in paragraph (a) for dispensing to the patient; or
+- (c) an authorised prescriber administering the funded alternative medicine to the patient.
+
+(2) In this section,—
+
+**funded alternative medicine** means a new medicine—
+
+- (a) that has not been granted consent by the Minister under [section 20](#DLM55054), [22D](#LMS1555617), or [23](#DLM55061) of this Act; and
+- (b) that is listed in the pharmaceutical schedule by Pharmac as an alternative to a medicine that has been granted consent by the Minister under those provisions, because the consented medicine is in short supply
+
+**Pharmac** has the meaning given in [section 4](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Pae Ora (Healthy Futures) Act 2022
+
+**pharmaceutical schedule** has the meaning given in [section 4](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Pae Ora (Healthy Futures) Act 2022.
+
+<details><summary>Amendment history</summary>
+
+- Section 29A: inserted, on 19 November 2025, by [section 12](../2025/66-medicines-amendment-act-2025.md#LMS1035439) of the Medicines Amendment Act 2025 (2025 No 66).
+
+</details>
+
+<a id="LMS1555709"></a>
+
+#### 29B Reporting sale or supply of new medicine exempted under section 29 or 29A
+
+(1) Subsections (2) and (3) apply to an importer or manufacturer who, for the purposes of [section 29(1)](#DLM55428) or [29A(1)](#LMS1555671), sells or supplies any medicine that is a new medicine by virtue of paragraph (a) of the definition of new medicine in [section 3(3)](#DLM54687) before the notice of consent of the Minister to the distribution of that medicine has been published under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104).
+
+(2) The importer or manufacturer must, as soon as practicable after the end of every month in which they have sold or supplied the medicine, provide the following details to the Director-General in writing:
+
+- (a) the trade name and generic name of the medicine:
+- (b) the dose form:
+- (c) the strength:
+- (d) the pack size:
+- (e) the month and year of supply:
+- (f) the quantity sold or supplied.
+
+(3) The importer or manufacturer must—
+
+- (a) keep a record of the name of the authorised prescriber who requested the medicine, the name of the patient, and the place of supply; and
+- (b) provide the names and the place of supply to the Director-General on request.
+
+<details><summary>Amendment history</summary>
+
+- Section 29B: inserted, on 19 November 2025, by [section 12](../2025/66-medicines-amendment-act-2025.md#LMS1035439) of the Medicines Amendment Act 2025 (2025 No 66).
 
 </details>
 
@@ -1522,7 +1801,7 @@ Medicines Act 1968 ss 12, 56 (UK)
   - (iv) any special measures proposed to be taken to ensure the safety of the patients:
 - (g) the names and addresses of the institutions or laboratories where the medicines will be used by approved persons, and a description of the facilities that will be available to those persons.
 
-(4) The Director-General shall determine every application for his approval under this section within 45 days after the receipt of the application, and shall notify the applicant of his decision and (where he declines the application) the reasons for his decision.
+(4) The Director-General shall determine every application for his approval under this section within 32 working days after the receipt of the application, and shall notify the applicant of his decision and (where he declines the application) the reasons for his decision.
 
 (5) At any time after a clinical trial has been approved by the Director-General, the applicant may apply to the Director-General for the approval of an investigator, notwithstanding that the name of that person did not appear in the application for approval of the clinical trial; and paragraphs (a) to (c) of subsection (2), and paragraphs (c), (d), and (g) of subsection (3), shall apply in respect of every such application.
 
@@ -1546,6 +1825,7 @@ Medicines Act 1968 ss 12, 56 (UK)
 
 - Section 30(1): amended, on 1 October 1990, by [section 57](../1990/68-health-research-council-act-1990.md#DLM213347) of the Health Research Council Act 1990 (1990 No 68).
 - Section 30(2)(ca): inserted, on 8 August 1990, by section 5 of the Medicines Amendment Act (No 2) 1990 (1990 No 97).
+- Section 30(4): amended, on 19 November 2025, by [section 15](../2025/66-medicines-amendment-act-2025.md#LMS1035440) of the Medicines Amendment Act 2025 (2025 No 66).
 
 </details>
 
@@ -1650,6 +1930,28 @@ Notwithstanding [sections 17 to 24](#DLM55034) or anything in any licence, but s
 
 </details>
 
+<a id="LMS1555675"></a>
+
+#### 34AA Exemption for advertising medicines at medical conferences
+
+(1) This section applies if the organiser of a medical conference notifies the Director-General at least 30 working days before the opening of the conference of the following:
+
+- (a) that 1 or more medicines that are not approved under [section 20](#DLM55054), [22D](#LMS1555617), or [23](#DLM55061) will be advertised at the medical conference:
+- (b) the dates on which the medical conference will open and close:
+- (c) the location of the medical conference:
+- (d) whether the medicines have been approved by a recognised regulatory authority:
+- (e) whether applications for approval of the medicines under [section 20](#DLM55054), [22D](#LMS1555617), or [23](#DLM55061) have been submitted to the Director-General.
+
+(2) [Section 20(2)(c)](#DLM55054) does not apply to a person who advertises at the medical conference the availability of the medicines.
+
+(3) In this section, **medical conference** means any conference, including an associated trade show, where the intended audience are health practitioners regulated under the [Health Practitioners Competence Assurance Act 2003](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203311).
+
+<details><summary>Amendment history</summary>
+
+- Section 34AA: inserted, on 19 November 2025, by [section 13](../2025/66-medicines-amendment-act-2025.md#LMS1540798) of the Medicines Amendment Act 2025 (2025 No 66).
+
+</details>
+
 ### COVID-19 vaccines
 
 <details><summary>Amendment history</summary>
@@ -1720,7 +2022,7 @@ Notwithstanding [sections 17 to 24](#DLM55034) or anything in any licence, but s
 
 #### 35 Revocation and suspension of consents
 
-(1) The Minister may at any time, by notice, revoke, or suspend for such period as he may determine, any consent given under [section 20](#DLM55054) or [section 23](#DLM55061), if he is of the opinion that—
+(1) The Minister may at any time, by notice, revoke, or suspend for such period as they may determine, any consent given under [section 20](#DLM55054), [22D](#LMS1555617), or [23](#DLM55061), if they are of the opinion that—
 
 - (a) the medicine can no longer be regarded as a medicine that can be administered or used safely for the purposes indicated in the application for consent, or in a notice deposited under [section 24](#DLM55089); or
 - (b) the specifications and standards with respect to the manufacture of the medicine that were included in the terms of a consent can no longer be regarded as satisfactory; or
@@ -1745,6 +2047,7 @@ Medicines Act 1968 s 28, Schedule 2 (UK)
 
 <details><summary>Amendment history</summary>
 
+- Section 35(1): amended, on 19 November 2025, by [section 15](../2025/66-medicines-amendment-act-2025.md#LMS1035440) of the Medicines Amendment Act 2025 (2025 No 66).
 - Section 35(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 35(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
@@ -1955,22 +2258,13 @@ No person may operate any pharmacy that is not for the time being under the imme
 
 #### 42C Restriction on authorised prescribers and delegated prescribers holding interest in pharmacies
 
-(1) No authorised prescriber or delegated prescriber may hold an interest in a pharmacy other than a pharmacy for which the person holds a licence to operate, except with the consent of the licensing authority and in accordance with any conditions or restrictions imposed by that authority.
-
-(2) No person who has an interest in a pharmacy may permit or enable any authorised prescriber or delegated prescriber to hold or acquire that or any other interest in the pharmacy contrary to subsection (1).
-
-(3) The licensing authority may not give its consent under subsection (1) unless it is satisfied that there are sufficient safeguards to prevent the issue of prescriptions, the manner in which prescriptions are issued, or the other provision of health care by the authorised prescriber or delegated prescriber from being influenced by the commercial or financial interests of the authorised prescriber, or delegated prescriber, or any other person holding an interest in the pharmacy.
-
 <details><summary>Amendment history</summary>
 
-- Section 42C: inserted, on 18 September 2004, by [section 11](../2003/50-medicines-amendment-act-2003.md#DLM207462) of the Medicines Amendment Act 2003 (2003 No 50).
-- Section 42C heading: amended, on 1 July 2014, by [section 22(1)](../2013/141-medicines-amendment-act-2013.md#DLM4096184) of the Medicines Amendment Act 2013 (2013 No 141).
-- Section 42C(1): amended, on 1 July 2014, by [section 22(2)](../2013/141-medicines-amendment-act-2013.md#DLM4096184) of the Medicines Amendment Act 2013 (2013 No 141).
-- Section 42C(2): amended, on 1 July 2014, by [section 22(3)](../2013/141-medicines-amendment-act-2013.md#DLM4096184) of the Medicines Amendment Act 2013 (2013 No 141).
-- Section 42C(3): amended, on 1 July 2014, by [section 22(4)(a)](../2013/141-medicines-amendment-act-2013.md#DLM4096184) of the Medicines Amendment Act 2013 (2013 No 141).
-- Section 42C(3): amended, on 1 July 2014, by [section 22(4)(b)](../2013/141-medicines-amendment-act-2013.md#DLM4096184) of the Medicines Amendment Act 2013 (2013 No 141).
+- Section 42C: repealed, on 19 November 2025, by [section 14](../2025/66-medicines-amendment-act-2025.md#LMS1541201) of the Medicines Amendment Act 2025 (2025 No 66).
 
 </details>
+
+*\[Repealed\]*
 
 ### Miscellaneous provisions
 
@@ -3328,7 +3622,7 @@ may appeal against that decision to the Medicines Review Committee.
 
 (1) Subject to subsections (2) and (3), any person who is aggrieved by—
 
-- (a) a decision of the Minister refusing, revoking, or suspending any consent or approval, or imposing, varying, or adding to any conditions, under any of [sections 20](#DLM55054), [23](#DLM55061), [24](#DLM55089), and [35](#DLM55443); or
+- (a) a decision of the Minister refusing, revoking, or suspending any consent or approval, or imposing, varying, or adding to any conditions, under any of [sections 20](#DLM55054), [22D](#LMS1555617), [23](#DLM55061), [24](#DLM55089), and [35](#DLM55443); or
 - (b) a decision to issue a notice under [section 36(3)](#DLM55444) or [section 37(1)](#DLM55445), or the imposition, variation, or addition of conditions under that section; or
 - (c) a decision of the Medicines Review Committee made under [section 88](#DLM56090),—
 
@@ -3354,6 +3648,7 @@ may appeal to the High Court.
 
 <details><summary>Amendment history</summary>
 
+- Section 89(1)(a): amended, on 19 November 2025, by [section 15](../2025/66-medicines-amendment-act-2025.md#LMS1035440) of the Medicines Amendment Act 2025 (2025 No 66).
 - Section 89(4): repealed, on 15 August 1991, by [section 3(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/60-judicature-amendment-act-1991.md) of the Judicature Amendment Act 1991 (1991 No 60).
 
 </details>
@@ -4687,6 +4982,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Medicines Amendment Act 2025](../2025/66-medicines-amendment-act-2025.md#LMS1035392) (2025 No 66)
 
 [Medicines (Deferral of Expiry of Part 7A) Order 2025](../../../secondary-legislation/pco-drafted/2025/155-medicines-deferral-of-expiry-of-part-7a-order-2025.md#LMS1459419) (SL 2025/155)
 
