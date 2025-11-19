@@ -9,9 +9,9 @@ assent: "2020-07-31"
 
 # Education and Training Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/38-education-and-training-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/38-education-and-training-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/38-education-and-training-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/38/en/2025-10-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/38-education-and-training-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/38-education-and-training-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/38-education-and-training-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/38/en/2025-11-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 October 2025
+**Version as at:** 19 November 2025
 
 **Assent:** 31 July 2020
 
@@ -75,7 +75,7 @@ This Act is the Education and Training Act 2020.
 (2) This Part ([Part 1](#LMS171315)) covers the following preliminary matters:
 
 - (a) the purposes of this Act:
-- (b) the statement of national education and learning priorities:
+- (b) *\[Repealed\]*
 - (c) the statement of expectations for agencies serving the system:
 - (d) the strategies for tertiary education and international education:
 - (e) [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834):
@@ -95,6 +95,12 @@ This Act is the Education and Training Act 2020.
 
 2018 No 4 [s 4](../2018/4-customs-and-excise-act-2018.md#DLM7038969)
 
+<details><summary>Amendment history</summary>
+
+- Section 3(2)(b): repealed, on 19 November 2025, by [section 4](../2025/65-education-and-training-amendment-act-2025.md#LMS1426291) of the Education and Training Amendment Act 2025 (2025 No 65).
+
+</details>
+
 <a id="LMS170680"></a>
 
 #### 4 Purpose of Act
@@ -112,67 +118,13 @@ The purpose of this Act is to establish and regulate an education system that—
 
 #### 5 Minister may issue statement of national education and learning priorities
 
-(1) The Minister may, by notice in the *Gazette*, issue a statement of national education and learning priorities for early childhood education, primary education, and secondary education.
-
-(2) The notice may contain the statement in full or describe the statement in general terms and indicate where the full text can be obtained.
-
-(3) A statement issued under subsection (1)—
-
-- (a) must be consistent with the objectives set out in subsection (4); and
-- (b) must specify the date on which it takes effect; and
-- (c) remains in effect for a period of 5 years unless earlier withdrawn or replaced by notice in the *Gazette*; and
-- (d) must be published on an Internet site maintained by or on behalf of the Ministry.
-
-(4) The education and learning objectives for early childhood education, primary education, and secondary education are—
-
-- (a) to help each child and young person attain their educational potential; and
-- (b) to promote the development, in each child and young person, of the following abilities and attributes:
-  - (i) resilience, determination, confidence, and creative and critical thinking:
-  - (ii) good social skills and the ability to form good relationships:
-  - (iii) participation in community life and fulfilment of civic and social responsibilities:
-  - (iv) preparedness for work; and
-- (c) to instil, in each child and young person, an appreciation of the importance of—
-  - (i) the inclusion of different groups and persons with different personal characteristics:
-  - (ii) diversity, cultural knowledge, identity, and the different official languages:
-  - (iii) [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and te reo Māori.
-
-(5) Before issuing a statement, the Minister must comply with subsection (6) and consult those involved in early childhood education, primary education, and secondary education that the Minister thinks fit to consult.
-
-(6) The Minister must make reasonable efforts to consult—
-
-- (a) children and young people; and
-- (b) national bodies representing the interests of—
-  - (i) teachers:
-  - (ii) principals:
-  - (iii) governing bodies of schools:
-  - (iv) early childhood services:
-  - (v) parents:
-  - (vi) the disability community:
-  - (vii) support staff in schools and early childhood services:
-  - (viii) Māori education organisations:
-  - (ix) Pacific education organisations:
-  - (x) proprietors of State integrated schools; and
-- (c) national bodies that have a particular role in respect of the character of designated character schools and Kura Kaupapa Māori.
-
-(7) Minor changes to a statement issued under this section—
-
-- (a) may be made without undertaking the consultation required by subsections (5) and (6); and
-- (b) do not, for the purposes of subsection (3)(c), constitute a withdrawal or replacement of the statement being changed.
-
-(8) A minor change under subsection (7) is limited to a technical, short, or uncontroversial amendment that does not change or extend the policy of the statement.
-
-(9) *\[Repealed\]*
-
-(10) Except as provided in subsection (3)(a), the objectives set out in subsection (4) do not limit or affect the way in which any person is required to exercise a power or perform a function under [Part 2](#LMS171362) or [3](#LMS171878).
-
-1989 No 80 [s 1A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
-
 <details><summary>Amendment history</summary>
 
-- Section 5(6)(c): amended, on 23 August 2023, by [section 18](../2023/45-education-and-training-amendment-act-2023.md#LMS823931) of the Education and Training Amendment Act 2023 (2023 No 45).
-- Section 5(9): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 5: repealed, on 19 November 2025, by [section 5](../2025/65-education-and-training-amendment-act-2025.md#LMS1426292) of the Education and Training Amendment Act 2025 (2025 No 65).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS274511"></a>
 
@@ -247,12 +199,9 @@ The purpose of this Act is to establish and regulate an education system that—
 (1) The main provisions of this Act that recognise and respect the Crown’s responsibility to give effect to [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) are—
 
 - (a) [section 4](#LMS170680), which states that the purpose of this Act includes establishing and regulating an education system that honours [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and supports Māori-Crown relationships; and
-- (b) [section 5(4)(c)(iii)](#LMS261289), which provides that any statement of national education and learning priorities issued by the Minister must be consistent with objectives for early childhood, primary, and secondary education and learning that include instilling in each child and young person an appreciation of the importance of [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and te reo Māori; and
+- (b) *\[Repealed\]*
 - (c) [section 6](#LMS274511), which provides that the Minister and the Minister for Māori Crown Relations: Te Arawhiti may, for the purpose of providing equitable outcomes for all students, and after consulting with Māori, jointly issue and publish a statement that specifies what the Ministry, TEC, NZQA, the Education Review Office, and Education New Zealand must do to give effect to public service objectives (set out in any enactment) that relate to [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834); and
-- (d) [section 127(1)(d)](#LMS274508), which provides that one of a board’s primary objectives in governing a school is to ensure that the school gives effect to [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834), including by—
-  - (i) working to ensure that its plans, policies, and local curriculum reflect local tikanga Māori, mātauranga Māori, and te ao Māori; and
-  - (ii) taking all reasonable steps to make instruction available in tikanga Māori and te reo Māori; and
-  - (iii) achieving equitable outcomes for Māori students; and
+- (d) *\[Repealed\]*
 - (e) [subpart 6](#LMS171718) of Part 3, which provides for the establishment and operation of Kura Kaupapa Māori, Te Aho Matua, and te kaitiaki o Te Aho Matua; and
 - (f) [subpart 3](#LMS202419) of Part 4 and [Part 4A](#LMS891809), which provide for the establishment and operation of wānanga; and
 - (g) [section 321(c)](#LMS267750), which provides that the council of a polytechnic must ensure that the polytechnic operates in a way that allows the polytechnic to develop meaningful relationships and engage with communities at a local level, including with Māori employers and hapū and iwi.
@@ -261,6 +210,10 @@ The purpose of this Act is to establish and regulate an education system that—
 
 - (a) the definition of **school community** in [section 10(1)](#LMS171311), which includes a Māori community associated with a school; and
 - (b) [section 17(2)(a)](#LMS274559), which provides that before the Minister may grant approval to apply for an early childhood service, the Minister must take into account the availability of services in the area with different offerings, for example, the provision of te reo Māori; and
+- (ba) [section 127(2)(e)](#LMS274508), which provides that, when meeting its paramount objective in governing a school, the board must ensure that it—
+  - (i) seeks to achieve equitable outcomes for Māori students; and
+  - (ii) takes all reasonable steps to provide for students to be taught, and to learn, in te reo Māori on request of their parents or immediate caregivers; and
+  - (iii) takes reasonable steps to ensure that the policies and practices for the school reflect New Zealand’s cultural diversity; and
 - (c) [section 278(2)(a)](#LMS267894), which provides for Māori contribution to decision making in tertiary education and vocational education and training; and
 - (d) [section 281(1)(b)](#LMS202320), which provides that councils of institutions have a duty, in the performance of their functions and the exercise of their powers, to acknowledge the principles of [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834); and
 - (e) [section 314(d)](#LMS253318), which provides that one of the characteristics of polytechnics is that they improve outcomes for Māori students and trainees and Māori communities in collaboration with Māori and iwi and interested persons or bodies; and
@@ -272,10 +225,13 @@ The purpose of this Act is to establish and regulate an education system that—
 
 <details><summary>Amendment history</summary>
 
+- Section 9(1)(b): repealed, on 19 November 2025, by [section 6(1)](../2025/65-education-and-training-amendment-act-2025.md#LMS1426293) of the Education and Training Amendment Act 2025 (2025 No 65).
 - Section 9(1)(c): amended, on 16 December 2021, by [section 14](../2021/58-education-and-training-amendment-act-2021.md#LMS485356) of the Education and Training Amendment Act 2021 (2021 No 58).
+- Section 9(1)(d): repealed, on 19 November 2025, by [section 6(2)](../2025/65-education-and-training-amendment-act-2025.md#LMS1426293) of the Education and Training Amendment Act 2025 (2025 No 65).
 - Section 9(1)(f): amended, on 23 August 2023, by [section 4](../2023/45-education-and-training-amendment-act-2023.md#LMS823876) of the Education and Training Amendment Act 2023 (2023 No 45).
 - Section 9(1)(g): replaced, on 22 October 2025, by [section 4(1)](../2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438724) of the Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56).
 - Section 9(2)(b): amended, on 1 August 2022, by [section 5(1)](../2022/38-education-and-training-amendment-act-2022.md#LMS607981) of the Education and Training Amendment Act 2022 (2022 No 38).
+- Section 9(2)(ba): inserted, on 19 November 2025, by [section 6(3)](../2025/65-education-and-training-amendment-act-2025.md#LMS1426293) of the Education and Training Amendment Act 2025 (2025 No 65).
 - Section 9(2)(c): amended, on 22 October 2025, by [section 39](../2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438876) of the Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56).
 - Section 9(2)(e): replaced, on 22 October 2025, by [section 4(2)](../2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438724) of the Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56).
 - Section 9(2)(ga): inserted, on 1 August 2022, by [section 5(2)](../2022/38-education-and-training-amendment-act-2022.md#LMS607981) of the Education and Training Amendment Act 2022 (2022 No 38).
@@ -288,6 +244,8 @@ The purpose of this Act is to establish and regulate an education system that—
 #### 10 Interpretation
 
 (1) In this Act, unless the context otherwise requires,—
+
+**academic freedom** has the meaning given in [section 267(4)](#LMS202276)
 
 **academic year** means a period of 12 months commencing on 1 January
 
@@ -1144,6 +1102,7 @@ The purpose of this Act is to establish and regulate an education system that—
 
 <details><summary>Amendment history</summary>
 
+- Section 10(1) **academic freedom**: inserted, on 19 November 2025, by [section 7](../2025/65-education-and-training-amendment-act-2025.md#LMS1426296) of the Education and Training Amendment Act 2025 (2025 No 65).
 - Section 10(1) **accreditation**: replaced, on 1 August 2022, by [section 6(2)](../2022/38-education-and-training-amendment-act-2022.md#LMS608006) of the Education and Training Amendment Act 2022 (2022 No 38).
 - Section 10(1) **anchor polytechnic**: inserted, on 22 October 2025, by [section 5(5)](../2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438746) of the Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56).
 - Section 10(1) **approved micro-credential**: inserted, on 1 August 2022, by [section 6(1)](../2022/38-education-and-training-amendment-act-2022.md#LMS608006) of the Education and Training Amendment Act 2022 (2022 No 38).
@@ -3889,33 +3848,42 @@ Other provisions relating to boards are set out in the following schedules:
 
 <a id="LMS274508"></a>
 
-#### 127 Objectives of boards in governing schools
+#### 127 Paramount objective of boards in governing schools
 
-(1) A board’s primary objectives in governing a school are to ensure that—
+(1) A board’s paramount objective in governing a school is to ensure that every student at the school is able to attain their highest possible standard in educational achievement.
 
-- (a) every student at the school is able to attain their highest possible standard in educational achievement; and
-- (b) the school—
+(2) To meet the paramount objective, the board must meet the following supporting objectives:
+
+- (a) to give effect to its obligation to take all reasonable steps to ensure that the school’s students attend the school when it is open:
+- (b) to ensure that the school uses good quality assessment and aromatawai information to monitor and evaluate students’ progress and achievement, including any assessment or aromatawai specified in a foundation curriculum policy statement:
+- (c) to ensure that the school—
   - (i) is a physically and emotionally safe place for all students and staff; and
   - (ii) gives effect to relevant student rights set out in this Act, the [New Zealand Bill of Rights Act 1990](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224791), and the [Human Rights Act 1993](../1993/82-human-rights-act-1993.md#DLM304211); and
-  - (iii) takes all reasonable steps to eliminate racism, stigma, bullying, and any other forms of discrimination within the school; and
-- (c) the school is inclusive of, and caters for, students with differing needs; and
-- (d) the school gives effect to [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834), including by—
-  - (i) working to ensure that its plans, policies, and local curriculum reflect local tikanga Māori, mātauranga Māori, and te ao Māori; and
-  - (ii) taking all reasonable steps to make instruction available in tikanga Māori and te reo Māori; and
-  - (iii) achieving equitable outcomes for Māori students.
-
-(2) To meet the primary objectives, the board must—
-
-- (a) have particular regard to the statement of national education and learning priorities issued under [section 5](#LMS261289); and
-- (b) give effect to its obligations in relation to—
+  - (iii) takes all reasonable steps to eliminate racism, stigma, bullying, and any other forms of discrimination within the school:
+- (d) to ensure that the school is inclusive of, and caters for, students with differing needs:
+- (e) to ensure that it—
+  - (i) seeks to achieve equitable outcomes for Māori students; and
+  - (ii) takes all reasonable steps to provide for students to be taught, and to learn, in te reo Māori on request of their parents or immediate caregivers; and
+  - (iii) takes reasonable steps to ensure that the policies and practices for the school reflect New Zealand’s cultural diversity:
+- (f) to give effect to its obligations in relation to—
   - (i) any foundation curriculum statements, national curriculum statements, and national performance measures; and
   - (ii) teaching and learning programmes; and
-  - (iii) monitoring and reporting students’ progress; and
-- (c) perform its functions and exercise its powers in a way that is financially responsible; and
-- (d) if the school is a member of a community of learning that has a community of learning agreement under [clause 2](#LMS177719) of Schedule 5, comply with its obligations under the agreement; and
-- (e) comply with all of its other obligations under this or any other Act.
+  - (iii) monitoring and reporting students’ progress:
+- (g) to perform its functions and exercise its powers in a way that is financially responsible:
+- (h) if the school is a member of a community of learning that has a community of learning agreement under [clause 2](#LMS177719) of Schedule 5, to comply with its obligations under the agreement:
+- (i) to comply with all of its other obligations under this or any other legislation.
 
-1989 No 80 Schedule 6 [cl 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+(3) In this section,—
+
+**paramount objective** means the highest-priority objective
+
+**supporting objective** means an objective that is essential and supports the paramount objective.
+
+<details><summary>Amendment history</summary>
+
+- Section 127: replaced, on 19 November 2025, by [section 8](../2025/65-education-and-training-amendment-act-2025.md#LMS1426303) of the Education and Training Amendment Act 2025 (2025 No 65).
+
+</details>
 
 <a id="LMS177728"></a>
 
@@ -3984,9 +3952,13 @@ A board may, in accordance with this Act, appoint, suspend, and dismiss school s
 
 #### 133 Board’s policies and practices must reflect cultural diversity
 
-A board must take all reasonable steps to ensure that the policies and practices for its school reflect New Zealand’s cultural diversity.
+<details><summary>Amendment history</summary>
 
-1989 No 80 Schedule 6 [cl 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+- Section 133: repealed, on 19 November 2025, by [section 9](../2025/65-education-and-training-amendment-act-2025.md#LMS1541589) of the Education and Training Amendment Act 2025 (2025 No 65).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS262217"></a>
 
@@ -4062,6 +4034,72 @@ A board must ensure that its annual report is available to the public on an Inte
 (3) The statement must be made available not later than 1 month after the request was received by the Minister.
 
 1989 No 80 [s 87C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+### Attendance management
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 19 November 2025, by [section 10](../2025/65-education-and-training-amendment-act-2025.md#LMS1426309) of the Education and Training Amendment Act 2025 (2025 No 65).
+
+</details>
+
+<a id="LMS1555057"></a>
+
+#### 137A Attendance management plan
+
+(1) A board must have an attendance management plan for its school.
+
+(2) The attendance management plan must—
+
+- (a) set out a strategy and a process for the school to identify and respond to student absences, for the purpose of returning students to attendance (as required under [section 36](#LMS171382)); and
+- (b) comply with any regulations made under [section 638](#LMS171547) relating to the content of attendance management plans.
+
+<details><summary>Amendment history</summary>
+
+- Section 137A: inserted, on 19 November 2025, by [section 10](../2025/65-education-and-training-amendment-act-2025.md#LMS1426309) of the Education and Training Amendment Act 2025 (2025 No 65).
+
+</details>
+
+<a id="LMS1555058"></a>
+
+#### 137B Preparing attendance management plan
+
+In preparing an attendance management plan, a board must have regard to any guidelines on the management of school attendance issued by the Secretary.
+
+<details><summary>Amendment history</summary>
+
+- Section 137B: inserted, on 19 November 2025, by [section 10](../2025/65-education-and-training-amendment-act-2025.md#LMS1426309) of the Education and Training Amendment Act 2025 (2025 No 65).
+
+</details>
+
+<a id="LMS1555059"></a>
+
+#### 137C Review of attendance management plan
+
+(1) A board must review its attendance management plan in accordance with regulations made under [section 638](#LMS171547).
+
+(2) Following the review, the board must—
+
+- (a) readopt the plan; or
+- (b) adopt a new or amended plan.
+
+<details><summary>Amendment history</summary>
+
+- Section 137C: inserted, on 19 November 2025, by [section 10](../2025/65-education-and-training-amendment-act-2025.md#LMS1426309) of the Education and Training Amendment Act 2025 (2025 No 65).
+
+</details>
+
+<a id="LMS1555060"></a>
+
+#### 137D Attendance management plan to be on Internet site
+
+A board must ensure that its attendance management plan is available to the public on an Internet site maintained by or on behalf of the board.
+
+<details><summary>Amendment history</summary>
+
+- Section 137D: inserted, on 19 November 2025, by [section 10](../2025/65-education-and-training-amendment-act-2025.md#LMS1426309) of the Education and Training Amendment Act 2025 (2025 No 65).
+
+</details>
 
 ### Strategic planning and reporting
 
@@ -6057,10 +6095,8 @@ A sponsor must—
   - (i) a chief executive to be responsible for the day-to-day management of the school:
   - (ii) a person to be the person responsible overall for teaching and learning at the school who is appropriately qualified and holds a current practising certificate; and
 - (e) ensure that teachers employed in the school have the necessary qualifications and skills to teach; and
-- (f) ensure that the school’s chief executive and staff develop and deliver a curriculum for teaching, learning, and assessment—
-  - (i) having regard to any statement of national education and learning priorities; and
-  - (ii) that meets tuition standards at least equivalent to those at State schools of the same year levels; and
-- (g) in operating the school, have regard to any statement of national education and learning priorities; and
+- (f) ensure that the school’s chief executive and staff develop and deliver a curriculum for teaching, learning, and assessment that meets tuition standards at least equivalent to those at State schools of the same year levels; and
+- (g) *\[Repealed\]*
 - (h) ensure that students have access to a nationally and internationally recognised qualification system; and
 - (i) inform parents of the progress of their children at school, and any barriers to progress, at intervals specified in the charter school contract; and
 - (j) make details of the curriculum and its mode of delivery available to parents; and
@@ -6072,6 +6108,8 @@ A sponsor must—
 <details><summary>Amendment history</summary>
 
 - Section 212O: inserted, on 1 October 2024, by [section 41](../2024/40-education-and-training-amendment-act-2024.md#LMS965363) of the Education and Training Amendment Act 2024 (2024 No 40).
+- Section 212O(f): replaced, on 19 November 2025, by [section 11(1)](../2025/65-education-and-training-amendment-act-2025.md#LMS1426310) of the Education and Training Amendment Act 2025 (2025 No 65).
+- Section 212O(g): repealed, on 19 November 2025, by [section 11(2)](../2025/65-education-and-training-amendment-act-2025.md#LMS1426310) of the Education and Training Amendment Act 2025 (2025 No 65).
 
 </details>
 
@@ -7979,7 +8017,10 @@ The functions of an institution’s council are—
 - (c) to encourage the greatest possible participation by the communities served by the institution so as to maximise the educational potential of all members of those communities, with particular emphasis on groups in those communities that are under-represented among the students of the institution:
 - (d) to ensure that the institution does not discriminate unfairly against any person:
 - (e) to ensure that the institution operates in a financially responsible manner that ensures the efficient use of resources and maintains the institution’s long-term viability:
-- (f) to ensure that proper standards of integrity, conduct, and concern for the public interest and the well-being of students attending the institution are maintained.
+- (f) to ensure that proper standards of integrity, conduct, and concern for the public interest and the well-being of students attending the institution are maintained:
+- (g) if the institution is a university, to protect and promote—
+  - (i) academic freedom, in accordance with [section 267](#LMS202276); and
+  - (ii) freedom of expression, in accordance with the university’s statement adopted under [section 281A](#LMS1554953).
 
 (2) In addition, a polytechnic’s council must comply with the additional duties set out in [section 321](#LMS267750).
 
@@ -7987,7 +8028,45 @@ The functions of an institution’s council are—
 
 <details><summary>Amendment history</summary>
 
+- Section 281(1)(g): inserted, on 19 November 2025, by [section 12](../2025/65-education-and-training-amendment-act-2025.md#LMS1426312) of the Education and Training Amendment Act 2025 (2025 No 65).
 - Section 281(2): replaced, on 22 October 2025, by [section 16](../2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438759) of the Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56).
+
+</details>
+
+<a id="LMS1554953"></a>
+
+#### 281A Requirement for university council to adopt statement on freedom of expression
+
+(1) The council of a university must develop and adopt a statement that sets out the university’s approach to freedom of expression.
+
+(2) The statement must be consistent with the following:
+
+- (a) universities should recognise that freedom of expression is critical to maintaining academic freedom:
+- (b) universities should actively foster an environment where ideas can be challenged, controversial issues can be discussed, and diverse opinions can be expressed:
+- (c) universities’ policies and procedures relating to freedom of expression should be clear, consistently applied, and focused on fostering genuine debate rather than restricting it:
+- (d) universities, as institutions, should not take public positions on matters that do not directly concern their role or functions:
+- (e) universities should not limit the freedom of expression of staff or students, except where the exercise of free expression is likely to be unlawful or to disrupt the ordinary activities of the university:
+- (f) universities should provide a platform for invited speakers of diverse viewpoints, and should not deny the use of university premises by an invited speaker because of that speaker’s ideas or opinions.
+
+(3) In subsection (2)(f), **invited speaker** means a speaker invited by staff or any student association or student club of the university.
+
+<details><summary>Amendment history</summary>
+
+- Section 281A: inserted, on 19 November 2025, by [section 13](../2025/65-education-and-training-amendment-act-2025.md#LMS1426316) of the Education and Training Amendment Act 2025 (2025 No 65).
+
+</details>
+
+<a id="LMS1555061"></a>
+
+#### 281B Requirement for university council to establish complaints procedure relating to academic freedom and freedom of expression
+
+(1) The council of a university must establish and maintain a complaints procedure relating to academic freedom and freedom of expression.
+
+(2) *See also* [section 306(4)(h)](#LMS202352), which requires the nature and number of complaints relating to academic freedom and freedom of expression to be included in the council’s annual report.
+
+<details><summary>Amendment history</summary>
+
+- Section 281B: inserted, on 19 November 2025, by [section 13](../2025/65-education-and-training-amendment-act-2025.md#LMS1426316) of the Education and Training Amendment Act 2025 (2025 No 65).
 
 </details>
 
@@ -8591,7 +8670,11 @@ The money of an institution may be applied only—
   - (i) under-represented in the institution’s student body; or
   - (ii) disadvantaged in terms of their ability to attend the institution; and
 - (f) in the case of an institution that has a plan, a statement of service performance for that financial year reporting on the performance of the institution as compared with the proposed outcomes described in that plan; and
-- (g) in the case of an institution that is a university or a wānanga, a statement of the number of employees or former employees of the university or wānanga who, in their capacity as employees, received remuneration of $100,000 or more (including compensation or other benefits) in the year to which the report relates and the number of those employees or former employees in each bracket of remuneration in $10,000 increments.
+- (g) in the case of an institution that is a university or a wānanga, a statement of the number of employees or former employees of the university or wānanga who, in their capacity as employees, received remuneration of $100,000 or more (including compensation or other benefits) in the year to which the report relates and the number of those employees or former employees in each bracket of remuneration in $10,000 increments; and
+- (h) in the case of an institution that is a university,—
+  - (i) a report on how the council of the university has complied with its duties to protect and promote academic freedom and freedom of expression set out in [section 281(1)(g)](#LMS202320); and
+  - (ii) a report on the number and nature of complaints made under the complaints procedure established under [section 281B](#LMS1555061) for the year to which the annual report relates; and
+  - (iii) a report on any other matters prescribed by regulations made under [section 651B](#LMS1555015).
 
 (5) [Section 156](../2004/115-crown-entities-act-2004.md#DLM330558) of the Crown Entities Act 2004 applies to institutions and, for that purpose, is to be read as referring to a statement of service performance under subsection (4)(f).
 
@@ -8610,6 +8693,7 @@ The money of an institution may be applied only—
 <details><summary>Amendment history</summary>
 
 - Section 306(4)(g): inserted, on 23 August 2023, by [section 26(1)](../2023/45-education-and-training-amendment-act-2023.md#LMS823954) of the Education and Training Amendment Act 2023 (2023 No 45).
+- Section 306(4)(h): inserted, on 19 November 2025, by [section 14](../2025/65-education-and-training-amendment-act-2025.md#LMS1426317) of the Education and Training Amendment Act 2025 (2025 No 65).
 - Section 306(10): inserted, on 23 August 2023, by [section 26(2)](../2023/45-education-and-training-amendment-act-2023.md#LMS823954) of the Education and Training Amendment Act 2023 (2023 No 45).
 
 </details>
@@ -11409,7 +11493,7 @@ A private training establishment that contravenes [section 343](#LMS202422) comm
 
 #### 398A Outline of Part 4A
 
-(1) This Part, which concerns wānanga, is divided into 4 subparts.
+(1) This Part, which concerns wānanga, is divided into 5 subparts.
 
 (2) [Subpart 1](#LMS891773) deals with various preliminary matters.
 
@@ -11417,11 +11501,15 @@ A private training establishment that contravenes [section 343](#LMS202422) comm
 
 (4) [Subpart 3](#LMS891797) concerns the administration of category B wānanga.
 
+(4A) [Subpart 4](#LMS891799) concerns the conversion of category A wānanga or category C wānanga to category B wānanga.
+
 (5) [Subpart 5](#LMS891808) concerns the disestablishment of wānanga.
 
 <details><summary>Amendment history</summary>
 
 - Section 398A: inserted, on 23 August 2023, by [section 10](../2023/45-education-and-training-amendment-act-2023.md#LMS823921) of the Education and Training Amendment Act 2023 (2023 No 45).
+- Section 398A(1): amended, on 19 November 2025, by [section 15(1)](../2025/65-education-and-training-amendment-act-2025.md#LMS1426319) of the Education and Training Amendment Act 2025 (2025 No 65).
+- Section 398A(4A): inserted, on 19 November 2025, by [section 15(2)](../2025/65-education-and-training-amendment-act-2025.md#LMS1426319) of the Education and Training Amendment Act 2025 (2025 No 65).
 
 </details>
 
@@ -14223,21 +14311,17 @@ A review officer who exercises any power under [section 472](#LMS172341) must, b
 
 (1) The Teaching Council comprises 13 members as follows:
 
-- (a) 6 members appointed by the Minister in accordance with [section 476](#LMS172255):
-- (b) 7 elected members, being—
+- (a) 7 members appointed by the Minister in accordance with [section 476](#LMS172255):
+- (b) 6 elected members, being—
   - (i) 1 teacher representing the early childhood education sector, elected by teachers from that sector; and
   - (ii) 1 teacher representing the primary education sector, elected by teachers from that sector; and
   - (iii) 1 teacher representing the secondary education sector, elected by teachers from that sector; and
-  - (iv) 1 teacher educator, elected by registered teachers working in the fields of initial and ongoing teacher education; and
+  - (iv) *\[Repealed\]*
   - (v) 1 principal representing the primary education sector, elected by principals from that sector; and
   - (vi) 1 principal representing the secondary education sector, elected by principals from that sector; and
   - (vii) 1 early childhood education service leader, representing leadership in the early childhood education sector, elected by leaders from that sector.
 
-(2) Each of the elected members must be a registered teacher holding a current practising certificate, except the teacher educator, who need not hold a current practising certificate but must—
-
-- (a) be a registered teacher; and
-- (b) have 5 or more years of experience in the field of initial teacher education or ongoing teacher education, or both; and
-- (c) be currently working in one of those fields.
+(2) Each of the elected members must be a registered teacher holding a current practising certificate.
 
 (3) The Minister—
 
@@ -14259,6 +14343,15 @@ A review officer who exercises any power under [section 472](#LMS172341) must, b
 (7) The electors specified in subsection (1)(b)(vii) must be early childhood education service leaders who are registered teachers with current practising certificates.
 
 1989 No 80 [s 380](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 475(1)(a): amended, on 19 November 2025, by [section 16(1)](../2025/65-education-and-training-amendment-act-2025.md#LMS1541584) of the Education and Training Amendment Act 2025 (2025 No 65).
+- Section 475(1)(b): amended, on 19 November 2025, by [section 16(2)](../2025/65-education-and-training-amendment-act-2025.md#LMS1541584) of the Education and Training Amendment Act 2025 (2025 No 65).
+- Section 475(1)(b)(iv): repealed, on 19 November 2025, by [section 16(3)](../2025/65-education-and-training-amendment-act-2025.md#LMS1541584) of the Education and Training Amendment Act 2025 (2025 No 65).
+- Section 475(2): replaced, on 19 November 2025, by [section 16(4)](../2025/65-education-and-training-amendment-act-2025.md#LMS1541584) of the Education and Training Amendment Act 2025 (2025 No 65).
+
+</details>
 
 <a id="LMS172255"></a>
 
@@ -14302,9 +14395,15 @@ A review officer who exercises any power under [section 472](#LMS172341) must, b
   - (iii) whose registration as a teacher is suspended; or
   - (iv) whose practising certificate is suspended.
 
-(2) Subsection (1)(g)(ii) and (iv) does not apply to teacher educators.
+(2) *\[Repealed\]*
 
 1989 No 80 Schedule 21 [cl 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 477(2): repealed, on 19 November 2025, by [section 17](../2025/65-education-and-training-amendment-act-2025.md#LMS1541590) of the Education and Training Amendment Act 2025 (2025 No 65).
+
+</details>
 
 <a id="LMS324557"></a>
 
@@ -14345,13 +14444,17 @@ The purpose of the Teaching Council is to ensure safe and high-quality leadershi
 - (j) to establish and maintain—
   - (i) standards for ongoing practice; and
   - (ii) criteria for the issue of practising certificates of different kinds:
+- (ja) to review, at any time, the standards for ongoing practice or criteria for the issue of practising certificates established under paragraph (j), and, after consulting the Minister,—
+  - (i) vary, delete, or replace 1 or more of the standards or criteria; or
+  - (ii) add 1 or more standards or criteria; or
+  - (iii) delete all the standards or criteria and substitute new standards or criteria:
 - (k) to establish and maintain a code of conduct for teachers under [section 485](#LMS172220):
 - (l) to monitor and enforce the requirements relating to mandatory reporting in this subpart and [Schedule 3](#LMS261224):
 - (m) to perform the disciplinary functions in this subpart relating to teacher misconduct and reports of teacher convictions:
 - (n) to set the criteria for reporting serious misconduct and for reporting on competence issues:
 - (o) to perform the functions in this subpart relating to teacher competence:
 - (p) to co-ordinate a system providing for the vetting by the Police of all teachers:
-- (pa) to prosecute, as the Teaching Council considers appropriate, breaches of the requirements of this Act relating to teacher registration, practising certificates, and limited authorities to teach:
+- (pa) to prosecute, as the Teaching Council considers appropriate, breaches of the requirements of this Act relating to mandatory reports to the Teaching Council, teacher registration, practising certificates, and limited authorities to teach:
 - (q) to perform any other functions conferred on it by this Act or any other enactment.
 
 (2) The functions that the Teaching Council may perform, with the written approval of the Minister, are as follows:
@@ -14368,6 +14471,11 @@ The purpose of the Teaching Council is to ensure safe and high-quality leadershi
 
 (6) When performing its functions and exercising its powers, the Teaching Council must act in accordance with the rules of natural justice.
 
+(7) When performing its functions under subsection (1)(g), (h), or (i), the Teaching Council must—
+
+- (a) consult the Secretary; and
+- (b) have regard to any advice given by the Secretary.
+
 1989 No 80 [ss 382](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [383(6)–(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <details><summary>Amendment history</summary>
@@ -14377,12 +14485,15 @@ The purpose of the Teaching Council is to ensure safe and high-quality leadershi
 - Section 479(1)(a): replaced, on 20 November 2021, by [section 4(3)](../2021/47-education-and-training-teaching-council-fees-levies-and-costs-amendment-act-2021.md#LMS532613) of the Education and Training (Teaching Council Fees, Levies, and Costs) Amendment Act 2021 (2021 No 47).
 - Section 479(1)(b): replaced, on 20 November 2021, by [section 4(3)](../2021/47-education-and-training-teaching-council-fees-levies-and-costs-amendment-act-2021.md#LMS532613) of the Education and Training (Teaching Council Fees, Levies, and Costs) Amendment Act 2021 (2021 No 47).
 - Section 479(1)(c): replaced, on 20 November 2021, by [section 4(3)](../2021/47-education-and-training-teaching-council-fees-levies-and-costs-amendment-act-2021.md#LMS532613) of the Education and Training (Teaching Council Fees, Levies, and Costs) Amendment Act 2021 (2021 No 47).
+- Section 479(1)(ja): inserted, on 19 November, by [section 18(1)](../2025/65-education-and-training-amendment-act-2025.md#LMS1426321) of the Education and Training Amendment Act 2025 (2025 No 65).
 - Section 479(1)(pa): inserted, on 1 August 2022, by [section 43](../2022/38-education-and-training-amendment-act-2022.md#LMS608049) of the Education and Training Amendment Act 2022 (2022 No 38).
+- Section 479(1)(pa): amended, on 19 November 2025, by [section 18(2)](../2025/65-education-and-training-amendment-act-2025.md#LMS1426321) of the Education and Training Amendment Act 2025 (2025 No 65).
 - Section 479(2): replaced, on 20 November 2021, by [section 4(4)](../2021/47-education-and-training-teaching-council-fees-levies-and-costs-amendment-act-2021.md#LMS532613) of the Education and Training (Teaching Council Fees, Levies, and Costs) Amendment Act 2021 (2021 No 47).
 - Section 479(3): inserted, on 20 November 2021, by [section 4(4)](../2021/47-education-and-training-teaching-council-fees-levies-and-costs-amendment-act-2021.md#LMS532613) of the Education and Training (Teaching Council Fees, Levies, and Costs) Amendment Act 2021 (2021 No 47).
 - Section 479(4): inserted, on 20 November 2021, by [section 4(4)](../2021/47-education-and-training-teaching-council-fees-levies-and-costs-amendment-act-2021.md#LMS532613) of the Education and Training (Teaching Council Fees, Levies, and Costs) Amendment Act 2021 (2021 No 47).
 - Section 479(5): inserted, on 20 November 2021, by [section 4(4)](../2021/47-education-and-training-teaching-council-fees-levies-and-costs-amendment-act-2021.md#LMS532613) of the Education and Training (Teaching Council Fees, Levies, and Costs) Amendment Act 2021 (2021 No 47).
 - Section 479(6): inserted, on 20 November 2021, by [section 4(4)](../2021/47-education-and-training-teaching-council-fees-levies-and-costs-amendment-act-2021.md#LMS532613) of the Education and Training (Teaching Council Fees, Levies, and Costs) Amendment Act 2021 (2021 No 47).
+- Section 479(7): inserted, on 19 November 2025, by [section 18(3)](../2025/65-education-and-training-amendment-act-2025.md#LMS1426321) of the Education and Training Amendment Act 2025 (2025 No 65).
 - Section 479 compare note: replaced, on 20 November 2021, by [section 4(5)](../2021/47-education-and-training-teaching-council-fees-levies-and-costs-amendment-act-2021.md#LMS532613) of the Education and Training (Teaching Council Fees, Levies, and Costs) Amendment Act 2021 (2021 No 47).
 
 </details>
@@ -14487,9 +14598,21 @@ The purpose of the Teaching Council is to ensure safe and high-quality leadershi
 
 (1) At least every 3 years, following consultation with teachers, the Government, and the public, the Teaching Council must publish on an Internet site maintained by or on behalf of the Teaching Council a report setting out its strategic direction for the next 5 years.
 
-(2) The Teaching Council must present to the House of Representatives an annual report on its operations, including (without limitation) the audited financial statements of the Teaching Council.
+(2) The Teaching Council must present to the House of Representatives an annual report on its operations.
+
+(3) The annual report must include (without limitation)—
+
+- (a) the audited financial statements of the Teaching Council; and
+- (b) a report on how the Teaching Council has complied with the requirement under [section 482(5)](#LMS280243) to have regard to any relevant statement of Government policy.
 
 1989 No 80 [s 385](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 483(2): replaced, on 19 November 2025, by [section 19](../2025/65-education-and-training-amendment-act-2025.md#LMS1426322) of the Education and Training Amendment Act 2025 (2025 No 65).
+- Section 483(3): inserted, on 19 November 2025, by [section 19](../2025/65-education-and-training-amendment-act-2025.md#LMS1426322) of the Education and Training Amendment Act 2025 (2025 No 65).
+
+</details>
 
 <a id="LMS172219"></a>
 
@@ -14781,17 +14904,18 @@ The Teaching Council may establish advisory committees for specific aspects of i
 - (b) refer the teacher concerned to a competency review:
 - (c) refer the teacher concerned to an impairment process, which may involve either or both of the following:
   - (i) assessment of an impairment:
-  - (ii) assistance with an impairment.
+  - (ii) assistance with an impairment:
+- (d) refer the matter back to the Teaching Council.
 
 (2A) Subsection (2)(b) does not apply to an employee in a charter school who holds a limited authority to teach.
 
 (3) If the Complaints Assessment Committee makes a finding of misconduct or serious misconduct, with the agreement of the teacher concerned, it may do 1 or more of the following:
 
 - (a) censure the teacher:
-- (b) impose conditions on the teacher’s practising certificate or authority, including (without limitation) requiring the teacher to undergo supervision or professional development:
+- (b) impose conditions on the teacher’s practising certificate or authority for a specified period, including (without limitation) requiring the teacher to undergo supervision or professional development:
 - (c) *\[Repealed\]*
 - (d) annotate the register or the list of authorised persons in a specified manner:
-- (e) direct the Teaching Council to impose conditions on any subsequent practising certificate issued to the teacher.
+- (e) direct the Teaching Council to impose conditions on any subsequent practising certificate or authority issued to the teacher.
 
 (4) The Complaints Assessment Committee may, at any time, refer a matter to the Disciplinary Tribunal for a hearing.
 
@@ -14810,9 +14934,12 @@ The Teaching Council may establish advisory committees for specific aspects of i
 
 - Section 497(1): amended, on 29 July 2023, by [section 44(1)](../2022/38-education-and-training-amendment-act-2022.md#LMS608050) of the Education and Training Amendment Act 2022 (2022 No 38).
 - Section 497(1A): inserted, on 29 July 2023, by [section 44(2)](../2022/38-education-and-training-amendment-act-2022.md#LMS608050) of the Education and Training Amendment Act 2022 (2022 No 38).
+- Section 497(2)(d): inserted, on 19 November 2025, by [section 20(1)](../2025/65-education-and-training-amendment-act-2025.md#LMS1426323) of the Education and Training Amendment Act 2025 (2025 No 65).
 - Section 497(2A): inserted, on 1 October 2024, by [section 47](../2024/40-education-and-training-amendment-act-2024.md#LMS965367) of the Education and Training Amendment Act 2024 (2024 No 40).
 - Section 497(3): amended, on 29 July 2023, by [section 44(3)](../2022/38-education-and-training-amendment-act-2022.md#LMS608050) of the Education and Training Amendment Act 2022 (2022 No 38).
+- Section 497(3)(b): amended, on 19 November 2025, by [section 20(2)](../2025/65-education-and-training-amendment-act-2025.md#LMS1426323) of the Education and Training Amendment Act 2025 (2025 No 65).
 - Section 497(3)(c): repealed, on 29 July 2023, by [section 44(4)](../2022/38-education-and-training-amendment-act-2022.md#LMS608050) of the Education and Training Amendment Act 2022 (2022 No 38).
+- Section 497(3)(e): amended, on 19 November 2025, by [section 20(3)](../2025/65-education-and-training-amendment-act-2025.md#LMS1426323) of the Education and Training Amendment Act 2025 (2025 No 65).
 - Section 497(5): replaced, on 29 July 2023, by [section 44(5)](../2022/38-education-and-training-amendment-act-2022.md#LMS608050) of the Education and Training Amendment Act 2022 (2022 No 38).
 
 </details>
@@ -14904,7 +15031,7 @@ The Teaching Council may establish advisory committees for specific aspects of i
 - (g) order that the teacher’s registration or authority or practising certificate be cancelled:
 - (h) require any party to the hearing to pay costs to any other party:
 - (i) require any party to pay a sum to the Teaching Council in respect of the costs of conducting the hearing:
-- (j) direct the Teaching Council to impose conditions on any subsequent practising certificate issued to the teacher.
+- (j) direct the Teaching Council to impose conditions on any subsequent practising certificate or authority issued to the teacher.
 
 (1A) Despite subsection (1)(a), the Disciplinary Tribunal may not refer an employee in a charter school who holds a limited authority to teach to a competency review.
 
@@ -14916,6 +15043,7 @@ The Teaching Council may establish advisory committees for specific aspects of i
 
 <details><summary>Amendment history</summary>
 
+- Section 500(1)(j): amended, on 19 November 2025, by [section 21](../2025/65-education-and-training-amendment-act-2025.md#LMS1426324) of the Education and Training Amendment Act 2025 (2025 No 65).
 - Section 500(1A): inserted, on 1 October 2024, by [section 48](../2024/40-education-and-training-amendment-act-2024.md#LMS965368) of the Education and Training Amendment Act 2024 (2024 No 40).
 
 </details>
@@ -15091,15 +15219,22 @@ The Teaching Council may establish advisory committees for specific aspects of i
 Following any investigation by the Teaching Council under [section 506](#LMS172248), or of a report received by the Teaching Council under [section 507](#LMS172249) and referred to the Competence Authority, the Competence Authority may, if satisfied that a teacher has not attained the required level of competence,—
 
 - (a) do any 1 or more of the following:
-  - (i) impose conditions on the teacher’s practising certificate or authority:
+  - (i) impose conditions on the teacher’s practising certificate or authority for a specified period:
   - (ii) refer the teacher to an impairment process, which may involve either or both of the following:
     - (A) assessment of an impairment:
     - (B) assistance with an impairment:
   - (iii) annotate the register or the list of authorised persons in a specified manner, in relation to any action taken under subparagraph (i):
   - (iv) direct the Teaching Council to impose conditions on any subsequent practising certificate or authority issued to the teacher; or
-- (b) order the Teaching Council to cancel the teacher’s registration, practising certificate, or authority.
+- (b) order that the teacher’s registration, practising certificate, or authority be cancelled.
 
 1989 No 80 [s 412](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 508(a)(i): amended, on 19 November 2025, by [section 22(1)](../2025/65-education-and-training-amendment-act-2025.md#LMS1426325) of the Education and Training Amendment Act 2025 (2025 No 65).
+- Section 508(b): replaced, on 19 November 2025, by [section 22(2)](../2025/65-education-and-training-amendment-act-2025.md#LMS1426325) of the Education and Training Amendment Act 2025 (2025 No 65).
+
+</details>
 
 <a id="LMS172251"></a>
 
@@ -15460,7 +15595,7 @@ The purpose of this subpart is to ensure that international students trust New Z
 
 #### 523 Board or sponsor must reimburse the Crown for expenditure relating to international students
 
-(1) The Minister must, by notice, set fees to be paid by the following:
+(1) The Minister may, by notice, set fees to be paid by the following:
 
 - (a) boards in respect of international students enrolled at State schools:
 - (b) sponsors in respect of international students enrolled at charter schools.
@@ -15501,6 +15636,7 @@ The purpose of this subpart is to ensure that international students trust New Z
 
 - Section 523 heading: amended, on 1 October 2024, by [section 53(1)](../2024/40-education-and-training-amendment-act-2024.md#LMS965374) of the Education and Training Amendment Act 2024 (2024 No 40).
 - Section 523(1): replaced, on 1 October 2024, by [section 53(2)](../2024/40-education-and-training-amendment-act-2024.md#LMS965374) of the Education and Training Amendment Act 2024 (2024 No 40).
+- Section 523(1): amended, on 19 November 2025, by [section 23](../2025/65-education-and-training-amendment-act-2025.md#LMS1426326) of the Education and Training Amendment Act 2025 (2025 No 65).
 - Section 523(2)(aa): inserted, on 1 October 2024, by [section 53(3)](../2024/40-education-and-training-amendment-act-2024.md#LMS965374) of the Education and Training Amendment Act 2024 (2024 No 40).
 - Section 523(3): amended, on 1 October 2024, by [section 53(4)(a)](../2024/40-education-and-training-amendment-act-2024.md#LMS965374) of the Education and Training Amendment Act 2024 (2024 No 40).
 - Section 523(3): amended, on 1 October 2024, by [section 53(4)(b)](../2024/40-education-and-training-amendment-act-2024.md#LMS965374) of the Education and Training Amendment Act 2024 (2024 No 40).
@@ -17700,7 +17836,7 @@ Except as otherwise provided in this subpart, the [Employment Relations Act 2000
 
 #### 589 Strikes in schools to be notified
 
-(1) A strike by employees of any board is not lawful for the purposes of the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316) unless the Public Service Commissioner and each board are given notice in written or electronic form of the proposed strike 3 days before the commencement of the proposed strike.
+(1) A strike by employees of any board is not lawful for the purposes of the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316) unless the Public Service Commissioner and each board are given notice in written or electronic form of the proposed strike not less than 7 days before the commencement of the proposed strike.
 
 (2) The notice required by subsection (1) must state—
 
@@ -17728,6 +17864,7 @@ Except as otherwise provided in this subpart, the [Employment Relations Act 2000
 
 <details><summary>Amendment history</summary>
 
+- Section 589(1): amended, on 19 November 2025, by [section 24](../2025/65-education-and-training-amendment-act-2025.md#LMS1426328) of the Education and Training Amendment Act 2025 (2025 No 65).
 - Section 589(1): amended, on 7 August 2020, by [section 135](40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 589(2)(a): replaced, on 1 July 2025, by [section 18](../2025/35-employment-relations-pay-deductions-for-partial-strikes-amendment-act-2025.md#LMS1032063) of the Employment Relations (Pay Deductions for Partial Strikes) Amendment Act 2025 (2025 No 35).
 - Section 589(4)(c): amended, on 7 August 2020, by [section 135](40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
@@ -18203,9 +18340,9 @@ The council, for just cause or excuse, may remove the chief executive from offic
 
 <a id="LMS272537"></a>
 
-#### 617 Minister must issue eligibility criteria relating to appointment of principals
+#### 617 Minister may issue eligibility criteria relating to appointment of principals
 
-(1) The Minister must issue eligibility criteria that must be met by applicants for appointment to the position of principal for the purposes of—
+(1) The Minister may issue eligibility criteria that must be met by applicants for appointment to the position of principal for the purposes of—
 
 - (a) ensuring consistency in the skills, competencies, knowledge, and expertise that applicants for appointment to the position must demonstrate; and
 - (b) supporting better understanding of the background and experience needed for school leadership among persons aspiring to the role of a principal as part of their future career; and
@@ -18231,6 +18368,8 @@ The council, for just cause or excuse, may remove the chief executive from offic
 
 <details><summary>Amendment history</summary>
 
+- Section 617 heading: amended, on 19 November 2025, by [section 25(1)](../2025/65-education-and-training-amendment-act-2025.md#LMS1426329) of the Education and Training Amendment Act 2025 (2025 No 65).
+- Section 617(1): amended, on 19 November 2025, by [section 25(2)](../2025/65-education-and-training-amendment-act-2025.md#LMS1426329) of the Education and Training Amendment Act 2025 (2025 No 65).
 - Section 617(2)(c): amended, on 23 August 2023, by [section 34](../2023/45-education-and-training-amendment-act-2023.md#LMS823964) of the Education and Training Amendment Act 2023 (2023 No 45).
 
 </details>
@@ -18857,7 +18996,14 @@ The right of parents who have children in early childhood centres to enter the p
   - (ii) allowing boards to vary the time at which any 1 or more half-days take place subject to any specified preconditions or requirements:
   - (iii) allowing boards to run multiple timetable arrangements unconditionally or subject to any specified preconditions or requirements:
   - (iv) authorising the Minister, by notice, to determine the matters set out in subparagraphs (i) to (iii), and authorising the Minister to delegate the power to determine those matters to the Secretary in relation to any individual school:
-- (f) provide for the circumstances in which the Secretary may direct that a student be enrolled at a school.
+- (f) provide for the circumstances in which the Secretary may direct that a student be enrolled at a school:
+- (g) provide for matters relating to attendance management plans under [sections 137A to 137D](#LMS1555057), including (without limitation)—
+  - (i) specifying thresholds (applying to schools other than distance schools), based on the number of days a student is absent within a school term, to trigger a school’s actions and responses to a student’s absence:
+  - (ii) specifying thresholds applying to distance schools to trigger a distance school’s actions and responses to a student’s absence:
+  - (iii) prescribing required content of attendance management plans, including (without limitation) requiring information about how the school intends to—
+    - (A) identify issues that make attendance challenging for a student:
+    - (B) respond to student absences at the specified thresholds and to underlying causes of student absence:
+  - (iv) specifying the period in which a board must review its attendance management plan and readopt the plan or adopt a new or amended plan.
 
 (3) Regulations made under this section prescribing a course of study may not restrict the method by or manner in which any subject forming part of the course is to be taught, except to the extent necessary to ensure that the teaching of the subject is consistent with the general aims of the course.
 
@@ -18898,6 +19044,7 @@ The right of parents who have children in early childhood centres to enter the p
 - Section 638(2)(d): amended, on 16 December 2021, by [section 14](../2021/58-education-and-training-amendment-act-2021.md#LMS485356) of the Education and Training Amendment Act 2021 (2021 No 58).
 - Section 638(2)(e): replaced, on 23 August 2023, by [section 35(1)](../2023/45-education-and-training-amendment-act-2023.md#LMS823965) of the Education and Training Amendment Act 2023 (2023 No 45).
 - Section 638(2)(e): amended, on 1 October 2024, by [section 60(3)](../2024/40-education-and-training-amendment-act-2024.md#LMS965385) of the Education and Training Amendment Act 2024 (2024 No 40).
+- Section 638(2)(g): inserted, on 19 November 2025, by [section 26](../2025/65-education-and-training-amendment-act-2025.md#LMS1426330) of the Education and Training Amendment Act 2025 (2025 No 65).
 - Section 638(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 638(5): inserted, on 23 August 2023, by [section 35(2)](../2023/45-education-and-training-amendment-act-2023.md#LMS823965) of the Education and Training Amendment Act 2023 (2023 No 45).
 
@@ -19446,6 +19593,30 @@ The right of parents who have children in early childhood centres to enter the p
 <details><summary>Amendment history</summary>
 
 - Section 651A: inserted, on 1 October 2024, by [section 61](../2024/40-education-and-training-amendment-act-2024.md#LMS965387) of the Education and Training Amendment Act 2024 (2024 No 40).
+
+</details>
+
+<a id="LMS1555015"></a>
+
+#### 651B Regulations relating to annual reporting requirements for university council
+
+(1) The Governor-General may, by Order in Council, make regulations prescribing information relating to academic freedom and freedom of expression that must be included in the annual report of the council of a university, for the purpose of measuring performance and establishing benchmarks.
+
+(2) Regulations made under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 651B: inserted, on 19 November 2025, by [section 27](../2025/65-education-and-training-amendment-act-2025.md#LMS1426332) of the Education and Training Amendment Act 2025 (2025 No 65).
 
 </details>
 
@@ -24413,6 +24584,134 @@ An appointment of a member to an industry skills board by the Minister is valid 
 
 </details>
 
+<a id="LMS1555039"></a>
+
+## Part 8 Provisions relating to Education and Training Amendment Act 2025
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 8: inserted, on 19 November 2025, by [section 28(a)](../2025/65-education-and-training-amendment-act-2025.md#LMS1426333) of the Education and Training Amendment Act 2025 (2025 No 65).
+
+</details>
+
+<a id="LMS1555028"></a>
+
+#### 194 Interpretation
+
+In this Part,—
+
+**amendment Act** means the [Education and Training Amendment Act 2025](../2025/65-education-and-training-amendment-act-2025.md#LMS1426281)
+
+**commencement date** means the date on which the amendment Act comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 194: inserted, on 19 November 2025, by [section 28(a)](../2025/65-education-and-training-amendment-act-2025.md#LMS1426333) of the Education and Training Amendment Act 2025 (2025 No 65).
+
+</details>
+
+### Attendance management plans
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 19 November 2025, by [section 28(a)](../2025/65-education-and-training-amendment-act-2025.md#LMS1426333) of the Education and Training Amendment Act 2025 (2025 No 65).
+
+</details>
+
+<a id="LMS1555030"></a>
+
+#### 195 Requirement to have attendance management plan
+
+(1) A board (other than the board of a distance school) is not required to have an attendance management plan under [section 137A](#LMS1555057) for its school until the first day after 25 January 2026 on which the school is open for instruction.
+
+(2) The board of a distance school is not required to have an attendance management plan until 20 July 2026.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 195: inserted, on 19 November 2025, by [section 28(a)](../2025/65-education-and-training-amendment-act-2025.md#LMS1426333) of the Education and Training Amendment Act 2025 (2025 No 65).
+
+</details>
+
+### Statement on freedom of expression
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 19 November 2025, by [section 28(a)](../2025/65-education-and-training-amendment-act-2025.md#LMS1426333) of the Education and Training Amendment Act 2025 (2025 No 65).
+
+</details>
+
+<a id="LMS1555032"></a>
+
+#### 196 Requirement to adopt statement on freedom of expression
+
+The council of a university is not required to adopt a statement on freedom of expression under [section 281A](#LMS1554953) for the university until 6 months after the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 196: inserted, on 19 November 2025, by [section 28(a)](../2025/65-education-and-training-amendment-act-2025.md#LMS1426333) of the Education and Training Amendment Act 2025 (2025 No 65).
+
+</details>
+
+### National student numbers
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 19 November 2025, by [section 28(a)](../2025/65-education-and-training-amendment-act-2025.md#LMS1426333) of the Education and Training Amendment Act 2025 (2025 No 65).
+
+</details>
+
+<a id="LMS1555035"></a>
+
+#### 197 Validation of national student numbers assigned to or used in relation to researchers
+
+(1) This clause applies to a national student number assigned to, or used in relation to, a researcher before the commencement date.
+
+(2) The assignment or use of the national student number is valid and declared to be, and to always have been, lawful.
+
+(3) In this clause, **researcher** means an individual who is, or was, employed or engaged by a tertiary education organisation and carries out, or carried out, research or research-led teaching.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 197: inserted, on 19 November 2025, by [section 28(a)](../2025/65-education-and-training-amendment-act-2025.md#LMS1426333) of the Education and Training Amendment Act 2025 (2025 No 65).
+
+</details>
+
+### Teaching Council membership
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 19 November 2025, by [section 28(a)](../2025/65-education-and-training-amendment-act-2025.md#LMS1426333) of the Education and Training Amendment Act 2025 (2025 No 65).
+
+</details>
+
+<a id="LMS1555037"></a>
+
+#### 198 End of teacher educator’s term of office
+
+(1) This clause applies to the member of the Teaching Council holding office under [section 475(1)(b)(iv)](#LMS172210) immediately before the commencement date.
+
+(2) The member’s term of office ends on the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 198: inserted, on 19 November 2025, by [section 28(a)](../2025/65-education-and-training-amendment-act-2025.md#LMS1426333) of the Education and Training Amendment Act 2025 (2025 No 65).
+
+</details>
+
+<a id="LMS1555038"></a>
+
+#### 199 Initial appointment of additional member under section 475(1)(a)
+
+(1) This clause applies to the first appointment by the Minister of the additional member of the Teaching Council under [section 475(1)(a)](#LMS172210) (as amended by the amendment Act).
+
+(2) The Minister need not comply with [section 476(3)](#LMS172255) when appointing the member.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 199: inserted, on 19 November 2025, by [section 28(a)](../2025/65-education-and-training-amendment-act-2025.md#LMS1426333) of the Education and Training Amendment Act 2025 (2025 No 65).
+
+</details>
+
 <a id="LMS172610"></a>
 
 ## Schedule 2 Special institutions
@@ -24615,9 +24914,19 @@ The Teaching Council must register an applicant under [clause 1](#LMS171845) if 
 The Teaching Council must deregister a person if—
 
 - (a) the Teaching Council receives a written request from the person seeking deregistration; and
-- (b) the Teaching Council is satisfied that the person is not the subject of an investigation under [subpart 4](#LMS172268) of Part 5.
+- (b) the Teaching Council is satisfied that the person is not the subject of any of the following:
+  - (i) a mandatory report under any of [sections 489 to 493](#LMS172226):
+  - (ii) a complaint made under [section 495(2)](#LMS172234) or [section 506(2)](#LMS172248):
+  - (iii) a matter referred to the Complaints Assessment Committee under [section 496(2)](#LMS172235):
+  - (iv) a matter referred to the Disciplinary Tribunal under [section 497(5)](#LMS172236).
 
 1989 No 80 [s 358](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 7(b): replaced, on 19 November 2025, by [section 29(1)](../2025/65-education-and-training-amendment-act-2025.md#LMS1426334) of the Education and Training Amendment Act 2025 (2025 No 65).
+
+</details>
 
 <a id="LMS171852"></a>
 
@@ -24631,11 +24940,31 @@ The Teaching Council must deregister a person if—
 
 - (a) an interim suspension under [section 498](#LMS172237); or
 - (b) an action by a disciplinary body under [section 497](#LMS172236) or [500](#LMS172239); or
-- (c) an action by the Competence Authority under [section 508](#LMS172250).
+- (c) an action by the Competence Authority under [section 508](#LMS172250); or
+- (d) a cancellation of a person’s registration under [clause 6(1)(a) or (b)](#LMS171850); or
+- (e) a voluntary deregistration under [clause 7](#LMS171851); or
+- (f) a conviction of a teacher in the circumstances described in subclause (5); or
+- (g) an agreement between a teacher and the Teaching Council (due to a report or complaint that is about or involves the teacher’s possible serious misconduct) that the teacher will not teach until the agreement is ended.
 
-(4) In the case where the register is annotated following an interim suspension, the annotation must be removed or corrected as soon as practicable after the matter is concluded (as specified in [section 499(6)](#LMS172238)).
+(4) If the register is annotated following an agreement not to teach in accordance with subclause (3)(g) or an interim suspension, the annotation must be removed or corrected as soon as practicable after the agreement is ended or the matter is concluded (as specified in [section 499(6)](#LMS172238)).
+
+(5) For the purposes of subclause (3)(f), the circumstances are that the teacher—
+
+- (a) has been convicted of a specified offence as defined in [section 23(1)](../2014/40-vulnerable-children-act-2014.md#DLM5501674) of the Children’s Act 2014; and
+- (b) has not been granted an exemption under [section 35](../2014/40-vulnerable-children-act-2014.md#DLM5501720) of that Act in respect of that conviction.
 
 1989 No 80 [s 359](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 8(3)(d): inserted, on 19 November 2025, by [section 29(2)](../2025/65-education-and-training-amendment-act-2025.md#LMS1426334) of the Education and Training Amendment Act 2025 (2025 No 65).
+- Schedule 3 clause 8(3)(e): inserted, on 19 November 2025, by [section 29(2)](../2025/65-education-and-training-amendment-act-2025.md#LMS1426334) of the Education and Training Amendment Act 2025 (2025 No 65).
+- Schedule 3 clause 8(3)(f): inserted, on 19 November 2025, by [section 29(2)](../2025/65-education-and-training-amendment-act-2025.md#LMS1426334) of the Education and Training Amendment Act 2025 (2025 No 65).
+- Schedule 3 clause 8(3)(g): inserted, on 19 November 2025, by [section 29(2)](../2025/65-education-and-training-amendment-act-2025.md#LMS1426334) of the Education and Training Amendment Act 2025 (2025 No 65).
+- Schedule 3 clause 8(4): replaced, on 19 November 2025, by [section 29(3)](../2025/65-education-and-training-amendment-act-2025.md#LMS1426334) of the Education and Training Amendment Act 2025 (2025 No 65).
+- Schedule 3 clause 8(5): inserted, on 19 November 2025, by [section 29(3)](../2025/65-education-and-training-amendment-act-2025.md#LMS1426334) of the Education and Training Amendment Act 2025 (2025 No 65).
+
+</details>
 
 <a id="LMS171859"></a>
 
@@ -24953,11 +25282,29 @@ Any person may apply to the Teaching Council for a limited authority to teach.
 
 - (a) an interim suspension under [section 498(2)](#LMS172237); or
 - (b) an action by a disciplinary body under [section 497](#LMS172236) or [500](#LMS172239); or
-- (c) an action by the Competence Authority under [section 508](#LMS172250).
+- (c) an action by the Competence Authority under [section 508](#LMS172250); or
+- (d) a cancellation of a person’s limited authority to teach under [clause 17(1)(a) or (b)](#LMS171868); or
+- (e) a conviction of a holder of a limited authority to teach in the circumstances described in subclause (5); or
+- (f) an agreement between a holder of a limited authority to teach and the Teaching Council (due to a report or complaint that is about or involves the person’s possible serious misconduct) that the person will not teach until the agreement is ended.
 
-(4) In the case where the list is annotated following an interim suspension, the annotation must be removed or corrected as soon as practicable after the matter is concluded (as specified in [section 499(6)](#LMS172238)).
+(4) If the list is annotated following an agreement not to teach in accordance with subclause (3)(f) or an interim suspension, the annotation must be removed or corrected as soon as practicable after the agreement is ended or the matter is concluded (as specified in [section 499(6)](#LMS172238)).
+
+(5) For the purposes of subclause (3)(e), the circumstances are that the person—
+
+- (a) has been convicted of a specified offence as defined in [section 23(1)](../2014/40-vulnerable-children-act-2014.md#DLM5501674) of the Children’s Act 2014; and
+- (b) has not been granted an exemption under [section 35](../2014/40-vulnerable-children-act-2014.md#DLM5501720) of that Act in respect of that conviction.
 
 1989 No 80 [s 371](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 21(3)(d): inserted, on 19 November 2025, by [section 29(4)](../2025/65-education-and-training-amendment-act-2025.md#LMS1426334) of the Education and Training Amendment Act 2025 (2025 No 65).
+- Schedule 3 clause 21(3)(e): inserted, on 19 November 2025, by [section 29(4)](../2025/65-education-and-training-amendment-act-2025.md#LMS1426334) of the Education and Training Amendment Act 2025 (2025 No 65).
+- Schedule 3 clause 21(3)(f): inserted, on 19 November 2025, by [section 29(4)](../2025/65-education-and-training-amendment-act-2025.md#LMS1426334) of the Education and Training Amendment Act 2025 (2025 No 65).
+- Schedule 3 clause 21(4): replaced, on 19 November 2025, by [section 29(5)](../2025/65-education-and-training-amendment-act-2025.md#LMS1426334) of the Education and Training Amendment Act 2025 (2025 No 65).
+- Schedule 3 clause 21(5): inserted, on 19 November 2025, by [section 29(5)](../2025/65-education-and-training-amendment-act-2025.md#LMS1426334) of the Education and Training Amendment Act 2025 (2025 No 65).
+
+</details>
 
 <a id="LMS171873"></a>
 
@@ -25306,7 +25653,13 @@ The board of a State school, the sponsor, or the managers of a private school th
 
 ## Schedule 5 Communities of learning for State schools
 
-[ss 116](#LMS171541), [127(2)(d)](#LMS274508)
+[ss 116](#LMS171541), [127(2)(h)](#LMS274508)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 heading: amended, on 19 November 2025, by [section 30(1)](../2025/65-education-and-training-amendment-act-2025.md#LMS1426335) of the Education and Training Amendment Act 2025 (2025 No 65).
+
+</details>
 
 <a id="LMS176268"></a>
 
@@ -25365,11 +25718,17 @@ The board of a State school, the sponsor, or the managers of a private school th
 - (a) prepare and maintain a plan to cover a period agreed to by the Secretary; and
 - (b) provide the Secretary with a copy of the plan.
 
-(2) The plan must have particular regard to any statement of national education and learning priorities issued under [section 5](#LMS261289).
+(2) *\[Repealed\]*
 
 (3) A community of learning that changes a plan provided to the Secretary must provide the Secretary with a copy of the changed plan as soon as practicable.
 
 1989 No 80 [s 73](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 3(2): repealed, on 19 November 2025, by [section 30(2)](../2025/65-education-and-training-amendment-act-2025.md#LMS1426335) of the Education and Training Amendment Act 2025 (2025 No 65).
+
+</details>
 
 <a id="LMS177721"></a>
 
@@ -26486,12 +26845,13 @@ The criteria for registration as a private school are that the school—
 
 #### 7 Manager must have regard to statement of national education and learning priorities
 
-The manager of a private school must,—
+<details><summary>Amendment history</summary>
 
-- (a) in operating the school, have regard to any statement of national education and learning priorities; and
-- (b) ensure that, in developing and delivering the curriculum, the school’s principal and staff have regard to any statement of national education and learning priorities.
+- Schedule 7 clause 7: repealed, on 19 November 2025, by [section 31](../2025/65-education-and-training-amendment-act-2025.md#LMS1426336) of the Education and Training Amendment Act 2025 (2025 No 65).
 
-1989 No 80 [s 35GA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+</details>
+
+*\[Repealed\]*
 
 ### Managers to advise Secretary of private school ceasing operation
 
@@ -31649,16 +32009,21 @@ Before a person is elected, co-opted, or appointed as a board member, the person
 
 #### 1 Interpretation
 
-In this schedule, unless the context otherwise requires, **education provider** means—
+In this schedule, unless the context otherwise requires,
+
+**education provider** means—
 
 - (a) an early childhood service; and
 - (b) a registered school; and
 - (c) a tertiary education organisation; and
-- (d) an education provider that is in a jurisdiction described in [section 455(2)(b)](#LMS260409) and that provides teaching and assessment of NCEA standards in that jurisdiction.
+- (d) an education provider that is in a jurisdiction described in [section 455(2)(b)](#LMS260409) and that provides teaching and assessment of NCEA standards in that jurisdiction
+
+**researcher** means any individual employed or engaged by a tertiary education organisation who carries out research or research-led teaching.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 24 clause 1(d): inserted, on 1 August 2022, by [section 72(1)](../2022/38-education-and-training-amendment-act-2022.md#LMS608102) of the Education and Training Amendment Act 2022 (2022 No 38).
+- Schedule 24 clause 1 **education provider** paragraph (d): inserted, on 1 August 2022, by [section 72(1)](../2022/38-education-and-training-amendment-act-2022.md#LMS608102) of the Education and Training Amendment Act 2022 (2022 No 38).
+- Schedule 24 clause 1 **researcher**: inserted, on 19 November 2025, by [section 32(1)](../2025/65-education-and-training-amendment-act-2025.md#LMS1426340) of the Education and Training Amendment Act 2025 (2025 No 65).
 
 </details>
 
@@ -31666,9 +32031,16 @@ In this schedule, unless the context otherwise requires, **education provider** 
 
 #### 2 Purpose
 
-The purpose of this schedule is to authorise the use by specified users of national student numbers for specific purposes, in order to facilitate the accurate use and transfer, by specified users, of information relating to individual students.
+The purpose of this schedule is to authorise the use of national student numbers by specified users for specific purposes in order to facilitate the accurate use and transfer, by specified users, of information relating to—
 
-1989 No 80 [s 341](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+- (a) individual students:
+- (b) the research performance of researchers and the associated funding of tertiary education organisations.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 24 clause 2: replaced, on 19 November 2025, by [section 32(2)](../2025/65-education-and-training-amendment-act-2025.md#LMS1426340) of the Education and Training Amendment Act 2025 (2025 No 65).
+
+</details>
 
 <a id="LMS267885"></a>
 
@@ -31681,7 +32053,8 @@ The purpose of this schedule is to authorise the use by specified users of natio
   - (ii) has been granted an exemption under [section 38](#LMS176208) or [39](#LMS176209):
 - (b) any child aged under 6 years if the Secretary has reasonable grounds to believe that the child—
   - (i) is unlikely to attend an early childhood service; and
-  - (ii) is likely to benefit from attending the early childhood service.
+  - (ii) is likely to benefit from attending the early childhood service:
+- (c) a researcher.
 
 (2) For the purposes of this clause, **student** includes a student who is studying in a jurisdiction described in [section 455(2)(b)](#LMS260409) and who is receiving teaching and assessment of NCEA standards in that jurisdiction.
 
@@ -31689,6 +32062,7 @@ The purpose of this schedule is to authorise the use by specified users of natio
 
 <details><summary>Amendment history</summary>
 
+- Schedule 24 clause 3(1)(c): inserted, on 19 November 2025, by [section 32(3)](../2025/65-education-and-training-amendment-act-2025.md#LMS1426340) of the Education and Training Amendment Act 2025 (2025 No 65).
 - Schedule 24 clause 3(2): inserted, on 1 August 2022, by [section 72(2)](../2022/38-education-and-training-amendment-act-2022.md#LMS608102) of the Education and Training Amendment Act 2022 (2022 No 38).
 
 </details>
@@ -31704,7 +32078,7 @@ The purpose of this schedule is to authorise the use by specified users of natio
 - (c) must restrict the use of national student numbers to 1 or more of the following purposes:
   - (i) monitoring and ensuring student enrolment and attendance:
   - (ii) encouraging attendance at early childhood services:
-  - (iii) ensuring education providers and students receive appropriate resourcing:
+  - (iii) ensuring education providers, researchers, and students receive appropriate resourcing:
   - (iiia) ensuring that employers and students receive appropriate resourcing and support for work-based training:
   - (iv) statistical purposes:
   - (v) research purposes:
@@ -31739,6 +32113,7 @@ The purpose of this schedule is to authorise the use by specified users of natio
 
 <details><summary>Amendment history</summary>
 
+- Schedule 24 clause 4(1)(c)(iii): amended, on 19 November 2025, by [section 32(4)](../2025/65-education-and-training-amendment-act-2025.md#LMS1426340) of the Education and Training Amendment Act 2025 (2025 No 65).
 - Schedule 24 clause 4(1)(c)(iiia): inserted, on 1 August 2022, by [section 72(3)](../2022/38-education-and-training-amendment-act-2022.md#LMS608102) of the Education and Training Amendment Act 2022 (2022 No 38).
 - Schedule 24 clause 4(1)(d): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Schedule 24 clause 4(2): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
@@ -34469,6 +34844,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Education and Training Amendment Act 2025 (2025 No 65): [Part 1](../2025/65-education-and-training-amendment-act-2025.md#LMS1426341)
 
 Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56): [Part 1](../2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438878)
 
