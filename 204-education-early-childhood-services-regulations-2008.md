@@ -10,9 +10,9 @@ gazetted: "2008-07-10"
 
 # Education (Early Childhood Services) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/204/en/2025-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/204/en/2025-11-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2025
+**Version as at:** 19 November 2025
 
 Anand Satyanand, Governor-General
 
@@ -1384,7 +1384,7 @@ This subpart applies to each licensed service provider.
 
 (1) The governance, management, and administration standard: general is the standard that requires every licensed service provider to whom this regulation applies to ensure that—
 
-- (aa) the service has regard to any statement of National Education and Learning Priorities; and
+- (aa) *\[Revoked\]*
 - (a) the service is effectively governed and is managed in accordance with good management practices; and
 - (b) the service provider regularly collaborates with—
   - (i) parents and family or whānau of children enrolled in the service; and
@@ -1401,7 +1401,7 @@ This subpart applies to each licensed service provider.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 47(1)(aa): inserted, on 19 May 2017, by [section 160(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
+- Regulation 47(1)(aa): revoked, on 19 November 2025, by [section 35](../../../act/public/2025/65-education-and-training-amendment-act-2025.md#LMS1426342) of the Education and Training Amendment Act 2025 (2025 No 65).
 - Regulation 47(1)(c)(ii)(B): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 
 </details>
@@ -1951,6 +1951,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Education and Training Amendment Act 2025 (2025 No 65): [section 35](../../../act/public/2025/65-education-and-training-amendment-act-2025.md#LMS1426342)
+
 [Education (Early Childhood Services) Amendment Regulations (No 2) 2024](../2024/243-education-early-childhood-services-amendment-regulations-no-2-2024.md#LMS1006595) (SL 2024/243)
 
 Education and Training Amendment Act 2024 (2024 No 40): [section 77](../../../act/public/2024/40-education-and-training-amendment-act-2024.md#LMS965405)
@@ -1978,8 +1980,6 @@ Education and Training Act 2020 (2020 No 38): [section 668](../../../act/public/
 [Education (Early Childhood Services) Amendment Regulations 2019](../2019/306-education-early-childhood-services-amendment-regulations-2019.md#LMS288074) (LI 2019/306)
 
 Fire and Emergency New Zealand Act 2017 (2017 No 17): [section 197](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752)
-
-Education (Update) Amendment Act 2017 (2017 No 20): [section 160](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
