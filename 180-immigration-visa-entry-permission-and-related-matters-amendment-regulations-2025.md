@@ -10,7 +10,9 @@ gazetted: "2025-08-28"
 
 # Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/180-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2025/180-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2025/180-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2025.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/180/en/2025-08-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/180-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2025/180-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2025/180-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2025.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/180/en/2025-11-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 21 November 2025
 
 Cindy Kiro, Governor-General
 
@@ -19,6 +21,12 @@ Cindy Kiro, Governor-General
 At Wellington this 25th day of August 2025
 
 Present:<br>The Right Hon Christopher Luxon presiding in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
 These regulations are made under [section 400](../../../act/public/2009/51-immigration-act-2009.md#DLM1441233) of the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300)—
 
@@ -109,13 +117,19 @@ After [regulation 26AA(c)](../2010/241-immigration-visa-entry-permission-and-rel
 
 > |  |  |
 > | --- | --- |
-> | Applicant for Business Investor work visa | 3,570 |
+> | Applicant for Business Investor work visa | 1,060 |
 
 (3) In [Schedule 6](../2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md#DLM6682402), after the item relating to applicant for resident visa—Entrepreneur Residence Category, insert:
 
 > |  |  |
 > | --- | --- |
 > | Applicant for resident visa—Business Investor Category | 3,570 |
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6(2): amended, on 21 November 2025, by [regulation 4](257-immigration-visa-entry-permission-and-related-matters-amendment-regulations.md#LMS1547984) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2025 Amendment Regulations 2025 (SL 2025/257).
+
+</details>
 
 Rachel Hayward,<br>Clerk of the Executive Council.
 
@@ -153,4 +167,22 @@ Issued under the authority of the [Legislation Act 2019](../../../act/public/201
 
 Date of notification in *Gazette*: 28 August 2025.
 
-These regulations are administered by the Ministry of Business, Innovation, and Employment.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2025 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+[Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2025 Amendment Regulations 2025](257-immigration-visa-entry-permission-and-related-matters-amendment-regulations.md#LMS1547978) (SL 2025/257)
