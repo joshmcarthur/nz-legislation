@@ -9,9 +9,9 @@ assent: "2024-12-23"
 
 # Fast-track Approvals Act 2024
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/56-fast-track-approvals-act-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2024/56-fast-track-approvals-act-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2024/56-fast-track-approvals-act-2024.md) · [Official version](https://www.legislation.govt.nz/act/public/2024/56/en/2025-05-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/56-fast-track-approvals-act-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2024/56-fast-track-approvals-act-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2024/56-fast-track-approvals-act-2024.md) · [Official version](https://www.legislation.govt.nz/act/public/2024/56/en/2025-11-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 May 2025
+**Version as at:** 21 November 2025
 
 **Assent:** 23 December 2024
 
@@ -3289,7 +3289,7 @@ The following may not be lodged before 7 February 2025:
 | Sanford Limited | Project East | Establish and operate 2 open-ocean salmon farms, comprising up to approximately 20 circular floating pen structures and a centralised barge for every 10 pens | 40 hectares (in total) across 2 sites in the coastal marine area approximately 15 kilometres north of Otago Harbour |
 | Sanford Limited | Sanford Second Greenshell Mussel Spat Hatchery | Construct and operate a land-based Greenshell mussel spat hatchery, comprising—<br>- primary buildings and plant, including structures on land and in the coastal marine area<br>- a water intake structure within the coastal marine area | Near Waipapa Bay, State Highway 1, Clarence, Kaikoura District, Canterbury Region |
 | Silver Creek Limited | Silver Creek | Develop approximately 1,050 residential dwellings | 32 hectares at 4 Tree Tops Rise, Queenstown |
-| SolarGen Joint Venture (Genesis Energy Limited and FRV Australia) | Foxton Solar Farm | Construct and operate a solar farm across approximately 400 hectares, and connect and supply electricity to the national grid | 400 hectares at 304, 352, 364, and 508 Walls Road, Foxton and 191, 229, 231, and 447 Motuiti Road, Foxton |
+| Genesis Energy Limited | Foxton Solar Farm | Construct and operate a solar farm across approximately 400 hectares, and connect and supply electricity to the national grid | 400 hectares at 304, 352, 364, and 508 Walls Road, Foxton and 191, 229, 231, and 447 Motuiti Road, Foxton |
 | South Island Resource Recovery Limited | Project Kea | Develop and operate a waste incineration plant | 14.85 hectares on Moven-Glenavy Road, Waimate |
 | Southern Screenworks Limited | Southern Screenworks Quarry Extension and Managed Fill | Expand the extraction of aggregate from the existing quarry, and establish and operate a managed fill facility | 50 Bealey Road, Aylesbury, Christchurch |
 | Stevenson Aggregates Limited | Drury Quarry Expansion—Sutton Block | In stages, develop a quarry with a maximum pit depth of 60 metres over a 50-year period, to be serviced using existing infrastructure and facilities | 100 hectares adjacent to the existing Drury Quarry (southeast of Drury) at 121 MacWhinney Drive, Drury, 1189 Ponga Road, Drury, and Ponga Road, Papakura |
@@ -3337,6 +3337,7 @@ The following may not be lodged before 7 February 2025:
 <details><summary>Amendment history</summary>
 
 - Schedule 2 Carrington Residential Development: amended, on 30 May 2025, by [clause 4(2)](../../../secondary-legislation/pco-drafted/2025/118-fast-track-approvals-southpark-agri-development-limited-and-others-order-2025.md#LMS1439992) of the Fast-track Approvals (Southpark Agri Development Limited and Others) Order 2025 (SL 2025/118).
+- Schedule 2 Foxton Solar Farm: amended, on 21 November 2025, by [clause 4](../../../secondary-legislation/pco-drafted/2025/255-fast-track-approvals-genesis-energy-limited-order-2025.md#LMS1541951) of the Fast-track Approvals (Genesis Energy Limited) Order 2025 (SL 2025/255).
 - Schedule 2 Mt Welcome, Pukerua Bay, Porirua: amended, on 4 April 2025, by [clause 4](../../../secondary-legislation/pco-drafted/2025/56-fast-track-approvals-pukerua-property-group-limited-partnership-order-2025.md#LMS1033023) of the Fast-track Approvals (Pukerua Property Group Limited Partnership) Order 2025 (SL 2025/56).
 - Schedule 2 Southern Links 1: amended, on 30 May 2025, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2025/118-fast-track-approvals-southpark-agri-development-limited-and-others-order-2025.md#LMS1439992) of the Fast-track Approvals (Southpark Agri Development Limited and Others) Order 2025 (SL 2025/118).
 
@@ -5846,6 +5847,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Fast-track Approvals (Genesis Energy Limited) Order 2025](../../../secondary-legislation/pco-drafted/2025/255-fast-track-approvals-genesis-energy-limited-order-2025.md#LMS1541945) (SL 2025/255)
 
 [Fast-track Approvals (Southpark Agri Development Limited and Others) Order 2025](../../../secondary-legislation/pco-drafted/2025/118-fast-track-approvals-southpark-agri-development-limited-and-others-order-2025.md#LMS1439986) (SL 2025/118)
 
