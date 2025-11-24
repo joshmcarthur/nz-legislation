@@ -10,9 +10,9 @@ gazetted: "2010-08-12"
 
 # Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/2025-11-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/2025-11-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 November 2025
+**Version as at:** 24 November 2025
 
 Anand Satyanand, Governor-General
 
@@ -2882,6 +2882,7 @@ People who are travelling from Australia to New Zealand on a passport issued by 
 | [5(1) and (2)(e)(i)](#DLM3148123), [23AA(1) and (5)(i)](#DLM6682179), or [23A(1)(a) and (4)(i)](#DLM6090115), as applicable | Residence class visa application—Skilled Migrant Category | 2,880 | 1,860 | 2,880 |
 | [5(1) and (2)(e)(i)](#DLM3148123) | Residence class visa application—Active Investor Plus Category | 12,070 | 6,190 | 12,070 |
 | [5(1) and (2)(e)(i)](#DLM3148123) | Residence class visa application—Entrepreneur Residence Category | 11,320 | 5,610 | 11,320 |
+| [5(1) and (2)(e)(i)](#DLM3148123) | Residence class visa application—Business Investor Category | 11,320 | 5,610 | 11,320 |
 | [5(1) and (2)(e)(i)](#DLM3148123) | Residence class visa application—Residence from Work Category | 2,920 | - | - |
 | [5(1) and (2)(e)(i)](#DLM3148123) | Residence class visa application—Family Category: Dependent Child | 1,830 | 1,360 | 1,830 |
 | [5(1) and (2)(e)(i)](#DLM3148123) | Residence class visa application—Family Category: any other category | 1,940 | 1,390 | 1,940 |
@@ -2912,6 +2913,7 @@ People who are travelling from Australia to New Zealand on a passport issued by 
 | [10(1) and (2)(f)(i)](#DLM3148131) | Temporary visa application—work visa under Work to Residence | 570 | 570 | 570 |
 | [10(1) and (2)(f)(i)](#DLM3148131) | Temporary visa application—partnership work visa under family stream immigration instructions | 570 | 570 | 570 |
 | [10(1) and (2)(f)(i)](#DLM3148131) | Temporary visa application—Entrepreneur Work Visa | 11,320 | 5,190 | 11,320 |
+| [10(1) and (2)(f)(i)](#DLM3148131) | Temporary visa application—Business Investor work visa | 11,320 | 5,190 | 11,320 |
 | [10(1)(a)](#DLM3148131), [23AA(1) and 5(i)](#DLM6682179) | Temporary visa application—work visa under working holiday scheme | 215 | - | 215 |
 | [10(1)(a)](#DLM3148131), [23AA(1) and 5(i)](#DLM6682179) | Temporary visa application—work visa under working holidaymaker extension | 245 | - | 245 |
 | [10(1)(a)](#DLM3148131), [23AA(1) and 5(i)](#DLM6682179) | Temporary visa application—post-study work visa | 320 | 270 | 320 |
@@ -2957,6 +2959,8 @@ People who are travelling from Australia to New Zealand on a passport issued by 
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4: amended, on 24 November 2025, by [regulation 5(1)](../2025/180-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2025.md#LMS1468939) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2025 (SL 2025/180).
+- Schedule 4: amended, on 24 November 2025, by [regulation 5(3)](../2025/180-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2025.md#LMS1468939) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2025 (SL 2025/180).
 - Schedule 4: amended, on 27 October 2025, by [regulation 8](../2025/204-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#LMS1513233) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 2) 2025 (SL 2025/204).
 - Schedule 4: amended, on 29 September 2025, by [regulation 5(2)](../2025/180-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2025.md#LMS1468939) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2025 (SL 2025/180).
 - Schedule 4: amended, on 29 September 2025, by [regulation 5(4)](../2025/180-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2025.md#LMS1468939) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2025 (SL 2025/180).
@@ -3126,6 +3130,7 @@ A person who is applying for a visa under the Refugee Family Support Category im
 | Applicant for visitor visa | 41 |
 | Applicant for Parent Boost visitor visa | 1,060 |
 | Applicant for student visa | 265 |
+| Applicant for Business Investor work visa | 1,060 |
 | Applicant for work visa: working holiday scheme visa | 455 |
 | Applicant for work visa: working holidaymaker extension | 455 |
 | Applicant for work visa: post-study work visa | 1,350 |
@@ -3135,6 +3140,7 @@ A person who is applying for a visa under the Refugee Family Support Category im
 | Applicant for resident visa—Skilled Migrant Category | 3,570 |
 | Applicant for resident visa—Active Investor Plus Category | 15,400 |
 | Applicant for resident visa—Entrepreneur Residence Category | 3,570 |
+| Applicant for resident visa—Business Investor Category | 3,570 |
 | Applicant for resident visa—Residence from Work Category | 3,570 |
 | Applicant for resident visa—Employees of Relocating Business Category | 3,570 |
 | Applicant for resident visa—Family Category: Dependent Child | 1,400 |
@@ -3147,6 +3153,8 @@ A person who is applying for a visa under the Refugee Family Support Category im
 
 <details><summary>Amendment history</summary>
 
+- Schedule 6: amended, on 24 November 2025, by [regulation 6(2)](../2025/180-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2025.md#LMS1468943) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2025 (SL 2025/180).
+- Schedule 6: amended, on 24 November 2025, by [regulation 6(3)](../2025/180-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2025.md#LMS1468943) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2025 (SL 2025/180).
 - Schedule 6: amended, on 29 September 2025, by [regulation 6(1)](../2025/180-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2025.md#LMS1468943) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2025 (SL 2025/180).
 
 </details>
@@ -3177,7 +3185,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 [Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 2) 2025](../2025/204-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#LMS1513218) (SL 2025/204)
 
-[Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2025](../2025/180-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2025.md#LMS1468928) (SL 2025/180)
+[Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2025](../2025/180-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2025.md#LMS1468928) (SL 2025/180) (as amended by [Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2025 Amendment Regulations 2025](../2025/257-immigration-visa-entry-permission-and-related-matters-amendment-regulations.md#LMS1547978) (SL 2025/257))
 
 [Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 4) 2024](../2024/196-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#LMS982248) (SL 2024/196)
 
