@@ -9,9 +9,9 @@ assent: "2020-06-30"
 
 # Privacy Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/31-privacy-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/31-privacy-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/31-privacy-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/31/en/2025-11-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/31-privacy-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/31-privacy-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/31-privacy-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/31/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 November 2025
+**Version as at:** 27 November 2025
 
 **Assent:** 30 June 2020
 
@@ -755,7 +755,7 @@ The information privacy principles are as follows:
 |  | (b) | B is carrying on business in New Zealand and, in relation to the information, A believes on reasonable grounds that B is subject to this Act; or |  |
 |  | (c) | A believes on reasonable grounds that B is subject to privacy laws that, overall, provide comparable safeguards to those in this Act; or |  |
 |  | (d) | A believes on reasonable grounds that B is a participant in a prescribed binding scheme; or |  |
-|  | (e) | A believes on reasonable grounds that B is subject to privacy laws of a prescribed country; or |  |
+|  | (e) | A believes on reasonable grounds that B is subject to privacy laws of a prescribed country and the disclosure is not precluded by any limitation or qualification prescribed in respect of that country under [section 214(3)](#LMS138198); or |  |
 |  | (f) | A otherwise believes on reasonable grounds that B is required to protect the information in a way that, overall, provides comparable safeguards to those in this Act (for example, pursuant to an agreement entered into between A and B). |  |
 | (2) | However, subclause (1) does not apply if the personal information is to be disclosed to B in reliance on IPP 11(1)(e) or (f) and it is not reasonably practicable in the circumstances for A to comply with the requirements of subclause (1). |  |  |
 | (3) | In this IPP,— |  |  |
@@ -779,6 +779,7 @@ The information privacy principles are as follows:
 <details><summary>Amendment history</summary>
 
 - Section 22 information privacy principle 3 heading: replaced, on 24 September 2025, by [section 13](../2025/53-privacy-amendment-act-2025.md#LMS899142) of the Privacy Amendment Act 2025 (2025 No 53).
+- Section 22 information privacy principle 12 paragraph (1)(e): replaced, on 27 November 2025, by [section 117](../2025/74-statutes-amendment-act-2025.md#LMS990778) of the Statutes Amendment Act 2025 (2025 No 74).
 
 </details>
 
@@ -835,11 +836,20 @@ IPPs 1 to 4 do not apply to personal information collected before 1 July 1993.
 (2) IPPs 5 to 12 do not apply to an agency if that agency—
 
 - (a) is an individual; and
-- (b) is holding personal information that was collected by a lawful means solely for the purposes of, or in connection with, the individual’s personal or domestic affairs.
+- (b) is holding personal information solely for the purposes of, or in connection with, the individual’s personal or domestic affairs and the personal information was—
+  - (i) collected by a lawful means; or
+  - (ii) received by the individual unsolicited; or
+  - (iii) created by the individual.
 
 (3) However, the exemptions in subsections (1) and (2) do not apply if the collection, use, or disclosure of the personal information would be highly offensive to a reasonable person.
 
 1993 No 28 [s 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 27(2)(b): replaced, on 27 November 2025, by [section 118](../2025/74-statutes-amendment-act-2025.md#LMS990779) of the Statutes Amendment Act 2025 (2025 No 74).
+
+</details>
 
 <a id="LMS23348"></a>
 
@@ -1174,7 +1184,7 @@ An agency must give reasonable assistance to a person who—
 
 (2) A response must notify the requestor that—
 
-- (a) the agency does not hold personal information in a way that enables the information to be readily retrieved; or
+- (a) *\[Repealed\]*
 - (b) the agency does not hold any personal information about the individual to whom the request relates; or
 - (c) the agency does hold personal information about the individual to whom the request relates and, if access to the information has been requested, that—
   - (i) access to that information, or some of that information, is granted; or
@@ -1184,6 +1194,7 @@ An agency must give reasonable assistance to a person who—
 <details><summary>Amendment history</summary>
 
 - Section 44(1): amended, on 24 September 2025, by [section 14](../2025/53-privacy-amendment-act-2025.md#LMS899143) of the Privacy Amendment Act 2025 (2025 No 53).
+- Section 44(2)(a): repealed, on 27 November 2025, by [section 119](../2025/74-statutes-amendment-act-2025.md#LMS990780) of the Statutes Amendment Act 2025 (2025 No 74).
 
 </details>
 
@@ -1275,7 +1286,7 @@ An agency must give reasonable assistance to a person who—
     - (B) would be caused significant distress, loss of dignity, or injury to feelings by the disclosure of the information; or
 - (b) after consultation is undertaken (where practicable) by or on behalf of the agency with the health practitioner of the individual concerned, the agency is satisfied that—
   - (i) the information relates to the individual concerned; and
-  - (ii) the disclosure of the information (being information that relates to the physical or mental health of the requestor) would be likely to prejudice the health of the individual concerned; or
+  - (ii) the disclosure of the information (being information that relates to the physical or mental health of the individual concerned) would be likely to prejudice the health of the individual concerned; or
 - (c) the disclosure of the information would be contrary to the interests of—
   - (i) the individual concerned who is under the age of 16 years; or
   - (ii) another individual to whom the information relates who is under the age of 16 years; or
@@ -1301,6 +1312,7 @@ An agency must give reasonable assistance to a person who—
 
 <details><summary>Amendment history</summary>
 
+- Section 49(1)(b)(ii): amended, on 27 November 2025, by [section 120](../2025/74-statutes-amendment-act-2025.md#LMS990781) of the Statutes Amendment Act 2025 (2025 No 74).
 - Section 49(1)(c): replaced, on 24 September 2025, by [section 15(1)](../2025/53-privacy-amendment-act-2025.md#LMS899144) of the Privacy Amendment Act 2025 (2025 No 53).
 - Section 49(1)(d): replaced, on 24 September 2025, by [section 15(2)](../2025/53-privacy-amendment-act-2025.md#LMS899144) of the Privacy Amendment Act 2025 (2025 No 53).
 
@@ -1376,6 +1388,7 @@ An agency may refuse access to any personal information requested if the disclos
 An agency may refuse access to any personal information requested if—
 
 - (a) the information requested does not exist or, despite reasonable efforts to locate it, cannot be found; or
+- (aa) the information is not held in a way that is readily retrievable; or
 - (b) the disclosure of the information would involve the unwarranted disclosure of the affairs of—
   - (i) another individual; or
   - (ii) a deceased person; or
@@ -1391,6 +1404,12 @@ An agency may refuse access to any personal information requested if—
 - (h) the request is frivolous or vexatious, or the information requested is trivial.
 
 1993 No 28 [ss 27(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), [29(1)(a), (f), (h)–(j), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 53(aa): inserted, on 27 November 2025, by [section 121](../2025/74-statutes-amendment-act-2025.md#LMS990782) of the Statutes Amendment Act 2025 (2025 No 74).
+
+</details>
 
 <a id="LMS23399"></a>
 
@@ -1794,9 +1813,15 @@ In this Part, unless the context otherwise requires,—
 - (i) the subject of the complaint is trivial; or
 - (j) the complaint is frivolous, vexatious, or not made in good faith.
 
-(2) Despite anything in subsection (1), the Commissioner may, in the Commissioner’s discretion, decide not to investigate a complaint if it appears to the Commissioner that, having regard to all the circumstances of the case, an investigation is unnecessary.
+(2) Despite anything in subsection (1), the Commissioner may, in the Commissioner’s discretion, decide not to investigate a complaint if it appears to the Commissioner that, having regard to all the circumstances of the case, an investigation is unnecessary or inappropriate.
 
 1975 No 9 [s 17(1)(f)(i)](../1975/9-ombudsmen-act-1975.md#DLM431136); 1993 No 28 [s 71(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 74(2): amended, on 27 November 2025, by [section 122](../2025/74-statutes-amendment-act-2025.md#LMS990783) of the Statutes Amendment Act 2025 (2025 No 74).
+
+</details>
 
 <a id="LMS23449"></a>
 
@@ -2105,13 +2130,19 @@ The Commissioner may refer the complaint or the matter that is the subject of th
 
 (3) Subsection (2) does not apply in respect of proceedings for—
 
-- (a) an offence against [section 78](../1961/43-crimes-act-1961.md#DLM328526), [78AA(1)](../1961/43-crimes-act-1961.md#DLM7453603), [78A(1)](../1961/43-crimes-act-1961.md#DLM328528), [105](../1961/43-crimes-act-1961.md#DLM328753), [105A](../1961/43-crimes-act-1961.md#DLM328755), or [105B](../1961/43-crimes-act-1961.md#DLM328758) of the Crimes Act 1961; or
+- (a) an offence against [section 78](../1961/43-crimes-act-1961.md#DLM328526), [78AAA](../1961/43-crimes-act-1961.md#LMS1556548), [78AAB](../1961/43-crimes-act-1961.md#LMS1556625), [78AA(1)](../1961/43-crimes-act-1961.md#DLM7453603), [78A(1)](../1961/43-crimes-act-1961.md#DLM328528), [105](../1961/43-crimes-act-1961.md#DLM328753), [105A](../1961/43-crimes-act-1961.md#DLM328755), or [105B](../1961/43-crimes-act-1961.md#DLM328758) of the Crimes Act 1961; or
 - (b) the offence of conspiring to commit an offence against any of the provisions listed in paragraph (a); or
 - (c) the offence of attempting to commit an offence against any of the provisions listed in paragraph (a).
 
 (4) For the purposes of clause 3 of [Part 2](../1992/105-defamation-act-1992.md#DLM2730121) of Schedule 1 of the Defamation Act 1992, any report of the Commissioner under this Act is taken to be an official report.
 
 1993 No 28 [s 96](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 90(3)(a): amended, on 27 November 2025, by [section 17](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003105) of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
+
+</details>
 
 <a id="LMS23464"></a>
 
@@ -2128,11 +2159,11 @@ The Commissioner may refer the complaint or the matter that is the subject of th
   - (i) should be proceeded with; or
   - (ii) should not be proceeded with.
 
-(3) If the Commissioner determines that a complaint has substance, the Commissioner must use best endeavours to secure a settlement of the complaint and an assurance of the kind specified in [section 83(1)](#LMS142384).
+(3) If the Commissioner determines that a complaint has substance and considers it appropriate to do so, the Commissioner must use best endeavours to secure a settlement of the complaint and an assurance of the kind specified in [section 83(1)](#LMS142384).
 
-(4) If the Commissioner determines that the matter that is the subject of an investigation should be proceeded with, the Commissioner must use best endeavours to secure an assurance of the kind specified in [section 83(2)](#LMS142384).
+(4) If the Commissioner determines that the matter that is the subject of an investigation should be proceeded with and considers it appropriate to do so, the Commissioner must use best endeavours to secure an assurance of the kind specified in [section 83(2)](#LMS142384).
 
-(5) If the complaint or matter has not been resolved despite the Commissioner using best endeavours under subsection (3) or (4), the Commissioner may do 1 or more of the following:
+(5) If the complaint or matter has not been resolved despite the Commissioner using best endeavours, the Commissioner may do 1 or more of the following:
 
 - (a) make any access direction under [section 92](#LMS76175) that the Commissioner considers appropriate:
 - (b) refer the complaint or matter, as the case may be, to the Director:
@@ -2146,6 +2177,14 @@ The Commissioner may refer the complaint or the matter that is the subject of th
 - (b) any access direction that is made referred to in subsection (5)(a); and
 - (c) any referral made under subsection (5)(b) or (6); and
 - (d) any other action taken under subsection (5)(c).
+
+<details><summary>Amendment history</summary>
+
+- Section 91(3): amended, on 27 November 2025, by [section 123(1)](../2025/74-statutes-amendment-act-2025.md#LMS990784) of the Statutes Amendment Act 2025 (2025 No 74).
+- Section 91(4): amended, on 27 November 2025, by [section 123(2)](../2025/74-statutes-amendment-act-2025.md#LMS990784) of the Statutes Amendment Act 2025 (2025 No 74).
+- Section 91(5): amended, on 27 November 2025, by [section 123(3)](../2025/74-statutes-amendment-act-2025.md#LMS990784) of the Statutes Amendment Act 2025 (2025 No 74).
+
+</details>
 
 <a id="LMS76175"></a>
 
@@ -2206,9 +2245,9 @@ The Commissioner may refer the complaint or the matter that is the subject of th
   - (i) should be proceeded with; or
   - (ii) should not be proceeded with.
 
-(2) If the Commissioner determines that a complaint has substance, the Commissioner must use best endeavours to secure a settlement of the complaint and an assurance of the kind specified in [section 83(1)](#LMS142384).
+(2) If the Commissioner determines that a complaint has substance and considers it appropriate to do so, the Commissioner must use best endeavours to secure a settlement of the complaint and an assurance of the kind specified in [section 83(1)](#LMS142384).
 
-(3) If the Commissioner determines that a matter that is the subject of an investigation should be proceeded with, the Commissioner must use best endeavours to secure an assurance of the kind specified in [section 83(2)](#LMS142384).
+(3) If the Commissioner determines that a matter that is the subject of an investigation should be proceeded with and considers it appropriate to do so, the Commissioner must use best endeavours to secure an assurance of the kind specified in [section 83(2)](#LMS142384).
 
 (4) If the complaint or matter has not been resolved despite the Commissioner using best endeavours, the Commissioner may do either or both of the following:
 
@@ -2224,6 +2263,13 @@ The Commissioner may refer the complaint or the matter that is the subject of th
 - (c) any other action taken under subsection (4)(b).
 
 1993 No 28 [ss 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), [77(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 94(2): amended, on 27 November 2025, by [section 124(1)](../2025/74-statutes-amendment-act-2025.md#LMS990785) of the Statutes Amendment Act 2025 (2025 No 74).
+- Section 94(3): amended, on 27 November 2025, by [section 124(2)](../2025/74-statutes-amendment-act-2025.md#LMS990785) of the Statutes Amendment Act 2025 (2025 No 74).
+
+</details>
 
 <a id="LMS23468"></a>
 
@@ -2317,9 +2363,23 @@ If, during or after an investigation, the Commissioner is of the opinion that th
 
 (7) A person commencing proceedings under subsection (1)(i) must do so within 6 months after the Director has given notice to the aggrieved individual or individuals under subsection (1)(i).
 
+(7A) If there are 2 or more related complaints or matters, the period for commencing proceedings applying in respect of all of the complaints or matters is the latest of the periods determined under any of subsections (2) to (7) for each of the complaints or matters.
+
 (8) The Chairperson may agree to extend any period specified in subsections (2) to (7) for commencing proceedings if, on an application made for the purpose by the person proposing to commence proceedings, the Chairperson is satisfied that exceptional circumstances prevented proceedings from being commenced within the specified period.
 
+(9) In subsection (7A), **related complaints or matters** means complaints or matters that are related because—
+
+- (a) the complaints or matters involve the same parties; and
+- (b) the parties have been notified by the Commissioner or Director that the complaints or matters are being considered together.
+
 1993 No 28 [s 83](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 98(7A): inserted, on 27 November 2025, by [section 125(1)](../2025/74-statutes-amendment-act-2025.md#LMS1027127) of the Statutes Amendment Act 2025 (2025 No 74).
+- Section 98(9): inserted, on 27 November 2025, by [section 125(2)](../2025/74-statutes-amendment-act-2025.md#LMS1027127) of the Statutes Amendment Act 2025 (2025 No 74).
+
+</details>
 
 <a id="LMS23474"></a>
 
@@ -2726,11 +2786,14 @@ An agency must notify the Commissioner as soon as practicable after becoming awa
 
 (5) However, the extent of liability of an agent is affected by whether they hold personal information that is the subject of a notifiable privacy breach. *See* the definition of privacy breach in [section 112](#LMS23502) and *see* [section 11](#LMS23318), which applies and which provides that information held by an agent is to be treated as being held by the principal agency unless section 11(3) applies.
 
+(6) For the purposes of subsections (4) and (5), a person (**A**) is an **agent** of an agency (**B**) if A holds information for or on behalf of B (for example, as a representative or an agent of B, or for safe custody or processing on behalf of B).
+
 <details><summary>Amendment history</summary>
 
 - Section 120 heading: amended, on 30 November 2022, by [section 97(1)](../2022/75-statutes-amendment-act-2022.md#LMS600216) of the Statutes Amendment Act 2022 (2022 No 75).
 - Section 120(2): amended, on 30 November 2022, by [section 97(2)](../2022/75-statutes-amendment-act-2022.md#LMS600216) of the Statutes Amendment Act 2022 (2022 No 75).
 - Section 120(3): amended, on 30 November 2022, by [section 97(3)](../2022/75-statutes-amendment-act-2022.md#LMS600216) of the Statutes Amendment Act 2022 (2022 No 75).
+- Section 120(6): inserted, on 27 November 2025, by [section 126](../2025/74-statutes-amendment-act-2025.md#LMS990787) of the Statutes Amendment Act 2025 (2025 No 74).
 
 </details>
 
@@ -2746,10 +2809,13 @@ An agency must notify the Commissioner as soon as practicable after becoming awa
 
 (4) Anything relating to a notifiable privacy breach that is known by an agent is to be treated as being known by the principal agency.
 
+(5) For the purposes of subsection (4), a person (**A**) is an **agent** of an agency (**B**) if A holds information for or on behalf of B (for example, as a representative or an agent of B, or for safe custody or processing on behalf of B).
+
 <details><summary>Amendment history</summary>
 
 - Section 121 heading: amended, on 30 November 2022, by [section 98(1)](../2022/75-statutes-amendment-act-2022.md#LMS600217) of the Statutes Amendment Act 2022 (2022 No 75).
 - Section 121(2): amended, on 30 November 2022, by [section 98(2)](../2022/75-statutes-amendment-act-2022.md#LMS600217) of the Statutes Amendment Act 2022 (2022 No 75).
+- Section 121(5): inserted, on 27 November 2025, by [section 127](../2025/74-statutes-amendment-act-2025.md#LMS990789) of the Statutes Amendment Act 2025 (2025 No 74).
 
 </details>
 
@@ -5274,6 +5340,10 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Statutes Amendment Act 2025 (2025 No 74): [Part 31](../2025/74-statutes-amendment-act-2025.md#LMS990790)
+
+Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71): [section 17](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003105)
 
 Parliament (Repeals and Amendments) Act 2025 (2025 No 63): Part 3 [subpart 1](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518858)
 
