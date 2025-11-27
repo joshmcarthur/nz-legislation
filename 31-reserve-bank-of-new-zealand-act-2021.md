@@ -9,9 +9,9 @@ assent: "2021-08-16"
 
 # Reserve Bank of New Zealand Act 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/31-reserve-bank-of-new-zealand-act-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/31-reserve-bank-of-new-zealand-act-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/31-reserve-bank-of-new-zealand-act-2021.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/31/en/2025-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/31-reserve-bank-of-new-zealand-act-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/31-reserve-bank-of-new-zealand-act-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/31-reserve-bank-of-new-zealand-act-2021.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/31/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2025
+**Version as at:** 27 November 2025
 
 **Assent:** 16 August 2021
 
@@ -2973,11 +2973,17 @@ The Bank must—
 
 (2) Nothing in this section applies in respect of proceedings for—
 
-- (a) an offence under [section 78](../1961/43-crimes-act-1961.md#DLM328526), [78AA(1)](../1961/43-crimes-act-1961.md#DLM7453603), [78A(1)](../1961/43-crimes-act-1961.md#DLM328528), [105](../1961/43-crimes-act-1961.md#DLM328753), [105A](../1961/43-crimes-act-1961.md#DLM328755), [105B](../1961/43-crimes-act-1961.md#DLM328758), or [105F](../1961/43-crimes-act-1961.md#DLM6650930) of the Crimes Act 1961; or
+- (a) an offence under [section 78](../1961/43-crimes-act-1961.md#DLM328526), [78AAA](../1961/43-crimes-act-1961.md#LMS1556548), [78AAB](../1961/43-crimes-act-1961.md#LMS1556625), [78AA(1)](../1961/43-crimes-act-1961.md#DLM7453603), [78A(1)](../1961/43-crimes-act-1961.md#DLM328528), [105](../1961/43-crimes-act-1961.md#DLM328753), [105A](../1961/43-crimes-act-1961.md#DLM328755), [105B](../1961/43-crimes-act-1961.md#DLM328758), or [105F](../1961/43-crimes-act-1961.md#DLM6650930) of the Crimes Act 1961; or
 - (b) the offence of conspiring to commit an offence under any of those sections of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381); or
 - (c) the offence of attempting to commit an offence under any of those sections of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381).
 
 (3) This section does not limit any liability that the Bank has in relation to any contract or other enforceable obligation entered into by the Bank (*see* [section 191](#LMS293429)).
+
+<details><summary>Amendment history</summary>
+
+- Section 181(2)(a): amended, on 27 November 2025, by [section 17](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003105) of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
+
+</details>
 
 <a id="LMS321006"></a>
 
@@ -2997,13 +3003,19 @@ The Bank must—
 
 (3) Nothing in subsection (2) applies in respect of proceedings for—
 
-- (a) an offence under [section 78](../1961/43-crimes-act-1961.md#DLM328526), [78AA(1)](../1961/43-crimes-act-1961.md#DLM7453603), [78A(1)](../1961/43-crimes-act-1961.md#DLM328528), [105](../1961/43-crimes-act-1961.md#DLM328753), [105A](../1961/43-crimes-act-1961.md#DLM328755), [105B](../1961/43-crimes-act-1961.md#DLM328758), or [105F](../1961/43-crimes-act-1961.md#DLM6650930) of the Crimes Act 1961 or an offence under [section 270](#LMS320923) or [289](#LMS343636) of this Act; or
+- (a) an offence under [section 78](../1961/43-crimes-act-1961.md#DLM328526), [78AAA](../1961/43-crimes-act-1961.md#LMS1556548), [78AAB](../1961/43-crimes-act-1961.md#LMS1556625), [78AA(1)](../1961/43-crimes-act-1961.md#DLM7453603), [78A(1)](../1961/43-crimes-act-1961.md#DLM328528), [105](../1961/43-crimes-act-1961.md#DLM328753), [105A](../1961/43-crimes-act-1961.md#DLM328755), [105B](../1961/43-crimes-act-1961.md#DLM328758), or [105F](../1961/43-crimes-act-1961.md#DLM6650930) of the Crimes Act 1961 or an offence under [section 270](#LMS320923) or [289](#LMS343636) of this Act; or
 - (b) the offence of conspiring to commit an offence referred to in paragraph (a); or
 - (c) the offence of attempting to commit an offence referred to in paragraph (a).
 
 (4) This section does not apply to the liability of a member of the board to the Bank (*see* [section 184](#LMS325232)).
 
 (5) This section is subject to [sections 165 to 168](../2012/24-search-and-surveillance-act-2012.md#DLM2136879) of the Search and Surveillance Act 2012 (which provide for immunities in relation to orders and warrants, and entry, search, and surveillance powers).
+
+<details><summary>Amendment history</summary>
+
+- Section 182(3)(a): amended, on 27 November 2025, by [section 17](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003105) of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
+
+</details>
 
 <a id="LMS296245"></a>
 
@@ -7069,6 +7081,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71): [section 17](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003105)
 
 [Reserve Bank of New Zealand (Economic Objective) Amendment Act 2023](../2023/64-reserve-bank-of-new-zealand-economic-objective-amendment-act-2023.md#LMS926928) (2023 No 64)
 
