@@ -9,9 +9,9 @@ assent: "2012-04-05"
 
 # Search and Surveillance Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2025-10-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 October 2025
+**Version as at:** 27 November 2025
 
 **Assent:** 5 April 2012
 
@@ -946,30 +946,33 @@ A constable conducting a search of a place or vehicle under [section 20](#DLM213
 
 <a id="DLM4355323"></a>
 
-### Subpart 8 Warrantless powers in relation to offences against section 78 or 78AA of Crimes Act 1961
+### Subpart 8 Warrantless powers in relation to offences against section 78, 78AAA, 78AAB, or 78AA of Crimes Act 1961
 
 <details><summary>Amendment history</summary>
 
+- Part 2 subpart 8 heading: amended, on 27 November 2025, by [section 17](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003105) of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
 - Part 2 subpart 8 heading: amended, on 28 September 2017, by [section 328](../2017/10-intelligence-and-security-act-2017.md#DLM6921465) of the Intelligence and Security Act 2017 (2017 No 10).
 
 </details>
 
 <a id="DLM4355324"></a>
 
-#### 25 Warrantless searches if offence against section 78 or 78AA of Crimes Act 1961 suspected
+#### 25 Warrantless searches if offence against section 78, 78AAA, 78AAB, or 78AA of Crimes Act 1961 suspected
 
 (1) A constable may, without a warrant, carry out a search in the circumstances set out in subsection (2).
 
 (2) The circumstances are that there are reasonable grounds—
 
-- (a) to suspect that an offence against [section 78](../1961/43-crimes-act-1961.md#DLM328526) or [78AA](../1961/43-crimes-act-1961.md#DLM7453603) of the Crimes Act 1961 has been, is being, or will be committed and that the case is one of great urgency and requires immediate action; and
+- (a) to suspect that an offence against [section 78](../1961/43-crimes-act-1961.md#DLM328526), [78AAA](../1961/43-crimes-act-1961.md#LMS1556548), [78AAB](../1961/43-crimes-act-1961.md#LMS1556625), or [78AA](../1961/43-crimes-act-1961.md#DLM7453603) of the Crimes Act 1961 has been, is being, or will be committed and that the case is one of great urgency and requires immediate action; and
 - (b) to believe that there is evidence in any place, or in or on any vehicle or other thing, as to the commission of that offence or evidence of a thing that is intended to be used for the purpose of committing that offence.
 
 1961 No 43 [s 78D](../1961/43-crimes-act-1961.md#DLM328544)
 
 <details><summary>Amendment history</summary>
 
+- Section 25 heading: amended, on 27 November 2025, by [section 17](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003105) of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
 - Section 25 heading: amended, on 28 September 2017, by [section 329(1)](../2017/10-intelligence-and-security-act-2017.md#DLM6921466) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 25(2)(a): amended, on 27 November 2025, by [section 17](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003105) of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
 - Section 25(2)(a): amended, on 28 September 2017, by [section 329(2)](../2017/10-intelligence-and-security-act-2017.md#DLM6921466) of the Intelligence and Security Act 2017 (2017 No 10).
 
 </details>
@@ -5309,7 +5312,7 @@ If a photograph or a copy of a seized or produced thing will be adequate for inv
 
 - (a) notice is given to the person from whom the weapon was seized and that person—
   - (i) consents to its destruction; or
-  - (ii) does not within 30 days consent to its destruction; or
+  - (ii) does not within 30 days object to its destruction; or
 - (b) the person to whom the notice would otherwise be given under paragraph (a) cannot be located after reasonable inquiries have been made; or
 - (c) in a case where a person objects to the destruction of the weapon within 30 working days of receiving a notice under paragraph (a) and any person applies within that period to a court to determine the status of the weapon, the court is satisfied that—
   - (i) the possession of the weapon by the person from whom it was seized is unlawful under New Zealand law; or
@@ -5320,6 +5323,7 @@ If a photograph or a copy of a seized or produced thing will be adequate for inv
 <details><summary>Amendment history</summary>
 
 - Section 160A: inserted, on 5 April 2023, by [section 23](../2023/7-criminal-activity-intervention-legislation-act-2023.md#LMS754073) of the Criminal Activity Intervention Legislation Act 2023 (2023 No 7).
+- Section 160A(2)(a)(ii): amended, on 27 November 2025, by [section 142](../2025/74-statutes-amendment-act-2025.md#LMS990813) of the Statutes Amendment Act 2025 (2025 No 74).
 
 </details>
 
@@ -8923,17 +8927,17 @@ Affects sections 334(2) to (6) only
 
 (1) This section amends the [Mutual Assistance in Criminal Matters Act 1992](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM273056).
 
-(2) [Section 43(2)](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM274456) is amended by omitting “in writing, to apply to a District Court Judge for a search warrant in accordance with section 44” and substituting “to apply to an issuing officer (within the meaning of section 3 of the Search and Surveillance Act 2012) for a search warrant in accordance with section 44 of this Act”.
+(2) [Section 43(2)](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#LMS1524134) is amended by omitting “in writing, to apply to a District Court Judge for a search warrant in accordance with section 44” and substituting “to apply to an issuing officer (within the meaning of section 3 of the Search and Surveillance Act 2012) for a search warrant in accordance with section 44 of this Act”.
 
-(3) [Section 44(1)](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM274458) is amended by omitting “Any District Court Judge who, on an application in writing made an oath” and substituting “An issuing officer who, on an application made in the manner provided in subpart 3 of Part 4 of the Search and Surveillance Act 2012”.
+(3) [Section 44(1)](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#LMS1524208) is amended by omitting “Any District Court Judge who, on an application in writing made an oath” and substituting “An issuing officer who, on an application made in the manner provided in subpart 3 of Part 4 of the Search and Surveillance Act 2012”.
 
-(4) [Section 44](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM274458) is amended by adding the following subsection:
+(4) [Section 44](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#LMS1524208) is amended by adding the following subsection:
 
 > (3) The provisions of Part 4 of the Search and Surveillance Act 2012 (except subpart 6) apply.
 
-(5) [Sections 45 to 48](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM274459) are repealed.
+(5) [Sections 45 to 48](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#LMS1524179) are repealed.
 
-(6) [Section 46A](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM274461) is amended by omitting “314B to 314D of the Crimes Act 1961 apply with any necessary modifications as if references in those sections to a statutory search power are” and substituting “121, 128, 129, and 177 of the Search and Surveillance Act 2012 apply with any necessary modifications as if references in those sections to a power to stop or search a vehicle conferred under that Act were”.
+(6) [Section 46A](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#LMS1524212) is amended by omitting “314B to 314D of the Crimes Act 1961 apply with any necessary modifications as if references in those sections to a statutory search power are” and substituting “121, 128, 129, and 177 of the Search and Surveillance Act 2012 apply with any necessary modifications as if references in those sections to a power to stop or search a vehicle conferred under that Act were”.
 
 OIC SR 2012/229 2012-10-01
 
@@ -9815,6 +9819,10 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Statutes Amendment Act 2025 (2025 No 74): [Part 35](../2025/74-statutes-amendment-act-2025.md#LMS990814)
+
+Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71): [section 17](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003105)
 
 Hauraki Gulf / Tīkapa Moana Marine Protection Act 2025 (2025 No 54): [section 78](../2025/54-hauraki-gulf-tikapa-moana-marine-protection-act-2025.md#LMS882886)
 
