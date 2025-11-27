@@ -9,9 +9,9 @@ assent: "2020-08-06"
 
 # Public Service Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/40-public-service-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/40-public-service-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/40-public-service-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/40/en/2025-09-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/40-public-service-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/40-public-service-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/40-public-service-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/40/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 September 2025
+**Version as at:** 27 November 2025
 
 **Assent:** 6 August 2020
 
@@ -699,11 +699,17 @@ The purposes of interdepartmental executive boards are—
 - (f) [clause 7](#LMS239999) of Schedule 6 (relating to functions, responsibilities, duties, and powers under other Acts):
 - (g) other provisions in this Act that expressly apply.
 
-(2) A board may delegate administrative tasks to its servicing department, and [clauses 2 to 4](#LMS356992) of Schedule 6 apply to a delegation.
+(2) A board may delegate administrative tasks to its servicing department.
 
 (3) *See* [section 52(4) and (5)](#LMS179758), which relates to the responsibilities of the chief executive of the servicing department of an interdepartmental executive board for the performance of functions and duties, and the exercise of powers, of the board.
 
 1988 No 20 [ss 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), [29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), [32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), [33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), [34(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), [41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), [42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 27(2): amended, on 27 November 2025, by [section 129](../2025/74-statutes-amendment-act-2025.md#LMS990792) of the Statutes Amendment Act 2025 (2025 No 74).
+
+</details>
 
 <a id="LMS220521"></a>
 
@@ -2973,7 +2979,7 @@ The Commissioner has all the powers that are reasonably necessary or desirable t
 
 (3) A direction by the Prime Minister must be in writing and must specify which functions or powers are to be performed or exercised by the Commissioner.
 
-(4) When performing a function or exercising a power in relation to an agency under [section 44(b)](#LMS356898) (relating to promoting integrity, accountability, and transparency), or [section 17](#LMS356879) or [18](#LMS223614) (relating to integrity and conduct), the Commissioner may also perform functions or exercise powers under [clauses 1 to 4](#LMS356979) and [8 to 11](#LMS170314).
+(4) When performing a function or exercising a power in relation to an agency under [section 44(b)](#LMS356898) (relating to promoting integrity, accountability, and transparency), or [section 17](#LMS356879), [18](#LMS223614), or [19](#LMS223615) (relating to integrity and conduct), the Commissioner may also perform functions or exercise powers under [clauses 1 to 4](#LMS356979) and [8 to 11](#LMS170314).
 
 (5) In this clause, [section 44](#LMS356898) and [clauses 1 to 4](#LMS356979) and [8 to 11](#LMS170314) apply as if the relevant agency were a department, with any necessary modifications.
 
@@ -2983,6 +2989,12 @@ The Commissioner has all the powers that are reasonably necessary or desirable t
 - (b) affect or prevent the performance or exercise of any function or power by an agency or an officer or employee of that agency.
 
 1988 No 20 [s 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 5(4): amended, on 27 November 2025, by [section 130(1)](../2025/74-statutes-amendment-act-2025.md#LMS990793) of the Statutes Amendment Act 2025 (2025 No 74).
+
+</details>
 
 ### Delegation of functions or powers
 
@@ -3175,7 +3187,7 @@ The Commissioner may incorporate the report required under [clause 14](#LMS17040
 
 #### 16 Three-yearly briefings on state of public service
 
-(1) The Commissioner must give a briefing to the Minister on the state of the public service at least once every 3 years.
+(1) The Commissioner must give a briefing to the Minister on the state of the public service at least once in every 3-year period after 7 August 2020.
 
 (2) The purpose of a briefing is to promote stewardship of the public service.
 
@@ -3193,6 +3205,12 @@ The Commissioner may incorporate the report required under [clause 14](#LMS17040
 - (c) any other matter that the Commissioner thinks is relevant.
 
 (5) The Minister must present a copy of a briefing to the House of Representatives as soon as reasonably practicable after receiving it.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 16(1): amended, on 27 November 2025, by [section 130(2)](../2025/74-statutes-amendment-act-2025.md#LMS990793) of the Statutes Amendment Act 2025 (2025 No 74).
+
+</details>
 
 ### Access by political parties to public service agencies and functional chief executives for negotiations to form government after general election
 
@@ -3532,7 +3550,7 @@ The functions, responsibilities, duties, and powers imposed on or given to a chi
 
 #### 8 Long-term insights briefings
 
-(1) A chief executive of a department must give a long-term insights briefing to the appropriate Minister at least once every 3 years and must do so independently of Ministers.
+(1) A chief executive of a department must give a long-term insights briefing to the appropriate Minister at least once in every 3-year period after 7 August 2020 and must do so independently of Ministers.
 
 (2) The purpose of a briefing is to make available into the public domain—
 
@@ -3550,7 +3568,14 @@ The functions, responsibilities, duties, and powers imposed on or given to a chi
 
 (6) Any agency in the State services may contribute to a briefing by a department or departments on subject matter relevant to the operation of their agency.
 
-(7) The Minister must present a copy of a briefing to the House of Representatives as soon as is reasonably practicable after receiving it.
+(7) The appropriate Minister must present a copy of a briefing to the House of Representatives as soon as is reasonably practicable after receiving it.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 8(1): amended, on 27 November 2025, by [section 131(1)](../2025/74-statutes-amendment-act-2025.md#LMS990794) of the Statutes Amendment Act 2025 (2025 No 74).
+- Schedule 6 clause 8(7): amended, on 27 November 2025, by [section 131(2)](../2025/74-statutes-amendment-act-2025.md#LMS990794) of the Statutes Amendment Act 2025 (2025 No 74).
+
+</details>
 
 <a id="LMS232061"></a>
 
@@ -3814,13 +3839,19 @@ The Commissioner has all the rights, powers, and duties of an employer in relati
 
 #### 3 Evidence of appointments
 
-(1) An appointment to an office or a position in a department or an interdepartmental venture must be made, confirmed, or approved by the chief executive or board that made the appointment.
+(1) An appointment to an office or a position in a department or an interdepartmental venture must be made, confirmed, or approved by the chief executive of that department or the board of that interdepartmental venture.
 
 (2) Despite anything to the contrary in any Act, it is not necessary for the chief executive or board to execute a formal warrant or other instrument in special form.
 
 (3) An instrument issued by a chief executive or board stating that a person named in the instrument was appointed to an office or a position in a department or an interdepartmental venture from and including a particular date is sufficient evidence of the appointment unless the contrary is proved.
 
 1988 No 20 [s 63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 3(1): replaced, on 27 November 2025, by [section 132](../2025/74-statutes-amendment-act-2025.md#LMS990795) of the Statutes Amendment Act 2025 (2025 No 74).
+
+</details>
 
 <a id="LMS356995"></a>
 
@@ -4140,6 +4171,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Statutes Amendment Act 2025 (2025 No 74): [Part 32](../2025/74-statutes-amendment-act-2025.md#LMS990796)
 
 [Public Service (National Emergency Management Agency) Order 2025](../../../secondary-legislation/pco-drafted/2025/159-public-service-national-emergency-management-agency-order-2025.md#LMS1458634) (SL 2025/159)
 
