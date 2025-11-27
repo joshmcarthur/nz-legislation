@@ -9,17 +9,17 @@ assent: "2007-11-13"
 
 # Court Martial Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/101-court-martial-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/101-court-martial-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/101-court-martial-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/101/en/2019-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/101-court-martial-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/101-court-martial-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/101-court-martial-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/101/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 October 2019
+**Version as at:** 27 November 2025
 
 **Assent:** 13 November 2007
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the New Zealand Defence Force.
 
@@ -355,7 +355,7 @@ A person is disqualified to sit as a military member if he or she—
 - (a) 5 officers to be military members if the proceedings relate to a serious offence; or
 - (b) 3 officers to be military members in any other case.
 
-(2) In any proceedings in the Court Martial where the accused is a rating, soldier, or airman, the Registrar may assign—
+(2) In any proceedings in the Court Martial where the accused is a rating, soldier, or aviator, the Registrar may assign—
 
 - (a) any of the following to be military members if the proceedings relate to a serious offence:
   - (i) 5 officers; or
@@ -374,6 +374,12 @@ A person is disqualified to sit as a military member if he or she—
 - (c) must not assign officers or warrant officers who are all—
   - (i) from the same ship or unit as the accused; or
   - (ii) from 1 ship or unit.
+
+<details><summary>Amendment history</summary>
+
+- Section 24(2): amended, on 27 November 2025, by [section 57](../2025/74-statutes-amendment-act-2025.md#LMS990675) of the Statutes Amendment Act 2025 (2025 No 74).
+
+</details>
 
 <a id="DLM1001955"></a>
 
@@ -444,7 +450,7 @@ A person is disqualified to sit as a military member if he or she—
 - (a) assign another person (a **substitute military member**) in accordance with [sections 22 to 26](#DLM1001952) and [28](#DLM1001959); and
 - (b) give written notice of that assignment to—
   - (i) the substitute military member; and
-  - (ii) the person whose assignment was objected to  (the **impugned person**); and
+  - (ii) the person whose assignment was objected to (the **impugned person**); and
   - (iii) the accused; and
   - (iv) the Director of Military Prosecutions.
 
@@ -1277,7 +1283,7 @@ No proceedings before the Court Martial may—
 
 (1) Despite [section 71](#DLM1002026), subsections (2) to (12) apply with respect to evidence in all proceedings under this Act or the 1971 Act.
 
-(2) The attestation paper purporting to be signed by a person on his or her being attested as a rating, soldier, or airman in the Armed Forces of New Zealand or in any Commonwealth force, and the declaration purporting to be made by any person upon his or her re-engagement in any of the Armed Forces of New Zealand or in any Commonwealth force, is evidence of that person having given the answers to questions that he or she is represented as having given in the paper or declaration.
+(2) The attestation paper purporting to be signed by a person on his or her being attested as a rating, soldier, or aviator in the Armed Forces of New Zealand or in any Commonwealth force, and the declaration purporting to be made by any person upon his or her re-engagement in any of the Armed Forces of New Zealand or in any Commonwealth force, is evidence of that person having given the answers to questions that he or she is represented as having given in the paper or declaration.
 
 (3) The enlistment of a person in any of the Armed Forces of New Zealand or in a Commonwealth force may be proved by the production of a copy of his or her attestation paper purporting to be certified to be a true copy by the officer or record officer having the custody of the attestation paper without proof of the handwriting of that officer, or of his or her having the custody of the paper.
 
@@ -1305,6 +1311,7 @@ No proceedings before the Court Martial may—
 
 <details><summary>Amendment history</summary>
 
+- Section 72(2): amended, on 27 November 2025, by [section 57](../2025/74-statutes-amendment-act-2025.md#LMS990675) of the Statutes Amendment Act 2025 (2025 No 74).
 - Section 72(12): editorial change made by the PCO, on 31 October 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(d)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 
 </details>
@@ -1799,21 +1806,25 @@ Definition of **New Zealand court** in [section 4](https://github.com/joshmcarth
 
 [Regulation 46(5)](../../../secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md#DLM315847): insert “the” before “Court Martial”.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Court Martial Act 2007 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Court Martial Act 2007 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Statutes Amendment Act 2025 (2025 No 74): [section 57](../2025/74-statutes-amendment-act-2025.md#LMS990675)
 
 Statutes Amendment Act 2019 (2019 No 56): [Part 9](../2019/56-statutes-amendment-act-2019.md#LMS58926)
 
