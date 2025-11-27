@@ -9,9 +9,9 @@ assent: "2004-05-19"
 
 # Judicial Conduct Commissioner and Judicial Conduct Panel Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/38/en/2023-10-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/38/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 October 2023
+**Version as at:** 27 November 2025
 
 **Assent:** 19 May 2004
 
@@ -547,7 +547,7 @@ Judicial Officers Act 1986 s 22 (NSW)
 
 (2) The Commissioner and every person employed in the office of the Commissioner—
 
-- (a) are officers of a department for the purposes of [sections 78](../1961/43-crimes-act-1961.md#DLM328526) and [78A](../1961/43-crimes-act-1961.md#DLM328528) of the Crimes Act 1961 and [section 20A](../1981/113-summary-offences-act-1981.md#DLM53565) of the Summary Offences Act 1981:
+- (a) are officers of a public service agency for the purposes of [sections 78](../1961/43-crimes-act-1961.md#DLM328526), [78AA](../1961/43-crimes-act-1961.md#DLM7453603), and [78A](../1961/43-crimes-act-1961.md#DLM328528) of the Crimes Act 1961 and [section 20A](../1981/113-summary-offences-act-1981.md#DLM53565) of the Summary Offences Act 1981:
 - (b) are officials for the purposes of [sections 105](../1961/43-crimes-act-1961.md#DLM328753) and 105A of the Crimes Act 1961.
 
 (3) Nothing in information privacy principle 6 set out in [section 22](../2020/31-privacy-act-2020.md#LMS23342) of the Privacy Act 2020 (access to personal information) applies in respect of any information held by the office of the Commissioner that relates to any investigation conducted by the Commissioner under this Act, other than any document (as defined in [section 7(1)](../2020/31-privacy-act-2020.md#LMS23312) of the Privacy Act 2020) that comes into existence before the commencement of that investigation.
@@ -556,6 +556,7 @@ Judicial Officers Act 1986 s 22 (NSW)
 
 <details><summary>Amendment history</summary>
 
+- Section 19(2)(a): amended, on 27 November 2025, by [section 17](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003105) of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
 - Section 19(3): replaced, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
@@ -927,8 +928,8 @@ The Governor-General, on an address from the House of Representatives, may remov
 
 (4) Nothing in subclause (2) or subclause (3) applies in respect of proceedings for—
 
-- (a) an offence against [section 78](../1961/43-crimes-act-1961.md#DLM328526), [78AA(1)](../1961/43-crimes-act-1961.md#DLM7453603), [78A(1)](../1961/43-crimes-act-1961.md#DLM328528), [105](../1961/43-crimes-act-1961.md#DLM328753), [105A](../1961/43-crimes-act-1961.md#DLM328755), or [105B](../1961/43-crimes-act-1961.md#DLM328758) of the Crimes Act 1961 or against [section 20A](../1981/113-summary-offences-act-1981.md#DLM53565) of the Summary Offences Act 1981; or
-- (b) the offence of attempting or conspiring to commit an offence against [section 78](../1961/43-crimes-act-1961.md#DLM328526), [78AA(1)](../1961/43-crimes-act-1961.md#DLM7453603), [78A(1)](../1961/43-crimes-act-1961.md#DLM328528), [105](../1961/43-crimes-act-1961.md#DLM328753), [105A](../1961/43-crimes-act-1961.md#DLM328755), or [105B](../1961/43-crimes-act-1961.md#DLM328758) of the Crimes Act 1961 or against [section 20A](../1981/113-summary-offences-act-1981.md#DLM53565) of the Summary Offences Act 1981.
+- (a) an offence against [section 78](../1961/43-crimes-act-1961.md#DLM328526), [78AAA](../1961/43-crimes-act-1961.md#LMS1556548), [78AAB](../1961/43-crimes-act-1961.md#LMS1556625), [78AA(1)](../1961/43-crimes-act-1961.md#DLM7453603), [78A(1)](../1961/43-crimes-act-1961.md#DLM328528), [105](../1961/43-crimes-act-1961.md#DLM328753), [105A](../1961/43-crimes-act-1961.md#DLM328755), or [105B](../1961/43-crimes-act-1961.md#DLM328758) of the Crimes Act 1961 or against [section 20A](../1981/113-summary-offences-act-1981.md#DLM53565) of the Summary Offences Act 1981; or
+- (b) the offence of attempting or conspiring to commit an offence against [section 78](../1961/43-crimes-act-1961.md#DLM328526), [78AAA](../1961/43-crimes-act-1961.md#LMS1556548), [78AAB](../1961/43-crimes-act-1961.md#LMS1556625), [78AA(1)](../1961/43-crimes-act-1961.md#DLM7453603), [78A(1)](../1961/43-crimes-act-1961.md#DLM328528), [105](../1961/43-crimes-act-1961.md#DLM328753), [105A](../1961/43-crimes-act-1961.md#DLM328755), or [105B](../1961/43-crimes-act-1961.md#DLM328758) of the Crimes Act 1961 or against [section 20A](../1981/113-summary-offences-act-1981.md#DLM53565) of the Summary Offences Act 1981.
 
 (5) Anything said or any information supplied or any document or thing produced by any person in the course of any inquiry by, or proceedings before, the Commissioner or the Deputy Commissioner under this Act is privileged in the same manner as if the inquiry or proceedings were proceedings in a court.
 
@@ -938,7 +939,9 @@ The Governor-General, on an address from the House of Representatives, may remov
 
 - Schedule 2 clause 4 heading: amended, on 23 March 2010, by [section 9(3)](../2010/5-judicial-conduct-commissioner-and-judicial-conduct-panel-deputy-commissioner.md#DLM1216624) of the Judicial Conduct Commissioner and Judicial Conduct Panel (Deputy Commissioner and Disposal of Complaints) Amendment Act 2010 (2010 No 5).
 - Schedule 2 clause 4(1): substituted, on 23 March 2010, by [section 9(3)](../2010/5-judicial-conduct-commissioner-and-judicial-conduct-panel-deputy-commissioner.md#DLM1216624) of the Judicial Conduct Commissioner and Judicial Conduct Panel (Deputy Commissioner and Disposal of Complaints) Amendment Act 2010 (2010 No 5).
+- Schedule 2 clause 4(4)(a): amended, on 27 November 2025, by [section 17](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003105) of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
 - Schedule 2 clause 4(4)(a): amended, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
+- Schedule 2 clause 4(4)(b): amended, on 27 November 2025, by [section 17](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003105) of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
 - Schedule 2 clause 4(4)(b): amended, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
 - Schedule 2 clause 4(5): amended, on 23 March 2010, by [section 9(3)](../2010/5-judicial-conduct-commissioner-and-judicial-conduct-panel-deputy-commissioner.md#DLM1216624) of the Judicial Conduct Commissioner and Judicial Conduct Panel (Deputy Commissioner and Disposal of Complaints) Amendment Act 2010 (2010 No 5).
 - Schedule 2 clause 4(6): amended, on 23 March 2010, by [section 9(3)](../2010/5-judicial-conduct-commissioner-and-judicial-conduct-panel-deputy-commissioner.md#DLM1216624) of the Judicial Conduct Commissioner and Judicial Conduct Panel (Deputy Commissioner and Disposal of Complaints) Amendment Act 2010 (2010 No 5).
@@ -1121,6 +1124,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71): [section 17](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003105)
 
 Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25): Part 2 [subpart 6](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS781242)
 
