@@ -9,9 +9,9 @@ assent: "2019-07-31"
 
 # Ngāti Rangi Claims Settlement Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/40-ngati-rangi-claims-settlement-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/40-ngati-rangi-claims-settlement-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/40-ngati-rangi-claims-settlement-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/40/en/2025-08-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/40-ngati-rangi-claims-settlement-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/40-ngati-rangi-claims-settlement-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/40-ngati-rangi-claims-settlement-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/40/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 August 2025
+**Version as at:** 27 November 2025
 
 **Assent:** 31 July 2019
 
@@ -2874,9 +2874,15 @@ In [subparts 1 to 3](#LMS48426),—
 
 #### 132 Transfer of defence area land to trustees
 
-(1) If a binding agreement for the transfer of any defence area land is reached by the New Zealand Defence Force and the trustees within a period of 4 years from the settlement date, the New Zealand Defence Force may transfer the land specified in the agreement to the trustees for the purpose described in subsection (2).
+(1) If a binding agreement for the transfer of any defence area land is reached by the New Zealand Defence Force and the trustees within a period of 7 years from the settlement date, the New Zealand Defence Force may transfer the land specified in the agreement to the trustees for the purpose described in subsection (2).
 
 (2) The New Zealand Defence Force may transfer to the trustees any defence area land specified in the agreement on condition that the land is used only for the purpose of a commercial housing venture, on the terms set out in clauses 11.26.2 to 11.26.4 of the deed of settlement.
+
+<details><summary>Amendment history</summary>
+
+- Section 132(1): amended, on 27 November 2025, by [section 112](../2025/74-statutes-amendment-act-2025.md#LMS990765) of the Statutes Amendment Act 2025 (2025 No 74).
+
+</details>
 
 <a id="LMS48417"></a>
 
@@ -4295,6 +4301,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Statutes Amendment Act 2025 (2025 No 74): [Part 29](../2025/74-statutes-amendment-act-2025.md#LMS990766)
 
 Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43): [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775)
 
