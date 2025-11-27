@@ -9,9 +9,9 @@ assent: "1975-10-09"
 
 # Misuse of Drugs Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/116-misuse-of-drugs-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/116/en/2024-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/116-misuse-of-drugs-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/116/en/2025-11-27B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 April 2024
+**Version as at:** 27 November 2025
 
 **Assent:** 10 October 1975
 
@@ -444,6 +444,12 @@ see section 4A(4)(b)
 2026-03-10
 
 [Misuse of Drugs (Classification and Presumption of Supply) Order 2025](../../../secondary-legislation/pco-drafted/2025/28-misuse-of-drugs-classification-and-presumption-of-supply-order-2025.md#LMS1028771)
+
+see section 4A(4)(b)
+
+2027-02-16
+
+[Misuse of Drugs (Classification and Presumption of Supply) Order 2026](../../../secondary-legislation/pco-drafted/2026/12-misuse-of-drugs-classification-and-presumption-of-supply-order-2026.md#LMS1570342)
 
 see section 4A(4)(b)
 
@@ -3204,6 +3210,8 @@ The Director-General of Health may not issue a licence under [clause 4](#LMS6229
 
 **Etorphine** (7,8-dihydro-7 α-\[1 (*R*)-hydroxy-1-methylbutyl\]-*0*<sup>6</sup>-methyl-6,14-*endo*ethenomorphine)
 
+**p-fluoro-butyrfentanyl**
+
 **4-Fluoroisobutyrfentanyl** (4-FIBF)
 
 **Furanylfentanyl**
@@ -3224,6 +3232,8 @@ The Director-General of Health may not issue a licence under [clause 4](#LMS6229
 
 **Methoxyacetylfentanyl**
 
+**p-methoxy-butyrfentanyl**
+
 **5-methoxydimethyltryptamine** (5-methoxy-*N*,*N*-dimethyltryptamine)
 
 **2-methoxy-4,5-methylenedioxyamphetamine** (2-amino-1-(2-methoxy-4,5-methylenedioxyphenyl) propane) (also known as MMDA or MMDA-2)
@@ -3233,6 +3243,8 @@ The Director-General of Health may not issue a licence under [clause 4](#LMS6229
 **MPTP** (1-methyl-4-phenyl-1,2,5,6-tetrahydropyridine)
 
 **Ocfentanil**
+
+**Orthofluorofentanyl**
 
 **Parahexyl** (3-hexyl-1-hydroxy-7,8,9,10-tetrahydro-6,6,9-trimethyl-6*H*-dibenzo \[*b*,*d*\] pyran)
 
@@ -3287,16 +3299,19 @@ The Director-General of Health may not issue a licence under [clause 4](#LMS6229
 - Schedule 1 clause 1 **2,5-dimethoxyamphetamine**: repealed, on 2 September 1996, by section 6(1)(b) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 - Schedule 1 clause 1 **DMA**: inserted, on 2 September 1996, by section 6(3) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 - Schedule 1 clause 1 **DOB**: inserted, on 2 September 1996, by section 6(3) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
+- Schedule 1 clause 1 **p-fluoro-butyrfentanyl**: inserted, on 27 November 2025, by [clause 4](../../../secondary-legislation/pco-drafted/2025/28-misuse-of-drugs-classification-and-presumption-of-supply-order-2025.md#LMS1028777) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2025 (SL 2025/28).
 - Schedule 1 clause 1 **4-Fluoroisobutyrfentanyl**: inserted, on 15 December 2022, by [clause 4](../../../secondary-legislation/pco-drafted/2022/35-misuse-of-drugs-classification-and-presumption-of-supply-order-2022.md#LMS643103) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
 - Schedule 1 clause 1 **Furanylfentanyl**: inserted, on 15 December 2022, by [clause 4](../../../secondary-legislation/pco-drafted/2022/35-misuse-of-drugs-classification-and-presumption-of-supply-order-2022.md#LMS643103) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
 - Schedule 1 clause 1 **Lysergic acid**: inserted, on 2 September 1996, by section 6(3) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 - Schedule 1 clause 1 **Methamphetamine**: inserted, on 30 May 2003, by [clause 4](../../../secondary-legislation/pco-drafted/2003/47-misuse-of-drugs-changes-to-controlled-drugs-order-2003.md#DLM186324) of the Misuse of Drugs (Changes to Controlled Drugs) Order 2003 (SR 2003/47).
 - Schedule 1 clause 1 **Methoxyacetylfentanyl**: inserted, on 15 December 2022, by [clause 4](../../../secondary-legislation/pco-drafted/2022/35-misuse-of-drugs-classification-and-presumption-of-supply-order-2022.md#LMS643103) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
 - Schedule 1 clause 1 **4-methoxyamphetamine**: repealed, on 2 September 1996, by section 6(1)(c) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
+- Schedule 1 clause 1 **p-methoxy-butyrfentanyl**: inserted, on 27 November 2025, by [clause 4](../../../secondary-legislation/pco-drafted/2025/28-misuse-of-drugs-classification-and-presumption-of-supply-order-2025.md#LMS1028777) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2025 (SL 2025/28).
 - Schedule 1 clause 1 **2-methoxy-4,5-methylenedioxyamphetamine**: inserted, on 2 September 1996, by section 6(3) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 - Schedule 1 clause 1 **3-methoxy-4,5-methylenedioxyamphetamine**: replaced, on 2 September 1996, by section 6(2) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 - Schedule 1 clause 1 **MPTP**: inserted, on 13 January 1988, by section 8 of the Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).
 - Schedule 1 clause 1 **Ocfentanil**: inserted, on 15 December 2022, by [clause 4](../../../secondary-legislation/pco-drafted/2022/35-misuse-of-drugs-classification-and-presumption-of-supply-order-2022.md#LMS643103) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
+- Schedule 1 clause 1 **Orthofluorofentanyl**: inserted, on 27 November 2025, by [clause 4](../../../secondary-legislation/pco-drafted/2025/28-misuse-of-drugs-classification-and-presumption-of-supply-order-2025.md#LMS1028777) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2025 (SL 2025/28).
 - Schedule 1 clause 1 **PCE**: inserted, on 21 May 1981, by [clause 2](../../../secondary-legislation/pco-drafted/1981/114-misuse-of-drugs-order-1981.md#DLM75226) of the Misuse of Drugs Order 1981 (SR 1981/114).
 - Schedule 1 clause 1 **PCPY**: inserted, on 21 May 1981, by [clause 2](../../../secondary-legislation/pco-drafted/1981/114-misuse-of-drugs-order-1981.md#DLM75226) of the Misuse of Drugs Order 1981 (SR 1981/114).
 - Schedule 1 clause 1 **PEPTP**: inserted, on 13 January 1988, by section 8 of the Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).
@@ -3359,6 +3374,10 @@ Substances containing any proportion of a substance mentioned in [clause 1](#DLM
 
 **AB-PINACA**
 
+**ADB-CHMINACA**
+
+**ADB-FUBINACA**
+
 **5F-AKB-48**
 
 **AM-2201**
@@ -3367,9 +3386,17 @@ Substances containing any proportion of a substance mentioned in [clause 1](#DLM
 
 **Cannabis** preparations: that is, any preparation containing any tetrahydrocannabinols, including cannabis resin (commonly known as hashish) and cannabis oil (commonly know as hash oil), produced by subjecting cannabis plant material to any kind of processing (but does not include a CBD product)
 
+**4-chloromethcathinone**
+
+**CUMYL-4CN-BINACA**
+
+**Dimethylpentylone**
+
 **N-ethyl pentylone**
 
 **Ethylone**
+
+**Eutylone**
 
 **Fentanyl**
 
@@ -3378,6 +3405,8 @@ Substances containing any proportion of a substance mentioned in [clause 1](#DLM
 **MDMA** (2-methylamino-1-(3,4-methylenedioxyphenyl) propane)
 
 **MDMB-CHMICA**
+
+**5F-MDMB-PICA**
 
 **Methcathinone**
 
@@ -3390,6 +3419,8 @@ Substances containing any proportion of a substance mentioned in [clause 1](#DLM
 **25C-NBOMe** (2-(4-chloro-2,5-dimethoxyphenyl)-N-(2-methoxybenzyl)ethanamine)
 
 **25I-NBOMe** (2-(4-iodo-2,5-dimethoxyphenyl)-N-(2-methoxybenzyl)ethanamine)
+
+**NM-2201**
 
 **Opium**
 
@@ -3408,23 +3439,31 @@ Substances containing any proportion of a substance mentioned in [clause 1](#DLM
 - Schedule 2 Part 1 clause 1 **AB-CHMINACA**: inserted, on 15 December 2022, by [clause 5(1)](../../../secondary-legislation/pco-drafted/2022/35-misuse-of-drugs-classification-and-presumption-of-supply-order-2022.md#LMS643104) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
 - Schedule 2 Part 1 clause 1 **AB-FUBINACA**: inserted, on 15 December 2022, by [clause 5(1)](../../../secondary-legislation/pco-drafted/2022/35-misuse-of-drugs-classification-and-presumption-of-supply-order-2022.md#LMS643104) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
 - Schedule 2 Part 1 clause 1 **AB-PINACA**: inserted, on 15 December 2022, by [clause 5(1)](../../../secondary-legislation/pco-drafted/2022/35-misuse-of-drugs-classification-and-presumption-of-supply-order-2022.md#LMS643104) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
+- Schedule 2 Part 1 clause 1 **ADB-CHMINACA**: inserted, on 27 November 2025, by [clause 5](../../../secondary-legislation/pco-drafted/2025/28-misuse-of-drugs-classification-and-presumption-of-supply-order-2025.md#LMS1028778) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2025 (SL 2025/28).
+- Schedule 2 Part 1 clause 1 **ADB-FUBINACA**: inserted, on 27 November 2025, by [clause 5](../../../secondary-legislation/pco-drafted/2025/28-misuse-of-drugs-classification-and-presumption-of-supply-order-2025.md#LMS1028778) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2025 (SL 2025/28).
 - Schedule 2 Part 1 clause 1 **5F-AKB-48**: inserted, on 15 December 2022, by [clause 5(1)](../../../secondary-legislation/pco-drafted/2022/35-misuse-of-drugs-classification-and-presumption-of-supply-order-2022.md#LMS643104) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
 - Schedule 2 Part 1 clause 1 **AM-2201**: inserted, on 15 December 2022, by [clause 5(1)](../../../secondary-legislation/pco-drafted/2022/35-misuse-of-drugs-classification-and-presumption-of-supply-order-2022.md#LMS643104) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
 - Schedule 2 Part 1 clause 1 **Amphetamine**: inserted, on 9 September 2005, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2005/175-misuse-of-drugs-changes-to-controlled-drugs-order-2005.md#DLM335121) of the Misuse of Drugs (Changes to Controlled Drugs) Order 2005 (SR 2005/175).
 - Schedule 2 Part 1 clause 1 **Cannabis**: replaced, on 13 January 1983, by section 7 of the Misuse of Drugs Amendment Act 1982 (1982 No 151).
 - Schedule 2 Part 1 clause 1 **Cannabis**: amended, on 18 December 2018, by [section 11(1)(a)](../2018/54-misuse-of-drugs-medicinal-cannabis-amendment-act-2018.md#DLM7518726) of the Misuse of Drugs (Medicinal Cannabis) Amendment Act 2018 (2018 No 54).
+- Schedule 2 Part 1 clause 1 **4-chloromethcathinone**: inserted, on 27 November 2025, by [clause 5](../../../secondary-legislation/pco-drafted/2025/28-misuse-of-drugs-classification-and-presumption-of-supply-order-2025.md#LMS1028778) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2025 (SL 2025/28).
 - Schedule 2 Part 1 clause 1 **Cocaine**: repealed, on 13 January 1988, by section 9(1) of the Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).
+- Schedule 2 Part 1 clause 1 **CUMYL-4CN-BINACA**: inserted, on 27 November 2025, by [clause 5](../../../secondary-legislation/pco-drafted/2025/28-misuse-of-drugs-classification-and-presumption-of-supply-order-2025.md#LMS1028778) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2025 (SL 2025/28).
+- Schedule 2 Part 1 clause 1 **Dimethylpentylone**: inserted, on 27 November 2025, by [clause 5](../../../secondary-legislation/pco-drafted/2025/28-misuse-of-drugs-classification-and-presumption-of-supply-order-2025.md#LMS1028778) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2025 (SL 2025/28).
 - Schedule 2 Part 1 clause 1 **N-ethyl pentylone**: inserted, on 15 December 2022, by [clause 5(1)](../../../secondary-legislation/pco-drafted/2022/35-misuse-of-drugs-classification-and-presumption-of-supply-order-2022.md#LMS643104) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
 - Schedule 2 Part 1 clause 1 **Ethylone**: inserted, on 15 December 2022, by [clause 5(1)](../../../secondary-legislation/pco-drafted/2022/35-misuse-of-drugs-classification-and-presumption-of-supply-order-2022.md#LMS643104) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
+- Schedule 2 Part 1 clause 1 **Eutylone**: inserted, on 27 November 2025, by [clause 5](../../../secondary-legislation/pco-drafted/2025/28-misuse-of-drugs-classification-and-presumption-of-supply-order-2025.md#LMS1028778) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2025 (SL 2025/28).
 - Schedule 2 Part 1 clause 1 **Fentanyl**: inserted, on 1 July 2023, by [clause 5(1)](../../../secondary-legislation/pco-drafted/2022/35-misuse-of-drugs-classification-and-presumption-of-supply-order-2022.md#LMS643104) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
 - Schedule 2 Part 1 clause 1 **JWH-018**: inserted, on 15 December 2022, by [clause 5(1)](../../../secondary-legislation/pco-drafted/2022/35-misuse-of-drugs-classification-and-presumption-of-supply-order-2022.md#LMS643104) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
 - Schedule 2 Part 1 clause 1 **MDMA**: inserted, on 9 September 2005, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2005/175-misuse-of-drugs-changes-to-controlled-drugs-order-2005.md#DLM335121) of the Misuse of Drugs (Changes to Controlled Drugs) Order 2005 (SR 2005/175).
 - Schedule 2 Part 1 clause 1 **MDMB-CHMICA**: inserted, on 15 December 2022, by [clause 5(1)](../../../secondary-legislation/pco-drafted/2022/35-misuse-of-drugs-classification-and-presumption-of-supply-order-2022.md#LMS643104) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
+- Schedule 2 Part 1 clause 1 **5F-MDMB-PICA**: inserted, on 27 November 2025, by [clause 5](../../../secondary-legislation/pco-drafted/2025/28-misuse-of-drugs-classification-and-presumption-of-supply-order-2025.md#LMS1028778) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2025 (SL 2025/28).
 - Schedule 2 Part 1 clause 1 **Methcathinone**: inserted, on 30 May 2003, by [clause 5(1)](../../../secondary-legislation/pco-drafted/2003/47-misuse-of-drugs-changes-to-controlled-drugs-order-2003.md#DLM186325) of the Misuse of Drugs (Changes to Controlled Drugs) Order 2003 (SR 2003/47).
 - Schedule 2 Part 1 clause 1 **MT-45**: inserted, on 15 December 2022, by [clause 5(1)](../../../secondary-legislation/pco-drafted/2022/35-misuse-of-drugs-classification-and-presumption-of-supply-order-2022.md#LMS643104) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
 - Schedule 2 Part 1 clause 1 **25B-NBOMe**: inserted, on 22 December 2016, by [clause 3](../../../secondary-legislation/pco-drafted/2016/89-misuse-of-drugs-classification-and-presumption-of-supply25b-nbome-25c-nbome-and.md#DLM6830418) of the Misuse of Drugs (Classification and Presumption of Supply—25B-NBOMe, 25C-NBOMe, and 25I-NBOMe) Order 2016 (LI 2016/89).
 - Schedule 2 Part 1 clause 1 **25C-NBOMe**: inserted, on 22 December 2016, by [clause 3](../../../secondary-legislation/pco-drafted/2016/89-misuse-of-drugs-classification-and-presumption-of-supply25b-nbome-25c-nbome-and.md#DLM6830418) of the Misuse of Drugs (Classification and Presumption of Supply—25B-NBOMe, 25C-NBOMe, and 25I-NBOMe) Order 2016 (LI 2016/89).
 - Schedule 2 Part 1 clause 1 **25I-NBOMe**: inserted, on 22 December 2016, by [clause 3](../../../secondary-legislation/pco-drafted/2016/89-misuse-of-drugs-classification-and-presumption-of-supply25b-nbome-25c-nbome-and.md#DLM6830418) of the Misuse of Drugs (Classification and Presumption of Supply—25B-NBOMe, 25C-NBOMe, and 25I-NBOMe) Order 2016 (LI 2016/89).
+- Schedule 2 Part 1 clause 1 **NM-2201**: inserted, on 27 November 2025, by [clause 5](../../../secondary-legislation/pco-drafted/2025/28-misuse-of-drugs-classification-and-presumption-of-supply-order-2025.md#LMS1028778) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2025 (SL 2025/28).
 - Schedule 2 Part 1 clause 1 **Para-methoxymethylamphetamine**: inserted, on 15 December 2022, by [clause 5(1)](../../../secondary-legislation/pco-drafted/2022/35-misuse-of-drugs-classification-and-presumption-of-supply-order-2022.md#LMS643104) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
 - Schedule 2 Part 1 clause 1 **5F-PB-22**: inserted, on 15 December 2022, by [clause 5(1)](../../../secondary-legislation/pco-drafted/2022/35-misuse-of-drugs-classification-and-presumption-of-supply-order-2022.md#LMS643104) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
 - Schedule 2 Part 1 clause 1 **Tetrahydrocannabinols**: inserted, on 2 September 1996, by section 7(1) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
@@ -3914,10 +3953,19 @@ The following substances:
 
 **Flubromazolam**.
 
+**ADB-5Br-INACA**
+
+**MDMB-5Br-INACA**
+
+**MDMB-INACA**
+
 <details><summary>Amendment history</summary>
 
 - Schedule 3 Part 1 clause 2: inserted, on 1 April 2008, by [section 4](../2008/5-misuse-of-drugs-classification-of-bzp-amendment-act-2008.md#DLM1152229) of the Misuse of Drugs (Classification of BZP) Amendment Act 2008 (2008 No 5).
 - Schedule 3 Part 1 clause 2 **Flubromazolam**: inserted, on 15 December 2022, by [clause 6(1)](../../../secondary-legislation/pco-drafted/2022/35-misuse-of-drugs-classification-and-presumption-of-supply-order-2022.md#LMS643105) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
+- Schedule 3 Part 1 clause 2 **ADB-5Br-INACA**: inserted, on 27 November 2025, by [clause 6(1)](../../../secondary-legislation/pco-drafted/2025/28-misuse-of-drugs-classification-and-presumption-of-supply-order-2025.md#LMS1028779) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2025 (SL 2025/28).
+- Schedule 3 Part 1 clause 2 **MDMB-5Br-INACA**: inserted, on 27 November 2025, by [clause 6(1)](../../../secondary-legislation/pco-drafted/2025/28-misuse-of-drugs-classification-and-presumption-of-supply-order-2025.md#LMS1028779) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2025 (SL 2025/28).
+- Schedule 3 Part 1 clause 2 **MDMB-INACA**: inserted, on 27 November 2025, by [clause 6(1)](../../../secondary-legislation/pco-drafted/2025/28-misuse-of-drugs-classification-and-presumption-of-supply-order-2025.md#LMS1028779) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2025 (SL 2025/28).
 
 </details>
 
@@ -3979,14 +4027,14 @@ Substances containing any proportion of a substance mentioned in [clause 2](#DLM
 
 **Propoxyphene** (α-4 (N, N-dimethylamino)-1, 2-diphenyl-3-methyl-2-propionoxybutane); its isomers, esters, and ethers, if any; its salts and the salts of its isomers, esters, or ethers, if any; except in preparations of propoxyphene described in [clause 5A](#DLM436760) of Part 5
 
-**Tramadol**.
+**Tramadol**; its isomers, esters, and ethers, if any; its salts, and the salts of its isomers, esters, or ethers, if any; and any substance, preparation, or mixture containing any proportion of the said substance or of any such isomer, ester, ether, or salt
 
 <details><summary>Amendment history</summary>
 
 - Schedule 3 Part 2 **Dihydrocodeine**: inserted, on 2 September 1996, by section 8(1) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 - Schedule 3 Part 2 **Dihydrocodeine** amended, on 15 November 2000, by [section 10](../2000/47-misuse-of-drugs-amendment-act-2000.md#DLM73876) of the Misuse of Drugs Amendment Act 2000 (2000 No 47).
 - Schedule 3 Part 2 **Propoxyphene**: replaced, on 20 December 1984, by [clause 2(1)](../../../secondary-legislation/pco-drafted/1984/315-misuse-of-drugs-order-no-2-1984.md#DLM100009) of the Misuse of Drugs Order (No 2) 1984 (SR 1984/315).
-- Schedule 3 Part 2 **Tramadol**: inserted, on 1 October 2023, by [clause 6(2)](../../../secondary-legislation/pco-drafted/2022/35-misuse-of-drugs-classification-and-presumption-of-supply-order-2022.md#LMS643105) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
+- Schedule 3 Part 2 **Tramadol**: replaced, on 27 November 2025, by [clause 6(2)](../../../secondary-legislation/pco-drafted/2025/28-misuse-of-drugs-classification-and-presumption-of-supply-order-2025.md#LMS1028779) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2025 (SL 2025/28).
 
 </details>
 
@@ -4156,6 +4204,8 @@ Substances containing any proportion of a substance mentioned in [clause 1](#DLM
 
 **Bromazepam**
 
+**Bromazolam**
+
 **Brotizolam**
 
 **Camazepam**
@@ -4183,6 +4233,10 @@ Substances containing any proportion of a substance mentioned in [clause 1](#DLM
 **Ethinamate** (1-ethynylcyclohexanol carbamate)
 
 **Ethyl loflazepate**
+
+**Etizolam**
+
+**Flualprazolam**
 
 **Fludiazepam**
 
@@ -4253,6 +4307,7 @@ Substances containing any proportion of a substance mentioned in [clause 1](#DLM
 - Schedule 3 Part 5 clause 1 **Alprazolam**: inserted, on 1 January 1999, by [clause 2](../../../secondary-legislation/pco-drafted/1998/351-misuse-of-drugs-order-1998.md#DLM264820) of the Misuse of Drugs Order 1998 (SR 1998/351).
 - Schedule 3 Part 5 clause 1 **Aminorex**: inserted, on 30 May 2003, by [clause 6](../../../secondary-legislation/pco-drafted/2003/47-misuse-of-drugs-changes-to-controlled-drugs-order-2003.md#DLM186326) of the Misuse of Drugs (Changes to Controlled Drugs) Order 2003 (SR 2003/47).
 - Schedule 3 Part 5 clause 1 **Bromazepam**: inserted, on 1 January 1999, by [clause 2](../../../secondary-legislation/pco-drafted/1998/351-misuse-of-drugs-order-1998.md#DLM264820) of the Misuse of Drugs Order 1998 (SR 1998/351).
+- Schedule 3 Part 5 clause 1 **Bromazolam**: inserted, on 27 November 2025, by [clause 6(3)](../../../secondary-legislation/pco-drafted/2025/28-misuse-of-drugs-classification-and-presumption-of-supply-order-2025.md#LMS1028779) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2025 (SL 2025/28).
 - Schedule 3 Part 5 clause 1 **Brotizolam**: inserted, on 1 January 1999, by [clause 2](../../../secondary-legislation/pco-drafted/1998/351-misuse-of-drugs-order-1998.md#DLM264820) of the Misuse of Drugs Order 1998 (SR 1998/351).
 - Schedule 3 Part 5 clause 1 **Camazepam**: inserted, on 1 January 1999, by [clause 2](../../../secondary-legislation/pco-drafted/1998/351-misuse-of-drugs-order-1998.md#DLM264820) of the Misuse of Drugs Order 1998 (SR 1998/351).
 - Schedule 3 Part 5 clause 1 **Chlordiazepoxide**: inserted, on 1 January 1999, by [clause 2](../../../secondary-legislation/pco-drafted/1998/351-misuse-of-drugs-order-1998.md#DLM264820) of the Misuse of Drugs Order 1998 (SR 1998/351).
@@ -4266,6 +4321,8 @@ Substances containing any proportion of a substance mentioned in [clause 1](#DLM
 - Schedule 3 Part 5 clause 1 **Ephedrine**: repealed, on 8 September 2011, by [section 9(2)](../2011/54-misuse-of-drugs-amendment-act-no-2-2011.md#DLM2827719) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
 - Schedule 3 Part 5 clause 1 **Estazolam**: inserted, on 1 January 1999, by [clause 2](../../../secondary-legislation/pco-drafted/1998/351-misuse-of-drugs-order-1998.md#DLM264820) of the Misuse of Drugs Order 1998 (SR 1998/351).
 - Schedule 3 Part 5 clause 1 **Ethyl loflazepate**: inserted, on 1 January 1999, by [clause 2](../../../secondary-legislation/pco-drafted/1998/351-misuse-of-drugs-order-1998.md#DLM264820) of the Misuse of Drugs Order 1998 (SR 1998/351).
+- Schedule 3 Part 5 clause 1 **Etizolam**: inserted, on 27 November 2025, by [clause 6(3)](../../../secondary-legislation/pco-drafted/2025/28-misuse-of-drugs-classification-and-presumption-of-supply-order-2025.md#LMS1028779) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2025 (SL 2025/28).
+- Schedule 3 Part 5 clause 1 **Flualprazolam**: inserted, on 27 November 2025, by [clause 6(3)](../../../secondary-legislation/pco-drafted/2025/28-misuse-of-drugs-classification-and-presumption-of-supply-order-2025.md#LMS1028779) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2025 (SL 2025/28).
 - Schedule 3 Part 5 clause 1 **Fludiazepam**: inserted, on 1 January 1999, by [clause 2](../../../secondary-legislation/pco-drafted/1998/351-misuse-of-drugs-order-1998.md#DLM264820) of the Misuse of Drugs Order 1998 (SR 1998/351).
 - Schedule 3 Part 5 clause 1 **Flunitrazepam**: inserted, on 1 January 1999, by [clause 2](../../../secondary-legislation/pco-drafted/1998/351-misuse-of-drugs-order-1998.md#DLM264820) of the Misuse of Drugs Order 1998 (SR 1998/351).
 - Schedule 3 Part 5 clause 1 **Flurazepam**: inserted, on 1 January 1999, by [clause 2](../../../secondary-legislation/pco-drafted/1998/351-misuse-of-drugs-order-1998.md#DLM264820) of the Misuse of Drugs Order 1998 (SR 1998/351).
@@ -4456,6 +4513,10 @@ The following preparations and mixtures, namely:
 
 **N-acetylanthranilic acid**
 
+**APAA**
+
+**APAAN**
+
 **Ergometrine**
 
 **Ergotamine**
@@ -4464,7 +4525,13 @@ The following preparations and mixtures, namely:
 
 **Lysergic acid**
 
+**MAPA**
+
 **3, 4,-methylenedioxyphenyl-2-propanone**
+
+**P2P methyl glycidate**
+
+**P2P methyl glycidic acid**
 
 **Norfentanyl** and its salts
 
@@ -4491,7 +4558,12 @@ The following preparations and mixtures, namely:
 <details><summary>Amendment history</summary>
 
 - Schedule 4 Part 1 clause 1 **Acetic anhydride**: inserted, on 22 June 2005, by [section 21(a)](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356261) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
+- Schedule 4 Part 1 clause 1 **APAA**: inserted, on 27 November 2025, by [clause 7](../../../secondary-legislation/pco-drafted/2025/28-misuse-of-drugs-classification-and-presumption-of-supply-order-2025.md#LMS1028780) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2025 (SL 2025/28).
+- Schedule 4 Part 1 clause 1 **APAAN**: inserted, on 27 November 2025, by [clause 7](../../../secondary-legislation/pco-drafted/2025/28-misuse-of-drugs-classification-and-presumption-of-supply-order-2025.md#LMS1028780) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2025 (SL 2025/28).
 - Schedule 4 Part 1 clause 1 **Ephedrine**: repealed, on 8 September 2011, by [section 10](../2011/54-misuse-of-drugs-amendment-act-no-2-2011.md#DLM2827720) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
+- Schedule 4 Part 1 clause 1 **MAPA**: inserted, on 27 November 2025, by [clause 7](../../../secondary-legislation/pco-drafted/2025/28-misuse-of-drugs-classification-and-presumption-of-supply-order-2025.md#LMS1028780) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2025 (SL 2025/28).
+- Schedule 4 Part 1 clause 1 **P2P methyl glycidate**: inserted, on 27 November 2025, by [clause 7](../../../secondary-legislation/pco-drafted/2025/28-misuse-of-drugs-classification-and-presumption-of-supply-order-2025.md#LMS1028780) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2025 (SL 2025/28).
+- Schedule 4 Part 1 clause 1 **P2P methyl glycidic acid**: inserted, on 27 November 2025, by [clause 7](../../../secondary-legislation/pco-drafted/2025/28-misuse-of-drugs-classification-and-presumption-of-supply-order-2025.md#LMS1028780) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2025 (SL 2025/28).
 - Schedule 4 Part 1 clause 1 **Norfentanyl**: inserted, on 15 December 2022, by [clause 7(1)](../../../secondary-legislation/pco-drafted/2022/35-misuse-of-drugs-classification-and-presumption-of-supply-order-2022.md#LMS643106) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
 - Schedule 4 Part 1 clause 1 **1-phenethyl-4-piperidone**: inserted, on 15 December 2022, by [clause 7(1)](../../../secondary-legislation/pco-drafted/2022/35-misuse-of-drugs-classification-and-presumption-of-supply-order-2022.md#LMS643106) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
 - Schedule 4 Part 1 clause 1 **1-phenethylpiperidin-4-ylidenephenylamine**: inserted, on 15 December 2022, by [clause 7(1)](../../../secondary-legislation/pco-drafted/2022/35-misuse-of-drugs-classification-and-presumption-of-supply-order-2022.md#LMS643106) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
@@ -4638,9 +4710,37 @@ The controlled drugs listed in the first column are presumed to be for supply at
 | Para-methoxymethylamphetamine (PMMA) | 5 grams, whether or not contained in a substance, preparation, or mixture |
 | Synthetic cannabinoids specified in Part 1 of [Schedule 2](#DLM436586) | 250 milligrams, whether or not contained in a substance, preparation, or mixture, except when contained in plant material, and 28 grams for plant material containing any of the specified synthetic cannabinoids |
 | Synthetic opioids specified in [Schedule 1](#DLM436576) | 0.5 grams whether or not contained in a substance, preparation, or mixture |
+| ADB-5Br-INACA | 250 milligrams or 100 cigarettes, whether or not contained in a substance, preparation, or mixture, or 28 grams for plant material |
+| MDMB-5Br-INACA | 250 milligrams or 100 cigarettes, whether or not contained in a substance, preparation, or mixture, or 28 grams for plant material |
+| MDMB-INACA | 250 milligrams or 100 cigarettes, whether or not contained in a substance, preparation, or mixture, or 28 grams for plant material |
+| ADB-CHMINACA | 250 milligrams, whether or not contained in a substance, preparation, or mixture, or 28 grams for plant material |
+| ADB-FUBINACA | 250 milligrams, whether or not contained in a substance, preparation, or mixture, or 28 grams for plant material |
+| CUMYL-4CN-BINACA | 250 milligrams, whether or not contained in a substance, preparation, or mixture, or 28 grams for plant material |
+| 5F-MDMB-PICA | 250 milligrams, whether or not contained in a substance, preparation, or mixture, or 28 grams for plant material |
+| NM-2201 | 250 milligrams, whether or not contained in a substance, preparation, or mixture, or 28 grams for plant material |
+| 4-chloromethcathinone | 10 grams, whether or not contained in a substance, preparation, or mixture |
+| Dimethylpentylone | 10 grams, whether or not contained in a substance, preparation, or mixture |
+| Eutylone | 10 grams, whether or not contained in a substance, preparation, or mixture |
+| Orthofluorofentanyl | 0.5 grams or 25 flakes, tablets, capsules, or other drug forms, each containing some quantity of the drug |
+| *p*-fluoro-butyrfentanyl | 0.5 grams or 25 flakes, tablets, capsules, or other drug forms, each containing some quantity of the drug |
+| *p*-methoxy-butyrfentanyl | 0.5 grams or 25 flakes, tablets, capsules, or other drug forms, each containing some quantity of the drug |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 5 clause 1 ADB-5Br-INACA: inserted, on 27 November 2025, by [clause 8](../../../secondary-legislation/pco-drafted/2025/28-misuse-of-drugs-classification-and-presumption-of-supply-order-2025.md#LMS1028782) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2025 (SL 2025/28).
+- Schedule 5 clause 1 MDMB-5Br-INACA: inserted, on 27 November 2025, by [clause 8](../../../secondary-legislation/pco-drafted/2025/28-misuse-of-drugs-classification-and-presumption-of-supply-order-2025.md#LMS1028782) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2025 (SL 2025/28).
+- Schedule 5 clause 1 MDMB-INACA: inserted, on 27 November 2025, by [clause 8](../../../secondary-legislation/pco-drafted/2025/28-misuse-of-drugs-classification-and-presumption-of-supply-order-2025.md#LMS1028782) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2025 (SL 2025/28).
+- Schedule 5 clause 1 ADB-CHMINACA: inserted, on 27 November 2025, by [clause 8](../../../secondary-legislation/pco-drafted/2025/28-misuse-of-drugs-classification-and-presumption-of-supply-order-2025.md#LMS1028782) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2025 (SL 2025/28).
+- Schedule 5 clause 1 ADB-FUBINACA: inserted, on 27 November 2025, by [clause 8](../../../secondary-legislation/pco-drafted/2025/28-misuse-of-drugs-classification-and-presumption-of-supply-order-2025.md#LMS1028782) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2025 (SL 2025/28).
+- Schedule 5 clause 1 CUMYL-4CN-BINACA: inserted, on 27 November 2025, by [clause 8](../../../secondary-legislation/pco-drafted/2025/28-misuse-of-drugs-classification-and-presumption-of-supply-order-2025.md#LMS1028782) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2025 (SL 2025/28).
+- Schedule 5 clause 1 5F-MDMB-PICA: inserted, on 27 November 2025, by [clause 8](../../../secondary-legislation/pco-drafted/2025/28-misuse-of-drugs-classification-and-presumption-of-supply-order-2025.md#LMS1028782) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2025 (SL 2025/28).
+- Schedule 5 clause 1 NM-2201: inserted, on 27 November 2025, by [clause 8](../../../secondary-legislation/pco-drafted/2025/28-misuse-of-drugs-classification-and-presumption-of-supply-order-2025.md#LMS1028782) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2025 (SL 2025/28).
+- Schedule 5 clause 1 4-chloromethcathinone: inserted, on 27 November 2025, by [clause 8](../../../secondary-legislation/pco-drafted/2025/28-misuse-of-drugs-classification-and-presumption-of-supply-order-2025.md#LMS1028782) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2025 (SL 2025/28).
+- Schedule 5 clause 1 Dimethylpentylone: inserted, on 27 November 2025, by [clause 8](../../../secondary-legislation/pco-drafted/2025/28-misuse-of-drugs-classification-and-presumption-of-supply-order-2025.md#LMS1028782) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2025 (SL 2025/28).
+- Schedule 5 clause 1 Eutylone: inserted, on 27 November 2025, by [clause 8](../../../secondary-legislation/pco-drafted/2025/28-misuse-of-drugs-classification-and-presumption-of-supply-order-2025.md#LMS1028782) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2025 (SL 2025/28).
+- Schedule 5 clause 1 Orthofluorofentanyl: inserted, on 27 November 2025, by [clause 8](../../../secondary-legislation/pco-drafted/2025/28-misuse-of-drugs-classification-and-presumption-of-supply-order-2025.md#LMS1028782) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2025 (SL 2025/28).
+- Schedule 5 clause 1 p-fluoro-butyrfentanyl: inserted, on 27 November 2025, by [clause 8](../../../secondary-legislation/pco-drafted/2025/28-misuse-of-drugs-classification-and-presumption-of-supply-order-2025.md#LMS1028782) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2025 (SL 2025/28).
+- Schedule 5 clause 1 p-methoxy-butyrfentanyl: inserted, on 27 November 2025, by [clause 8](../../../secondary-legislation/pco-drafted/2025/28-misuse-of-drugs-classification-and-presumption-of-supply-order-2025.md#LMS1028782) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2025 (SL 2025/28).
 - Schedule 5 clause 1 Ethylone and N-ethyl pentylone: inserted, on 15 December 2022, by [clause 8](../../../secondary-legislation/pco-drafted/2022/35-misuse-of-drugs-classification-and-presumption-of-supply-order-2022.md#LMS643108) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
 - Schedule 5 clause 1 Fentanyl analogues specified in Schedule 1: inserted, on 15 December 2022, by [clause 8](../../../secondary-legislation/pco-drafted/2022/35-misuse-of-drugs-classification-and-presumption-of-supply-order-2022.md#LMS643108) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
 - Schedule 5 clause 1 Para-methoxymethylamphetamine (PMMA): inserted, on 15 December 2022, by [clause 8](../../../secondary-legislation/pco-drafted/2022/35-misuse-of-drugs-classification-and-presumption-of-supply-order-2022.md#LMS643108) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
@@ -5991,6 +6091,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Misuse of Drugs (Classification and Presumption of Supply) Order 2025](../../../secondary-legislation/pco-drafted/2025/28-misuse-of-drugs-classification-and-presumption-of-supply-order-2025.md#LMS1028771) (SL 2025/28)
 
 Misuse of Drugs (Pseudoephedrine) Amendment Act 2024 (2024 No 13): [Part 1](../2024/13-misuse-of-drugs-pseudoephedrine-amendment-act-2024.md#LMS938422)
 
