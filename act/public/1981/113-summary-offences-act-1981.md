@@ -9,9 +9,9 @@ assent: "1981-10-22"
 
 # Summary Offences Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/113-summary-offences-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/113-summary-offences-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/113-summary-offences-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/113/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/113-summary-offences-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/113-summary-offences-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/113-summary-offences-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/113/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 27 November 2025
 
 **Assent:** 23 October 1981
 
@@ -734,19 +734,20 @@ Every person is liable to imprisonment for a term not exceeding 3 months or a fi
 
 </details>
 
-### Official information
+### Relevant information
 
 <details><summary>Amendment history</summary>
 
 - Heading: inserted, on 1 July 1983, by section 2 of the Summary Offences Amendment Act (No 2) 1982 (1982 No 159).
+- Heading: amended, on 27 November 2025, by [section 17](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003105) of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
 
 </details>
 
 <a id="DLM53565"></a>
 
-#### 20A Unauthorised disclosure of certain official information
+#### 20A Unauthorised disclosure of certain relevant information
 
-(1) Every person commits an offence and is liable to imprisonment for a term not exceeding 3 months or to a fine not exceeding $2,000 who knowingly communicates to any other person any official information as defined in [section 78A(2)](../1961/43-crimes-act-1961.md#DLM328528) of the Crimes Act 1961 (not being official information that is publicly available) or delivers to any other person any object as defined in section 78A(2) of the Crimes Act 1961 knowing that he does not have proper authority to effect the communication or delivery and that the communication of that information or the delivery of that object is likely—
+(1) Every person commits an offence and is liable to imprisonment for a term not exceeding 3 months or to a fine not exceeding $2,000 who knowingly communicates to any other person any relevant information as defined in [section 78A(2)](../1961/43-crimes-act-1961.md#DLM328528) of the Crimes Act 1961 (not being relevant information that is publicly available) or delivers to any other person any object as defined in section 78A(2) of the Crimes Act 1961 knowing that he does not have proper authority to effect the communication or delivery and that the communication of that information or the delivery of that object is likely—
 
 - (a) to endanger the safety of any person:
 - (b) to prejudice the maintenance of confidential sources of information in relation to the prevention, investigation, or detection of offences; or
@@ -776,6 +777,8 @@ provided that a person alleged to have committed any offence mentioned in this s
 <details><summary>Amendment history</summary>
 
 - Section 20A: inserted, on 1 July 1983, by section 2 of the Summary Offences Amendment Act (No 2) 1982 (1982 No 159).
+- Section 20A heading: amended, on 27 November 2025, by [section 17](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003105) of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
+- Section 20A(1): amended, on 27 November 2025, by [section 17](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003105) of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
 - Section 20A(1)(a): substituted, on 1 April 1987, by [section 25(1)](../1987/8-official-information-amendment-act-1987.md#DLM101353) of the Official Information Amendment Act 1987 (1987 No 8).
 - Section 20A(1)(f): substituted, on 1 April 1987, by [section 25(1)](../1987/8-official-information-amendment-act-1987.md#DLM101353) of the Official Information Amendment Act 1987 (1987 No 8).
 - Section 20A(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
@@ -1169,7 +1172,7 @@ In [section 38B to 38E](#DLM53721),—
 
 (1) Where a constable observes a person committing an infringement offence, or has reasonable cause to believe such an offence is being or has been committed by that person, an infringement notice in respect of that offence may be served on that person.
 
-(2) Any constable (not necessarily the constable who issued the notice) may deliver the infringement notice (or a copy of it) to the person alleged to have committed an infringement offence personally or by post addressed to that person's last known place of residence; and, in that case,  it (or the copy) is to be treated as having been served on that person when it was posted.
+(2) Any constable (not necessarily the constable who issued the notice) may deliver the infringement notice (or a copy of it) to the person alleged to have committed an infringement offence personally or by post addressed to that person's last known place of residence; and, in that case, it (or the copy) is to be treated as having been served on that person when it was posted.
 
 (3) Every infringement notice must be in the prescribed form and must contain the following particulars:
 
@@ -1255,7 +1258,7 @@ All infringement fees paid in respect of infringement offences must be paid into
 
 #### 40 Jurisdiction
 
-(1) Every offence against this Act shall be punishable on  conviction by the District Court presided over by a Judge.
+(1) Every offence against this Act shall be punishable on conviction by the District Court presided over by a Judge.
 
 (2) Notwithstanding subsection (1), the District Court presided over by 2 or more Justices or 1 or more Community Magistrates shall have jurisdiction in respect of offences against [sections 4](#DLM53500), [7](#DLM53522), [17 to 20](#DLM53554), [22](#DLM53571), [25](#DLM53582), [26](#DLM53585), and [30 to 38](#DLM53594).
 
@@ -1741,6 +1744,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71): [section 17](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003105)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
