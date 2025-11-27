@@ -9,9 +9,9 @@ assent: "1986-04-28"
 
 # Commerce Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/5-commerce-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/5-commerce-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/5-commerce-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/5/en/2025-08-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/5-commerce-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/5-commerce-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/5-commerce-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/5/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 August 2025
+**Version as at:** 27 November 2025
 
 **Assent:** 28 April 1986
 
@@ -311,7 +311,7 @@ and **interconnected bodies corporate** has a corresponding meaning.
 - Section 2(1) **give effect to**: amended, on 5 April 2023, by [section 4(5)](../2022/11-commerce-amendment-act-2022.md#LMS412134) of the Commerce Amendment Act 2022 (2022 No 11).
 - Section 2(1) **goods**: substituted, on 8 July 2003, by [section 3(1)](../2003/32-commerce-amendment-act-2003.md#DLM198904) of the Commerce Amendment Act 2003 (2003 No 32).
 - Section 2(1) **international liner shipping service**: inserted, on 15 August 2017, by [section 4](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM4090016) of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
-- Section 2(1)  **local authority**: amended, on 27 August 2025, by [section 8](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463249) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 2(1) **local authority**: amended, on 27 August 2025, by [section 8](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463249) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 2(1) **market allocating**: inserted, on 15 August 2017, by [section 4](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM4090016) of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
 - Section 2(1) **member of the Commission**: substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 2(1) **member of the Commission** paragraph (ba): inserted, on 10 July 2023, by [section 200](../2023/31-grocery-industry-competition-act-2023.md#LMS823747) of the Grocery Industry Competition Act 2023 (2023 No 31).
@@ -1632,7 +1632,7 @@ Trade Practices Act 1974 s 97 (Aust)
 
 #### 40 Withholding the supply of goods
 
-For the purposes of [section 37(3)(d) and (e)](#DLM88290) , the supplier shall be deemed to withhold the supply of goods to another person if—
+For the purposes of [section 37(3)(d) and (e)](#DLM88290), the supplier shall be deemed to withhold the supply of goods to another person if—
 
 - (a) the supplier refuses or fails to supply those goods to, or as requested by, the other person; or
 - (b) the supplier refuses to supply those goods except on terms that are disadvantageous to the other person; or
@@ -5923,7 +5923,7 @@ The Commission’s functions under this subpart do not extend to regulating the 
 
 (5) A determination made under this section may continue in force for not more than 20 years (and at the close of the date that is 20 years after the determination first comes into force, the determination must be treated as having been revoked unless it is sooner revoked).
 
-(6) A determination made under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104) for publication requirements).
+(6) A determination made under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 **Example**
 
@@ -6293,7 +6293,7 @@ The Commission may issue guidelines to the water services industry on any matter
 
 Suppliers to which a Commission service quality code applies must comply with the code.
 
-2023 No [54 s 68](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/54-water-services-economic-efficiency-and-consumer-protection-act-2023.md)
+2023 No 54 [s 68](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/54-water-services-economic-efficiency-and-consumer-protection-act-2023.md)
 
 <details><summary>Amendment history</summary>
 
@@ -7856,7 +7856,7 @@ Sections 65AA to 65AE are repealed six months after the expiry or revocation of 
 
 The effect of a clearance given under [section 65A](#DLM7415570) is that—
 
-- (a) a party to the contract, arrangement, understanding, or covenant to which the clearance relates does not contravene [section 27](#DLM88263), [28](#DLM88264), [30](#DLM88271), [36](#DLM88281), or [36A](#DLM88284) by entering into the contract or arrangement, or arriving at the understanding , or giving, or requiring the giving of, the covenant; and
+- (a) a party to the contract, arrangement, understanding, or covenant to which the clearance relates does not contravene [section 27](#DLM88263), [28](#DLM88264), [30](#DLM88271), [36](#DLM88281), or [36A](#DLM88284) by entering into the contract or arrangement, or arriving at the understanding, or giving, or requiring the giving of, the covenant; and
 - (b) a person does not contravene [section 27](#DLM88263), [28](#DLM88264), [30](#DLM88271), [36](#DLM88281), or [36A](#DLM88284) by giving effect to any cartel provision in the contract, arrangement, understanding, or covenant to which the clearance relates; and
 - (c) [section 30C(1)](#DLM7416028) does not apply to any cartel provision in the contract, arrangement, understanding, or covenant.
 
@@ -9529,7 +9529,7 @@ In determining an appeal under [section 91(1)](#DLM89498), the court may do any 
 
 (1) Where an appeal is brought under any provision of this Part against any determination of the Commission, the determination to which the appeal relates shall remain in full force pending the determination of the appeal, unless the court orders to the contrary.
 
-(2) However, the court may not stay the application of a determination made under [section 52P](#DLM1685455) in respect of which an appeal is brought under [section 91(1) or (1B)](#DLM89498) .
+(2) However, the court may not stay the application of a determination made under [section 52P](#DLM1685455) in respect of which an appeal is brought under [section 91(1) or (1B)](#DLM89498).
 
 1975 No 113 s 47; 1979 No 140 s 21
 
@@ -10331,9 +10331,9 @@ The Commission must not provide information to an overseas regulator that the Co
 
 (3) Nothing in subsections (1) and (2) applies in respect of proceedings for—
 
-- (a) an offence against [section 78](../1961/43-crimes-act-1961.md#DLM328526) or [section 78A](../1961/43-crimes-act-1961.md#DLM328528) or [section 105](../1961/43-crimes-act-1961.md#DLM328753) or [section 105A](../1961/43-crimes-act-1961.md#DLM328755) of the Crimes Act 1961; or
-- (b) the offence of conspiring to commit an offence against [section 78](../1961/43-crimes-act-1961.md#DLM328526) or [section 78A](../1961/43-crimes-act-1961.md#DLM328528) or [section 105](../1961/43-crimes-act-1961.md#DLM328753) or [section 105A](../1961/43-crimes-act-1961.md#DLM328755) of the Crimes Act 1961; or
-- (c) the offence of attempting to commit an offence against [section 78](../1961/43-crimes-act-1961.md#DLM328526) or [section 78A](../1961/43-crimes-act-1961.md#DLM328528) or [section 105](../1961/43-crimes-act-1961.md#DLM328753) or [section 105A](../1961/43-crimes-act-1961.md#DLM328755) of the Crimes Act 1961.
+- (a) an offence against [section 78](../1961/43-crimes-act-1961.md#DLM328526) or [section 78AAA](../1961/43-crimes-act-1961.md#LMS1556548) or [section 78AAB](../1961/43-crimes-act-1961.md#LMS1556625) or [section 78AA](../1961/43-crimes-act-1961.md#DLM7453603) or [section 78A](../1961/43-crimes-act-1961.md#DLM328528) or [section 105](../1961/43-crimes-act-1961.md#DLM328753) or [section 105A](../1961/43-crimes-act-1961.md#DLM328755) of the Crimes Act 1961; or
+- (b) the offence of conspiring to commit an offence against [section 78](../1961/43-crimes-act-1961.md#DLM328526) or [section 78AAA](../1961/43-crimes-act-1961.md#LMS1556548) or [section 78AAB](../1961/43-crimes-act-1961.md#LMS1556625) or [section 78AA](../1961/43-crimes-act-1961.md#DLM7453603) or [section 78A](../1961/43-crimes-act-1961.md#DLM328528) or [section 105](../1961/43-crimes-act-1961.md#DLM328753) or [section 105A](../1961/43-crimes-act-1961.md#DLM328755) of the Crimes Act 1961; or
+- (c) the offence of attempting to commit an offence against [section 78](../1961/43-crimes-act-1961.md#DLM328526) or [section 78AAA](../1961/43-crimes-act-1961.md#LMS1556548) or [section 78AAB](../1961/43-crimes-act-1961.md#LMS1556625) or [section 78AA](../1961/43-crimes-act-1961.md#DLM7453603) or [section 78A](../1961/43-crimes-act-1961.md#DLM328528) or [section 105](../1961/43-crimes-act-1961.md#DLM328753) or [section 105A](../1961/43-crimes-act-1961.md#DLM328755) of the Crimes Act 1961.
 
 (3A) [Section 59(3)](../2004/115-crown-entities-act-2004.md#DLM329990) of the Crown Entities Act 2004 (which provides that a statutory entity may bring an action against a member for breach of an individual duty) does not apply, unless it is shown by the Commission that the person acted in bad faith.
 
@@ -10366,6 +10366,9 @@ The Commission must not provide information to an overseas regulator that the Co
 <details><summary>Amendment history</summary>
 
 - Section 106(2): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 106(3)(a): amended, on 27 November 2025, by [section 17](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003105) of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
+- Section 106(3)(b): amended, on 27 November 2025, by [section 17](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003105) of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
+- Section 106(3)(c): amended, on 27 November 2025, by [section 17](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003105) of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
 - Section 106(3A): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 106(3B): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 106(3C): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
@@ -12527,6 +12530,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71): [section 17](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003105)
 
 Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43): [Part 2](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463373)
 
