@@ -9,9 +9,9 @@ assent: "1994-11-17"
 
 # Maritime Transport Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/104-maritime-transport-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/104-maritime-transport-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/104-maritime-transport-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/104/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/104-maritime-transport-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/104-maritime-transport-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/104-maritime-transport-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/104/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 April 2025
+**Version as at:** 27 November 2025
 
 **Assent:** 17 November 1994
 
@@ -7941,7 +7941,7 @@ the Crown may recover as a debt from the agent of the ship such amount of that f
 
 (1) **Ballast water** means water with its suspended matter taken on board a ship to control the ship's trim, list, draught, stability, or stresses.
 
-(2) **Convention**  means the International Convention for the Control and Management of Ships' Ballast Water and Sediments, 2004, in—
+(2) **Convention** means the International Convention for the Control and Management of Ships' Ballast Water and Sediments, 2004, in—
 
 - (a) this section; and
 - (b) [sections 271(2)(ca)](#DLM337602), [272(1)(aa)](#DLM337603), and [388(n)](#DLM338336).
@@ -10561,12 +10561,13 @@ No action under [section 345](#DLM338112) or [section 346](#DLM338114) or [secti
 
 #### 365 Production of certificate of insurance
 
-The master of a ship must produce any certificate of insurance required by [section 363](#DLM338160) or [section 364](#DLM338163) on demand if requested by a harbourmaster, any officer of Customs, or the Director.
+The master of a ship must produce any certificate of insurance required by [section 363](#DLM338160) on demand if requested by a harbourmaster, any officer of Customs, or the Director.
 
 1974 No 14 s 37(6)
 
 <details><summary>Amendment history</summary>
 
+- Section 365: amended, on 27 November 2025, by [section 96](../2025/74-statutes-amendment-act-2025.md#LMS990745) of the Statutes Amendment Act 2025 (2025 No 74).
 - Section 365: amended, on 23 October 2013, by [section 59](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698905) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 
 </details>
@@ -16809,6 +16810,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Statutes Amendment Act 2025 (2025 No 74): [Part 26](../2025/74-statutes-amendment-act-2025.md#LMS990746)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
