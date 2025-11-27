@@ -9,9 +9,9 @@ assent: "2008-09-16"
 
 # Real Estate Agents Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/66-real-estate-agents-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/66-real-estate-agents-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/66-real-estate-agents-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/66/en/2025-10-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/66-real-estate-agents-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/66-real-estate-agents-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/66-real-estate-agents-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/66/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 October 2025
+**Version as at:** 27 November 2025
 
 **Assent:** 16 September 2008
 
@@ -1320,7 +1320,7 @@ For the purposes of this Act, a licensee is guilty of misconduct if the licensee
 
 (3) The Registrar may determine that—
 
-- (a) the complaint discloses only an inconsequential matter, and for that reason need not be pursued:
+- (a) the complaint is not sufficiently serious to warrant further action, and for that reason need not be pursued:
 - (b) the complaint is frivolous or vexatious or not made in good faith, and for that reason need not be pursued:
 - (c) the complaint should be referred to another agency, and refer it accordingly:
 - (d) the complaint has been resolved to the complainant’s satisfaction and no further action is needed.
@@ -1329,6 +1329,7 @@ For the purposes of this Act, a licensee is guilty of misconduct if the licensee
 
 - Section 74(2): replaced, on 14 November 2018, by [section 231](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374536) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 74(3): inserted, on 14 November 2018, by [section 231](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374536) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 74(3)(a): replaced, on 27 November 2025, by [section 139](../2025/74-statutes-amendment-act-2025.md#LMS990808) of the Statutes Amendment Act 2025 (2025 No 74).
 
 </details>
 
@@ -1782,6 +1783,23 @@ The provisions of [Schedule 1](#DLM1152187) have effect in relation to the Tribu
 <details><summary>Amendment history</summary>
 
 - Section 105(2): amended, on 14 November 2018, by [section 237](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS104658) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
+<a id="LMS1559216"></a>
+
+#### 105A Manner of giving documents to Tribunal
+
+Any notice or other document required under the following sections to be given to the Tribunal by written notice may be given electronically if it is transmitted to an electronic address provided by the Tribunal:
+
+- (a) [section 91](#DLM1152076):
+- (b) [section 111](#DLM1152097):
+- (c) [section 112](#DLM1152098):
+- (d) [section 115](#DLM1152101).
+
+<details><summary>Amendment history</summary>
+
+- Section 105A: inserted, on 27 November 2025, by [section 140](../2025/74-statutes-amendment-act-2025.md#LMS990810) of the Statutes Amendment Act 2025 (2025 No 74).
 
 </details>
 
@@ -3317,6 +3335,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Statutes Amendment Act 2025 (2025 No 74): [Part 34](../2025/74-statutes-amendment-act-2025.md#LMS990811)
 
 Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56): [section 51](../2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438899)
 
