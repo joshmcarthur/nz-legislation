@@ -9,9 +9,9 @@ assent: "2021-12-15"
 
 # Births, Deaths, Marriages, and Relationships Registration Act 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/57/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/57/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 April 2025
+**Version as at:** 27 November 2025
 
 **Assent:** 15 December 2021
 
@@ -1789,13 +1789,22 @@ In this subpart,—
 
 (1) Only a person who confirms the person’s identity in accordance with subsection (2) may—
 
-- (a) search information made available by the Registrar-General under [section 89](#DLM7326364) or [90](#DLM7316551); or
+- (a) search information made available by the Registrar-General under [section 89](#DLM7326364); or
 - (b) request access to information and source documents under [section 91](#DLM7316510).
 
 (2) The person must—
 
 - (a) satisfy any evidence of identity requirements prescribed by regulations; and
 - (b) in respect of a request under [section 91](#DLM7316510), provide any means of identification that the Registrar-General reasonably requires to confirm the identity of the person making the request.
+
+(3) However, a person does not have to confirm their identity under subsection (1) to request access to historical information under [section 91(1)(a) or (b)](#DLM7316510).
+
+<details><summary>Amendment history</summary>
+
+- Section 88(1)(a): amended, on 27 November 2025, by [section 18(1)](../2025/74-statutes-amendment-act-2025.md#LMS990602) of the Statutes Amendment Act 2025 (2025 No 74).
+- Section 88(3): inserted, on 27 November 2025, by [section 18(2)](../2025/74-statutes-amendment-act-2025.md#LMS990602) of the Statutes Amendment Act 2025 (2025 No 74).
+
+</details>
 
 ### General searches
 
@@ -1861,7 +1870,7 @@ The Registrar-General may make any or all of the following historical informatio
 
 #### 91 Any person may request access to information in relation to named person
 
-(1) A person whose identity is confirmed under [section 88](#DLM7326362) may request the Registrar-General to—
+(1) A person may, after their identity is confirmed under [section 88](#DLM7326362) (if required), request the Registrar-General to—
 
 - (a) search for information relating to a named person’s birth, death, marriage (or intended marriage), civil union, or name change; or
 - (b) provide a printout or certificate of the information; or
@@ -1881,6 +1890,12 @@ The Registrar-General may make any or all of the following historical informatio
 - (c) provide any means of identification that the Registrar-General reasonably requires to confirm the identity of the person on whose behalf the request is made.
 
 1995 No 16 [s 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 91(1): amended, on 27 November 2025, by [section 19](../2025/74-statutes-amendment-act-2025.md#LMS990603) of the Statutes Amendment Act 2025 (2025 No 74).
+
+</details>
 
 <a id="DLM7326370"></a>
 
@@ -3820,6 +3835,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Statutes Amendment Act 2025 (2025 No 74): [Part 4](../2025/74-statutes-amendment-act-2025.md#LMS990604)
 
 Civil Aviation Act 2023 (2023 No 10): [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163)
 
