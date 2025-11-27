@@ -1,5 +1,5 @@
 ---
-title: "Accident Insurance (Occupational Hearing Assessment Procedures) Regulations 1999"
+title: "Accident Compensation (Occupational Hearing Assessment Procedures) Regulations 1999"
 work: "secondary-legislation/pco-drafted/1999/167"
 number: "SR 1999/167"
 made: "1999-05-31"
@@ -8,11 +8,13 @@ gazetted: "1999-06-03"
 
 <a id="DLM286719"></a>
 
-# Accident Insurance (Occupational Hearing Assessment Procedures) Regulations 1999
+# Accident Compensation (Occupational Hearing Assessment Procedures) Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/167-accident-insurance-occupational-hearing-assessment-procedures-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/167-accident-insurance-occupational-hearing-assessment-procedures-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/167-accident-insurance-occupational-hearing-assessment-procedures-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/167/en/2015-10-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/167-accident-insurance-occupational-hearing-assessment-procedures-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/167-accident-insurance-occupational-hearing-assessment-procedures-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/167-accident-insurance-occupational-hearing-assessment-procedures-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/167/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 October 2015
+**Version as at:** 27 November 2025
+
+**Former title:** Accident Insurance (Occupational Hearing Assessment Procedures) Regulations 1999
 
 Michael Hardie Boys, Governor-General
 
@@ -22,11 +24,17 @@ At Wellington this 31st day of May 1999
 
 Present:<br>The Right Hon Jenny Shipley presiding in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
+
+<details><summary>Amendment history</summary>
+
+- Regulations name: replaced, on 27 November 2025, by [regulation 4](../2025/241-accident-compensation-occupational-hearing-assessment-procedures-amendment.md#LMS1531018) of the Accident Compensation (Occupational Hearing Assessment Procedures) Amendment Regulations 2025 (SL 2025/241).
+
+</details>
 
 Pursuant to sections 401(1) and 412(c) of the Accident Insurance Act 1998, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, makes the following regulations.
 
@@ -36,9 +44,15 @@ Pursuant to sections 401(1) and 412(c) of the Accident Insurance Act 1998, His E
 
 #### 1 Title and commencement
 
-(1) These regulations may be cited as the Accident Insurance (Occupational Hearing Assessment Procedures) Regulations 1999.
+(1) These regulations are the Accident Compensation (Occupational Hearing Assessment Procedures) Regulations 1999.
 
 (2) These regulations come into force on 1 July 1999.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 1(1): replaced, on 27 November 2025, by [regulation 4](../2025/241-accident-compensation-occupational-hearing-assessment-procedures-amendment.md#LMS1531018) of the Accident Compensation (Occupational Hearing Assessment Procedures) Amendment Regulations 2025 (SL 2025/241).
+
+</details>
 
 <a id="DLM286724"></a>
 
@@ -50,9 +64,7 @@ In these regulations, unless the context otherwise requires,—
 
 **Act** means the Accident Insurance Act 1998
 
-**AS ISO 8253.1** means the Australian Standard: International Organisation for Standardization on Acoustics - Audiometric Test Methods, Part 1: Basic Pure Tone Air and Bone Conduction Threshold on Audiometry: AS ISO 8253.1-2009
-
-**audiometer** means an audiometer that complies with the requirements of AS ISO 8253.1 and has been calibrated in accordance with AS ISO 8253.1 at a laboratory registered by the Accreditation Council under the [Standards and Accreditation Act 2015](../../../act/public/2015/91-standards-and-accreditation-act-2015.md#DLM5946900)
+**audiometer** means an audiometer that complies with the requirements of ISO 8253-1:2010 and has been calibrated in accordance with ISO 8253-1:2010 at a laboratory registered by the Accreditation Council under the [Standards and Accreditation Act 2015](../../../act/public/2015/91-standards-and-accreditation-act-2015.md#DLM5946900)
 
 **better ear** means the ear with the lesser HTL at the relevant audiometric frequency
 
@@ -70,16 +82,9 @@ In these regulations, unless the context otherwise requires,—
 
 **insurer** means an insurer within the meaning of section 75 of the Act
 
+**ISO 8253-1:2010** means the International Organization for Standardization ISO 8253-1:2010 Acoustics—Audiometric test methods—Part 1: Pure-tone air and bone conduction audiometry
+
 **Leq (8)** means that steady noise level measured in “A”-weighted decibels referenced to 20 micropascals that, when present for 8 hours, causes the same “A”-weighted noise energy to be received as that due to the actual noise over the actual working day
-
-**otolaryngologist** means a medical practitioner—
-
-- (a) whose scope of practice includes—
-  - (i) the branch of medicine of otolaryngology head and neck surgery; or
-  - (ii) a branch of medicine that is determined by the Medical Council to be equivalent to the branch of medicine of otolaryngology head and neck surgery; and
-- (b) who is, in performing any function under these regulations, practising within that branch of medicine; and
-- (c) who is, in performing any function under these regulations, practising in accordance with any conditions included, or deemed to be included, in his or her scope of practice, including any conditions imposed by any order made under [section 101](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204312) of the Health Practitioners Competence Assurance Act 2003 or section 110 of the Medical Practitioners Act 1995 or section 58 of the Medical Practitioners Act 1968; and
-- (d) who is, if 1 or more conditions of the kind referred to in paragraph (c) apply to the medical practitioner, a suitable person, in the opinion of the insurer, to perform any function required or permitted by these regulations to be performed by an otolaryngologist
 
 **presbyacusis** means the gradual loss of hearing that can be attributed to the ageing process
 
@@ -89,14 +94,27 @@ In these regulations, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Regulation 2 **AS ISO 8253.1**: inserted, on 1 January 2012, by [regulation 4(2)](../2010/425-accident-insurance-occupational-hearing-assessment-procedures-amendment.md#DLM3344669) of the Accident Insurance (Occupational Hearing Assessment Procedures) Amendment Regulations 2010 (SR 2010/425).
+- Regulation 2 **AS ISO 8253.1**: revoked, on 27 November 2025, by [regulation 5(1)](../2025/241-accident-compensation-occupational-hearing-assessment-procedures-amendment.md#LMS1531024) of the Accident Compensation (Occupational Hearing Assessment Procedures) Amendment Regulations 2025 (SL 2025/241).
+- Regulation 2 **audiometer**: amended, on 27 November 2025, by [regulation 5(2)](../2025/241-accident-compensation-occupational-hearing-assessment-procedures-amendment.md#LMS1531024) of the Accident Compensation (Occupational Hearing Assessment Procedures) Amendment Regulations 2025 (SL 2025/241).
 - Regulation 2 **audiometer**: amended, on 21 October 2015, by [section 45(2)](../../../act/public/2015/91-standards-and-accreditation-act-2015.md#DLM5947001) of the Standards and Accreditation Act 2015 (2015 No 91).
-- Regulation 2 **audiometer**: amended, on 1 January 2012, by [regulation 4(3)](../2010/425-accident-insurance-occupational-hearing-assessment-procedures-amendment.md#DLM3344669) of the Accident Insurance (Occupational Hearing Assessment Procedures) Amendment Regulations 2010 (SR 2010/425).
 - Regulation 2 **base-line hearing test**: revoked, on 1 January 2011, by [regulation 4(4)](../2010/425-accident-insurance-occupational-hearing-assessment-procedures-amendment.md#DLM3344669) of the Accident Insurance (Occupational Hearing Assessment Procedures) Amendment Regulations 2010 (SR 2010/425).
 - Regulation 2 **gradual process hearing test**: amended, on 1 January 2011, by [regulation 4(5)](../2010/425-accident-insurance-occupational-hearing-assessment-procedures-amendment.md#DLM3344669) of the Accident Insurance (Occupational Hearing Assessment Procedures) Amendment Regulations 2010 (SR 2010/425).
 - Regulation 2 **ISO 6189**: revoked, on 1 January 2012, by [regulation 4(6)](../2010/425-accident-insurance-occupational-hearing-assessment-procedures-amendment.md#DLM3344669) of the Accident Insurance (Occupational Hearing Assessment Procedures) Amendment Regulations 2010 (SR 2010/425).
-- Regulation 2 **otolaryngologist**: substituted, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Regulation 2 **ISO 8253-1:2010**: inserted, on 27 November 2025, by [regulation 5(3)](../2025/241-accident-compensation-occupational-hearing-assessment-procedures-amendment.md#LMS1531024) of the Accident Compensation (Occupational Hearing Assessment Procedures) Amendment Regulations 2025 (SL 2025/241).
+- Regulation 2 **otolaryngologist**: revoked, on 27 November 2025, by [regulation 5(4)](../2025/241-accident-compensation-occupational-hearing-assessment-procedures-amendment.md#LMS1531024) of the Accident Compensation (Occupational Hearing Assessment Procedures) Amendment Regulations 2025 (SL 2025/241).
 - Regulation 2 **scope of practice**: inserted, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+
+</details>
+
+<a id="LMS1556450"></a>
+
+#### 2A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS1556457) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 2A: inserted, on 27 November 2025, by [regulation 6](../2025/241-accident-compensation-occupational-hearing-assessment-procedures-amendment.md#LMS1531026) of the Accident Compensation (Occupational Hearing Assessment Procedures) Amendment Regulations 2025 (SL 2025/241).
 
 </details>
 
@@ -116,7 +134,7 @@ These regulations apply to a claimant who is required to undergo a gradual proce
 
 #### 4 Procedures to be followed in assessment
 
-(1) The claimant must undergo a pure tone audiometry test of binaural loss of hearing conducted by an otolaryngologist or audiologist.
+(1) The claimant must undergo a pure tone audiometry test of binaural loss of hearing conducted by an audiologist.
 
 (2) A test of the hearing of any claimant must be disregarded if the claimant has been exposed to a noise level that is likely to result in a temporary threshold shift being present during the test (such as the Leq (8) hour level greater than 85 dBA within 16 hours before testing); and the person conducting the test must ask the appropriate questions to determine whether any such exposure has occurred.
 
@@ -128,13 +146,14 @@ These regulations apply to a claimant who is required to undergo a gradual proce
 
 (6) The percentage loss of hearing calculated at each of the 8 audiometric frequencies is added together to obtain the overall percentage loss of hearing.
 
-(7) Every pure tone audiometry test undertaken under these regulations must comply with the technical and procedural standards of AS ISO 8253.1.
+(7) Every pure tone audiometry test undertaken under these regulations must comply with the technical and procedural standards of ISO 8253-1:2010.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 4(1): amended, on 27 November 2025, by [regulation 7(1)](../2025/241-accident-compensation-occupational-hearing-assessment-procedures-amendment.md#LMS1531027) of the Accident Compensation (Occupational Hearing Assessment Procedures) Amendment Regulations 2025 (SL 2025/241).
 - Regulation 4(1): amended, on 1 January 2011, by [regulation 6(1)](../2010/425-accident-insurance-occupational-hearing-assessment-procedures-amendment.md#DLM3344671) of the Accident Insurance (Occupational Hearing Assessment Procedures) Amendment Regulations 2010 (SR 2010/425).
 - Regulation 4(2): amended, on 1 January 2011, by [regulation 6(2)](../2010/425-accident-insurance-occupational-hearing-assessment-procedures-amendment.md#DLM3344671) of the Accident Insurance (Occupational Hearing Assessment Procedures) Amendment Regulations 2010 (SR 2010/425).
-- Regulation 4(7): amended, on 1 January 2012, by [regulation 6(3)](../2010/425-accident-insurance-occupational-hearing-assessment-procedures-amendment.md#DLM3344671) of the Accident Insurance (Occupational Hearing Assessment Procedures) Amendment Regulations 2010 (SR 2010/425).
+- Regulation 4(7): amended, on 27 November 2025, by [regulation 7(2)](../2025/241-accident-compensation-occupational-hearing-assessment-procedures-amendment.md#LMS1531027) of the Accident Compensation (Occupational Hearing Assessment Procedures) Amendment Regulations 2025 (SL 2025/241).
 
 </details>
 
@@ -142,7 +161,7 @@ These regulations apply to a claimant who is required to undergo a gradual proce
 
 #### 5 Adjustment for hearing loss due to presbyacusis
 
-For  a gradual process hearing test, the overall percentage loss of hearing calculated under [regulation 4(6)](#DLM286765) must be adjusted for presbyacusis by reducing the overall percentage loss of hearing by the appropriate percentage specified in [Schedule 2](#DLM286778).
+For a gradual process hearing test, the overall percentage loss of hearing calculated under [regulation 4(6)](#DLM286765) must be adjusted for presbyacusis by reducing the overall percentage loss of hearing by the appropriate percentage specified in [Schedule 2](#DLM286778).
 
 <details><summary>Amendment history</summary>
 
@@ -154,7 +173,7 @@ For  a gradual process hearing test, the overall percentage loss of hearing calc
 
 #### 6 Report of assessment
 
-In making a report of an assessment of degree of deafness, the otolaryngologist or audiologist must specify—
+In making a report of an assessment of degree of deafness, the audiologist must specify—
 
 - (a) the tests undertaken; and
 - (b) the results of these tests; and
@@ -162,6 +181,12 @@ In making a report of an assessment of degree of deafness, the otolaryngologist 
 - (d) the date of the last basic calibration of the audiometer and the name of the laboratory that conducted the calibration; and
 - (e) the age of the claimant, and whether an adjustment has been made under [regulation 5](#DLM286766); and
 - (f) any other comments relevant to the assessment.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6: amended, on 27 November 2025, by [regulation 8](../2025/241-accident-compensation-occupational-hearing-assessment-procedures-amendment.md#LMS1531028) of the Accident Compensation (Occupational Hearing Assessment Procedures) Amendment Regulations 2025 (SL 2025/241).
+
+</details>
 
 <a id="DLM286768"></a>
 
@@ -171,6 +196,40 @@ The following regulations are consequentially revoked:
 
 - (a) Accident Rehabilitation and Compensation Insurance (Occupational Deafness Assessment Procedures) Regulations 1992 (SR 1992/223):
 - (b) Accident Rehabilitation and Compensation Insurance (Occupational Deafness Assessment Procedures) Regulations 1992, Amendment No 1 (SR 1996/299).
+
+<a id="LMS1556457"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[r 2A](#LMS1556450)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 27 November 2025, by [regulation 9](../2025/241-accident-compensation-occupational-hearing-assessment-procedures-amendment.md#LMS1531029) of the Accident Compensation (Occupational Hearing Assessment Procedures) Amendment Regulations 2025 (SL 2025/241).
+
+</details>
+
+<a id="LMS1556456"></a>
+
+## Part 1 Provision relating to Accident Compensation (Occupational Hearing Assessment Procedures) Amendment Regulations 2025
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 1: inserted, on 27 November 2025, by [regulation 9](../2025/241-accident-compensation-occupational-hearing-assessment-procedures-amendment.md#LMS1531029) of the Accident Compensation (Occupational Hearing Assessment Procedures) Amendment Regulations 2025 (SL 2025/241).
+
+</details>
+
+<a id="LMS1556455"></a>
+
+#### 1 References to previous Title
+
+Every reference in any enactment and in any document to the Accident Insurance (Occupational Hearing Assessment Procedures) Regulations 1999 must, unless the context otherwise provides, be read as a reference to the Accident Compensation (Occupational Hearing Assessment Procedures) Regulations 1999.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 1: inserted, on 27 November 2025, by [regulation 9](../2025/241-accident-compensation-occupational-hearing-assessment-procedures-amendment.md#LMS1531029) of the Accident Compensation (Occupational Hearing Assessment Procedures) Amendment Regulations 2025 (SL 2025/241).
+
+</details>
 
 <a id="DLM286769"></a>
 
@@ -405,38 +464,32 @@ The following regulations are consequentially revoked:
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2: substituted, on 1 January 2011, by [regulation 8](../2010/425-accident-insurance-occupational-hearing-assessment-procedures-amendment.md#DLM3344682) of the Accident Insurance (Occupational Hearing Assessment Procedures) Amendment Regulations 2010 (SR 2010/425).
+- Schedule 2: replaced, on 27 November 2025, by [regulation 10](../2025/241-accident-compensation-occupational-hearing-assessment-procedures-amendment.md#LMS1531030) of the Accident Compensation (Occupational Hearing Assessment Procedures) Amendment Regulations 2025 (SL 2025/241).
 
 </details>
 
 | **Male**<br>**Age** | **Percentage adjustment** | **Female**<br>**Age** | **Percentage adjustment** |
 | --- | --- | --- | --- |
-| \<55 | 0 |  |  |
-| 56 | 0.1 |  |  |
-| 57 | 0.2 |  |  |
-| 58 | 0.4 |  |  |
-| 59 | 0.6 |  |  |
-| 60 | 0.8 |  |  |
-| 61 | 1.0 |  |  |
-| 62 | 1.3 |  |  |
-| 63 | 1.7 |  |  |
-| 64 | 2.0 |  |  |
-| 65 | 2.4 |  |  |
-| 66 | 2.9 |  |  |
-| 67 | 3.3 |  |  |
-| 68 | 3.8 | \<68 | 0 |
-| 69 | 4.4 | 69 | 0.2 |
-| 70 | 4.9 | 70 | 0.4 |
-| 71 | 5.5 | 71 | 0.6 |
-| 72 | 6.2 | 72 | 0.8 |
-| 73 | 6.8 | 73 | 1.1 |
-| 74 | 7.5 | 74 | 1.4 |
-| 75 | 8.3 | 75 | 1.7 |
-| 76 | 9.0 | 76 | 2.1 |
-| 77 | 9.8 | 77 | 2.5 |
-| 78 | 10.7 | 78 | 2.9 |
-| 79 | 11.5 | 79 | 3.4 |
-| 80 | 12.5 | 80 | 3.9 |
+| ≤61 | 0.1 |  |  |
+| 62 | 0.4 |  |  |
+| 63 | 0.6 |  |  |
+| 64 | 1.1 |  |  |
+| 65 | 1.2 | ≤65 | 0.0 |
+| 66 | 1.5 | 66 | 0.1 |
+| 67 | 1.8 | 67 | 0.7 |
+| 68 | 2.6 | 68 | 0.9 |
+| 69 | 3.1 | 69 | 1.1 |
+| 70 | 3.6 | 70 | 1.7 |
+| 71 | 4.3 | 71 | 2.2 |
+| 72 | 5.3 | 72 | 3.2 |
+| 73 | 6.0 | 73 | 3.9 |
+| 74 | 7.0 | 74 | 4.5 |
+| 75 | 7.7 | 75 | 6.1 |
+| 76 | 8.6 | 76 | 7.2 |
+| 77 | 9.6 | 77 | 8.1 |
+| 78 | 11.1 | 78 | 9.7 |
+| 79 | 12.8 | 79 | 11.1 |
+| ≥80 | 14.0 | ≥80 | 13.4 |
 
 <a id="DLM286780"></a>
 
@@ -502,25 +555,29 @@ The following regulations are consequentially revoked:
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 3 June 1999.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Accident Insurance (Occupational Hearing Assessment Procedures) Regulations 1999 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Accident Compensation (Occupational Hearing Assessment Procedures) Regulations 1999 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+[Accident Compensation (Occupational Hearing Assessment Procedures) Amendment Regulations 2025](../2025/241-accident-compensation-occupational-hearing-assessment-procedures-amendment.md#LMS1531012) (SL 2025/241)
 
 Standards and Accreditation Act 2015 (2015 No 91): [section 45(2)](../../../act/public/2015/91-standards-and-accreditation-act-2015.md#DLM5947001)
 
