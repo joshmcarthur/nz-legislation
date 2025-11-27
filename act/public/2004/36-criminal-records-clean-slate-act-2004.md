@@ -9,9 +9,9 @@ assent: "2004-05-16"
 
 # Criminal Records (Clean Slate) Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/36-criminal-records-clean-slate-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/36-criminal-records-clean-slate-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/36-criminal-records-clean-slate-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/36/en/2023-06-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/36-criminal-records-clean-slate-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/36-criminal-records-clean-slate-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/36-criminal-records-clean-slate-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/36/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 June 2023
+**Version as at:** 27 November 2025
 
 **Assent:** 16 May 2004
 
@@ -167,7 +167,7 @@ In this Act, unless the context otherwise requires,—
   - (ii) [section 132](../1961/43-crimes-act-1961.md#DLM329203) (sexual intercourse with a girl under 12):
   - (iii) [section 133](../1961/43-crimes-act-1961.md#DLM329208) (indecency with a girl under 12):
   - (iv) [section 134](../1961/43-crimes-act-1961.md#DLM329212) (sexual intercourse or indecency with a girl between 12 and 16):
-  - (v) [section 138](../1961/43-crimes-act-1961.md#DLM329227) (sexual intercourse with a severely subnormal woman or girl):
+  - (v) [section 138](../1961/43-crimes-act-1961.md#DLM329227) (sexual intercourse with certain persons):
   - (vi) [section 139](../1961/43-crimes-act-1961.md#DLM329232) (indecent act between a woman and a girl):
   - (vii) [section 140](../1961/43-crimes-act-1961.md#DLM329236) (indecency with a boy under 12):
   - (viii) [section 140A](../1961/43-crimes-act-1961.md#DLM329241) (indecency with a boy between 12 and 16):
@@ -183,7 +183,7 @@ In this Act, unless the context otherwise requires,—
   - (vii) section 214 (defiling children under 12):
   - (viii) section 215 (attempting to defile a child under 12):
   - (ix) section 216 (defiling girls between 12 and 16):
-  - (x) section 217 (defiling idiot or imbecile woman or girl):
+  - (x) section 217 (defiling certain persons):
   - (xi) section 218 (procuring defilement of girls):
 - (e) an attempt to commit an offence against a provision listed in any of paragraphs (a) to (d), if—
   - (i) the offence is not itself specified as an attempt; and
@@ -235,6 +235,8 @@ In this Act, unless the context otherwise requires,—
 - Section 4 **registrar**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 4 **security officer**: amended, on 1 June 2005, by [section 206](50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 4 **specified offence**: substituted, on 20 May 2005, by [section 10](../2005/41-crimes-amendment-act-2005.md#DLM346419) of the Crimes Amendment Act 2005 (2005 No 41).
+- Section 4 **specified offence** paragraph (c)(v): amended, on 27 November 2025, by [section 40(a)](../2025/74-statutes-amendment-act-2025.md#LMS990646) of the Statutes Amendment Act 2025 (2025 No 74).
+- Section 4 **specified offence** paragraph (d)(x): amended, on 27 November 2025, by [section 40(b)](../2025/74-statutes-amendment-act-2025.md#LMS990646) of the Statutes Amendment Act 2025 (2025 No 74).
 - Section 4 **traffic offence** paragraph (a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 4 **traffic offence** paragraph (b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
@@ -674,6 +676,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Statutes Amendment Act 2025 (2025 No 74): [Part 12](../2025/74-statutes-amendment-act-2025.md#LMS990647)
 
 Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57): [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401)
 
