@@ -10,9 +10,9 @@ gazetted: "2002-03-28"
 
 # Accident Compensation (Review Costs and Appeals) Regulations 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/81-injury-prevention-rehabilitation-and-compensation-review-costs-and-appeals.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/81-injury-prevention-rehabilitation-and-compensation-review-costs-and-appeals.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/81-injury-prevention-rehabilitation-and-compensation-review-costs-and-appeals.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/81/en/2017-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/81-injury-prevention-rehabilitation-and-compensation-review-costs-and-appeals.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/81-injury-prevention-rehabilitation-and-compensation-review-costs-and-appeals.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/81-injury-prevention-rehabilitation-and-compensation-review-costs-and-appeals.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/81/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 June 2017
+**Version as at:** 27 November 2025
 
 **Former title:** Injury Prevention, Rehabilitation, and Compensation (Review Costs and Appeals) Regulations 2002
 
@@ -24,9 +24,9 @@ At Wellington this 25th day of March 2002
 
 Present:<br>Her Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
@@ -36,7 +36,7 @@ These regulations are administered by the Ministry of Business, Innovation, and 
 
 </details>
 
-Pursuant to [section 328](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103494) of the Injury Prevention, Rehabilitation, and Compensation Act 2001, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to [section 328](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103494) of the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -68,42 +68,34 @@ In these regulations, unless the context otherwise requires,—
 
 **appeal** means an appeal under [section 149](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101842) of the Act
 
-**registered specialist** means a medical practitioner whose scope of practice includes at least 1 of the following branches of medicine:
+**category A review** means a review that is not a category B review
 
-- (a) anaesthetics:
-- (b) cardiothoracic surgery:
-- (c) dermatology:
-- (d) diagnostic radiology:
-- (e) emergency medicine:
-- (f) general surgery:
-- (g) internal medicine:
-- (h) neurosurgery:
-- (i) obstetrics and gynaecology:
-- (j) occupational medicine:
-- (k) ophthalmology:
-- (l) orthopaedic surgery:
-- (m) otolaryngology head and neck surgery:
-- (n) paediatric surgery:
-- (o) paediatrics:
-- (p) pathology:
-- (q) plastic and reconstructive surgery:
-- (r) psychological medicine or psychiatry:
-- (s) public health medicine:
-- (t) radiation oncology:
-- (u) rehabilitation medicine:
-- (v) sexual health medicine:
-- (w) urology:
-- (x) venereology
+**category B review** means a review of significantly greater than standard complexity
 
-**scope of practice** has the same meaning as in [section 5(1)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203321) of the Health Practitioners Competence Assurance Act 2003
+**lawyer** has the same meaning as in [section 6](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006
 
 **specified registry** means the District Court at Wellington.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 3 **Act**: amended, on 1 June 2017, by [regulation 5](../2017/72-accident-compensation-review-costs-and-appeals-amendment-regulations-2017.md#DLM7213809) of the Accident Compensation (Review Costs and Appeals) Amendment Regulations 2017 (LI 2017/72).
-- Regulation 3 **registered specialist**: substituted, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Regulation 3 **scope of practice**: inserted, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Regulation 3 **category A review**: inserted, on 27 November 2025, by [regulation 4(1)](../2025/240-accident-compensation-review-costs-and-appeals-amendment-regulations-2025.md#LMS1530952) of the Accident Compensation (Review Costs and Appeals) Amendment Regulations 2025 (SL 2025/240).
+- Regulation 3 **category B review**: inserted, on 27 November 2025, by [regulation 4(1)](../2025/240-accident-compensation-review-costs-and-appeals-amendment-regulations-2025.md#LMS1530952) of the Accident Compensation (Review Costs and Appeals) Amendment Regulations 2025 (SL 2025/240).
+- Regulation 3 **lawyer**: inserted, on 27 November 2025, by [regulation 4(1)](../2025/240-accident-compensation-review-costs-and-appeals-amendment-regulations-2025.md#LMS1530952) of the Accident Compensation (Review Costs and Appeals) Amendment Regulations 2025 (SL 2025/240).
+- Regulation 3 **registered specialist**: revoked, on 27 November 2025, by [regulation 4(2)](../2025/240-accident-compensation-review-costs-and-appeals-amendment-regulations-2025.md#LMS1530952) of the Accident Compensation (Review Costs and Appeals) Amendment Regulations 2025 (SL 2025/240).
+- Regulation 3 **scope of practice**: revoked, on 27 November 2025, by [regulation 4(2)](../2025/240-accident-compensation-review-costs-and-appeals-amendment-regulations-2025.md#LMS1530952) of the Accident Compensation (Review Costs and Appeals) Amendment Regulations 2025 (SL 2025/240).
+
+</details>
+
+<a id="LMS1556014"></a>
+
+#### 3A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS1556033) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3A: inserted, on 27 November 2025, by [regulation 5](../2025/240-accident-compensation-review-costs-and-appeals-amendment-regulations-2025.md#LMS1530954) of the Accident Compensation (Review Costs and Appeals) Amendment Regulations 2025 (SL 2025/240).
 
 </details>
 
@@ -118,12 +110,37 @@ In these regulations, unless the context otherwise requires,—
 - (a) only for the costs and expenses of an item described in column 1 of [Schedule 1](#DLM117456); and
 - (b) the only award to the applicant for review or other person for those costs and expenses.
 
-(2) The amount of the reviewer's award for costs and expenses of an item described in column 1 of [Schedule 1](#DLM117456) must—
+(2) The amount of the reviewer’s award for—
 
-- (a) not exceed the amount specified (opposite the description) in column 2 of that schedule; and
-- (b) be calculated in accordance with the rate (if any) specified (opposite the description) in column 3 of that schedule.
+- (a) the costs and expenses of an item described in column 1 of [Schedule 1](#DLM117456) must not exceed the amount specified (opposite the description) in column 2 of that schedule; and
+- (b) the costs of representation must be based on the following:
+  - (i) whether the representative is a lay advocate or a lawyer; and
+  - (ii) whether the reviewer decides that the review is a category A review or a category B review.
+
+(2A) The reviewer must consider the following matters when making a decision under subclause (2)(b)(ii):
+
+- (a) the complexity of the issue or issues under review; and
+- (b) the amount of evidence reasonably required to be submitted to resolve the issue or issues.
+
+(2B) The following matters may be relevant to the reviewer’s decision but will not be determinative:
+
+- (a) the time spent working on the review by the following persons:
+  - (i) the reviewer; and
+  - (ii) the parties to the claim; and
+  - (iii) the representatives of the parties to the claim; and
+- (b) how much evidence was submitted by the representatives; and
+- (c) the length of any hearing; and
+- (d) the skill and expertise of the representatives.
 
 (3) Amounts and rates specified in [Schedule 1](#DLM117456) are inclusive of goods and services tax (if any).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4(2): replaced, on 27 November 2025, by [regulation 6](../2025/240-accident-compensation-review-costs-and-appeals-amendment-regulations-2025.md#LMS1530955) of the Accident Compensation (Review Costs and Appeals) Amendment Regulations 2025 (SL 2025/240).
+- Regulation 4(2A): inserted, on 27 November 2025, by [regulation 6](../2025/240-accident-compensation-review-costs-and-appeals-amendment-regulations-2025.md#LMS1530955) of the Accident Compensation (Review Costs and Appeals) Amendment Regulations 2025 (SL 2025/240).
+- Regulation 4(2B): inserted, on 27 November 2025, by [regulation 6](../2025/240-accident-compensation-review-costs-and-appeals-amendment-regulations-2025.md#LMS1530955) of the Accident Compensation (Review Costs and Appeals) Amendment Regulations 2025 (SL 2025/240).
+
+</details>
 
 ### Rules for conduct of appeals
 
@@ -206,6 +223,44 @@ If a notice of appeal is sent to or filed in the specified registry, a Judge may
 
 (2) Despite their revocation by subclause (1), the Accident Insurance (Review Costs and Appeals) Regulations 1999 continue to apply for the purposes of [section 342(2)(b)](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104132) of the Act.
 
+<a id="LMS1556033"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[r 3A](#LMS1556014)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 27 November 2025, by [regulation 7](../2025/240-accident-compensation-review-costs-and-appeals-amendment-regulations-2025.md#LMS1530956) of the Accident Compensation (Review Costs and Appeals) Amendment Regulations 2025 (SL 2025/240).
+
+</details>
+
+<a id="LMS1556032"></a>
+
+## Part 1 Provision relating to Accident Compensation (Review Costs and Appeals) Amendment Regulations 2025
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 1: inserted, on 27 November 2025, by [regulation 7](../2025/240-accident-compensation-review-costs-and-appeals-amendment-regulations-2025.md#LMS1530956) of the Accident Compensation (Review Costs and Appeals) Amendment Regulations 2025 (SL 2025/240).
+
+</details>
+
+<a id="LMS1556031"></a>
+
+#### 1 Review arising from claim decision by Corporation before 27 November 2025
+
+(1) This clause applies to a review arising from a decision.
+
+(2) An award of costs and expenses under [section 148](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101840) of the Act in relation to the review must be made in accordance with these regulations as in force immediately before 27 November 2025.
+
+(3) For the purposes of this clause, **decision** means a decision on a claim made by the Corporation before 27 November 2025.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 1: inserted, on 27 November 2025, by [regulation 7](../2025/240-accident-compensation-review-costs-and-appeals-amendment-regulations-2025.md#LMS1530956) of the Accident Compensation (Review Costs and Appeals) Amendment Regulations 2025 (SL 2025/240).
+
+</details>
+
 <a id="DLM117456"></a>
 
 ## Schedule 1 Scale of costs and expenses on review
@@ -214,34 +269,21 @@ If a notice of appeal is sent to or filed in the specified registry, a Judge may
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1: replaced, on 1 June 2017, by [regulation 6](../2017/72-accident-compensation-review-costs-and-appeals-amendment-regulations-2017.md#DLM7213811) of the Accident Compensation (Review Costs and Appeals) Amendment Regulations 2017 (LI 2017/72).
+- Schedule 1: replaced, on 27 November 2025, by [regulation 8](../2025/240-accident-compensation-review-costs-and-appeals-amendment-regulations-2025.md#LMS1530957) of the Accident Compensation (Review Costs and Appeals) Amendment Regulations 2025 (SL 2025/240).
 
 </details>
 
-<a id="DLM3281300"></a>
-
-##### *Section 148, Accident Compensation Act 2001*
-
-| **Item** |  | **Maximum award**<br>**($)** | **Rate**<br>**($)** |
-| --- | --- | --- | --- |
-| Applicant's or another person's representation (awards for items in this category may be made in respect of 1 representative only)— |  |  |  |
-| - (a) preparation and lodging of application for review under [section 135](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101823) |  | 136.35 |  |
-| - (b) participation in a case conference on behalf of applicant or another person before review hearing |  | 68.18 |  |
-| - (c) other preparation of case for review |  | 409.07 |  |
-| - (d) appearance at hearing on behalf of applicant or another person— |  | 409.07 |  |
-|  | - (i) first hour of hearing (or part thereof) |  | 204.53 |
-|  | - (ii) second hour of hearing |  | 34.08 per 15 minutes |
-|  | - (iii) later hours of hearing |  | 17.05 per 15 minutes |
-| All relevant and reasonably necessary reports for applicant or another person by any registered specialists (as defined by [regulation 3](#DLM117431)) |  | 1,090.84 |  |
-| All relevant and reasonably necessary reports prepared for applicant or another person by a person with a recognised qualification to express a competent view on a matter in issue (for example, a person undertaking an occupational assessment, an architect, or a general medical practitioner)— |  |  |  |
-| - (a) if only 1 report is provided |  | 545.42 |  |
-| - (b) if 2 or more reports are provided |  | 818.12 |  |
-| at the following rates: |  |  |  |
-| - (a) first hour (or part thereof) of preparation |  |  | 204.53 |
-| - (b) second hour of preparation |  |  | 51.13 per 15 minutes |
-| - (c) third hour of preparation |  |  | 34.08 per 15 minutes |
-| Other expenses reasonably incurred by applicant or another person, or on behalf of an applicant or other person, associated with a hearing (for example, transport to a hearing or time off work for an applicant, another person, a representative, or a witness or support person such as whānau support; disbursements such as photocopying, childcare, or telephone charges)— |  | 681.77 |  |
-|  | for transport within this category | 178.78 | 0.29 per kilometre for private transport |
+| **Category** | **Maximum award**<br>**($)** |
+| --- | --- |
+| **Representation costs**: The actual and reasonably necessary costs associated with engaging lay advocate(s) or lawyer(s) to prepare for, and attend, a hearing. An award in this category may be made only in respect of 1 of the following 4 types of review and once per review, regardless of the number of representatives: |  |
+| *Lay advocate* |  |
+| - (a) category A review | 1,050 |
+| - (b) category B review | 2,100 |
+| *Lawyer* |  |
+| - (a) category A review | 2,100 |
+| - (b) category B review | 4,200 |
+| **Medical and other evidential reports**: Costs associated with obtaining relevant and reasonably necessary medical and other evidential reports from a person with a recognised qualification to express a competent view on a matter in issue (for example, a person undertaking an occupational assessment, an architect, or a general medical practitioner) that an applicant may require to support their case. Awards in this category may be made only in respect of actual and reasonably necessary costs.<br>The maximum award for this category is for the entire review (not per report). | 4,150 |
+| **Other expenses**: Other expenses that are reasonably necessary and incurred by an applicant or another person, or on behalf of an applicant or another person, associated with a hearing (for example, transport to a hearing or time off work for an applicant, another person, a representative, or for a witness, a support person, or whānau support; disbursements such as photocopying, child care, or telephone charges).<br>Transport expenses covered by [regulations 8](13-injury-prevention-rehabilitation-and-compensation-ancillary-services.md#DLM109355) and [11](13-injury-prevention-rehabilitation-and-compensation-ancillary-services.md#DLM109358) of the Accident Compensation (Ancillary Services) Regulations 2002 are to be paid in accordance with those regulations as if, for the purpose of regulating transport expenses, those regulations applied to a hearing.<br>The maximum award for this category is for all expenses associated with a hearing. | 1,500 |
 
 <a id="DLM117460"></a>
 
@@ -285,28 +327,30 @@ If a notice of appeal is sent to or filed in the specified registry, a Judge may
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 28 March 2002.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Accident Compensation (Review Costs and Appeals) Regulations 2002 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Accident Compensation (Review Costs and Appeals) Regulations 2002 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+[Accident Compensation (Review Costs and Appeals) Amendment Regulations 2025](../2025/240-accident-compensation-review-costs-and-appeals-amendment-regulations-2025.md#LMS1530938) (SL 2025/240)
 
 [Accident Compensation (Review Costs and Appeals) Amendment Regulations 2017](../2017/72-accident-compensation-review-costs-and-appeals-amendment-regulations-2017.md#DLM7213800) (LI 2017/72)
 
 [Injury Prevention, Rehabilitation, and Compensation (Review Costs and Appeals) Amendment Regulations 2014](../2014/162-injury-prevention-rehabilitation-and-compensation-review-costs-and-appeals.md#DLM5995405) (LI 2014/162)
-
-Health Practitioners Competence Assurance Act 2003 (2003 No 48): [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009)
