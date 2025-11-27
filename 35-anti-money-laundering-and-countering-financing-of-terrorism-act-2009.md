@@ -9,9 +9,9 @@ assent: "2009-10-16"
 
 # Anti-Money Laundering and Countering Financing of Terrorism Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/35/en/2023-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/35/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 April 2023
+**Version as at:** 27 November 2025
 
 **Assent:** 16 October 2009
 
@@ -417,7 +417,7 @@ This Act is the Anti-Money Laundering and Countering Financing of Terrorism Act 
 - (a) means a cash transaction that occurs outside of a business relationship and is equal to or above the applicable threshold value (whether the transaction is carried out in a single operation or several operations that appear to be linked); and
 - (b) includes a transaction or class of transactions declared by regulations to be an occasional transaction for the purposes of this Act; but
 - (c) excludes—
-  - (i) cheque deposits; and
+  - (i) cheque deposits made at a registered bank or non-bank deposit taker; and
   - (ii) a transaction or class of transactions declared by regulations not to be an occasional transaction for the purposes of this Act
 
 **occasional transaction or activity** means—
@@ -598,6 +598,7 @@ This Act is the Anti-Money Laundering and Countering Financing of Terrorism Act 
 - Section 5(1) **non-bank deposit taker**: inserted, on 11 August 2017, by [section 5(1)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161216) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) **occasional activity**: inserted, on 11 August 2017, by [section 5(1)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161216)of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) **occasional transaction** paragraph (a): amended, on 11 August 2017, by [section 5(6)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161216) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 5(1) **occasional transaction** paragraph (c)(i): amended, on 27 November 2025, by [section 9](../2025/74-statutes-amendment-act-2025.md#LMS990591) of the Statutes Amendment Act 2025 (2025 No 74).
 - Section 5(1) **occasional transaction or activity**: inserted, on 11 August 2017, by [section 5(1)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161216) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) **prescribed transaction**: inserted, on 1 July 2017, by [section 5(1)](../2015/96-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2015.md#DLM6602209) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2015 (2015 No 96).
 - Section 5(1) **prescribed transaction** paragraph (a): amended, on 11 August 2017, by [section 5(7)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161216) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
@@ -851,7 +852,7 @@ A reporting entity must obtain the following identity information in relation to
 
 (1) A reporting entity must—
 
-- (a) take reasonable steps to satisfy itself that the information obtained under [section 15](#DLM2140853) is correct; and
+- (a) take reasonable steps to satisfy itself that the information obtained under [section 15](#DLM2140853) (other than the information obtained under section 15(d)) is correct; and
 - (b) according to the level of risk involved, take reasonable steps to verify any beneficial owner's identity so that the reporting entity is satisfied that it knows who the beneficial owner is; and
 - (c) if a person is acting on behalf of the customer, according to the level of risk involved, take reasonable steps to verify the person's identity and authority to act on behalf of the customer so that the reporting entity is satisfied it knows who the person is and that the person has authority to act on behalf of the customer; and
 - (d) verify any other information prescribed by regulations.
@@ -866,6 +867,7 @@ A reporting entity must obtain the following identity information in relation to
 
 <details><summary>Amendment history</summary>
 
+- Section 16(1)(a): amended, on 27 November 2025, by [section 10](../2025/74-statutes-amendment-act-2025.md#LMS990592) of the Statutes Amendment Act 2025 (2025 No 74).
 - Section 16(1)(a): amended, on 5 December 2013, by [section 5](../2013/106-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2013.md#DLM5621509) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2013 (2013 No 106).
 - Section 16(2): amended, on 11 August 2017, by [section 68](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7340644) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 16(3)(b): amended, on 11 August 2017, by [section 11](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7340620) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
@@ -1070,7 +1072,9 @@ In the circumstances described in [section 18(1)(a)](#DLM2333612), a reporting e
 (1) A reporting entity must—
 
 - (a) conduct the verification of identity requirements for standard customer due diligence set out in [section 16](#DLM2140854); and
-- (b) according to the level of risk involved, take reasonable steps to verify the information obtained under [section 23(1)(a)](#DLM2140863); and
+- (b) according to the level of risk involved, take reasonable steps to verify the information obtained under—
+  - (i) [section 15(d)](#DLM2140853); and
+  - (ii) [section 23(1)(a)](#DLM2140863); and
 - (c) verify any other information prescribed by regulations.
 
 (2) Except as provided in subsection (3), a reporting entity must carry out verification of identity before establishing a business relationship or conducting an occasional transaction or activity.
@@ -1083,6 +1087,7 @@ In the circumstances described in [section 18(1)(a)](#DLM2333612), a reporting e
 
 <details><summary>Amendment history</summary>
 
+- Section 24(1)(b): replaced, on 27 November 2025, by [section 11](../2025/74-statutes-amendment-act-2025.md#LMS1026212) of the Statutes Amendment Act 2025 (2025 No 74).
 - Section 24(2): amended, on 11 August 2017, by [section 68](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7340644) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 24(3)(b): amended, on 11 August 2017, by [section 16](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7340623) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 
@@ -1501,19 +1506,17 @@ For the purposes of this subpart,—
 
 #### 40 Reporting entities to report suspicious activities
 
-(1) Subsections (3) and (4) apply to reporting entities other than high-value dealers.
+(1) A reporting entity other than a high-value dealer or law firm must, as soon as practicable but no later than 3 working days after forming its suspicion, report the activity, or suspicious activity, to the Commissioner in accordance with [section 41](#DLM2140893).
 
-(2) Subsection (5) applies to high-value dealers.
+(2) A law firm must, as soon as practicable, but no later than 5 working days after forming its suspicion, report the activity or suspicious activity to the Commissioner in accordance with [section 41](#DLM2140893).
 
-(3) If this subsection applies, the reporting entity must, as soon as practicable but no later than 3 working days after forming its suspicion, report the activity, or suspicious activity, to the Commissioner in accordance with [section 41](#DLM2140893).
+(3) Despite subsection (2), a law firm is not required to disclose any information that the law firm believes on reasonable grounds is a privileged communication.
 
-(4) Nothing in subsection (3) requires any person to disclose any information that the person believes on reasonable grounds is a privileged communication.
-
-(5) A high-value dealer may report a suspicious activity to the Commissioner.
+(4) A high-value dealer may report a suspicious activity to the Commissioner.
 
 <details><summary>Amendment history</summary>
 
-- Section 40: replaced, on 11 August 2017, by [section 25](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161289) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 40: replaced, on 27 November 2025, by [section 12](../2025/74-statutes-amendment-act-2025.md#LMS990594) of the Statutes Amendment Act 2025 (2025 No 74).
 
 </details>
 
@@ -1741,13 +1744,14 @@ An AML/CFT supervisor that has, in the performance and exercise of its functions
 
 #### 48A Reporting entities to report certain prescribed transactions
 
-(1) Despite any other enactment or rule of law, but subject to any regulations made under [section 154](#DLM2141062), if a person conducts a prescribed transaction through a reporting entity, the reporting entity must (as soon as practicable, but not later than 10 working days after the transaction) report the transaction to the Commissioner in accordance with [section 48B](#DLM7325024).
+(1) Despite any other enactment or rule of law, but subject to any regulations made under [section 154](#DLM2141062), if a person conducts a prescribed transaction through a reporting entity, the reporting entity must (as soon as practicable, but not later than 20 working days after the transaction) report the transaction to the Commissioner in accordance with [section 48B](#DLM7325024).
 
 (2) Nothing in subsection (1) requires any lawyer to disclose any privileged communication (as defined in [section 42](#DLM2140894)).
 
 <details><summary>Amendment history</summary>
 
 - Section 48A: inserted, on 1 July 2017, by [section 9](../2015/96-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2015.md#DLM6602222) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2015 (2015 No 96).
+- Section 48A(1): amended, on 27 November 2025, by [section 13](../2025/74-statutes-amendment-act-2025.md#LMS990595) of the Statutes Amendment Act 2025 (2025 No 74).
 
 </details>
 
@@ -4635,6 +4639,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Statutes Amendment Act 2025 (2025 No 74): [Part 2](../2025/74-statutes-amendment-act-2025.md#LMS990596)
 
 Criminal Activity Intervention Legislation Act 2023 (2023 No 7): [Part 4](../2023/7-criminal-activity-intervention-legislation-act-2023.md#LMS754088)
 
