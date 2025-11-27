@@ -9,9 +9,9 @@ assent: "1957-10-23"
 
 # Oaths and Declarations Act 1957
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/88-oaths-and-declarations-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/88-oaths-and-declarations-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/88-oaths-and-declarations-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/88/en/2023-10-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/88-oaths-and-declarations-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/88-oaths-and-declarations-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/88-oaths-and-declarations-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/88/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 October 2023
+**Version as at:** 27 November 2025
 
 **Assent:** 24 October 1957
 
@@ -45,6 +45,8 @@ An Act to consolidate and amend certain enactments of the Parliament of New Zeal
 
 In this Act, unless the context otherwise requires,—
 
+**audiovisual link** means facilities that enable audio and visual communication between people in different places
+
 **Commonwealth** means the British Commonwealth of Nations; and includes every territory for whose international relations the Government of any Commonwealth country is responsible; and also includes the Republic of Ireland as if that country were a member of the British Commonwealth of Nations
 
 **Commonwealth representative** means any Ambassador, High Commissioner, Commissioner, Minister, Counsellor, Chargé d'Affaires, Head of Mission, Consular Officer, Pro-consul, Trade Commissioner, or Tourist Commissioner of a Commonwealth country (including New Zealand); and includes any person lawfully acting for any such officer; and also includes any diplomatic secretary on the staff of any such Ambassador, High Commissioner, Commissioner, Minister, Counsellor, Chargé d'Affaires, or Head of Mission
@@ -59,6 +61,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Section 2 **audiovisual link**: inserted, on 27 November 2025, by [section 114](../2025/74-statutes-amendment-act-2025.md#LMS990772) of the Statutes Amendment Act 2025 (2025 No 74).
 - Section 2 **Commonwealth representative**: amended, on 23 October 1963, by section 2 of the Oaths and Declarations Amendment Act 1963 (1963 No 106).
 
 </details>
@@ -66,6 +69,33 @@ In this Act, unless the context otherwise requires,—
 <a id="DLM314571"></a>
 
 ## Part 1 Oaths, affirmations, and declarations in general
+
+### Use of audiovisual links
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 27 November 2025, by [section 115](../2025/74-statutes-amendment-act-2025.md#LMS990775) of the Statutes Amendment Act 2025 (2025 No 74).
+
+</details>
+
+<a id="LMS1559205"></a>
+
+#### 2A Requirements relating to oaths, affirmations, and declarations may be met by audiovisual link
+
+(1) Where this Part requires an oath to be taken, or an affirmation or a declaration to be made, in the presence of the person administering the oath or affirmation or taking the declaration (the **administrator**), that requirement may be met using an audiovisual link (subject to subsections (2) and (3)).
+
+(2) The oath or affirmation may not be administered, and the declaration may not be made, by audio communication only.
+
+(3) If the oath, affirmation, or declaration is, or is required to be evidenced, in a document,—
+
+- (a) the administrator must be satisfied that the person taking the oath, or making the affirmation or declaration, signed the document concerned in the course of the audiovisual link; and
+- (b) as soon as practicable after signing the document, the person must send the signed document (or a photograph or scan of the signed document) to the administrator for the administrator to sign.
+
+<details><summary>Amendment history</summary>
+
+- Section 2A: inserted, on 27 November 2025, by [section 115](../2025/74-statutes-amendment-act-2025.md#LMS990775) of the Statutes Amendment Act 2025 (2025 No 74).
+
+</details>
 
 ### Oaths and affirmations
 
@@ -831,6 +861,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Statutes Amendment Act 2025 (2025 No 74): [Part 30](../2025/74-statutes-amendment-act-2025.md#LMS990776)
 
 Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25): Part 2 [subpart 8](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS838687)
 
