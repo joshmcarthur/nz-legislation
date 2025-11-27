@@ -10,9 +10,9 @@ gazetted: "2023-09-07"
 
 # Incorporated Societies Regulations 2023
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/240-incorporated-societies-regulations-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/240-incorporated-societies-regulations-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2023/240-incorporated-societies-regulations-2023.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/240/en/2023-10-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/240-incorporated-societies-regulations-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/240-incorporated-societies-regulations-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2023/240-incorporated-societies-regulations-2023.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/240/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 October 2023
+**Version as at:** 27 November 2025
 
 Cindy Kiro, Governor-General
 
@@ -59,9 +59,16 @@ In these regulations, unless the context otherwise requires,—
 
 **Act** means the [Incorporated Societies Act 2022](../../../act/public/2022/12-incorporated-societies-act-2022.md#LMS100807)
 
-**entity’s Act**, in relation to a specified entity, has the meaning given in [clause 1](../../../act/public/2022/12-incorporated-societies-act-2022.md#LMS324044) of Schedule 3 of the Act
+**entity’s legislation**, in relation to a specified entity, has the meaning given in [clause 1](../../../act/public/2022/12-incorporated-societies-act-2022.md#LMS324044) of Schedule 3 of the Act
 
 **specified entity** has the meaning given in [clause 1](../../../act/public/2022/12-incorporated-societies-act-2022.md#LMS324044) of Schedule 3 of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3 **entity’s Act**: revoked, on 27 November 2025, by [section 74(1)](../../../act/public/2025/74-statutes-amendment-act-2025.md#LMS990712) of the Statutes Amendment Act 2025 (2025 No 74).
+- Regulation 3 **entity’s legislation**: inserted, on 27 November 2025, by [section 74(2)](../../../act/public/2025/74-statutes-amendment-act-2025.md#LMS990712) of the Statutes Amendment Act 2025 (2025 No 74).
+
+</details>
 
 <a id="LMS891524"></a>
 
@@ -638,10 +645,10 @@ The following Acts are specified for the purposes of [section 257](../../../act/
 
 #### 51 Application for reregistration of specified entity as incorporated society: prescribed information
 
-For the purposes of [clause 3(b)](../../../act/public/2022/12-incorporated-societies-act-2022.md#LMS324046) of Schedule 3 of the Act, an application from a specified entity for reregistration as a society under the Act must contain, or be accompanied by, the following information in respect of the entity (in addition to the information required by [clause 3(a) and (c)](../../../act/public/2022/12-incorporated-societies-act-2022.md#LMS324046) to (e) of Schedule 3 of the Act):
+For the purposes of [clause 3(b)](../../../act/public/2022/12-incorporated-societies-act-2022.md#LMS324046) of Schedule 3 of the Act, an application from a specified entity for reregistration as a society under the Act must contain, or be accompanied by, the following information in respect of the entity (in addition to the information required by [clause 3(a) and (c) to (e)](../../../act/public/2022/12-incorporated-societies-act-2022.md#LMS324046) of Schedule 3 of the Act):
 
 - (a) the entity’s New Zealand Business Number (if any):
-- (b) the Title of the entity’s Act and of any secondary legislation in force under that Act:
+- (b) the Title of the entity’s legislation and of any secondary legislation in force under the entity’s legislation:
 - (c) the physical address of the proposed registered office:
 - (d) the balance date:
 - (e) the names of the proposed officers:
@@ -652,6 +659,13 @@ For the purposes of [clause 3(b)](../../../act/public/2022/12-incorporated-socie
 - (g) confirmation that a named officer considers the number of persons applying to reregister the entity as a society under the Act is 10 or more as required by [section 8(1)](../../../act/public/2022/12-incorporated-societies-act-2022.md#LMS100863) of the Act (*see* [section 14](../../../act/public/2022/12-incorporated-societies-act-2022.md#LMS100869) of the Act for how a body corporate is counted):
 - (h) confirmation that a named officer considers the proposed constitution complies with the Act:
 - (i) evidence to show that the entity has complied with [clause 2 of Schedule 3](../../../act/public/2022/12-incorporated-societies-act-2022.md#LMS324045) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 51(b): amended, on 27 November 2025, by [section 75(a)](../../../act/public/2025/74-statutes-amendment-act-2025.md#LMS990713) of the Statutes Amendment Act 2025 (2025 No 74).
+- Regulation 51(b): amended, on 27 November 2025, by [section 75(b)](../../../act/public/2025/74-statutes-amendment-act-2025.md#LMS990713) of the Statutes Amendment Act 2025 (2025 No 74).
+
+</details>
 
 <a id="LMS891605"></a>
 
@@ -1130,5 +1144,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Statutes Amendment Act 2025 (2025 No 74): [sections 74](../../../act/public/2025/74-statutes-amendment-act-2025.md#LMS990712), [75](../../../act/public/2025/74-statutes-amendment-act-2025.md#LMS990713)
 
 [Incorporated Societies Amendment Regulations 2023](273-incorporated-societies-amendment-regulations-2023.md#LMS912304) (SL 2023/273)
