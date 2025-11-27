@@ -9,9 +9,9 @@ assent: "2001-09-19"
 
 # Accident Compensation Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2025-03-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 March 2025
+**Version as at:** 27 November 2025
 
 **Former title:** Injury Prevention, Rehabilitation, and Compensation Act 2001
 
@@ -1748,7 +1748,7 @@ In [sections 40](#DLM100963) and [45](#DLM100969), **Corporation** includes—
 (1) If the Minister agrees with the draft Code forwarded to him or her under [section 42(5)](#DLM100965), the Corporation must, as soon as practicable, arrange for the draft Code to be notified—
 
 - (a) in the *Gazette*; and
-- (b) in daily newspapers published in Auckland, Hamilton, Wellington, Christchurch, and Dunedin.
+- (b) on an Internet site maintained by or on behalf of the Corporation.
 
 (2) Notification of the draft Code must state—
 
@@ -1761,6 +1761,12 @@ In [sections 40](#DLM100963) and [45](#DLM100969), **Corporation** includes—
 
 - (a) prepare a report on the submissions, including any proposed amendments to the draft Code; and
 - (b) forward the report to the Minister.
+
+<details><summary>Amendment history</summary>
+
+- Section 43(1)(b): replaced, on 27 November 2025, by [section 4](../2025/74-statutes-amendment-act-2025.md#LMS990583) of the Statutes Amendment Act 2025 (2025 No 74).
+
+</details>
 
 <a id="DLM100968"></a>
 
@@ -6499,7 +6505,7 @@ SR 1996/196 r 26
 
 #### 250 Penalties and interest due to Corporation in respect of unpaid levies
 
-(1) This section applies if any levy payable under this Act or any former Act is unpaid on the day  after the date on which payment is due.
+(1) This section applies if any levy payable under this Act or any former Act is unpaid on the day after the date on which payment is due.
 
 (2) The due date for payment may not be less than 30 days after the date of the notice advising that the levy is payable.
 
@@ -7494,7 +7500,7 @@ The provisions set out in [Schedule 5](#DLM106143) apply in relation to the Corp
 
 (5) In subsection (2), **relevant Acts** means—
 
-- (a) Disabled Persons Employment Promotion Act 1960:
+- (a) *\[Repealed\]*
 - (b) [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316):
 - (c) [Equal Pay Act 1972](../1972/118-equal-pay-act-1972.md#DLM407769):
 - (d) [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221):
@@ -7522,6 +7528,7 @@ The provisions set out in [Schedule 5](#DLM106143) apply in relation to the Corp
 - Section 286(3): replaced, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 286(3): amended, on 4 April 2016, by [section 15(5)](../2015/71-accident-compensation-amendment-act-2015.md#DLM6564830) of the Accident Compensation Amendment Act 2015 (2015 No 71).
 - Section 286(4): replaced, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 286(5)(a): repealed, on 27 November 2025, by [section 5](../2025/74-statutes-amendment-act-2025.md#LMS990584) of the Statutes Amendment Act 2025 (2025 No 74).
 - Section 286(5)(e): amended, on 4 April 2016, by [section 15(6)](../2015/71-accident-compensation-amendment-act-2015.md#DLM6564830) of the Accident Compensation Amendment Act 2015 (2015 No 71).
 - Section 286(5)(g): substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 - Section 286(5)(m): inserted, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
@@ -8008,7 +8015,13 @@ To avoid doubt, goods and services tax under the [Goods and Services Tax Act 198
 
 1998 No 114 s 378
 
-### Informations
+### Charging documents
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 27 November 2025, by [section 6](../2025/74-statutes-amendment-act-2025.md#LMS990586) of the Statutes Amendment Act 2025 (2025 No 74).
+
+</details>
 
 <a id="DLM103461"></a>
 
@@ -8813,7 +8826,7 @@ The Minister may not make any recommendation in respect of regulations made unde
 
 (2) The Corporation must consult levy payers before recommending to the Minister that such regulations be made, and that obligation to consult is satisfied if—
 
-- (a) the Corporation publicly notifies its intention to recommend to the Minister that such regulations be made by publishing in the *Gazette*, and in a daily newspaper circulating in each of the cities of Auckland, Hamilton, Wellington, Christchurch, and Dunedin, a notice—
+- (a) the Corporation publicly notifies its intention to recommend to the Minister that such regulations be made by publishing in the *Gazette*, and on an Internet site maintained by or on behalf of the Corporation, a notice—
   - (i) stating that the Corporation is proposing to recommend that such regulations be made; and
   - (ii) *\[Repealed\]*
   - (iii) explaining the Corporation's proposal to recommend the making of the proposed regulations, or stating where a copy of that explanation may be obtained; and
@@ -8828,7 +8841,7 @@ The Minister may not make any recommendation in respect of regulations made unde
 - (a) the funding policy statement issued under [section 166B](#DLM6605705); and
 - (b) any relevant policy direction given under [section 103](../2004/115-crown-entities-act-2004.md#DLM330351) of the Crown Entities Act 2004.
 
-(4) The Corporation must, after recommending to the Minister the making of regulations under this Act prescribing the rates of levies, publish in the *Gazette*, and in a daily newspaper circulating in each of the cities of Auckland, Hamilton, Wellington, Christchurch, and Dunedin, a notice—
+(4) The Corporation must, after recommending to the Minister the making of regulations under this Act prescribing the rates of levies, publish in the *Gazette*, and on an Internet site maintained by or on behalf of the Corporation, a notice—
 
 - (a) stating that such a recommendation has been made; and
 - (b) stating where copies of the recommendation, and any information that accompanied the recommendation, may be obtained.
@@ -8852,9 +8865,11 @@ The Minister may not make any recommendation in respect of regulations made unde
 <details><summary>Amendment history</summary>
 
 - Section 331 heading: amended, on 24 September 2015, by [section 6(1)](../2015/85-accident-compensation-financial-responsibility-and-transparency-amendment-act.md#DLM6474019) of the Accident Compensation (Financial Responsibility and Transparency) Amendment Act 2015 (2015 No 85).
+- Section 331(2)(a): amended, on 27 November 2025, by [section 7](../2025/74-statutes-amendment-act-2025.md#LMS990587) of the Statutes Amendment Act 2025 (2025 No 74).
 - Section 331(2)(a)(ii): repealed, on 11 May 2005, by [section 57](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347249) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Section 331(2)(a)(iv): repealed, on 24 September 2015, by [section 6(2)](../2015/85-accident-compensation-financial-responsibility-and-transparency-amendment-act.md#DLM6474019) of the Accident Compensation (Financial Responsibility and Transparency) Amendment Act 2015 (2015 No 85).
 - Section 331(3): replaced, on 24 September 2015, by [section 6(3)](../2015/85-accident-compensation-financial-responsibility-and-transparency-amendment-act.md#DLM6474019) of the Accident Compensation (Financial Responsibility and Transparency) Amendment Act 2015 (2015 No 85).
+- Section 331(4): amended, on 27 November 2025, by [section 7](../2025/74-statutes-amendment-act-2025.md#LMS990587) of the Statutes Amendment Act 2025 (2025 No 74).
 - Section 331(5A): inserted, on 24 September 2015, by [section 6(4)](../2015/85-accident-compensation-financial-responsibility-and-transparency-amendment-act.md#DLM6474019) of the Accident Compensation (Financial Responsibility and Transparency) Amendment Act 2015 (2015 No 85).
 - Section 331(5B): inserted, on 24 September 2015, by [section 6(4)](../2015/85-accident-compensation-financial-responsibility-and-transparency-amendment-act.md#DLM6474019) of the Accident Compensation (Financial Responsibility and Transparency) Amendment Act 2015 (2015 No 85).
 - Section 331(5B)(c): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
@@ -12891,7 +12906,7 @@ For the purposes of this Part, any child of the claimant who is born within 12 m
 [ss 30(3)](#DLM100926), [60](#DLM100989)
 
 - (1) Pneumoconioses caused by sclerogenetic mineral dust (silicosis, anthraco-silicosis, asbestosis) and silico-tuberculosis, provided that silicosis is an essential factor in causing the resultant incapacity or death.
-- (2) Lung cancer or mesothelioma diagnosed as caused by asbestos.
+- (2) Lung cancer, mesothelioma, laryngeal cancer, or ovarian cancer diagnosed as caused by asbestos.
 - (3) Diseases of a type generally accepted by the medical profession as caused by beryllium or its toxic compounds.
 - (4) Diseases of a type generally accepted by the medical profession as caused by phosphorus or its toxic compounds.
 - (5) Diseases of a type generally accepted by the medical profession as caused by chrome or its toxic compounds.
@@ -12910,7 +12925,7 @@ For the purposes of this Part, any child of the claimant who is born within 12 m
 - (18) Brucellosis diagnosed as caused by working with animals or their carcasses.
 - (19) Orf diagnosed as caused by working with animals or their carcasses.
 - (20) Streptococcus suis diagnosed as caused by working with animals or their carcasses.
-- (21) Angiosarcoma of the liver diagnosed as caused by vinyl chloride monomer.
+- (21) Angiosarcoma of the liver or hepatocellular carcinoma diagnosed as caused by vinyl chloride monomer.
 - (22) Byssinosis diagnosed as caused by working with cotton, flax, hemp, or sisal dust.
 - (23) Pneumoconiosis diagnosed as caused by tin, iron oxide, barium, or cobalt.
 - (24) Diseases of a type generally accepted by the medical profession as caused by tungsten.
@@ -12931,13 +12946,24 @@ For the purposes of this Part, any child of the claimant who is born within 12 m
 - (39) Chronic renal failure diagnosed as caused by metals such as cadmium or copper, including via welding fumes.
 - (40) Occupational allergic contact dermatitis diagnosed as caused by recognised sensitising agents inherent in the work process such as, but not limited to, nickel and other metals, rubber additives, resins, petroleum distillates, solvents, soaps, detergents, and plant allergens.
 - (41) Vitiligo diagnosed as caused by para-tertiary-butylphenol, para-tertiary-butylcatechol, para-amylphenol, hydroquinone, or the monobenzyl or monobutyl ether of hydroquinone.
+- (42) Malignant mesothelioma diagnosed as caused by erionite.
+- (43) Heat-induced cataracts diagnosed as caused by infrared radiation.
+- (44) Nasal cancer diagnosed as caused by nickel.
+- (45) Chronic corneal ulcer diagnosed as caused by ammonia.
+- (46) Cholangiocarcinoma diagnosed as caused by 1,2-dichloropropane.
+- (47) Leukaemia diagnosed as caused by butadiene.
+- (48) Kidney cancer diagnosed as caused by trichloroethylene.
+- (49) Ocular melanoma diagnosed as caused by ultraviolet radiation (UVR) exposure from work involving welding.
+- (50) Asthma diagnosed as caused by potroom emissions.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 item 2: amended, on 27 November 2025, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2025/238-accident-compensation-occupational-diseases-order-2025.md#LMS1531079) of the Accident Compensation (Occupational Diseases) Order 2025 (SL 2025/238).
 - Schedule 2 item 18: added, on 17 January 2008, by [clause 4](../../../secondary-legislation/pco-drafted/2007/402-injury-prevention-rehabilitation-and-compensation-occupational-diseases-order.md#DLM1013908) of the Injury Prevention, Rehabilitation, and Compensation (Occupational Diseases) Order 2007 (SR 2007/402).
 - Schedule 2 item 19: added, on 17 January 2008, by [clause 4](../../../secondary-legislation/pco-drafted/2007/402-injury-prevention-rehabilitation-and-compensation-occupational-diseases-order.md#DLM1013908) of the Injury Prevention, Rehabilitation, and Compensation (Occupational Diseases) Order 2007 (SR 2007/402).
 - Schedule 2 item 20: added, on 17 January 2008, by [clause 4](../../../secondary-legislation/pco-drafted/2007/402-injury-prevention-rehabilitation-and-compensation-occupational-diseases-order.md#DLM1013908) of the Injury Prevention, Rehabilitation, and Compensation (Occupational Diseases) Order 2007 (SR 2007/402).
 - Schedule 2 item 21: added, on 17 January 2008, by [clause 4](../../../secondary-legislation/pco-drafted/2007/402-injury-prevention-rehabilitation-and-compensation-occupational-diseases-order.md#DLM1013908) of the Injury Prevention, Rehabilitation, and Compensation (Occupational Diseases) Order 2007 (SR 2007/402).
+- Schedule 2 item 21: amended, on 27 November 2025, by [clause 4(2)](../../../secondary-legislation/pco-drafted/2025/238-accident-compensation-occupational-diseases-order-2025.md#LMS1531079) of the Accident Compensation (Occupational Diseases) Order 2025 (SL 2025/238).
 - Schedule 2 item 22: added, on 17 January 2008, by [clause 4](../../../secondary-legislation/pco-drafted/2007/402-injury-prevention-rehabilitation-and-compensation-occupational-diseases-order.md#DLM1013908) of the Injury Prevention, Rehabilitation, and Compensation (Occupational Diseases) Order 2007 (SR 2007/402).
 - Schedule 2 item 23: added, on 17 January 2008, by [clause 4](../../../secondary-legislation/pco-drafted/2007/402-injury-prevention-rehabilitation-and-compensation-occupational-diseases-order.md#DLM1013908) of the Injury Prevention, Rehabilitation, and Compensation (Occupational Diseases) Order 2007 (SR 2007/402).
 - Schedule 2 item 24: added, on 17 January 2008, by [clause 4](../../../secondary-legislation/pco-drafted/2007/402-injury-prevention-rehabilitation-and-compensation-occupational-diseases-order.md#DLM1013908) of the Injury Prevention, Rehabilitation, and Compensation (Occupational Diseases) Order 2007 (SR 2007/402).
@@ -12958,6 +12984,15 @@ For the purposes of this Part, any child of the claimant who is born within 12 m
 - Schedule 2 item 39: added, on 17 January 2008, by [clause 4](../../../secondary-legislation/pco-drafted/2007/402-injury-prevention-rehabilitation-and-compensation-occupational-diseases-order.md#DLM1013908) of the Injury Prevention, Rehabilitation, and Compensation (Occupational Diseases) Order 2007 (SR 2007/402).
 - Schedule 2 item 40: added, on 17 January 2008, by [clause 4](../../../secondary-legislation/pco-drafted/2007/402-injury-prevention-rehabilitation-and-compensation-occupational-diseases-order.md#DLM1013908) of the Injury Prevention, Rehabilitation, and Compensation (Occupational Diseases) Order 2007 (SR 2007/402).
 - Schedule 2 item 41: added, on 17 January 2008, by [clause 4](../../../secondary-legislation/pco-drafted/2007/402-injury-prevention-rehabilitation-and-compensation-occupational-diseases-order.md#DLM1013908) of the Injury Prevention, Rehabilitation, and Compensation (Occupational Diseases) Order 2007 (SR 2007/402).
+- Schedule 2 item 42: inserted, on 27 November 2025, by [clause 4(3)](../../../secondary-legislation/pco-drafted/2025/238-accident-compensation-occupational-diseases-order-2025.md#LMS1531079) of the Accident Compensation (Occupational Diseases) Order 2025 (SL 2025/238).
+- Schedule 2 item 43: inserted, on 27 November 2025, by [clause 4(3)](../../../secondary-legislation/pco-drafted/2025/238-accident-compensation-occupational-diseases-order-2025.md#LMS1531079) of the Accident Compensation (Occupational Diseases) Order 2025 (SL 2025/238).
+- Schedule 2 item 44: inserted, on 27 November 2025, by [clause 4(3)](../../../secondary-legislation/pco-drafted/2025/238-accident-compensation-occupational-diseases-order-2025.md#LMS1531079) of the Accident Compensation (Occupational Diseases) Order 2025 (SL 2025/238).
+- Schedule 2 item 45: inserted, on 27 November 2025, by [clause 4(3)](../../../secondary-legislation/pco-drafted/2025/238-accident-compensation-occupational-diseases-order-2025.md#LMS1531079) of the Accident Compensation (Occupational Diseases) Order 2025 (SL 2025/238).
+- Schedule 2 item 46: inserted, on 27 November 2025, by [clause 4(3)](../../../secondary-legislation/pco-drafted/2025/238-accident-compensation-occupational-diseases-order-2025.md#LMS1531079) of the Accident Compensation (Occupational Diseases) Order 2025 (SL 2025/238).
+- Schedule 2 item 47: inserted, on 27 November 2025, by [clause 4(3)](../../../secondary-legislation/pco-drafted/2025/238-accident-compensation-occupational-diseases-order-2025.md#LMS1531079) of the Accident Compensation (Occupational Diseases) Order 2025 (SL 2025/238).
+- Schedule 2 item 48: inserted, on 27 November 2025, by [clause 4(3)](../../../secondary-legislation/pco-drafted/2025/238-accident-compensation-occupational-diseases-order-2025.md#LMS1531079) of the Accident Compensation (Occupational Diseases) Order 2025 (SL 2025/238).
+- Schedule 2 item 49: inserted, on 27 November 2025, by [clause 4(3)](../../../secondary-legislation/pco-drafted/2025/238-accident-compensation-occupational-diseases-order-2025.md#LMS1531079) of the Accident Compensation (Occupational Diseases) Order 2025 (SL 2025/238).
+- Schedule 2 item 50: inserted, on 27 November 2025, by [clause 4(3)](../../../secondary-legislation/pco-drafted/2025/238-accident-compensation-occupational-diseases-order-2025.md#LMS1531079) of the Accident Compensation (Occupational Diseases) Order 2025 (SL 2025/238).
 
 </details>
 
@@ -14491,6 +14526,10 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Statutes Amendment Act 2025 (2025 No 74): [Part 1](../2025/74-statutes-amendment-act-2025.md#LMS990588)
+
+[Accident Compensation (Occupational Diseases) Order 2025](../../../secondary-legislation/pco-drafted/2025/238-accident-compensation-occupational-diseases-order-2025.md#LMS1531073) (SL 2025/238)
 
 Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9): [sections 266](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1024419), [267](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1024420)
 
