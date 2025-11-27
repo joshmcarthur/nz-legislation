@@ -9,9 +9,9 @@ assent: "1964-11-18"
 
 # Burial and Cremation Act 1964
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/75-burial-and-cremation-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/75-burial-and-cremation-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/75-burial-and-cremation-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/75/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/75-burial-and-cremation-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/75-burial-and-cremation-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/75-burial-and-cremation-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/75/en/2025-11-27B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 27 November 2025
 
 **Assent:** 18 November 1964
 
@@ -85,7 +85,7 @@ An Act to consolidate and amend the law relating to the burial and cremation of 
 
 **manager** means the manager of a denominational burial ground
 
-**Maori burial ground** means any land set apart for the purposes of a burial ground under section 439 of the Maori Affairs Act 1953 or any corresponding former provision
+**Maori burial ground** means any land set apart for the purposes of a burial ground under [section 338](../1993/4-te-ture-whenua-maori-act-1993.md#DLM292881) of Te Ture Whenua Maori Act 1993 or any corresponding former provision
 
 **medical practitioner** means a health practitioner who—
 
@@ -146,6 +146,7 @@ An Act to consolidate and amend the law relating to the burial and cremation of 
 - Section 2(1) **give a doctor's certificate**: repealed, on 31 January 2018, by [section 4(1)](../2016/74-burial-and-cremation-amendment-act-2016.md#DLM6983808) of the Burial and Cremation Amendment Act 2016 (2016 No 74).
 - Section 2(1) **health practitioner**: inserted, on 31 January 2018, by [section 4(2)](../2016/74-burial-and-cremation-amendment-act-2016.md#DLM6983808) of the Burial and Cremation Amendment Act 2016 (2016 No 74).
 - Section 2(1) **local authority**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 2(1) **Maori burial ground**: editorial change made by the PCO, on 17 March 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(iii) and (o)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 2(1) **medical practitioner**: inserted, on 31 January 2018, by [section 4(2)](../2016/74-burial-and-cremation-amendment-act-2016.md#DLM6983808) of the Burial and Cremation Amendment Act 2016 (2016 No 74).
 - Section 2(1) **midwife**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) **non-GAAP standard**: inserted, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
@@ -1145,13 +1146,14 @@ provided that nothing in this subsection shall compel the burial in a denominati
 (6) A certificate of cause of death must not be given under subsection (2) or (3) if—
 
 - (a) the death—
-  - (i) must be reported to the New Zealand Police because [section 13](../2006/38-coroners-act-2006.md#DLM377532) (except subsection (1)(b)) of the Coroners Act 2006 applies; or
+  - (i) must be reported to the New Zealand Police because [section 14(2)](../2006/38-coroners-act-2006.md#DLM377533) (except paragraph (f)) of the Coroners Act 2006 applies; or
   - (ii) has been reported to a coroner under [section 15(2)](../2006/38-coroners-act-2006.md#DLM377534) of that Act; and
 - (b) the coroner has decided to open an inquiry into the death.
 
 <details><summary>Amendment history</summary>
 
 - Section 46B: replaced, on 31 January 2018, by [section 7](../2016/74-burial-and-cremation-amendment-act-2016.md#DLM6983825) of the Burial and Cremation Amendment Act 2016 (2016 No 74).
+- Section 46B(6)(a)(i): amended, on 27 November 2025, by [section 24](../2025/74-statutes-amendment-act-2025.md#LMS990610) of the Statutes Amendment Act 2025 (2025 No 74).
 
 </details>
 
@@ -1481,7 +1483,7 @@ commits an offence and shall be liable on conviction to a fine not exceeding 200
 
 (3) Any person who with intent to conceal the commission of an offence, or to impede the prosecution of any person for an offence, procures or attempts to procure the cremation of any body, or with such intent makes any declaration or gives any certificate prescribed by regulations under [section 37](#DLM355498) commits an offence and shall be liable on conviction to imprisonment for a term not exceeding 5 years.
 
-(4) *Amendment(s) incorporated in the [Act(s)](../1957/87-summary-proceedings-act-1957.md#DLM314307)*.
+(4) *Amendment(s) incorporated in the Act(s)*.
 
 <details><summary>Amendment history</summary>
 
@@ -1707,6 +1709,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Statutes Amendment Act 2025 (2025 No 74): [Part 6](../2025/74-statutes-amendment-act-2025.md#LMS990611)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
