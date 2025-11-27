@@ -9,11 +9,19 @@ assent: "2023-07-26"
 
 # Inspector-General of Defence Act 2023
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/42-inspector-general-of-defence-act-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2023/42-inspector-general-of-defence-act-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2023/42-inspector-general-of-defence-act-2023.md) · [Official version](https://www.legislation.govt.nz/act/public/2023/42/en/2023-07-26B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/42-inspector-general-of-defence-act-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2023/42-inspector-general-of-defence-act-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2023/42-inspector-general-of-defence-act-2023.md) · [Official version](https://www.legislation.govt.nz/act/public/2023/42/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 27 November 2025
 
 **Assent:** 26 July 2023
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Ministry of Defence.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -666,9 +674,15 @@ Before disclosing information, a document, or another thing under [section 10](#
 (3) Subsections (1) and (2) do not apply to proceedings for—
 
 - (a) an offence against [section 46](#LMS722803):
-- (b) an offence against [section 78](../1961/43-crimes-act-1961.md#DLM328526), [78AA(1)](../1961/43-crimes-act-1961.md#DLM7453603), [78A(1)](../1961/43-crimes-act-1961.md#DLM328528), [105](../1961/43-crimes-act-1961.md#DLM328753), [105A](../1961/43-crimes-act-1961.md#DLM328755), or [105B](../1961/43-crimes-act-1961.md#DLM328758) of the Crimes Act 1961:
+- (b) an offence against [section 78](../1961/43-crimes-act-1961.md#DLM328526), [78AAA](../1961/43-crimes-act-1961.md#LMS1556548), [78AAB](../1961/43-crimes-act-1961.md#LMS1556625), [78AA(1)](../1961/43-crimes-act-1961.md#DLM7453603), [78A(1)](../1961/43-crimes-act-1961.md#DLM328528), [105](../1961/43-crimes-act-1961.md#DLM328753), [105A](../1961/43-crimes-act-1961.md#DLM328755), or [105B](../1961/43-crimes-act-1961.md#DLM328758) of the Crimes Act 1961:
 - (c) an offence of conspiring to commit an offence against any of those sections of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381):
 - (d) an offence of attempting to commit an offence against any of those sections of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381).
+
+<details><summary>Amendment history</summary>
+
+- Section 37(3)(b): amended, on 27 November 2025, by [section 17](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003105) of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
+
+</details>
 
 <a id="LMS747700"></a>
 
@@ -974,9 +988,15 @@ The Inspector-General must not, in a report of an investigation, make a comment,
 (2) Subsection (1) does not apply to proceedings for—
 
 - (a) an offence against [section 46](#LMS722803):
-- (b) an offence against [section 78](../1961/43-crimes-act-1961.md#DLM328526), [78AA(1)](../1961/43-crimes-act-1961.md#DLM7453603), [78A(1)](../1961/43-crimes-act-1961.md#DLM328528), [105](../1961/43-crimes-act-1961.md#DLM328753), [105A](../1961/43-crimes-act-1961.md#DLM328755), or [105B](../1961/43-crimes-act-1961.md#DLM328758) of the Crimes Act 1961:
+- (b) an offence against [section 78](../1961/43-crimes-act-1961.md#DLM328526), [78AAA](../1961/43-crimes-act-1961.md#LMS1556548), [78AAB](../1961/43-crimes-act-1961.md#LMS1556625), [78AA(1)](../1961/43-crimes-act-1961.md#DLM7453603), [78A(1)](../1961/43-crimes-act-1961.md#DLM328528), [105](../1961/43-crimes-act-1961.md#DLM328753), [105A](../1961/43-crimes-act-1961.md#DLM328755), or [105B](../1961/43-crimes-act-1961.md#DLM328758) of the Crimes Act 1961:
 - (c) an offence of conspiring to commit an offence against any of those sections of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381):
 - (d) an offence of attempting to commit an offence against any of those sections of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381).
+
+<details><summary>Amendment history</summary>
+
+- Section 55(2)(b): amended, on 27 November 2025, by [section 17](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003105) of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
+
+</details>
 
 ### Consequential amendments
 
@@ -1296,16 +1316,22 @@ In [Schedule 4](../1977/110-higher-salaries-commission-act-1977.md#DLM16452), in
 
 > The Inspector-General of Defence and the Deputy Inspector-General of Defence
 
-**Legislative history**
+**Notes**
 
-2022-10-27 Introduction (Bill 178–1)
+### 1 General
 
-2022-11-09 First reading and referral to Foreign Affairs, Defence and Trade Committee
+This is a consolidation of the Inspector-General of Defence Act 2023 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2023-06-23 Reported from Foreign Affairs, Defence and Trade Committee (Bill 178–2)
+### 2 Legal status
 
-2023-07-18 Second reading, committee of the whole House, third reading
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-2023-07-26 Royal assent
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-This Act is administered by the Ministry of Defence.
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71): [section 17](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003105)
