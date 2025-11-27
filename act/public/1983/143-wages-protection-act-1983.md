@@ -9,9 +9,9 @@ assent: "1983-12-16"
 
 # Wages Protection Act 1983
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/143-wages-protection-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/143-wages-protection-act-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1983/143-wages-protection-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/143/en/2025-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/143-wages-protection-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/143-wages-protection-act-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1983/143-wages-protection-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/143/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2025
+**Version as at:** 27 November 2025
 
 **Assent:** 16 December 1983
 
@@ -244,7 +244,9 @@ Where any wages become payable to a worker who is for the time being absent from
 
 - (a) any deduction made (otherwise than pursuant to [section 6](#DLM74834)) by that employer from wages that have been paid, or but for that deduction would have been paid, by that employer to that worker, if—
   - (i) that deduction was not consented to, or requested by, that worker in writing; or
-  - (ii) the making of that deduction was consented to, or requested by, that worker in writing; but the consent or request concerned was obtained by threat of dismissal, or otherwise by duress:
+  - (ii) the making of that deduction was consented to, or requested by, that worker in writing; but the consent or request concerned was obtained by threat of dismissal, or otherwise by duress; or
+  - (iii) the making of that deduction was in accordance with a general deductions clause in that worker’s employment agreement but that worker was not consulted before that deduction was made; or
+  - (iv) that deduction was unreasonable:
 - (b) an amount equal to any wages required by [section 7](#DLM74845) to be paid to that worker in money, if that employer paid those wages to that worker otherwise than in money.
 
 (2) No action under subsection (1) shall be brought after the expiration of 6 years from the date on which the cause of action concerned arose.
@@ -258,6 +260,8 @@ Where any wages become payable to a worker who is for the time being absent from
 - Section 11 heading: replaced, on 1 April 2016, by [section 8(1)](../2016/12-wages-protection-amendment-act-2016.md#DLM6774019) of the Wages Protection Amendment Act 2016 (2016 No 12).
 - Section 11(1): amended, on 1 April 2016, by [section 8(2)](../2016/12-wages-protection-amendment-act-2016.md#DLM6774019) of the Wages Protection Amendment Act 2016 (2016 No 12).
 - Section 11(1): amended, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
+- Section 11(1)(a)(iii): inserted, on 27 November 2025, by [section 157](../2025/74-statutes-amendment-act-2025.md#LMS990835) of the Statutes Amendment Act 2025 (2025 No 74).
+- Section 11(1)(a)(iv): inserted, on 27 November 2025, by [section 157](../2025/74-statutes-amendment-act-2025.md#LMS990835) of the Statutes Amendment Act 2025 (2025 No 74).
 
 </details>
 
@@ -451,6 +455,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Statutes Amendment Act 2025 (2025 No 74): [Part 39](../2025/74-statutes-amendment-act-2025.md#LMS990836)
 
 Employment Relations (Pay Deductions for Partial Strikes) Amendment Act 2025 (2025 No 35): [section 14](../2025/35-employment-relations-pay-deductions-for-partial-strikes-amendment-act-2025.md#LMS1001295)
 
