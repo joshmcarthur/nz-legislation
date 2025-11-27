@@ -9,9 +9,9 @@ assent: "2003-04-09"
 
 # Motor Vehicle Sales Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/12/en/2025-10-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/12/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 October 2025
+**Version as at:** 27 November 2025
 
 **Assent:** 9 April 2003
 
@@ -1878,7 +1878,7 @@ A search of the list for personal information that has not been carried out in a
 - (c) the period during which the person's name may be included on the panel has expired; or
 - (d) the person requests by writing addressed to the Minister that the person's name be removed.
 
-(5) If subsection (4)(c) or (d) applies, the person may continue in office for the purpose of completing any proceedings that are partly or wholly heard.
+(5) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
@@ -1887,7 +1887,38 @@ A search of the list for personal information that has not been carried out in a
 - Section 88(1B): inserted, on 14 November 2018, by [section 166(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374428) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 88(3): repealed, on 14 November 2018, by [section 166(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374428) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 88(4)(a): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
-- Section 88(5): replaced, on 14 November 2018, by [section 166(3)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374428) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 88(5): repealed, on 27 November 2025, by [section 98](../2025/74-statutes-amendment-act-2025.md#LMS990748) of the Statutes Amendment Act 2025 (2025 No 74).
+
+</details>
+
+<a id="LMS1559972"></a>
+
+#### 88A Continuation of approval of assessors
+
+(1) If a person’s name is removed from the panel of assessors under [section 88(4)(c)](#DLM188864), the person still continues as a member of the panel until—
+
+- (a) the person is reappointed; or
+- (b) a successor is appointed; or
+- (c) the person is informed in writing by the Minister that the person is not to be reappointed.
+
+(2) A person who continues as a member of the panel of assessors for any period under subsection (1) may act as an assessor during that period for the purpose of—
+
+- (a) completing any proceedings partly or wholly heard by the Disputes Tribunal on which the person sat before the expiry of the person’s period of approval as a member of the panel:
+- (b) hearing any other proceedings.
+
+(3) If a person’s name is removed from the panel of assessors under [section 88(4)(d)](#DLM188864), the person still continues as a member of the panel until—
+
+- (a) a successor is appointed; or
+- (b) the person is informed in writing by the Minister that the person is not to be replaced.
+
+(4) A person who continues as a member of the panel of assessors for any period under subsection (3) may act as an assessor during that period for the purpose of—
+
+- (a) completing any proceedings partly or wholly heard by the Disputes Tribunal on which the person sat before their resignation:
+- (b) hearing any other proceedings.
+
+<details><summary>Amendment history</summary>
+
+- Section 88A: inserted, on 27 November 2025, by [section 99](../2025/74-statutes-amendment-act-2025.md#LMS990750) of the Statutes Amendment Act 2025 (2025 No 74).
 
 </details>
 
@@ -3428,13 +3459,14 @@ Proceedings before the Disputes Tribunal must be commenced by the filing of an a
 
 (1) Every summons issued under [clause 9D](#LMS279668) must be served on the person to whom it is directed, either by personally delivering it to that person or, if that person refuses to accept it, by bringing it to that person’s attention, within a reasonable time before the time specified in the summons for that person’s attendance.
 
-(2) There must be paid or tendered to the witness at the time of service of the summons, or at any other reasonable time before the time at which the witness’s attendance is required, the sum that the Registrar estimates to be payable to the witness under [clause 9G](#LMS135010) for allowances and travelling expenses (but not for fees).
+(2) There must be paid or tendered to the witness at the time of service of the summons, or at any other reasonable time before the time at which the witness’s attendance is required, the sum that an officer of a Disputes Tribunal estimates to be payable to the witness under [clause 9G](#LMS135010) for allowances and travelling expenses (but not for fees).
 
 (3) A witness is not obliged to comply with a summons issued under [clause 9D](#LMS279668) unless the sum specified in subclause (2) is paid or tendered to the witness in accordance with that subclause.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 9E: inserted, on 14 November 2018, by [section 171(10)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374436) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Schedule 1 clause 9E(2): amended, on 27 November 2025, by [section 100(1)](../2025/74-statutes-amendment-act-2025.md#LMS990751) of the Statutes Amendment Act 2025 (2025 No 74).
 
 </details>
 
@@ -3615,7 +3647,7 @@ The Ministry of Justice must pay assessors the remuneration and allowances deter
 
 #### 16 Appeals from decision of Disputes Tribunal
 
-(1) Any party who is dissatisfied with a decision given by a Disputes Tribunal may, within 10 working days after notice of the decision is given to that party, appeal to a District Court Judge.
+(1) Any party who is dissatisfied with a decision given by a Disputes Tribunal may, within 10 working days after notice of the decision is given to that party, appeal to a District Court Judge in accordance with the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200) and the [District Court Rules 2014](../../../secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md#DLM6129566).
 
 (2) If the amount of the claim exceeds $12,500, the appeal may be brought on either of the following grounds:
 
@@ -3632,6 +3664,12 @@ The Ministry of Justice must pay assessors the remuneration and allowances deter
 (5) The District Court's decision given under this clause is final.
 
 (6) To avoid doubt, nothing in this clause affects the right of any person to apply, in accordance with law, for judicial review.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 16(1): amended, on 27 November 2025, by [section 100(2)](../2025/74-statutes-amendment-act-2025.md#LMS990751) of the Statutes Amendment Act 2025 (2025 No 74).
+
+</details>
 
 ### Practice notes, procedural information, and publication of decisions
 
@@ -3768,6 +3806,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Statutes Amendment Act 2025 (2025 No 74): [Part 27](../2025/74-statutes-amendment-act-2025.md#LMS990752)
 
 Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11): [Part 15](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS563348)
 
