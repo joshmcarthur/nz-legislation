@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2025-11-13B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2025-11-27B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 November 2025
+**Version as at:** 27 November 2025
 
 **Assent:** 1 November 2007
 
@@ -10381,7 +10381,7 @@ amount, associated, business, company, dividend, double tax agreement, exempt in
 
 - (a) the first interest, on behalf of the non-resident; and
 - (b) another share or option that confers the same rights and imposes the same obligations as the first interest—
-  - (i) on behalf of the Venture Investment Fund or a company owned by the Venture Investment Fund; and
+  - (i) on behalf of New Zealand Growth Capital Partners Limited or a company owned by New Zealand Growth Capital Partners Limited; and
   - (ii) under a venture investment agreement.
 
 **Continuing requirement relating to company**
@@ -10402,7 +10402,7 @@ amount, associated, business, company, dividend, double tax agreement, exempt in
 (5) The fourth requirement is that, when the non-resident disposes of the share or option,—
 
 - (a) the venture capital manager must have complied with the venture capital manager’s obligations under the venture investment agreement; and
-- (b) the non-resident must have complied with the non-resident’s obligations under any agreement between the non-resident and the Venture Investment Fund or a company owned by the Venture Investment Fund; and
+- (b) the non-resident must have complied with the non-resident’s obligations under any agreement between the non-resident and New Zealand Growth Capital Partners Limited or a company owned by New Zealand Growth Capital Partners Limited; and
 - (c) no person who is resident in New Zealand and no group of associated persons who are resident in New Zealand has a direct or indirect interest of more than 10% in the share or option.
 
 **Venture investment agreement**
@@ -10411,7 +10411,7 @@ amount, associated, business, company, dividend, double tax agreement, exempt in
 
 - (a) is an agreement, relating to investment in companies, between parties that include—
   - (i) a venture capital manager; and
-  - (ii) the Venture Investment Fund or a company owned by the Venture Investment Fund; and
+  - (ii) New Zealand Growth Capital Partners Limited or a company owned by New Zealand Growth Capital Partners Limited; and
 - (b) provides for investments under the agreement to be managed by the venture capital manager; and
 - (c) provides that an investment under the agreement must be in a company that, when the first investment in the company under the agreement is made, has in New Zealand—
   - (i) more than 50% in value of the company’s assets; and
@@ -10420,6 +10420,14 @@ amount, associated, business, company, dividend, double tax agreement, exempt in
 employee, income, interest, non-resident, pay, resident in New Zealand, share, venture investment agreement, Venture Investment Fund
 
 2004 No 35 s [CW 11C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section CW 13(3)(b)(i): amended, on 27 November 2025, by [section 49](../2025/74-statutes-amendment-act-2025.md#LMS990656) of the Statutes Amendment Act 2025 (2025 No 74).
+- Section CW 13(5)(b): amended, on 27 November 2025, by [section 49](../2025/74-statutes-amendment-act-2025.md#LMS990656) of the Statutes Amendment Act 2025 (2025 No 74).
+- Section CW 13(6)(a)(ii): amended, on 27 November 2025, by [section 49](../2025/74-statutes-amendment-act-2025.md#LMS990656) of the Statutes Amendment Act 2025 (2025 No 74).
+
+</details>
 
 <a id="DLM1513176"></a>
 
@@ -46691,7 +46699,7 @@ A person's rights in a FIF in an income year are not an attributing interest if�
 - (a) the FIF is a grey list company; and
 - (b) the person first acquires a share or option to buy a share in the company—
   - (i) under a venture investment agreement; and
-  - (ii) at the same time and on the same terms as an acquisition of an interest in the FIF by the Venture Investment Fund or a company owned by the Venture Investment Fund.
+  - (ii) at the same time and on the same terms as an acquisition of an interest in the FIF by New Zealand Growth Capital Partners Limited or a company owned by New Zealand Growth Capital Partners Limited.
 
 attributing interest, company, FIF, grey list company, income year, share
 
@@ -46700,6 +46708,7 @@ attributing interest, company, FIF, grey list company, income year, share
 <details><summary>Amendment history</summary>
 
 - Section EX 37B: inserted, on 1 April 2008, by [section 389](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172522) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 37B(b)(ii): amended, on 27 November 2025, by [section 49](../2025/74-statutes-amendment-act-2025.md#LMS990656) of the Statutes Amendment Act 2025 (2025 No 74).
 
 </details>
 
@@ -117839,6 +117848,8 @@ In this Act, unless the context requires otherwise,—
 
 **New Zealand emissions unit** means a New Zealand unit as defined in [section 4(1)](../2002/40-climate-change-response-act-2002.md#DLM158592) of the Climate Change Response Act 2002
 
+**New Zealand Growth Capital Partners Limited** means the company called New Zealand Growth Capital Partners Limited that is listed in [Schedule 2](../2004/115-crown-entities-act-2004.md#DLM331125) of the Crown Entities Act 2004
+
 **New Zealand net equity**, for a New Zealand banking group is the amount referred to in [section FE 21](#DLM1516473) (Banking group’s New Zealand net equity) for the purposes of [subpart FE](#DLM1516396) (Interest apportionment on thin capitalisation)
 
 **New Zealand-new asset** is defined in [section EZ 25](#DLM1516072) (Meaning of New Zealand-new asset)
@@ -120243,7 +120254,7 @@ and **trustee** has a corresponding meaning and includes—
 
 **venture investment agreement** is defined in [section CW 13(6)](#DLM1513171) (Proceeds from share or option acquired under venture investment agreement)
 
-**Venture Investment Fund** means the company called New Zealand Venture Investment Fund Limited that is listed in [Schedule 2](../2004/115-crown-entities-act-2004.md#DLM331125) of the Crown Entities Act 2004
+**Venture Investment Fund**
 
 **veteran’s pension** means any of the following:
 
@@ -121284,6 +121295,7 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **new tax rate person**: repealed, on 1 October 2010, by [section 30(3)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981054) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section YA 1 **New Zealand banking group**: amended (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(27)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **New Zealand emissions unit**: inserted (with effect on 1 January 2009), on 6 October 2009, by [section 557(127)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **New Zealand Growth Capital Partners Limited**: inserted, on 27 November 2025, by [section 49](../2025/74-statutes-amendment-act-2025.md#LMS990656) of the Statutes Amendment Act 2025 (2025 No 74).
 - Section YA 1 **New Zealand partnership**: inserted, on 1 April 2008, by [section 23(10)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 **New Zealand repatriation amount**: repealed, on 24 February 2016, by [section 235(36)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **New Zealand resident** paragraph (a)(ii): amended, on 23 March 2020, by [section 185(13)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217878) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
@@ -121915,7 +121927,7 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **valuation premiums**: inserted, on 1 July 2010, by [section 557(218)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **VCF**: inserted, on 14 December 2019, by [section 17](../2019/77-new-zealand-superannuation-and-retirement-income-amendment-act-2019.md#LMS294704) of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
 - Section YA 1 **venture investment agreement**: amended, on 1 April 2008, by [section 550(67)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section YA 1 **Venture Investment Fund**: amended, on 18 July 2013, by [section 57](../2013/50-public-finance-amendment-act-2013.md#DLM5326333) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section YA 1 **Venture Investment Fund**: repealed, on 27 November 2025, by [section 49](../2025/74-statutes-amendment-act-2025.md#LMS990656) of the Statutes Amendment Act 2025 (2025 No 74).
 - Section YA 1 **veteran’s pension**: replaced (with effect on 20 April 2020), on 30 April 2020, by [section 15(15)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340936) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Section YA 1 **veteran’s pension equivalent assistance**: inserted (with effect on 20 April 2020), on 30 April 2020, by [section 15(16)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340936) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Section YA 1 **volunteer**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(219)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -145064,6 +145076,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Statutes Amendment Act 2025 (2025 No 74): [section 49](../2025/74-statutes-amendment-act-2025.md#LMS990656)
+
 Parliament (Repeals and Amendments) Act 2025 (2025 No 63): [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868)
 
 Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56): [section 41](../2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438883)
@@ -145251,8 +145265,6 @@ Telecommunications (Interception Capability and Security) Act 2013 (2013 No 91):
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
 Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52): [Part 1](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165806), [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435)
-
-Public Finance Amendment Act 2013 (2013 No 50): [section 57](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256363)
 
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
 
