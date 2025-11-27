@@ -9,9 +9,9 @@ assent: "2007-05-04"
 
 # Immigration Advisers Licensing Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/15-immigration-advisers-licensing-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/15-immigration-advisers-licensing-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/15-immigration-advisers-licensing-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/15/en/2025-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/15-immigration-advisers-licensing-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/15-immigration-advisers-licensing-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/15-immigration-advisers-licensing-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/15/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 March 2025
+**Version as at:** 27 November 2025
 
 **Assent:** 4 May 2007
 
@@ -410,11 +410,17 @@ In determining a person's fitness to be licensed, the Registrar may take into ac
 
 - (a) any conviction, whether in New Zealand or in another country, for an offence of a kind other than those referred to in [sections 15](#DLM407316) and [16](#DLM407317):
 - (b) any disciplinary proceedings, whether in New Zealand or in another country, and whether in relation to the provision of immigration advice or in relation to the conduct of any other occupation or profession, taken or being taken against the person (including any past cancellation or suspension of a licence under this Act, or any non-compliance with any other sanction imposed under this Act):
-- (c) whether or not the person is related by employment or association to a person to whom a licence would be refused under this section or [section 15](#DLM407316) or [16](#DLM407317):
+- (c) whether or not the person is related by employment or association to a person—
+  - (i) who has previously been refused a licence; or
+  - (ii) who is prohibited from being licensed under [section 15](#DLM407316); or
+  - (iii) who is subject to a restriction on being licensed under [section 16](#DLM407317); or
+  - (iv) who has a conviction for an offence of a kind referred to in paragraph (a); or
+  - (v) against whom disciplinary proceedings of a kind referred to in paragraph (b) have been taken or are being taken:
 - (d) any other matters that the Registrar considers relevant.
 
 <details><summary>Amendment history</summary>
 
+- Section 17(c): replaced, on 27 November 2025, by [section 67](../2025/74-statutes-amendment-act-2025.md#LMS990698) of the Statutes Amendment Act 2025 (2025 No 74)
 - Section 17(d): inserted, on 30 March 2025, by [section 30](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963975) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
 
 </details>
@@ -430,11 +436,17 @@ An application for licensing as an immigration adviser must—
 - (a) be made to the Registrar in a form approved by the Registrar; and
 - (b) be accompanied by the prescribed fee (if any); and
 - (c) include the following information:
-  - (i) the applicant's full name and date of birth; and
+  - (i) the applicant's full name (including any aliases and former names used by the applicant) and date of birth; and
   - (ii) a physical address at which documents can be served on the applicant; and
   - (iii) the person's business address (if different from the address referred to in subparagraph (ii)); and
   - (iv) any further information and other material that may be prescribed or required by the Registrar; and
   - (v) if required by the Registrar, a statutory declaration stating that the person is not prohibited from or subject to a restriction on being licensed, and otherwise verifying the matters contained in the application.
+
+<details><summary>Amendment history</summary>
+
+- Section 18(c)(i): amended, on 27 November 2025, by [section 68](../2025/74-statutes-amendment-act-2025.md#LMS990699) of the Statutes Amendment Act 2025 (2025 No 74).
+
+</details>
 
 <a id="DLM407321"></a>
 
@@ -719,7 +731,7 @@ If no application for the renewal of a licence is made on or before the date on 
 
 (5A) Competency standards are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
-(6) The Registrar may at any time amend, revoke, or replace any  competency standards in the manner provided for in this section, except that he or she need not carry out consultation on matters involving minor corrections or updating, or otherwise of a minor, technical nature.
+(6) The Registrar may at any time amend, revoke, or replace any competency standards in the manner provided for in this section, except that he or she need not carry out consultation on matters involving minor corrections or updating, or otherwise of a minor, technical nature.
 
 **Example**
 
@@ -2373,6 +2385,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Statutes Amendment Act 2025 (2025 No 74): [Part 19](../2025/74-statutes-amendment-act-2025.md#LMS990700)
 
 Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10): [Part 5](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963987)
 
