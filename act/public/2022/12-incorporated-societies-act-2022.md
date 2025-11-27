@@ -9,9 +9,9 @@ assent: "2022-04-05"
 
 # Incorporated Societies Act 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/12-incorporated-societies-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/12-incorporated-societies-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/12-incorporated-societies-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/12/en/2023-10-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/12-incorporated-societies-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/12-incorporated-societies-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/12-incorporated-societies-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/12/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 October 2023
+**Version as at:** 27 November 2025
 
 **Assent:** 5 April 2022
 
@@ -3859,7 +3859,7 @@ The High Court may hear and determine the following matters:
   - (iv) access to the register:
   - (v) search criteria for the register:
   - (vi) circumstances in which amendments must be made to the register:
-- (u) specifying Acts for the purposes of [section 257](#LMS324037) and [Schedule 3](#LMS324056) (which allow an entity formed or incorporated by or under a specified Act to apply to be reregistered as an incorporated society):
+- (u) specifying Acts and Provincial Ordinances for the purposes of [section 257](#LMS324037) and [Schedule 3](#LMS324056) (which allow an entity formed or incorporated by or under a specified Act or Provincial Ordinance to apply to be reregistered as an incorporated society):
 - (v) specifying the preconditions that must be met for a body corporate or other association (an **entity**) to be reregistered as an incorporated society under [section 257](#LMS324037) and [Schedule 3](#LMS324056):
 - (w) specifying terms and conditions that must be complied with by an entity after it has reregistered as an incorporated society under [section 257](#LMS324037) and [Schedule 3](#LMS324056):
 - (x) providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
@@ -3912,6 +3912,13 @@ The High Court may hear and determine the following matters:
 | **Presentation** | The Minister must present it to the House of Representatives, unless it is excluded by [section 114(2)](../2019/58-legislation-act-2019.md#DLM7298429) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
 | **Disallowance** | It may be disallowed by the House of Representatives, unless it is excluded by [section 115](../2019/58-legislation-act-2019.md#DLM7298431) of the Legislation Act 2019 | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 254(1)(u): amended, on 27 November 2025, by [section 70(a)](../2025/74-statutes-amendment-act-2025.md#LMS990702) of the Statutes Amendment Act 2025 (2025 No 74).
+- Section 254(1)(u): amended, on 27 November 2025, by [section 70(b)](../2025/74-statutes-amendment-act-2025.md#LMS990702) of the Statutes Amendment Act 2025 (2025 No 74).
+
+</details>
 
 <a id="LMS101159"></a>
 
@@ -3984,7 +3991,13 @@ The High Court may hear and determine the following matters:
 
 #### 257 Entities formed or incorporated by other Acts may convert to be incorporated societies
 
-A body corporate or other association that is formed or incorporated by or under an Act that is specified by the regulations for the purposes of this section may be reregistered as an incorporated society under this Act in accordance with [Schedule 3](#LMS324056).
+A body corporate or other association that is formed or incorporated by or under an Act or a Provincial Ordinance that is specified by the regulations for the purposes of this section may be reregistered as an incorporated society under this Act in accordance with [Schedule 3](#LMS324056).
+
+<details><summary>Amendment history</summary>
+
+- Section 257: amended, on 27 November 2025, by [section 71](../2025/74-statutes-amendment-act-2025.md#LMS990703) of the Statutes Amendment Act 2025 (2025 No 74).
+
+</details>
 
 <a id="LMS324158"></a>
 
@@ -4631,7 +4644,14 @@ A person may not act as a decision maker in relation to a complaint if 2 or more
 
 #### 1 When schedule applies
 
-This schedule applies to a body corporate or other association (a **specified entity**) that is formed or incorporated by or under an Act that is specified by the regulations (the **entity’s Act**).
+This schedule applies to a body corporate or other association (a **specified entity**) that is formed or incorporated by or under an Act or a Provincial Ordinance that is specified by the regulations (the **entity’s legislation**).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 1: amended, on 27 November 2025, by [section 72(1)(a)](../2025/74-statutes-amendment-act-2025.md#LMS990706) of the Statutes Amendment Act 2025 (2025 No 74).
+- Schedule 3 clause 1: amended, on 27 November 2025, by [section 72(1)(b)](../2025/74-statutes-amendment-act-2025.md#LMS990706) of the Statutes Amendment Act 2025 (2025 No 74).
+
+</details>
 
 <a id="LMS324045"></a>
 
@@ -4686,9 +4706,16 @@ An application for reregistration under this schedule must—
 
 <a id="LMS324215"></a>
 
-#### 5 Entity’s Act ceases to apply on reregistration
+#### 5 Entity’s legislation ceases to apply on reregistration
 
-The entity’s Act ceases to apply to the specified entity on its reregistration as a society under this Act.
+The entity’s legislation ceases to apply to the specified entity on its reregistration as a society under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 5 heading: amended, on 27 November 2025, by [section 72(2)](../2025/74-statutes-amendment-act-2025.md#LMS990706) of the Statutes Amendment Act 2025 (2025 No 74).
+- Schedule 3 clause 5: amended, on 27 November 2025, by [section 72(3)](../2025/74-statutes-amendment-act-2025.md#LMS990706) of the Statutes Amendment Act 2025 (2025 No 74).
+
+</details>
 
 <a id="LMS353701"></a>
 
@@ -5112,5 +5139,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Statutes Amendment Act 2025 (2025 No 74): [Part 20](../2025/74-statutes-amendment-act-2025.md#LMS990714)
 
 Charities Amendment Act 2023 (2023 No 34): [section 38](../2023/34-charities-amendment-act-2023.md#LMS757521)
