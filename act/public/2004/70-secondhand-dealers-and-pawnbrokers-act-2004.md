@@ -9,9 +9,9 @@ assent: "2004-07-06"
 
 # Secondhand Dealers and Pawnbrokers Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/70/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/70/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 27 November 2025
 
 **Assent:** 6 July 2004
 
@@ -227,7 +227,7 @@ This Act binds the Crown.
 - (b) *\[Repealed\]*
 - (c) accompanied by any prescribed fee.
 
-(3) An application by an individual must be accompanied by a photograph of the applicant, authenticated in the prescribed manner, and must include the following information:
+(3) An application by an individual must be accompanied by a photograph of the applicant, authenticated in the required manner, and must include the following information:
 
 - (a) the applicant’s full name, residential address, and date of birth:
 - (b) the name under which the applicant engages in business:
@@ -244,6 +244,8 @@ This Act binds the Crown.
 - (d) the full name and date of birth of every person concerned in the management of the company:
 - (e) any other prescribed matters.
 
+(5) In subsection (3), **required manner** means the manner required under [section 77AA](#LMS1560048).
+
 1908 No 141 s 4; 1963 No 10 s 4
 
 <details><summary>Amendment history</summary>
@@ -251,7 +253,9 @@ This Act binds the Crown.
 - Section 8(2)(a): amended, on 29 October 2019, by [section 276(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374610) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 8(2)(b): repealed, on 14 November 2018, by [section 276(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374610) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 8(2)(c): amended, on 14 November 2018, by [section 276(3)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374610) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 8(3): amended, on 27 November 2025, by [section 144(1)](../2025/74-statutes-amendment-act-2025.md#LMS990817) of the Statutes Amendment Act 2025 (2025 No 74).
 - Section 8(3): amended, on 29 October 2019, by [section 276(4)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374610) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 8(5): inserted, on 27 November 2025, by [section 144(2)](../2025/74-statutes-amendment-act-2025.md#LMS990817) of the Statutes Amendment Act 2025 (2025 No 74).
 
 </details>
 
@@ -542,7 +546,7 @@ If a Licensing Authority declines an application, he or she must immediately not
 (1) An application for a certificate must—
 
 - (a) be made to a Licensing Authority on a form approved by the chief executive of the Ministry of Justice after consultation with all Licensing Authorities; and
-- (b) be accompanied by a photograph of the applicant, authenticated in the prescribed manner; and
+- (b) be accompanied by a photograph of the applicant, authenticated in the manner required under [section 77AA](#LMS1560048); and
 - (c) *\[Repealed\]*
 - (d) be accompanied by any prescribed fee.
 
@@ -557,6 +561,7 @@ If a Licensing Authority declines an application, he or she must immediately not
 <details><summary>Amendment history</summary>
 
 - Section 21(1)(a): replaced, on 29 October 2019, by [section 281(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374616) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 21(1)(b): amended, on 27 November 2025, by [section 145](../2025/74-statutes-amendment-act-2025.md#LMS990818) of the Statutes Amendment Act 2025 (2025 No 74).
 - Section 21(1)(b): amended, on 29 October 2019, by [section 281(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374616) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 21(1)(c): repealed, on 29 October 2019, by [section 281(3)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374616) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 21(1)(d): amended, on 29 October 2019, by [section 281(4)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374616) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
@@ -2025,6 +2030,18 @@ The responsible Minister must ensure that the department that is authorised to p
 
 </details>
 
+<a id="LMS1560048"></a>
+
+#### 77AA Authentication of photographs
+
+All Licensing Authorities acting together must set requirements as to the manner in which photographs required to accompany applications under [sections 8](#DLM305172) and [21](#DLM305187) must be authenticated.
+
+<details><summary>Amendment history</summary>
+
+- Section 77AA: inserted, on 27 November 2025, by [section 146](../2025/74-statutes-amendment-act-2025.md#LMS990820) of the Statutes Amendment Act 2025 (2025 No 74).
+
+</details>
+
 <a id="LMS279191"></a>
 
 #### 77B Online publication of information about procedures, time frames, and progress of decisions
@@ -2191,7 +2208,7 @@ If a constable seeks any of the following information from any Licensing Authori
 - (e) prescribing a class or classes of secondhand dealers who are not engaged in business as secondhand dealers for the purposes of this Act:
 - (f) prescribing the matters for which fees are payable under this Act and the amount of those fees:
 - (fa) providing for the exemption from fees, in whole or in part:
-- (g) prescribing the size or form of the photograph that is required to accompany an application, and prescribing the manner in which it is to be authenticated:
+- (g) prescribing the size or form of the photograph that is required to accompany an application:
 - (h) prescribing alternative places in which, or arrangements under which, employee records, dealers records, pawnbrokers records, promoters records, and Internet auction providers records may be kept:
 - (i) prescribing, with respect to dealers records, pawnbrokers records, promoters records, and Internet auction providers records (or any of those records), any or all of the following:
   - (i) the form in which the records must be kept:
@@ -2227,6 +2244,7 @@ If a constable seeks any of the following information from any Licensing Authori
 - Section 84(1)(f): replaced, on 14 November 2018, by [section 303](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374648) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 84(1)(fa): inserted, on 14 November 2018, by [section 303](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374648) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 84(1)(g): replaced, on 14 November 2018, by [section 303](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374648) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 84(1)(g): amended, on 27 November 2025, by [section 147](../2025/74-statutes-amendment-act-2025.md#LMS990821) of the Statutes Amendment Act 2025 (2025 No 74).
 - Section 84(1)(p): amended, on 14 November 2018, by [section 304](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374649) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 84(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
@@ -2404,6 +2422,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Statutes Amendment Act 2025 (2025 No 74): [Part 36](../2025/74-statutes-amendment-act-2025.md#LMS990826)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
