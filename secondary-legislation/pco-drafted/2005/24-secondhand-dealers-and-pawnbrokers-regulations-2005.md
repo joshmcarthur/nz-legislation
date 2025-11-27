@@ -10,9 +10,9 @@ gazetted: "2005-02-24"
 
 # Secondhand Dealers and Pawnbrokers Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/24-secondhand-dealers-and-pawnbrokers-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/24-secondhand-dealers-and-pawnbrokers-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/24-secondhand-dealers-and-pawnbrokers-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/24/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/24-secondhand-dealers-and-pawnbrokers-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/24-secondhand-dealers-and-pawnbrokers-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/24-secondhand-dealers-and-pawnbrokers-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/24/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2024
+**Version as at:** 27 November 2025
 
 Silvia Cartwright, Governor-General
 
@@ -147,11 +147,12 @@ For the purposes of the Act, a person who acquires secondhand whiteware as a tra
 - (c) taken without hats, head coverings, or head bands; and
 - (d) 40 mm wide and 50 mm high.
 
-(2) The photograph must be authenticated in accordance with [regulation 7](#DLM313208).
+(2) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
 - Regulation 6: replaced, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Regulation 6(2): revoked, on 27 November 2025, by [section 149](../../../act/public/2025/74-statutes-amendment-act-2025.md#LMS990824) of the Statutes Amendment Act 2025 (2025 No 74).
 
 </details>
 
@@ -159,38 +160,13 @@ For the purposes of the Act, a person who acquires secondhand whiteware as a tra
 
 #### 7 Authentication of photographs
 
-(1) The photograph referred to in [regulation 6](#DLM313207) must be authenticated by—
-
-- (a) a barrister or solicitor of the High Court of New Zealand; or
-- (b) a Registrar or Deputy Registrar of a District Court; or
-- (c) a Justice of the Peace; or
-- (d) a constable; or
-- (e) a registered medical professional; or
-- (f) any other person authorised by law to take statutory declarations in New Zealand.
-
-(2) That person must not be—
-
-- (a) a relative or part of the family group of the applicant; or
-- (b) a spouse, civil union partner, or de facto partner of the applicant; or
-- (c) a person who lives at the same address as the applicant; or
-- (d) the employer of the applicant; or
-- (e) a business partner of the applicant.
-
-(3) The person authenticating the photograph referred to in [regulation 6](#DLM313207) must—
-
-- (a) write on the application form “This photograph is a true likeness of \[*full name of applicant*\]” (or words to that effect), and sign and date that statement; and
-- (b) write on the back of the photograph “Certified true likeness of \[*full name of applicant*\]” (or words to that effect), and sign and date that certificate.
-
-(4) The person authenticating the photograph must fill out in ink and in his or her own handwriting the part of the application form that relates to the authentication being given by that person, including his or her name written legibly, and the category of person in subclause (1)(a) to (f) to which he or she belongs.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 7(1): amended, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
-- Regulation 7(1)(d): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Regulation 7(3): replaced, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
-- Regulation 7(4): amended, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Regulation 7: revoked, on 27 November 2025, by [section 150](../../../act/public/2025/74-statutes-amendment-act-2025.md#LMS990825) of the Statutes Amendment Act 2025 (2025 No 74).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM313209"></a>
 
@@ -412,6 +388,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Statutes Amendment Act 2025 (2025 No 74): [sections 149–150](../../../act/public/2025/74-statutes-amendment-act-2025.md#LMS990824)
 
 [Secondhand Dealers and Pawnbrokers Amendment Regulations 2024](../2024/106-secondhand-dealers-and-pawnbrokers-amendment-regulations-2024.md#LMS961385) (SL 2024/106)
 
