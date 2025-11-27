@@ -9,9 +9,9 @@ assent: "2011-04-18"
 
 # Financial Markets Authority Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/5-financial-markets-authority-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/5-financial-markets-authority-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/5-financial-markets-authority-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/5/en/2025-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/5-financial-markets-authority-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/5-financial-markets-authority-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/5-financial-markets-authority-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/5/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 March 2025
+**Version as at:** 27 November 2025
 
 **Assent:** 18 April 2011
 
@@ -412,7 +412,7 @@ The Minister may, by notice to the FMA, request that the FMA inquire into, and r
 
 (3) Nothing in subsections (1) and (2) applies in respect of proceedings for—
 
-- (a) an offence against [section 78](../1961/43-crimes-act-1961.md#DLM328526), [78AA(1)](../1961/43-crimes-act-1961.md#DLM7453603), [78A(1)](../1961/43-crimes-act-1961.md#DLM328528), [105](../1961/43-crimes-act-1961.md#DLM328753), [105A](../1961/43-crimes-act-1961.md#DLM328755), or [105B](../1961/43-crimes-act-1961.md#DLM328758) of the Crimes Act 1961; or
+- (a) an offence against [section 78](../1961/43-crimes-act-1961.md#DLM328526), [78AAA](../1961/43-crimes-act-1961.md#LMS1556548), [78AAB](../1961/43-crimes-act-1961.md#LMS1556625), [78AA(1)](../1961/43-crimes-act-1961.md#DLM7453603), [78A(1)](../1961/43-crimes-act-1961.md#DLM328528), [105](../1961/43-crimes-act-1961.md#DLM328753), [105A](../1961/43-crimes-act-1961.md#DLM328755), or [105B](../1961/43-crimes-act-1961.md#DLM328758) of the Crimes Act 1961; or
 - (b) the offence of conspiring to commit an offence against any of those sections of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381); or
 - (c) the offence of attempting to commit an offence against any of those sections of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381).
 
@@ -426,6 +426,7 @@ The Minister may, by notice to the FMA, request that the FMA inquire into, and r
 
 <details><summary>Amendment history</summary>
 
+- Section 22(3)(a): amended, on 27 November 2025, by [section 17](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003105) of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
 - Section 22(3)(a): amended, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 22(6): amended, on 1 October 2012, by [section 245(2)](../2012/24-search-and-surveillance-act-2012.md#DLM4356305) of the Search and Surveillance Act 2012 (2012 No 24).
 
@@ -1362,13 +1363,19 @@ This Part does not limit any power that the FMA or any other person has under an
 - (b) proceedings to which the FMA is a party (including where the FMA is acting under [subpart 3](#DLM3231711)); or
 - (c) proceedings in respect of—
   - (i) an offence under [section 51](#DLM3565221) or [61](#DLM3231753); or
-  - (ii) an offence against [section 78](../1961/43-crimes-act-1961.md#DLM328526), [78A(1)](../1961/43-crimes-act-1961.md#DLM328528), [105](../1961/43-crimes-act-1961.md#DLM328753), [105A](../1961/43-crimes-act-1961.md#DLM328755), or [105B](../1961/43-crimes-act-1961.md#DLM328758) of the Crimes Act 1961; or
+  - (ii) an offence against [section 78](../1961/43-crimes-act-1961.md#DLM328526), [78AAA](../1961/43-crimes-act-1961.md#LMS1556548), [78AAB](../1961/43-crimes-act-1961.md#LMS1556625), [78AA](../1961/43-crimes-act-1961.md#DLM7453603), [78A(1)](../1961/43-crimes-act-1961.md#DLM328528), [105](../1961/43-crimes-act-1961.md#DLM328753), [105A](../1961/43-crimes-act-1961.md#DLM328755), or [105B](../1961/43-crimes-act-1961.md#DLM328758) of the Crimes Act 1961; or
   - (iii) the offence of conspiring to commit an offence against any of those sections of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381); or
   - (iv) the offence of attempting to commit an offence against any of those sections of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381).
 
 (3) This section does not limit the application of the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784).
 
 1978 No 103 [s 69V](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 65(2)(c)(ii): amended, on 27 November 2025, by [section 17](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003105) of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
+
+</details>
 
 <a id="DLM3231759"></a>
 
@@ -2032,7 +2039,7 @@ Heading to [section 122D](../1965/22-building-societies-act-1965.md#DLM372383): 
 
 > - (va) if the company is a financial markets participant, the FMA; or
 
-[Section 241(2)(c)(vii)](../1993/105-companies-act-1993.md#DLM321678): omit “in the case of ” and substitute “if the company is”.
+[Section 241(2)(c)(vii)](../1993/105-companies-act-1993.md#DLM321678): omit “in the case of” and substitute “if the company is”.
 
 [Section 250(2)](../1993/105-companies-act-1993.md#DLM321699): insert after paragraph (e):
 
@@ -3934,6 +3941,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71): [section 17](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003105)
 
 Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11): [section 106(1)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS676715)
 
