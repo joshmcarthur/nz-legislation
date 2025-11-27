@@ -9,9 +9,9 @@ assent: "1989-05-27"
 
 # Oranga Tamariki Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2025-10-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 October 2025
+**Version as at:** 27 November 2025
 
 **Other title:** Children’s and Young People’s Well-being Act 1989
 
@@ -15653,6 +15653,7 @@ The [Criminal Disclosure Act 2008](../2008/38-criminal-disclosure-act-2008.md#DL
 | Using riot control agents as a method of warfare | Chemical Weapons (Prohibition) Act 1996, [section 8](../1996/37-chemical-weapons-prohibition-act-1996.md#DLM386885) |
 | Treason | Crimes Act 1961, [section 74](../1961/43-crimes-act-1961.md#DLM328521) |
 | Espionage | Crimes Act 1961, [section 78](../1961/43-crimes-act-1961.md#DLM328526) |
+| Improper conduct for or on behalf of foreign power to compromise protected New Zealand interest | Crimes Act 1961, [section 78AAA](../1961/43-crimes-act-1961.md#LMS1556548) |
 | Piracy | Crimes Act 1961, [section 92](../1961/43-crimes-act-1961.md#DLM328572) |
 | Dealing in slaves | Crimes Act 1961, [section 98](../1961/43-crimes-act-1961.md#DLM328579) |
 | Dealing in people under 18 for sexual exploitation, removal of body parts, or engagement in forced labour | Crimes Act 1961, [section 98AA](../1961/43-crimes-act-1961.md#DLM328588) |
@@ -15712,6 +15713,7 @@ The [Criminal Disclosure Act 2008](../2008/38-criminal-disclosure-act-2008.md#DL
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1A: amended, on 27 November 2025, by [section 17](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003105) of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
 - Schedule 1A: amended, on 5 October 2021, by [section 57](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479456) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 
 </details>
@@ -15933,6 +15935,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71): [section 17](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003105)
 
 Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57): [Part 3](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005966)
 
