@@ -9,9 +9,9 @@ assent: "2006-08-29"
 
 # Coroners Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/38-coroners-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/38-coroners-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/38-coroners-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/38/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/38-coroners-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/38-coroners-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/38-coroners-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/38/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 April 2025
+**Version as at:** 27 November 2025
 
 **Assent:** 29 August 2006
 
@@ -498,7 +498,7 @@ This Act binds the Crown.
   - (ii) that was medically unexpected:
 - (d) the death of a woman that occurred while the woman was giving birth, or that appears to have been a result of the woman being pregnant or giving birth:
 - (e) a death in official custody or care:
-- (f) a death in relation to which no doctor has given a doctor's certificate (as defined in [section 2(1)](../1964/75-burial-and-cremation-act-1964.md#DLM355084) of the Burial and Cremation Act 1964).
+- (f) a death in relation to which there has not been given a certificate of cause of death (as defined in [section 2(1)](../1964/75-burial-and-cremation-act-1964.md#DLM355084) of the Burial and Cremation Act 1964).
 
 (3) For the purposes of subsection (2)(b) and (c), a death is **medically unexpected** if it would not reasonably have been expected by a health practitioner who—
 
@@ -509,6 +509,7 @@ This Act binds the Crown.
 
 - Section 14: replaced, on 21 July 2016, by [section 10](../2016/29-coroners-amendment-act-2016.md#DLM6223453) of the Coroners Amendment Act 2016 (2016 No 29).
 - Section 14(1)(a): amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
+- Section 14(2)(f): amended, on 27 November 2025, by [section 31](../2025/74-statutes-amendment-act-2025.md#LMS990633) of the Statutes Amendment Act 2025 (2025 No 74).
 
 </details>
 
@@ -2109,9 +2110,12 @@ The following have the same privileges and immunities as witnesses and counsel i
 
 (3) A coroner who decides under this section not to hold an inquest must comply with [section 77](#DLM377819).
 
+(4) This section does not apply to an associate coroner except to the extent set out in [section 77A(1)(a)](#LMS833253).
+
 <details><summary>Amendment history</summary>
 
 - Section 80: replaced, on 21 July 2016, by [section 49](../2016/29-coroners-amendment-act-2016.md#DLM6223511) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 80(4): inserted, on 27 November 2025, by [section 32](../2025/74-statutes-amendment-act-2025.md#LMS990634) of the Statutes Amendment Act 2025 (2025 No 74).
 
 </details>
 
@@ -3303,12 +3307,14 @@ A warrant under [section 128](#DLM377883) authorises a constable executing the w
   - (ii) calling for investigations or examinations, or commissioning reports (*see* [section 118(2)](#DLM377872)):
   - (iii) determining the format of their written findings:
   - (iv) co-ordinating with other investigating authorities, official bodies, and statutory officers who investigate deaths:
+  - (v) co-ordinating with other coroners or associate coroners over a death:
+  - (vi) determining whether a person is appropriately regarded as an expert in a particular area:
 - (b) to which coroners must have regard when—
   - (i) recommending to the chief coroner that a specialist adviser be appointed to sit with and help the coroner at an inquest (*see* [section 83(2)](#DLM377826)):
   - (ii) holding joint inquests (*see* [section 84(3)](#DLM377827)):
   - (iii) managing the disclosure of evidence to witnesses appearing at a hearing:
-  - (iv) determining whether to hold a pre-hearing:
-  - (v) determining whether a person is appropriately regarded as an expert in a particular area.
+  - (iv) determining whether to hold a pre-hearing.
+  - (v) *\[Repealed\]*
 
 (3) Subsection (2) does not limit subsection (1).
 
@@ -3319,6 +3325,9 @@ A warrant under [section 128](#DLM377883) authorises a constable executing the w
 <details><summary>Amendment history</summary>
 
 - Section 132: replaced, on 5 April 2023, by [section 25](../2023/8-coroners-amendment-act-2023.md#LMS737305) of the Coroners Amendment Act 2023 (2023 No 8).
+- Section 132(2)(a)(v): inserted, on 27 November 2025, by [section 33(1)](../2025/74-statutes-amendment-act-2025.md#LMS990635) of the Statutes Amendment Act 2025 (2025 No 74).
+- Section 132(2)(a)(vi): inserted, on 27 November 2025, by [section 33(1)](../2025/74-statutes-amendment-act-2025.md#LMS990635) of the Statutes Amendment Act 2025 (2025 No 74).
+- Section 132(2)(b)(v): repealed, on 27 November 2025, by [section 33(2)](../2025/74-statutes-amendment-act-2025.md#LMS990635) of the Statutes Amendment Act 2025 (2025 No 74).
 
 </details>
 
@@ -4200,6 +4209,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Statutes Amendment Act 2025 (2025 No 74): [Part 9](../2025/74-statutes-amendment-act-2025.md#LMS990636)
 
 Civil Aviation Act 2023 (2023 No 10): [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163)
 
