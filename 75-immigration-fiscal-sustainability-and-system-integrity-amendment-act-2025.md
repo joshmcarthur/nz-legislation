@@ -9,7 +9,7 @@ assent: "2025-11-27"
 
 # Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/75/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/75/en/2025-11-27C/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 27 November 2025
 
@@ -27,13 +27,22 @@ This Act is the Immigration (Fiscal Sustainability and System Integrity) Amendme
 
 #### 2 Commencement
 
-(1) This Act comes into force on the day after Royal assent, with some exceptions.
+(1) This Act comes into force on 28 November 2025, with some exceptions.
 
-(2) [Sections 4(2) and (3)](#LMS1425780), [16](#LMS1425802), [17](#LMS1425803), [34(2)](#LMS1425823), [37](#LMS1425826), [38(1) to (3)](#LMS1425827), [39](#LMS1425833), [43(3)](#LMS1425838), [45(4)](#LMS1425840), [46(2)](#LMS1425841), [50](#LMS1425851), [52](#LMS1550498), and [54(1)](#LMS1425857) (which make amendments in relation to decisions about applications for a warrant of commitment) come into force 3 months after Royal assent.
+(2) [Sections 4(2) and (3)](#LMS1425780), [16](#LMS1425802), [17](#LMS1425803), [34(2)](#LMS1425823), [37](#LMS1425826), [38(1) to (3)](#LMS1425827), [39](#LMS1425833), [43(3)](#LMS1425838), [45(4)](#LMS1425840), [46(2)](#LMS1425841), [50](#LMS1425851), [52](#LMS1550498), and [54(1)](#LMS1425857) (which make amendments in relation to decisions about applications for a warrant of commitment) come into force on 27 February 2026.
 
-(3) [Sections 18](#LMS1505716), [19](#LMS1505718), [20(1) to (3)](#LMS1425805), [21 to 25](#LMS1505720), and [67](#LMS1505734) (which make amendments in relation to deportation) come into force 6 months after Royal assent.
+(3) [Sections 18](#LMS1505716), [19](#LMS1505718), [20(1) to (3)](#LMS1425805), [21 to 25](#LMS1505720), and [67](#LMS1505734) (which make amendments in relation to deportation) come into force on 27 May 2026.
 
-(4) [Sections 43(4)](#LMS1425838), [48](#LMS1550493), [49](#LMS1550495), [51](#LMS1425852), [53](#LMS1425856), and [62 to 64](#LMS1425884) (which make amendments to introduce electronic monitoring as a condition of release of a person liable to arrest and detention) come into force on the first anniversary of Royal assent.
+(4) [Sections 43(4)](#LMS1425838), [48](#LMS1550493), [49](#LMS1550495), [51](#LMS1425852), [53](#LMS1425856), and [62 to 64](#LMS1425884) (which make amendments to introduce electronic monitoring as a condition of release of a person liable to arrest and detention) come into force on 27 November 2026.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1): editorial change made by the PCO, on 24 December 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(m)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 2(2): editorial change made by the PCO, on 24 December 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(m) and (q)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 2(3): editorial change made by the PCO, on 24 December 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(m) and (q)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 2(4): editorial change made by the PCO, on 24 December 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(m)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS1425770"></a>
 
@@ -1331,7 +1340,7 @@ In [section 372(2)](../2009/51-immigration-act-2009.md#DLM1441184), replace “a
 
 #### 60 Section 378 amended (Special directions)
 
-(1) Before [378(2)(a)](../2009/51-immigration-act-2009.md#DLM1441195), insert:
+(1) Before [section 378(2)(a)](../2009/51-immigration-act-2009.md#DLM1441195), insert:
 
 > - (aaa) varying or cancelling conditions of resident visas in relation to any class of persons, in accordance with section 50(4A):
 > - (aab) imposing, varying, or cancelling conditions of temporary entry class visas in relation to any class of persons, in accordance with section 52(4A) or 53(4A):
@@ -1341,6 +1350,12 @@ In [section 372(2)](../2009/51-immigration-act-2009.md#DLM1441184), replace “a
 (2) After [section 378(2)(d)](../2009/51-immigration-act-2009.md#DLM1441195), insert:
 
 > - (e) extending temporary entry class visas and transit visas in relation to any class of persons, in accordance with section 91A(1).
+
+<details><summary>Amendment history</summary>
+
+- Section 60(1): editorial change made by the PCO, on 20 March 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(i) and (iii)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS1425882"></a>
 
