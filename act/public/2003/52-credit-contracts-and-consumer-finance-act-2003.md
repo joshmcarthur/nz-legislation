@@ -9,9 +9,9 @@ assent: "2003-10-13"
 
 # Credit Contracts and Consumer Finance Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/52/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/52/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 April 2022
+**Version as at:** 27 November 2025
 
 **Assent:** 13 October 2003
 
@@ -786,9 +786,12 @@ This Act binds the Crown.
 
 (9) The lender must keep the records for a period of at least 7 years after the date on which the inquiry was made.
 
+(10) To avoid doubt, the lender is not required to keep records about inquiries when an application is declined or withdrawn.
+
 <details><summary>Amendment history</summary>
 
 - Section 9CA: inserted, on 1 December 2021, by [section 11](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184205) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 9CA(10): inserted, on 27 November 2025, by [section 35](../2025/74-statutes-amendment-act-2025.md#LMS990638) of the Statutes Amendment Act 2025 (2025 No 74).
 
 </details>
 
@@ -1818,7 +1821,7 @@ If a consumer credit contract is cancelled under [section 27(1)(a)](#DLM212771),
 - (a) the statement must be readily accessible at that time the electronic communication is sent, and at all reasonable times over the life of the contract, in accordance with the communication; and
 - (b) that statement can, at that time the electronic communication is sent, and at all reasonable times over the life of the contract, be stored in a permanent and legible form (for example, saved to an electronic file and printed).
 
-(2) If the place of residence referred to in subsection (1)(b) is the same for 2 or more persons, or if 2 or more persons have specified the same information system for the purposes of subsection (1)(c) to (e), the disclosure statement given or sent to any of those persons is to be treated as having been given or sent to all of those persons.
+(2) If the place of residence referred to in subsection (1)(b) is the same for 2 or more persons, or if 2 or more persons have specified the same address for the purpose of subsection (1)(b) or the same information system for the purposes of subsection (1)(c) to (e), the disclosure statement given or sent to any of those persons is to be treated as having been given or sent to all of those persons.
 
 (3) For the purposes of [sections 27](#DLM212771) and [99 to 102](#DLM213180), when disclosure is made by sending the disclosure statement to a person by post, the disclosure is to be treated as having been made on the fourth working day after the day on which the statement is posted.
 
@@ -1844,6 +1847,7 @@ If a consumer credit contract is cancelled under [section 27(1)(a)](#DLM212771),
 - Section 35(1)(e): inserted, on 20 December 2019, by [section 23(1)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184217) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 - Section 35(1A): inserted, on 20 December 2019, by [section 23(2)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184217) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 - Section 35(2): replaced, on 20 December 2019, by [section 23(3)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184217) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 35(2): amended, on 27 November 2025, by [section 36](../2025/74-statutes-amendment-act-2025.md#LMS990639) of the Statutes Amendment Act 2025 (2025 No 74).
 - Section 35(4): replaced, on 20 December 2019, by [section 23(4)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184217) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 - Section 35(5): replaced, on 20 December 2019, by [section 23(5)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184217) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 - Section 35(6): repealed, on 20 December 2019, by [section 23(5)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184217) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
@@ -3954,7 +3958,7 @@ In this subpart, unless the context otherwise requires, **auction** means a proc
 
 - (a) the debtor has made a written complaint in relation to any enforcement action (in which case [section 83J](#DLM6501350) applies); or
 - (b) the debtor reinstates the credit contract under [section 83ZB](#DLM6501389); or
-- (c) the debtor introduces a buyer under  [section 83ZD](#DLM6501395) and the buyer completes the purchase of the consumer goods; or
+- (c) the debtor introduces a buyer under [section 83ZD](#DLM6501395) and the buyer completes the purchase of the consumer goods; or
 - (d) the debtor settles the credit contract under [section 83ZE](#DLM6501396).
 
 (3) Despite subsection (2)(a),—
@@ -5712,7 +5716,7 @@ The following provisions of the [Commerce Act 1986](../1986/5-commerce-act-1986.
 - (aa) [sections 74A to 74C](../1986/5-commerce-act-1986.md#DLM89406) (enforceable undertakings):
 - (b) [section 90](../1986/5-commerce-act-1986.md#DLM89496) (conduct by servants or agents):
 - (c) [section 98](../1986/5-commerce-act-1986.md#DLM89917) (Commission may require person to supply information or documents or give evidence):
-- (d) [sections 98A](../1986/5-commerce-act-1986.md#DLM89919)  and [98G](../1986/5-commerce-act-1986.md#DLM89932) (Commission's powers of search and seizure):
+- (d) [sections 98A](../1986/5-commerce-act-1986.md#DLM89919) and [98G](../1986/5-commerce-act-1986.md#DLM89932) (Commission's powers of search and seizure):
 - (e) [section 99](../1986/5-commerce-act-1986.md#DLM89937) (powers of Commission to take evidence):
 - (ea) [sections 99B to 99P](../1986/5-commerce-act-1986.md#DLM4854102) (assistance to overseas regulators), as if—
   - (i) references in those sections to competition law were references to consumer credit law; and
@@ -6401,7 +6405,7 @@ The Commission may suspend (for a specified period or until a specified requirem
 - (c) if the Commission is satisfied that the certified person is incapacitated, has ceased to exist, or has become subject to an insolvency event within the meaning of [section 6(4)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013; or
 - (d) if the Commission is satisfied that the certified person has materially contravened a condition of the certification.
 
-2013 No 69 s [408](../2013/69-financial-markets-conduct-act-2013.md#DLM4091590)
+2013 No 69 [s 408](../2013/69-financial-markets-conduct-act-2013.md#DLM4091590)
 
 <details><summary>Amendment history</summary>
 
@@ -7950,6 +7954,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Statutes Amendment Act 2025 (2025 No 74): [Part 10](../2025/74-statutes-amendment-act-2025.md#LMS990640)
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
