@@ -9,9 +9,9 @@ assent: "2004-12-21"
 
 # Crown Entities Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/115-crown-entities-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/115-crown-entities-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/115-crown-entities-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/115/en/2025-10-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/115-crown-entities-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/115-crown-entities-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/115-crown-entities-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/115/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 October 2025
+**Version as at:** 27 November 2025
 
 **Assent:** 21 December 2004
 
@@ -1824,7 +1824,7 @@ A responsible Minister of an independent Crown entity or a Crown entity company 
 
 #### 107 Directions to support whole of government approach
 
-(1) The Minister of State Services and the Minister of Finance may jointly direct Crown entities to support a whole of government approach by complying with specified requirements for any of the following purposes:
+(1) The Minister for the Public Service and the Minister of Finance may jointly direct Crown entities to support a whole of government approach by complying with specified requirements for any of the following purposes:
 
 - (a) to improve (directly or indirectly) public services:
 - (b) to secure economies or efficiencies:
@@ -1854,6 +1854,7 @@ A direction may be given requiring that all Crown entities comply with e-governm
 
 - Section 107 heading: replaced, on 18 July 2013, by [section 21(1)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326953) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 107(1): replaced, on 18 July 2013, by [section 21(2)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326953) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 107(1): amended, on 27 November 2025, by [section 42](../2025/74-statutes-amendment-act-2025.md#LMS990649) of the Statutes Amendment Act 2025 (2025 No 74).
 - Section 107(2)(a): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 107(2)(b): amended, on 18 July 2013, by [section 21(3)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326953) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 107(2)(c): inserted, on 18 July 2013, by [section 21(4)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326953) of the Crown Entities Amendment Act 2013 (2013 No 51).
@@ -2331,9 +2332,9 @@ The address for service in respect of a statutory entity is the address of the h
 
 (2) The board of a Crown entity must supply to the Minister of Finance any information requested by the Minister in connection with the exercise of his or her powers under [Part 4](#DLM330504).
 
-(2A) The board of a Crown entity must supply to the Minister of State Services any information requested by the Minister in accordance with subsection (2B).
+(2A) The board of a Crown entity must supply to the Minister for the Public Service any information requested by the Minister in accordance with subsection (2B).
 
-(2B) The Minister of State Services—
+(2B) The Minister for the Public Service—
 
 - (a) may request a Crown entity to supply information only for the purpose of assessing the capability and performance of the State services; and
 - (b) must make the request to a group of Crown entities that—
@@ -2349,7 +2350,9 @@ The address for service in respect of a statutory entity is the address of the h
 <details><summary>Amendment history</summary>
 
 - Section 133(2A): inserted, on 18 July 2013, by [section 33](../2013/51-crown-entities-amendment-act-2013.md#DLM5326967) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 133(2A): amended, on 27 November 2025, by [section 43](../2025/74-statutes-amendment-act-2025.md#LMS990650) of the Statutes Amendment Act 2025 (2025 No 74).
 - Section 133(2B): inserted, on 18 July 2013, by [section 33](../2013/51-crown-entities-amendment-act-2013.md#DLM5326967) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 133(2B): amended, on 27 November 2025, by [section 43](../2025/74-statutes-amendment-act-2025.md#LMS990650) of the Statutes Amendment Act 2025 (2025 No 74).
 - Section 133(2C): inserted, on 18 July 2013, by [section 33](../2013/51-crown-entities-amendment-act-2013.md#DLM5326967) of the Crown Entities Amendment Act 2013 (2013 No 51).
 
 </details>
@@ -3937,9 +3940,16 @@ For the avoidance of doubt, [section 240B](../1993/105-companies-act-1993.md#DLM
 
 <a id="DLM330587"></a>
 
-#### 178 Application of Archives Act 1957
+#### 178 Application of Public Records Act 2005
 
-The Archives Act 1957 applies to a Crown entity that is a government office for the purpose of that Act.
+The [Public Records Act 2005](../2005/40-public-records-act-2005.md#DLM345528) applies to a Crown entity that is a government office for the purpose of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 178 heading: amended, on 27 November 2025, by [section 44(1)](../2025/74-statutes-amendment-act-2025.md#LMS990651) of the Statutes Amendment Act 2025 (2025 No 74).
+- Section 178: amended, on 27 November 2025, by [section 44(2)](../2025/74-statutes-amendment-act-2025.md#LMS990651) of the Statutes Amendment Act 2025 (2025 No 74).
+
+</details>
 
 <a id="DLM330588"></a>
 
@@ -4330,7 +4340,7 @@ Note: A tick alongside the name of a statutory entity means that the statutory e
 | Kāinga Ora–Homes and Communities |  |  |  |  |  |
 | Maritime New Zealand |  |  |  |  | ✓ |
 | New Zealand Antarctic Institute |  |  |  |  |  |
-| New Zealand Blood Service |  |  |  |  |  |
+| New Zealand Blood and Organ Service |  |  |  |  |  |
 | New Zealand Qualifications Authority |  |  |  |  | ✓ |
 | New Zealand Tourism Board |  |  |  |  |  |
 | New Zealand Trade and Enterprise |  |  |  |  |  |
@@ -4368,6 +4378,8 @@ Note: A tick alongside the name of a statutory entity means that the statutory e
 - Schedule 1 Part 1 Land Transport New Zealand: repealed, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Schedule 1 Part 1 Legal Services Agency: repealed, on 1 July 2011, by [section 144](../2011/4-legal-services-act-2011.md#DLM3143015) of the Legal Services Act 2011 (2011 No 4).
 - Schedule 1 Part 1 Maritime New Zealand: amended, on 1 July 2005, pursuant to [section 11(1)(a)](98-maritime-transport-amendment-act-2004.md#DLM322600) of the Maritime Transport Amendment Act 2004 (2004 No 98).
+- Schedule 1 Part 1 New Zealand Blood and Organ Service: inserted, on 27 November 2025, by [section 45](../2025/74-statutes-amendment-act-2025.md#LMS990652) of the Statutes Amendment Act 2025 (2025 No 74).
+- Schedule 1 Part 1 New Zealand Blood Service: repealed, on 27 November 2025, by [section 45](../2025/74-statutes-amendment-act-2025.md#LMS990652) of the Statutes Amendment Act 2025 (2025 No 74).
 - Schedule 1 Part 1 New Zealand Fire Service Commission: repealed, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Schedule 1 Part 1 New Zealand Transport Agency: inserted, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Schedule 1 Part 1 New Zealand Walking Access Commission: inserted, on 30 September 2008, by [section 82](../2008/101-walking-access-act-2008.md#DLM1244216) of the Walking Access Act 2008 (2008 No 101).
@@ -4489,13 +4501,14 @@ Note: A tick alongside the name of a Crown entity company means that the Crown e
 | --- | --- | --- | --- | --- | --- |
 | Crown Irrigation Investments Limited | ✓ |  |  |  |  |
 | Crown Research Institutes | ✓ | ✓ | ✓ | ✓ | ✓ |
-| New Zealand Venture Investment Fund Limited | ✓ | ✓ | ✓ |  |  |
+| New Zealand Growth Capital Partners Limited | ✓ | ✓ | ✓ |  |  |
 | Radio New Zealand Limited |  |  |  |  | ✓ |
 | Television New Zealand Limited | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 <details><summary>Amendment history</summary>
 
 - Schedule 2 table heading: amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Schedule 2: amended, on 27 November 2025, by [section 46](../2025/74-statutes-amendment-act-2025.md#LMS990653) of the Statutes Amendment Act 2025 (2025 No 74).
 - Schedule 2: amended, on 6 October 2022, by [clause 4](../../../secondary-legislation/pco-drafted/2022/271-crown-entities-auckland-light-rail-limited-order-2022.md#LMS758033) of the Crown Entities (Auckland Light Rail Limited) Order 2022 (SL 2022/271).
 - Schedule 2: amended, on 14 December 2019, by [section 17](../2019/77-new-zealand-superannuation-and-retirement-income-amendment-act-2019.md#LMS294704) of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
 - Schedule 2: amended, on 8 August 2013, by [clause 3](../../../secondary-legislation/pco-drafted/2013/290-crown-entities-crown-irrigation-investments-limited-order-2013.md#DLM5314106) of the Crown Entities (Crown Irrigation Investments Limited) Order 2013 (SR 2013/290).
@@ -4535,7 +4548,7 @@ Note: A tick alongside the name of a Crown entity company means that the Crown e
 | [Section 168(1) and (2)](#DLM330574), except that the reference to [section 154](#DLM330556) must be read as a reference to [section 134(3)](../2020/38-education-and-training-act-2020.md#LMS262217) of the Education and Training Act 2020 | Accounting records |
 | [Section 173](#DLM330580) | Regulations |
 | [Section 176](#DLM330583) | Application of provisions of the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808) |
-| [Section 178](#DLM330587) | Application of Archives Act 1957 |
+| [Section 178](#DLM330587) | Application of [Public Records Act 2005](../2005/40-public-records-act-2005.md#DLM345528) |
 | [Section 179](#DLM330588) | [Public Bodies Contracts Act 1959](../1959/98-public-bodies-contracts-act-1959.md#DLM324218) does not apply |
 | [Section 180](#DLM330589) | [Local Authorities (Members' Interests) Act 1968](../1968/147-local-authorities-members-interests-act-1968.md#DLM390002) does not apply |
 | [Sections 181](#DLM330590), [188](#DLM330598), [191](#DLM331101), [193](#DLM331103), [194](#DLM331104), [195](#DLM331105), [196](#DLM331106), [197](#DLM331107), [198](#DLM331108), [199](#DLM331109), [200](#DLM331111) | Transitional and savings provisions and associated consequential amendments |
@@ -4543,6 +4556,7 @@ Note: A tick alongside the name of a Crown entity company means that the Crown e
 <details><summary>Amendment history</summary>
 
 - Schedule 3 heading: amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Schedule 3: amended, on 27 November 2025, by [section 47](../2025/74-statutes-amendment-act-2025.md#LMS990654) of the Statutes Amendment Act 2025 (2025 No 74).
 - Schedule 3: amended, on 1 January 2023, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Schedule 3: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Schedule 3: amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
@@ -4587,11 +4601,12 @@ Note: A tick alongside the name of a Crown entity company means that the Crown e
 | [Section 168(1) and (2)](#DLM330574) | Accounting records |
 | [Sections 171(1)(b) and (2)](#DLM330578) and [172](#DLM330579) | Offences and penalties |
 | [Section 176](#DLM330583) | Application of provisions of the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808) |
-| [Section 178](#DLM330587) | Application of Archives Act 1957 |
+| [Section 178](#DLM330587) | Application of [Public Records Act 2005](../2005/40-public-records-act-2005.md#DLM345528) |
 | [Sections 181](#DLM330590), [188](#DLM330598), [191](#DLM331101), [193](#DLM331103), [194](#DLM331104), [198](#DLM331108), [199](#DLM331109), [200](#DLM331111) | Transitional and savings provisions and associated consequential amendments |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4 Part 1: amended, on 27 November 2025, by [section 48](../2025/74-statutes-amendment-act-2025.md#LMS990655) of the Statutes Amendment Act 2025 (2025 No 74).
 - Schedule 4 Part 1: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Schedule 4 Part 1: amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Schedule 4 Part 1: amended, on 29 October 2016, by [section 109(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
@@ -5297,6 +5312,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Statutes Amendment Act 2025 (2025 No 74): [Part 13](../2025/74-statutes-amendment-act-2025.md#LMS990657)
 
 Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56): [section 51](../2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438899)
 
