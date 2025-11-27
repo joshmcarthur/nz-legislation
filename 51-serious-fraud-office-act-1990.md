@@ -9,9 +9,9 @@ assent: "1990-07-03"
 
 # Serious Fraud Office Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/51-serious-fraud-office-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/51-serious-fraud-office-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/51-serious-fraud-office-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/51/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/51-serious-fraud-office-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/51-serious-fraud-office-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/51-serious-fraud-office-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/51/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2022
+**Version as at:** 27 November 2025
 
 **Assent:** 3 July 1990
 
@@ -530,21 +530,28 @@ No person shall be excused from answering any question, supplying any informatio
 
 #### 29 Responsible Minister
 
-For the purposes of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157), the Attorney-General shall be responsible for the Serious Fraud Office.
-
 <details><summary>Amendment history</summary>
 
-- Section 29: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 29: repealed, on 27 November 2025, by [section 152](../2025/74-statutes-amendment-act-2025.md#LMS990828) of the Statutes Amendment Act 2025 (2025 No 74).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM211465"></a>
 
 #### 30 Independence in matters relating to investigations
 
-(1) Notwithstanding [section 29](#DLM211464), in any matter relating to any decision to investigate any suspected case of serious or complex fraud, or to take proceedings relating to any such case or any offence against this Act, the Director shall not be responsible to the Attorney-General, but shall act independently.
+(1) In any matter relating to any decision to investigate any suspected case of serious or complex fraud, or to take proceedings relating to any such case or any offence against this Act, the Director shall not be responsible to any Minister of the Crown, but shall act independently.
 
 (2) Nothing in this section shall limit or affect any power exercisable by the Attorney-General in relation to any proceedings.
+
+<details><summary>Amendment history</summary>
+
+- Section 30(1): amended, on 27 November 2025, by [section 153(1)](../2025/74-statutes-amendment-act-2025.md#LMS990829) of the Statutes Amendment Act 2025 (2025 No 74).
+- Section 30(1): amended, on 27 November 2025, by [section 153(2)](../2025/74-statutes-amendment-act-2025.md#LMS990829) of the Statutes Amendment Act 2025 (2025 No 74).
+
+</details>
 
 <a id="DLM211466"></a>
 
@@ -1028,6 +1035,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Statutes Amendment Act 2025 (2025 No 74): [Part 37](../2025/74-statutes-amendment-act-2025.md#LMS990830)
 
 Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
