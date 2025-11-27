@@ -9,9 +9,9 @@ assent: "2017-07-10"
 
 # Land Transfer Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/30-land-transfer-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/30-land-transfer-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/30-land-transfer-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/30/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/30-land-transfer-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/30-land-transfer-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/30-land-transfer-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/30/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2022
+**Version as at:** 27 November 2025
 
 **Assent:** 10 July 2017
 
@@ -1283,7 +1283,7 @@ The court must not make an order under [section 55](#DLM6907200) if person B has
 
 (1) The Crown is not liable to pay compensation under [section 58](#DLM6731190) or [59](#DLM6731191) if—
 
-- (a) the loss or damage results from a breach of trust by the claimant:
+- (a) the loss or damage results from a breach of trust by the claimant or the registered owner:
 - (b) the loss or damage results from the improper exercise of a power of sale under a mortgage or re-entry under a lease:
 - (c) the loss or damage results from the operation of an enactment other than this Act that overrides or limits the title to an estate or interest in land.
 
@@ -1293,6 +1293,12 @@ The court must not make an order under [section 55](#DLM6907200) if person B has
 - (b) the Registrar had actual knowledge of the claim but failed to recognise it.
 
 1952 No 52 [ss 60](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [178](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 61(1)(a): amended, on 27 November 2025, by [section 82](../2025/74-statutes-amendment-act-2025.md#LMS990727) of the Statutes Amendment Act 2025 (2025 No 74).
+
+</details>
 
 ### Notice of claim
 
@@ -1313,9 +1319,16 @@ The court must not make an order under [section 55](#DLM6907200) if person B has
 
 #### 63 Consideration of claim
 
-(1) If the claim does not exceed the prescribed amount, the Registrar may accept Crown liability for payment of the whole or part of the claim without the need for the claimant to commence a proceeding.
+(1) If the claim does not exceed the prescribed amount, the Registrar may accept Crown liability for payment of the whole or part of the claim without the need for the claimant to commence a proceeding, and, without further appropriation than this section, the claim may be paid out of a Crown Bank Account.
 
-(2) If the claim exceeds the prescribed amount, the Attorney-General and the Registrar may accept Crown liability for payment of the whole or part of the claim without the need for the claimant to commence a proceeding.
+(2) If the claim exceeds the prescribed amount, the Attorney-General and the Registrar may accept Crown liability for payment of the whole or part of the claim without the need for the claimant to commence a proceeding, and, without further appropriation than this section, the claim may be paid out of a Crown Bank Account.
+
+<details><summary>Amendment history</summary>
+
+- Section 63(1): amended, on 27 November 2025, by [section 83](../2025/74-statutes-amendment-act-2025.md#LMS990728) of the Statutes Amendment Act 2025 (2025 No 74).
+- Section 63(2): amended, on 27 November 2025, by [section 83](../2025/74-statutes-amendment-act-2025.md#LMS990728) of the Statutes Amendment Act 2025 (2025 No 74).
+
+</details>
 
 ### Calculation of compensation for deprivation of estate or interest in land
 
@@ -1852,7 +1865,15 @@ On registration of a transmission instrument, the applicant—
 - (a) any registered mortgagee of the cross lease:
 - (b) any other registered mortgagee of a cross lease held by a person who has an estate or interest in an undivided share in the same land.
 
+(2A) A consent under subsection (1) or (2) binds the mortgagee and every person who subsequently derives an interest in the mortgage from the mortgagee.
+
 (3) In this section, **cross lease** means a lease of a building or part of a building on or to be erected on land owned in common that is granted by all of the owners of the land to the owner of an estate or interest in any undivided share in the land.
+
+<details><summary>Amendment history</summary>
+
+- Section 93(2A): inserted, on 27 November 2025, by [section 84](../2025/74-statutes-amendment-act-2025.md#LMS990729) of the Statutes Amendment Act 2025 (2025 No 74).
+
+</details>
 
 <a id="DLM6731235"></a>
 
@@ -4157,14 +4178,27 @@ A person who is dissatisfied with either of the following decisions may appeal t
 
 #### 220 Public notice
 
-For the purposes of this Act, **public notice** of a matter relating to land means a notice that—
+(1) For the purposes of this Act, **public notice** of a matter relating to land means a notice that—
 
 - (a) is published—
   - (i) in the *Gazette* and in 1 or more newspapers circulating in the area where the land is located; and
   - (ii) in any other way that the Registrar may direct; and
 - (b) gives sufficient information about the matter to enable persons who might respond to the notice to understand it.
 
+(2) If it is impracticable to include all required information in the notice under subsection (1) due to the volume of information, then—
+
+- (a) all or part of the information may be made available on an Internet site maintained by the department, instead of in the notice; and
+- (b) the notice must—
+  - (i) make it clear that further information relating to the notice is available on that site; and
+  - (ii) give sufficient detail to enable persons to understand what sort of further information is available on that site.
+
 1952 No 52 [s 240](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 220(2): inserted, on 27 November 2025, by [section 85](../2025/74-statutes-amendment-act-2025.md#LMS990730) of the Statutes Amendment Act 2025 (2025 No 74).
+
+</details>
 
 <a id="DLM6731430"></a>
 
@@ -4173,7 +4207,7 @@ For the purposes of this Act, **public notice** of a matter relating to land mea
 (1) A notice required or permitted by this Act to be given by the Registrar or any other person (the **sender**) to another person (the **recipient**) may be given by—
 
 - (a) delivering it to the recipient; or
-- (b) delivering it to the recipient's usual home or business address; or
+- (b) delivering it to the recipient's usual home or business address (including by a courier service that records details of delivery to the address); or
 - (c) posting it to the recipient at the recipient's usual home or business address; or
 - (d) if the recipient has given the sender a fax number for the purpose of receiving notices by fax, faxing it to that number; or
 - (e) if the recipient has given the sender an email address for the purpose of receiving notices by email, emailing it to that address; or
@@ -4188,6 +4222,12 @@ For the purposes of this Act, **public notice** of a matter relating to land mea
 
 1952 No 52 [s 240B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 221(1)(b): amended, on 27 November 2025, by [section 86](../2025/74-statutes-amendment-act-2025.md#LMS990731) of the Statutes Amendment Act 2025 (2025 No 74).
+
+</details>
+
 <a id="DLM6731434"></a>
 
 #### 222 Notice to Registrar
@@ -4198,6 +4238,7 @@ For the purposes of this Act, **public notice** of a matter relating to land mea
 - (b) if the Registrar has specified a fax number for the purpose of receiving notices of that class by fax, by faxing it to that number; or
 - (c) if the Registrar has specified an email address for the purpose of receiving notices of that class by email, by emailing it to that address; or
 - (d) if the Registrar has specified that notices of that class may be sent or delivered from an electronic workspace facility, by sending or delivering it from that facility; or
+- (da) by delivering it to a designated Land Registry Office by a courier service that records details of delivery to the address; or
 - (e) by any other prescribed method.
 
 (2) Subsection (1) applies unless a provision of this Act requires the notice to be given in a particular way.
@@ -4209,6 +4250,12 @@ For the purposes of this Act, **public notice** of a matter relating to land mea
 
 1952 No 52 [s 240C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 222(1)(da): inserted, on 27 November 2025, by [section 87](../2025/74-statutes-amendment-act-2025.md#LMS990732) of the Statutes Amendment Act 2025 (2025 No 74).
+
+</details>
+
 <a id="DLM6731435"></a>
 
 #### 223 When notices given
@@ -4219,6 +4266,7 @@ For the purposes of this Act, **public notice** of a matter relating to land mea
 - (b) if sent by fax, at the time shown on the record of transmission:
 - (c) if sent by email, at the time a record of transmission shows that it was received in the electronic communications system:
 - (d) if sent to or from an electronic workspace facility, at the time a record of transmission shows that it was received in the electronic communications system:
+- (da) if sent by courier service, at the time of delivery recorded by the courier service provider:
 - (e) in the case of any prescribed method, at the time prescribed.
 
 (2) Subsection (1) does not apply if a person shows that through no fault on the person's part, the notice was not received within the time specified in subsection (1).
@@ -4238,6 +4286,12 @@ For the purposes of this Act, **public notice** of a matter relating to land mea
 - (b) the absence of notification that a transmission has not been received into or processed by an electronic communications system.
 
 1952 No 52 [s 240D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 223(1)(da): inserted, on 27 November 2025, by [section 88](../2025/74-statutes-amendment-act-2025.md#LMS990733) of the Statutes Amendment Act 2025 (2025 No 74).
+
+</details>
 
 ### Plans
 
@@ -4315,9 +4369,15 @@ For the purposes of this Act, **public notice** of a matter relating to land mea
 
 #### 226 Cost of survey to correct plans
 
-The Crown must meet the cost of a survey certified by the Surveyor-General as required to correct an error in a plan deposited under this Act or in a record of title.
+The Crown must meet the cost of a survey certified by the Surveyor-General as required to correct an error in a plan deposited under this Act or in a record of title and, without further appropriation than this section, the cost may be paid out of a Crown Bank Account.
 
 1952 No 52 [s 170](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 226: amended, on 27 November 2025, by [section 89](../2025/74-statutes-amendment-act-2025.md#LMS990734) of the Statutes Amendment Act 2025 (2025 No 74).
+
+</details>
 
 ### Regulations
 
@@ -4533,11 +4593,11 @@ This section is repealed on the expiry of 3 years after the date on which sectio
 
 <a id="DLM6731453"></a>
 
-#### 233 Delegation of Registrar's duties and powers
+#### 233 Delegation of Registrar's functions, duties, and powers
 
-(1) The Registrar may delegate in writing any of the Registrar's duties and powers under this Act or any other Act other than—
+(1) The Registrar may delegate in writing any of the Registrar's functions, duties, and powers under this Act or any other Act other than—
 
-- (a) a power or duty under any of [sections 63](#DLM6731207), [209(2)(b)](#DLM6731409), [214](#DLM6731418), [216](#DLM6731421), [225](#DLM6731442), and [236](#DLM6731456); or
+- (a) a function, duty, or power under any of [sections 63](#DLM6731207), [209(2)(b)](#DLM6731409), [214](#DLM6731418), [216](#DLM6731421), [225](#DLM6731442), and [236](#DLM6731456); or
 - (b) the power to delegate under this section.
 
 (2) A delegation may be made to—
@@ -4550,31 +4610,40 @@ This section is repealed on the expiry of 3 years after the date on which sectio
 
 - (a) general; or
 - (b) specific; or
-- (c) limited to performing a duty or exercising a power in relation to a particular activity or operation or class of activity or operation.
+- (c) limited to performing a function or duty or exercising a power in relation to a particular activity or operation or class of activity or operation.
 
 (4) A delegation may be made to a person whether or not that person is an employee of the department or of any other department or ministry of the public service.
 
 (5) A delegation—
 
-- (a) does not affect or prevent the performance of a duty or the exercise of a power by the Registrar:
-- (b) does not affect the responsibility of the Registrar for the actions of a person to whom a duty or power is delegated:
+- (a) does not affect or prevent the performance of a function or duty or the exercise of a power by the Registrar:
+- (b) does not affect the responsibility of the Registrar for the actions of a person to whom a function, duty, or power is delegated:
 - (c) may be revoked by the Registrar in writing:
 - (d) continues in force despite a change in the person holding office as Registrar:
 - (e) is subject to any directions or conditions imposed by the Registrar.
 
-(6) A person to whom a duty or power has been delegated may perform the duty or exercise the power in the same manner and with the same effect as if the duty or power had been conferred directly on the person by this Act.
+(6) A person to whom a function, duty, or power has been delegated may perform the function or duty or exercise the power in the same manner and with the same effect as if the function, duty, or power had been conferred directly on the person by this Act.
 
-(7) A person to whom a duty or power is delegated must perform the duty or exercise the power in accordance with any standard set or directive issued by the Registrar under [section 236](#DLM6731456).
+(7) A person to whom a function, duty, or power is delegated must perform the function or duty or exercise the power in accordance with any standard set or directive issued by the Registrar under [section 236](#DLM6731456).
 
 (8) A person who purports to act under a delegation is, in the absence of proof to the contrary, presumed to be acting in accordance with the delegation.
 
-(9) A person to whom a duty or power is delegated who is not an employee of the department must, if requested to do so, produce evidence of the delegation.
+(9) A person to whom a function, duty, or power is delegated who is not an employee of the department must, if requested to do so, produce evidence of the delegation.
 
 1952 No 52 [s 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)
 
 <details><summary>Amendment history</summary>
 
+- Section 233 heading: amended, on 27 November 2025, by [section 90(1)](../2025/74-statutes-amendment-act-2025.md#LMS990735) of the Statutes Amendment Act 2025 (2025 No 74).
+- Section 233(1): amended, on 27 November 2025, by [section 90(2)](../2025/74-statutes-amendment-act-2025.md#LMS990735) of the Statutes Amendment Act 2025 (2025 No 74).
+- Section 233(1)(a): amended, on 27 November 2025, by [section 90(3)](../2025/74-statutes-amendment-act-2025.md#LMS990735) of the Statutes Amendment Act 2025 (2025 No 74).
+- Section 233(3)(c): amended, on 27 November 2025, by [section 90(4)](../2025/74-statutes-amendment-act-2025.md#LMS990735) of the Statutes Amendment Act 2025 (2025 No 74).
 - Section 233(4): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 233(5)(a): amended, on 27 November 2025, by [section 90(5)](../2025/74-statutes-amendment-act-2025.md#LMS990735) of the Statutes Amendment Act 2025 (2025 No 74).
+- Section 233(5)(b): amended, on 27 November 2025, by [section 90(6)](../2025/74-statutes-amendment-act-2025.md#LMS990735) of the Statutes Amendment Act 2025 (2025 No 74).
+- Section 233(6): replaced, on 27 November 2025, by [section 90(7)](../2025/74-statutes-amendment-act-2025.md#LMS990735) of the Statutes Amendment Act 2025 (2025 No 74).
+- Section 233(7): replaced, on 27 November 2025, by [section 90(7)](../2025/74-statutes-amendment-act-2025.md#LMS990735) of the Statutes Amendment Act 2025 (2025 No 74).
+- Section 233(9): amended, on 27 November 2025, by [section 90(8)](../2025/74-statutes-amendment-act-2025.md#LMS990735) of the Statutes Amendment Act 2025 (2025 No 74).
 
 </details>
 
@@ -9860,6 +9929,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Statutes Amendment Act 2025 (2025 No 74): [Part 23](../2025/74-statutes-amendment-act-2025.md#LMS990736)
 
 Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
