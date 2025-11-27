@@ -9,11 +9,19 @@ assent: "2019-12-13"
 
 # Venture Capital Fund Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/76-venture-capital-fund-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/76-venture-capital-fund-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/76-venture-capital-fund-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/76/en/2019-12-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/76-venture-capital-fund-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/76-venture-capital-fund-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/76-venture-capital-fund-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/76/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 27 November 2025
 
 **Assent:** 13 December 2019
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Treasury.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -587,9 +595,9 @@ Despite anything to the contrary in the [Crown Entities Act 2004](../2004/115-cr
 
 <a id="LMS227106"></a>
 
-#### 1 Guardians and New Zealand Venture Investment Fund Limited must make reasonable efforts to ensure contract or other arrangement is entered into
+#### 1 Guardians and New Zealand Growth Capital Partners Limited must make reasonable efforts to ensure contract or other arrangement is entered into
 
-(1) The Guardians and NZVIF must make reasonable efforts to ensure that a contract or other arrangement referred to in [clause 2](#LMS230819) is entered into before—
+(1) The Guardians and NZGCP must make reasonable efforts to ensure that a contract or other arrangement referred to in [clause 2](#LMS230819) is entered into before—
 
 - (a) the expiry of the 2-month period that starts on the date on which the first policy statement is given under [section 19](#LMS214918); or
 - (b) the expiry of a longer period specified by the Minister under subclause (2).
@@ -604,18 +612,32 @@ Despite anything to the contrary in the [Crown Entities Act 2004](../2004/115-cr
 
 (4) This clause applies despite [sections 16 to 23](#LMS226830).
 
-(5) In this schedule, **NZVIF** means New Zealand Venture Investment Fund Limited.
+(5) In this schedule, **NZGCP** means New Zealand Growth Capital Partners Limited.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 1 heading: replaced, on 27 November 2025, by [section 49](../2025/74-statutes-amendment-act-2025.md#LMS990656) of the Statutes Amendment Act 2025 (2025 No 74).
+- Schedule 1 clause 1(1): amended, on 27 November 2025, by [section 49](../2025/74-statutes-amendment-act-2025.md#LMS990656) of the Statutes Amendment Act 2025 (2025 No 74).
+- Schedule 1 clause 1(5): replaced, on 27 November 2025, by [section 49](../2025/74-statutes-amendment-act-2025.md#LMS990656) of the Statutes Amendment Act 2025 (2025 No 74).
+
+</details>
 
 <a id="LMS230819"></a>
 
 #### 2 Requirements and other provisions relating to contract or other arrangement
 
-(1) The contract or other arrangement is for the Guardians (or a VCF investment vehicle) to appoint NZVIF to undertake investment of the whole of the money of the VCF using a fund of funds model on reasonable terms and conditions that will enable the Guardians to comply with its duties under this Act.
+(1) The contract or other arrangement is for the Guardians (or a VCF investment vehicle) to appoint NZGCP to undertake investment of the whole of the money of the VCF using a fund of funds model on reasonable terms and conditions that will enable the Guardians to comply with its duties under this Act.
 
 (2) Nothing in this clause (or the contract or arrangement) prevents or restricts—
 
 - (a) money of the VCF from being held or applied by or on behalf of the Guardians for the purposes of [section 12](#LMS210804); or
 - (b) the Guardians (or a VCF investment vehicle) from exercising any right to cancel the contract or other arrangement.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 2(1): amended, on 27 November 2025, by [section 49](../2025/74-statutes-amendment-act-2025.md#LMS990656) of the Statutes Amendment Act 2025 (2025 No 74).
+
+</details>
 
 <a id="LMS227120"></a>
 
@@ -623,10 +645,10 @@ Despite anything to the contrary in the [Crown Entities Act 2004](../2004/115-cr
 
 (1) This clause applies if a contract or other arrangement has not been entered into in accordance with [clause 1](#LMS227106).
 
-(2) The Minister may, by written notice to the Guardians and to NZVIF, specify a contract or other arrangement referred to in [clause 2](#LMS230819) that is binding on—
+(2) The Minister may, by written notice to the Guardians and to NZGCP, specify a contract or other arrangement referred to in [clause 2](#LMS230819) that is binding on—
 
 - (a) the Guardians or a VCF investment vehicle (or both); and
-- (b) NZVIF.
+- (b) NZGCP.
 
 (3) The contract or other arrangement—
 
@@ -644,11 +666,18 @@ Despite anything to the contrary in the [Crown Entities Act 2004](../2004/115-cr
 - (b) by agreement between the parties; or
 - (c) in accordance with [section 36](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844102) or [37(1)(b) or (c)](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844104) of the Contract and Commercial Law Act 2017.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 3(2): amended, on 27 November 2025, by [section 49](../2025/74-statutes-amendment-act-2025.md#LMS990656) of the Statutes Amendment Act 2025 (2025 No 74).
+- Schedule 1 clause 3(2)(b): amended, on 27 November 2025, by [section 49](../2025/74-statutes-amendment-act-2025.md#LMS990656) of the Statutes Amendment Act 2025 (2025 No 74).
+
+</details>
+
 <a id="LMS230820"></a>
 
 #### 4 Minister must consult and publish notice
 
-(1) The Minister may exercise a power under [clause 3](#LMS227120) only after consulting the Guardians and NZVIF.
+(1) The Minister may exercise a power under [clause 3](#LMS227120) only after consulting the Guardians and NZGCP.
 
 (2) As soon as practicable after giving a notice under [clause 3](#LMS227120), the Minister must—
 
@@ -658,30 +687,44 @@ Despite anything to the contrary in the [Crown Entities Act 2004](../2004/115-cr
 
 (3) However, the Minister may withhold from disclosure under subclause (2) any part of the notice that the Minister considers is commercially sensitive and, in that case, must substitute a note of explanation for the parts withheld.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 4(1): amended, on 27 November 2025, by [section 49](../2025/74-statutes-amendment-act-2025.md#LMS990656) of the Statutes Amendment Act 2025 (2025 No 74).
+
+</details>
+
 <a id="LMS230825"></a>
 
 #### 5 Other matters relating to contract or other arrangement
 
 (1) This clause applies in relation to a contract or other arrangement entered into under [clause 1](#LMS227106) or specified under [clause 3](#LMS227120).
 
-(2) NZVIF must be treated as having been appointed under [section 29](#LMS210820).
+(2) NZGCP must be treated as having been appointed under [section 29](#LMS210820).
 
 (3) [Section 29(3)](#LMS210820) applies with all necessary modifications to the contract or other arrangement.
 
-**Legislative history**
+<details><summary>Amendment history</summary>
 
-2019-08-22 Introduction (Bill 167–1)
+- Schedule 1 clause 5(2): amended, on 27 November 2025, by [section 49](../2025/74-statutes-amendment-act-2025.md#LMS990656) of the Statutes Amendment Act 2025 (2025 No 74).
 
-2019-08-27 First reading and referral to Finance and Expenditure Committee
+</details>
 
-2019-11-25 Reported from Finance and Expenditure Committee (Bill 167–2)
+**Notes**
 
-2019-12-05 Second reading
+### 1 General
 
-2019-12-10 Committee of the whole House (Divided from Bill 167–2 as Bill 167–3)
+This is a consolidation of the Venture Capital Fund Act 2019 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2019-12-11 Third reading
+### 2 Legal status
 
-2019-12-13 Royal assent
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-This Act is administered by the Treasury.
+[Section 78](58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Statutes Amendment Act 2025 (2025 No 74): [section 49](../2025/74-statutes-amendment-act-2025.md#LMS990656)
