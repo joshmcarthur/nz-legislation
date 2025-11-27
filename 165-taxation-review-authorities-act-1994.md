@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Taxation Review Authorities Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/165-taxation-review-authorities-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/165-taxation-review-authorities-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/165-taxation-review-authorities-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/165/en/2024-07-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/165-taxation-review-authorities-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/165-taxation-review-authorities-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/165-taxation-review-authorities-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/165/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 July 2024
+**Version as at:** 27 November 2025
 
 **Assent:** 20 December 1994
 
@@ -50,7 +50,7 @@ An Act to consolidate the law relating to Taxation Review Authorities
 
 <details><summary>Amendment history</summary>
 
-- Section 2(1): replaced, on 5 July 2024, by [section 34](../2023/34-charities-amendment-act-2023.md#LMS757516) of the Charities Amendment Act 2023 ( 2024 No 34).
+- Section 2(1): replaced, on 5 July 2024, by [section 34](../2023/34-charities-amendment-act-2023.md#LMS757516) of the Charities Amendment Act 2023 (2024 No 34).
 
 </details>
 
@@ -277,7 +277,7 @@ authorised by the Inland Revenue Acts.
 <details><summary>Amendment history</summary>
 
 - Section 13: substituted, on 26 July 1996 (applying on and after 1 October 1996), by section 3 of the Taxation Review Authorities Amendment Act 1996 (1996 No 57).
-- Section 13(2): inserted, on 5 July 2024, by [section 35](../2023/34-charities-amendment-act-2023.md#LMS757517) of the Charities Amendment Act 2023 ( 2024 No 34).
+- Section 13(2): inserted, on 5 July 2024, by [section 35](../2023/34-charities-amendment-act-2023.md#LMS757517) of the Charities Amendment Act 2023 (2024 No 34).
 
 </details>
 
@@ -297,7 +297,7 @@ Every Authority established under [section 5](#DLM347466) has a general jurisdic
 
 - Section 13A: inserted, on 26 July 1996 (applying on and after 1 October 1996), by section 3 of the Taxation Review Authorities Amendment Act 1996 (1996 No 57).
 - Section 13A(b)(ii): repealed, on 29 August 2011 (applying for a dispute or challenge, in relation to which there has been no election into the small claims jurisdiction of a Taxation Review Authority before 29 August 2011), by [section 213(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389058) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section 13A(c): inserted, on 5 July 2024, by [section 36](../2023/34-charities-amendment-act-2023.md#LMS757518) of the Charities Amendment Act 2023 ( 2024 No 34).
+- Section 13A(c): inserted, on 5 July 2024, by [section 36](../2023/34-charities-amendment-act-2023.md#LMS757518) of the Charities Amendment Act 2023 (2024 No 34).
 
 </details>
 
@@ -554,7 +554,7 @@ An Authority may at any time dismiss any objection or challenge, if the Authorit
 (1) Where—
 
 - (a) the Commissioner or an objector or a disputant fails to appear at the time fixed for any hearing of an objection or challenge before an Authority, or fails to give adequate notice of the abandonment or settlement of the objection or challenge; or
-- (b) an Authority strikes out a proceeding under [sections 21](#DLM348312) and [21A](#LMS138580),—
+- (b) an Authority dismisses a proceeding under [section 21](#DLM348312), or strikes out a proceeding under [section 21A](#LMS138580),—
 
 the Authority may order the Commissioner or the objector or a disputant, as the case may require, to pay to the Crown such sum in respect of the costs of the Authority as the Authority considers reasonable.
 
@@ -575,6 +575,7 @@ and the provisions of [sections 25 to 29](#DLM348321) shall apply accordingly wi
 - Section 22(1)(a): amended, on 26 July 1996 (applying on and after 1 October 1996), by section 8(a) of the Taxation Review Authorities Amendment Act 1996 (1996 No 57).
 - Section 22(1)(a): amended, on 26 July 1996 (applying on and after 1 October 1996), by section 8(b) of the Taxation Review Authorities Amendment Act 1996 (1996 No 57).
 - Section 22(1)(b): replaced, on 14 November 2018, by [section 318](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374687) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 22(1)(b): amended, on 27 November 2025, by [section 155](../2025/74-statutes-amendment-act-2025.md#LMS990832) of the Statutes Amendment Act 2025 (2025 No 74).
 - Section 22(2)(a): amended, on 26 July 1996 (applying on and after 1 October 1996), by section 8(b) of the Taxation Review Authorities Amendment Act 1996 (1996 No 57).
 - Section 22(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
@@ -893,6 +894,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Statutes Amendment Act 2025 (2025 No 74): [Part 38](../2025/74-statutes-amendment-act-2025.md#LMS990833)
 
 Charities Amendment Act 2023 (2023 No 34): [sections 34–36](../2023/34-charities-amendment-act-2023.md#LMS757516)
 
