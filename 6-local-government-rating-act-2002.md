@@ -9,9 +9,9 @@ assent: "2002-03-30"
 
 # Local Government (Rating) Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/6-local-government-rating-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/6-local-government-rating-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/6-local-government-rating-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/6/en/2025-08-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/6-local-government-rating-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/6-local-government-rating-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/6-local-government-rating-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/6/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 August 2025
+**Version as at:** 27 November 2025
 
 **Assent:** 30 March 2002
 
@@ -2538,13 +2538,13 @@ The local authority must record the remitted rates—
 
 #### 90D Amount of rates written off to be included in notes to financial statements
 
-A local authority must ensure that the notes to the financial statements described in [clause 29(1)(a)](84-local-government-act-2002.md#DLM3419240) of Schedule 10 of the Local Government Act 2002 disclose the amount of rates written off each financial year under [sections 90A](#LMS485650) and [90B](#LMS485651).
-
 <details><summary>Amendment history</summary>
 
-- Section 90D: inserted, on 13 April 2021, by [section 41](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS290567) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 90D: repealed, on 27 November 2025, by [section 94](../2025/74-statutes-amendment-act-2025.md#LMS990742) of the Statutes Amendment Act 2025 (2025 No 74).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM132768"></a>
 
@@ -5843,6 +5843,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Statutes Amendment Act 2025 (2025 No 74): [Part 25](../2025/74-statutes-amendment-act-2025.md#LMS990743)
 
 Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43): [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775)
 
