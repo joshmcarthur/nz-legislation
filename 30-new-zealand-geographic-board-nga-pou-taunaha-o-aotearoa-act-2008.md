@@ -9,9 +9,9 @@ assent: "2008-05-22"
 
 # New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/30/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/30/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 27 November 2025
 
 **Assent:** 22 May 2008
 
@@ -79,13 +79,19 @@ The purposes of this Act are to—
   - (ii) the membership of the Board, so as to ensure adequate representation on the Board of community and government interests; and
   - (iii) the administration of the Board; and
 - (b) establish the jurisdiction of the Board; and
-- (c) set out the Board’s powers, functions, and duties, in particular providing for the Board to assign, approve, alter, or discontinue the use of official geographic names for geographic features within its jurisdiction, so as to achieve a co-ordinated and standardised approach to official geographic names; and
+- (c) set out the Board’s powers, functions, and duties, in particular providing for the Board to assign, approve, alter, adopt, validate, or discontinue the use of official geographic names for geographic features within its jurisdiction, so as to achieve a co-ordinated and standardised approach to official geographic names; and
 - (d) provide effective notification, consultation, and decision-making procedures for naming geographic features; and
 - (e) provide the means for appropriate recognition to be accorded to cultural and heritage values associated with geographic features; and
 - (f) enable certain administrative needs of government (including local government) to be met; and
 - (g) provide for the Board’s role of reviewing proposals to assign official geographic names to Crown protected areas; and
 - (h) ensure the provision of, and public access to, an authoritative record of official geographic names; and
 - (i) repeal the [New Zealand Geographic Board Act 1946](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1946/3-new-zealand-geographic-board-act-1946.md).
+
+<details><summary>Amendment history</summary>
+
+- Section 3(c): amended, on 27 November 2025, by [section 102](../2025/74-statutes-amendment-act-2025.md#LMS990754) of the Statutes Amendment Act 2025 (2025 No 74).
+
+</details>
 
 <a id="DLM1065420"></a>
 
@@ -227,11 +233,17 @@ In order to recognise and respect the Crown’s responsibility to take appropria
 
 - (a) the territorial limits of New Zealand; and
 - (b) the continental shelf, as defined in [section 2(1)](../1964/28-continental-shelf-act-1964.md#DLM351644) of the Continental Shelf Act 1964; and
-- (c) the Ross Dependency, as defined in [section 7(1)](../1994/119-antarctica-environmental-protection-act-1994.md#DLM342795) of the Antarctica (Environmental Protection) Act 1994.
+- (c) the Ross Dependency, as defined in the [Ross Dependency Boundaries and Government Order in Council 1923](../../../secondary-legislation/pco-drafted/1923/974-ross-dependency-boundaries-and-government-order-in-council-1923.md#DLM1194) and [section 7(1)](../1994/119-antarctica-environmental-protection-act-1994.md#DLM342795) of the Antarctica (Environmental Protection) Act 1994.
 
 (2) In addition, the Board may exercise its powers and carry out its functions and duties under this Act, as far as they are relevant, in relation to those parts of Antarctica outside the Ross Dependency.
 
 (3) However, the Board does not have jurisdiction to assign a name to, or alter the name of, New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Section 8(1)(c): amended, on 27 November 2025, by [section 103](../2025/74-statutes-amendment-act-2025.md#LMS990755) of the Statutes Amendment Act 2025 (2025 No 74).
+
+</details>
 
 <a id="DLM1065476"></a>
 
@@ -254,20 +266,29 @@ In order to recognise and respect the Crown’s responsibility to take appropria
 
 - (a) assign an official geographic name:
 - (b) approve a recorded name as an official geographic name:
-- (c) alter an official geographic name or recorded name by—
+- (c) alter an official geographic name or recorded name, or the description of the position or spatial extent of the geographic feature to which the name applies, by—
   - (i) substituting another name; or
-  - (ii) correcting the spelling of the name:
+  - (ii) correcting the spelling of the name; or
+  - (iii) correcting the description of the position or spatial extent of the geographic feature to which the name applies:
 - (d) discontinue the use of an official geographic name or recorded name:
 - (e) investigate and determine the position or extent of the geographic feature in respect of which the Board—
   - (i) assigns an official geographic name:
   - (ii) approves a recorded name:
-  - (iii) alters the official geographic name.
+  - (iii) alters the official geographic name or recorded name.
 
-(2) Any proposal to assign a name to, or alter the name of, a Crown protected area must be reviewed by the Board in accordance with [sections 27 to 30](#DLM1065508).
+(2) Any proposal to assign an official geographic name to, or alter the official geographic name of, a Crown protected area must be reviewed by the Board in accordance with [sections 27 to 30](#DLM1065508).
 
 (3) This section and [section 11](#DLM1065479) apply despite any other enactment, but do not limit the other provisions of this Act.
 
 1946 No 3[s 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1946/3-new-zealand-geographic-board-act-1946.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 10(1)(c): replaced, on 27 November 2025, by [section 104(1)](../2025/74-statutes-amendment-act-2025.md#LMS990756) of the Statutes Amendment Act 2025 (2025 No 74).
+- Section 10(1)(e)(iii): amended, on 27 November 2025, by [section 104(2)](../2025/74-statutes-amendment-act-2025.md#LMS990756) of the Statutes Amendment Act 2025 (2025 No 74).
+- Section 10(2): amended, on 27 November 2025, by [section 104(3)](../2025/74-statutes-amendment-act-2025.md#LMS990756) of the Statutes Amendment Act 2025 (2025 No 74).
+
+</details>
 
 <a id="DLM1065479"></a>
 
@@ -281,7 +302,7 @@ In order to recognise and respect the Crown’s responsibility to take appropria
 - (d) collect original Māori names for recording on official charts and official maps:
 - (e) encourage the use of original Māori names on official charts and official maps:
 - (f) seek advice from Te Taura Whiri i te Reo Māori (the Māori Language Commission) on the correct orthography of any Māori name:
-- (g) undertake research into any proposal to name or alter the name of a geographic feature:
+- (g) undertake research into any proposal to assign, alter, or approve the official geographic name or recorded name of a geographic feature:
 - (h) undertake other functions necessary to enable it to act effectively under this Act or any other enactment.
 
 (2) Without limiting [section 260](../2002/84-local-government-act-2002.md#DLM174084) of the Local Government Act 2002, the Board may alter the name of a district or region if, by resolution, a meeting of the relevant local authority—
@@ -292,6 +313,12 @@ In order to recognise and respect the Crown’s responsibility to take appropria
 (3) If the Board carries out the function provided for by subsection (2), the provisions of [sections 16](#DLM1065492) to 20 apply as if the district or region affected were a geographic feature.
 
 1946 No 3 [ss 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1946/3-new-zealand-geographic-board-act-1946.md), [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1946/3-new-zealand-geographic-board-act-1946.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 11(1)(g): amended, on 27 November 2025, by [section 105](../2025/74-statutes-amendment-act-2025.md#LMS990757) of the Statutes Amendment Act 2025 (2025 No 74).
+
+</details>
 
 ### Duties of Board
 
@@ -362,10 +389,11 @@ The Board must—
 (1) Any person may submit a proposal to the Board, in relation to a geographic feature within the Board’s jurisdiction, to—
 
 - (a) assign an official geographic name to the feature; or
-- (b) alter the existing name of the feature, for example, by—
+- (b) alter the existing official geographic name or recorded name of the feature, for example, by—
   - (i) substituting another name; or
   - (ii) correcting the spelling of the name; or
-- (c) discontinue the use of the name of the feature.
+- (c) discontinue the use of the official geographic name or recorded name of the feature; or
+- (d) approve a recorded name as an official geographic name.
 
 (2) A proposal must—
 
@@ -374,6 +402,14 @@ The Board must—
 - (c) include the evidence necessary to support the proposal.
 
 (3) In this subpart, **proposal** means a proposal of the kinds described in subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 15(1)(b): amended, on 27 November 2025, by [section 106(1)](../2025/74-statutes-amendment-act-2025.md#LMS990758) of the Statutes Amendment Act 2025 (2025 No 74).
+- Section 15(1)(c): replaced, on 27 November 2025, by [section 106(2)](../2025/74-statutes-amendment-act-2025.md#LMS990758) of the Statutes Amendment Act 2025 (2025 No 74).
+- Section 15(1)(d): inserted, on 27 November 2025, by [section 106(2)](../2025/74-statutes-amendment-act-2025.md#LMS990758) of the Statutes Amendment Act 2025 (2025 No 74).
+
+</details>
 
 ### Process for approval of proposal
 
@@ -386,7 +422,7 @@ The Board must—
 - (a) submitted to the Board under [section 15](#DLM1065489); or
 - (b) made by the Board under [section 10(1)(a)](#DLM1065478) to (d) (unless the exceptions provided for under [subpart 2](#DLM1065500) apply).
 
-(2) Before the Board assigns, approves, or alters an official geographic name or recorded name, or discontinues the use of an official geographic name or recorded name, the Board must give public notice of the proposal—
+(2) Subject to [section 24](#DLM1065502), before the Board assigns, approves, or alters an official geographic name or recorded name, or discontinues the use of an official geographic name or recorded name, the Board must give public notice of the proposal—
 
 - (a) in the *Gazette*; and
 - (b) as soon as practicable after it has been gazetted, at least once—
@@ -401,6 +437,12 @@ The Board must—
 - (d) the contact details of the Board.
 
 1946 No 3 [s 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1946/3-new-zealand-geographic-board-act-1946.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 16(2): amended, on 27 November 2025, by [section 107](../2025/74-statutes-amendment-act-2025.md#LMS990759) of the Statutes Amendment Act 2025 (2025 No 74).
+
+</details>
 
 <a id="DLM1065493"></a>
 
@@ -512,9 +554,15 @@ A person making a submission on a proposal—
 (2) Without giving public notice under [section 16](#DLM1065492), the Board may—
 
 - (a) approve a recorded name as the official geographic name for a geographic feature, if there are no known alternative recorded names for that geographic feature:
-- (b) discontinue the use of an official geographic name for a geographic feature.
+- (b) discontinue the use of an official geographic name or recorded name for a geographic feature.
 
 (3) The Board must, as soon as is reasonably practicable, give public notice in accordance with [section 21(2)](#DLM1065497) of a decision made under subsection (2).
+
+<details><summary>Amendment history</summary>
+
+- Section 24(2)(b): amended, on 27 November 2025, by [section 108](../2025/74-statutes-amendment-act-2025.md#LMS990760) of the Statutes Amendment Act 2025 (2025 No 74).
+
+</details>
 
 ### Features outside territorial limits of New Zealand
 
@@ -525,12 +573,20 @@ A person making a submission on a proposal—
 (1) The provisions of [sections 16](#DLM1065492) to 20 do not apply if, in relation to a geographic feature that is outside the territorial limits of New Zealand, the Board carries out the function of—
 
 - (a) assigning an official geographic name; or
-- (b) altering an official geographic name.
+- (b) altering an official geographic name; or
+- (c) discontinuing an official geographic name or names to which [section 26](#DLM1065505) applies.
 
 (2) However, the Board must—
 
 - (a) consult with any relevant national and international naming authorities that it considers appropriate; and
-- (b) as soon as is reasonably practicable, give public notice of the official geographic name in accordance with [section 21(2)](#DLM1065497).
+- (b) as soon as is reasonably practicable, give public notice of the official geographic name or discontinued official geographic name in accordance with [section 21(2)](#DLM1065497).
+
+<details><summary>Amendment history</summary>
+
+- Section 25(1)(c): inserted, on 27 November 2025, by [section 109(1)](../2025/74-statutes-amendment-act-2025.md#LMS990761) of the Statutes Amendment Act 2025 (2025 No 74).
+- Section 25(2)(b): amended, on 27 November 2025, by [section 109(2)](../2025/74-statutes-amendment-act-2025.md#LMS990761) of the Statutes Amendment Act 2025 (2025 No 74).
+
+</details>
 
 <a id="DLM1065505"></a>
 
@@ -638,11 +694,15 @@ A name assigned to, or altered for, a Crown protected area in accordance with th
   - (ii) has been included in another Crown protected area; or
 - (b) for any other reason.
 
-(2) On receipt of notification under subsection (1), the Board must remove the name of the Crown protected area from the list of official geographic names in the Gazetteer.
+(2) On receiving notification under subsection (1), the Board must—
+
+- (a) remove the name of the Crown protected area from the list of official geographic names in the Gazetteer; and
+- (b) give public notice of that discontinuation in accordance with [section 21(2)](#DLM1065497).
 
 <details><summary>Amendment history</summary>
 
 - Section 31A: inserted, on 12 December 2012, by [section 5](../2012/110-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-amendment-act-2012.md#DLM4990736) of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Amendment Act 2012 (2012 No 110).
+- Section 31A(2): replaced, on 27 November 2025, by [section 110](../2025/74-statutes-amendment-act-2025.md#LMS990762) of the Statutes Amendment Act 2025 (2025 No 74).
 
 </details>
 
@@ -1024,6 +1084,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Statutes Amendment Act 2025 (2025 No 74): [Part 28](../2025/74-statutes-amendment-act-2025.md#LMS990763)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
