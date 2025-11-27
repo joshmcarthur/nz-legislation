@@ -10,9 +10,9 @@ gazetted: "2002-02-14"
 
 # Accident Compensation (Ancillary Services) Regulations 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/13-injury-prevention-rehabilitation-and-compensation-ancillary-services.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/13-injury-prevention-rehabilitation-and-compensation-ancillary-services.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/13-injury-prevention-rehabilitation-and-compensation-ancillary-services.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/13/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/13-injury-prevention-rehabilitation-and-compensation-ancillary-services.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/13-injury-prevention-rehabilitation-and-compensation-ancillary-services.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/13-injury-prevention-rehabilitation-and-compensation-ancillary-services.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/13/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 27 November 2025
 
 Silvia Cartwright, Governor-General
 
@@ -202,7 +202,7 @@ The Corporation must pay, or contribute towards, the cost of specified ancillary
 
 #### 8 Non-emergency transport by private motor vehicle
 
-(1) The Corporation is liable to pay 29 cents per kilometre towards the cost of non-emergency transport by private motor vehicle to rehabilitation, to the extent specified in subclause (2), if—
+(1) The Corporation is liable to pay 34 cents per kilometre towards the cost of non-emergency transport by private motor vehicle to rehabilitation, to the extent specified in subclause (2), if—
 
 - (a) the claimant—
   - (i) travels more than 20 kilometres from the starting point to the nearest place for rehabilitation within 14 days after suffering personal injury; and
@@ -220,7 +220,7 @@ The Corporation must pay, or contribute towards, the cost of specified ancillary
 
 <details><summary>Amendment history</summary>
 
-- Regulation 8(1): amended, on 1 October 2010, by [regulation 5](../2010/328-injury-prevention-rehabilitation-and-compensation-ancillary-services-amendment.md#DLM3236517) of the Injury Prevention, Rehabilitation, and Compensation (Ancillary Services) Amendment Regulations 2010 (SR 2010/328).
+- Regulation 8(1): amended, on 27 November 2025, by [regulation 4](../2025/239-accident-compensation-ancillary-services-amendment-regulations-2025.md#LMS1530917) of the Accident Compensation (Ancillary Services) Amendment Regulations 2025 (SL 2025/239).
 
 </details>
 
@@ -255,7 +255,7 @@ The Corporation must pay, or contribute towards, the cost of specified ancillary
 
 (1) In this regulation, **other transport** (such as a taxi or other non-scheduled passenger service) means transport other than transport to which any of [regulations 7 to 10](#DLM109354) applies.
 
-(2) The Corporation is liable to pay 29 cents per kilometre towards the cost of other transport to rehabilitation, to the extent specified in subclause (3), if—
+(2) The Corporation is liable to pay 34 cents per kilometre towards the cost of other transport to rehabilitation, to the extent specified in subclause (3), if—
 
 - (a) the claimant—
   - (i) travels more than 20 kilometres from the starting point to the nearest place for rehabilitation within 14 days after suffering personal injury; and
@@ -288,7 +288,7 @@ The Corporation must pay, or contribute towards, the cost of specified ancillary
 <details><summary>Amendment history</summary>
 
 - Regulation 11(1): amended, on 1 October 2017, by [section 110(8)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
-- Regulation 11(2): amended, on 1 October 2010, by [regulation 6(1)](../2010/328-injury-prevention-rehabilitation-and-compensation-ancillary-services-amendment.md#DLM3236518) of the Injury Prevention, Rehabilitation, and Compensation (Ancillary Services) Amendment Regulations 2010 (SR 2010/328).
+- Regulation 11(2): amended, on 27 November 2025, by [regulation 5](../2025/239-accident-compensation-ancillary-services-amendment-regulations-2025.md#LMS1530918) of the Accident Compensation (Ancillary Services) Amendment Regulations 2025 (SL 2025/239).
 - Regulation 11(2)(c)(i): amended, on 1 October 2010, by [regulation 6(2)](../2010/328-injury-prevention-rehabilitation-and-compensation-ancillary-services-amendment.md#DLM3236518) of the Injury Prevention, Rehabilitation, and Compensation (Ancillary Services) Amendment Regulations 2010 (SR 2010/328).
 
 </details>
@@ -334,15 +334,19 @@ The Corporation must pay, or contribute towards, the cost of specified ancillary
 
 #### 14 Accommodation costs
 
-(1) The Corporation is liable to pay $57.55 per night for the costs of accommodation at a place other than the premises where the rehabilitation is given if the circumstances described in subclause (2) exist.
+(1) The Corporation is liable to pay for one of the following costs of accommodation at a place other than the premises where the rehabilitation is given if the circumstances described in subclause (2) exist:
+
+- (a) $140 per night, if the accommodation is in commercial premises:
+- (b) $35 per night, if the accommodation is in the home of a family member or friend.
 
 (2) The circumstances are that it is necessary for the claimant, an escort required for a reason described in [regulation 12](#DLM109360) or a support person required for a reason described in [regulation 13](#DLM109361), or both the claimant and an escort or support person to stay away from home because of the transport services available to the claimant or the escort or support person.
 
-(3) The Corporation is liable to pay only the amount per night specified in subclause (1), no matter how many people require accommodation.
+(3) The Corporation is liable to pay only the amount per night specified in subclause (1)(a) or (b), no matter how many people require accommodation.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 14(1): amended, on 1 October 2010, by [regulation 7](../2010/328-injury-prevention-rehabilitation-and-compensation-ancillary-services-amendment.md#DLM3236519) of the Injury Prevention, Rehabilitation, and Compensation (Ancillary Services) Amendment Regulations 2010 (SR 2010/328).
+- Regulation 14(1): replaced, on 27 November 2025, by [regulation 6(1)](../2025/239-accident-compensation-ancillary-services-amendment-regulations-2025.md#LMS1530919) of the Accident Compensation (Ancillary Services) Amendment Regulations 2025 (SL 2025/239).
+- Regulation 14(3): replaced, on 27 November 2025, by [regulation 6(2)](../2025/239-accident-compensation-ancillary-services-amendment-regulations-2025.md#LMS1530919) of the Accident Compensation (Ancillary Services) Amendment Regulations 2025 (SL 2025/239).
 
 </details>
 
@@ -439,6 +443,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Accident Compensation (Ancillary Services) Amendment Regulations 2025](../2025/239-accident-compensation-ancillary-services-amendment-regulations-2025.md#LMS1530911) (SL 2025/239)
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
