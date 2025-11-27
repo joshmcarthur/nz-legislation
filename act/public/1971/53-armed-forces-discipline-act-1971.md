@@ -9,9 +9,9 @@ assent: "1971-11-11"
 
 # Armed Forces Discipline Act 1971
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/53-armed-forces-discipline-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/53-armed-forces-discipline-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1971/53-armed-forces-discipline-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/53/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/53-armed-forces-discipline-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/53-armed-forces-discipline-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1971/53-armed-forces-discipline-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/53/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 27 November 2025
 
 **Assent:** 12 November 1971
 
@@ -84,8 +84,6 @@ An Act to consolidate and amend certain enactments of the Parliament of New Zeal
 - (d) any apparatus used in connection with the taking-off or landing of aircraft or for detecting the movement of aircraft:
 - (e) any fuel used for the propulsion of aircraft and any material used as a lubricant for aircraft or aircraft material
 
-**airman** has the meaning assigned to that term by [section 2(1)](../1990/28-defence-act-1990.md#DLM204978) of the Defence Act 1990
-
 **alcohol** has the meaning given by [section 5(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339341) of the Sale and Supply of Alcohol Act 2012
 
 **Allied force** means a force or part of a force of another country acting in co-operation with a part of the Armed Forces
@@ -101,6 +99,8 @@ An Act to consolidate and amend certain enactments of the Parliament of New Zeal
 **Army camp** has the meaning assigned to that term by [section 2(1)](../1990/28-defence-act-1990.md#DLM204978) of the Defence Act 1990
 
 **Authority** means the Reconsidering Authority established under [section 151](#DLM403665)
+
+**aviator** has the meaning given by [section 2(1)](../1990/28-defence-act-1990.md#DLM204978) of the Defence Act 1990
 
 **basic pay**, in relation to a member of the Armed Forces, means the daily amount payable to the member as determined by the Chief of Defence Force, but excluding allowances
 
@@ -191,7 +191,7 @@ An Act to consolidate and amend certain enactments of the Parliament of New Zeal
 
 **lawyer** means a person who holds a current practising certificate as a barrister or as a barrister and solicitor
 
-**leading aircraftman** includes an aircraftman, a general service hand, and an air force cadet
+**leading aviator classification** includes an aviator classification, a general service hand, and an air force cadet
 
 **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
 
@@ -341,11 +341,12 @@ An Act to consolidate and amend certain enactments of the Parliament of New Zeal
 - Section 2(1) **Air Force**: amended, on 28 July 1997, by [section 4](../1997/34-armed-forces-discipline-amendment-act-1997.md#DLM409940) of the Armed Forces Discipline Amendment Act 1997 (1997 No 34).
 - Section 2(1) **Air Force base**: amended, on 28 July 1997, by [section 4](../1997/34-armed-forces-discipline-amendment-act-1997.md#DLM409940) of the Armed Forces Discipline Amendment Act 1997 (1997 No 34).
 - Section 2(1) **aircraft**: amended, on 28 July 1997, by [section 4](../1997/34-armed-forces-discipline-amendment-act-1997.md#DLM409940) of the Armed Forces Discipline Amendment Act 1997 (1997 No 34).
-- Section 2(1) **airman**: amended, on 28 July 1997, by [section 4](../1997/34-armed-forces-discipline-amendment-act-1997.md#DLM409940) of the Armed Forces Discipline Amendment Act 1997 (1997 No 34).
+- Section 2(1) **airman**: repealed, on 27 November 2025, by [section 57](../2025/74-statutes-amendment-act-2025.md#LMS990675) of the Statutes Amendment Act 2025 (2025 No 74).
 - Section 2(1) **alcohol**: inserted, on 18 December 2013, by [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 - Section 2(1) **Army**: amended, on 28 July 1997, by [section 4](../1997/34-armed-forces-discipline-amendment-act-1997.md#DLM409940) of the Armed Forces Discipline Amendment Act 1997 (1997 No 34).
 - Section 2(1) **Army camp**: amended, on 28 July 1997, by [section 4](../1997/34-armed-forces-discipline-amendment-act-1997.md#DLM409940) of the Armed Forces Discipline Amendment Act 1997 (1997 No 34).
 - Section 2(1) **Authority**: inserted, on 1 July 2009, by [section 4(13)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034015) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 2(1) **aviator**: inserted, on 27 November 2025, by [section 57](../2025/74-statutes-amendment-act-2025.md#LMS990675) of the Statutes Amendment Act 2025 (2025 No 74).
 - Section 2(1) **basic pay**: substituted, on 1 April 1990, by [section 105(1)](../1990/28-defence-act-1990.md#DLM206946) of the Defence Act 1990 (1990 No 28).
 - Section 2(1) **cadet forces**: amended, on 28 July 1997, by [section 4](../1997/34-armed-forces-discipline-amendment-act-1997.md#DLM409940) of the Armed Forces Discipline Amendment Act 1997 (1997 No 34).
 - Section 2(1) **Chief Judge**: inserted, on 1 July 2009, by [section 4(13)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034015) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
@@ -384,7 +385,8 @@ An Act to consolidate and amend certain enactments of the Parliament of New Zeal
 - Section 2(1) **joint force**: amended, on 1 April 1990, by [section 105(1)](../1990/28-defence-act-1990.md#DLM206946) of the Defence Act 1990 (1990 No 28).
 - Section 2(1) **Judge**: inserted, on 1 July 2009, by [section 4(13)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034015) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 2(1) **lawyer**: inserted, on 1 July 2009, by [section 4(13)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034015) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
-- Section 2(1) **leading aircraftman**: substituted, on 1 January 1986, by section 2(5) of the Armed Forces Discipline Amendment Act 1985 (1985 No 199).
+- Section 2(1) **leading aircraftman**: repealed, on 27 November 2025, by [section 57](../2025/74-statutes-amendment-act-2025.md#LMS990675) of the Statutes Amendment Act 2025 (2025 No 74).
+- Section 2(1) **leading aviator classification**: inserted, on 27 November 2025, by [section 57](../2025/74-statutes-amendment-act-2025.md#LMS990675) of the Statutes Amendment Act 2025 (2025 No 74).
 - Section 2(1) **medical practitioner**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) **member of the Armed Forces**: inserted, on 1 April 1990, by [section 105(1)](../1990/28-defence-act-1990.md#DLM206946) of the Defence Act 1990 (1990 No 28).
 - Section 2(1) **member of the Court Martial**: inserted, on 1 July 2009, by [section 4(13)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034015) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
@@ -559,8 +561,8 @@ This Act binds the Crown.
 (3) The following members of the Air Force shall be subject to this Act:
 
 - (a) all officers of the Regular Air Force, the Territorial Air Force, or the Air Force Reserve, or of any additional air force raised in accordance with [section 11(5)(d)](../1990/28-defence-act-1990.md#DLM205891) of the Defence Act 1990:
-- (b) all airmen of the Regular Air Force:
-- (c) all airmen of the Territorial Air Force or the Air Force Reserve who for the time being are—
+- (b) all aviators of the Regular Air Force:
+- (c) all aviators of the Territorial Air Force or the Air Force Reserve who for the time being are—
   - (i) undergoing or required to undergo training, whether in uniform or not; or
   - (ii) performing or required to perform any air force duty, whether in uniform or not; or
   - (iii) in or on any Air Force base, unit, ship, aircraft, or vehicle, or performing any work for the Air Force; or
@@ -571,7 +573,7 @@ This Act binds the Crown.
   - (viii) called out under any enactment to render assistance in a disaster; or
   - (ix) present, whether in uniform or not, when members of the Armed Forces are parading or undergoing training; or
   - (x) in uniform:
-- (d) all airmen of any additional air force raised in accordance with [section 11(5)(d)](../1990/28-defence-act-1990.md#DLM205891) of the Defence Act 1990.
+- (d) all aviators of any additional air force raised in accordance with [section 11(5)(d)](../1990/28-defence-act-1990.md#DLM205891) of the Defence Act 1990.
 
 1950 No 39 ss 2, 3; 1950 No 40 ss 2, 3; 1954 No 53 ss 31, 32; Army Act 1955 ss 205, 211 (UK); Air Force Act 1955 ss 205, 211 (UK); Naval Discipline Act 1957 s 111 (UK)
 
@@ -584,7 +586,10 @@ This Act binds the Crown.
 - Section 6(2)(c)(vi): amended, on 28 July 1997, by [section 4](../1997/34-armed-forces-discipline-amendment-act-1997.md#DLM409940) of the Armed Forces Discipline Amendment Act 1997 (1997 No 34).
 - Section 6(2)(d): amended, on 28 July 1997, by [section 4](../1997/34-armed-forces-discipline-amendment-act-1997.md#DLM409940) of the Armed Forces Discipline Amendment Act 1997 (1997 No 34).
 - Section 6(3)(a): amended, on 28 July 1997, by [section 4](../1997/34-armed-forces-discipline-amendment-act-1997.md#DLM409940) of the Armed Forces Discipline Amendment Act 1997 (1997 No 34).
+- Section 6(3)(b): amended, on 27 November 2025, by [section 57](../2025/74-statutes-amendment-act-2025.md#LMS990675) of the Statutes Amendment Act 2025 (2025 No 74).
+- Section 6(3)(c): amended, on 27 November 2025, by [section 57](../2025/74-statutes-amendment-act-2025.md#LMS990675) of the Statutes Amendment Act 2025 (2025 No 74).
 - Section 6(3)(c)(vi): amended, on 28 July 1997, by [section 4](../1997/34-armed-forces-discipline-amendment-act-1997.md#DLM409940) of the Armed Forces Discipline Amendment Act 1997 (1997 No 34).
+- Section 6(3)(d): amended, on 27 November 2025, by [section 57](../2025/74-statutes-amendment-act-2025.md#LMS990675) of the Statutes Amendment Act 2025 (2025 No 74).
 - Section 6(3)(d): amended, on 28 July 1997, by [section 4](../1997/34-armed-forces-discipline-amendment-act-1997.md#DLM409940) of the Armed Forces Discipline Amendment Act 1997 (1997 No 34).
 
 </details>
@@ -656,7 +661,7 @@ Naval Discipline Act 1957 s 121 (UK)
 (2) Subject to any Defence Force Order to the contrary, where, by virtue of this section, this Act applies to a person who is not a member of the Armed Forces, the following provisions shall apply:
 
 - (a) if the person holds a rank in an armed force, this Act shall, subject to such exceptions and modifications as may be prescribed, apply to him in the same manner and to the same extent as it applies to a person holding the corresponding rank in the Armed Forces:
-- (b) in any other case, this Act shall, subject to such exceptions and modifications as may be prescribed, apply to him in the same manner and to the same extent as it applies to a rating of able rank or to a private or a leading aircraftman.
+- (b) in any other case, this Act shall, subject to such exceptions and modifications as may be prescribed, apply to him in the same manner and to the same extent as it applies to a rating of able rank or to a private or a leading aviator classification.
 
 Naval Discipline Act 1957 s 111(5) (UK)
 
@@ -664,6 +669,7 @@ Naval Discipline Act 1957 s 111(5) (UK)
 
 - Section 10(1): amended, on 28 July 1997, by [section 4](../1997/34-armed-forces-discipline-amendment-act-1997.md#DLM409940) of the Armed Forces Discipline Amendment Act 1997 (1997 No 34).
 - Section 10(2): amended, on 28 July 1997, by [section 4](../1997/34-armed-forces-discipline-amendment-act-1997.md#DLM409940) of the Armed Forces Discipline Amendment Act 1997 (1997 No 34).
+- Section 10(2)(b): amended, on 27 November 2025, by [section 57](../2025/74-statutes-amendment-act-2025.md#LMS990675) of the Statutes Amendment Act 2025 (2025 No 74).
 
 </details>
 
@@ -676,7 +682,7 @@ Naval Discipline Act 1957 s 111(5) (UK)
 (2) Subject to any Defence Force Order to the contrary, where, by virtue of this section, this Act applies to a person who is not a member of the Armed Forces of New Zealand, the following provisions shall apply:
 
 - (a) if the person holds a rank in an armed force, this Act shall, subject to such exceptions and modifications as may be prescribed, apply to him in the same manner and to the same extent as it applies to a person holding the corresponding rank in the Armed Forces:
-- (b) in any other case, this Act shall, subject to such exceptions and modifications as may be prescribed, apply to him in the same manner and to the same extent as it applies to a rating of able rank or to a private or a leading aircraftman.
+- (b) in any other case, this Act shall, subject to such exceptions and modifications as may be prescribed, apply to him in the same manner and to the same extent as it applies to a rating of able rank or to a private or a leading aviator classification.
 
 Naval Discipline Act 1957 s 111(6) (UK)
 
@@ -684,6 +690,7 @@ Naval Discipline Act 1957 s 111(6) (UK)
 
 - Section 11(1): amended, on 28 July 1997, by [section 4](../1997/34-armed-forces-discipline-amendment-act-1997.md#DLM409940) of the Armed Forces Discipline Amendment Act 1997 (1997 No 34).
 - Section 11(2): amended, on 28 July 1997, by [section 4](../1997/34-armed-forces-discipline-amendment-act-1997.md#DLM409940) of the Armed Forces Discipline Amendment Act 1997 (1997 No 34).
+- Section 11(2)(b): amended, on 27 November 2025, by [section 57](../2025/74-statutes-amendment-act-2025.md#LMS990675) of the Statutes Amendment Act 2025 (2025 No 74).
 
 </details>
 
@@ -748,11 +755,11 @@ Where any person (being a person who would not, apart from this section, be subj
 - (b) every person employed in the service of a part of that force or any member of the force; and
 - (c) every person who accompanies the force or any part of it—
 
-shall, while so employed or while accompanying the force or part of the force, as the case may be, be subject to this Act in the same manner and to the same extent as if he were a rating, soldier, or airman, unless there is for the time being in force a certificate issued by the officer commanding that part of the force with which he is employed or which he is accompanying stating that he is entitled to be treated as if he were an officer, in which case he shall, so long as the certificate remains in force, be treated as if he were an officer for the purposes of any proceedings against him for an offence against this Act.
+shall, while so employed or while accompanying the force or part of the force, as the case may be, be subject to this Act in the same manner and to the same extent as if he were a rating, soldier, or aviator, unless there is for the time being in force a certificate issued by the officer commanding that part of the force with which he is employed or which he is accompanying stating that he is entitled to be treated as if he were an officer, in which case he shall, so long as the certificate remains in force, be treated as if he were an officer for the purposes of any proceedings against him for an offence against this Act.
 
 (2) Every person who is subject to this Act by virtue of subsection (1) shall be deemed to be on active service.
 
-(3) Without limiting the provisions of subsection (1), but subject to subsections (4) to (7), any member of a class of persons specified in [Schedule 1](#DLM404243) who is for the time being within the limits of the command of any officer commanding any New Zealand force outside New Zealand shall, while within those limits, be subject to this Act in the same manner and to the same extent as if he were a rating, soldier, or airman, unless there is for the time being in force a certificate issued by the officer commanding that part of the force with which he is employed or which he is accompanying stating that he is entitled to be treated as if he were an officer, in which case he shall, so long as the certificate remains in force, be treated as an officer for the purposes of any proceedings against him for an offence against this Act.
+(3) Without limiting the provisions of subsection (1), but subject to subsections (4) to (7), any member of a class of persons specified in [Schedule 1](#DLM404243) who is for the time being within the limits of the command of any officer commanding any New Zealand force outside New Zealand shall, while within those limits, be subject to this Act in the same manner and to the same extent as if he were a rating, soldier, or aviator, unless there is for the time being in force a certificate issued by the officer commanding that part of the force with which he is employed or which he is accompanying stating that he is entitled to be treated as if he were an officer, in which case he shall, so long as the certificate remains in force, be treated as an officer for the purposes of any proceedings against him for an offence against this Act.
 
 (4) The provisions of [Parts 2](#DLM402383) and [3](#DLM402794) shall not apply to persons who are subject to this Act by virtue only of subsection (3) except—
 
@@ -790,6 +797,8 @@ shall, while so employed or while accompanying the force or part of the force, a
 
 <details><summary>Amendment history</summary>
 
+- Section 16(1): amended, on 27 November 2025, by [section 57](../2025/74-statutes-amendment-act-2025.md#LMS990675) of the Statutes Amendment Act 2025 (2025 No 74).
+- Section 16(3): amended, on 27 November 2025, by [section 57](../2025/74-statutes-amendment-act-2025.md#LMS990675) of the Statutes Amendment Act 2025 (2025 No 74).
 - Section 16(4)(c): amended, on 1 December 1983, by section 4 of the Armed Forces Discipline Amendment Act 1981 (1981 No 48).
 - Section 16(6): amended, on 1 April 1990, by [section 105(1)](../1990/28-defence-act-1990.md#DLM206946) of the Defence Act 1990 (1990 No 28).
 - Section 16(7)(a): repealed, on 27 May 1988, by section 3 of the Armed Forces Discipline Amendment Act 1988 (1988 No 89).
@@ -866,7 +875,7 @@ Where, by virtue of [section 17](#DLM402355) or [section 18](#DLM402358), a pers
 
 - (a) if, before he was sentenced to dismissal from His Majesty’s Service, or was sentenced to imprisonment involving dismissal from His Majesty’s Service, or was discharged or otherwise ceased to be a member of the Armed Forces, that person was a member of the Navy, the provisions of this Act shall apply to him in the same manner and to the same extent as they apply to a rating of able rank:
 - (b) if, before he was sentenced to dismissal from His Majesty’s Service, or was sentenced to imprisonment involving dismissal from His Majesty’s Service, or was discharged or otherwise ceased to be a member of the Armed Forces, that person was a member of the Army, the provisions of this Act shall apply to him in the same manner and to the same extent as they apply to a soldier holding the rank of private:
-- (c) if, before he was sentenced to dismissal from His Majesty’s Service, or was sentenced to imprisonment involving dismissal from His Majesty’s Service, or was discharged or otherwise ceased to be a member of the Armed Forces, that person was a member of the Air Force, the provisions of this Act shall apply to him in the same manner and to the same extent as they apply to an airman holding the rank of leading aircraftman:
+- (c) if, before he was sentenced to dismissal from His Majesty’s Service, or was sentenced to imprisonment involving dismissal from His Majesty’s Service, or was discharged or otherwise ceased to be a member of the Armed Forces, that person was a member of the Air Force, the provisions of this Act shall apply to him in the same manner and to the same extent as they apply to an aviator holding the rank of leading aviator classification:
 - (d) if, by virtue of subsection (2) of [section 17](#DLM402355), a person continues to be subject to this Act for the duration of the term of his imprisonment or detention, the provisions of this Act shall apply to him in the same manner and to the same extent as if he were a soldier holding the rank of private.
 
 Army Act 1955 s 131 (UK); Air Force Act 1955 s 131 (UK); Naval Discipline Act 1957 s 119 (UK)
@@ -877,6 +886,7 @@ Army Act 1955 s 131 (UK); Air Force Act 1955 s 131 (UK); Naval Discipline Act 19
 - Section 19(a): amended, on 1 April 1990, by [section 105(1)](../1990/28-defence-act-1990.md#DLM206946) of the Defence Act 1990 (1990 No 28).
 - Section 19(b): editorial change made by the PCO, on 30 October 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(d)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 19(b): amended, on 1 April 1990, by [section 105(1)](../1990/28-defence-act-1990.md#DLM206946) of the Defence Act 1990 (1990 No 28).
+- Section 19(c): amended, on 27 November 2025, by [section 57](../2025/74-statutes-amendment-act-2025.md#LMS990675) of the Statutes Amendment Act 2025 (2025 No 74).
 - Section 19(c): editorial change made by the PCO, on 30 October 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(d)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 19(c): amended, on 1 April 1990, by [section 105(1)](../1990/28-defence-act-1990.md#DLM206946) of the Defence Act 1990 (1990 No 28).
 
@@ -1098,7 +1108,7 @@ he shall not subsequently be charged before a civil court with having committed 
 
 #### 25 Unauthorised disclosure of information
 
-Every person subject to this Act commits an offence, and is liable to imprisonment for a term not exceeding 2 years, who knowingly, and with knowledge that he is acting without proper authority, communicates to any other person any official information (as defined in [section 78A](../1961/43-crimes-act-1961.md#DLM328528) of the Crimes Act 1961), not being official information that is publicly available, or delivers to any other person any object (as defined in that provision of that Act), knowing that the communication of that information or the delivery of that object is likely—
+Every person subject to this Act commits an offence, and is liable to imprisonment for a term not exceeding 2 years, who knowingly, and with knowledge that he is acting without proper authority, communicates to any other person any relevant information (as defined in [section 78A](../1961/43-crimes-act-1961.md#DLM328528) of the Crimes Act 1961), not being relevant information that is publicly available, or delivers to any other person any object (as defined in that provision of that Act), knowing that the communication of that information or the delivery of that object is likely—
 
 - (a) to prejudice the security or defence of New Zealand; or
 - (b) to prejudice the entrusting of information, being information relating directly or indirectly to the security or defence of New Zealand or otherwise of use or interest to the Armed Forces of New Zealand, to the Government of New Zealand on a basis of confidence by—
@@ -1108,6 +1118,7 @@ Every person subject to this Act commits an offence, and is liable to imprisonme
 <details><summary>Amendment history</summary>
 
 - Section 25: substituted, on 1 January 1986, by section 11 of the Armed Forces Discipline Amendment Act 1985 (1985 No 199).
+- Section 25: amended, on 27 November 2025, by [section 17](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003105) of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
 
 </details>
 
@@ -2170,7 +2181,7 @@ SR 1951/255 r 92; SR 1951/256 r 92
 
 (1) Subject to the provisions of this Part, every officer sentenced by the Court Martial to imprisonment shall be deemed to be dismissed from His Majesty’s Service.
 
-(2) Where a rating, soldier, or airman is sentenced by the Court Martial to imprisonment, he may also be sentenced to be dismissed from His Majesty’s Service.
+(2) Where a rating, soldier, or aviator is sentenced by the Court Martial to imprisonment, he may also be sentenced to be dismissed from His Majesty’s Service.
 
 (3) Where a non-commissioned officer is sentenced by the Court Martial to imprisonment or detention (whether or not such sentence includes dismissal from His Majesty’s Service), he shall be deemed to be reduced to the lowest rank to which he can be reduced, being such rank as may be prescribed.
 
@@ -2184,6 +2195,7 @@ SR 1951/255 r 92; SR 1951/256 r 92
 
 - Section 82(1): editorial change made by the PCO, on 30 October 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(d)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 82(1): amended, on 1 July 2009, by [section 26(1)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034091) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 82(2): amended, on 27 November 2025, by [section 57](../2025/74-statutes-amendment-act-2025.md#LMS990675) of the Statutes Amendment Act 2025 (2025 No 74).
 - Section 82(2): editorial change made by the PCO, on 30 October 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(d)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 82(2): amended, on 1 July 2009, by [section 26(1)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034091) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 82(3): substituted, on 1 January 1986, by section 19(1) of the Armed Forces Discipline Amendment Act 1985 (1985 No 199).
@@ -2344,7 +2356,7 @@ provided that before an order is made for the delivery of the property without p
 
 as may be so prescribed.
 
-(2) Without limiting [section 160](#DLM403684) of this Act or [section 19](../1953/100-courts-martial-appeals-act-1953.md#DLM283290) of the Court Martial Appeals Act 1953, where the operation of any such order or the operation of the said provisions is so suspended, the order or provisions shall not take effect if the conviction is quashed on review or appeal.
+(2) Without limiting [section 19](../1953/100-courts-martial-appeals-act-1953.md#DLM283290) of the Court Martial Appeals Act 1953, where the operation of any such order or the operation of the said provisions is so suspended, the order or provisions shall not take effect if the conviction is quashed on review or appeal.
 
 (3) Subsection (1), with any necessary modifications, applies to—
 
@@ -2361,6 +2373,7 @@ as may be so prescribed.
 - Section 87A heading: amended, on 1 July 2009, by [section 32(1)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034097) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 87A(1): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
 - Section 87A(1): amended, on 1 July 2009, by [section 32(2)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034097) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 87A(2): amended, on 27 November 2025, by [section 15](../2025/74-statutes-amendment-act-2025.md#LMS990598) of the Statutes Amendment Act 2025 (2025 No 74).
 - Section 87A(2): amended, on 1 July 2009, by [section 32(3)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034097) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 87A(3): added, on 1 July 2009, by [section 32(4)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034097) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 87A(3)(a): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
@@ -2386,12 +2399,12 @@ as may be so prescribed.
 (2) For the purposes of this section—
 
 - (a) an officer is empowered to arrest—
-  - (i) a rating, soldier, or airman; or
+  - (i) a rating, soldier, or aviator; or
   - (ii) an officer who is not his superior officer; or
   - (iii) any officer (though of higher rank), if the offence or suspected offence is mutiny or the officer is behaving in a disorderly or violent manner:
 - (b) a non-commissioned officer is empowered to arrest—
-  - (i) a rating, soldier, or airman who is not his superior officer; or
-  - (ii) any rating, soldier, or airman (though of higher rank) if the offence or suspected offence is mutiny or the rating, soldier, or airman is behaving in a disorderly or violent manner:
+  - (i) a rating, soldier, or aviator who is not his superior officer; or
+  - (ii) any rating, soldier, or aviator (though of higher rank) if the offence or suspected offence is mutiny or the rating, soldier, or aviator is behaving in a disorderly or violent manner:
 - (c) a provost officer, or a person lawfully exercising authority under or on behalf of a provost officer, is empowered to arrest any person subject to this Act:
 
   provided that an officer may be arrested under paragraph (c) only by or on the order of a provost officer.
@@ -2411,6 +2424,9 @@ and it shall be the duty of every member of the Armed Forces to whom any such or
 <details><summary>Amendment history</summary>
 
 - Section 88(1): amended, on 1 April 1990, by [section 105(1)](../1990/28-defence-act-1990.md#DLM206946) of the Defence Act 1990 (1990 No 28).
+- Section 88(2)(a)(i): amended, on 27 November 2025, by [section 57](../2025/74-statutes-amendment-act-2025.md#LMS990675) of the Statutes Amendment Act 2025 (2025 No 74).
+- Section 88(2)(b)(i): amended, on 27 November 2025, by [section 57](../2025/74-statutes-amendment-act-2025.md#LMS990675) of the Statutes Amendment Act 2025 (2025 No 74).
+- Section 88(2)(b)(ii): amended, on 27 November 2025, by [section 57](../2025/74-statutes-amendment-act-2025.md#LMS990675) of the Statutes Amendment Act 2025 (2025 No 74).
 - Section 88(3): amended, on 1 April 1990, by [section 105(1)](../1990/28-defence-act-1990.md#DLM206946) of the Defence Act 1990 (1990 No 28).
 - Section 88(4): added, on 1 July 2004, by [section 26](../2004/59-visiting-forces-act-2004.md#DLM302851) of the Visiting Forces Act 2004 (2004 No 59).
 
@@ -4205,13 +4221,14 @@ If a person tried summarily, or otherwise dealt with, under this Part in respect
 (2) However,—
 
 - (a) if the offender was given the right to elect trial by the Court Martial under [section 117D](#DLM2096750) or [117M](#DLM2096763), he or she may not be ordered under this section to pay an amount by way of compensation exceeding his or her basic pay for a period of 28 days:
-- (b) if the offender was not given the right to elect trial by the Court Martial wider [section 117D](#DLM2096750) or [117M](#DLM2096763), he or she may not be ordered to pay an amount by way of compensation exceeding his or her basic pay for a period of 14 days.
+- (b) if the offender was not given the right to elect trial by the Court Martial under [section 117D](#DLM2096750) or [117M](#DLM2096763), he or she may not be ordered to pay an amount by way of compensation exceeding his or her basic pay for a period of 14 days.
 
 (3) The disciplinary officer must ensure that he or she has received a specified certificate if he or she intends to order the offender to pay an amount by way of compensation that exceeds the offender's basic pay for a period of 7 days.
 
 <details><summary>Amendment history</summary>
 
 - Section 117ZA: inserted, on 1 July 2009, by [section 37](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034118) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 117ZA(2)(b): amended, on 27 November 2025, by [section 16](../2025/74-statutes-amendment-act-2025.md#LMS990599) of the Statutes Amendment Act 2025 (2025 No 74).
 - Section 117ZA(3): added, on 7 July 2010, by [section 8](../2010/48-armed-forces-discipline-amendment-act-2010.md#DLM3039910) of the Armed Forces Discipline Amendment Act 2010 (2010 No 48).
 
 </details>
@@ -4452,9 +4469,9 @@ If a disciplinary officer is required to refer a charge against an accused to an
 (1) If the accused is subject to this Act by virtue of [section 12](#DLM402344) or [13](#DLM402345), the following provisions apply:
 
 - (a) if the accused holds a rank in an armed force, the same procedure for dealing with the charge under this Part must be followed, with any necessary modifications, as if the accused held the corresponding rank in the Armed Forces of New Zealand:
-- (b) in any other case, the same procedure for dealing with the charge under this Part must be followed, with any necessary modifications, as if the accused were a rating of able rank in the Navy or a private in the Army or a leading aircraftman in the Air Force, as the case may be.
+- (b) in any other case, the same procedure for dealing with the charge under this Part must be followed, with any necessary modifications, as if the accused were a rating of able rank in the Navy or a private in the Army or a leading aviator classification in the Air Force, as the case may be.
 
-(2) If the accused is a midshipman or an officer cadet, the same procedure for dealing with the charge under this Part must be followed, with any necessary modifications, as if the accused were a rating of able rank in the Navy or a private in the Army or a leading aircraftman in the Air Force, as the case may be.
+(2) If the accused is a midshipman or an officer cadet, the same procedure for dealing with the charge under this Part must be followed, with any necessary modifications, as if the accused were a rating of able rank in the Navy or a private in the Army or a leading aviator classification in the Air Force, as the case may be.
 
 (3) If the accused is a chaplain, the same procedure for dealing with the charge under this Part must be followed, with any necessary modifications, as if the accused,—
 
@@ -4466,6 +4483,8 @@ If a disciplinary officer is required to refer a charge against an accused to an
 <details><summary>Amendment history</summary>
 
 - Section 117ZJ: inserted, on 1 July 2009, by [section 37](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034118) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 117ZJ(1)(b): amended, on 27 November 2025, by [section 57](../2025/74-statutes-amendment-act-2025.md#LMS990675) of the Statutes Amendment Act 2025 (2025 No 74).
+- Section 117ZJ(2): amended, on 27 November 2025, by [section 57](../2025/74-statutes-amendment-act-2025.md#LMS990675) of the Statutes Amendment Act 2025 (2025 No 74).
 
 </details>
 
@@ -6170,7 +6189,7 @@ No member of the Discipline Committee is personally liable for any act done or o
 
 - (a) in a detention quarter; or
 - (b) in service custody; or
-- (c) in the case of a detainee who is for the time being attached to any part of the Army or Air Force which is on active service or who is a soldier or airman on active service, as field punishment if so ordered by the Court Martial or disciplinary officer that sentenced him—
+- (c) in the case of a detainee who is for the time being attached to any part of the Army or Air Force which is on active service or who is a soldier or an aviator on active service, as field punishment if so ordered by the Court Martial or disciplinary officer that sentenced him—
 
 or partly in one way and partly in another:
 
@@ -6187,6 +6206,7 @@ provided that a service detainee who has once been transferred to a detention qu
 - Section 168(2A): amended, on 1 July 2009, by [section 45(1)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034295) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 168(2A): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 168(3): amended, on 28 July 1997, by [section 4](../1997/34-armed-forces-discipline-amendment-act-1997.md#DLM409940) of the Armed Forces Discipline Amendment Act 1997 (1997 No 34).
+- Section 168(3)(c): amended, on 27 November 2025, by [section 57](../2025/74-statutes-amendment-act-2025.md#LMS990675) of the Statutes Amendment Act 2025 (2025 No 74).
 - Section 168(3)(c): amended, on 1 July 2009, by [section 45(2)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034295) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 
 </details>
@@ -8622,7 +8642,7 @@ A combination of punishments shall be regarded as less severe than a single puni
 |  | Stoppage of leave, not exceeding 21 days | Stoppage of leave, not exceeding 21 days |
 |  | Extra duty for a period not exceeding 21 days | Extra duty for a period not exceeding 21 days |
 |  | A caution | A caution |
-| - 4 A rating of able rank, a private, or a leading aircraftman, or a rating, soldier, or airman of lower rank | Detention for a period not exceeding 60 days (this punishment may be of an offence committed on active service or sea service) |  |
+| - 4 A rating of able rank, a private, or a leading aviator classification, or a rating, soldier, or aviator of lower rank | Detention for a period not exceeding 60 days (this punishment may be of an offence committed on active service or sea service) |  |
 |  | Detention for a period not exceeding 28 days |  |
 |  | A fine, not exceeding 28 days’ basic pay | A fine, not exceeding 7 days’ basic pay |
 |  | A reprimand | A reprimand |
@@ -8649,6 +8669,12 @@ For the purposes of clause 3, a junior non-commissioned officer is one who is—
 - (c) a corporal in the Air Force.
 
 For the purposes of this schedule, a person is on sea service if that person is a member of the crew of a ship that is at sea or of a ship whose commanding officer has been ordered to keep the ship at less than 48 hours’ notice for sea.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 4: amended, on 27 November 2025, by [section 57](../2025/74-statutes-amendment-act-2025.md#LMS990675) of the Statutes Amendment Act 2025 (2025 No 74).
+
+</details>
 
 <a id="DLM404277"></a>
 
@@ -8905,6 +8931,10 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Statutes Amendment Act 2025 (2025 No 74): [Part 3](../2025/74-statutes-amendment-act-2025.md#LMS990600), [section 57](../2025/74-statutes-amendment-act-2025.md#LMS990675)
+
+Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71): [section 17](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003105)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
