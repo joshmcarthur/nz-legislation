@@ -10,11 +10,19 @@ gazetted: "2020-09-04"
 
 # New Zealand Defence Force Long Service Awards Regulations 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/238-new-zealand-defence-force-long-service-awards-regulations-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/238-new-zealand-defence-force-long-service-awards-regulations-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/238-new-zealand-defence-force-long-service-awards-regulations-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/238/en/2020-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/238-new-zealand-defence-force-long-service-awards-regulations-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/238-new-zealand-defence-force-long-service-awards-regulations-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/238-new-zealand-defence-force-long-service-awards-regulations-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/238/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 27 November 2025
 
 Patsy Reddy, Governor-General
 
 At Wellington this 1st day of September 2020
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the New Zealand Defence Force.
 
 Pursuant to Royal Warrants dated 14 August 2020 ([LI 2020/212](212-the-new-zealand-air-efficiency-award.md#DLM5020808), [LI 2020/213](213-the-new-zealand-armed-forces-award.md#DLM5025207), [LI 2020/214](214-the-new-zealand-efficiency-decoration.md#DLM5018607), [LI 2020/215](215-the-new-zealand-efficiency-medal.md#DLM5020308), [LI 2020/216](216-the-new-zealand-army-long-service-and-good-conduct-medal.md#DLM5024308), [LI 2020/217](217-the-royal-new-zealand-air-force-long-service-and-good-conduct-medal.md#DLM5025107), [LI 2020/218](218-the-royal-new-zealand-naval-volunteer-reserve-long-service-and-good-conduct.md#DLM5024606), [LI 2020/219](219-the-royal-new-zealand-naval-reserves-officers-decorations.md#DLM5017805), and [LI 2020/220](220-the-royal-new-zealand-navy-long-service-and-good-conduct-medal.md#DLM5024209)), Her Excellency the Governor-General, under authority delegated by The Queen and on the advice of the Prime Minister, makes the following regulations.
 
@@ -51,8 +59,6 @@ These regulations come into force on the 28th day after the date of their notifi
 
 (1) In these regulations, unless the context otherwise requires,—
 
-**airman**, **officer**, **rating**, **regular forces**, **soldier**, and **territorial forces** have the meanings given by [section 2(1)](../../../act/public/1990/28-defence-act-1990.md#DLM204978) of the Defence Act 1990
-
 **Armed Forces** has the meaning given by [section 2(1)](../../../act/public/1990/28-defence-act-1990.md#DLM204978) of the Defence Act 1990 and includes,—
 
 - (a) in relation to the period before the commencement of the [Defence Act 1990](../../../act/public/1990/28-defence-act-1990.md#DLM204972), the Armed Forces (within the meaning of section 2(1) of the Defence Act 1971); and
@@ -60,6 +66,8 @@ These regulations come into force on the 28th day after the date of their notifi
   - (i) the New Zealand Naval Forces (within the meaning of the Naval Defence Amendment Act 1950 or the Navy Act 1954):
   - (ii) the New Zealand Army (within the meaning of the New Zealand Army Act 1950):
   - (iii) the Royal New Zealand Air Force (within the meaning of the Royal New Zealand Air Force Act 1950)
+
+**aviator, officer, rating, regular forces, soldier**, and **territorial forces** have the meanings given by [section 2(1)](../../../act/public/1990/28-defence-act-1990.md#DLM204978) of the Defence Act 1990
 
 **clasp** means a clasp to a long service award
 
@@ -116,6 +124,13 @@ These regulations come into force on the 28th day after the date of their notifi
 - (a) Military Training Act 1949:
 - (b) National Military Service Act 1961.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 4(1) **airman, officer, rating, regular forces, soldier**, and **territorial forces**: revoked, on 27 November 2025, by [section 57](../../../act/public/2025/74-statutes-amendment-act-2025.md#LMS990675) of the Statutes Amendment Act 2025 (2025 No 74).
+- Regulation 4(1) **aviator, officer, rating, regular forces, soldier**, and **territorial forces**: inserted, on 27 November 2025, by [section 57](../../../act/public/2025/74-statutes-amendment-act-2025.md#LMS990675) of the Statutes Amendment Act 2025 (2025 No 74).
+
+</details>
+
 <a id="LMS398729"></a>
 
 #### 5 Conferral of long service awards and clasps
@@ -144,10 +159,10 @@ A member who has had a long service award or clasp conferred on him or her under
 | Service as an officer in full-time service in a New Zealand military force raised during the Second World War, the occupation of Japan, or the Korean War | New Zealand Armed Forces Award or clasp |
 | Service as a soldier in the Regular Force of the New Zealand Army | New Zealand Army Long Service and Good Conduct Medal or clasp |
 | Service as a rating in the Royal New Zealand Navy | Royal New Zealand Navy Long Service and Good Conduct Medal or clasp |
-| Service as an airman or airwoman in the Regular Air Force | Royal New Zealand Air Force Long Service and Good Conduct Medal or clasp |
+| Service as an aviator in the Regular Air Force | Royal New Zealand Air Force Long Service and Good Conduct Medal or clasp |
 | Service as an officer in the Territorial Force of the New Zealand Army | New Zealand Efficiency Decoration or clasp |
 | Service as a soldier in the Territorial Force of the New Zealand Army | New Zealand Efficiency Medal or clasp |
-| Service as an officer, airman, or airwoman in the Territorial Air Force or the Air Force Reserve | New Zealand Air Efficiency Award or clasp |
+| Service as an officer or aviator in the Territorial Air Force or the Air Force Reserve | New Zealand Air Efficiency Award or clasp |
 | Service as an officer in the Royal New Zealand Naval Reserve | Royal New Zealand Naval Reserve Decoration or clasp |
 | Service as an officer in the Royal New Zealand Naval Volunteer Reserve | Royal New Zealand Naval Volunteer Reserve Decoration or clasp |
 | Service as a rating in the Royal New Zealand Naval Volunteer Reserve or the Royal New Zealand Naval Reserve | Royal New Zealand Naval Volunteer Reserve Long Service and Good Conduct Medal or clasp |
@@ -157,6 +172,12 @@ A member who has had a long service award or clasp conferred on him or her under
 (4) Of the 2 or more types of service that the member has performed for a period of equal length, the type of service that the member has performed most recently determines the award or clasp for which the member is eligible.
 
 (5) The long service award or clasp for which a member described in [regulation 3(2)](#LMS398704) is eligible is the New Zealand Armed Forces Award or clasp.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7(2): amended, on 27 November 2025, by [section 57](../../../act/public/2025/74-statutes-amendment-act-2025.md#LMS990675) of the Statutes Amendment Act 2025 (2025 No 74).
+
+</details>
 
 <a id="LMS398735"></a>
 
@@ -279,47 +300,26 @@ The following regulations are revoked:
 
 Air Efficiency Award Regulations 1954 PCO 11391. Efficiency Medal Regulations 1966 PCO 11457. Efficiency Decoration Regulations 1966 PCO 11458.
 
-<a id="LMS398748"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on the 28th day after the date of their notification in the *Gazette*, provide for the conferral of long service awards for people who have served in the Armed Forces. These regulations are made under 9 Royal Warrants that were made on 14 August 2020. The Royal Warrants establish or continue 10 long service awards. The 10 long service awards are—
-
-- the New Zealand Air Efficiency Award:
-- the New Zealand Armed Forces Award:
-- the New Zealand Army Long Service and Good Conduct Medal:
-- the New Zealand Efficiency Decoration:
-- the New Zealand Efficiency Medal:
-- the Royal New Zealand Air Force Long Service and Good Conduct Medal:
-- the Royal New Zealand Naval Reserve Decoration:
-- the Royal New Zealand Naval Volunteer Reserve Decoration:
-- the Royal New Zealand Naval Volunteer Reserve Long Service and Good Conduct Medal:
-- the Royal New Zealand Navy Long Service and Good Conduct Medal.
-
-Each long service award recognises a particular type of service in the Armed Forces. The Royal Warrants and these regulations provide a consistent approach to the conferral of long service awards.
-
-These regulations apply to any person who served in the Armed Forces on or after 1 December 1977 and, in relation to the New Zealand Armed Forces Award only, to any person who served between 6 February 1952 and 1 December 1977 as an officer in the regular forces, or as an officer in a New Zealand military force raised in time of war or other like emergency.
-
-Under these regulations, a person must serve 14 years to be eligible for a long service award. A person must serve a further 7 years to be eligible for a clasp to the long service award. A person is eligible for another clasp for every subsequent period of 7 years that the person serves.
-
-The type of long service award that a person is eligible to receive is determined by the type of service the person performed. For example, if the greatest part of the 14 years of service a person has performed is as a soldier in the Regular Force of the New Zealand Army, that person will be entitled to the New Zealand Army Long Service and Good Conduct Medal.
-
-If a person became eligible to receive a long service award or clasp before the commencement of these regulations, he or she will be eligible for clasps to the award in accordance with these regulations. In addition, if the long service award or clasp that the person became eligible to receive has a shorter qualifying period under these regulations, he or she will have the benefit of the shorter period when counting periods of service towards another long service award or towards clasps.
-
-The regulations also—
-
-- require that any non-regular service counted towards a long service award or clasp must be efficient service (*see [regulation 10](#LMS398738)*):
-- promote good character and conduct by providing that, if a member engages in conduct that results in a civil or service conviction, service completed before that conduct ended does not count towards the member’s award or clasp (*see [regulation 11](#LMS398739)*):
-- allow for service in Commonwealth countries of which The Queen is Head of State to be counted towards long service awards and clasps (subject, in the case of certain long service awards, to some limits) (*see [regulation 12](#LMS398740)*):
-- provide for a longer qualifying period for the New Zealand Armed Forces Award and clasp for members whose service ended before 1 December 1977, to reflect the longer qualifying period that applied to regular force long service awards and clasps in the past (*see [regulation 14](#LMS398743)*):
-- provide for shorter qualifying periods for certain long service awards and clasps for members who attested before 1 July 2021 to reflect the shorter qualifying periods that applied to those awards in the past (*see [regulation 15](#LMS398744)*):
-- provide that, for members who attested before 1 July 2021, just 12 out of the 14 years required to be eligible for certain long service awards must be efficient or regular. This reflects criteria that applied to those awards in the past (*see [regulation 16](#LMS398745)*):
-- revoke regulations that are superseded by these regulations.
-
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 4 September 2020.
 
-These regulations are administered by the New Zealand Defence Force.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the New Zealand Defence Force Long Service Awards Regulations 2020 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Statutes Amendment Act 2025 (2025 No 74): [section 57](../../../act/public/2025/74-statutes-amendment-act-2025.md#LMS990675)
