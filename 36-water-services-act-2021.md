@@ -9,9 +9,9 @@ assent: "2021-10-04"
 
 # Water Services Act 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/36-water-services-act-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/36-water-services-act-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/36-water-services-act-2021.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/36/en/2025-08-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/36-water-services-act-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/36-water-services-act-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/36-water-services-act-2021.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/36/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 August 2025
+**Version as at:** 27 November 2025
 
 **Assent:** 4 October 2021
 
@@ -821,7 +821,7 @@ A drinking water supplier must take all reasonably practicable steps to supply d
 
 (3) Subsection (1) does not prevent a drinking water supplier restricting or interrupting the provision of drinking water to a point of supply if, in the opinion of the supplier, the action is necessary because of—
 
-- (a) maintenance, improvement, or repairs to the drinking water supply or related infrastructure; or
+- (a) maintenance, improvement, or repairs to a drinking water supply or related infrastructure; or
 - (b) risks to public health; or
 - (c) environmental factors affecting a source of a drinking water supply; or
 - (d) an emergency; or
@@ -831,7 +831,7 @@ A drinking water supplier must take all reasonably practicable steps to supply d
 
 **Examples**
 
-A drinking water supplier may need to restrict or interrupt the supply of drinking water where infrastructure such as a pipeline or treatment plant is damaged.
+A drinking water supplier may need to restrict or interrupt supply of drinking water where infrastructure such as a pipeline or treatment plant is damaged.
 
 A drinking water supplier may need to restrict or interrupt supply of drinking water where contamination of the supply occurs and public health is at risk.
 
@@ -869,6 +869,8 @@ A drinking water supplier may need to restrict or interrupt supply of drinking w
 <details><summary>Amendment history</summary>
 
 - Section 25(2)(a): amended, on 31 August 2023, by [section 236(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/52-water-services-legislation-act-2023.md) of the Water Services Legislation Act 2023 (2023 No 52).
+- Section 25(3)(a): amended, on 27 November 2025, by [section 159(1)](../2025/74-statutes-amendment-act-2025.md#LMS990838) of the Statutes Amendment Act 2025 (2025 No 74).
+- Section 25(3) example: amended, on 27 November 2025, by [section 159(2)](../2025/74-statutes-amendment-act-2025.md#LMS990838) of the Statutes Amendment Act 2025 (2025 No 74).
 - Section 25(4)(a)(i): amended, on 27 August 2025, by [section 111(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 25(5)(a): amended, on 27 August 2025, by [section 111(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 25(9): repealed, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
@@ -3391,8 +3393,8 @@ In taking an action or making a decision to which any of [sections 97K to 97N](#
 (1) The Water Services Authority may, by notice in writing, appoint any of the following as a compliance officer:
 
 - (a) an employee of the Water Services Authority:
-- (b) an employee of a department (within the meaning of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)):
-- (c) an employee of the State services (within the meaning of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)):
+- (b) an employee of a department (within the meaning of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157)):
+- (c) an employee of the State services (within the meaning of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157)):
 - (d) any other person who the Water Services Authority is satisfied—
   - (i) is suitably qualified and trained:
   - (ii) belongs to a class of persons who are suitably qualified and trained to exercise any or all of the powers of, and carry out any or all of the duties of, a compliance officer.
@@ -3407,6 +3409,8 @@ In taking an action or making a decision to which any of [sections 97K to 97N](#
 
 - Section 98(1): amended, on 27 August 2025, by [section 111(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 98(1)(a): amended, on 27 August 2025, by [section 111(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 98(1)(b): amended, on 27 November 2025, by [section 160](../2025/74-statutes-amendment-act-2025.md#LMS990839) of the Statutes Amendment Act 2025 (2025 No 74).
+- Section 98(1)(c): amended, on 27 November 2025, by [section 160](../2025/74-statutes-amendment-act-2025.md#LMS990839) of the Statutes Amendment Act 2025 (2025 No 74).
 - Section 98(1)(d): amended, on 27 August 2025, by [section 111(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 
 </details>
@@ -3891,7 +3895,7 @@ A compliance officer who, in the course of exercising a power under [section 112
 
 <a id="LMS374828"></a>
 
-#### 120 Power to issue compliance order
+#### 120 Power to serve compliance order
 
 (1) The chief executive may serve a compliance order on any person—
 
@@ -3915,6 +3919,7 @@ A compliance officer who, in the course of exercising a power under [section 112
 
 <details><summary>Amendment history</summary>
 
+- Section 120 heading: amended, on 27 November 2025, by [section 161](../2025/74-statutes-amendment-act-2025.md#LMS990840) of the Statutes Amendment Act 2025 (2025 No 74).
 - Section 120(1A): inserted, on 27 August 2025, by [section 151](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463728) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 
 </details>
@@ -5218,15 +5223,24 @@ Despite anything in [section 162](#LMS374876) or [163](#LMS374877), the proceedi
 (1) The following office holders, acting in that capacity, may not be charged with an offence against any section of this Act:
 
 - (a) a member of a local authority, local board, or community board elected or appointed under the [Local Electoral Act 2001](../2001/35-local-electoral-act-2001.md#DLM93300):
-- (b) a trustee of a board of a school appointed or elected under the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md).
+- (b) a board member of a board of a school appointed or elected under the [Education and Training Act 2020](../2020/38-education-and-training-act-2020.md#LMS170674).
 
 (2) In this section,—
 
-**board** and **trustee**, in relation to a school, have the same meanings as in [section 92(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989
+**board** and **board member**, in relation to a school, have the same meanings as in [section 10(1)](../2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020
 
 **community board** means a board established under [section 49(1)](../2002/84-local-government-act-2002.md#DLM171868) of the Local Government Act 2002
 
 **local authority** and **local board** have the same meanings as in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002.
+
+<details><summary>Amendment history</summary>
+
+- Section 170(1)(b): amended, on 27 November 2025, by [section 162(1)(a)](../2025/74-statutes-amendment-act-2025.md#LMS990846) of the Statutes Amendment Act 2025 (2025 No 74).
+- Section 170(1)(b): amended, on 27 November 2025, by [section 162(1)(b)](../2025/74-statutes-amendment-act-2025.md#LMS990846) of the Statutes Amendment Act 2025 (2025 No 74).
+- Section 170(2) **board** and **board member**: inserted, on 27 November 2025, by [section 162(2)](../2025/74-statutes-amendment-act-2025.md#LMS990846) of the Statutes Amendment Act 2025 (2025 No 74).
+- Section 170(2) **board** and **trustee**: repealed, on 27 November 2025, by [section 162(2)](../2025/74-statutes-amendment-act-2025.md#LMS990846) of the Statutes Amendment Act 2025 (2025 No 74).
+
+</details>
 
 <a id="LMS374932"></a>
 
@@ -5821,7 +5835,7 @@ If a court finds a person guilty of an offence against this Act, the court may i
 
 - (a) specify the amount of the fees or charges, or a method of calculating or ascertaining the amount of the fees or charges; and
 - (b) prescribe different fees and charges for different classes of person; and
-- (c) prescribe the manner in which fees or changes must be calculated; and
+- (c) prescribe the manner in which fees or charges must be calculated; and
 - (d) prescribe the circumstances and way in which fees or charges can be refunded, waived, or reduced.
 
 (3) Regulations made under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
@@ -5849,6 +5863,7 @@ If a court finds a person guilty of an offence against this Act, the court may i
 - Section 200(1)(g): amended, on 27 August 2025, by [section 168(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463763) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 200(1A): inserted, on 27 August 2025, by [section 168(3)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463763) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 200(1B): inserted, on 27 August 2025, by [section 168(3)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463763) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 200(2)(c): amended, on 27 November 2025, by [section 163](../2025/74-statutes-amendment-act-2025.md#LMS990847) of the Statutes Amendment Act 2025 (2025 No 74).
 
 </details>
 
@@ -6866,6 +6881,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Statutes Amendment Act 2025 (2025 No 74): [Part 40](../2025/74-statutes-amendment-act-2025.md#LMS990848)
 
 Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43): [section 111(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582), [Part 12](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463774)
 
