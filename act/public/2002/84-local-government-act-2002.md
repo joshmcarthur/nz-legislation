@@ -9,9 +9,9 @@ assent: "2002-12-24"
 
 # Local Government Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2025-08-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 August 2025
+**Version as at:** 27 November 2025
 
 **Assent:** 24 December 2002
 
@@ -18352,6 +18352,18 @@ An annual report must include, in relation to each council-controlled organisati
 
 (2) The numerical information described in subclause (1)(d) must be presented in a way that allows the public to compare the information with the numerical information contained in the forecast financial statements for the financial year covered by the report.
 
+<a id="LMS1559953"></a>
+
+#### 29A Amount of rates written off to be included in notes to financial statements
+
+A local authority must ensure that the notes to the financial statements described in [clause 29(1)(a)](#DLM3419240) disclose the amount of rates written off each financial year under [sections 90A](6-local-government-rating-act-2002.md#LMS485650) and [90B](6-local-government-rating-act-2002.md#LMS485651) of the Local Government (Rating) Act 2002.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 10 clause 29A: inserted, on 27 November 2025, by [section 92](../2025/74-statutes-amendment-act-2025.md#LMS990739) of the Statutes Amendment Act 2025 (2025 No 74).
+
+</details>
+
 <a id="DLM3419241"></a>
 
 #### 30 Funding impact statement
@@ -23821,6 +23833,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Statutes Amendment Act 2025 (2025 No 74): [Part 24](../2025/74-statutes-amendment-act-2025.md#LMS990740)
 
 Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43): [Part 5](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463461) and [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775)
 
