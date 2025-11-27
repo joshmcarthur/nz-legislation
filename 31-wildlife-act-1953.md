@@ -9,9 +9,9 @@ assent: "1953-10-30"
 
 # Wildlife Act 1953
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/31-wildlife-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/31-wildlife-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/31-wildlife-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/31/en/2025-05-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/31-wildlife-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/31-wildlife-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/31-wildlife-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/31/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 May 2025
+**Version as at:** 27 November 2025
 
 **Assent:** 31 October 1953
 
@@ -1165,7 +1165,7 @@ In determining the maximum allowable level of fishing-related mortality for thre
 
 (4) As soon as practicable after the draft notice is approved by the Minister, the New Zealand Fish and Game Council must arrange for it to be published under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104).
 
-(5) At any time during an open game season declared under subsection (4), the notice published in respect of that season may in like manner—
+(5) At any time before or during an open game season declared under subsection (4), the notice published in respect of that season may in like manner—
 
 - (a) be amended; or
 - (b) be revoked and be replaced by a new notice.
@@ -1194,6 +1194,7 @@ In determining the maximum allowable level of fishing-related mortality for thre
 - Section 15: replaced, on 13 March 1996, by [section 4](../1996/2-wildlife-amendment-act-1996.md#DLM373364) of the Wildlife Amendment Act 1996 (1996 No 2).
 - Section 15(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 15(4): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 15(5): amended, on 27 November 2025, by [section 165](../2025/74-statutes-amendment-act-2025.md#LMS990850) of the Statutes Amendment Act 2025 (2025 No 74).
 - Section 15(6): replaced, on 15 October 2000, by [section 8](../2000/43-wildlife-penalties-and-related-matters-amendment-act-2000.md#DLM73804) of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
 - Section 15(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 15(8): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
@@ -2998,7 +2999,10 @@ Every person who, without lawful authority, breaches or fails to comply with any
 - (a) give the information:
 - (b) produce the evidence as soon as practicable.
 
-(3) A person who contravenes subsection (2) commits an offence and is liable on conviction to the penalty set out in [section 67F(5)](#DLM278189).
+(3) A person commits an offence and is liable on conviction to the penalty set out in [section 67F(5)](#DLM278189) if the person—
+
+- (a) contravenes subsection (2); or
+- (b) wilfully gives false information or provides false evidence under subsection (2).
 
 (4) In this section,—
 
@@ -3013,6 +3017,7 @@ Every person who, without lawful authority, breaches or fails to comply with any
 - Section 66A: inserted, on 13 March 2017, by [section 9](../2017/2-wildlife-powers-amendment-act-2017.md#DLM6667626) of the Wildlife (Powers) Amendment Act 2017 (2017 No 2).
 - Section 66A(1) table: amended, on 21 December 2018, by [section 66(1)](../2018/61-conservation-infringement-system-act-2018.md#LMS68878) of the Conservation (Infringement System) Act 2018 (2018 No 61).
 - Section 66A(2)(b): amended, on 21 December 2018, by [section 66(2)](../2018/61-conservation-infringement-system-act-2018.md#LMS68878) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+- Section 66A(3): replaced, on 27 November 2025, by [section 166](../2025/74-statutes-amendment-act-2025.md#LMS990851) of the Statutes Amendment Act 2025 (2025 No 74).
 
 </details>
 
@@ -5110,6 +5115,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Statutes Amendment Act 2025 (2025 No 74): [Part 41](../2025/74-statutes-amendment-act-2025.md#LMS990852)
 
 [Wildlife (Authorisations) Amendment Act 2025](../2025/22-wildlife-authorisations-amendment-act-2025.md#LMS1435998) (2025 No 22)
 
