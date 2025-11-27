@@ -9,9 +9,9 @@ assent: "1981-09-03"
 
 # Juries Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/23-juries-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/23-juries-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/23-juries-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/23/en/2024-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/23-juries-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/23-juries-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/23-juries-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/23/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 November 2024
+**Version as at:** 27 November 2025
 
 **Assent:** 3 September 1981
 
@@ -371,7 +371,7 @@ A jury list remains current until it is replaced by a new list provided by the E
 - (b) disqualified according to [section 7](#DLM44671); or
 - (c) not to serve on any jury according to [section 8](#DLM44673); or
 - (d) otherwise prevented or excused from serving on a jury by this Act or by order of a Judge; or
-- (da) an applicant for deferral of jury service, under [section 14B](#DLM3297211), whose application has been accepted but who has not yet been issued with a replacement summons under [section 14C(1)(d)](#DLM3297212); or
+- (da) an applicant for deferral of jury service, under [section 14B](#DLM3297211), whose application has been accepted but who has not yet been issued with a replacement summons; or
 - (e) dead.
 
 (2) In exercising the power to amend the jury list, the Registrar may act on his or her own knowledge, or on such evidence as he or she considers satisfactory.
@@ -380,6 +380,7 @@ A jury list remains current until it is replaced by a new list provided by the E
 
 - Section 12A: inserted, on 30 July 2000, by [section 7](../2000/2-juries-amendment-act-2000.md#DLM53426) of the Juries Amendment Act 2000 (2000 No 2).
 - Section 12A(1)(da): inserted, on 25 December 2008, by [section 8](../2008/40-juries-amendment-act-2008.md#DLM1379219) of the Juries Amendment Act 2008 (2008 No 40).
+- Section 12A(1)(da): amended, on 27 November 2025, by [section 79](../2025/74-statutes-amendment-act-2025.md#LMS990723) of the Statutes Amendment Act 2025 (2025 No 74).
 
 </details>
 
@@ -398,7 +399,7 @@ A jury list remains current until it is replaced by a new list provided by the E
 (3A) Subsection (3) does not apply to a person who is summoned for jury service if—
 
 - (a) the Registrar has, following an application under [section 14B](#DLM3297211), permitted the person to defer that person's jury service and—
-  - (i) the person is summoned under a replacement summons issued under [section 14C(1)(c)](#DLM3297212) (in which case the person is liable to serve until the end of the week for which the person is summoned under the replacement summons); or
+  - (i) the person is summoned under a replacement summons (in which case the person is liable to serve until the end of the week for which the person is summoned under the replacement summons); or
   - (ii) the Registrar has served on the person a written notice under [section 14C(1)(d)](#DLM3297212) (in which case the person is no longer liable to serve as a juror as a result of the summons in respect of which the application under [section 14B](#DLM3297211) was made); or
 - (b) the Registrar has, under [section 15](#DLM44805), excused the person from jury service on a particular occasion; or
 - (ba) the Registrar has, under [section 15A](#DLM5165316), excused the person from jury service permanently (unless the person's permanent excusal is cancelled under section 15A(3) before the person is summoned for jury service); or
@@ -414,6 +415,7 @@ A jury list remains current until it is replaced by a new list provided by the E
 - Section 13(1): replaced, on 30 July 2000, by [section 8](../2000/2-juries-amendment-act-2000.md#DLM53432) of the Juries Amendment Act 2000 (2000 No 2).
 - Section 13(1A): inserted, on 29 April 2013, by [section 16](../2012/75-juries-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM3608439) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
 - Section 13(3A): inserted, on 4 October 2010, by [section 11(2)](../2008/40-juries-amendment-act-2008.md#DLM1379226) of the Juries Amendment Act 2008 (2008 No 40).
+- Section 13(3A)(a)(i): amended, on 27 November 2025, by [section 80](../2025/74-statutes-amendment-act-2025.md#LMS990724) of the Statutes Amendment Act 2025 (2025 No 74).
 - Section 13(3A)(b): amended, on 29 April 2013, by [section 7(1)](../2012/75-juries-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM3608416) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
 - Section 13(3A)(ba): inserted, on 29 April 2013, by [section 7(2)](../2012/75-juries-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM3608416) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
 - Section 13(3A)(c): amended, on 29 April 2013, by [section 7(1)](../2012/75-juries-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM3608416) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
@@ -2191,6 +2193,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Statutes Amendment Act 2025 (2025 No 74): [Part 22](../2025/74-statutes-amendment-act-2025.md#LMS990725)
 
 COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16): [section 3](../2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839)
 
