@@ -9,9 +9,9 @@ assent: "1990-04-01"
 
 # Defence Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/28-defence-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/28-defence-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/28-defence-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/28/en/2023-12-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/28-defence-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/28-defence-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/28-defence-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/28/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 December 2023
+**Version as at:** 27 November 2025
 
 **Assent:** 1 April 1990
 
@@ -67,13 +67,6 @@ An Act—
 
 **air force base** means any area of land or water (either in New Zealand or elsewhere) used or set aside for the purposes of the Air Force; and includes any building or other premises, tents, structures, or works on any such land, and any structures or works in any such water
 
-**airman** means any person duly attested for service in the Air Force, or declared by or under this or any other enactment to belong to the Air Force; and includes—
-
-- (a) a non-commissioned officer of the Air Force; and
-- (b) a rating of the Navy and a soldier of the Army attached to the Air Force;—
-
-but does not include an officer
-
 **allied force** means a force or part of a force of another country acting in co-operation with a part of the Armed Forces
 
 **Armed Forces** means the Navy, the Army, and the Air Force collectively; and includes any branch, corps, command, formation, unit, or other part of the Armed Forces; but does not include any part of the cadet forces
@@ -81,6 +74,15 @@ but does not include an officer
 **Army** means the New Zealand Army constituted under [section 11(4)](#DLM205891)
 
 **Army camp** means any area of land or water (either in New Zealand or elsewhere) used or set aside for the purposes of the Army; and includes any building or other premises, tents, structures, or works on any such land, and any structures or works in any such water
+
+**aviator**—
+
+- (a) means any person duly attested for service in the Air Force or declared by or under this or any other enactment to belong to the Air Force; and
+- (b) includes—
+  - (i) a non-commissioned officer of the Air Force; and
+  - (ii) a rating of the Navy attached to the Air Force; and
+  - (iii) a soldier of the Army attached to the Air Force; but
+- (c) does not include an officer
 
 **cadet forces** means the Sea Cadet Corps, the New Zealand Cadet Corps, and the Air Training Corps collectively; and includes any part of those forces
 
@@ -114,11 +116,11 @@ but does not include an officer
 
 **land** includes any estate or interest in land
 
-**leading aircraftman** includes an aircraftman, a general service hand, and an air force cadet
+**leading aviator classification** includes an aviator classification, a general service hand, and an air force cadet
 
 **member of the Defence Force** means—
 
-- (a) an officer, a rating, a soldier, or an airman; and
+- (a) an officer, a rating, a soldier, or an aviator; and
 - (b) a member of the Civil Staff
 
 **military** means of or pertaining to the Armed Forces
@@ -143,7 +145,7 @@ but does not include an officer
 - (b) in relation to the Army, a soldier above the rank of private but below the rank of officer cadet; and includes a warrant officer; and also includes—
   - (i) a non-commissioned officer of the Navy or the Air Force attached to the Army; and
   - (ii) a person duly attached or lent as a non-commissioned officer to or seconded for service or appointed for duty as a non-commissioned officer with the Army:
-- (c) in relation to the Air Force, an airman above the rank of leading aircraftman but below the rank of officer cadet; and includes a warrant officer; and also includes—
+- (c) in relation to the Air Force, an aviator above the rank of leading aviator classification but below the rank of officer cadet; and includes a warrant officer; and also includes—
   - (i) a non-commissioned officer of the Navy or the Army attached to the Air Force; and
   - (ii) a person duly attached or lent as a non-commissioned officer to or seconded for service or appointed for duty as a non-commissioned officer with the Air Force
 
@@ -170,7 +172,7 @@ but does not include an officer
 **rating** means any person duly attested for service in the Navy or declared by or under this or any other enactment to belong to the Navy; and includes—
 
 - (a) a non-commissioned officer of the Navy; and
-- (b) a soldier of the Army and an airman of the Air Force attached to the Navy;—
+- (b) a soldier of the Army and an aviator of the Air Force attached to the Navy;—
 
 but does not include an officer
 
@@ -189,7 +191,7 @@ but does not include an officer
 **soldier** means any person duly attested for service in the Army or declared by or under this or any other enactment to belong to the Army; and includes—
 
 - (a) a non-commissioned officer of the Army; and
-- (b) a rating of the Navy and an airman of the Air Force attached to the Army;—
+- (b) a rating of the Navy and an aviator of the Air Force attached to the Army;—
 
 but does not include an officer
 
@@ -232,14 +234,23 @@ but does not include an officer
 
 <details><summary>Amendment history</summary>
 
+- Section 2(1) **airman**: repealed, on 27 November 2025, by [section 51(1)](../2025/74-statutes-amendment-act-2025.md#LMS990669) of the Statutes Amendment Act 2025 (2025 No 74).
+- Section 2(1) **aviator**: inserted, on 27 November 2025, by [section 51(2)](../2025/74-statutes-amendment-act-2025.md#LMS990669) of the Statutes Amendment Act 2025 (2025 No 74).
 - Section 2(1) **Civil Staff**: amended, on 28 July 1997, by [section 3(2)(a)](../1997/41-defence-amendment-act-1997.md#DLM410302) of the Defence Amendment Act 1997 (1997 No 41).
 - Section 2(1) **defence area**: amended, on 28 July 1997, by [section 2(1)](../1997/41-defence-amendment-act-1997.md#DLM410301) of the Defence Amendment Act 1997 (1997 No 41).
 - Section 2(1) **defence area** paragraph (c): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) **intellectual property**: inserted, on 28 July 1997, by [section 2(2)](../1997/41-defence-amendment-act-1997.md#DLM410301) of the Defence Amendment Act 1997 (1997 No 41).
+- Section 2(1) **leading aircraftman**: repealed, on 27 November 2025, by [section 51(1)](../2025/74-statutes-amendment-act-2025.md#LMS990669) of the Statutes Amendment Act 2025 (2025 No 74).
+- Section 2(1) **leading aviator classification**: inserted, on 27 November 2025, by [section 51(2)](../2025/74-statutes-amendment-act-2025.md#LMS990669) of the Statutes Amendment Act 2025 (2025 No 74).
 - Section 2(1) **naval ship**: editorial change made by the PCO, on 4 November 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(d)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 2(1) **member of the Defence Force** paragraph (a): amended, on 27 November 2025, by [section 51(3)](../2025/74-statutes-amendment-act-2025.md#LMS990669) of the Statutes Amendment Act 2025 (2025 No 74).
 - Section 2(1) **New Zealand force**: inserted, on 1 July 2004, by [section 26](../2004/59-visiting-forces-act-2004.md#DLM302851) of the Visiting Forces Act 2004 (2004 No 59).
+- Section 2(1) **non-commissioned officer** paragraph (c): amended, on 27 November 2025, by [section 51(4)(a)](../2025/74-statutes-amendment-act-2025.md#LMS990669) of the Statutes Amendment Act 2025 (2025 No 74).
+- Section 2(1) **non-commissioned officer** paragraph (c): amended, on 27 November 2025, by [section 51(4)(b)](../2025/74-statutes-amendment-act-2025.md#LMS990669) of the Statutes Amendment Act 2025 (2025 No 74).
+- Section 2(1) **rating**: amended, on 27 November 2025, by [section 51(5)](../2025/74-statutes-amendment-act-2025.md#LMS990669) of the Statutes Amendment Act 2025 (2025 No 74).
 - Section 2(1) **relative rank**: inserted, on 1 July 2004, by [section 26](../2004/59-visiting-forces-act-2004.md#DLM302851) of the Visiting Forces Act 2004 (2004 No 59).
 - Section 2(1) **ship**: amended, on 1 February 1995, by [section 203](../1994/104-maritime-transport-act-1994.md#DLM336920) of the Maritime Transport Act 1994 (1994 No 104).
+- Section 2(1) **soldier** paragraph (b): amended, on 27 November 2025, by [section 51(6)](../2025/74-statutes-amendment-act-2025.md#LMS990669) of the Statutes Amendment Act 2025 (2025 No 74).
 - Section 2(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -346,10 +357,12 @@ the Prime Minister or the other Minister may authorise any part of the Armed For
 
 (7) The Minister of Defence or the Prime Minister or other Minister granting any authority under subsection (2) or subsection (4) shall inform the House of Representatives, forthwith if the House is then sitting or at the earliest practicable time if it is not, that the authority has been given and of the reasons for giving it, and, if the authority was given in writing, shall lay a copy of it before the House.
 
-(8) Any authority given under subsection (2) or subsection (4) shall lapse on the expiration of 14 days after the day on which it was given unless—
+(8) Any authority given under subsection (2) lapses 30 days after it is given and any authority given under subsection (4) lapses 14 days after it is given unless—
 
 - (a) the House of Representatives passes a resolution extending the authority for such period as is specified in the resolution; or
 - (b) if Parliament was dissolved or had expired before or after the authority was given and has not been summoned to meet before the authority would lapse, the Governor-General, being satisfied that it is necessary to extend the authority, extends it by Proclamation approved in Executive Council for such period as is specified in the Proclamation.
+
+(9) Despite subsection (8)(a), if the House of Representatives is adjourned before or after an authority is given under subsection (2) and does not or will not reconvene before that authority would otherwise lapse, the authority is automatically extended until the next sitting day of the House.
 
 1971 No 52 ss 79, 79A; 1987 No 180 s 2
 
@@ -359,7 +372,48 @@ the Prime Minister or the other Minister may authorise any part of the Armed For
 - Section 9(5): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 9(6)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 9(6)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 9(8): amended, on 27 November 2025, by [section 4(1)](../2025/69-defence-workforce-amendment-act-2025.md#LMS1497513) of the Defence (Workforce) Amendment Act 2025 (2025 No 69).
 - Section 9(8)(b): amended, on 15 November 2000, by [section 3](../2000/59-defence-amendment-act-2000.md#DLM76215) of the Defence Amendment Act 2000 (2000 No 59).
+- Section 9(9): inserted, on 27 November 2025, by [section 4(2)](../2025/69-defence-workforce-amendment-act-2025.md#LMS1497513) of the Defence (Workforce) Amendment Act 2025 (2025 No 69).
+
+</details>
+
+<a id="LMS1558431"></a>
+
+#### 9A Use of Armed Forces to perform work of Civil Staff
+
+(1) No part of the Armed Forces may be used to perform work of the Civil Staff in connection with an industrial dispute except in accordance with the authority of the Minister.
+
+(2) The Minister may grant an authority under subsection (1) if the Minister believes on reasonable grounds that—
+
+- (a) the work needs to be performed in order to avoid prejudicing—
+  - (i) national security; or
+  - (ii) the ability or readiness (or both) of the Armed Forces to perform specific operational activities (whether within New Zealand or offshore) that are integral to core defence outputs; or
+- (b) it is necessary for the work to be performed for reasons of safety or health.
+
+(3) An authority under this section must be in writing and must specify—
+
+- (a) the part or parts of the Armed Forces that may be used and the work that may be performed; and
+- (b) the period for which the authority applies.
+
+(4) Subsection (2)—
+
+- (a) is not limited by the scope of [section 97](../2000/24-employment-relations-act-2000.md#DLM59996) of the Employment Relations Act 2000; and
+- (b) applies only to work performed by the Civil Staff (*see* [section 9(2)](#DLM205887) in respect of the performance of other public services).
+
+(5) The Chief of Defence Force must inform the Civil Staff whose work is to be performed by the Armed Forces, and their union, that an authority has been given under this section.
+
+(6) The Minister must inform the House of Representatives (immediately if the House is then sitting or at the earliest practicable time if it is not) that an authority has been given under this section and of the reasons for giving it.
+
+(7) The Minister is not required to share any sensitive information relating to the authority as part of the notification required to be given under subsection (6).
+
+(8) The Minister may, by notice in writing, if satisfied that the circumstances under subsection (2) still apply at the end of the period specified under subsection (3)(b), extend the period for which the authority applies for a further specified period.
+
+(9) Subsections (5) to (7) apply to an extension of an authority under subsection (8) as if every reference to an authority were a reference to an extension of the authority.
+
+<details><summary>Amendment history</summary>
+
+- Section 9A: inserted, on 27 November 2025, by [section 5](../2025/69-defence-workforce-amendment-act-2025.md#LMS1497515) of the Defence (Workforce) Amendment Act 2025 (2025 No 69).
 
 </details>
 
@@ -472,11 +526,18 @@ in connection with an actual or imminent emergency involving the deployment outs
 
 #### 13 Members of regular forces
 
-(1) The regular forces of the Armed Forces shall, subject to [Part 4](#DLM206033), consist of such officers and of such ratings, soldiers, and airmen as are for the time being and from time to time appointed, engaged, enlisted, or transferred for continuing full-time service in the Royal New Zealand Navy, the Regular Forces of the Army, or the Regular Air Force.
+(1) The regular forces of the Armed Forces shall, subject to [Part 4](#DLM206033), consist of such officers and of such ratings, soldiers, and aviators as are for the time being and from time to time appointed, engaged, enlisted, or transferred for continuing full-time service in the Royal New Zealand Navy, the Regular Forces of the Army, or the Regular Air Force.
 
-(2) The maximum numbers of officers, ratings, soldiers, and airmen in the regular forces shall be such as the Minister authorises from time to time.
+(2) The maximum numbers of officers, ratings, soldiers, and aviators in the regular forces shall be such as the Minister authorises from time to time.
 
 1971 No 52 s 6; 1988 No 88 s 3(2)
+
+<details><summary>Amendment history</summary>
+
+- Section 13(1): amended, on 27 November 2025, by [section 52](../2025/74-statutes-amendment-act-2025.md#LMS990670) of the Statutes Amendment Act 2025 (2025 No 74).
+- Section 13(2): amended, on 27 November 2025, by [section 52](../2025/74-statutes-amendment-act-2025.md#LMS990670) of the Statutes Amendment Act 2025 (2025 No 74).
+
+</details>
 
 <a id="DLM205895"></a>
 
@@ -494,19 +555,32 @@ in connection with an actual or imminent emergency involving the deployment outs
 
 #### 15 Members of territorial forces
 
-(1) The territorial forces of the Armed Forces shall, subject to [Part 4](#DLM206033), consist of such officers and of such ratings, soldiers, and airmen as are for the time being and from time to time appointed, engaged, enlisted, or transferred for service in the Royal New Zealand Naval Reserve, the Royal New Zealand Naval Volunteer Reserve, the Territorial Force of the New Zealand Army, or the Territorial Air Force.
+(1) The territorial forces of the Armed Forces shall, subject to [Part 4](#DLM206033), consist of such officers and of such ratings, soldiers, and aviators as are for the time being and from time to time appointed, engaged, enlisted, or transferred for service in the Royal New Zealand Naval Reserve, the Royal New Zealand Naval Volunteer Reserve, the Territorial Force of the New Zealand Army, or the Territorial Air Force.
 
-(2) The maximum number of officers, ratings, soldiers, and airmen in the territorial forces shall be such as the Minister authorises from time to time.
+(2) The maximum number of officers, ratings, soldiers, and aviators in the territorial forces shall be such as the Minister authorises from time to time.
 
 1971 No 52 s 7; 1988 No 88 s 3(2)
+
+<details><summary>Amendment history</summary>
+
+- Section 15(1): amended, on 27 November 2025, by [section 53](../2025/74-statutes-amendment-act-2025.md#LMS990671) of the Statutes Amendment Act 2025 (2025 No 74).
+- Section 15(2): amended, on 27 November 2025, by [section 53](../2025/74-statutes-amendment-act-2025.md#LMS990671) of the Statutes Amendment Act 2025 (2025 No 74).
+
+</details>
 
 <a id="DLM206000"></a>
 
 #### 16 Members of reserve forces
 
-The reserve forces of the Armed Forces shall, subject to [Part 4](#DLM206033), consist of such officers and of such ratings, soldiers, and airmen as are for the time being and from time to time appointed, engaged, enlisted, or transferred for service in the Naval Reserves, the Army Reserve, or the Air Force Reserve.
+The reserve forces of the Armed Forces shall, subject to [Part 4](#DLM206033), consist of such officers and of such ratings, soldiers, and aviators as are for the time being and from time to time appointed, engaged, enlisted, or transferred for service in the Naval Reserves, the Army Reserve, or the Air Force Reserve.
 
 1971 No 52 s 8; 1988 No 88 s 3(2)
+
+<details><summary>Amendment history</summary>
+
+- Section 16: amended, on 27 November 2025, by [section 54](../2025/74-statutes-amendment-act-2025.md#LMS990672) of the Statutes Amendment Act 2025 (2025 No 74).
+
+</details>
 
 <a id="DLM206001"></a>
 
@@ -534,7 +608,7 @@ A member of the Armed Forces belonging to one Service may be attached to either 
 
 #### 19 Circumstances in which members of one Service are deemed attached to another Service
 
-(1) Except when provided in orders issued by or under the authority of the Chief of Defence Force, an officer or soldier of the Army or an officer or airman of the Air Force shall, for the purposes of this Act and of the [Armed Forces Discipline Act 1971](../1971/53-armed-forces-discipline-act-1971.md#DLM401062), be deemed to be attached to the Navy—
+(1) Except when provided in orders issued by or under the authority of the Chief of Defence Force, an officer or soldier of the Army or an officer or aviator of the Air Force shall, for the purposes of this Act and of the [Armed Forces Discipline Act 1971](../1971/53-armed-forces-discipline-act-1971.md#DLM401062), be deemed to be attached to the Navy—
 
 - (a) when he or she is serving in any naval ship or naval establishment; or
 - (b) when he or she is lawfully ordered to serve in any naval ship or naval establishment; or
@@ -544,9 +618,9 @@ A member of the Armed Forces belonging to one Service may be attached to either 
 - (f) when he or she is in transit in any naval establishment or other establishment administered by the Navy; or
 - (g) when he or she is serving a sentence of imprisonment or detention in a naval detention quarter.
 
-(2) When any order is given under paragraph (b) or paragraph (d) of subsection (1), the officer, soldier, or airman to whom the order relates shall be deemed to be attached to the Service specified in the order from such time and for such period (if any) as may be specified in the order.
+(2) When any order is given under paragraph (b) or paragraph (d) of subsection (1), the officer, soldier, or aviator to whom the order relates shall be deemed to be attached to the Service specified in the order from such time and for such period (if any) as may be specified in the order.
 
-(3) Except as provided in orders issued by or under the authority of the Chief of Defence Force, an officer or rating of the Navy or an officer or airman of the Air Force shall, for the purposes of this Act and of the [Armed Forces Discipline Act 1971](../1971/53-armed-forces-discipline-act-1971.md#DLM401062), be deemed to be attached to the Army—
+(3) Except as provided in orders issued by or under the authority of the Chief of Defence Force, an officer or rating of the Navy or an officer or aviator of the Air Force shall, for the purposes of this Act and of the [Armed Forces Discipline Act 1971](../1971/53-armed-forces-discipline-act-1971.md#DLM401062), be deemed to be attached to the Army—
 
 - (a) when he or she is serving in a unit or formation of the Army; or
 - (b) when he or she is lawfully ordered to serve in a unit or formation of the Army; or
@@ -556,7 +630,7 @@ A member of the Armed Forces belonging to one Service may be attached to either 
 - (f) when he or she is in transit at a transit camp or other establishment administered by the Army; or
 - (g) when he or she is serving a sentence of imprisonment or detention in an army detention quarter.
 
-(4) When any order is given under paragraph (b) or paragraph (d) of subsection (3), the officer, rating, or airman to whom the order relates shall be deemed to be attached to the Service specified in the order from such time and for such period (if any) as may be specified in the order.
+(4) When any order is given under paragraph (b) or paragraph (d) of subsection (3), the officer, rating, or aviator to whom the order relates shall be deemed to be attached to the Service specified in the order from such time and for such period (if any) as may be specified in the order.
 
 (5) Except as provided in orders issued by or under the authority of the Chief of Defence Force, an officer or rating of the Navy or an officer or soldier of the Army shall, for the purposes of this Act and of the [Armed Forces Discipline Act 1971](../1971/53-armed-forces-discipline-act-1971.md#DLM401062), be deemed to be attached to the Air Force—
 
@@ -571,6 +645,15 @@ A member of the Armed Forces belonging to one Service may be attached to either 
 (6) When any order is given under paragraph (b) or paragraph (d) of subsection (5), the officer, rating, or soldier to whom the order relates shall be deemed to be attached to the Service specified in the order from such time and for such period (if any) as may be specified in the order.
 
 1971 No 52 s 11
+
+<details><summary>Amendment history</summary>
+
+- Section 19(1): amended, on 27 November 2025, by [section 55](../2025/74-statutes-amendment-act-2025.md#LMS990673) of the Statutes Amendment Act 2025 (2025 No 74).
+- Section 19(2): amended, on 27 November 2025, by [section 55](../2025/74-statutes-amendment-act-2025.md#LMS990673) of the Statutes Amendment Act 2025 (2025 No 74).
+- Section 19(3): amended, on 27 November 2025, by [section 55](../2025/74-statutes-amendment-act-2025.md#LMS990673) of the Statutes Amendment Act 2025 (2025 No 74).
+- Section 19(4): amended, on 27 November 2025, by [section 55](../2025/74-statutes-amendment-act-2025.md#LMS990673) of the Statutes Amendment Act 2025 (2025 No 74).
+
+</details>
 
 <a id="DLM206005"></a>
 
@@ -1666,7 +1749,7 @@ The Chief of Defence Force may from time to time issue a code of conduct coverin
 
 (1) Subject to this Part, the Chief of Defence Force—
 
-- (a) may from time to time appoint such suitable persons, not being officers, ratings, soldiers, or airmen of the regular forces, to be employees (including acting or temporary or casual employees) of the Defence Force as the Chief of Defence Force thinks necessary for the efficient conduct of the Defence Force; and
+- (a) may from time to time appoint such suitable persons, not being officers, ratings, soldiers, or aviators of the regular forces, to be employees (including acting or temporary or casual employees) of the Defence Force as the Chief of Defence Force thinks necessary for the efficient conduct of the Defence Force; and
 - (b) may, subject to any conditions of employment included in the employment agreement applying to the employee, at any time remove any such employee from that employee’s employment.
 
 (2) Except as provided in [sections 70](#DLM206446) and [71](#DLM206449), the Chief of Defence Force has all the rights, duties, and powers of an employer in respect of members of the Civil Staff.
@@ -1674,6 +1757,7 @@ The Chief of Defence Force may from time to time issue a code of conduct coverin
 <details><summary>Amendment history</summary>
 
 - Section 61A: inserted, on 28 July 1997, by [section 12](../1997/41-defence-amendment-act-1997.md#DLM410313) of the Defence Amendment Act 1997 (1997 No 41).
+- Section 61A(1)(a): amended, on 27 November 2025, by [section 56](../2025/74-statutes-amendment-act-2025.md#LMS990674) of the Statutes Amendment Act 2025 (2025 No 74).
 - Section 61A(1)(b): amended, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
 
 </details>
@@ -2758,6 +2842,10 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Statutes Amendment Act 2025 (2025 No 74) [Part 14](../2025/74-statutes-amendment-act-2025.md#LMS990676)
+
+[Defence (Workforce) Amendment Act 2025](../2025/69-defence-workforce-amendment-act-2025.md#LMS1497501) (2025 No 69)
 
 Fair Pay Agreements Act Repeal Act 2023 (2023 No 65): [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/65-fair-pay-agreements-act-repeal-act-2023.md)
 
