@@ -9,9 +9,9 @@ assent: "2011-10-17"
 
 # Criminal Procedure Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/81-criminal-procedure-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/81/en/2025-10-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/81-criminal-procedure-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/81/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 October 2025
+**Version as at:** 27 November 2025
 
 **Assent:** 17 October 2011
 
@@ -8731,12 +8731,20 @@ In this Part, unless the context otherwise requires,—
 | [Section 68(1)](../1961/43-crimes-act-1961.md#DLM328509) | Party to murder outside New Zealand |
 | [Section 68(2)](../1961/43-crimes-act-1961.md#DLM328509) | Inciting murder outside New Zealand (not committed) |
 | [Section 69(1)](../1961/43-crimes-act-1961.md#DLM328511) | Party to crime of treason, inciting to mutiny, or espionage outside New Zealand |
+| [Section 69(1A)](../1961/43-crimes-act-1961.md#DLM328511) | Person owing allegiance being party to crime of treason, inciting to mutiny, or espionage outside New Zealand |
 | [Section 69(2)](../1961/43-crimes-act-1961.md#DLM328511) | Inciting treason, mutiny, or espionage outside New Zealand (not committed) |
+| [Section 69(2A)](../1961/43-crimes-act-1961.md#DLM328511) | Person owing allegiance inciting treason, mutiny, or espionage outside New Zealand (not committed) |
+| [Section 69A(1)](../1961/43-crimes-act-1961.md#LMS1556532) | Person owing allegiance being party to crime of treason, inciting to mutiny, or espionage in New Zealand |
+| [Section 69A(3)](../1961/43-crimes-act-1961.md#LMS1556532) | Person owing allegiance inciting treason, mutiny, or espionage in New Zealand (not committed) |
 | [Section 73](../1961/43-crimes-act-1961.md#DLM328520) | Treason (or conspiracy to commit treason) |
 | [Section 74(3)](../1961/43-crimes-act-1961.md#DLM328521) | Attempted treason |
 | [Section 76](../1961/43-crimes-act-1961.md#DLM328524) | Accessory to, or failure to prevent, treason |
 | [Section 77](../1961/43-crimes-act-1961.md#DLM328525) | Inciting to mutiny |
 | [Section 78](../1961/43-crimes-act-1961.md#DLM328526) | Espionage |
+| [Section 78AAA(1)](../1961/43-crimes-act-1961.md#LMS1556548) | Improper conduct for or on behalf of foreign power to compromise protected New Zealand interest (with intent) |
+| [Section 78AAA(3)](../1961/43-crimes-act-1961.md#LMS1556548) | Improper conduct for or on behalf of foreign power to compromise protected New Zealand interest (with recklessness) |
+| [Section 78AAB(1)](../1961/43-crimes-act-1961.md#LMS1556625) | Commission of imprisonable offence for or on behalf of foreign power to provide relevant benefit (with intent) |
+| [Section 78AAB(3)](../1961/43-crimes-act-1961.md#LMS1556625) | Commission of imprisonable offence for or on behalf of foreign power to provide relevant benefit (with recklessness) |
 | [Section 79(1)](../1961/43-crimes-act-1961.md#DLM328546) | Sabotage |
 | [Section 92(1)](../1961/43-crimes-act-1961.md#DLM328572) | Piracy |
 | [Section 95](../1961/43-crimes-act-1961.md#DLM328575) | Attempts to commit piracy |
@@ -8752,6 +8760,12 @@ In this Part, unless the context otherwise requires,—
 | [Section 175](../1961/43-crimes-act-1961.md#DLM329326) | Conspiracy to murder |
 | [Section 177](../1961/43-crimes-act-1961.md#DLM329329) | Manslaughter |
 | [Section 178](../1961/43-crimes-act-1961.md#DLM329332) | Infanticide |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1: amended, on 27 November 2025, by [section 17](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003105) of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
+
+</details>
 
 <a id="DLM3360719"></a>
 
@@ -18129,6 +18143,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71): [section 17](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003105)
 
 Victims of Sexual Violence (Strengthening Legal Protections) Legislation Act 2025 (2025 No 36): [Part 2](../2025/36-victims-of-sexual-violence-strengthening-legal-protections-legislation-act-2025.md#LMS876558)
 
