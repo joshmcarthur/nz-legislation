@@ -9,9 +9,9 @@ assent: "2013-08-26"
 
 # Inquiries Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/60-inquiries-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/60-inquiries-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/60-inquiries-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/60/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/60-inquiries-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/60-inquiries-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/60-inquiries-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/60/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 27 November 2025
 
 **Assent:** 26 August 2013
 
@@ -623,9 +623,32 @@ Every person who commits an offence against [section 29(1)](#DLM1566174) is liab
 
 (3) The Chief Archivist may accept the transfer of any things from an inquiry to the control of the Chief Archivist, even though that thing is not a public record.
 
-(4) In determining, for the purposes of [Part 3](../2005/40-public-records-act-2005.md#DLM345769) of the Public Records Act 2005, the access status of the public records or any things transferred to the control of the Chief Archivist under this section, the relevant department must take into account any order made by the inquiry under [section 15(1)](#DLM1566150).
+(4) In determining, for the purposes of [Part 3](../2005/40-public-records-act-2005.md#DLM345769) of the Public Records Act 2005, the access status of the public records or any things transferred to the control of the Chief Archivist under this section, if an order has been made under [section 15(1)](#DLM1566150) of this Act that—
+
+- (a) applies for a specified time period, the relevant department must act consistently with the order:
+- (b) applies permanently, the relevant department must take the order into account.
+
+(4A) In this subsection and subsection (4),—
+
+**act consistently with the order** means,—
+
+- (a) if the order forbids publication of any thing described in [section 15(1)(a)(i) to (iv)](#DLM1566150), to classify any records relating to that thing as restricted access records as defined in [section 4](../2005/40-public-records-act-2005.md#DLM345537) of the Public Records Act 2005:
+- (b) if the order restricts public access to any part or aspect of the inquiry, to classify any records relating to that part or aspect as restricted access records:
+- (c) if the order requires the inquiry or any part of it to be held in private, to classify any records relating to that inquiry or part of an inquiry as restricted access records as defined in [section 4](../2005/40-public-records-act-2005.md#DLM345537) of the Public Records Act 2005
+
+**take the order into account** means to consider whether the reasons for making the order still apply and,—
+
+- (a) if they do, to act consistently with the order:
+- (b) if they do not, to classify the record in accordance with [section 44](../2005/40-public-records-act-2005.md#DLM345772) of the Public Records Act 2005.
 
 (5) In this section, **public record** has the meaning it is given in [section 4](../2005/40-public-records-act-2005.md#DLM345537) of the Public Records Act 2005.
+
+<details><summary>Amendment history</summary>
+
+- Section 33(4): replaced, on 27 November 2025, by [section 77](../2025/74-statutes-amendment-act-2025.md#LMS990720) of the Statutes Amendment Act 2025 (2025 No 74).
+- Section 33(4A): inserted, on 27 November 2025, by [section 77](../2025/74-statutes-amendment-act-2025.md#LMS990720) of the Statutes Amendment Act 2025 (2025 No 74).
+
+</details>
 
 ### Court proceedings
 
@@ -908,6 +931,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Statutes Amendment Act 2025 (2025 No 74): [Part 21](../2025/74-statutes-amendment-act-2025.md#LMS990721)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
