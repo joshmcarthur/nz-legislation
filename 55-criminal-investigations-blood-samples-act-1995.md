@@ -9,9 +9,9 @@ assent: "1995-10-24"
 
 # Criminal Investigations (Bodily Samples) Act 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/55/en/2023-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/55/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 April 2023
+**Version as at:** 27 November 2025
 
 **Former title:** Criminal Investigations (Blood Samples) Act 1995
 
@@ -2269,7 +2269,7 @@ Where subsection (4)(c) or subsection (6)(b) of [section 37](#DLM369280) applies
 
 (2) If a person to whom a databank compulsion notice relates is serving a sentence of imprisonment by way of home detention or a sentence of home detention imposed under [section 80A](../2002/9-sentencing-act-2002.md#DLM136401) of the Sentencing Act 2002, or is on parole subject to residential restrictions imposed under [section 15](../2002/10-parole-act-2002.md#DLM138471) of the Parole Act 2002, the place the constable who is of or above the level of position of inspector must specify under subsection (1) must be the residence at which the person is detained or is required to remain, unless the constable who is of or above the level of position of inspector is of the view that it is necessary for the person to give the sample at another place on account of the person’s state of health.
 
-(3) If a person to whom a databank compulsion notice relates is not detained under a sentence of imprisonment for the  offence in relation to which the notice is issued at the time the notice is served, the date specified in the notice under subsection (1)—
+(3) If a person to whom a databank compulsion notice relates is not detained under a sentence of imprisonment for the offence in relation to which the notice is issued at the time the notice is served, the date specified in the notice under subsection (1)—
 
 - (a) must be later than the 14th day after the date on which the notice is served; and
 - (b) must be before the date 6 months after the date the person’s conviction for the offence was entered.
@@ -4571,12 +4571,13 @@ For the purpose of this clause, a **related offence** in [section 61](#DLM369802
 | Sexual intercourse with girl between 12 and 16 | [section 134(1)](../1961/43-crimes-act-1961.md#DLM329212) |
 | Indecency with girl between 12 and 16 | [section 134(2)](../1961/43-crimes-act-1961.md#DLM329212) |
 | Indecent assault on woman or girl | [section 135](../1961/43-crimes-act-1961.md#DLM329219) |
-| Sexual intercourse with severely subnormal woman or girl | [section 138](../1961/43-crimes-act-1961.md#DLM329227) |
+| Sexual intercourse with certain persons | [section 138](../1961/43-crimes-act-1961.md#DLM329227) |
 | Abduction of woman or girl | [section 208](../1961/43-crimes-act-1961.md#DLM329771) |
 | Abduction of child under 16 | [section 210](../1961/43-crimes-act-1961.md#DLM329781) |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Part 1: amended, on 27 November 2025, by [section 38](../2025/74-statutes-amendment-act-2025.md#LMS990642) of the Statutes Amendment Act 2025 (2025 No 74).
 - Schedule 1 Part 1: amended, on 20 May 2005, by [section 10](../2005/41-crimes-amendment-act-2005.md#DLM346419) of the Crimes Amendment Act 2005 (2005 No 41).
 
 </details>
@@ -4761,6 +4762,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Statutes Amendment Act 2025 (2025 No 74): [Part 11](../2025/74-statutes-amendment-act-2025.md#LMS990643)
 
 Criminal Activity Intervention Legislation Act 2023 (2023 No 7): Part 1 [subpart 5](../2023/7-criminal-activity-intervention-legislation-act-2023.md#LMS754032)
 
