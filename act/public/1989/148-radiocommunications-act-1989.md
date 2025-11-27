@@ -9,9 +9,9 @@ assent: "1989-12-19"
 
 # Radiocommunications Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/148-radiocommunications-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/148-radiocommunications-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/148-radiocommunications-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/148/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/148-radiocommunications-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/148-radiocommunications-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/148-radiocommunications-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/148/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 27 November 2025
 
 **Assent:** 19 December 1989
 
@@ -132,7 +132,7 @@ This Act may be cited as the Radiocommunications Act 1989.
 
 **radio licence** means a licence granted or deemed to have been granted under [Part 13](#DLM197325)
 
-**Radio New Zealand** means the public radio company within the meaning of section 2 of the Radio New Zealand Act 1995 to be known as Radio New Zealand Limited in accordance with [section 19](../1995/52-radio-new-zealand-act-1995.md#DLM368654) of that Act; and includes any subsidiary of that company within the meaning of [section 5](../1993/105-companies-act-1993.md#DLM319999)of the Companies Act 1993
+**Radio New Zealand** means the public radio company within the meaning of section 2 of the Radio New Zealand Act 1995 to be known as Radio New Zealand Limited in accordance with [section 19](../1995/52-radio-new-zealand-act-1995.md#DLM368654) of that Act; and includes any subsidiary of that company within the meaning of [section 5](../1993/105-companies-act-1993.md#DLM319999) of the Companies Act 1993
 
 **radio receiver** means apparatus designed to receive radio waves for the purpose of radiocommunications
 
@@ -659,7 +659,7 @@ shall have effect until it is registered in accordance with this Part.
 
 #### 28 Register to be open for search
 
-(1) Any person may, upon payment of the prescribed fee, have access to the register for the purpose of determining whether or not any radio frequency is subject to a record of management rights, a spectrum licence, or a radio licence and determining the identity of the owner of a management right, a rightholder, or the holder of a radio licence.
+(1) Any person may, upon payment of the prescribed fee (if any), have access to the register for the purpose of determining whether or not any radio frequency is subject to a record of management rights, a spectrum licence, or a radio licence and determining the identity of the owner of a management right, a rightholder, or the holder of a radio licence.
 
 (2) The register must be so arranged that it may be searched by—
 
@@ -677,6 +677,7 @@ shall have effect until it is registered in accordance with this Part.
 <details><summary>Amendment history</summary>
 
 - Section 28: substituted, on 12 October 2001, by [section 12](../2000/8-radiocommunications-amendment-act-2000.md#DLM54145) of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 28(1): amended, on 27 November 2025, by [section 134](../2025/74-statutes-amendment-act-2025.md#LMS990802) of the Statutes Amendment Act 2025 (2025 No 74).
 
 </details>
 
@@ -684,12 +685,13 @@ shall have effect until it is registered in accordance with this Part.
 
 #### 29 Registrar to issue search copies
 
-(1) The Registrar shall, upon application and payment of the prescribed fee, furnish to any person a copy of any record in the register.
+(1) The Registrar shall, upon application and payment of the prescribed fee (if any), furnish to any person a copy of any record in the register.
 
 (2) Nothing in subsection (1) requires the Registrar to furnish to any person a copy of any record if permission to search that record has been or could be declined to that person pursuant to [section 28(3)](#DLM196559).
 
 <details><summary>Amendment history</summary>
 
+- Section 29(1): amended, on 27 November 2025, by [section 135](../2025/74-statutes-amendment-act-2025.md#LMS990803) of the Statutes Amendment Act 2025 (2025 No 74).
 - Section 29(2): amended, on 12 October 2001, by [section 13](../2000/8-radiocommunications-amendment-act-2000.md#DLM54147) of the Radiocommunications Amendment Act 2000 (2000 No 8).
 
 </details>
@@ -698,7 +700,7 @@ shall have effect until it is registered in accordance with this Part.
 
 #### 30 Certified copies of register to be evidence
 
-(1) The Registrar shall, upon application and payment of the prescribed fee, furnish to any person a certified copy of any record in the register.
+(1) The Registrar shall, upon application and payment of the prescribed fee (if any), furnish to any person a certified copy of any record in the register.
 
 (2) Every such certified copy signed by the Registrar shall be received in evidence for all purposes as conclusive evidence that the particulars shown on the certified copy have been duly registered.
 
@@ -708,6 +710,7 @@ shall have effect until it is registered in accordance with this Part.
 
 <details><summary>Amendment history</summary>
 
+- Section 30(1): amended, on 27 November 2025, by [section 136](../2025/74-statutes-amendment-act-2025.md#LMS990804) of the Statutes Amendment Act 2025 (2025 No 74).
 - Section 30(2): amended, on 15 December 2005, by [section 9](../2005/111-radiocommunications-amendment-act-no-2-2005.md#DLM362274) of the Radiocommunications Amendment Act (No 2) 2005 (2005 No 111).
 - Section 30(3): amended, on 12 October 2001, by [section 14(1)](../2000/8-radiocommunications-amendment-act-2000.md#DLM54148) of the Radiocommunications Amendment Act 2000 (2000 No 8).
 - Section 30(4): added, on 12 October 2001, by [section 14(2)](../2000/8-radiocommunications-amendment-act-2000.md#DLM54148) of the Radiocommunications Amendment Act 2000 (2000 No 8).
@@ -1727,11 +1730,19 @@ The Registrar shall not be required to produce in any court of law or elsewhere 
 
 (2) Nothing in subsection (1) applies in respect of proceedings for—
 
-- (a) an offence against [section 78](../1961/43-crimes-act-1961.md#DLM328526) or [section 78A](../1961/43-crimes-act-1961.md#DLM328528) or [section 105](../1961/43-crimes-act-1961.md#DLM328753) or [section 105A](../1961/43-crimes-act-1961.md#DLM328755) of the Crimes Act 1961; or
-- (b) the offence of conspiring to commit an offence against [section 78](../1961/43-crimes-act-1961.md#DLM328526) or [section 78A](../1961/43-crimes-act-1961.md#DLM328528) or [section 105](../1961/43-crimes-act-1961.md#DLM328753) or [section 105A](../1961/43-crimes-act-1961.md#DLM328755) of the Crimes Act 1961; or
-- (c) the offence of attempting to commit an offence against [section 78](../1961/43-crimes-act-1961.md#DLM328526) or [section 78A](../1961/43-crimes-act-1961.md#DLM328528) or [section 105](../1961/43-crimes-act-1961.md#DLM328753) or [section 105A](../1961/43-crimes-act-1961.md#DLM328755) of the Crimes Act 1961.
+- (a) an offence against [section 78](../1961/43-crimes-act-1961.md#DLM328526) or [section 78AAA](../1961/43-crimes-act-1961.md#LMS1556548) or [section 78AAB](../1961/43-crimes-act-1961.md#LMS1556625) or [section 78AA](../1961/43-crimes-act-1961.md#DLM7453603) or [section 78A](../1961/43-crimes-act-1961.md#DLM328528) or [section 105](../1961/43-crimes-act-1961.md#DLM328753) or [section 105A](../1961/43-crimes-act-1961.md#DLM328755) of the Crimes Act 1961; or
+- (b) the offence of conspiring to commit an offence against [section 78](../1961/43-crimes-act-1961.md#DLM328526) or [section 78AAA](../1961/43-crimes-act-1961.md#LMS1556548) or [section 78AAB](../1961/43-crimes-act-1961.md#LMS1556625) or [section 78AA](../1961/43-crimes-act-1961.md#DLM7453603) or [section 78A](../1961/43-crimes-act-1961.md#DLM328528) or [section 105](../1961/43-crimes-act-1961.md#DLM328753) or [section 105A](../1961/43-crimes-act-1961.md#DLM328755) of the Crimes Act 1961; or
+- (c) the offence of attempting to commit an offence against [section 78](../1961/43-crimes-act-1961.md#DLM328526) or [section 78AAA](../1961/43-crimes-act-1961.md#LMS1556548) or section [78AAB](../1961/43-crimes-act-1961.md#LMS1556625) or [section 78AA](../1961/43-crimes-act-1961.md#DLM7453603) or [section 78A](../1961/43-crimes-act-1961.md#DLM328528) or [section 105](../1961/43-crimes-act-1961.md#DLM328753) or [section 105A](../1961/43-crimes-act-1961.md#DLM328755) of the Crimes Act 1961.
 
 (3) Where any civil proceedings are brought against the Registrar, or any employee employed to assist the Registrar in the exercise of the Registrar's functions under this Act, in their personal capacities, for anything the Registrar or employee has done or failed to do in the course of the exercise or intended exercise of the functions of the Registrar, the Registrar or employee is entitled to be indemnified by the Crown in respect of all expenses incurred by him or her in connection with the proceedings, and in respect of any amount awarded against him or her in those proceedings, unless it is shown that the Registrar or employee acted, or failed to act, in bad faith.
+
+<details><summary>Amendment history</summary>
+
+- Section 72(2)(a): amended, on 27 November 2025, by [section 17](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003105) of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
+- Section 72(2)(b): amended, on 27 November 2025, by [section 17](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003105) of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
+- Section 72(2)(c): amended, on 27 November 2025, by [section 17](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003105) of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
+
+</details>
 
 <a id="DLM197118"></a>
 
@@ -2831,9 +2842,13 @@ Where any person is alleged to have committed an infringement offence, that pers
 
 - (a) by attaching an infringement notice, or a copy of an infringement notice, to the equipment to which the notice relates; or
 - (b) by delivering it personally to the person who appears to have committed the infringement offence; or
-- (c) by sending it by post addressed to that person at that person's last known place of residence or business.
+- (c) by sending it by post addressed to that person at that person's last known place of residence or business; or
+- (d) by sending it to an electronic address of the person in any case where the person does not have a known place of residence or business in New Zealand.
 
-(3) For the purposes of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), an infringement notice sent to a person by post under subsection (2)(c) is deemed to have been served on the person when it would have been delivered in the ordinary course of post.
+(3) For the purposes of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), unless the contrary is shown,—
+
+- (a) an infringement notice sent to a person by post under subsection (2)(c) is to be treated as having been served on the person when it would have been delivered in the ordinary course of post; and
+- (b) an infringement notice sent to a valid electronic address under subsection (2)(d) is to be treated as having been served at the time the electronic communication first enters an information system that is outside the control of the Secretary or the authorised person.
 
 (4) Every infringement notice must be in the prescribed form and must contain the following particulars:
 
@@ -2851,6 +2866,8 @@ Where any person is alleged to have committed an infringement offence, that pers
 <details><summary>Amendment history</summary>
 
 - Section 128B: inserted, on 12 October 2001, by [section 44](../2000/8-radiocommunications-amendment-act-2000.md#DLM54318) of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 128B(2)(d): inserted, on 27 November 2025, by [section 137(1)](../2025/74-statutes-amendment-act-2025.md#LMS990805) of the Statutes Amendment Act 2025 (2025 No 74).
+- Section 128B(3): replaced, on 27 November 2025, by [section 137(2)](../2025/74-statutes-amendment-act-2025.md#LMS990805) of the Statutes Amendment Act 2025 (2025 No 74).
 
 </details>
 
@@ -4633,6 +4650,10 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Statutes Amendment Act 2025 (2025 No 74): [Part 33](../2025/74-statutes-amendment-act-2025.md#LMS990806)
+
+Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71): [section 17](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003105)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
