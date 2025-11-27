@@ -10,7 +10,9 @@ gazetted: "2008-08-07"
 
 # Armed Forces Discipline Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/236-armed-forces-discipline-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/236-armed-forces-discipline-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/236-armed-forces-discipline-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/236/en/2008-08-04B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/236-armed-forces-discipline-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/236-armed-forces-discipline-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/236-armed-forces-discipline-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/236/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 27 November 2025
 
 Anand Satyanand, Governor-General
 
@@ -19,6 +21,12 @@ Anand Satyanand, Governor-General
 At Wellington this 4th day of August 2008
 
 Present:<br>His Excellency the Governor-General in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the New Zealand Defence Force.
 
 Pursuant to [section 205](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM404217) of the [Armed Forces Discipline Act 1971](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM401062), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -68,9 +76,16 @@ In these regulations, unless the context otherwise requires,—
   - (iv) as a member of the Discipline Committee under [section 160(2)(i)](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM403684) of the Act; but
 - (b) does not include a person who is a member of the Armed Forces
 
-**leading aircraftman**, in relation to the Air Force, excludes aircraftman and Air Force cadet
+**leading aviator classification**, in relation to the Air Force, excludes an aviator classification and an Air Force cadet
 
 **year** means a period of 12 months starting on 1 July.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3 **leading aircraftman**: revoked, on 27 November 2025, by [section 57](../../../act/public/2025/74-statutes-amendment-act-2025.md#LMS990675) of the Statutes Amendment Act 2025 (2025 No 74).
+- Regulation 3 **leading aviator classification**: inserted, on 27 November 2025, by [section 57](../../../act/public/2025/74-statutes-amendment-act-2025.md#LMS990675) of the Statutes Amendment Act 2025 (2025 No 74).
+
+</details>
 
 <a id="DLM1454627"></a>
 
@@ -89,7 +104,13 @@ In these regulations, unless the context otherwise requires,—
 
 (3) If the Court Martial sentences a soldier to reduction in rank, or a disciplinary officer imposes a punishment of reduction in rank on a soldier, the Court Martial or disciplinary officer may reduce the soldier's rank to any lower rank, not below private, in the Army.
 
-(4) If the Court Martial sentences an airman to reduction in rank, or a disciplinary officer imposes a punishment of reduction in rank on an airman, the Court Martial or disciplinary officer may reduce the airman's rank to any lower rank, not below leading aircraftman, in the Air Force.
+(4) If the Court Martial sentences an aviator to reduction in rank, or a disciplinary officer imposes a punishment of reduction in rank on an aviator, the Court Martial or disciplinary officer may reduce the aviator’s rank to any lower rank, not below leading aviator classification, in the Air Force.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4(4): amended, on 27 November 2025, by [section 57](../../../act/public/2025/74-statutes-amendment-act-2025.md#LMS990675) of the Statutes Amendment Act 2025 (2025 No 74).
+
+</details>
 
 <a id="DLM1454629"></a>
 
@@ -388,34 +409,26 @@ A person who claims fees, expenses, and allowances under these regulations must,
 
 Michael Webster,<br>for Clerk of the Executive Council.
 
-<a id="DLM1454658"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 1 July 2009, revoke and replace the [Armed Forces Discipline Regulations 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/79-armed-forces-discipline-regulations-1990.md) and the [Armed Forces Discipline (Legal Service Fees and Allowances) Regulations 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/80-armed-forces-discipline-legal-services-fees-and-allowances-regulations-1991.md).
-
-*[Regulations 4 to 6](#DLM1454628)* prescribe the extent to which the Court Martial or a disciplinary officer, on passing the sentence or imposing the punishment of reduction in rank, forfeiture of seniority, or stay of seniority on members of the Armed Forces, may reduce their rank, or forfeit or stay their seniority.
-
-*[Regulations 7 to 13](#DLM1454631)* provide for—
-
-- the forfeiture of pay and allowances of members of the Armed Forces who are convicted of an offence in a civil court or by the Court Martial, or who are found guilty of an offence by a disciplinary officer:
-- the recovery of pay and allowances forfeited, fines imposed, or compensation or other payments ordered following conviction by the Court Martial or a finding of guilty by a disciplinary officer.
-
-*[Regulations 14 to 28](#DLM1454639)* provide for the payment of fees, allowances, and expenses to—
-
-- legal counsel (other than a member of the Armed Forces) for work done on or after 1 July 2009 in connection with proceedings before the Summary Appeal Court, the Court Martial, or the Court Martial Appeal Court, and other matters relating to service law:
-- a person (other than a member of the Armed Forces) engaged to lecture on any matter relating to service law for work done after the same date.
-
-*[Regulation 15](#DLM1454640)* provides for the establishment of a scale of fees, travelling expenses, and allowances payable in respect of work to which the regulations apply. In the case of fees, the scale is established relative to the fees payable under the [Crown Solicitors Regulations 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/142-crown-solicitors-regulations-1994.md). Those regulations require the Crown Solicitor, in each year, to determine what is called the senior hourly rate of remuneration. Under *[regulation 16](#DLM1454641)* of these regulations, this figure is the base hourly rate of remuneration for work to which the regulations apply and the fees payable are expressed as a percentage of this rate. For counsel, this depends on the person's classification under *[regulation 17](#DLM1454642)* as senior, intermediate, or junior.
-
-*[Regulations 21 to 23](#DLM1454646)* provide for the payment of various allowances and expenses, including for transport, travelling time, and subsistence costs, in connection with work to which the regulations apply.
-
-*[Regulations 24 to 28](#DLM1454649)* set out the procedure to be followed in relation to a claim for fees, expenses, and allowances under the regulations, including certification and payment of the claim.
-
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 7 August 2008.
 
-These regulations are administered by the New Zealand Defence Force.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Armed Forces Discipline Regulations 2008 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Statutes Amendment Act 2025 (2025 No 74): [section 57](../../../act/public/2025/74-statutes-amendment-act-2025.md#LMS990675)
