@@ -9,9 +9,9 @@ assent: "1993-08-17"
 
 # Electoral Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/87-electoral-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/87-electoral-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/87-electoral-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/87/en/2025-11-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/87-electoral-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/87-electoral-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/87-electoral-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/87/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 November 2025
+**Version as at:** 27 November 2025
 
 **Assent:** 17 August 1993
 
@@ -76,8 +76,8 @@ This Act may be cited as the Electoral Act 1993.
 **candidate**,—
 
 - (a) means a constituency candidate; and
-- (b) includes a list candidate (other than in [Parts 6AA](#DLM3486945) and [6A](#DLM1867438)); and
-- (c) in the definition of **candidate advertisement** and in [section 3A](#DLM3486918) and [Parts 6AA](#DLM3486945), [6A](#DLM1867438), [7](#DLM310397), and [8](#DLM310427) includes a person who has declared his or her intention of becoming a constituency candidate; and
+- (b) includes a list candidate (other than in [Parts 6AA](#DLM3486945), [6A](#DLM1867438), and [6B](#DLM6013329)); and
+- (c) in the definition of **candidate advertisement** and in [section 3A](#DLM3486918) and [Parts 6AA](#DLM3486945), [6A](#DLM1867438), [6B](#DLM6013329), [7](#DLM310397), and [8](#DLM310427) includes a person who has declared his or her intention of becoming a constituency candidate; and
 - (d) in [Parts 7](#DLM310397) and [8](#DLM310427) includes a person who has declared his or her intention of becoming a list candidate
 
 **candidate advertisement** means an advertisement in any medium that may reasonably be regarded as encouraging or persuading voters to do either or both of the following:
@@ -309,6 +309,8 @@ he or she shall not by reason of that membership be deemed to be a public servan
 - Section 3(1) **anonymous**: repealed, on 20 December 2007, by [section 4(1)](../2007/113-electoral-amendment-act-2007.md#DLM1093345) of the Electoral Amendment Act 2007 (2007 No 113).
 - Section 3(1) **approved electronic medium**: inserted, on 25 March 2014, by [section 4](../2014/8-electoral-amendment-act-2014.md#DLM5559714) of the Electoral Amendment Act 2014 (2014 No 8).
 - Section 3(1) **candidate**: substituted, on 1 January 2011, by [section 4(1)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926314) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 3(1) **candidate** paragraph (b): amended, on 27 November 2025, by [section 59(a)](../2025/74-statutes-amendment-act-2025.md#LMS990680) of the Statutes Amendment Act 2025 (2025 No 74).
+- Section 3(1) **candidate** paragraph (c): amended, on 27 November 2025, by [section 59(b)](../2025/74-statutes-amendment-act-2025.md#LMS990680) of the Statutes Amendment Act 2025 (2025 No 74).
 - Section 3(1) **candidate advertisement**: inserted, on 1 January 2011, by [section 4(3)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926314) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 - Section 3(1) **census**: amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 - Section 3(1) **Chief Registrar**: repealed, on 1 July 2012, by [section 52(1)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
@@ -15198,6 +15200,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Statutes Amendment Act 2025 (2025 No 74): [Part 15](../2025/74-statutes-amendment-act-2025.md#LMS990681)
 
 Parliament (Repeals and Amendments) Act 2025 (2025 No 63): [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868)
 
