@@ -9,9 +9,9 @@ assent: "1987-03-31"
 
 # Conservation Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/65-conservation-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/65-conservation-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/65-conservation-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/65/en/2025-08-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/65-conservation-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/65-conservation-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/65-conservation-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/65/en/2025-11-27B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 August 2025
+**Version as at:** 27 November 2025
 
 **Assent:** 31 March 1987
 
@@ -6610,6 +6610,20 @@ Nothing in this Part prevents the prosecution of, and conviction for, an offence
 
 </details>
 
+<a id="LMS1556795"></a>
+
+#### 51CA Taking indigenous freshwater fish without authority
+
+(1) A person must not take indigenous freshwater fish from any freshwater, except in accordance with [section 26ZHB](#LMS268910) or an authorisation given under [section 26ZHC](#LMS270957) or [26ZHD](#LMS270959).
+
+(2) A person who fails to comply with this section commits an infringement offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 51CA: inserted, on 27 November 2025, by [section 26](../2025/74-statutes-amendment-act-2025.md#LMS990623) of the Statutes Amendment Act 2025 (2025 No 74).
+
+</details>
+
 <a id="LMS150433"></a>
 
 #### 51D Possessing sports fish taken unlawfully
@@ -7314,7 +7328,7 @@ every person to whom any powers are delegated under subsection (1) may exercise 
 
 (8) The Director-General shall give every warranted officer a written warrant, signed by or on behalf of the Director-General, evidencing the appointment; and the production of the warrant shall, in the absence of proof to the contrary, be conclusive evidence of the appointment.
 
-(9) Every person who is a constable, or a ranger appointed under [section 38(1)](../1953/31-wildlife-act-1953.md#DLM277803) of the Wildlife Act 1953, [section 8(1)](../1977/66-reserves-act-1977.md#DLM444464) of the Reserves Act 1977, or [section 40(1)](../1980/66-national-parks-act-1980.md#DLM37984) of the National Parks Act 1980, or any person who is a fishery officer or an honorary fishery officer appointed under [Part 11](../1996/88-fisheries-act-1996.md#DLM398399) of the Fisheries Act 1996 to exercise powers in relation to freshwater fisheries, shall be deemed to be a warranted officer; but, where such a person has been so appointed in respect of part of New Zealand only, the person shall be deemed to have been appointed a warranted officer for that part.
+(9) Every person who is a constable, or a ranger appointed under [section 38(1)](../1953/31-wildlife-act-1953.md#DLM277803) of the Wildlife Act 1953, [section 8(1)](../1977/66-reserves-act-1977.md#DLM444464) of the Reserves Act 1977, or [section 40(1)](../1980/66-national-parks-act-1980.md#DLM37984) of the National Parks Act 1980, or any person who is a fishery officer or an honorary fishery officer appointed under [Part 11](../1996/88-fisheries-act-1996.md#DLM398399) of the Fisheries Act 1996, shall be deemed to be a warranted officer; but, where such a person has been so appointed in respect of part of New Zealand only, the person shall be deemed to have been appointed a warranted officer for that part.
 
 (10) There may be paid to any warranted officer appointed under subsection (2), out of money appropriated by Parliament for the purpose, reimbursement of actual and reasonable expenses incurred in the course of acting as a warranted officer, if the Director-General has given prior authorisation and has subsequently approved the amount of the expenses.
 
@@ -7324,6 +7338,7 @@ every person to whom any powers are delegated under subsection (1) may exercise 
 - Section 59(3A): inserted, on 10 April 1990, by[section 31(1)](../1990/31-conservation-law-reform-act-1990.md#DLM208742) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 59(7): editorial change made by the PCO, on 16 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 59(7): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 59(9): amended, on 27 November 2025, by [section 27](../2025/74-statutes-amendment-act-2025.md#LMS990624) of the Statutes Amendment Act 2025 (2025 No 74).
 - Section 59(9): amended, on 13 March 2017, by [section 12(2)](../2017/2-wildlife-powers-amendment-act-2017.md#DLM6972514) of the Wildlife (Powers) Amendment Act 2017 (2017 No 2).
 - Section 59(9): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 59(9): amended, on 10 April 1990, by [section 31(2)](../1990/31-conservation-law-reform-act-1990.md#DLM208742) of the Conservation Law Reform Act 1990 (1990 No 31).
@@ -8534,12 +8549,13 @@ Regulations made under [section 48A(1)(na)](#DLM106694) do not apply to any hydr
 
 ## Schedule 4 Land that may be protected area
 
-[s 46](#DLM106681)
+[s 63](#DLM106981)
 
 <details><summary>Amendment history</summary>
 
 - Schedule 4: added, on 13 March 1996, by [section 46](../1996/1-conservation-amendment-act-1996.md#DLM373336) of the Conservation Amendment Act 1996 (1996 No 1).
 - Schedule 4 heading: substituted, on 21 October 2000, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/45-forests-west-coast-accord-act-2000.md) of the Forests (West Coast Accord) Act 2000 (2000 No 45).
+- Schedule 4 heading: editorial change made by the PCO, on 12 March 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(iii)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 
 </details>
 
@@ -8675,6 +8691,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Statutes Amendment Act 2025 (2025 No 74): [Part 7](../2025/74-statutes-amendment-act-2025.md#LMS990625)
 
 Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41): [section 92](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015143)
 
