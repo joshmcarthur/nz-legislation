@@ -9,9 +9,9 @@ assent: "1975-06-26"
 
 # Ombudsmen Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2025-10-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 October 2025
+**Version as at:** 27 November 2025
 
 **Assent:** 26 June 1975
 
@@ -777,9 +777,9 @@ No proceeding of an Ombudsman shall be held bad for want of form, and, except on
 
 (2) Nothing in subsection (1) applies in respect of proceedings for—
 
-- (a) an offence against [section 78](../1961/43-crimes-act-1961.md#DLM328526), [78AA(1)](../1961/43-crimes-act-1961.md#DLM7453603), [78A(1)](../1961/43-crimes-act-1961.md#DLM328528), [105](../1961/43-crimes-act-1961.md#DLM328753), [105A](../1961/43-crimes-act-1961.md#DLM328755), or [105B](../1961/43-crimes-act-1961.md#DLM328758) of the Crimes Act 1961; or
-- (b) the offence of conspiring to commit an offence against [section 78](../1961/43-crimes-act-1961.md#DLM328526), [78AA(1)](../1961/43-crimes-act-1961.md#DLM7453603), [78A(1)](../1961/43-crimes-act-1961.md#DLM328528), [105](../1961/43-crimes-act-1961.md#DLM328753), [105A](../1961/43-crimes-act-1961.md#DLM328755), or [105B](../1961/43-crimes-act-1961.md#DLM328758) of the Crimes Act 1961; or
-- (c) the offence of attempting to commit an offence against [section 78](../1961/43-crimes-act-1961.md#DLM328526), [78AA(1)](../1961/43-crimes-act-1961.md#DLM7453603), [78A(1)](../1961/43-crimes-act-1961.md#DLM328528), [105](../1961/43-crimes-act-1961.md#DLM328753), [105A](../1961/43-crimes-act-1961.md#DLM328755), or [105B](../1961/43-crimes-act-1961.md#DLM328758) of the Crimes Act 1961.
+- (a) an offence against [section 78](../1961/43-crimes-act-1961.md#DLM328526), [78AAA](../1961/43-crimes-act-1961.md#LMS1556548), [78AAB](../1961/43-crimes-act-1961.md#LMS1556625), [78AA(1)](../1961/43-crimes-act-1961.md#DLM7453603), [78A(1)](../1961/43-crimes-act-1961.md#DLM328528), [105](../1961/43-crimes-act-1961.md#DLM328753), [105A](../1961/43-crimes-act-1961.md#DLM328755), or [105B](../1961/43-crimes-act-1961.md#DLM328758) of the Crimes Act 1961; or
+- (b) the offence of conspiring to commit an offence against [section 78](../1961/43-crimes-act-1961.md#DLM328526), [78AAA](../1961/43-crimes-act-1961.md#LMS1556548), [78AAB](../1961/43-crimes-act-1961.md#LMS1556625), [78AA(1)](../1961/43-crimes-act-1961.md#DLM7453603), [78A(1)](../1961/43-crimes-act-1961.md#DLM328528), [105](../1961/43-crimes-act-1961.md#DLM328753), [105A](../1961/43-crimes-act-1961.md#DLM328755), or [105B](../1961/43-crimes-act-1961.md#DLM328758) of the Crimes Act 1961; or
+- (c) the offence of attempting to commit an offence against [section 78](../1961/43-crimes-act-1961.md#DLM328526), [78AAA](../1961/43-crimes-act-1961.md#LMS1556548), [78AAB](../1961/43-crimes-act-1961.md#LMS1556625), [78AA(1)](../1961/43-crimes-act-1961.md#DLM7453603), [78A(1)](../1961/43-crimes-act-1961.md#DLM328528), [105](../1961/43-crimes-act-1961.md#DLM328753), [105A](../1961/43-crimes-act-1961.md#DLM328755), or [105B](../1961/43-crimes-act-1961.md#DLM328758) of the Crimes Act 1961.
 
 (3) Anything said or any information supplied or any document, paper, or thing produced by any person in the course of any inquiry by or proceedings before an Ombudsman under this Act or the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241) or the [Protected Disclosures (Protection of Whistleblowers) Act 2022](../2022/20-protected-disclosures-protection-of-whistleblowers-act-2022.md#LMS301281) shall be privileged in the same manner as if the inquiry or proceedings were proceedings in a court.
 
@@ -794,8 +794,11 @@ No proceeding of an Ombudsman shall be held bad for want of form, and, except on
 - Section 26(1)(b): amended, on 1 July 2022, by [section 40](../2022/20-protected-disclosures-protection-of-whistleblowers-act-2022.md#LMS310207) of the Protected Disclosures (Protection of Whistleblowers) Act 2022 (2022 No 20).
 - Section 26(1)(b): amended, on 22 October 2003, by [section 5(1)](../2003/91-ombudsmen-amendment-act-2003.md#DLM218160) of the Ombudsmen Amendment Act 2003 (2003 No 91).
 - Section 26(1)(b): amended, on 1 March 1988, by [section 57(1)](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123614) of the Local Government Official Information and Meetings Act 1987 (1987 No 174).
+- Section 26(2)(a): amended, on 27 November 2025, by [section 17](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003105) of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
 - Section 26(2)(a): amended, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 26(2)(b): amended, on 27 November 2025, by [section 17](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003105) of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
 - Section 26(2)(b): amended, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 26(2)(c): amended, on 27 November 2025, by [section 17](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003105) of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
 - Section 26(2)(c): amended, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 26(3): amended, on 1 July 2022, by [section 40](../2022/20-protected-disclosures-protection-of-whistleblowers-act-2022.md#LMS310207) of the Protected Disclosures (Protection of Whistleblowers) Act 2022 (2022 No 20).
 - Section 26(3): amended, on 22 October 2003, by [section 5(1)](../2003/91-ombudsmen-amendment-act-2003.md#DLM218160) of the Ombudsmen Amendment Act 2003 (2003 No 91).
@@ -1547,6 +1550,8 @@ New Zealand Geographic Board Ngā Pou Taunaha o Aotearoa
 
 New Zealand geographical indications committees established under the [Geographical Indications Registration Act 2006](../2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md#DLM390755)
 
+New Zealand Growth Capital Partners Limited
+
 New Zealand Horticulture Export Authority
 
 New Zealand Infrastructure Commission/Te Waihanga
@@ -1568,8 +1573,6 @@ New Zealand Tourism Board
 New Zealand Trade and Enterprise and any subsidiary of New Zealand Trade and Enterprise
 
 New Zealand Transport Agency
-
-New Zealand Venture Investment Fund Limited
 
 New Zealand Walking Access Commission
 
@@ -1878,6 +1881,7 @@ WorkSafe New Zealand
 - Schedule 1 Part 2 New Zealand Game Bird Habitat Trust Board: inserted, on 17 May 1993, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/39-wildlife-amendment-act-1993.md) of the Wildlife Amendment Act 1993 (1993 No 39).
 - Schedule 1 Part 2 New Zealand Geographic Board Ngā Pou Taunaha o Aotearoa: inserted, on 1 November 2008, by [section 38](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065526) of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008 (2008 No 30).
 - Schedule 1 Part 2 New Zealand geographical indications committees established under the Geographical Indications Registration Act 2006: inserted, on 1 May 2024, by [section 87](../2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS922759) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
+- Schedule 1 Part 2 New Zealand Growth Capital Partners Limited: inserted, on 27 November 2025, by [section 49](../2025/74-statutes-amendment-act-2025.md#LMS990656) of the Statutes Amendment Act 2025 (2025 No 74).
 - Schedule 1 Part 2 New Zealand Historic Places Trust (Pouhere Taonga): repealed, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Schedule 1 Part 2 New Zealand Horticulture Export Authority: inserted, on 16 July 1987, by [section 64(4)](../1987/93-new-zealand-horticulture-export-authority-act-1987.md#DLM118177) of the New Zealand Horticulture Export Authority Act 1987 (1987 No 93).
 - Schedule 1 Part 2 New Zealand Infrastructure Commission/Te Waihanga: inserted, on 26 September 2019, by [section 27](../2019/51-new-zealand-infrastructure-commission-te-waihanga-act-2019.md#LMS155617) of the New Zealand Infrastructure Commission/Te Waihanga Act 2019 (2019 No 51).
@@ -1902,8 +1906,7 @@ WorkSafe New Zealand
 - Schedule 1 Part 2 New Zealand Trade Development Board: repealed, on 1 July 2003, by [section 84](../2003/27-new-zealand-trade-and-enterprise-act-2003.md#DLM197801) of the New Zealand Trade and Enterprise Act 2003 (2003 No 27).
 - Schedule 1 Part 2 New Zealand Trades Certification Board: repealed, on 1 January 2003, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171048) of the Ombudsmen (Schedule 1) Order 2002 (SR 2002/385).
 - Schedule 1 Part 2 New Zealand Transport Agency: inserted, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Schedule 1 Part 2 New Zealand Venture Investment Fund: inserted, on 1 January 2003, by [clause 4(4)](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171048) of the Ombudsmen (Schedule 1) Order 2002 (SR 2002/385).
-- Schedule 1 Part 2 New Zealand Venture Investment Fund: amended, on 25 January 2005, by section 131(1) of the Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 Part 2 New Zealand Venture Investment Fund Limited: repealed, on 27 November 2025, by [section 49](../2025/74-statutes-amendment-act-2025.md#LMS990656) of the Statutes Amendment Act 2025 (2025 No 74).
 - Schedule 1 Part 2 New Zealand Walking Access Commission: inserted, on 30 September 2008, by [section 82](../2008/101-walking-access-act-2008.md#DLM1244216) of the Walking Access Act 2008 (2008 No 101).
 - Schedule 1 Part 2 Office of Film and Literature Classification: inserted, on 1 October 1994, by [section 150(1)](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314425) of the Films, Videos, and Publications Classification Act 1993 (1993 No 94).
 - Schedule 1 Part 2 Parent Advocacy Council: repealed, on 1 January 2003, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171048) of the Ombudsmen (Schedule 1) Order 2002 (SR 2002/385).
@@ -2326,6 +2329,10 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Statutes Amendment Act 2025 (2025 No 74): [section 49](../2025/74-statutes-amendment-act-2025.md#LMS990656)
+
+Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71): [section 17](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003105)
 
 Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56): [section 45](../2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438889)
 
