@@ -9,9 +9,9 @@ assent: "2018-06-26"
 
 # Heretaunga Tamatea Claims Settlement Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/14-heretaunga-tamatea-claims-settlement-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/14-heretaunga-tamatea-claims-settlement-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/14-heretaunga-tamatea-claims-settlement-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/14/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/14-heretaunga-tamatea-claims-settlement-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/14-heretaunga-tamatea-claims-settlement-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/14-heretaunga-tamatea-claims-settlement-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/14/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 April 2022
+**Version as at:** 27 November 2025
 
 **Assent:** 26 June 2018
 
@@ -21,7 +21,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Ministry of Justice.
+This Act is administered by the Ministry of Māori Development—Te Puni Kōkiri.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -284,7 +284,7 @@ This Act binds the Crown.
 
 **Kua ea i a Heretaunga Tamatea ngā herenga ki a ia i raro i te Tiriti**
 
-(3) E whakaae ana te Karauna i ea i ngā hapū o Heretaunga Tamatea, e tū nei hai hoa ā-Tiriti, ngā herenga ki a ia i raro i te Tiriti o Waitangi.
+(3) E whakaae ana te Karauna i ea i ngā hapū o Heretaunga Tamatea, e tū nei hai hoa ā-Tiriti, ngā herenga ki a ia i raro i [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013).
 
 (4) E whakaae ana te Karauna nā ana mahi me ana hapa i tino kino ai te hononga i waenga i ngā hapū o Heretaunga Tamatea me te Karauna, ā, me whai te Karauna kia hoki mai anō tōna mana, ā, me whakaatu hoki i tōna whakaaro nui ki te mana o ngā rangatira, o ngā whānau me ngā hapū o Heretaunga Tamatea.
 
@@ -292,7 +292,7 @@ This Act binds the Crown.
 
 (6) E whakaae ana te Karauna ki ngā utu i utua ai e ngā hapū o Heretaunga Tamatea i runga i te urunga o Niu Tireni ki ngā pakanga, ā, ka mihi ki ā rātau mahi.
 
-(7) E whakaae ana te Karauna, ahakoa te whakaeatanga a ngā hapū o Heretaunga Tamatea i ngā herenga ki a ia i raro i te Tiriti, kua takahia e te Karauna te Tiriti o Waitangi me ōna mātāpono hoki i ōna wā.
+(7) E whakaae ana te Karauna, ahakoa te whakaeatanga a ngā hapū o Heretaunga Tamatea i ngā herenga ki a ia i raro i te Tiriti, kua takahia e te Karauna [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) me ōna mātāpono hoki i ōna wā.
 
 (8) E whakaae ana te Karauna kāre i tika tāna whakatutuki i ngā nawe kua roa e kawea ana, ā, kua roa rawa te wā o te korenga i arohia o aua nawe.
 
@@ -304,7 +304,7 @@ This Act binds the Crown.
 - (b) kāre i riro i ngā hapū o Heretaunga Tamatea ngā painga o te nohonga o te Pākehā, i kīia ai e te Karauna ka riro i a rātau mēnā ka whakaae rātau ki ngā utu iti nā te Karauna i tāpae ki te hoko whenua i ngā whakawhitinga kōrero i tū rā ki Waipukurau i te tau 1851, ā, ki tētahi atu hui i muri mai, i te taha o te Kāwana, i te tau 1853;
 - (c) kāre i tika tana rūri i te maha o ngā wāhi i kīia rā e ia ka noho tonu ki ngā ringaringa o Heretaunga Tamatea i te wā e hoko ana ia i ō rātau whenua i ngā tau 1850, ā, nā tērā, ka pā ngā raru nui ki ngā hapū o Heretaunga Tamatea;
 - (d) kāre i āhei tā ngā hapū o Heretaunga Tamatea toro atu ki ngā rawa mōmona o roto o Whatumā i ngā tekau-tau e hia i muri mai i te hokotanga o Waipukurau i te tau 1851, ahakoa tā rātau kōrero e kī nei i oati ā-wahatia rātau i ngā whakawhitinga kōrero ka rāhuitia a Whatumā, engari kāre nei i tuhia ki te tīti whenua mō Waipukurau; ā,
-- (e) i takahi ia i te Tiriti o Waitangi me ōna mātāpono i tana korenga i whai kia tiakina ngā wāhi rāhui i whakatapua hai whenua tūturu mō ngā hapū o Heretaunga Tamatea i te wā i hoko whenua ia i ngā tau 1850.
+- (e) i takahi ia i [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) me ōna mātāpono i tana korenga i whai kia tiakina ngā wāhi rāhui i whakatapua hai whenua tūturu mō ngā hapū o Heretaunga Tamatea i te wā i hoko whenua ia i ngā tau 1850.
 
 (10) E whakaae ana te Karauna—
 
@@ -312,7 +312,7 @@ This Act binds the Crown.
 - (b) kāre te hunga nō rātau te mana whenua i whakaae kia riro i a ia tēnei wāhanga o Aorangi;
 - (c) i hoko ia i ētahi atu eka o Aorangi, e 3 700 te nui, mai i ētahi tāngata ruarua o te hunga nō rātau te mana whenua i te tau 1854, ā, kāre tonu ia i āta kimi nō wai te mana whenua;
 - (d) kāre ia i ū ki te whakaaetanga i whakaritea ai e ia me ētahi o te hunga nō rātau te mana whenua i te tau 1858 kia whakahokia ngā eka 1 870 o Aorangi; ā,
-- (e) i takahi ia i te Tiriti o Waitangi me ōna mātāpono i te korenga o tana āta tiaki i te mana me ngā pānga o ngā Māori o Heretaunga Tamatea.
+- (e) i takahi ia i [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) me ōna mātāpono i te korenga o tana āta tiaki i te mana me ngā pānga o ngā Māori o Heretaunga Tamatea.
 
 (11) E whakaae ana hoki te Karauna—
 
@@ -327,7 +327,7 @@ This Act binds the Crown.
 - (b) i ētahi wā, i tohe tonu ia ki te whakawhiti kōrero mō te hoko ahakoa e mōhio ana ia i te whakahēngia aua take e ētahi atu tāngata nō rātau te mana whenua;
 - (c) i whakawhiti kōrero tonu ia, i utu tonu hoki ia mō ētahi o ēnei whenua ahakoa ngā whakatūpato e mea ana māna te kore ka huri ngā Māori e kī ana he pānga ō rātau ki aua poraka ki te whawhai ki a rātau anō, nā ngā tohe e puta ana i ngā mahi hoko a te Karauna;
 - (d) nā ēnei tohe ka tahuri ngā Māori i kī rā he pānga ō rātau ki aua poraka ki te riri tara-ā-whare i te tau 1857, ka mutu, i hinga ētahi o ngā Māori o Heretaunga Tamatea; ā,
-- (e) nā āna mahi i ēnei whakawhitinga kōrero mō te hoko i ēnei poraka, kāre ia i ū ki ana herenga e kī ana me āta tiaki i ngā pānga o ngā hapū o Heretaunga Tamatea i raro i te Tiriti o Waitangi me ōna mātāpono.
+- (e) nā āna mahi i ēnei whakawhitinga kōrero mō te hoko i ēnei poraka, kāre ia i ū ki ana herenga e kī ana me āta tiaki i ngā pānga o ngā hapū o Heretaunga Tamatea i raro i [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) me ōna mātāpono.
 
 **Ngā Ture Whenua Māori**
 
@@ -336,11 +336,11 @@ This Act binds the Crown.
 - (a) kāre ia i kōrero ki ngā hapū o Heretaunga Tamatea i mua o tana whakatau i ngā ture whenua Māori e whakaae ana kia wehea ki te tangata takitahi ngā whenua i raro kē i te mana o ngā hapū i runga i ngā tikanga a Heretaunga Tamatea;
 - (b) i waenga i te tau 1866 me te tau 1870, neke atu i te kotahi rau ngā taitara poraka whenua o Heretaunga Tamatea, kai tua atu o te 330 000 eka te nui, i tukuna ai e te Kōti Whenua Māori ki ngā tāngata tekau, iti iho rānei i ia tukunga;
 - (c) ko ngā hapū o Heretaunga Tamatea i mahara ko ngā tāngata ko ō rātau ingoa i ngā taitara nei ka noho hai kaitiaki mā ō rātau hapū, engari kāre ngā ture whenua Māori i aukati i te wetekanga o ngā whenua o Heretaunga me ētahi atu poraka, me te korenga o te hunga nō rātau anō te mana whenua i whakaae, me te aha, ka tangohia ō rātau pānga ki aua whenua; ā,
-- (d) nā tērā, kāre te whakahaerenga o ngā ture whenua Māori i ēnei poraka i whakaata i ngā herenga i runga i te Karauna kia āta tiaki ia i ngā pānga o ngā hapū o Heretaunga Tamatea ki ngā whenua tērā pea i hiahia rātau ki te pupuri, ā, he takahi tēnei i te Tiriti o Waitangi me ōna mātāpono.
+- (d) nā tērā, kāre te whakahaerenga o ngā ture whenua Māori i ēnei poraka i whakaata i ngā herenga i runga i te Karauna kia āta tiaki ia i ngā pānga o ngā hapū o Heretaunga Tamatea ki ngā whenua tērā pea i hiahia rātau ki te pupuri, ā, he takahi tēnei i [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) me ōna mātāpono.
 
-(14) E whakaae ana te Karauna nā tana kore i whakatakoto huarahi ā-ture kia taea ai te whakahaerenga o ngā whenua o ngā hapū o Heretaunga Tamatea te whakahaere ngātahi tae rawa ake ki te tau 1894, he takahi tēnā i te Tiriti o Waitangi me ōna mātāpono.
+(14) E whakaae ana te Karauna nā tana kore i whakatakoto huarahi ā-ture kia taea ai te whakahaerenga o ngā whenua o ngā hapū o Heretaunga Tamatea te whakahaere ngātahi tae rawa ake ki te tau 1894, he takahi tēnā i [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) me ōna mātāpono.
 
-(15) E whakaae ana te Karauna nā te kawenga me ngā pānga o ngā ture whenua Māori, otirā, nā te rironga atu o ngā whenua ki ngā tāngata takitahi, kaua ki te iwi, ki te hapū rānei, i kaha ake ai te noho mōrearea o ngā whenua o Heretaunga Tamatea ki te roherohenga, ki te whakawehenga me te wetekanga. I whai wāhi ēnei take ki te ngahorotanga o te anga ā-iwi o ngā hapū o Heretaunga Tamatea, i ahu mai rā i te mana whenuatanga o te iwi. I takahi te Karauna i te Tiriti o Waitangi me ōna mātāpono i tana korenga i whai kia tiakina ngā anga ā-iwi o ngā hapū o Heretaunga Tamatea.
+(15) E whakaae ana te Karauna nā te kawenga me ngā pānga o ngā ture whenua Māori, otirā, nā te rironga atu o ngā whenua ki ngā tāngata takitahi, kaua ki te iwi, ki te hapū rānei, i kaha ake ai te noho mōrearea o ngā whenua o Heretaunga Tamatea ki te roherohenga, ki te whakawehenga me te wetekanga. I whai wāhi ēnei take ki te ngahorotanga o te anga ā-iwi o ngā hapū o Heretaunga Tamatea, i ahu mai rā i te mana whenuatanga o te iwi. I takahi te Karauna i [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) me ōna mātāpono i tana korenga i whai kia tiakina ngā anga ā-iwi o ngā hapū o Heretaunga Tamatea.
 
 **Ngā Whakapānga ā-Tōrangapū**
 
@@ -352,7 +352,7 @@ This Act binds the Crown.
 
 - (a) ahakoa, nō te taenga ki te tau 1900, kua tata ki te waru tekau mā rima paihēneti o ngā whenua o Heretaunga Tamatea i whakawehea ai, i te kapo tonu te Karauna i ētahi wāhanga nui o ngā whenua o te rohe i te rua tekau tau i whai mai;
 - (b) nā ngā pānga katoa i hua mai ai i ngā mahi hoko a te Karauna, me tana whakahaere i ngā ture whenua Māori, tae rawa ake ki te tau 1930, kua tata whenua kore ngā hapū o Heretaunga Tamatea; ā,
-- (c) nā te korenga o te Karauna i whakaū kia nui ngā whenua hai pupuritanga mā ngā hapū o Heretaunga Tamatea, hai whenua hoki mō ngā hiahia matua o nāianei, o āpōpō hoki, ka kino rawa atu ngā pānga ki tō rātau oranga ā-ōhanga, ā-pāpori, ā-ahurea, ā-wairua hoki, tae atu hoki ki te whanaketanga o ngā hapū o Heretaunga Tamatea, ā, he takahi tēnei i te Tiriti o Waitangi me ōna mātāpono.
+- (c) nā te korenga o te Karauna i whakaū kia nui ngā whenua hai pupuritanga mā ngā hapū o Heretaunga Tamatea, hai whenua hoki mō ngā hiahia matua o nāianei, o āpōpō hoki, ka kino rawa atu ngā pānga ki tō rātau oranga ā-ōhanga, ā-pāpori, ā-ahurea, ā-wairua hoki, tae atu hoki ki te whanaketanga o ngā hapū o Heretaunga Tamatea, ā, he takahi tēnei i [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) me ōna mātāpono.
 
 **He Take Taiao**
 
@@ -396,13 +396,13 @@ The text of the apology offered by the Crown to the tīpuna, hapū, whānau, and
 
 E tāpaetia ana e te Karauna tēnei whakapāhatanga ki ngā tīpuna, ki ngā hapū, ki ngā whānau, ki ngā mokopuna hoki o Heretaunga Tamatea:
 
-- (“(a) Inā kē te nui o te whakapāha a te Karauna i te rite tonu o tana kore i hāpai i te pātuitanga i manakohia ai e te Tiriti, i whāia ai hoki e ngā tīpuna o Heretaunga Tamatea mai i ngā tau 1840. E whakapāha mārika atu nei te Karauna, he rite tonu tāna takahi i te Tiriti o Waitangi, mō 'ngā mamae me ngā tūkino' i hua mai ai ki ngā whakatipuranga o Heretaunga Tamatea i ēnei takahitanga.
+- (“(a) Inā kē te nui o te whakapāha a te Karauna i te rite tonu o tana kore i hāpai i te pātuitanga i manakohia ai e te Tiriti, i whāia ai hoki e ngā tīpuna o Heretaunga Tamatea mai i ngā tau 1840. E whakapāha mārika atu nei te Karauna, he rite tonu tāna takahi i [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013), mō 'ngā mamae me ngā tūkino' i hua mai ai ki ngā whakatipuranga o Heretaunga Tamatea i ēnei takahitanga.
 - (b) E whakapāha ana te Karauna i te tini o ana kaupapa here, o ana mahi, o ana hapa nā reira i tata whenua kore ai ngā whānau me ngā hapū o Heretaunga Tamatea. I ngā tau 1850, i whakamahi ai te Karauna i ana whakaritenga muna me ētahi atu rautaki whakawehewehe ki te hoko i ētahi wāhanga nui rawa atu o ngā whenua o Heretaunga Tamatea, ka mutu, i te nuinga o te wā, kāre ngā tāngata nō rātau te mana whenua i taua rohe i mōhio, kāre rānei i whakaae. E tino whakapāha ana te Karauna i runga i tana mōhio nā ana rautaki hoko i tutū ai te puehu i waenga i tō iwi, me te aha, ka hua ko te riri, ko te wharanga me te matenga o te tangata.
 - (c) I whakatauhia e te Karauna ngā ture whenua nā reira i kino kē atu ai te rawakoretanga o ngā hapū o Heretaunga Tamatea. I te tīmatanga o te rautau rua tekau, he wāhanga iti noa iho nō ngā whenua o Heretaunga Tamatea i ngā ringaringa tonu o te Māori, engari ka haere tonu ngā mahi hoko whenua a te Karauna, ka mutu, i ētahi wā, nā aua mahi i kaha pēhi ngā tāngata takitahi nō rātau ngā whenua. E tāpaetia ana e te Karauna ana whakapāha nui mō āna mahi nā reira i wehe ai koutou i te whenua i noho rā hai oranga mō ō koutou tīpuna mō ngā whakatipuranga e hia nei, i kore ai hoki tā koutou āhei ki te toro ki ō koutou roto, ki ō koutou awa, ki ō koutou whenua kueo me ō koutou puna.
-- (d) E tino whakapāha ana te Karauna, nā tāna takahi i te Tiriti o Waitangi i tino uaua ai tā koutou whai i ngā ara ā-ōhanga, ā-pāpori hoki, i ngahoro ai ō koutou anga ā-iwi, i raru ai tō koutou oranga, e tino taupatupatu nei ki ngā hua o te pātuitanga i mahara ai koutou ka riro i a koutou i runga i tā te Karauna i oati ai i ngā tau 1850.
+- (d) E tino whakapāha ana te Karauna, nā tāna takahi i [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) i tino uaua ai tā koutou whai i ngā ara ā-ōhanga, ā-pāpori hoki, i ngahoro ai ō koutou anga ā-iwi, i raru ai tō koutou oranga, e tino taupatupatu nei ki ngā hua o te pātuitanga i mahara ai koutou ka riro i a koutou i runga i tā te Karauna i oati ai i ngā tau 1850.
 - (e) E whakapāha ana te Karauna i tana kore i whakautu tika ki ngā whakatipuranga o Heretaunga Tamatea kua whai nei i te tika mō tō rātau iwi. E mihi ana te Karauna ki ērā kāre i te ora tonu ki te kite i te otinga o tēnei whakataunga.
 - (f) E whakapāha ana te Karauna ki ngā hapū o Aorangi mō tāna tangohanga hētanga i ō koutou whenua me tā koutou kore whakaae, mō tāna kore whakahoki i te wāhanga whenua i whakaaetia, ā, mō tāna hokonga atu o te whenua kāre i a ia te mana hoko atu. Whakaae rawa mai te Karauna kua riro i a ia te whenua me te kore whiwhi whakaaetanga i ngā hapū o Aorangi, he maha ngā tekau tau i pau i mua i tana utu i tētahi wāhi iti noa o te paremata. E kaha hinapōuri ana te Karauna mō te kaha pāmamae ki ngā rangatira o taua whenua nā āna mahi e pā ana ki te whenua o Aorangi.
-- (g) E tūmanako ana te Karauna, mā tēnei whakataunga me tēnei whakapāhatanga, ka mahea ake te taumaha o ngā nawe me te mamae kua pīkaungia e ngā whānau me ngā hapū o Heretaunga Tamatea mō te hia whakatipuranga. E anga whakamua ana te Karauna ki te whakamārō ake i te taura hono ki ngā hapū o Heretaunga Tamatea e whiria ana ki ngā here o te whakapono, o te mahitahi, o te whakaaro nui o tētahi ki tētahi, o te Tiriti o Waitangi hoki me ōna mātāpono.”
+- (g) E tūmanako ana te Karauna, mā tēnei whakataunga me tēnei whakapāhatanga, ka mahea ake te taumaha o ngā nawe me te mamae kua pīkaungia e ngā whānau me ngā hapū o Heretaunga Tamatea mō te hia whakatipuranga. E anga whakamua ana te Karauna ki te whakamārō ake i te taura hono ki ngā hapū o Heretaunga Tamatea e whiria ana ki ngā here o te whakapono, o te mahitahi, o te whakaaro nui o tētahi ki tētahi, o [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) hoki me ōna mātāpono.”
 
 ### Interpretation provisions
 
@@ -744,7 +744,7 @@ In this subpart,—
 - (a) made by Heretaunga Tamatea of their particular cultural, historical, spiritual, and traditional association with the statutory area; and
 - (b) set out in part 2 of the documents schedule
 
-**statutory acknowledgement** means the acknowledgement made by the Crown in section 22 in respect of the statutory areas, on the terms set out in this subpart
+**statutory acknowledgement** means the acknowledgement made by the Crown in [section 22](#DLM7317752) in respect of the statutory areas, on the terms set out in this subpart
 
 **statutory area** means an area described in [Schedule 3](#DLM7318002), the general location of which is indicated on the deed plan for that area
 
@@ -1299,7 +1299,7 @@ In this subpart,—
 
 #### 56 Omahu property
 
-(1) The Omahu property ceases to be a conservation area under the Conservation Act 1987.
+(1) The Omahu property ceases to be a conservation area under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609).
 
 (2) The fee simple estate in the Omahu property vests in the trustees.
 
@@ -1891,7 +1891,7 @@ In [subparts 1 to 3](#DLM7317907),—
 
 #### 83 Computer freehold registers for deferred selection properties
 
-(1) This section applies to each deferred selection property that is to be transferred to the trustees under section 81.
+(1) This section applies to each deferred selection property that is to be transferred to the trustees under [section 81](#DLM7317908).
 
 (2) However, this section applies only to the extent that—
 
@@ -1953,6 +1953,38 @@ In [subparts 1 to 3](#DLM7317907),—
 (6) In exercising the powers conferred by [section 81](#DLM7317908), the Crown is not required to comply with any other enactment that would otherwise regulate or apply to the transfer.
 
 (7) Subsection (6) is subject to subsections (2) and (3).
+
+<a id="LMS1558543"></a>
+
+### Subpart 1A Subdivision of transferred deferred selection property
+
+<details><summary>Amendment history</summary>
+
+- Subpart 1A: inserted, on 27 November 2025, by [section 63](../2025/74-statutes-amendment-act-2025.md#LMS990692) of the Statutes Amendment Act 2025 (2025 No 74).
+
+</details>
+
+<a id="LMS1558548"></a>
+
+#### 86A 14 Mangarau Crescent marginal strip ceases if subdivision proceeds
+
+(1) This section applies if the requirements are met for the Registrar-General to deposit Land Transfer Plan 601308 for the purpose of [section 11(1)(a)(i)](../1991/69-resource-management-act-1991.md#DLM231942) of the Resource Management Act 1991.
+
+(2) The 14 Mangarau Crescent marginal strip ceases to be a marginal strip under [Part 4A](../1987/65-conservation-act-1987.md#DLM104697) of the Conservation Act 1987.
+
+(3) The Registrar-General must, before creating new records of title for the subdivision authorised by that Land Transfer Plan, amend the notation on record of title HBW2/148 to record that the land is subject to [Part 4A](../1987/65-conservation-act-1987.md#DLM104697) of the Conservation Act 1987, but that [section 24](../1987/65-conservation-act-1987.md#DLM104699) of that Act does not apply.
+
+(4) In this section,—
+
+**14 Mangarau Crescent** means the land comprising 0.8081 hectares, more or less, being Lot 1 DP 26535 and Lot 12 Deeds Plan 82, all record of title HBW2/148
+
+**14 Mangarau Crescent marginal strip** means the marginal strip reserved from the transfer of 14 Mangarau Crescent from the Crown to the trustees under [section 81](#DLM7317908).
+
+<details><summary>Amendment history</summary>
+
+- Section 86A: inserted, on 27 November 2025, by [section 63](../2025/74-statutes-amendment-act-2025.md#LMS990692) of the Statutes Amendment Act 2025 (2025 No 74).
+
+</details>
 
 <a id="DLM7317915"></a>
 
@@ -2500,7 +2532,7 @@ The Crown may dispose of RFR land—
 (2) The chief executive must issue a certificate as soon as is reasonably practicable—
 
 - (a) after the settlement date, for RFR land for which there is a computer register on the settlement date; or
-- (b) after receiving a notice under section 116 that a computer register has been created for the RFR land or that the land has become RFR land, for any other land.
+- (b) after receiving a notice under [section 116](#DLM7317982) that a computer register has been created for the RFR land or that the land has become RFR land, for any other land.
 
 (3) Each certificate must state that it is issued under this section.
 
@@ -2508,7 +2540,7 @@ The Crown may dispose of RFR land—
 
 (5) The Registrar-General must, as soon as is reasonably practicable after receiving a certificate issued under this section, record on each computer register for the RFR land identified in the certificate that the land is—
 
-- (a) RFR land, as defined in section 98; and
+- (a) RFR land, as defined in [section 98](#DLM7317956); and
 - (b) subject to this subpart (which restricts disposal, including leasing, of the land).
 
 <a id="DLM7317988"></a>
@@ -2925,8 +2957,8 @@ Wai 2046 (Ngati Mihiroa, Ngati Ngarengare and Muaupoko (Kenrick) Lands claim)
 
 | **Name of property** | **Description** | **Interests** |
 | --- | --- | --- |
-| Lake Hatuma property | *Hawke’s Bay Land District—Central Hawke’s Bay District*<br>100.1854 hectares, more or less, being Section 7 Block II Motuotaraia Survey District.<br>2.0689 hectares, more or less, being Lot 1 DP 7057. All computer freehold register HBK4/745. | Subject to being a recreation reserve, as referred to in section 58(3).<br>Subject to an unregistered grazing licence with concession number 40022-GRA to TH Mackie Family Trust (affects Section 7 Block II Motuotaraia Survey District).<br>Subject to an unregistered low impact, research and collection permit with national permit number WE-32716–FAU to Auckland Museum.<br>Subject to an unregistered permit with permit number 34958-FAU to Hawke’s Bay Fish and Game Council. |
-| Pūrimu Lake property | *Hawke’s Bay Land District—Central Hawke’s Bay District*<br>30.6500 hectares, more or less, being Section 1 SO 497410. All computer interest register 460049. | Subject to being a recreation reserve, as referred to in section 61(4).<br>Subject to an unregistered low impact, research and collection permit with national permit number WE-32716-FAU to Auckland Museum.<br>Subject to an unregistered permit with permit number 34958-FAU to Hawke’s Bay Fish and Game Council. |
+| Lake Hatuma property | *Hawke’s Bay Land District—Central Hawke’s Bay District*<br>100.1854 hectares, more or less, being Section 7 Block II Motuotaraia Survey District.<br>2.0689 hectares, more or less, being Lot 1 DP 7057. All computer freehold register HBK4/745. | Subject to being a recreation reserve, as referred to in [section 58(3)](#DLM7317836).<br>Subject to an unregistered grazing licence with concession number 40022-GRA to TH Mackie Family Trust (affects Section 7 Block II Motuotaraia Survey District).<br>Subject to an unregistered low impact, research and collection permit with national permit number WE-32716–FAU to Auckland Museum.<br>Subject to an unregistered permit with permit number 34958-FAU to Hawke’s Bay Fish and Game Council. |
+| Pūrimu Lake property | *Hawke’s Bay Land District—Central Hawke’s Bay District*<br>30.6500 hectares, more or less, being Section 1 SO 497410. All computer interest register 460049. | Subject to being a recreation reserve, as referred to in [section 61(4)](#DLM7317841).<br>Subject to an unregistered low impact, research and collection permit with national permit number WE-32716-FAU to Auckland Museum.<br>Subject to an unregistered permit with permit number 34958-FAU to Hawke’s Bay Fish and Game Council. |
 
 <a id="DLM7318014"></a>
 
@@ -2991,6 +3023,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Statutes Amendment Act 2025 (2025 No 74): [section 63](../2025/74-statutes-amendment-act-2025.md#LMS990692)
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
