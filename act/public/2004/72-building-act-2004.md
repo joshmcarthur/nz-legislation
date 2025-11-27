@@ -9,9 +9,9 @@ assent: "2004-08-24"
 
 # Building Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2025-10-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 October 2025
+**Version as at:** 27 November 2025
 
 **Assent:** 24 August 2004
 
@@ -3062,7 +3062,13 @@ As soon as practicable after the expiry of 3 years beginning on the commencement
 
 #### 68 Territorial authority must notify chief executive if waiver or modification granted
 
-If a territorial authority grants a building consent subject to a waiver or modification of the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576), the territorial authority must notify the chief executive of the waiver or modification.
+If a territorial authority grants a waiver or modification under [section 67](#DLM306812) or [67A](#DLM7083794), the territorial authority must notify the chief executive of the waiver or modification.
+
+<details><summary>Amendment history</summary>
+
+- Section 68: amended, on 27 November 2025, by [section 21](../2025/74-statutes-amendment-act-2025.md#LMS990606) of the Statutes Amendment Act 2025 (2025 No 74).
+
+</details>
 
 <a id="DLM306815"></a>
 
@@ -8263,7 +8269,7 @@ In [sections 177 to 190](#DLM307374), **party**, in relation to a determination,
 
 (3) Subsection (1)(b) applies to any power of decision of a territorial authority in respect of, or under, all or any of the following:
 
-- (a) any waiver or modification of the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576) under [section 67](#DLM306812):
+- (a) any waiver or modification under [section 67](#DLM306812) or [67A](#DLM7083794):
 - (b) a certificate of acceptance under [section 96](#DLM306854):
 - (c) an exemption from building consent requirements under [clause 2](#DLM5770967) of Schedule 1:
 - (d) an amendment to a compliance schedule under [section 106](#DLM306867), [107](#DLM306868), or [109](#DLM306871):
@@ -8294,6 +8300,7 @@ In [sections 177 to 190](#DLM307374), **party**, in relation to a determination,
 
 - Section 177: replaced, on 7 July 2010, by [section 4](../2010/50-building-amendment-act-2010.md#DLM3040005) of the Building Amendment Act 2010 (2010 No 50).
 - Section 177(1)(b): amended, on 17 December 2019, by [section 17(1)](../2019/27-building-amendment-act-2019.md#LMS73733) of the Building Amendment Act 2019 (2019 No 27).
+- Section 177(3)(a): amended, on 27 November 2025, by [section 22](../2025/74-statutes-amendment-act-2025.md#LMS990607) of the Statutes Amendment Act 2025 (2025 No 74).
 - Section 177(3)(c): amended, on 30 May 2017, by [section 6](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972117) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
 - Section 177(3)(f): amended, on 1 July 2017, by [section 29(1)](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616155) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
 - Section 177(3)(fa): inserted, on 1 July 2017, by [section 29(2)](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616155) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
@@ -19406,6 +19413,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Statutes Amendment Act 2025 (2025 No 74): [Part 5](../2025/74-statutes-amendment-act-2025.md#LMS990608)
 
 Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59): [Part 1](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442210)
 
