@@ -9,9 +9,9 @@ assent: "2022-08-29"
 
 # Children’s Commissioner Act 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/44-children-and-young-peoples-commission-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/44-children-and-young-peoples-commission-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/44-children-and-young-peoples-commission-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/44/en/2025-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/44-children-and-young-peoples-commission-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/44-children-and-young-peoples-commission-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/44-children-and-young-peoples-commission-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/44/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2025
+**Version as at:** 27 November 2025
 
 **Former title:** Children and Young People’s Commission Act 2022
 
@@ -888,7 +888,7 @@ Information rules made under [section 31](#LMS733220) must contain rules relatin
 
 (3) Nothing in subsection (1) or (2) applies in respect of proceedings for—
 
-- (a) an offence against [section 78](../1961/43-crimes-act-1961.md#DLM328526), [78AA(1)](../1961/43-crimes-act-1961.md#DLM7453603), [78A(1)](../1961/43-crimes-act-1961.md#DLM328528), [105](../1961/43-crimes-act-1961.md#DLM328753), [105A](../1961/43-crimes-act-1961.md#DLM328755), or [105B](../1961/43-crimes-act-1961.md#DLM328758) of the Crimes Act 1961; or
+- (a) an offence against [section 78](../1961/43-crimes-act-1961.md#DLM328526), [78AAA](../1961/43-crimes-act-1961.md#LMS1556548), [78AAB](../1961/43-crimes-act-1961.md#LMS1556625), [78AA(1)](../1961/43-crimes-act-1961.md#DLM7453603), [78A(1)](../1961/43-crimes-act-1961.md#DLM328528), [105](../1961/43-crimes-act-1961.md#DLM328753), [105A](../1961/43-crimes-act-1961.md#DLM328755), or [105B](../1961/43-crimes-act-1961.md#DLM328758) of the Crimes Act 1961; or
 - (b) the offence of conspiring to commit or attempting to commit an offence against any of the provisions specified in paragraph (a).
 
 (4) Nothing in subsection (2) applies to a report made by the Commissioner under [section 20(j)](#LMS733204).
@@ -911,6 +911,7 @@ Information rules made under [section 31](#LMS733220) must contain rules relatin
 
 <details><summary>Amendment history</summary>
 
+- Section 36(3)(a): amended, on 27 November 2025, by [section 17](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003105) of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
 - Section 36(4): amended, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
 - Section 36(7): amended, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
 - Section 36(8): amended, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
@@ -2058,6 +2059,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34): [sections 16](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002869)–[24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890)
+Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71): [section 17](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003105)
+
+Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34): [sections 16–24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002869)
 
 Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5): [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877)
