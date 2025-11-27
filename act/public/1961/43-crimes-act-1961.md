@@ -9,9 +9,9 @@ assent: "1961-11-01"
 
 # Crimes Act 1961
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2025-10-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2025-11-27B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 October 2025
+**Version as at:** 27 November 2025
 
 **Assent:** 1 November 1961
 
@@ -252,6 +252,58 @@ An Act to consolidate and amend the Crimes Act 1908 and certain other enactments
 
 </details>
 
+<a id="LMS1556508"></a>
+
+#### 2A Meaning of person who owes allegiance to the Sovereign in right of New Zealand
+
+**Relationship between this section and common law**
+
+(1) For the purposes of this Act only, this section sets out circumstances in which a person owes allegiance to the Sovereign in right of New Zealand.
+
+(2) However,—
+
+- (a) this section is not an exhaustive code of the law relating to the circumstances in which a person owes allegiance to the Sovereign in right of New Zealand; and
+- (b) a person is not excluded from owing allegiance to the Sovereign in right of New Zealand under the common law just because they do not owe allegiance under this section.
+
+**Persons in New Zealand**
+
+(3) A person who is in New Zealand owes allegiance to the Sovereign in right of New Zealand unless 1 or more of the following apply:
+
+- (a) the person enjoys immunity under Article 31 or 37 of the Vienna Convention on Diplomatic Relations by virtue of the [Diplomatic Privileges and Immunities Act 1968](../1968/36-diplomatic-privileges-and-immunities-act-1968.md#DLM387495):
+- (b) the person enjoys immunity under Article 43 of the Vienna Convention on Consular Relations by virtue of the [Consular Privileges and Immunities Act 1971](../1971/11-consular-privileges-and-immunities-act-1971.md#DLM397288):
+- (c) the person—
+  - (i) is a citizen of a State that is at war with New Zealand; and
+  - (ii) is not a citizen of New Zealand; and
+  - (iii) is not bound by the oath of allegiance:
+- (d) the person—
+  - (i) is a child of a person in New Zealand who meets the conditions in paragraph (c); and
+  - (ii) is under the age of 18 years.
+
+**Persons outside New Zealand**
+
+(4) A person who is outside New Zealand owes allegiance to the Sovereign in right of New Zealand if 1 or more of the following apply:
+
+- (a) the person is a citizen of New Zealand (whether or not the person is also a citizen of any other State):
+- (b) the person is bound by the oath of allegiance (whether or not the person is also bound by any other oath):
+- (c) the person—
+  - (i) is not a citizen of a State that is at war with New Zealand; and
+  - (ii) has previously owed allegiance to the Sovereign in right of New Zealand (whether under this section or under the common law); and
+  - (iii) has family or property in New Zealand that demonstrates an enduring connection to New Zealand.
+
+**Interpretation**
+
+(5) It is a question of law whether a person owes allegiance to the Sovereign in right of New Zealand for the purposes of an offence under this Act.
+
+(6) Where the decision on a question of law under subsection (5) depends on any questions of fact, the prosecutor or the defendant may adduce, and the Judge may hear, in addition to the evidence heard by the jury, any evidence relevant to those questions of fact.
+
+(7) In this section, **the oath of allegiance** means the oath of allegiance referred to in the [Oaths and Declarations Act 1957](../1957/88-oaths-and-declarations-act-1957.md#DLM314552) and includes any oath substituted for that oath or any affirmation or declaration to the same effect as that oath.
+
+<details><summary>Amendment history</summary>
+
+- Section 2A: inserted, on 27 November 2025, by [section 4](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003056) of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
+
+</details>
+
 <a id="DLM328016"></a>
 
 #### 3 Meaning of convicted on indictment
@@ -318,7 +370,7 @@ For the purpose of jurisdiction, where any act or omission forming part of any o
 
 #### 7A Extraterritorial jurisdiction in respect of certain offences with transnational aspects
 
-(1) Even if the acts or omissions alleged to constitute the offence occurred wholly outside New Zealand, proceedings may be brought for any offence against this Act committed in the course of carrying out a terrorist act (within the meanings of those terms or expressions in [sections 5](../2002/34-terrorism-suppression-act-2002.md#DLM152702) and [5A](../2002/34-terrorism-suppression-act-2002.md#LMS564264) of the Terrorism Suppression Act 2002) or an offence against [section 98AA](#DLM328588), [section 98A](#DLM328596), [section 98C](#DLM328720), [section 98D](#DLM328722), any of [sections 100 to 104](#DLM328743), [section 105(2)](#DLM328753), [section 116](#DLM329005), [section 117](#DLM329007), [section 207A](#LMS139014), [section 243](#DLM330289), [section 298A](#DLM330766), or [section 298B](#DLM330768)—
+(1) Even if the acts or omissions alleged to constitute the offence occurred wholly outside New Zealand, proceedings may be brought for any offence against this Act committed in the course of carrying out a terrorist act (within the meanings of those terms or expressions in [sections 5](../2002/34-terrorism-suppression-act-2002.md#DLM152702) and [5A](../2002/34-terrorism-suppression-act-2002.md#LMS564264) of the Terrorism Suppression Act 2002) or an offence against [section 78AAA](#LMS1556548), [section 78AAB](#LMS1556625), [section 98AA](#DLM328588), [section 98A](#DLM328596), [section 98C](#DLM328720), [section 98D](#DLM328722), any of [sections 100 to 104](#DLM328743), [section 105(2)](#DLM328753), [section 116](#DLM329005), [section 117](#DLM329007), [section 207A](#LMS139014), [section 243](#DLM330289), [section 298A](#DLM330766), or [section 298B](#DLM330768)—
 
 - (a) if the person to be charged—
   - (i) is a New Zealand citizen; or
@@ -367,6 +419,7 @@ For the purpose of jurisdiction, where any act or omission forming part of any o
 <details><summary>Amendment history</summary>
 
 - Section 7A: inserted, on 18 June 2002, by [section 4](../2002/20-crimes-amendment-act-2002.md#DLM145428) of the Crimes Amendment Act 2002 (2002 No 20).
+- Section 7A(1): amended, on 27 November 2025, by [section 5](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003057) of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
 - Section 7A(1): amended, on 5 October 2021, by [section 57](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479456) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Section 7A(1): amended, on 3 December 2018, by [section 22](../2018/47-family-violence-amendments-act-2018.md#LMS113477) of the Family Violence (Amendments) Act 2018 (2018 No 47).
 - Section 7A(1): amended, on 20 May 2005, by [section 4(1)(a)](../2005/41-crimes-amendment-act-2005.md#DLM346170) of the Crimes Amendment Act 2005 (2005 No 41).
@@ -388,6 +441,8 @@ For the purpose of jurisdiction, where any act or omission forming part of any o
 
 (3) Proceedings for an offence against this Act committed in the course of carrying out a terrorist act (within the meanings of those terms or expressions in [sections 5](../2002/34-terrorism-suppression-act-2002.md#DLM152702) and [5A](../2002/34-terrorism-suppression-act-2002.md#LMS564264) of the Terrorism Suppression Act 2002) cannot be brought in a New Zealand court against a person without the Attorney-General's consent, if jurisdiction over the person is claimed solely by virtue of [section 7A](#DLM328025).
 
+(4) *See* [section 78B](#DLM328540) about Attorney-General consent to proceedings for an offence against [section 78AAA](#LMS1556548) or [section 78AAB](#LMS1556625) (whether jurisdiction is claimed by virtue of [section 7A](#DLM328025) or otherwise).
+
 <details><summary>Amendment history</summary>
 
 - Section 7B: inserted, on 18 June 2002, by [section 4](../2002/20-crimes-amendment-act-2002.md#DLM145428) of the Crimes Amendment Act 2002 (2002 No 20).
@@ -399,6 +454,7 @@ For the purpose of jurisdiction, where any act or omission forming part of any o
 - Section 7B(2): amended, on 20 May 2005, by [section 5(b)](../2005/41-crimes-amendment-act-2005.md#DLM346171) of the Crimes Amendment Act 2005 (2005 No 41).
 - Section 7B(3): inserted, on 17 November 2003, by [section 4(2)](../2003/105-crimes-amendment-act-no-2-2003.md#DLM219417) of the Crimes Amendment Act (No 2) 2003 (2003 No 105).
 - Section 7B(3): amended, on 5 October 2021, by [section 57](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479456) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 7B(4): inserted, on 27 November 2025, by [section 6](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1425950) of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
 
 </details>
 
@@ -804,6 +860,7 @@ Nothing in this Act shall be construed to limit or affect in any way any provisi
 (2) Nothing in subsection (1) shall apply where the offence committed is an offence specified in any of the following provisions of this Act, namely:
 
 - (a) [section 73](#DLM328520) (Treason) or [section 78](#DLM328526) (Espionage):
+- (aa) [section 78AAA](#LMS1556548) (Improper conduct for or on behalf of foreign power):
 - (b) [section 79](#DLM328546) (Sabotage):
 - (c) [section 92](#DLM328572) (Piracy):
 - (d) [section 93](#DLM328573) (Piratical acts):
@@ -825,6 +882,7 @@ Nothing in this Act shall be construed to limit or affect in any way any provisi
 <details><summary>Amendment history</summary>
 
 - Section 24(2): amended, on 1 February 1986, by [section 7(1)](../1985/160-crimes-amendment-act-no-3-1985.md#DLM87395) of the Crimes Amendment Act (No 3) 1985 (1985 No 160).
+- Section 24(2)(aa): inserted, on 27 November 2025, by [section 7](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003058) of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
 - Section 24(2)(k): replaced, on 1 October 2003, by [section 5](../2003/39-crimes-amendment-act-2003.md#DLM199779) of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 24(2)(ka): repealed, on 1 October 2003, by [section 5](../2003/39-crimes-amendment-act-2003.md#DLM199779) of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 24(2)(l): replaced, on 1 October 2003, by [section 5](../2003/39-crimes-amendment-act-2003.md#DLM199779) of the Crimes Amendment Act 2003 (2003 No 39).
@@ -1445,7 +1503,15 @@ A person is capable of conspiring with his or her spouse or civil union partner 
 
 (1) Every one is liable to imprisonment for a term not exceeding 14 years who, in New Zealand, aids, incites, counsels, or procures the doing or omission outside New Zealand, by any person not owing allegiance to the Sovereign in right of New Zealand, of any act which, if done or omitted outside New Zealand by a person owing such allegiance, would be any of the crimes of treason, inciting to mutiny, or espionage, as specified in [sections 73](#DLM328520), [77](#DLM328525), and [78](#DLM328526).
 
-(2) Every one is liable to imprisonment for a term not exceeding 10 years who, in New Zealand, incites, counsels, or attempts to procure the doing or omission outside New Zealand of any act which, if done or omitted in New Zealand, would be any such crime as aforesaid, when that act is not in fact done or omitted.
+(1A) A person who owes allegiance to the Sovereign in right of New Zealand commits an offence if the person, outside New Zealand, aids, incites, counsels, or procures the doing or omission outside New Zealand, by any person not owing allegiance to the Sovereign in right of New Zealand, of any act which, if done or omitted outside New Zealand by a person owing such allegiance, would be any of the crimes mentioned in subsection (1).
+
+(1B) A person who commits an offence against subsection (1A) is liable to imprisonment for a term not exceeding 14 years.
+
+(2) Every one is liable to imprisonment for a term not exceeding 10 years who, in New Zealand, incites, counsels, or attempts to procure the doing or omission outside New Zealand of any act which, if done or omitted in New Zealand, would be any of the crimes mentioned in subsection (1), when that act is not in fact done or omitted.
+
+(2A) A person who owes allegiance to the Sovereign in right of New Zealand commits an offence if the person, outside New Zealand, incites, counsels, or attempts to procure the doing or omission outside New Zealand of any act which, if done or omitted in New Zealand, would be any of the crimes mentioned in subsection (1), when that act is not in fact done or omitted.
+
+(2B) A person who commits an offence against subsection (2A) is liable to imprisonment for a term not exceeding 10 years.
 
 (3) Every one who, in New Zealand, aids, incites, counsels, or procures the doing or omission outside New Zealand of any act (not being an act to which the foregoing provisions of this section apply) which, if done or omitted in New Zealand, would be an offence other than murder punishable by imprisonment for life or by 2 or more years' imprisonment, is liable to imprisonment for a term not exceeding that prescribed for the offence, or 7 years, whichever is the less:
 
@@ -1458,8 +1524,49 @@ provided that it shall be a defence to a charge under this subsection to prove t
 <details><summary>Amendment history</summary>
 
 - Section 69(1): amended, on 1 July 1983, by section 2(2) of the Crimes Amendment Act (No 2) 1982 (1982 No 157).
+- Section 69(1A): inserted, on 27 November 2025, by [section 8(1)](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003059) of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
+- Section 69(1B): inserted, on 27 November 2025, by [section 8(1)](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003059) of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
+- Section 69(2): amended, on 27 November 2025, by [section 8(2)](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003059) of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
+- Section 69(2A): inserted, on 27 November 2025, by [section 8(3)](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003059) of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
+- Section 69(2B): inserted, on 27 November 2025, by [section 8(3)](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003059) of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
 - Section 69(3): amended, on 1 July 2013, by [section 6](../2011/85-crimes-amendment-act-no-4-2011.md#DLM4057909) of the Crimes Amendment Act (No 4) 2011 (2011 No 85).
 - Section 69(5): inserted, on 1 October 2000, by [section 181(2)](../2000/26-international-crimes-and-international-criminal-court-act-2000.md#DLM65516) of the International Crimes and International Criminal Court Act 2000 (2000 No 26).
+
+</details>
+
+<a id="LMS1556532"></a>
+
+#### 69A Party to certain acts or omissions in New Zealand
+
+**Relevant act done or omitted**
+
+(1) A person who owes allegiance to the Sovereign in right of New Zealand commits an offence if—
+
+- (a) the person, in or outside New Zealand, aids, abets, incites, counsels, or procures a person who does not owe such allegiance to do or omit a relevant act in New Zealand; and
+- (b) the relevant act is in fact done or omitted.
+
+(2) A person who commits an offence against subsection (1) is liable to imprisonment for a term not exceeding 14 years.
+
+**Relevant act not done or omitted**
+
+(3) A person who owes allegiance to the Sovereign in right of New Zealand commits an offence if—
+
+- (a) the person, in or outside New Zealand, incites, counsels, or attempts to procure a person who does not owe such allegiance to do or omit a relevant act in New Zealand; and
+- (b) the relevant act is not in fact done or omitted.
+
+(4) A person who commits an offence against subsection (3) is liable to imprisonment for a term not exceeding 10 years.
+
+**Interpretation**
+
+(5) In this section, **relevant act** means an act which, if done or omitted in New Zealand by a person who owes allegiance to the Sovereign in right of New Zealand, would be an offence against—
+
+- (a) [section 73](#DLM328520) (treason); or
+- (b) [section 77](#DLM328525) (inciting to mutiny); or
+- (c) [section 78](#DLM328526) (espionage).
+
+<details><summary>Amendment history</summary>
+
+- Section 69A: inserted, on 27 November 2025, by [section 9](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003062) of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
 
 </details>
 
@@ -1582,7 +1689,7 @@ Every one owing allegiance to the Sovereign in right of New Zealand is liable to
 
 #### 78 Espionage
 
-Every one is liable to imprisonment for a term not exceeding 14 years who, being a person who owes allegiance to the Sovereign in right of New Zealand, within or outside New Zealand,—
+(1) Every one is liable to imprisonment for a term not exceeding 14 years who, being a person who owes allegiance to the Sovereign in right of New Zealand, within or outside New Zealand,—
 
 - (a) with intent to prejudice the security or defence of New Zealand, communicates information or delivers any object to a country or organisation outside New Zealand or to a person acting on behalf of any such country or organisation; or
 - (b) with intent to prejudice the security or defence of New Zealand and with the intention of communicating information or delivering any object to a country or organisation outside New Zealand or to a person acting on behalf of any such country or organisation,—
@@ -1596,9 +1703,154 @@ Every one is liable to imprisonment for a term not exceeding 14 years who, being
 
 if the communication or delivery or intended communication or intended delivery under paragraph (a) or paragraph (b) is likely to prejudice the security or defence of New Zealand.
 
+(2) In this section,—
+
+**document** has the meaning given in [section 217](#DLM329886)
+
+**information** includes information about military tactics, techniques, or procedures.
+
 <details><summary>Amendment history</summary>
 
 - Section 78: replaced, on 1 July 1983, by section 2(1) of the Crimes Amendment Act (No 2) 1982 (1982 No 157).
+- Section 78(2): inserted, on 27 November 2025, by [section 10](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003067) of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
+
+</details>
+
+<a id="LMS1556548"></a>
+
+#### 78AAA Improper conduct for or on behalf of foreign power to compromise protected New Zealand interest
+
+**Intentional conduct**
+
+(1) A person commits an offence if—
+
+- (a) the person engages in improper conduct for or on behalf of a foreign power; and
+- (b) the person knows, or ought to know, that they are engaging in the conduct for or on behalf of a foreign power; and
+- (c) the person engages in the conduct intending to compromise a protected New Zealand interest.
+
+(2) A person who commits an offence against subsection (1) is liable on conviction to imprisonment for a term not exceeding 14 years.
+
+**Reckless conduct**
+
+(3) A person commits an offence if—
+
+- (a) the person engages in improper conduct for or on behalf of a foreign power; and
+- (b) the person knows, or ought to know, that they are engaging in the conduct for or on behalf of a foreign power; and
+- (c) the person engages in the conduct being reckless as to whether doing so is likely to compromise a protected New Zealand interest.
+
+(4) A person who commits an offence against subsection (3) is liable on conviction to imprisonment for a term not exceeding 10 years.
+
+**Interpretation**
+
+(5) To avoid doubt,—
+
+- (a) the fact that a person protects information for a lawful purpose in the ordinary course of business, a profession, or an occupation, whether paid or unpaid, is not, by itself, a sufficient basis for inferring that the person is engaging in improper conduct:
+- (b) the fact that a person engages in any protest, advocacy, or dissent, or engages in any strike, lockout, or other industrial action, is not, by itself, a sufficient basis for inferring that the person is—
+  - (i) intending to compromise a protected New Zealand interest; or
+  - (ii) reckless as to whether the person’s conduct is likely to compromise a protected New Zealand interest.
+
+(6) Examples of conduct contemplated by subsection (5)(a) include the protection of trade secrets, commercially sensitive information, personal information, journalists’ sources, or legally privileged communications, including by way of encryption.
+
+(7) In this section, conduct that a person engages in **for or on behalf of a foreign power**—
+
+- (a) includes conduct that is—
+  - (i) instigated, directed, or supervised by a foreign power; or
+  - (ii) undertaken in collaboration with, or with the assistance, funding, or agreement of, a foreign power; but
+- (b) excludes conduct that constitutes the lawful performance of the person’s functions or duties as an employee, contractor, authorised representative, or agent of the Government of New Zealand.
+
+(8) In this section,—
+
+**foreign power** means any of the following:
+
+- (a) a foreign government (as defined in [section 105C](#DLM328761)):
+- (b) a foreign public agency (as defined in [section 105C](#DLM328761)):
+- (c) a foreign public enterprise (as defined [in section 105C](#DLM328761)):
+- (d) a foreign public official (as defined in [section 105C](#DLM328761), but as if the references to a public international organisation were removed):
+- (e) a political party within a foreign country (as defined in [section 105C](#DLM328761)) that constitutes, forms part of, or represents a foreign government (as defined in section 105C):
+- (f) a person in their capacity as a holder of a political or official post if—
+  - (i) the person holds that post as a result of, or in the course of, their membership of a political party referred to in paragraph (e); or
+  - (ii) the person is subject to the direction or control of, or is significantly influenced by, a political party referred to in paragraph (e) in exercising the functions of that post:
+- (g) a company, body, organisation, or association whose main purpose is to support a political party referred to in paragraph (e)
+
+**improper conduct** means conduct that includes any of the following:
+
+- (a) conduct that is of a covert nature, which may include—
+  - (i) concealing a person’s actions or identity:
+  - (ii) obscuring the existence of an association or relationship:
+  - (iii) collecting or sharing information about a person without their knowledge or consent:
+- (b) conduct that is of a deceptive nature, which may include—
+  - (i) misrepresenting or obfuscating a person’s purpose in acting or not acting:
+  - (ii) failing to disclose the consequences of acting or not acting in accordance with any representation:
+  - (iii) making a false representation:
+  - (iv) omitting any material particular in dealing with another person:
+- (c) conduct that is of a coercive nature, which may include—
+  - (i) using intimidating, threatening, manipulative, or exploitative behaviour against another person:
+  - (ii) enabling the denial or restriction of access to property or services that another person would otherwise be entitled to access:
+- (d) conduct that is of a corruptive nature, which may include abusing a person’s position or authority in a manner that enables the person to—
+  - (i) exert undue influence or control over another person:
+  - (ii) make a monetary or personal gain
+
+**protected New Zealand interest** means any of the following:
+
+- (a) the security or defence of New Zealand:
+- (b) the economic well-being of New Zealand:
+- (c) the international relations of New Zealand:
+- (d) the functioning of the executive, judiciary, or legislature of New Zealand:
+- (e) the exercise or performance of any public function, duty, or power conferred or imposed on a person or body by or pursuant to the law of New Zealand:
+- (f) the fair and impartial conduct of any election, poll, or referendum under the law of New Zealand:
+- (g) the ability of any person to exercise in New Zealand any human, civil, political, or democratic right recognised under the law of New Zealand:
+- (h) the safety or security of—
+  - (i) any person in New Zealand; or
+  - (ii) any citizen of New Zealand, whether or not that person is in New Zealand; or
+  - (iii) any person ordinarily resident in New Zealand, whether or not that person is in New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Section 78AAA: inserted, on 27 November 2025, by [section 11](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003081) of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
+
+</details>
+
+<a id="LMS1556625"></a>
+
+#### 78AAB Commission of imprisonable offence for or on behalf of foreign power to provide relevant benefit
+
+**Intentional conduct**
+
+(1) A person commits an offence if the person commits any imprisonable offence for or on behalf of a foreign power intending to provide a relevant benefit to a foreign power.
+
+(2) A person who commits an offence against subsection (1) is liable on conviction to imprisonment for a term not exceeding 10 years.
+
+**Reckless conduct**
+
+(3) A person commits an offence if the person commits any imprisonable offence for or on behalf of a foreign power being reckless as to whether doing so is likely to provide a relevant benefit to a foreign power.
+
+(4) A person who commits an offence against subsection (3) is liable on conviction to imprisonment for a term not exceeding 7 years.
+
+**Interpretation**
+
+(5) To avoid doubt, the fact that a person engages in any protest, advocacy, or dissent, or engages in any strike, lockout, or other industrial action, is not, by itself, a sufficient basis for inferring that the person is—
+
+- (a) intending to provide a relevant benefit to a foreign power; or
+- (b) reckless as to whether the person’s conduct is likely to provide a relevant benefit to a foreign power.
+
+(6) In this section, committing an imprisonable offence **for or on behalf of a foreign power** includes committing the offence—
+
+- (a) at the instigation, at the direction, or under the supervision of a foreign power; or
+- (b) in collaboration with, or with the assistance, funding, or agreement of, a foreign power.
+
+(7) In this section,—
+
+**foreign power** has the same meaning as in [section 78AAA](#LMS1556548)
+
+**to provide a relevant benefit to a foreign power** means 1 or more of the following:
+
+- (a) to support the intelligence activities of a foreign power:
+- (b) to enhance the political or economic influence or the military or technological capability of a foreign power:
+- (c) to advance the coercive influence of a foreign power over persons in or outside New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Section 78AAB: inserted, on 27 November 2025, by [section 11](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003081) of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
 
 </details>
 
@@ -1624,29 +1876,32 @@ if the communication or delivery or intended communication or intended delivery 
 **classified information** means—
 
 - (a) information that—
-  - (i) is, or was, official information; and
+  - (i) is, or was, relevant information; and
   - (ii) is classified under the New Zealand Government Security Classification System as being accessible only to persons who have a national security clearance:
 - (b) foreign government information that is—
   - (i) classified in a foreign country; and
   - (ii) accessible only to persons having a government-sponsored national security clearance
 
-**New Zealand Government Security Classification System** means the security classification system applying to official information that is published (and from time to time amended) on an Internet site maintained by or on behalf of the New Zealand Security Intelligence Service
+**New Zealand Government Security Classification System** means the security classification system applying to relevant information that is published (and from time to time amended) on an Internet site maintained by or on behalf of the New Zealand Security Intelligence Service
 
-**official information** has the meaning given to it by [section 78A(2)](#DLM328528).
+**relevant information** has the meaning given to it by [section 78A(2)](#DLM328528).
 
 <details><summary>Amendment history</summary>
 
 - Section 78AA: inserted, on 28 September 2017, by [section 254](../2017/10-intelligence-and-security-act-2017.md#DLM6921310) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 78AA(3)(a)(i): amended, on 27 November 2025, by [section 12](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003082) of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
+- Section 78AA(3) **New Zealand Government Security Classification System**: amended, on 27 November 2025, by [section 12](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003082) of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
+- Section 78AA(3) **relevant information** (previously **official information**): amended, on 27 November 2025, by [section 12](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003082) of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
 
 </details>
 
 <a id="DLM328528"></a>
 
-#### 78A Wrongful communication, retention, or copying of official information
+#### 78A Wrongful communication, retention, or copying of relevant information
 
 (1) Every one is liable to imprisonment for a term not exceeding 3 years who, being a person who owes allegiance to the Sovereign in right of New Zealand, within or outside New Zealand,—
 
-- (a) knowingly or recklessly, and with knowledge that he or she is acting without proper authority, communicates any official information or delivers any object to any other person knowing that such communication or delivery is likely to prejudice the security or defence of New Zealand; or
+- (a) knowingly or recklessly, and with knowledge that he or she is acting without proper authority, communicates any information that is, or was, relevant information or delivers any object to any other person knowing that such communication or delivery is likely to prejudice the security or defence of New Zealand; or
 - (b) with intent to prejudice the security or defence of New Zealand, retains or copies any official document—
   - (i) which he or she knows he or she does not have proper authority to retain or copy; and
   - (ii) which he or she knows relates to the security or defence of New Zealand; and
@@ -1658,41 +1913,64 @@ if the communication or delivery or intended communication or intended delivery 
 
 (2) In this section,—
 
-**department** means a government department named in [Part 1](../1975/9-ombudsmen-act-1975.md#DLM431205) of Schedule 1 of the Ombudsmen Act 1975
+**document** has the meaning given in [section 217](#DLM329886)
+
+**information** includes information about military tactics, techniques, or procedures
+
+**local authority** means a local authority or public body named or specified in [Schedule 1](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123616) or [2](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123633) of the Local Government Official Information and Meetings Act 1987 and includes—
+
+- (a) any committee or subcommittee or standing committee or special committee or joint standing committee or joint special committee that the local authority is empowered to appoint under its standing orders or rules of procedure or under any enactment or Order in Council constituting the local authority or regulating its proceedings; and
+- (b) a committee of the whole local authority
 
 **object** means any object which—
 
-- (a) a department; or
+- (a) a public service agency; or
+- (aa) a local authority; or
+- (ab) a relevant office; or
 - (b) a Minister of the Crown in his or her official capacity; or
 - (c) an organisation; or
-- (d) an officer or employee of any department or organisation in his or her capacity as such an officer or employee or in his or her capacity as a statutory officer; or
-- (e) an independent contractor engaged by any department or Minister of the Crown or organisation in his or her capacity as such contractor; or
-- (f) a branch or post, outside New Zealand, of a department or organisation; or
+- (d) an officer or employee of any public service agency or local authority or relevant office or organisation in his or her capacity as such an officer or employee or in his or her capacity as a statutory officer; or
+- (e) an independent contractor engaged by any public service agency or local authority or relevant office or Minister of the Crown or organisation in his or her capacity as such contractor; or
+- (f) a branch or post, outside New Zealand, of a public service agency or local authority or relevant office or organisation; or
 - (g) an unincorporated body (being a board, council, committee, subcommittee, or other body)—
-  - (i) which is established for the purpose of assisting or advising, or performing functions connected with, any department or Minister of the Crown or organisation; and
-  - (ii) which is so established in accordance with the provisions of any enactment or by any department or Minister of the Crown or organisation,—
+  - (i) which is established for the purpose of assisting or advising, or performing functions connected with, any public service agency or local authority or relevant office or Minister of the Crown or organisation; and
+  - (ii) which is so established in accordance with the provisions of any enactment or by any public service agency or local authority or relevant office or Minister of the Crown or organisation,—
 
 is entitled to have in its or his or her possession by virtue of its or his or her rights as the owner, hirer, lessee, bailee, or custodian of that object
-
-**official information**—
-
-- (a) means any information held by—
-  - (i) a department; or
-  - (ii) a Minister of the Crown in his or her official capacity; or
-  - (iii) an organisation; or
-  - (iv) an officer or employee of any department or organisation in his or her capacity as such an officer or employee or in his or her capacity as a statutory officer; or
-  - (v) an independent contractor engaged by any department or Minister of the Crown or organisation in his or her capacity as such contractor; and
-- (b) includes any information held outside New Zealand by any branch or post of—
-  - (i) a department; or
-  - (ii) an organisation; and
-- (c) includes any information held by an unincorporated body (being a board, council, committee, subcommittee, or other body)—
-  - (i) which is established for the purpose of assisting or advising, or performing functions connected with, any department or Minister of the Crown or organisation; and
-  - (ii) which is so established in accordance with the provisions of any enactment or by any department or Minister of the Crown or organisation
 
 **organisation** means—
 
 - (a) an organisation named in [Part 2](../1975/9-ombudsmen-act-1975.md#DLM431296) of Schedule 1 of the Ombudsmen Act 1975:
 - (b) an organisation named in [Schedule 1](../1982/156-official-information-act-1982.md#DLM65921) of the Official Information Act 1982
+
+**public service agency** means a department, departmental agency, interdepartmental executive board, or interdepartmental venture named in [Parts 1 to 1C](../1975/9-ombudsmen-act-1975.md#LMS323922) of Schedule 1 of the Ombudsmen Act 1975
+
+**relevant information**—
+
+- (a) means any information held by—
+  - (i) a public service agency; or
+  - (ii) a local authority; or
+  - (iii) a relevant office; or
+  - (iv) a Minister of the Crown in their official capacity; or
+  - (v) an organisation; or
+  - (vi) an officer or employee of any public service agency, local authority, relevant office, or organisation in their capacity as such an officer or employee or in their capacity as a statutory officer; or
+  - (vii) an independent contractor engaged by any public service agency, local authority, relevant office, Minister of the Crown, or organisation in their capacity as such contractor; and
+- (b) includes any information held outside New Zealand by any branch or post of—
+  - (i) a public service agency; or
+  - (ii) a local authority; or
+  - (iii) a relevant office; or
+  - (iv) an organisation; and
+- (c) includes any information held by an unincorporated body (being a board, council, committee, subcommittee, or other body)—
+  - (i) that is established for the purpose of assisting or advising, or performing functions connected with, any public service agency, local authority, relevant office, Minister of the Crown, or organisation; and
+  - (ii) that is so established in accordance with the provisions of any enactment or by any public service agency, local authority, relevant office, Minister of the Crown, or organisation
+
+**relevant office** means—
+
+- (a) the Inspector-General of Intelligence and Security, the Deputy Inspector-General of Intelligence and Security, or any employee of the Inspector-General of Intelligence and Security, acting in that capacity:
+- (b) the Controller and Auditor-General, the Deputy Controller and Auditor-General, or any employee or appointed auditor of the Controller and Auditor-General, acting in that capacity:
+- (c) any Ombudsman appointed under the [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983) or any officer or employee of the Chief Ombudsman, acting in that capacity:
+- (d) the Office of the Clerk of the House of Representatives:
+- (e) the Independent Police Conduct Authority
 
 **statutory officer** means a person—
 
@@ -1702,18 +1980,36 @@ is entitled to have in its or his or her possession by virtue of its or his or h
 <details><summary>Amendment history</summary>
 
 - Section 78A: inserted, on 1 July 1983, by section 2(1) of the Crimes Amendment Act (No 2) 1982 (1982 No 157).
+- Section 78A heading: amended, on 27 November 2025, by [section 13(1)](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003100) of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
+- Section 78A(1)(a): amended, on 27 November 2025, by [section 13(2)](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003100) of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
+- Section 78A(2) **department**: repealed, on 27 November 2025, by [section 13(3)](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003100) of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
+- Section 78A(2) **document**: inserted, on 27 November 2025, by [section 13(4)](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003100) of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
+- Section 78A(2) **information**: inserted, on 27 November 2025, by [section 13(4)](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003100) of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
+- Section 78A(2) **local authority**: inserted, on 27 November 2025, by [section 13(4)](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003100) of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
+- Section 78A(2) **object** paragraph (a): amended, on 27 November 2025, by [section 13(5)](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003100) of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
+- Section 78A(2) **object** paragraph (aa): inserted, on 27 November 2025, by [section 13(6)](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003100) of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
+- Section 78A(2) **object** paragraph (ab): inserted, on 27 November 2025, by [section 13(6)](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003100) of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
+- Section 78A(2) **object** paragraph (d): amended, on 27 November 2025, by [section 13(7)](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003100) of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
+- Section 78A(2) **object** paragraph (e): amended, on 27 November 2025, by [section 13(7)](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003100) of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
+- Section 78A(2) **object** paragraph (f): amended, on 27 November 2025, by [section 13(7)](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003100) of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
+- Section 78A(2) **object** paragraph (g)(i): amended, on 27 November 2025, by [section 13(7)](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003100) of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
+- Section 78A(2) **object** paragraph (g)(ii): amended, on 27 November 2025, by [section 13(7)](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003100) of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
+- Section 78A(2) **official information**: repealed, on 27 November 2025, by [section 13(8)](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003100) of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
+- Section 78A(2) **public service agency**: inserted, on 27 November 2025, by [section 13(4)](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003100) of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
+- Section 78A(2) **relevant information**: inserted, on 27 November 2025, by [section 13(4)](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003100) of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
+- Section 78A(2) **relevant office**: inserted, on 27 November 2025, by [section 13(4)](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003100) of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
 
 </details>
 
 <a id="DLM328540"></a>
 
-#### 78B Consent of Attorney-General to proceedings in relation to espionage or wrongful communication, retention, or copying of classified information or official information
+#### 78B Consent of Attorney-General to proceedings in relation to certain offences
 
 (1) No charging document may be filed against any person for—
 
-- (a) an offence against [section 78](#DLM328526), [78AA(1)](#DLM7453603), or [78A(1)](#DLM328528); or
-- (b) the offence of conspiring to commit an offence against [section 78](#DLM328526), [78AA(1)](#DLM7453603), or [78A(1)](#DLM328528); or
-- (c) the offence of attempting to commit an offence against [section 78](#DLM328526), [78AA(1)](#DLM7453603), or [78A(1)](#DLM328528),—
+- (a) an offence against [section 78](#DLM328526), [78AAA(1)](#LMS1556548), 78AAA(3), [78AAB(1)](#LMS1556625), 78AAB(3), [78AA(1)](#DLM7453603), or [78A(1)](#DLM328528); or
+- (b) the offence of conspiring to commit an offence against [section 78](#DLM328526), [78AAA(1)](#LMS1556548), 78AAA(3), [78AAB(1)](#LMS1556625), 78AAB(3), [78AA(1)](#DLM7453603), or [78A(1)](#DLM328528); or
+- (c) the offence of attempting to commit an offence against [section 78](#DLM328526), [78AAA(1)](#LMS1556548), 78AAA(3), [78AAB(1)](#LMS1556625), 78AAB(3), [78AA(1)](#DLM7453603), or [78A(1)](#DLM328528),—
 
 except with the consent of the Attorney-General:
 
@@ -1724,10 +2020,13 @@ provided that a person alleged to have committed any offence mentioned in this s
 <details><summary>Amendment history</summary>
 
 - Section 78B: inserted, on 1 July 1983, by section 2(1) of the Crimes Amendment Act (No 2) 1982 (1982 No 157).
-- Section 78B heading: amended, on 28 September 2017, by [section 255(1)](../2017/10-intelligence-and-security-act-2017.md#DLM6921318) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 78B heading: amended, on 27 November 2025, by [section 14(1)](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003101) of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
 - Section 78B(1): amended, on 1 July 2013, by [section 6](../2011/85-crimes-amendment-act-no-4-2011.md#DLM4057909) of the Crimes Amendment Act (No 4) 2011 (2011 No 85).
+- Section 78B(1)(a): amended, on 27 November 2025, by [section 14(2)](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003101) of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
 - Section 78B(1)(a): amended, on 28 September 2017, by [section 255(2)](../2017/10-intelligence-and-security-act-2017.md#DLM6921318) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 78B(1)(b): amended, on 27 November 2025, by [section 14(2)](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003101) of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
 - Section 78B(1)(b): amended, on 28 September 2017, by [section 255(2)](../2017/10-intelligence-and-security-act-2017.md#DLM6921318) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 78B(1)(c): amended, on 27 November 2025, by [section 14(2)](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003101) of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
 - Section 78B(1)(c): amended, on 28 September 2017, by [section 255(2)](../2017/10-intelligence-and-security-act-2017.md#DLM6921318) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 78B(1) proviso: amended, on 1 July 2013, by [section 6](../2011/85-crimes-amendment-act-no-4-2011.md#DLM4057909) of the Crimes Amendment Act (No 4) 2011 (2011 No 85).
 
@@ -2465,11 +2764,12 @@ Criminal Code (1954) s 102 (Canada)
 
 #### 105A Corrupt use of official information
 
-Every official is liable to imprisonment for a term not exceeding 7 years who, whether within New Zealand or elsewhere, corruptly uses or discloses any information, acquired by him or her in his or her official capacity, to obtain, directly or indirectly, an advantage or a pecuniary gain for himself or herself or any other person.
+Every official is liable to imprisonment for a term not exceeding 7 years who, whether within New Zealand or elsewhere, corruptly uses or discloses any information (including information about military tactics, techniques, or procedures), acquired by him or her in his or her official capacity, to obtain, directly or indirectly, an advantage or a pecuniary gain for himself or herself or any other person.
 
 <details><summary>Amendment history</summary>
 
 - Section 105A: inserted, on 1 July 1983, by section 3(1) of the Crimes Amendment Act (No 2) 1982 (1982 No 157).
+- Section 105A: amended, on 27 November 2025, by [section 15](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003102) of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
 - Section 105A: amended, on 1 July 1993, by section 2 of the Crimes Amendment Act 1993 (1993 No 33).
 
 </details>
@@ -4029,6 +4329,7 @@ Culpable homicide is murder in each of the following cases:
 (2) The offences referred to in subsection (1) are those specified in the following provisions of this Act, namely:
 
 - (a) [section 73](#DLM328520) (Treason) or [section 78](#DLM328526) (Espionage):
+- (aa) [section 78AAA](#LMS1556548) (Improper conduct for or on behalf of foreign power):
 - (b) [section 79](#DLM328546) (Sabotage):
 - (c) [section 92](#DLM328572) (Piracy):
 - (d) [section 93](#DLM328573) (Piratical acts):
@@ -4045,6 +4346,7 @@ Culpable homicide is murder in each of the following cases:
 
 <details><summary>Amendment history</summary>
 
+- Section 168(2)(aa): inserted, on 27 November 2025, by [section 16](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003103) of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
 - Section 168(2)(e): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 168(2)(f): replaced, on 1 October 2003, by [section 7(1)](../2003/39-crimes-amendment-act-2003.md#DLM199782) of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 168(2)(j): replaced, on 1 October 2003, by [section 7(2)](../2003/39-crimes-amendment-act-2003.md#DLM199782) of the Crimes Amendment Act 2003 (2003 No 39).
@@ -4169,7 +4471,7 @@ Every one is liable to imprisonment for a term not exceeding 7 years who is an a
 
 (1) Where a woman causes the death of any child of hers under the age of 10 years in a manner that amounts to culpable homicide, and where at the time of the offence the balance of her mind was disturbed, by reason of her not having fully recovered from the effect of giving birth to that or any other child, or by reason of the effect of lactation, or by reason of any disorder consequent upon childbirth or lactation, to such an extent that she should not be held fully responsible, she is guilty of infanticide, and not of murder or manslaughter, and is liable to imprisonment for a term not exceeding 3 years.
 
-(2) Where upon the trial of a woman for the murder or manslaughter of any child of hers under the age of 10 years there is evidence that would support a verdict of infanticide, the jury may return such a verdict instead of a verdict of murder or manslaughter, and the defendant shall be liable accordingly. Subsection (2) of [section 339](#DLM331425) shall be read subject to the provisions of this subsection, but nothing in this subsection shall affect the power of the jury under that section to return a verdict of manslaughter.
+(2) Where upon the trial of a woman for the murder or manslaughter of any child of hers under the age of 10 years there is evidence that would support a verdict of infanticide, the jury may return such a verdict instead of a verdict of murder or manslaughter, and the defendant shall be liable accordingly. [Section 110](../2011/81-criminal-procedure-act-2011.md#DLM3360189) of the Criminal Procedure Act 2011 shall be read subject to the provisions of this subsection, but nothing in this subsection shall affect the power of the jury under that section to return a verdict of manslaughter.
 
 (3) Where upon the trial of a woman for infanticide, or for the murder or manslaughter of any child of hers under the age of 10 years, the jury are of opinion that at the time of the alleged offence the balance of her mind was disturbed, by reason of her not having fully recovered from the effect of giving birth to that or any other child, or by reason of the effect of lactation, or by reason of any disorder consequent upon childbirth or lactation, to such an extent that she was insane, the jury shall return a special verdict of acquittal on account of insanity caused by childbirth.
 
@@ -4194,6 +4496,7 @@ Infanticide Act 1938 s 1 (UK)
 
 <details><summary>Amendment history</summary>
 
+- Section 178(2): editorial change made by the PCO, on 18 March 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(f) and (l)(iii) and (iv)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 178(2): amended, on 1 July 2013, by [section 6](../2011/85-crimes-amendment-act-no-4-2011.md#DLM4057909) of the Crimes Amendment Act (No 4) 2011 (2011 No 85).
 - Section 178(4): replaced, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 178(4)(a)(iii): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
@@ -10742,6 +11045,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71): [Part 1](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003104)
 
 Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57): [section 12](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005905)
 
