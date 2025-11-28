@@ -9,9 +9,9 @@ assent: "2009-11-16"
 
 # Immigration Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/51-immigration-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/51-immigration-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/51-immigration-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/51/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/51-immigration-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/51-immigration-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/51-immigration-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/51/en/2025-11-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 April 2025
+**Version as at:** 28 November 2025
 
 **Assent:** 16 November 2009
 
@@ -239,6 +239,8 @@ In this Act, unless the context otherwise requires,—
 
 **disembarkation** means the process of physically leaving a craft, whether onto land or otherwise
 
+**dwelling** has the meaning given in [section 286(3)](#DLM1441031)
+
 **education provider** means a provider of a course of study, and—
 
 - (a) in relation to any institution controlled by a board constituted under [subpart 5](../2020/38-education-and-training-act-2020.md#LMS171675) of Part 3 of the Education and Training Act 2020, means that board:
@@ -264,6 +266,17 @@ In this Act, unless the context otherwise requires,—
 **exclusive economic zone of New Zealand** has the same meaning as in [section 9](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442682) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977
 
 **execute**, in relation to a deportation order, has the meaning described in [section 178(2)](#DLM1440872)
+
+**first available craft** means the first craft that is available to place a person on after they meet the following criteria:
+
+- (a) the person is liable for deportation or turnaround; and
+- (b) the person has—
+  - (i) applied for leave to bring judicial review proceedings within 28 days after being notified of the Tribunal’s determination in respect of the decision or matter to which the review proceedings relate, or within any further time allowed by the High Court, but leave has been refused; or
+  - (ii) applied for leave to bring judicial review proceedings after the prescribed time; or
+  - (iii) not applied for leave to bring judicial review proceedings; and
+- (c) the person has no further rights of appeal under this Act; and
+- (d) there are no impediments to the deportation or turnaround of the person; and
+- (e) the deportation or turnaround of the person from New Zealand will not contravene [section 164](#DLM1440853)
 
 **former Act** means the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
 
@@ -307,6 +320,15 @@ In this Act, unless the context otherwise requires,—
 
 **invitation to apply** means an invitation to apply for a visa, as described in [section 94](#DLM1440722)
 
+**irregular entry into New Zealand** includes, without limitation, entry into New Zealand by a person if—
+
+- (a) the identity of the person is unknown; or
+- (b) in the circumstances referred to in [section 324E(6)(a)](#LMS1561287), the person’s identity has not been established to the satisfaction of a District Court Judge; or
+- (c) the person has used false or fraudulently obtained documents, or other deceptive or fraudulent means, to gain entry; or
+- (d) the person has failed to observe border control or other immigration formalities; or
+- (e) the person has used a deceptive or clandestine method of entry (for example, as a stowaway or by entering outside of official points of entry, including closed or unauthorised entry points); or
+- (f) the person has been assisted to enter by smugglers
+
 **leave New Zealand** means, except in the circumstances specified in [section 121](#DLM1440770), leave New Zealand for a destination in another country
 
 **mass arrival group** has the meaning given to it by [section 9A](#DLM5296608)
@@ -332,6 +354,8 @@ In this Act, unless the context otherwise requires,—
 - (b) in relation to an airport, means—
   - (i) an airport authority within the meaning of the [Airport Authorities Act 1966](../1966/51-airport-authorities-act-1966.md#DLM379823) that operates or manages the airport; and
   - (ii) an airport operator registered under [Part 7](../2023/10-civil-aviation-act-2023.md#LMS352512) of the Civil Aviation Act 2023 in relation to the airport
+
+**out of hours** has the meaning given in [section 286(3)](#DLM1441031)
 
 **passenger**, in relation to a craft,—
 
@@ -501,19 +525,23 @@ In this Act, unless the context otherwise requires,—
 - Section 4 **departure hall**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 4 **deportation liability notice**: amended, on 7 May 2015, by [section 4(2)](../2015/48-immigration-amendment-act-2015.md#DLM5655027) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 4 **deportation order**: replaced, on 24 October 2019, by [section 65](../2019/56-statutes-amendment-act-2019.md#LMS58987) of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 4 **dwelling**: inserted, on 28 November 2025, by [section 4(1)](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425780) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 - Section 4 **education provider** paragraph (a): replaced, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 4 **education provider** paragraph (b): replaced, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 4 **employment infringement offence**: inserted, on 6 January 2024, by [section 13](../2023/36-worker-protection-migrant-and-other-employees-act-2023.md#LMS761175) of the Worker Protection (Migrant and Other Employees) Act 2023 (2023 No 36).
+- Section 4 **first available craft**: inserted, on 28 November 2025, by [section 4(1)](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425780) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 - Section 4 **government agency** paragraph (a)(i): replaced, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 4 **government agency** paragraph (b): replaced, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 4 **infringement fee**: replaced, on 6 January 2024, by [section 13](../2023/36-worker-protection-migrant-and-other-employees-act-2023.md#LMS761175) of the Worker Protection (Migrant and Other Employees) Act 2023 (2023 No 36).
 - Section 4 **international visitor conservation and tourism levy**: inserted, on 1 July 2019, by [section 5(1)](../2019/24-immigration-international-visitor-conservation-and-tourism-levy-amendment-act.md#LMS206964) of the Immigration (International Visitor Conservation and Tourism Levy) Amendment Act 2019 (2019 No 24).
+- Section 4 **irregular entry into New Zealand**: inserted, on 28 November 2025, by [section 4(1)](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425780) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 - Section 4 **mass arrival group**: inserted, on 19 June 2013, by [section 4(1)](../2013/39-immigration-amendment-act-2013.md#DLM4439217) of the Immigration Amendment Act 2013 (2013 No 39).
 - Section 4 **Minister**: amended, on 1 July 2019, by [section 5(2)(a)](../2019/24-immigration-international-visitor-conservation-and-tourism-levy-amendment-act.md#LMS206964) of the Immigration (International Visitor Conservation and Tourism Levy) Amendment Act 2019 (2019 No 24).
 - Section 4 **Minister**: amended, on 1 July 2019, by [section 5(2)(b)](../2019/24-immigration-international-visitor-conservation-and-tourism-levy-amendment-act.md#LMS206964) of the Immigration (International Visitor Conservation and Tourism Levy) Amendment Act 2019 (2019 No 24).
 - Section 4 **New Zealand** paragraph (c): amended, on 7 May 2015, by [section 4(4)](../2015/48-immigration-amendment-act-2015.md#DLM5655027) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 4 **New Zealand address**: repealed, on 7 May 2015, by [section 4(7)](../2015/48-immigration-amendment-act-2015.md#DLM5655027) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 4 **operator** paragraph (b): replaced, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
+- Section 4 **out of hours**: inserted, on 28 November 2025, by [section 4(1)](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425780) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 - Section 4 **passenger**: replaced, on 5 June 2024, by [section 4](../2024/17-immigration-mass-arrivals-amendment-act-2024.md#LMS797394) of the Immigration (Mass Arrivals) Amendment Act 2024 (2024 No 17).
 - Section 4 **review proceedings** paragraph (a): amended, on 1 March 2017, by [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157) of the Judicial Review Procedure Act 2016 (2016 No 50).
 - Section 4 **scheduled international service**: inserted, on 28 September 2017, by [section 267(2)](../2017/10-intelligence-and-security-act-2017.md#DLM6921343) of the Intelligence and Security Act 2017 (2017 No 10).
@@ -682,12 +710,15 @@ In this Act, unless the context otherwise requires,—
 - (b) on board the same group of craft at the same time; or
 - (c) on board the same group of craft and within such a time period or in such circumstances that each person arrived, or intended to arrive, in New Zealand as part of the group.
 
-(2) In subsection (1), **craft** does not include a craft travelling to New Zealand in the course of a scheduled international service.
+(1A) A group of people arriving on board a group of aircraft are a mass arrival group under subsection (1)(c) if the aircraft arrive within the same 24-hour time period.
+
+(2) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 9A: inserted, on 19 June 2013, by [section 5](../2013/39-immigration-amendment-act-2013.md#DLM4439223) of the Immigration Amendment Act 2013 (2013 No 39).
-- Section 9A(2): amended, on 28 September 2017, by [section 268](../2017/10-intelligence-and-security-act-2017.md#DLM6921349) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 9A(1A): inserted, on 28 November 2025, by [section 5(1)](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425781) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+- Section 9A(2): repealed, on 28 November 2025, by [section 5(2)](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425781) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 
 </details>
 
@@ -888,7 +919,15 @@ This Act binds the Crown.
 
 (3) A decision to grant a visa and entry permission under subsection (1) is in the absolute discretion of the decision maker.
 
+(4) Nothing in [section 15](#DLM1440598) or [16](#DLM1440599) limits the power of the Minister to grant a temporary entry class visa under [section 75A](#LMS1560950).
+
 1987 No 74[ss 7(3), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), [11(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 17(4): inserted, on 28 November 2025, by [section 6](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425783) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+
+</details>
 
 ### Persons unlawfully in New Zealand
 
@@ -1629,15 +1668,47 @@ At any one time, a person may hold only 1 current visa.
   - (i) from the date the visa is granted, if the condition is imposed, varied, or waived when the visa is granted; or
   - (ii) from the date specified in the notice (being a date not earlier than the date of notification), in any other case.
 
-(4A) *\[Repealed\]*
+(4A) The Minister may, by special direction in relation to a class or classes of persons holding resident visas,—
 
-(4B) *\[Repealed\]*
+- (a) vary conditions that would otherwise apply to visas of the relevant types, or that were imposed under this section, that relate to travel to New Zealand:
+- (b) vary or cancel conditions that would otherwise apply to visas of the relevant types or that were imposed under this section.
 
-(4C) *\[Repealed\]*
+(4B) However, the Minister may not make a special direction under subsection (4A) unless satisfied that the special direction is reasonably necessary to respond to 1 or more of the following circumstances:
 
-(4D) *\[Repealed\]*
+- (a) any unusual circumstance:
+- (b) any circumstance that is unable to be dealt with under any other provision of the Act:
+- (c) any circumstance that is outside the Department’s control:
+- (d) any circumstance that poses a challenge to the immigration system.
 
-(4E) *\[Repealed\]*
+(4C) A special direction under subsection (4A) may, without limiting the generality of the manner in which persons may be classified, classify persons to whom a variation or cancellation of a visa condition applies by reference to all or any of the following:
+
+- (a) their nationality:
+- (b) the country or place from which they are travelling or have travelled (whether it is their original or an intermediate point of departure):
+- (c) whether or not they hold, or are required to hold, any particular type of travel or immigration documentation, by whomever issued:
+- (d) the type of visa that they hold:
+- (e) any other type of visa that they have applied for.
+
+(4D) The Minister must certify a special direction made under subsection (4A) as follows:
+
+- (a) the Minister considers that the exercise of the power to make the special direction in the particular situation is reasonably necessary to respond to 1 or more of the following circumstances:
+  - (i) any unusual circumstance:
+  - (ii) any circumstance that is unable to be dealt with under any other provision of the Act:
+  - (iii) any circumstance that is outside the Department’s control:
+  - (iv) any circumstance that poses a challenge to the immigration system; and
+- (b) the Minister considers that the exercise of the power to make the special direction in the particular situation will—
+  - (i) benefit the class or classes of persons to whom it applies; or
+  - (ii) not disadvantage the class or classes of persons to whom it applies; and
+- (c) the Minister has undertaken any consultation that they consider to be appropriate in the particular situation.
+
+(4E) A special direction under subsection (4A)—
+
+- (a) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+- (b) commences in accordance with [section 378(3)](#DLM1441195), even if it is not yet published; and
+- (c) must be published together with an explanation of the effect of the special direction; and
+- (d) must specify—
+  - (i) its duration, which can be no longer than 6 months; and
+  - (ii) any statutory power exercised; and
+  - (iii) the class of persons to whom it applies.
 
 (5) To avoid doubt,—
 
@@ -1648,15 +1719,25 @@ At any one time, a person may hold only 1 current visa.
 
 [Immigration Act 2009](#DLM1440300)
 
-Section 50(4A) to (4E) are repealed at the close of 15 May 2023.
+Section 50(4A) to (4E) are repealed at the close of 15 May 2023. NOTE this message applies to the repealed subsections BEFORE the reinsertion of the same numbered sections on 28 November 2025
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228) | LA19 [s 74(1)(aa)](../2019/58-legislation-act-2019.md#LMS260122) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
-- Section 50(4A): repealed, on the close of 15 May 2023, by section 50(4E).
-- Section 50(4B): repealed, on the close of 15 May 2023, by section 50(4E).
-- Section 50(4C): repealed, on the close of 15 May 2023, by section 50(4E).
-- Section 50(4D): repealed, on the close of 15 May 2023, by section 50(4E).
-- Section 50(4E): repealed, on the close of 15 May 2023, by section 50(4E).
+- Section 50(4A): inserted, on 28 November 2025, by [section 7](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425785) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+- Section 50(4B): inserted, on 28 November 2025, by [section 7](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425785) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+- Section 50(4C): inserted, on 28 November 2025, by [section 7](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425785) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+- Section 50(4D): inserted, on 28 November 2025, by [section 7](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425785) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+- Section 50(4E): inserted, on 28 November 2025, by [section 7](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425785) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 
 </details>
 
@@ -1693,15 +1774,47 @@ Section 50(4A) to (4E) are repealed at the close of 15 May 2023.
   - (i) from the date the visa is granted, if the condition is imposed, varied, or waived when the visa is granted; or
   - (ii) from the date specified in the notice (being a date not earlier than the date of notification), in any other case.
 
-(4A) *\[Repealed\]*
+(4A) The Minister may, by special direction in relation to a class or classes of persons holding temporary entry class visas,—
 
-(4B) *\[Repealed\]*
+- (a) impose further conditions on the visas, whether or not the conditions are specified in the temporary entry instructions in relation to visas of the relevant types:
+- (b) vary or cancel conditions that would otherwise apply to visas of the relevant types or that were imposed under this section.
 
-(4C) *\[Repealed\]*
+(4B) However, the Minister may not make a special direction under subsection (4A) unless satisfied that the special direction is reasonably necessary to respond to 1 or more of the following circumstances:
 
-(4D) *\[Repealed\]*
+- (a) any unusual circumstance:
+- (b) any circumstance that is unable to be dealt with under any other provision of the Act:
+- (c) any circumstance that is outside the Department’s control:
+- (d) any circumstance that poses a challenge to the immigration system.
 
-(4E) *\[Repealed\]*
+(4C) A special direction under subsection (4A) may, without limiting the generality of the manner in which persons may be classified, classify persons to whom a further visa condition, or a variation or cancellation of a visa condition, applies by reference to all or any of the following:
+
+- (a) their nationality:
+- (b) the country or place from which they are travelling or have travelled (whether it is their original or an intermediate point of departure):
+- (c) whether or not they hold, or are required to hold, any particular type of travel or immigration documentation, by whomever issued:
+- (d) the type of visa that they hold:
+- (e) any other type of visa that they have applied for.
+
+(4D) The Minister must certify a special direction made under subsection (4A) as follows:
+
+- (a) the Minister considers that the exercise of the power to make the special direction in the particular situation is reasonably necessary to respond to 1 or more of the following circumstances:
+  - (i) any unusual circumstance:
+  - (ii) any circumstance that is unable to be dealt with under any other provision of the Act:
+  - (iii) any circumstance that is outside the Department’s control:
+  - (iv) any circumstance that poses a challenge to the immigration system; and
+- (b) the Minister considers that the exercise of the power to make the special direction in the particular situation will—
+  - (i) benefit the class or classes of persons to whom it applies; or
+  - (ii) not disadvantage the class or classes of persons to whom it applies; and
+- (c) the Minister has undertaken any consultation that they consider to be appropriate in the particular situation.
+
+(4E) A special direction under subsection (4A)—
+
+- (a) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+- (b) commences in accordance with [section 378(3)](#DLM1441195), even if it is not yet published; and
+- (c) must be published together with an explanation of the effect of the special direction; and
+- (d) must specify—
+  - (i) its duration, which can be no longer than 6 months; and
+  - (ii) any statutory power exercised; and
+  - (iii) the class of persons to whom it applies.
 
 (5) Nothing in this section applies to a temporary entry class visa that is subject to restricted temporary entry instructions.
 
@@ -1709,15 +1822,25 @@ Section 50(4A) to (4E) are repealed at the close of 15 May 2023.
 
 [Immigration Act 2009](#DLM1440300)
 
-Section 52(4A) to (4E) are repealed at the close of 15 May 2023.
+Section 52(4A) to (4E) are repealed at the close of 15 May 2023. NOTE this message applies to the repealed subsections BEFORE the reinsertion of the same numbered sections on 28 November 2025
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228) | LA19 [s 74(1)(aa)](../2019/58-legislation-act-2019.md#LMS260122) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
-- Section 52(4A): repealed, on the close of 15 May 2023, by section 52(4E).
-- Section 52(4B): repealed, on the close of 15 May 2023, by section 52(4E).
-- Section 52(4C): repealed, on the close of 15 May 2023, by section 52(4E).
-- Section 52(4D): repealed, on the close of 15 May 2023, by section 52(4E).
-- Section 52(4E): repealed, on the close of 15 May 2023, by section 52(4E).
+- Section 52(4A): inserted, on 28 November 2025, by [section 8](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425786) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+- Section 52(4B): inserted, on 28 November 2025, by [section 8](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425786) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+- Section 52(4C): inserted, on 28 November 2025, by [section 8](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425786) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+- Section 52(4D): inserted, on 28 November 2025, by [section 8](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425786) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+- Section 52(4E): inserted, on 28 November 2025, by [section 8](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425786) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 
 </details>
 
@@ -1744,15 +1867,47 @@ Section 52(4A) to (4E) are repealed at the close of 15 May 2023.
   - (i) from the date the visa is granted, if the condition is imposed, varied, or waived when the visa is granted; or
   - (ii) from the date specified in the notice (being a date not earlier than the date of notification), in any other case.
 
-(4A) *\[Repealed\]*
+(4A) The Minister may, by special direction in relation to a class or classes of persons holding temporary entry class visas subject to restricted temporary entry instructions,—
 
-(4B) *\[Repealed\]*
+- (a) impose further conditions on the visas, whether or not the conditions are specified in the restricted temporary entry instructions in relation to visas of the relevant types:
+- (b) vary or cancel conditions that would otherwise apply to visas of the relevant types or that were imposed under this section.
 
-(4C) *\[Repealed\]*
+(4B) However, the Minister may not make a special direction under subsection (4A) unless satisfied that the special direction is reasonably necessary to respond to 1 or more of the following circumstances:
 
-(4D) *\[Repealed\]*
+- (a) any unusual circumstance:
+- (b) any circumstance that is unable to be dealt with under any other provision of the Act:
+- (c) any circumstance that is outside the Department’s control:
+- (d) any circumstance that poses a challenge to the immigration system.
 
-(4E) *\[Repealed\]*
+(4C) A special direction under subsection (4A) may, without limiting the generality of the manner in which persons may be classified, classify persons to whom a further visa condition, or a variation or cancellation of a visa condition, applies by reference to all or any of the following:
+
+- (a) their nationality:
+- (b) the country or place from which they are travelling or have travelled (whether it is their original or an intermediate point of departure):
+- (c) whether or not they hold, or are required to hold, any particular type of travel or immigration documentation, by whomever issued:
+- (d) the type of visa that they hold:
+- (e) any other type of visa that they have applied for.
+
+(4D) The Minister must certify a special direction made under subsection (4A) as follows:
+
+- (a) the Minister considers that the exercise of the power to make the special direction in the particular situation is reasonably necessary to respond to 1 or more of the following circumstances:
+  - (i) any unusual circumstance:
+  - (ii) any circumstance that is unable to be dealt with under any other provision of the Act:
+  - (iii) any circumstance that is outside the Department’s control:
+  - (iv) any circumstance that poses a challenge to the immigration system; and
+- (b) the Minister considers that the exercise of the power to make the special direction in the particular situation will—
+  - (i) benefit the class or classes of persons to whom it applies; or
+  - (ii) not disadvantage the class or classes of persons to whom it applies; and
+- (c) the Minister has undertaken any consultation that they consider to be appropriate in the particular situation.
+
+(4E) A special direction under subsection (4A)—
+
+- (a) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+- (b) commences in accordance with [section 378(3)](#DLM1441195), even if it is not yet published; and
+- (c) must be published together with an explanation of the effect of the special direction; and
+- (d) must specify—
+  - (i) its duration, which can be no longer than 6 months; and
+  - (ii) any statutory power exercised; and
+  - (iii) the class of persons to whom it applies.
 
 (5) To avoid doubt, subsection (2) applies whether the temporary entry class visa was granted as an exception to temporary entry instructions or otherwise.
 
@@ -1760,15 +1915,25 @@ Section 52(4A) to (4E) are repealed at the close of 15 May 2023.
 
 [Immigration Act 2009](#DLM1440300)
 
-Section 53(4A) to (4E) are repealed at the close of 15 May 2023.
+Section 53(4A) to (4E) are repealed at the close of 15 May 2023. NOTE this message applies to the repealed subsections BEFORE the reinsertion of the same numbered sections on 28 November 2025
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228) | LA19 [s 74(1)(aa)](../2019/58-legislation-act-2019.md#LMS260122) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
-- Section 53(4A): repealed, on the close of 15 May 2023, by section 53(4E).
-- Section 53(4B): repealed, on the close of 15 May 2023, by section 53(4E).
-- Section 53(4C): repealed, on the close of 15 May 2023, by section 53(4E).
-- Section 53(4D): repealed, on the close of 15 May 2023, by section 53(4E).
-- Section 53(4E): repealed, on the close of 15 May 2023, by section 53(4E).
+- Section 53(4A): inserted, on 28 November 2025, by [section 9](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425787) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+- Section 53(4B): inserted, on 28 November 2025, by [section 9](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425787) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+- Section 53(4C): inserted, on 28 November 2025, by [section 9](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425787) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+- Section 53(4D): inserted, on 28 November 2025, by [section 9](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425787) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+- Section 53(4E): inserted, on 28 November 2025, by [section 9](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425787) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 
 </details>
 
@@ -1851,30 +2016,69 @@ Section 53(4A) to (4E) are repealed at the close of 15 May 2023.
 
 (2) The applicant must provide his or her contact address and address for service.
 
-(3) *\[Repealed\]*
+(3) The Minister may, by special direction, waive 1 or more of the prescribed requirements for applying for a visa (whether at an immigration control area or otherwise) in respect of a class or classes of persons.
 
-(4) *\[Repealed\]*
+(4) However, the Minister may not make a special direction under subsection (3) unless satisfied that the special direction is reasonably necessary to respond to 1 or more of the following circumstances:
 
-(5) *\[Repealed\]*
+- (a) any unusual circumstance:
+- (b) any circumstance that is unable to be dealt with under any other provision of the Act:
+- (c) any circumstance that is outside the Department’s control:
+- (d) any circumstance that poses a challenge to the immigration system.
 
-(6) *\[Repealed\]*
+(5) A waiver made in accordance with subsection (3) may, without limiting the generality of the manner in which persons may be classified, classify persons to whom the waiver applies by reference to all or any of the following:
 
-(7) *\[Repealed\]*
+- (a) their nationality:
+- (b) the country or place from which they are travelling or have travelled (whether it is their original or an intermediate point of departure):
+- (c) whether or not they hold, or are required to hold, any particular type of travel or immigration documentation, by whomever issued:
+- (d) the type of visa that they hold:
+- (e) any other type of visa that they have applied for.
+
+(6) The Minister must certify a special direction made under subsection (3) as follows:
+
+- (a) the Minister considers that the exercise of the power to make the special direction in the particular situation is reasonably necessary to respond to 1 or more of the following circumstances:
+  - (i) any unusual circumstance:
+  - (ii) any circumstance that is unable to be dealt with under any other provision of the Act:
+  - (iii) any circumstance that is outside the Department’s control:
+  - (iv) any circumstance that poses a challenge to the immigration system; and
+- (b) the Minister considers that the exercise of the power to make the special direction in the particular situation will—
+  - (i) benefit the class or classes of persons to whom it applies; or
+  - (ii) not disadvantage the class or classes of persons to whom it applies; and
+- (c) the Minister has undertaken any consultation that they consider to be appropriate in the particular situation.
+
+(7) A special direction under subsection (3)—
+
+- (a) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+- (b) commences in accordance with [section 378(3)](#DLM1441195), even if it is not yet published; and
+- (c) must be published together with an explanation of the effect of the special direction; and
+- (d) must specify—
+  - (i) its duration, which can be no longer than 6 months; and
+  - (ii) any statutory power exercised; and
+  - (iii) the class of persons to whom it applies.
 
 2023-05-16
 
 [Immigration Act 2009](#DLM1440300)
 
-Section 57(3) to (7) are repealed at the close of 15 May 2023.
+Section 57(3) to (7) are repealed at the close of 15 May 2023. NOTE this message applies to the repealed subsections BEFORE the reinsertion of the same numbered sections on 28 November 2025
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228) | LA19 [s 74(1)(aa)](../2019/58-legislation-act-2019.md#LMS260122) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 57(2): replaced, on 7 May 2015, by [section 17](../2015/48-immigration-amendment-act-2015.md#DLM5655055) of the Immigration Amendment Act 2015 (2015 No 48).
-- Section 57(3): repealed, on the close of 15 May 2023, by section 57(7).
-- Section 57(4): repealed, on the close of 15 May 2023, by section 57(7).
-- Section 57(5): repealed, on the close of 15 May 2023, by section 57(7).
-- Section 57(6): repealed, on the close of 15 May 2023, by section 57(7).
-- Section 57(7): repealed, on the close of 15 May 2023, by section 57(7).
+- Section 57(3): inserted, on 28 November 2025, by [section 10](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425788) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+- Section 57(4): inserted, on 28 November 2025, by [section 10](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425788) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+- Section 57(5): inserted, on 28 November 2025, by [section 10](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425788) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+- Section 57(6): inserted, on 28 November 2025, by [section 10](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425788) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+- Section 57(7): inserted, on 28 November 2025, by [section 10](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425788) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 
 </details>
 
@@ -1950,6 +2154,25 @@ Where an application for a visa is made by or for a person under 18 years of age
 
 </details>
 
+<a id="LMS1560943"></a>
+
+#### 61A Grant of visa to individual
+
+(1) The Minister may at any time, of the Minister’s own volition, grant a visa of any type to a person who—
+
+- (a) is outside New Zealand; or
+- (b) is in New Zealand and holds a temporary entry class visa.
+
+(2) A visa may be granted under subsection (1) even if the grant is contrary to immigration instructions.
+
+(3) A decision to grant a visa under subsection (1) is in the Minister’s absolute discretion.
+
+<details><summary>Amendment history</summary>
+
+- Section 61A: inserted, on 28 November 2025, by [section 11](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425791) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+
+</details>
+
 <a id="LMS346726"></a>
 
 #### 61A Grant of visas by special direction
@@ -1967,6 +2190,69 @@ Section 61A is repealed at the close of 15 May 2023.
 </details>
 
 *\[Repealed\]*
+
+<a id="LMS1560959"></a>
+
+#### 61B Grant of visas to class of persons by special direction
+
+(1) The Minister may, at any time of the Minister’s own volition, by special direction, grant visas of any type to a class or classes of persons who—
+
+- (a) are outside New Zealand; or
+- (b) are in New Zealand and hold temporary entry class visas.
+
+(2) A visa may be granted under subsection (1) even if the grant is contrary to immigration instructions.
+
+(3) However, the Minister may not make a special direction under subsection (1) unless satisfied that the special direction is reasonably necessary to respond to 1 or more of the following circumstances:
+
+- (a) any unusual circumstance:
+- (b) any circumstance that is unable to be dealt with under any other provision of the Act:
+- (c) any circumstance that is outside the Department’s control:
+- (d) any circumstance that poses a challenge to the immigration system.
+
+(4) A special direction under subsection (1) may, without limiting the generality of the manner in which persons may be classified, classify persons to whom a visa is granted by reference to all or any of the following:
+
+- (a) their nationality:
+- (b) the country or place from which they are travelling or have travelled (whether it is their original or an intermediate point of departure):
+- (c) whether or not they hold, or are required to hold, any particular type of travel or immigration documentation, by whomever issued:
+- (d) any type of visa that they hold or have applied for.
+
+(5) The Minister must certify a special direction made under subsection (1) as follows:
+
+- (a) the Minister considers that the exercise of the power to make the special direction in the particular situation is reasonably necessary to respond to 1 or more of the following circumstances:
+  - (i) any unusual circumstance:
+  - (ii) any circumstance that is unable to be dealt with under any other provision of the Act:
+  - (iii) any circumstance that is outside the Department’s control:
+  - (iv) any circumstance that poses a challenge to the immigration system; and
+- (b) the Minister considers that the exercise of the power to make the special direction in the particular situation will—
+  - (i) benefit the class or classes of persons to whom it applies; or
+  - (ii) not disadvantage the class or classes of persons to whom it applies; and
+- (c) the Minister has undertaken any consultation that they consider to be appropriate in the particular situation.
+
+(6) A special direction under subsection (1)—
+
+- (a) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+- (b) commences in accordance with [section 378(3)](#DLM1441195), even if it is not yet published; and
+- (c) must be published together with an explanation of the effect of the special direction; and
+- (d) must specify—
+  - (i) its duration, which can be no longer than 6 months; and
+  - (ii) any statutory power exercised; and
+  - (iii) the class of persons to whom it applies.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228) | LA19 [s 74(1)(aa)](../2019/58-legislation-act-2019.md#LMS260122) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 61B: inserted, on 28 November 2025, by [section 11](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425791) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+
+</details>
 
 <a id="DLM1440674"></a>
 
@@ -2193,11 +2479,19 @@ The following classes of visa may be granted under this Act:
 
 (3) A person may apply for a resident visa or a permanent resident visa in response to an invitation to apply only if the application is made in the time frame specified in the residence instructions.
 
+(3A) No person whose residence class visa has been cancelled under [section 75A](#LMS1560950) may apply for a residence class visa.
+
 (4) To avoid doubt, no limited visa holder, interim visa holder, transit visa holder, or person who is liable for deportation may apply for a residence class visa.
 
 (5) However, the Minister, in his or her absolute discretion, may grant a residence class visa to a person to whom subsection (4) applies.
 
 1987 No 74 [s 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 71(3A): inserted, on 28 November 2025, by [section 12](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425792) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+
+</details>
 
 <a id="DLM1440687"></a>
 
@@ -2252,6 +2546,34 @@ The holder of a permanent resident visa is entitled—
 
 - (a) permitting the person to stay in New Zealand; and
 - (b) subject to any conditions specified in residence instructions certified for the purposes of this section at the time the person renounced or was deprived of his or her citizenship.
+
+<a id="LMS1560950"></a>
+
+#### 75A Cancellation of residence class visa of person threatening security
+
+(1) The Minister may cancel a person’s residence class visa if—
+
+- (a) the Minister has certified under [section 163(1)](#DLM1440851) that the person constitutes a threat or risk to security; but
+- (b) a refugee and protection officer has determined under [section 164(5)](#DLM1440853) that [section 164(3) or (4)](#DLM1440853) does not allow the person to be deported.
+
+(2) If the Minister cancels a visa under subsection (1), the Minister must grant the person a temporary entry class visa of a type that the Minister thinks fit.
+
+(3) The expiry date of a temporary entry class visa granted under subsection (2) is a matter for the discretion of the Minister.
+
+(4) A person granted a temporary entry class visa under subsection (2) may apply to the Minister for a further temporary entry class visa if the criteria for cancellation set out in subsection (1) still apply to that person.
+
+(5) On receipt of an application under subsection (4), the Minister, if satisfied that the criteria for cancellation set out in subsection (1) still apply to that person,—
+
+- (a) must grant a further temporary entry class visa of a type that the Minister thinks fit; and
+- (b) may—
+  - (i) impose on the visa granted any conditions that the Minister thinks fit; or
+  - (ii) vary or waive conditions that would otherwise apply to it.
+
+<details><summary>Amendment history</summary>
+
+- Section 75A: inserted, on 28 November 2025, by [section 13](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425794) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+
+</details>
 
 ### Temporary entry class visas: provisions applying to all types
 
@@ -2356,7 +2678,8 @@ Section 78A is repealed at the close of 15 May 2023.
 
 - (a) a person, including a person to whom a visa waiver applies, who is outside New Zealand and who wishes to come to New Zealand for any purpose for which a temporary visa may be granted:
 - (b) a person arriving in New Zealand and to whom a visa waiver applies:
-- (c) a person who is onshore, is the holder of a temporary visa, and is either—
+- (c) a person who is onshore, is the holder of a temporary visa, and is—
+  - (iaaa) a person to whom [section 75A(2)](#LMS1560950) applies; or
   - (i) a person to whom [section 150(1) and (2)](#DLM1440834) do not apply; or
   - (ii) a claimant to whom [section 150(3)](#DLM1440834) applies:
 - (d) a person who is a member of a mass arrival group and has the responsibility of applying for a visa under [section 103(1)(daa)](#DLM1440738).
@@ -2378,6 +2701,8 @@ Section 78A is repealed at the close of 15 May 2023.
 
 <details><summary>Amendment history</summary>
 
+- Section 79(1)(c): amended, on 28 November 2025, by [section 14(a)](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425795) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+- Section 79(1)(c)(iaaa): inserted, on 28 November 2025, by [section 14(b)](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425795) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 - Section 79(1)(d): inserted, on 5 June 2024, by [section 5](../2024/17-immigration-mass-arrivals-amendment-act-2024.md#LMS797395) of the Immigration (Mass Arrivals) Amendment Act 2024 (2024 No 17).
 
 </details>
@@ -2623,6 +2948,116 @@ At any time before the transit period of a transit passenger expires, an immigra
 <details><summary>Amendment history</summary>
 
 - Section 91: replaced, on 6 November 2015, by [section 25](../2015/48-immigration-amendment-act-2015.md#DLM5655065) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
+
+### Special directions to extend temporary entry class visas and transit visas
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 28 November 2025, by [section 15](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425800) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+
+</details>
+
+<a id="LMS1560960"></a>
+
+#### 91A Extension of temporary entry class visas and transit visas by special direction
+
+(1) The Minister may, by special direction in relation to a class or classes of persons holding the following visas, extend the visas by a period of up to 9 months from the date on which they would otherwise expire:
+
+- (a) temporary entry class visas (excluding those visas that are subject to restricted temporary entry instructions):
+- (b) temporary entry class visas subject to restricted temporary entry instructions:
+- (c) transit visas.
+
+(2) However, the Minister may not make a special direction under subsection (1) unless satisfied that the special direction is reasonably necessary to respond to 1 or more of the following circumstances:
+
+- (a) any unusual circumstance:
+- (b) any circumstance that is unable to be dealt with under any other provision of the Act:
+- (c) any circumstance that is outside the Department’s control:
+- (d) any circumstance that poses a challenge to the immigration system.
+
+(3) A visa extended under subsection (1)(a) or (b) must, for all purposes, be treated as if it continues to be a current visa allowing a person to travel to New Zealand, apply for entry permission, and stay in New Zealand until the earlier of the following events:
+
+- (a) the cancellation of the visa:
+- (b) the expiry of the period of the extension.
+
+(4) A transit visa extended under subsection (1)(c) must, for all purposes, be treated as if it continues to be a current visa giving the holder of the visa permission to travel to New Zealand, and to remain, for no longer than the transit period,—
+
+- (a) on the craft concerned; or
+- (b) in an immigration control area; or
+- (c) in the custody of the Police.
+
+(5) Subsection (1) does not require—
+
+- (a) the endorsement or modification of the visa; or
+- (b) the issue of a document extending the visa; or
+- (c) the grant of a new visa.
+
+(6) A visa extension under subsection (1) may, without limiting the generality of the manner in which persons may be classified, classify persons to whom the extension applies by reference to all or any of the following:
+
+- (a) their nationality:
+- (b) the country or place from which they are travelling or have travelled (whether it is their original or an intermediate point of departure):
+- (c) whether or not they hold, or are required to hold, any particular type of travel or immigration documentation, by whomever issued:
+- (d) the type of visa that they hold.
+
+(7) The Minister must certify a special direction made under subsection (1) as follows:
+
+- (a) the Minister considers that the exercise of the power to make the special direction in the particular situation is reasonably necessary to respond to 1 or more of the following circumstances:
+  - (i) any unusual circumstance:
+  - (ii) any circumstance that is unable to be dealt with under any other provision of the Act:
+  - (iii) any circumstance that is outside the Department’s control:
+  - (iv) any circumstance that poses a challenge to the immigration system; and
+- (b) the Minister considers that the exercise of the power to make the special direction in the particular situation will—
+  - (i) benefit the class or classes of persons to whom it applies; or
+  - (ii) not disadvantage the class or classes of persons to whom it applies; and
+- (c) the Minister has undertaken any consultation that they consider to be appropriate in the particular situation.
+
+(8) A special direction under subsection (1)—
+
+- (a) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+- (b) commences in accordance with [section 378(3)](#DLM1441195), even if it is not yet published; and
+- (c) must be published together with an explanation of the effect of the special direction; and
+- (d) must specify—
+  - (i) its duration, which can be no longer than 6 months; and
+  - (ii) any statutory power exercised; and
+  - (iii) the class of persons to whom it applies.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228) | LA19 [s 74(1)(aa)](../2019/58-legislation-act-2019.md#LMS260122) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 91A: inserted, on 28 November 2025, by [section 15](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425800) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+
+</details>
+
+### Reporting to Minister about grant of visas by special direction
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 28 November 2025, by [section 15](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425800) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+
+</details>
+
+<a id="LMS1560962"></a>
+
+#### 91B Departmental annual report to record exercise of power to make special directions (class of persons)
+
+The chief executive must include in every annual report prepared by the chief executive for the purposes of [section 43](../1989/44-public-finance-act-1989.md#DLM162464) of the Public Finance Act 1989—
+
+- (a) the number of times that the power to make a special direction under [sections 50(4A)](#DLM1440653), [52(4A)](#DLM1440656), [53(4A)](#DLM1440657), [57(3)](#DLM1440666), [61B(1)](#LMS1560959), and [91A(1)](#LMS1560960) has been used in the financial year and the previous 3 financial years (if applicable); and
+- (b) the reasons for which any special directions under [sections 50(4A)](#DLM1440653), [52(4A)](#DLM1440656), [53(4A)](#DLM1440657), [57(3)](#DLM1440666), [61B(1)](#LMS1560959), and [91A(1)](#LMS1560960) were made in the financial year.
+
+<details><summary>Amendment history</summary>
+
+- Section 91B: inserted, on 28 November 2025, by [section 15](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425800) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 
 </details>
 
@@ -4259,7 +4694,7 @@ When making a determination under [section 143](#DLM1440823), [145](#DLM1440825)
   - (iii) not later than 2 years after the person first held a residence class visa; or
 - (b) of an offence for which the court has the power to impose imprisonment for a term of 2 years or more, if the offence was committed not later than 5 years after the person first held a residence class visa; or
 - (c) of an offence and sentenced to imprisonment for a term of 5 years or more (or for an indeterminate period capable of running for 5 years or more), if the offence was committed not later than 10 years after the person first held a residence class visa; or
-- (d) of an offence against [section 350(1)](#DLM1441157) or [351](#DLM1441158), if the offence was committed not later than 10 years after the person first held a residence class visa, and whether that visa was granted before or after this paragraph comes into force.
+- (d) of an offence against [section 350(1)](#DLM1441157), [351](#DLM1441158), or [351A](#LMS1561374), if the offence was committed not later than 10 years after the person first held a residence class visa, and whether that visa was granted before or after this paragraph comes into force.
 
 (2) A person liable for deportation under this section may, not later than 28 days after being served with a deportation liability notice, appeal to the Tribunal—
 
@@ -4297,7 +4732,7 @@ When making a determination under [section 143](#DLM1440823), [145](#DLM1440825)
 
 - Section 161(1)(c): amended, on 7 May 2015, by [section 43(1)](../2015/48-immigration-amendment-act-2015.md#DLM5655094) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 161(1)(d): inserted, on 7 May 2015, by [section 43(2)](../2015/48-immigration-amendment-act-2015.md#DLM5655094) of the Immigration Amendment Act 2015 (2015 No 48).
-- Section 161(1)(d): amended, on 6 January 2024, by [section 13](../2023/36-worker-protection-migrant-and-other-employees-act-2023.md#LMS761175) of the Worker Protection (Migrant and Other Employees) Act 2023 (2023 No 36).
+- Section 161(1)(d): amended, on 28 November 2025, by [section 20(4)](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425805) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 - Section 161(3): amended, on 7 May 2015, by [section 43(3)](../2015/48-immigration-amendment-act-2015.md#DLM5655094) of the Immigration Amendment Act 2015 (2015 No 48).
 
 </details>
@@ -5511,7 +5946,7 @@ If the Tribunal decides that an appeal against liability for deportation should 
 
 (3) If the appellant is subject to residence or reporting requirements under [section 315](#DLM1441106), an immigration officer must immediately notify, in writing, the appellant (and, if applicable, his or her guarantor) that the appellant's liability for deportation is cancelled, and the appellant ceases to be subject to those requirements.
 
-(4) If the appellant has been released on conditions under [section 320](#DLM1441112), an immigration officer must immediately notify, in writing, the appellant that his or her liability for deportation is cancelled, and the appellant ceases to be subject to those conditions.
+(4) If the appellant has been released on conditions under [section 324F](#LMS1561290), an immigration officer must immediately notify, in writing, the appellant that his or her liability for deportation is cancelled, and the appellant ceases to be subject to those conditions.
 
 (5) Subsection (1) applies unless—
 
@@ -5522,6 +5957,12 @@ If the Tribunal decides that an appeal against liability for deportation should 
 (6) Nothing in this section limits [section 209](#DLM1440925).
 
 1987 No 74 [s 107](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 211(4): amended, on 28 November 2025, by [section 26](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425807) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75)
+
+</details>
 
 <a id="DLM1440928"></a>
 
@@ -5555,7 +5996,7 @@ If the Tribunal decides that an appeal against liability for deportation should 
 
 (3) If the person is subject to residence or reporting requirements under [section 315](#DLM1441106), an immigration officer must immediately notify, in writing, the person and the person's guarantor (if applicable) that the person's liability for deportation is suspended, and the person ceases to be subject to those requirements.
 
-(4) If the person has been released on conditions under [section 320](#DLM1441112), an immigration officer must immediately notify, in writing, the person that his or her liability for deportation is suspended, and the person ceases to be subject to those conditions.
+(4) If the person has been released on conditions under [section 324F](#LMS1561290), an immigration officer must immediately notify, in writing, the person that his or her liability for deportation is suspended, and the person ceases to be subject to those conditions.
 
 (5) If the Minister determines that a person has met any conditions imposed by the Tribunal under [section 212(1)](#DLM1440928) for the duration of the suspension, the Minister must cancel the person's liability for deportation and notify the Tribunal accordingly.
 
@@ -5564,6 +6005,7 @@ If the Tribunal decides that an appeal against liability for deportation should 
 <details><summary>Amendment history</summary>
 
 - Section 213(1)(d): amended, on 26 November 2024, by [section 15](../2024/48-citizenship-western-samoa-restoration-amendment-act-2024.md#LMS983316) of the Citizenship (Western Samoa) (Restoration) Amendment Act 2024 (2024 No 48).
+- Section 213(4): amended, on 28 November 2025, by [section 27](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425808) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 
 </details>
 
@@ -6588,11 +7030,17 @@ No Judge or member of the Tribunal is disqualified from hearing any proceedings 
 
 (2) If the person has been arrested and detained under [Part 9](#DLM1441096), the Department must contact the designated agency as soon as practicable after the person is arrested and detained and make arrangements for a special advocate to whom [section 264(5)](#DLM1441001) applies to be available, on behalf of the person, for the warrant of commitment hearing.
 
-(3) If the person has been detained under a warrant of commitment, or released on conditions under [section 320](#DLM1441112), the Department must contact the designated agency as soon as practicable after it becomes apparent that this section applies to the person and make arrangements for a special advocate to whom [section 264(5)](#DLM1441001) applies to be available, on behalf of the person, for the hearing of the application.
+(3) If the person has been detained under a warrant of commitment, or released on conditions under [section 324F](#LMS1561290), the Department must contact the designated agency as soon as practicable after it becomes apparent that this section applies to the person and make arrangements for a special advocate to whom [section 264(5)](#DLM1441001) applies to be available, on behalf of the person, for the hearing of the application.
 
 (4) If an application on a matter to which subsection (2) or (3) applies is made directly to the High Court, or is transferred to the High Court, the special advocate concerned must be provided with access to the classified information provided to the High Court before the application is heard (and he or she may not unreasonably refuse to be provided with access to the classified information).
 
 (5) The designated agency must not provide the name of a special advocate unless the special advocate is reasonably available, having regard to the time frames in [Part 9](#DLM1441096).
+
+<details><summary>Amendment history</summary>
+
+- Section 266(3): amended, on 28 November 2025, by [section 28](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425809) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+
+</details>
 
 <a id="DLM1441005"></a>
 
@@ -6659,12 +7107,18 @@ No Judge or member of the Tribunal is disqualified from hearing any proceedings 
 
 (1) To the extent that a special advocate is acting in accordance with the requirements of this Act, he or she is not guilty of—
 
-- (a) misconduct within the meaning of [section 9](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM365708) of the Lawyers and Conveyancers Act 2006; or
+- (a) misconduct within the meaning of [section 7](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM365705) of the Lawyers and Conveyancers Act 2006; or
 - (b) unsatisfactory conduct within the meaning of [section 12](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM365712) of that Act.
 
 (2) To avoid doubt, the provisions of this Act apply despite the requirements of any practice rules made and approved under the [Lawyers and Conveyancers Act 2006](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938).
 
 (3) No person is personally liable for any act done or omitted to be done in good faith, in his or her capacity as a special advocate, in accordance with the requirements or provisions of this Act or of any regulations made under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 268(1)(a): amended, on 28 November 2025, by [section 29](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425810) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+
+</details>
 
 <a id="DLM1441008"></a>
 
@@ -6904,7 +7358,7 @@ The persons and bodies who may be required by certificate under [section 274](#D
 
 **premises** means any premises, including a dwellinghouse and any ship or other vessel or vehicle
 
-**specified employee** means a person who an immigration officer believes on reasonable grounds is or may be an employee of an employer who the immigration officer has good cause to suspect is committing an offence under [section 350](#DLM1441157) or [351](#DLM1441158)
+**specified employee** means a person who an immigration officer believes on reasonable grounds is or may be an employee of an employer who the immigration officer has good cause to suspect is committing an offence under [section 350](#DLM1441157), [351](#DLM1441158), or [351A](#LMS1561374)
 
 **specified person** means a person who an immigration officer believes on reasonable grounds is or may be a person who—
 
@@ -6941,6 +7395,7 @@ The persons and bodies who may be required by certificate under [section 274](#D
 <details><summary>Amendment history</summary>
 
 - Section 277A: inserted, on 6 May 2016, by [section 66](../2015/48-immigration-amendment-act-2015.md#DLM5655120) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 277A(1) **specified employee**: amended, on 28 November 2025, by [section 30](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425813) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 
 </details>
 
@@ -6970,13 +7425,14 @@ The persons and bodies who may be required by certificate under [section 274](#D
 (1) The chief executive must include in every annual report prepared by the chief executive for the purposes of [section 43](../1989/44-public-finance-act-1989.md#DLM162464) of the Public Finance Act 1989—
 
 - (a) the number of occasions during the period covered by the report on which immigration officers exercised the powers conferred by [section 277A(3)(a) or (b)](#DLM6835905), or both; and
-- (b) the number of persons charged during the period covered by the report with an offence under [section 350](#DLM1441157) or [351](#DLM1441158), if the collection of evidence relevant to the offence was significantly assisted by the exercise of the powers under [section 277A(3)(a) or (b)](#DLM6835905), or both.
+- (b) the number of persons charged during the period covered by the report with an offence under [section 350](#DLM1441157), [351](#DLM1441158), or [351A](#LMS1561374), if the collection of evidence relevant to the offence was significantly assisted by the exercise of the powers under [section 277A(3)(a) or (b)](#DLM6835905), or both.
 
 (2) To avoid doubt, this section does not require the chief executive to include in any annual report information about an entry or a search undertaken by consent.
 
 <details><summary>Amendment history</summary>
 
 - Section 277C: inserted, on 6 May 2016, by [section 66](../2015/48-immigration-amendment-act-2015.md#DLM5655120) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 277C(1)(b): amended, on 28 November 2025, by [section 31](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425814) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 
 </details>
 
@@ -7257,17 +7713,31 @@ An immigration officer may, at any time of day or night, without a warrant or an
 
 #### 286 Powers of entry and search relating to deportation
 
-For the purpose of serving any deportation liability notice, deportation order, or removal order, or executing a deportation order or removal order, an immigration officer may, without further authority than this section, and by force if necessary,—
+(1) For the purpose of serving any deportation liability notice, deportation order, or removal order, or executing a deportation order or removal order, an immigration officer may, without further authority than this section, and by force if necessary,—
 
 - (a) enter and search at any reasonable time by day or night any building or premises in which the officer believes on reasonable grounds that the person named in the notice or order is present; and
 - (b) serve the notice or order, or execute the deportation order or removal order.
+
+(2) However, if an immigration officer intends to enter a dwelling or marae out of hours and search for the person named in the deportation liability notice, deportation order, or removal order and for the purposes set out in subsection (1), they must first obtain a warrant authorising them to do so.
+
+(3) In this section and in [section 293B](#LMS1561093),—
+
+**dwelling** means any building or part of a building that is used for residential accommodation of any kind, and includes a garage or shed associated with the building or part of the building
+
+**out of hours** means—
+
+- (a) Monday to Friday between 9 pm and 7 am on the following day:
+- (b) any time on a Saturday or Sunday:
+- (c) any time on a public holiday (as specified in [section 44(1)](../2003/129-holidays-act-2003.md#DLM237120) of the Holidays Act 2003).
 
 1987 No 74 [s 137(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
 
 <details><summary>Amendment history</summary>
 
-- Section 286: amended, on 7 May 2015, by [section 72(1)](../2015/48-immigration-amendment-act-2015.md#DLM5655141) of the Immigration Amendment Act 2015 (2015 No 48).
-- Section 286(b): amended, on 7 May 2015, by [section 72(2)](../2015/48-immigration-amendment-act-2015.md#DLM5655141) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 286(1): amended, on 7 May 2015, by [section 72(1)](../2015/48-immigration-amendment-act-2015.md#DLM5655141) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 286(1)(b): amended, on 7 May 2015, by [section 72(2)](../2015/48-immigration-amendment-act-2015.md#DLM5655141) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 286(2): inserted, on 28 November 2025, by [section 32](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425819) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+- Section 286(3): inserted, on 28 November 2025, by [section 32](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425819) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 
 </details>
 
@@ -7446,6 +7916,67 @@ For the purposes of this Act, a constable has all the powers of an immigration o
 <details><summary>Amendment history</summary>
 
 - Section 293A: replaced, on 7 May 2015, by [section 75](../2015/48-immigration-amendment-act-2015.md#DLM5655151) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
+
+<a id="LMS1561093"></a>
+
+#### 293B Application for warrant to enter and search relating to deportation
+
+(1) An immigration officer may apply for a warrant to enter a dwelling or marae and search for a person named in a deportation liability notice, deportation order, or removal order out of hours.
+
+(2) The application must be made to a District Court Judge in the manner provided for in [section 98](../2012/24-search-and-surveillance-act-2012.md#DLM2136789) of the Search and Surveillance Act 2012.
+
+(3) The application must, in addition to the particulars set out in [section 98(1)](../2012/24-search-and-surveillance-act-2012.md#DLM2136789) of the Search and Surveillance Act 2012,—
+
+- (a) set out how the proposed entry and search is intended to be carried out; and
+- (b) include an assessment of how the proposed entry and search takes into account the culture of the person named in a deportation liability notice, deportation order, or removal order and anyone else who may be present in the dwelling or marae; and
+- (c) consider the potential impact of the proposed entry and search on anyone else who may be present in the dwelling or marae, including—
+  - (i) children; and
+  - (ii) elderly persons; and
+  - (iii) other vulnerable persons; and
+- (d) demonstrate that reasonable alternatives to the proposed entry and search have been considered; and
+- (e) include an assessment of whether the proposed entry and search is reasonable, proportionate, and in the public interest.
+
+(4) A District Court Judge may issue a warrant to an immigration officer if the Judge is satisfied that—
+
+- (a) there are reasonable grounds to believe that the person specified in the application is liable for deportation from New Zealand; and
+- (b) there are reasonable grounds to believe that the person is likely to be at the dwelling or marae specified in the application out of hours; and
+- (c) the application meets the requirements set out in subsection (3); and
+- (d) on the basis of the application, it is appropriate to issue the warrant.
+
+(5) [Section 98](../2012/24-search-and-surveillance-act-2012.md#DLM2136789) of the Search and Surveillance Act 2012 applies to an application, but with the following modifications:
+
+- (a) every reference to an issuing officer is to be read as a reference to a District Court Judge; and
+- (b) every reference to the applicant is to be read as a reference to the immigration officer.
+
+<details><summary>Amendment history</summary>
+
+- Section 293B: inserted, on 28 November 2025, by [section 33](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425821) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+
+</details>
+
+<a id="LMS1561284"></a>
+
+#### 293C Departmental annual report to record exercise of power to issue warrant to enter and search relating to deportation
+
+(1) The chief executive must include in every annual report prepared by the chief executive for the purposes of [section 43](../1989/44-public-finance-act-1989.md#DLM162464) of the Public Finance Act 1989 the following information in respect of the financial year that is being reported on:
+
+- (a) the total number of applications made for a warrant under [section 293B](#LMS1561093) to enter and search relating to deportation; and
+- (b) the number of those applications that were approved and the reasons why they were approved; and
+- (c) the number of those applications that were declined and the reasons why they were declined; and
+- (d) the number of those applications that identified that children, elderly persons, or other vulnerable persons were likely to be present in the dwelling or marae at the time the entry and search was proposed to be carried out.
+
+(2) The information included in the annual report in relation to subsection (1)(b) and (c) must also specify, in relation to each application,—
+
+- (a) the nationality, gender, and age range of the person specified in the application; and
+- (b) the age range of any person who was identified in the application as being likely to be present in the dwelling or marae at the time the entry and search was proposed to be carried out; and
+- (c) the region of New Zealand in which the person specified in the application lives; and
+- (d) the time frame during which the entry and search was proposed to be carried out.
+
+<details><summary>Amendment history</summary>
+
+- Section 293C: inserted, on 28 November 2025, by [section 33](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425821) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 
 </details>
 
@@ -8502,7 +9033,14 @@ The powers of arrest and detention under this Part may be exercised for the foll
 - (d) in the case of a person—
   - (i) who is suspected of constituting a threat or risk to security, to detain the person pending the making of a deportation order; or
   - (ii) who is subject to a deportation order under [section 163](#DLM1440851), to deport the person by placing him or her on the first available craft leaving New Zealand:
-- (e) in the case of a person who has breached residence and reporting requirements agreed under [section 315](#DLM1441106) or conditions imposed under [section 320](#DLM1441112), to detain the person pending a determination by a District Court Judge under [section 317](#DLM1441109), [318](#DLM1441110), or [320](#DLM1441112).
+- (e) in the case of a person who has breached residence and reporting requirements agreed under [section 315](#DLM1441106) or conditions imposed under [section 324F](#LMS1561290), to detain the person pending a determination by a District Court Judge under [section 317](#DLM1441109), [318](#DLM1441110), or [324F](#LMS1561290).
+
+<details><summary>Amendment history</summary>
+
+- Section 310(e): amended, on 28 November 2025, by [section 34(1)(a)](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425823) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+- Section 310(e): amended, on 28 November 2025, by [section 34(1)(b)](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425823) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+
+</details>
 
 <a id="DLM1441102"></a>
 
@@ -8514,12 +9052,13 @@ Where a person is liable to arrest and detention under this Part,—
 - (b) the person may be arrested and detained without warrant by a constable in accordance with [section 313](#DLM1441104) for no longer than 96 hours (or, for a member of a mass arrival group, no longer than allowed by section 313(2)(b)(ii)):
 - (c) an immigration officer may agree to residence and reporting requirements with the person in accordance with [section 315](#DLM1441106):
 - (d) the person may be detained in custody under a warrant of commitment:
-- (e) the person may be released on conditions under [section 320](#DLM1441112).
+- (e) the person may be released on conditions under [section 324F](#LMS1561290).
 
 <details><summary>Amendment history</summary>
 
 - Section 311(b): amended, on 5 June 2024, by [section 7](../2024/17-immigration-mass-arrivals-amendment-act-2024.md#LMS797398) of the Immigration (Mass Arrivals) Amendment Act 2024 (2024 No 17).
 - Section 311(d): amended, on 19 June 2013, by [section 17](../2013/39-immigration-amendment-act-2013.md#DLM4439248) of the Immigration Amendment Act 2013 (2013 No 39).
+- Section 311(e): amended, on 28 November 2025, by [section 35](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425824) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 
 </details>
 
@@ -8606,7 +9145,13 @@ A person liable to arrest and detention under this Part may be detained by an im
 
 1987 No 74 [s 98](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
 
-### Warrants of commitment
+### Warrants of commitment and release on conditions
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 28 November 2025, by [section 36](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425825) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+
+</details>
 
 <a id="DLM1441108"></a>
 
@@ -8638,7 +9183,7 @@ A person liable to arrest and detention under this Part may be detained by an im
 - (a) must, if satisfied on the balance of probabilities that the person is not the person named in the application for the warrant of commitment, order that the person be released from custody immediately:
 - (b) may, in any other case, either—
   - (i) issue a warrant of commitment in the prescribed form authorising the person’s detention, in a place named in the warrant, for a period of up to 28 days, if satisfied of the matters in subsections (2) and (3) (and having taken into account the matters in subsections (4) and (5)); or
-  - (ii) order the person’s release from custody on conditions under [section 320](#DLM1441112), if the Judge is not satisfied that detention is warranted.
+  - (ii) order the person’s release from custody on conditions under [section 324F](#LMS1561290), if the Judge is not satisfied that detention is warranted.
 
 (2) A Judge may issue a warrant of commitment if satisfied on the balance of probabilities that the person in custody is the person named in the application and that any 1 or more of the following applies:
 
@@ -8647,7 +9192,7 @@ A person liable to arrest and detention under this Part may be detained by an im
 - (c) the other reasons the person was not able to leave New Zealand are still in existence and are likely to remain in existence, but not for an unreasonable period:
 - (d) the person has not supplied satisfactory evidence of his or her identity.
 
-(3) If subsection (2) does not apply, the Judge may, nevertheless, make a warrant of commitment if it is, in all the circumstances, in the public interest to do so.
+(3) If subsection (2) does not apply, the Judge may, nevertheless, issue a warrant of commitment if it is, in all the circumstances, in the public interest to do so.
 
 (4) In determining whether to issue a warrant of commitment, or whether to order the person’s release on conditions, the Judge must have regard to, among other things, the need to seek an outcome that maximises compliance with this Act.
 
@@ -8657,16 +9202,16 @@ A person liable to arrest and detention under this Part may be detained by an im
 - (b) the person’s identity has not been established to the satisfaction of the court; or
 - (c) a direct or indirect reason for the person being unable to leave New Zealand is, or was, some action or inaction by the person occurring after the person was—
   - (i) served with a deportation liability notice; or
-  - (ii) arrested and detained for the purpose of deportation or turnaround; or
-- (d) the person claimed refugee or protection status only after the person was—
-  - (i) served with a deportation liability notice or deportation order or with a removal order under the former Act; or
-  - (ii) arrested and detained for the purposes of deportation or turnaround.
+  - (ii) arrested and detained for the purpose of deportation or turnaround.
+- (d) *\[Repealed\]*
 
 1987 No 74 [s 60](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
 
 <details><summary>Amendment history</summary>
 
-- Section 317(5)(d)(i): amended, on 7 May 2015, by [section 77](../2015/48-immigration-amendment-act-2015.md#DLM5655156) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 317(1)(b)(ii): amended, on 28 November 2025, by [section 38(4)](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425827) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+- Section 317(3): amended, on 28 November 2025, by [section 38(5)](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425827) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+- Section 317(5)(d): repealed, on 28 November 2025, by [section 38(6)](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425827) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 
 </details>
 
@@ -8883,7 +9428,13 @@ A person liable to arrest and detention under this Part may be detained by an im
 (3) Except where subsection (2) applies, the Judge must—
 
 - (a) issue a warrant of commitment in the prescribed form authorising the person’s detention, in a place named in the warrant, for a period of up to 28 days; or
-- (b) if satisfied that the release of the person would not be contrary to the public interest, order that the person be released on conditions under [section 320](#DLM1441112) pending the person’s deportation from New Zealand.
+- (b) if satisfied that the release of the person would not be contrary to the public interest, order that the person be released on conditions under [section 324F](#LMS1561290) pending the person’s deportation from New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Section 318(3)(b): amended, on 28 November 2025, by [section 40](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425834) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+
+</details>
 
 <a id="DLM1441111"></a>
 
@@ -8905,57 +9456,27 @@ A person liable to arrest and detention under this Part may be detained by an im
 
 #### 320 Court may instead release person on conditions
 
-(1) Where a District Court Judge orders a person’s release under [section 317(1)(b)(ii)](#DLM1441109), [318(3)(b)](#DLM1441110), [323(3)](#DLM1441115), or [324A(6)(b)](#DLM5297329) on conditions, the conditions imposed on release may be any conditions that the Judge thinks fit to impose in the circumstances, including all or any of the following:
-
-- (a) a condition that the released person must reside at a specified place:
-- (b) a condition that the released person must report to a specified place at specified periods or times in a specified manner:
-- (c) if the person is a claimant, a condition that the released person must attend any required interview with a refugee and protection officer or hearing with the Tribunal:
-- (d) a condition that the released person provide a guarantor who is responsible for—
-  - (i) ensuring compliance with any conditions imposed under this section; and
-  - (ii) reporting any failure to comply with those conditions:
-- (e) a condition that the person take a specified action for the purpose of facilitating the person’s deportation or departure from New Zealand.
-
-(2) Where conditions are imposed on a released person under subsection (1),—
-
-- (a) the conditions must be notified in writing to the person before his or her release, and take effect on release; and
-- (b) the notice of conditions must include a warning that, if the person fails to comply with any condition, the person may be detained under [section 312](#DLM1441103) or arrested and detained under [section 313](#DLM1441104).
-
-(3) Conditions imposed under this section may be varied at any time—
-
-- (a) by a District Court Judge on the application of the person released or an immigration officer under [section 324](#DLM1441118):
-- (b) by consent between the released person and an immigration officer, if—
-  - (i) the conditions imposed relate to the matters described in subsection (1)(a) or (b); or
-  - (ii) the order imposing the conditions allows the variation.
-
-(4) A variation of a condition under subsection (3)—
-
-- (a) takes effect immediately; but
-- (b) must be put in writing, and notified to the released person, as soon as practicable.
-
-(5) A person may be detained under [section 312](#DLM1441103) or arrested and detained under [section 313](#DLM1441104)—
-
-- (a) if an immigration officer determines that the person, without reasonable excuse, has failed to comply with any conditions imposed under subsection (1) or varied under subsection (3); or
-- (b) if an immigration officer makes an application under [section 324(2)](#DLM1441118) for an order that the person be detained under a warrant of commitment; or
-- (c) to execute a deportation order or place the person on the first available craft leaving New Zealand.
-
-(6) Conditions imposed under this section lapse, and the person ceases to be bound by them, when the person leaves New Zealand or otherwise ceases to be liable to arrest and detention under this Part.
-
-1987 No 74 [ss 79](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), [128AB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
-
 <details><summary>Amendment history</summary>
 
-- Section 320(1): amended, on 19 June 2013, by [section 17](../2013/39-immigration-amendment-act-2013.md#DLM4439248) of the Immigration Amendment Act 2013 (2013 No 39).
+- Section 320: repealed, on 28 November 2025, by [section 41](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425835) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1441113"></a>
 
 #### 321 Special conditions where threat or risk to security
 
-Where a District Court Judge determines to order the release of a person to whom [section 318](#DLM1441110) applies on conditions in accordance with subsection (3)(b) of that section, the conditions imposed under [section 320](#DLM1441112) may also include 1 or both of the following:
+(1) This section applies if a District Court Judge determines to order the release of a person to whom [section 318](#DLM1441110) applies on conditions in accordance with section 318(3)(b).
 
-- (a) a condition that the person not have access to or use specified communication devices or facilities (such as a telephone, the Internet, or email):
-- (b) a condition that the person refrain from associating with any 1 or more named individuals, or individuals associated with 1 or more named organisations.
+(2) The conditions on release imposed under [section 324F](#LMS1561290) may also include a condition that the person not have access to or use specified communication devices or facilities (such as a telephone, the Internet, or an email service), except for the purposes of seeking and receiving legal or immigration advice (or both).
+
+<details><summary>Amendment history</summary>
+
+- Section 321: replaced, on 28 November 2025, by [section 42](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425837) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+
+</details>
 
 <a id="DLM1441114"></a>
 
@@ -8964,18 +9485,22 @@ Where a District Court Judge determines to order the release of a person to whom
 (1) This section applies in the case of a person who was arrested and detained on the suspicion of an immigration officer or a constable that the person constitutes a threat or risk to security and who—
 
 - (a) is being detained pursuant to a warrant of commitment; or
-- (b) has been released on conditions under [section 320](#DLM1441112).
+- (b) has been released on conditions under [section 324F](#LMS1561290).
 
 (2) If the Minister decides not to certify that a person to whom this section applies constitutes a threat or risk to security, or fails to make a certification not later than 14 days after the initial arrest under [section 313](#DLM1441104),—
 
 - (a) the person ceases to be liable to arrest and detention under this Part; and
-- (b) in the case of a person being detained under a warrant of commitment, an immigration officer must notify that fact in writing to the manager or other person in charge of the prison or premises identified in the warrant.
+- (b) an immigration officer must give written notice of that fact,—
+  - (i) in the case of a person being detained under a warrant of commitment, to the manager or other person in charge of the prison or premises identified in the warrant; or
+  - (ii) in the case of a person released on conditions under [section 317(1)(b)(ii)](#DLM1441109), [318(3)(b)](#DLM1441110), [323(3)](#DLM1441115), [324A(6)(b)](#DLM5297329), [324D](#LMS1561286), [324E](#LMS1561287), or [324F](#LMS1561290), to the person.
 
 1987 No 74 [s 79](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 322(1)(a): amended, on 19 June 2013, by [section 17](../2013/39-immigration-amendment-act-2013.md#DLM4439248) of the Immigration Amendment Act 2013 (2013 No 39).
+- Section 322(1)(b): amended, on 28 November 2025, by [section 43(1)](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425838) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+- Section 322(2)(b): replaced, on 28 November 2025, by [section 43(2)](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425838) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 
 </details>
 
@@ -8998,7 +9523,7 @@ Where a District Court Judge determines to order the release of a person to whom
 - (a) that the person's deportation or departure is prevented by some action or inaction of the person; and
 - (b) that no exceptional circumstances exist that would warrant release.
 
-(3) If the Judge is not so satisfied, the Judge must order the person’s release on conditions under [section 320](#DLM1441112).
+(3) If the Judge is not so satisfied, the Judge must order the person’s release on conditions under [section 324F](#LMS1561290).
 
 (4) An application for a further warrant of commitment in a case to which this section applies—
 
@@ -9030,6 +9555,12 @@ Where a District Court Judge determines to order the release of a person to whom
 
 1987 No 74 [s 60(6)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 323(3): amended, on 28 November 2025, by [section 44](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425839) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+
+</details>
+
 <a id="DLM1441118"></a>
 
 #### 324 Review of warrant of commitment or release on conditions
@@ -9042,10 +9573,10 @@ Where a District Court Judge determines to order the release of a person to whom
 (1) At any stage during the currency of a warrant of commitment an immigration officer may apply to a District Court Judge for—
 
 - (a) a variation of the warrant of commitment; or
-- (b) an order that the person who is detained under the warrant be released on conditions under [section 320](#DLM1441112); or
+- (b) an order that the person who is detained under the warrant be released on conditions under [section 324F](#LMS1561290); or
 - (c) an order that the person be released from custody.
 
-(2) At any stage when a person is released on conditions under [section 320](#DLM1441112) an immigration officer may apply to a District Court Judge for—
+(2) At any stage when a person is released on conditions under [section 324F](#LMS1561290) an immigration officer may apply to a District Court Judge for—
 
 - (a) an order that the person who is released on conditions be detained under a warrant of commitment; or
 - (b) a variation of conditions.
@@ -9053,7 +9584,7 @@ Where a District Court Judge determines to order the release of a person to whom
 (3) Subject to subsection (5), a person detained under a warrant of commitment may apply to a District Court Judge for—
 
 - (a) a variation of the warrant of commitment; or
-- (b) an order that the person be released on conditions under [section 320](#DLM1441112).
+- (b) an order that the person be released on conditions under [section 324F](#LMS1561290).
 
 (4) Subject to subsection (5), a person released on conditions may apply to a District Court Judge seeking a variation of those conditions.
 
@@ -9067,6 +9598,9 @@ Where a District Court Judge determines to order the release of a person to whom
 <details><summary>Amendment history</summary>
 
 - Section 324(1AA): inserted, on 19 June 2013, by [section 13(1)](../2013/39-immigration-amendment-act-2013.md#DLM4439241) of the Immigration Amendment Act 2013 (2013 No 39).
+- Section 324(1)(b): amended, on 28 November 2025, by [section 45(1)](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425840) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+- Section 324(2): amended, on 28 November 2025, by [section 45(2)](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425840) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+- Section 324(3)(b): amended, on 28 November 2025, by [section 45(3)](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425840) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 - Section 324(6): amended, on 19 June 2013, by [section 13(2)](../2013/39-immigration-amendment-act-2013.md#DLM4439241) of the Immigration Amendment Act 2013 (2013 No 39).
 
 </details>
@@ -9106,7 +9640,7 @@ Where a District Court Judge determines to order the release of a person to whom
 (6) At any stage during the currency of a warrant of commitment, an immigration officer may, in respect of a particular individual detained under the warrant, apply to a District Court Judge for—
 
 - (a) a warrant of commitment for the individual as an individual; or
-- (b) an order that the individual be released on conditions under [section 320](#DLM1441112); or
+- (b) an order that the individual be released on conditions under [section 324F](#LMS1561290); or
 - (c) an order that the individual be released.
 
 (7) An application for a warrant of commitment under subsection (6)(a) must be made under [section 316](#DLM1441108) and determined by a District Court Judge in accordance with subsection (3) of that section.
@@ -9126,6 +9660,248 @@ Where a District Court Judge determines to order the release of a person to whom
 
 - Section 324A: inserted, on 19 June 2013, by [section 14](../2013/39-immigration-amendment-act-2013.md#DLM4439243) of the Immigration Amendment Act 2013 (2013 No 39).
 - Section 324A(4A): inserted, on 5 June 2024, by [section 13](../2024/17-immigration-mass-arrivals-amendment-act-2024.md#LMS963117) of the Immigration (Mass Arrivals) Amendment Act 2024 (2024 No 17).
+- Secrtion 324A(6)(b): amended, on 28 November 2025, by [section 46(1)](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425841) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+
+</details>
+
+<a id="LMS1561279"></a>
+
+#### 324B Application for release on conditions (non-claimant)
+
+(1) This section applies to a person who a District Court Judge is satisfied is not a claimant if,—
+
+- (a) in respect of a person detained in custody under this Part, it becomes apparent that, before the expiry of the period for which detention is authorised,—
+  - (i) there will not be, or there is unlikely to be, a craft available to take the person from New Zealand; or
+  - (ii) the person will not, or is unlikely to, supply satisfactory evidence of their identity; or
+  - (iii) the Minister has not made, or is not likely to make, a decision as to whether to certify that the person constitutes a threat or risk to security; or
+  - (iv) for any other reason, the person is unable to leave New Zealand; or
+- (b) in respect of a person who is liable to arrest and detention (but is not detained in custody) under this Part, it becomes apparent that—
+  - (i) there will not be, or there is unlikely to be, a craft available to take the person from New Zealand; or
+  - (ii) the person has not supplied satisfactory evidence of their identity; or
+  - (iii) the Minister has not decided whether to certify that the person constitutes a threat or risk to security; or
+  - (iv) for any other reason, the person is unable to leave New Zealand.
+
+(2) An immigration officer may apply to a District Court Judge for an order releasing the person on conditions.
+
+(3) The application—
+
+- (a) must be made on oath; and
+- (b) must include a statement of the reasons why the person should be released on conditions; and
+- (c) may include any other supporting evidence.
+
+(4) The Judge must determine the application under [section 324D](#LMS1561286).
+
+<details><summary>Amendment history</summary>
+
+- Section 324B: inserted, on 28 November 2025, by [section 47](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425850) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+
+</details>
+
+<a id="LMS1561285"></a>
+
+#### 324C Application for release on conditions (claimant)
+
+(1) This section applies to a person who a District Court Judge is satisfied is a claimant if,—
+
+- (a) in respect of a person detained in custody under this Part, it becomes apparent that, before the expiry of the period for which detention is authorised,—
+  - (i) there will not be, or there is unlikely to be, a craft available to take the person from New Zealand; or
+  - (ii) the Minister has not made, or is not likely to make, a decision as to whether to certify that the person constitutes a threat or risk to security; or
+  - (iii) for any other reason, the person is unable to leave New Zealand; or
+- (b) in respect of a person who is liable to arrest and detention (but is not detained in custody) under this Part, it becomes apparent that—
+  - (i) there will not be, or there is unlikely to be, a craft available to take the person from New Zealand; or
+  - (ii) the Minister has not decided whether to certify that the person constitutes a threat or risk to security; or
+  - (iii) for any other reason, the person is unable to leave New Zealand.
+
+(2) An immigration officer may apply to a District Court Judge for an order releasing the person on conditions.
+
+(3) The application—
+
+- (a) must be made on oath; and
+- (b) must include a statement—
+  - (i) of the reasons why the person should be released on conditions; and
+  - (ii) that explains the threat or risk to security that the person poses; and
+  - (iii) that explains how releasing the person on conditions is reasonable in all the circumstances, proportionate, and the least restrictive measure necessary to manage the threat or risk to security; and
+- (c) may include any other supporting evidence.
+
+(4) The Judge must determine the application under [section 324E](#LMS1561287).
+
+<details><summary>Amendment history</summary>
+
+- Section 324C: inserted, on 28 November 2025, by [section 47](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425850) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+
+</details>
+
+<a id="LMS1561286"></a>
+
+#### 324D Decision on application for release on conditions (non-claimant)
+
+(1) On an application under [section 324B](#LMS1561279), a District Court Judge may—
+
+- (a) order the person’s release on conditions; or
+- (b) issue a warrant of commitment in the prescribed form authorising the person’s detention, in a place named in the warrant, for a period of up to 28 days.
+
+(2) A Judge may release the person on conditions if satisfied on the balance of probabilities that the person in custody is the person named in the application and that any 1 or more of the following apply:
+
+- (a) a craft is likely to be available, within the proposed period of the release on conditions, to take the person from New Zealand:
+- (b) the reasons why a craft was not available to take the person from New Zealand continue to exist and are likely to continue to exist, but not for an unreasonable period:
+- (c) the other reasons the person was not able to leave New Zealand continue to exist and are likely to continue to exist, but not for an unreasonable period:
+- (d) the person has not supplied satisfactory evidence of their identity.
+
+(3) If subsection (2) does not apply, the Judge may still order the person’s release on conditions if the Judge is satisfied that, in all the circumstances, it is in the public interest to do so.
+
+(4) In determining under this section whether to order the person’s release on conditions, or whether to issue a warrant of commitment, the Judge must have regard to, among other things, the need to seek an outcome that maximises compliance with this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 324D: inserted, on 28 November 2025, by [section 47](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425850) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+
+</details>
+
+<a id="LMS1561287"></a>
+
+#### 324E Decision on application for release on conditions (claimant)
+
+(1) This section applies to a person who a District Court Judge is satisfied is a claimant.
+
+(2) On an application under [section 324C](#LMS1561285), a District Court Judge may—
+
+- (a) order the person’s release on conditions; or
+- (b) issue a warrant of commitment in the prescribed form authorising the person’s detention, in a place named in the warrant, for a period of up to 28 days.
+
+(3) A Judge may release the person on conditions if satisfied on the balance of probabilities that the person in custody is the person named in the application and that any 1 or more of the following apply:
+
+- (a) a craft is likely to be available, within the proposed period of the release on conditions, to take the person from New Zealand:
+- (b) the reasons why a craft was not available to take the person from New Zealand continue to exist and are likely to continue to exist, but not for an unreasonable period:
+- (c) the other reasons the person was not able to leave New Zealand continue to exist and are likely to continue to exist, but not for an unreasonable period.
+
+(4) If subsection (3) does not apply, the Judge may still order the person’s release on conditions if the Judge is satisfied that, in all the circumstances, it is in the public interest to do so.
+
+(5) In determining under this section whether to order the person’s release on conditions, or whether to issue a warrant of commitment, the Judge must be satisfied that,—
+
+- (a) on the basis of the application under [section 324C](#LMS1561285) and the information contained in it, the person poses a clearly articulated threat or risk; and
+- (b) the conditions are reasonable in all the circumstances, proportionate, and the least restrictive measure necessary to manage that threat or risk.
+
+(6) A District Court Judge—
+
+- (a) may consider a person’s irregular entry into New Zealand when assessing whether the person poses a clearly articulated threat or risk; but
+- (b) may not be satisfied that the person poses a clearly articulated threat or risk solely on the ground that the person entered New Zealand irregularly.
+
+<details><summary>Amendment history</summary>
+
+- Section 324E: inserted, on 28 November 2025, by [section 47](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425850) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+
+</details>
+
+<a id="LMS1561290"></a>
+
+#### 324F Release on conditions
+
+(1) This section applies if a District Court Judge orders a person’s release under [section 317(1)(b)(ii)](#DLM1441109), [318(3)(b)](#DLM1441110), [323(3)](#DLM1441115), [324A(6)(b)](#DLM5297329), [324D](#LMS1561286), or [324E](#LMS1561287) on conditions.
+
+(2) The Judge must impose the following conditions:
+
+- (a) a condition that the released person report to a specified place for specified periods or at specified times in a specified manner:
+- (b) if the person is a claimant, a condition that the released person attend any—
+  - (i) interview that a refugee and protection officer may require under [section 149(1)(f)](#DLM1440833); or
+  - (ii) hearing with the Tribunal.
+
+(3) In addition to the conditions in subsection (2), the Judge may impose any other condition that the Judge thinks fit to impose in the circumstances, including, without limitation, the following conditions:
+
+- (a) a condition that the released person remain in specified places or areas at specified times or at all times:
+- (b) a condition that the released person not enter or remain in specified places or areas at specified times or at all times:
+- (c) a condition that an immigration officer may, if satisfied that the request is reasonable in all the circumstances, agree to a request from the released person that the released person be temporarily excused from compliance with a condition or conditions imposed on the released person under subsection (3)(a) or (b), for example, including, but not limited to, a request from the released person to attend a medical appointment or a job interview (if the released person is entitled to work in New Zealand):
+- (d) a condition that the released person provide a guarantor who is responsible for—
+  - (i) ensuring compliance with any conditions imposed under this section; and
+  - (ii) reporting any failure to comply with those conditions:
+- (e) a condition that the released person refrain from associating with any 1 or more named individuals, or individuals associated with 1 or more named organisations:
+- (f) a condition that the released person take a specified action for the purpose of facilitating the person’s deportation or departure from New Zealand:
+- (g) any other condition relevant to the management of any threat or risk relating to the released person (including any threat or risk that the person may harm themselves or another person or may abscond).
+
+(4) The Judge may impose a condition under subsection (3) if satisfied that,—
+
+- (a) when considered alongside any other conditions that are being imposed, the condition is the least restrictive measure necessary to manage the threat or risk; and
+- (b) when considered individually, the condition is the least restrictive measure necessary to manage the threat or risk.
+
+(5) The purpose of a condition imposed under subsection (3)(a) or (b) is to limit the released person’s ability to leave or enter the specified places or areas—
+
+- (a) because there is a threat or risk that the individual may abscond; and
+- (b) in order to be able to place the person on the first available craft leaving New Zealand.
+
+(6) If the Judge imposes a condition under subsection (2) or (3), they must specify an initial term, not exceeding 3 months, for which the condition applies (an **initial term**).
+
+(7) An immigration officer may apply to the Judge for an extension of—
+
+- (a) the initial term for a further term not exceeding 3 months (an **extended term**):
+- (b) any extended term or terms for, in each case, a further term not exceeding 3 months.
+
+(8) An application for an extension under subsection (7) must be made in the manner provided for in [section 324B](#LMS1561279) or [324C](#LMS1561285) (as applicable).
+
+(9) The Judge may grant an extension if satisfied that the criteria for release on conditions under [section 324D](#LMS1561286) or [324E](#LMS1561287) (as applicable) still apply to that person.
+
+(10) When conditions are imposed on a released person under this section,—
+
+- (a) the conditions must be notified in writing to the person before their release, and apply from the time the person is released; and
+- (b) the notice of conditions must include a warning that the conditions apply from the time of the person’s release and that, if the person fails to comply with any condition, the person may be detained under [section 312](#DLM1441103) or arrested and detained under [section 313](#DLM1441104).
+
+(11) The released person does not need to obtain agreement from an immigration officer under subsection (3)(c) to seek urgent medical or dental treatment or to take action to avoid or minimise a serious risk of death or injury to the released person or any other person even if doing that thing will mean that they will, or are likely to, breach a condition or conditions imposed on the released person under subsection (3)(a) or (b).
+
+<details><summary>Amendment history</summary>
+
+- Section 324F: inserted, on 28 November 2025, by [section 47](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425850) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+
+</details>
+
+<a id="LMS1561291"></a>
+
+#### 324G Variation of conditions imposed under section 324F
+
+(1) Conditions imposed under [section 324F](#LMS1561290) may be varied at any time—
+
+- (a) by a District Court Judge on the application of the person released or an immigration officer under [section 324B](#LMS1561279) or [324D](#LMS1561286) (as applicable); or
+- (b) by consent between the released person and an immigration officer if the order imposing the conditions allows the variation.
+
+(2) A variation of a condition under subsection (1)—
+
+- (a) takes effect immediately; but
+- (b) must be in writing, and notified to the released person, as soon as practicable.
+
+<details><summary>Amendment history</summary>
+
+- Section 324G: inserted, on 28 November 2025, by [section 47](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425850) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+
+</details>
+
+<a id="LMS1561292"></a>
+
+#### 324H Circumstances in which person released on conditions may later be detained
+
+A person may be detained under [section 312](#DLM1441103) or arrested and detained under [section 313](#DLM1441104)—
+
+- (a) if an immigration officer determines that the person, without reasonable excuse, has failed to comply with any conditions imposed under [section 324F](#LMS1561290) or varied under section 324G; or
+- (b) if an immigration officer makes an application under [section 324(2)(a)](#DLM1441118) for an order that the person be detained under a warrant of commitment; or
+- (c) in order to execute a deportation order or place the person on the first available craft leaving New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Section 324H: inserted, on 28 November 2025, by [section 47](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425850) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+
+</details>
+
+<a id="LMS1561293"></a>
+
+#### 324I Lapse of conditions of release
+
+Conditions imposed under [section 324F](#LMS1561290) or varied under [section 324G](#LMS1561291) lapse, and the person subject to the conditions ceases to be bound by them,—
+
+- (a) if the person—
+  - (i) is detained under [section 313](#DLM1441104) or under a warrant of commitment under [section 317](#DLM1441109); or
+  - (ii) leaves New Zealand; or
+  - (iii) otherwise ceases to be liable to arrest and detention under this Part:
+- (b) on the final expiry of any term for which the condition applies.
+
+<details><summary>Amendment history</summary>
+
+- Section 324I: inserted, on 28 November 2025, by [section 47](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425850) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 
 </details>
 
@@ -9159,9 +9935,15 @@ Where a District Court Judge determines to order the release of a person to whom
 
 (2) In determining the application,—
 
-- (a) [sections 317](#DLM1441109), [318](#DLM1441110), [320](#DLM1441112), [321](#DLM1441113), [323](#DLM1441115), and [324](#DLM1441118) apply as appropriate, with the necessary modifications; and
+- (a) [sections 317](#DLM1441109), [318](#DLM1441110), [324F](#LMS1561290), [321](#DLM1441113), [323](#DLM1441115), and [324](#DLM1441118) apply as appropriate, with the necessary modifications; and
 - (b) it is not the role of the nominated Judge to determine the matters described in [section 243(1)](#DLM1440972); and
 - (c) the classified information must be treated as accurate.
+
+<details><summary>Amendment history</summary>
+
+- Section 326(2)(a): amended, on 28 November 2025, by [section 54(2)](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425857) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+
+</details>
 
 ### Duties of detaining officers
 
@@ -9381,8 +10163,14 @@ Every person who is to be detained in custody under a warrant of commitment must
 (2) When this section applies,—
 
 - (a) a person who was released from custody pursuant to a warrant of commitment must be returned to the custody of the person to whom the warrant of commitment was addressed, and for that purpose the warrant remains in full force and effect:
-- (b) a person who has been subject to residence and reporting conditions under [section 315](#DLM1441106), or released on conditions under [section 320](#DLM1441112), may once again be released on those conditions:
+- (b) a person who has been subject to residence and reporting conditions under [section 315](#DLM1441106), or released on conditions under [section 324F](#LMS1561290), may once again be released on those conditions:
 - (c) in any other case, an application may be made under [section 316](#DLM1441108) for a warrant of commitment authorising the further detention of the person.
+
+<details><summary>Amendment history</summary>
+
+- Section 336(2)(b): amended, on 28 November 2025, by [section 55](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425858) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+
+</details>
 
 ### Special provision where epidemic management notice in force
 
@@ -9434,14 +10222,21 @@ Every person who is to be detained in custody under a warrant of commitment must
 
 <a id="DLM1441142"></a>
 
-#### 340 Application of section 320 during epidemic
+#### 340 Application of section 324F during epidemic
 
-(1) While an epidemic management notice is in force, an immigration officer and a released person may agree in writing to vary a condition imposed under [section 320](#DLM1441112)—
+(1) While an epidemic management notice is in force, an immigration officer and a released person may agree in writing to vary a condition imposed under [section 324F](#LMS1561290)—
 
 - (a) whether or not the order containing it provides for them to do so; and
 - (b) whether or not they have the consent of a District Court Judge.
 
 (2) If the notice applies to only stated parts of New Zealand, subsection (1) applies within those parts only.
+
+<details><summary>Amendment history</summary>
+
+- Section 340 heading: amended, on 28 November 2025, by [section 56(1)](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425859) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+- Section 340(1): amended, on 28 November 2025, by [section 56(2)](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425859) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+
+</details>
 
 <a id="DLM1441143"></a>
 
@@ -9760,6 +10555,63 @@ Every person commits an offence against this Act who, not being an immigration o
 
 </details>
 
+<a id="LMS1561374"></a>
+
+#### 351A Exploitation of victims by charging premium for employment
+
+(1) Every employment-related person commits an offence against this Act who, whether in or outside New Zealand, knowingly seeks or receives any premium in respect of the employment or potential employment in New Zealand of a victim.
+
+(2) Subsection (1) applies—
+
+- (a) before and after the victim commences work in New Zealand; and
+- (b) whether or not the victim commences work in New Zealand.
+
+(3) Subsection (1) does not apply to conduct that is an offence under [section 351(1)(a)(iii)](#DLM1441158).
+
+(4) In this section, a person is a **victim** if they are domiciled in New Zealand or are overseas-based, and are one of the following:
+
+- (a) an unlawful worker:
+- (b) a temporary entry class visa holder:
+- (c) a potential temporary entry class visa holder:
+- (d) a potential residence class visa holder.
+
+(5) In this section,—
+
+**employment-related person** means—
+
+- (a) a New Zealand-based employer or potential employer of a victim:
+- (b) a New Zealand-based agent of an employer or potential employer of a victim:
+- (c) a New Zealand-based person involved in the recruitment of a victim for employment or potential employment in New Zealand:
+- (d) a New Zealand-based person who has dealt with a victim in the context of the victim’s employment or potential employment in New Zealand
+
+**New Zealand-based** means a person who is—
+
+- (a) a New Zealand citizen; or
+- (b) domiciled in New Zealand (whether or not they hold a visa)
+
+**overseas-based** means a person who is not New Zealand-based
+
+**potential residence class visa holder** means a person who—
+
+- (a) seeks to hold a residence class visa; and
+- (b) seeks to obtain employment in New Zealand; and
+- (c) is required to be employed in New Zealand in order to be granted a residence class visa in accordance with immigration instructions certified under [section 22](#DLM1440613)
+
+**potential temporary entry class visa holder** means a person who seeks—
+
+- (a) to hold a temporary entry class visa; and
+- (b) to obtain employment in New Zealand
+
+**temporary entry class visa holder** means a person who holds a temporary entry class visa
+
+**unlawful worker** means a person who undertakes, or seeks to undertake, work that the person is not entitled, under this Act, to undertake.
+
+<details><summary>Amendment history</summary>
+
+- Section 351A: inserted, on 28 November 2025, by [section 57](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425877) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+
+</details>
+
 <a id="DLM1441160"></a>
 
 #### 352 Offences by education providers
@@ -9839,7 +10691,7 @@ Every person commits an offence who, without reasonable excuse,—
 
 #### 355 Penalties: general
 
-(1) A person convicted of an offence against [section 342(1)(b)](#DLM1441146), [343(1)(a)](#DLM1441147), [345](#DLM2391042), or [348](#DLM1441155) is liable to imprisonment for a term not exceeding 7 years, a fine not exceeding $100,000, or both.
+(1) A person convicted of an offence against [section 342(1)(b)](#DLM1441146), [343(1)(a)](#DLM1441147), [345](#DLM2391042), [348](#DLM1441155), or [351A](#LMS1561374) is liable to imprisonment for a term not exceeding 7 years, a fine not exceeding $100,000, or both.
 
 (2) A person convicted of an offence against [section 343(1)(b) or (c)(i)](#DLM1441147) is liable to imprisonment for a term not exceeding 7 years, a fine not exceeding $100,000, or both, for each person in respect of whom the offence was committed.
 
@@ -9863,6 +10715,7 @@ Every person commits an offence who, without reasonable excuse,—
 
 <details><summary>Amendment history</summary>
 
+- Section 355(1): amended, on 28 November 2025, by [section 58](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425878) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 - Section 355(4A): inserted, on 14 November 2018, by [section 105](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374312) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 355(5): replaced, on 7 May 2015, by [section 87](../2015/48-immigration-amendment-act-2015.md#DLM5655171) of the Immigration Amendment Act 2015 (2015 No 48).
 
@@ -10351,11 +11204,12 @@ For the purposes of [section 370(3)](#DLM1441182), or any other proceedings unde
 - (a) the date when the incident, situation, or set of circumstances to which the offence relates first became known to an immigration officer; or
 - (b) the date when the incident, situation, or set of circumstances to which the offence relates should reasonably have become known to an immigration officer.
 
-(2) Subsection (1) does not apply to the offences set out in [sections 342(1)(b)](#DLM1441146), [343(1)(a), (b), or (c)(i)](#DLM1441147), [345](#DLM2391042), [348](#DLM1441155), and [351](#DLM1441158).
+(2) Subsection (1) does not apply to the offences set out in [sections 342(1)(b)](#DLM1441146), [343(1)(a), (b), or (c)(i)](#DLM1441147), [345](#DLM2391042), [348](#DLM1441155), [351](#DLM1441158), and [351A](#LMS1561374).
 
 <details><summary>Amendment history</summary>
 
 - Section 372: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 372(2): amended, on 28 November 2025, by [section 59](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425879) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 
 </details>
 
@@ -10496,15 +11350,16 @@ In any proceedings or process of a kind referred to in [section 375(2)](#DLM1441
 
 (2) The Minister may give in writing a special direction—
 
-- (aaa) *\[Repealed\]*
-- (aab) *\[Repealed\]*
-- (aac) *\[Repealed\]*
-- (aad) *\[Repealed\]*
+- (aaa) varying or cancelling conditions of resident visas in relation to any class of persons, in accordance with [section 50(4A)](#DLM1440653):
+- (aab) imposing, varying, or cancelling conditions of temporary entry class visas in relation to any class of persons, in accordance with [section 52(4A)](#DLM1440656) or [53(4A)](#DLM1440657):
+- (aac) waiving 1 or more prescribed requirements for applying for a visa in relation to any class of persons, in accordance with [section 57(3)](#DLM1440666):
+- (aad) granting, at any time and of the Minister’s own volition, visas of any type to any class of persons, in accordance with [section 61B(1)](#LMS1560959):
 - (a) waiving the requirement to hold a visa permitting travel to New Zealand in relation to any class of persons, in accordance with [section 69(2)(a)](#DLM1440682):
 - (b) suspending, under [section 69(2)(b)](#DLM1440682), a visa waiver made in accordance with [section 69(1)](#DLM1440682):
 - (ba) *\[Repealed\]*
 - (c) classifying persons to whom a transit visa waiver applies, in accordance with [section 86(4)(a)](#DLM1440709):
-- (d) suspending, under [section 86(4)(b)](#DLM1440709), a transit visa waiver made in accordance with section 86(2)(a).
+- (d) suspending, under [section 86(4)(b)](#DLM1440709), a transit visa waiver made in accordance with section 86(2)(a):
+- (e) extending temporary entry class visas and transit visas in relation to any class of persons, in accordance with [section 91A(1)](#LMS1560960).
 
 (2A) *\[Repealed\]*
 
@@ -10528,15 +11383,16 @@ In any proceedings or process of a kind referred to in [section 375(2)](#DLM1441
 
 [Immigration Act 2009](#DLM1440300)
 
-Section 378(2)(aaa) to (aad) and paragraph (ba) and subsection (2A) are repealed at the close of 15 May 2023.
+Section 378(2)(aaa) to (aad) and paragraph (ba) and subsection (2A) are repealed at the close of 15 May 2023. NOTE this instruction has occured BEFORE the 28 November 2025 reinsertion of paragraphs (aaa) to (aad).
 
 <details><summary>Amendment history</summary>
 
-- Section 378(2)(aaa): repealed, on the close of 15 May 2023, by section 378(2A).
-- Section 378(2)(aab): repealed, on the close of 15 May 2023, by section 378(2A).
-- Section 378(2)(aac): repealed, on the close of 15 May 2023, by section 378(2A).
-- Section 378(2)(aad): repealed, on the close of 15 May 2023, by section 378(2A).
+- Section 378(2)(aaa): inserted, on 28 November 2025, by [section 60(1)](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425881) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+- Section 378(2)(aab): inserted, on 28 November 2025, by [section 60(1)](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425881) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+- Section 378(2)(aac): inserted, on 28 November 2025, by [section 60(1)](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425881) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+- Section 378(2)(aad): inserted, on 28 November 2025, by [section 60(1)](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425881) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 - Section 378(2)(ba): repealed, on the close of 15 May 2023, by section 378(2A).
+- Section 378(2)(e): inserted, on 28 November 2025, by [section 60(2)](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425881) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 - Section 378(2A): repealed, on the close of 15 May 2023, by section 378(2A).
 - Section 378(9): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
@@ -10562,7 +11418,13 @@ Any decision made, or discretion exercised, under this Act by an immigration off
 - (a) this power of delegation; and
 - (b) the power to certify immigration instructions under [section 22](#DLM1440613); and
 - (c) the powers referred to in [section 33(1) and (2)](#DLM1440632) (which relate to the use of classified information); and
-- (ca) *\[Repealed\]*
+- (ca) the power to make a special direction under—
+  - (i) [section 50(4A)](#DLM1440653) (in relation to conditions on resident visas):
+  - (ii) [section 52](#DLM1440656) (in relation to conditions on temporary entry class visas (other than those subject to restricted temporary entry instructions)):
+  - (iii) [section 53(4A)](#DLM1440657) (in relation to conditions on temporary entry class visas subject to restricted temporary entry instructions):
+  - (iv) [section 57](#DLM1440666) (in relation to applications for visas):
+  - (v) [section 61B](#LMS1560959) (in relation to grant of visas):
+  - (vi) [section 91A](#LMS1560960) (in relation to extension of temporary entry class visas and transit visas); and
 - (cb) *\[Repealed\]*
 - (cc) *\[Repealed\]*
 - (cd) *\[Repealed\]*
@@ -10592,11 +11454,11 @@ Any decision made, or discretion exercised, under this Act by an immigration off
 
 [Immigration Act 2009](#DLM1440300)
 
-Section 380(1)(ca) to (cd) and paragraph (da) and subsection (1A) are repealed at the close of 15 May 2023.
+Section 380(1)(ca) to (cd) and paragraph (da) and subsection (1A) are repealed at the close of 15 May 2023. NOTE section 380(1)(ca) reinserted on 28 November 2025
 
 <details><summary>Amendment history</summary>
 
-- Section 380(1)(ca): repealed, on the close of 15 May 2023, by section 380(1A).
+- Section 380(1)(ca): inserted, on 28 November 2025, by [section 61](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425882) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 - Section 380(1)(cb): repealed, on the close of 15 May 2023, by section 380(1A).
 - Section 380(1)(cc): repealed, on the close of 15 May 2023, by section 380(1A).
 - Section 380(1)(cd): repealed, on the close of 15 May 2023, by section 380(1A).
@@ -11220,7 +12082,12 @@ Section 380(1)(ca) to (cd) and paragraph (da) and subsection (1A) are repealed a
 
 #### 399 Immigration levy
 
-(1) Any regulations made under [section 400](#DLM1441233) may provide for the imposition and collection of an immigration levy on applicants for a visa.
+(1) Regulations made under [section 400](#DLM1441233) may provide for the imposition and collection of an immigration levy on the following persons:
+
+- (a) applicants for a visa:
+- (b) employers who hold, or have applied for, permission to employ migrants who are (or who, on grant of the employer’s application, could be) temporary entry class work visa holders:
+- (c) education providers that are signatory providers (within the meaning of [section 10](../2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020) that provide education to international fee-paying students:
+- (d) any persons by whom a fee or charge is payable under regulations made under [sections 393](#DLM1441224) and [400](#DLM1441233) of this Act.
 
 (2) The purpose of the levy is to fund, or contribute to the funding of,—
 
@@ -11241,6 +12108,11 @@ Section 380(1)(ca) to (cd) and paragraph (da) and subsection (1A) are repealed a
 - (c) prescribe different amounts or methods of calculation of the levy in respect of different categories or classes of applicants:
 - (d) provide for exemptions from or refunds of the levy, in whole or in part, in any class of case:
 - (e) provide for the manner of collection of the levy, including provision for the relevant amount of levy to be deposited with the chief executive.
+
+(3AA) The Minister must not recommend that regulations be made for the imposition and collection of a levy referred to in subsection (1) unless the Minister—
+
+- (a) has had regard to the effect that the obligation to pay the levy is likely to have on levy payers; and
+- (b) is satisfied that there is a direct or indirect justifiable relationship between the benefit, cost, or risk that the persons required to pay the levy derive from, or introduce into, the immigration system and the purposes for which the levy is to be used.
 
 (3A) The Minister may, by special direction,—
 
@@ -11277,7 +12149,7 @@ Section 380(1)(ca) to (cd) and paragraph (da) and subsection (1A) are repealed a
 <details><summary>Amendment history</summary>
 
 - Section 399 heading: amended, on 7 December 2015, by [section 102(1)](../2015/48-immigration-amendment-act-2015.md#DLM5655190) of the Immigration Amendment Act 2015 (2015 No 48).
-- Section 399(1): amended, on 7 December 2015, by [section 102(2)](../2015/48-immigration-amendment-act-2015.md#DLM5655190) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 399(1): replaced, on 28 November 2025, by [section 65(1)](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425889) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 - Section 399(2)(b): amended, on 7 December 2015, by [section 102(3)](../2015/48-immigration-amendment-act-2015.md#DLM5655190) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 399(2)(c): inserted, on 7 December 2015, by [section 102(4)](../2015/48-immigration-amendment-act-2015.md#DLM5655190) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 399(2)(d): inserted, on 7 December 2015, by [section 102(4)](../2015/48-immigration-amendment-act-2015.md#DLM5655190) of the Immigration Amendment Act 2015 (2015 No 48).
@@ -11285,11 +12157,91 @@ Section 380(1)(ca) to (cd) and paragraph (da) and subsection (1A) are repealed a
 - Section 399(3)(a): replaced, on 7 December 2015, by [section 102(5)](../2015/48-immigration-amendment-act-2015.md#DLM5655190) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 399(3)(c): amended, on 7 December 2015, by [section 102(6)](../2015/48-immigration-amendment-act-2015.md#DLM5655190) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 399(3)(e): amended, on 7 December 2015, by [section 102(7)](../2015/48-immigration-amendment-act-2015.md#DLM5655190) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 399(3AA): inserted, on 28 November 2025, by [section 65(2)](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425889) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 - Section 399(3A): inserted, on 7 December 2015, by [section 102(8)](../2015/48-immigration-amendment-act-2015.md#DLM5655190) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 399(5)(a): amended, on 7 December 2015, by [section 102(9)](../2015/48-immigration-amendment-act-2015.md#DLM5655190) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 399(5)(b): amended, on 7 December 2015, by [section 102(9)](../2015/48-immigration-amendment-act-2015.md#DLM5655190) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 399(7): inserted, on 7 December 2015, by [section 102(10)](../2015/48-immigration-amendment-act-2015.md#DLM5655190) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 399(8): inserted, on 7 December 2015, by [section 102(10)](../2015/48-immigration-amendment-act-2015.md#DLM5655190) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
+
+<a id="LMS1561404"></a>
+
+#### 399AA Immigration levy: consultation and review
+
+(1) Before recommending the making of regulations for the purposes of [section 399(1)](#DLM1441231), the Minister must consult any persons and organisations the Minister considers appropriate, taking into account the requirements in section 399(3AA).
+
+(2) At intervals of no more than 5 years following the commencement of this section, the Department must review the amount and method of calculation of any immigration levy.
+
+<details><summary>Amendment history</summary>
+
+- Section 399AA: inserted, on 28 November 2025, by [section 66](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425893) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+
+</details>
+
+<a id="LMS1561408"></a>
+
+#### 399AB Extended immigration levy
+
+(1) Regulations made under [section 400](#DLM1441233) may provide for the imposition and collection of an extended immigration levy on the following persons:
+
+- (a) applicants for residence-class, student, or work visas, or their sponsors:
+- (b) employers of migrants where the migrant holds, or could hold, a temporary entry class work visa on the basis of their employment.
+
+(2) The purpose of the extended immigration levy is to—
+
+- (a) fund or contribute to the funding of costs arising from immigration that relate to either the infrastructure required for, or the operation of, the public health and education systems, including,—
+  - (i) in the case of applicants for residence-class, student, or work visas, contribution to costs incurred in the education system that can be linked to demand arising from immigration and that relate to funding specialist teachers, school property, teacher training, or learning support; and
+  - (ii) in the case of applicants for parent visas or their sponsors, contribution to costs incurred in the health system that can be linked to demand arising from immigration; and
+- (b) require employers of migrants referred to in subsection (1)(b) to contribute to the cost of skills training in New Zealand to recognise the training costs avoided and therefore the benefits received by employers through recruiting people from outside New Zealand who are already skilled.
+
+(3) An extended immigration levy is payable by the person on whom it is imposed at the time prescribed for payment whether that time is before, during, or after completion of the immigration process to which that levy relates.
+
+(4) The Minister must not recommend the making of regulations for the purposes of this section unless the Minister has had regard to the effect that the obligation to pay the levy is likely to have on levy payers and,—
+
+- (a) in the case of the persons referred to in subsection (1)(a), the Minister is satisfied that there is a direct or indirect justifiable relationship between the class or classes of levy payers and the benefits that the class or classes derive or will derive from the infrastructure or services; and
+- (b) in the case of the employers referred to in subsection (1)(b), the Minister is satisfied that there is a direct or indirect justifiable relationship between the class or classes of levy payers and the training costs avoided by those levy payers.
+
+(5) Regulations made for the purposes of this section may—
+
+- (a) specify the classes of persons who are liable to pay the extended immigration levy:
+- (b) prescribe the amount or method of calculation of the levy:
+- (c) prescribe different amounts or methods of calculation of the levy in respect of different classes of persons:
+- (d) provide for exemptions from or refunds of the levy, in whole or in part, in any class or case:
+- (e) provide for the manner of collection of the levy, including provision for the relevant amount of levy to be deposited with the chief executive.
+
+(6) The Minister may, by special direction,—
+
+- (a) exempt any person or class of persons from the obligation to pay all or part of the levy; or
+- (b) refund all or part of a levy paid.
+
+(7) All levy money collected under this section must be paid into a Crown Bank Account.
+
+(8) Not later than 1 October in each year, the chief executive must provide to the Minister a report setting out, in respect of the financial year ending on the preceding 30 June,—
+
+- (a) the amount collected through the extended immigration levy; and
+- (b) how the amount of the extended immigration levy was applied.
+
+(9) The Minister must present the report to the House of Representatives not later than 15 sitting days after its receipt.
+
+<details><summary>Amendment history</summary>
+
+- Section 399AB: inserted, on 28 November 2025, by [section 66](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425893) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+
+</details>
+
+<a id="LMS1561409"></a>
+
+#### 399AC Extended immigration levy: consultation and review
+
+(1) Before recommending the making of regulations for the purposes of [section 399AB](#LMS1561408), the Minister must consult any persons and organisations the Minister considers appropriate, taking into account the requirements in section 399AB(4).
+
+(2) At intervals of no more than 5 years following the commencement of this section, the Department must review the amount and method of calculation of any extended immigration levy.
+
+<details><summary>Amendment history</summary>
+
+- Section 399AC: inserted, on 28 November 2025, by [section 66](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425893) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 
 </details>
 
@@ -12772,6 +13724,38 @@ The power in [section 275A](#LMS934551) to require a document applies on and fro
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA clause 5: inserted, on 6 January 2024, by [section 12](../2023/36-worker-protection-migrant-and-other-employees-act-2023.md#LMS761173) of the Worker Protection (Migrant and Other Employees) Act 2023 (2023 No 36).
+
+</details>
+
+<a id="LMS1561497"></a>
+
+## Part 4 Provision relating to Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 4: inserted, on 28 November 2025, by [section 68](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425895) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+
+</details>
+
+<a id="LMS1561496"></a>
+
+#### 6 Persons released on conditions before commencement date
+
+(1) This clause applies to any person who before the commencement date had been released under [section 317(1)(b)(ii)](#DLM1441109), [318(3)(b)](#DLM1441110), [323(3)](#DLM1441115), or [324A(6)(b)](#DLM5297329) subject to conditions under [section 320](#DLM1441112) (as it was before the commencement date).
+
+(2) Subject to subclause (3), the conditions of release that applied to the person immediately before the commencement date are not affected by the amendments made to this Act by the amendment Act.
+
+(3) Any variation of the conditions must be made under this Act as amended by the amendment Act.
+
+(4) In this clause,—
+
+**amendment Act** means the [Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425747)
+
+**commencement date** means the day after Royal assent.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 6: inserted, on 28 November 2025, by [section 68](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425895) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 
 </details>
 
@@ -14949,6 +15933,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425747) (2025 No 75)
 
 Citizenship (Western Samoa) (Restoration) Amendment Act 2024 (2024 No 48): Part 2 [subpart 3](../2024/48-citizenship-western-samoa-restoration-amendment-act-2024.md#LMS983305)
 
