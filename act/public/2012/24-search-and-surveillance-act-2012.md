@@ -9,9 +9,9 @@ assent: "2012-04-05"
 
 # Search and Surveillance Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2025-11-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 November 2025
+**Version as at:** 28 November 2025
 
 **Assent:** 5 April 2012
 
@@ -9645,6 +9645,7 @@ A reference in new [section 79E](#LMS1528019) to an offence that it is suspected
 |  |  | [72](../2008/28-human-tissue-act-2008.md#DLM1154266) |  | Property seized may be forfeited to Crown on conviction |  | [Subpart 6](#DLM2136860) |
 | [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300) |  | [285A](../2009/51-immigration-act-2009.md#DLM6835926) |  | Immigration officer may perform search of person coming into New Zealand from another country |  | [Sections 123 to 126](#DLM2136822) and [subpart 7](#DLM2136877) |
 |  |  | [293A](../2009/51-immigration-act-2009.md#DLM4844000) |  | Immigration officer may apply for and execute search warrant |  | All (except that [sections 118](#DLM2136813) and [119](#DLM2136815) apply only if warrant is executed by constable) |
+|  |  | [293B](../2009/51-immigration-act-2009.md#LMS1561093) |  | Immigration officer may apply for and execute warrant to enter a dwelling or marae and search for a person |  | [Section 98](#DLM2136789) |
 | [Immigration Advisers Licensing Act 2007](../2007/15-immigration-advisers-licensing-act-2007.md#DLM406944) |  | [57(1)(e)](../2007/15-immigration-advisers-licensing-act-2007.md#DLM407365) |  | Person authorised by Registrar who enters premises for purposes of administering licensing regime may retain certain documents if there are grounds for believing they are evidence of commission of offence |  | [Subparts 1](#DLM2136771), [5](#DLM2136842), [6](#DLM2136860), [7](#DLM2136877), [9](#DLM2136888), and [10](#DLM2136896) |
 |  |  | [61(1)](../2007/15-immigration-advisers-licensing-act-2007.md#DLM407369) |  | Person may obtain entry warrant for dwellinghouse if there are reasonable grounds to believe that immigration adviser, former immigration adviser, or applicant for licence as immigration adviser has worked there, and obtaining entry warrant is only practicable way in which to obtain entry |  | [Subparts 1](#DLM2136771), [3](#DLM2136781), and [9](#DLM2136888) |
 |  |  | [61A](../2007/15-immigration-advisers-licensing-act-2007.md#DLM4844438) |  | Registrar may apply for a search warrant in relation to an offence under the Act |  | [Section 6](#DLM2136635) |
@@ -9749,6 +9750,7 @@ A reference in new [section 79E](#LMS1528019) to an offence that it is suspected
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2: amended, on 28 November 2025, by [section 69](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425896) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 - Schedule 2: amended, on 25 October 2025, by [section 78](../2025/54-hauraki-gulf-tikapa-moana-marine-protection-act-2025.md#LMS882886) of the Hauraki Gulf / Tīkapa Moana Marine Protection Act 2025 (2025 No 54).
 - Schedule 2: amended, on 1 October 2025, by [section 26(3)](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991252) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
 - Schedule 2: amended, on 29 September 2025, by [section 63](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS822806) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
@@ -9819,6 +9821,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75): [section 69](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425896)
 
 Statutes Amendment Act 2025 (2025 No 74): [Part 35](../2025/74-statutes-amendment-act-2025.md#LMS990814)
 
