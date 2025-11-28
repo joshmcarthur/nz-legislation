@@ -9,9 +9,9 @@ assent: "2011-04-11"
 
 # Legal Services Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/4-legal-services-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/4-legal-services-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/4-legal-services-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/4/en/2024-11-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/4-legal-services-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/4-legal-services-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/4-legal-services-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/4/en/2025-11-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 November 2024
+**Version as at:** 28 November 2025
 
 **Assent:** 11 April 2011
 
@@ -2602,7 +2602,10 @@ The Commissioner may examine a claim or part of a claim by a provider of legal a
 
 #### 94 Secretary may enter into contracts with community law centres
 
-(1) The Secretary may enter into a contract with 1 or more community law centres to purchase community legal services as the Secretary determines appropriate.
+(1) The Secretary may, as they determine appropriate, enter into a contract with 1 or more community law centres to—
+
+- (a) purchase community legal services:
+- (b) fund, facilitate, and otherwise support the provision of community legal services.
 
 (2) The money provided by the Secretary to a community law centre under a contract under this section must come from either or both—
 
@@ -2610,6 +2613,12 @@ The Commissioner may examine a claim or part of a claim by a provider of legal a
 - (b) any other money.
 
 2000 No 42 [s 87(1), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 94(1): replaced, on 28 November 2025, by [section 4](../2025/76-legal-services-distribution-of-special-fund-amendment-act-2025.md#LMS1441789) of the Legal Services (Distribution of Special Fund) Amendment Act 2025 (2025 No 76).
+
+</details>
 
 <a id="DLM3142936"></a>
 
@@ -4327,6 +4336,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Legal Services (Distribution of Special Fund) Amendment Act 2025](../2025/76-legal-services-distribution-of-special-fund-amendment-act-2025.md#LMS1441780) (2025 No 76)
 
 Gangs Act 2024 (2024 No 36): [section 35](../2024/36-gangs-act-2024.md#LMS939427)
 
