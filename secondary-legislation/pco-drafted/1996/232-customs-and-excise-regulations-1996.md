@@ -10,9 +10,9 @@ gazetted: "1996-08-22"
 
 # Customs and Excise Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2025-08-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2025-11-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 August 2025
+**Version as at:** 28 November 2025
 
 Michael Hardie Boys, Governor General
 
@@ -58,7 +58,9 @@ Pursuant to the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz
 
 **Harmonised System** means the Harmonized Commodity Description and Coding System set out in the Annex to the International Convention on the Harmonized Commodity Description and Coding System (the **Convention**), signed at Brussels on 14 June 1983, as amended from time to time by any amendment to the Convention that is accepted and in force in respect of New Zealand in accordance with Article 16 of the Convention
 
-**specified alcoholic products** means goods specified in items 99.10 to 99.50 of Part A of the Excise and Excise-equivalent Duties Table.
+**specified alcoholic products** means goods specified in items 99.10 to 99.50 of Part A of the Excise and Excise-equivalent Duties Table
+
+**UPU mail** means postal articles conveyed under the terms of the Universal Postal Convention between postal operators operating within the Universal Postal Union.
 
 (2) Expressions not defined in these regulations but defined in the Act have, in these regulations, the meanings so defined.
 
@@ -73,6 +75,7 @@ Pursuant to the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz
 - Regulation 2(1) **exclusive economic zone**: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
 - Regulation 2(1) **Harmonised System**: added, on 1 January 2011, by [regulation 4](../2010/430-customs-and-excise-rules-of-origin-for-new-zealandhong-kong-china-closer.md#DLM3369641) of the Customs and Excise (Rules of Origin for New Zealand–Hong Kong, China Closer Economic Partnership Agreement Goods) Amendment Regulations 2010 (SR 2010/430).
 - Regulation 2(1) **specified alcoholic products**: inserted, on 1 February 2017, by [regulation 4](../2016/297-customs-and-excise-amendment-regulations-2016.md#DLM7044908) of the Customs and Excise Amendment Regulations 2016 (LI 2016/297).
+- Regulation 2(1) **UPU mail**: inserted, on 28 November 2025, by [regulation 4](../2025/273-customs-and-excise-postal-articles-amendment-regulations-2025.md#LMS1545511) of the Customs and Excise (Postal Articles) Amendment Regulations 2025 (SL 2025/273).
 
 </details>
 
@@ -891,6 +894,7 @@ An entry of goods to which [section 75(1)](../../../act/public/2018/4-customs-an
 - (ha) goods that are to be, or are being, transhipped internationally, and are covered by a transhipment request under [section 87(2)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039298) of the Act agreed to by the chief executive:
 - (i) any postal articles, on the condition that—
   - (i) the goods have been imported by a person other than in the course of a business activity carried on by that person; and
+  - (ia) the goods are UPU mail; and
   - (ii) the goods are not subject to a licence or permit under any Act; and
   - (iii) any duty payable in respect of the goods has been paid; and
   - (iv) any document (other than an entry) required by the chief executive in respect of the goods has been lodged, and processed by Customs:
@@ -918,6 +922,7 @@ An entry of goods to which [section 75(1)](../../../act/public/2018/4-customs-an
 - Regulation 25(1)(h)(iii): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Regulation 25(1)(ha): inserted, on 24 June 2014, by [regulation 14](../2014/157-customs-and-excise-border-processingtrade-single-window-amendment-regulations.md#DLM6089857) of the Customs and Excise (Border Processing—Trade Single Window) Amendment Regulations 2014 (LI 2014/157).
 - Regulation 25(1)(ha): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Regulation 25(1)(i)(ia): inserted, on 28 November 2025, by [regulation 5](../2025/273-customs-and-excise-postal-articles-amendment-regulations-2025.md#LMS1545512) of the Customs and Excise (Postal Articles) Amendment Regulations 2025 (SL 2025/273).
 - Regulation 25(1)(i)(iii): replaced, on 1 July 2021, by [regulation 7](../2021/90-customs-and-excise-amendment-regulations-2021.md#LMS476419) of the Customs and Excise Amendment Regulations 2021 (LI 2021/90).
 - Regulation 25(1)(i)(iv): inserted, on 1 July 2021, by [regulation 7](../2021/90-customs-and-excise-amendment-regulations-2021.md#LMS476419) of the Customs and Excise Amendment Regulations 2021 (LI 2021/90).
 - Regulation 25(1)(j): inserted, on 1 October 2018, by [regulation 7(3)](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44507) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
@@ -1092,8 +1097,8 @@ An entry of goods for export under [section 89(1)](../../../act/public/2018/4-cu
 
 (1AAA) Goods or classes of goods listed in subclause (1) are exempt from the requirements in [section 89(1)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039301) of the Act if,—
 
-- (a) for goods consigned as cargo, other than postal articles to which paragraph (b) applies, any document (other than an entry) required by the chief executive to be processed by Customs has been lodged, and processed by Customs; or
-- (b) for postal articles accepted by New Zealand Post Limited, any document (other than an entry) required by the chief executive has been processed by Customs.
+- (a) for goods consigned as cargo, other than UPU mail, any document (other than an entry) required by the chief executive to be processed by Customs has been lodged, and processed by Customs; or
+- (b) for UPU mail, any document (other than an entry) required by the chief executive has been processed by Customs.
 
 (1) The goods or classes of goods for the purposes of subclause (1AAA) are the following:
 
@@ -1128,6 +1133,8 @@ An entry of goods for export under [section 89(1)](../../../act/public/2018/4-cu
 <details><summary>Amendment history</summary>
 
 - Regulation 29(1AAA): inserted, on 1 July 2021, by [regulation 10(1)](../2021/90-customs-and-excise-amendment-regulations-2021.md#LMS476422) of the Customs and Excise Amendment Regulations 2021 (LI 2021/90).
+- Regulation 29(1AAA)(a): amended, on 28 November 2025, by [regulation 6(1)](../2025/273-customs-and-excise-postal-articles-amendment-regulations-2025.md#LMS1545513) of the Customs and Excise (Postal Articles) Amendment Regulations 2025 (SL 2025/273).
+- Regulation 29(1AAA)(b): amended, on 28 November 2025, by [regulation 6(2)](../2025/273-customs-and-excise-postal-articles-amendment-regulations-2025.md#LMS1545513) of the Customs and Excise (Postal Articles) Amendment Regulations 2025 (SL 2025/273).
 - Regulation 29(1): amended, on 1 July 2021, by [regulation 10(2)](../2021/90-customs-and-excise-amendment-regulations-2021.md#LMS476422) of the Customs and Excise Amendment Regulations 2021 (LI 2021/90).
 - Regulation 29(1)(ba): inserted, on 1 February 2013, by [regulation 6](../2012/402-customs-and-excise-amendment-regulations-no-2-2012.md#DLM4909410) of the Customs and Excise Amendment Regulations (No 2) 2012 (SR 2012/402).
 - Regulation 29(1)(c)(i): amended, on 1 October 2018, by [regulation 9(1)](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44514) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
@@ -6997,6 +7004,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Customs and Excise (Postal Articles) Amendment Regulations 2025](../2025/273-customs-and-excise-postal-articles-amendment-regulations-2025.md#LMS1545503) (SL 2025/273)
 
 United Arab Emirates Comprehensive Economic Partnership Agreement Legislation Amendment Act 2025 (2025 No 37): Part 2 [subpart 3](../../../act/public/2025/37-united-arab-emirates-comprehensive-economic-partnership-agreement-legislation.md#LMS1028188)
 
