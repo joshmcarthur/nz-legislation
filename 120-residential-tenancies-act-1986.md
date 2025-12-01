@@ -9,9 +9,9 @@ assent: "1986-12-17"
 
 # Residential Tenancies Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/120-residential-tenancies-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/120/en/2025-03-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/120-residential-tenancies-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/120/en/2025-12-01B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 March 2025
+**Version as at:** 1 December 2025
 
 **Assent:** 17 December 1986
 
@@ -113,6 +113,8 @@ An Act to reform and restate the law relating to residential tenancies, to defin
 
 **the Fund** means the Residential Tenancies Fund established by [section 127](#DLM95986)
 
+**general bond** means a bond referred to in [section 18](#DLM95041)
+
 **goods** means goods, baggage, and chattels of any description; and includes animals and plants; and also includes money, documents, and all other things of value
 
 **guarantor**, in relation to a tenancy, means a person who guarantees the performance of the tenant’s obligations, or who indemnifies the landlord against loss that he or she may incur in respect of the tenancy, or who assumes liability for the performance of the obligations of the tenant, and **guarantee** has a corresponding meaning
@@ -122,6 +124,8 @@ An Act to reform and restate the law relating to residential tenancies, to defin
 **infringement fee** has the meaning given to it by [section 126A](#LMS453492)
 
 **infringement offence** has the meaning given to it by [section 126A](#LMS453492)
+
+**keeps a pet** has the meaning set out in subsection (4)
 
 **key money** means any sum of money demanded by way of fine, premium, foregift, reimbursement of expenses, administration charges, or otherwise as consideration for the grant, continuance, extension, variation, or renewal of a tenancy agreement, or for consent to the surrender or disposition of the tenant's interest under a tenancy agreement or to a subletting by the tenant; but does not include any sum payable or paid by way of rent or bond
 
@@ -141,7 +145,7 @@ An Act to reform and restate the law relating to residential tenancies, to defin
   - (i) the grant, continuance, extension, variation, or renewal of any tenancy agreement; or
   - (ii) the assignment of a tenant’s interest under any tenancy agreement; or
   - (iii) the subletting of the whole or any part of the premises by a tenant; but
-- (b) does not include any expenses recoverable under [section 44(5)](#DLM95097)
+- (b) does not include any expenses recoverable under [section 44A](#LMS451345)
 
 **member of the landlord’s or owner’s family**, in relation to a landlord or an owner, means—
 
@@ -167,6 +171,10 @@ An Act to reform and restate the law relating to residential tenancies, to defin
 **order**, in relation to the Tribunal, means any order, decision, determination, consent, approval, or ruling given or made by the Tribunal; and includes an order by the Tribunal dismissing an application
 
 **periodic tenancy** means a residential tenancy other than a fixed-term tenancy
+
+**pet** does not include a disability assist dog (within the meaning of [section 2](../1996/13-dog-control-act-1996.md#DLM374415) of the Dog Control Act 1996)
+
+**pet bond** means a bond referred to in [section 18AA](#LMS1561960)
 
 **possession order** means an order made by the Tribunal under [section 64](#DLM95539), [65](#DLM95541), or [66Y](#DLM3283930) granting possession of any premises to any person named in the order
 
@@ -273,6 +281,8 @@ If A commits an infringement offence in relation to one of A’s tenancies, A is
 
 (3) For the purposes of this Act, where any premises that are subject to a legal or an equitable lease are used for both commercial and residential purposes, the premises shall be deemed to be residential premises unless it is proved that the premises were let principally for purposes other than residential purposes.
 
+(4) For the purposes of this Act, the tenant of a premises **keeps a pet** on the premises if the tenant permits the pet to be kept there even if the tenant is not the owner of the pet.
+
 1952 No 51 [s 104A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md); 1955 No 50 s 2; 1973 No 26 s 2; 1975 No 36 s 4; Residential Tenancies Act 1978–1981 s 5 (SA)
 
 <details><summary>Amendment history</summary>
@@ -299,14 +309,17 @@ If A commits an infringement offence in relation to one of A’s tenancies, A is
 - Section 2(1) **facilities**: amended, on 1 October 2010, by [section 4(6)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991201) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 2(1) **fixed-term tenancy**: amended, on 30 January 2025, by [section 4(3)](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960517) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
 - Section 2(1) **fixed-term tenancy**: amended, on 11 February 2021, by [section 4(2)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS295618) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
+- Section 2(1) **general bond**: inserted, on 1 December 2025, by [section 4(1)](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960517) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
 - Section 2(1) **guarantor**: inserted, on 1 October 2010, by [section 4(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991201) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 2(1) **healthy homes standards**: inserted, on 1 July 2019, by [section 8(1)](../2017/46-healthy-homes-guarantee-act-2017.md#DLM7483911) of the Healthy Homes Guarantee Act 2017 (2017 No 46).
 - Section 2(1) **income-related rent tenancy**: repealed, on 1 July 2019, by [section 8(1)](../2017/46-healthy-homes-guarantee-act-2017.md#DLM7483911) of the Healthy Homes Guarantee Act 2017 (2017 No 46).
 - Section 2(1) **infringement fee**: inserted, on 11 February 2021, by [section 4(1)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS295618) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
 - Section 2(1) **infringement offence**: inserted, on 11 February 2021, by [section 4(1)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS295618) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
+- Section 2(1) **keeps a pet**: inserted, on 1 December 2025, by [section 4(1)](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960517) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
 - Section 2(1) **key money**: amended, on 1 May 1996, by [section 2(4)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373642) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 - Section 2(1) **letting agent**: inserted, on 1 October 2010, by [section 4(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991201) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 2(1) **letting fee**: inserted, on 12 December 2018, by [section 4](../2018/44-residential-tenancies-prohibiting-letting-fees-amendment-act-2018.md#LMS24561) of the Residential Tenancies (Prohibiting Letting Fees) Amendment Act 2018 (2018 No 44).
+- Section 2(1) **letting fee** paragraph (b): editorial change made by the PCO, on 29 April 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(iii) and (iv) and (o)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 2(1) **member of the landlord’s family**: repealed, on 1 October 2010, by [section 4(3)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991201) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 2(1) **member of the landlord’s or owner’s family**: replaced, on 11 February 2021, by [section 4(3)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS295618) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
 - Section 2(1) **methamphetamine**: inserted, on 27 August 2019, by [section 26(1)](../2019/37-residential-tenancies-amendment-act-2019.md#DLM7247563) of the Residential Tenancies Amendment Act 2019 (2019 No 37).
@@ -315,6 +328,8 @@ If A commits an infringement offence in relation to one of A’s tenancies, A is
 - Section 2(1) **minor change**: inserted, on 11 February 2021, by [section 4(1)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS295618) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
 - Section 2(1) **New Zealand Standard**: repealed, on 1 July 2019, by [section 8(1)](../2017/46-healthy-homes-guarantee-act-2017.md#DLM7483911) of the Healthy Homes Guarantee Act 2017 (2017 No 46).
 - Section 2(1) **officer of the Tribunal**: replaced, on 1 October 2010, by [section 4(3)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991201) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 2(1) **pet**: inserted, on 1 December 2025, by [section 4(1)](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960517) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
+- Section 2(1) **pet bond**: inserted, on 1 December 2025, by [section 4(1)](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960517) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
 - Section 2(1) **possession order**: amended, on 1 October 2010, by [section 4(8)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991201) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 2(1) **premises**: amended, on 1 October 2010, by [section 4(9)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991201) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 2(1) **protected tenancy**: repealed, on 1 May 1996, by [section 2(5)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373642) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
@@ -338,6 +353,7 @@ If A commits an infringement offence in relation to one of A’s tenancies, A is
 - Section 2(2B): inserted, on 11 February 2021, by [section 4(4)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS295618) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
 - Section 2(2C): inserted, on 11 February 2021, by [section 4(4)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS295618) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
 - Section 2(2D): inserted, on 11 February 2021, by [section 4(4)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS295618) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
+- Section 2(4): inserted, on 1 December 2025, by [section 4(5)](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960517) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
 
 </details>
 
@@ -722,7 +738,7 @@ Where, in any proceedings before the Tribunal, any party contends that this Act 
 - (f) the landlord's address for service; and
 - (g) the tenant's address for service; and
 - (h) whether the tenant is under the age of 18; and
-- (i) the amount of any bond; and
+- (i) the amount of any general bond and the amount of any pet bond; and
 - (j) the rent payable; and
 - (k) the frequency of the rent payments; and
 - (l) the place or bank account number where the rent is to be paid; and
@@ -790,6 +806,7 @@ Where, in any proceedings before the Tribunal, any party contends that this Act 
 - Section 13A(1)(ab): inserted, on 1 July 2016, by [section 6(1)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681423) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 - Section 13A(1)(ba): inserted, on 1 July 2016, by [section 6(2)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681423) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 - Section 13A(1)(bb): inserted, on 1 July 2016, by [section 6(2)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681423) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
+- Section 13A(1)(i): replaced, on 1 December 2025, by [section 6](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960519) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
 - Section 13A(1)(m): repealed, on 12 December 2018, by [section 5](../2018/44-residential-tenancies-prohibiting-letting-fees-amendment-act-2018.md#LMS24562) of the Residential Tenancies (Prohibiting Letting Fees) Amendment Act 2018 (2018 No 44).
 - Section 13A(1)(n): repealed, on 1 October 2010, by [section 9(2)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM2038605) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 13A(1)(p): amended, on 11 February 2021, by [section 8(1)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS298904) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
@@ -1082,25 +1099,62 @@ Notwithstanding anything to the contrary in any other enactment, no tenancy agre
 
 <a id="DLM95041"></a>
 
-#### 18 Bonds to be no more than 4 weeks' rent
+#### 18 General bonds
 
-(1) A landlord shall not require payment by way of bond of an amount greater than 4 weeks' rent lawfully payable under the tenancy agreement.
+(1) A landlord may require payment of a bond (a **general bond**) of no more than 4 weeks’ rent lawfully payable under the tenancy agreement relating to all of the tenant’s obligations.
 
-(2) On the lawful increase of the rent, the landlord may require payment by way of bond of a further sum not exceeding the amount by which the rent payable for 4 weeks has been increased.
+(2) If the landlord lawfully increases the amount of the rent, the landlord may require payment of a further sum of general bond not exceeding the amount by which the rent payable for 4 weeks has been increased.
 
-(3) On the decrease of the rent, the amount by which the total sum already paid by way of bond exceeds the rent payable for 4 weeks following the decrease shall, on application to the chief executive by the person who paid the bond, be refunded to the tenant.
+(3) If the landlord decreases the amount of the rent, the chief executive must, on application by the person who paid the general bond, refund the tenant the amount by which the total sum of general bond already paid exceeds the rent payable for 4 weeks following the decrease.
 
-(4) A landlord who contravenes this section—
+(4) A landlord who requires payment of a general bond that is greater than the amount referred to in subsection (1)—
 
 - (a) commits an unlawful act; and
 - (b) commits an infringement offence and is liable to a fine or an infringement fee specified in [Schedule 1B](#LMS454331).
 
-1973 No 26 s 21; Residential Tenancies Act 1978–1981 s 32(1), (1A), (1B) (SA)
+<details><summary>Amendment history</summary>
+
+- Section 18: replaced, on 1 December 2025, by [section 8](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960524) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
+
+</details>
+
+<a id="LMS1561960"></a>
+
+#### 18AA Pet bonds
+
+(1) A landlord may require payment of a bond (a **pet bond**) of no more than 2 weeks’ rent lawfully payable under the tenancy agreement relating to the tenant’s obligations in relation to a pet if—
+
+- (a) the tenant is keeping, or intends to keep, a pet on the premises; and
+- (b) the landlord has agreed the pet may be kept on the premises.
+
+(2) A landlord must not require payment of more than 1 pet bond at any one time during a tenancy.
+
+**Example**
+
+**Examples**
+
+**Example 1**
+
+A tenant has their landlord’s consent to keep 3 pets. The landlord may require payment of 1 pet bond of no more than 2 weeks’ rent.
+
+**Example 2**
+
+A pet bond is paid out following the death of a tenant’s pet (*see* [section 22BA](#LMS1561973)). The tenant subsequently obtains the landlord’s consent to keep a new pet. The landlord may require payment of a pet bond again.
+
+(3) If the landlord lawfully increases the amount of the rent, the landlord may require payment of a further sum of pet bond not exceeding the amount by which the rent payable for 2 weeks has been increased.
+
+(4) If the landlord decreases the amount of the rent, the chief executive must, on application by the person who paid the bond, refund the tenant the amount by which the total sum of pet bond already paid exceeds the rent payable for 2 weeks following the decrease.
+
+(5) A landlord commits an unlawful act if the landlord requires payment of a pet bond—
+
+- (a) that is greater than the amount referred to in subsection (1); or
+- (b) from a tenant who is not keeping, or does not intend to keep, a pet on the premises.
+
+(6) A landlord commits an infringement offence and is liable to a fine or an infringement fee specified in [Schedule 1B](#LMS454331) if the landlord requires payment of a pet bond as set out in subsection (5)(a) or (b).
 
 <details><summary>Amendment history</summary>
 
-- Section 18(3): amended, on 18 August 1992, by [section 19](../1992/79-residential-tenancies-amendment-act-1992.md#DLM270390) of the Residential Tenancies Amendment Act 1992 (1992 No 79).
-- Section 18(4): replaced, on 11 February 2021, by [section 14](../2020/59-residential-tenancies-amendment-act-2020.md#LMS300018) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
+- Section 18AA: inserted, on 1 December 2025, by [section 9](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960527) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
 
 </details>
 
@@ -1121,13 +1175,14 @@ Notwithstanding anything to the contrary in any other enactment, no tenancy agre
   - (i) any interest in real or personal property; or
   - (ii) the power to exercise a right of the tenant, including the authority to cause an account to be debited (for example, without limitation, by reference to a card, such as the imprint of a credit card or a PIN number) or the means to obtain money from a third party; but
 - (b) does not include—
-  - (i) a payment by way of bond that is permitted under [section 18](#DLM95041); or
+  - (i) a payment by way of bond that is permitted under [section 18](#DLM95041) or [18AA](#LMS1561960); or
   - (ii) any guarantee.
 
 <details><summary>Amendment history</summary>
 
 - Section 18A: inserted, on 1 October 2010, by [section 15](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991263) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 18A(2): replaced, on 11 February 2021, by [section 15](../2020/59-residential-tenancies-amendment-act-2020.md#LMS300019) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
+- Section 18A(3)(b)(i): amended, on 1 December 2025, by [section 10](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960528) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
 
 </details>
 
@@ -1139,7 +1194,7 @@ Notwithstanding anything to the contrary in any other enactment, no tenancy agre
 
 - (a) as soon as practicable after receiving the payment, the person who receives it must give to the payer a written receipt, signed by that person, showing—
   - (i) the address of the premises to which the payment relates; and
-  - (ii) the amount and nature of the payment; and
+  - (ii) the type of bond and the amount paid; and
   - (iii) the date of the payment; and
   - (iv) the name of the payer (if known to the person who receives the payment):
 - (b) the landlord shall, within 23 working days after the payment is made, forward the amount received to the chief executive, together with a statement of particulars in the approved form.
@@ -1156,6 +1211,7 @@ Residential Tenancies Act 1978–1981 s 32(2) (SA)
 
 - Section 19(1): amended, on 1 October 2010, by [section 16(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991266) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 19(1)(a): amended, on 20 March 2025, by [section 11(1)](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960529) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
+- Section 19(1)(a)(ii): replaced, on 1 December 2025, by [section 11(2)](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960529) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
 - Section 19(1)(b): replaced, on 1 May 1996, by [section 8(1)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373655) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 - Section 19(1)(b): amended, on 18 December 2024, by [section 11(3)](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960529) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
 - Section 19(1)(b): amended, on 1 October 2010, by [section 16(2)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991266) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
@@ -1175,13 +1231,14 @@ Where a landlord forwards to the chief executive any amount paid by way of bond,
   - (i) the address of the premises to which the payment relates; and
   - (ii) the name of the landlord; and
   - (iii) the name of the tenant; and
-  - (iv) the amount and nature of the payment; and
+  - (iv) the type of bond and the amount paid; and
   - (v) the date of the receipt by the chief executive of the payment:
 - (c) give to the tenant a copy of the receipt issued in accordance with paragraph (b).
 
 <details><summary>Amendment history</summary>
 
 - Section 20: replaced, on 18 August 1992, by [section 4](../1992/79-residential-tenancies-amendment-act-1992.md#DLM270374) of the Residential Tenancies Amendment Act 1992 (1992 No 79).
+- Section 20(b)(iv): replaced, on 1 December 2025, by [section 12](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960530) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
 
 </details>
 
@@ -1200,7 +1257,7 @@ Where a landlord forwards to the chief executive any amount paid by way of bond,
   - (i) the address of the premises to which the payment relates; and
   - (ii) the name of the landlord; and
   - (iii) the name of the tenant; and
-  - (iv) the amount and nature of the payment; and
+  - (iv) the type of bond and the amount paid; and
   - (v) the date of the receipt by the chief executive of the payment:
 - (c) give to the landlord a copy of the receipt issued in accordance with paragraph (b).
 
@@ -1210,6 +1267,7 @@ Where a landlord forwards to the chief executive any amount paid by way of bond,
 - Section 21(2): replaced, on 1 May 1996, by [section 9](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373656) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 - Section 21(2): amended, on 18 December 2024, by [section 13(1)](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960531) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
 - Section 21(2): amended, on 1 October 2010, by [section 17](../2010/95-residential-tenancies-amendment-act-2010.md#DLM2927643) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 21(3)(b)(iv): replaced, on 1 December 2025, by [section 13(2)](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960531) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
 
 </details>
 
@@ -1250,7 +1308,12 @@ Where a landlord forwards to the chief executive any amount paid by way of bond,
 
 #### 22A Applications to chief executive for payment of bond without agreement of other party
 
-(1) This section applies to an application in the approved form for payment of a bond, or part of a bond, made by a party (**party A**) without the agreement of the other party (**party B**).
+(1) This section applies to an application for payment of a bond, or part of a bond, made by a party (**party A**) without the agreement of the other party (**party B**).
+
+(1A) The application must—
+
+- (a) be made in the approved form; and
+- (b) identify the type or types of bond to which the application relates and the amount requested for each type.
 
 (2) The application may be made at any time after the termination of the tenancy if party A is the tenant, but must be made within 2 months of the termination of the tenancy if party A is the landlord.
 
@@ -1270,6 +1333,8 @@ Where a landlord forwards to the chief executive any amount paid by way of bond,
 <details><summary>Amendment history</summary>
 
 - Section 22A: inserted, on 1 October 2010, by [section 18](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991267) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 22A(1): amended, on 1 December 2025, by [section 14(1)](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960532) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
+- Section 22A(1A): inserted, on 1 December 2025, by [section 14(2)](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960532) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
 
 </details>
 
@@ -1290,6 +1355,20 @@ Where a landlord forwards to the chief executive any amount paid by way of bond,
 <details><summary>Amendment history</summary>
 
 - Section 22B: inserted, on 1 October 2010, by [section 18](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991267) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+
+</details>
+
+<a id="LMS1561973"></a>
+
+#### 22BA Application for payment of pet bond if tenant no longer keeping pet
+
+(1) A tenant may apply for payment of a pet bond in accordance with [sections 22 to 22B](#DLM95053) at any time during a tenancy if the tenant is no longer keeping a pet.
+
+(2) This section does not limit [sections 22 to 22B](#DLM95053).
+
+<details><summary>Amendment history</summary>
+
+- Section 22BA: inserted, on 1 December 2025, by [section 15](../2024/52-residential-tenancies-amendment-act-2024.md#LMS994023) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
 
 </details>
 
@@ -1673,7 +1752,7 @@ The Tribunal may, on application by the landlord, make an order increasing the r
 (1) Every landlord under a tenancy to which this Act applies shall keep or cause to be kept proper business records showing—
 
 - (a) all payments of rent paid by or on behalf of the tenant, sufficient to enable the landlord to comply within a reasonable time with any request made by the tenant under [section 29(3)](#DLM95065); and
-- (b) any amount by way of bond paid by or on behalf of the tenant on or after 1 May 1996.
+- (b) the type and amount of any bond paid by or on behalf of the tenant on or after 1 May 1996.
 
 (1A) The records must be kept for 7 tax years after the tax year to which they relate.
 
@@ -1692,6 +1771,7 @@ Residential Tenancies Act 1978–1981 s 38 (SA)
 <details><summary>Amendment history</summary>
 
 - Section 30(1): replaced, on 1 May 1996, by [section 14](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373661) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
+- Section 30(1)(b): amended, on 1 December 2025, by [section 18](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960536) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
 - Section 30(1A): inserted, on 1 July 2016, by [section 10](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681428) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 - Section 30(1B): inserted, on 1 July 2016, by [section 10](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681428) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 - Section 30(2): replaced, on 11 February 2021, by [section 21](../2020/59-residential-tenancies-amendment-act-2020.md#LMS300021) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
@@ -1875,7 +1955,7 @@ Residential Tenancies Act 1978–1981 s 47 (SA)
 
 (2) The tenant shall not—
 
-- (a) intentionally or carelessly damage, or permit any other person to damage, the premises; or
+- (a) intentionally or carelessly damage, or permit any other person to damage, the premises, or damage the premises as a result of keeping a pet; or
 - (ab) cause or permit any interference with, or render inoperative, any means of escape from fire within the meaning of the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035); or
 - (b) use the premises, or permit the premises to be used, for any unlawful purpose; or
 - (c) cause or permit any interference with the reasonable peace, comfort, or privacy of any of the landlord's other tenants in the use of the premises occupied by those other tenants, or with the reasonable peace, comfort, or privacy of any other person residing in the neighbourhood.
@@ -1903,6 +1983,7 @@ Residential Tenancies Act 1978–1981 s 47 (SA)
 - Section 40(1)(ca): inserted, on 1 July 2016, by [section 12](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6809501) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 - Section 40(1)(e)(iv): inserted, on 1 May 1996, by [section 18](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373668) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 - Section 40(1)(e)(v): inserted, on 1 May 1996, by [section 18](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373668) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
+- Section 40(2)(a): amended, on 1 December 2025, by [section 19](../2024/52-residential-tenancies-amendment-act-2024.md#LMS998410) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
 - Section 40(2)(ab): inserted, on 1 October 2010, by [section 26(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991295) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 40(3): amended, on 1 October 2010, by [section 26(2)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991295) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 40(3A): inserted, on 1 October 2010, by [section 26(3)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991295) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
@@ -2010,6 +2091,122 @@ Residential Tenancies Act 1978–1981 s 50 (SA)
 <details><summary>Amendment history</summary>
 
 - Section 42B: inserted, on 11 February 2021, by [section 23](../2020/59-residential-tenancies-amendment-act-2020.md#LMS298938) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
+
+</details>
+
+<a id="LMS1561978"></a>
+
+#### 42C When tenant may keep pet
+
+(1) A tenant may keep a pet on the premises—
+
+- (a) if the tenancy agreement provides that the tenant may keep the pet or the landlord gives written consent to the tenant keeping the pet; and
+- (b) in accordance with any reasonable conditions set out in the tenancy agreement or attached to the consent (*see* [section 42G](#LMS1561982) regarding reasonable conditions).
+
+(2) A tenant who keeps a pet but fails to comply with subsection (1)(a) commits an unlawful act.
+
+(3) *See* [section 49B(1)(c)](#LMS245569) regarding the tenant’s liability for destruction or damage as a result of a pet being kept on the premises.
+
+<details><summary>Amendment history</summary>
+
+- Section 42C: inserted, on 1 December 2025, by [section 20](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960542) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
+
+</details>
+
+<a id="LMS1561979"></a>
+
+#### 42D Provisions in tenancy agreements relating to tenant keeping pet
+
+(1) A tenancy agreement must not prohibit a tenant from keeping a pet on the premises unless the landlord provides reasonable grounds in the agreement for the prohibition.
+
+(2) A tenancy agreement must not impose on the tenant an unreasonable condition relating to the tenant keeping a pet.
+
+(3) A landlord who fails to comply with subsection (1) commits an unlawful act.
+
+(4) The following provisions of a tenancy agreement are of no effect:
+
+- (a) a provision that prohibits a tenant from keeping a pet without providing reasonable grounds for the prohibition:
+- (b) a provision that imposes an unreasonable condition relating to the tenant keeping a pet.
+
+<details><summary>Amendment history</summary>
+
+- Section 42D: inserted, on 1 December 2025, by [section 20](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960542) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
+
+</details>
+
+<a id="LMS1561980"></a>
+
+#### 42E Written consent for tenant to keep pet
+
+(1) If the tenant makes a written request to the landlord for consent for the tenant to keep a pet on the premises, the landlord must respond in writing within 21 days of receiving the request.
+
+(2) The landlord’s response must include—
+
+- (a) the landlord’s decision on whether consent is given or refused; and
+- (b) if consent is given, any reasonable conditions attached to the consent; and
+- (c) if consent is refused, the grounds for the refusal.
+
+(3) The landlord’s response may set out details of—
+
+- (a) which pet or pets the consent applies to (for example, a specific pet, pets generally, a specified number of pets, or a specified type or breed of pet); and
+- (b) reasonable requirements relating to the characteristics of the pet or pets (for example, relating to size or breed).
+
+(4) The landlord must not—
+
+- (a) refuse consent without reasonable grounds; or
+- (b) attach an unreasonable condition to the consent.
+
+(5) A landlord who, without reasonable excuse, fails to comply with subsection (1) commits an unlawful act.
+
+(6) A landlord who fails to comply with subsection (4)(a) commits an unlawful act.
+
+<details><summary>Amendment history</summary>
+
+- Section 42E: inserted, on 1 December 2025, by [section 20](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960542) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
+
+</details>
+
+<a id="LMS1561981"></a>
+
+#### 42F Reasonable grounds for prohibiting tenant from, or refusing tenant consent for, keeping pet
+
+For the purposes of [sections 42D](#LMS1561979) and [42E](#LMS1561980), reasonable grounds for prohibiting a tenant from keeping a pet in a tenancy agreement or refusing consent for a tenant to keep a pet include the following (for example):
+
+- (a) the premises are not suitable for the pet or pets (for example, because of the size or fencing of the premises, or other unique features of the premises):
+- (b) a rule or bylaw applying to the premises under this Act or other legislation prohibits the pet or pets from being kept on the premises:
+- (c) the tenant has not complied with relevant bylaws relating to the pet or type of pet:
+- (d) the pet or pets are not suitable for the premises—
+  - (i) due to the number of pets; or
+  - (ii) due to their size or type (for example, their species or breed); or
+  - (iii) due to their propensity for causing damage to premises or disruption to other persons residing in the neighbourhood; or
+  - (iv) because they include a dog that has been classified as dangerous or menacing under the [Dog Control Act 1996](../1996/13-dog-control-act-1996.md#DLM374409); or
+  - (v) because there is good reason to believe they have previously attacked persons, livestock, or other pets:
+- (e) the tenant has not agreed with a reasonable condition to which the landlord proposes to make the tenancy agreement or the consent subject:
+- (f) the tenant has previously failed to comply with a reasonable condition relating to the tenant keeping a pet.
+
+<details><summary>Amendment history</summary>
+
+- Section 42F: inserted, on 1 December 2025, by [section 20](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960542) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
+
+</details>
+
+<a id="LMS1561982"></a>
+
+#### 42G Reasonable conditions relating to tenant keeping pet
+
+(1) For the purposes of [sections 42C to 42F](#LMS1561978), a condition relating to a tenant keeping a pet that is set out in a tenancy agreement or attached to a landlord’s consent must be reasonable having regard to the nature of the premises and the type of pet or pets to which it applies.
+
+(2) Reasonable conditions may include the following (for example):
+
+- (a) a condition that the tenant agree to pay an amount of pet bond set by the landlord in accordance with [section 18AA](#LMS1561960) (and agree to a variation of the tenancy agreement under [section 13B](#DLM95026) to that effect):
+- (b) a condition requiring a pet or pets to be restrained while a landlord lawfully enters the premises:
+- (c) if a pet is allowed inside the premises, a condition requiring the carpets in the premises to be cleaned to a professional standard at the end of the tenancy.
+
+(3) Subsection (2) is subject to subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 42G: inserted, on 1 December 2025, by [section 20](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960542) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
 
 </details>
 
@@ -2516,7 +2713,8 @@ Residential Tenancies Act 1978–1981 s 60 (SA)
 (1) A tenant is not excused from liability or obligation by [section 49A(1)](#LMS245568) if, and to the extent that,—
 
 - (a) the destruction or damage was intentionally done or caused by the tenant or by a person for whose actions the tenant is responsible under [section 41](#DLM95091) or [66L](#DLM3283913); or
-- (b) the destruction or damage was the result of an act or omission by the tenant or by a person for whose actions the tenant is responsible under [section 41](#DLM95091) or [66L](#DLM3283913) and the act or omission occurred on or about the premises and constitutes an imprisonable offence.
+- (b) the destruction or damage was the result of an act or omission by the tenant or by a person for whose actions the tenant is responsible under [section 41](#DLM95091) or [66L](#DLM3283913) and the act or omission occurred on or about the premises and constitutes an imprisonable offence; or
+- (c) the destruction or damage was the result of the tenant, or a person for whose actions the tenant is responsible under [section 41](#DLM95091) or [66L](#DLM3283913), keeping a pet on the premises.
 
 (2) To the extent provided in subsection (3), the tenant is liable to the landlord for destruction of, or damage to, the premises that is caused by a careless act or omission of the tenant or of a person for whose actions the tenant is responsible under [section 41](#DLM95091) or [66L](#DLM3283913), other than an act or omission described in subsection (1).
 
@@ -2548,11 +2746,14 @@ Residential Tenancies Act 1978–1981 s 60 (SA)
   - (iii) that any insurance moneys are irrecoverable for the reasons described in subsection (4)(a); and
 - (b) it is for the tenant to prove—
   - (i) that any destruction or damage was not intentionally done or caused as described in subsection (1)(a); and
-  - (ii) that any destruction or damage was not caused by a careless act or omission described in subsection (2).
+  - (ii) that any destruction or damage was not caused by a careless act or omission described in subsection (2); and
+  - (iii) that any destruction or damage was not caused in circumstances described in subsection (1)(c).
 
 <details><summary>Amendment history</summary>
 
 - Section 49B: inserted, on 27 August 2019, by [section 8](../2019/37-residential-tenancies-amendment-act-2019.md#DLM7247532) of the Residential Tenancies Amendment Act 2019 (2019 No 37).
+- Section 49B(1)(c): inserted, on 1 December 2025, by [section 24(1)](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960556) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
+- Section 49B(8)(b)(iii): inserted, on 1 December 2025, by [section 24(2)](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960556) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
 
 </details>
 
@@ -3724,7 +3925,7 @@ Residential Tenancies Act 1980 s 113 (Vic)
 
 - (a) [section 7](#DLM95007) (relating to short fixed-term tenancies):
 - (b) [section 9(1) and (2)](#DLM95010) (relating to transitional provisions):
-- (c) [sections 36 to 42](#DLM95079), [43A to 45A](#LMS451315), and [46 to 49](#DLM95501) (relating to the rights and obligations of landlords and tenants):
+- (c) [sections 36 to 42](#DLM95079), [42C to 42G](#LMS1561978), [43A to 45A](#LMS451315), and [46 to 49](#DLM95501) (relating to the rights and obligations of landlords and tenants):
 - (d) [sections 50A](#DLM3280824), [51](#DLM95514), and [55 to 57](#DLM95518) (relating to the termination of tenancies):
 - (e) [section 61](#DLM95530) (relating to the abandonment of premises):
 - (f) [section 64](#DLM95539) (relating to possession orders).
@@ -3735,6 +3936,7 @@ Residential Tenancies Act 1980 s 113 (Vic)
 
 - Section 66A: inserted, on 1 October 2010, by [section 49](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991345) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 66A(2)(c): replaced, on 11 February 2021, by [section 46](../2020/59-residential-tenancies-amendment-act-2020.md#LMS309135) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
+- Section 66A(2)(c): amended, on 1 December 2025, by [section 34](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960569) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
 
 </details>
 
@@ -4084,7 +4286,7 @@ Residential Tenancies Act 1997 ss 120–124, 127(2) (Vic)
 
 (2) The tenant of a boarding house must not—
 
-- (a) intentionally or carelessly damage, or permit any other person to damage, the premises; or
+- (a) intentionally or carelessly damage, or permit any other person to damage, the premises, or damage the premises as a result of keeping a pet; or
 - (b) cause or permit any interference with, or render inoperative, any means of escape from fire within the meaning of the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035); or
 - (c) use the tenant’s boarding room, or permit the room to be used, for an unlawful purpose; or
 - (d) cause or permit any interference with the reasonable peace, comfort, or privacy of any person residing in the neighbourhood; or
@@ -4108,6 +4310,7 @@ Residential Tenancies Act 1997 ss 120–124, 127(2) (Vic)
 - Section 66K(1)(ca): inserted, on 1 July 2016, by [section 19](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6809502) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 - Section 66K(1)(e): amended, on 27 August 2019, by [section 16(1)](../2019/37-residential-tenancies-amendment-act-2019.md#DLM7247548) of the Residential Tenancies Amendment Act 2019 (2019 No 37).
 - Section 66K(1)(f): repealed, on 27 August 2019, by [section 16(2)](../2019/37-residential-tenancies-amendment-act-2019.md#DLM7247548) of the Residential Tenancies Amendment Act 2019 (2019 No 37).
+- Section 66K(2)(a): amended, on 1 December 2025, by [section 35](../2024/52-residential-tenancies-amendment-act-2024.md#LMS998421) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
 - Section 66K(5): inserted, on 27 August 2019, by [section 16(3)](../2019/37-residential-tenancies-amendment-act-2019.md#DLM7247548) of the Residential Tenancies Amendment Act 2019 (2019 No 37).
 
 </details>
@@ -4852,6 +5055,9 @@ Every Tenancy Adjudicator, in the performance of the Tenancy Adjudicator's dutie
 - (i) during the tenancy, and on the application of both of the parties, consent to the inclusion of any term in any tenancy agreement to which this Act applies, where the inclusion of that term would otherwise be contrary to any of the provisions of this Act, and to make an order varying the agreement accordingly:
 - (j) to order that a provision of this Act shall not apply to, or in relation to, any tenancy agreement or any residential premises, or shall apply in such modified form as the Tribunal may specify in the order:
 - (k) to order the tenant under any tenancy agreement to which this Act applies to pay to the landlord any sum found to be owing by the tenant to the landlord, whether by way of rent in arrear or otherwise pursuant to the tenancy agreement, and to order the landlord under any such tenancy agreement to pay to the tenant the whole or any part of any sum found to have been paid by way of rent in excess of the amount lawfully payable, or of any other sum demanded or received by the landlord in contravention of any of the provisions of this Act:
+- (kaa) to order the payment of all or part of—
+  - (i) a general bond, if money found to be owing by a tenant to a landlord for destruction of, or damage to, the premises caused by a pet kept at the premises exceeds the amount of the pet bond:
+  - (ii) a pet bond, if money found to be owing by a tenant to a landlord (whether for damage unrelated to a pet, rent in arrear, or otherwise owing in accordance with the tenancy agreement) exceeds the amount of the general bond:
 - (ka) to determine whether, and the extent to which, the guarantor of a tenant is liable to the landlord under the guarantee, and to order the guarantor to pay to the landlord any sum found to be payable under the guarantee:
 - (l) to order the landlord or the tenant under any tenancy agreement to which this Act applies to do anything necessary to remedy the breach by that party of any express or implied provision of the tenancy agreement or any provision of this Act, or to do anything that that party is required to do by any such provision:
 - (m) to order the landlord or the tenant under any tenancy agreement to which this Act applies to refrain from doing anything if the doing of that thing by that party would constitute a contravention or (as the case may require) a further contravention of any express or implied provision of the tenancy agreement or any provision of this Act:
@@ -4904,6 +5110,7 @@ Every Tenancy Adjudicator, in the performance of the Tenancy Adjudicator's dutie
 - Section 77(2)(ab): inserted, on 1 October 2010, by [section 57(2)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991402) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 77(2)(ac): inserted, on 27 August 2019, by [section 17(1)](../2019/37-residential-tenancies-amendment-act-2019.md#DLM7247549) of the Residential Tenancies Amendment Act 2019 (2019 No 37).
 - Section 77(2)(f): amended, on 11 February 2021, by [section 50(1)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS298921) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
+- Section 77(2)(kaa): inserted, on 1 December 2025, by [section 36(1)](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960570) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
 - Section 77(2)(ka): inserted, on 1 October 2010, by [section 57(3)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991402) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 77(2)(maa): inserted, on 11 February 2021, by [section 50(2)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS298921) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
 - Section 77(2)(ma): inserted, on 1 October 2010, by [section 57(4)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991402) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
@@ -8830,7 +9037,7 @@ An amendment that creates a new unlawful act or confers a power to impose pecuni
 
 #### 46 Existing pets
 
-(1) This clause applies to a tenancy that commenced before the date on which sections 18AA and 42C (as inserted by [sections 9](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960527) and [20](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960542) of the 2024 Act) came into force if, immediately before that date,—
+(1) This clause applies to a tenancy that commenced before the date on which [sections 18AA](#LMS1561960) and [42C](#LMS1561978) (as inserted by [sections 9](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960527) and [20](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960542) of the 2024 Act) came into force if, immediately before that date,—
 
 - (a) the tenant kept a pet on the premises; and
 - (b) 1 or more of the following apply:
@@ -8838,7 +9045,7 @@ An amendment that creates a new unlawful act or confers a power to impose pecuni
   - (ii) the landlord had given express consent for the tenant to keep the pet on the premises:
   - (iii) the tenancy agreement did not prohibit the tenant from keeping the pet on the premises.
 
-(2) If this clause applies, sections 18AA and 42C do not apply to the tenancy in respect of that pet.
+(2) If this clause applies, [sections 18AA](#LMS1561960) and [42C](#LMS1561978) do not apply to the tenancy in respect of that pet.
 
 (3) For the purposes of subclause (1), to avoid doubt, a renewed tenancy is a continuation of the original tenancy.
 
@@ -8852,7 +9059,7 @@ An amendment that creates a new unlawful act or confers a power to impose pecuni
 
 #### 47 Provisions in tenancy agreements relating to pets
 
-Section 42D(1) and (2) (as inserted by [section 20](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960542) of the 2024 Act) applies to a tenancy only if the tenancy agreement is made on or after the commencement date.
+[Section 42D(1) and (2)](#LMS1561979) (as inserted by [section 20](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960542) of the 2024 Act) applies to a tenancy only if the tenancy agreement is made on or after the commencement date.
 
 <details><summary>Amendment history</summary>
 
@@ -9013,7 +9220,8 @@ The rent will increase by $\[*amount*\] on \[*date*\], being a date that is at l
 | [16A(6)](#DLM3295054) | Landlord failing to appoint agent when outside New Zealand for longer than 21 consecutive days | 1,500 |
 | [17(3)](#DLM95040) | Requiring key money | 1,500 |
 | [17A(3)](#LMS148340) | Requiring letting fee | 1,500 |
-| [18(4)(a)](#DLM95041) | Landlord requiring bond greater than amount permitted | 1,500 |
+| [18(4)(a)](#DLM95041) | Landlord requiring general bond greater than amount permitted | 1,500 |
+| [18AA(5)](#LMS1561960) | Landlord requiring pet bond greater than amount permitted or from tenant who is not keeping, or does not intend to keep, a pet | 1,500 |
 | [18A(2)(a)](#DLM3295058) | Landlord requiring unauthorised form of security | 1,500 |
 | [19(2)](#DLM95043) | Breaching duties on receipt of bond | 1,500 |
 | [22F(3)(a)](#LMS451171) | Landlord failing to state amount of rent when offering tenancy | 1,500 |
@@ -9032,6 +9240,10 @@ The rent will increase by $\[*amount*\] on \[*date*\], being a date that is at l
 | [42A(7)](#LMS451308) | Landlord failing to respond to written request seeking consent for fixtures, etc | 1,500 |
 | [42B(3)](#LMS451310) | Landlord failing to consent to request for minor change | 1,500 |
 | [42B(6)](#LMS451310) | Tenant failing to reinstate premises at end of tenancy following minor change | 1,500 |
+| [42C(2)](#LMS1561978) | Tenant keeping pet without provision in tenancy agreement or landlord’s consent to keep pet | 750 |
+| [42D(3)](#LMS1561979) | Landlord including prohibition on tenant keeping pet in tenancy agreement without providing reasonable grounds in agreement for prohibition | 1,500 |
+| [42E(5)](#LMS1561980) | Landlord failing, without reasonable excuse, to provide written notice in response to tenant’s request for consent to keep pet within 21 days of receiving request | 1,500 |
+| [42E(6)](#LMS1561980) | Landlord refusing consent without reasonable grounds | 1,500 |
 | [43B(3)](#LMS451316) | Tenant assigning tenancy without the landlord’s written consent or when prohibited to do so | 750 |
 | [43B(5)](#LMS451316) | Landlord failing to respond to written request for consent to assignment | 1,500 |
 | [44(2A)](#DLM95097) | Tenant subletting or parting with possession when prohibited to do so or without the landlord’s written consent | 1,500 |
@@ -9075,6 +9287,9 @@ The rent will increase by $\[*amount*\] on \[*date*\], being a date that is at l
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1A: amended, on 1 December 2025, by [section 45(1)](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960579) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
+- Schedule 1A: amended, on 1 December 2025, by [section 45(2)](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960579) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
+- Schedule 1A: amended, on 1 December 2025, by [section 45(3)](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960579) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
 - Schedule 1A: amended, on 30 January 2025, by [section 45(4)](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960579) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
 - Schedule 1A: amended, on 11 August 2021, by [section 79(2)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS385788) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
 
@@ -9149,7 +9364,8 @@ The following table sets out the fines and fees for infringement offences under 
 | [16A(6)(b)](#DLM3295054) | Failing to appoint agent when outside New Zealand for longer than 21 consecutive days | 3,000 | 1,500 | 1,000 | 500 |
 | [17(3A)](#DLM95040) | Requiring key money | 3,000 | 1,500 | 1,000 | 500 |
 | [17A(4)](#LMS148340) | Requiring letting fee | 3,000 | 1,500 | 1,000 | 500 |
-| [18(4)(b)](#DLM95041) | Requiring bond greater than amount permitted | 3,000 | 1,500 | 1,000 | 500 |
+| [18(4)(b)](#DLM95041) | Requiring general bond greater than amount permitted | 3,000 | 1,500 | 1,000 | 500 |
+| [18AA(6)](#LMS1561960) | Requiring pet bond greater than amount permitted or from tenant who is not keeping, or does not intend to keep, a pet | 3,000 | 1,500 | 1,000 | 500 |
 | [18A(2)(b)](#DLM3295058) | Requiring unauthorised form of security | 3,000 | 1,500 | 1,000 | 500 |
 | [19(3)](#DLM95043) | Breaching duties on receipt of bond | 3,000 | 1,500 | 1,000 | 500 |
 | [22F(3)(b)](#LMS451171) | Failing to state amount of rent in advertisement or offer | 2,000 | 1,000 | 1,000 | 500 |
@@ -9169,6 +9385,8 @@ The following table sets out the fines and fees for infringement offences under 
 <details><summary>Amendment history</summary>
 
 - Schedule 1B clause 4: inserted, on 11 February 2021, by [section 80](../2020/59-residential-tenancies-amendment-act-2020.md#LMS300044) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
+- Schedule 1B clause 4: amended, on 1 December 2025, by [section 46(1)](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960581) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
+- Schedule 1B clause 4: amended, on 1 December 2025, by [section 46(2)](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960581) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
 
 </details>
 
