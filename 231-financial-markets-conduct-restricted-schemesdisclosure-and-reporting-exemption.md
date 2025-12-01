@@ -10,15 +10,21 @@ gazetted: "2022-08-12"
 
 # Financial Markets Conduct (Restricted Schemes—Disclosure and Reporting) Exemption Notice 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/231-financial-markets-conduct-restricted-schemesdisclosure-and-reporting-exemption.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/231-financial-markets-conduct-restricted-schemesdisclosure-and-reporting-exemption.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/231-financial-markets-conduct-restricted-schemesdisclosure-and-reporting-exemption.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/231/en/2025-06-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/231-financial-markets-conduct-restricted-schemesdisclosure-and-reporting-exemption.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/231-financial-markets-conduct-restricted-schemesdisclosure-and-reporting-exemption.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/231-financial-markets-conduct-restricted-schemesdisclosure-and-reporting-exemption.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/231/en/2025-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 June 2025
+**Version as at:** 1 December 2025
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
 This notice is administered by the Financial Markets Authority.
+
+<details><summary>Amendment history</summary>
+
+- Financial Markets Conduct (Restricted Schemes—Disclosure and Reporting) Exemption Notice 2022: revoked, on the close of 30 November 2025, by [clause 3](#LMS731579).
+
+</details>
 
 This exemption is granted by the Financial Markets Authority under [section 556](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091821) of the [Financial Markets Conduct Act 2013](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090503) after being satisfied of the matters set out in [section 557](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091822) of that Act.
 
@@ -223,7 +229,7 @@ The manager of a defined benefit scheme that is a restricted scheme is exempted 
 
 Dated at Wellington this 9th day of August 2022.
 
-Liam Mason,<br>General Counsel,<br> Financial Markets Authority.
+Liam Mason,<br>General Counsel,<br>Financial Markets Authority.
 
 <a id="LMS731624"></a>
 
@@ -270,5 +276,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Financial Markets Conduct (Restricted Schemes—Disclosure and Reporting) Exemption Notice 2022 (SL 2022/231): [clause 3](#LMS731579)
 
 Financial Markets Conduct (Revocation of Exemptions) Notice 2025 (SL 2025/130): [clause 7](../2025/130-financial-markets-conduct-revocation-of-exemptions-notice-2025.md#LMS1442117)
