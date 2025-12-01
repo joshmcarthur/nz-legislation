@@ -9,11 +9,19 @@ assent: "2022-05-13"
 
 # Retail Payment System Act 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/21-retail-payment-system-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/21-retail-payment-system-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/21-retail-payment-system-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/21/en/2022-05-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/21-retail-payment-system-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/21-retail-payment-system-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/21-retail-payment-system-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/21/en/2025-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 December 2025
 
 **Assent:** 13 May 2022
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -1031,47 +1039,23 @@ The retail payment network known as Visa debit (including pre-paid and standard 
 
 ### Subpart 3 Initial pricing standard
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Subpart 3: repealed, on 1 December 2025, pursuant to Schedule 1 [clause 9(1)](#LMS536052) (and see the Notification of the Mastercard and Visa Interchange Fee Network Standard 2025 (*Gazette* 2025–sl3774)).
+
+</details>
+
 <a id="LMS641145"></a>
 
 #### 7 Initial pricing standard
 
-(1) This clause sets out the pricing standard (the **initial pricing standard**) that applies to each initial designated network.
+<details><summary>Amendment history</summary>
 
-**Limits on interchange fees**
+- Schedule 1 clause 7: repealed, on 1 December 2025, pursuant to Schedule 1 [clause 9(1)](#LMS536052) (and see the Notification of the Mastercard and Visa Interchange Fee Network Standard 2025 (*Gazette* 2025–sl3774)).
 
-(2) This standard requires that total interchange fees for credit retail payment networks (excluding commercial credit payment products and payment instruments that are issued outside New Zealand (for example, foreign-issued cards)) must not exceed the lower of—
+</details>
 
-- (a) 0.80% per transaction:
-- (b) the interchange fees per transaction as at 1 April 2021.
-
-(3) This standard requires that total interchange fees for debit retail payment networks (excluding prepaid payment products and payment instruments that are issued outside New Zealand (for example, foreign-issued cards)) must not exceed the lowest of—
-
-- (a) the interchange fees per transaction as at 1 April 2021:
-- (b) whichever of the following applies:
-  - (i) in the case of any contacted-in-person payment method, 0.00% per transaction:
-  - (ii) in the case of any contactless-in-person payment method, 0.20% per transaction:
-  - (iii) in the case of any online or any other payment method, 0.60% per transaction:
-- (c) if a contactless-in-person debit card interchange fee is charged by the cents (for example, a flat fee rather than a percentage of the transaction value), 5 cents per transaction.
-
-(4) In this clause,—
-
-**commercial credit payment product** means a credit product that is issued to a business (within the meaning of the [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438)) for use wholly for purposes other than personal, domestic, or household purposes, and that is charged directly to the account of the business
-
-**monetary compensation** includes the effect of changes to scheme fees for issuers that are also acquirers
-
-**net compensation** means the net value of any payments, rebates, incentives, or other means of monetary and non-monetary compensation that are made after the date on which this Act receives the Royal assent and that have a purpose of compensating an issuer for the effect of this standard
-
-**non-monetary compensation** includes discounts on rewards and reward programmes offering prizes to consumers
-
-**total interchange fee** means the sum of the interchange fee plus any net compensation that can reasonably be attributed to a transaction (for example, by dividing net compensation for a period by the number or value of relevant transactions during the same period).
-
-**Duration of standard**
-
-(5) This standard continues in force in respect of a designated network until the earliest of—
-
-- (a) the date that is 10 years after the date on which this subpart commences:
-- (b) the date on which the standard is replaced in respect of the network under [subpart 2](#LMS528153) of Part 2 of this Act (*see* [subpart 4](#LMS536051)):
-- (c) the date on which the network ceases to be a designated network (*see* [subpart 4](#LMS536051)).
+*\[Repealed\]*
 
 <a id="LMS536051"></a>
 
@@ -1098,18 +1082,22 @@ The retail payment network known as Visa debit (including pre-paid and standard 
 
 (3) For the purpose of this clause, **initial pricing standard** includes any term defined in [subpart 1](#LMS528147) of this Part for the purpose of that standard.
 
-**Legislative history**
+**Notes**
 
-2021-10-11 Introduction (Bill 80–1)
+### 1 General
 
-2021-10-26 First reading and referral to Economic Development, Science and Innovation Committee
+This is a consolidation of the Retail Payment System Act 2022 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2022-04-12 Second reading (Bill 80–2)
+### 2 Legal status
 
-2022-05-10 Committee of the whole House
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-2022-05-11 Third reading
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-2022-05-13 Royal assent
+### 3 Editorial and format changes
 
-This Act is administered by the Ministry of Business, Innovation, and Employment.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Retail Payment System Act 2022 (2022 No 21): Schedule 1 [clause 9(1)](#LMS536052)
