@@ -10,7 +10,9 @@ gazetted: "2023-09-21"
 
 # Waste Minimisation (Tyres) Regulations 2023
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/263-waste-minimisation-tyres-regulations-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/263-waste-minimisation-tyres-regulations-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2023/263-waste-minimisation-tyres-regulations-2023.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/263/en/2023-09-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/263-waste-minimisation-tyres-regulations-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/263-waste-minimisation-tyres-regulations-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2023/263-waste-minimisation-tyres-regulations-2023.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/263/en/2025-12-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 11 December 2025
 
 Cindy Kiro, Governor-General
 
@@ -19,6 +21,12 @@ Cindy Kiro, Governor-General
 At Wellington this 18th day of September 2023
 
 Present:<br>Her Excellency the Governor-General in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Ministry for Cities, Environment, Regions, and Transport.
 
 These regulations are made under [sections 22](../../../act/public/2008/89-waste-minimisation-act-2008.md#DLM1154586) and [23](../../../act/public/2008/89-waste-minimisation-act-2008.md#DLM1154587) of the [Waste Minimisation Act 2008](../../../act/public/2008/89-waste-minimisation-act-2008.md#DLM999800)—
 
@@ -41,7 +49,7 @@ These regulations are the Waste Minimisation (Tyres) Regulations 2023.
 
 (2) However, the following provisions come into force on 1 September 2024:
 
-- (a) [regulation 6(1)(b)](#LMS823642) to (e) and (2):
+- (a) [regulation 6(1)(b) to (e) and (2)](#LMS823642):
 - (b) [regulation 7](#LMS824025).
 
 <a id="LMS823630"></a>
@@ -65,6 +73,8 @@ In these regulations, unless the context otherwise requires,—
 
 **Customs value** has the meaning given by [section 5(1)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018
 
+**exportation** has the meaning given by [section 5(1)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018
+
 **gross vehicle mass** has the meaning given by [section 2(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998
 
 **importation** has the meaning given by [section 5(1)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018
@@ -86,6 +96,12 @@ In these regulations, unless the context otherwise requires,—
 **road** has the meaning given by [section 2(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998
 
 **waste regulated tyres** means regulated tyres that are waste or diverted material.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3 **exportation**: inserted, on 11 December 2025, by [regulation 4](../2025/252-waste-minimisation-tyres-amendment-regulations-2025.md#LMS1538486) of the Waste Minimisation (Tyres) Amendment Regulations 2025 (SL 2025/252).
+
+</details>
 
 <a id="LMS823631"></a>
 
@@ -148,9 +164,20 @@ The transitional, savings, and related provisions (if any) set out in [Schedule 
 
 #### 8 Fees payable for management of regulated tyres
 
-(1) [Regulations 9](#LMS823636) to [12](#LMS891383) set the fees payable for the management of regulated tyres (*see* [section 23(1)(d)](../../../act/public/2008/89-waste-minimisation-act-2008.md#DLM1154587) of the Act).
+(1) [Regulations 9 to 12](#LMS823636) set the fees payable for the management of regulated tyres (*see* [section 23(1)(d)](../../../act/public/2008/89-waste-minimisation-act-2008.md#DLM1154587) of the Act).
 
 (2) *See* [section 65(1)(c)](../../../act/public/2008/89-waste-minimisation-act-2008.md#DLM1154645) of the Act for the related offence.
+
+(3) A person is not required to pay a fee on a regulated tyre that is exported from New Zealand if the tyre is—
+
+- (a) attached to a motor vehicle or an aircraft on exportation; or
+- (b) intended for use on a motor vehicle or an aircraft on exportation.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8(3): inserted, on 11 December 2025, by [regulation 5](../2025/252-waste-minimisation-tyres-amendment-regulations-2025.md#LMS1538487) of the Waste Minimisation (Tyres) Amendment Regulations 2025 (SL 2025/252).
+
+</details>
 
 <a id="LMS823636"></a>
 
@@ -211,9 +238,21 @@ The transitional, savings, and related provisions (if any) set out in [Schedule 
 
 **Exceptions to payment of fee**
 
-(6) A person is not required to pay the fee referred to in subclause (1) or (2) if the person produces evidence that a fee was paid under [regulation 9](#LMS823636) for the loose regulated tyres that have been attached to the motor vehicle.
+(6) A person is not required to pay the fee referred to in subclause (1) or (2) for a regulated tyre if the person produces evidence that—
+
+- (a) a fee was paid under [regulation 9](#LMS823636) for the tyre before it was attached to the motor vehicle; and
+- (b) if the motor vehicle was imported, the tyre is not replacing a non-compliant tyre that was attached to the motor vehicle on importation.
 
 (7) A person is not required to pay the fee referred to in subclause (1) if the person produces evidence that a fee was paid under subclause (2) in respect of the same motor vehicle.
+
+(8) In this regulation, **non-compliant tyre** means a regulated tyre that does not comply with land transport rules or regulations regarding vehicle standards.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11(6): replaced, on 11 December 2025, by [regulation 6(1)](../2025/252-waste-minimisation-tyres-amendment-regulations-2025.md#LMS1538489) of the Waste Minimisation (Tyres) Amendment Regulations 2025 (SL 2025/252).
+- Regulation 11(8): inserted, on 11 December 2025, by [regulation 6(2)](../2025/252-waste-minimisation-tyres-amendment-regulations-2025.md#LMS1538489) of the Waste Minimisation (Tyres) Amendment Regulations 2025 (SL 2025/252).
+
+</details>
 
 <a id="LMS891383"></a>
 
@@ -256,7 +295,13 @@ where—
 
 #### 14 Person who claims refund must provide information to Secretary
 
-A person who has paid a fee that they were not required to pay because of an exemption in [regulation 9(3)](#LMS823636), [10(4)](#LMS878104), [11(6), or 11(7)](#LMS823641), and who later applies for a refund of that fee, must supply information to the Secretary sufficient to demonstrate that the relevant exemption applies.
+A person who has paid a fee that they were not required to pay because of an exemption in regulation [8(3)](#LMS823635), [9(3)](#LMS823636), [10(4)](#LMS878104), [11(6)](#LMS823641), or [11(7)](#LMS823641), and who later applies for a refund of that fee, must supply information to the Secretary sufficient to demonstrate that the relevant exemption applies.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14: amended, on 11 December 2025, by [regulation 7](../2025/252-waste-minimisation-tyres-amendment-regulations-2025.md#LMS1538490) of the Waste Minimisation (Tyres) Amendment Regulations 2025 (SL 2025/252).
+
+</details>
 
 <a id="LMS823644"></a>
 
@@ -326,10 +371,14 @@ The fees payable under, and any amounts referred to in, these regulations are ex
     - (A) including if there are no tyres attached to or imported with the off-road motor vehicle or aircraft; and
     - (B) not including any tyres that are imported separately as loose tyres:
   - (ix) the tariff item for the off-road motor vehicle or aircraft:
-  - (x) if the importation entry is an off-road motor vehicle,—
-    - (A) a description of the motor vehicle given in the manner specified in [regulation 16(3)](#LMS824168); and
-    - (B) the vehicle identification number or chassis number:
-  - (xi) if the importation entry is an aircraft, the manufacturer, model, and serial number of the aircraft.
+  - (x) *\[Revoked\]*
+  - (xi) *\[Revoked\]*
+- (c) in relation to an entry for an off-road motor vehicle,—
+  - (i) a description of the motor vehicle given in the manner specified in [regulation 16(3)](#LMS824168); and
+  - (ii) either—
+    - (A) the vehicle identification number or chassis number; or
+    - (B) an alternative identification number (for example, a serial number or part number) if the vehicle has no vehicle identification number or chassis number:
+- (d) in relation to an entry for an aircraft, the manufacturer, model, and serial number of the aircraft.
 
 **Information to be collected in relation to manufacturers of loose regulated tyres in New Zealand**
 
@@ -352,6 +401,15 @@ The fees payable under, and any amounts referred to in, these regulations are ex
 - (b) 31 August; or
 - (c) 30 November; or
 - (d) the last day of February.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17(2)(b)(x): revoked, on 11 December 2025, by [regulation 8(1)](../2025/252-waste-minimisation-tyres-amendment-regulations-2025.md#LMS1538491) of the Waste Minimisation (Tyres) Amendment Regulations 2025 (SL 2025/252).
+- Regulation 17(2)(b)(xi): revoked, on 11 December 2025, by [regulation 8(1)](../2025/252-waste-minimisation-tyres-amendment-regulations-2025.md#LMS1538491) of the Waste Minimisation (Tyres) Amendment Regulations 2025 (SL 2025/252).
+- Regulation 17(2)(c): inserted, on 11 December 2025, by [regulation 8(2)](../2025/252-waste-minimisation-tyres-amendment-regulations-2025.md#LMS1538491) of the Waste Minimisation (Tyres) Amendment Regulations 2025 (SL 2025/252).
+- Regulation 17(2)(d): inserted, on 11 December 2025, by [regulation 8(2)](../2025/252-waste-minimisation-tyres-amendment-regulations-2025.md#LMS1538491) of the Waste Minimisation (Tyres) Amendment Regulations 2025 (SL 2025/252).
+
+</details>
 
 ### Transfer, application, and retention of fees received
 
@@ -405,11 +463,17 @@ There are no transitional, savings, or related provisions in these regulations a
 
 ## Schedule 2 Fees for regulated tyres
 
-[rr 9–11](#LMS823636), [16](#LMS878104)
+[rr 9–11](#LMS823636), [16](#LMS824168)
 
 <a id="LMS904081"></a>
 
-### Table 1 Fees for loose imported tyres
+### Table 1 Fees for loose imported tyres and tyres attached to imported aircraft
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 table 1 heading: replaced, on 11 December 2025, by [regulation 9](../2025/252-waste-minimisation-tyres-amendment-regulations-2025.md#LMS1538493) of the Waste Minimisation (Tyres) Amendment Regulations 2025 (SL 2025/252).
+
+</details>
 
 |  |  |
 | --- | --- |
@@ -492,47 +556,26 @@ There are no transitional, savings, or related provisions in these regulations a
 
 Rachel Hayward,<br>Clerk of the Executive Council.
 
-<a id="LMS823682"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations, but is intended to indicate their general effect.**
-
-These regulations are made under [Part 2](../../../act/public/2008/89-waste-minimisation-act-2008.md#DLM1154569) of the Waste Minimisation Act 2008 (the **Act**) and come into force on 1 March 2024. However, [regulations 6(1)(b) to (e) and (2)](#LMS823642) and [7](#LMS824025) come into force on 1 September 2024.
-
-[Part 2](../../../act/public/2008/89-waste-minimisation-act-2008.md#DLM1154569) of the Act relates to product stewardship, and is intended to encourage or require the people and organisations involved in the life of a product to share responsibility for ensuring that there is effective reduction, reuse, recycling, or recovery of the product, and for managing any environmental harm arising from the product when it becomes waste. [Section 10](../../../act/public/2008/89-waste-minimisation-act-2008.md#DLM1154574) of the Act provides that, as soon as practicable after a product has been declared a priority product, a product stewardship scheme for the product must be developed and accreditation for the scheme must be obtained.
-
-Pneumatic (air-filled) tyres and solid tyres for use on motorised vehicles, bicycles, and non-motorised equipment were declared by the Associate Minister for the Environment by notice in the *Gazette* to be priority products on 29 July 2020. A product stewardship scheme was developed (an **accredited scheme**). These regulations deal specifically with pneumatic and solid tyres for use on motorised vehicles, including cars, trucks, buses, motorcycles, aircraft, and off-road vehicles (**regulated tyres**).
-
-These regulations prohibit the sale of regulated tyres except in accordance with an accredited scheme. The regulations set the fees payable for the management of regulated tyres, and specify who must pay the fee and when the fee must be paid. The fees must be paid by—
-
-- importers of loose regulated tyres:
-- importers of off-road motor vehicles and aircraft that have regulated tyres attached to them:
-- a person that registers a motor vehicle (with regulated tyres attached to it) that has not previously been registered:
-- a person that manufactures a loose regulated tyre in New Zealand (tyres that are retreaded in New Zealand are not manufactured in New Zealand for the purposes of these regulations).
-
-A person that registers a motor vehicle that has not previously been registered will pay the fee to the New Zealand Transport Agency when the motor vehicle is first registered. The New Zealand Transport Agency will pay the fees it collects to the Secretary for the Environment (the **Secretary**). Importers of loose regulated tyres, off-road motor vehicles, or aircraft, and manufacturers of loose regulated tyres in New Zealand, will pay fees directly to the Secretary when—
-
-- a loose regulated tyre, off-road motor vehicle, or aircraft is imported; or
-- a loose regulated tyre manufactured in New Zealand is first sold.
-
-These regulations also specify the purposes to which the fee must be applied. *[Regulation 21](#LMS823840)* provides that the Secretary and the manager of the accredited scheme (the **scheme manager**) may enter into a funding agreement, and the Secretary will transfer fees to the scheme manager in accordance with that agreement. Fees transferred to the accredited scheme may be applied to purposes such as managing the scheme, funding services for collecting or transporting waste regulated tyres, or paying a person as an incentive for processing waste regulated tyres for reuse, recycling, recovery, treatment, or disposal, or processing or manufacturing products derived from waste regulated tyres.
-
-A portion of the fees will be paid to the Secretary as a charge for monitoring the accredited scheme.
-
-The regulations also provide for the collection of information by the New Zealand Transport Agency and the scheme manager about the requirements that the regulations impose, and the provision of that information to the Secretary.
-
-**Regulatory impact statement**
-
-The Ministry for the Environment produced a regulatory impact statement on 2 June 2022 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of the regulatory impact statement can be found at—
-
-- https://environment.govt.nz/what-government-is-doing/cabinet-papers-and-regulatory-impact-statements/proposals-to-regulate-product-stewardship-for-tyres-and-update-on-large-batteries-stewardship-scheme
-- https://treasury.govt.nz/publications/informationreleases/ris
-
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 21 September 2023.
 
-These regulations are administered by the Ministry for the Environment.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Waste Minimisation (Tyres) Regulations 2023 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+[Waste Minimisation (Tyres) Amendment Regulations 2025](../2025/252-waste-minimisation-tyres-amendment-regulations-2025.md#LMS1538478) (SL 2025/252)
