@@ -10,9 +10,9 @@ gazetted: "2022-03-17"
 
 # Waste Minimisation (Plastic and Related Products) Regulations 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/69-waste-minimisation-plastic-and-related-products-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/69-waste-minimisation-plastic-and-related-products-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/69-waste-minimisation-plastic-and-related-products-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/69/en/2025-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/69-waste-minimisation-plastic-and-related-products-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/69-waste-minimisation-plastic-and-related-products-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/69-waste-minimisation-plastic-and-related-products-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/69/en/2025-12-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2025
+**Version as at:** 11 December 2025
 
 Cindy Kiro, Governor-General
 
@@ -26,7 +26,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-These regulations is administered by the Ministry for the Environment.
+These regulations is administered by the Ministry for Cities, Environment, Regions, and Transport.
 
 These regulations are made under [section 23(1)(b)](../../../act/public/2008/89-waste-minimisation-act-2008.md#DLM1154587) of the [Waste Minimisation Act 2008](../../../act/public/2008/89-waste-minimisation-act-2008.md#DLM999800)—
 
@@ -65,7 +65,7 @@ These regulations come into force on 1 October 2022.
 
 **plastic** means any plastic material that is manufactured from any source (including a bio-based source), whether or not it is designed to degrade in a particular way
 
-**plastic cutlery—**
+**plastic cutlery**—
 
 - (a) means a product that—
   - (i) contains any plastic; and
@@ -187,16 +187,22 @@ The transitional, savings, and related provisions (if any) set out in [Schedule 
 
 #### 6 Person must not sell certain other products that contain plastic
 
-A person must not sell any of the following products:
+(1) A person must not sell any of the following products:
 
-- (a) plastic drinking straws that are single-use, unless [regulation 7](#LMS865930) applies:
+- (a) plastic drinking straws that are single-use, unless—
+  - (i) the plastic drinking straw is used, or intended for use, only as an integrated plastic drinking straw intended for export; or
+  - (ii) [regulation 7](#LMS865930) applies:
 - (b) plastic produce labels, unless they are—
   - (i) home compostable; or
   - (ii) used, or intended for use, only on fruit or vegetables that are intended for export.
 
+(2) In this regulation, **integrated plastic drinking straw** means a plastic drinking straw that forms an integral part of the packaging in which goods are sealed before sale.
+
 <details><summary>Amendment history</summary>
 
 - Regulation 6: inserted, on 1 July 2023, by [regulation 6](312-waste-minimisation-plastic-and-related-products-amendment-regulations-2022.md#LMS787539) of the Waste Minimisation (Plastic and Related Products) Amendment Regulations 2022 (SL 2022/312).
+- Regulation 6(1)(a): replaced, on 11 December 2025, by [regulation 4(1)](../2025/253-waste-minimisation-plastic-and-related-products-amendment-regulations-no-2-2025.md#LMS1538556) of the Waste Minimisation (Plastic and Related Products) Amendment Regulations (No 2) 2025 (SL 2025/253),
+- Regulation 6(2): inserted, on 11 December 2025, by [regulation 4(2)](../2025/253-waste-minimisation-plastic-and-related-products-amendment-regulations-no-2-2025.md#LMS1538556) of the Waste Minimisation (Plastic and Related Products) Amendment Regulations (No 2) 2025 (SL 2025/253),
 
 </details>
 
@@ -331,6 +337,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Waste Minimisation (Plastic and Related Products) Amendment Regulations (No 2) 2025](../2025/253-waste-minimisation-plastic-and-related-products-amendment-regulations-no-2-2025.md#LMS1538549) (SL 2025/253)
 
 [Waste Minimisation (Plastic and Related Products) Amendment Regulations 2025](../2025/51-waste-minimisation-plastic-and-related-products-amendment-regulations-2025.md#LMS1030214) (SL 2025/51)
 
