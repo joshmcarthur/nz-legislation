@@ -10,9 +10,9 @@ gazetted: "2004-07-01"
 
 # Imports and Exports (Restrictions) Prohibition Order (No 2) 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/202/en/2025-07-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/202/en/2025-12-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 July 2025
+**Version as at:** 12 December 2025
 
 Dame Sian Elias, Administrator of the Government
 
@@ -26,7 +26,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-This order is administered by the Ministry for the Environment.
+This order is administered by the Ministry for Cities, Environment, Regions, and Transport.
 
 Pursuant to [sections 3(1)](../../../act/public/1988/157-import-control-act-1988.md#DLM137920) and [3A(1)](../../../act/public/1988/157-import-control-act-1988.md#DLM137924) of the [Imports and Exports (Restrictions) Act 1988](../../../act/public/1988/157-import-control-act-1988.md#DLM137587), Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, makes the following order.
 
@@ -545,6 +545,7 @@ UV-328 (CAS No: 25973-55-1; Phenol, 2-(*2H*-benzotriazol-2-yl)-4,6-*bis*(1,1- di
 | Binapacryl |
 | Captafol |
 | Carbofuran |
+| Carbosulfan |
 | Chlordane |
 | Chlordimeform |
 | Chlorobenzilate |
@@ -560,6 +561,7 @@ UV-328 (CAS No: 25973-55-1; Phenol, 2-(*2H*-benzotriazol-2-yl)-4,6-*bis*(1,1- di
 | Endosulfan |
 | Ethylene dichloride |
 | Ethylene oxide |
+| Fenthion (ultra-low-volume formulations at or above 640 g active ingredient/ℓ) |
 | Fluoroacetamide |
 | HCH (mixed isomers) |
 | Heptachlor |
@@ -591,6 +593,7 @@ UV-328 (CAS No: 25973-55-1; Phenol, 2-(*2H*-benzotriazol-2-yl)-4,6-*bis*(1,1- di
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2: amended, on 12 December 2025, by [clause 4](../2025/313-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order-no.md#LMS1543840) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order (No 3) 2025 (SL 2025/313).
 - Schedule 2: amended, on 30 August 2024, by [clause 4](../2024/155-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#LMS970885) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2024 (SL 2024/155).
 - Schedule 2: amended, on 5 October 2023, by [clause 5](../2023/234-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#LMS880027) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2023 (SL 2023/234).
 - Schedule 2: amended, on 21 November 2019, by [clause 4](../2019/251-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#LMS254115) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2019 (LI 2019/251).
@@ -1082,6 +1085,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this reprint
+
+[Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order (No 3) 2025](../2025/313-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order-no.md#LMS1543834) (SL 2025/313)
 
 [Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order (No 2) 2025](../2025/153-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order-no.md#LMS1456937) (SL 2025/153)
 
