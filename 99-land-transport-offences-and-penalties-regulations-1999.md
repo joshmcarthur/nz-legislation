@@ -10,9 +10,9 @@ gazetted: "1999-04-01"
 
 # Land Transport (Offences and Penalties) Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/99/en/2024-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/99/en/2025-12-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2024
+**Version as at:** 15 December 2025
 
 Michael Hardie Boys, Governor-General
 
@@ -348,7 +348,7 @@ For the purpose of [section 167(1)(i)](../../../act/public/1998/110-land-transpo
 | [47(3)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434676) | Failing to report damage to other vehicles or property | — | — | 370 | — |
 | [50(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434680) | Failing to release vehicle towed away, in certain circumstances | — | — | 280 | — |
 | [52(1)(a)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434682) | Removing, obscuring, or rendering indistinguishable a notice directing that vehicle not be driven on road | — | — | 600 | — |
-| [52(1)(b)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434682) | Driving vehicle contrary to notice under section 115 | — | — | 600 | — |
+| [52(1)(b)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434682) | Driving vehicle contrary to notice under [section 115](../../../act/public/1998/110-land-transport-act-1998.md#DLM435107) | — | — | 600 | — |
 | [52(1)(c) or (d)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434682) | Failing to comply with direction or requirement concerning off-loading of heavy motor vehicle or securing of load on heavy motor vehicle | — | — | 750 | — |
 | [52(1)(c)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434682) | Failing to comply with direction to stop heavy motor vehicle or to drive heavy motor vehicle to weighing device | — | — | 1,000 | — |
 | [53(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434687) | Obstruction, etc, in relation to inspection of vehicle required to have evidence of vehicle inspection or certificate of loading | — | — | 370 | — |
@@ -359,12 +359,15 @@ For the purpose of [section 167(1)(i)](../../../act/public/1998/110-land-transpo
 | [57(1A)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434696) | Person younger than 20 who drives or attempts to drive if his or her breath contains alcohol but the proportion of alcohol does not exceed 150 micrograms of alcohol per litre of breath | — | — | 200 | — |
 | [57(2A)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434696) | Person younger than 20 who drives or attempts to drive if his or her blood contains alcohol but the proportion of alcohol does not exceed 30 milligrams of alcohol per 100 millilitres of blood | — | — | 200 | — |
 | [57A(2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM2507342) | Driving or attempting to drive with blood containing evidence of use of 1 qualifying drug | 500 | — | 200 | — |
-| [57A(3)](../../../act/public/1998/110-land-transport-act-1998.md#DLM2507342) | Driving or attempting to drive with 2 oral fluid test results indicating use of 1 qualifying drug | 500 | — | 200 | — |
+| [57A(3)](../../../act/public/1998/110-land-transport-act-1998.md#DLM2507342) | Driving or attempting to drive with result of analysis of oral fluid sample carried out by approved analyst positive for 1 listed qualifying drug | 500 | — | 200 | — |
 | [57B(2)](../../../act/public/1998/110-land-transport-act-1998.md#LMS822214) | Driving or attempting to drive with blood containing evidence of use of 2 or more qualifying drugs | 1,000 | — | 400 | — |
-| [57B(3)](../../../act/public/1998/110-land-transport-act-1998.md#LMS822214) | Driving or attempting to drive with oral fluid test results indicating use of 2 or more qualifying drugs | 1,000 | — | 400 | — |
+| [57B(3)](../../../act/public/1998/110-land-transport-act-1998.md#LMS822214) | Driving or attempting to drive with result of analysis of oral fluid sample carried out by approved analyst positive for 2 or more listed qualifying drugs | 1,000 | — | 400 | — |
 | [57C(2)](../../../act/public/1998/110-land-transport-act-1998.md#LMS822216) | Driving or attempting to drive with blood containing alcohol and evidence of use of 1 qualifying drug | 1,000 | — | 400 | — |
-| [57C(3)](../../../act/public/1998/110-land-transport-act-1998.md#LMS822216) | Driving or attempting to drive with blood containing alcohol below specified blood-alcohol limits and with oral fluid indicating use of 1 qualifying drug | 1,000 | — | 400 | — |
-| [57C(4)](../../../act/public/1998/110-land-transport-act-1998.md#LMS822216) | Driving or attempting to drive with breath containing alcohol below specified alcohol limits and oral fluid test results indicating use of 1 qualifying drug | 1,000 | — | 400 | — |
+| [57C(3)](../../../act/public/1998/110-land-transport-act-1998.md#LMS822216) | Driving or attempting to drive with blood containing alcohol below specified blood-alcohol limits and with result of analysis of oral fluid sample carried out by approved analyst positive for 1 listed qualifying drug | 1,000 | — | 400 | — |
+| [57C(4)](../../../act/public/1998/110-land-transport-act-1998.md#LMS822216) | Driving or attempting to drive with breath containing alcohol below specified alcohol limits and result of analysis of oral fluid sample carried out by approved analyst positive for 1 listed qualifying drug | 1,000 | — | 400 | — |
+| [59(3)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434801) | Failing or refusing to remain at specified place or to accompany enforcement officer without delay | — | — | 400 | — |
+| [60A(1)(a)](../../../act/public/1998/110-land-transport-act-1998.md#LMS1563806) | Failing or refusing to undergo oral fluid screening test without delay | 1000 | — | 400 | — |
+| [60A(1)(b)](../../../act/public/1998/110-land-transport-act-1998.md#LMS1563806) | Failing or refusing to provide oral fluid sample | 1000 | — | 400 | — |
 | [79M(1) or (2)(a)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434870) | Failing to pay passenger service fare or public transport service fare | — | — | 150 | — |
 | [79M(2)(b)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434870) | Failing to provide evidence of having paid public transport service fare (in response to enforcement officer’s direction made in accordance with [section 128F(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM7417194)) | — | — | 150 | — |
 | [79R](../../../act/public/1998/110-land-transport-act-1998.md#DLM434878) | Person produces logbook with 1 to 5 omissions | — | — | 150 | — |
@@ -914,6 +917,11 @@ For the purpose of [section 167(1)(i)](../../../act/public/1998/110-land-transpo
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 15 December 2025, by [section 43(1)](../../../act/public/2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965651) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Schedule 1: amended, on 15 December 2025, by [section 43(2)](../../../act/public/2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965651) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Schedule 1: amended, on 15 December 2025, by [section 43(3)](../../../act/public/2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965651) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Schedule 1: amended, on 15 December 2025, by [section 43(4)](../../../act/public/2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965651) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Schedule 1: amended, on 15 December 2025, by [section 43(5)](../../../act/public/2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965651) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
 - Schedule 1: amended, on 1 October 2024, by [regulation 4(1)](../2024/179-land-transport-offences-and-penalties-amendment-regulations-2024.md#LMS984135) of the Land Transport (Offences and Penalties) Amendment Regulations 2024 (SL 2024/179).
 - Schedule 1: amended, on 1 October 2024, by [regulation 4(2)](../2024/179-land-transport-offences-and-penalties-amendment-regulations-2024.md#LMS984135) of the Land Transport (Offences and Penalties) Amendment Regulations 2024 (SL 2024/179).
 - Schedule 1: amended, on 1 October 2024, by [regulation 4(3)(a)](../2024/179-land-transport-offences-and-penalties-amendment-regulations-2024.md#LMS984135) of the Land Transport (Offences and Penalties) Amendment Regulations 2024 (SL 2024/179).
@@ -1392,16 +1400,19 @@ The axle mass measured (or, in the case of an offence referred to in table 2, th
 |  |  | [57(1), (1A), (2), or (2A)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434696) |  | Person younger than 20 driving or attempting to drive with excessive breath alcohol or blood alcohol concentration | 50 |
 |  |  | [57AA(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM4738719) |  | Holder of alcohol interlock licence or zero alcohol licence contravenes specified breath or blood alcohol limit | 50 |
 |  |  | [57A(2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM2507342) |  | Driving or attempting to drive with blood containing evidence of use of 1 qualifying drug | 50 |
-|  |  | [57A(3)](../../../act/public/1998/110-land-transport-act-1998.md#DLM2507342) |  | Driving or attempting to drive with 2 oral fluid test results indicating use of 1 qualifying drug | 50 |
+|  |  | [57A(3)](../../../act/public/1998/110-land-transport-act-1998.md#DLM2507342) |  | Driving or attempting to drive with result of analysis of oral fluid sample carried out by approved analyst positive for 1 listed qualifying drug | 50 |
 |  |  | [57B(2)](../../../act/public/1998/110-land-transport-act-1998.md#LMS822214) |  | Driving or attempting to drive with blood containing evidence of use of 2 or more qualifying drugs | 75 |
-|  |  | [57B(3)](../../../act/public/1998/110-land-transport-act-1998.md#LMS822214) |  | Driving or attempting to drive with oral fluid test results indicating use of 2 or more qualifying drugs | 75 |
+|  |  | [57B(3)](../../../act/public/1998/110-land-transport-act-1998.md#LMS822214) |  | Driving or attempting to drive with result of analysis of oral fluid sample carried out by approved analyst positive for 2 or more listed qualifying drugs | 75 |
 |  |  | [57C(2)](../../../act/public/1998/110-land-transport-act-1998.md#LMS822216) |  | Driving or attempting to drive with blood containing alcohol and evidence of use of 1 qualifying drug | 75 |
-|  |  | [57C(3)](../../../act/public/1998/110-land-transport-act-1998.md#LMS822216) |  | Driving or attempting to drive with blood containing alcohol below specified blood-alcohol limits and with oral fluid test results indicating use of 1 qualifying drug | 75 |
-|  |  | [57C(4)](../../../act/public/1998/110-land-transport-act-1998.md#LMS822216) |  | Driving or attempting to drive with breath containing alcohol below specified alcohol limits and oral fluid test results indicating use of 1 qualifying drug | 75 |
+|  |  | [57C(3)](../../../act/public/1998/110-land-transport-act-1998.md#LMS822216) |  | Driving or attempting to drive with blood containing alcohol below specified blood-alcohol limits and with result of analysis of oral fluid sample carried out by approved analyst positive for 1 listed qualifying drug | 75 |
+|  |  | [57C(4)](../../../act/public/1998/110-land-transport-act-1998.md#LMS822216) |  | Driving or attempting to drive with breath containing alcohol below specified alcohol limits and with result of analysis of oral fluid sample carried out by approved analyst positive for 1 listed qualifying drug | 75 |
 |  |  | [59(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434801) |  | Failure or refusal— |  |
 |  |  |  |  | - (a) to wait for the result of a breath screening test or an evidential breath test | 50 |
 |  |  |  |  | - (b) to accompany an enforcement officer when so required | 50 |
 |  |  |  |  | - (c) to remain for evidential breath test or blood test | 50 |
+|  |  | [59(3)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434801) |  | Failing or refusing to remain at specified place or to accompany enforcement officer without delay | 75 |
+|  |  | [60A(1)(a)](../../../act/public/1998/110-land-transport-act-1998.md#LMS1563806) |  | Failing or refusing to undergo oral fluid screening test without delay | 75 |
+|  |  | [60A(1)(b)](../../../act/public/1998/110-land-transport-act-1998.md#LMS1563806) |  | Failing or refusing to provide an oral fluid sample | 75 |
 |  |  | [79R](../../../act/public/1998/110-land-transport-act-1998.md#DLM434878) |  | Person produces logbook with 1–5 omissions | 10 |
 |  |  | [79R](../../../act/public/1998/110-land-transport-act-1998.md#DLM434878) |  | Person produces logbook with 6–10 omissions | 20 |
 |  |  | [79R](../../../act/public/1998/110-land-transport-act-1998.md#DLM434878) |  | Person produces logbook with 11 or more omissions | 30 |
@@ -1457,6 +1468,11 @@ The axle mass measured (or, in the case of an offence referred to in table 2, th
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 Part 1 item 1: amended, on 15 December 2025, by [section 44(1)](../../../act/public/2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965657) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Schedule 2 Part 1 item 1: amended, on 15 December 2025, by [section 44(2)](../../../act/public/2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965657) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Schedule 2 Part 1 item 1: amended, on 15 December 2025, by [section 44(3)](../../../act/public/2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965657) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Schedule 2 Part 1 item 1: amended, on 15 December 2025, by [section 44(4)](../../../act/public/2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965657) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Schedule 2 Part 1 item 1: amended, on 15 December 2025, by [section 44(5)](../../../act/public/2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965657) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
 - Schedule 2 Part 1 item 1: amended, on 11 March 2023, by [section 44(3)](../../../act/public/2022/5-land-transport-drug-driving-amendment-act-2022.md#LMS378955) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
 - Schedule 2 Part 1 item 1: amended, on 11 August 2017, by [section 110(6)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Schedule 2 Part 1 item 1: amended, on 1 December 2014, by [section 16](../../../act/public/2014/57-land-transport-amendment-act-no-2-2014.md#DLM5735726) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
@@ -2569,6 +2585,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12): [sections 43](../../../act/public/2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965651), [44](../../../act/public/2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965657)
 
 [Land Transport (Offences and Penalties) Amendment Regulations 2024](../2024/179-land-transport-offences-and-penalties-amendment-regulations-2024.md#LMS984128) (SL 2024/179)
 
