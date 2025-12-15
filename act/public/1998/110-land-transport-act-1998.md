@@ -9,9 +9,9 @@ assent: "1998-12-08"
 
 # Land Transport Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2025-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2025-12-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2025
+**Version as at:** 15 December 2025
 
 **Assent:** 8 December 1998
 
@@ -104,7 +104,10 @@ An Act—
 
 **approved health authority** means an institution approved by the Minister, with the agreement of the Minister of Health, for the purposes of [section 209](#DLM435639)
 
-**approved laboratory** means a laboratory approved by the Science Minister, by notice (*see* subsection (6)), for the purposes of analysing blood specimens taken for the purposes of this Act
+**approved laboratory** means a laboratory approved by the Science Minister, by notice (*see* subsection (6)), for either or both of the following purposes:
+
+- (a) analysing blood specimens taken for the purposes of this Act:
+- (b) analysing oral fluid samples taken for the purposes of this Act
 
 **approved provider**, in relation to alcohol interlock devices, means a person approved by the Director to install, maintain, or remove alcohol interlock devices
 
@@ -199,6 +202,8 @@ An Act—
 
 **driver licence stop order** means an order imposed under [section 91E](#DLM5706325)
 
+**elective oral fluid sample** means a sample of oral fluid taken from a person under [section 71DC(2)](#LMS1564044)
+
 **electronic address** includes an email address
 
 **enforcement authority**, in relation to an infringement offence, means (except in relation to [Part 17](#DLM2214226))—
@@ -240,6 +245,11 @@ An Act—
 
 **facilitator** means a person who facilitates a small passenger service
 
+**family of qualifying drugs** means a group of qualifying drugs that—
+
+- (a) share a substantially similar chemical structure (for example, benzodiazepines and amphetamine); or
+- (b) have a similar effect, including a pharmacological effect, if consumed, smoked, snorted, or injected by any person, or used in any other manner intended to have a pharmacological effect on the user (for example, opiates)
+
 **financial year**, in relation to the Agency, means the period of 12 months commencing on 1 July and ending with the close of 30 June
 
 **fire brigade** includes—
@@ -248,7 +258,7 @@ An Act—
 - (b) employed firefighters or other members of a defence fire brigade or an industry brigade; and
 - (c) employees, volunteers, and contractors of Fire and Emergency New Zealand who are operational personnel delivering designated services (as those terms are defined in [section 6](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678613) of the Fire and Emergency New Zealand Act 2017)
 
-**first oral fluid test** means an oral fluid test carried out under [section 71A](#DLM2507824)
+**first oral fluid screening test** means an oral fluid screening test carried out under [section 71A](#DLM2507824)
 
 **former enactment** means a provision of the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), or of [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the Transport (Vehicle and Driver Registration and Licensing) Act 1986, or of the Land Transport Act 1993, repealed by this Act
 
@@ -441,12 +451,17 @@ An Act—
 
 **operate**, in relation to a vehicle, means to drive or use the vehicle on a road, or to cause or permit the vehicle to be on a road or to be driven on a road, whether or not the person is present with the vehicle; and **operator** has a corresponding meaning
 
-**oral fluid test** means a test that is carried out—
+**oral fluid sample** means a sample of oral fluid taken from a person—
 
-- (a) by means of an oral fluid testing device; and
-- (b) in a manner approved for that device by the Minister of Police under [section 71G](#LMS822585)
+- (a) by means of an oral fluid screening test that the person undergoes under any of [sections 71A to 71C](#DLM2507824); or
+- (b) as an oral fluid sample under [section 71DE(2)](#LMS1564047)
 
-**oral fluid testing device** means a device of a kind approved by the Minister of Police under [section 71G](#LMS822585) for the purpose of testing oral fluid for the presence of the qualifying drugs specified in a notice made under that section
+**oral fluid screening device** means a device of a kind approved by the Minister of Police under [section 71G](#LMS822585) for the purpose of screening oral fluid for the presence of either or both of the following:
+
+- (a) 1 or more qualifying drugs specified in a notice made under that section:
+- (b) 1 or more families of qualifying drugs specified in a notice made under that section
+
+**oral fluid screening test** means a test that is carried out by means of an oral fluid screening device
 
 **organised criminal activity** means an activity that—
 
@@ -517,7 +532,14 @@ in which case **owner** means the person who, but for the bailment or letting on
   - (i) in the case of a person who holds an alcohol interlock licence or a zero alcohol licence, that the breath of the person who underwent the test contains alcohol; or
   - (ii) in the case of a person who is apparently younger than 20, that the breath of the person who underwent the test contains alcohol; or
   - (iii) in the case of any other person, that the proportion of alcohol in the breath of the person who underwent the test exceeds 250 micrograms of alcohol per litre of breath:
-- (b) in relation to the result of an oral fluid test, means the result of the test indicates that the concentration level of a qualifying drug in the oral fluid of the person who underwent the test equals or exceeds the level specified for the drug in a notice made under [section 71G](#LMS822585)
+- (b) in relation to the result of an oral fluid screening test, means the result of the test indicates either or both of the following:
+  - (i) that the concentration level of a qualifying drug in the oral fluid of the person who underwent the test equals or exceeds the concentration level specified for that qualifying drug in a notice made under [section 71G](#LMS822585):
+  - (ii) that the concentration level of a family of qualifying drugs in the oral fluid of the person who underwent the test equals or exceeds the concentration level specified for that family of qualifying drugs in a notice made under [section 71G](#LMS822585):
+- (c) in relation to the result of analysis of a person’s oral fluid sample by an approved analyst, means the result of the analysis indicates that the concentration level of a listed qualifying drug in the oral fluid sample equals or exceeds the concentration level specified for that listed qualifying drug in a notice made under [section 71GA](#LMS1564028)
+
+**positive evidential threshold** has the meaning given in [section 71GA(1)(b)](#LMS1564028)
+
+**positive screening threshold** has the meaning given in [section 71G(2)(b)](#LMS822585)
 
 **premises**, in [sections 130](#DLM435134) and [131](#DLM435139), includes a vehicle, rail vehicle, carriage, box, or receptacle; but does not include a dwelling or Maori reservation constituted by or under the Maori Affairs Act 1953 or [Part 17](../1993/4-te-ture-whenua-maori-act-1993.md#DLM292880) of Te Ture Whenua Maori Act 1993
 
@@ -563,6 +585,8 @@ in which case **owner** means the person who, but for the bailment or letting on
 
 **the regulations** means regulations made under this Act and the regulations referred to in [section 218](#DLM435661)
 
+**relevant standard** has the meaning given in [section 71G(8)](#LMS822585)
+
 **rental service** means the letting of a motor vehicle on hire for the carriage of passengers (including the driver) or of goods, or both, to a person who drives the vehicle or provides a driver for the vehicle; but does not include—
 
 - (a) the letting of a motor vehicle under a hire purchase agreement or a bailment that is for a period exceeding 6 months; or
@@ -604,7 +628,7 @@ in which case **owner** means the person who, but for the bailment or letting on
 
 **Science Minister** means, subject to any enactment, the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of the [Research, Science, and Technology Act 2010](../2010/131-research-science-and-technology-act-2010.md#DLM3166910)
 
-**second oral fluid test** means an oral fluid test carried out under [section 71B](#LMS822580)
+**second oral fluid screening test** means an oral fluid screening test carried out under [section 71B](#LMS822580)
 
 **Secretary** means the chief executive of the Ministry
 
@@ -632,6 +656,10 @@ in which case **owner** means the person who, but for the bailment or letting on
 **small passenger service vehicle** means any passenger service vehicle that is designed or adapted to carry 12 or fewer persons (including the driver)
 
 **special vehicle lane** has the meaning given to it in clause 1.6 of the [Land Transport (Road User) Rule 2004](../../../secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md#DLM302187)
+
+**specified family of qualifying drugs** has the meaning given in [section 71G(2)(a)(ii)](#LMS822585)
+
+**specified qualifying drug** has the meaning given in [section 71G(2)(a)(i)](#LMS822585)
 
 **speed limit** means a speed limit set under—
 
@@ -780,7 +808,13 @@ used on a road for the purpose of traffic control
 
 (1A) If a transport service includes the use of vehicles that are specified as exempt vehicles in the regulations or the rules, the operation of those vehicles is not to be treated as part of the operation of the service.
 
-(2) *\[Repealed\]*
+(2) Subsection (2A) applies to a reference in this Act to—
+
+- (a) the use of a family of qualifying drugs (or a specified family of qualifying drugs) by a person; or
+- (b) the presence of a family of qualifying drugs (or a specified family of qualifying drugs) in a person’s oral fluid; or
+- (c) the concentration level of a family of qualifying drugs (or a specified family of qualifying drugs) in a person’s oral fluid.
+
+(2A) A reference of a kind set out in subsection (2) must be read as referring to 1 or more qualifying drugs from the relevant family of qualifying drugs (or specified family of qualifying drugs).
 
 (3) A notice under subsection (1) that is given by the Minister of Police for the purposes of approving a kind of device or a test may—
 
@@ -825,7 +859,7 @@ used on a road for the purpose of traffic control
 - Section 2(1) **alcohol interlock licence**: amended, on 1 July 2018, by [section 5(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960728) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) **alcohol interlock sentence**: inserted, on 1 July 2018, by [section 5(4)](../2017/34-land-transport-amendment-act-2017.md#DLM6960728) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) **approved analyst** paragraph (a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
-- Section 2(1) **approved laboratory**: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 2(1) **approved laboratory**: replaced, on 15 December 2025, by [section 4(3)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965605) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
 - Section 2(1) **approved provider**: inserted, on 10 May 2011, by [section 4(17)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) **approved provider**: amended, on 1 April 2021, by [section 24(3)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286695) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 2(1) **approved taxi organisation**: repealed, on 1 October 2017, by [section 61(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960827) of the Land Transport Amendment Act 2017 (2017 No 34).
@@ -870,6 +904,7 @@ used on a road for the purpose of traffic control
 - Section 2(1) **Director**: repealed, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) **doctor’s surgery**: repealed, on 7 November 2018, by [section 4(1)](../2016/77-land-transport-amendment-act-2016.md#DLM6984108) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 2(1) **driver licence stop order**: inserted, on 1 November 2013, by [section 4](../2011/31-land-transport-amendment-act-2011.md#DLM3556207) of the Land Transport Amendment Act 2011 (2011 No 31).
+- Section 2(1) **elective oral fluid sample**: inserted, on 15 December 2025, by [section 4(2)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965605) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
 - Section 2(1) **electronic address**: inserted, on 1 March 2024, by [section 4(1)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832360) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 2(1) **enforcement authority**: substituted, on 28 June 2006, by [section 4(1)](../2006/30-land-transport-amendment-act-no-2-2006.md#DLM374384) of the Land Transport Amendment Act (No 2) 2006 (2006 No 30).
 - Section 2(1) **enforcement authority**: amended, on 1 May 2011, by [section 35(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
@@ -889,9 +924,12 @@ used on a road for the purpose of traffic control
 - Section 2(1) **facilitated cost-sharing arrangement**: maximum amount per kilometre that may be paid to a driver under a facilitated cost-sharing arrangement as reimbursement for the driver’s costs is $0.73, on 1 October 2017, by [clause 3](../../../secondary-legislation/pco-drafted/2017/274-land-transport-facilitated-cost-sharing-arrangement-maximum-reimbursement.md#DLM7445906) of the Land Transport (Facilitated Cost-sharing Arrangement Maximum Reimbursement) Notice 2017 (LI 2017/274).
 - Section 2(1) **facilitated cost-sharing arrangement** paragraph (a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) **facilitator**: inserted, on 1 October 2017, by [section 61(7)](../2017/34-land-transport-amendment-act-2017.md#DLM6960827) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 2(1) **family of qualifying drugs**: inserted, on 15 December 2025, by [section 4(2)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965605) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
 - Section 2(1) **financial year**: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) **fire brigade**: replaced, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
-- Section 2(1) **first oral fluid test**: inserted, on 11 March 2023, by [section 4(1)](../2022/5-land-transport-drug-driving-amendment-act-2022.md#LMS378877) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
+- Section 2(1) **first oral fluid screening test** (previously **first oral fluid test**): inserted, on 11 March 2023, by [section 4(1)](../2022/5-land-transport-drug-driving-amendment-act-2022.md#LMS378877) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
+- Section 2(1) **first oral fluid screening test** (previously **first oral fluid test**): amended, on 15 December 2025, by [section 4(4)(a)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965605) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 2(1) **first oral fluid screening test** (previously **first oral fluid test**): amended, on 15 December 2025, by [section 4(4)(b)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965605) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
 - Section 2(1) **goods service**: substituted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) **goods service** paragraph (a): amended, on 11 August 2017, by [section 46(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960793) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) **goods service** paragraph (b): amended, on 11 August 2017, by [section 46(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960793) of the Land Transport Amendment Act 2017 (2017 No 34).
@@ -957,8 +995,11 @@ used on a road for the purpose of traffic control
 - Section 2(1) **non-serviced area**: inserted, on 1 July 2018, by [section 5(4)](../2017/34-land-transport-amendment-act-2017.md#DLM6960728) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) **nurse**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) **optometrist**: repealed, on 7 November 2018, by [section 4(5)](../2016/77-land-transport-amendment-act-2016.md#DLM6984108) of the Land Transport Amendment Act 2016 (2016 No 77).
-- Section 2(1) **oral fluid test**: inserted, on 11 March 2023, by [section 4(1)](../2022/5-land-transport-drug-driving-amendment-act-2022.md#LMS378877) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
-- Section 2(1) **oral fluid testing device**: inserted, on 11 March 2023, by [section 4(1)](../2022/5-land-transport-drug-driving-amendment-act-2022.md#LMS378877) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
+- Section 2(1) **oral fluid test**: repealed, on 15 December 2025, by [section 4(1)(a)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965605) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 2(1) **oral fluid testing device**: repealed, on 15 December 2025, by [section 4(1)(b)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965605) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 2(1) **oral fluid sample**: inserted, on 15 December 2025, by [section 4(2)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965605) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 2(1) **oral fluid screening device**: inserted, on 15 December 2025, by [section 4(2)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965605) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 2(1) **oral fluid screening test**: inserted, on 15 December 2025, by [section 4(2)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965605) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
 - Section 2(1) **organised criminal activity**: inserted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) **outputs**: repealed, on 1 September 2020, by [section 24(11)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286695) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 2(1) **over-dimension offence**: inserted, on 11 August 2017, by [section 46(7)](../2017/34-land-transport-amendment-act-2017.md#DLM6960793) of the Land Transport Amendment Act 2017 (2017 No 34).
@@ -977,7 +1018,11 @@ used on a road for the purpose of traffic control
 - Section 2(1) **permanent speed limit**: replaced, on 1 September 2020, by [section 24(12)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286695) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 2(1) **point-to-point average speed system**: inserted, on 1 March 2024, by [section 4(1)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832360) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 2(1) **positive**: replaced, on 11 March 2023, by [section 4(3)](../2022/5-land-transport-drug-driving-amendment-act-2022.md#LMS378877) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
+- Section 2(1) **positive** paragraph (b): replaced, on 15 December 2025, by [section 4(5)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965605) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 2(1) **positive** paragraph (c): inserted, on 15 December 2025, by [section 4(5)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965605) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
 - Section 2(1) **positive evidential breath test**: repealed, on 7 August 2011, by [section 4(9)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 2(1) **positive evidential threshold**: inserted, on 15 December 2025, by [section 4(2)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965605) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 2(1) **positive screening threshold**: inserted, on 15 December 2025, by [section 4(2)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965605) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
 - Section 2(1) **premises**: amended, on 20 July 2005, by [section 103(3)](../2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
 - Section 2(1) **prescription medicine**: inserted, on 1 November 2009, by [section 5(3)](../2009/17-land-transport-amendment-act-2009.md#DLM2014910) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 2(1) **proceedings**: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
@@ -1000,6 +1045,7 @@ used on a road for the purpose of traffic control
 - Section 2(1) **registered optometrist**: repealed, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) **Registrar**: inserted, on 1 December 2009, by [section 4(1)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095518) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 2(1) **Registrar**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 2(1) **relevant standard**: inserted, on 15 December 2025, by [section 4(2)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965605) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
 - Section 2(1) **rental service**: substituted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) **rental service** paragraph (b): amended, on 11 August 2017, by [section 46(8)](../2017/34-land-transport-amendment-act-2017.md#DLM6960793) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) **rental service licence**: inserted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
@@ -1008,7 +1054,9 @@ used on a road for the purpose of traffic control
 - Section 2(1) **rest time**: inserted, on 1 October 2007, by [section 4(5)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) **road** paragraph (e): amended, on 10 May 2011, by [section 4(11)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) **Science Minister**: amended, on 1 February 2011, by [section 18](../2010/131-research-science-and-technology-act-2010.md#DLM3431046) of the Research, Science, and Technology Act 2010 (2010 No 131).
-- Section 2(1) **second oral fluid test**: inserted, on 11 March 2023, by [section 4(1)](../2022/5-land-transport-drug-driving-amendment-act-2022.md#LMS378877) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
+- Section 2(1) **second oral fluid screening test** (previously **second oral fluid test**): inserted, on 11 March 2023, by [section 4(1)](../2022/5-land-transport-drug-driving-amendment-act-2022.md#LMS378877) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
+- Section 2(1) **second oral fluid screening test** (previously **second oral fluid test**): amended, on 15 December 2025, by [section 4(6)(a)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965605) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 2(1) **second oral fluid screening test** (previously **second oral fluid test**): amended, on 15 December 2025, by [section 4(6)(b)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965605) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
 - Section 2(1) **secondary legislation**: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) **service**: inserted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) **service charter**: repealed, on 1 December 2004, by [section 3(1)](../2004/96-land-transport-amendment-act-2004.md#DLM321259) of the Land Transport Amendment Act 2004 (2004 No 96).
@@ -1017,6 +1065,8 @@ used on a road for the purpose of traffic control
 - Section 2(1) **small passenger service operator**: inserted, on 1 October 2017, by [section 61(7)](../2017/34-land-transport-amendment-act-2017.md#DLM6960827) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) **small passenger service vehicle**: inserted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) **special vehicle lane**: inserted, on 28 June 2006, by [section 4(2)](../2006/30-land-transport-amendment-act-no-2-2006.md#DLM374384) of the Land Transport Amendment Act (No 2) 2006 (2006 No 30).
+- Section 2(1) **specified family of qualifying drugs**: inserted, on 15 December 2025, by [section 4(2)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965605) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 2(1) **specified qualifying drug**: inserted, on 15 December 2025, by [section 4(2)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965605) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
 - Section 2(1) **speed limit**: replaced, on 1 September 2020, by [section 24(13)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286695) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 2(1) **stationary vehicle offence**: inserted, on 10 May 2011, by [section 4(17)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) **stationary vehicle offence** paragraph (a): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
@@ -1054,7 +1104,9 @@ used on a road for the purpose of traffic control
 - Section 2(1) **zero alcohol licence**: added, on 10 May 2011, by [section 4(17)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) **zero alcohol licence** paragraph (a): amended, on 1 July 2018, by [section 5(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960728) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1A): inserted, on 1 October 2007, by [section 4(13)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(2): inserted, on 15 December 2025, by [section 4(7)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965605) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
 - Section 2(2): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 2(2A): inserted, on 15 December 2025, by [section 4(7)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965605) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
 - Section 2(3): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(5): added, on 10 May 2011, by [section 4(22)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
@@ -1253,23 +1305,23 @@ A person may not drive or attempt to drive a motor vehicle while—
 
 <a id="DLM2507338"></a>
 
-#### 11A Persons not to drive or attempt to drive while blood contains evidence of, or oral fluid indicates, use of qualifying drug
+#### 11A Persons not to drive or attempt to drive while blood contains evidence of use of qualifying drug or concentration level of qualifying drug in oral fluid equals or exceeds specified concentration level
 
-(1) A person may not drive or attempt to drive a motor vehicle while—
-
-- (a) the person’s blood contains evidence of use of a qualifying drug (*see* [sections 57A(1) and (2)](#DLM2507342), [57B(1) and (2)](#LMS822214), and [57C(1) and (2)](#LMS822216)); or
-- (b) the person’s oral fluid indicates use of a qualifying drug (*see* [sections 57A(3)](#DLM2507342), [57B(3)](#LMS822214), and [57C(3) and (4)](#LMS822216)).
+(1) A person may not drive or attempt to drive a motor vehicle while the person’s blood contains evidence of use of a qualifying drug (*see* [sections 57A(1) and (2)](#DLM2507342), [57B(1) and (2)](#LMS822214), and [57C(1) and (2)](#LMS822216)).
 
 (2) A person’s blood contains **evidence of use of a qualifying drug** if—
 
 - (a) the blood concentration level of a listed qualifying drug exceeds the tolerance level for the drug; or
 - (b) the blood contains any level of an unlisted qualifying drug.
 
-(3) For the purposes of subsection (1)(b), a person’s oral fluid **indicates use of a qualifying drug** if the results of a first oral fluid test and a second oral fluid test subsequently undergone by the person are positive and indicate the use of the same qualifying drug.
+(3) A person may not drive or attempt to drive a motor vehicle if the concentration level of a listed qualifying drug in the person’s oral fluid equals or exceeds the concentration level specified for that listed qualifying drug in a notice made under [section 71GA](#LMS1564028) (*see* [sections 57A(3)](#DLM2507342), [57B(3)](#LMS822214), and [57C(3) and (4)](#LMS822216)).
 
 <details><summary>Amendment history</summary>
 
 - Section 11A: replaced, on 11 March 2023, by [section 5](../2022/5-land-transport-drug-driving-amendment-act-2022.md#LMS378880) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
+- Section 11A heading: replaced, on 15 December 2025, by [section 5(1)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965608) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 11A(1): replaced, on 15 December 2025, by [section 5(2)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965608) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 11A(3): replaced, on 15 December 2025, by [section 5(3)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965608) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
 
 </details>
 
@@ -1295,16 +1347,16 @@ A person may not drive or attempt to drive a motor vehicle while under the influ
 
 (1AA) A person driving a motor vehicle that has a warning notice given under [section 22AF](#DLM2609710) attached to it must comply with that notice.
 
-(1) A person must comply with [sections 68](#DLM434827), [69](#DLM434828), [70](#DLM434829), [71A](#DLM2507824), [71B](#LMS822580), [71C](#LMS822581), [71E](#LMS822583), [71F](#LMS822584), [72](#DLM434833), and [73](#DLM434836) (which relate to the administration of breath screening tests, evidential breath tests, oral fluid tests, compulsory impairment tests, and blood tests).
+(1) A person must comply with [sections 68](#DLM434827), [69](#DLM434828), [70](#DLM434829), [71A](#DLM2507824), [71B](#LMS822580), [71C](#LMS822581), [71DE](#LMS1564047), [71E](#LMS822583), [71F](#LMS822584), [72](#DLM434833), and [73](#DLM434836) (which relate to the administration of breath screening tests, evidential breath tests, oral fluid screening tests, laboratory analysis of oral fluid samples, compulsory impairment tests, and blood tests).
 
-(2) A person must comply with all lawful requirements, directions, and requests made by an enforcement officer under any of [sections 68](#DLM434827), [69](#DLM434828), [70](#DLM434829), [71A](#DLM2507824), [71B](#LMS822580), [71C](#LMS822581), [71E](#LMS822583), [71F](#LMS822584), [72](#DLM434833), and [73](#DLM434836).
+(2) A person must comply with all lawful requirements, directions, and requests made by an enforcement officer under any of [sections 68](#DLM434827), [69](#DLM434828), [70](#DLM434829), [71A](#DLM2507824), [71B](#LMS822580), [71C](#LMS822581), [71DE](#LMS1564047), [71E](#LMS822583), [71F](#LMS822584), [72](#DLM434833), and [73](#DLM434836).
 
 (3) A person must comply with all lawful requirements and requests made by a health practitioner or medical officer under [section 72](#DLM434833) or [section 73](#DLM434836) (which relate to the administration of blood tests).
 
 (4) A person may not—
 
 - (a) remove, obscure, or render indistinguishable a notice affixed to a vehicle under [section 115](#DLM435107), unless current evidence of vehicle inspection has been obtained for the vehicle or (if the notice was given under [section 96(1B)](#DLM435033)) the direction requiring the vehicle not to be driven on a road has been cancelled under [section 102(3)(b)](#DLM435070) or [section 110(3)(a)(ii)](#DLM435089); or
-- (b) drive a vehicle to which a notice given under section 115 applies until current evidence of vehicle inspection has been obtained for, and is displayed on, the vehicle.
+- (b) drive a vehicle to which a notice given under [section 115](#DLM435107) applies until current evidence of vehicle inspection has been obtained for, and is displayed on, the vehicle.
 
 (5) Drivers and other persons must comply with all other lawful requirements, directions, notices, and requests given to, and prohibitions imposed on, them under this Act by an enforcement officer or a dangerous goods enforcement officer.
 
@@ -1315,7 +1367,10 @@ A person may not drive or attempt to drive a motor vehicle while under the influ
 - Section 13(1AA): inserted, on 1 December 2009, by [section 6](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095525) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 13(1AA): amended, on 10 May 2011, by [section 7](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231148) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 13(1): replaced, on 11 March 2023, by [section 6](../2022/5-land-transport-drug-driving-amendment-act-2022.md#LMS378881) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
+- Section 13(1): amended, on 15 December 2025, by [section 6(1)(a)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965609) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 13(1): amended, on 15 December 2025, by [section 6(1)(b)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965609) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
 - Section 13(2): replaced, on 11 March 2023, by [section 6](../2022/5-land-transport-drug-driving-amendment-act-2022.md#LMS378881) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
+- Section 13(2): amended, on 15 December 2025, by [section 6(2)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965609) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
 - Section 13(3): amended, on 7 November 2018, by [section 5](../2016/77-land-transport-amendment-act-2016.md#DLM6984117) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 13(3): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 13(4)(a): amended, on 2 May 2003, by [section 4](../2003/11-land-transport-unauthorised-street-and-drag-racing-amendment-act-2003.md#DLM187880) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
@@ -4160,6 +4215,16 @@ A court may impose a fine for an infringement offence, other than an overloading
 
 ## Part 6 Driving offences involving drink or drugs, and penalties and procedures
 
+<a id="LMS1563778"></a>
+
+### Subpart 1 Offences, defences, penalties, and blood test fee
+
+<details><summary>Amendment history</summary>
+
+- Subpart 1 heading: inserted, on 15 December 2025, by [section 7](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS1027129) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+
+</details>
+
 ### Offences and penalties
 
 <a id="DLM434692"></a>
@@ -4306,7 +4371,7 @@ A court may impose a fine for an infringement offence, other than an overloading
 
 <a id="DLM2507342"></a>
 
-#### 57A Driving with blood that contains evidence of, or oral fluid that indicates, use of 1 qualifying drug
+#### 57A Driving offence: 1 qualifying drug
 
 **Offence: driving while blood contains evidence of use of 1 qualifying drug**
 
@@ -4322,22 +4387,22 @@ A court may impose a fine for an infringement offence, other than an overloading
 - (a) contains evidence of use of 1 listed qualifying drug and the blood concentration level of the drug equals or is less than the high-risk level (if any) for the drug; or
 - (b) contains evidence of use of 1 unlisted qualifying drug and the person was not required to undergo a compulsory impairment test under [section 71F](#LMS822584) before the blood specimen was taken.
 
-**Infringement offence: driving while oral fluid indicates use of qualifying drug**
+**Infringement offence: driving while oral fluid contains evidence of use of 1 listed qualifying drug**
 
-(3) A person who drives or attempts to drive a motor vehicle on a road commits an infringement offence if—
-
-- (a) the results of a first oral fluid test and second oral fluid test subsequently undergone by the person are positive and indicate the use of the same qualifying drug; and
-- (b) the person does not elect to have a blood test in accordance with [section 71D](#LMS822582).
+(3) A person who drives or attempts to drive a motor vehicle on a road commits an infringement offence if analysis carried out by an approved analyst indicates that the person’s oral fluid sample is positive for 1 listed qualifying drug.
 
 <details><summary>Amendment history</summary>
 
 - Section 57A: replaced, on 11 March 2023, by [section 10](../2022/5-land-transport-drug-driving-amendment-act-2022.md#LMS378889) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
+- Section 57A heading: replaced, on 15 December 2025, by [section 8(1)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965611) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 57A(3) heading: replaced, on 15 December 2025, by [section 8(2)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965611) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 57A(3): replaced, on 15 December 2025, by [section 8(2)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965611) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
 
 </details>
 
 <a id="LMS822214"></a>
 
-#### 57B Driving while blood contains evidence of, or oral fluid indicates, use of 2 or more qualifying drugs
+#### 57B Driving offence: 2 or more qualifying drugs
 
 **Offence: driving while blood contains evidence of use of 2 or more qualifying drugs**
 
@@ -4356,22 +4421,22 @@ A court may impose a fine for an infringement offence, other than an overloading
   - (i) the blood concentration level of each listed qualifying drug equals or is less than the high-risk level for the drug; and
   - (ii) the person was not required to undergo a compulsory impairment test under [section 71F](#LMS822584) before the blood specimen was taken.
 
-**Infringement offence: driving while oral fluid indicates use of 2 or more qualifying drugs**
+**Infringement offence: driving while oral fluid contains evidence of use of 2 or more listed qualifying drugs**
 
-(3) A person who drives or attempts to drive a motor vehicle on a road commits an infringement offence if—
-
-- (a) the results of a first oral fluid test and second oral fluid test subsequently undergone by the person are positive and indicate the use of 2 or more of the same qualifying drugs; and
-- (b) the person does not elect to have a blood test in accordance with [section 71D](#LMS822582).
+(3) A person who drives or attempts to drive a motor vehicle on a road commits an infringement offence if analysis carried out by an approved analyst indicates that the person’s oral fluid sample is positive for 2 or more listed qualifying drugs.
 
 <details><summary>Amendment history</summary>
 
 - Section 57B: inserted, on 11 March 2023, by [section 10](../2022/5-land-transport-drug-driving-amendment-act-2022.md#LMS378889) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
+- Section 57B heading: replaced, on 15 December 2025, by [section 9(1)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965612) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 57B(3) heading: replaced, on 15 December 2025, by [section 9(2)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965612) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 57B(3): replaced, on 15 December 2025, by [section 9(2)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965612) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
 
 </details>
 
 <a id="LMS822216"></a>
 
-#### 57C Driving while blood or breath contains alcohol and blood contains evidence of, or oral fluid indicates, use of 1 qualifying drug
+#### 57C Driving offence: alcohol and 1 qualifying drug
 
 **Offence: driving while blood contains alcohol and evidence of use of 1 qualifying drug**
 
@@ -4395,31 +4460,38 @@ A court may impose a fine for an infringement offence, other than an overloading
   - (i) if the drug is a listed qualifying drug, the blood concentration level of the drug equals or is less than the high-risk level (if any) for the drug; and
   - (ii) if the drug is an unlisted qualifying drug, the person was not required to undergo a compulsory impairment test under [section 71F](#LMS822584) before the blood specimen was taken.
 
-**Infringement offence: driving while blood contains alcohol and oral fluid indicates use of 1 qualifying drug**
+**Infringement offence: driving while blood contains alcohol and oral fluid contains evidence of use of 1 listed qualifying drug**
 
 (3) A person who drives or attempts to drive a motor vehicle on a road commits an infringement offence if,—
 
 - (a) as ascertained from an analysis of a blood specimen subsequently taken from the person under [section 72](#DLM434833) or [73](#DLM434836), the person’s blood contains alcohol but the proportion of alcohol in the person’s blood equals or is less than—
   - (i) 80 milligrams of alcohol per 100 millilitres of blood; or
   - (ii) if the person is younger than 20, 30 milligrams of alcohol per 100 millilitres of blood; and
-- (b) the results of a first oral fluid test and the second oral fluid test subsequently undergone by the person are positive and indicate the use of the same qualifying drug; and
-- (c) the person does not elect to have a blood test in accordance with [section 71D](#LMS822582).
+- (b) analysis carried out by an approved analyst indicates that the person’s oral fluid sample is positive for 1 listed qualifying drug.
+- (c) *\[Repealed\]*
 
-**Infringement offence: driving while breath contains alcohol and oral fluid indicates use of 1 qualifying drug**
+**Infringement offence: driving while breath contains alcohol and oral fluid contains evidence of use of 1 listed qualifying drug**
 
 (4) A person who drives or attempts to drive a motor vehicle on a road commits an infringement offence if—
 
-- (a) the proportion of alcohol in the person’s breath, as ascertained by an evidential breath test subsequently undergone by the person under section 69, equals or is less than—
+- (a) the proportion of alcohol in the person’s breath, as ascertained by an evidential breath test subsequently undergone by the person under [section 69](#DLM434828), equals or is less than—
   - (i) 400 micrograms of alcohol per litre of breath; or
   - (ii) if the person is younger than 20, 150 micrograms of alcohol per litre of breath; and
-- (b) the results of a first oral fluid test and second oral fluid test subsequently undergone by the person are positive and indicate the use of the same qualifying drug; and
-- (c) the person does not elect to have a blood test in accordance with [section 71D](#LMS822582).
+- (b) analysis carried out by an approved analyst indicates that the person’s oral fluid sample is positive for 1 listed qualifying drug.
+- (c) *\[Repealed\]*
 
 (5) Subsections (2), (3), and (4) do not apply to a person who holds an alcohol interlock licence or a zero alcohol licence (*see* [section 57AA](#DLM4738719) for offences relating to contravention of specified breath or blood alcohol limits by a holder of an alcohol interlock licence or a zero alcohol licence).
 
 <details><summary>Amendment history</summary>
 
 - Section 57C: inserted, on 11 March 2023, by [section 10](../2022/5-land-transport-drug-driving-amendment-act-2022.md#LMS378889) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
+- Section 57C heading: replaced, on 15 December 2025, by [section 10(1)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965613) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 57C(3) heading: replaced, on 15 December 2025, by [section 10(2)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965613) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 57C(3)(b): replaced, on 15 December 2025, by [section 10(3)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965613) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 57C(3)(c): repealed, on 15 December 2025, by [section 10(4)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965613) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 57C(4) heading: replaced, on 15 December 2025, by [section 10(5)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965613) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 57C(4)(b): replaced, on 15 December 2025, by [section 10(6)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965613) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 57C(4)(c): repealed, on 15 December 2025, by [section 10(7)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965613) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
 
 </details>
 
@@ -4512,32 +4584,50 @@ A court may impose a fine for an infringement offence, other than an overloading
 
 #### 59 Failure or refusal to remain at specified place or to accompany enforcement officer
 
+**Offence: failure or refusal to remain at specified place or to accompany enforcement officer**
+
 (1) A person commits an offence if the person—
 
 - (a) fails or refuses to remain at the place where the person underwent a breath screening test under [section 68](#DLM434827) until after the result of the test is ascertained; or
-- (b) fails or refuses to accompany without delay an enforcement officer to a place when required to do so under [section 69](#DLM434828), [71A](#DLM2507824), [71B](#LMS822580), [71E](#LMS822583), [71F](#LMS822584), or [72](#DLM434833); or
-- (c) having accompanied an enforcement officer to a place under a requirement under [section 69](#DLM434828), [71A](#DLM2507824), [71B](#LMS822580), [71E](#LMS822583), [71F](#LMS822584), or [72](#DLM434833),—
-  - (i) fails or refuses to remain at that place until the person is required either to undergo an evidential breath test, an oral fluid test, a blood test, or a compulsory impairment test under this Act; or
+- (b) fails or refuses to accompany without delay an enforcement officer to a place when required to do so under [section 69](#DLM434828), [71E](#LMS822583), [71F](#LMS822584), or [72](#DLM434833); or
+- (c) having accompanied an enforcement officer to a place under a requirement under [section 69](#DLM434828), [71E](#LMS822583), [71F](#LMS822584), or [72](#DLM434833),—
+  - (i) fails or refuses to remain at that place until the person is required either to undergo an evidential breath test, a blood test, or a compulsory impairment test under this Act; or
   - (ii) fails or refuses to accompany an enforcement officer to another place under any of those sections; or
-- (d) having undergone an evidential breath test under a requirement under [section 69](#DLM434828), an oral fluid test under a requirement under any of [sections 71A to 71C](#DLM2507824), or a compulsory impairment test under [section 71F](#LMS822584), fails or refuses to remain at the place where the person underwent the test until after the result of the test is ascertained.
+- (d) having undergone an evidential breath test under a requirement under [section 69](#DLM434828) or a compulsory impairment test under [section 71F](#LMS822584), fails or refuses to remain at the place where the person underwent the test until after the result of the test is ascertained.
 
 (2) If a person is convicted of an offence against subsection (1),—
 
 - (a) the maximum penalty is a fine not exceeding $4,500; and
 - (b) the court may disqualify the person from holding or obtaining a driver licence for such period as the court thinks fit.
 
+**Infringement offence: failure or refusal to remain at specified place or to accompany enforcement officer**
+
+(3) A person commits an infringement offence if the person,—
+
+- (a) having undergone an oral fluid screening test under any of [sections 71A to 71C](#DLM2507824), fails or refuses to remain at the place where the person underwent the test until after the result of the test is ascertained; or
+- (b) fails or refuses to accompany without delay an enforcement officer to a place when required to do so under [section 71A](#DLM2507824), [71B](#LMS822580), or [71DE](#LMS1564047); or
+- (c) having accompanied an enforcement officer to a place under a requirement under [section 71A](#DLM2507824) or [71B](#LMS822580), fails or refuses to remain at that place until the person is required to undergo an oral fluid screening test under [section 71A](#DLM2507824) or [71B](#LMS822580); or
+- (d) having accompanied an enforcement officer to a place under a requirement under [section 71DE](#LMS1564047), fails or refuses to remain at that place until the person is required to provide an oral fluid sample under that section.
+
 1962 No 135 [ss 30AB(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [58A(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [58B(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [58C(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
 <details><summary>Amendment history</summary>
 
+- Section 59(1) heading: inserted, on 15 December 2025, by [section 11(1)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965614) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 59(1)(b): amended, on 15 December 2025, by [section 11(2)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965614) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
 - Section 59(1)(b): amended, on 11 March 2023, by [section 12(1)](../2022/5-land-transport-drug-driving-amendment-act-2022.md#LMS378891) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
 - Section 59(1)(b): amended, on 1 November 2009, by [section 9(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2014931) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 59(1)(c): amended, on 15 December 2025, by [section 11(2)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965614) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
 - Section 59(1)(c): amended, on 11 March 2023, by [section 12(1)](../2022/5-land-transport-drug-driving-amendment-act-2022.md#LMS378891) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
 - Section 59(1)(c): amended, on 1 November 2009, by [section 9(2)](../2009/17-land-transport-amendment-act-2009.md#DLM2014931) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 59(1)(c)(i): amended, on 15 December 2025, by [section 11(3)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965614) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
 - Section 59(1)(c)(i): amended, on 11 March 2023, by [section 12(2)](../2022/5-land-transport-drug-driving-amendment-act-2022.md#LMS378891) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
 - Section 59(1)(c)(i): amended, on 1 November 2009, by [section 9(3)](../2009/17-land-transport-amendment-act-2009.md#DLM2014931) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 59(1)(c)(ii): amended, on 1 November 2009, by [section 9(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2014931) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 59(1)(d): replaced, on 11 March 2023, by [section 12(3)](../2022/5-land-transport-drug-driving-amendment-act-2022.md#LMS378891) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
+- Section 59(1)(d): amended, on 15 December 2025, by [section 11(4)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965614) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 59(3) heading: inserted, on 15 December 2025, by [section 11(5)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965614) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 59(3): inserted, on 15 December 2025, by [section 11(5)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965614) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
 
 </details>
 
@@ -4602,6 +4692,26 @@ A court may impose a fine for an infringement offence, other than an overloading
 - Section 60(3B): inserted, on 1 December 2014, by [section 6](../2014/57-land-transport-amendment-act-no-2-2014.md#DLM5735715) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Section 60(3C): inserted, on 1 December 2014, by [section 6](../2014/57-land-transport-amendment-act-no-2-2014.md#DLM5735715) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Section 60(5): replaced, on 1 July 2018, by [section 20(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960743) of the Land Transport Amendment Act 2017 (2017 No 34).
+
+</details>
+
+<a id="LMS1563806"></a>
+
+#### 60A Failure or refusal to undergo oral fluid screening test or provide oral fluid sample
+
+(1) A person commits an infringement offence if the person—
+
+- (a) fails or refuses to undergo an oral fluid screening test without delay after having been required to do so under any of [sections 71A to 71C](#DLM2507824) by an enforcement officer; or
+- (b) fails or refuses to provide an oral fluid sample after having been required to do so under [section 71DE(2)](#LMS1564047) by an enforcement officer.
+
+(2) A person does not fail or refuse to undergo an oral fluid screening test or provide an oral fluid sample only because,—
+
+- (a) in the case of an oral fluid screening test, the person is unable to provide an oral fluid sample that is sufficient to carry out the oral fluid screening test; or
+- (b) in the case of an oral fluid sample required under [section 71DE(2)](#LMS1564047), the person is unable to provide a sample that is sufficient for an approved analyst to carry out analysis in accordance with this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 60A: inserted, on 15 December 2025, by [section 12](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965616) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
 
 </details>
 
@@ -4752,7 +4862,7 @@ A court may impose a fine for an infringement offence, other than an overloading
   - (ii) any instructions from a health practitioner or from the manufacturer of the qualifying drug; or
 - (b) because it was administered by a health practitioner, provided that the person complied with the instructions (if any) that the health practitioner has given.
 
-(1AB) It is a defence to proceedings for an offence against [section 57A(3)](#DLM2507342), [57B(3)](#LMS822214), or [57C(3) or (4)](#LMS822216) if the person’s oral fluid indicates use of a qualifying drug and—
+(1AB) It is a defence to proceedings for an offence against [section 57A(3)](#DLM2507342), [57B(3)](#LMS822214), or [57C(3) or (4)](#LMS822216) if—
 
 - (a) the person—
   - (i) has a current and valid prescription for the qualifying drug that was written for that person by a health practitioner; and
@@ -4779,7 +4889,7 @@ A court may impose a fine for an infringement offence, other than an overloading
 
 (3A) It is no defence to proceedings for an offence against [section 60](#DLM434802) (which relates to failing or refusing to supply a blood specimen) that—
 
-- (a) there was or may have been an error in the result of the breath screening test, evidential breath test, or oral fluid test; or
+- (a) there was or may have been an error in the result of the breath screening test, evidential breath test, or oral fluid screening test; or
 - (b) the occurrence or likely occurrence of any such error did not entitle or empower a person to request or require an evidential breath test or a blood test.
 
 (4) It is no defence to proceedings for an offence against this Act in respect of the proportion of alcohol in a person's breath—
@@ -4792,10 +4902,7 @@ A court may impose a fine for an infringement offence, other than an overloading
 - (a) that there was or may have been an error in the result of the breath screening test or evidential breath test; or
 - (b) that the occurrence or likely occurrence of any such error did not entitle or empower a person to request or require an evidential breath test or a blood test.
 
-(6) It is no defence to proceedings for an offence against this Act in respect of the proportion of a qualifying drug in a person’s blood—
-
-- (a) that there was or may have been an error in the result of the first oral fluid test or second oral fluid test; or
-- (b) that the occurrence or likely occurrence of any such error did not entitle or empower a person to request or require a second oral fluid test or a blood test.
+(6) It is no defence to proceedings for an offence against this Act in respect of the proportion of a qualifying drug in a person’s blood that there was or may have been an error in the result of an oral fluid screening test undergone by the person.
 
 1962 No 135 [ss 58(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [58I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [63(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
@@ -4809,6 +4916,7 @@ A court may impose a fine for an infringement offence, other than an overloading
 - Section 64(1A): amended, on 1 November 2009, by [section 15(1)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2475706) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 64(1A)(a)(ii): amended, on 1 November 2009, by [section 15(2)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2475706) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 64(1AB): inserted, on 11 March 2023, by [section 16(2)](../2022/5-land-transport-drug-driving-amendment-act-2022.md#LMS378895) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
+- Section 64(1AB): amended, on 15 December 2025, by [section 13(1)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965617) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
 - Section 64(1B): inserted, on 1 November 2009, by [section 13](../2009/17-land-transport-amendment-act-2009.md#DLM2014934) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 64(2): amended, on 11 March 2023, by [section 16(3)](../2022/5-land-transport-drug-driving-amendment-act-2022.md#LMS378895) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
 - Section 64(2): amended, on 29 December 2001, by [section 5(1)](../2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md#DLM128657) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
@@ -4816,9 +4924,10 @@ A court may impose a fine for an infringement offence, other than an overloading
 - Section 64(3)(a)(iii): amended, on 1 December 2014, by [section 15](../2014/57-land-transport-amendment-act-no-2-2014.md#DLM5735725) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Section 64(3)(b)(iii): amended, on 1 December 2014, by [section 15](../2014/57-land-transport-amendment-act-no-2-2014.md#DLM5735725) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Section 64(3A): inserted, on 22 June 2005, by [section 35](../2005/77-land-transport-amendment-act-2005.md#DLM352569) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 64(3A)(a): amended, on 15 December 2025, by [section 13(2)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965617) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
 - Section 64(3A)(a): amended, on 11 March 2023, by [section 16(4)](../2022/5-land-transport-drug-driving-amendment-act-2022.md#LMS378895) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
 - Section 64(4)(a): amended, on 29 December 2001, by [section 5(2)](../2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md#DLM128657) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
-- Section 64(6): inserted, on 11 March 2023, by [section 16(5)](../2022/5-land-transport-drug-driving-amendment-act-2022.md#LMS378895) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
+- Section 64(6): replaced, on 15 December 2025, by [section 13(3)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965617) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
 
 </details>
 
@@ -4846,7 +4955,7 @@ A court may impose a fine for an infringement offence, other than an overloading
 - (a) an offence to which this section applies where either—
   - (i) the proportion of alcohol in the person's breath, as ascertained by an evidential breath test, exceeded 1 000 micrograms of alcohol per litre of breath; or
   - (ii) the proportion of alcohol in the person's blood, as ascertained from an analysis of a blood specimen, exceeded 200 milligrams of alcohol per 100 millilitres of blood; or
-- (b) an offence against [section 59](#DLM434801) or [section 60](#DLM434802) (which relate to failing to remain or to accompany or to permit a blood specimen to be taken for the purposes of the administration of breath tests and blood tests).
+- (b) an offence against [section 59(1)](#DLM434801) or [section 60](#DLM434802) (which relate to failing to remain or to accompany or to permit a blood specimen to be taken for the purposes of the administration of breath tests and blood tests).
 
 (3A) The mandatory disqualification in subsection (2) is replaced by any alcohol interlock sentence ordered under [section 65AC(1)](#LMS61395) (whether or not the alcohol interlock sentence is ordered at the same time as, or after, the order made under subsection (2)).
 
@@ -4867,6 +4976,7 @@ A court may impose a fine for an infringement offence, other than an overloading
 - Section 65(2): substituted, on 10 May 2011, by [section 29(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231192) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 65(2): amended, on 1 April 2021, by [section 61](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286734) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 65(3): amended, on 10 May 2011, by [section 29(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231192) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 65(3)(b): amended, on 15 December 2025, by [section 14](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965803) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
 - Section 65(3A): inserted, on 1 July 2018, by [section 25(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960749) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 65(4): substituted, on 16 January 2006, by [section 36](../2005/77-land-transport-amendment-act-2005.md#DLM352570) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 65(4): amended, on 1 April 2021, by [section 61](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286734) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
@@ -5172,8 +5282,8 @@ If this section applies because an exception described in [section 65AB(2)](#LMS
   - (i) elects or is required to undergo the blood test under [section 70A(1)](#DLM434830) or [72(1)(a), (b), (c), or (d)](#DLM434833); and
   - (ii) before undergoing the blood test is advised in accordance with [section 69(4A)(d)](#DLM434828), [72(1D)](#DLM434833), or [72(1E)](#DLM434833):
 - (aa) any person who—
-  - (i) elects or is required to undergo a blood test under [section 71D](#LMS822582) or [72(1)(e), (f), (g), or (h)](#DLM434833); and
-  - (ii) is advised in accordance with [section 71A(5)(c)](#DLM2507824), [71D(2)](#LMS822582), or [72(1F)](#DLM434833) before undergoing the blood test; and
+  - (i) is required to undergo a blood test under [section 72(1)(e), (f), (g), or (h)](#DLM434833); and
+  - (ii) is advised in accordance with [section 72(1F)](#DLM434833) before undergoing the blood test; and
   - (iii) commits an offence against [section 57A(1) or (2)](#DLM2507342), [57B(1) or (2)](#LMS822214), or [57C(1) or (2)](#LMS822216):
 - (b) any person who undergoes a blood test under [section 73](#DLM434836).
 
@@ -5216,6 +5326,8 @@ If this section applies because an exception described in [section 65AB(2)](#LMS
 - Section 67(1): replaced, on 1 December 2014, by [section 8](../2014/57-land-transport-amendment-act-no-2-2014.md#DLM5735716) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Section 67(1)(a)(i): amended, on 11 March 2023, by [section 18(1)](../2022/5-land-transport-drug-driving-amendment-act-2022.md#LMS378898) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
 - Section 67(1)(aa): inserted, on 11 March 2023, by [section 18(2)](../2022/5-land-transport-drug-driving-amendment-act-2022.md#LMS378898) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
+- Section 67(1)(aa)(i): replaced, on 15 December 2025, by [section 15(1)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965618) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 67(1)(aa)(ii): amended, on 15 December 2025, by [section 15(2)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965618) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
 - Section 67(1A): inserted, on 1 December 2014, by [section 8](../2014/57-land-transport-amendment-act-no-2-2014.md#DLM5735716) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Section 67(1B): inserted, on 1 December 2014, by [section 8](../2014/57-land-transport-amendment-act-no-2-2014.md#DLM5735716) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Section 67(1B)(a): amended, on 11 March 2023, by [section 18(3)](../2022/5-land-transport-drug-driving-amendment-act-2022.md#LMS378898) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
@@ -5228,7 +5340,23 @@ If this section applies because an exception described in [section 65AB(2)](#LMS
 
 </details>
 
+<a id="LMS1563815"></a>
+
+### Subpart 2 Enforcement procedures for offences involving intoxication
+
+<details><summary>Amendment history</summary>
+
+- Subpart 2 heading: inserted, on 15 December 2025, by [section 16](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS1027132) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+
+</details>
+
 ### Enforcement procedures for offences involving intoxication
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 15 December 2025, by [section 16](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS1027132) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+
+</details>
 
 <a id="DLM434827"></a>
 
@@ -5250,7 +5378,7 @@ If this section applies because an exception described in [section 65AB(2)](#LMS
 
 (5) The use or non-use of a passive breath-testing device does not of itself affect the validity of a breath screening test.
 
-(6) An enforcement officer may require a person to undergo a breath screening test whether or not a person has already undergone an oral fluid test under any of [sections 71A to 71C](#DLM2507824) and regardless of the result (or failure to produce a result) of any such oral fluid test or tests.
+(6) An enforcement officer may require a person to undergo a breath screening test whether or not a person has already undergone an oral fluid screening test under any of [sections 71A to 71C](#DLM2507824) and regardless of the result (or failure to produce a result) of any such oral fluid screening test or tests.
 
 1962 No 135 [s 58A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
@@ -5258,6 +5386,7 @@ If this section applies because an exception described in [section 65AB(2)](#LMS
 
 - Section 68(2): amended, on 7 November 2018, by [section 9](../2016/77-land-transport-amendment-act-2016.md#DLM6984121) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 68(6): inserted, on 11 March 2023, by [section 19](../2022/5-land-transport-drug-driving-amendment-act-2022.md#LMS378900) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
+- Section 68(6): amended, on 15 December 2025, by [section 17](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS969480) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
 
 </details>
 
@@ -5369,19 +5498,65 @@ an enforcement officer may require the person to undergo without delay at that p
 
 </details>
 
+<a id="LMS1563819"></a>
+
+### Subpart 3 Enforcement procedures for offences involving use of qualifying drugs
+
+<details><summary>Amendment history</summary>
+
+- Subpart 3 heading: inserted, on 15 December 2025, by [section 18](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS1027134) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+
+</details>
+
 ### Enforcement procedures for offences involving use of qualifying drugs
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 11 March 2023, by [section 21](../2022/5-land-transport-drug-driving-amendment-act-2022.md#LMS378909) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
+- Heading: repealed, on 15 December 2025, by [section 18](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS1027134) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+
+</details>
+
+<a id="LMS1563826"></a>
+
+#### 71AAA Interpretation of this subpart
+
+In this subpart,—
+
+**deliver** includes to cause to be delivered, whether by courier or otherwise
+
+**post** includes to cause to be posted.
+
+<details><summary>Amendment history</summary>
+
+- Section 71AAA: inserted, on 15 December 2025, by [section 19](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS1027287) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+
+</details>
+
+<a id="LMS1563850"></a>
+
+#### 71AAB Requirements for handling oral fluid samples
+
+An enforcement officer must handle, retain, transfer, or dispose of an oral fluid sample obtained under this subpart in accordance with the applicable procedure prescribed in regulations.
+
+<details><summary>Amendment history</summary>
+
+- Section 71AAB: inserted, on 15 December 2025, by [section 19](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS1027287) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+
+</details>
+
+### Oral fluid screening tests
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 15 December 2025, by [section 19](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS1027287) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
 
 </details>
 
 <a id="DLM2507824"></a>
 
-#### 71A Who must undergo first oral fluid test
+#### 71A Who must undergo first oral fluid screening test
 
-(1) An enforcement officer may require any of the following persons to undergo a first oral fluid test without delay:
+(1) An enforcement officer may require any of the following persons to undergo a first oral fluid screening test without delay:
 
 - (a) a driver of, or a person attempting to drive, a motor vehicle on a road:
 - (b) a person who the officer has good cause to suspect has recently committed an offence against this Act that involves the driving of a motor vehicle:
@@ -5391,113 +5566,433 @@ an enforcement officer may require the person to undergo without delay at that p
 
 (2) An enforcement officer—
 
-- (a) may require a person to undergo a first oral fluid test whether or not the person has already undergone a breath screening test under section 68 or an evidential breath test under [section 69](#DLM434828) and regardless of the result (or failure to produce a result) of any such oral fluid test or tests; but
-- (b) must not require a person to undergo a first oral fluid test if an enforcement officer has required the person to undergo a compulsory impairment test under [section 71F(1)](#LMS822584).
+- (a) may require a person to undergo a first oral fluid screening test whether or not the person has already undergone a breath screening test under [section 68](#DLM434827) or an evidential breath test under [section 69](#DLM434828) and regardless of the result (or failure to produce a result) of any such test or tests; but
+- (b) must not require a person to undergo a first oral fluid screening test if an enforcement officer has required the person to undergo a compulsory impairment test under [section 71F(1)](#LMS822584).
 
 (3) An enforcement officer may require the person—
 
-- (a) to remain in the place where stopped to undergo the first oral fluid test; or
-- (b) if it is not practicable for the person to undergo an oral fluid test at the place where stopped, to accompany an enforcement officer to a place where it is likely that the person can undergo a first oral fluid test.
+- (a) to remain in the place where stopped to undergo the first oral fluid screening test; or
+- (b) if it is not practicable for the person to undergo an oral fluid screening test at the place where stopped, to accompany an enforcement officer to a place where it is likely that the person can undergo a first oral fluid screening test.
 
-(4) If it is not practicable for a person to undergo a first oral fluid test at a place to which the person has accompanied an enforcement officer under subsection (3)(b), an enforcement officer may require the person to accompany the officer to any other place where it is likely that the person can undergo a first oral fluid test.
+(4) If it is not practicable for a person to undergo a first oral fluid screening test at a place to which the person has accompanied an enforcement officer under subsection (3)(b), an enforcement officer may require the person to accompany the officer to any other place where it is likely that the person can undergo a first oral fluid screening test.
 
-(5) An enforcement officer who requires a person to undergo a first oral fluid test under this section must, without delay, advise the person that,—
+(5) An enforcement officer who requires a person to undergo a first oral fluid screening test under this section must, without delay, advise the person—
 
-- (a) if the person refuses to undergo a first oral fluid test under this section or a second oral fluid test under [section 71B](#LMS822580), the person will be required to permit the taking of a blood specimen under [section 72(1)(e)](#DLM434833); and
-- (b) if the result of a blood test indicates the presence of alcohol, 1 or more qualifying drugs, or both alcohol and 1 or more qualifying drugs, the person may be issued with an infringement notice or charged with an offence, depending on—
-  - (i) the proportion of any alcohol in the person’s blood; and
-  - (ii) the blood concentration level and type of the qualifying drugs (if any) in the person’s blood; and
-- (c) the person may be liable to pay a blood test fee and associated medical costs if the result of the blood test establishes that the person has committed an offence against [section 57A(1)](#DLM2507342), [57B(1)](#LMS822214), or [57C(1)](#LMS822216) or an infringement offence against section 57A(2), 57B(2), or 57C(2).
+- (a) that the person may be issued with an infringement notice if the person—
+  - (i) fails or refuses to undergo an oral fluid screening test that is required under this section or [section 71B](#LMS822580) or [71C](#LMS822581); or
+  - (ii) having undergone an oral fluid screening test under this section or [section 71B](#LMS822580) or [71C](#LMS822581), fails or refuses to remain at the place where the person underwent the test until after the result of the test is ascertained; and
+- (b) of the infringement fee payable for a breach of [section 59(3)(a)](#DLM434801) or [60A(1)(a)](#LMS1563806).
 
 (6) A person must—
 
 - (a) accompany an enforcement officer to a place when required to do so under this section:
-- (b) if the person has accompanied an enforcement officer to a place under this section, remain at that place until the person is required to undergo an oral fluid test under this section:
-- (c) if the person has undergone an oral fluid test under this section, remain at the place where the person underwent the test until after the result of the test is ascertained.
+- (b) if the person has accompanied an enforcement officer to a place under this section, remain at that place until the person is required to undergo an oral fluid screening test under this section:
+- (c) if the person has undergone an oral fluid screening test under this section, remain at the place where the person underwent the test until after the result of the test is ascertained.
 
-(7) An enforcement officer may arrest without warrant a person who contravenes subsection (6).
+(7) An enforcement officer may not require a person who is in a hospital or medical centre as a result of an accident involving a motor vehicle to undergo an oral fluid screening test under this section.
 
-(8) An enforcement officer may require a person who has been arrested under subsection (7) and taken to or detained at a place to undergo a first oral fluid test at that place.
+(8) An enforcement officer must, without delay after the result of the first oral fluid screening test is ascertained, advise the person—
 
-(9) An enforcement officer may not require a person who is in a hospital or medical centre as a result of an accident involving a motor vehicle to undergo an oral fluid test under this section.
+- (a) of the result of the test; and
+- (b) if the test produces a positive result, of the following matters:
+  - (i) that an oral fluid sample from the person will be subject to analysis carried out by an approved analyst in accordance with this Act:
+  - (ii) that, if the analysis establishes that the person’s oral fluid sample is positive for 1 or more listed qualifying drugs, the person may be issued with an infringement notice:
+  - (iii) that, if the analysis establishes that the person’s oral fluid sample is positive for 1 or more listed qualifying drugs, the person may, if they have provided an oral fluid sample that is sufficient for analysis, choose to have a private analyst analyse that sample at the person’s own expense:
+  - (iv) the infringement fee payable for a breach of [section 57A(3)](#DLM2507342), [57B(3)](#LMS822214), [57C(3)](#LMS822216), or [57C(4)](#LMS822216).
+
+(9) However, subsection (8)(b) does not apply if—
+
+- (a) the person has undergone a first oral fluid screening test; and
+- (b) the enforcement officer requires the person to—
+  - (i) accompany an enforcement officer to a place where it is likely that the person can undergo an evidential blood test under [section 71E](#LMS822583); or
+  - (ii) undergo a compulsory impairment test under [section 71F](#LMS822584).
 
 <details><summary>Amendment history</summary>
 
 - Section 71A: replaced, on 11 March 2023, by [section 21](../2022/5-land-transport-drug-driving-amendment-act-2022.md#LMS378909) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
+- Section 71A heading: amended, on 15 December 2025, by [section 20(1)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965619) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 71A(1): amended, on 15 December 2025, by [section 20(2)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965619) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 71A(2)(a): amended, on 15 December 2025, by [section 20(2)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965619) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 71A(2)(a): amended, on 15 December 2025, by [section 20(3)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965619) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 71A(2)(b): amended, on 15 December 2025, by [section 20(2)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965619) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 71A(3)(a): amended, on 15 December 2025, by [section 20(2)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965619) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 71A(3)(b): amended, on 15 December 2025, by [section 20(2)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965619) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 71A(4): amended, on 15 December 2025, by [section 20(2)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965619) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 71A(5): replaced, on 15 December 2025, by [section 20(4)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965619) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 71A(6)(b): amended, on 15 December 2025, by [section 20(2)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965619) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 71A(6)(c): amended, on 15 December 2025, by [section 20(2)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965619) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 71A(7): replaced, on 15 December 2025, by [section 20(5)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965619) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 71A(8): replaced, on 15 December 2025, by [section 20(5)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965619) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 71A(9): replaced, on 15 December 2025, by [section 20(5)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965619) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
 
 </details>
 
 <a id="LMS822580"></a>
 
-#### 71B Who must undergo second oral fluid test
+#### 71B Who must undergo second oral fluid screening test
 
-(1) An enforcement officer must require a person to undergo a second oral fluid test without delay if the person has undergone a first oral fluid test and the result of the first oral fluid test is positive unless the person is instead required to undergo a compulsory impairment test in the circumstances described in [section 71F(5)](#LMS822584).
+(1) An enforcement officer must require a person to undergo without delay a second oral fluid screening test if—
+
+- (a) the person has undergone a first oral fluid screening test; and
+- (b) the result of the first oral fluid screening test is positive.
+
+(1A) *See* [section 71D(3) and (4)](#LMS822582), which relates to the sequence of testing required under this section and [section 71D](#LMS822582).
+
+(1B) However, an enforcement officer must not require a person to undergo a second oral fluid screening test if—
+
+- (a) the person has undergone a first oral fluid screening test; and
+- (b) the officer requires the person to—
+  - (i) accompany an enforcement officer to a place where it is likely that the person can undergo an evidential blood test under [section 71E](#LMS822583); or
+  - (ii) undergo a compulsory impairment test in the circumstances described in [section 71F(5)](#LMS822584).
 
 (2) An enforcement officer may require the person—
 
-- (a) to remain in the place where the person underwent the first oral fluid test to undergo the second oral fluid test; or
-- (b) if it is not practicable for the person to undergo a second oral fluid test at the place where the person underwent the first oral fluid test, to accompany an enforcement officer to a place where it is likely that the person can undergo a second oral fluid test.
+- (a) to remain in the place where the person underwent the first oral fluid screening test to undergo the second oral fluid screening test; or
+- (b) if it is not practicable for the person to undergo a second oral fluid screening test at the place where the person underwent the first oral fluid screening test, to accompany an enforcement officer to a place where it is likely that the person can undergo a second oral fluid screening test.
 
-(3) If it is not practicable for a person to undergo a second oral fluid test at a place to which the person has accompanied an enforcement officer under subsection (2)(b), an enforcement officer may require the person to accompany the officer to any other place where it is likely that the person can undergo a second oral fluid test.
+(3) If it is not practicable for a person to undergo a second oral fluid screening test at a place to which the person has accompanied an enforcement officer under subsection (2)(b), an enforcement officer may require the person to accompany the officer to any other place where it is likely that the person can undergo a second oral fluid screening test.
 
 (4) A person must—
 
 - (a) accompany an enforcement officer to a place when required to do so under this section:
-- (b) if the person has accompanied an enforcement officer to a place under this section, remain at that place until the person is required to undergo an oral fluid test under this section:
-- (c) if the person has undergone an oral fluid test under this section, remain at the place where the person underwent the test until after the result of the test is ascertained.
+- (b) if the person has accompanied an enforcement officer to a place under this section, remain at that place until the person is required to undergo an oral fluid screening test under this section:
+- (c) if the person has undergone an oral fluid screening test under this section, remain at the place where the person underwent the test until after the result of the test is ascertained.
 
-(5) An enforcement officer may arrest without warrant a person who contravenes subsection (4).
+(5) An enforcement officer must, without delay after the result of the second oral fluid screening test is ascertained, advise the person of the result of the test.
 
-(6) An enforcement officer may require a person who has been arrested under subsection (5) and taken to or detained at a place to undergo a second oral fluid test at that place.
+(6) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 71B: inserted, on 11 March 2023, by [section 21](../2022/5-land-transport-drug-driving-amendment-act-2022.md#LMS378909) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
+- Section 71B heading: amended, on 15 December 2025, by [section 21(1)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965623) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 71B(1): replaced, on 15 December 2025, by [section 21(2)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965623) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 71B(1A): inserted, on 15 December 2025, by [section 21(2)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965623) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 71B(1B): inserted, on 15 December 2025, by [section 21(2)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965623) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 71B(2)(a): amended, on 15 December 2025, by [section 21(3)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965623) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 71B(2)(b): amended, on 15 December 2025, by [section 21(3)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965623) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 71B(3): amended, on 15 December 2025, by [section 21(3)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965623) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 71B(4)(b): amended, on 15 December 2025, by [section 21(3)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965623) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 71B(4)(c): amended, on 15 December 2025, by [section 21(3)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965623) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 71B(5): replaced, on 15 December 2025, by [section 21(4)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965623) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 71B(6): repealed, on 15 December 2025, by [section 21(5)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965623) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
 
 </details>
 
 <a id="LMS822581"></a>
 
-#### 71C Person must undergo further oral fluid test if either first or second oral fluid test fails to produce result
+#### 71C Person must undergo further oral fluid screening test if either first or second oral fluid screening test fails to produce result
 
-(1) An enforcement officer must require a person to undergo without delay a further oral fluid test if—
+(1) An enforcement officer must require a person to undergo without delay a further oral fluid screening test if—
 
-- (a) a first oral fluid test carried out under [section 71A](#DLM2507824) fails to produce a result:
-- (b) a second oral fluid test carried out under [section 71B](#LMS822580) fails to produce a result.
+- (a) a first oral fluid screening test carried out under [section 71A](#DLM2507824) fails to produce a result:
+- (b) a second oral fluid screening test carried out under [section 71B](#LMS822580) fails to produce a result.
 
-(2) A person must remain at the place where the person underwent the test that failed to produce a result until after the result of the further oral fluid test is ascertained.
+(2) A person must remain at the place where the person underwent the test that failed to produce a result until after the result of the further oral fluid screening test is ascertained.
 
-(3) An enforcement officer may arrest without warrant a person who contravenes subsection (2).
+(3) A positive result of a further oral fluid screening test required under subsection (1) must,—
 
-(4) An enforcement officer may require a person who has been arrested under subsection (3) and taken to or detained at a place to undergo a further oral fluid test at that place.
+- (a) if required following a first oral fluid screening test that failed to produce a result, be treated for all purposes under this Act as the result of the first oral fluid screening test; or
+- (b) if required following a second oral fluid screening test that failed to produce a result, be treated for all purposes under this Act as the result of the second oral fluid screening test.
 
-(5) A positive result of a further oral fluid test required under subsection (1) must,—
+(4) A person may be required to undergo only 1 further oral fluid screening test under subsection (1).
 
-- (a) if required following a first oral fluid test that failed to produce a result, be treated for all purposes under this Act as the result of the first oral fluid test; or
-- (b) if required following a second oral fluid test that failed to produce a result, be treated for all purposes under this Act as the result of the second oral fluid test.
+(5) An enforcement officer must, without delay after the result of a further oral fluid screening test is ascertained, advise the person of the result of the test.
 
-(6) A person may be required to undergo only 1 further oral fluid test under subsection (1).
+(6) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 71C: inserted, on 11 March 2023, by [section 21](../2022/5-land-transport-drug-driving-amendment-act-2022.md#LMS378909) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
+- Section 71C heading: amended, on 15 December 2025, by [section 22(1)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965624) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 71C(1): amended, on 15 December 2025, by [section 22(2)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965624) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 71C(1)(a): amended, on 15 December 2025, by [section 22(2)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965624) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 71C(1)(b): amended, on 15 December 2025, by [section 22(2)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965624) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 71C(2): amended, on 15 December 2025, by [section 22(2)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965624) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 71C(3): replaced, on 15 December 2025, by [section 22(3)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965624) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 71C(4): replaced, on 15 December 2025, by [section 22(3)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965624) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 71C(5): replaced, on 15 December 2025, by [section 22(3)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965624) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 71C(6): repealed, on 15 December 2025, by [section 22(3)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965624) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+
+</details>
+
+### Process if first oral fluid screening test is positive
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 15 December 2025, by [section 23](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965626) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
 
 </details>
 
 <a id="LMS822582"></a>
 
-#### 71D Person has right to elect blood test after 2 positive oral fluid tests
+#### 71D Process followed if first oral fluid screening test is positive
 
-(1) A person has the right, within 10 minutes of being advised by an enforcement officer of the matters specified in [section 77A(3)(a)](#LMS822821), to elect to have a blood test to assess the proportion of a qualifying drug in the person’s blood if—
+(1) [Sections 71DA to 71DG](#LMS1564041) apply if—
 
-- (a) the person has undergone a first oral fluid test and a second oral fluid test that have produced positive results; and
-- (b) the results of both tests indicate the use of 1 or more of the same qualifying drugs.
+- (a) an enforcement officer requires a person to undergo a first oral fluid screening test; and
+- (b) the result of that test is positive.
 
-(2) An enforcement officer who advises a person of the matters specified in [section 77A(3)(a)](#LMS822821) must also, without delay, advise the person that if the person elects to have a blood test the person may be liable to pay a blood test fee and associated medical costs if the result of the blood test establishes that the person has committed an offence against [section 57A(1)](#DLM2507342), [57B(1)](#LMS822214), or [57C(1)](#LMS822216) or an infringement offence against section 57A(2), 57B(2), or 57C(2).
+(2) The enforcement officer must follow one of the following processes:
+
+- (a) process A (*see* [section 71DA](#LMS1564041), which applies if an oral fluid sample sufficient for both laboratory and private testing is obtained from an oral fluid screening test):
+- (b) process B (*see* [sections 71DB](#LMS1564043) and [71DC](#LMS1564044), which apply if an oral fluid sample sufficient only for laboratory testing is obtained from an oral fluid screening test):
+- (c) process C (*see* [sections 71DD](#LMS1564046) and [71DE](#LMS1564047), which apply if an oral fluid screening test does not provide an oral fluid sample sufficient for laboratory testing).
+
+(3) The enforcement officer may apply the applicable process—
+
+- (a) after the person has undergone a first oral fluid screening test but before the person undergoes a second oral fluid screening test; or
+- (b) after the person has undergone a second oral fluid screening test.
+
+(4) Subsection (3) overrides [section 71B(1)](#LMS822580).
+
+(5) However, an enforcement officer must not apply [sections 71DA to 71DE](#LMS1564041) if—
+
+- (a) the person has undergone a first oral fluid screening test; and
+- (b) the officer requires the person to—
+  - (i) accompany an enforcement officer to a place where it is likely that the person can undergo an evidential blood test under [section 71E](#LMS822583); or
+  - (ii) undergo a compulsory impairment test in the circumstances described in [section 71F(5)](#LMS822584).
+
+(6) Subsection (5) overrides [sections 71DA to 71DE](#LMS1564041).
 
 <details><summary>Amendment history</summary>
 
-- Section 71D: inserted, on 11 March 2023, by [section 21](../2022/5-land-transport-drug-driving-amendment-act-2022.md#LMS378909) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
+- Section 71D: replaced, on 15 December 2025, by [section 23](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965626) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+
+</details>
+
+### Process A: sample sufficient for both laboratory and private testing obtained
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 15 December 2025, by [section 23](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965626) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+
+</details>
+
+<a id="LMS1564041"></a>
+
+#### 71DA Process if sample sufficient for both laboratory and private testing obtained from oral fluid screening test
+
+(1) This section applies if—
+
+- (a) [section 71D(2)](#LMS822582) applies; and
+- (b) the enforcement officer obtains, from an oral fluid screening test, an oral fluid sample from the person that is sufficient for—
+  - (i) an approved analyst to carry out analysis in accordance with this Act; and
+  - (ii) a private analyst to carry out analysis.
+
+(2) The enforcement officer must deliver or post the person’s oral fluid sample to an approved laboratory for its analysis and retention in accordance with [section 71DG](#LMS1564050).
+
+<details><summary>Amendment history</summary>
+
+- Section 71DA: inserted, on 15 December 2025, by [section 23](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965626) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+
+</details>
+
+### Process B: sample sufficient only for laboratory testing obtained
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 15 December 2025, by [section 23](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965626) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+
+</details>
+
+<a id="LMS1564043"></a>
+
+#### 71DB Process if sample obtained from oral fluid screening test is sufficient only for laboratory testing
+
+(1) This section applies if—
+
+- (a) [section 71D(2)](#LMS822582) applies; and
+- (b) the enforcement officer obtains, from an oral fluid screening test, an oral fluid sample from the person that is—
+  - (i) sufficient for an approved analyst to carry out analysis in accordance with this Act; but
+  - (ii) not sufficient for a private analyst to carry out analysis.
+
+(2) The enforcement officer must advise the person that—
+
+- (a) the oral fluid sample the officer has obtained is—
+  - (i) sufficient for an approved analyst to carry out analysis; but
+  - (ii) not sufficient for a private analyst to carry out analysis; and
+- (b) if the person wishes to be able to have an oral fluid sample analysed by a private analyst at the person’s own expense, they must choose to provide an elective oral fluid sample; and
+- (c) if they choose not to provide an elective oral fluid sample, they will not be able to have an oral fluid sample analysed by a private analyst.
+
+(3) The person has the right, within 10 minutes of being advised by the enforcement officer of the matters specified in subsection (2), to choose whether to provide an elective oral fluid sample.
+
+(4) The enforcement officer must,—
+
+- (a) if the person chooses to provide an elective oral fluid sample, obtain an elective oral fluid sample in accordance with [section 71DC](#LMS1564044); and
+- (b) deliver or post the person’s oral fluid sample and, if applicable, the person’s elective oral fluid sample to an approved laboratory for analysis and retention in accordance with [section 71DG](#LMS1564050).
+
+<details><summary>Amendment history</summary>
+
+- Section 71DB: inserted, on 15 December 2025, by [section 23](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965626) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+
+</details>
+
+<a id="LMS1564044"></a>
+
+#### 71DC Obtaining elective oral fluid sample
+
+(1) This section applies if [section 71DB(4)(a)](#LMS1564043) applies.
+
+(2) The enforcement officer must—
+
+- (a) request that the person provide an elective oral fluid sample; and
+- (b) in accordance with the applicable procedure prescribed in regulations, take a sample that, to the extent that is reasonably practicable, is sufficient for a private analyst to carry out analysis.
+
+<details><summary>Amendment history</summary>
+
+- Section 71DC: inserted, on 15 December 2025, by [section 23](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965626) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+
+</details>
+
+### Process C: sufficient sample not obtained
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 15 December 2025, by [section 23](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965626) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+
+</details>
+
+<a id="LMS1564046"></a>
+
+#### 71DD Process if sufficient sample not obtained from oral fluid screening test
+
+(1) This section applies if—
+
+- (a) [section 71D(2)](#LMS822582) applies; and
+- (b) the enforcement officer does not obtain, from an oral fluid screening test, an oral fluid sample from the person that is sufficient for an approved analyst to carry out analysis in accordance with this Act.
+
+(2) The enforcement officer must—
+
+- (a) advise the person that their oral fluid sample is not sufficient for an approved analyst to carry out analysis in accordance with this Act; and
+- (b) obtain an oral fluid sample in accordance with [section 71DE](#LMS1564047).
+
+**Oral fluid sample also sufficient for private analyst testing**
+
+(3) Subsection (4) applies if the oral fluid sample obtained under [section 71DE](#LMS1564047) is sufficient for—
+
+- (a) an approved analyst to carry out analysis in accordance with this Act; and
+- (b) a private analyst to carry out analysis.
+
+(4) The enforcement officer must deliver or post the person’s oral fluid sample to an approved laboratory for its analysis and retention in accordance with [section 71DG](#LMS1564050).
+
+**Sample sufficient only for approved analyst testing**
+
+(5) Subsection (6) applies if the sample obtained under [section 71DE](#LMS1564047) is not sufficient for a private analyst to carry out analysis.
+
+(6) The enforcement officer must apply the procedure for obtaining an elective oral fluid sample set out in [section 71DB(2) to (4)](#LMS1564043).
+
+<details><summary>Amendment history</summary>
+
+- Section 71DD: inserted, on 15 December 2025, by [section 23](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965626) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+
+</details>
+
+<a id="LMS1564047"></a>
+
+#### 71DE Obtaining oral fluid sample that is required to be provided
+
+(1) This section applies if [section 71DD(2)](#LMS1564046) applies.
+
+(2) The enforcement officer—
+
+- (a) must, to the extent that the officer considers reasonably necessary, require the person to provide 1 or more oral fluid samples; and
+- (b) must, in accordance with the applicable procedure prescribed in regulations, take an oral fluid sample or oral fluid samples that, to the extent that is reasonably practicable, are sufficient for an approved analyst to carry out analysis in accordance with this Act; and
+- (c) may take an oral fluid sample under paragraph (b) that is sufficient for a private analyst to carry out analysis.
+
+(3) Before obtaining an oral fluid sample, the enforcement officer must advise the person of the following matters:
+
+- (a) that the person may be issued with an infringement notice if the person fails or refuses to provide an oral fluid sample requested by the officer:
+- (b) the infringement fee payable for a breach of [section 60A(1)(b)](#LMS1563806).
+
+(4) If the enforcement officer requires the person to provide an oral fluid sample, the enforcement officer may require the person—
+
+- (a) to remain in the place where the person most recently underwent an oral fluid screening test to provide the sample; or
+- (b) if it is not practicable for the person to provide the sample at that place, to accompany an enforcement officer to a place where it is likely that the person can provide the sample.
+
+(5) If it is not practicable for the person to provide the oral fluid sample at a place to which the person has accompanied the enforcement officer under subsection (4)(b), the enforcement officer may require the person to accompany the officer to any other place where it is likely that the person can provide the sample.
+
+(6) A person who is required to provide an oral fluid sample must—
+
+- (a) accompany an enforcement officer to a place when required to do so under this section:
+- (b) if the person has accompanied an enforcement officer to a place under this section, remain at that place until the person is required to provide the sample.
+
+<details><summary>Amendment history</summary>
+
+- Section 71DE: inserted, on 15 December 2025, by [section 23](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965626) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+
+</details>
+
+### Provisions following application of process A, B, or C
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 15 December 2025, by [section 23](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965626) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+
+</details>
+
+<a id="LMS1564049"></a>
+
+#### 71DF Person may apply to have oral fluid sample analysed by private analyst
+
+(1) This section applies if—
+
+- (a) a person is served with an infringement notice in respect of an infringement offence against [section 57A(3)](#DLM2507342), [57B(3)](#LMS822214), [57C(3)](#LMS822216), or [57C(4)](#LMS822216); and
+- (b) an approved laboratory holds an oral fluid sample from the person that is sufficient for a private analyst to carry out analysis.
+
+(2) If the person wishes to have the oral fluid sample analysed by a private analyst, the person (or the person’s solicitor or counsel) may apply to the Commissioner in accordance with subsection (5).
+
+(3) If the application complies with subsection (5),—
+
+- (a) the Commissioner, or a person authorised for the purpose by the Commissioner, must forward a copy of the application to the approved laboratory to which the oral fluid sample taken from the person was delivered or posted under [section 71DA(2)](#LMS1564041), [71DB(4)(b)](#LMS1564043), or [71DD(4)](#LMS1564046); and
+- (b) that laboratory must deliver or post all or part of the oral fluid sample to the private analyst specified in the application.
+
+(4) If the application does not comply with subsection (5), the Commissioner or authorised person may refuse to forward a copy of the application to the approved laboratory.
+
+(5) An application under subsection (2) must—
+
+- (a) be made in writing to the Commissioner no later than 28 days after the date on which the person is served with an infringement notice in respect of the infringement offence; and
+- (b) state the full name and address and the occupation of the person and the date of the infringement offence; and
+- (c) identify the private analyst to whom the oral fluid sample is to be delivered or posted and the address of the private analyst.
+
+<details><summary>Amendment history</summary>
+
+- Section 71DF: inserted, on 15 December 2025, by [section 23](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965626) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+
+</details>
+
+<a id="LMS1564050"></a>
+
+#### 71DG Requirements for approved analyst or private analyst in respect of oral fluid sample
+
+(1) This section applies to—
+
+- (a) an approved analyst who receives an oral fluid sample delivered or posted to an approved laboratory in accordance with [section 71DA(2)](#LMS1564041), [71DB(4)(b)](#LMS1564043), or [71DD(4)](#LMS1564046); and
+- (b) a private analyst who receives an oral fluid sample delivered or posted to the analyst in accordance with [section 71DF(3)(b)](#LMS1564049).
+
+**Requirements for approved analyst analysing and handling oral fluid sample**
+
+(2) The approved analyst must—
+
+- (a) analyse all or part of the oral fluid sample for the purpose of testing the sample for the presence of 1 or more listed qualifying drugs specified in each notice made under [section 71GA(1)(a)](#LMS1564028); and
+- (b) if 1 or more listed qualifying drugs are present, establish whether, for each listed qualifying drug, the concentration level of the drug in the person’s oral fluid sample is at or above the concentration level specified in a notice made under [section 71GA(1)(b)](#LMS1564028); and
+- (c) handle, retain, transfer, or dispose of the oral fluid sample in accordance with the applicable procedure prescribed in regulations.
+
+**Requirements for private analyst handling oral fluid sample**
+
+(3) The private analyst must handle, retain, transfer, or dispose of the oral fluid sample in accordance with the applicable procedure prescribed in regulations.
+
+<details><summary>Amendment history</summary>
+
+- Section 71DG: inserted, on 15 December 2025, by [section 23](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965626) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+
+</details>
+
+### Who may be required to undergo blood test
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 15 December 2025, by [section 24](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS1027271) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
 
 </details>
 
@@ -5507,11 +6002,12 @@ an enforcement officer may require the person to undergo without delay at that p
 
 (1) An enforcement officer may require the following persons to accompany an enforcement officer to a place where it is likely that the person can undergo an evidential blood test when required to do so by the officer:
 
-- (a) a person who fails or refuses to undergo an oral fluid test without delay after having been required to do so by the officer under any of [sections 71A to 71C](#DLM2507824):
-- (b) a person who has undergone a first oral fluid test and a second oral fluid test that have produced positive results if—
+- (a) a person who, after having been required to undergo an oral fluid screening test by the officer under any of [sections 71A to 71C](#DLM2507824), is unable to provide an oral fluid sample that is sufficient to carry out an oral fluid screening test:
+- (aa) a person who, after having been required to provide an oral fluid sample by the officer under [section 71DE](#LMS1564047), is unable to provide an oral fluid sample that is sufficient for an approved analyst to carry out analysis in accordance with this Act:
+- (b) a person who has undergone a first oral fluid screening test and a second oral fluid screening test that have produced positive results if—
   - (i) the person was the driver of a motor vehicle at the time an accident occurred involving the motor vehicle or an enforcement officer has good cause to suspect that the person was in the motor vehicle at the time of the accident; and
   - (ii) the enforcement officer has good cause to suspect that another person has been injured or killed as a result of the accident:
-- (c) a person who has elected to have a blood test under [section 71D](#LMS822582):
+- (c) *\[Repealed\]*
 - (d) a person who fails to complete a compulsory impairment test in a manner satisfactory to an enforcement officer who is trained to give the test when the person is required to do so by an enforcement officer under [section 71F](#LMS822584).
 
 (2) If it is not practicable for a person to undergo a blood test at a place to which the person has accompanied an enforcement officer under subsection (1), an enforcement officer may require the person to accompany the officer to any other place where it is likely that the person can undergo a blood test.
@@ -5526,6 +6022,18 @@ an enforcement officer may require the person to undergo without delay at that p
 <details><summary>Amendment history</summary>
 
 - Section 71E: inserted, on 11 March 2023, by [section 21](../2022/5-land-transport-drug-driving-amendment-act-2022.md#LMS378909) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
+- Section 71E(1)(a): replaced, on 15 December 2025, by [section 25(1)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965627) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 71E(1)(aa): inserted, on 15 December 2025, by [section 25(1)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965627) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 71E(1)(b): amended, on 15 December 2025, by [section 25(2)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965627) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 71E(1)(c): repealed, on 15 December 2025, by [section 25(3)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965627) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+
+</details>
+
+### Who may be required to undergo compulsory impairment test
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 15 December 2025, by [section 26](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS1027142) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
 
 </details>
 
@@ -5554,47 +6062,64 @@ an enforcement officer may require the person to undergo without delay at that p
 
 - (a) any breath screening test, regardless of the result of the test (or a failure of the test to produce a result):
 - (b) any evidential breath test, regardless of the result of the test (or a failure of the test to produce a result):
-- (c) a first oral fluid test that—
-  - (i) does not produce a positive result; or
-  - (ii) produces a positive result that indicates the use of more than 1 qualifying drug:
-- (d) a second oral fluid test that does not produce a positive result.
+- (c) a first oral fluid screening test, regardless of the result of the test (or a failure of the test to produce a result):
+- (d) a second oral fluid screening test that does not produce a positive result.
 
-(6) An enforcement officer must not exercise the powers in subsection (1) and (2) in addition to either of the following:
-
-- (a) a first oral fluid test that produces a positive result that indicates the use of only 1 qualifying drug:
-- (b) a second oral fluid test that produces a positive result.
+(6) An enforcement officer must not exercise the powers in subsections (1) and (2) in relation to a person who has undergone a second oral fluid screening test that produces a positive result.
 
 <details><summary>Amendment history</summary>
 
 - Section 71F: inserted, on 11 March 2023, by [section 21](../2022/5-land-transport-drug-driving-amendment-act-2022.md#LMS378909) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
+- Section 71F(5)(c): replaced, on 15 December 2025, by [section 27(1)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965628) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 71F(5)(d): amended, on 15 December 2025, by [section 27(2)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965628) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 71F(6): replaced, on 15 December 2025, by [section 27(3)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965628) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+
+</details>
+
+### Minister’s powers to make notices
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 15 December 2025, by [section 28](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS971331) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
 
 </details>
 
 <a id="LMS822585"></a>
 
-#### 71G Approval of oral fluid tests and oral fluid testing devices
+#### 71G Minister may approve oral fluid screening devices for use in oral fluid screening tests
 
-(1) The Minister of Police may, by notice, approve—
+(1) The Minister of Police may, by notice, approve a kind of device that may be used as an oral fluid screening device.
 
-- (a) a kind of device that may be used as an oral fluid testing device for the purposes of testing oral fluid for the presence of 1 or more specified qualifying drugs:
-- (b) the manner in which an oral fluid test may be carried out by means of an oral fluid testing device.
+**What notice must specify**
 
-(2) Before giving a notice under subsection (1), the Minister of Police must—
+(2) The notice must specify—
 
-- (a) consult the Minister of Transport and the Science Minister; and
-- (b) have regard to the accuracy of the device; and
-- (c) be satisfied that any device proposed to be approved under subsection (1)(a) and used in a manner proposed to be approved under subsection (1)(b) will return a positive result only if the device detects the presence of a qualifying drug at a level that indicates recent use of a specified qualifying drug.
+- (a) either or both of the following:
+  - (i) 1 or more qualifying drugs in respect of which the approved device may be used for the purpose of screening oral fluid for the presence of that drug (a **specified qualifying drug**):
+  - (ii) 1 or more families of qualifying drugs in respect of which the approved device may be used for the purpose of screening oral fluid for the presence of that family of drugs (a **specified family of qualifying drugs**); and
+- (b) for each specified qualifying drug or specified family of qualifying drugs, the concentration level of that specified qualifying drug or specified family of qualifying drugs in the person’s oral fluid at or above which the result of the test will appear positive for that qualifying drug or that family of qualifying drugs (the **positive screening threshold**).
 
-(3) In determining for the purposes of subsection (2)(c) whether a device will return a positive result only if the device detects the presence of a qualifying drug at a level that indicates recent use of a specified qualifying drug, the Minister must have regard to any relevant New Zealand Standards or joint Australian/New Zealand Standards.
+**Minister must consult and consider certain matters before making notice**
 
-(4) A notice made under subsection (1) for the purposes of approving a kind of device or a test—
+(3) Before making a notice, the Minister of Police must consult the Minister of Transport and the Science Minister.
 
-- (a) must specify, for each specified qualifying drug, the concentration level of the qualifying drug in the person’s oral fluid at or above which the result of the test will appear positive for that qualifying drug; and
-- (b) may—
-  - (i) define an approved device as a device that bears or is associated by its manufacturer with such trade name or number or other expression, or any combination of those things, as may be specified in the notice:
-  - (ii) provide for a test, or part of a test, to be carried out in accordance with instructions displayed or printed on or by a specified kind of device.
+(4) The Minister of Police may approve a device under subsection (1) only if the Minister of Police has considered the following matters:
 
-(5) In the absence of proof to the contrary, a device is to be treated as bearing or being associated with a particular trade name or number or other expression if that name or number or other expression—
+- (a) the accuracy of the device in light of the requirements for screening oral fluid specified in [sections 71A to 71DG](#DLM2507824):
+- (b) the extent to which the positive screening threshold used by the device for a specified qualifying drug or specified family of qualifying drugs indicates recent use of that specified qualifying drug or specified family of qualifying drugs.
+
+(5) In considering—
+
+- (a) the matters specified in subsection (4), the Minister of Police must take into account the desirability of—
+  - (i) detecting a qualifying drug, including a family of qualifying drugs, that has recently been used by the driver of a motor vehicle; and
+  - (ii) deterring a person from driving a motor vehicle if they have recently used a qualifying drug, including a family of qualifying drugs; and
+- (b) the matter specified in subsection (4)(b), the Minister of Police must also have regard to any relevant standard.
+
+**Defining and identifying device as approved device**
+
+(6) A notice made under subsection (1) may define an approved device as a device that bears, or is associated by its manufacturer with, any trade name or number or other expression, or any combination of those things, that may be specified in the notice.
+
+(7) In the absence of proof to the contrary, a device is to be treated as bearing or being associated with a particular trade name or number or other expression if that name or number or other expression—
 
 - (a) appears on the device, whether on a label or otherwise, or is shown on a display panel on the device; or
 - (b) is printed out by the device on a card or on paper; or
@@ -5603,9 +6128,12 @@ an enforcement officer may require the person to undergo without delay at that p
   - (ii) is associated with the device or is intended by the manufacturer of the device to be associated with the device; and
   - (iii) is issued by or on behalf of the manufacturer.
 
-(6) In this section, **specified qualifying drug** means a qualifying drug specified in a notice made under subsection (1).
+(8) In this section and in [section 71GA](#LMS1564028), **relevant standard** means—
 
-(7) A notice made under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+- (a) Australian/New Zealand Standard AS/NZS 4760:2019 Procedure for specimen collection and the detection and quantification of drugs in oral fluid; or
+- (b) any Australian/New Zealand Standard or New Zealand Standard substituted for that standard.
+
+(9) A notice made under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 **Example**
 
@@ -5619,7 +6147,54 @@ an enforcement officer may require the person to undergo without delay at that p
 
 <details><summary>Amendment history</summary>
 
-- Section 71G: inserted, on 11 March 2023, by [section 21](../2022/5-land-transport-drug-driving-amendment-act-2022.md#LMS378909) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
+- Section 71G: replaced, on 15 December 2025, by [section 28](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS971331) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+
+</details>
+
+<a id="LMS1564028"></a>
+
+#### 71GA Minister may specify listed qualifying drugs and concentration level to be tested for by approved analyst
+
+(1) The Minister of Police may, by notice, specify—
+
+- (a) 1 or more listed qualifying drugs in respect of which an approved analyst may analyse an oral fluid sample for the purpose of testing the sample for the presence of that drug or those drugs; and
+- (b) for each listed qualifying drug, the concentration level of the drug in the person’s oral fluid at or above which the result of the test will appear positive for that drug (the **positive evidential threshold**).
+
+(2) Before making a notice, the Minister of Police must consult the Minister of Transport and the Science Minister.
+
+(3) The Minister of Police may make a notice only if that Minister is satisfied that the positive evidential threshold proposed to be approved under subsection (1)(b) for use by an approved analyst to test for a listed qualifying drug indicates recent use of that listed qualifying drug.
+
+(4) In determining whether a positive evidential threshold meets the requirement specified in subsection (3),—
+
+- (a) the Minister of Police must have regard to any relevant standard; and
+- (b) it is sufficient to meet the requirement if the positive evidential threshold aligns with the applicable threshold specified in the relevant standard; and
+- (c) if the positive evidential threshold does not align with the applicable threshold specified in the relevant standard or if there is no applicable threshold specified in any relevant standard, the Minister of Police may nevertheless be satisfied that the requirement is met on the basis of other relevant information.
+
+(5) A notice made under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228) | LA19 [s 74(1)(aa)](../2019/58-legislation-act-2019.md#LMS260122) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 71GA: inserted, on 15 December 2025, by [section 28](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS971331) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+
+</details>
+
+<a id="LMS1564033"></a>
+
+### Subpart 4 Enforcement procedures involving taking of blood specimens
+
+<details><summary>Amendment history</summary>
+
+- Subpart 4 heading: inserted, on 15 December 2025, by [section 29](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS1027136) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
 
 </details>
 
@@ -5627,7 +6202,7 @@ an enforcement officer may require the person to undergo without delay at that p
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 11 March 2023, by [section 21](../2022/5-land-transport-drug-driving-amendment-act-2022.md#LMS378909) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
+- Heading: repealed, on 15 December 2025, by [section 29](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS1027136) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
 
 </details>
 
@@ -5645,20 +6220,18 @@ an enforcement officer may require the person to undergo without delay at that p
 - (d) the officer has arrested the person under [section 120(1)](#DLM435115) and has good cause to suspect that the person has committed an offence against any of [sections 56 to 62](#DLM434692), and either—
   - (i) a health practitioner has examined the person and believes that the person may be under the influence of drink or a drug, or both; or
   - (ii) the person has refused to be examined by a health practitioner for the purposes of this paragraph; or
-- (e) the person fails or refuses to undergo without delay an oral fluid test after having been required to do so by an enforcement officer under any of [sections 71A to 71C](#DLM2507824); or
-- (f) the person has undergone a second oral fluid test under [section 71B](#LMS822580) and—
-  - (i) it appears to the officer that the test is positive; and
-  - (ii) within 10 minutes of being advised by an enforcement officer of the matters specified in [section 77A(3)(a)](#LMS822821) (which sets out the conditions of the admissibility of the test), the person advises the officer that the person wishes to undergo a blood test; or
-- (g) the person has undergone 2 oral fluid tests under any of [sections 71A to 71C](#DLM2507824) and the person has accompanied an enforcement officer to a place where the person can undergo an evidential blood test under [section 71E(1)(b) or (2)](#LMS822583); or
+- (e) the person is unable to provide an oral fluid sample that is sufficient to carry out an oral fluid screening test after having been required to undergo an oral fluid screening test by an enforcement officer under any of [sections 71A to 71C](#DLM2507824); or
+- (f) the person is unable, after having been required to provide an oral fluid sample by an enforcement officer under [section 71DE](#LMS1564047), to provide an oral fluid sample that is sufficient for an approved analyst to carry out analysis in accordance with this Act; or
+- (g) the person has undergone 2 oral fluid screening tests under any of [sections 71A to 71C](#DLM2507824) and the person has accompanied an enforcement officer to a place where the person can undergo an evidential blood test under [section 71E(1)(b) or (2)](#LMS822583); or
 - (h) the person fails to complete a compulsory impairment test in a manner satisfactory to an enforcement officer who is trained to give the test when the person is required to do so by an enforcement officer under [section 71F](#LMS822584).
 
 (1AA) Subsection (1)(b) does not apply in the case of a person (other than a person who is apparently younger than 20 or who holds an alcohol interlock licence or a zero alcohol licence) if the result of the evidential breath test under [section 69(4)](#DLM434828) indicates that the proportion of alcohol in the person's breath exceeds 250 micrograms of alcohol per litre of breath but does not exceed 400 micrograms of alcohol per litre of breath.
 
 (1A) Subsection (1)(h) only applies if an enforcement officer has good cause to suspect that the person has consumed a drug or drugs.
 
-(1B) Subsection (1)(h) applies regardless of whether the person has failed any breath screening tests under [section 68](#DLM434827), evidential breath tests under [section 69](#DLM434828), or oral fluid tests under any of [sections 71A to 71C](#DLM2507824) and regardless of the outcome of any such tests.
+(1B) Subsection (1)(h) applies regardless of whether the person has failed any breath screening tests under [section 68](#DLM434827), evidential breath tests under [section 69](#DLM434828), or oral fluid screening tests under any of [sections 71A to 71C](#DLM2507824) and regardless of the outcome of any such tests.
 
-(1C) An enforcement officer may exercise the powers in subsections (1) and (2) in addition to any breath screening tests under [section 68](#DLM434827), evidential breath tests under [section 69](#DLM434828), or oral fluid tests under any of [sections 71A to 71C](#DLM2507824).
+(1C) An enforcement officer may exercise the powers in subsections (1) and (2) in addition to any breath screening tests under [section 68](#DLM434827), evidential breath tests under [section 69](#DLM434828), or oral fluid screening tests under any of [sections 71A to 71C](#DLM2507824).
 
 (1D) An enforcement officer who advises a person of the matters specified in [section 77(3)(a)](#DLM434850) (which sets out the conditions of the admissibility of an evidential breath test) must also, without delay, advise the person that if the person elects to have a blood test the person may be liable to pay a blood test fee and associated medical costs, whether or not the result of that blood test establishes that the person has committed an offence against this Act.
 
@@ -5693,17 +6266,20 @@ an enforcement officer may require the person to undergo without delay at that p
 - Section 72(1)(d)(ii): amended, on 7 November 2018, by [section 11(2)](../2016/77-land-transport-amendment-act-2016.md#DLM6984123) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 72(1)(d)(ii): amended, on 1 November 2009, by [section 16(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2014938) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 72(1)(d)(ii): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 72(1)(e): replaced, on 11 March 2023, by [section 22(1)](../2022/5-land-transport-drug-driving-amendment-act-2022.md#LMS378912) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
-- Section 72(1)(f): inserted, on 11 March 2023, by [section 22(1)](../2022/5-land-transport-drug-driving-amendment-act-2022.md#LMS378912) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
+- Section 72(1)(e): replaced, on 15 December 2025, by [section 30(1)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965637) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 72(1)(f): replaced, on 15 December 2025, by [section 30(1)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965637) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
 - Section 72(1)(g): inserted, on 11 March 2023, by [section 22(1)](../2022/5-land-transport-drug-driving-amendment-act-2022.md#LMS378912) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
+- Section 72(1)(g): amended, on 15 December 2025, by [section 30(2)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965637) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
 - Section 72(1)(h): inserted, on 11 March 2023, by [section 22(1)](../2022/5-land-transport-drug-driving-amendment-act-2022.md#LMS378912) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
 - Section 72(1AA): inserted, on 1 December 2014, by [section 11(1)](../2014/57-land-transport-amendment-act-no-2-2014.md#DLM5735720) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Section 72(1A): inserted, on 1 November 2009, by [section 16(2)](../2009/17-land-transport-amendment-act-2009.md#DLM2014938) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 72(1A): amended, on 11 March 2023, by [section 22(2)](../2022/5-land-transport-drug-driving-amendment-act-2022.md#LMS378912) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
 - Section 72(1B): inserted, on 1 November 2009, by [section 16(2)](../2009/17-land-transport-amendment-act-2009.md#DLM2014938) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 72(1B): amended, on 15 December 2025, by [section 30(2)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965637) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
 - Section 72(1B): amended, on 11 March 2023, by [section 22(2)](../2022/5-land-transport-drug-driving-amendment-act-2022.md#LMS378912) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
 - Section 72(1B): amended, on 11 March 2023, by [section 22(3)](../2022/5-land-transport-drug-driving-amendment-act-2022.md#LMS378912) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
 - Section 72(1C): inserted, on 1 November 2009, by [section 16(2)](../2009/17-land-transport-amendment-act-2009.md#DLM2014938) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 72(1C): amended, on 15 December 2025, by [section 30(2)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965637) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
 - Section 72(1C): amended, on 11 March 2023, by [section 22(3)](../2022/5-land-transport-drug-driving-amendment-act-2022.md#LMS378912) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
 - Section 72(1D): inserted, on 1 December 2014, by [section 11(2)](../2014/57-land-transport-amendment-act-no-2-2014.md#DLM5735720) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Section 72(1E): inserted, on 1 December 2014, by [section 11(2)](../2014/57-land-transport-amendment-act-no-2-2014.md#DLM5735720) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
@@ -5805,14 +6381,16 @@ whether or not the person has consented to the taking of the specimen and whethe
 
 (1) Evidence of alcohol or evidence of use of any 1 or more qualifying drugs in a blood specimen taken under [section 72](#DLM434833) or [73](#DLM434836) may be used as evidence in a prosecution for any offence under this Act (*see also* [sections 77(2)](#DLM434850) and [77A(1)](#LMS822821), which specify presumptions for the purposes of this Act relating to drug testing and alcohol testing).
 
-(2) Neither of the following may be used as evidence of the use of a controlled drug in a prosecution for an offence under the [Misuse of Drugs Act 1975](../1975/116-misuse-of-drugs-act-1975.md#DLM436100):
+(2) None of the following may be used as evidence of the use of a controlled drug in a prosecution for an offence under the [Misuse of Drugs Act 1975](../1975/116-misuse-of-drugs-act-1975.md#DLM436100):
 
-- (a) a positive result of an oral fluid test taken under any of [sections 71A to 71C](#DLM2507824):
-- (b) a blood specimen taken under [section 72](#DLM434833) or [73](#DLM434836).
+- (a) a positive result of an oral fluid screening test taken under any of [sections 71A to 71C](#DLM2507824):
+- (b) a positive result of an analysis of an oral fluid sample carried out by an approved analyst under [section 71DG](#LMS1564050):
+- (c) a blood specimen taken under [section 72](#DLM434833) or [73](#DLM434836).
 
 <details><summary>Amendment history</summary>
 
 - Section 73A: replaced, on 11 March 2023, by [section 23](../2022/5-land-transport-drug-driving-amendment-act-2022.md#LMS378915) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
+- Section 73A(2): replaced, on 15 December 2025, by [section 31](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS969331) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
 
 </details>
 
@@ -5880,7 +6458,23 @@ whether or not the person has consented to the taking of the specimen and whethe
 
 </details>
 
+<a id="LMS1564127"></a>
+
+### Subpart 5 Evidential provisions
+
+<details><summary>Amendment history</summary>
+
+- Subpart 5 heading: inserted, on 15 December 2025, by [section 32](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS1027138) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+
+</details>
+
 ### Evidential provisions
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 15 December 2025, by [section 32](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS1027138) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+
+</details>
 
 <a id="DLM434844"></a>
 
@@ -6071,26 +6665,23 @@ whether or not the person has consented to the taking of the specimen and whethe
 
 (1) For the purposes of proceedings for an offence against this Act arising out of the circumstances in respect of which a blood specimen was taken from the defendant under [section 72](#DLM434833) or [73](#DLM434836), it is to be conclusively presumed that the proportion of a qualifying drug in the defendant’s blood at the time of the alleged offence was the same as the proportion of the qualifying drug in the blood specimen taken from the defendant.
 
-(2) For the purposes of proceedings for an infringement offence against [section 57A(3)](#DLM2507342), [57B(3)](#LMS822214), [57C(3)](#LMS822216), or 57C(4), it is to be presumed in the absence of proof to the contrary that a person’s oral fluid contains a qualifying drug if the results of the first oral fluid test and second oral fluid test undergone by the person indicate use of the drug.
+(2) For the purposes of proceedings for an infringement offence against [section 57A(3)](#DLM2507342), [57B(3)](#LMS822214), [57C(3)](#LMS822216), or [57C(4)](#LMS822216), it is to be conclusively presumed in the absence of proof to the contrary that a person’s oral fluid contains a listed qualifying drug if analysis carried out by an approved analyst indicates that the person’s oral fluid sample is positive for the drug.
 
-(3) However, except as provided in subsection (4), the positive results of a first oral fluid test and a second oral fluid test are not admissible in evidence in proceedings for an infringement offence against [section 57A(3)](#DLM2507342), [57B(3)](#LMS822214), [57C(3)](#LMS822216), or 57C(4) if—
+(3) *\[Repealed\]*
 
-- (a) the person who underwent the tests is not advised by an enforcement officer, without delay after the result of the second oral fluid test is ascertained,—
-  - (i) that the second oral fluid test was positive; and
-  - (ii) that the person will be presumed to have committed an infringement offence against this Act if the person does not request a blood test within 10 minutes; or
-- (b) the person who underwent the test—
-  - (i) advises an enforcement officer, within 10 minutes of being advised of the matters specified in paragraph (a), that the person wishes to undergo a blood test; and
-  - (ii) complies with [section 72(2)](#DLM434833).
+(4) *\[Repealed\]*
 
-(4) Subsection (3)(a) does not apply if the person who underwent the test fails or refuses to remain at the place where the person underwent the test until the person can be advised of the result of the test.
-
-(5) The result of an oral fluid test is not admissible in evidence in proceedings for any offence against this Act other than an offence under [section 57A(3)](#DLM2507342), [57B(3)](#LMS822214), [57C(3)](#LMS822216), or 57C(4).
+(5) The result of analysis of an oral fluid sample carried out by an approved analyst is not admissible in evidence in proceedings for any offence against this Act other than an offence under [section 57A(3)](#DLM2507342), [57B(3)](#LMS822214), [57C(3)](#LMS822216), or [57C(4)](#LMS822216).
 
 (6) If it is proved in proceedings for an offence against [section 60](#DLM434802) that the defendant failed or refused to comply with [section 13](#DLM434526) without reasonable cause, that failure or refusal may be treated as supporting any evidence given on behalf of the prosecution, or as rebutting any evidence given on behalf of the defendant, concerning the defendant’s condition at the time of the alleged offence.
 
 <details><summary>Amendment history</summary>
 
 - Section 77A: inserted, on 11 March 2023, by [section 25](../2022/5-land-transport-drug-driving-amendment-act-2022.md#LMS378918) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
+- Section 77A(2): replaced, on 15 December 2025, by [section 33(1)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965638) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 77A(3): repealed, on 15 December 2025, by [section 33(2)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965638) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 77A(4): repealed, on 15 December 2025, by [section 33(2)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965638) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 77A(5): amended, on 15 December 2025, by [section 33(3)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965638) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
 
 </details>
 
@@ -7631,19 +8222,28 @@ A defendant who is obliged to pay a traffic fine is liable to the imposition of 
 
 </details>
 
-### Mandatory prohibition from driving following 2 positive oral fluid tests
+### Mandatory prohibition from driving following 2 positive oral fluid screening tests
 
 <details><summary>Amendment history</summary>
 
 - Heading: inserted, on 11 March 2023, by [section 27](../2022/5-land-transport-drug-driving-amendment-act-2022.md#LMS378923) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
+- Heading: amended, on 15 December 2025, by [section 34](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965639) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
 
 </details>
 
 <a id="LMS822839"></a>
 
-#### 94A Mandatory prohibition from driving for 12-hour period if results of 2 oral fluid tests are positive
+#### 94A Mandatory prohibition from driving for 12-hour period if results of 2 oral fluid screening tests are positive or person fails or refuses oral fluid screening test
 
-(1) An enforcement officer must forbid a person to drive a motor vehicle for a 12-hour period if the person has undergone 2 oral fluid tests and the results of both tests are positive.
+(1) An enforcement officer must forbid a person to drive a motor vehicle for a 12-hour period if the person—
+
+- (a) has undergone 2 oral fluid screening tests and the results of both tests are positive; or
+- (b) fails or refuses to undergo an oral fluid screening test without delay after having been required to do so under any of [sections 71A to 71C](#DLM2507824) by an enforcement officer; or
+- (c) having undergone an oral fluid screening test under any of [sections 71A to 71C](#DLM2507824), fails or refuses to remain at the place where the person underwent the test until after the result of the test is ascertained; or
+- (d) fails or refuses to provide an oral fluid sample without delay after having been required to do so under [section 71DE](#LMS1564047) by an enforcement officer; or
+- (e) fails or refuses to accompany without delay an enforcement officer to a place when required to do so under [section 71A](#DLM2507824), [71B](#LMS822580), or [71DE](#LMS1564047); or
+- (f) having accompanied an enforcement officer to a place under a requirement under [section 71A](#DLM2507824) or [71B](#LMS822580), fails or refuses to remain at that place until the person is required to undergo an oral fluid screening test under section 71A or 71B; or
+- (g) having accompanied an enforcement officer to a place under a requirement under [section 71DE](#LMS1564047), fails or refuses to remain at that place until the person is required to provide an oral fluid sample under that section.
 
 (2) The 12-hour period starts immediately after the enforcement officer notifies the person of the prohibition.
 
@@ -7652,6 +8252,8 @@ A defendant who is obliged to pay a traffic fine is liable to the imposition of 
 <details><summary>Amendment history</summary>
 
 - Section 94A: inserted, on 11 March 2023, by [section 27](../2022/5-land-transport-drug-driving-amendment-act-2022.md#LMS378923) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
+- Section 94A heading: replaced, on 15 December 2025, by [section 35(1)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965640) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 94A(1): replaced, on 15 December 2025, by [section 35(2)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965640) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
 
 </details>
 
@@ -9653,7 +10255,7 @@ must release the vehicle to that person immediately.
     - (A) because of his or her physical or mental condition (however arising), is incapable of having proper control of the vehicle; or
     - (B) has not completed a compulsory impairment test in a manner satisfactory to an enforcement officer, who is trained to give the test, when required to do so by an enforcement officer under [section 71F](#LMS822584); or
     - (C) has failed or refused to undergo a compulsory impairment test when required to do so under [section 71F](#LMS822584); or
-    - (D) has failed or refused to permit a blood specimen to be taken when required to do so by an enforcement officer under [section 72(1)(a) or (e)](#DLM434833); or
+    - (D) has failed or refused to permit a blood specimen to be taken when required to do so by an enforcement officer under [section 72(1)(a), (e), or (f)](#DLM434833); or
   - (ii) the requirements of any enactment concerning work time or rest time are not being complied with; and
 - (b) in all the circumstances, the direction or prohibition or action is necessary in the interests of that person or of any other person or of the public.
 
@@ -9677,6 +10279,7 @@ must release the vehicle to that person immediately.
 - Section 121(1)(a)(i)(B): amended, on 11 March 2023, by [section 35(1)](../2022/5-land-transport-drug-driving-amendment-act-2022.md#LMS378933) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
 - Section 121(1)(a)(i)(C): amended, on 11 March 2023, by [section 35(1)](../2022/5-land-transport-drug-driving-amendment-act-2022.md#LMS378933) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
 - Section 121(1)(a)(i)(D): inserted, on 11 March 2023, by [section 35(2)](../2022/5-land-transport-drug-driving-amendment-act-2022.md#LMS378933) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
+- Section 121(1)(a)(i)(D): amended, on 15 December 2025, by [section 36](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS976950) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
 - Section 121(1)(a)(ii): amended, on 1 October 2007, by [section 68](../2005/77-land-transport-amendment-act-2005.md#DLM352957) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 121(3): amended, on 1 December 2014, by [section 14](../2014/57-land-transport-amendment-act-no-2-2014.md#DLM5735723) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 
@@ -12049,6 +12652,10 @@ is, in the absence of evidence to the contrary, sufficient evidence of the rule 
 - (j) specifying the matters for which fees or charges are to be paid under this Act or any other land transport Act:
 - (k) providing for the collection of land transport related fees and charges:
 - (l) prescribing forms for the purposes of this Act:
+- (la) prescribing the procedure for taking—
+  - (i) an elective oral fluid sample, for the purposes of [section 71DC(2)(b)](#LMS1564044); and
+  - (ii) an oral fluid sample, for the purposes of [section 71DE(2)(b)](#LMS1564047):
+- (lb) prescribing, for the purposes of [sections 71AAB](#LMS1563850) and [71DG(2)(c) and (3)](#LMS1564050), the procedure for handling, retaining, transferring, or disposing of an oral fluid sample:
 - (m) specifying the conditions, requirements, and other provisions that must be included in arrangements the Commissioner or an authorised officer may enter into for the purposes of [section 97](#DLM435046) with vehicle recovery service operators or storage providers, including provisions specifying or providing for—
   - (i) the investigations that may be carried out by the Commissioner or an authorised officer for the purposes of the arrangement:
   - (ii) the qualifications or standards that must be met by employees of the operator or provider who are likely in the course of their duties to have contact with members of the public or access to impounded vehicles:
@@ -12106,6 +12713,8 @@ is, in the absence of evidence to the contrary, sufficient evidence of the rule 
 - Section 167(1)(ib): inserted, on 10 May 2011, by [section 87(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231272) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 167(1)(ib): amended, on 1 April 2021, by [section 118(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286800) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 167(1)(j): amended, on 1 September 2020, by [section 118(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286800) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 167(1)(la): inserted, on 15 December 2025, by [section 37](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS967521) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+- Section 167(1)(lb): inserted, on 15 December 2025, by [section 37](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS967521) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
 - Section 167(1)(ma): inserted, on 1 October 2007, by [section 78(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352972) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 167(1)(mb): inserted, on 1 October 2007, by [section 78(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352972) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 167(1)(mba): inserted, on 1 April 2021, by [section 10](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS424404) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
@@ -14685,7 +15294,7 @@ OIC
 
 (1) A person may, for statistical or research purposes related to the use of drugs or alcohol, analyse or re-analyse in an approved laboratory—
 
-- (a) an oral fluid sample taken from a person under any of [sections 71A to 71C](#DLM2507824):
+- (a) an oral fluid sample taken from a person under any of [sections 71A to 71C](#DLM2507824) and [71DE](#LMS1564047):
 - (b) a blood specimen from a person taken under [section 72](#DLM434833) or [73](#DLM434836).
 
 (2) Subsection (1) applies to any blood specimen taken under this Act before, during, or after it comes into force.
@@ -14701,6 +15310,7 @@ OIC
 - Section 209A: inserted, on 1 November 2009, by [section 26](../2009/17-land-transport-amendment-act-2009.md#DLM2014950) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 209A heading: amended, on 11 March 2023, by [section 39(1)](../2022/5-land-transport-drug-driving-amendment-act-2022.md#LMS378941) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
 - Section 209A(1): replaced, on 11 March 2023, by [section 39(2)](../2022/5-land-transport-drug-driving-amendment-act-2022.md#LMS378941) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
+- Section 209A(1)(a): amended, on 15 December 2025, by [section 38](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS967585) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
 - Section 209A(3): amended, on 11 March 2023, by [section 39(3)](../2022/5-land-transport-drug-driving-amendment-act-2022.md#LMS378941) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
 - Section 209A(4): replaced, on 11 March 2023, by [section 39(4)](../2022/5-land-transport-drug-driving-amendment-act-2022.md#LMS378941) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
 - Section 209A(5): inserted, on 11 March 2023, by [section 39(4)](../2022/5-land-transport-drug-driving-amendment-act-2022.md#LMS378941) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
@@ -16991,60 +17601,35 @@ Despite [sections 180(1) and (2)](#LMS649430) and [184(1) and (2)](#LMS649435), 
 
 ## Part 6 Provision relating to Land Transport (Drug Driving) Amendment Act 2022
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 6: repealed, on 15 December 2025, by [section 39(1)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965643) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+
+</details>
+
 <a id="LMS823295"></a>
 
 #### 24 Review of amendments made by Land Transport (Drug Driving) Amendment Act 2022
 
-(1) The Minister must appoint a reviewer to undertake a review of the amendments made by the [Land Transport (Drug Driving) Amendment Act 2022](../2022/5-land-transport-drug-driving-amendment-act-2022.md#LMS378853)—
+<details><summary>Amendment history</summary>
 
-- (a) no earlier than 3 years after the commencement of that Act; and
-- (b) no later than 4 years after the commencement of that Act.
+- Schedule 1 clause 24: repealed, on 15 December 2025, by [section 39(1)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965643) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
 
-(2) The Minister must ensure that the reviewer appointed under subclause (1) is independent of the—
+</details>
 
-- (a) New Zealand Police; and
-- (b) Ministry of Transport.
-
-(3) The review undertaken under subclause (1) must, subject to [clause 25](#LMS823296), consider—
-
-- (a) the impact of the amendments; and
-- (b) the reliability of oral fluid tests and blood tests in assessing a person’s impairment; and
-- (c) whether appropriate thresholds and impairment levels have been set for different drugs; and
-- (d) whether the amendments have been appropriately implemented by the New Zealand Police and other relevant entities; and
-- (e) whether the amendments have had a disproportionate impact on Māori and Pasifika people; and
-- (f) the extent to which, if it can be assessed, the number of people driving while impaired by drugs has changed since the amendments came into force; and
-- (g) whether—
-  - (i) further amendments should be considered:
-  - (ii) any of the amendments should be repealed; and
-- (h) any other matter that the Minister requests the reviewer examine; and
-- (i) any other matter that the reviewer considers relevant.
-
-(4) The reviewer must provide the review to the Minister within 12 months of the date of the reviewer’s appointment under subclause (1).
-
-(5) The Minister must, within 60 working days of the day the review is provided to the Minister under subclause (4), present to the House of Representatives—
-
-- (a) the review; and
-- (b) a response to the review.
+*\[Repealed\]*
 
 <a id="LMS823296"></a>
 
 #### 25 Order for review to not consider matters
 
-(1) The Governor-General may, by Order in Council, on the advice of the Minister, require that the review undertaken under [clause 24](#LMS823295) not consider 1 or more of the matters identified in clause 24(3).
+<details><summary>Amendment history</summary>
 
-(2) Before advising the Governor-General to make an Order in Council under subclause (1), the Minister must present a paper to the House of Representatives explaining the reasons why, in the Minister’s view, the review should not consider the matters identified in the Order in Council.
+- Schedule 1 clause 25: repealed, on 15 December 2025, by [section 39(1)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965643) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
 
-(3) An Order in Council made under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+</details>
 
-**Example**
-
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this clause** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+*\[Repealed\]*
 
 <a id="LMS935878"></a>
 
@@ -17099,6 +17684,37 @@ This Act continues to apply, as if it had not been amended by [sections 4](../20
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 28: inserted, on 1 March 2024, by [section 38(a)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS837186) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+
+</details>
+
+<a id="LMS1564161"></a>
+
+## Part 9 Provisions relating to Land Transport (Drug Driving) Amendment Act 2025
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 9: inserted, on 15 December 2025, by [section 39(2)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965643) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
+
+</details>
+
+<a id="LMS1564160"></a>
+
+#### 29 Review of amendments made by Land Transport (Drug Driving) Amendment Act 2025
+
+(1) The Minister must appoint a reviewer to review the amendments made by the [Land Transport (Drug Driving) Amendment Act 2025](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965580).
+
+(2) The reviewer may also consider amendments made by the [Land Transport (Drug Driving) Amendment Act 2022](../2022/5-land-transport-drug-driving-amendment-act-2022.md#LMS378853).
+
+(3) The reviewer must report to the Minister on the review no later than 5 years after the commencement of the [Land Transport (Drug Driving) Amendment Act 2025](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965580).
+
+(4) The Minister must, within 60 working days of the day on which the reviewer reports to the Minister under subclause (3), present to the House of Representatives—
+
+- (a) the report; and
+- (b) a response to the report.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 29: inserted, on 15 December 2025, by [section 39(2)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965643) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
 
 </details>
 
@@ -17578,6 +18194,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Land Transport (Drug Driving) Amendment Act 2025](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965580) (2025 No 12)
 
 [Land Transport (Clean Vehicle Standard) Amendment Act 2024](../2024/26-land-transport-clean-vehicle-standard-amendment-act-2024.md#LMS965054) (2024 No 26)
 
