@@ -10,9 +10,9 @@ gazetted: "2018-03-29"
 
 # Animal Welfare (Care and Procedures) Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/50-animal-welfare-care-and-procedures-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/50-animal-welfare-care-and-procedures-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/50-animal-welfare-care-and-procedures-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/50/en/2025-09-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/50-animal-welfare-care-and-procedures-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/50-animal-welfare-care-and-procedures-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/50-animal-welfare-care-and-procedures-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/50/en/2025-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 September 2025
+**Version as at:** 17 December 2025
 
 Patsy Reddy, Governor-General
 
@@ -56,6 +56,17 @@ These regulations are the Animal Welfare (Care and Procedures) Regulations 2018.
 (2) The rest of these regulations, except [regulations 57](#LMS22929), [58](#LMS22931), and [63(3)](#LMS22937) (which relate to disbudding and dehorning cattle beasts), come into force on 1 October 2018.
 
 (3) [Regulations 57](#LMS22929), [58](#LMS22931), and [63(3)](#LMS22937) come into force on 1 October 2019.
+
+(4) [Regulation 65](#LMS1562025) comes into force on 19 December 2026.
+
+(5) [Regulation 66](#LMS1562041) comes into force on 19 December 2035.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 2(4): inserted, on 17 December 2025, by [section 11](../../../act/public/2025/79-animal-welfare-regulations-for-management-of-pigs-amendment-act-2025.md#LMS1523233) of the Animal Welfare (Regulations for Management of Pigs) Amendment Act 2025 (2025 No 79).
+- Regulation 2(5): inserted, on 17 December 2025, by [section 11](../../../act/public/2025/79-animal-welfare-regulations-for-management-of-pigs-amendment-act-2025.md#LMS1523233) of the Animal Welfare (Regulations for Management of Pigs) Amendment Act 2025 (2025 No 79).
+
+</details>
 
 <a id="LMS22817"></a>
 
@@ -665,6 +676,14 @@ where—
 
 **unobstructed floor space** includes unobstructed feeding or dunging floor space.
 
+(4) *See* [regulations 2(5)](#LMS22792) and [66](#LMS1562041) and Part 2 of [Schedule 3](#LMS1562040), which provide for new regulation 25 to be inserted on 19 December 2035.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 25(4): inserted, on 17 December 2025, by [section 12](../../../act/public/2025/79-animal-welfare-regulations-for-management-of-pigs-amendment-act-2025.md#LMS1523234) of the Animal Welfare (Regulations for Management of Pigs) Amendment Act 2025 (2025 No 79).
+
+</details>
+
 <a id="LMS22867"></a>
 
 #### 26 Farrowing requirements
@@ -686,17 +705,21 @@ where—
 - (a) in the case of an individual, to a fine not exceeding $3,000; or
 - (b) in the case of a body corporate, to a fine not exceeding $15,000.
 
-(3) This regulation is revoked on 18 December 2025.
+(3) *See*—
+
+- (a) [regulations 2(4)](#LMS22792) and [65(1)](#LMS1562025), which provide for new subclause (1A) (a record-keeping requirement) to be inserted into this regulation on 19 December 2026:
+- (b) [regulations 2(5)](#LMS22792) and [66](#LMS1562041) and Part 2 of [Schedule 3](#LMS1562040), which provide for new regulation 26 to be inserted on 19 December 2035.
 
 2025-12-18
 
 [Animal Welfare (Care and Procedures) Regulations 2018](#LMS22788)
 
-Regulation 26 is revoked on 18 December 2025
+Regulation 26 was to be revoked on 18 December 2025 by r 26(3), but subsection (3) was replaced on 17 December 2025
 
 <details><summary>Amendment history</summary>
 
 - Regulation 26: replaced, on 18 December 2020, by [regulation 4](../2020/310-animal-welfare-care-and-procedures-amendment-regulations-no-2-2020.md#LMS437159) of the Animal Welfare (Care and Procedures) Amendment Regulations (No 2) 2020 (LI 2020/310).
+- Regulation 26(3): replaced, on 17 December 2025, by [section 13](../../../act/public/2025/79-animal-welfare-regulations-for-management-of-pigs-amendment-act-2025.md#LMS1523235) of the Animal Welfare (Regulations for Management of Pigs) Amendment Act 2025 (2025 No 79).
 
 </details>
 
@@ -723,17 +746,18 @@ Regulation 26 is revoked on 18 December 2025
 - (a) in the case of an individual, to a fine not exceeding $5,000; or
 - (b) in the case of a body corporate, to a fine not exceeding $25,000.
 
-(4) This regulation is revoked on 18 December 2025.
+(4) *See* [regulations 2(4)](#LMS22792) and [65(3)](#LMS1562025) and Part 1 of [Schedule 3](#LMS1562040), which provide for new regulation 27 to be inserted on 19 December 2026.
 
 2025-12-18
 
 [Animal Welfare (Care and Procedures) Regulations 2018](#LMS22788)
 
-Regulation 27 is revoked on 18 December 2025
+Regulation 27 was to be revoked on 18 December 2025 by r 27(4), but subsection (4) was replaced on 17 December 2025
 
 <details><summary>Amendment history</summary>
 
 - Regulation 27: replaced, on 18 December 2020, by [regulation 4](../2020/310-animal-welfare-care-and-procedures-amendment-regulations-no-2-2020.md#LMS437159) of the Animal Welfare (Care and Procedures) Amendment Regulations (No 2) 2020 (LI 2020/310).
+- Regulation 27(4): replaced, on 17 December 2025, by [section 14](../../../act/public/2025/79-animal-welfare-regulations-for-management-of-pigs-amendment-act-2025.md#LMS1523236) of the Animal Welfare (Regulations for Management of Pigs) Amendment Act 2025 (2025 No 79).
 
 </details>
 
@@ -3110,6 +3134,50 @@ See section 64(2)(c), (d)
 
 *\[Revoked\]*
 
+<a id="LMS1562025"></a>
+
+#### 65 Amendments relating to management of pigs commencing on 19 December 2026
+
+(1) After [regulation 26(1)](#LMS22867), insert:
+
+> (1A) The owner of, and every person in charge of, a sow confined in a farrowing crate must keep records that document compliance with subclause (1)(b) to (d).
+
+(2) Replace [regulation 26(3)](#LMS22867) with:
+
+> (3) *See* regulations 2(5) and 66 and Part 2 of Schedule 3, which provide for new regulation 26 to be inserted on 19 December 2035.
+
+(3) After [regulation 26](#LMS22867), insert the regulation 27 set out in Part 1 of [Schedule 3](#LMS1562040).
+
+2026-12-19
+
+[Animal Welfare (Care and Procedures) Regulations 2018](#LMS22788)
+
+See regulation 2(4)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 65: inserted, on 17 December 2025, by [section 15](../../../act/public/2025/79-animal-welfare-regulations-for-management-of-pigs-amendment-act-2025.md#LMS1523238) of the Animal Welfare (Regulations for Management of Pigs) Amendment Act 2025 (2025 No 79).
+
+</details>
+
+<a id="LMS1562041"></a>
+
+#### 66 Amendments relating to management of pigs commencing on 19 December 2035
+
+After [regulation 24](#LMS22860), insert the regulations 25 and 26 set out in Part 2 of [Schedule 3](#LMS1562040).
+
+2035-12-19
+
+[Animal Welfare (Care and Procedures) Regulations 2018](#LMS22788)
+
+See regulation 2(5)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 66: inserted, on 17 December 2025, by [section 15](../../../act/public/2025/79-animal-welfare-regulations-for-management-of-pigs-amendment-act-2025.md#LMS1523238) of the Animal Welfare (Regulations for Management of Pigs) Amendment Act 2025 (2025 No 79).
+
+</details>
+
 <a id="LMS22942"></a>
 
 ## Schedule 1 Transitional, savings, and related provisions
@@ -3164,6 +3232,95 @@ There are no transitional, savings, or related provisions relating to these regu
 
 </details>
 
+<a id="LMS1562040"></a>
+
+## Schedule 3 Regulations relating to management of pigs to be inserted on 19 December 2026 and 19 December 2035
+
+[rr 65](#LMS1562025), [66](#LMS1562041)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3: inserted, on 17 December 2025, by [section 16](../../../act/public/2025/79-animal-welfare-regulations-for-management-of-pigs-amendment-act-2025.md#LMS1523239) of the Animal Welfare (Regulations for Management of Pigs) Amendment Act 2025 (2025 No 79).
+
+</details>
+
+> ## Part 1 Regulation to be inserted on 19 December 2026
+>
+> #### 27 Other requirements relating to management of pigs
+>
+> (1) The owner of, and every person in charge of, a pig must ensure that—
+>
+> - (a) the pig is not restrained by tethering:
+> - (b) the pig is not confined in a stall unless—
+>   - (i) the confinement is for the purpose of mating; and
+>   - (ii) the pig is released from the stall as soon as practicable after mating or after a period of no more than 3 hours (whichever is earlier); and
+>   - (iii) after its release, the pig is not again confined in a stall for a period of at least 3 hours:
+> - (c) if the pig is a sow or gilt that is confined in a stall for the purpose of mating, it—
+>   - (i) is able to stand without contact with any side of the stall; and
+>   - (ii) is able to lie on its side without disturbing neighbouring sows or gilts; and
+>   - (iii) has a dry, smooth, non-slip sleeping area.
+>
+> (2) The owner of, and every person in charge of, a pig confined in a stall must keep records that document compliance with subclause (1)(b).
+>
+> (3) A person who fails to comply with subclause (1)(b) commits an offence and is liable on conviction,—
+>
+> - (a) in the case of an individual, to a fine not exceeding $5,000; or
+> - (b) in the case of a body corporate, to a fine not exceeding $25,000.
+>
+> ## Part 2 Regulations to be inserted on 19 December 2035
+>
+> #### 25 Minimum lying space for grower pigs
+>
+> (1) The owner of, and every person in charge of, grower pigs must ensure that, at all times, each pig has an unobstructed floor space in which it can lie down of no less than the area calculated using the following formula:
+>
+> a = 0.034 × b<sup>0.67</sup>
+>
+> where—
+>
+> *a* is the minimum area (in m<sup>2</sup>)
+>
+> *b* is the liveweight of the pig (in kg).
+>
+> (2) A person who fails to comply with this regulation commits an offence and is liable on conviction,—
+>
+> - (a) in the case of an individual, to a fine not exceeding $3,000; or
+> - (b) in the case of a body corporate, to a fine not exceeding $15,000.
+>
+> (3) In this regulation,—
+>
+> **grower pig** means a weaned pig that—
+>
+> - (a) weighs 30 kg or more; and
+> - (b) is being raised for the primary purpose of meat or for transfer to a breeding herd
+>
+> **unobstructed floor space** includes unobstructed feeding or dunging floor space.
+>
+> #### 26 Farrowing requirements
+>
+> (1) The owner of, and every person in charge of, a sow must ensure that,—
+>
+> - (a) if the sow is in a farrowing system, it is provided with material that can be manipulated and deformed until farrowing:
+> - (b) if the sow is in a farrowing crate, it is able to avoid all of the following:
+>   - (i) touching both sides of the crate simultaneously:
+>   - (ii) touching the front and the back of the crate simultaneously:
+>   - (iii) touching the top of the crate when standing:
+> - (c) the sow is not confined in a farrowing crate for more than 3 days before farrowing:
+> - (d) the sow is not confined in a farrowing crate for lactation—
+>   - (i) for more than 4 days after farrowing; or
+>   - (ii) if it is a nurse sow, other than in accordance with subclause (2).
+>
+> (2) A nurse sow may be confined in a farrowing crate for a single period of no more than 36 hours at any time after the end of the period referred to in subclause (1)(d)(i) if—
+>
+> - (a) the confinement is for fostering purposes; and
+> - (b) no more than 5% of sows in any herd at any one time are being retained as nurse sows.
+>
+> (3) The owner of, and every person in charge of, a sow confined in a farrowing system must keep records that document compliance with subclauses (1) and (2).
+>
+> (4) A person who fails to comply with subclause (1)(b) commits an offence and is liable on conviction,—
+>
+> - (a) in the case of an individual, to a fine not exceeding $3,000; or
+> - (b) in the case of a body corporate, to a fine not exceeding $15,000.
+
 Michael Webster,<br>Clerk of the Executive Council.
 
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
@@ -3187,6 +3344,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Animal Welfare (Regulations for Management of Pigs) Amendment Act 2025 (2025 No 79): [Part 2](../../../act/public/2025/79-animal-welfare-regulations-for-management-of-pigs-amendment-act-2025.md#LMS1523240)
 
 [Animal Welfare (Care and Procedures) Amendment Regulations (No 2) 2025](../2025/193-animal-welfare-care-and-procedures-amendment-regulations-no-2-2025.md#LMS1468860) (SL 2025/193)
 
