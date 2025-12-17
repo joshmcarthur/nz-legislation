@@ -9,9 +9,9 @@ assent: "1999-10-14"
 
 # Animal Welfare Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/142-animal-welfare-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/142-animal-welfare-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/142-animal-welfare-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/142/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/142-animal-welfare-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/142-animal-welfare-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/142-animal-welfare-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/142/en/2025-12-17B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 April 2025
+**Version as at:** 17 December 2025
 
 **Assent:** 14 October 1999
 
@@ -1870,10 +1870,13 @@ A code of welfare may relate to 1 or more of the following:
 - (e) the closing date for the receipt by the National Animal Welfare Advisory Committee of submissions on the draft code, being a date no earlier than 30 working days after the date on which the notice is first published in a daily newspaper in accordance with subsection (3)(a); and
 - (f) the address of the place to which submissions on the draft code may be delivered or sent.
 
+(5) Subsection (1)(b) must be treated as being met in relation to proposed standards and recommendations in a draft code of welfare if the National Animal Welfare Advisory Committee is satisfied that they are needed to give effect to, or for consistency with, any of [regulations 25 to 27](../../../secondary-legislation/pco-drafted/2018/50-animal-welfare-care-and-procedures-regulations-2018.md#LMS22866) of the Animal Welfare (Care and Procedures) Regulations 2018.
+
 <details><summary>Amendment history</summary>
 
 - Section 71(1): replaced, on 10 May 2015, by [section 30](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174856) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 71(2): replaced, on 10 May 2015, by [section 30](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174856) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 71(5): inserted, on 17 December 2025, by [section 4](../2025/79-animal-welfare-regulations-for-management-of-pigs-amendment-act-2025.md#LMS1523221) of the Animal Welfare (Regulations for Management of Pigs) Amendment Act 2025 (2025 No 79).
 
 </details>
 
@@ -1909,12 +1912,15 @@ A code of welfare may relate to 1 or more of the following:
 
 (6) Before making a recommendation under subsection (5), the National Animal Welfare Advisory Committee must consider the relevant provisions of [section 183A](#DLM6476321).
 
+(7) Subsection (1)(a) must be treated as being met in relation to proposed standards if the National Animal Welfare Advisory Committee is satisfied that they are needed to give effect to, or for consistency with, any of [regulations 25 to 27](../../../secondary-legislation/pco-drafted/2018/50-animal-welfare-care-and-procedures-regulations-2018.md#LMS22866) of the Animal Welfare (Care and Procedures) Regulations 2018.
+
 <details><summary>Amendment history</summary>
 
 - Section 73(3): replaced, on 10 May 2015, by [section 31](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174857) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 73(4): replaced, on 10 May 2015, by [section 31](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174857) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 73(5): inserted, on 10 May 2015, by [section 31](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174857) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 73(6): inserted, on 10 May 2015, by [section 31](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174857) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 73(7): inserted, on 17 December 2025, by [section 5](../2025/79-animal-welfare-regulations-for-management-of-pigs-amendment-act-2025.md#LMS1523222) of the Animal Welfare (Regulations for Management of Pigs) Amendment Act 2025 (2025 No 79).
 
 </details>
 
@@ -1959,6 +1965,10 @@ A code of welfare may relate to 1 or more of the following:
 
 (4) Where the Minister decides, under subsection (1)(c) to decline to issue the code of welfare, the Minister must give to the National Animal Welfare Advisory Committee and to the person who prepared the code of welfare, the Minister's reasons for declining to issue the code of welfare.
 
+(4A) Standards and recommendations in a code of welfare issued under this section must be treated as complying with the purposes of this Act if the Minister is satisfied that they are needed to give effect to, or for consistency with, any of [regulations 25 to 27](../../../secondary-legislation/pco-drafted/2018/50-animal-welfare-care-and-procedures-regulations-2018.md#LMS22866) of the Animal Welfare (Care and Procedures) Regulations 2018.
+
+(4B) Recommendations in a report under subsection (2)(a) must be treated as complying with the purposes of this Act if the National Animal Welfare Advisory Committee is satisfied that they are needed to give effect to, or for consistency with, any of [regulations 25 to 27](../../../secondary-legislation/pco-drafted/2018/50-animal-welfare-care-and-procedures-regulations-2018.md#LMS22866) of the Animal Welfare (Care and Procedures) Regulations 2018.
+
 (5) A code of welfare under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 **Example**
@@ -1977,6 +1987,8 @@ A code of welfare may relate to 1 or more of the following:
 <details><summary>Amendment history</summary>
 
 - Section 75(1)(a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 75(4A): inserted, on 17 December 2025, by [section 6](../2025/79-animal-welfare-regulations-for-management-of-pigs-amendment-act-2025.md#LMS1523223) of the Animal Welfare (Regulations for Management of Pigs) Amendment Act 2025 (2025 No 79).
+- Section 75(4B): inserted, on 17 December 2025, by [section 6](../2025/79-animal-welfare-regulations-for-management-of-pigs-amendment-act-2025.md#LMS1523223) of the Animal Welfare (Regulations for Management of Pigs) Amendment Act 2025 (2025 No 79).
 - Section 75(5): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -4664,6 +4676,8 @@ exceeds any over-recovery of costs in respect of the preceding 2-year period.
 
 (11) If a person does or omits to do anything in reliance on regulations made under subsection (2) that would otherwise be a contravention of, or failure to comply with, any provision of [Part 1](#DLM50295) or [2](#DLM50426), the person has a defence to a prosecution for an offence under this Act in respect of the act or omission if the court is satisfied that the act or omission was authorised by the regulations.
 
+(11A) *See* [section 204(2)](#LMS1562200), which provides that subsection (6) does not apply to [regulations 26 and 27](../../../secondary-legislation/pco-drafted/2018/50-animal-welfare-care-and-procedures-regulations-2018.md#LMS22867) of the Animal Welfare (Care and Procedures) Regulations 2018.
+
 (12) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 **Example**
@@ -4679,6 +4693,7 @@ exceeds any over-recovery of costs in respect of the preceding 2-year period.
 <details><summary>Amendment history</summary>
 
 - Section 183A: inserted, on 10 May 2015, by [section 67](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174902) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 183A(11A): inserted, on 17 December 2025, by [section 7](../2025/79-animal-welfare-regulations-for-management-of-pigs-amendment-act-2025.md#LMS1523224) of the Animal Welfare (Regulations for Management of Pigs) Amendment Act 2025 (2025 No 79).
 - Section 183A(12): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -4956,11 +4971,11 @@ are dissolved.
 
 #### 189 Transitional provision relating to approved organisations
 
-(1) The organisation known as the Royal New Zealand Society for the Prevention of Cruelty to Animals, Incorporated is an approved organisation for the purposes of this Act.
+(1) The organisation known as the Royal New Zealand Society for the Prevention of Cruelty to Animals is an approved organisation for the purposes of this Act.
 
-(2) Despite subsection (1), the Minister may at any time, by notice in the *Gazette*, impose, as conditions of the approval of the Royal New Zealand Society for the Prevention of Cruelty to Animals, Incorporated as an approved organisation, conditions relating to the establishment by the organisation of performance standards and technical standards for inspectors and auxiliary officers.
+(2) Despite subsection (1), the Minister may at any time, by notice in the *Gazette*, impose, as conditions of the approval of the Royal New Zealand Society for the Prevention of Cruelty to Animals as an approved organisation, conditions relating to the establishment by the organisation of performance standards and technical standards for inspectors and auxiliary officers.
 
-(3) Subsection (1) does not limit the power of the Minister to revoke the approval of the Royal New Zealand Society for the Prevention of Cruelty to Animals, Incorporated as an approved organisation if the Minister is satisfied that the organisation—
+(3) Subsection (1) does not limit the power of the Minister to revoke the approval of the Royal New Zealand Society for the Prevention of Cruelty to Animals as an approved organisation if the Minister is satisfied that the organisation—
 
 - (a) no longer meets any 1 or more of the criteria set out in [section 122(1)](#DLM51252); or
 - (b) has failed to comply with any condition imposed under subsection (2).
@@ -4970,6 +4985,14 @@ are dissolved.
 - (a) revoke any condition imposed under subsection (2):
 - (b) revoke any condition imposed under subsection (2), and impose another condition in its place:
 - (c) amend any condition imposed under subsection (2) or this subsection.
+
+<details><summary>Amendment history</summary>
+
+- Section 189(1): editorial change made by the PCO, on 25 June 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(d)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 189(2): editorial change made by the PCO, on 25 June 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(d)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 189(3): editorial change made by the PCO, on 25 June 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(d)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="DLM51956"></a>
 
@@ -5204,6 +5227,102 @@ The enactments specified in [Schedule 6](#DLM52516) are repealed.
 - Section 202(2): amended, on 19 December 2002, by [section 17(2)](../2002/53-animal-welfare-amendment-act-2002.md#DLM167433) of the Animal Welfare Amendment Act 2002 (2002 No 53).
 - Section 202(5): added, on 19 December 2002, by [section 17(3)](../2002/53-animal-welfare-amendment-act-2002.md#DLM167433) of the Animal Welfare Amendment Act 2002 (2002 No 53).
 - Section 202(6): added, on 19 December 2002, by [section 17(3)](../2002/53-animal-welfare-amendment-act-2002.md#DLM167433) of the Animal Welfare Amendment Act 2002 (2002 No 53).
+
+</details>
+
+### Validation and extension of regulations relating to management of pigs
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 17 December 2025, by [section 8](../2025/79-animal-welfare-regulations-for-management-of-pigs-amendment-act-2025.md#LMS1523229) of the Animal Welfare (Regulations for Management of Pigs) Amendment Act 2025 (2025 No 79).
+
+</details>
+
+<a id="LMS1562199"></a>
+
+#### 203 Validation of regulations relating to management of pigs
+
+(1) This section applies to [regulations 25 to 27](../../../secondary-legislation/pco-drafted/2018/50-animal-welfare-care-and-procedures-regulations-2018.md#LMS22866) of the Animal Welfare (Care and Procedures) Regulations 2018 as in force immediately before and immediately after the [Animal Welfare (Regulations for Management of Pigs) Amendment Act 2025](../2025/79-animal-welfare-regulations-for-management-of-pigs-amendment-act-2025.md#LMS1523206) comes into force.
+
+(2) [Regulation 25](../../../secondary-legislation/pco-drafted/2018/50-animal-welfare-care-and-procedures-regulations-2018.md#LMS22866) is, and always has been, validly made under [section 183A(1)](#DLM6476321).
+
+(3) [Regulations 26](../../../secondary-legislation/pco-drafted/2018/50-animal-welfare-care-and-procedures-regulations-2018.md#LMS22867) and [27](../../../secondary-legislation/pco-drafted/2018/50-animal-welfare-care-and-procedures-regulations-2018.md#LMS22868) are, and always have been, validly made under [section 183A(2)](#DLM6476321).
+
+<details><summary>Amendment history</summary>
+
+- Section 203: inserted, on 17 December 2025, by [section 8](../2025/79-animal-welfare-regulations-for-management-of-pigs-amendment-act-2025.md#LMS1523229) of the Animal Welfare (Regulations for Management of Pigs) Amendment Act 2025 (2025 No 79).
+
+</details>
+
+<a id="LMS1562200"></a>
+
+#### 204 Extension and revocation of regulations relating to management of pigs
+
+(1) Unless sooner replaced or revoked,—
+
+- (a) [regulation 27](../../../secondary-legislation/pco-drafted/2018/50-animal-welfare-care-and-procedures-regulations-2018.md#LMS22868) of the Animal Welfare (Care and Procedures) Regulations 2018 is revoked on the close of 18 December 2026:
+- (b) [regulations 25](../../../secondary-legislation/pco-drafted/2018/50-animal-welfare-care-and-procedures-regulations-2018.md#LMS22866) and [26](../../../secondary-legislation/pco-drafted/2018/50-animal-welfare-care-and-procedures-regulations-2018.md#LMS22867) of those regulations are revoked on the close of 18 December 2035.
+
+(2) [Section 183A(5) and (6)](#DLM6476321) does not apply to [regulations 26](../../../secondary-legislation/pco-drafted/2018/50-animal-welfare-care-and-procedures-regulations-2018.md#LMS22867) and [27](../../../secondary-legislation/pco-drafted/2018/50-animal-welfare-care-and-procedures-regulations-2018.md#LMS22868) of those regulations.
+
+2026-12-19
+
+[Animal Welfare (Care and Procedures) Regulations 2018](../../../secondary-legislation/pco-drafted/2018/50-animal-welfare-care-and-procedures-regulations-2018.md#LMS22788)
+
+Regulation 27 revoked. See s204(1)(a)
+
+2035-12-19
+
+[Animal Welfare (Care and Procedures) Regulations 2018](../../../secondary-legislation/pco-drafted/2018/50-animal-welfare-care-and-procedures-regulations-2018.md#LMS22788)
+
+Regulations 25 and 26 revoked. See s204(1)(b)
+
+<details><summary>Amendment history</summary>
+
+- Section 204: inserted, on 17 December 2025, by [section 8](../2025/79-animal-welfare-regulations-for-management-of-pigs-amendment-act-2025.md#LMS1523229) of the Animal Welfare (Regulations for Management of Pigs) Amendment Act 2025 (2025 No 79).
+
+</details>
+
+<a id="LMS1562201"></a>
+
+#### 205 Amendments taking effect on 19 December 2026
+
+On 19 December 2026,—
+
+- (a) in [sections 71(5)](#DLM50486), [73(7)](#DLM50488), and [75(4A) and (4B)](#DLM50491), replace “any of regulations 25 to 27” with “either or both of regulations 25 and 26”:
+- (b) in [sections 183A(11A)](#DLM6476321) and [204(2)](#LMS1562200), replace “regulations 26 and 27” with “regulation 26”.
+
+2026-12-19
+
+[Animal Welfare Act 1999](#DLM49663)
+
+<details><summary>Amendment history</summary>
+
+- Section 205: inserted, on 17 December 2025, by [section 8](../2025/79-animal-welfare-regulations-for-management-of-pigs-amendment-act-2025.md#LMS1523229) of the Animal Welfare (Regulations for Management of Pigs) Amendment Act 2025 (2025 No 79).
+
+</details>
+
+<a id="LMS1562202"></a>
+
+#### 206 Repeals taking effect on 19 December 2035
+
+Repeal the following on 19 December 2035:
+
+- (a) [section 71(5)](#DLM50486):
+- (b) [section 73(7)](#DLM50488):
+- (c) [section 75(4A) and (4B)](#DLM50491):
+- (d) [section 183A(11A)](#DLM6476321):
+- (e) the cross-heading above [section 203](#LMS1562199):
+- (f) [sections 203 to 205](#LMS1562199):
+- (g) this section.
+
+2035-12-19
+
+[Animal Welfare Act 1999](#DLM49663)
+
+<details><summary>Amendment history</summary>
+
+- Section 206: inserted, on 17 December 2025, by [section 8](../2025/79-animal-welfare-regulations-for-management-of-pigs-amendment-act-2025.md#LMS1523229) of the Animal Welfare (Regulations for Management of Pigs) Amendment Act 2025 (2025 No 79).
 
 </details>
 
@@ -5614,6 +5733,41 @@ In this Part, **amendment Act** means the [Animal Welfare Amendment Act (No 2) 2
 
 </details>
 
+<a id="LMS1562240"></a>
+
+## Part 3 Provision relating to Animal Welfare (Regulations for Management of Pigs) Amendment Act 2025
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 Part 3: inserted, on 17 December 2025, by [section 9(a)](../2025/79-animal-welfare-regulations-for-management-of-pigs-amendment-act-2025.md#LMS1523230) of the Animal Welfare (Regulations for Management of Pigs) Amendment Act 2025 (2025 No 79).
+
+</details>
+
+<a id="LMS1562239"></a>
+
+#### 8 Code of welfare for pigs: compliance with certain prerequisites and processes
+
+(1) This clause applies if—
+
+- (a) a draft code of welfare is prepared under [section 70](#DLM50485) before commencement; and
+- (b) the code is issued under [section 75](#DLM50491) after commencement; and
+- (c) the code contains standards or recommendations that the Minister is satisfied are needed to give effect to, or for consistency with, any of [regulations 25 to 27](../../../secondary-legislation/pco-drafted/2018/50-animal-welfare-care-and-procedures-regulations-2018.md#LMS22866) of the Animal Welfare (Care and Procedures) Regulations 2018.
+
+(2) The following must be treated as being met in relation to the standards and recommendations referred to in subclause (1)(c):
+
+- (a) [section 71(1)(b)](#DLM50486), if the draft code is publicly notified under section 71 before commencement:
+- (b) [section 73(1)(a)](#DLM50488), if the draft code is considered under section 73 before commencement.
+
+(3) If a report is made on the code under [section 75(2)(a)](#DLM50491) before commencement, section 75(4B) must be treated as applying in relation to the recommendations (if any) in the report for the code to contain the standards and recommendations referred to in subclause (1)(c).
+
+(4) In this clause, **commencement** means the date on which the [Animal Welfare (Regulations for Management of Pigs) Amendment Act 2025](../2025/79-animal-welfare-regulations-for-management-of-pigs-amendment-act-2025.md#LMS1523206) comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 8: inserted, on 17 December 2025, by [section 9(a)](../2025/79-animal-welfare-regulations-for-management-of-pigs-amendment-act-2025.md#LMS1523230) of the Animal Welfare (Regulations for Management of Pigs) Amendment Act 2025 (2025 No 79).
+
+</details>
+
 <a id="DLM52513"></a>
 
 ## Schedule 5 Enactments amended
@@ -5773,6 +5927,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Animal Welfare (Regulations for Management of Pigs) Amendment Act 2025 (2025 No 79): [Part 1](../2025/79-animal-welfare-regulations-for-management-of-pigs-amendment-act-2025.md#LMS1523231)
 
 Civil Aviation Act 2023 (2023 No 10): [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163)
 
