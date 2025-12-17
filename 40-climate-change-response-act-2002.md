@@ -9,9 +9,9 @@ assent: "2002-11-18"
 
 # Climate Change Response Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/40-climate-change-response-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/40-climate-change-response-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/40-climate-change-response-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/40/en/2025-10-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/40-climate-change-response-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/40-climate-change-response-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/40-climate-change-response-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/40/en/2025-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 October 2025
+**Version as at:** 17 December 2025
 
 **Assent:** 18 November 2002
 
@@ -1782,15 +1782,47 @@ In performing its functions and duties and exercising its powers under this Act,
 - (a) net accounting emissions of greenhouse gases in a calendar year, other than biogenic methane, are zero by the calendar year beginning on 1 January 2050 and for each subsequent calendar year; and
 - (b) emissions of biogenic methane in a calendar year—
   - (i) are 10% less than 2017 emissions by the calendar year beginning on 1 January 2030; and
-  - (ii) are 24% to 47% less than 2017 emissions by the calendar year beginning on 1 January 2050 and for each subsequent calendar year.
+  - (ii) are 14% to 24% less than 2017 emissions by the calendar year beginning on 1 January 2050 and for each subsequent calendar year.
 
 (2) The 2050 target will be met if emissions reductions meet or exceed those required by the target.
 
-(3) In this section, **2017 emissions** means the emissions of biogenic methane for the calendar year beginning on 1 January 2017.
+(3) In this section and in [section 5QA](#LMS1562403), **2017 emissions** means the emissions of biogenic methane for the calendar year beginning on 1 January 2017.
 
 <details><summary>Amendment history</summary>
 
 - Section 5Q: inserted, on 14 November 2019, by [section 8](../2019/61-climate-change-response-zero-carbon-amendment-act-2019.md#LMS183848) of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
+- Section 5Q(1)(b)(ii): amended, on 17 December 2025, by [section 4(1)](../2025/80-climate-change-response-2050-target-and-other-matters-amendment-act-2025.md#LMS1547645) of the Climate Change Response (2050 Target and Other Matters) Amendment Act 2025 (2025 No 80).
+- Section 5Q(3): amended, on 17 December 2025, by [section 4(2)](../2025/80-climate-change-response-2050-target-and-other-matters-amendment-act-2025.md#LMS1547645) of the Climate Change Response (2050 Target and Other Matters) Amendment Act 2025 (2025 No 80).
+
+</details>
+
+<a id="LMS1562403"></a>
+
+#### 5QA Government to review 2050 target for biogenic methane emissions reduction
+
+(1) The Minister and the Minister of Agriculture must initiate a review of the biogenic methane component of the 2050 target set out in [section 5Q(1)(b)(ii)](#LMS282014).
+
+(2) The review must—
+
+- (a) assess whether the biogenic methane component of the 2050 target is relevant; and
+- (b) recommend a target for the reduction of biogenic methane emissions below 2017 emissions by the calendar year beginning on 1 January 2050.
+
+(3) In making its assessment and recommendation, the review must consider—
+
+- (a) the latest science on the warming impact of biogenic methane emissions and what is required to achieve no additional global warming from New Zealand’s biogenic methane emissions; and
+- (b) New Zealand’s progress in reducing its biogenic methane emissions; and
+- (c) New Zealand’s trading partners’ progress in reducing their biogenic methane emissions; and
+- (d) the progress made and actions taken internationally to reduce biogenic methane emissions in order to meet emissions reduction targets under international treaties and agreements, such as the Paris Agreement; and
+- (e) whether the target recommended under subsection (2)(b) should be a single percentage target; and
+- (f) any other matters specified by the Ministers when initiating the review.
+
+(4) A report on the review must be provided to the Ministers no later than 31 December 2040.
+
+(5) The Ministers must jointly consider the report on the review.
+
+<details><summary>Amendment history</summary>
+
+- Section 5QA: inserted, on 17 December 2025, by [section 5](../2025/80-climate-change-response-2050-target-and-other-matters-amendment-act-2025.md#LMS1547647) of the Climate Change Response (2050 Target and Other Matters) Amendment Act 2025 (2025 No 80).
 
 </details>
 
@@ -1930,7 +1962,7 @@ The purpose of this subpart and [subparts 3](#LMS282046) and [4](#LMS282050) is 
 - (a) for the emissions budget period 2022 to 2025, by 31 May 2022:
 - (b) for the emissions budget period 2026 to 2030, by 31 May 2022:
 - (c) for the emissions budget period 2031 to 2035, by 31 May 2022:
-- (d) for the emissions budget period 2036 to 2040, by 31 December 2025:
+- (d) for the emissions budget period 2036 to 2040, by 31 December 2027:
 - (e) for the emissions budget period 2041 to 2045, by 31 December 2030:
 - (f) for the emissions budget period 2046 to 2050, by 31 December 2035:
 - (g) for any subsequent emissions budget period, by 31 December not less than 10 years before that emissions budget period commences.
@@ -1946,6 +1978,7 @@ The purpose of this subpart and [subparts 3](#LMS282046) and [4](#LMS282050) is 
 - Section 5X(3)(a): amended, on 3 November 2021, by Schedule 3 [clause 2(2)](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558110) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
 - Section 5X(3)(b): amended, on 3 November 2021, by Schedule 3 [clause 2(2)](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558110) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
 - Section 5X(3)(c): amended, on 3 November 2021, by Schedule 3 [clause 2(2)](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558110) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
+- Section 5X(3)(d): amended, on 17 December 2025, by [section 6](../2025/80-climate-change-response-2050-target-and-other-matters-amendment-act-2025.md#LMS1547649) of the Climate Change Response (2050 Target and Other Matters) Amendment Act 2025 (2025 No 80).
 - Section 5X(5): inserted, on 3 November 2021, by Schedule 3 [clause 2(3)](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558110) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
 
 </details>
@@ -2077,11 +2110,13 @@ The purpose of this subpart and [subparts 3](#LMS282046) and [4](#LMS282050) is 
   - (viii) economic circumstances and the likely impact of the Minister’s decision on taxation, public spending, and public borrowing:
   - (ix) the implications, or potential implications, of land-use change for communities:
   - (x) responses to climate change taken or planned by parties to the Paris Agreement or to the Convention:
-  - (xi) New Zealand’s relevant obligations under international agreements.
+  - (xi) New Zealand’s relevant obligations under international agreements:
+  - (xii) the implications, or potential implications, for domestic food production.
 
 <details><summary>Amendment history</summary>
 
 - Section 5ZC: inserted, on 14 November 2019, by [section 8](../2019/61-climate-change-response-zero-carbon-amendment-act-2019.md#LMS183848) of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
+- Section 5ZC(2)(b)(xii): inserted, on 17 December 2025, by [section 7](../2025/80-climate-change-response-2050-target-and-other-matters-amendment-act-2025.md#LMS1547650) of the Climate Change Response (2050 Target and Other Matters) Amendment Act 2025 (2025 No 80).
 
 </details>
 
@@ -4069,7 +4104,7 @@ No action may be brought against the Crown or the Registrar for any loss or dama
   - (ii) the sale of units at the minimum price; or
 - (b) the Minister is satisfied that the amendment is justified by the following special circumstances:
   - (i) a change that has significantly affected any matter that the Minister was required to consider under [section 30GC](#LMS364586) when recommending the limits and price control settings that are to be amended; or
-  - (ii) a change in the budget or contribution described by [section 30GC(2)(a) or (b)](#LMS364586) that applies to the year to which the amendment applies; or
+  - (ii) a change in the budget described by [section 30GC(2)(a) or (b)](#LMS364586) that applies to the year to which the amendment applies; or
   - (iii) a *force majeure* event.
 
 (6) Regulations made under subsection (2)(a)(ii) may be made in respect of different units, transactions, persons, classes of units, subclasses of units, classes of transactions, or classes of persons.
@@ -4110,6 +4145,7 @@ Regulations are first made under this section in December 2020. They must prescr
 
 - Section 30GB: replaced, on 23 June 2020, by [section 50](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257102) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 30GB(2)(e)(iii): replaced, on 15 March 2021, by [section 5](../2021/4-climate-change-response-auction-price-amendment-act-2021.md#LMS438641) of the Climate Change Response (Auction Price) Amendment Act 2021 (2021 No 4).
+- Section 30GB(5)(b)(ii): amended, on 17 December 2025, by [section 8](../2025/80-climate-change-response-2050-target-and-other-matters-amendment-act-2025.md#LMS1547651) of the Climate Change Response (2050 Target and Other Matters) Amendment Act 2025 (2025 No 80).
 - Section 30GB(8) **New Zealand units available by other means**: amended, on 26 November 2024, by [section 9](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967613) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 - Section 30GB(9): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
@@ -4126,12 +4162,12 @@ Regulations are first made under this section in December 2020. They must prescr
 
 (2) The Minister must be satisfied that the limits and price control settings are in accordance with—
 
-- (a) the emissions budget, and the nationally determined contribution for New Zealand under the Paris Agreement, that applies to—
+- (a) the emissions budget that applies to—
   - (i) the period for which the limits or price control settings are being prescribed; or
-  - (ii) any period after that, if a budget or contribution exists for that period; and
+  - (ii) any period after that, if a budget exists for that period; and
 - (b) the 2050 target.
 
-(3) However, they need not strictly accord with the budgets or contributions as long as the Minister is satisfied that the discrepancy is justified, after considering the other matters under this section.
+(3) However, they need not strictly accord with the budgets as long as the Minister is satisfied that the discrepancy is justified, after considering the other matters under this section.
 
 (4) The Minister must consider—
 
@@ -4163,6 +4199,9 @@ Regulations are first made under this section in December 2020. They must prescr
 <details><summary>Amendment history</summary>
 
 - Section 30GC: inserted, on 23 June 2020, by [section 50](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257102) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 30GC(2)(a): amended, on 17 December 2025, by [section 9(1)](../2025/80-climate-change-response-2050-target-and-other-matters-amendment-act-2025.md#LMS1547652) of the Climate Change Response (2050 Target and Other Matters) Amendment Act 2025 (2025 No 80).
+- Section 30GC(2)(a)(ii): amended, on 17 December 2025, by [section 9(2)](../2025/80-climate-change-response-2050-target-and-other-matters-amendment-act-2025.md#LMS1547652) of the Climate Change Response (2050 Target and Other Matters) Amendment Act 2025 (2025 No 80).
+- Section 30GC(3): amended, on 17 December 2025, by [section 9(3)](../2025/80-climate-change-response-2050-target-and-other-matters-amendment-act-2025.md#LMS1547652) of the Climate Change Response (2050 Target and Other Matters) Amendment Act 2025 (2025 No 80).
 
 </details>
 
@@ -20042,6 +20081,58 @@ In this Part,—
 
 </details>
 
+<a id="LMS1562417"></a>
+
+## Part 6 Provisions relating to Climate Change Response (2050 Target and Other Matters) Amendment Act 2025
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 6: inserted, on 17 December 2025, by [section 10(a)](../2025/80-climate-change-response-2050-target-and-other-matters-amendment-act-2025.md#LMS1547653) of the Climate Change Response (2050 Target and Other Matters) Amendment Act 2025 (2025 No 80).
+
+</details>
+
+<a id="LMS1562414"></a>
+
+#### 49 Interpretation
+
+In this Part, **amendment Act** means the [Climate Change Response (2050 Target and Other Matters) Amendment Act 2025](../2025/80-climate-change-response-2050-target-and-other-matters-amendment-act-2025.md#LMS1547636).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 49: inserted, on 17 December 2025, by [section 10(a)](../2025/80-climate-change-response-2050-target-and-other-matters-amendment-act-2025.md#LMS1547653) of the Climate Change Response (2050 Target and Other Matters) Amendment Act 2025 (2025 No 80).
+
+</details>
+
+### Emissions budget 2036–2040 and revisions to notified emissions budgets
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 17 December 2025, by [section 10(a)](../2025/80-climate-change-response-2050-target-and-other-matters-amendment-act-2025.md#LMS1547653) of the Climate Change Response (2050 Target and Other Matters) Amendment Act 2025 (2025 No 80).
+
+</details>
+
+<a id="LMS1562416"></a>
+
+#### 50 Commission to update advice to Minister on emissions budget and revisions to notified emissions budgets
+
+(1) The Commission must update the advice provided under [section 5ZA(1)](#LMS282032) in respect of the following to reflect the amendment to the 2050 target made by [section 4](../2025/80-climate-change-response-2050-target-and-other-matters-amendment-act-2025.md#LMS1547645) of the amendment Act:
+
+- (a) the emissions budget for the period 2036 to 2040:
+- (b) revisions to emissions budgets notified under [section 5ZD](#LMS282035).
+
+(2) The Commission must—
+
+- (a) prepare its updated advice in accordance with [section 5ZA(1) and (2)](#LMS282032); and
+- (b) despite [section 5ZA(4)(b)](#LMS282032), provide its updated advice to the Minister on or before 31 March 2027.
+
+(3) The Commission need not comply with [section 5ZA(3)](#LMS282032) before providing the updated advice to the Minister, but may consult on the proposed updated advice in accordance with [section 5N](#LMS282007).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 50: inserted, on 17 December 2025, by [section 10(a)](../2025/80-climate-change-response-2050-target-and-other-matters-amendment-act-2025.md#LMS1547653) of the Climate Change Response (2050 Target and Other Matters) Amendment Act 2025 (2025 No 80).
+
+</details>
+
 <a id="DLM160014"></a>
 
 ## Schedule 1 United Nations Framework Convention on Climate Change
@@ -21916,6 +22007,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Climate Change Response (2050 Target and Other Matters) Amendment Act 2025](../2025/80-climate-change-response-2050-target-and-other-matters-amendment-act-2025.md#LMS1547636) (2025 No 80)
 
 [Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025](../2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md#LMS1434644) (2025 No 52)
 
