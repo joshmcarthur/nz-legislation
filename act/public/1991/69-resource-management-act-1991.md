@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2025-11-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2025-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 November 2025
+**Version as at:** 17 December 2025
 
 **Assent:** 22 July 1991
 
@@ -12304,12 +12304,15 @@ no coastal permit shall be regarded as an authority for the holder to remove san
 
 (2) Despite anything in subsection (1), the period of an extant wastewater consent (as defined in [section 139B](#LMS1525982)), may be extended as specified in [section 139C](#LMS1525983).
 
+(3) Despite anything in subsection (1), the period of a resource consent to which [section 123C](#LMS1561217) applies is the period specified in that section.
+
 <details><summary>Amendment history</summary>
 
 - Section 123(1): amended, on 21 August 2025, by [section 44](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1460827) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
 - Section 123(1)(aa): inserted, on 27 August 2025, by [section 89(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463530) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 123(1)(ab): inserted, on 27 August 2025, by [section 89(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463530) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 123(2): inserted, on 27 August 2025, by [section 89(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463530) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 123(3): inserted, on 17 December 2025, by [section 4](../2025/77-resource-management-duration-of-consents-amendment-act-2025.md#LMS1556940) of the Resource Management (Duration of Consents) Amendment Act 2025 (2025 No 77).
 
 </details>
 
@@ -12366,6 +12369,56 @@ no coastal permit shall be regarded as an authority for the holder to remove san
 <details><summary>Amendment history</summary>
 
 - Section 123B: inserted, on 21 August 2025, by [section 45](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015057) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+
+</details>
+
+<a id="LMS1561217"></a>
+
+#### 123C Duration of certain current and continued consents
+
+(1) This section applies to—
+
+- (a) a resource consent that is current on the commencement date but due to expire before the close of 31 December 2027:
+- (b) a resource consent that expired before the commencement date, but only if,—
+  - (i) immediately before the commencement date, the holder was eligible to operate under the consent in reliance on [section 124](#DLM235206); and
+  - (ii) the holder’s application for a new consent had not been determined by the consent authority before the commencement date.
+
+(2) A resource consent—
+
+- (a) referred to in subsection (1)(a) is extended to the close of 31 December 2027:
+- (b) referred to in subsection (1)(b) is deemed to be reinstated and extended to the close of 31 December 2027.
+
+(3) However, if the resource consent relates to water, the consent expires on the earlier of—
+
+- (a) the close of 31 December 2027:
+- (b) the date that is 35 years after the date the consent commenced.
+
+(4) Despite subsection (3), a resource consent that relates to water expires on the close of 1 October 2026 if, on the commencement of this Act, the consent was deemed to be (or otherwise to be treated as) granted under this Act.
+
+(5) Any conditions applying to a resource consent or that applied to a resource consent before it expired (as the case may be) continue to apply unless a change to a condition is required as a consequence of extending the consent under this section.
+
+(6) However, any extension, or reinstatement and extension, of a consent under this section does not affect the application of [sections 125](#DLM235211), [127](#DLM235220), [128](#DLM235230), and [129](#DLM235238).
+
+(7) A consent authority must,—
+
+- (a) no later than 6 months after the commencement date, update a resource consent to which this section applies to record its new expiry date; and
+- (b) if applicable, continue to process and determine the application for the new consent unless it is withdrawn.
+
+(8) This section does not apply to any extant wastewater consent that has already been extended under [section 139C](#LMS1525983) or [139D](#LMS1525984).
+
+(9) In this section, **commencement date** means the date on which this section comes into force.
+
+(10) In subsections (3) and (4), a resource consent **relates to water** if it is—
+
+- (a) a water permit within the meaning of [section 87(d)](#DLM233848):
+- (b) a discharge permit (within the meaning of [section 87(e)](#DLM233848)) authorising—
+  - (i) a discharge of contaminant or water into water:
+  - (ii) a discharge of contaminant onto or into land, in the circumstances described in [section 15(1)(b)](#DLM231978):
+- (c) a land use consent under [section 9](#DLM231918) that includes associated discharges.
+
+<details><summary>Amendment history</summary>
+
+- Section 123C: inserted, on 17 December 2025, by [section 5](../2025/77-resource-management-duration-of-consents-amendment-act-2025.md#LMS1556944) of the Resource Management (Duration of Consents) Amendment Act 2025 (2025 No 77).
 
 </details>
 
@@ -37856,6 +37909,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Resource Management (Duration of Consents) Amendment Act 2025](../2025/77-resource-management-duration-of-consents-amendment-act-2025.md#LMS1556929) (2025 No 77)
 
 Ngāti Pāoa Claims Settlement Act 2025 (2025 No 61): [section 114](../2025/61-ngati-paoa-claims-settlement-act-2025.md#LMS797869)
 
