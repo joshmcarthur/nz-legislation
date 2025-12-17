@@ -9,9 +9,9 @@ assent: "2024-12-23"
 
 # Fast-track Approvals Act 2024
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/56-fast-track-approvals-act-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2024/56-fast-track-approvals-act-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2024/56-fast-track-approvals-act-2024.md) · [Official version](https://www.legislation.govt.nz/act/public/2024/56/en/2025-11-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/56-fast-track-approvals-act-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2024/56-fast-track-approvals-act-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2024/56-fast-track-approvals-act-2024.md) · [Official version](https://www.legislation.govt.nz/act/public/2024/56/en/2025-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 November 2025
+**Version as at:** 17 December 2025
 
 **Assent:** 23 December 2024
 
@@ -55,7 +55,7 @@ The purpose of this Act is to facilitate the delivery of infrastructure and deve
 
 **administering agency**—
 
-- (a) means the chief executive of a department that, with the authority of the Prime Minister, is responsible for the administration of a specified Act; and
+- (a) means the chief executive of a department that, with the authority of the Prime Minister, is responsible for the administration of a specified Act (other than the chief executives of the departments that, with the authority of the Prime Minister, are responsible for the administration of the [Heritage New Zealand Pouhere Taonga Act 2014](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005402) and the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)); and
 - (b) includes,—
   - (i) in relation to the [Heritage New Zealand Pouhere Taonga Act 2014](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005402), Heritage New Zealand Pouhere Taonga:
   - (ii) in relation to the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410), the EPA:
@@ -88,10 +88,11 @@ The purpose of this Act is to facilitate the delivery of infrastructure and deve
 
 **compensation declaration** has the meaning given in [section 186ZD](../1996/88-fisheries-act-1996.md#DLM398349) of the Fisheries Act 1996
 
-**competing application**, in relation to a substantive application (**application A**), means a substantive application or an application for an approval under a specified Act (**application B**) if the approval sought or applied for by application B—
+**competing application**, in relation to a substantive application (**application A**), means a substantive application or an application for an approval under a specified Act (**application B**) if—
 
-- (a) relates to the same natural and physical resources as an approval sought by application A; and
-- (b) could not be fully exercised (if at all) if the approval referred to in paragraph (a) were granted
+- (a) the approval sought or applied for by application B relates to the same natural and physical resources as an approval sought by application A; and
+- (b) the approval sought or applied for by application B could not be fully exercised (if at all) if the approval referred to in paragraph (a) were granted; and
+- (c) application B was lodged by someone other than the person who lodged application A
 
 **complex freshwater fisheries activity** means an activity that includes construction of any of the following:
 
@@ -99,8 +100,8 @@ The purpose of this Act is to facilitate the delivery of infrastructure and deve
 - (b) a permanent dam or diversion structure:
 - (c) works—
   - (i) that require disturbance to a water body, including diversions, in-stream operations, and removal of gravel, that persists for more than 3 months; or
-  - (ii) that are within 500 m of the coast and occur during the whitebaiting season; or
-  - (iii) that are in an area known to be used for trout, salmon, or native fish spawning and occur during the spawning season; or
+  - (ii) that require disturbance of any duration during the whitebaiting season to a water body within 500 m of the coast; or
+  - (iii) that require disturbance of any duration during the relevant spawning season to a water body that is known for the spawning of trout, salmon, or native fish; or
   - (iv) that require repeated disturbance to a water body and are temporary works for which there is a period of 6 months or less between each period of work
 
 **conservation area** has the meaning given in [clause 22](#LMS943442) of Schedule 6
@@ -138,6 +139,8 @@ The purpose of this Act is to facilitate the delivery of infrastructure and deve
 **Game Animal Council** means the council established under [section 6](../2013/98-game-animal-council-act-2013.md#DLM4105067) of the Game Animal Council Act 2013
 
 **General land owned by Māori** has the meaning given in [section 4](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289897) of Te Ture Whenua Maori Act 1993
+
+**Government policy statement** means a Government policy statement issued under [section 10A](#LMS1562778)
 
 **identified Māori land** means any of the following:
 
@@ -268,7 +271,14 @@ The purpose of this Act is to facilitate the delivery of infrastructure and deve
 - (a) means any local authority whose region or district the project area is in; and
 - (b) if a proposed approval in the referral application or an approval sought in the substantive application is one described in [section 42(4)(k)](#LMS981887) (marine consent), includes any local authority whose region or district is adjacent to the site where the relevant activity would be undertaken
 
-**reservation**, in relation to an approval described in [section 42(4)(a)](#LMS981887) or (b) regarding aquaculture activities to be undertaken in the coastal marine area, means a decision by a panel or a recommendation by the relevant chief executive that they are not satisfied that the aquaculture activities authorised by the approval will not have an undue adverse effect on fishing
+**relevant portfolio Minister** means a Minister of the Crown who, under the authority of a warrant or with the authority of the Prime Minister, is responsible for,—
+
+- (a) in relation to a proposed Government policy statement, a portfolio that is directly related to the subject of the proposed Government policy statement; or
+- (b) in relation to a project, either or both of the following:
+  - (i) a portfolio that is directly related to the nature of the project (for example, the Minister responsible for energy, in the case of a project to construct a solar farm):
+  - (ii) the administration of a specified Act that relates to a proposed approval for the project or to an approval being sought in the substantive application (for example, the Minister responsible for the administration of the [Heritage New Zealand Pouhere Taonga Act 2014](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005402), in the case of a project that requires an archaeological authority)
+
+**reservation**, in relation to an approval described in [section 42(4)(a) or (b)](#LMS981887) regarding aquaculture activities to be undertaken in the coastal marine area, means a decision by a panel or a recommendation by the relevant chief executive that they are not satisfied that the aquaculture activities authorised by the approval will not have an undue adverse effect on fishing
 
 **responsible agency** means the Secretary for the Environment
 
@@ -289,8 +299,8 @@ The purpose of this Act is to facilitate the delivery of infrastructure and deve
 - (b) weirs that comply with the conditions of [regulation 72](../../../secondary-legislation/pco-drafted/2020/174-resource-management-national-environmental-standards-for-freshwater-regulations.md#LMS364312) of the Resource Management (National Environmental Standards for Freshwater) Regulations 2020:
 - (c) works—
   - (i) that require active disturbance to a water body, including diversions, in-stream operations, and removal of gravel, that does not persist for more than 3 months; or
-  - (ii) that are within 500 m of the coast and do not occur during the whitebaiting season; or
-  - (iii) that are in an area known to be used for trout, salmon, or native fish spawning and do not occur during the spawning season; or
+  - (ii) that require disturbance of any duration outside the whitebaiting season to a water body within 500 m of the coast; or
+  - (iii) that require disturbance of any duration outside the relevant spawning season to a water body that is known for the spawning of trout, salmon, or native fish; or
   - (iv) that require repeated disturbance to a water body and are temporary works for which there is a period of more than 6 months between each period of work
 
 **substantive application** means an application under [section 42](#LMS981887) for 1 or more approvals for a listed project or a referred project
@@ -340,6 +350,19 @@ The purpose of this Act is to facilitate the delivery of infrastructure and deve
 - (b) the relevant specified Act, if they are not defined in the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) and are defined in the specified Act.
 
 (3) A reference in a schedule of this Act to an application for a particular approval, when used in relation to a substantive application, means the part of the substantive application that relates to that approval.
+
+<details><summary>Amendment history</summary>
+
+- Section 4(1) **administering agency** paragraph (a): amended, on 17 December 2025, by [section 4(1)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535252) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 4(1) **competing application**: replaced, on 17 December 2025, by [section 4(2)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535252) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 4(1) **complex freshwater fisheries activity** paragraph (c)(ii): replaced, on 17 December 2025, by [section 4(3)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535252) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 4(1) **complex freshwater fisheries activity** paragraph (c)(iii): replaced, on 17 December 2025, by [section 4(3)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535252) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 4(1) **Government policy statement**: inserted, on 17 December 2025, by [section 4(5)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535252) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 4(1) **relevant portfolio Minister**: inserted, on 17 December 2025, by [section 4(5)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535252) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 4(1) **standard freshwater fisheries activity** paragraph (c)(ii): replaced, on 17 December 2025, by [section 4(4)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535252) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 4(1) **standard freshwater fisheries activity** paragraph (c)(iii): replaced, on 17 December 2025, by [section 4(4)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535252) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
 
 <a id="LMS969947"></a>
 
@@ -472,6 +495,34 @@ This Act binds the Crown.
 (3) A failure to comply with this section does not of itself invalidate the performance of a function or duty or the exercise of a power under this Act.
 
 2020 No 35 [s 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md)
+
+<a id="LMS1562778"></a>
+
+#### 10A Government policy statements
+
+(1) The Minister may issue a Government policy statement.
+
+(2) The purpose of a Government policy statement is to state the Government’s policies about the regional or national benefits of certain types of infrastructure or development projects.
+
+(3) Before issuing a Government policy statement, the Minister—
+
+- (a) must consult the relevant portfolio Ministers; and
+- (b) may consult any other person the Minister thinks appropriate.
+
+(4) The responsible agency must—
+
+- (a) notify a Government policy statement in the *Gazette*; and
+- (b) make a Government policy statement available on an internet site administered by or on behalf of the responsible agency.
+
+(5) *See* [section 22(1A)](#LMS979047), which requires the Minister to consider a relevant Government policy statement when making a decision to accept or decline a referral application.
+
+(6) *See* [section 81(2)(aab)](#LMS978159), which requires a panel to consider a relevant Government policy statement when making a decision whether to grant an approval and set any conditions, or to decline the approval.
+
+<details><summary>Amendment history</summary>
+
+- Section 10A: inserted, on 17 December 2025, by [section 5](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535254) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
 
 <a id="LMS943314"></a>
 
@@ -760,7 +811,7 @@ If the Minister receives a referral application from the responsible agency unde
 
 #### 19 Report in relation to use of public conservation land
 
-(1) If a project area includes public conservation land, the Minister must, for the referral application, obtain and consider a report that is prepared by the Director-General of Conservation in accordance with this section.
+(1) If a project area includes public conservation land, the Minister must, for a referral application, obtain and consider a report that is prepared by the Director-General of Conservation in accordance with this section.
 
 (2) The report must set out—
 
@@ -769,6 +820,12 @@ If the Minister receives a referral application from the responsible agency unde
 - (c) if the referral application was required to include information under [paragraph (q) or (r) of section 13(4)](#LMS943280), advice on the matters set out in the applicable paragraph.
 
 (3) The report content required by subsection (2)(a) and (b) must be prepared by the Director-General of Conservation in consultation with every owner, administrator, or manager of the land who is not the Crown.
+
+<details><summary>Amendment history</summary>
+
+- Section 19(1): amended, on 17 December 2025, by [section 11](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535259) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
 
 <a id="LMS943293"></a>
 
@@ -856,6 +913,8 @@ If the Minister receives a referral application from the responsible agency unde
   - (i) would facilitate the project, including by enabling it to be processed in a more timely and cost-effective way than under normal processes; and
   - (ii) is unlikely to materially affect the efficient operation of the fast-track approvals process.
 
+(1A) For the purposes of subsection (1)(a), the Minister must consider a relevant Government policy statement.
+
 (2) For the purposes of subsection (1)(a), the Minister may consider—
 
 - (a) whether the project—
@@ -868,6 +927,7 @@ If the Minister receives a referral application from the responsible agency unde
   - (vii) will support climate change mitigation, including the reduction or removal of greenhouse gas emissions:
   - (viii) will support climate change adaptation, reduce risks arising from natural hazards, or support recovery from events caused by natural hazards:
   - (ix) will address significant environmental issues:
+  - (ixa) will promote competition in the grocery industry:
   - (x) is consistent with local or regional planning documents, including spatial strategies:
 - (b) any other matters the Minister considers relevant.
 
@@ -899,6 +959,13 @@ If the Minister receives a referral application from the responsible agency unde
 (8) Subsections (4) and (6) do not limit subsection (2)(b).
 
 2020 No 35 [s 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 22(1A): inserted, on 17 December 2025, by [section 12(1)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535260) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 22(2)(a)(ixa): inserted, on 17 December 2025, by [section 12(2)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535260) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
 
 ### Minister may determine that certain activities are not ineligible when making referral decision
 
@@ -966,13 +1033,21 @@ If the Minister receives a referral application from the responsible agency unde
 
 (1) A decision to decline a referral application may be made, in accordance with [section 21](#LMS983062),—
 
-- (a) before or after comments on the application are invited under [section 17(1)](#LMS943292):
-- (b) before or after a report on the application is obtained under [section 18](#LMS965767) or [19](#LMS978270):
-- (c) whether or not further information on the application is requested and provided under [section 20](#LMS943293).
+- (a) before or after comments are invited under [section 17(1)](#LMS943292):
+- (b) before or after a report is obtained under [section 18](#LMS965767) or [19](#LMS978270):
+- (c) whether or not further information is requested and provided under [section 20](#LMS943293).
 
 (2) However, if a report has been obtained, or if comments or further information have been sought and provided within the required time frame, the Minister must consider those things, along with the referral application, before deciding to decline the application.
 
 2020 No 35 [s 23(2), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 25(1)(a): amended, on 17 December 2025, by [section 13](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535261) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 25(1)(b): amended, on 17 December 2025, by [section 13](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535261) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 25(1)(c): amended, on 17 December 2025, by [section 13](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535261) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
 
 ### Steps if referral application accepted
 
@@ -1092,28 +1167,28 @@ If the Minister receives a referral application from the responsible agency unde
 - (a) a substantive application for a listed project or a referred project is to seek an approval described in [section 42(4)(a)](#LMS981887) (resource consent); and
 - (b) the authorised person for the project does not hold an existing resource consent for the same activity using some or all of the same natural resource.
 
-(2) Before lodging the substantive application, the authorised person must notify in writing each consent authority that has jurisdiction over an area where the approval would apply.
+(2) Before lodging the substantive application, the authorised person must notify in writing each regional council that is the consent authority for an area where the approval would apply.
 
-(3) A consent authority that receives the notice must, by written notice, advise the authorised person—
+(3) A regional council that receives the notice must, within 10 working days after receiving it, notify the authorised person in writing—
 
 - (a) of any existing resource consent to which [section 124C(1)(c)](../1991/69-resource-management-act-1991.md#DLM235210) or [165ZI](../1991/69-resource-management-act-1991.md#DLM236200) of the Resource Management Act 1991 would apply if the approval were to be applied for as a resource consent under that Act; or
 - (b) that there are no existing resource consents of that kind.
 
-(4) If there is an existing resource consent of the kind referred to in subsection (3)(a), the consent authority must notify the holder of the existing resource consent in writing that—
+(4) If there is an existing resource consent of the kind referred to in subsection (3)(a), the regional council must notify the holder of the existing resource consent in writing that—
 
-- (a) the consent authority has received notice under this section; and
+- (a) the regional council has received notice under this section; and
 - (b) the holder of the existing resource consent may—
   - (i) lodge an application for a resource consent under the Resource Management Act 1991 that is affected by [section 124](../1991/69-resource-management-act-1991.md#DLM235206) or [165ZH](../1991/69-resource-management-act-1991.md#DLM236097) of that Act; or
   - (ii) if the existing resource consent relates to a listed project or referred project for which a substantive application has not been lodged, lodge a substantive application that seeks an approval described in [section 42(4)(a)](#LMS981887) (resource consent) for the same activity as is authorised by the existing resource consent.
 
-(5) The consent authority must notify the authorised person in writing if the holder of the existing resource consent—
+(5) The regional council must notify the authorised person in writing if the holder of the existing resource consent—
 
-- (a) notifies the consent authority in writing that they do not propose to lodge an application described in subsection (4)(b); or
+- (a) notifies the regional council in writing that they do not propose to lodge an application described in subsection (4)(b); or
 - (b) does or does not lodge an application described in that subsection more than 3 months before the expiry of the existing resource consent.
 
 (6) The authorised person—
 
-- (a) must not lodge the substantive application until they receive a notice under subsection (3)(b) or (5) from each consent authority or for each existing resource consent, as the case may be; and
+- (a) must not lodge the substantive application until they receive a notice under subsection (3)(b) or (5) from each regional council or for each existing resource consent, as the case may be; and
 - (b) if they wish to lodge a substantive application after receiving those notices, must do so within 3 months after the date of the earliest notice.
 
 (7) If there is more than 1 authorised person for a project,—
@@ -1121,6 +1196,19 @@ If the Minister receives a referral application from the responsible agency unde
 - (a) subsection (1)(b) is met if none of the authorised persons hold the resource consent referred to in that paragraph; and
 - (b) any 1 of the authorised persons may comply with subsection (2) on behalf of all of them (and, if that occurs, each reference to an authorised person in subsections (3) and (5) must be read as a reference to that authorised person); and
 - (c) the reference to the authorised person in subsection (6) must be read as a reference to every authorised person who would be required by [section 42(2)(b)](#LMS981887) to jointly lodge the substantive application.
+
+<details><summary>Amendment history</summary>
+
+- Section 30(2): amended, on 17 December 2025, by [section 15(1)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535266) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 30(3): amended, on 17 December 2025, by [section 15(2)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535266) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 30(3): amended, on 17 December 2025, by [section 15(3)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535266) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 30(4): amended, on 17 December 2025, by [section 15(2)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535266) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 30(4)(a): amended, on 17 December 2025, by [section 15(2)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535266) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 30(5): amended, on 17 December 2025, by [section 15(2)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535266) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 30(5)(a): amended, on 17 December 2025, by [section 15(2)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535266) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 30(6)(a): amended, on 17 December 2025, by [section 15(2)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535266) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
 
 <a id="LMS1015663"></a>
 
@@ -1141,9 +1229,30 @@ If the Minister receives a referral application from the responsible agency unde
 
 <a id="LMS970446"></a>
 
-#### 32 Sections 33 to 36 apply to land exchange
+#### 32 Sections 32A to 36 apply to land exchange
 
-[Sections 33 to 36](#LMS970112) apply if a substantive application for a listed project or a referred project is to seek an approval described in [section 42(4)(f)](#LMS981887) (land exchange).
+[Sections 32A to 36](#LMS1562802) apply if a substantive application for a listed project or a referred project is to seek an approval described in [section 42(4)(f)](#LMS981887) (land exchange).
+
+<details><summary>Amendment history</summary>
+
+- Section 32 heading: amended, on 17 December 2025, by [section 16(1)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535267) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 32: amended, on 17 December 2025, by [section 16(2)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535267) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
+
+<a id="LMS1562802"></a>
+
+#### 32A Pre-lodgement consultation with Director-General of Conservation
+
+(1) Before lodging a land exchange application under [section 33](#LMS970112), the authorised person for the project must consult the Director-General of Conservation.
+
+(2) If there is more than 1 authorised person for a project, any 1 of the authorised persons may comply with subsection (1) on behalf of all of them.
+
+<details><summary>Amendment history</summary>
+
+- Section 32A: inserted, on 17 December 2025, by [section 17](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535269) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
 
 <a id="LMS970112"></a>
 
@@ -1201,13 +1310,16 @@ If the Minister receives a referral application from the responsible agency unde
 - (a) the persons and groups referred to in [section 53(2)(a) to (l)](#LMS969156); and
 - (b) the persons listed in [clause 25](#LMS1001138) of Schedule 6; and
 - (c) any persons or groups specified by the Minister under [section 27(3)(c)(iii)](#LMS943296); and
-- (d) any groups with recognised negotiation mandates for, or current negotiations for, Treaty settlements in the area of the proposed land exchange.
+- (d) any groups with recognised negotiation mandates for, or current negotiations for, Treaty settlements in the area of the proposed land exchange; and
+- (e) any other person the Director-General of Conservation considers appropriate.
 
-(2) For the purposes of subsection (1), [sections 53(3)](#LMS969156), [54](#LMS969158), and [55](#LMS1000546), including the time frames for comments and responses, apply—
+(2) For the purposes of subsection (1), [sections 54](#LMS969158) and [55](#LMS1000546), including the time frames for comments and responses, apply—
 
 - (a) as if references in those sections to a panel or the EPA were references to the Director-General of Conservation; and
 - (b) as if references in those sections to the area to which the substantive application relates were references to the area of the land exchange; and
 - (c) with any other necessary modifications.
+
+(2A) Any comments made by a relevant local authority or a relevant administering agency must be relevant to the proposed land exchange and the report that the Director-General is required to prepare under this section.
 
 **Director-General of Conservation prepares report**
 
@@ -1239,6 +1351,14 @@ If the Minister receives a referral application from the responsible agency unde
 **Applicant may lodge substantive application after receiving report**
 
 (9) The applicant must not lodge the substantive application for the project until they receive the report.
+
+<details><summary>Amendment history</summary>
+
+- Section 35(1)(e): inserted, on 17 December 2025, by [section 18(1)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535270) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 35(2): amended, on 17 December 2025, by [section 18(2)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535270) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 35(2A): inserted, on 17 December 2025, by [section 18(3)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535270) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
 
 <a id="LMS1001165"></a>
 
@@ -1848,13 +1968,20 @@ There is no requirement for a panel to hold a hearing in respect of a substantiv
 (1) Processing of a substantive application may be suspended in the following circumstances:
 
 - (a) by direction of the EPA under [section 61](#LMS985175):
-- (b) by direction of the Minister under [section 62](#LMS969216):
-- (c) at the discretion of the panel following a request under [section 64](#LMS969246) by the applicant:
+- (b) by direction of the panel convener under [section 62](#LMS969216):
+- (c) at the discretion of the panel convener or the panel following a request under [section 64](#LMS969246) by the applicant:
 - (d) if the EPA commissions advice under [section 68(2)(b)](#LMS1001173).
 
 (2) Any time frame under this Act that relates to the processing of a substantive application excludes any period during which processing of the application is suspended.
 
 2020 No 35 Schedule 6 [cl 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 60(1)(b): amended, on 17 December 2025, by [section 31(1)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535295) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 60(1)(c): amended, on 17 December 2025, by [section 31(2)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535295) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
 
 <a id="LMS985175"></a>
 
@@ -1880,17 +2007,17 @@ There is no requirement for a panel to hold a hearing in respect of a substantiv
 
 <a id="LMS969216"></a>
 
-#### 62 Minister may direct suspension in processing substantive application
+#### 62 Panel convener may direct suspension in processing substantive application
 
-(1) The Minister may, at any time after a substantive application has been provided to a panel, give a written direction, with reasons, to the EPA that processing of the application be suspended.
+(1) The panel convener may, at any time after a substantive application has been provided to a panel, give a written direction, with reasons, to the EPA that processing of the application be suspended.
 
-(2) The Minister may give a direction under subsection (1) if the Minister considers that—
+(2) The panel convener may give a direction under subsection (1) if the panel convener considers that—
 
 - (a) different or further approvals are required in respect of the project; and
 - (b) those approvals relate to the same specified Act as an approval that is sought in the substantive application; and
 - (c) the nature of the project would be better understood if the substantive application were amended to seek those approvals before the panel proceeds further.
 
-(3) If the EPA receives a direction from the Minister under subsection (1), the EPA must, within 5 working days after receiving the direction, give notice of the direction to—
+(3) If the EPA receives a direction from the panel convener under subsection (1), the EPA must, within 5 working days after receiving the direction, give notice of the direction to—
 
 - (a) the panel; and
 - (b) the relevant local authorities; and
@@ -1899,23 +2026,33 @@ There is no requirement for a panel to hold a hearing in respect of a substantiv
 - (e) if a recommendation has been requested from the relevant chief executive under [section 48](#LMS985131) and is yet to be made, the relevant chief executive; and
 - (f) if persons or groups have been invited to provide comments under [section 35](#LMS969695) or [53](#LMS969156), those persons or groups.
 
-(4) A notice under subsection (3) must include a copy of the direction and reasons received from the Minister by the EPA.
+(4) A notice under subsection (3) must include a copy of the direction and reasons received from the panel convener by the EPA.
 
 (5) The panel and a person referred to in subsection (3)(d) or (e) must suspend processing of the substantive application if they receive a notice under subsection (3).
 
 2020 No 35 Schedule 6 [cl 22(1)–(3), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 62 heading: amended, on 17 December 2025, by [section 32(1)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535297) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 62(1): amended, on 17 December 2025, by [section 32(2)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535297) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 62(2): amended, on 17 December 2025, by [section 32(2)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535297) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 62(3): amended, on 17 December 2025, by [section 32(2)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535297) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 62(4): amended, on 17 December 2025, by [section 32(2)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535297) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
+
 <a id="LMS985174"></a>
 
 #### 63 Resumption in processing substantive application following suspension under section 62
 
-(1) The Minister may, at any time, by notice in writing with reasons, withdraw the direction given to the EPA under [section 62](#LMS969216).
+(1) The panel convener may, at any time, by notice in writing with reasons, withdraw the direction given to the EPA under [section 62](#LMS969216).
 
-(2) Subsection (3) applies if the Minister's direction is withdrawn before the substantive application is amended to seek the different or further approvals referred to in [section 62(2)](#LMS969216).
+(2) Subsection (3) applies if the panel convener’s direction is withdrawn before the substantive application is amended to seek the different or further approvals referred to in [section 62(2)](#LMS969216).
 
-(3) If this subsection applies, the panel and any person notified under [section 62(3)(d) or (e)](#LMS969216) must resume processing the original substantive application from the date on which the Minister's direction is withdrawn.
+(3) If this subsection applies, the panel and any person notified under [section 62(3)(d) or (e)](#LMS969216) must resume processing the original substantive application from the date on which the panel convener’s direction is withdrawn.
 
-(4) Subsection (5) applies if a substantive application is amended to seek the further or different approvals referred to in [section 62(2)](#LMS969216) before the Minister's direction is withdrawn.
+(4) Subsection (5) applies if a substantive application is amended to seek the further or different approvals referred to in [section 62(2)](#LMS969216) before the panel convener’s direction is withdrawn.
 
 (5) If this subsection applies, the panel and any person notified under [section 62(3)(d) or (e)](#LMS969216) must—
 
@@ -1923,6 +2060,15 @@ There is no requirement for a panel to hold a hearing in respect of a substantiv
 - (b) resume processing the parts of the amended substantive application that relate to the approvals originally sought but, in doing so, observe the time frames set out in this Act that apply to the parts of the application described in paragraph (a).
 
 2020 No 35 Schedule 6 [cl 22(4), (6)–(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 63(1): amended, on 17 December 2025, by [section 33(1)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535298) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 63(2): amended, on 17 December 2025, by [section 33(2)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535298) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 63(3): amended, on 17 December 2025, by [section 33(2)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535298) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 63(4): amended, on 17 December 2025, by [section 33(2)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535298) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
 
 <a id="LMS969246"></a>
 
@@ -1932,12 +2078,12 @@ There is no requirement for a panel to hold a hearing in respect of a substantiv
 
 (2) A request may be made only in the period between—
 
-- (a) the time when the EPA provides the substantive application to the panel convener under [section 46](#LMS969148); and
+- (a) the time when the EPA provides the substantive application to the panel convener; and
 - (b) the time when a panel makes its decisions under [section 81](#LMS978159) on the approvals sought in the application.
 
-(3) A panel may, at its discretion, suspend the processing of a substantive application when a request is made under subsection (1).
+(3) When a request is made under subsection (1), the panel convener or, if a panel has been set up, the panel, may suspend the processing of a substantive application at their or its discretion.
 
-(4) If a panel grants a suspension, the EPA must give notice of the date on which the panel suspended processing of the application to—
+(4) If the panel convener or a panel grants a suspension, the EPA must give notice of the date on which the panel convener or the panel suspended processing of the application to—
 
 - (a) the applicant; and
 - (b) if advice or a report has been requested from a person under [section 51](#LMS982578) and is yet to be provided to the EPA, that person; and
@@ -1948,21 +2094,38 @@ There is no requirement for a panel to hold a hearing in respect of a substantiv
 
 2020 No 35 Schedule 6 [cl 23(1)–(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 64(2)(a): amended, on 17 December 2025, by [section 34(1)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535299) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 64(3): replaced, on 17 December 2025, by [section 34(2)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535299) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 64(4): amended, on 17 December 2025, by [section 34(3)(a)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535299) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 64(4): amended, on 17 December 2025, by [section 34(3)(b)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535299) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
+
 <a id="LMS982702"></a>
 
 #### 65 Resumption in processing of substantive application following suspension under section 64
 
 (1) An applicant granted a suspension under [section 64(3)](#LMS969246) may request in writing to the EPA that the processing of the substantive application be resumed.
 
-(2) If a request is made under subsection (1), the panel must resume processing the substantive application.
+(2) If a request is made under subsection (1), the panel convener or the panel must resume processing the substantive application.
 
 (3) The panel may decide under [section 66(2)(b)](#LMS969316) to resume processing the substantive application in the absence of a request under subsection (1).
 
-(4) If a panel resumes processing a substantive application under subsection (2) or (3), the EPA must give written notice of that fact, specifying the date on which the panel resumed processing, to the persons or groups notified of the suspension under [section 64(4)](#LMS969246).
+(4) If the panel convener or a panel resumes processing a substantive application under subsection (2) or (3), the EPA must give written notice of that fact, specifying the date on which the panel convener or the panel resumed processing, to the persons or groups notified of the suspension under [section 64(4)](#LMS969246).
 
 (5) A person referred to in [section 64(4)(b) or (c)](#LMS969246) must resume processing the substantive application if they receive a notice under subsection (4).
 
 2020 No 35 Schedule 6 [cl 23(6)–(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 65(2): amended, on 17 December 2025, by [section 35(1)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535300) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 65(4): amended, on 17 December 2025, by [section 35(1)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535300) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 65(4): amended, on 17 December 2025, by [section 35(2)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535300) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
 
 <a id="LMS969316"></a>
 
@@ -1975,18 +2138,26 @@ There is no requirement for a panel to hold a hearing in respect of a substantiv
 - (a) return the substantive application to the applicant; or
 - (b) resume processing the application.
 
-(3) The decision of a panel under this section must be notified in writing to—
+(3) The decision of the panel convener or a panel under this section must be notified in writing to—
 
 - (a) the persons or groups notified under [section 64(4)](#LMS969246); and
 - (b) the relevant administering agencies.
 
-(4) If a panel decides to return the substantive application, it must be returned together with written reasons for its return.
+(4) If the panel convener or a panel decides to return the substantive application, it must be returned together with written reasons for its return.
 
 (5) If a substantive application that has been returned is lodged again with the EPA, the application must be treated as a new application.
 
-(6) If a substantive application is suspended more than once, the total number of working days during which processing is suspended must not be more than 50.
+(6) If a substantive application is suspended more than once, the total number of working days during which processing is suspended must not be more than 100.
 
 2020 No 35 Schedule 6 [cl 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 66(3): amended, on 17 December 2025, by [section 36(1)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535301) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 66(4): amended, on 17 December 2025, by [section 36(1)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535301) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 66(6): amended, on 17 December 2025, by [section 36(2)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535301) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
 
 ### Further information, etc
 
@@ -2265,11 +2436,14 @@ Before a panel makes a decision under [section 81](#LMS978159) on an approval re
 
 (2) For the purpose of making the decision, the panel—
 
+- (aaa) must, if the substantive application relates to an unlisted project, consider the Minister’s reasons for accepting the referral application that are stated in the notice given by the responsible agency under [section 28(1)](#LMS943297):
+- (aab) must consider a relevant Government policy statement:
 - (a) must consider the substantive application and any advice, report, comment, or other information received by the panel under [section 51](#LMS982578), [52](#LMS1001297), [53](#LMS969156), [55](#LMS1000546), [58](#LMS987111), [67](#LMS969326), [68](#LMS1001173), [69](#LMS1012706), [70](#LMS985134), [72](#LMS1003746), or [90](#LMS1015671):
 - (b) must apply the applicable clauses set out in subsection (3) (*see* those clauses in relation to the weight to be given to the purpose of this Act when making the decision):
 - (c) must comply with [section 82](#LMS989549), if applicable:
 - (d) must comply with [section 83](#LMS989552) in setting conditions:
 - (e) may impose conditions under [section 84](#LMS989553):
+- (ea) may impose conditions under [section 84A](#LMS1562871):
 - (f) may decline the approval only in accordance with [section 85](#LMS989547).
 
 (3) For the purposes of subsection (2)(b), the clauses are as follows:
@@ -2292,7 +2466,7 @@ Before a panel makes a decision under [section 81](#LMS978159) on an approval re
 
 (4) When taking the purpose of this Act into account under a clause referred to in subsection (3), the panel must consider the extent of the project's regional or national benefits.
 
-(5) For the purposes of subsection (4), if the substantive application was made under [section 42(1)(b)](#LMS981887), the panel—
+(5) For the purposes of subsection (4), if the substantive application was made under [section 42(1)(aa) or (b)](#LMS981887), the panel—
 
 - (a) must treat the stage of the project to which the application relates as constituting the project; but
 - (b) may consider the regional or national benefits of the whole project, having regard to the likelihood that any later stages of the project will be completed.
@@ -2303,6 +2477,15 @@ Before a panel makes a decision under [section 81](#LMS978159) on an approval re
 - (b) may, in its discretion, consider the information as long as the panel has not made its decision under this section on the approval.
 
 (7) To avoid doubt, nothing in this section or [section 82](#LMS989549) or [85](#LMS989547) limits [section 7](#LMS943262).
+
+<details><summary>Amendment history</summary>
+
+- Section 81(2)(aaa): inserted, on 17 December 2025, by [section 40(1)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535309) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 81(2)(aab): inserted, on 17 December 2025, by [section 40(1)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535309) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 81(2)(ea): inserted, on 17 December 2025, by [section 40(2)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535309) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 81(5): amended, on 17 December 2025, by [section 40(3)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535309) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
 
 <a id="LMS989549"></a>
 
@@ -2332,6 +2515,25 @@ When exercising a discretion to set a condition under this Act, the panel must n
 (1) For the purposes of [section 7](#LMS943262), the panel may set conditions to recognise or protect a relevant Treaty settlement and any obligations arising under the [Marine and Coastal Area (Takutai Moana) Act 2011](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213102) or the [Ngā Rohe Moana o Ngā Hapū o Ngāti Porou Act 2019](../2019/19-nga-rohe-moana-o-nga-hapu-o-ngati-porou-act-2019.md#LMS16646).
 
 (2) This section applies in addition to, and does not limit, any other powers to set conditions under this Act.
+
+<a id="LMS1562871"></a>
+
+#### 84A Conditions relating to infrastructure
+
+(1) The panel may set conditions to ensure that the infrastructure in the project area or other infrastructure the project will rely on is or can be made adequate to support—
+
+- (a) the project; or
+- (b) the stage of the project to which the application relates.
+
+(2) This section applies in addition to, and does not limit, any other powers to set conditions under this Act.
+
+(3) To avoid doubt, a condition set under this section may impose an obligation on the applicant only.
+
+<details><summary>Amendment history</summary>
+
+- Section 84A: inserted, on 17 December 2025, by [section 41](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535311) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
 
 <a id="LMS989547"></a>
 
@@ -2503,6 +2705,36 @@ Despite [section 90](#LMS1015671), if information sensitive to an iwi or a hapū
 
 </details>
 
+<a id="LMS1562875"></a>
+
+#### 93A Directions to EPA
+
+(1) The Minister may give a general direction to the EPA in relation to the EPA’s performance and exercise of its functions, duties, and powers under this Act.
+
+(2) Subsection (1) does not authorise the Minister to give a direction—
+
+- (a) in relation to a statutorily independent function of the EPA under this Act; or
+- (b) that requires the performance or exercise, or prevents the performance or exercise, of a particular function, duty, or power in relation to a particular person or substantive application.
+
+(3) The Minister must—
+
+- (a) notify the direction in the *Gazette*; and
+- (b) make the direction available on an internet site administered by or on behalf of the EPA; and
+- (c) present a copy of the direction to the House of Representatives.
+
+(4) Before giving a direction under subsection (1), the Minister must comply with [section 115(1)](../2004/115-crown-entities-act-2004.md#DLM330364) of the Crown Entities Act 2004.
+
+(5) In this section, **statutorily independent function** means—
+
+- (a) any function that this Act provides must be carried out independently; or
+- (b) any matter in respect of which this Act provides that Ministers of the Crown may not give directions.
+
+<details><summary>Amendment history</summary>
+
+- Section 93A: inserted, on 17 December 2025, by [section 43](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535314) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
+
 <a id="LMS970055"></a>
 
 ### Subpart 4 Other provisions relating to approvals
@@ -2615,7 +2847,7 @@ Despite [section 90](#LMS1015671), if information sensitive to an iwi or a hapū
 - (a) the applicant (or, if the substantive application was lodged by more than 1 authorised person, the person who was proposed to hold the approval):
 - (b) any relevant local authority:
 - (c) the Attorney-General:
-- (d) any person or group that provided comments in response to an invitation given under this Act.
+- (d) any person or group that provided comments in response to an invitation given under [section 17(1)](#LMS943292) or [53(2)](#LMS969156) or any of [section 35(1)(a) to (d)](#LMS969695).
 
 (2) No appeal may be made to the Court of Appeal against a determination of the High Court under this section.
 
@@ -2637,7 +2869,13 @@ Despite [section 90](#LMS1015671), if information sensitive to an iwi or a hapū
   - (i) an aquaculture decision made by a panel in relation to the approval:
   - (ii) a decision made by a panel on an application under [clause 7](#LMS943469) of Schedule 8 (application for approval of person to carry out activity).
 
-1991 No 69 [s 149V](../1991/69-resource-management-act-1991.md#DLM2417792); 2023 No 46 [Schedule 10 cl 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+1991 No 69 [s 149V](../1991/69-resource-management-act-1991.md#DLM2417792); 2023 No 46 Schedule 10 [cl 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 99(1)(d): replaced, on 17 December 2025, by [section 45](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535992) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
 
 <a id="LMS943303"></a>
 
@@ -2723,7 +2961,7 @@ To avoid doubt, no right of appeal, review, or reconsideration under a specified
 
 In [subpart 2](#LMS970111) and [sections 104 to 112](#LMS1015675), unless the context otherwise requires,—
 
-**administering agency** has the meaning given in [section 4(1)](#LMS943260), and also includes the Ministry for Primary Industries, the Office for Māori Crown Relations—Te Arawhiti, and the Ministry of Māori Development—Te Puni Kōkiri in relation to their functions, duties, and powers under this Act
+**administering agency** has the meaning given in [section 4(1)](#LMS943260), and also includes the Ministry for the Environment, the Ministry for Culture and Heritage, the Ministry for Primary Industries, the Office for Māori Crown Relations—Te Arawhiti, and the Ministry of Māori Development—Te Puni Kōkiri in relation to their functions, duties, and powers under this Act
 
 **agency** means the EPA, the responsible agency, an administering agency, or a relevant local authority
 
@@ -2749,25 +2987,31 @@ In [subpart 2](#LMS970111) and [sections 104 to 112](#LMS1015675), unless the co
   - (iii) provides information to a panel in response to a request to do so; and
 - (b) any other class of persons specified as a third party by regulations.
 
+<details><summary>Amendment history</summary>
+
+- Section 103 **administering agency**: amended, on 17 December 2025, by [section 46](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1554910) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
+
 <a id="LMS1015675"></a>
 
 #### 104 Cost recovery
 
-(1) An agency may recover from a person who intends to lodge an application the actual and reasonable costs incurred by the agency in consulting and providing assistance to the person before the application is lodged (whether or not the application is subsequently lodged).
+(1) An agency may recover from a person who intends to lodge an application the actual and reasonable costs (determined in accordance with regulations made under [section 108](#LMS1012365), if any) incurred by the agency in consulting and providing assistance to the person before the application is lodged (whether or not the application is subsequently lodged).
 
 (2) If a person lodges an application,—
 
-- (a) the EPA may recover from the person the actual and reasonable costs incurred by the EPA and any other agency in performing or exercising their functions, duties, or powers under this Act in relation to the application; and
-- (b) the Minister may recover from the person the actual and reasonable costs incurred in relation to a panel and a panel convener in performing or exercising their functions, powers, and duties under this Act in relation to the application.
+- (a) the EPA may recover from the person the actual and reasonable costs (determined in accordance with regulations made under [section 108](#LMS1012365), if any) incurred by the EPA and any other agency in performing or exercising their functions, duties, or powers under this Act in relation to the application; and
+- (b) the Minister may recover from the person the actual and reasonable costs (determined in accordance with regulations made under [section 108](#LMS1012365), if any) incurred in relation to a panel and a panel convener in performing or exercising their functions, powers, and duties under this Act in relation to the application.
 
 (3) The following applies in relation to the recovery of costs incurred in respect of the preliminary steps set out in [sections 29 to 31](#LMS1015660) and [37 to 39](#LMS1015665):
 
 - (a) if a substantive application is not lodged,—
-  - (i) an agency may recover from the authorised person the actual and reasonable costs incurred by the agency in performing or exercising its functions, duties, or powers; and
-  - (ii) the Minister may recover from the authorised person the actual and reasonable costs incurred by the Minister in performing or exercising their functions, duties, or powers; and
+  - (i) an agency may recover from the authorised person the actual and reasonable costs (determined in accordance with regulations made under [section 108](#LMS1012365), if any) incurred by the agency in performing or exercising its functions, duties, or powers; and
+  - (ii) the Minister may recover from the authorised person the actual and reasonable costs (determined in accordance with regulations made under [section 108](#LMS1012365), if any) incurred by the Minister in performing or exercising their functions, duties, or powers; and
 - (b) if a substantive application is lodged,—
-  - (i) the EPA may recover from the applicant the actual and reasonable costs incurred by the EPA and any other agency in performing or exercising their functions, duties, or powers; and
-  - (ii) the Minister may recover from the applicant the actual and reasonable costs incurred in relation to a panel and a panel convener in performing or exercising their functions, powers, and duties.
+  - (i) the EPA may recover from the applicant the actual and reasonable costs (determined in accordance with regulations made under [section 108](#LMS1012365), if any) incurred by the EPA and any other agency in performing or exercising their functions, duties, or powers; and
+  - (ii) the Minister may recover from the applicant the actual and reasonable costs (determined in accordance with regulations made under [section 108](#LMS1012365), if any) incurred in relation to a panel and a panel convener in performing or exercising their functions, powers, and duties.
 
 (4) The EPA may recover from the applicant the costs of contributions made under [section 110](#LMS1015678) to the costs of relevant third parties.
 
@@ -2777,6 +3021,18 @@ In [subpart 2](#LMS970111) and [sections 104 to 112](#LMS1015675), unless the co
 - (b) subject to any power or duty under regulations to refund a fee or levy, reimburse the Minister or agency when the costs have been recovered.
 
 (6) This section does not affect a power in a specified Act to recover costs under that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 104(1): amended, on 17 December 2025, by [section 47](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1539347) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 104(2)(a): amended, on 17 December 2025, by [section 47](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1539347) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 104(2)(b): amended, on 17 December 2025, by [section 47](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1539347) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 104(3)(a)(i): amended, on 17 December 2025, by [section 47](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1539347) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 104(3)(a)(ii): amended, on 17 December 2025, by [section 47](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1539347) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 104(3)(b)(i): amended, on 17 December 2025, by [section 47](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1539347) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 104(3)(b)(ii): amended, on 17 December 2025, by [section 47](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1539347) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
 
 <a id="LMS1005460"></a>
 
@@ -2801,7 +3057,16 @@ In [subpart 2](#LMS970111) and [sections 104 to 112](#LMS1015675), unless the co
 - (b) estimated fees or charges, or fees or charges based on estimated costs, paid before the performance of the function, duty, or power, followed by reconciliation and 1 or more further payments or refunds:
 - (c) levies.
 
-(2) In the case of fees or charges described in subsection (1)(b), all interest accruing from the fee or charge in the period after payment is retained by the EPA and applied to the costs that may be recovered under [section 104](#LMS1015675).
+(2) Interest accruing from the fees, charges, and levies described in subsection (1) in the period after payment is retained by the EPA and applied to any 1 or more of the costs that may be—
+
+- (a) recovered under [section 104](#LMS1015675):
+- (b) met under [section 109(1)(a)](#LMS1012366) by the imposition of a levy.
+
+<details><summary>Amendment history</summary>
+
+- Section 106(2): replaced, on 17 December 2025, by [section 48](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535316) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
 
 <a id="LMS1015677"></a>
 
@@ -2827,6 +3092,10 @@ In [subpart 2](#LMS970111) and [sections 104 to 112](#LMS1015675), unless the co
 
 (1) Regulations may do any of the following:
 
+- (aaa) provide for the costs that may be recovered under [section 104(1), (2), or (3)](#LMS1015675), including by—
+  - (i) setting upper limits:
+  - (ii) setting out criteria for the quantification of costs:
+  - (iii) including or excluding certain categories of costs in or from the costs that may be recovered:
 - (a) set the amounts of fees and charges, estimated fees or charges, or fees or charges based on estimated costs (the **fees or charges**) for any matters for which costs may be recovered under [section 104](#LMS1015675):
 - (b) in the case of estimated fees or charges, set out a reconciliation process, which may be based on charging rates set by an agency, to establish any further payment or refund that may be required in respect of an application:
 - (c) set the method by which the amount of any fee or charge is to be calculated:
@@ -2836,7 +3105,8 @@ In [subpart 2](#LMS970111) and [sections 104 to 112](#LMS1015675), unless the co
 - (g) set—
   - (i) the method by which the amount of the contribution that may be claimed by a relevant third party is to be calculated; or
   - (ii) the amount of that contribution:
-- (h) set out the process required to be followed, or require a process publicly notified by the EPA to be followed, for a relevant third party to claim a contribution to their costs.
+- (h) set out the process required to be followed, or require a process publicly notified by the EPA to be followed, for a relevant third party to claim a contribution to their costs:
+- (i) provide for, or set out, a dispute resolution process in relation to costs sought to be recovered under [section 104](#LMS1015675).
 
 (2) If regulations made in relation to subsection (1)(e) authorise the EPA to grant an exemption, waiver, or refund,—
 
@@ -2852,6 +3122,13 @@ In [subpart 2](#LMS970111) and [sections 104 to 112](#LMS1015675), unless the co
 | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 108(1)(aaa): inserted, on 17 December 2025, by [section 49(1)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1537983) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 108(1)(i): inserted, on 17 December 2025, by [section 49(2)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1537983) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
 
 <a id="LMS1012366"></a>
 
@@ -3061,6 +3338,41 @@ In [subpart 2](#LMS970111) and [sections 104 to 112](#LMS1015675), unless the co
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
 
+<a id="LMS1562905"></a>
+
+#### 117A Order in Council to amend description in Schedule 2
+
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, amend [Schedule 2](#LMS943327) to amend—
+
+- (a) the project description of a listed project:
+- (b) the description of the approximate geographical location of a listed project.
+
+(2) The Minister must not make the recommendation unless the Minister is satisfied that the scope of the listed project will not be substantially different as a result of the amendment, taking into account—
+
+- (a) the significant regional or national benefits of the project; and
+- (b) the purpose of the project; and
+- (c) the location, scale, and nature of the works involved in the project.
+
+(3) To avoid doubt, no new projects may be added to the list in [Schedule 2](#LMS943327) by an Order in Council made under this section.
+
+(4) An Order in Council made under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 117A: inserted, on 17 December 2025, by [section 50](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535320) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
+
 <a id="LMS982206"></a>
 
 #### 118 Order in Council to amend Schedule 4
@@ -3176,11 +3488,237 @@ The following may not be lodged before 7 February 2025:
 - (d) information relating to an approval described in [section 42(4)(n)](#LMS981887) (mining permit) that would be lodged under [section 37](#LMS1015665):
 - (e) a substantive application.
 
+<a id="LMS1562943"></a>
+
+## Part 2 Provisions relating to Fast-track Approvals Amendment Act 2025
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2: inserted, on 17 December 2025, by [section 51(a)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1555190) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
+
+<a id="LMS1562928"></a>
+
+#### 5 Interpretation
+
+In this Part,—
+
+**amendment Act** means the [Fast-track Approvals Amendment Act 2025](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535227)
+
+**application** means any of the following:
+
+- (a) a land exchange application:
+- (b) a referral application:
+- (c) a substantive application
+
+**first commencement date** means the date on which the amendment Act comes into force under [section 2(1)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535241) of that Act (the day after the amendment Act receives Royal assent)
+
+**new clause** means the specified clause as amended, replaced, or inserted by the amendment Act
+
+**new section** means the specified section as amended, replaced, or inserted by the amendment Act
+
+**old section** means the specified section as in force immediately before being amended, replaced, or inserted by the amendment Act
+
+**second commencement date** means the date on which the amendment Act comes into force under [section 2(2)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535241) of that Act (31 March 2026).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 5: inserted, on 17 December 2025, by [section 51(a)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1555190) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
+
+### Transitional provisions relating to applications
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 17 December 2025, by [section 51(a)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1555190) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
+
+<a id="LMS1562930"></a>
+
+#### 6 Application of amendments to applications lodged before first commencement date
+
+(1) This Act, as in force immediately before the first commencement date, continues to apply in respect of an application lodged before the first commencement date.
+
+(2) However,—
+
+- (a) if the application is a referral application and it is not decided under [section 21](#LMS983062) before the first commencement date, new [section 22](#LMS979047) applies in respect of that application on and after the first commencement date:
+- (b) if the application is a substantive application and the approvals sought in the application have not been decided under section 81 before the first commencement date, the following provisions apply in respect of that application on and after the first commencement date:
+  - (i) new [section 60](#LMS969151):
+  - (ii) new [sections 62 to 66](#LMS969216):
+  - (iii) new [section 81](#LMS978159):
+  - (iv) new [section 84A](#LMS1562871):
+  - (v) new [clause 20](#LMS1013984) of Schedule 11:
+- (c) if the application is a substantive application and the approvals sought in the application have not been decided under [section 81](#LMS978159) before the second commencement date, the following provisions apply in respect of that application on and after the second commencement date:
+  - (i) new sections 68A and 68B:
+  - (ii) new [section 88](#LMS969626).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 6: inserted, on 17 December 2025, by [section 51(a)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1555190) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
+
+<a id="LMS1562931"></a>
+
+#### 7 Application of amendments to applications lodged between first commencement date and second commencement date
+
+(1) This Act, as in force on the first commencement date, continues to apply in respect of an application that is lodged—
+
+- (a) on or after the first commencement date; but
+- (b) before the second commencement date.
+
+(2) However, if the application is a substantive application and the approvals sought in the application have not been decided under [section 81](#LMS978159) before the second commencement date, the following provisions apply in respect of that application on and after the second commencement date:
+
+- (a) new sections 68A and 68B:
+- (b) new [section 88](#LMS969626).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 7: inserted, on 17 December 2025, by [section 51(a)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1555190) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
+
+<a id="LMS1562932"></a>
+
+#### 8 Application of amendments to applications lodged after second commencement date
+
+This Act, as in force on the second commencement date, applies in respect of an application that is lodged on or after the second commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 8: inserted, on 17 December 2025, by [section 51(a)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1555190) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
+
+<a id="LMS1562933"></a>
+
+#### 9 Application of clauses 10 to 14
+
+[Clauses 10 to 14](#LMS1562935) apply despite [clause 7](#LMS1562931) or [8](#LMS1562932) (whichever applies).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 9: inserted, on 17 December 2025, by [section 51(a)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1555190) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
+
+<a id="LMS1562935"></a>
+
+#### 10 Notification under section 11 if consultation undertaken before second commencement date
+
+(1) This clause applies if an applicant has, as at the second commencement date, consulted or started consulting under old [section 11](#LMS1001830).
+
+(2) The applicant is not required to notify any person or group referred to in [section 11(1)(b)](#LMS1001830) that the applicant consulted or started consulting before the second commencement date.
+
+(3) The applicant must notify any person or group referred to in [section 11(1)(b)](#LMS1001830) that the applicant has not consulted or started consulting before the second commencement date.
+
+(4) The applicant must finish their pre-commencement consultation.
+
+(5) [Section 13(4)(k)(i)](#LMS943280) applies, in respect of pre-commencement consultation, as if the reference to consultation undertaken for the purposes of [section 11(1)(a)](#LMS1001830) were a reference to consultation undertaken for the purposes of old [section 11](#LMS1001830).
+
+(6) In this clause, **pre-commencement consultation** means consultation that was completed or started under old [section 11](#LMS1001830) before the second commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 10: inserted, on 17 December 2025, by [section 51(a)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1555190) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
+
+<a id="LMS1562937"></a>
+
+#### 11 Notification under section 29 if consultation undertaken before second commencement date
+
+(1) This clause applies if an authorised person has, as at the second commencement date, consulted or started consulting under old [section 29](#LMS1015660).
+
+(2) The authorised person is not required to notify any person or group referred to in [section 29(1)(aa)](#LMS1015660) that the authorised person consulted or started consulting before the second commencement date.
+
+(3) The authorised person must notify any person or group referred to in [section 29(1)(aa)](#LMS1015660) that the authorised person has not consulted or started consulting before the second commencement date.
+
+(4) The authorised person must finish their pre-commencement consultation.
+
+(5) [Section 43(2)(a)(i)](#LMS965483) applies, in respect of pre-commencement consultation, as if the reference to [section 29](#LMS1015660) were a reference to old section 29.
+
+(6) In this clause, **pre-commencement consultation** means consultation that was completed or started under old [section 29](#LMS1015660) before the second commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 11: inserted, on 17 December 2025, by [section 51(a)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1555190) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
+
+<a id="LMS1562938"></a>
+
+#### 12 Identification of existing resource consent if notification provided before first commencement
+
+(1) This clause applies if an authorised person has, as at the first commencement date, notified 1 or more consent authorities under old [section 30(2)](#LMS1015662).
+
+(2) Old [section 30](#LMS1015662) continues to apply in respect of the substantive application.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 12: inserted, on 17 December 2025, by [section 51(a)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1555190) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
+
+<a id="LMS1562939"></a>
+
+#### 13 Appeal by person or group that received invitation to comment before first commencement date
+
+Old [section 99](#LMS943301) continues to apply in respect of any person or group that, before the first commencement date, received an invitation to comment under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 13: inserted, on 17 December 2025, by [section 51(a)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1555190) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
+
+<a id="LMS1562940"></a>
+
+#### 14 Interest on fees, charges, and levies paid before first commencement date
+
+[Section 106(2)](#LMS1015676) applies in respect of any fees, charges, and levies described in section 106(1) that are paid before the first commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 14: inserted, on 17 December 2025, by [section 51(a)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1555190) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
+
+### Transitional provision relating to consultation on Government policy statement
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 17 December 2025, by [section 51(a)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1555190) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
+
+<a id="LMS1562942"></a>
+
+#### 15 Consultation on Government policy statement undertaken before first commencement date
+
+Any consultation undertaken before the first commencement date that is of the kind referred to in new [section 10A(3)](#LMS1562778) must be treated as consultation required for the purposes of that section.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 15: inserted, on 17 December 2025, by [section 51(a)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1555190) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
+
 <a id="LMS943327"></a>
 
-## Schedule 2 Listed projects
+## Schedule 2 Listed projects with significant regional or national benefits
 
-[ss 4](#LMS943260), [117](#LMS1001298)
+[ss 4](#LMS943260), [117](#LMS1001298), [117A](#LMS1562905)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 heading: amended, on 17 December 2025, by [section 52(1)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535323) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Schedule 2 heading: amended, on 17 December 2025, by [section 52(2)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535323) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
 
 | **Authorised person** | **Project name** | **Project description** | **Approximate geographical location** |
 | --- | --- | --- | --- |
@@ -3220,9 +3758,9 @@ The following may not be lodged before 7 February 2025:
 | Gisborne District Council | Tokomaru Bay Legacy Landfill Contaminated Land Remediation | Remove and remediate the historic contaminated landfill and site to return the site to its original floodplain state | Refuse Transfer Station site at the end of Paikea St, 31 Paikea Street, Tokomaru Bay, and abutting the true left bank of a meander in the Mangahauini River |
 | Golden Ridge Farm Limited, Golden Ridge Park Limited, Industre Property Rua Limited, Southpark Agri Development Limited, Theodoor Bongers Limited, Hamilton City Council | Southern Links 1 | Subdivide land and develop approximately 1035 residential allotments across approximately 48 hectares, and land for industrial activity across approximately 66 hectares | 3 to 4 kilometres southwest of Hamilton City Centre, Waipa District, partially bound by State Highway 3 to the southeast, the North Island Main Trunk Rail to the northeast, and the Hamilton Southern Links designation to the west |
 | Grassmere Estates Limited | Grassmere Residential Development | Develop approximately 528 residential dwellings | 17 hectares at 45, 57, 59, 63, and 69 Grassmere Street, Papanui, Christchurch |
-| Harmony Energy NZ #5 Limited | Bunnythorpe Solar Farm | Construct and operate a solar farm of approximately 660,000 solar panels, and connect and supply electricity to the national grid | 433 hectares at Bunnythorpe, Manawatū-Whanganui |
-| Harmony Energy NZ #6 Limited | Hinuera Solar Farm | Construct and operate a solar farm of approximately 180,000 solar panels, and connect and supply electricity to the national grid | 152 hectares at Hinuera, Waikato |
-| Harmony Energy NZ #8 Limited | Huirangi Solar Farm | Construct and operate a solar farm of approximately 165,000 solar panels, and connect and supply electricity to the national grid | 433 hectares at Huirangi, Taranaki |
+| Harmony Energy NZ #5 Limited | Bunnythorpe Solar Farm | Construct, operate, and maintain a solar farm and battery energy storage facility with an installed capacity of approximately 400 MW DC, and connect and supply electricity to the national grid | 433 hectares at Bunnythorpe, Manawatū-Whanganui |
+| Harmony Energy NZ #6 Limited | Hinuera Solar Farm | Construct, operate, and maintain a solar farm and battery energy storage facility with an installed capacity of approximately 100 MW DC, and connect and supply electricity to the national grid | 152 hectares at Hinuera, Waikato |
+| Harmony Energy NZ #8 Limited | Huirangi Solar Farm | Construct, operate, and maintain a solar farm and battery energy storage facility with an installed capacity of approximately 100 MW DC, and connect and supply electricity to the national grid | 150 hectares near Huirangi, Taranaki |
 | ImpactMarine (Bluff) Limited | Impact Marine—Sustainable and Climate Resilient Aquaculture on Land in Southland | Construct and operate an on-land salmon farm and processing facility, including—<br>- a land-based recirculatory aquaculture system salmon farm<br>- hatchery, smolt and grow-out facilities, and a processing plant and buildings | 250 Ocean Beach Road and 68 Nicol Road, Bluff, Southland |
 | Invercargill City Council | Alternate Water Supply Project | Develop a secondary water source for Invercargill from groundwater bores, including a treatment facility, additional water storage, and pumping infrastructure | 1276 Bluff Highway, Awarua, Southland |
 | K B Contracting & Quarries Limited | Miners Road Northern Expansion | Expand existing aggregate extraction activities over a 25-to-30-year period | 405, 431, 441, and 455 Old West Coast Road, Christchurch |
@@ -3232,9 +3770,9 @@ The following may not be lodged before 7 February 2025:
 | Kings Quarry Limited | Kings Quarry Expansion—Stages 2 and 3 | Expand existing quarrying activities to enable the extraction and processing of up to approximately 500,000 tonnes per annum for up to 100 years (up to 60 years for Stage 2 and up to 40 years for Stage 3) | 60 hectares (of 152-hectare total site) at 306 Pebble Brook Road, Wainui, Auckland |
 | Kingsgate Holdings Limited | Kingsgate—Oriana Reserve | Develop approximately 93 to 97 residential dwellings | 219 to 235 Tremaine Avenue and 16 to 18 Henley Court, Palmerston North |
 | Kiwi Property Holdings No. 2 Limited | Drury Metropolitan Centre–Consolidated Stages 1 and 2 | Develop land for future residential activity and a commercial retail centre (including, approximately, 10,000 square metres commercial, 56,000 square metres retail, and 2,000 square metres community activity) | 53.2 hectares within the Drury Centre Precinct, bound by Flanagan Road, Brookfield Road, and Fitzgerald Road, at 61 and 97 Brookfield Road, 133, 139, 155, 173, and 189 Fitzgerald Road, and 68, 108, 120, 124, 128, and 132 Flanagan Road, South Auckland |
-| KiwiRail Holdings Limited | Crosstown (Avondale–Southdown) Corridor | Complete a cross-isthmus rail corridor connecting Avondale and Westfield Junction, via Onehunga, by—<br>- constructing an approximately 13 kilometre, 2-track, railway from Avondale via Wesley, Mt Roskill, and Onehunga to KiwiRail’s Southdown freight hub<br>- connecting the corridor to the existing North Island Main Trunk via Westfield Junction | Between Avondale (PAK’nSAVE New North Road) and Westfield Junction, Auckland |
-| KiwiRail Holdings Limited | Four Tracking Westfield to Pukekohe | Widen the existing rail corridor and expand the North Island Main Trunk between Westfield Junction (Newmarket) and Pukekohe (approximately 38 kilometres) from a 2-track to 4-track railway, including—<br>- grade-separating Westfield Junction<br>- widening bridges, removing level crossings, and changing the configuration of station platforms<br>- new track, signals, and electrified lines | 38 kilometres of the North Island Main Trunk between Westfield Newmarket and Pukekohe |
-| KiwiRail Holdings Limited | Lower North Island Integrated Rail Mobility and PBC—Stage RS4.3 | Upgrade existing rail network, comprising new or extended passing loops, additional stabling (Wellington and Palmerston North), a new depot and stabling facility (Masterton), and station upgrades (north of Waikanae and Wairarapa) | National rail network, comprising—<br>- Wairarapa Line (between Wellington and Masterton)<br>- North Island Main Trunk Line (between Wellington and Palmerston North) |
+| KiwiRail Holdings Limited | Crosstown (Avondale–Southdown) Corridor | Complete a cross-isthmus rail corridor connecting Avondale and Westfield Junction, via Onehunga, by—<br>- constructing an approximately 13-kilometre, 2-track railway from Avondale via Wesley, Mt Roskill, and Onehunga to KiwiRail’s Southdown freight hub<br>- constructing up to 6 new railway stations for metro passenger services<br>- connecting the corridor to the existing North Island Main Trunk via a modified grade-separated Westfield Junction | Between Avondale (PAK’nSAVE New North Road) and Westfield Junction, Auckland |
+| KiwiRail Holdings Limited | Four Tracking Westfield to Pukekohe | Widen the existing rail corridor and expand the North Island Main Trunk between Westfield Junction and Pukekohe (approximately 38 kilometres) from a 2-track to 4-track railway, including—<br>- grade-separating Westfield Junction<br>- widening bridges, removing level crossings, and modifying stations, including modifying the configuration of station platforms<br>- new track, signals, and electrified lines | 38 kilometres of the North Island Main Trunk between Westfield and Pukekohe |
+| KiwiRail Holdings Limited | Lower North Island Integrated Rail Mobility and PBC—Stage RS4.3 | Upgrade existing rail network, comprising—<br>- new or extended passing loops<br>- additional stabling (Wellington and Palmerston North)<br>- a new depot and stabling facility (Masterton)<br>- station upgrades (north of Waikanae and Wairarapa)<br>- the duplication of tracks between Pukerua Bay and Paekākāriki (referred to as North–South Junction) and on approach to Waikanae Station | National rail network, comprising—<br>- Wairarapa Line (between Wellington and Masterton)<br>- North Island Main Trunk Line (between Wellington and Palmerston North) |
 | KiwiRail Holdings Limited | Marsden Point Rail Link | Construct and operate an approximately 19 kilometre rail link corridor connection | From the North Auckland line at Oakleigh via Mata Hill, along the Ruakākā River to Northport, Marsden Point, Northland |
 | KM & MG Holdings Limited | Plimmerton Farm | Develop approximately 2,400 residential dwellings, a commercial area, and a retirement village, and enable the potential development of a school | 18 State Highway 59, Plimmerton, Porirua |
 | Lake Ōmāpere Trust | The Lake Ōmāpere Restoration | Dredge and construct wetland and water-level management infrastructure to restore the mauri and water quality of Lake Ōmāpere and provide for the long-term sustainable use of the lake, and a potential irrigation water supply | Lake Ōmāpere, Northland |
@@ -3256,20 +3794,20 @@ The following may not be lodged before 7 February 2025:
 | Mt Iron Junction Limited | Mt Iron Junction Housing Scheme | Develop approximately 263 high-density residential dwellings, a childcare centre, a retail building, a restaurant, a service station, and parks | 237 Wānaka to Luggate Highway, Wānaka |
 | Napier City Council | Taradale and Awatoto Borefields/Water Treatment Plants | Increase capacity at existing bore field sites, including drilling new bores (up to 3 at each site), decommissioning existing bores, and water treatment plant improvements | Taradale bore field, 294 Guppy Road, Taradale, Napier, and Awatoto bore field, 94 Awatoto Road, Meeanee, Napier |
 | National Green Steel Limited | Green Steel | Construct and operate a structural steel manufacturing plant, including—<br>- a scrap-steel shredding plant<br>- electric furnaces to produce structural steel<br>- a solar farm to provide electricity needed to operate the plant<br>- buildings, access roads, and hardstand areas<br>- screening and planting to attenuate noise | 53 hectares at 61 Hampton Downs Road, Hampton Downs |
-| New Zealand Transport Agency Waka Kotahi | Alternative to the Brynderwyn Hills | Plan, design, and construct a road intended as an alternative to the State Highway 1 Brynderwyn Hills route | State Highway 1 Brynderwyn Hills, between Kaiwaka and Waipu, Northland (likely including the State Highway 1–State Highway 12 intersection) |
+| New Zealand Transport Agency Waka Kotahi | Alternative to the Brynderwyn Hills | Develop a road and associated infrastructure between Te Hana and State Highway 15 (Port Marsden Highway) or 1 or more sections of road between those 2 points | Between Te Hana and the State Highway 1 and State Highway 15 (Port Marsden Highway) intersection |
 | New Zealand Transport Agency Waka Kotahi | End of Life Bridge Replacement Programme | Replace 8 end-of-life state highway bridges | Bridges on the state highway network throughout New Zealand—<br>- State Highway 25 Boundary Creek Bridge, Te Mata, Coromandel<br>- State Highway 3 Manapepeki No 2 Culvert, between Mt Messenger and Tongapōrutu, New Plymouth, Taranaki<br>- State Highway 43 Kururau Stream Water Drive, Aukopae, King Country, Manawatū–Wanganui<br>- State Highway 36 Hauraki Stream Culvert, Hamurana, Bay of Plenty<br>- State Highway 25 Ramarama Stream Bridge, Whiritoa, Waikato<br>- State Highway 82 Waihao North Bridge, Waimate, Waihao Downs, Canterbury<br>- State Highway 27 Ohinekaua Stream Bridge, Tahuna Patetonga Road, Waikato<br>- State Highway 6 Coal Creek Overbridge, Greymouth, West Coast |
-| New Zealand Transport Agency Waka Kotahi | Hamilton Southern Links | Develop a network of state highway and urban arterial routes to support Hamilton’s planned southern growth (approximately 21 kilometres of state highway and 11 kilometres of local arterial road) | State Highway 1 from Kahikatea Drive to the Waikato Expressway at Tamahere, and State Highway 3 from Hamilton Airport to central and east Hamilton |
-| New Zealand Transport Agency Waka Kotahi | Hawke’s Bay Expressway | Upgrade the existing state highway between Napier and Hastings, including—<br>- 2 additional lanes (1 in each direction) along approximately 24 kilometres of highway<br>- approximately 3 to 5 interchanges and 3 to 4 bridge upgrades between Watchman Road and Pakipaki<br>- altering the existing designation, and additional land acquisition outside of that designation | State Highway 2 between Napier and Hastings, Hawke’s Bay |
-| New Zealand Transport Agency Waka Kotahi | Hope Bypass | Construct approximately 4.2 kilometres of new highway bypassing Richmond and Hope townships, altering the existing designation, and additional land acquisition outside of that designation | Parallel to existing Gladstone Road, State Highway 6, Richmond and Hope townships, Tasman |
-| New Zealand Transport Agency Waka Kotahi | Mill Road | Works on approximately 21 kilometres of road between the Redoubt Road interchange on State Highway 1 in Manukau to the proposed Drury South interchange on State Highway 1 in Drury, including developing new roads and upgrading existing roads, altering the existing designation, and additional land acquisition outside of that designation | Redoubt Road interchange on State Highway 1 in Manukau to the proposed Drury South interchange on State Highway 1 in Drury, Auckland |
-| New Zealand Transport Agency Waka Kotahi | North West Rapid Transit | Develop a rapid transit link between Brigham Creek and Auckland City Centre, including connections to local roads and existing transit infrastructure, and a bi-directional offline busway | Alongside State Highway 16 Northwest Auckland to Auckland central |
+| New Zealand Transport Agency Waka Kotahi | Hamilton Southern Links | Develop 1 or more roads and associated infrastructure to support Hamilton’s planned southern growth, including by—<br>- improving existing roads (including State Highways 1, 1C, and 3) and any associated infrastructure<br>- developing new roads and any associated infrastructure | State Highway 1 from Kahikatea Drive to the Waikato Expressway at Tamahere, State Highway 1C between State Highways 23 and 3, and State Highway 3 from Hamilton Airport to central and east Hamilton |
+| New Zealand Transport Agency Waka Kotahi | Hawke’s Bay Expressway | Upgrade the existing State highway between the vicinity of Pakipaki and Taradale | State Highway 2 between Pakipaki and Taradale |
+| New Zealand Transport Agency Waka Kotahi | Hope Bypass | Undertake State highway improvements in 1 or more sections of new or existing road between the Salisbury Road extension to south of Hope township, including a new roading section bypassing Richmond and Hope townships | Richmond Deviation and associated intersections and the new highway section parallel to existing Gladstone Road, State Highway 6, Richmond and Hope townships, Tasman |
+| New Zealand Transport Agency Waka Kotahi | Mill Road | Develop works in 1 or more sections of new or existing road between the Redoubt Road interchange on State Highway 1 in Manukau and the proposed Drury South interchange on State Highway 1 in Drury | Redoubt Road interchange on State Highway 1 in Manukau to the proposed Drury South interchange on State Highway 1 in Drury, Auckland |
+| New Zealand Transport Agency Waka Kotahi | North West Rapid Transit | Develop a rapid transit link and associated infrastructure and connections between Brigham Creek and Auckland City centre, which may be progressed in 1 or more sections of new or existing road between those 2 points | Alongside State Highway 16 Northwest Auckland to Auckland central |
 | New Zealand Transport Agency Waka Kotahi | State Highway 1 Cambridge to Piarere Long Term Improvements Project | Construct a 4-lane, approximately 16 kilometre highway from the southern end of the Waikato Expressway at Cambridge to the intersection of State Highway 1 and State Highway 29 at Piarere | State Highway 1 Cambridge to Piarere |
-| New Zealand Transport Agency Waka Kotahi | State Highway 1 North Canterbury—Woodend Bypass Project (Belfast to Pegasus) | Extend the State Highway 1 Christchurch Northern Corridor between Belfast and Pegasus by approximately 4 kilometres, altering the existing designation, and additional land acquisition outside of that designation | State Highway 1 North Canterbury |
-| New Zealand Transport Agency Waka Kotahi | State Highway 1 Wellington Improvements | Improve State Highway 1 between the Terrace Tunnel and Kilbirnie, including constructing either a second Mt Victoria Tunnel and Basin Reserve improvements or a long tunnel that bypasses the central city | North of Terrace Tunnel to Kilbirnie, Wellington City |
-| New Zealand Transport Agency Waka Kotahi | State Highway 1 Whangārei to Port Marsden Highway | Upgrade approximately 22 kilometres of State Highway 1 between Whangārei and State Highway 15 to 4 lanes and associated intersection upgrade, altering the existing designation, and additional land acquisition outside of that designation | State Highway 1, Whangārei, to State Highway 1 and State Highway 15 (Port Marsden Highway) intersection |
-| New Zealand Transport Agency Waka Kotahi | State Highway 16 North West Alternative State Highway | Construct a new 4-lane dual carriageway motorway and upgrade Brigham Creek interchange, connecting Redhills North and State Highway 16 west of Kumeū-Huapai, as an alternative to the existing State Highway 16, altering the existing designation, and additional land acquisition outside of that designation | State Highway 16 Auckland (west) |
+| New Zealand Transport Agency Waka Kotahi | State Highway 1 North Canterbury—Woodend Bypass Project (Belfast to Pegasus) | Extend the State Highway 1 Christchurch Northern Corridor between Belfast and Pegasus | State Highway 1 North Canterbury |
+| New Zealand Transport Agency Waka Kotahi | State Highway 1 Wellington Improvements | Improve State Highway 1 between north of the Terrace Tunnel and Kilbirnie, including associated infrastructure and connections | North of Terrace Tunnel to Kilbirnie, Wellington City |
+| New Zealand Transport Agency Waka Kotahi | State Highway 1 Whangārei to Port Marsden Highway | Develop a road and associated infrastructure between Whangārei and State Highway 15 (Port Marsden Highway) or 1 or more sections of road between those 2 points | State Highway 1, Whangārei to State Highway 1 and State Highway 15 (Port Marsden Highway) intersection |
+| New Zealand Transport Agency Waka Kotahi | State Highway 16 North West Alternative State Highway | Develop a road and associated infrastructure connecting Redhills North and State Highway 16 west of Kumeū-Huapai, which may be progressed in 1 or more sections of new corridor between those 2 points | State Highway 16 Auckland (west) |
 | New Zealand Transport Agency Waka Kotahi | State Highway 25 Pepe Stream Bridge Replacement | Replace the existing one-way bridge and footpath bridge with a new 2-lane bridge with a shared path | Pepe Stream Bridge, Tairua |
-| New Zealand Transport Agency Waka Kotahi | State Highway 29 Tauriko Network Connections (including Omanawa Bridge replacement) | Develop State Highway 29 and State Highway 29A, including to the Port of Tauranga, and replace the Omanawa Bridge | State Highway 29 and State Highway 29A area |
+| New Zealand Transport Agency Waka Kotahi | State Highway 29 Tauriko Network Connections (including Omanawa Bridge replacement) | Upgrade existing, and construct new, roading corridor between the vicinity of the Omanawa Road/State Highway 29 intersection and the Takitimu Northern Link interchange, together with upgrades to connections between State Highway 29 and State Highway 36 at the intersection with Taurikura Drive and State Highway 29A, through to the Oropi Road–State Highway 29A roundabout, including associated infrastructure and connections or 1 or more sections of new or existing road between the points | State Highway 29 and State Highway 29A area |
 | New Zealand Transport Agency Waka Kotahi | Takitimu North Link—Stage 2 | Construct a 4-lane, median divided highway to replace existing State Highway 2 corridor between Te Puna and Ōmokoroa, including altering the existing designation | Between Te Puna and Ōmokoroa, Bay of Plenty |
 | Ngā Pōtiki a Tamapahore Trust | Tara Road Development | Develop approximately 605 residential allotments, including constructing approximately 400 dwellings (no less than 30% quality affordable housing) and an approximately 2.5-hectare commercial precinct | Tara Road, Papamoa, bounded by Tara Road to the north and the Tauranga Eastern Link (State Highway 2) to the south |
 | Ngāi Tahu Property Development Holdings (registered as NTP Development Holdings Limited) | Pound Road Industrial Development | Subdivide land and develop industrial lots (approximately 50 lots ranging between 2,000 square metres and 1.5 hectares and comprising approximately 84 lots across the full site) | 61.4 hectares northwest of Pound Road, east of Barters Road, Christchurch |
@@ -3281,8 +3819,8 @@ The following may not be lodged before 7 February 2025:
 | Oceana Gold (New Zealand) Limited | Waihi North | In stages, expand the existing gold and silver mining operations, including establishing new open pit and underground mines, and extending the life of the mine from expiry in 2030 to 2040, including—<br>- exploration drill sites within Department of Conservation land, including 4 ventilation shafts and 4 new geotechnical drilling sites<br>- a new underground mine at Wharekirauponga with associated twin decline access to explore and mine including 4 ventilation or escapeway shafts capped at surface<br>- a new open pit on Oceana Gold (New Zealand) Limited’s private land at Gladstone Hill (with capacity to co-dispose waste and tailings)<br>- a third tailings storage facility plus a new rock storage facility (with capacity to co-dispose waste and encapsulated filtered tailings) | 43 Moresby Avenue, Waihi, Waikato, and across 7 areas described as Wharekirauponga Underground Mine (Area 1), Willows Road Farm (Area 2), Wharekirauponga Access Tunnel Corridor (Area 3), Services Trench Corridor (Area 4), Gladstone Open Pit and Waihi Surface Facilities Area (Area 5), Northern Rock Stack (Area 6), and Tailings Storage Facility 3 (Area 7) |
 | Port of Auckland Limited | Bledisloe North Wharf and Fergusson North Berth Extension | Construct a new reinforced concrete-piled wharf structure at the Bledisloe Terminal, a reinforced concrete-piled extension to the existing Fergusson North Berth, a cruise passenger terminal, and fendering | Land and coastal marine area at the Port of Auckland, 1 to 9 Quay Street, Auckland |
 | Port of Tauranga Limited | Capital and Maintenance Dredging Reconsenting | Expand and maintain the navigation channels at the Port of Tauranga by removing dredging material from the coastal marine area and depositing the material at offshore sites | Coastal marine area (being adjacent to the Port of Tauranga) within and outside Tauranga Harbour (being the shipping channels and associated disposal grounds for dredged sediment) |
-| Port of Tauranga Limited | Stella Passage Development | In stages, extend the Sulphur Point wharf, including associated reclamation and dredging of the seabed | 8.5 hectares of the coastal marine area within Tauranga Harbour at Sulphur Point and Mount Maunganui |
-| Precinct Properties New Zealand Limited | The Downtown Carpark Redevelopment—Te Pūmanawa o Tāmaki | Demolish the existing Downtown Carpark Building and develop an approximately 170,000 square metre mixed-use commercial and residential precinct comprising 2 towers (approximately 56 levels, and approximately 41 levels, respectively), 3 podium buildings, and a laneway network, for—<br>- commercial office space<br>- residential space (providing approximately 300 to 350 apartments)<br>- retail and hospitality<br>- a new civic space<br>- a 5-level basement for approximately 613 carparks | 2 Lower Hobson Street, 29 Customs Street (Aon House), 188 Quay Street (HSBC Tower), and 204 Quay Street, Auckland Central |
+| Port of Tauranga Limited | Stella Passage Development | In stages, extend the Sulphur Point wharf and Mount Maunganui wharves, including associated reclamation and dredging of the seabed | Coastal marine area within Tauranga Harbour at Sulphur Point and Mount Maunganui |
+| Precinct Properties New Zealand Limited | The Downtown Carpark Redevelopment—Te Pūmanawa o Tāmaki | Demolish the existing Downtown Carpark Building and develop an approximately 170,000-square-metre gross building area mixed-use commercial and residential precinct comprising 2 towers (approximately 55 levels and approximately 45 levels, respectively), 3 podium buildings, and a laneway network, for—<br>- commercial office space<br>- residential space (providing apartments and a hotel)<br>- retail and hospitality<br>- a new civic space<br>- a 4-level basement for carparks | 2 Lower Hobson Street, 29 Customs Street (Aon House), 188 Quay Street (HSBC Tower), and 204 Quay Street, Auckland Central |
 | Rangitoopuni Developments Limited Partnership | Rangitoopuni | Subdivide land and develop approximately 210 residential allotments and an approximately 350-unit retirement village | Old North Road, Huapai, and Forestry Road, Riverhead |
 | RCL Homestead Bay Limited | Homestead Bay | Develop approximately 2,800 residential allotments, an approximately 1,100 square metre commercial retail precinct, and associated features such as parks, trails, and native revegetation | Near Homestead Bay Road, Homestead Bay, Queenstown |
 | Sanford Limited | Makarewa Hatchery | Construct and operate a land-based recirculating water salmon hatchery, including storing hazardous substances, disturbing contaminated soil, and taking and using water from and to the Makarewa River | 24 hectares at 226 Branxholme–Makarewa Road, Invercargill |
@@ -3318,7 +3856,7 @@ The following may not be lodged before 7 February 2025:
 | The Hills Holdings Limited, The Hills Residences Limited | The Hills Resort Development | Construct and operate a golf resort and related facilities, an 18-hole championship course, and visitor, worker, and residential accommodation (including approximately 66 residential dwellings) | 180 hectares between Arrowtown—Lake Hayes, McDonnell, and Hogans Gully Roads, comprising 167 McDonnell Road, 37 Hogans Gully Road, 77 Hogans Gully Road, 37 Arrowtown Lake Hayes Road, 424 Arrowtown Lake Hayes Road, and 428 Arrowtown Lake Hayes Road, Wakatipu Basin, near Arrowtown (adjacent to The Hills private golf course) |
 | The Wellington Company Limited | New Central Park | Extend the Paraparaumu Town Centre, including—<br>- approximately 1,800 residential allotments<br>- retail and tourism activities<br>- aged-care residential facilities<br>- realigning the Wharemauku Stream and wetland development | 77 and 109 Kapiti Road, Paraparaumu |
 | The Wellington Company Limited | Ōtaki Māori Racing Club Development | Develop—<br>- approximately 550 residential dwellings of mixed typology, a childcare centre and a café<br>- a housing assembly and distribution centre<br>- existing racing activities over the remaining site area | 20.3 hectares (total site 59.8 hectares) at 47 Te Roto Road, Ōtaki |
-| TiGa Minerals and Metals Limited | Barrytown Mineral Sands Project | In stages, establish and operate mine sites for mineral sand extraction activities, processing, and transporting processed minerals through the Greymouth Port, comprising—<br>- Stage 1: Northern Block and Rapahoe plant—sand mineral extraction (approximately 63 hectares over 5 years), establishing a wet concentrator plant, and constructing and operating a secondary mineral separation plant<br>- Stage 2: Central Block—sand mineral extraction (approximately 208 hectares over 9 years)<br>- Stage 3: Southern Block—sand mineral extraction (approximately 172 hectares over 9 years), including Maher swamp enhancement, planting, and restoration | 635 hectares at Barrytown Flats, Greymouth<br>*Northern Block*<br>3261 Coast Road and Burke Road, State Highway 6<br>*Central Block*<br>3067 Coast Road, State Highway 6<br>*Southern Block*<br>Cargill Road and Warren Road<br>Mineral separation plant<br>*Rapahoe*<br>Seven Mile Road |
+| Tāiko Critical Minerals Limited | Barrytown Minerals Project | Establish and operate mine sites, processing facilities, and ancillary activities for mineral sand extraction activities, processing, and transporting product at Barrytown, West Coast<br>Mining may be undertaken in stages<br>Resource blocks include—<br>- Southern Block (between Fagan Creek and Canoe Creek)<br>- Central Block (north of Canoe Creek to the northern extent of Canoe Creek Lagoon)<br>- Northern Block (south of Burke Road and north of Burke Road to Maher Swamp) | Approximately 700 hectares between Fagan Creek and Maher Swamp and between the coast and State Highway 6 at Barrytown Flats, Greymouth |
 | Tory Hill Trust | Flint’s Park Urban Intensification | Develop approximately 500 residential dwellings, a neighbourhood mixed-use centre, and an automated cable way to access the residential development on the lower slopes of Slope Hill | 429 State Highway 6, Lake Hayes, Queenstown |
 | Transpower New Zealand Limited | Central Park Resilience | Develop a secondary indoor substation with line connections to the existing substation and line | 92 and 96 Nairn Street, 67 Brooklyn Road, Wellington |
 | Transpower New Zealand Limited | High Voltage Direct Current Cable Replacement and Capacity Project | Upgrade the HVDC inter-island transmission link and replace undersea cables connecting the North Island and the South Island, including—<br>- replacing, recovering, and disposing of 3 existing HVDC undersea cables, and installing a fourth cable<br>- constructing new or extended cable termination stations at the Oteranga Bay and Ōraumoa / Fighting Bay sites, and relocating existing transmission lines to connect to the termination stations | In the Cook Strait, generally in the area subject to the Cook Strait Cable Protection Zone, Oteranga Bay, Ōraumoa / Fighting Bay, and land under the BEN-HAY A line |
@@ -3336,10 +3874,40 @@ The following may not be lodged before 7 February 2025:
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 Alternative to the Brynderwyn Hills: amended, on 17 December 2025, by [section 52(9)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535323) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Schedule 2 Alternative to the Brynderwyn Hills: amended, on 17 December 2025, by [section 52(10)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535323) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Schedule 2 Barrytown Mineral Sands Project: repealed, on 17 December 2025, by [section 52(27)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535323) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Schedule 2 Barrytown Minerals Project: inserted, on 17 December 2025, by [section 52(27)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535323) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Schedule 2 Bunnythorpe Solar Farm: amended, on 17 December 2025, by [section 52(3)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535323) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
 - Schedule 2 Carrington Residential Development: amended, on 30 May 2025, by [clause 4(2)](../../../secondary-legislation/pco-drafted/2025/118-fast-track-approvals-southpark-agri-development-limited-and-others-order-2025.md#LMS1439992) of the Fast-track Approvals (Southpark Agri Development Limited and Others) Order 2025 (SL 2025/118).
+- Schedule 2 Crosstown (Avondale–Southdown) Corridor: amended, on 17 December 2025, by [section 52(6)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535323) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Schedule 2 Four Tracking Westfield to Pukekohe: amended, on 17 December 2025, by [section 52(7)(a)(i)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535323) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Schedule 2 Four Tracking Westfield to Pukekohe: amended, on 17 December 2025, by [section 52(7)(a)(ii)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535323) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Schedule 2 Four Tracking Westfield to Pukekohe: amended, on 17 December 2025, by [section 52(7)(b)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535323) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
 - Schedule 2 Foxton Solar Farm: amended, on 21 November 2025, by [clause 4](../../../secondary-legislation/pco-drafted/2025/255-fast-track-approvals-genesis-energy-limited-order-2025.md#LMS1541951) of the Fast-track Approvals (Genesis Energy Limited) Order 2025 (SL 2025/255).
+- Schedule 2 Hamilton Southern Links: amended, on 17 December 2025, by [section 52(11)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535323) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Schedule 2 Hamilton Southern Links: amended, on 17 December 2025, by [section 52(12)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535323) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Schedule 2 Hawke’s Bay Expressway: amended, on 17 December 2025, by [section 52(13)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535323) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Schedule 2 Hawke’s Bay Expressway: amended, on 17 December 2025, by [section 52(14)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535323) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Schedule 2 Hinuera Solar Farm: amended, on 17 December 2025, by [section 52(4)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535323) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Schedule 2 Huirangi Solar Farm: amended, on 17 December 2025, by [section 52(5)(a)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535323) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Schedule 2 Huirangi Solar Farm: amended, on 17 December 2025, by [section 52(5)(b)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535323) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Schedule 2 Hope Bypass: amended, on 17 December 2025, by [section 52(15)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535323) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Schedule 2 Hope Bypass: amended, on 17 December 2025, by [section 52(16)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535323) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Schedule 2 Lower North Island Integrated Rail Mobility and PBC—Stage RS4.3: amended, on 17 December 2025, by [section 52(8)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535323) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Schedule 2 Mill Road: amended, on 17 December 2025, by [section 52(17)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535323) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
 - Schedule 2 Mt Welcome, Pukerua Bay, Porirua: amended, on 4 April 2025, by [clause 4](../../../secondary-legislation/pco-drafted/2025/56-fast-track-approvals-pukerua-property-group-limited-partnership-order-2025.md#LMS1033023) of the Fast-track Approvals (Pukerua Property Group Limited Partnership) Order 2025 (SL 2025/56).
+- Schedule 2 North West Rapid Transit: amended, on 17 December 2025, by [section 52(18)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535323) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
 - Schedule 2 Southern Links 1: amended, on 30 May 2025, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2025/118-fast-track-approvals-southpark-agri-development-limited-and-others-order-2025.md#LMS1439992) of the Fast-track Approvals (Southpark Agri Development Limited and Others) Order 2025 (SL 2025/118).
+- Schedule 2 State Highway 1 North Canterbury—Woodend Bypass Project (Belfast to Pegasus): amended, on 17 December 2025, by [section 52(19)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535323) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Schedule 2 State Highway 1 Wellington Improvements: amended, on 17 December 2025, by [section 52(20)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535323) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Schedule 2 State Highway 1 Whangārei to Port Marsden Highway: amended, on 17 December 2025, by [section 52(21)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535323) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Schedule 2 State Highway 1 Whangārei to Port Marsden Highway: amended, on 17 December 2025, by [section 52(22)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535323) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Schedule 2 State Highway 16 North West Alternative State Highway: amended, on 17 December 2025, by [section 52(23)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535323) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Schedule 2 State Highway 29 Tauriko Network Connections (including Omanawa Bridge replacement): amended, on 17 December 2025, by [section 52(24)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535323) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Schedule 2 Stella Passage Development: amended, on 17 December 2025, by [section 52(25)(a)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535323) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Schedule 2 Stella Passage Development: amended, on 17 December 2025, by [section 52(25)(b)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535323) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Schedule 2 The Downtown Carpark Redevelopment—Te Pūmanawa o Tāmaki: amended, on 17 December 2025, by [section 52(26)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535323) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
 
 </details>
 
@@ -3587,11 +4155,19 @@ When a panel is assessing a proposed approval under the [Resource Management Act
 
 <a id="LMS943344"></a>
 
-#### 13 Liability of members
+#### 13 Liability of panel convener, associate panel convener, and members
 
-The panel convener and members appointed to a panel are not liable for anything that the panel convener or a member does or omits to do in good faith in performing or exercising the functions, duties, or powers of the panel.
+(1) The panel convener or an associate panel convener is not liable for anything that they do or omit to do in good faith in performing or exercising their functions, duties, or powers under this Act.
+
+(2) The members appointed to a panel are not liable for anything that a member does or omits to do in good faith in performing or exercising the functions, duties, or powers of the panel.
 
 2020 No 35 Schedule 5 [cl 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md); 2023 No 46 Schedule 10 [cl 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 13: replaced, on 17 December 2025, by [section 53(4)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535326) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
 
 <a id="LMS978218"></a>
 
@@ -4334,19 +4910,18 @@ In this Part,—
 
 #### 4 Report by Director-General of Conservation
 
-(1) The report referred to in [section 51(2)(a)](#LMS982578) must include information to address the matters in [clause 7(1)(a)(ii) to (xii) (except subclause (1)(a)(vii)(B) and (viii)(B)) and (b)](#LMS974100) and information about—
+(1) The report referred to in [section 51(2)(a)](#LMS982578) must—
 
-- (a) any conservation management strategies or conservation management plans that have been co-authored, authored, or approved by a Treaty settlement entity; and
-- (b) the purposes for which the land concerned is held; and
-- (c) the status, ownership, and administration of the land that would be subject to the concession; and
-- (d) whether the land is subject to any existing arrangements that create obligations in relation to the land; and
-- (e) the legal and financial liabilities; and
-- (f) if the application is for a concession for electricity infrastructure in a national park, any statement of general policy for parks; and
-- (g) any conditions that should be imposed in accordance with [clause 8](#LMS978160) or [section 84](#LMS989553).
+- (a) address the matters in [clause 7(1)](#LMS974100) (except clause 7(1)(a)(i), (vii)(B), and (viii)(B)); and
+- (b) include any conditions that the Director-General of Conservation considers appropriate to be imposed by the panel under [clause 8](#LMS943264).
 
-(2) The report must specify any conditions of those specified under [section 78](#LMS1003408) that the panel must impose in accordance with [clause 9](#LMS1001208).
+(2) For the purposes of this clause, the provisions referred to in [clause 7(1)](#LMS974100) must be read with all necessary modifications, including that a reference to the Minister of Conservation in [section 17U](../1987/65-conservation-act-1987.md#DLM104648) of the Conservation Act 1987 or [section 49](../1980/66-national-parks-act-1980.md#DLM38217) of the National Parks Act 1980 must be read as a reference to a panel.
 
-(3) In preparing the report, the Director-General of Conservation must consult every person that is an administrator of the land (except if the administrator is the Crown).
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 4: replaced, on 17 December 2025, by [section 55(1)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535331) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
 
 <a id="LMS985213"></a>
 
@@ -4471,7 +5046,7 @@ A concession commences only after it is given effect in accordance with [clause 
 
 (1) When given effect in accordance with [clause 11](#LMS1002563), an approval referred to in paragraph (a)(i) of the definition of concession that is granted under this Act has the same force and effect for its duration, and according to its terms and conditions, as if it were a concession granted under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609), except that [section 17A](../1987/65-conservation-act-1987.md#DLM104292) of that Act does not apply.
 
-(2) An application for a variation to or an extension of the concession must be determined by the Minister of Conservation in accordance with [Part 3B](../1987/65-conservation-act-1987.md#DLM104633) of the Conservation Act 1987 with the following modifications:
+(2) An application for a variation to, an extension of, or a transfer of the concession must be determined by the Minister of Conservation in accordance with [Part 3B](../1987/65-conservation-act-1987.md#DLM104633) of the Conservation Act 1987 with the following modifications:
 
 - (a) [sections 17S](../1987/65-conservation-act-1987.md#DLM104644), [17SC](../1987/65-conservation-act-1987.md#DLM7475509), [17U(1), (3), (4), and (8)](../1987/65-conservation-act-1987.md#DLM104648), [17W](../1987/65-conservation-act-1987.md#DLM104652), and [49](../1987/65-conservation-act-1987.md#DLM106907) of that Act do not apply; and
 - (b) unless [section 17ZC(1) or (3)](../1987/65-conservation-act-1987.md#DLM104664) of that Act applies, [sections 53](#LMS969156) and [54](#LMS969158) of this Act apply with all necessary modifications as if—
@@ -4479,19 +5054,31 @@ A concession commences only after it is given effect in accordance with [clause 
   - (ii) references in section 54 to the EPA were references to the Minister of Conservation; and
 - (c) for the purposes of [section 17ZC(2) and (3)](../1987/65-conservation-act-1987.md#DLM104664) of the Conservation Act 1987, [clause 7](#LMS974100) applies with any necessary modifications as if the references in that clause to the panel were references to the Minister of Conservation.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 14(2): amended, on 17 December 2025, by [section 55(2)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535331) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
+
 <a id="LMS1001063"></a>
 
 #### 15 Concessions treated as granted under Wildlife Act 1953
 
 (1) When given effect in accordance with [clause 11](#LMS1002563), an approval referred to in paragraph (a)(ii) of the definition of concession that is granted under this Act has the same force and effect for its duration, and according to its terms and conditions, as if it were a concession granted under [section 14AA](../1953/31-wildlife-act-1953.md#DLM277265) of the Wildlife Act 1953, except that [sections 9(4)](../1953/31-wildlife-act-1953.md#DLM277212), [14B](../1953/31-wildlife-act-1953.md#DLM277268), [14D](../1953/31-wildlife-act-1953.md#DLM277275), and [43](../1953/31-wildlife-act-1953.md#DLM277827) of that Act do not apply.
 
-(2) An application for a variation to or an extension of the concession must be determined by the Minister of Conservation in accordance with [Part 3B](../1987/65-conservation-act-1987.md#DLM104633) of the Conservation Act 1987 with the following modifications:
+(2) An application for a variation to, an extension of, or a transfer of the concession must be determined by the Minister of Conservation in accordance with [Part 3B](../1987/65-conservation-act-1987.md#DLM104633) of the Conservation Act 1987 with the following modifications:
 
 - (a) [sections 17S](../1987/65-conservation-act-1987.md#DLM104644), [17SC](../1987/65-conservation-act-1987.md#DLM7475509), [17U(1), (3), (4), and (8)](../1987/65-conservation-act-1987.md#DLM104648), [17W](../1987/65-conservation-act-1987.md#DLM104652), and [49](../1987/65-conservation-act-1987.md#DLM106907) of that Act do not apply; and
 - (b) unless [section 17ZC(1) or (3)](../1987/65-conservation-act-1987.md#DLM104664) of that Act applies, [sections 53](#LMS969156) and [54](#LMS969158) of this Act apply with all necessary modifications as if—
   - (i) references in [sections 53](#LMS969156) and [54](#LMS969158) to the panel were references to the Minister of Conservation; and
   - (ii) references in [section 54](#LMS969158) to the EPA were references to the Minister of Conservation; and
 - (c) for the purposes of [section 17ZC(2) and (3)](../1987/65-conservation-act-1987.md#DLM104664) of that Act, [clause 7](#LMS974100) applies with any necessary modifications as if the references in that clause to the panel were references to the Minister of Conservation.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 15(2): amended, on 17 December 2025, by [section 55(3)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535331) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
 
 <a id="LMS1001073"></a>
 
@@ -4502,7 +5089,7 @@ A concession commences only after it is given effect in accordance with [clause 
 - (a) [section 43](../1980/66-national-parks-act-1980.md#DLM37990) of the National Parks Act 1980 does not apply to it:
 - (b) no bylaw made under [section 56](../1980/66-national-parks-act-1980.md#DLM38246) of the National Parks Act 1980 restricting or prohibiting the use of vehicles or aircraft in any national park applies to the activities of the concessionaire under the concession.
 
-(2) An application for a variation to or an extension of the concession must be determined by the Minister of Conservation in accordance with [Part 3B](../1987/65-conservation-act-1987.md#DLM104633) of the Conservation Act 1987 with the following modifications:
+(2) An application for a variation to, an extension of, or a transfer of the concession must be determined by the Minister of Conservation in accordance with [Part 3B](../1987/65-conservation-act-1987.md#DLM104633) of the Conservation Act 1987 with the following modifications:
 
 - (a) [sections 17S](../1987/65-conservation-act-1987.md#DLM104644), [17SC](../1987/65-conservation-act-1987.md#DLM7475509), [17U(1), (3), (4), and (8)](../1987/65-conservation-act-1987.md#DLM104648), [17W](../1987/65-conservation-act-1987.md#DLM104652), and [49](../1987/65-conservation-act-1987.md#DLM106907) of that Act do not apply; and
 - (b) unless [section 17ZC(1) or (3)](../1987/65-conservation-act-1987.md#DLM104664) of that Act applies, [sections 53](#LMS969156) and [54](#LMS969158) of this Act apply with all necessary modifications as if—
@@ -4510,13 +5097,19 @@ A concession commences only after it is given effect in accordance with [clause 
   - (ii) references in [section 54](#LMS969158) to the EPA were references to the Minister of Conservation; and
 - (c) for the purposes of [section 17ZC(2) and (3)](../1987/65-conservation-act-1987.md#DLM104664) of that Act, [clause 7](#LMS974100) applies with any necessary modifications as if the references in that clause to the panel were references to the Minister of Conservation.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 16(2): amended, on 17 December 2025, by [section 55(4)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535331) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
+
 <a id="LMS982565"></a>
 
 #### 17 Concessions treated as granted under Reserves Act 1977
 
 (1) When given effect in accordance with [clause 11](#LMS1002563), a Reserves Act approval that is granted under this Act has the same force and effect for its duration, and according to its terms and conditions, as if it were granted under [section 59A](../1977/66-reserves-act-1977.md#DLM444760) of the Reserves Act 1977, except that [sections 40A](../1977/66-reserves-act-1977.md#DLM444675) and [40B](../1977/66-reserves-act-1977.md#DLM444677) of that Act do not apply to it.
 
-(2) An application for a variation to or an extension of an approval referred to in paragraph (a) of the definition of Reserves Act approval must be determined by the Minister of Conservation in accordance with [Part 3B](../1987/65-conservation-act-1987.md#DLM104633) of the Conservation Act 1987 as if it were a variation of a concession within the meaning of the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) with the following modifications:
+(2) An application for a variation to, an extension of, or a transfer of an approval referred to in paragraph (a) of the definition of Reserves Act approval must be determined by the Minister of Conservation in accordance with [Part 3B](../1987/65-conservation-act-1987.md#DLM104633) of the Conservation Act 1987 as if it were a variation to, an extension of, or a transfer of a concession within the meaning of the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) with the following modifications:
 
 - (a) [sections 17S](../1987/65-conservation-act-1987.md#DLM104644), [17SC](../1987/65-conservation-act-1987.md#DLM7475509), [17U(1), (3), (4), and (8)](../1987/65-conservation-act-1987.md#DLM104648), [17W](../1987/65-conservation-act-1987.md#DLM104652), and [49](../1987/65-conservation-act-1987.md#DLM106907) of the Conservation Act 1987 do not apply; and
 - (b) unless [section 17ZC(1) or (3)](../1987/65-conservation-act-1987.md#DLM104664) of that Act applies, [sections 53](#LMS969156) and [54](#LMS969158) of this Act apply with all necessary modifications as if—
@@ -4524,13 +5117,22 @@ A concession commences only after it is given effect in accordance with [clause 
   - (ii) references in [section 54](#LMS969158) to the EPA were references to the Minister of Conservation; and
 - (c) for the purpose of [section 17ZC(2) and (3)](../1987/65-conservation-act-1987.md#DLM104664) of that Act, [clause 7](#LMS974100) applies with any necessary modifications as if the references in that clause to the panel were references to the Minister of Conservation.
 
-(3) An application for a variation of or an extension to an approval referred to in paragraph (b) of the definition of Reserves Act approval must be determined by the administering body in accordance with [Part 3B](../1987/65-conservation-act-1987.md#DLM104633) of the Conservation Act 1987 as if it were a variation of a concession within the meaning of the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) with the following modifications:
+(3) An application for a variation to, an extension of, or a transfer of an approval referred to in paragraph (b) of the definition of Reserves Act approval must be determined by the administering body in accordance with [Part 3B](../1987/65-conservation-act-1987.md#DLM104633) of the Conservation Act 1987 as if it were a variation to, an extension of, or a transfer of a concession within the meaning of the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) with the following modifications:
 
 - (a) [sections 17S](../1987/65-conservation-act-1987.md#DLM104644), [17SC](../1987/65-conservation-act-1987.md#DLM7475509), [17U(1), (3), (4), and (8)](../1987/65-conservation-act-1987.md#DLM104648), [17W](../1987/65-conservation-act-1987.md#DLM104652), and [49](../1987/65-conservation-act-1987.md#DLM106907) of the Conservation Act 1987 do not apply; and
 - (b) [sections 53](#LMS969156) and [54](#LMS969158) of this Act apply with all necessary modifications as if—
   - (i) references in [sections 53](#LMS969156) and [54](#LMS969158) to the panel were references to the administering body; and
   - (ii) references in [section 54](#LMS969158) to the EPA were references to the administering body; and
 - (c) for the purpose of [section 17ZC(2)](../1987/65-conservation-act-1987.md#DLM104664) of the Conservation Act 1987, [clause 7](#LMS943262) applies with any necessary modifications as if the references in that clause to the panel were references to the administering body.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 17(2): amended, on 17 December 2025, by [section 55(5)(a)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535331) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Schedule 6 clause 17(2): amended, on 17 December 2025, by [section 55(5)(b)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535331) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Schedule 6 clause 17(3): amended, on 17 December 2025, by [section 55(6)(a)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535331) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Schedule 6 clause 17(3): amended, on 17 December 2025, by [section 55(6)(b)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535331) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
 
 <a id="LMS1002626"></a>
 
@@ -4619,7 +5221,16 @@ The information provided for the purposes of [section 33](#LMS970112) must inclu
 - (c) any proposals to address impacts on existing users of the land to be disposed of by the Crown, such as proposed easements where access to private land or a culturally significant site is via the Crown land that will become private land:
 - (d) information about financial and legal liabilities and obligations associated with the land to be acquired by the Crown:
 - (e) if the land exchange would trigger a right of first refusal or a right of offer or return, a copy of the written agreement from the holder of the right of first refusal or right of offer or return to waive that right for the purpose of the land exchange:
+- (ea) a summary of—
+  - (i) the consultation undertaken for the purposes of [section 32A](#LMS1562802); and
+  - (ii) how the consultation has informed the project:
 - (f) full details of any consultation undertaken by the applicant with relevant iwi, and any others with rights or interests in the land to be exchanged by the Crown.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 24(ea): inserted, on 17 December 2025, by [section 55(9)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535331) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
 
 <a id="LMS1001138"></a>
 
@@ -4687,7 +5298,7 @@ For the purposes of [section 74](#LMS1015670), the appropriate Minister may call
   - (vii) any conservation management strategy, conservation management plan, or reserve management plan that has been co-authored, authored, or approved by a Treaty settlement entity and the views of the entity on the proposed land exchange; and
 - (b) may consider any conservation management strategy, conservation management plan, or reserve management plan (other than a strategy or plan referred to in paragraph (a)(vii)).
 
-(2) The panel must not grant the approval unless the panel is satisfied that the land exchange (including any money that may be received under [clause 30](#LMS1012961) and any conditions that the panel may impose in accordance with [clause 32](#LMS1003527)) will enhance the conservation values of land managed by the Department of Conservation.
+(2) The panel must not grant the approval unless the panel is satisfied that the land exchange (including any money that may be received under [clause 30](#LMS1012961) and any conditions that the panel may impose in accordance with [clause 32](#LMS1003527)) will enhance the conservation values of conservation areas and Crown-owned reserves considered as a whole.
 
 (3) The panel must not grant the approval if—
 
@@ -4705,6 +5316,12 @@ For the purposes of [section 74](#LMS1015670), the appropriate Minister may call
 
 - (a) a declaration under [section 18](../1987/65-conservation-act-1987.md#DLM104682) of the Conservation Act 1987; or
 - (b) the classification of land under [section 61](../1987/65-conservation-act-1987.md#DLM106966) or [62](../1987/65-conservation-act-1987.md#DLM106977) of that Act as land deemed to be held for specified purposes under those sections.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 29(2): amended, on 17 December 2025, by [section 55(11)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535331) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
 
 <a id="LMS1012961"></a>
 
@@ -4735,11 +5352,17 @@ Alongside a land exchange under this Act, the panel may authorise the receipt by
 (1) The panel may grant a land exchange subject to a condition that—
 
 - (a) the land being given by way of exchange by the Crown will be subject to a reservation, classification, interest, or encumbrance specified by the panel:
-- (b) the applicant is required to undertake or bear the cost of any work that the panel thinks necessary as part of ensuring that the land exchange will enhance the conservation values of land managed by the Department of Conservation.
+- (b) the applicant is required to undertake or bear the cost of any improvements to the land acquired by the Crown that the panel thinks necessary as part of ensuring that the land exchange will enhance the conservation values of conservation areas and Crown-owned reserves considered as a whole.
 
 (2) The panel may impose any condition to address impacts on any person who has a right to use the land, but the condition must not include the requirement for the applicant to obtain the person’s agreement to the land exchange.
 
 (3) If the substantive application is lodged by more than 1 authorised person, the references to the applicant in subclauses (1) and (2) must be read as references to the authorised person who is identified in the application as the person proposed to exchange land.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 32(1)(b): replaced, on 17 December 2025, by [section 55(13)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535331) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
 
 <a id="LMS1014260"></a>
 
@@ -4758,9 +5381,15 @@ If the panel grants the land exchange, the panel must impose any conditions that
 
 (2) All land acquired by the Crown under this clause must be held for any conservation purposes that the Minister of Conservation may specify in respect of that land by notice in the *Gazette*.
 
-(3) Money received under [clause 30](#LMS1012961) must be used on improvements to the land acquired by the Crown that were necessary to satisfy the panel in accordance with [clause 29](#LMS984910) that the land exchange would enhance the conservation values of land managed by the Department of Conservation.
+(3) Money received under [clause 30](#LMS1012961) for the purposes of the panel’s decision under [clause 29(2)](#LMS984910) must be used on improvements to the land acquired by the Crown that were necessary to satisfy the panel in accordance with clause 29 that the land exchange would enhance the conservation values of conservation areas and Crown-owned reserves considered as a whole.
 
 (4) The Registrar-General of Land is authorised to make any entry in a register and do all other things that may be necessary to give effect to a land exchange approved under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 34(3): replaced, on 17 December 2025, by [section 55(14)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535331) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
 
 <a id="LMS1002637"></a>
 
@@ -4901,7 +5530,13 @@ The amendment or revocation of a covenant under this Act commences only after it
 
 #### 1 Interpretation
 
-In this schedule, **wildlife approval** means a lawful authority for an act or omission that would otherwise be an offence under any of [sections 58(1)](../1953/31-wildlife-act-1953.md#DLM278121), [63(1)](../1953/31-wildlife-act-1953.md#DLM278140), [63A](../1953/31-wildlife-act-1953.md#DLM278144), [64](../1953/31-wildlife-act-1953.md#DLM278150), [65(1)(f)](../1953/31-wildlife-act-1953.md#DLM278152), [70G(1)](../1953/31-wildlife-act-1953.md#LMS149757), [70P](../1953/31-wildlife-act-1953.md#LMS149774), and [70T(2)](../1953/31-wildlife-act-1953.md#LMS149782) of the Wildlife Act 1953.
+In this schedule, **wildlife approval** means a lawful authority for an act or omission that would otherwise be an offence under any of [sections 56(1)](../1953/31-wildlife-act-1953.md#DLM278106), [58(1)](../1953/31-wildlife-act-1953.md#DLM278121), [63(1)](../1953/31-wildlife-act-1953.md#DLM278140), [63A](../1953/31-wildlife-act-1953.md#DLM278144), [64](../1953/31-wildlife-act-1953.md#DLM278150), [65(1)(f)](../1953/31-wildlife-act-1953.md#DLM278152), [70G(1)](../1953/31-wildlife-act-1953.md#LMS149757), [70P](../1953/31-wildlife-act-1953.md#LMS149774), and [70T(2)](../1953/31-wildlife-act-1953.md#LMS149782) of the Wildlife Act 1953.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 1: amended, on 17 December 2025, by [section 56(1)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535332) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
 
 <a id="LMS983866"></a>
 
@@ -4971,14 +5606,14 @@ For the purposes of [section 81](#LMS978159), when considering an application fo
 
 <a id="LMS983877"></a>
 
-#### 7 Status of wildlife approval and variation of wildlife approval
+#### 7 Status of wildlife approval and variation, replacement, or transfer of wildlife approval
 
 (1) A wildlife approval granted under this Act—
 
 - (a) has force and effect for its duration, and according to its terms and conditions, as a lawful authority for the purposes of [Part 5](../1953/31-wildlife-act-1953.md#DLM277889) of the Wildlife Act 1953 for the act or omission for which the approval was granted; and
 - (b) is treated as if it were granted under that Act.
 
-(2) The Director-General of Conservation may at any time vary or replace a wildlife approval referred to in subclause (1) on application by the holder of the approval.
+(2) The Director-General of Conservation may at any time vary, replace, or transfer a wildlife approval referred to in subclause (1) on application by the holder of the approval.
 
 (3) For the purposes of subclause (2),—
 
@@ -4989,6 +5624,13 @@ For the purposes of [section 81](#LMS978159), when considering an application fo
 (4) The Director-General may revoke a wildlife approval granted under this Act.
 
 (5) [Section 53(7)](../1953/31-wildlife-act-1953.md#DLM277890) of the Wildlife Act 1953 applies to a wildlife approval as if it were an approval granted under [section 53](../1953/31-wildlife-act-1953.md#DLM277890) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 7 heading: amended, on 17 December 2025, by [section 56(2)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535332) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Schedule 7 clause 7(2): amended, on 17 December 2025, by [section 56(3)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535332) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
 
 <a id="LMS1003459"></a>
 
@@ -5618,7 +6260,7 @@ For the purposes of [section 53(2)(m)(vii)](#LMS969156), the person is WorkSafe 
 
 (1) The panel must not grant a mining permit unless the panel is satisfied—
 
-- (a) that the deposit for which the mining permit is sought was discovered as a result of activities authorised by the exploration permits or existing privileges referred to in [section 42(11)](#LMS981887); and
+- (a) that the deposit for which the mining permit is sought is in the land to which any of the exploration permits or existing privileges referred to in [section 42(11)](#LMS981887) apply; and
 - (b) that the proposed work programme provided by the applicant is consistent with—
   - (i) the purpose of the [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535); and
   - (ii) the purpose of the proposed permit; and
@@ -5629,11 +6271,18 @@ For the purposes of [section 53(2)(m)(vii)](#LMS969156), the person is WorkSafe 
   - (iii) any relevant and available information on the applicant’s previous compliance record in relation to compliance with permits or rights, and conditions of those permits or rights, authorising prospecting for exploring, or mining of minerals, in New Zealand or internationally; and
 - (d) that, in the case of an application for a petroleum mining permit, the applicant is highly likely to comply with the relevant obligations under the [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535) in respect of decommissioning and post-decommissioning; and
 - (e) that the applicant is highly likely to comply with the relevant obligations under the [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535) in respect of reporting and the payment of fees and royalties; and
-- (f) that in the case of an applicant for a Tier 1 permit to mine, the proposed permit operator has or is likely to have, by the time relevant work undertaken under a permit is completed, the capability and systems that are likely to be required to meet the health and safety requirements of all specified Acts (as defined in [section 2(1)](../1991/70-crown-minerals-act-1991.md#DLM242543) of the Crown Minerals Act 1991) for the types of activities proposed under the permit.
+- (f) that in the case of an applicant for a Tier 1 permit to mine, the proposed permit operator has or is highly likely to have, by the time relevant work under a permit is undertaken, the capability and systems that are likely to be required to meet the health and safety requirements of all specified Acts (as defined in [section 2(1)](../1991/70-crown-minerals-act-1991.md#DLM242543) of the Crown Minerals Act 1991) for the types of activities proposed under the permit.
 
 (2) For the purpose of the panel satisfying itself of the matters in subclause (1)(f), [section 29A(3) and (4)](../1991/70-crown-minerals-act-1991.md#DLM5227553) of the Crown Minerals Act 1991 apply as if references in those provisions to the Minister were to the panel.
 
 (3) If the substantive application was lodged by more than 1 authorised person, the references to the applicant in subclause (1)(b) to (e) must be read as references to the applicant who was identified in the application as the proposed holder of the mining permit.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 11 clause 20(1)(a): replaced, on 17 December 2025, by [section 58(1)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535335) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Schedule 11 clause 20(1)(f): amended, on 17 December 2025, by [section 58(2)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535335) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
 
 <a id="LMS1015684"></a>
 
@@ -5847,6 +6496,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Fast-track Approvals Amendment Act 2025](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535227) (2025 No 78)
 
 [Fast-track Approvals (Genesis Energy Limited) Order 2025](../../../secondary-legislation/pco-drafted/2025/255-fast-track-approvals-genesis-energy-limited-order-2025.md#LMS1541945) (SL 2025/255)
 
