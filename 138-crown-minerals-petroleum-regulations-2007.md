@@ -10,9 +10,9 @@ gazetted: "2007-05-31"
 
 # Crown Minerals (Petroleum) Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/138-crown-minerals-petroleum-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/138-crown-minerals-petroleum-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/138-crown-minerals-petroleum-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/138/en/2025-09-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/138-crown-minerals-petroleum-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/138-crown-minerals-petroleum-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/138-crown-minerals-petroleum-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/138/en/2025-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 September 2025
+**Version as at:** 18 December 2025
 
 Anand Satyanand, Governor-General
 
@@ -1136,7 +1136,7 @@ A permit holder may flare or vent petroleum only if—
 
 #### 38 Annual report on prospecting or exploration activities
 
-(1) A permit holder must supply to the chief executive, not later than 31 March after the close of each calendar year, a report on any prospecting or exploration activities that have taken place under the permit during that year.
+(1) A permit holder must supply to the chief executive, not later than 1 March after the close of each calendar year, a report on any prospecting or exploration activities that have taken place under the permit during that year.
 
 (2) The report must—
 
@@ -1149,6 +1149,7 @@ A permit holder may flare or vent petroleum only if—
 <details><summary>Amendment history</summary>
 
 - Regulation 38: replaced, on 24 May 2013, by [regulation 35](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156561) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+- Regulation 38(1): amended, on 18 December 2025, by [regulation 4](../2025/263-crown-minerals-petroleum-amendment-regulations-no-2-2025.md#LMS1542075) of the Crown Minerals (Petroleum) Amendment Regulations (No 2) 2025 (SL 2025/263).
 
 </details>
 
@@ -1156,7 +1157,7 @@ A permit holder may flare or vent petroleum only if—
 
 #### 39 Annual report on mining activities and production operations
 
-(1) A permit holder must supply to the chief executive, not later than 31 March after the close of each calendar year, a report on any mining activities and production operations that have taken place under the permit during that year.
+(1) A permit holder must supply to the chief executive, not later than 1 March after the close of each calendar year, a report on any mining activities and production operations that have taken place under the permit during that year.
 
 (2) The report must—
 
@@ -1175,6 +1176,7 @@ A permit holder may flare or vent petroleum only if—
 <details><summary>Amendment history</summary>
 
 - Regulation 39: replaced, on 24 May 2013, by [regulation 35](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156561) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+- Regulation 39(1): amended, on 18 December 2025, by [regulation 5](../2025/263-crown-minerals-petroleum-amendment-regulations-no-2-2025.md#LMS1542076) of the Crown Minerals (Petroleum) Amendment Regulations (No 2) 2025 (SL 2025/263).
 
 </details>
 
@@ -1182,7 +1184,7 @@ A permit holder may flare or vent petroleum only if—
 
 #### 40 Annual report on underground gas storage facilities
 
-(1) A permit holder must supply to the chief executive, not later than 31 March after the close of each calendar year, a report on the operation of any underground gas storage facility that has taken place under the permit during that year.
+(1) A permit holder must supply to the chief executive, not later than 1 March after the close of each calendar year, a report on the operation of any underground gas storage facility that has taken place under the permit during that year.
 
 (2) The report must—
 
@@ -1194,6 +1196,7 @@ A permit holder may flare or vent petroleum only if—
 <details><summary>Amendment history</summary>
 
 - Regulation 40: replaced, on 24 May 2013, by [regulation 35](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156561) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+- Regulation 40(1): amended, on 18 December 2025, by [regulation 6](../2025/263-crown-minerals-petroleum-amendment-regulations-no-2-2025.md#LMS1542077) of the Crown Minerals (Petroleum) Amendment Regulations (No 2) 2025 (SL 2025/263).
 
 </details>
 
@@ -1201,7 +1204,7 @@ A permit holder may flare or vent petroleum only if—
 
 #### 41 Annual report on expenditure
 
-(1) A permit holder must supply to the chief executive, not later than 31 March after the close of each calendar year, a report on the expenditure incurred under the permit concerned during that year.
+(1) A permit holder must supply to the chief executive, not later than 1 March after the close of each calendar year, a report on the expenditure incurred under the permit concerned during that year.
 
 (2) The report must—
 
@@ -1215,6 +1218,7 @@ A permit holder may flare or vent petroleum only if—
 <details><summary>Amendment history</summary>
 
 - Regulation 41: replaced, on 24 May 2013, by [regulation 35](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156561) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+- Regulation 41(1): amended, on 18 December 2025, by [regulation 7](../2025/263-crown-minerals-petroleum-amendment-regulations-no-2-2025.md#LMS1542078) of the Crown Minerals (Petroleum) Amendment Regulations (No 2) 2025 (SL 2025/263).
 
 </details>
 
@@ -3140,7 +3144,13 @@ Details of the proposed sampling programme, including—
 
 ## Schedule 6 Information to be included in annual reports
 
-[rr 38(2)(b)](#DLM438061), [39(2)(b)](#DLM438062), [40(2)(b)](#DLM438064)
+[rr 38(2)(b)](#DLM438061), [39(2)(b)](#DLM438062), [41(2)(d)](#DLM438066)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 heading: editorial change made by the PCO, on 11 March 2026, under [sections 86(1)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(iii) and (iv)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="DLM1193120"></a>
 
@@ -3404,7 +3414,13 @@ The cumulative gas and water injection volumes since reservoir and well injectio
 
 <a id="DLM1193122"></a>
 
-## Part 3 Information to be included in annual report under regulation 40 on expenditure incurred under permit
+## Part 3 Information to be included in annual report under regulation 41 on expenditure incurred under permit
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 Part 3 heading: editorial change made by the PCO, on 11 March 2026, under [sections 86(1)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(iii) and (iv)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="DLM1334783"></a>
 
@@ -4238,6 +4254,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Crown Minerals (Petroleum) Amendment Regulations (No 2) 2025](../2025/263-crown-minerals-petroleum-amendment-regulations-no-2-2025.md#LMS1542069) (SL 2025/263)
 
 [Crown Minerals (Petroleum) Amendment Regulations 2025](../2025/188-crown-minerals-petroleum-amendment-regulations-2025.md#LMS1468561) (SL 2025/188)
 
