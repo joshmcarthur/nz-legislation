@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2025-08-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2025-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 August 2025
+**Version as at:** 18 December 2025
 
 **Assent:** 20 December 1994
 
@@ -10580,7 +10580,8 @@ A company or person apportioning its interest expenditure under [section FE 6B](
 <details><summary>Amendment history</summary>
 
 - Section 68CB: replaced, on 1 April 2020, by [section 45](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110369) (and see [section 38](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153152) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
-- Section 68CB: deadline to submit application for approval, or variation of approval, extended to 31 March 2023, on 20 February 2023, by [clause 4(2)](../../../secondary-legislation/pco-drafted/2023/11-tax-administration-research-and-development-tax-credit-deadlines-for-taxpayers.md#LMS817321) (and see [clauses 4(1)](../../../secondary-legislation/pco-drafted/2023/11-tax-administration-research-and-development-tax-credit-deadlines-for-taxpayers.md#LMS817321) and [5](../../../secondary-legislation/pco-drafted/2023/11-tax-administration-research-and-development-tax-credit-deadlines-for-taxpayers.md#LMS817322) for application) of the Tax Administration (Research and Development Tax Credit Deadlines for Taxpayers Affected by Weather Events) Order 2023 (SL 2023/11).
+- Section 68CB: deadline to submit application for approval extended to 15 January 2026 (only if made on or before 31 December 2025), on 18 December 2025, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/259-tax-administration-extension-of-application-deadline-for-research-and.md) of the Tax Administration (Extension of Application Deadline for Research and Development Tax Credits) Order 2025 (SL 2025/259).
+- Section 68CB: deadline to submit application for variation of approval extended to 15 January 2026 (only if made on or before 31 December 2025), on 18 December 2025, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/259-tax-administration-extension-of-application-deadline-for-research-and.md) of the Tax Administration (Extension of Application Deadline for Research and Development Tax Credits) Order 2025 (SL 2025/259).
 - Section 68CB(1)(c): amended (with effect on 1 April 2020), on 31 March 2023, by [section 183(1)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749922) (and see [section 183(4)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749922) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 68CB(1)(d): repealed (with effect on 1 April 2020), on 31 March 2023, by [section 183(2)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749922) (and see [section 183(4)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749922) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 68CB(2): amended, on 1 April 2025, by [section 173(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979840) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
@@ -31198,6 +31199,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Tax Administration (Extension of Application Deadline for Research and Development Tax Credits) Order 2025](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/259-tax-administration-extension-of-application-deadline-for-research-and.md) (SL 2025/259)
 
 Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43): [Part 10](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463586)
 
