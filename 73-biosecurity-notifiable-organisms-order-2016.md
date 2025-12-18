@@ -10,9 +10,9 @@ gazetted: "2016-04-07"
 
 # Biosecurity (Notifiable Organisms) Order 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/73-biosecurity-notifiable-organisms-order-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/73-biosecurity-notifiable-organisms-order-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/73-biosecurity-notifiable-organisms-order-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/73/en/2022-04-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/73-biosecurity-notifiable-organisms-order-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/73-biosecurity-notifiable-organisms-order-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/73-biosecurity-notifiable-organisms-order-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/73/en/2025-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 April 2022
+**Version as at:** 18 December 2025
 
 Jerry Mateparae, Governor-General
 
@@ -373,7 +373,7 @@ The [Biosecurity (Notifiable Organisms) Order 2010](https://github.com/joshmcart
 | *Leptinotarsa decemlineata* | Colorado potato beetle |
 | *Lobesia botrana* | European grapevine moth |
 | *Monilinia fructigena* | Apple brown rot |
-| Pepino mosaic virus | PepMV |
+| Pepino mosaic virus (PepMV) (*Potexvirus pepini*), excluding CH2 strain | PepMV, excluding CH2 strain |
 | Plum pox virus | Plum pox |
 | *Popillia japonica* | Japanese beetle |
 | *Rhagoletis pomonella* | Apple maggot fly |
@@ -467,6 +467,7 @@ The [Biosecurity (Notifiable Organisms) Order 2010](https://github.com/joshmcart
 
 <details><summary>Amendment history</summary>
 
+- Schedule: amended, on 18 December 2025, by [clause 4](../2025/265-biosecurity-notifiable-organisms-amendment-order-2025.md#LMS1541988) of the Biosecurity (Notifiable Organisms) Amendment Order 2025 (SL 2025/265).
 - Schedule: amended, on 8 April 2022, by [clause 4](../2022/57-biosecurity-notifiable-organisms-amendment-order-2022.md#LMS637266) of the Biosecurity (Notifiable Organisms) Amendment Order 2022 (SL 2022/57).
 - Schedule: amended, on 10 September 2018, by [clause 4](../2018/131-biosecurity-notifiable-organisms-amendment-order-2018.md#LMS69371) of the Biosecurity (Notifiable Organisms) Amendment Order 2018 (LI 2018/131).
 
@@ -495,6 +496,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Biosecurity (Notifiable Organisms) Amendment Order 2025](../2025/265-biosecurity-notifiable-organisms-amendment-order-2025.md#LMS1541981) (SL 2025/265)
 
 [Biosecurity (Notifiable Organisms) Amendment Order 2022](../2022/57-biosecurity-notifiable-organisms-amendment-order-2022.md#LMS637260) (SL 2022/57)
 
