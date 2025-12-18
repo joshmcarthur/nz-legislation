@@ -10,9 +10,9 @@ gazetted: "2017-07-13"
 
 # Fisheries (Electronic Monitoring on Vessels) Regulations 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/156-fisheries-electronic-monitoring-on-vessels-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/156-fisheries-electronic-monitoring-on-vessels-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/156-fisheries-electronic-monitoring-on-vessels-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/156/en/2025-09-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/156-fisheries-electronic-monitoring-on-vessels-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/156-fisheries-electronic-monitoring-on-vessels-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/156-fisheries-electronic-monitoring-on-vessels-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/156/en/2025-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 September 2025
+**Version as at:** 18 December 2025
 
 Patsy Reddy, Governor-General
 
@@ -52,7 +52,7 @@ In these regulations, unless the context otherwise requires,—
 
 **Act** means the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191)
 
-**associated information** means the information specified in a circular as information that must be detected and recorded under [regulation 9(1)(d)](#DLM7328415)
+**associated information** means the information specified in a circular as information that must be detected and recorded under [regulation 9(1)(b)](#DLM7328415)
 
 **bottom longlining**—
 
@@ -98,6 +98,7 @@ In these regulations, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Regulation 3 **associated information**: amended, on 18 December 2025, by [regulation 4](../2025/262-fisheries-electronic-monitoring-on-vessels-amendment-regulations-2025.md#LMS1542827) of the Fisheries (Electronic Monitoring on Vessels) Amendment Regulations 2025 (SL 2025/262).
 - Regulation 3 **bottom longlining**: inserted, on 30 November 2022, by [regulation 4](../2022/187-fisheries-electronic-monitoring-on-vessels-amendment-regulations-2022.md#LMS700933) of the Fisheries (Electronic Monitoring on Vessels) Amendment Regulations 2022 (SL 2022/187).
 - Regulation 3 **Danish seining**: inserted, on 30 November 2022, by [regulation 4](../2022/187-fisheries-electronic-monitoring-on-vessels-amendment-regulations-2022.md#LMS700933) of the Fisheries (Electronic Monitoring on Vessels) Amendment Regulations 2022 (SL 2022/187).
 - Regulation 3 **monitored fishing**: inserted, on 30 November 2022, by [regulation 4](../2022/187-fisheries-electronic-monitoring-on-vessels-amendment-regulations-2022.md#LMS700933) of the Fisheries (Electronic Monitoring on Vessels) Amendment Regulations 2022 (SL 2022/187).
@@ -115,15 +116,14 @@ In these regulations, unless the context otherwise requires,—
 
 (1) In these regulations, **monitored fishing** means fishing in 1 or more of the following circumstances:
 
-|  |  |
-| --- | --- |
 | **Fishing using this method** | **on a vessel of this overall length** |
-| Bottom longlining | Any length |
-| Danish seining | Any length |
-| Purse seining | Any length |
-| Set netting | ≥8 m |
-| Surface longlining | Any length |
-| Trawling (unless done for the purpose of targeting scampi) | ≤32 m |
+| --- | --- |
+| Bottom longlining | 8–32 m |
+| Danish seining | ≥8 m |
+| Purse seining | ≥8 m |
+| Set netting (except if a vessel uses 1 or more tenders to set and haul the nets) | ≥8 m |
+| Surface longlining | ≥8 m |
+| Trawling (unless done for the purpose of targeting scampi) | 8–32 m |
 
 (2) In this regulation,—
 
@@ -134,6 +134,7 @@ In these regulations, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Regulation 3A: inserted, on 30 November 2022, by [regulation 5](../2022/187-fisheries-electronic-monitoring-on-vessels-amendment-regulations-2022.md#LMS700941) of the Fisheries (Electronic Monitoring on Vessels) Amendment Regulations 2022 (SL 2022/187).
+- Regulation 3A(1) table: replaced, on 18 December 2025, by [regulation 5](../2025/262-fisheries-electronic-monitoring-on-vessels-amendment-regulations-2025.md#LMS1542829) of the Fisheries (Electronic Monitoring on Vessels) Amendment Regulations 2025 (SL 2025/262).
 
 </details>
 
@@ -214,31 +215,47 @@ The following persons must ensure that the obligations set out in [regulations 9
 
 <a id="DLM7328415"></a>
 
-#### 9 Monitored fishing, transportation, and associated information must be recorded
+#### 9 Monitored fishing and associated information must be recorded
 
 (1) The electronic monitoring equipment on a vessel must be used to—
 
 - (a) record monitored fishing and related activities, including—
   - (i) the taking, return, abandonment, processing, or sorting of fish or other animals that are aquatic life; and
-  - (ii) transportation connected with monitored fishing; and
+  - (ii) *\[Revoked\]*
   - (iii) measures to avoid, remedy, or mitigate fishing-related mortality; and
 - (b) detect and record associated information in accordance with any requirements specified in a circular.
+
+(1A) The electronic monitoring equipment must be recording during—
+
+- (a) the monitored fishing and related activities; and
+- (b) transit to and from locations where those activities are being carried out.
+
+(1B) To avoid doubt, the electronic monitoring equipment need not be recording if—
+
+- (a) the vessel is anchored, drifting, or powered down; and
+- (b) no monitored fishing and related activities are being carried out; and
 
 (2) The video recording must enable the chief executive to, with reasonable accuracy and to the extent specified in a circular,—
 
 - (a) identify—
-  - (i) the type of fish or other animal that is aquatic life taken or transported; and
+  - (i) the type of fish or other animal that is aquatic life taken; and
   - (ii) the types and features of fishing gear used; and
   - (iii) any bycatch mitigation measures adopted or used; and
-- (b) estimate the size and quantity of the fish or other animal that is aquatic life taken, returned, abandoned, processed, sorted, or transported.
+- (b) estimate the size and quantity of the fish or other animal that is aquatic life taken, returned, abandoned, processed, or sorted.
 
 (3) Any requirements in a circular issued under [regulation 13(1)(f)](#DLM7328417) must be complied with.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 9 heading: amended, on 18 December 2025, by [regulation 6(1)](../2025/262-fisheries-electronic-monitoring-on-vessels-amendment-regulations-2025.md#LMS1542830) of the Fisheries (Electronic Monitoring on Vessels) Amendment Regulations 2025 (SL 2025/262).
 - Regulation 9 heading: amended, on 30 November 2022, by [regulation 9(1)](../2022/187-fisheries-electronic-monitoring-on-vessels-amendment-regulations-2022.md#LMS700946) of the Fisheries (Electronic Monitoring on Vessels) Amendment Regulations 2022 (SL 2022/187).
 - Regulation 9(1): replaced, on 30 November 2022, by [regulation 9(2)](../2022/187-fisheries-electronic-monitoring-on-vessels-amendment-regulations-2022.md#LMS700946) of the Fisheries (Electronic Monitoring on Vessels) Amendment Regulations 2022 (SL 2022/187).
+- Regulation 9(1)(a)(ii): revoked, on 18 December 2025, by [regulation 6(2)](../2025/262-fisheries-electronic-monitoring-on-vessels-amendment-regulations-2025.md#LMS1542830) of the Fisheries (Electronic Monitoring on Vessels) Amendment Regulations 2025 (SL 2025/262).
+- Regulation 9(1A): inserted, on 18 December 2025, by [regulation 6(3)](../2025/262-fisheries-electronic-monitoring-on-vessels-amendment-regulations-2025.md#LMS1542830) of the Fisheries (Electronic Monitoring on Vessels) Amendment Regulations 2025 (SL 2025/262).
+- Regulation 9(1B): inserted, on 18 December 2025, by [regulation 6(3)](../2025/262-fisheries-electronic-monitoring-on-vessels-amendment-regulations-2025.md#LMS1542830) of the Fisheries (Electronic Monitoring on Vessels) Amendment Regulations 2025 (SL 2025/262).
 - Regulation 9(2): replaced, on 1 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
+- Regulation 9(2)(a)(i): amended, on 18 December 2025, by [regulation 6(4)](../2025/262-fisheries-electronic-monitoring-on-vessels-amendment-regulations-2025.md#LMS1542830) of the Fisheries (Electronic Monitoring on Vessels) Amendment Regulations 2025 (SL 2025/262).
+- Regulation 9(2)(b): amended, on 18 December 2025, by [regulation 6(5)](../2025/262-fisheries-electronic-monitoring-on-vessels-amendment-regulations-2025.md#LMS1542830) of the Fisheries (Electronic Monitoring on Vessels) Amendment Regulations 2025 (SL 2025/262).
 
 </details>
 
@@ -294,7 +311,7 @@ A person must not interfere with the electronic monitoring equipment, or obstruc
   - (i) the kind of device or computer operating system that must be used:
   - (ii) the computer file format of video recordings or associated information:
   - (iii) specifications for the encryption and security of those computer files:
-- (d) specifying, for the purpose of [regulation 9(1)(d)](#DLM7328415),—
+- (d) specifying, for the purpose of [regulation 9(1)(b)](#DLM7328415),—
   - (i) the associated information that must be recorded (for example, the date, time, and location of fishing or readings from sensors that monitor the fishing gear used):
   - (ii) how and when the associated information must be recorded:
 - (e) specifying, for the purpose of [regulation 9(2)](#DLM7328415), the extent to which the matters described in that regulation must be capable of being identified or estimated, for example,—
@@ -331,6 +348,7 @@ A person must not interfere with the electronic monitoring equipment, or obstruc
 
 <details><summary>Amendment history</summary>
 
+- Regulation 13(1)(d): amended, on 18 December 2025, by [regulation 7](../2025/262-fisheries-electronic-monitoring-on-vessels-amendment-regulations-2025.md#LMS1542831) of the Fisheries (Electronic Monitoring on Vessels) Amendment Regulations 2025 (SL 2025/262).
 - Regulation 13(3): replaced, on 28 October 2021, by [regulation 34](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS509165) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
 
 </details>
@@ -662,10 +680,7 @@ An infringement offence reminder notice issued under [section 260B](../../../act
 
 (2) For the purposes of subclause (1), bottom longlining, set netting, and trawling start at the same location as must be recorded under the [Fisheries (Reporting) Regulations 2017](154-fisheries-reporting-regulations-2017.md#DLM7324100) as the location at which the fishing starts.
 
-(3) If these regulations apply only to monitored fishing that starts in a particular area specified in subclause (1),—
-
-- (a) [regulation 9(1)(c)](#DLM7328415) ceases to apply for any period during which the vessel is outside that area, regardless of whether the vessel is transporting fish, aquatic life, or seaweed taken by monitored fishing in the area; but
-- (b) [regulation 9(1)(d)](#DLM7328415) continues to apply in relation to the transportation of fish, aquatic life, or seaweed taken by monitored fishing in the area until the vessel’s fishing trip ends.
+(3) *\[Revoked\]*
 
 (4) In this regulation,—
 
@@ -727,6 +742,7 @@ An infringement offence reminder notice issued under [section 260B](../../../act
 - Schedule 1 clause 1(1): amended, on 21 September 2023, by [regulation 4(2)](../2023/207-fisheries-electronic-monitoring-on-vessels-amendment-regulations-2023.md#LMS874719) of the Fisheries (Electronic Monitoring on Vessels) Amendment Regulations 2023 (SL 2023/207).
 - Schedule 1 clause 1(1): amended, on 21 September 2023, by [regulation 4(3)](../2023/207-fisheries-electronic-monitoring-on-vessels-amendment-regulations-2023.md#LMS874719) of the Fisheries (Electronic Monitoring on Vessels) Amendment Regulations 2023 (SL 2023/207).
 - Schedule 1 clause 1(1A): inserted, on 21 September 2023, by [regulation 4(6)](../2023/207-fisheries-electronic-monitoring-on-vessels-amendment-regulations-2023.md#LMS874719) of the Fisheries (Electronic Monitoring on Vessels) Amendment Regulations 2023 (SL 2023/207).
+- Schedule 1 clause 1(3): revoked, on 18 December 2025, by [regulation 8](../2025/262-fisheries-electronic-monitoring-on-vessels-amendment-regulations-2025.md#LMS1542832) of the Fisheries (Electronic Monitoring on Vessels) Amendment Regulations 2025 (SL 2025/262).
 
 </details>
 
@@ -775,6 +791,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+[Fisheries (Electronic Monitoring on Vessels) Amendment Regulations 2025](../2025/262-fisheries-electronic-monitoring-on-vessels-amendment-regulations-2025.md#LMS1542820) (SL 2025/262)
+
 Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18): [section 67](../../../act/public/2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819732)
 
 [Fisheries (Electronic Monitoring on Vessels) Amendment Regulations 2024](../2024/223-fisheries-electronic-monitoring-on-vessels-amendment-regulations-2024.md#LMS998758) (SL 2024/223)
@@ -783,8 +801,8 @@ Fisheries Amendment Regulations 2023 (SL 2023/243): [Part 7](../2023/243-fisheri
 
 [Fisheries (Electronic Monitoring on Vessels) Amendment Regulations 2023](../2023/207-fisheries-electronic-monitoring-on-vessels-amendment-regulations-2023.md#LMS874713) (SL 2023/207)
 
-Fisheries Amendment Act 2022 (2022 No 56): [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) (as amended by [Fisheries Amendment Act 2022](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675022) (2022 No 56))
+Fisheries Amendment Act 2022 (2022 No 56): [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096)
 
-[Fisheries (Electronic Monitoring on Vessels) Amendment Regulations 2022](../2022/187-fisheries-electronic-monitoring-on-vessels-amendment-regulations-2022.md#LMS700915) (SL 2022/187)
+[Fisheries (Electronic Monitoring on Vessels) Amendment Regulations 2022](../2022/187-fisheries-electronic-monitoring-on-vessels-amendment-regulations-2022.md#LMS700915) (SL 2022/187) (as amended by [Fisheries Amendment Act 2022](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675022) (2022 No 56))
 
 Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248): [regulation 34](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS509165)
