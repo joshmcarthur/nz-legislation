@@ -9,7 +9,7 @@ assent: "2025-12-19"
 
 # Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/81/en/2025-12-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/81/en/2025-12-19C/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 19 December 2025
 
@@ -29,7 +29,16 @@ This Act is the Overseas Investment (National Interest Test and Other Matters) A
 
 (1) This Act comes into force on a single date set by Order in Council.
 
-(2) If the Act has not come into force 4 months after Royal assent, it comes into force on the first day of the next calendar month.
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Provisions commenced by Order in Council** |  |  |
+| **Provisions** | **Commencement date** | **Order in Council** |
+| This Act | 6 March 2026 | [Clause 2](../../../secondary-legislation/pco-drafted/2026/2-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1568829) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 Commencement Order 2026 |
+| *This note is not part of the Act.* |  |  |
+
+(2) If the Act has not come into force by 19 April 2026, it comes into force on 1 May 2026.
 
 (3) An Order in Council made under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -43,6 +52,12 @@ This Act is the Overseas Investment (National Interest Test and Other Matters) A
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
 
+<details><summary>Amendment history</summary>
+
+- Section 2(2): editorial changes made by the PCO, on 24 February 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(m) and (q)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
+
 <a id="LMS1449614"></a>
 
 ## Part 1 Amendments to Overseas Investment Act 2005
@@ -53,11 +68,11 @@ This Act is the Overseas Investment (National Interest Test and Other Matters) A
 
 This Part amends the [Overseas Investment Act 2005](../2005/82-overseas-investment-act-2005.md#DLM356880).
 
-2026-05-01
+OIC SL 2026/2 2026-03-06
 
 [Overseas Investment Act 2005](../2005/82-overseas-investment-act-2005.md#DLM356880)
 
-Or commences on an earlier date by OIC see section 2(1). Amendments to OIA2005 Act from Part 1, sections 38 and 39
+brought into force on 6 March by SL 2026/2
 
 <a id="LMS1449560"></a>
 
@@ -673,11 +688,11 @@ Replace [section 24(2)](../2005/82-overseas-investment-act-2005.md#DLM358036) wi
 
 This subpart amends the [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191).
 
-2026-05-01
+OIC SL 2026/2 2026-03-06
 
 [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191)
 
-Or commences on an earlier date by OIC see section 2(1).
+brought into force on 6 March by SL 2026/2
 
 <a id="LMS1449619"></a>
 
