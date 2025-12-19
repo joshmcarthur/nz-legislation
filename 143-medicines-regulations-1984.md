@@ -10,9 +10,9 @@ gazetted: "1984-06-07"
 
 # Medicines Regulations 1984
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1984/143/en/2024-07-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1984/143/en/2025-12-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 July 2024
+**Version as at:** 19 December 2025
 
 David Beattie, Governor-General
 
@@ -1342,11 +1342,13 @@ A prescription medicine may be sold or dispensed otherwise than under a prescrip
 
 <a id="DLM96579"></a>
 
-#### 44A Administration of vaccines in approved immunisation programmes
+#### 44A Administration and supply of vaccines and other medicines in approved immunisation programmes
 
-(1) Any medical practitioner or other person who is authorised by the Director-General or a Medical Officer of Health in accordance with this regulation to administer, for the purposes of an approved immunisation programme, a vaccine that is a prescription medicine, may, in carrying out that immunisation programme, administer that prescription medicine otherwise than pursuant to a prescription.
+(1) Any medical practitioner or other person who is authorised by the Director-General or a Medical Officer of Health in accordance with this regulation to administer or supply, for the purposes of an approved immunisation programme, a vaccine or other prescription medicine may, in carrying out that immunisation programme, administer or supply that prescription medicine otherwise than pursuant to a prescription.
 
-(2) The Director-General or a Medical Officer of Health may authorise any person to administer a vaccine for the purposes of an approved immunisation programme if that person, following written application, provides documentary evidence satisfying the Director-General or the Medical Officer of Health, as the case may be, that that person—
+(1A) Any medical practitioner or other person who is authorised by the Director-General or a Medical Officer of Health in accordance with this regulation to administer or supply a restricted or pharmacy-only medicine for the purposes of an approved immunisation programme may supply or administer that medicine for those purposes without complying with [section 18(1)](../../../act/public/1981/118-medicines-act-1981.md#DLM55039) of the Act.
+
+(2) The Director-General or a Medical Officer of Health may authorise any person for the purposes of subclause (1) or (1A) if that person, following written application, provides documentary evidence satisfying the Director-General or the Medical Officer of Health, as the case may be, that that person—
 
 - (a) can carry out basic emergency techniques including resuscitation and the treatment of anaphylaxis; and
 - (b) has knowledge of the safe and effective handling of immunisation products and equipment; and
@@ -1360,6 +1362,11 @@ A prescription medicine may be sold or dispensed otherwise than under a prescrip
 <details><summary>Amendment history</summary>
 
 - Regulation 44A: inserted, on 17 April 1992, by regulation 4 of the Medicines Regulations 1984, Amendment No 5 (SR 1992/43).
+- Regulation 44A heading: replaced, on 19 December 2025, by [regulation 4(1)](../2025/318-medicines-administration-and-supply-of-medicines-in-approved-immunisation.md#LMS1555396) of the Medicines (Administration and Supply of Medicines in Approved Immunisation Programmes) Amendment Regulations 2025 (SL 2025/318).
+- Regulation 44A(1): amended, on 19 December 2025, by [regulation 4(2)](../2025/318-medicines-administration-and-supply-of-medicines-in-approved-immunisation.md#LMS1555396) of the Medicines (Administration and Supply of Medicines in Approved Immunisation Programmes) Amendment Regulations 2025 (SL 2025/318).
+- Regulation 44A(1): amended, on 19 December 2025, by [regulation 4(3)](../2025/318-medicines-administration-and-supply-of-medicines-in-approved-immunisation.md#LMS1555396) of the Medicines (Administration and Supply of Medicines in Approved Immunisation Programmes) Amendment Regulations 2025 (SL 2025/318).
+- Regulation 44A(1A): inserted, on 19 December 2025, by [regulation 4(4)](../2025/318-medicines-administration-and-supply-of-medicines-in-approved-immunisation.md#LMS1555396) of the Medicines (Administration and Supply of Medicines in Approved Immunisation Programmes) Amendment Regulations 2025 (SL 2025/318).
+- Regulation 44A(2): amended, on 19 December 2025, by [regulation 4(5)](../2025/318-medicines-administration-and-supply-of-medicines-in-approved-immunisation.md#LMS1555396) of the Medicines (Administration and Supply of Medicines in Approved Immunisation Programmes) Amendment Regulations 2025 (SL 2025/318).
 - Regulation 44A(2)(a): amended, on 11 October 2001, by regulation [14](../2001/232-medicines-amendment-regulations-2001.md#DLM69576) of the Medicines Amendment Regulations 2001 (SR 2001/232).
 
 </details>
@@ -1451,6 +1458,24 @@ see section 44AB(5)
 - Regulation 44B: inserted, on 18 September 1997, by [regulation 2(1)](../1997/165-medicines-amendment-regulations-1997.md#DLM238057) of the Medicines Amendment Regulations 1997 (SR 1997/165).
 - Regulation 44B(1): amended, on 1 October 2005, by [regulation 13(1)](../2005/255-medicines-amendment-regulations-2005.md#DLM347896) of the Medicines Amendment Regulations 2005 (SR 2005/255).
 - Regulation 44B(4): amended, on 1 October 2005, by [regulation 13(2)](../2005/255-medicines-amendment-regulations-2005.md#DLM347896) of the Medicines Amendment Regulations 2005 (SR 2005/255).
+
+</details>
+
+<a id="LMS1562500"></a>
+
+#### 44BA Restriction on prescribing gonadotropin-releasing hormone analogues
+
+(1) An authorised prescriber must not prescribe a prescription medicine that is a gonadotropin-releasing hormone analogue for the purpose of puberty suppression in a person who is a child or adolescent with—
+
+- (a) gender incongruence; or
+- (b) gender dysphoria.
+
+(2) *See* [Part 2](#LMS1562510) of Schedule 1AA for a transitional provision in respect of this regulation.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 44BA: inserted, on 19 December 2025, by [regulation 4](../2025/256-medicines-restriction-on-prescribing-gonadotropin-releasing-hormone-analogues.md#LMS1542791) of the Medicines (Restriction on Prescribing Gonadotropin-releasing Hormone Analogues) Amendment Regulations 2025 (SL 2025/256).
+- Regulation 44BA(1): amended, on 19 December 2025, by [regulation 4](../2025/302-medicines-restriction-on-prescribing-gonadotropin-releasing-hormone-analogues.md#LMS1554795) of the Medicines (Restriction on Prescribing Gonadotropin-releasing Hormone Analogues) Amendment Regulations (No 2) 2025 (SL 2025/302).
 
 </details>
 
@@ -2140,7 +2165,7 @@ No person shall sell any medical device that is claimed to operate by inducing, 
 
 (1) Every person commits an offence against these regulations who—
 
-- (a) contravenes or fails to comply with any of the provisions of [regulations 26(1)](#DLM96197), 26(2), [27](#DLM96198), [28(3)](#DLM96199), [29](#DLM96500), [30](#DLM96501), [31(5)](#DLM96502), [32(1)](#DLM96503), 32(2), [33(1)](#DLM96504), 33(2), 33(3), [34](#DLM96505), [35(1)](#DLM96506), 35(3), 35(7), 35(9), 35(10), [36](#DLM96511), [37(1)](#DLM96512), [39](#DLM96519), [39A(1)](#DLM4189210), [40(1)](#DLM96527), [40A(2)](#DLM96532), [42(1)](#DLM96539), 42(3), 42(4), [44B(4)](#DLM96582), and [49(1)](#DLM96809); or
+- (a) contravenes or fails to comply with any of the provisions of [regulations 26(1)](#DLM96197), 26(2), [27](#DLM96198), [28(3)](#DLM96199), [29](#DLM96500), [30](#DLM96501), [31(5)](#DLM96502), [32(1)](#DLM96503), 32(2), [33(1)](#DLM96504), 33(2), 33(3), [34](#DLM96505), [35(1)](#DLM96506), 35(3), 35(7), 35(9), 35(10), [36](#DLM96511), [37(1)](#DLM96512), [39](#DLM96519), [39A(1)](#DLM4189210), [40(1)](#DLM96527), [40A(2)](#DLM96532), [42(1)](#DLM96539), 42(3), 42(4), [44B(4)](#DLM96582), [44BA](#LMS1562500), and [49(1)](#DLM96809); or
 - (b) fails to comply with any order made by the Director-General under [regulation 50(1)](#DLM96815); or
 - (c) contravenes or fails to comply with any of the provisions of [regulations 38A](#LMS975790), [50(2)](#DLM96815), [52(3)](#DLM96822), [53(4)](#DLM96823), [55(1)](#DLM96828), [56(1)](#DLM96830), 56(3), 56(4), [57(1)](#DLM96831), [58](#DLM96832), [62](#DLM96851), and [63](#DLM96853).
 
@@ -2148,6 +2173,7 @@ No person shall sell any medical device that is claimed to operate by inducing, 
 
 <details><summary>Amendment history</summary>
 
+- Regulation 64(1)(a): amended, on 19 December 2025, by [regulation 5](../2025/256-medicines-restriction-on-prescribing-gonadotropin-releasing-hormone-analogues.md#LMS1542792) of the Medicines (Restriction on Prescribing Gonadotropin-releasing Hormone Analogues) Amendment Regulations 2025 (SL 2025/256).
 - Regulation 64(1)(a): amended, on 1 August 2011, by [regulation 25(1)](../2011/245-medicines-amendment-regulations-2011.md#DLM3831964) of the Medicines Amendment Regulations 2011 (SR 2011/245).
 - Regulation 64(1)(a): amended, on 11 October 2001, by [regulation 16](../2001/232-medicines-amendment-regulations-2001.md#DLM69578) of the Medicines Amendment Regulations 2001 (SR 2001/232).
 - Regulation 64(1)(a): amended, on 18 September 1997, by [regulation 2(2)](../1997/165-medicines-amendment-regulations-1997.md#DLM238057) of the Medicines Amendment Regulations 1997 (SR 1997/165).
@@ -2236,6 +2262,69 @@ The requirement in [regulation 13(1)(f)](#DLM96156) does not apply in respect of
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA clause 2: inserted, on 16 June 2023, by [regulation 6](../2023/130-medicines-amendment-regulations-2023.md#LMS851734) of the Medicines Amendment Regulations 2023 (SL 2023/130).
+
+</details>
+
+<a id="LMS1562510"></a>
+
+## Part 2 Provision relating to Medicines (Restriction on Prescribing Gonadotropin-releasing Hormone Analogues) Amendment Regulations 2025
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 2: inserted, on 19 December 2025, by [regulation 6(a)](../2025/256-medicines-restriction-on-prescribing-gonadotropin-releasing-hormone-analogues.md#LMS1542793) of the Medicines (Restriction on Prescribing Gonadotropin-releasing Hormone Analogues) Amendment Regulations 2025 (SL 2025/256).
+
+</details>
+
+<a id="LMS1562509"></a>
+
+#### 3 Application of restriction in regulation 44BA
+
+The restriction in [regulation 44BA](#LMS1562500) does not apply in respect of a person who has been prescribed a prescription medicine that is a gonadotropin-releasing hormone analogue for a purpose described in regulation 44BA before 19 December 2025.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 3: inserted, on 19 December 2025, by [regulation 6(a)](../2025/256-medicines-restriction-on-prescribing-gonadotropin-releasing-hormone-analogues.md#LMS1542793) of the Medicines (Restriction on Prescribing Gonadotropin-releasing Hormone Analogues) Amendment Regulations 2025 (SL 2025/256).
+
+</details>
+
+<a id="LMS1562535"></a>
+
+## Part 3 Provisions relating to Medicines (Administration and Supply of Medicines in Approved Immunisation Programmes) Amendment Regulations 2025
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 3: inserted, on 19 December 2025, by [regulation 5(b)](../2025/318-medicines-administration-and-supply-of-medicines-in-approved-immunisation.md#LMS1555397) of the Medicines (Administration and Supply of Medicines in Approved Immunisation Programmes) Amendment Regulations 2025 (SL 2025/318).
+
+</details>
+
+<a id="LMS1562533"></a>
+
+#### 4 Interpretation
+
+In this Part,—
+
+**commencement date** means the date on which the [Medicines (Administration and Supply of Medicines in Approved Immunisation Programmes) Amendment Regulations 2025](../2025/318-medicines-administration-and-supply-of-medicines-in-approved-immunisation.md#LMS1555390) come into force
+
+**existing authorisation** means an authorisation given before the commencement date under [regulation 44A](#DLM96579) to administer, for the purposes of an approved immunisation programme, a vaccine otherwise than pursuant to a prescription.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 4: inserted, on 19 December 2025, by [regulation 5(b)](../2025/318-medicines-administration-and-supply-of-medicines-in-approved-immunisation.md#LMS1555397) of the Medicines (Administration and Supply of Medicines in Approved Immunisation Programmes) Amendment Regulations 2025 (SL 2025/318).
+
+</details>
+
+<a id="LMS1562534"></a>
+
+#### 5 Existing authorisations
+
+A medical practitioner or other person who has an existing authorisation is treated as having been authorised to administer or supply, for the purposes of an approved immunisation programme,—
+
+- (a) a vaccine or other prescription medicine otherwise than pursuant to a prescription; and
+- (b) a restricted or pharmacy-only medicine without complying with [section 18(1)](../../../act/public/1981/118-medicines-act-1981.md#DLM55039) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 5: inserted, on 19 December 2025, by [regulation 5(b)](../2025/318-medicines-administration-and-supply-of-medicines-in-approved-immunisation.md#LMS1555397) of the Medicines (Administration and Supply of Medicines in Approved Immunisation Programmes) Amendment Regulations 2025 (SL 2025/318).
 
 </details>
 
@@ -5805,6 +5894,12 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Medicines (Administration and Supply of Medicines in Approved Immunisation Programmes) Amendment Regulations 2025](../2025/318-medicines-administration-and-supply-of-medicines-in-approved-immunisation.md#LMS1555390) (SL 2025/318)
+
+[Medicines (Restriction on Prescribing Gonadotropin-releasing Hormone Analogues) Amendment Regulations (No 2) 2025](../2025/302-medicines-restriction-on-prescribing-gonadotropin-releasing-hormone-analogues.md#LMS1554789) (SL 2025/302)
+
+[Medicines (Restriction on Prescribing Gonadotropin-releasing Hormone Analogues) Amendment Regulations 2025](../2025/256-medicines-restriction-on-prescribing-gonadotropin-releasing-hormone-analogues.md#LMS1542784) (SL 2025/256)
 
 Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129): [regulations 49–52](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969801)
 
