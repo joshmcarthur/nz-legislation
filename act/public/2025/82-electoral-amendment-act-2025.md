@@ -9,7 +9,7 @@ assent: "2025-12-19"
 
 # Electoral Amendment Act 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/82-electoral-amendment-act-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/82-electoral-amendment-act-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/82-electoral-amendment-act-2025.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/82/en/2025-12-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/82-electoral-amendment-act-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/82-electoral-amendment-act-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/82-electoral-amendment-act-2025.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/82/en/2025-12-19B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 19 December 2025
 
@@ -27,13 +27,19 @@ This Act is the Electoral Amendment Act 2025.
 
 #### 2 Commencement
 
-(1) This Act comes into force on the day after Royal assent.
+(1) This Act comes into force on 20 December 2025.
 
 (2) However, the following sections come into force on 1 January 2026:
 
 - (a) [sections 59 to 62](#LMS1460064):
 - (b) [sections 122](#LMS1460170) and [123](#LMS1460171):
 - (c) [sections 128 to 132](#LMS1460183).
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1): editorial change made by the PCO, on 24 December 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(m)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS1460205"></a>
 
