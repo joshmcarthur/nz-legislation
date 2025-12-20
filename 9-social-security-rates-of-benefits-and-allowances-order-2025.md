@@ -10,7 +10,9 @@ gazetted: "2025-02-27"
 
 # Social Security (Rates of Benefits and Allowances) Order 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/9-social-security-rates-of-benefits-and-allowances-order-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2025/9-social-security-rates-of-benefits-and-allowances-order-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2025/9-social-security-rates-of-benefits-and-allowances-order-2025.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/9/en/2025-02-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/9-social-security-rates-of-benefits-and-allowances-order-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2025/9-social-security-rates-of-benefits-and-allowances-order-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2025/9-social-security-rates-of-benefits-and-allowances-order-2025.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/9/en/2025-12-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 20 December 2025
 
 Cindy Kiro, Governor-General
 
@@ -19,6 +21,12 @@ Cindy Kiro, Governor-General
 At Wellington this 24th day of February 2025
 
 Present:<br>Her Excellency the Governor-General in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This order is administered by the Ministry of Social Development.
 
 This order is made under [sections 452](../../../act/public/2018/32-social-security-act-2018.md#DLM6784026) and [453](../../../act/public/2018/32-social-security-act-2018.md#DLM6784028) of the [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md#DLM6783102) and [sections 15](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM114207) and [16](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM114216) of the [New Zealand Superannuation and Retirement Income Act 2001](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM113923) on the advice and with the consent of the Executive Council.
 
@@ -35,6 +43,12 @@ This order is the Social Security (Rates of Benefits and Allowances) Order 2025.
 #### 2 Commencement
 
 This order comes into force on 1 April 2025, but [clause 7](#LMS1025764) comes into force immediately after [clauses 4](#LMS1025761), [5](#LMS1025762), and [6](#LMS1025763).
+
+<details><summary>Amendment history</summary>
+
+- Order: confirmed, on 20 December 2025, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/84-secondary-legislation-confirmation-act-2025.md) of the Secondary Legislation Confirmation Act 2025 (2025 No 84).
+
+</details>
 
 <a id="LMS1025760"></a>
 
@@ -276,4 +290,22 @@ Issued under the authority of the [Legislation Act 2019](../../../act/public/201
 
 Date of notification in *Gazette*: 27 February 2025.
 
-This order is administered by the Ministry of Social Development.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Social Security (Rates of Benefits and Allowances) Order 2025 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Confirmation Act 2025 (2025 No 84): [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/84-secondary-legislation-confirmation-act-2025.md)
