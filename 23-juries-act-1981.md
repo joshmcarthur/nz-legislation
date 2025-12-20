@@ -9,9 +9,9 @@ assent: "1981-09-03"
 
 # Juries Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/23-juries-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/23-juries-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/23-juries-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/23/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/23-juries-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/23-juries-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/23-juries-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/23/en/2025-12-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 November 2025
+**Version as at:** 20 December 2025
 
 **Assent:** 3 September 1981
 
@@ -295,10 +295,7 @@ The following persons shall not serve on any jury in any court on any occasion:
 
 (3) The Electoral Commission must, for each jury district, prepare a jury list containing a random selection of the names of people who, according to the electoral roll, reside in the jury district and are registered as electors.
 
-(4) A jury list must not contain the name of any person—
-
-- (a) who, according to the electoral roll, holds any office, or is engaged in any occupation, referred to in [section 8](#DLM44673):
-- (b) in respect of whom a direction is in force under [section 115](../1993/87-electoral-act-1993.md#DLM309404) of the Electoral Act 1993 that his or her name, residence, and occupation not be published.
+(4) A jury list must not contain the name of any person in respect of whom a direction is in force under [section 115](../1993/87-electoral-act-1993.md#DLM309404) of the Electoral Act 1993 that their name and address not be published.
 
 <details><summary>Amendment history</summary>
 
@@ -306,6 +303,7 @@ The following persons shall not serve on any jury in any court on any occasion:
 - Section 9(1): amended, on 1 July 2012, by [section 57(4)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367689) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 9(2): amended, on 1 July 2012, by [section 57(4)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367689) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 9(3): amended, on 1 July 2012, by [section 57(4)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367689) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 9(4): replaced, on 20 December 2025, by [section 141](../2025/82-electoral-amendment-act-2025.md#LMS1460208) of the Electoral Amendment Act 2025 (2025 No 82).
 
 </details>
 
@@ -2193,6 +2191,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Electoral Amendment Act 2025 (2025 No 82): [section 141](../2025/82-electoral-amendment-act-2025.md#LMS1460208)
 
 Statutes Amendment Act 2025 (2025 No 74): [Part 22](../2025/74-statutes-amendment-act-2025.md#LMS990725)
 
