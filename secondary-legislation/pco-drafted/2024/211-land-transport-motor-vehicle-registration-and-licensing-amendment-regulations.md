@@ -10,7 +10,9 @@ gazetted: "2024-10-03"
 
 # Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations (No 2) 2024
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/211-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2024/211-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2024/211-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2024/211/en/2024-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/211-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2024/211-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2024/211-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2024/211/en/2025-12-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 20 December 2025
 
 Cindy Kiro, Governor-General
 
@@ -19,6 +21,12 @@ Cindy Kiro, Governor-General
 At Wellington this 30th day of September 2024
 
 Present:<br>Her Excellency the Governor-General in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Ministry of Transport.
 
 These regulations are made under [section 269](../../../act/public/1998/110-land-transport-act-1998.md#DLM2214275) of the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612) on the advice and with the consent of the Executive Council.
 
@@ -37,6 +45,12 @@ These regulations are the Land Transport (Motor Vehicle Registration and Licensi
 (1) These regulations come into force on 1 January 2025.
 
 (2) However, regulation 6 comes into force on 1 January 2026.
+
+<details><summary>Amendment history</summary>
+
+- Regulations: confirmed, on 20 December 2025, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/84-secondary-legislation-confirmation-act-2025.md) of the Secondary Legislation Confirmation Act 2025 (2025 No 84).
+
+</details>
 
 <a id="LMS991661"></a>
 
@@ -173,11 +187,29 @@ The Ministry of Transport produced a regulatory impact statement on 10 May 2024 
 
 A copy of this regulatory impact statement can be found at—
 
-- https://www.transport.govt.nz/about-us/what-we-do/regulatory-impact-assessment/
+- https://www.transport.govt.nz/documents-and-publications/results?Keyword=&TopicID=&DocumentTypeID=16&SortBy=NewestToOldest&action\_results=Search
 - https://treasury.govt.nz/publications/informationreleases/ris
 
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 3 October 2024.
 
-These regulations are administered by the Ministry of Transport.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations (No 2) 2024 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Confirmation Act 2025 (2025 No 84): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/84-secondary-legislation-confirmation-act-2025.md)
