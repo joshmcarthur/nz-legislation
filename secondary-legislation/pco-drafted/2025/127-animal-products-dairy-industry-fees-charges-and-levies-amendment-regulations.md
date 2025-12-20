@@ -10,7 +10,9 @@ gazetted: "2025-05-29"
 
 # Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/127-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2025/127-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2025/127-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/127/en/2025-05-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/127-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2025/127-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2025/127-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/127/en/2025-12-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 20 December 2025
 
 Cindy Kiro, Governor-General
 
@@ -19,6 +21,12 @@ Cindy Kiro, Governor-General
 At Wellington this 26th day of May 2025
 
 Present:<br>Her Excellency the Governor-General in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Ministry for Primary Industries.
 
 These regulations are made under [sections 117](../../../act/public/1999/93-animal-products-act-1999.md#DLM35723), [118](../../../act/public/1999/93-animal-products-act-1999.md#DLM35725), and [166](../../../act/public/1999/93-animal-products-act-1999.md#DLM36129) of the [Animal Products Act 1999](../../../act/public/1999/93-animal-products-act-1999.md#DLM33501)—
 
@@ -43,6 +51,12 @@ These regulations are the Animal Products (Dairy Industry Fees, Charges, and Lev
 
 - (a) [regulation 5(1)](#LMS1440536) comes into force on 1 July 2026; and
 - (b) [regulation 5(2)](#LMS1440536) comes into force on 1 July 2027.
+
+<details><summary>Amendment history</summary>
+
+- Regulations: confirmed, on 20 December 2025, by [section 7(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/84-secondary-legislation-confirmation-act-2025.md) of the Secondary Legislation Confirmation Act 2025 (2025 No 84).
+
+</details>
 
 <a id="LMS1440534"></a>
 
@@ -197,4 +211,22 @@ Issued under the authority of the [Legislation Act 2019](../../../act/public/201
 
 Date of notification in *Gazette*: 29 May 2025.
 
-These regulations are administered by the Ministry for Primary Industries.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2025 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Confirmation Act 2025 (2025 No 84): [section 7(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/84-secondary-legislation-confirmation-act-2025.md)
