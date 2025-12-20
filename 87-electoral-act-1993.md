@@ -9,9 +9,9 @@ assent: "1993-08-17"
 
 # Electoral Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/87-electoral-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/87-electoral-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/87-electoral-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/87/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/87-electoral-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/87-electoral-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/87-electoral-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/87/en/2025-12-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 November 2025
+**Version as at:** 20 December 2025
 
 **Assent:** 17 August 1993
 
@@ -62,10 +62,16 @@ This Act may be cited as the Electoral Act 1993.
 
 (1) In this Act, unless the context otherwise requires,—
 
-**adult**—
+**adult** means an individual of or over the age of 18 years
 
-- (a) means a person of or over the age of 18 years; but
-- (b) where a writ has been issued for an election, includes, on or after the Monday immediately before polling day, a person under the age of 18 years if that person’s 18th birthday falls in the period beginning on that Monday and ending on polling day
+**advance polling period** has the meaning given in [section 171B](#LMS1563530)
+
+**advance polling place**, in relation to an election in any district, means a polling place for the election maintained by the Returning Officer during the advance polling period
+
+**advance voter**, in relation to an election in any district, means a person who—
+
+- (a) is qualified to vote at the election; and
+- (b) during the advance polling period, attends in person at an advance polling place and applies to vote
 
 **approved electronic medium**, in relation to the making of an application or the providing of any information, means an electronic medium approved by the Electoral Commission for the making of that application or the providing of that information
 
@@ -88,6 +94,8 @@ This Act may be cited as the Electoral Act 1993.
 **census** means the census of population and dwellings carried out by Statistics New Zealand under the [Data and Statistics Act 2022](../2022/39-data-and-statistics-act-2022.md#LMS418572)
 
 **Chief Electoral Officer** means the Chief Electoral Officer appointed under this Act; and includes any person authorised to exercise the powers, duties, and functions of the Chief Electoral Officer
+
+**close of registration**, in relation to registration as an elector of an electoral district for an election, means the close of the 13th day before polling day for the election
 
 **component party** means, in relation to a registered political party (in this definition called the **registered party**) or in relation to a political party that is applying for registration (in this definition called the **applicant party**),—
 
@@ -113,6 +121,8 @@ This Act may be cited as the Electoral Act 1993.
   - (i) on becoming a member; and
   - (ii) then at specified intervals of not more than 3 years; and
 - (c) who has paid to the party every membership fee that has for the time being become payable by the member in accordance with those rules
+
+**Director of Mental Health** means the person holding or acting in that office under [section 91](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263825) of the Mental Health (Compulsory Assessment and Treatment) Act 1992
 
 **district** or **electoral district** or **electorate** means a General electoral district or a Maori electoral district constituted under this Act
 
@@ -147,7 +157,10 @@ This Act may be cited as the Electoral Act 1993.
 
 **Government** means the Government of New Zealand
 
-**hospital** means a hospital care institution within the meaning of [section 58(4)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001
+**hospital**—
+
+- (a) means a hospital care institution within the meaning of [section 58(4)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001; but
+- (b) for the purposes of [sections 80](#DLM308839), [86AA](#LMS1563369), [86AAB](#LMS1563380), [86AAC](#LMS1563381), [86A](#LMS370163), and [86C](#LMS370171), has the meaning given in [section 2(1)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262181) of the Mental Health (Compulsory Assessment and Treatment) Act 1992
 
 **illegal practice** means any act declared by this Act to be an illegal practice
 
@@ -174,6 +187,8 @@ This Act may be cited as the Electoral Act 1993.
     - (B) named on the dormant rolls for Māori electoral districts or General electoral districts; and
 - (b) by applying the proportion ascertained under paragraph (a) to the total number of ordinarily resident Māori persons on census day
 
+**Māori option** means the option that may be exercised under [section 76(1)](#DLM308829) by a Māori who is eligible to be registered as an elector (to choose whether to register as an elector of a Māori electoral district or a General electoral district)
+
 **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
 
 **member of the Defence Force** means any person resident in New Zealand within the meaning of this Act who is for the time being a member of the New Zealand Defence Force constituted by [section 11(1)](../1990/28-defence-act-1990.md#DLM205891) of the Defence Act 1990; and includes any person so resident who is attached to, or employed by, or carries out duties of the New Zealand Defence Force which necessitate his or her being outside New Zealand
@@ -184,7 +199,7 @@ This Act may be cited as the Electoral Act 1993.
 
 **Minister** means the Minister of Justice
 
-**nomination day**, in relation to any election, means the day appointed in the writ for that election as the latest day for the nomination of candidates
+**nomination day**, in relation to any election, means the latest day for the nomination of candidates for election
 
 **on census day** has the meaning given in [section 79(2)](#DLM308838)
 
@@ -200,8 +215,6 @@ This Act may be cited as the Electoral Act 1993.
 
 **party secretary** or **secretary** has the meaning given to it by [section 3EA](#LMS331262)
 
-**permanent resident of New Zealand** has the meaning assigned thereto by [section 73](#DLM308824)
-
 **personation** has the meaning assigned to that term by [section 215](#DLM310399)
 
 **polling day**, in relation to any election, means the day appointed in the writ for that election for the polling to take place if a poll is required
@@ -214,10 +227,10 @@ This Act may be cited as the Electoral Act 1993.
 
 **prison manager** has the same meaning as in [section 3(1)](../2004/50-corrections-act-2004.md#DLM294857) of the Corrections Act 2004
 
-**public inspection period** means, in relation to a return filed under [sections 205K](#DLM1867453), [206I](#DLM1867474), [206ZC](#DLM3489728), [209](#DLM310302), [210](#DLM310304), [210C](#DLM1868348), [214C](#DLM310356), and [214F](#DLM310369), the period—
+**public inspection period** means, in relation to a return filed under any of [sections 205K](#DLM1867453), [206I](#DLM1867474), [206ZC](#DLM3489728), [209](#DLM310302), [210](#DLM310304), [210C](#DLM1868348), [214C](#DLM310356), and [214F](#DLM310369), the period—
 
-- (a) beginning 3 working days after the date of receipt by the Electoral Commission of the duly completed return; and
-- (b) ending with the close of polling day for the second general election that takes place after the date of receipt by the Electoral Commission of the duly completed return
+- (a) commencing as soon as is reasonably practicable after the Electoral Commission receives the completed return; and
+- (b) ending 6 years later
 
 **public money** has the same meaning as in the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808)
 
@@ -261,9 +274,13 @@ This Act may be cited as the Electoral Act 1993.
 
 **residence** and **to reside** have the meanings assigned thereto by [section 72](#DLM308818)
 
+**resident for electoral purposes** has the meaning given to it by [section 73](#DLM308824)
+
 **Returning Officer** means an electoral official designated under [section 20B](#DLM308166); and includes a person authorised to exercise or perform the powers, duties, or functions of a Returning Officer
 
 **roll** means an electoral roll, a main roll, or a supplementary roll, as the case may be; and includes a composite roll printed under [section 107](#DLM309143)
+
+**secure facility** has the meaning given in [section 9](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM225181) of the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003
 
 **Speaker** means—
 
@@ -306,6 +323,10 @@ he or she shall not by reason of that membership be deemed to be a public servan
 
 <details><summary>Amendment history</summary>
 
+- Section 3(1) **adult**: replaced, on 20 December 2025, by [section 4(1)](../2025/82-electoral-amendment-act-2025.md#LMS1459926) of the Electoral Amendment Act 2025 (2025 No 82).
+- Section 3(1) **advance polling period**: inserted, on 20 December 2025, by [section 38](../2025/82-electoral-amendment-act-2025.md#LMS1460003) of the Electoral Amendment Act 2025 (2025 No 82).
+- Section 3(1) **advance polling place**: inserted, on 20 December 2025, by [section 38](../2025/82-electoral-amendment-act-2025.md#LMS1460003) of the Electoral Amendment Act 2025 (2025 No 82).
+- Section 3(1) **advance voter**: inserted, on 20 December 2025, by [section 38](../2025/82-electoral-amendment-act-2025.md#LMS1460003) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 3(1) **anonymous**: repealed, on 20 December 2007, by [section 4(1)](../2007/113-electoral-amendment-act-2007.md#DLM1093345) of the Electoral Amendment Act 2007 (2007 No 113).
 - Section 3(1) **approved electronic medium**: inserted, on 25 March 2014, by [section 4](../2014/8-electoral-amendment-act-2014.md#DLM5559714) of the Electoral Amendment Act 2014 (2014 No 8).
 - Section 3(1) **candidate**: substituted, on 1 January 2011, by [section 4(1)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926314) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
@@ -315,6 +336,7 @@ he or she shall not by reason of that membership be deemed to be a public servan
 - Section 3(1) **census**: amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 - Section 3(1) **Chief Registrar**: repealed, on 1 July 2012, by [section 52(1)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 3(1) **Clerk of the Writs**: repealed, on 28 February 2002, by [section 3(1)](../2002/1-electoral-amendment-act-2002.md#DLM128680) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 3(1) **close of registration**: inserted, on 20 December 2025, by [section 4(2)](../2025/82-electoral-amendment-act-2025.md#LMS1459926) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 3(1) **component party**: inserted, on 6 December 1995, by [section 2(1)](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370809) of the Electoral Amendment Act (No 2) 1995 (1995 No 61).
 - Section 3(1) **corrupt practice**: substituted, on 20 December 2007, by [section 4(2)](../2007/113-electoral-amendment-act-2007.md#DLM1093345) of the Electoral Amendment Act 2007 (2007 No 113).
 - Section 3(1) **corrupt practice**: amended, on 1 March 2009, by [section 4(3)](../2009/1-electoral-amendment-act-2009.md#DLM1833613) of the Electoral Amendment Act 2009 (2009 No 1).
@@ -322,6 +344,7 @@ he or she shall not by reason of that membership be deemed to be a public servan
 - Section 3(1) **Crown**: editorial change made by the PCO, on 5 November 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 3(1) **current financial member**: inserted, on 28 February 2002, by [section 3(4)](../2002/1-electoral-amendment-act-2002.md#DLM128680) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 3(1) **Deputy Returning Officer**: repealed, on 28 February 2002, by [section 3(1)](../2002/1-electoral-amendment-act-2002.md#DLM128680) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 3(1) **Director of Mental Health**: inserted, on 20 December 2025, by [section 9(2)](../2025/82-electoral-amendment-act-2025.md#LMS1459942) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 3(1) **election advertisement**: inserted, on 1 January 2011, by [section 4(3)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926314) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 - Section 3(1) **election expenses**: substituted, on 1 March 2009, by [section 4(2)](../2009/1-electoral-amendment-act-2009.md#DLM1833613) of the Electoral Amendment Act 2009 (2009 No 1).
 - Section 3(1) **election expenses** paragraph (a): amended, on 17 August 2011, by [section 4(1)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3649601) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
@@ -333,7 +356,7 @@ he or she shall not by reason of that membership be deemed to be a public servan
 - Section 3(1) **electoral roll**: amended, on 21 March 2017, by [section 4(1)](../2017/9-electoral-amendment-act-2017.md#DLM6963351) of the Electoral Amendment Act 2017 (2017 No 9).
 - Section 3(1) **electoral roll**: amended, on 25 March 2014, by [section 45](../2014/8-electoral-amendment-act-2014.md#DLM5559852) of the Electoral Amendment Act 2014 (2014 No 8).
 - Section 3(1) **eligible political party**: substituted, on 6 December 1995, by [section 2(2)](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370809) of the Electoral Amendment Act (No 2) 1995 (1995 No 61).
-- Section 3(1) **hospital**: substituted, on 1 October 2002, by [section 58(1)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
+- Section 3(1) **hospital**: replaced, on 20 December 2025, by [section 9(1)](../2025/82-electoral-amendment-act-2025.md#LMS1459942) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 3(1) **illegal practice**: substituted, on 20 December 2007, by [section 4(3)](../2007/113-electoral-amendment-act-2007.md#DLM1093345) of the Electoral Amendment Act 2007 (2007 No 113).
 - Section 3(1) **illegal practice**: amended, on 1 March 2009, by [section 4(4)](../2009/1-electoral-amendment-act-2009.md#DLM1833613) of the Electoral Amendment Act 2009 (2009 No 1).
 - Section 3(1) **issuing officer**: inserted, on 28 February 2002, by [section 3(4)](../2002/1-electoral-amendment-act-2002.md#DLM128680) of the Electoral Amendment Act 2002 (2002 No 1).
@@ -341,24 +364,23 @@ he or she shall not by reason of that membership be deemed to be a public servan
 - Section 3(1) **list candidate**: amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 3(1) **manager**: inserted, on 28 February 2002, by [section 3(4)](../2002/1-electoral-amendment-act-2002.md#DLM128680) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 3(1) **Māori electoral population**: replaced, on 31 March 2023, by [section 4(1)](../2022/62-electoral-maori-electoral-option-legislation-act-2022.md#LMS704168) of the Electoral (Māori Electoral Option) Legislation Act 2022 (2022 No 62).
+- Section 3(1) **Māori option**: inserted, on 20 December 2025, by [section 134](../2025/82-electoral-amendment-act-2025.md#LMS1460198) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 3(1) **medical practitioner**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 3(1) **mental impairment**: inserted, on 25 March 2014, by [section 4](../2014/8-electoral-amendment-act-2014.md#DLM5559714) of the Electoral Amendment Act 2014 (2014 No 8).
 - Section 3(1) **mental institution**: repealed, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 3(1) **New Zealand Post** or **New Zealand Post Limited**: repealed, on 1 July 2012, by [section 49](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367675) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 3(1) **nomination day**: replaced, on 20 December 2025, by [section 71](../2025/82-electoral-amendment-act-2025.md#LMS1460098) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 3(1) **on census day**: inserted, on 31 March 2023, by [section 4(2)](../2022/62-electoral-maori-electoral-option-legislation-act-2022.md#LMS704168) of the Electoral (Māori Electoral Option) Legislation Act 2022 (2022 No 62).
 - Section 3(1) **party**: substituted, on 1 January 2011, by [section 4(2)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926314) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 - Section 3(1) **party**: amended, on 25 March 2014, by [section 45](../2014/8-electoral-amendment-act-2014.md#DLM5559852) of the Electoral Amendment Act 2014 (2014 No 8).
 - Section 3(1) **party advertisement**: inserted, on 1 January 2011, by [section 4(3)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926314) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 - Section 3(1) **party secretary** or **secretary**: replaced, on 1 April 2020, by [section 15](../2019/72-electoral-amendment-act-2019.md#LMS284972) of the Electoral Amendment Act 2019 (2019 No 72).
 - Section 3(1) **penal institution**: repealed, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
+- Section 3(1) **permanent resident of New Zealand**: repealed, on 20 December 2025, by [section 63(1)](../2025/82-electoral-amendment-act-2025.md#LMS1460076) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 3(1) **polling place official**: inserted, on 28 February 2002, by [section 3(4)](../2002/1-electoral-amendment-act-2002.md#DLM128680) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 3(1) **prison**: inserted, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 3(1) **prison manager**: inserted, on 30 June 2020, by [section 4](../2020/26-electoral-registration-of-sentenced-prisoners-amendment-act-2020.md#LMS314860) of the Electoral (Registration of Sentenced Prisoners) Amendment Act 2020 (2020 No 26).
-- Section 3(1) **public inspection period**: inserted, on 1 March 2009, by [section 4(2)](../2009/1-electoral-amendment-act-2009.md#DLM1833613) of the Electoral Amendment Act 2009 (2009 No 1).
-- Section 3(1) **public inspection period**: amended, on 25 March 2014, by [section 45](../2014/8-electoral-amendment-act-2014.md#DLM5559852) of the Electoral Amendment Act 2014 (2014 No 8).
-- Section 3(1) **public inspection period**: amended, on 1 January 2011, by [section 4(4)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926314) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
-- Section 3(1) **public inspection period** paragraph (a): amended, on 1 October 2010, by [section 32(2)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
-- Section 3(1) **public inspection period** paragraph (b): amended, on 1 October 2010, by [section 32(2)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 3(1) **public inspection period**: replaced, on 20 December 2025, by [section 112](../2025/82-electoral-amendment-act-2025.md#LMS1460152) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 3(1) **public servant** paragraph (b)(i): substituted, on 3 May 1997, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/8-state-sector-amendment-act-1997.md) of the State Sector Amendment Act 1997 (1997 No 8).
 - Section 3(1) **public servant** paragraph (b)(i): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 3(1) **public servant** paragraph (b)(iii): amended, on 1 October 2010, by [section 5(4)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469726) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
@@ -370,8 +392,10 @@ he or she shall not by reason of that membership be deemed to be a public servan
 - Section 3(1) **Registrar of Births and Deaths**: amended, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Section 3(1) **regulated period**: replaced, on 1 January 2023, by [section 23](../2022/80-electoral-amendment-act-2022.md#LMS722447) of the Electoral Amendment Act 2022 (2022 No 80).
 - Section 3(1) **representative**: inserted, on 25 March 2014, by [section 4](../2014/8-electoral-amendment-act-2014.md#DLM5559714) of the Electoral Amendment Act 2014 (2014 No 8).
+- Section 3(1) **resident for electoral purposes**: inserted, on 20 December 2025, by [section 63(2)](../2025/82-electoral-amendment-act-2025.md#LMS1460076) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 3(1) **Returning Officer**: substituted, on 28 February 2002, by [section 3(6)](../2002/1-electoral-amendment-act-2002.md#DLM128680) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 3(1) **secretary**: repealed, on 1 March 2009, by [section 4(5)](../2009/1-electoral-amendment-act-2009.md#DLM1833613) of the Electoral Amendment Act 2009 (2009 No 1).
+- Section 3(1) **secure facility**: inserted, on 20 December 2025, by [section 9(2)](../2025/82-electoral-amendment-act-2025.md#LMS1459942) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 3(1) **Speaker**: substituted, on 28 February 2002, by [section 3(7)](../2002/1-electoral-amendment-act-2002.md#DLM128680) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 3(1) **Speaker** paragraph (c): amended, on 13 November 2025, by [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 - Section 3(1) **working day** paragraph (a): replaced, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
@@ -525,12 +549,14 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 
 In this Act, **regulated period**, in relation to a by-election, means the period that—
 
-- (a) commences on the day after the day on which the notice of the vacancy to be filled by the by-election is published under [section 129(1)](#DLM309454); and
+- (a) commences on the day after the day on which—
+  - (i) a notice of the vacancy to be filled by the by-election is published under [section 129(1)](#DLM309454); or
+  - (ii) a writ for a fresh election in a district is issued by the Governor-General under [section 153E(2)](#DLM309673) (on receiving notification of the death or incapacity of a constituency candidate in the district); and
 - (b) ends with the close of the day before polling day.
 
 <details><summary>Amendment history</summary>
 
-- Section 3BA: inserted, on 1 January 2023, by [section 25](../2022/80-electoral-amendment-act-2022.md#LMS722454) of the Electoral Amendment Act 2022 (2022 No 80).
+- Section 3BA: replaced, on 20 December 2025, by [section 57](../2025/82-electoral-amendment-act-2025.md#LMS1460060) of the Electoral Amendment Act 2025 (2025 No 82).
 
 </details>
 
@@ -712,10 +738,10 @@ The objective of the Electoral Commission is to administer the electoral system 
 
 #### 4D Membership of Electoral Commission
 
-(1) The Governor-General, on the recommendation of the House of Representatives, must appoint 3 members of the Electoral Commission as follows:
+(1) The Governor-General, on the recommendation of the House of Representatives, must appoint at least 3, but not more than 7, members of the Electoral Commission, including—
 
-- (a) 1 member as the Chief Electoral Officer; and
-- (b) 1 member as the chairperson; and
+- (a) 1 member as the Chief Electoral Officer:
+- (b) 1 member as the chairperson:
 - (c) 1 member as the deputy chairperson.
 
 (2) The member appointed as the Chief Electoral Officer under subsection (1)(a) is the chief executive of the Electoral Commission.
@@ -730,7 +756,7 @@ The objective of the Electoral Commission is to administer the electoral system 
 <details><summary>Amendment history</summary>
 
 - Section 4D: inserted, on 22 May 2010, by [section 4](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469717) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
-- Section 4D(1): amended, on 1 October 2010, by [section 32(2)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 4D(1): replaced, on 20 December 2025, by [section 55](../2025/82-electoral-amendment-act-2025.md#LMS1460055) of the Electoral Amendment Act 2025 (2025 No 82).
 
 </details>
 
@@ -808,9 +834,13 @@ The appointment of a Judge as a member of the board of the Electoral Commission 
 
 <a id="DLM2997508"></a>
 
-#### 4I Deputy Electoral Commissioners
+#### 4I Deputies
 
-(1) The Electoral Commission may, by written notice, appoint an electoral official to be the deputy for an Electoral Commissioner.
+(1) The Electoral Commission may, by written notice, appoint an electoral official to be the deputy of—
+
+- (a) the Chief Electoral Officer:
+- (b) the chairperson:
+- (c) the deputy chairperson.
 
 (2) The persons described in [section 30(2)](../2004/115-crown-entities-act-2004.md#DLM329956) of the Crown Entities Act 2004 are disqualified from being appointed as Deputy Electoral Commissioners.
 
@@ -820,7 +850,7 @@ The appointment of a Judge as a member of the board of the Electoral Commission 
 - (b) state the term of the appointment; and
 - (c) be published by the Electoral Commission in the *Gazette* as soon as practicable after the appointment is made.
 
-(4) If an Electoral Commissioner becomes incapable of performing his or her functions or duties or exercising his or her powers by reason of illness, absence, or other sufficient cause, the functions, duties, and powers of that Electoral Commissioner may be performed and exercised by his or her deputy.
+(4) If the Chief Electoral Officer, the chairperson, or the deputy chairperson becomes incapable of performing their functions or duties or exercising their powers by reason of illness, absence, or other sufficient cause, the functions, duties, and powers of the Chief Electoral Officer, the chairperson, or the deputy chairperson may be performed and exercised by their deputy.
 
 (5) Despite subsection (4), a Deputy Electoral Commissioner—
 
@@ -836,7 +866,9 @@ The appointment of a Judge as a member of the board of the Electoral Commission 
 <details><summary>Amendment history</summary>
 
 - Section 4I: inserted, on 22 May 2010, by [section 4](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469717) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
-- Section 4I(1): amended, on 1 October 2010, by [section 32(2)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 4I heading: replaced, on 20 December 2025, by [section 56(1)](../2025/82-electoral-amendment-act-2025.md#LMS1460056) of the Electoral Amendment Act 2025 (2025 No 82).
+- Section 4I(1): replaced, on 20 December 2025, by [section 56(2)](../2025/82-electoral-amendment-act-2025.md#LMS1460056) of the Electoral Amendment Act 2025 (2025 No 82).
+- Section 4I(4): replaced, on 20 December 2025, by [section 56(3)](../2025/82-electoral-amendment-act-2025.md#LMS1460056) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 4I(8): repealed, on 1 October 2010, by [section 32(2)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 
 </details>
@@ -1893,7 +1925,7 @@ The following persons are not qualified to be a candidate or to be elected as a 
 
 (4) A person nominated as a candidate must, when giving his or her consent to the nomination, send the statutory declaration to—
 
-- (a) the Returning Officer, if the person was nominated as a constituency candidate by registered electors under [section 143](#DLM309493); or
+- (a) the Electoral Commission, if the person was nominated as a constituency candidate by registered electors under [section 143](#DLM309493); or
 - (b) the party secretary, if the person is to be nominated as—
   - (i) a constituency candidate by the party secretary under [section 146D](#DLM309613); or
   - (ii) a list candidate.
@@ -1901,6 +1933,7 @@ The following persons are not qualified to be a candidate or to be elected as a 
 <details><summary>Amendment history</summary>
 
 - Section 49: substituted, on 1 October 2010, by [section 14](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469758) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 49(4)(a): amended, on 20 December 2025, by [section 82](../2025/82-electoral-amendment-act-2025.md#LMS1460112) of the Electoral Amendment Act 2025 (2025 No 82).
 
 </details>
 
@@ -2338,16 +2371,18 @@ Subject to the provisions of this Act, the following persons, and no others, sha
 - (a) any person whose name lawfully appears on the main roll or any supplementary roll for the district and who is qualified to be registered as an elector of the district:
 - (b) any person—
   - (i) who is qualified to be registered as an elector of the district; and
-  - (ii) who is registered as an elector of the district as a result of having applied for registration as an elector of the district before polling day:
-- (c) any person who is qualified to be registered as an elector of the district, and was at the time of the last preceding election duly registered as an elector of the district or, where a change of boundaries has intervened, of some other district in which his or her then place of residence within the first-mentioned district was then situated:
-- (d) any person—
-  - (i) who is qualified to be registered as an elector of the district; and
-  - (ii) who is registered as an elector of the district as a result of having applied, since the last preceding election and before polling day, for registration as an elector of the district or, where a change of boundaries has intervened, of some other district in which that person’s then place of residence within the first-mentioned district was then situated:
+  - (ii) who is registered as an elector of the district as a result of having applied for registration as an elector of the district before the close of registration:
+- (c) any person who is qualified to be registered as an elector of the district and was at the time of the last preceding election—
+  - (i) registered as an elector of that district (**district A**); or
+  - (ii) registered as an elector of some other district in which the elector’s place of residence at the time of the last preceding election was situated if, because of a subsequent change of boundaries, that place of residence is now within district A:
+- (d) any person who—
+  - (i) is qualified to be registered as an elector of the district (**district A**); and
+  - (ii) has been registered as an elector of district A as a result of having applied, since the last preceding election and before the close of registration,—
+    - (A) for registration as an elector of district A; or
+    - (B) for registration as an elector of some other district in which the elector’s place of residence at the time of the last preceding election was situated if, because of a subsequent change of boundaries, that place of residence is now within district A:
 - (e) any person who is qualified to be registered as an elector of the district pursuant to [section 74](#DLM308827) and who resides on Campbell Island or Raoul Island or has resided on either of those Islands at any time in the 1 month before polling day:
-- (f) any member of the Defence Force who is outside New Zealand, if he or she is or will be of or over the age of 18 years on polling day, and his or her place of residence immediately before he or she last left New Zealand is within the district:
-- (g) any person present in New Zealand who—
-  - (i) is qualified to be registered as an elector of the district; and
-  - (ii) applies, on polling day, for registration as an elector of the district.
+- (f) any member of the Defence Force who is outside New Zealand, if he or she is or will be of or over the age of 18 years on polling day, and his or her place of residence immediately before he or she last left New Zealand is within the district.
+- (g) *\[Repealed\]*
 
 1956 No 107 s 99; 1981 No 120 s 31; 1983 No 104 s 18; 1985 No 150 s 2(4); 1990 No 1 s 49(1), (2)
 
@@ -2355,10 +2390,11 @@ Subject to the provisions of this Act, the following persons, and no others, sha
 
 - Section 60(a): substituted, on 6 December 1995, by [section 13(1)](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370820) of the Electoral Amendment Act (No 2) 1995 (1995 No 61).
 - Section 60(b): substituted, on 6 December 1995, by [section 13(1)](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370820) of the Electoral Amendment Act (No 2) 1995 (1995 No 61).
-- Section 60(c): substituted, on 6 December 1995, by [section 13(1)](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370820) of the Electoral Amendment Act (No 2) 1995 (1995 No 61).
-- Section 60(d): substituted, on 6 December 1995, by [section 13(1)](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370820) of the Electoral Amendment Act (No 2) 1995 (1995 No 61).
+- Section 60(b)(ii): amended, on 20 December 2025, by [section 5(1)](../2025/82-electoral-amendment-act-2025.md#LMS1459929) of the Electoral Amendment Act 2025 (2025 No 82).
+- Section 60(c): replaced, on 20 December 2025, by [section 5(2)](../2025/82-electoral-amendment-act-2025.md#LMS1459929) of the Electoral Amendment Act 2025 (2025 No 82).
+- Section 60(d): replaced, on 20 December 2025, by [section 5(2)](../2025/82-electoral-amendment-act-2025.md#LMS1459929) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 60(f): amended, on 6 December 1995, by [section 13(2)](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370820) of the Electoral Amendment Act (No 2) 1995 (1995 No 61).
-- Section 60(g): inserted, on 11 March 2020, by [section 4](../2020/2-electoral-amendment-act-2020.md#LMS234366) of the Electoral Amendment Act 2020 (2020 No 2).
+- Section 60(g): repealed, on 20 December 2025, by [section 5(3)](../2025/82-electoral-amendment-act-2025.md#LMS1459929) of the Electoral Amendment Act 2025 (2025 No 82).
 
 </details>
 
@@ -2377,17 +2413,14 @@ Subject to the provisions of this Act, the following persons, and no others, sha
 
 (2) A person who is registered as an elector of a Maori electoral district and who is qualified to vote at any election in that district may vote as a special voter not only on the grounds set out in subsection (1) but also on the ground that the person attends to vote on polling day at a polling place that is not a polling place for that district.
 
-(3) A person whose name appears on the main roll or any supplementary roll for an electoral district and who is qualified to vote at an election in that district may vote as a special voter if the person—
-
-- (a) applies to vote in person before polling day; and
-- (b) does so within that district or at an office maintained by the Returning Officer of that district.
+(3) *\[Repealed\]*
 
 1956 No 107 s 100; 1990 No 1 s 50(1)
 
 <details><summary>Amendment history</summary>
 
 - Section 61(1)(f): amended, on 28 February 2002, by [section 101(1)](../2002/1-electoral-amendment-act-2002.md#DLM131138) of the Electoral Amendment Act 2002 (2002 No 1).
-- Section 61(3): added, on 1 January 2011, by [section 6](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926340) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 61(3): repealed, on 20 December 2025, by [section 39](../2025/82-electoral-amendment-act-2025.md#LMS1460004) of the Electoral Amendment Act 2025 (2025 No 82).
 
 </details>
 
@@ -2996,9 +3029,9 @@ even if such absence involves occasional or regular residence at another place o
 
 <a id="DLM308824"></a>
 
-#### 73 Meaning of permanent resident of New Zealand
+#### 73 Meaning of resident for electoral purposes
 
-For the purposes of this Act, a person is a **permanent resident of New Zealand** if, and only if, that person—
+For the purposes of this Act, a person is a **resident for electoral purposes** if, and only if, that person—
 
 - (a) resides in New Zealand; and
 - (b) is not—
@@ -3010,6 +3043,8 @@ For the purposes of this Act, a person is a **permanent resident of New Zealand*
 
 <details><summary>Amendment history</summary>
 
+- Section 73 heading: replaced, on 20 December 2025, by [section 64(1)](../2025/82-electoral-amendment-act-2025.md#LMS1460079) of the Electoral Amendment Act 2025 (2025 No 82).
+- Section 73: amended, on 20 December 2025, by [section 64(2)](../2025/82-electoral-amendment-act-2025.md#LMS1460079) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 73(a): substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 - Section 73(b): substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 
@@ -3025,20 +3060,28 @@ For the purposes of this Act, a person is a **permanent resident of New Zealand*
 
 - (a) that person is—
   - (i) a New Zealand citizen; or
-  - (ii) a permanent resident of New Zealand; and
+  - (ii) a resident for electoral purposes; and
 - (b) that person has at some time resided continuously in New Zealand for a period of not less than 1 year; and
 - (c) that electoral district—
   - (i) is the last in which that person has continuously resided for a period equalling or exceeding 1 month; or
   - (ii) where that person has never resided continuously in any one electoral district for a period equalling or exceeding 1 month, is the electoral district in which that person resides or has last resided.
 
-(2) Where a writ has been issued for an election, every person—
+(2) If a writ has been issued for an election, every person is treated, for the purposes of subsection (1)(c), as having completed a period of 1 month’s continuous residence in an electoral district if the person—
 
-- (a) who resides in an electoral district on the Monday before polling day; and
-- (b) who would, if he or she continued to reside in that electoral district until the close of polling day, have continuously resided in that electoral district for a period equalling or exceeding 1 month,—
+- (a) resides in the electoral district at the close of registration; and
+- (b) would, if they continued to reside in the electoral district until the close of polling day, have continuously resided in the electoral district for a period equalling or exceeding 1 month.
 
-shall (whether or not he or she does so continue to reside in that electoral district) be deemed, for the purposes of subsection (1)(c), to have completed on that Monday a period of 1 month’s continuous residence in that electoral district.
+(3) Subsection (2) applies whether or not the person in fact continues to reside in the electoral district during the period between the close of registration and polling day.
 
 1956 No 107 s 39; 1983 No 104 s 3(1); 1985 No 150 s 2(1), (2)
+
+<details><summary>Amendment history</summary>
+
+- Section 74(1)(a)(ii): replaced, on 20 December 2025, by [section 65](../2025/82-electoral-amendment-act-2025.md#LMS1460080) of the Electoral Amendment Act 2025 (2025 No 82).
+- Section 74(2): replaced, on 20 December 2025, by [section 6](../2025/82-electoral-amendment-act-2025.md#LMS1459930) of the Electoral Amendment Act 2025 (2025 No 82).
+- Section 74(3): inserted, on 20 December 2025, by [section 6](../2025/82-electoral-amendment-act-2025.md#LMS1459930) of the Electoral Amendment Act 2025 (2025 No 82).
+
+</details>
 
 <a id="DLM308828"></a>
 
@@ -3061,11 +3104,12 @@ shall (whether or not he or she does so continue to reside in that electoral dis
 - (a) a Māori electoral district; or
 - (b) a General electoral district.
 
-(2) The option under subsection (1) (the **Māori option**) may be exercised by a person in accordance with [section 77](#DLM308830).
+(2) The option under subsection (1) may be exercised by a person in accordance with [section 77](#DLM308830).
 
 <details><summary>Amendment history</summary>
 
 - Section 76: replaced, on 31 March 2023, by [section 6](../2022/62-electoral-maori-electoral-option-legislation-act-2022.md#LMS704186) of the Electoral (Māori Electoral Option) Legislation Act 2022 (2022 No 62).
+- Section 76(2): amended, on 20 December 2025, by [section 135](../2025/82-electoral-amendment-act-2025.md#LMS1460199) of the Electoral Amendment Act 2025 (2025 No 82).
 
 </details>
 
@@ -3177,18 +3221,30 @@ shall (whether or not he or she does so continue to reside in that electoral dis
 - (a) a Māori who is registered as an elector of an electoral district:
 - (b) a Māori who is named on a dormant roll and applies for registration as an elector of an electoral district.
 
-(2) To avoid doubt, subsection (1) relates to changing the type of district in which the person is entitled to vote only and does not otherwise affect any other section in this Act relating to the registration of electors.
+(2) To avoid doubt, subsection (1) relates to changing the type of electoral district in which the person is entitled to vote only and does not otherwise affect any other section in this Act relating to the registration of electors.
 
 (3) The Electoral Commission must not give effect to either of the following during a local government election period:
 
 - (a) any advice received under [section 77(3)](#DLM308830) by a registered elector; or
-- (b) if processing an application under [section 83](#DLM308855) by a Māori person named on a dormant roll, the choice made by the person when exercising the Māori option in that application if it would register them as an elector for a different type of district from that for which they were previously registered.
+- (b) if processing an application under [section 83](#DLM308855) by a Māori person named on a dormant roll, the choice made by the person when exercising the Māori option in that application if it would register them as an elector for a different type of electoral district from that for which they were previously registered.
 
-(4) In this section, **local government election period** means a period that is 3 months before polling day for an election held under [section 10(2)](../2001/35-local-electoral-act-2001.md#DLM93441) of the Local Electoral Act 2001.
+(4) In this section,—
+
+**district**, **Māori constituency**, **Māori ward**, and **region** have the meanings given to them in [section 5(1)](../2001/35-local-electoral-act-2001.md#DLM93310) of the Local Electoral Act 2001
+
+**local government election period** means a period that is 3 months before polling day for—
+
+- (a) an election held under [section 10(2)](../2001/35-local-electoral-act-2001.md#DLM93441) of the Local Electoral Act 2001; or
+- (b) an election that is either of the following if the district or region in which the election is to be held has a Māori ward or Māori constituency:
+  - (i) a triennial general election of members of a local authority that has been postponed under [section 24A(3)(c)](../2002/84-local-government-act-2002.md#DLM4923272) or [258I(1)](../2002/84-local-government-act-2002.md#DLM4925979) of the Local Government Act 2002:
+  - (ii) a general election of a local authority called under [section 258M(1)](../2002/84-local-government-act-2002.md#DLM4925985) of the Local Government Act 2002 by the Minister responsible for the administration of that Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 78B: inserted, on 31 March 2023, by [section 6](../2022/62-electoral-maori-electoral-option-legislation-act-2022.md#LMS704186) of the Electoral (Māori Electoral Option) Legislation Act 2022 (2022 No 62).
+- Section 78B(2): amended, on 20 December 2025, by [section 67(1)](../2025/82-electoral-amendment-act-2025.md#LMS1460084) of the Electoral Amendment Act 2025 (2025 No 82).
+- Section 78B(3)(b): amended, on 20 December 2025, by [section 67(1)](../2025/82-electoral-amendment-act-2025.md#LMS1460084) of the Electoral Amendment Act 2025 (2025 No 82).
+- Section 78B(4): replaced, on 20 December 2025, by [section 67(2)](../2025/82-electoral-amendment-act-2025.md#LMS1460084) of the Electoral Amendment Act 2025 (2025 No 82).
 
 </details>
 
@@ -3196,7 +3252,10 @@ shall (whether or not he or she does so continue to reside in that electoral dis
 
 #### 78C Māori option may not be exercised in by-election period
 
-(1) This section applies if the Speaker has published a notice of vacancy for an electoral district.
+(1) This section applies if—
+
+- (a) a notice of vacancy for an electoral district is published by the Speaker under [section 129(1)](#DLM309454); or
+- (b) a writ for a fresh election in a district is issued by the Governor-General under [section 153E(2)](#DLM309673).
 
 (2) The following persons may not exercise the Māori option during a by-election period if doing so would result in the person being eligible to vote in the by-election:
 
@@ -3212,11 +3271,16 @@ shall (whether or not he or she does so continue to reside in that electoral dis
 
 (5) However, subsections (2) and (4) do not apply if under [section 131](#DLM309461) no writ is issued.
 
-(6) In this section, **by-election period** means the period beginning on the date on which the notice of vacancy is published and ending on polling day for the by-election.
+(6) In this section, **by-election period** means,—
+
+- (a) in the case of a by-election conducted to fill a vacancy published by the Speaker under [section 129(1)](#DLM309454), the period beginning on the date on which the notice of vacancy is published and ending on polling day for the by-election; and
+- (b) in the case of a fresh election conducted in a district following the issue of a writ by the Governor-General under [section 153E(2)](#DLM309673), the period beginning on the date on which the previous election failed and ending on polling day for the fresh election.
 
 <details><summary>Amendment history</summary>
 
 - Section 78C: inserted, on 31 March 2023, by [section 6](../2022/62-electoral-maori-electoral-option-legislation-act-2022.md#LMS704186) of the Electoral (Māori Electoral Option) Legislation Act 2022 (2022 No 62).
+- Section 78C(1): replaced, on 20 December 2025, by [section 58(1)](../2025/82-electoral-amendment-act-2025.md#LMS1460062) of the Electoral Amendment Act 2025 (2025 No 82).
+- Section 78C(6): replaced, on 20 December 2025, by [section 58(2)](../2025/82-electoral-amendment-act-2025.md#LMS1460062) of the Electoral Amendment Act 2025 (2025 No 82).
 
 </details>
 
@@ -3253,24 +3317,26 @@ shall (whether or not he or she does so continue to reside in that electoral dis
 (1) The following persons are disqualified for registration as electors:
 
 - (a) a New Zealand citizen who (subject to subsection (3)) is outside New Zealand and has not been in New Zealand within the last 3 years:
-- (b) a permanent resident of New Zealand (not being a New Zealand citizen) who (subject to subsection (3)) is outside New Zealand and has not been in New Zealand within the last 12 months:
+- (b) a resident for electoral purposes (not being a New Zealand citizen) who (subject to subsection (3)) is outside New Zealand and has not been in New Zealand within the last 12 months:
 - (c) a person who is detained in a hospital under the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175) or in a secure facility under the [Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM224577), and to whom one of the following applies:
   - (i) the person has been found by a court or a Judge to be unfit to stand trial within the meaning of the Criminal Procedure (Mentally Impaired Persons) Act 2003, or has been acquitted on account of his or her insanity, and (in either case) is detained under an order or direction under [section 24](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM223889) or [section 31](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM223898) or [section 33](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224501) of that Act or under the corresponding provisions of the [Criminal Justice Act 1985](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) and has been so detained for a period exceeding 3 years:
   - (ii) the person has been found by a court, on conviction of any offence, to be mentally impaired, and is detained under an order made under [section 34](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224504) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 or [section 118](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985, and has been so detained for a period exceeding 3 years:
   - (iii) the person is subject to, and has for a period exceeding 3 years been subject to, a compulsory treatment order made following an application under [section 45(2)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263090) of the Mental Health (Compulsory Assessment and Treatment) Act 1992 or a compulsory care order made following an application under [section 29(1)](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM225412) of the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003:
   - (iv) the person is detained under [section 46](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263406) of the Mental Health (Compulsory Assessment and Treatment) Act 1992, and is a person to whom paragraph (d) would otherwise apply:
-- (d) a person who is detained in prison under—
-  - (i) a sentence of imprisonment for life; or
-  - (ii) a sentence of preventive detention; or
-  - (iii) a sentence of imprisonment for a term of 3 years or more:
+- (d) a person who is detained in prison under a sentence of imprisonment (including following detention in a hospital or secure facility) in any case where the sentence of imprisonment—
+  - (i) was imposed for offending that occurred before the commencement of this paragraph and is a sentence—
+    - (A) of imprisonment for life; or
+    - (B) of preventive detention; or
+    - (C) for a term of 3 years or more; or
+  - (ii) is imposed for any offending that occurred after the commencement of this paragraph:
 - (e) a person whose name is on the Corrupt Practices List made out for any district.
 
-(1A) For the purposes of subsection (1)(d)(iii) and sections [86A](#LMS370163), [86AB](#LMS377096), and [86B](#LMS370170), 2 or more sentences of imprisonment for a fixed term that are at any time directed to be served cumulatively are to be treated as a single sentence of imprisonment for a term equal to the sum of the term of imprisonment of each sentence.
+(1A) For the purposes of subsection (1)(d)(i) and [section 86B](#LMS370170), 2 or more sentences of imprisonment for a fixed term that are at any time directed to be served cumulatively are to be treated as a single sentence of imprisonment for a term equal to the sum of the term of imprisonment of each sentence.
 
-(2) The Registrar of the court in which a compulsory treatment order or any order under [section 24](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM223889) or [34](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224504) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 is made or in which any person is convicted of a corrupt practice must, not later than the fifth day of the month following the date of the order or conviction, forward to the Electoral Commission a certificate showing—
+(2) The Registrar of the court in which any person is convicted of a corrupt practice must, not later than the fifth day of the month following the date of the conviction, forward to the Electoral Commission a certificate showing—
 
-- (a) the name, date of birth, place of abode, and description of the patient or offender; and
-- (b) the particulars of the order or conviction.
+- (a) the name, date of birth, place of residence, and description of the offender; and
+- (b) the particulars of the conviction.
 
 (3) Nothing in subsection (1)(a) or (b) applies to—
 
@@ -3287,12 +3353,12 @@ shall (whether or not he or she does so continue to reside in that electoral dis
 <details><summary>Amendment history</summary>
 
 - Section 80(1)(a): amended, on 9 December 2023, by [section 22(1)](../2022/80-electoral-amendment-act-2022.md#LMS722442) of the Electoral Amendment Act 2022 (2022 No 80).
+- Section 80(1)(b): amended, on 20 December 2025, by [section 66](../2025/82-electoral-amendment-act-2025.md#LMS1460081) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 80(1)(b): amended, on 9 December 2023, by [section 22(2)](../2022/80-electoral-amendment-act-2022.md#LMS722442) of the Electoral Amendment Act 2022 (2022 No 80).
 - Section 80(1)(c): substituted, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
-- Section 80(1)(d): replaced, on 30 June 2020, by [section 5(1)](../2020/26-electoral-registration-of-sentenced-prisoners-amendment-act-2020.md#LMS314861) of the Electoral (Registration of Sentenced Prisoners) Amendment Act 2020 (2020 No 26).
-- Section 80(1A): inserted, on 30 June 2020, by [section 5(2)](../2020/26-electoral-registration-of-sentenced-prisoners-amendment-act-2020.md#LMS314861) of the Electoral (Registration of Sentenced Prisoners) Amendment Act 2020 (2020 No 26).
-- Section 80(1A): amended, on 2 July 2020, by [section 4](../2020/34-electoral-registration-of-sentenced-prisoners-amendment-act-no-2-2020.md#LMS363979) of the Electoral (Registration of Sentenced Prisoners) Amendment Act (No 2) 2020 (2020 No 34).
-- Section 80(2): replaced, on 21 March 2017, by [section 21](../2017/9-electoral-amendment-act-2017.md#DLM6963380) of the Electoral Amendment Act 2017 (2017 No 9).
+- Section 80(1)(d): replaced, on 20 December 2025, by [section 10(1)](../2025/82-electoral-amendment-act-2025.md#LMS1459943) of the Electoral Amendment Act 2025 (2025 No 82).
+- Section 80(1A): replaced, on 20 December 2025, by [section 10(2)](../2025/82-electoral-amendment-act-2025.md#LMS1459943) of the Electoral Amendment Act 2025 (2025 No 82).
+- Section 80(2): replaced, on 20 December 2025, by [section 10(3)](../2025/82-electoral-amendment-act-2025.md#LMS1459943) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 80(3)(a)(iii): amended, on 1 July 2003, by [section 84](../2003/27-new-zealand-trade-and-enterprise-act-2003.md#DLM197801) of the New Zealand Trade and Enterprise Act 2003 (2003 No 27).
 - Section 80(3)(b)(ii): substituted, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
@@ -3302,16 +3368,13 @@ shall (whether or not he or she does so continue to reside in that electoral dis
 
 #### 81 Prison manager to forward to Electoral Commission details of prisoners disqualified for registration
 
-Not later than 7 days after a person described in [section 80(1)(d)](#DLM308839) is received into a prison to serve the whole or part of their sentence, the prison manager must forward to the Electoral Commission a notice stating—
-
-- (a) the name, previous residential address, and date of birth of the person; and
-- (b) the name and address of the prison.
-
 <details><summary>Amendment history</summary>
 
-- Section 81: replaced, on 30 June 2020, by [section 6](../2020/26-electoral-registration-of-sentenced-prisoners-amendment-act-2020.md#LMS314863) of the Electoral (Registration of Sentenced Prisoners) Amendment Act 2020 (2020 No 26).
+- Section 81: repealed, on 20 December 2025, by [section 11](../2025/82-electoral-amendment-act-2025.md#LMS1459944) of the Electoral Amendment Act 2025 (2025 No 82).
 
 </details>
+
+*\[Repealed\]*
 
 ### Registration
 
@@ -3334,6 +3397,8 @@ Not later than 7 days after a person described in [section 80(1)(d)](#DLM308839)
 
 (6) A person who applies for registration as an elector is not liable to prosecution for his or her earlier failure to apply for registration as an elector.
 
+(6A) A person who is registered as an elector by the Electoral Commission under [section 89CB](#LMS1563528) is not liable to prosecution for their earlier failure to apply for registration as an elector.
+
 (7) A person who commits an offence against this section is liable on conviction to a fine not exceeding—
 
 - (a) $100 on a first conviction; and
@@ -3345,6 +3410,7 @@ Not later than 7 days after a person described in [section 80(1)(d)](#DLM308839)
 - Section 82(1): amended, on 21 March 2017, by [section 23](../2017/9-electoral-amendment-act-2017.md#DLM6963382) of the Electoral Amendment Act 2017 (2017 No 9).
 - Section 82(2): amended, on 21 March 2017, by [section 23](../2017/9-electoral-amendment-act-2017.md#DLM6963382) of the Electoral Amendment Act 2017 (2017 No 9).
 - Section 82(3): amended, on 21 March 2017, by [section 23](../2017/9-electoral-amendment-act-2017.md#DLM6963382) of the Electoral Amendment Act 2017 (2017 No 9).
+- Section 82(6A): inserted, on 20 December 2025, by [section 24](../2025/82-electoral-amendment-act-2025.md#LMS1536290) of the Electoral Amendment Act 2025 (2025 No 82).
 
 </details>
 
@@ -3363,8 +3429,8 @@ Not later than 7 days after a person described in [section 80(1)(d)](#DLM308839)
 - (b) the person's date of birth; and
 - (c) the place of residence in respect of which registration is claimed, specified in a manner that enables it to be clearly identified; and
 - (d) the person's postal address, if different from the address given under paragraph (c); and
-- (e) the person's occupation, if any; and
-- (f) the honorific (if any) by which the person wishes to be addressed; and
+- (e) the person’s contact details, if any (for example, the person’s email address or phone numbers); and
+- (f) *\[Repealed\]*
 - (g) whether or not the person is a Maori; and
 - (h) any other particulars that are prescribed in regulations.
 
@@ -3393,6 +3459,8 @@ Not later than 7 days after a person described in [section 80(1)(d)](#DLM308839)
 - Section 83(1)(a): amended, on 21 March 2017, by [section 24(2)(a)](../2017/9-electoral-amendment-act-2017.md#DLM6963383) of the Electoral Amendment Act 2017 (2017 No 9).
 - Section 83(1)(a): amended, on 21 March 2017, by [section 24(2)(b)](../2017/9-electoral-amendment-act-2017.md#DLM6963383) of the Electoral Amendment Act 2017 (2017 No 9).
 - Section 83(1)(b): amended, on 21 March 2017, by [section 24(3)](../2017/9-electoral-amendment-act-2017.md#DLM6963383) of the Electoral Amendment Act 2017 (2017 No 9).
+- Section 83(2)(e): replaced, on 20 December 2025, by [section 14](../2025/82-electoral-amendment-act-2025.md#LMS1459965) of the Electoral Amendment Act 2025 (2025 No 82).
+- Section 83(2)(f): repealed, on 20 December 2025, by [section 14](../2025/82-electoral-amendment-act-2025.md#LMS1459965) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 83(3): amended, on 21 March 2017, by [section 24(4)](../2017/9-electoral-amendment-act-2017.md#DLM6963383) of the Electoral Amendment Act 2017 (2017 No 9).
 - Section 83(3)(a): amended, on 21 March 2017, by [section 24(5)](../2017/9-electoral-amendment-act-2017.md#DLM6963383) of the Electoral Amendment Act 2017 (2017 No 9).
 - Section 83(3A): inserted, on 11 March 2020, by [section 5](../2020/2-electoral-amendment-act-2020.md#LMS234367) of the Electoral Amendment Act 2020 (2020 No 2).
@@ -3493,28 +3561,167 @@ A person who has a physical or mental impairment may apply for registration as a
 
 </details>
 
-<a id="LMS370163"></a>
+<a id="LMS1563369"></a>
 
-#### 86A Registration of prisoners serving sentence of imprisonment of less than 3 years
+#### 86AA Director of Mental Health to send to Electoral Commission information about persons disqualified for registration
 
-(1) This section applies when—
+(1) The Director of Mental Health must send to the Electoral Commission the information specified in subsection (2) in relation to a person who—
 
-- (a) a prisoner who is 18 years or older—
-  - (i) is received into a prison to serve a sentence of imprisonment for a term of less than 3 years; or
-  - (ii) has their sentence of imprisonment reduced or altered on appeal, or following a retrial, to a term of less than 3 years; or
-- (b) a prisoner turns 18 years while serving a sentence of imprisonment for a term of less than 3 years.
+- (a) is disqualified under [section 80(1)(c)](#DLM308839) for registration as an elector; and
+- (b) is of or over the age of 17 years.
 
-(2) If this section applies, the prison manager must, as soon as is reasonably practicable,—
+(2) The information referred to in subsection (1) is—
 
-- (a) advise the prisoner that if they are a New Zealand citizen or a permanent resident of New Zealand (as defined in [section 73](#DLM308824)) and have at some time resided continuously in New Zealand for a period of not less than 1 year they are qualified to be registered as an elector of an electoral district, and are required by [section 82](#DLM308853) to apply to the Electoral Commission for registration; and
-- (b) ask the prisoner whether they want their enrolment details sent to the Electoral Commission to facilitate their registration as an elector.
-
-(3) If the prisoner wants their enrolment details sent to the Electoral Commission to facilitate their registration as an elector, [section 86B](#LMS370170) applies.
+- (a) the name and date of birth of the person; and
+- (b) the person’s previous residential address; and
+- (c) the name and address of the hospital or secure facility in which the person is detained.
 
 <details><summary>Amendment history</summary>
 
-- Section 86A: inserted, on 30 June 2020, by [section 7](../2020/26-electoral-registration-of-sentenced-prisoners-amendment-act-2020.md#LMS314870) of the Electoral (Registration of Sentenced Prisoners) Amendment Act 2020 (2020 No 26).
-- Section 86A(1): replaced, on 2 July 2020, by [section 5](../2020/34-electoral-registration-of-sentenced-prisoners-amendment-act-no-2-2020.md#LMS363980) of the Electoral (Registration of Sentenced Prisoners) Amendment Act (No 2) 2020 (2020 No 34).
+- Section 86AA: inserted, on 20 December 2025, by [section 12](../2025/82-electoral-amendment-act-2025.md#LMS1559081) of the Electoral Amendment Act 2025 (2025 No 82).
+
+</details>
+
+<a id="LMS1563380"></a>
+
+#### 86AAB Registration of persons removed from prison to hospital or secure facility
+
+(1) This section applies in respect of a person who—
+
+- (a) was detained in a prison to serve a term of imprisonment; and
+- (b) is removed to a hospital or secure facility; and
+- (c) is not disqualified for registration under [section 80(1)(c)](#DLM308839); and
+- (d) is of or over the age of 17 years.
+
+(2) The Director of Mental Health must, as soon as is reasonably practicable,—
+
+- (a) advise the person that,—
+  - (i) if they are of or over the age of 18 years and they are a New Zealand citizen or a resident for electoral purposes (as defined in [section 73](#DLM308824)) and have at some time resided continuously in New Zealand for a period of not less than 1 year, they must, within 1 month after the date on which they were removed to the hospital or secure facility, apply to the Electoral Commission for registration as an elector of an electoral district; or
+  - (ii) if they are of or over the age of 17 years, but under the age of 18 years, and they are a New Zealand citizen or a resident for electoral purposes (as defined in [section 73](#DLM308824)) and have at some time resided continuously in New Zealand for a period of not less than 1 year, they may apply to the Electoral Commission for registration as an elector of an electoral district; and
+- (b) ask the person whether they want their registration details sent to the Electoral Commission to facilitate their registration as an elector.
+
+(3) If the person wants their registration details sent to the Electoral Commission to facilitate their registration as an elector, [section 86AAD](#LMS1563382) applies.
+
+<details><summary>Amendment history</summary>
+
+- Section 86AAB: inserted, on 20 December 2025, by [section 12](../2025/82-electoral-amendment-act-2025.md#LMS1559081) of the Electoral Amendment Act 2025 (2025 No 82).
+
+</details>
+
+<a id="LMS1563381"></a>
+
+#### 86AAC Registration of persons disqualified for registration under section 80(1)(c) following discharge
+
+(1) Before a person who is disqualified for registration under [section 80(1)(c)](#DLM308839) is discharged from a hospital or secure facility, the Director of Mental Health must, so far as is reasonably practicable,—
+
+- (a) advise the person that,—
+  - (i) if they are of or over the age of 18 years and they are a New Zealand citizen or a resident for electoral purposes (as defined in [section 73](#DLM308824)) and have at some time resided continuously in New Zealand for a period of not less than 1 year, they must, within 1 month after the date of their discharge, apply to the Electoral Commission for registration as an elector of an electoral district; or
+  - (ii) if they are of or over the age of 17 years, but under the age of 18 years, and they are a New Zealand citizen or a resident for electoral purposes (as defined in [section 73](#DLM308824)) and have at some time resided continuously in New Zealand for a period of not less than 1 year, they may, after their discharge, apply to the Electoral Commission for registration as an elector of an electoral district; and
+- (b) ask the person whether they want their registration details sent to the Electoral Commission to facilitate their registration as an elector.
+
+(2) If the person wants their registration details sent to the Electoral Commission to facilitate their registration as an elector, [section 86AAD](#LMS1563382) applies.
+
+(3) Subsection (1) does not apply if the person is being discharged to a prison.
+
+<details><summary>Amendment history</summary>
+
+- Section 86AAC: inserted, on 20 December 2025, by [section 12](../2025/82-electoral-amendment-act-2025.md#LMS1559081) of the Electoral Amendment Act 2025 (2025 No 82).
+
+</details>
+
+<a id="LMS1563382"></a>
+
+#### 86AAD Director of Mental Health to collect and send registration information to Electoral Commission
+
+(1) If a person referred to in [section 86AAB](#LMS1563380) or [86AAC](#LMS1563381) wants their registration details sent to the Electoral Commission to facilitate their registration as an elector, the person must provide to the Director of Mental Health the following registration information for that purpose:
+
+- (a) their details required by [section 83(2)](#DLM308855); and
+- (b) if the person is Māori, whether their choice is to be registered in a Māori electoral district or a General electoral district.
+
+(2) The Director of Mental Health must collect the registration information provided by the person and send that information to the Electoral Commission as soon as is reasonably practicable.
+
+(3) If the person wishes to apply for a direction under [section 115](#DLM309404) (unpublished names), the Director of Mental Health must—
+
+- (a) assist the person to prepare an application accompanied by supporting information; and
+- (b) send the application and supporting information to the Electoral Commission with the person's registration information.
+
+(4) The Director of Mental Health may not use or disclose the registration information collected from the person other than in accordance with subsection (2) or (3).
+
+<details><summary>Amendment history</summary>
+
+- Section 86AAD: inserted, on 20 December 2025, by [section 12](../2025/82-electoral-amendment-act-2025.md#LMS1559081) of the Electoral Amendment Act 2025 (2025 No 82).
+
+</details>
+
+<a id="LMS1563383"></a>
+
+#### 86AAE Registration information received from Director of Mental Health treated as application for registration
+
+(1) The Electoral Commission must, for the purposes of this Act, treat—
+
+- (a) the receipt of a person’s details referred to in [section 86AAD(1)(a)](#LMS1563382) as an application by the person to register as an elector of an electoral district; and
+- (b) the receipt of a person’s preference referred to in [section 86AAD(1)(b)](#LMS1563382) to be registered on the Māori electoral roll as a request by the person to be registered as an elector of a Māori electoral district.
+
+(2) This section overrides [section 83(1) to (4)](#DLM308855).
+
+<details><summary>Amendment history</summary>
+
+- Section 86AAE: inserted, on 20 December 2025, by [section 12](../2025/82-electoral-amendment-act-2025.md#LMS1559081) of the Electoral Amendment Act 2025 (2025 No 82).
+
+</details>
+
+<a id="LMS1563384"></a>
+
+#### 86AAF Director of Mental Health to communicate with person in way person can understand
+
+When carrying out their duties under [sections 86AAB](#LMS1563380), [86AAC](#LMS1563381), and [86AAD](#LMS1563382), the Director of Mental Health must communicate with a person in a way that the person can reasonably be expected to understand.
+
+<details><summary>Amendment history</summary>
+
+- Section 86AAF: inserted, on 20 December 2025, by [section 12](../2025/82-electoral-amendment-act-2025.md#LMS1559081) of the Electoral Amendment Act 2025 (2025 No 82).
+
+</details>
+
+<a id="LMS1563389"></a>
+
+#### 86AAG Delegation of Director of Mental Health’s functions under sections 86AAB, 86AAC, and 86AAD
+
+(1) The Director of Mental Health may delegate to 1 or more Directors of Area Mental Health Services or compulsory care co-ordinators any or all of the functions of the Director of Mental Health under [sections 86AAB](#LMS1563380), [86AAC](#LMS1563381), and [86AAD](#LMS1563382).
+
+(2) Subject to any directions or conditions imposed by the Director of Mental Health, a Director of Area Mental Health Services or compulsory care co-ordinator to whom the functions of the Director of Mental Health are delegated under this section may carry out those functions in the same manner and with the same effect as if they had been conferred on the Director of Area Mental Health Services or compulsory care co-ordinator directly by [sections 86AAB](#LMS1563380), [86AAC](#LMS1563381), and [86AAD](#LMS1563382).
+
+(3) A delegation must be in writing and may be revoked at any time.
+
+(4) In this section,—
+
+**compulsory care co-ordinator** means a co-ordinator within the meaning of [section 5(1)](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM224587) of the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003
+
+**Director of Area Mental Health Services** means a person appointed as a Director of Area Mental Health Services under [section 92](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263827) of the Mental Health (Compulsory Assessment and Treatment) Act 1992.
+
+<details><summary>Amendment history</summary>
+
+- Section 86AAG: inserted, on 20 December 2025, by [section 12](../2025/82-electoral-amendment-act-2025.md#LMS1559081) of the Electoral Amendment Act 2025 (2025 No 82).
+
+</details>
+
+<a id="LMS370163"></a>
+
+#### 86A Prison manager to send to Electoral Commission information about prisoners disqualified for registration
+
+(1) This section applies in respect of a prisoner who—
+
+- (a) is of or over the age of 17 years; and
+- (b) is a person who is described in [section 80(1)(d)](#DLM308839) and who has been received into a prison to serve the whole or part of their sentence.
+
+(2) No later than 7 days after a prisoner is received into a prison, the prison manager must forward to the Electoral Commission a notice stating—
+
+- (a) the name and date of birth of the prisoner; and
+- (b) the prisoner’s previous residential address or, if the prisoner has been transferred to the prison after previously being detained in a hospital or secure facility, the name and address of the hospital or secure facility in which the prisoner was detained; and
+- (c) the name and address of the prison.
+
+<details><summary>Amendment history</summary>
+
+- Section 86A: replaced, on 20 December 2025, by [section 13](../2025/82-electoral-amendment-act-2025.md#LMS1459963) of the Electoral Amendment Act 2025 (2025 No 82).
 
 </details>
 
@@ -3522,76 +3729,134 @@ A person who has a physical or mental impairment may apply for registration as a
 
 #### 86AB Registration of prisoners released after serving sentence of imprisonment of 3 years or more
 
-(1) Before a prisoner who is serving a sentence of imprisonment for a term of 3 years or more is released on parole or after serving the full sentence, the prison manager must, if the prisoner is 18 years or older,—
-
-- (a) advise the prisoner that if they are a New Zealand citizen or a permanent resident of New Zealand (as defined in [section 73](#DLM308824)) they will, on release, be qualified to be registered as an elector of an electoral district, and are required by [section 82](#DLM308853) to apply to the Electoral Commission, within 1 month after their release, for registration; and
-- (b) ask the prisoner whether they want their enrolment details sent to the Electoral Commission to facilitate their registration as an elector.
-
-(2) If the prisoner wants their enrolment details sent to the Electoral Commission to facilitate their registration as an elector, [section 86B](#LMS370170) applies.
-
 <details><summary>Amendment history</summary>
 
-- Section 86AB: inserted, on 2 July 2020, by [section 6](../2020/34-electoral-registration-of-sentenced-prisoners-amendment-act-no-2-2020.md#LMS363982) of the Electoral (Registration of Sentenced Prisoners) Amendment Act (No 2) 2020 (2020 No 34).
+- Section 86AB: repealed, on 20 December 2025, by [section 13](../2025/82-electoral-amendment-act-2025.md#LMS1459963) of the Electoral Amendment Act 2025 (2025 No 82).
 
 </details>
 
+*\[Repealed\]*
+
 <a id="LMS370170"></a>
 
-#### 86B Prison manager to collect and send enrolment information to Electoral Commission
+#### 86B Registration of prisoners serving sentence of imprisonment who are not disqualified for registration under section 80(1)(d)
 
-(1) If a prisoner referred to in [section 86A](#LMS370163) or [86AB](#LMS377096) wants their enrolment details sent to the Electoral Commission to facilitate their registration as an elector, the prisoner must provide to the prison manager the following information for that purpose:
+(1) This section applies in respect of a prisoner who is sentenced to a term of imprisonment and who—
 
-- (a) the prisoner’s details specified in [section 83(2)(a), (b), (c), (d), (g), and (h)](#DLM308855); and
-- (b) if the prisoner is Māori, whether their choice is to be registered in a Māori electoral district or a General electoral district.
+- (a) is not disqualified under [section 80(1)(d)(i)](#DLM308839) from registration; or
+- (b) was disqualified under [section 80(1)(d)(i)](#DLM308839) from registration but who has had their sentence of imprisonment reduced or altered on appeal, or following a retrial, to a term of less than 3 years.
 
-(2) The prison manager must collect the enrolment information provided by a prisoner and send that information to the Electoral Commission as soon as is reasonably practicable—
+(2) The prison manager must, as soon as is reasonably practicable,—
 
-- (a) after collecting the information, if the information is collected from a prisoner referred to in [section 86A](#LMS370163); or
-- (b) after the prisoner’s release from prison, if the information is collected from a prisoner referred to in [section 86AB](#LMS377096).
+- (a) advise the prisoner that,—
+  - (i) if they are of or over the age of 18 years and they are a New Zealand citizen or a resident for electoral purposes (as defined in [section 73](#DLM308824)) and have at some time resided continuously in New Zealand for a period of not less than 1 year, they are qualified to be registered as an elector of an electoral district and are required by [section 82](#DLM308853) to apply to the Electoral Commission for registration as an elector; or
+  - (ii) if they are of or over the age of 17 years, but under 18 years, and they are a New Zealand citizen or a resident for electoral purposes (as defined in [section 73](#DLM308824)) and have at some time resided continuously in New Zealand for a period of not less than 1 year, they may apply to the Electoral Commission for registration as an elector; and
+- (b) ask the prisoner whether they want their registration details sent to the Electoral Commission to facilitate their registration as an elector.
 
-(3) If a prisoner wishes to apply for a direction under [section 115](#DLM309404) (unpublished names), the prison manager must—
-
-- (a) assist the prisoner to prepare an application accompanied by supporting information; and
-- (b) send the application and supporting information to the Electoral Commission with the prisoner’s enrolment information.
-
-(4) A prison manager may not use or disclose the information collected from a prisoner other than in accordance with subsection (2) or (3).
-
-(5) If, at any time after a prison manager sends a prisoner’s information to the Electoral Commission, the overall length of a prisoner’s sentence or sentences of imprisonment changes in a way that results in the prisoner becoming disqualified for registration as an elector under [section 80(1)(d)](#DLM308839), the prison manager must advise the Electoral Commission.
+(3) If the prisoner wants their registration details sent to the Electoral Commission to facilitate their registration as an elector, [section 86E](#LMS370174) applies.
 
 <details><summary>Amendment history</summary>
 
-- Section 86B: inserted, on 30 June 2020, by [section 7](../2020/26-electoral-registration-of-sentenced-prisoners-amendment-act-2020.md#LMS314870) of the Electoral (Registration of Sentenced Prisoners) Amendment Act 2020 (2020 No 26).
-- Section 86B(1): amended, on 2 July 2020, by [section 7(1)](../2020/34-electoral-registration-of-sentenced-prisoners-amendment-act-no-2-2020.md#LMS363983) of the Electoral (Registration of Sentenced Prisoners) Amendment Act (No 2) 2020 (2020 No 34).
-- Section 86B(1)(b): replaced, on 31 March 2023, by [section 7](../2022/62-electoral-maori-electoral-option-legislation-act-2022.md#LMS704187) of the Electoral (Māori Electoral Option) Legislation Act 2022 (2022 No 62).
-- Section 86B(2): replaced, on 2 July 2020, by [section 7(2)](../2020/34-electoral-registration-of-sentenced-prisoners-amendment-act-no-2-2020.md#LMS363983) of the Electoral (Registration of Sentenced Prisoners) Amendment Act (No 2) 2020 (2020 No 34).
-- Section 86B(5): inserted, on 2 July 2020, by [section 7(3)](../2020/34-electoral-registration-of-sentenced-prisoners-amendment-act-no-2-2020.md#LMS363983) of the Electoral (Registration of Sentenced Prisoners) Amendment Act (No 2) 2020 (2020 No 34).
+- Section 86B: replaced, on 20 December 2025, by [section 13](../2025/82-electoral-amendment-act-2025.md#LMS1459963) of the Electoral Amendment Act 2025 (2025 No 82).
 
 </details>
 
 <a id="LMS370171"></a>
 
-#### 86C Enrolment information received from prison manager treated as application for registration
+#### 86C Prison manager to inform prisoners removed from hospital or secure facility of disqualification for registration
 
-(1) The Electoral Commission must, for the purposes of this Act, treat—
+(1) This section applies in respect of a prisoner who—
 
-- (a) the receipt of a person’s details referred to in [section 86B(1)(a)](#LMS370170) as an application by the person to register as an elector of an electoral district; and
-- (b) the receipt of a person’s preference referred to in [section 86B(1)(b)](#LMS370170) to be enrolled on the Maori electoral roll as a request by the person to be registered as an elector of a Maori electoral district.
+- (a) is removed to a prison from a hospital or secure facility to serve a sentence of imprisonment; and
+- (b) during their detention in the hospital or secure facility, was not disqualified under [section 80(1)(c)](#DLM308839) for registration as an elector.
 
-(2) This section overrides [section 83(1) to (4)](#DLM308855).
+(2) As soon as is reasonably practicable after the prisoner has been removed to the prison, the prison manager must inform the prisoner that they are disqualified under [section 80(1)(d)](#DLM308839) for registration as an elector of an electoral district.
 
 <details><summary>Amendment history</summary>
 
-- Section 86C: inserted, on 30 June 2020, by [section 7](../2020/26-electoral-registration-of-sentenced-prisoners-amendment-act-2020.md#LMS314870) of the Electoral (Registration of Sentenced Prisoners) Amendment Act 2020 (2020 No 26).
+- Section 86C: replaced, on 20 December 2025, by [section 13](../2025/82-electoral-amendment-act-2025.md#LMS1459963) of the Electoral Amendment Act 2025 (2025 No 82).
 
 </details>
 
 <a id="LMS370173"></a>
 
-#### 86D Delegation of prison manager’s functions under sections 86A, 86AB, and 86B
+#### 86D Registration of prisoners disqualified for registration under section 80(1)(d) following release
 
-(1) A prison manager may delegate to 1 or more prison officers the prison manager’s functions under sections [86A](#LMS370163), [86AB](#LMS377096), and [86B](#LMS370170).
+(1) Before a prisoner who is disqualified for registration as an elector under [section 80(1)(d)](#DLM308839) is released from prison, the prison manager must—
 
-(2) Subject to any directions or conditions imposed by the prison manager, a prison officer to whom the prison manager’s functions are delegated under this section may carry out those functions in the same manner and with the same effect as if they had been conferred on the prison officer directly by sections [86A](#LMS370163), [86AB](#LMS377096), and [86B](#LMS370170).
+- (a) advise the prisoner that,—
+  - (i) if they are of or over the age of 18 years and they are a New Zealand citizen or a resident for electoral purposes (as defined in [section 73](#DLM308824)) and have at some time resided continuously in New Zealand for a period of not less than 1 year, they must, within 1 month after the date of their release, apply to the Electoral Commission for registration as an elector of an electoral district; or
+  - (ii) if they are of or over the age of 17 years, but under 18 years, and they are a New Zealand citizen or a resident for electoral purposes (as defined in [section 73](#DLM308824)) and have at some time resided continuously in New Zealand for a period of not less than 1 year, they may, after their release, apply to the Electoral Commission for registration as an elector of an electoral district; and
+- (b) ask the prisoner whether they want their registration details sent to the Electoral Commission to facilitate their registration as an elector.
+
+(2) If the prisoner wants their registration details sent to the Electoral Commission to facilitate their registration as an elector, [section 86E](#LMS370174) applies.
+
+<details><summary>Amendment history</summary>
+
+- Section 86D: replaced, on 20 December 2025, by [section 13](../2025/82-electoral-amendment-act-2025.md#LMS1459963) of the Electoral Amendment Act 2025 (2025 No 82).
+
+</details>
+
+<a id="LMS370174"></a>
+
+#### 86E Prison manager to collect and send registration information to Electoral Commission
+
+(1) If a prisoner referred to in [section 86B](#LMS370170) or [86D](#LMS370173) wants their registration details sent to the Electoral Commission to facilitate their registration as an elector, the prisoner must provide to the prison manager the following registration information for that purpose:
+
+- (a) their details required by [section 83(2)](#DLM308855); and
+- (b) if the prisoner is Māori, whether their choice is to be registered in a Māori electoral district or a General electoral district.
+
+(2) The prison manager must collect the registration information provided by the prisoner and send that information to the Electoral Commission as soon as is reasonably practicable after the prisoner’s release from prison.
+
+(3) If the prisoner wishes to apply for a direction under [section 115](#DLM309404) (unpublished names), the prison manager must—
+
+- (a) assist the prisoner to prepare an application accompanied by supporting information; and
+- (b) send the application and supporting information to the Electoral Commission with the prisoner’s registration information.
+
+(4) The prison manager may not use or disclose the registration information collected from the prisoner other than in accordance with subsection (2) or (3).
+
+<details><summary>Amendment history</summary>
+
+- Section 86E: replaced, on 20 December 2025, by [section 13](../2025/82-electoral-amendment-act-2025.md#LMS1459963) of the Electoral Amendment Act 2025 (2025 No 82).
+
+</details>
+
+<a id="LMS1563447"></a>
+
+#### 86F Registration information received from prison manager treated as application for registration
+
+(1) The Electoral Commission must, for the purposes of this Act, treat—
+
+- (a) the receipt of a prisoner’s details referred to in [section 86E(1)(a)](#LMS370174) as an application by the prisoner to register as an elector of an electoral district; and
+- (b) the receipt of a prisoner’s preference referred to in [section 86E(1)(b)](#LMS370174) to be registered on the Māori electoral roll as a request by the prisoner to be registered as an elector of a Māori electoral district.
+
+(2) This section overrides [section 83(1) to (4)](#DLM308855).
+
+<details><summary>Amendment history</summary>
+
+- Section 86F: inserted, on 20 December 2025, by [section 13](../2025/82-electoral-amendment-act-2025.md#LMS1459963) of the Electoral Amendment Act 2025 (2025 No 82).
+
+</details>
+
+<a id="LMS1563450"></a>
+
+#### 86G Prison manager to communicate with prisoner in way prisoner can understand
+
+When carrying out their duties under [sections 86B](#LMS370170), [86C](#LMS370171), [86D](#LMS370173), and [86E](#LMS370174), a prison manager must communicate with a prisoner in a way that the prisoner can reasonably be expected to understand.
+
+<details><summary>Amendment history</summary>
+
+- Section 86G: inserted, on 20 December 2025, by [section 13](../2025/82-electoral-amendment-act-2025.md#LMS1459963) of the Electoral Amendment Act 2025 (2025 No 82).
+
+</details>
+
+<a id="LMS1563453"></a>
+
+#### 86H Delegation of prison manager’s functions under sections 86A, 86B, 86C, 86D, and 86E
+
+(1) A prison manager may delegate to 1 or more prison officers any or all of the prison manager’s functions under [sections 86A](#LMS370163), [86B](#LMS370170), [86C](#LMS370171), [86D](#LMS370173), and [86E](#LMS370174).
+
+(2) Subject to any directions or conditions imposed by the prison manager, a prison officer to whom the prison manager’s functions are delegated under this section may carry out those functions in the same manner and with the same effect as if they had been conferred on the prison officer directly by [sections 86A](#LMS370163), [86B](#LMS370170), [86C](#LMS370171), [86D](#LMS370173), and [86E](#LMS370174).
 
 (3) A delegation must be in writing and may be revoked at any time.
 
@@ -3599,23 +3864,7 @@ A person who has a physical or mental impairment may apply for registration as a
 
 <details><summary>Amendment history</summary>
 
-- Section 86D: inserted, on 30 June 2020, by [section 7](../2020/26-electoral-registration-of-sentenced-prisoners-amendment-act-2020.md#LMS314870) of the Electoral (Registration of Sentenced Prisoners) Amendment Act 2020 (2020 No 26).
-- Section 86D heading: amended, on 2 July 2020, by [section 8(1)](../2020/34-electoral-registration-of-sentenced-prisoners-amendment-act-no-2-2020.md#LMS363984) of the Electoral (Registration of Sentenced Prisoners) Amendment Act (No 2) 2020 (2020 No 34).
-- Section 86D(1): amended, on 2 July 2020, by [section 8(2)](../2020/34-electoral-registration-of-sentenced-prisoners-amendment-act-no-2-2020.md#LMS363984) of the Electoral (Registration of Sentenced Prisoners) Amendment Act (No 2) 2020 (2020 No 34).
-- Section 86D(2): amended, on 2 July 2020, by [section 8(2)](../2020/34-electoral-registration-of-sentenced-prisoners-amendment-act-no-2-2020.md#LMS363984) of the Electoral (Registration of Sentenced Prisoners) Amendment Act (No 2) 2020 (2020 No 34).
-
-</details>
-
-<a id="LMS370174"></a>
-
-#### 86E Prison manager to communicate with prisoner in way prisoner can understand
-
-When carrying out their duties under sections [86A](#LMS370163), [86AB](#LMS377096), and [86B](#LMS370170), a prison manager must communicate with a prisoner in a way that the prisoner can reasonably be expected to understand.
-
-<details><summary>Amendment history</summary>
-
-- Section 86E: inserted, on 30 June 2020, by [section 7](../2020/26-electoral-registration-of-sentenced-prisoners-amendment-act-2020.md#LMS314870) of the Electoral (Registration of Sentenced Prisoners) Amendment Act 2020 (2020 No 26).
-- Section 86E: amended, on 2 July 2020, by [section 9](../2020/34-electoral-registration-of-sentenced-prisoners-amendment-act-no-2-2020.md#LMS363985) of the Electoral (Registration of Sentenced Prisoners) Amendment Act (No 2) 2020 (2020 No 34).
+- Section 86H: inserted, on 20 December 2025, by [section 13](../2025/82-electoral-amendment-act-2025.md#LMS1459963) of the Electoral Amendment Act 2025 (2025 No 82).
 
 </details>
 
@@ -3630,14 +3879,14 @@ When carrying out their duties under sections [86A](#LMS370163), [86AB](#LMS3770
 
 (2) If this section applies, the Electoral Commission must comply with subsections (3) to (5) before determining whether the applicant is qualified to be registered.
 
-(3) The Electoral Commission must, as soon as practicable, deliver to the applicant (personally or by post) a written notice that specifies—
+(3) The Electoral Commission must, as soon as practicable, give written notice to the applicant stating—
 
 - (a) that it believes that the person is—
   - (i) unlawfully in New Zealand; or
   - (ii) lawfully in New Zealand but only by virtue of being the holder of a temporary entry class visa of whatever type; and
 - (b) that it may determine that the applicant’s immigration status means that the applicant is not qualified to be registered as an elector if information to the contrary is not made available to it by or on behalf of the applicant within 10 working days after the applicant receives the notice.
 
-(4) If the Electoral Commission receives no response within the time required, it must, as soon as practicable, deliver to the applicant (personally or by post) a further written notice that specifies—
+(4) If the Electoral Commission receives no response within the time required, it must, as soon as practicable, give written notice again to the applicant stating—
 
 - (a) the advice that it received under [section 263A(5)](#DLM310476) in respect of the applicant; and
 - (b) the date on which the initial notice was delivered to the applicant; and
@@ -3648,7 +3897,7 @@ When carrying out their duties under sections [86A](#LMS370163), [86AB](#LMS3770
 - (a) it has not received any response within the time specified in subsection (4)(c); or
 - (b) it has considered any response that was received within that time.
 
-(6) If the Electoral Commission determines that the applicant is not qualified to be registered, it must deliver to the applicant (personally or by post) a written notice of the determination.
+(6) If the Electoral Commission determines that the applicant is not qualified to be registered, it must give written notice to the applicant of the determination.
 
 (7) For the purposes of this section, a notice sent to the applicant by post—
 
@@ -3660,6 +3909,9 @@ When carrying out their duties under sections [86A](#LMS370163), [86AB](#LMS3770
 <details><summary>Amendment history</summary>
 
 - Section 87: replaced, on 21 March 2017, by [section 25](../2017/9-electoral-amendment-act-2017.md#DLM6963384) of the Electoral Amendment Act 2017 (2017 No 9).
+- Section 87(3): amended, on 20 December 2025, by [section 29(1)](../2025/82-electoral-amendment-act-2025.md#LMS1459986) of the Electoral Amendment Act 2025 (2025 No 82).
+- Section 87(4): amended, on 20 December 2025, by [section 29(2)](../2025/82-electoral-amendment-act-2025.md#LMS1459986) of the Electoral Amendment Act 2025 (2025 No 82).
+- Section 87(6): amended, on 20 December 2025, by [section 29(3)](../2025/82-electoral-amendment-act-2025.md#LMS1459986) of the Electoral Amendment Act 2025 (2025 No 82).
 
 </details>
 
@@ -3667,22 +3919,22 @@ When carrying out their duties under sections [86A](#LMS370163), [86AB](#LMS3770
 
 #### 88 Applications received after issue of writ
 
-(1) If a writ has been issued requiring the conduct of an election in a district, then the Electoral Commission may not, at any time in the period beginning on the day after polling day and ending on the day of the return of the writ, register an application for registration as an elector that the Electoral Commission receives—
+(1) If a writ has been issued requiring the conduct of an election in a district, the Electoral Commission may not, at any time during the period beginning on the day after the close of registration and ending on the day of the return of the writ,—
 
-- (a) on polling day from a person outside New Zealand; or
-- (b) after polling day from any person.
+- (a) register an application for registration as an elector that the Electoral Commission receives after the close of registration; or
+- (b) amend an elector’s particulars on the roll in accordance with an application that the Electoral Commission receives after the close of registration.
 
 (1A) Subsection (1) is subject to subsections (2) to (4).
 
-(2) For the purposes of subsection (1), an application for registration is to be treated as having been received before or on polling day if—
+(2) For the purposes of subsection (1)(a), an application for registration is to be treated as having been received before the close of registration if—
 
-- (a) the application or the envelope in which it is contained bears a postmark or date stamp impressed before or on polling day at a place that the Electoral Commission has designated; or
+- (a) the application or the envelope in which it is contained bears a postmark or date stamp impressed before the close of registration at a place that the Electoral Commission has designated; or
 - (b) the applicant for registration produces a receipt that—
   - (i) relates to the application; and
-  - (ii) was issued before or on polling day at a place that the Electoral Commission has designated; and
-  - (iii) was lodged at a polling place or with an electoral officer issuing special votes.
+  - (ii) was issued before the close of registration at a place that the Electoral Commission has designated.
+  - (iii) *\[Repealed\]*
 
-(3) If a person applies for registration after the issue of a writ requiring the conduct of an election in a district and before polling day,—
+(3) If a person applies for registration after the issue of a writ requiring the conduct of an election in a district and before the close of registration,—
 
 - (a) the Electoral Commission must, if satisfied that the person is qualified to be registered, enter the name of the person on the electoral roll; and
 - (b) the Electoral Commission is not required to enter the name of the person on the main roll or any supplementary roll or composite roll used at that election; and
@@ -3690,21 +3942,21 @@ When carrying out their duties under sections [86A](#LMS370163), [86AB](#LMS3770
   - (i) be issued with a ballot paper in accordance with [section 167](#DLM309828), if the rolls can be marked (either manually or by electronic means) to indicate the person has applied to vote; or
   - (ii) be issued with a special vote ballot paper in any other case.
 
-(4) If a person who is present in New Zealand applies on polling day for registration as an elector of a district in which an election is being conducted, the Electoral Commission—
-
-- (a) may issue the person with a special vote ballot paper; and
-- (b) must, if the Electoral Commission subsequently determines that the person is qualified to be registered as an elector, enter the name of the person on the electoral roll.
+(4) Subsection (3)(a) does not apply if [section 89(1A) or (1B)](#DLM308877) applies.
 
 <details><summary>Amendment history</summary>
 
 - Section 88: replaced, on 21 March 2017, by [section 26](../2017/9-electoral-amendment-act-2017.md#DLM6963386) of the Electoral Amendment Act 2017 (2017 No 9).
-- Section 88(1): replaced, on 11 March 2020, by [section 6(1)](../2020/2-electoral-amendment-act-2020.md#LMS234368) of the Electoral Amendment Act 2020 (2020 No 2).
+- Section 88(1): replaced, on 20 December 2025, by [section 7(1)](../2025/82-electoral-amendment-act-2025.md#LMS1459931) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 88(1A): inserted, on 11 March 2020, by [section 6(1)](../2020/2-electoral-amendment-act-2020.md#LMS234368) of the Electoral Amendment Act 2020 (2020 No 2).
-- Section 88(2): amended, on 11 March 2020, by [section 6(2)](../2020/2-electoral-amendment-act-2020.md#LMS234368) of the Electoral Amendment Act 2020 (2020 No 2).
-- Section 88(2)(a): amended, on 11 March 2020, by [section 6(2)](../2020/2-electoral-amendment-act-2020.md#LMS234368) of the Electoral Amendment Act 2020 (2020 No 2).
-- Section 88(2)(b)(ii): amended, on 11 March 2020, by [section 6(2)](../2020/2-electoral-amendment-act-2020.md#LMS234368) of the Electoral Amendment Act 2020 (2020 No 2).
+- Section 88(2): amended, on 20 December 2025, by [section 7(2)](../2025/82-electoral-amendment-act-2025.md#LMS1459931) of the Electoral Amendment Act 2025 (2025 No 82).
+- Section 88(2): amended, on 20 December 2025, by [section 7(3)](../2025/82-electoral-amendment-act-2025.md#LMS1459931) of the Electoral Amendment Act 2025 (2025 No 82).
+- Section 88(2)(a): amended, on 20 December 2025, by [section 7(3)](../2025/82-electoral-amendment-act-2025.md#LMS1459931) of the Electoral Amendment Act 2025 (2025 No 82).
+- Section 88(2)(b)(ii): amended, on 20 December 2025, by [section 7(3)](../2025/82-electoral-amendment-act-2025.md#LMS1459931) of the Electoral Amendment Act 2025 (2025 No 82).
+- Section 88(2)(b)(iii): repealed, on 20 December 2025, by [section 7(4)](../2025/82-electoral-amendment-act-2025.md#LMS1459931) of the Electoral Amendment Act 2025 (2025 No 82).
+- Section 88(3): amended, on 20 December 2025, by [section 7(5)](../2025/82-electoral-amendment-act-2025.md#LMS1459931) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 88(3)(c): replaced, on 11 March 2020, by [section 6(3)](../2020/2-electoral-amendment-act-2020.md#LMS234368) of the Electoral Amendment Act 2020 (2020 No 2).
-- Section 88(4): inserted, on 11 March 2020, by [section 6(4)](../2020/2-electoral-amendment-act-2020.md#LMS234368) of the Electoral Amendment Act 2020 (2020 No 2).
+- Section 88(4): replaced, on 20 December 2025, by [section 7(6)](../2025/82-electoral-amendment-act-2025.md#LMS1459931) of the Electoral Amendment Act 2025 (2025 No 82).
 
 </details>
 
@@ -3713,6 +3965,16 @@ When carrying out their duties under sections [86A](#LMS370163), [86AB](#LMS3770
 #### 89 Procedure following application for registration
 
 (1) If the Electoral Commission is satisfied that any applicant for registration as an elector (whether by transfer from another district, or otherwise) is qualified to be registered, the Electoral Commission must enter the name of the applicant on the roll.
+
+(1A) If, before the close of registration, the Electoral Commission receives an application for registration as an elector from a person who is aged 17 years and who attains the age of 18 years in the period between the close of registration and the close of polling day, the Electoral Commission must, at the close of registration, on being satisfied the person is qualified to be registered as an elector but for their age,—
+
+- (a) treat the person as qualified to be registered as an elector; and
+- (b) enter the person’s name on the roll.
+
+(1B) After receiving a notice under [section 89C(2)](#DLM6011662) from an elector that they have changed their place of residence to a different electorate (a **new electoral district**), the Electoral Commission must treat the elector as qualified to be registered as an elector of the new electoral district and enter the elector’s name on the roll for the new electoral district in advance of the elector having resided in that district for a period equalling or exceeding 1 month if—
+
+- (a) the notice was received before the close of registration; and
+- (b) the elector would have resided in the new electoral district for a period equalling or exceeding 1 month by the close of polling day (whether or not the elector in fact continues to reside in the electoral district during the period between the close of registration and polling day).
 
 (2) If on receiving any application that includes the exercise of the Māori option the Electoral Commission believes that it is prevented, by any of [sections 78A to 78C](#LMS829452), from giving effect to the option, the Electoral Commission must—
 
@@ -3734,6 +3996,8 @@ When carrying out their duties under sections [86A](#LMS370163), [86AB](#LMS3770
 - Former section 89: repealed, on 25 March 2014, by [section 21](../2014/8-electoral-amendment-act-2014.md#DLM5559762) of the Electoral Amendment Act 2014 (2014 No 8).
 - Section 89(1): amended, on 21 March 2017, by [section 27(1)](../2017/9-electoral-amendment-act-2017.md#DLM6963388) of the Electoral Amendment Act 2017 (2017 No 9).
 - Section 89(1): amended, on 21 March 2017, by [section 27(2)](../2017/9-electoral-amendment-act-2017.md#DLM6963388) of the Electoral Amendment Act 2017 (2017 No 9).
+- Section 89(1A): inserted, on 20 December 2025, by [section 8](../2025/82-electoral-amendment-act-2025.md#LMS1459933) of the Electoral Amendment Act 2025 (2025 No 82).
+- Section 89(1B): inserted, on 20 December 2025, by [section 8](../2025/82-electoral-amendment-act-2025.md#LMS1459933) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 89(2): replaced, on 31 March 2023, by [section 8](../2022/62-electoral-maori-electoral-option-legislation-act-2022.md#LMS785002) of the Electoral (Māori Electoral Option) Legislation Act 2022 (2022 No 62).
 - Section 89(3): amended, on 21 March 2017, by [section 27(4)(a)](../2017/9-electoral-amendment-act-2017.md#DLM6963388) of the Electoral Amendment Act 2017 (2017 No 9).
 - Section 89(3): amended, on 21 March 2017, by [section 27(4)(b)](../2017/9-electoral-amendment-act-2017.md#DLM6963388) of the Electoral Amendment Act 2017 (2017 No 9).
@@ -3746,11 +4010,12 @@ When carrying out their duties under sections [86A](#LMS370163), [86AB](#LMS3770
 
 #### 89A Notice of registration
 
-The Electoral Commission must, not later than 14 days after the registration of a person as an elector, deliver to that person personally, or send to that person by post, written notice of the registration.
+The Electoral Commission must, not later than 14 days after the registration of a person as an elector, give to the person written notice of the registration.
 
 <details><summary>Amendment history</summary>
 
 - Section 89A: inserted, on 25 March 2014, by [section 22](../2014/8-electoral-amendment-act-2014.md#DLM5559763) of the Electoral Amendment Act 2014 (2014 No 8).
+- Section 89A: amended, on 20 December 2025, by [section 30](../2025/82-electoral-amendment-act-2025.md#LMS1459987) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 89A: amended, on 21 March 2017, by [section 28](../2017/9-electoral-amendment-act-2017.md#DLM6963389) of the Electoral Amendment Act 2017 (2017 No 9).
 
 </details>
@@ -3793,13 +4058,17 @@ The Electoral Commission must, not later than 14 days after the registration of 
   - (ii) not exceeding $100 on any subsequent conviction; but
 - (b) is not, by reason only of that failure, disqualified from voting at an election in the electoral district in which he or she is registered.
 
-(7) Despite subsection (6), an elector who gives notice of the matters specified in subsection (2) after the expiry of the period referred to in that subsection but before the commencement of a prosecution is not liable for prosecution for his or her earlier failure to give notice.
+(7) However, a person is not liable for prosecution for an offence under subsection (6) if, before the commencement of the prosecution,—
+
+- (a) the person gives notice, in accordance with subsection (3), of the matters specified in subsection (2)(a) and (b); or
+- (b) the Electoral Commission has, under [section 89CA](#LMS1563476), amended the electoral roll to record the change in the person’s place of residence.
 
 <details><summary>Amendment history</summary>
 
 - Section 89B: inserted, on 25 March 2014, by [section 22](../2014/8-electoral-amendment-act-2014.md#DLM5559763) of the Electoral Amendment Act 2014 (2014 No 8).
 - Section 89B(3)(a): amended, on 21 March 2017, by [section 29(1)](../2017/9-electoral-amendment-act-2017.md#DLM6963390) of the Electoral Amendment Act 2017 (2017 No 9).
 - Section 89B(5): amended, on 21 March 2017, by [section 29(2)](../2017/9-electoral-amendment-act-2017.md#DLM6963390) of the Electoral Amendment Act 2017 (2017 No 9).
+- Section 89B(7): replaced, on 20 December 2025, by [section 25](../2025/82-electoral-amendment-act-2025.md#LMS1459976) of the Electoral Amendment Act 2025 (2025 No 82).
 
 </details>
 
@@ -3846,7 +4115,10 @@ The Electoral Commission must, not later than 14 days after the registration of 
 - (a) not exceeding $100 on a first conviction; and
 - (b) not exceeding $200 on any subsequent conviction.
 
-(15) Despite subsection (14), an elector who gives notice of the matters specified in subsection (2) after the expiry of the period referred to in that subsection but before the commencement of a prosecution is not liable for prosecution for his or her earlier failure to give notice.
+(15) However, a person is not liable for prosecution for an offence under subsection (14) if, before the commencement of the prosecution,—
+
+- (a) the person gives notice, in accordance with subsection (3), of the matters specified in subsection (2)(a), (b), and (c); or
+- (b) the Electoral Commission has, under [section 89CA](#LMS1563476), removed the person’s name from the electoral roll for the district in which the elector is registered and entered the person’s name and particulars on the electoral roll for new electoral district.
 
 (16) *\[Repealed\]*
 
@@ -3865,7 +4137,64 @@ The Electoral Commission must, not later than 14 days after the registration of 
 - Section 89C(11): repealed, on 1 May 2017, by [section 30(3)](../2017/9-electoral-amendment-act-2017.md#DLM6963391) of the Electoral Amendment Act 2017 (2017 No 9).
 - Section 89C(12): repealed, on 1 May 2017, by [section 30(3)](../2017/9-electoral-amendment-act-2017.md#DLM6963391) of the Electoral Amendment Act 2017 (2017 No 9).
 - Section 89C(13): repealed, on 1 May 2017, by [section 30(3)](../2017/9-electoral-amendment-act-2017.md#DLM6963391) of the Electoral Amendment Act 2017 (2017 No 9).
+- Section 89C(15): replaced, on 20 December 2025, by [section 26](../2025/82-electoral-amendment-act-2025.md#LMS1459977) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 89C(16): repealed, on 1 May 2017, by [section 30(4)](../2017/9-electoral-amendment-act-2017.md#DLM6963391) of the Electoral Amendment Act 2017 (2017 No 9).
+
+</details>
+
+<a id="LMS1563476"></a>
+
+#### 89CA Electoral Commission updating elector’s address on electoral roll without receipt of notice from elector
+
+(1) This section applies if, on the basis of information disclosed to it pursuant to [section 263B](#DLM310479), the Electoral Commission is satisfied that an elector’s current place of residence is different from that recorded on the electoral roll.
+
+(2) The Electoral Commission may notify the elector in writing of the following matters:
+
+- (a) that the Electoral Commission believes that the electoral roll does not correctly record the elector’s current place of residence:
+- (b) the address that the Electoral Commission is satisfied is the elector’s current place of residence (the **elector’s new address**):
+- (c) in the case that the elector’s new address is located in the electoral district in which the elector is registered, that the Electoral Commission proposes to amend the electoral roll for the district in which the elector is registered to record the elector’s new address:
+- (d) in the case that the elector’s new address is located in a different electoral district from that in which the elector is registered, that the Electoral Commission proposes to remove the elector’s name and particulars from the electoral roll for the district in which the elector is registered (**district A**) and enter the elector’s name and particulars on the electoral roll for the district in which the elector’s new address is located (**district B**), which is—
+  - (i) a Māori electoral district if district A was a Māori electoral district; or
+  - (ii) a General electoral district if district A was a General electoral district:
+- (e) that the proposed action in paragraph (c) or (d) will be taken after the expiry of 28 days from the date the notification is sent (the **notice period**) unless before the end of the notice period the elector provides in writing such evidence as may be necessary to satisfy the Electoral Commission that the proposed action should not be taken.
+
+(3) If the Electoral Commission takes the proposed action described in subsection (2)(c), the Electoral Commission must notify the elector, in accordance with [section 94A](#DLM309103), of the amendment made to the electoral roll.
+
+(4) If the Electoral Commission takes the proposed action described in subsection (2)(d), the Electoral Commission must, no later than 14 days after entering the elector’s name and particulars on the electoral roll for district B, notify the elector in writing that—
+
+- (a) their name has been removed from the electoral roll for district A; and
+- (b) they are registered as an elector of district B.
+
+(5) In this section, **elector** includes any person of or over the age of 17 years who has had an application to register as an elector accepted by the Electoral Commission.
+
+<details><summary>Amendment history</summary>
+
+- Section 89CA: inserted, on 20 December 2025, by [section 27](../2025/82-electoral-amendment-act-2025.md#LMS1459984) of the Electoral Amendment Act 2025 (2025 No 82).
+
+</details>
+
+<a id="LMS1563528"></a>
+
+#### 89CB Electoral Commission may remove person’s name from dormant roll and register person as elector
+
+(1) This section applies if, on the basis of information disclosed to it pursuant to [section 263B](#DLM310479), the Electoral Commission is satisfied that a person whose name is on the dormant roll for any district should be registered as an elector of that district or any other district.
+
+(2) The Electoral Commission may notify the person in writing of the following matters:
+
+- (a) that the person’s name is on the dormant roll for an electoral district (**district A**):
+- (b) the address that the Electoral Commission is satisfied is the person’s current place of residence (the **person’s address**):
+- (c) that the Electoral Commission proposes to register the person’s name and particulars on the electoral roll for the district in which the person’s address is located (**district B**), which is—
+  - (i) a Māori electoral district if district A was a Māori electoral district; or
+  - (ii) a General electoral district if district A was a General electoral district:
+- (d) that the proposed action in paragraph (c) will be taken after the expiry of 28 days from the date on which the notification is sent (the **notice period**) unless before the end of the notice period the person provides in writing such evidence as may be necessary to satisfy the Electoral Commission that the proposed action should not be taken.
+
+(3) If the Electoral Commission takes the proposed action described in subsection (2)(d), the Electoral Commission must, no later than 14 days after entering the person’s name and particulars on the electoral roll for district B, notify the person in writing that the person is registered as an elector of district B.
+
+(4) To avoid doubt, district B may be the same district as district A or a different district.
+
+<details><summary>Amendment history</summary>
+
+- Section 89CB: inserted, on 20 December 2025, by [section 27](../2025/82-electoral-amendment-act-2025.md#LMS1459984) of the Electoral Amendment Act 2025 (2025 No 82).
 
 </details>
 
@@ -3881,24 +4210,24 @@ The Electoral Commission must, not later than 14 days after the registration of 
 
 #### 89D Inquiry to be made to update electoral rolls
 
-(1) The Electoral Commission must, at the times required by or under this section, direct an inquiry to be made in relation to the particulars on the roll for every person registered as an elector of a district.
+(1) The Electoral Commission must make an inquiry into the particulars on the roll for every person registered as an elector of a district at the following times:
 
-(2) An inquiry must be made,—
-
-- (a) where practicable, within the period of 12 months ending with the day on which a Parliament is due to expire; and
+- (a) if practicable, within the period of 12 months ending with the day on which a Parliament is due to expire; and
 - (b) at any other time determined by the Electoral Commission.
 
-(3) In any year in which a triennial general election of members of any local authority must be held under the [Local Electoral Act 2001](../2001/35-local-electoral-act-2001.md#DLM93300), the Electoral Commission must direct an inquiry to be made concerning the particulars on the roll of every person who—
+(2) Additionally, in any year in which a triennial general election of members of any local authority is due to be held in accordance with [section 10(2)](../2001/35-local-electoral-act-2001.md#DLM93441) of the Local Electoral Act 2001, the Electoral Commission must make an inquiry into the particulars on the roll for every person who—
 
 - (a) is registered as an elector of a district; and
 - (b) appears from those particulars to reside within a particular local government area.
 
-(4) If a roll that is not yet in force has been compiled under [section 101(1)](#DLM309133), the inquiry directed to be made under this section must be in respect of that roll.
+(3) *\[Repealed\]*
 
-(5) An inquiry made under subsection (1)—
+(4) If a roll that is not yet in force has been compiled under [section 101(1)](#DLM309133), the inquiry to be made under this section must be in respect of that roll.
+
+(5) An inquiry may be made by giving to every elector in respect of whom an inquiry is made a written notice that—
 
 - (a) must—
-  - (i) contain the particulars on the roll for the elector to whom it is addressed; or
+  - (i) contain some or all of the particulars on the roll for the elector to whom it is addressed; or
   - (ii) contain information about how the elector can access his or her particulars electronically; and
 - (b) must require the elector, if any of those particulars have changed or are incorrect, to notify the Electoral Commission by—
   - (i) sending the corrected particulars to the Electoral Commission in a form that the Electoral Commission has approved; or
@@ -3914,13 +4243,13 @@ The Electoral Commission must, not later than 14 days after the registration of 
 <details><summary>Amendment history</summary>
 
 - Section 89D: inserted, on 25 March 2014, by [section 22](../2014/8-electoral-amendment-act-2014.md#DLM5559763) of the Electoral Amendment Act 2014 (2014 No 8).
-- Section 89D(1): amended, on 21 March 2017, by [section 31(1)(a)](../2017/9-electoral-amendment-act-2017.md#DLM6963392) of the Electoral Amendment Act 2017 (2017 No 9).
-- Section 89D(1): amended, on 21 March 2017, by [section 31(1)(b)](../2017/9-electoral-amendment-act-2017.md#DLM6963392) of the Electoral Amendment Act 2017 (2017 No 9).
-- Section 89D(2)(b): amended, on 21 March 2017, by [section 31(2)](../2017/9-electoral-amendment-act-2017.md#DLM6963392) of the Electoral Amendment Act 2017 (2017 No 9).
-- Section 89D(3): amended, on 21 March 2017, by [section 31(3)](../2017/9-electoral-amendment-act-2017.md#DLM6963392) of the Electoral Amendment Act 2017 (2017 No 9).
-- Section 89D(3)(a): amended, on 21 March 2017, by [section 31(4)](../2017/9-electoral-amendment-act-2017.md#DLM6963392) of the Electoral Amendment Act 2017 (2017 No 9).
-- Section 89D(3)(b): amended, on 21 March 2017, by [section 31(5)](../2017/9-electoral-amendment-act-2017.md#DLM6963392) of the Electoral Amendment Act 2017 (2017 No 9).
+- Section 89D(1): replaced, on 20 December 2025, by [section 31(1)](../2025/82-electoral-amendment-act-2025.md#LMS1459988) of the Electoral Amendment Act 2025 (2025 No 82).
+- Section 89D(2): replaced, on 20 December 2025, by [section 31(1)](../2025/82-electoral-amendment-act-2025.md#LMS1459988) of the Electoral Amendment Act 2025 (2025 No 82).
+- Section 89D(3): repealed, on 20 December 2025, by [section 31(1)](../2025/82-electoral-amendment-act-2025.md#LMS1459988) of the Electoral Amendment Act 2025 (2025 No 82).
+- Section 89D(4): amended, on 20 December 2025, by [section 31(2)](../2025/82-electoral-amendment-act-2025.md#LMS1459988) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 89D(5): replaced, on 21 March 2017, by [section 31(6)](../2017/9-electoral-amendment-act-2017.md#DLM6963392) of the Electoral Amendment Act 2017 (2017 No 9).
+- Section 89D(5): amended, on 20 December 2025, by [section 31(3)](../2025/82-electoral-amendment-act-2025.md#LMS1459988) of the Electoral Amendment Act 2025 (2025 No 82).
+- Section 89D(5)(a)(i): amended, on 20 December 2025, by [section 31(4)](../2025/82-electoral-amendment-act-2025.md#LMS1459988) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 89D(7)(a): amended, on 21 March 2017, by [section 31(7)](../2017/9-electoral-amendment-act-2017.md#DLM6963392) of the Electoral Amendment Act 2017 (2017 No 9).
 
 </details>
@@ -3941,13 +4270,14 @@ The Electoral Commission must, not later than 14 days after the registration of 
 - (a) must inform the elector that they are currently registered in a Māori electoral district or a General electoral district (whichever applies); and
 - (b) must inform the elector that they are entitled to—
   - (i) exercise the Māori option under [section 76](#DLM308829) at any time other than as provided in [sections 78A to 78C](#LMS829452); and
-  - (ii) change the type of district in which they are registered; and
+  - (ii) change the type of electoral district in which they are registered; and
 - (c) must include a form or information about an approved electronic medium to use to exercise the Māori option; and
 - (d) may give information about the differences between the 2 types of electoral districts that the Electoral Commission considers would be useful.
 
 <details><summary>Amendment history</summary>
 
 - Section 89DA: inserted, on 31 March 2023, by [section 9](../2022/62-electoral-maori-electoral-option-legislation-act-2022.md#LMS785004) of the Electoral (Māori Electoral Option) Legislation Act 2022 (2022 No 62).
+- Section 89DA(3)(b)(ii): amended, on 20 December 2025, by [section 68](../2025/82-electoral-amendment-act-2025.md#LMS1460089) of the Electoral Amendment Act 2025 (2025 No 82).
 
 </details>
 
@@ -3955,7 +4285,7 @@ The Electoral Commission must, not later than 14 days after the registration of 
 
 #### 89E No inquiry required if application for registration as elector received
 
-If the Electoral Commission receives, during an inquiry under [section 89D(1)](#DLM6011672), or within 28 days before the commencement of an inquiry under that section, a duly completed application for registration as an elector,—
+If the Electoral Commission receives, during an inquiry under [section 89D](#DLM6011672), or within 28 days before the commencement of an inquiry under that section, a duly completed application for registration as an elector,—
 
 - (a) that application is deemed to be a completed form for the purposes of [section 89D](#DLM6011672); and
 - (b) the Electoral Commission must notify that elector that he or she will not receive an inquiry under [section 89D](#DLM6011672).
@@ -3963,6 +4293,7 @@ If the Electoral Commission receives, during an inquiry under [section 89D(1)](#
 <details><summary>Amendment history</summary>
 
 - Section 89E: inserted, on 25 March 2014, by [section 22](../2014/8-electoral-amendment-act-2014.md#DLM5559763) of the Electoral Amendment Act 2014 (2014 No 8).
+- Section 89E: amended, on 20 December 2025, by [section 32](../2025/82-electoral-amendment-act-2025.md#LMS1459989) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 89E: amended, on 21 March 2017, by [section 32(1)](../2017/9-electoral-amendment-act-2017.md#DLM6963393) of the Electoral Amendment Act 2017 (2017 No 9).
 - Section 89E(b): amended, on 21 March 2017, by [section 32(2)](../2017/9-electoral-amendment-act-2017.md#DLM6963393) of the Electoral Amendment Act 2017 (2017 No 9).
 
@@ -4008,25 +4339,26 @@ If the Electoral Commission receives, during an inquiry under [section 89D(1)](#
 
 <a id="DLM6011676"></a>
 
-#### 89G Elector who cannot be contacted to be included in dormant roll
+#### 89G Elector who cannot be contacted to be included on dormant roll
 
 (1) This section applies if—
 
-- (a) the Electoral Commission is notified that an inquiry made under [section 89D(1)](#DLM6011672) cannot be delivered to the elector to whom it is addressed because the whereabouts of the elector are not known; or
+- (a) an inquiry under [section 89D](#DLM6011672) in relation to an elector cannot be delivered (whether by post, courier, or otherwise) to the elector at the elector's address on the roll; or
 - (b) at any other time, the elector cannot be contacted at the elector’s address on the roll.
 
 (2) If this section applies, the Electoral Commission must—
 
 - (a) make any inquiry as to the whereabouts of the elector that the Electoral Commission thinks fit; and
-- (b) if the Electoral Commission is unable to contact the elector, remove the name of the elector from the roll and include the name in the dormant roll maintained under [section 109](#DLM309145).
+- (b) if the Electoral Commission is unable to contact the elector, remove the name of the elector from the roll and include the name on the dormant roll maintained under [section 109](#DLM309145).
 
 <details><summary>Amendment history</summary>
 
 - Section 89G: inserted, on 25 March 2014, by [section 22](../2014/8-electoral-amendment-act-2014.md#DLM5559763) of the Electoral Amendment Act 2014 (2014 No 8).
-- Section 89G(1)(a): amended, on 31 March 2023, by [section 11](../2022/62-electoral-maori-electoral-option-legislation-act-2022.md#LMS704191) of the Electoral (Māori Electoral Option) Legislation Act 2022 (2022 No 62).
-- Section 89G(1)(a): amended, on 21 March 2017, by [section 34(1)](../2017/9-electoral-amendment-act-2017.md#DLM6963395) of the Electoral Amendment Act 2017 (2017 No 9).
+- Section 89G heading: amended, on 20 December 2025, by [section 33(1)](../2025/82-electoral-amendment-act-2025.md#LMS1459990) of the Electoral Amendment Act 2025 (2025 No 82).
+- Section 89G(1)(a): replaced, on 20 December 2025, by [section 33(2)](../2025/82-electoral-amendment-act-2025.md#LMS1459990) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 89G(2): amended, on 21 March 2017, by [section 34(2)](../2017/9-electoral-amendment-act-2017.md#DLM6963395) of the Electoral Amendment Act 2017 (2017 No 9).
 - Section 89G(2)(a): amended, on 21 March 2017, by [section 34(3)](../2017/9-electoral-amendment-act-2017.md#DLM6963395) of the Electoral Amendment Act 2017 (2017 No 9).
+- Section 89G(2)(b): amended, on 20 December 2025, by [section 33(3)](../2025/82-electoral-amendment-act-2025.md#LMS1459990) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 89G(2)(b): amended, on 21 March 2017, by [section 34(4)](../2017/9-electoral-amendment-act-2017.md#DLM6963395) of the Electoral Amendment Act 2017 (2017 No 9).
 
 </details>
@@ -4118,7 +4450,7 @@ If the Electoral Commission receives, during an inquiry under [section 89D(1)](#
 
 (4) The Electoral Commission must—
 
-- (a) send to the party to the marriage or civil union a notice asking for details of any changes resulting from the marriage or civil union that may be required to the name, address, and occupation under which he or she is registered on the roll; and
+- (a) give written notice to the party to the marriage or civil union asking for details of any changes resulting from the marriage or civil union that may be required to the name and address under which they are registered on the roll; and
 - (b) if a change is required, amend the roll in accordance with the details supplied.
 
 (5) If an amendment to the roll is required under subsection (4) and the amendment does not appear on the main or supplementary roll printed for any election, the person is, if otherwise qualified, entitled to vote at the election under his or her former name as it appears on the roll.
@@ -4130,6 +4462,7 @@ If the Electoral Commission receives, during an inquiry under [section 89D(1)](#
 - Section 93(2): amended, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Section 93(2): amended, on 1 July 2012, by [section 52(17)(i)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 93(4): amended, on 1 July 2012, by [section 52(17)(i)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 93(4)(a): replaced, on 20 December 2025, by [section 15](../2025/82-electoral-amendment-act-2025.md#LMS1459966) of the Electoral Amendment Act 2025 (2025 No 82).
 
 </details>
 
@@ -4181,13 +4514,14 @@ If the Electoral Commission receives, during an inquiry under [section 89D(1)](#
 - (b) the name of the person; or
 - (c) any other particulars of a kind specified in [section 83(2)(d), (g), or (h)](#DLM308855).
 
-(2) The Electoral Commission must, not later than 14 days after the roll is amended, deliver to that person personally, or send to that person by post, notice in writing of the amendment of the particulars on the roll.
+(2) The Electoral Commission must, not later than 14 days after the roll is amended, give to the person written notice of the amendment of the particulars on the roll.
 
 <details><summary>Amendment history</summary>
 
 - Section 94A: inserted, on 18 March 2002, by [section 28(1)](../2002/1-electoral-amendment-act-2002.md#DLM130245) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 94A(1): amended, on 21 March 2017, by [section 35](../2017/9-electoral-amendment-act-2017.md#DLM6963396) of the Electoral Amendment Act 2017 (2017 No 9).
 - Section 94A(1)(c): amended, on 25 March 2014, by [section 45](../2014/8-electoral-amendment-act-2014.md#DLM5559852) of the Electoral Amendment Act 2014 (2014 No 8).
+- Section 94A(2): amended, on 20 December 2025, by [section 34](../2025/82-electoral-amendment-act-2025.md#LMS1459991) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 94A(2): amended, on 21 March 2017, by [section 35](../2017/9-electoral-amendment-act-2017.md#DLM6963396) of the Electoral Amendment Act 2017 (2017 No 9).
 
 </details>
@@ -4245,7 +4579,7 @@ notice in writing of the objection, which notice must include both the name of t
 (4) If, after making the inquiries it thinks fit, the Electoral Commission is unable to serve the notice of objection on a person personally after making at least 2 attempts, the Electoral Commission must—
 
 - (a) remove the name of the person from the roll; and
-- (b) include the name in the dormant roll maintained under [section 109](#DLM309145).
+- (b) include the name on the dormant roll maintained under [section 109](#DLM309145).
 
 <details><summary>Amendment history</summary>
 
@@ -4258,6 +4592,7 @@ notice in writing of the objection, which notice must include both the name of t
 - Section 95A(3)(b): amended, on 21 March 2017, by [section 37(3)](../2017/9-electoral-amendment-act-2017.md#DLM6963398) of the Electoral Amendment Act 2017 (2017 No 9).
 - Section 95A(3)(c): amended, on 21 March 2017, by [section 37(3)](../2017/9-electoral-amendment-act-2017.md#DLM6963398) of the Electoral Amendment Act 2017 (2017 No 9).
 - Section 95A(4): replaced, on 21 March 2017, by [section 37(4)](../2017/9-electoral-amendment-act-2017.md#DLM6963398) of the Electoral Amendment Act 2017 (2017 No 9).
+- Section 95A(4)(b): amended, on 20 December 2025, by [section 136](../2025/82-electoral-amendment-act-2025.md#LMS1460200) of the Electoral Amendment Act 2025 (2025 No 82).
 
 </details>
 
@@ -4357,13 +4692,14 @@ the Electoral Commission must refer the objection to the District Court, and mus
 (4) If the Electoral Commission is unable, after making any inquiries it thinks fit, to serve notice of objection on the person objected to personally, after making at least 2 attempts, the Electoral Commission must—
 
 - (a) remove the person’s name from the roll; and
-- (b) include the person’s name in the dormant roll maintained under section 109.
+- (b) include the person’s name on the dormant roll maintained under section 109.
 
 (5) Nothing in this section affects any other provision of this Act that relates to the removal of names from the roll by the Electoral Commission.
 
 <details><summary>Amendment history</summary>
 
 - Section 96: replaced, on 21 March 2017, by [section 41](../2017/9-electoral-amendment-act-2017.md#DLM6963802) of the Electoral Amendment Act 2017 (2017 No 9).
+- Section 96(4)(b): amended, on 20 December 2025, by [section 137](../2025/82-electoral-amendment-act-2025.md#LMS1460201) of the Electoral Amendment Act 2025 (2025 No 82).
 
 </details>
 
@@ -4419,11 +4755,11 @@ the Electoral Commission must refer the objection to the District Court, and mus
   - (i) by any Registrar of Births and Deaths; or
   - (ii) by the father, mother, or spouse, civil union partner, or de facto partner of that person or by a sister or brother of that person:
 - (c) *\[Repealed\]*
-- (d) the name of every person who, as a result of an inquiry made at that person’s address on the roll, the Electoral Commission has reason to believe has ceased for 1 month or upwards to reside in the district:
+- (d) the name of every person who, as a result of inquiries made under [section 89G(2)(a)](#DLM6011676), the Electoral Commission has reason to believe has ceased for 1 month or more to reside in the district in which they are registered:
 - (e) the name of every person whose name is entered on the Corrupt Practices List made out for any district:
 - (f) the name of every person whose disqualification under [section 80](#DLM308839)—
   - (i) is duly certified to the Electoral Commission; or
-  - (ii) is notified to the Electoral Commission under [section 81](#DLM308846):
+  - (ii) is notified to the Electoral Commission under [section 86A](#LMS370163):
   - (ii) *\[Repealed\]*
 - (g) the name of every Māori person who has exercised the Māori option under [section 76](#DLM308829) and chosen to be registered as an elector for a different type of electoral district:
 - (h) where the roll is for a Maori electoral district, the name of every person who is not a Maori:
@@ -4463,11 +4799,11 @@ may place the name of that person on the roll at any time or restore the name of
 - Section 98(1)(b): amended, on 21 March 2017, by [section 43(3)](../2017/9-electoral-amendment-act-2017.md#DLM6963805) of the Electoral Amendment Act 2017 (2017 No 9).
 - Section 98(1)(b)(ii): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 98(1)(c): repealed, on 25 March 2014, by [section 45](../2014/8-electoral-amendment-act-2014.md#DLM5559852) of the Electoral Amendment Act 2014 (2014 No 8).
-- Section 98(1)(d): substituted, on 18 March 2002, by [section 31(3)](../2002/1-electoral-amendment-act-2002.md#DLM130255) of the Electoral Amendment Act 2002 (2002 No 1).
-- Section 98(1)(d): amended, on 21 March 2017, by [section 43(4)](../2017/9-electoral-amendment-act-2017.md#DLM6963805) of the Electoral Amendment Act 2017 (2017 No 9).
+- Section 98(1)(d): replaced, on 20 December 2025, by [section 35](../2025/82-electoral-amendment-act-2025.md#LMS1459992) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 98(1)(f)(i): amended, on 2 July 2020, by [section 10(1)](../2020/34-electoral-registration-of-sentenced-prisoners-amendment-act-no-2-2020.md#LMS363987) of the Electoral (Registration of Sentenced Prisoners) Amendment Act (No 2) 2020 (2020 No 34).
 - Section 98(1)(f)(i): amended, on 21 March 2017, by [section 43(5)](../2017/9-electoral-amendment-act-2017.md#DLM6963805) of the Electoral Amendment Act 2017 (2017 No 9).
 - Section 98(1)(f)(ii): inserted, on 2 July 2020, by [section 10(2)](../2020/34-electoral-registration-of-sentenced-prisoners-amendment-act-no-2-2020.md#LMS363987) of the Electoral (Registration of Sentenced Prisoners) Amendment Act (No 2) 2020 (2020 No 34).
+- Section 98(1)(f)(ii): amended, on 20 December 2025, by [section 138](../2025/82-electoral-amendment-act-2025.md#LMS1460202) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 98(1)(f)(ii): repealed, on 30 June 2020, by [section 8](../2020/26-electoral-registration-of-sentenced-prisoners-amendment-act-2020.md#LMS362304) of the Electoral (Registration of Sentenced Prisoners) Amendment Act 2020 (2020 No 26).
 - Section 98(1)(g): replaced, on 31 March 2023, by [section 12](../2022/62-electoral-maori-electoral-option-legislation-act-2022.md#LMS704192) of the Electoral (Māori Electoral Option) Legislation Act 2022 (2022 No 62).
 - Section 98(2): amended, on 21 March 2017, by [section 43(5)](../2017/9-electoral-amendment-act-2017.md#DLM6963805) of the Electoral Amendment Act 2017 (2017 No 9).
@@ -4483,27 +4819,17 @@ may place the name of that person on the roll at any time or restore the name of
 
 #### 99 Notice of alterations to roll
 
-(1) Where, pursuant to any of the provisions of paragraphs (c) to (i) of [section 98(1)](#DLM309122), the name of a person is removed from the roll, the Electoral Commission must, in accordance with subsection (3) or subsection (4), deliver or send to that person, notice in writing of the removal of that person’s name from the roll.
+(1) If the name of a person is removed from the roll under any of the provisions in [section 98(1)(d) to (i)](#DLM309122), the Electoral Commission must, in accordance with subsection (3) or (4), give written notice to the person that their name has been removed from the roll.
 
-(2) Where the name of a person (being a name which, pursuant to [section 98(1)(h)](#DLM309122) or section 98(1)(i), has been removed from a roll) is entered, pursuant to section 98(4), on another roll, the Electoral Commission must, in accordance with subsection (3) or subsection (4), deliver or send to that person notice in writing of the entry of that person’s name on that other roll.
+(2) If the name of a person has been removed from a roll under [section 98(1)(h) or (i)](#DLM309122) and, under section 98(4), entered on another roll, the Electoral Commission must, in accordance with subsection (3) or (4), give written notice to the person that their name has been entered on another roll.
 
-(3) Subject to subsection (4), the notice required by subsection (1) or subsection (2)—
+(3) If the name of a person is removed or entered in the period beginning on the day after writ day and ending on polling day, the notice required by subsection (1) or (2) must be given immediately.
 
-- (a) shall be delivered to the person personally or sent to the person by post; and
-- (b) shall be so delivered or sent not later than 14 days after the date on which,—
-  - (i) where the notice is required by subsection (1), the person’s name is removed; or
-  - (ii) where the notice is required by subsection (2), the person’s name is entered.
-
-(4) Where the name of a person is removed or entered, as the case may be, in the period beginning on the day after writ day and ending on polling day, the notice required by subsection (1) or (2) must immediately be delivered to the person personally or sent to the person by post.
-
-1956 No 107 s 57A; 1983 No 104 s 10(1)
+(4) In any other case, a notice required by subsection (1) or (2) must be given no later than 14 days after the date on which the person’s name is removed or entered.
 
 <details><summary>Amendment history</summary>
 
-- Section 99(1): amended, on 21 March 2017, by [section 44(1)](../2017/9-electoral-amendment-act-2017.md#DLM6963806) of the Electoral Amendment Act 2017 (2017 No 9).
-- Section 99(2): amended, on 21 March 2017, by [section 44(2)](../2017/9-electoral-amendment-act-2017.md#DLM6963806) of the Electoral Amendment Act 2017 (2017 No 9).
-- Section 99(2): amended, on 6 December 1995, by [section 31](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370838) of the Electoral Amendment Act (No 2) 1995 (1995 No 61).
-- Section 99(4): replaced, on 11 March 2020, by [section 8](../2020/2-electoral-amendment-act-2020.md#LMS234370) of the Electoral Amendment Act 2020 (2020 No 2).
+- Section 99: replaced, on 20 December 2025, by [section 36](../2025/82-electoral-amendment-act-2025.md#LMS1459994) of the Electoral Amendment Act 2025 (2025 No 82).
 
 </details>
 
@@ -4624,22 +4950,18 @@ whichever is the earlier.
 
 #### 104 Main roll to be printed
 
-(1) The Electoral Commission must, at least once in each year, print a main roll for each district that contains a list of all persons whose names are lawfully on the electoral roll for the relevant district on a date to be fixed for the closing of the main rolls.
+(1) Each year, the Electoral Commission must—
 
-(2) The date to be fixed for the purposes of subsection (1) shall,—
+- (a) fix a date for the closing of the main rolls; and
+- (b) publish the date in the *Gazette*.
 
-- (a) in the case of a year in which Parliament is due to expire, be fixed by the Governor-General by Order in Council published in the *Gazette*; and
-- (b) in the case of any other year, be fixed by the Electoral Commission by notice in the *Gazette*.
+(2) At least once a year, the Electoral Commission must print a main roll for each district that lists all persons whose names are lawfully on the electoral roll for the relevant district as at the date fixed for the closing of the main rolls.
 
-(3) Every main roll printed for any district under this section shall be the main roll for the district until a new main roll is printed for the district.
-
-1956 No 107 s 61; 1980 No 29 s 25(1)
+(3) Every main roll printed for a district is the main roll for the district until a new main roll is printed for the district.
 
 <details><summary>Amendment history</summary>
 
-- Section 104(1): replaced, on 21 March 2017, by [section 49](../2017/9-electoral-amendment-act-2017.md#DLM6963813) of the Electoral Amendment Act 2017 (2017 No 9).
-- Section 104(2)(a): amended, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
-- Section 104(2)(b): amended, on 1 July 2012, by [section 52(17)(p)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 104: replaced, on 20 December 2025, by [section 69](../2025/82-electoral-amendment-act-2025.md#LMS1460092) of the Electoral Amendment Act 2025 (2025 No 82).
 
 </details>
 
@@ -4663,7 +4985,7 @@ whichever is the earlier.
 
 #### 106 Form of main roll and supplementary rolls
 
-(1) Every main roll or supplementary roll printed for any district shall show the names, residences, and occupations (if any) of the persons included therein, arranged alphabetically in order of surnames.
+(1) The main roll and supplementary rolls printed for a district must show the names and residences of the persons included on the roll, arranged alphabetically in order of surnames.
 
 (2) The names on each page of the main roll and of every supplementary roll printed for any district shall be numbered consecutively, beginning with the number 1 in the case of the first name on each page.
 
@@ -4677,6 +4999,7 @@ whichever is the earlier.
 
 <details><summary>Amendment history</summary>
 
+- Section 106(1): replaced, on 20 December 2025, by [section 16](../2025/82-electoral-amendment-act-2025.md#LMS1459967) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 106(5): amended, on 21 March 2017, by [section 51](../2017/9-electoral-amendment-act-2017.md#DLM6963816) of the Electoral Amendment Act 2017 (2017 No 9).
 
 </details>
@@ -4702,12 +5025,12 @@ whichever is the earlier.
 
 (4) Where a composite roll for a district is printed under this section,—
 
-- (a) the composite roll shall, notwithstanding [section 104(3)](#DLM309140), be the main roll for the district until a new main roll is printed for the district under section 104(1) or a new composite roll is printed for the district under this section; and
+- (a) the composite roll shall, notwithstanding [section 104(3)](#DLM309140), be the main roll for the district until a new main roll is printed for the district under section 104(2) or a new composite roll is printed for the district under this section; and
 - (b) the main roll and any supplementary rolls that were in force for the district immediately before the date of the closing of the composite roll shall cease to be in force.
 
 (5) Nothing in this section—
 
-- (a) limits the provisions of [section 104(1)](#DLM309140); or
+- (a) limits the provisions of [section 104(2)](#DLM309140); or
 - (b) prevents any main roll or supplementary roll that is no longer in force from being examined for the purpose of determining—
   - (i) whether any person’s name should appear on the main roll or any supplementary roll for the time being in force for any district; or
   - (ii) whether any person is qualified to vote in any district as a special voter.
@@ -4720,6 +5043,8 @@ whichever is the earlier.
 - Section 107(1)(a)(iii): amended, on 1 July 2012, by [section 52(16)(d)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 107(2): amended, on 21 March 2017, by [section 52(2)](../2017/9-electoral-amendment-act-2017.md#DLM6963817) of the Electoral Amendment Act 2017 (2017 No 9).
 - Section 107(3): amended, on 21 March 2017, by [section 52(3)](../2017/9-electoral-amendment-act-2017.md#DLM6963817) of the Electoral Amendment Act 2017 (2017 No 9).
+- Section 107(4)(a): amended, on 20 December 2025, by [section 70](../2025/82-electoral-amendment-act-2025.md#LMS1460093) of the Electoral Amendment Act 2025 (2025 No 82).
+- Section 107(5)(a): amended, on 20 December 2025, by [section 70](../2025/82-electoral-amendment-act-2025.md#LMS1460093) of the Electoral Amendment Act 2025 (2025 No 82).
 
 </details>
 
@@ -4749,12 +5074,13 @@ The Electoral Commission—
 (1) The Electoral Commission must maintain a dormant roll that shows for each district the particulars of those persons whose names have been removed from the roll for the relevant district—
 
 - (a) under [section 89G](#DLM6011676); or
-- (b) as a result of the removal of the name of that person from the roll under [section 95A(4)](#DLM309108) or [96(5)](#DLM309117).
+- (b) as a result of the removal of the name of that person from the roll under [section 95A(4)](#DLM309108) or [96(4)](#DLM309117).
 
 (2) The Electoral Commission must remove the name of a person from the dormant roll on the first occurrence of any of the following events:
 
 - (a) in the case of a person whose name has been removed from the electoral roll under [section 89G](#DLM6011676), when the person registers as an elector of any district; or
-- (b) in the case of a person whose name has been removed from the electoral roll under [section 95A(4)](#DLM309108) or [section 96(5)](#DLM309117), when the person registers as an elector of any district; or
+- (b) in the case of a person whose name has been removed from the electoral roll under [section 95A(4)](#DLM309108) or [section 96(4)](#DLM309117), when the person registers as an elector of any district; or
+- (ba) in the case of a person whose name has been removed from the electoral roll under [section 89G](#DLM6011676), [95A(4)](#DLM309108), or [96(4)](#DLM309117), when the person is registered as an elector of any district on the initiative of the Electoral Commission under [section 89CB](#LMS1563528); or
 - (c) in the case of a person who dies, when the Electoral Commission is satisfied of the identity of the person and the death has been notified to the Electoral Commission—
   - (i) by any Registrar of Births and Deaths; or
   - (ii) by the father, mother, spouse, civil union partner, de facto partner, sister, or brother of the person; or
@@ -4771,8 +5097,11 @@ The Electoral Commission—
 
 - Section 109: substituted, on 18 March 2002, by [section 34](../2002/1-electoral-amendment-act-2002.md#DLM130258) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 109(1): replaced, on 21 March 2017, by [section 53(1)](../2017/9-electoral-amendment-act-2017.md#DLM6963818) of the Electoral Amendment Act 2017 (2017 No 9).
+- Section 109(1)(b): amended, on 20 December 2025, by [section 28(1)](../2025/82-electoral-amendment-act-2025.md#LMS1531640) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 109(2): amended, on 21 March 2017, by [section 53(2)](../2017/9-electoral-amendment-act-2017.md#DLM6963818) of the Electoral Amendment Act 2017 (2017 No 9).
 - Section 109(2)(a): amended, on 25 March 2014, by [section 45](../2014/8-electoral-amendment-act-2014.md#DLM5559852) of the Electoral Amendment Act 2014 (2014 No 8).
+- Section 109(2)(b): amended, on 20 December 2025, by [section 28(2)](../2025/82-electoral-amendment-act-2025.md#LMS1531640) of the Electoral Amendment Act 2025 (2025 No 82).
+- Section 109(2)(ba): inserted, on 20 December 2025, by [section 28(3)](../2025/82-electoral-amendment-act-2025.md#LMS1531640) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 109(2)(c): amended, on 21 March 2017, by [section 53(3)](../2017/9-electoral-amendment-act-2017.md#DLM6963818) of the Electoral Amendment Act 2017 (2017 No 9).
 - Section 109(2)(c)(ii): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 109(3): amended, on 11 March 2020, by [section 9(1)](../2020/2-electoral-amendment-act-2020.md#LMS234371) of the Electoral Amendment Act 2020 (2020 No 2).
@@ -4924,7 +5253,7 @@ For the purposes of [sections 111C to 111F](#DLM309162),—
 
 (2) The particulars referred to in subsection (1) are—
 
-- (a) the elector’s name, including first names, surname, and preferred honorific (if any):
+- (a) the elector’s first names and surname:
 - (b) the elector’s postal address, email address (if any), and contact telephone numbers (if any):
 - (c) the elector’s date of birth:
 - (d) any randomly generated number assigned to that elector by the Electoral Commission.
@@ -4952,6 +5281,7 @@ For the purposes of [sections 111C to 111F](#DLM309162),—
 - Section 111C: inserted, on 10 November 2003, by [section 35](../2002/1-electoral-amendment-act-2002.md#DLM130260) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 111C heading: amended, on 1 July 2012, by [section 52(9)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 111C(1): amended, on 1 July 2012, by [section 52(18)(a)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 111C(2)(a): replaced, on 20 December 2025, by [section 17](../2025/82-electoral-amendment-act-2025.md#LMS1459968) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 111C(2)(b): amended, on 17 August 2011, by [section 12](../2011/57-electoral-administration-amendment-act-2011.md#DLM3608200) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 111C(2)(d): amended, on 1 July 2012, by [section 52(18)(a)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 111C(3): amended, on 1 July 2012, by [section 52(18)(a)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
@@ -5064,7 +5394,7 @@ For the purposes of [sections 111C to 111F](#DLM309162),—
   - (i) a list of electors in a particular age group as defined in [section 114(9)](#DLM309195); or
   - (ii) a list of electors of Māori descent.
 
-(2) Every list supplied pursuant to a request under subsection (1) shall specify, in relation to each elector on that list, his or her name, postal address, residential address, occupation (if any), preferred honorific (if any), and meshblock.
+(2) A list supplied pursuant to a request under subsection (1) must specify, in relation to each elector on the list, the elector’s name, postal address, residential address, and meshblock.
 
 (3) Any request made under subsection (1) may seek information about electors appearing to be entitled to vote in—
 
@@ -5097,7 +5427,7 @@ but shall not include any request for a random sample of electors.
 - Section 112(1)(a)(i): amended, on 17 August 2011, by [section 13](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367628) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 112(1)(b)(ii): amended, on 9 April 2019, by [section 16(1)](../2019/7-local-electoral-matters-act-2019.md#LMS31189) of the Local Electoral Matters Act 2019 (2019 No 7).
 - Section 112(1)(c): inserted, on 9 April 2019, by [section 16(2)](../2019/7-local-electoral-matters-act-2019.md#LMS31189) of the Local Electoral Matters Act 2019 (2019 No 7).
-- Section 112(2): amended, on 6 December 1995, by [section 32](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370839) of the Electoral Amendment Act (No 2) 1995 (1995 No 61).
+- Section 112(2): replaced, on 20 December 2025, by [section 18](../2025/82-electoral-amendment-act-2025.md#LMS1459969) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 112(3)(f): amended, on 9 April 2019, by [section 16(3)](../2019/7-local-electoral-matters-act-2019.md#LMS31189) of the Local Electoral Matters Act 2019 (2019 No 7).
 - Section 112(3)(g): inserted, on 9 April 2019, by [section 16(4)](../2019/7-local-electoral-matters-act-2019.md#LMS31189) of the Local Electoral Matters Act 2019 (2019 No 7).
 - Section 112(4): substituted, on 18 March 2002, by [section 36(1)](../2002/1-electoral-amendment-act-2002.md#DLM130273) of the Electoral Amendment Act 2002 (2002 No 1).
@@ -5120,7 +5450,7 @@ but shall not include any request for a random sample of electors.
 - (c) a list of electors whose birthdays fall within a period of 12 months:
 - (d) a list of electors as at a date specified by the Statistician:
 - (e) a list of electors on the dormant roll:
-- (f) in relation to each elector on a list described in paragraphs (a) to (e), the elector’s name, date of birth, postal address, residential address, occupation (if any), preferred honorific (if any), and meshblock:
+- (f) in relation to each elector on a list described in paragraphs (a) to (e), the elector’s name, date of birth, postal address, residential address, and meshblock:
 - (g) information about any elector appearing to be entitled to vote in—
   - (i) 1 or more named electoral districts; or
   - (ii) all electoral districts; or
@@ -5136,6 +5466,7 @@ but shall not include any request for a random sample of electors.
 <details><summary>Amendment history</summary>
 
 - Section 112A: inserted, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
+- Section 112A(1)(f): amended, on 20 December 2025, by [section 19](../2025/82-electoral-amendment-act-2025.md#LMS1459970) of the Electoral Amendment Act 2025 (2025 No 82).
 
 </details>
 
@@ -5181,9 +5512,9 @@ but shall not include any request for a random sample of electors.
 
 (10) For the purposes of this section, the term **specified information** means, in respect of each elector appearing to reside in the appropriate area and entitled to vote in the election, by-election, or poll, so much of the following information as is requested by an electoral officer or electoral official or designated body:
 
-- (a) the elector’s name, including first names, surname, and preferred honorific (if any):
+- (a) the elector’s first names and surname:
 - (b) the elector’s residential address and postal address (if different):
-- (c) the elector’s occupation (if any):
+- (c) *\[Repealed\]*
 - (d) the elector’s electoral district (whether Maori or General):
 - (e) statistical meshblock details:
 - (f) a description of each—
@@ -5234,6 +5565,8 @@ in respect of which the elector appears to be entitled to vote.
 - Section 113(9D): inserted, on 6 December 1995, by [section 33(1)](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370840) of the Electoral Amendment Act (No 2) 1995 (1995 No 61).
 - Section 113(10): substituted, on 6 December 1995, by [section 33(2)](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370840) of the Electoral Amendment Act (No 2) 1995 (1995 No 61).
 - Section 113(10): amended, on 1 July 2001, by [section 151](../2001/35-local-electoral-act-2001.md#DLM95330) of the Local Electoral Act 2001 (2001 No 35).
+- Section 113(10)(a): replaced, on 20 December 2025, by [section 20(1)](../2025/82-electoral-amendment-act-2025.md#LMS1459971) of the Electoral Amendment Act 2025 (2025 No 82).
+- Section 113(10)(c): repealed, on 20 December 2025, by [section 20(2)](../2025/82-electoral-amendment-act-2025.md#LMS1459971) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 113(10)(f)(iva): inserted, on 9 April 2019, by [section 17(1)](../2019/7-local-electoral-matters-act-2019.md#LMS31190) of the Local Electoral Matters Act 2019 (2019 No 7).
 - Section 113(11): inserted, on 9 April 2019, by [section 17(2)](../2019/7-local-electoral-matters-act-2019.md#LMS31190) of the Local Electoral Matters Act 2019 (2019 No 7).
 
@@ -5258,7 +5591,7 @@ in respect of which the elector appears to be entitled to vote.
 
 (3) The information referred to in subsection (1)(a) is—
 
-- (a) the names, residential addresses, occupations (if any), preferred honorifics (if any), meshblock, and postal addresses of, and any randomly generated number assigned by the Electoral Commission to, any or all of the following persons:
+- (a) the names, residential addresses, meshblock, and postal addresses of, and any randomly generated number assigned by the Electoral Commission to, any or all of the following persons:
   - (i) the electors of an electoral district:
   - (ii) the persons whose names are on the dormant roll for an electoral district:
   - (iii) the electors of an electoral district who were registered as electors for that district on or after the date fixed for the closing of the main roll for the district pursuant to [section 104](#DLM309140), or on or after a date nominated by the applicant, that date being not earlier than the date on which the roll was last closed for printing:
@@ -5299,6 +5632,7 @@ in respect of which the elector appears to be entitled to vote.
 - Section 114: substituted, on 18 March 2002, by [section 38](../2002/1-electoral-amendment-act-2002.md#DLM130276) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 114(1): amended, on 1 July 2012, by [section 52(17)(r)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 114(2)(d): repealed, on 1 July 2012, by [section 52(11)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 114(3)(a): amended, on 20 December 2025, by [section 21](../2025/82-electoral-amendment-act-2025.md#LMS1459972) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 114(3)(a): amended, on 1 July 2012, by [section 52(17)(r)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 114(5): amended, on 1 July 2012, by [section 52(17)(r)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 114(6)(c): amended, on 1 July 2012, by [section 52(17)(r)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
@@ -5326,7 +5660,7 @@ If the Electoral Commission is required in accordance with this Act to supply in
 
 (1) Notwithstanding [sections 101](#DLM309133), [104](#DLM309140), [105](#DLM309141), [107](#DLM309143), [108](#DLM309144), and [110(3)(c) and (d)](#DLM309150), where the Electoral Commission is satisfied, on the application of any person, that the publication of that person’s name would be prejudicial to the personal safety of that person or his or her family, the Electoral Commission may direct that—
 
-- (a) the name, residence, and occupation of that person shall not be published in any main or supplementary roll or in any list or index that may be available for inspection by the public; and
+- (a) the name and residence of that person shall not be published in any main or supplementary roll or in any list or index that may be available for inspection by the public; and
 - (b) the name and particulars of that person shall not be available for inspection under [section 110(3)(c)](#DLM309150); and
 - (c) the application for registration of that person shall not be available for inspection under [section 110(3)(d)](#DLM309150).
 
@@ -5343,6 +5677,7 @@ exercise in respect of that person’s name, and without further evidence or inq
 <details><summary>Amendment history</summary>
 
 - Section 115(1): amended, on 1 July 2012, by [section 52(18)(f)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 115(1)(a): amended, on 20 December 2025, by [section 22](../2025/82-electoral-amendment-act-2025.md#LMS1459973) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 115(2): amended, on 1 July 2012, by [section 52(13)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 115(2): amended, on 1 July 2012, by [section 52(18)(f)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 115(2)(a): substituted, on 1 July 1996, by [section 132](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995 (1995 No 86).
@@ -5623,7 +5958,7 @@ Whenever Parliament is dissolved or expires, the Governor-General must, not late
 
 (3) Every list submitted under this section—
 
-- (a) must be submitted to the Electoral Commission not later than noon on the day before nomination day; and
+- (a) must be submitted to the head office of the Electoral Commission no later than noon on nomination day; and
 - (b) may be submitted by hand, post, or electronically.
 
 (3A) *\[Repealed\]*
@@ -5644,7 +5979,7 @@ Whenever Parliament is dissolved or expires, the Governor-General must, not late
 
 (8) Every logo submitted under this section—
 
-- (a) must be submitted to the Electoral Commission not later than noon on the date specified in the writ for the election of constituency candidates as the latest date for the nomination of constituency candidates; and
+- (a) must be submitted to the head office of the Electoral Commission no later than noon on nomination day; and
 - (b) may be submitted by hand, post, or electronically.
 
 <details><summary>Amendment history</summary>
@@ -5653,8 +5988,7 @@ Whenever Parliament is dissolved or expires, the Governor-General must, not late
 - Section 127(2): replaced, on 21 March 2017, by [section 63(1)](../2017/9-electoral-amendment-act-2017.md#DLM6963829) of the Electoral Amendment Act 2017 (2017 No 9).
 - Section 127(3): substituted, on 28 February 2002, by [section 45(1)](../2002/1-electoral-amendment-act-2002.md#DLM130293) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 127(3): amended, on 21 March 2017, by [section 63(2)](../2017/9-electoral-amendment-act-2017.md#DLM6963829) of the Electoral Amendment Act 2017 (2017 No 9).
-- Section 127(3)(a): amended, on 21 March 2017, by [section 63(3)](../2017/9-electoral-amendment-act-2017.md#DLM6963829) of the Electoral Amendment Act 2017 (2017 No 9).
-- Section 127(3)(a): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 127(3)(a): replaced, on 20 December 2025, by [section 73(1)](../2025/82-electoral-amendment-act-2025.md#LMS1460102) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 127(3)(b): amended, on 25 March 2014, by [section 45](../2014/8-electoral-amendment-act-2014.md#DLM5559852) of the Electoral Amendment Act 2014 (2014 No 8).
 - Section 127(3A): repealed, on 21 March 2017, by [section 63(4)](../2017/9-electoral-amendment-act-2017.md#DLM6963829) of the Electoral Amendment Act 2017 (2017 No 9).
 - Section 127(4): substituted, on 1 October 2010, by [section 14](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469758) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
@@ -5663,7 +5997,7 @@ Whenever Parliament is dissolved or expires, the Governor-General must, not late
 - Section 127(7): added, on 6 December 1995, by [section 35(2)](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370842) of the Electoral Amendment Act (No 2) 1995 (1995 No 61).
 - Section 127(7): amended, on 25 March 2014, by [section 45](../2014/8-electoral-amendment-act-2014.md#DLM5559852) of the Electoral Amendment Act 2014 (2014 No 8).
 - Section 127(8): substituted, on 28 February 2002, by [section 45(3)](../2002/1-electoral-amendment-act-2002.md#DLM130293) of the Electoral Amendment Act 2002 (2002 No 1).
-- Section 127(8)(a): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 127(8)(a): replaced, on 20 December 2025, by [section 73(2)](../2025/82-electoral-amendment-act-2025.md#LMS1460102) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 127(8)(b): amended, on 25 March 2014, by [section 45](../2014/8-electoral-amendment-act-2014.md#DLM5559852) of the Electoral Amendment Act 2014 (2014 No 8).
 
 </details>
@@ -5672,7 +6006,7 @@ Whenever Parliament is dissolved or expires, the Governor-General must, not late
 
 #### 127A Deposit by party secretary
 
-(1) If a secretary of a political party submits a list under [section 127](#DLM309429), he or she must pay to the Electoral Commission, no later than noon on the day before nomination day, a deposit of $1,000 (inclusive of goods and services tax).
+(1) If a secretary of a political party submits a list under [section 127](#DLM309429), he or she must pay to the Electoral Commission, no later than noon on nomination day, a deposit of $1,000 (inclusive of goods and services tax).
 
 (2) The deposit must be paid by direct credit to a bank account nominated by the Electoral Commission.
 
@@ -5684,7 +6018,7 @@ Whenever Parliament is dissolved or expires, the Governor-General must, not late
 (4) In every other case the deposit must be returned to the secretary of the party on whose behalf the deposit is paid, but only after the Electoral Commission has received—
 
 - (a) a duly completed return under [section 206I](#DLM1867474) in respect of that party; and
-- (b) the auditor’s report obtained under [section 206L](#DLM1867477) that relates to that return.
+- (b) an auditor’s report obtained under [section 206L](#DLM1867477) relating to the return, if that section applies.
 
 (5) For the purposes of subsection (3)(b), a party wins a constituency seat if—
 
@@ -5694,14 +6028,13 @@ Whenever Parliament is dissolved or expires, the Governor-General must, not late
 <details><summary>Amendment history</summary>
 
 - Section 127A: inserted, on 28 February 2002, by [section 46](../2002/1-electoral-amendment-act-2002.md#DLM130294) of the Electoral Amendment Act 2002 (2002 No 1).
-- Section 127A(1): amended, on 21 March 2017, by [section 64](../2017/9-electoral-amendment-act-2017.md#DLM6963830) of the Electoral Amendment Act 2017 (2017 No 9).
+- Section 127A(1): amended, on 20 December 2025, by [section 74](../2025/82-electoral-amendment-act-2025.md#LMS1460103) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 127A(1): amended, on 5 December 2013, by [section 4(1)](../2013/115-electoral-amendment-act-2013.md#DLM5621807) of the Electoral Amendment Act 2013 (2013 No 115).
 - Section 127A(1): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 127A(2): replaced, on 1 January 2023, by [section 31](../2022/80-electoral-amendment-act-2022.md#LMS722479) of the Electoral Amendment Act 2022 (2022 No 80).
 - Section 127A(3): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
 - Section 127A(4)(a): amended, on 1 March 2009, by [section 14](../2009/1-electoral-amendment-act-2009.md#DLM1833696) of the Electoral Amendment Act 2009 (2009 No 1).
-- Section 127A(4)(b): amended, on 1 March 2009, by [section 14](../2009/1-electoral-amendment-act-2009.md#DLM1833696) of the Electoral Amendment Act 2009 (2009 No 1).
-- Section 127A(4)(b): amended, on 20 December 2007, by [section 14(2)](../2007/113-electoral-amendment-act-2007.md#DLM1093360) of the Electoral Amendment Act 2007 (2007 No 113).
+- Section 127A(4)(b): replaced, on 20 December 2025, by [section 119](../2025/82-electoral-amendment-act-2025.md#LMS1460166) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 127A(5)(b): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 
 </details>
@@ -5713,16 +6046,16 @@ Whenever Parliament is dissolved or expires, the Governor-General must, not late
 (1) The Electoral Commission must reject a list submitted under [section 127](#DLM309429)—
 
 - (a) if the list is not submitted by a political party registered under [Part 4](#DLM308569); or
-- (b) if the list is not lodged with the Electoral Commission by noon on the day before nomination day; or
+- (b) if the list is not lodged with the Electoral Commission by noon on nomination day; or
 - (c) if the list does not contain the name of at least 1 candidate; or
 - (d) if the list does not contain the declaration required by [section 127(2)(c)](#DLM309429); or
 - (da) *\[Repealed\]*
-- (e) if the deposit required by [section 127A](#DLM309440) is not paid by noon on the day before nomination day.
+- (e) if the deposit required by [section 127A](#DLM309440) is not paid by noon on nomination day.
 
 (2) Where—
 
 - (a) any person named as a candidate on a list submitted under [section 127](#DLM309429) is not qualified both to be a candidate and to be elected a member of Parliament; or
-- (b) the consent of any person named as a candidate on a list submitted under [section 127](#DLM309429) is not lodged in the required form with the Electoral Commission not later than noon on the day before nomination day,—
+- (b) the consent of any person named as a candidate on a list submitted under [section 127](#DLM309429) is not lodged in the required form with the Electoral Commission not later than noon on nomination day,—
 
 the Electoral Commission shall delete the name of that person from the list and the order of preference in the list shall be deemed to be amended accordingly.
 
@@ -5733,13 +6066,13 @@ the Electoral Commission shall delete the name of that person from the list and 
 - Section 128 heading: amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 128(1): substituted, on 28 February 2002, by [section 47](../2002/1-electoral-amendment-act-2002.md#DLM130296) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 128(1): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
-- Section 128(1)(b): amended, on 21 March 2017, by [section 65(1)](../2017/9-electoral-amendment-act-2017.md#DLM6963831) of the Electoral Amendment Act 2017 (2017 No 9).
+- Section 128(1)(b): amended, on 20 December 2025, by [section 75(1)](../2025/82-electoral-amendment-act-2025.md#LMS1460104) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 128(1)(b): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 128(1)(d): replaced, on 1 January 2023, by [section 32](../2022/80-electoral-amendment-act-2022.md#LMS722480) of the Electoral Amendment Act 2022 (2022 No 80).
 - Section 128(1)(da): repealed, on 1 March 2009, by [section 14](../2009/1-electoral-amendment-act-2009.md#DLM1833696) of the Electoral Amendment Act 2009 (2009 No 1).
-- Section 128(1)(e): amended, on 21 March 2017, by [section 65(2)](../2017/9-electoral-amendment-act-2017.md#DLM6963831) of the Electoral Amendment Act 2017 (2017 No 9).
+- Section 128(1)(e): amended, on 20 December 2025, by [section 75(1)](../2025/82-electoral-amendment-act-2025.md#LMS1460104) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 128(2): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
-- Section 128(2)(b): amended, on 21 March 2017, by [section 65(3)](../2017/9-electoral-amendment-act-2017.md#DLM6963831) of the Electoral Amendment Act 2017 (2017 No 9).
+- Section 128(2)(b): amended, on 20 December 2025, by [section 75(2)](../2025/82-electoral-amendment-act-2025.md#LMS1460104) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 128(2)(b): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 
 </details>
@@ -6059,22 +6392,27 @@ Where any vacancy is filled under [section 137](#DLM309474), or the Electoral Co
 
 <a id="DLM309490"></a>
 
-#### 142 Electoral Commission to give public notice of polling day, nomination day, and nomination process
+#### 142 Electoral Commission to give notice of nomination day and nomination process
 
-(1) Immediately after receiving a writ requiring an election to be held in a district, the Electoral Commission must give public notice of the following matters:
+(1) This section applies,—
 
-- (a) the polling day appointed in the writ:
-- (b) the nomination day appointed in the writ:
-- (c) the requirements for submitting nominations of candidates.
+- (a) in respect of a general election, on the earlier of the following:
+  - (i) the day on which the Prime Minister gives public notice of the day that is to be polling day for a general election; and
+  - (ii) the day on which the Governor-General issues, under [section 125](#DLM309425), a writ for a general election; or
+- (b) in respect of a by-election, on the day on which either of the following occurs:
+  - (i) the Speaker publishes, under [section 129(1)](#DLM309454), a notice of vacancy in the seat of a member of Parliament elected to represent an electoral district that is to be filled by a by-election:
+  - (ii) the Governor-General issues, under [section 153E(2)](#DLM309673), a writ for a fresh election in a district.
 
-(2) *\[Repealed\]*
+(2) If this section applies, the Electoral Commission must give notice to the public of the following matters:
+
+- (a) the date of nomination day; and
+- (b) the requirements for submitting nominations of candidates.
+
+(3) Notice may be given in any manner that the Electoral Commission considers appropriate.
 
 <details><summary>Amendment history</summary>
 
-- Section 142: substituted, on 28 February 2002, by [section 54](../2002/1-electoral-amendment-act-2002.md#DLM130605) of the Electoral Amendment Act 2002 (2002 No 1).
-- Section 142 heading: amended, on 21 March 2017, by [section 68(1)](../2017/9-electoral-amendment-act-2017.md#DLM6963834) of the Electoral Amendment Act 2017 (2017 No 9).
-- Section 142(1): amended, on 21 March 2017, by [section 68(2)](../2017/9-electoral-amendment-act-2017.md#DLM6963834) of the Electoral Amendment Act 2017 (2017 No 9).
-- Section 142(2): repealed, on 21 March 2017, by [section 68(3)](../2017/9-electoral-amendment-act-2017.md#DLM6963834) of the Electoral Amendment Act 2017 (2017 No 9).
+- Section 142: replaced, on 20 December 2025, by [section 72](../2025/82-electoral-amendment-act-2025.md#LMS1460100) of the Electoral Amendment Act 2025 (2025 No 82).
 
 </details>
 
@@ -6091,19 +6429,21 @@ Where any vacancy is filled under [section 137](#DLM309474), or the Electoral Co
 - (a) must, unless subsection (3) applies, be given in writing or electronically; but
 - (b) need not be given at the time the nomination paper is lodged.
 
-(3) Where any person is for the time being outside New Zealand, his or her consent, for the purposes of subsection (2), may be signified to the Returning Officer in any manner approved by the Electoral Commission.
+(3) Where any person is for the time being outside New Zealand, his or her consent, for the purposes of subsection (2), may be signified in any manner approved by the Electoral Commission.
 
 (3A) *\[Repealed\]*
 
-(4) Every nomination paper and every consent and every logo submitted under subsection (3A) for inclusion on the ballot paper shall be lodged with or given to the Returning Officer for the district not later than noon on nomination day. The Returning Officer shall give a receipt in writing for every nomination accepted by him or her.
+(4) A nomination paper and a person’s consent to nomination must be lodged with the Electoral Commission, in accordance with the requirements notified under [section 142(2)(b)](#DLM309490), no later than noon on nomination day.
 
-(5) Each constituency candidate shall be nominated by a separate nomination paper in such manner as, in the opinion of the Returning Officer, is sufficient to identify the constituency candidate.
+(4A) The Electoral Commission must acknowledge, in writing, receipt of a nomination made in accordance with the requirements in subsections (1) to (3).
+
+(5) Each constituency candidate shall be nominated by a separate nomination paper in such manner as, in the opinion of the Electoral Commission, is sufficient to identify the constituency candidate.
 
 (6) Every constituency candidate shall ensure that the name or names shown on the nomination paper as the name or names to be used on the ballot paper are short enough to fit on the ballot paper.
 
 (7) No elector may nominate more than 1 constituency candidate.
 
-(8) Any registered elector of the district may inspect any nomination paper or consent at the Returning Officer’s office without payment at any time when the office is open for the transaction of business.
+(8) *\[Repealed\]*
 
 1956 No 107 s 80(1)–(6); 1990 No 1 s 38
 
@@ -6112,9 +6452,13 @@ Where any vacancy is filled under [section 137](#DLM309474), or the Electoral Co
 - Section 143(1): substituted, on 28 February 2002, by [section 55(1)](../2002/1-electoral-amendment-act-2002.md#DLM130609) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 143(1): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 143(2): replaced, on 25 March 2014, by [section 45](../2014/8-electoral-amendment-act-2014.md#DLM5559852) of the Electoral Amendment Act 2014 (2014 No 8).
+- Section 143(3): amended, on 20 December 2025, by [section 83(1)](../2025/82-electoral-amendment-act-2025.md#LMS1460113) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 143(3): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 143(3A): repealed, on 21 March 2017, by [section 69](../2017/9-electoral-amendment-act-2017.md#DLM6963835) of the Electoral Amendment Act 2017 (2017 No 9).
-- Section 143(4): substituted, on 6 December 1995, by [section 39(2)](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370846) of the Electoral Amendment Act (No 2) 1995 (1995 No 61).
+- Section 143(4): replaced, on 20 December 2025, by [section 83(2)](../2025/82-electoral-amendment-act-2025.md#LMS1460113) of the Electoral Amendment Act 2025 (2025 No 82).
+- Section 143(4A): inserted, on 20 December 2025, by [section 83(2)](../2025/82-electoral-amendment-act-2025.md#LMS1460113) of the Electoral Amendment Act 2025 (2025 No 82).
+- Section 143(5): amended, on 20 December 2025, by [section 83(3)](../2025/82-electoral-amendment-act-2025.md#LMS1460113) of the Electoral Amendment Act 2025 (2025 No 82).
+- Section 143(8): repealed, on 20 December 2025, by [section 83(4)](../2025/82-electoral-amendment-act-2025.md#LMS1460113) of the Electoral Amendment Act 2025 (2025 No 82).
 
 </details>
 
@@ -6122,7 +6466,7 @@ Where any vacancy is filled under [section 137](#DLM309474), or the Electoral Co
 
 #### 144 Deposit by candidate
 
-(1) Every constituency candidate, or some person on the constituency candidate’s behalf, shall deposit with the Returning Officer the sum of $300 not later than noon on nomination day.
+(1) Every constituency candidate, or some person on the constituency candidate’s behalf, must deposit with the Electoral Commission the sum of $300 not later than noon on nomination day.
 
 (2) The deposit must be paid—
 
@@ -6137,6 +6481,7 @@ Where any vacancy is filled under [section 137](#DLM309474), or the Electoral Co
 
 <details><summary>Amendment history</summary>
 
+- Section 144(1): amended, on 20 December 2025, by [section 84](../2025/82-electoral-amendment-act-2025.md#LMS1460114) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 144(2): replaced, on 1 January 2023, by [section 33](../2022/80-electoral-amendment-act-2022.md#LMS722481) of the Electoral Amendment Act 2022 (2022 No 80).
 - Section 144(3): substituted, on 28 February 2002, by [section 56](../2002/1-electoral-amendment-act-2002.md#DLM130610) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 144(3): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
@@ -6151,45 +6496,32 @@ Where any vacancy is filled under [section 137](#DLM309474), or the Electoral Co
 
 #### 145 Acceptance or rejection of nomination
 
-(1) Subject to the concurrence of the Electoral Commission, the Returning Officer shall reject the nomination of any constituency candidate—
+(1) The Electoral Commission must reject the nomination of a constituency candidate if—
 
-- (a) if the nomination paper and the consent of the candidate are not lodged with the Returning Officer not later than noon on nomination day; or
-- (b) if the nomination paper does not state that the candidate is a registered elector of a specified electoral district, or, where [section 49](#DLM308521) applies, is a qualified elector of a specified electoral district; or
-- (c) if the nomination paper is not signed by at least 2 registered electors of the district for which the nomination is made; or
-- (ca) *\[Repealed\]*
-- (d) if the required deposit is not paid as required by this Act.
+- (a) the nomination paper and the consent of the candidate are not lodged with the Electoral Commission by noon on nomination day; or
+- (b) the nomination paper does not state that the candidate is a registered elector of a specified electoral district, or, where [section 49](#DLM308521) applies, is a qualified elector of a specified electoral district; or
+- (c) the nomination paper is not signed by at least 2 registered electors of the district for which the nomination is made; or
+- (d) the required deposit is not paid as required by this Act.
 
-(2) Subject to the concurrence of the Electoral Commission, the Returning Officer shall not accept the nomination of any constituency candidate if the Returning Officer is not satisfied, by such evidence (if any) as the Returning Officer requires, that the name under which the candidate is nominated is—
+(2) The Electoral Commission must also reject the nomination of a constituency candidate if the Electoral Commission is not satisfied, by such evidence (if any) that the Electoral Commission requires, that the name under which the candidate is nominated is—
 
 - (a) the name under which the candidate’s birth was registered, with any alteration or addition made to it under [section 67](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273644) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (or an earlier corresponding provision); or
 - (b) in the case of a person who has been adopted, the name conferred on that person by the adoption order; or
-- (c) the name by which the candidate was commonly known throughout the period of 12 months ending with the day on which the nomination paper is lodged with the Returning Officer; or
-- (d) the name which was adopted by the candidate through a name change registered under [section 71](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273646) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (or an earlier corresponding provision) before the period of 12 months ending with the day on which the nomination paper is lodged with the Returning Officer and which was used by the candidate throughout that period.
+- (c) the name by which the candidate was commonly known throughout the period of 12 months ending with the day on which the nomination paper is lodged with the Electoral Commission; or
+- (d) the name that the candidate adopted through a name change registered under [section 71](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273646) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (or an earlier corresponding provision) before the period of 12 months ending with the day on which the nomination paper is lodged with the Electoral Commission and that the candidate used throughout that period.
 
-(3) Despite anything in subsection (2), in applying that subsection in the case of any constituency candidate who is, or has been, married to, or in a civil union with, another person, the other person’s surname may be substituted for the candidate’s surname in any of the cases specified in paragraphs (a) to (d) of that subsection, unless, if the other person were nominated as a constituency candidate under that surname, the Returning Officer would be required to reject his or her nomination under the provisions of that subsection.
+(3) However, the Electoral Commission may accept the nomination of any constituency candidate under a name that does not comply with subsection (2) if—
 
-(4) *\[Repealed\]*
+- (a) the Electoral Commission is satisfied that the candidate adopted the name in good faith and for good reason and the name is not indecent or offensive or likely to deceive or cause confusion; or
+- (b) the candidate has substituted their surname with the surname of another person with whom the candidate is, or has been, married to, or in a civil union with, and the Electoral Commission would not be required to reject any nomination of the other person as a constituency candidate with that surname under subsection (2).
 
-(5) Notwithstanding anything in subsection (2), the Returning Officer may, with the concurrence of the Electoral Commission, accept the nomination of any constituency candidate under a name that does not comply with the provisions of that subsection, if the Returning Officer is satisfied that the name has been adopted by the candidate in good faith and for good reason and is not indecent or offensive or likely to deceive or cause confusion.
+(4) In any other case, the Electoral Commission must accept the nomination.
 
-(6) In every other case the Returning Officer shall accept the nomination.
-
-(7) Nothing in subsection (6) limits the jurisdiction of the court hearing an election petition.
-
-1956 No 107 s 82; 1983 No 104 s 16(1)
+(5) Subsection (4) does not limit the jurisdiction of the court hearing an election petition.
 
 <details><summary>Amendment history</summary>
 
-- Section 145(1): amended, on 21 March 2017, by [section 71](../2017/9-electoral-amendment-act-2017.md#DLM6963837) of the Electoral Amendment Act 2017 (2017 No 9).
-- Section 145(1)(ca): repealed, on 1 March 2009, by [section 14](../2009/1-electoral-amendment-act-2009.md#DLM1833696) of the Electoral Amendment Act 2009 (2009 No 1).
-- Section 145(2): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
-- Section 145(2)(a): amended, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
-- Section 145(2)(a): amended, on 1 September 1995, pursuant to [section 96](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, and Marriages Registration Act 1995 (1995 No 16).
-- Section 145(2)(d): substituted, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Section 145(2)(d): amended, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
-- Section 145(3): substituted, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 145(4): repealed, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 145(5): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 145: replaced, on 20 December 2025, by [section 85](../2025/82-electoral-amendment-act-2025.md#LMS1460116) of the Electoral Amendment Act 2025 (2025 No 82).
 
 </details>
 
@@ -6204,7 +6536,7 @@ Where any vacancy is filled under [section 137](#DLM309474), or the Electoral Co
 - (a) be in a form that the Electoral Commission has approved; and
 - (b) be witnessed as specified in the form.
 
-(2) No withdrawal of nomination shall have any effect unless it is lodged with the Returning Officer not later than noon on nomination day.
+(2) No withdrawal of nomination shall have any effect unless it is lodged with the Electoral Commission not later than noon on nomination day.
 
 (3) Where a candidate has duly withdrawn his or her nomination his or her deposit shall be returned to the person who paid it.
 
@@ -6214,6 +6546,7 @@ Where any vacancy is filled under [section 137](#DLM309474), or the Electoral Co
 
 - Section 146(1): replaced, on 21 March 2017, by [section 72](../2017/9-electoral-amendment-act-2017.md#DLM6963838) of the Electoral Amendment Act 2017 (2017 No 9).
 - Section 146(1A): inserted, on 21 March 2017, by [section 72](../2017/9-electoral-amendment-act-2017.md#DLM6963838) of the Electoral Amendment Act 2017 (2017 No 9).
+- Section 146(2): amended, on 20 December 2025, by [section 86](../2025/82-electoral-amendment-act-2025.md#LMS1460117) of the Electoral Amendment Act 2025 (2025 No 82).
 
 </details>
 
@@ -6227,13 +6560,15 @@ Where any vacancy is filled under [section 137](#DLM309474), or the Electoral Co
 
 <a id="DLM309607"></a>
 
-#### 146A Purpose of sections 146B to 146L
+#### 146A Purpose of sections 146B to 146K
 
-[Sections 146B to 146L](#DLM309609) provide an alternative to the procedures set out in [sections 143 to 146](#DLM309493) by which people can be nominated as candidates for election for electoral districts.
+[Sections 146B to 146K](#DLM309609) provide an alternative to the procedures set out in [sections 143 to 146](#DLM309493) by which people can be nominated as candidates for election for electoral districts.
 
 <details><summary>Amendment history</summary>
 
 - Section 146A: inserted, on 28 February 2002, by [section 57](../2002/1-electoral-amendment-act-2002.md#DLM130611) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 146A heading: amended, on 20 December 2025, by [section 87(1)](../2025/82-electoral-amendment-act-2025.md#LMS1460118) of the Electoral Amendment Act 2025 (2025 No 82).
+- Section 146A: amended, on 20 December 2025, by [section 87(2)](../2025/82-electoral-amendment-act-2025.md#LMS1460118) of the Electoral Amendment Act 2025 (2025 No 82).
 
 </details>
 
@@ -6245,7 +6580,7 @@ Where any vacancy is filled under [section 137](#DLM309474), or the Electoral Co
 
 (2) A notification under subsection (1)—
 
-- (a) must be given not later than 1 working day after writ day for the general election; and
+- (a) must be given no later than 7 days after the commencement of the regulated period for the general election; and
 - (b) must be on a form provided by the Electoral Commission; and
 - (c) may be given by hand, post, or electronically.
 
@@ -6260,6 +6595,7 @@ Where any vacancy is filled under [section 137](#DLM309474), or the Electoral Co
 
 - Section 146B: inserted, on 28 February 2002, by [section 57](../2002/1-electoral-amendment-act-2002.md#DLM130611) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 146B(1): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 146B(2)(a): replaced, on 20 December 2025, by [section 88](../2025/82-electoral-amendment-act-2025.md#LMS1460119) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 146B(2)(b): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 146B(2)(c): amended, on 25 March 2014, by [section 45](../2014/8-electoral-amendment-act-2014.md#DLM5559852) of the Electoral Amendment Act 2014 (2014 No 8).
 - Section 146B(3): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
@@ -6282,13 +6618,15 @@ Where any vacancy is filled under [section 137](#DLM309474), or the Electoral Co
 
 (2) While a notification of a party’s intention under [section 146B](#DLM309609) remains in force for the purposes of a general election,—
 
-- (a) no Returning Officer may accept a nomination made under [section 143](#DLM309493) in respect of a candidate for that political party; and
-- (b) if a Returning Officer has already accepted a nomination made under [section 143](#DLM309493) in respect of a candidate for that political party, that nomination is of no effect and is to be treated as if it had been withdrawn under [section 146](#DLM309604).
+- (a) the Electoral Commission may not accept a nomination made under [section 143](#DLM309493) in respect of a candidate for that political party; and
+- (b) if the Electoral Commission has already accepted a nomination made under [section 143](#DLM309493) in respect of a candidate for that political party, that nomination is of no effect and is to be treated as if it had been withdrawn under [section 146](#DLM309604).
 
 <details><summary>Amendment history</summary>
 
 - Section 146C: inserted, on 28 February 2002, by [section 57](../2002/1-electoral-amendment-act-2002.md#DLM130611) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 146C(1): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 146C(2)(a): amended, on 20 December 2025, by [section 89(1)](../2025/82-electoral-amendment-act-2025.md#LMS1460120) of the Electoral Amendment Act 2025 (2025 No 82).
+- Section 146C(2)(b): amended, on 20 December 2025, by [section 89(2)](../2025/82-electoral-amendment-act-2025.md#LMS1460120) of the Electoral Amendment Act 2025 (2025 No 82).
 
 </details>
 
@@ -6303,7 +6641,7 @@ Where any vacancy is filled under [section 137](#DLM309474), or the Electoral Co
 (3) A bulk nomination schedule—
 
 - (a) may be lodged by hand, post, or electronically; and
-- (b) must be lodged with the Electoral Commission not later than noon on the day before nomination day.
+- (b) must be lodged with the Electoral Commission not later than noon on nomination day.
 
 (4) The Electoral Commission must give a written receipt for every bulk nomination schedule that the Electoral Commission accepts.
 
@@ -6312,6 +6650,7 @@ Where any vacancy is filled under [section 137](#DLM309474), or the Electoral Co
 - Section 146D: inserted, on 28 February 2002, by [section 57](../2002/1-electoral-amendment-act-2002.md#DLM130611) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 146D(2): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 146D(3)(a): amended, on 25 March 2014, by [section 45](../2014/8-electoral-amendment-act-2014.md#DLM5559852) of the Electoral Amendment Act 2014 (2014 No 8).
+- Section 146D(3)(b): amended, on 20 December 2025, by [section 76](../2025/82-electoral-amendment-act-2025.md#LMS1460105) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 146D(3)(b): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 146D(4): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 146D(4): amended, on 1 October 2010, by [section 32(2)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
@@ -6341,7 +6680,7 @@ Where any vacancy is filled under [section 137](#DLM309474), or the Electoral Co
 (5) Every logo lodged under subsection (4)—
 
 - (a) may be lodged by hand, post, or electronically; and
-- (b) must be lodged with the Electoral Commission not later than noon on nomination day.
+- (b) must be lodged with the head office of the Electoral Commission not later than noon on nomination day.
 
 <details><summary>Amendment history</summary>
 
@@ -6350,6 +6689,7 @@ Where any vacancy is filled under [section 137](#DLM309474), or the Electoral Co
 - Section 146E(4): amended, on 25 March 2014, by [section 45](../2014/8-electoral-amendment-act-2014.md#DLM5559852) of the Electoral Amendment Act 2014 (2014 No 8).
 - Section 146E(4): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 146E(5)(a): amended, on 25 March 2014, by [section 45](../2014/8-electoral-amendment-act-2014.md#DLM5559852) of the Electoral Amendment Act 2014 (2014 No 8).
+- Section 146E(5)(b): amended, on 20 December 2025, by [section 77](../2025/82-electoral-amendment-act-2025.md#LMS1460106) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 146E(5)(b): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 
 </details>
@@ -6358,7 +6698,7 @@ Where any vacancy is filled under [section 137](#DLM309474), or the Electoral Co
 
 #### 146F Deposit payable in respect of bulk nomination schedule
 
-(1) If a secretary of a party lodges a bulk nomination schedule under [section 146D](#DLM309613), he or she must pay to the Electoral Commission, by noon on the day before nomination day, a deposit of $300 (inclusive of goods and services tax) for every constituency candidate nominated in the bulk nomination schedule.
+(1) If a secretary of a party lodges a bulk nomination schedule under [section 146D](#DLM309613), he or she must pay to the Electoral Commission, by noon on nomination day, a deposit of $300 (inclusive of goods and services tax) for every constituency candidate nominated in the bulk nomination schedule.
 
 (2) The deposit must be paid in 1 lump sum by direct credit to a bank account nominated by the Electoral Commission.
 
@@ -6369,6 +6709,7 @@ Where any vacancy is filled under [section 137](#DLM309474), or the Electoral Co
 <details><summary>Amendment history</summary>
 
 - Section 146F: inserted, on 28 February 2002, by [section 57](../2002/1-electoral-amendment-act-2002.md#DLM130611) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 146F(1): amended, on 20 December 2025, by [section 78](../2025/82-electoral-amendment-act-2025.md#LMS1460107) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 146F(1): amended, on 5 December 2013, by [section 5(1)](../2013/115-electoral-amendment-act-2013.md#DLM5621808) of the Electoral Amendment Act 2013 (2013 No 115).
 - Section 146F(1): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 146F(2): replaced, on 1 January 2023, by [section 34](../2022/80-electoral-amendment-act-2022.md#LMS722482) of the Electoral Amendment Act 2022 (2022 No 80).
@@ -6387,12 +6728,12 @@ Where any vacancy is filled under [section 137](#DLM309474), or the Electoral Co
 
 - (a) if the schedule is not lodged by the secretary of a political party registered under [Part 4](#DLM308569); or
 - (b) if the intention to lodge the schedule has not been notified under [section 146B](#DLM309609); or
-- (c) if the schedule is not lodged with the Electoral Commission by noon on the day before nomination day; or
+- (c) if the schedule is not lodged with the Electoral Commission by noon on nomination day; or
 - (d) if the schedule does not contain the declaration required by [section 146E(2)](#DLM309615); or
 - (da) *\[Repealed\]*
-- (e) if the deposit required by [section 146F(1)](#DLM309617) is not paid by noon on the day before nomination day.
+- (e) if the deposit required by [section 146F(1)](#DLM309617) is not paid by noon on nomination day.
 
-(2) The Electoral Commission must not accept the nomination of a candidate listed on a bulk nomination schedule in any case where a Returning Officer would be required to reject the nomination of that candidate under [section 145(2)](#DLM309600) if the candidate had been nominated under [section 143](#DLM309493); and the provisions of subsections (2) to (5) of section 145 apply accordingly with all necessary modifications.
+(2) The Electoral Commission must not accept the nomination of a candidate listed on a bulk nomination schedule in any case where the Electoral Commission would be required to reject the nomination of that candidate under [section 145(2)](#DLM309600) if the candidate had been nominated under [section 143](#DLM309493), and the provisions of section 145(2) and (3) apply accordingly with all necessary modifications.
 
 (3) The Electoral Commission must reject the nomination of a candidate listed on a bulk nomination schedule if—
 
@@ -6407,9 +6748,11 @@ Where any vacancy is filled under [section 137](#DLM309474), or the Electoral Co
 
 - Section 146G: inserted, on 28 February 2002, by [section 57](../2002/1-electoral-amendment-act-2002.md#DLM130611) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 146G(1): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 146G(1)(c): amended, on 20 December 2025, by [section 79](../2025/82-electoral-amendment-act-2025.md#LMS1460108) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 146G(1)(c): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 146G(1)(da): repealed, on 1 March 2009, by [section 14](../2009/1-electoral-amendment-act-2009.md#DLM1833696) of the Electoral Amendment Act 2009 (2009 No 1).
-- Section 146G(2): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 146G(1)(e): amended, on 20 December 2025, by [section 79](../2025/82-electoral-amendment-act-2025.md#LMS1460108) of the Electoral Amendment Act 2025 (2025 No 82).
+- Section 146G(2): replaced, on 20 December 2025, by [section 90](../2025/82-electoral-amendment-act-2025.md#LMS1460121) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 146G(3): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 146G(3)(b): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 146G(4): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
@@ -6420,32 +6763,13 @@ Where any vacancy is filled under [section 137](#DLM309474), or the Electoral Co
 
 #### 146H Amendment of bulk nomination schedule
 
-(1) If the secretary of a party lodges a bulk nomination schedule with the Electoral Commission by noon on the day before nomination day, the secretary may, at any time before noon on nomination day, provide to the Electoral Commission any information necessary to remedy any defect or omission in the schedule, or in any document required to be lodged with the schedule.
-
-(2) Information may be provided under subsection (1) to the Electoral Commission by hand, post, or electronically.
-
-(3) If the Electoral Commission receives any information under subsection (1),—
-
-- (a) the Electoral Commission must, where appropriate, amend the bulk nomination schedule or other document to which the information relates:
-- (b) the Electoral Commission must take the information into account in determining whether to accept or reject, under [section 146G](#DLM309619), the bulk nomination schedule, or the nomination of a candidate listed on the schedule.
-
-(4) This section does not authorise the secretary of a party to—
-
-- (a) substitute a different person as a candidate for election for an electoral district; or
-- (b) nominate a candidate for election for an electoral district for which no candidate was nominated in the schedule as originally lodged with the Electoral Commission.
-
 <details><summary>Amendment history</summary>
 
-- Section 146H: inserted, on 28 February 2002, by [section 57](../2002/1-electoral-amendment-act-2002.md#DLM130611) of the Electoral Amendment Act 2002 (2002 No 1).
-- Section 146H(1): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
-- Section 146H(2): amended, on 25 March 2014, by [section 45](../2014/8-electoral-amendment-act-2014.md#DLM5559852) of the Electoral Amendment Act 2014 (2014 No 8).
-- Section 146H(2): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
-- Section 146H(3): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
-- Section 146H(3)(a): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
-- Section 146H(3)(b): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
-- Section 146H(4)(b): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 146H: repealed, on 20 December 2025, by [section 80](../2025/82-electoral-amendment-act-2025.md#LMS1460109) of the Electoral Amendment Act 2025 (2025 No 82).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM309623"></a>
 
@@ -6509,7 +6833,7 @@ Where any vacancy is filled under [section 137](#DLM309474), or the Electoral Co
 - (b) the requirements set out in subsections (1) to (3) of [section 146E](#DLM309615) apply in relation to a notice under this section as if the nomination were made in a bulk nomination schedule:
 - (c) the secretary of the party must lodge with the Electoral Commission, by noon on nomination day, a deposit (in cash or in the form of direct credit to a bank account nominated by the Electoral Commission) of the amount payable under [section 146F(1)](#DLM309617) for a constituency candidate nominated in a bulk nomination schedule, unless the Electoral Commission holds the amount of the deposit paid under section 146F(1) in respect of the candidate whose nomination was withdrawn or (as the case may be) who died or became incapacitated.
 
-(2) [Sections 146F(3) and (4)](#DLM309617), [146G](#DLM309619), and [146H](#DLM309621) apply in relation to a nomination lodged under this section as if the nomination had been included in a bulk nomination schedule, except that the references in those sections to the day before nomination day are to be read as references to nomination day.
+(2) [Sections 146F(3) and (4)](#DLM309617) and [146G](#DLM309619) apply in relation to a nomination lodged under this section as if the nomination had been included in a bulk nomination schedule.
 
 <details><summary>Amendment history</summary>
 
@@ -6518,6 +6842,7 @@ Where any vacancy is filled under [section 137](#DLM309474), or the Electoral Co
 - Section 146K(1)(a): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 146K(1)(c): amended, on 1 January 2023, by [section 35](../2022/80-electoral-amendment-act-2022.md#LMS722483) of the Electoral Amendment Act 2022 (2022 No 80).
 - Section 146K(1)(c): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 146K(2): replaced, on 20 December 2025, by [section 81](../2025/82-electoral-amendment-act-2025.md#LMS1460110) of the Electoral Amendment Act 2025 (2025 No 82).
 
 </details>
 
@@ -6525,20 +6850,13 @@ Where any vacancy is filled under [section 137](#DLM309474), or the Electoral Co
 
 #### 146L Inspection of bulk nomination schedules and consents to nomination
 
-Any registered elector may inspect the following material at the Electoral Commission's office without payment at any time when the office is open for the transaction of business:
-
-- (a) any bulk nomination schedule lodged under this Act:
-- (b) any copy of a consent lodged with a bulk nomination schedule in accordance with [section 146E(3)](#DLM309615):
-- (c) any information provided to the Electoral Commission under [section 146H](#DLM309621):
-- (d) any nomination lodged under [section 146K](#DLM309627).
-
 <details><summary>Amendment history</summary>
 
-- Section 146L: inserted, on 28 February 2002, by [section 57](../2002/1-electoral-amendment-act-2002.md#DLM130611) of the Electoral Amendment Act 2002 (2002 No 1).
-- Section 146L: amended, on 1 October 2010, by [section 32(2)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
-- Section 146L(c): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 146L: repealed, on 20 December 2025, by [section 91](../2025/82-electoral-amendment-act-2025.md#LMS1460122) of the Electoral Amendment Act 2025 (2025 No 82).
 
 </details>
+
+*\[Repealed\]*
 
 ### Advertisements
 
@@ -6546,14 +6864,14 @@ Any registered elector may inspect the following material at the Electoral Commi
 
 #### 147 Advertisement of nomination and polling places
 
-(1) After the close of nominations in any district, the Returning Officer must, as soon as practicable, forward to the Electoral Commission at Wellington the names of the constituency candidates who have been nominated under [section 143](#DLM309493) and who have not withdrawn their nominations.
+(1) *\[Repealed\]*
 
-(2) The Electoral Commission must immediately notify to every Returning Officer—
+(2) After the close of nominations, the Electoral Commission must immediately notify to every Returning Officer—
 
 - (a) the names of the constituency candidates who have been nominated for each district in which a poll is required to be taken and who have not withdrawn their nominations; and
 - (b) the party affiliations (if any) of the candidates referred to in paragraph (a), and copies of the party logos (if any) submitted in accordance with [section 146E(4)](#DLM309615) in respect of those candidates; and
 - (c) the names of the political parties that have submitted lists in accordance with [section 127](#DLM309429) and the party logos (if any) submitted in accordance with subsections (7) and (8) of that section in respect of those parties; and
-- (d) the names of the candidates on the lists referred to in paragraph (c) or, where the names of more than 65 candidates are included on any such list, the first 65 of those names.
+- (d) the names of the candidates on the lists referred to in paragraph (c) or, where the names of more than 120 candidates are included on any such list, the first 120 of those names.
 
 (3) The Electoral Commission—
 
@@ -6563,7 +6881,7 @@ Any registered elector may inspect the following material at the Electoral Commi
 (4) In this section, the **nomination and polling place information**, in relation to a district, means—
 
 - (a) the names of constituency candidates contesting the district and their party affiliations (if any); and
-- (b) the name of each political party that submitted a list in accordance with [section 127](#DLM309429) and, under the name of each political party, the names of the political party’s list candidates in the political party’s order of preference (up to a maximum of 65 candidates); and
+- (b) the name of each political party that submitted a list in accordance with [section 127](#DLM309429) and, under the name of each political party, the names of the political party’s list candidates in the political party’s order of preference (up to a maximum of 120 candidates); and
 - (c) the polling places for the district; and
 - (d) the polling places in the district that have suitable access for persons who are physically disabled.
 
@@ -6572,12 +6890,15 @@ Any registered elector may inspect the following material at the Electoral Commi
 <details><summary>Amendment history</summary>
 
 - Section 147: substituted, on 6 December 1995, by [section 40](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370847) of the Electoral Amendment Act (No 2) 1995 (1995 No 61).
-- Section 147(1): replaced, on 21 March 2017, by [section 74(1)](../2017/9-electoral-amendment-act-2017.md#DLM6963839) of the Electoral Amendment Act 2017 (2017 No 9).
+- Section 147(1): repealed, on 20 December 2025, by [section 92(1)](../2025/82-electoral-amendment-act-2025.md#LMS1460123) of the Electoral Amendment Act 2025 (2025 No 82).
+- Section 147(2): amended, on 20 December 2025, by [section 92(2)](../2025/82-electoral-amendment-act-2025.md#LMS1460123) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 147(2): amended, on 1 October 2010, by [section 32(2)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 147(2)(b): amended, on 21 March 2017, by [section 74(2)](../2017/9-electoral-amendment-act-2017.md#DLM6963839) of the Electoral Amendment Act 2017 (2017 No 9).
 - Section 147(2)(b): amended, on 28 February 2002, by [section 58(b)](../2002/1-electoral-amendment-act-2002.md#DLM130625) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 147(2)(d): amended, on 20 December 2025, by [section 92(3)](../2025/82-electoral-amendment-act-2025.md#LMS1460123) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 147(3): replaced, on 21 March 2017, by [section 74(3)](../2017/9-electoral-amendment-act-2017.md#DLM6963839) of the Electoral Amendment Act 2017 (2017 No 9).
 - Section 147(4): replaced, on 21 March 2017, by [section 74(3)](../2017/9-electoral-amendment-act-2017.md#DLM6963839) of the Electoral Amendment Act 2017 (2017 No 9).
+- Section 147(4)(b): amended, on 20 December 2025, by [section 92(3)](../2025/82-electoral-amendment-act-2025.md#LMS1460123) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 147(5): repealed, on 21 March 2017, by [section 74(3)](../2017/9-electoral-amendment-act-2017.md#DLM6963839) of the Electoral Amendment Act 2017 (2017 No 9).
 
 </details>
@@ -6698,18 +7019,16 @@ a number (called a consecutive number) beginning with the number 1 in the case o
 
 #### 151 Name of political party for constituency candidates
 
-(1) Where a name is shown on a nomination paper, or other document on which a constituency candidate consents to his or her nomination, as the name of the constituency candidate’s political party, the Returning Officer may, if he or she considers it necessary, require the candidate to produce evidence sufficient to satisfy the Returning Officer of the candidate’s eligibility to claim that accreditation.
+(1) If the name of the constituency candidate’s political party is shown on a nomination paper or consent to nomination, the Electoral Commission may require the candidate to produce sufficient evidence to satisfy the Electoral Commission of the candidate’s eligibility to claim that accreditation.
 
-(2) Subject to the concurrence of the Electoral Commission, where the Returning Officer considers that the name shown on the nomination paper or other document as the name of the constituency candidate’s political party is indecent or offensive or excessively long or likely to cause confusion to or mislead electors,—
+(2) If the Electoral Commission considers that the name of the constituency candidate’s political party shown on the candidate’s nomination paper or consent to nomination is indecent or offensive or excessively long or likely to cause confusion to or mislead electors, the Electoral Commission—
 
-- (a) the Returning Officer shall, after consultation with the candidate, show on the ballot paper as the name of the candidate’s political party such name as the Returning Officer and the candidate agree upon in place of that shown on the nomination paper or other document; and
-- (b) if, on such consultation, the Returning Officer and the candidate cannot agree, or if consultation is not reasonably practicable, the Returning Officer shall not show any name on the ballot papers as the name of the candidate’s political party.
-
-1956 No 107 s 87A; 1990 No 1 s 40(1)
+- (a) must, after consultation with the candidate, show on the ballot paper as the name of the candidate’s political party such name as the Electoral Commission and the candidate agree in place of that shown on the nomination paper or consent to nomination; or
+- (b) must not show any name on the ballot papers as the name of the candidate’s political party if after consultation the Electoral Commission and the candidate cannot agree, or if consultation is not reasonably practicable.
 
 <details><summary>Amendment history</summary>
 
-- Section 151(2): amended, on 21 March 2017, by [section 76](../2017/9-electoral-amendment-act-2017.md#DLM6963842) of the Electoral Amendment Act 2017 (2017 No 9).
+- Section 151: replaced, on 20 December 2025, by [section 93](../2025/82-electoral-amendment-act-2025.md#LMS1460125) of the Electoral Amendment Act 2025 (2025 No 82).
 
 </details>
 
@@ -6725,7 +7044,7 @@ a number (called a consecutive number) beginning with the number 1 in the case o
 
 #### 151A Interpretation
 
-For the purposes of [sections 152A to 153H](#DLM309652), a candidate is **incapacitated** if the Returning Officer or, as the case requires, the Electoral Commission is satisfied that, because the candidate is suffering from a serious illness or has sustained a serious injury,—
+For the purposes of [sections 152A to 153H](#DLM309652), a candidate is **incapacitated** if the Electoral Commission is satisfied that, because the candidate is suffering from a serious illness or has sustained a serious injury,—
 
 - (a) if [section 152A](#DLM309652) applies, the candidate is unable to personally withdraw his or her nomination; and
 - (b) in any case, the candidate, if elected, would be unlikely to be capable of taking the Oath of Allegiance as a member of Parliament on the 61st day after writ day.
@@ -6733,6 +7052,7 @@ For the purposes of [sections 152A to 153H](#DLM309652), a candidate is **incapa
 <details><summary>Amendment history</summary>
 
 - Section 151A: inserted, on 28 February 2002, by [section 61](../2002/1-electoral-amendment-act-2002.md#DLM130629) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 151A: amended, on 20 December 2025, by [section 94](../2025/82-electoral-amendment-act-2025.md#LMS1460126) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 151A: amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 151A(b): amended, on 11 March 2020, by [section 12](../2020/2-electoral-amendment-act-2020.md#LMS234375) of the Electoral Amendment Act 2020 (2020 No 2).
 
@@ -6749,17 +7069,19 @@ For the purposes of [sections 152A to 153H](#DLM309652), a candidate is **incapa
 
 (2) Subsection (3) applies if the candidate dies on nomination day before noon, or on any of the 3 days immediately before nomination day.
 
-(3) If this subsection applies, then, once the Returning Officer is satisfied of the fact of death,—
+(3) If this subsection applies, then, once the Electoral Commission is satisfied of the fact of death,—
 
 - (a) the time for the close of nominations in that district is postponed until noon on the fourth day after the date of the candidate’s death; and
-- (b) the Returning Officer must immediately give public notice of the fact that the close of nominations in that district has been postponed and of the new time for the close of nominations.
+- (b) the Electoral Commission must immediately give public notice of the fact that the close of nominations in that district has been postponed and of the new time for the close of nominations.
 
-(4) If subsection (3) applies, but the candidate was nominated in a bulk nomination schedule or in accordance with [section 146K](#DLM309627), the references to Returning Officer in subsection (3) are to be read as references to the Electoral Commission.
+(4) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 152: substituted, on 28 February 2002, by [section 61](../2002/1-electoral-amendment-act-2002.md#DLM130629) of the Electoral Amendment Act 2002 (2002 No 1).
-- Section 152(4): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 152(3): amended, on 20 December 2025, by [section 95(1)](../2025/82-electoral-amendment-act-2025.md#LMS1460127) of the Electoral Amendment Act 2025 (2025 No 82).
+- Section 152(3)(b): amended, on 20 December 2025, by [section 95(1)](../2025/82-electoral-amendment-act-2025.md#LMS1460127) of the Electoral Amendment Act 2025 (2025 No 82).
+- Section 152(4): repealed, on 20 December 2025, by [section 95(2)](../2025/82-electoral-amendment-act-2025.md#LMS1460127) of the Electoral Amendment Act 2025 (2025 No 82).
 
 </details>
 
@@ -6771,7 +7093,7 @@ For the purposes of [sections 152A to 153H](#DLM309652), a candidate is **incapa
 
 (2) [Section 152B](#DLM309654) sets out how an application under subsection (1) must be made, and [section 152C](#DLM309657) sets out how it is to be dealt with.
 
-(3) If the Returning Officer or, as the case requires, the Electoral Commission cancels the nomination in accordance with [section 152C(3)](#DLM309657),—
+(3) If the Electoral Commission cancels the nomination in accordance with [section 152C(3)](#DLM309657),—
 
 - (a) the candidate’s nomination is to be treated in all respects as if it had not been made; and
 - (b) the candidate’s deposit must be returned to the candidate or, as the case may be, to the person who paid it.
@@ -6779,12 +7101,14 @@ For the purposes of [sections 152A to 153H](#DLM309652), a candidate is **incapa
 (4) If the candidate’s nomination is cancelled on nomination day, or on any of the 3 days immediately before nomination day, then—
 
 - (a) the time for the close of nominations in the district is postponed until noon on the fourth day after the date on which the candidate’s nomination is cancelled; and
-- (b) the Returning Officer or, as the case requires, the Electoral Commission must immediately give public notice of the fact that the close of nominations in the district has been postponed and of the new time for the close of nominations.
+- (b) the Electoral Commission must immediately give public notice of the fact that the close of nominations in the district has been postponed and of the new time for the close of nominations.
 
 <details><summary>Amendment history</summary>
 
 - Section 152A: inserted, on 28 February 2002, by [section 61](../2002/1-electoral-amendment-act-2002.md#DLM130629) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 152A(3): amended, on 20 December 2025, by [section 96](../2025/82-electoral-amendment-act-2025.md#LMS1460128) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 152A(3): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 152A(4)(b): amended, on 20 December 2025, by [section 96](../2025/82-electoral-amendment-act-2025.md#LMS1460128) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 152A(4)(b): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 
 </details>
@@ -6797,7 +7121,7 @@ For the purposes of [sections 152A to 153H](#DLM309652), a candidate is **incapa
 
 - (a) if the candidate was nominated under [section 143](#DLM309493),—
   - (i) the application must be made by the 2 registered electors who nominated the candidate, or, if either or both of them are unavailable or unable to act for any reason, then by the candidate’s agent:
-  - (ii) the application must be made to the Returning Officer for the district:
+  - (ii) the application must be made to the Electoral Commission:
 - (b) if the candidate was nominated in a bulk nomination schedule or in accordance with [section 146K](#DLM309627),—
   - (i) the application must be made by the secretary of the party:
   - (ii) the application must be made to the Electoral Commission.
@@ -6811,15 +7135,17 @@ For the purposes of [sections 152A to 153H](#DLM309652), a candidate is **incapa
 
 (4) The application—
 
-- (a) must be submitted to the Returning Officer or, as the case requires, the Electoral Commission not later than 4 pm on nomination day; and
+- (a) must be submitted to the Electoral Commission not later than 4 pm on nomination day; and
 - (b) may be submitted by hand, post, or electronically.
 
 <details><summary>Amendment history</summary>
 
 - Section 152B: inserted, on 28 February 2002, by [section 61](../2002/1-electoral-amendment-act-2002.md#DLM130629) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 152B(1)(a)(ii): amended, on 20 December 2025, by [section 97(1)](../2025/82-electoral-amendment-act-2025.md#LMS1460129) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 152B(1)(b)(ii): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 152B(2): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 152B(3): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 152B(4)(a): amended, on 20 December 2025, by [section 97(2)](../2025/82-electoral-amendment-act-2025.md#LMS1460129) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 152B(4)(a): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 152B(4)(b): amended, on 25 March 2014, by [section 45](../2014/8-electoral-amendment-act-2014.md#DLM5559852) of the Electoral Amendment Act 2014 (2014 No 8).
 
@@ -6829,27 +7155,32 @@ For the purposes of [sections 152A to 153H](#DLM309652), a candidate is **incapa
 
 #### 152C How application under section 152A to be dealt with
 
-(1) On receiving an application made under [section 152A(1)](#DLM309652), the Returning Officer or, as the case requires, the Electoral Commission must, without delay, determine whether or not the candidate became incapacitated before the close of nominations.
+(1) On receiving an application made under [section 152A(1)](#DLM309652), the Electoral Commission must, without delay, determine whether or not the candidate became incapacitated before the close of nominations.
 
-(2) For the purpose of making a determination under subsection (1), the Returning Officer or Electoral Commission may make any inquiries, and seek any assistance (including, without limitation, expert medical assistance), that the Returning Officer or Electoral Commission considers necessary.
+(2) For the purpose of making a determination under subsection (1), the Electoral Commission may make any inquiries, and seek any assistance (including, without limitation, expert medical assistance), that the Electoral Commission considers necessary.
 
-(3) If, before midnight on nomination day, the Returning Officer or Electoral Commission determines that the candidate became incapacitated before the close of nominations, the Returning Officer or Electoral Commission must cancel the candidate’s nomination.
+(3) If, before midnight on nomination day, the Electoral Commission determines that the candidate became incapacitated before the close of nominations, the Electoral Commission must cancel the candidate’s nomination.
 
-(4) If the Returning Officer or Electoral Commission has not made a determination under subsection (1) before midnight on nomination day, then—
+(4) If the Electoral Commission has not made a determination under subsection (1) before midnight on nomination day, then—
 
 - (a) [section 152A](#DLM309652) does not apply; and
 - (b) the application is to be treated as if it were an application under [section 153G(1)](#DLM309677), and is to be determined accordingly.
 
-(5) As soon as practicable after making a determination under subsection (1), the Returning Officer or Electoral Commission must inform the applicant or applicants of that determination.
+(5) As soon as practicable after making a determination under subsection (1), the Electoral Commission must inform the applicant or applicants of that determination.
 
 <details><summary>Amendment history</summary>
 
 - Section 152C: inserted, on 28 February 2002, by [section 61](../2002/1-electoral-amendment-act-2002.md#DLM130629) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 152C(1): amended, on 20 December 2025, by [section 98(1)](../2025/82-electoral-amendment-act-2025.md#LMS1460130) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 152C(1): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 152C(2): amended, on 20 December 2025, by [section 98(2)](../2025/82-electoral-amendment-act-2025.md#LMS1460130) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 152C(2): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 152C(2): amended, on 1 October 2010, by [section 32(2)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 152C(3): amended, on 20 December 2025, by [section 98(2)](../2025/82-electoral-amendment-act-2025.md#LMS1460130) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 152C(3): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 152C(4): amended, on 20 December 2025, by [section 98(2)](../2025/82-electoral-amendment-act-2025.md#LMS1460130) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 152C(4): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 152C(5): amended, on 20 December 2025, by [section 98(2)](../2025/82-electoral-amendment-act-2025.md#LMS1460130) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 152C(5): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 
 </details>
@@ -6878,19 +7209,14 @@ For the purposes of [sections 152A to 153H](#DLM309652), a candidate is **incapa
 
 (1) This section applies if a constituency candidate dies, or his or her nomination is cancelled on the grounds of incapacity, after the close of nominations and before polling day.
 
-(2) If this section applies, then once the Returning Officer is satisfied that the candidate has died or, as the case requires, that the candidate’s nomination has been cancelled, the Returning Officer must,—
+(2) If this section applies, then, once the Electoral Commission is satisfied that the candidate has died or, as the case requires, that the candidate’s nomination has been cancelled, the Electoral Commission must,—
 
 - (a) in the case of a general election,—
   - (i) issue a notice cancelling the poll for the election of a member of Parliament for the district; and
   - (ii) proceed to conduct the poll on the part of the ballot paper that relates to the party vote, which for these purposes is to be treated as if it were the only part of the ballot paper; and this Part applies with any necessary modifications; and
-- (b) in the case of a by-election, issue a notice cancelling the poll; and
-- (c) report to the Electoral Commission—
-  - (i) the issue and the date of the notice, under paragraph (a) or paragraph (b), cancelling the poll; and
-  - (ii) whether the poll was cancelled because of the candidate’s death or because of the candidate’s incapacity; and
-  - (iii) the date of the candidate’s death, if applicable; and
-  - (iv) if the candidate’s incapacity was determined, under [section 153H](#DLM309680), by the Returning Officer, the date of the determination.
+- (b) in the case of a by-election, issue a notice cancelling the poll.
 
-(3) Immediately after the Electoral Commission receives the Returning Officer’s report under subsection (2)(c), an Electoral Commissioner must, on behalf of the Electoral Commission, endorse on the writ—
+(3) After a notice has been issued under subsection (2)(a)(i) or (b), an Electoral Commissioner must, on behalf of the Electoral Commission, endorse on the writ—
 
 - (a) the name of the candidate whose death or whose incapacity resulted in the cancellation of the poll for the election of a member of Parliament for the district concerned; and
 - (b) the date of the notice by which the poll was cancelled; and
@@ -6899,7 +7225,8 @@ For the purposes of [sections 152A to 153H](#DLM309652), a candidate is **incapa
 <details><summary>Amendment history</summary>
 
 - Section 153A: inserted, on 28 February 2002, by [section 61](../2002/1-electoral-amendment-act-2002.md#DLM130629) of the Electoral Amendment Act 2002 (2002 No 1).
-- Section 153A(2)(c): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 153A(2): replaced, on 20 December 2025, by [section 99(1)](../2025/82-electoral-amendment-act-2025.md#LMS1460131) of the Electoral Amendment Act 2025 (2025 No 82).
+- Section 153A(3): amended, on 20 December 2025, by [section 99(2)](../2025/82-electoral-amendment-act-2025.md#LMS1460131) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 153A(3): amended, on 1 October 2010, by [section 32(2)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 
 </details>
@@ -6910,18 +7237,15 @@ For the purposes of [sections 152A to 153H](#DLM309652), a candidate is **incapa
 
 (1) This section applies if a constituency candidate dies, or his or her nomination is cancelled on the grounds of incapacity, on polling day before the close of the poll.
 
-(2) If this section applies, then once the Returning Officer is satisfied that the candidate has died or, as the case requires, that the candidate’s nomination has been cancelled, the Returning Officer must,—
+(2) If this section applies, then once the Electoral Commission is satisfied that the candidate has died or, as the case requires, that the candidate’s nomination has been cancelled, the Electoral Commission must,—
 
 - (a) in the case of a general election,—
   - (i) immediately close the part of the poll that is based on electorate votes and declare that part of the poll to be of no effect; and
   - (ii) proceed to conduct the poll on the part of the ballot paper that relates to the party vote, which for these purposes is to be treated as if it were the only part of the ballot paper; and this Part applies with any necessary modifications; and
-- (b) in the case of a by-election, immediately close the poll; and
-- (c) report to the Electoral Commission—
-  - (i) the closure of the poll or part of the poll and the time of the closure; and
-  - (ii) whether the poll or part of the poll was closed because of the candidate’s death or because of the candidate’s incapacity; and
-  - (iii) if the candidate’s incapacity was determined, under [section 153H](#DLM309680), by the Returning Officer, the date of the determination.
+- (b) in the case of a by-election, immediately close the poll.
+- (c) *\[Repealed\]*
 
-(3) Immediately after the Electoral Commission receives the Returning Officer’s report under subsection (2)(c), an Electoral Commissioner must, on behalf of the Electoral Commission, endorse on the writ—
+(3) After a poll has been closed under subsection (2)(a)(i) or (b), an Electoral Commissioner must, on behalf of the Electoral Commission, endorse on the writ—
 
 - (a) the name of the candidate whose death or whose incapacity resulted in the closure of the poll for the election of a member of Parliament for the district concerned; and
 - (b) the time of that closure; and
@@ -6930,7 +7254,9 @@ For the purposes of [sections 152A to 153H](#DLM309652), a candidate is **incapa
 <details><summary>Amendment history</summary>
 
 - Section 153B: inserted, on 28 February 2002, by [section 61](../2002/1-electoral-amendment-act-2002.md#DLM130629) of the Electoral Amendment Act 2002 (2002 No 1).
-- Section 153B(2)(c): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 153B(2): amended, on 20 December 2025, by [section 100(1)](../2025/82-electoral-amendment-act-2025.md#LMS1460132) of the Electoral Amendment Act 2025 (2025 No 82).
+- Section 153B(2)(c): repealed, on 20 December 2025, by [section 100(2)](../2025/82-electoral-amendment-act-2025.md#LMS1460132) of the Electoral Amendment Act 2025 (2025 No 82).
+- Section 153B(3): amended, on 20 December 2025, by [section 100(3)](../2025/82-electoral-amendment-act-2025.md#LMS1460132) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 153B(3): amended, on 1 October 2010, by [section 32(2)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 
 </details>
@@ -6944,13 +7270,9 @@ For the purposes of [sections 152A to 153H](#DLM309652), a candidate is **incapa
 - (a) a constituency candidate dies, or his or her nomination is cancelled on the grounds of incapacity, after the close of the poll and before the declaration of the result of the poll; and
 - (b) it is found on the completion of the count of votes or on a recount that the candidate, if still living or if not incapacitated, would have been elected.
 
-(2) If this section applies, then once the Returning Officer is satisfied that the candidate has died or, as the case requires, that the candidate’s nomination has been cancelled, the Returning Officer must report to the Electoral Commission—
+(2) *\[Repealed\]*
 
-- (a) the death or incapacity of the candidate; and
-- (b) the date of the candidate’s death, if applicable; and
-- (c) if the candidate’s incapacity was determined, under [section 153H](#DLM309680), by the Returning Officer, the date of the determination.
-
-(3) Immediately on the Electoral Commission being satisfied of the Returning Officer’s report under subsection (2), an Electoral Commissioner must, on behalf of the Electoral Commission, endorse on the writ—
+(3) Once the Electoral Commission is satisfied that the candidate has died or that the candidate’s nomination has been cancelled on the grounds of incapacity, an Electoral Commissioner must, on behalf of the Electoral Commission, endorse on the writ—
 
 - (a) the name of the candidate; and
 - (b) that the candidate would, if still living or if not incapacitated, have been elected as the member of Parliament for the district concerned; and
@@ -6959,7 +7281,8 @@ For the purposes of [sections 152A to 153H](#DLM309652), a candidate is **incapa
 <details><summary>Amendment history</summary>
 
 - Section 153C: inserted, on 28 February 2002, by [section 61](../2002/1-electoral-amendment-act-2002.md#DLM130629) of the Electoral Amendment Act 2002 (2002 No 1).
-- Section 153C(2): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 153C(2): repealed, on 20 December 2025, by [section 101(1)](../2025/82-electoral-amendment-act-2025.md#LMS1460133) of the Electoral Amendment Act 2025 (2025 No 82).
+- Section 153C(3): amended, on 20 December 2025, by [section 101(2)](../2025/82-electoral-amendment-act-2025.md#LMS1460133) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 153C(3): amended, on 1 October 2010, by [section 32(2)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 
 </details>
@@ -7007,12 +7330,14 @@ The provisions of this Act as to an equality of votes between constituency candi
 (2) If this section applies,—
 
 - (a) all ballot papers that have been placed in ballot boxes must be taken out by the managers of polling places and made up into secured packages; and
-- (b) those packages must be sent, unopened, to the Returning Officer; and
-- (c) the Returning Officer must immediately destroy those packages in the presence of a District Court Judge or a Justice of the Peace.
+- (b) those packages must be sent, unopened, to the Electoral Commission; and
+- (c) the Electoral Commission must immediately destroy those packages in the presence of a District Court Judge or a Justice of the Peace.
 
 <details><summary>Amendment history</summary>
 
 - Section 153F: inserted, on 28 February 2002, by [section 61](../2002/1-electoral-amendment-act-2002.md#DLM130629) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 153F(2)(b): amended, on 20 December 2025, by [section 102](../2025/82-electoral-amendment-act-2025.md#LMS1460134) of the Electoral Amendment Act 2025 (2025 No 82).
+- Section 153F(2)(c): amended, on 20 December 2025, by [section 102](../2025/82-electoral-amendment-act-2025.md#LMS1460134) of the Electoral Amendment Act 2025 (2025 No 82).
 
 </details>
 
@@ -7029,7 +7354,7 @@ The provisions of this Act as to an equality of votes between constituency candi
 
 - (a) if the candidate was nominated under [section 143](#DLM309493),—
   - (i) the application must be made by the 2 registered electors who nominated the candidate or, if either or both of them are unavailable or unable to act for any reason, then by the candidate’s agent:
-  - (ii) the application must be made to the Returning Officer for the district:
+  - (ii) the application must be made to the Electoral Commission:
 - (b) if the candidate was nominated in a bulk nomination schedule or in accordance with [section 146K](#DLM309627), or is a candidate whose name is included on a list submitted under [section 127](#DLM309429),—
   - (i) the application must be made by the secretary of the party:
   - (ii) the application must be made to the Electoral Commission.
@@ -7043,7 +7368,7 @@ The provisions of this Act as to an equality of votes between constituency candi
 
 (5) The application—
 
-- (a) must be submitted to the Returning Officer or, as the case requires, the Electoral Commission—
+- (a) must be submitted to the Electoral Commission—
   - (i) as soon as practicable after the candidate becomes incapacitated; and
   - (ii) before the declaration of the result of the poll; and
 - (b) may be submitted by hand, post, or electronically.
@@ -7051,9 +7376,11 @@ The provisions of this Act as to an equality of votes between constituency candi
 <details><summary>Amendment history</summary>
 
 - Section 153G: inserted, on 28 February 2002, by [section 61](../2002/1-electoral-amendment-act-2002.md#DLM130629) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 153G(2)(a)(ii): amended, on 20 December 2025, by [section 103(1)](../2025/82-electoral-amendment-act-2025.md#LMS1460135) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 153G(2)(b)(ii): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 153G(3): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 153G(4): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 153G(5)(a): amended, on 20 December 2025, by [section 103(2)](../2025/82-electoral-amendment-act-2025.md#LMS1460135) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 153G(5)(a): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 153G(5)(b): amended, on 25 March 2014, by [section 45](../2014/8-electoral-amendment-act-2014.md#DLM5559852) of the Electoral Amendment Act 2014 (2014 No 8).
 
@@ -7063,24 +7390,29 @@ The provisions of this Act as to an equality of votes between constituency candi
 
 #### 153H How application under section 153G to be dealt with
 
-(1) On receiving an application made under subsection (1) of [section 153G](#DLM309677), the Returning Officer or, as the case requires, the Electoral Commission must, without delay, determine whether or not the candidate became incapacitated in the circumstances set out in that subsection.
+(1) On receiving an application made under subsection (1) of [section 153G](#DLM309677), the Electoral Commission must, without delay, determine whether or not the candidate became incapacitated in the circumstances set out in that subsection.
 
-(2) For the purpose of making a determination under subsection (1), the Returning Officer or Electoral Commission may make any inquiries, and seek any assistance (including, without limitation, expert medical assistance), that the Returning Officer or Electoral Commission considers necessary.
+(2) For the purpose of making a determination under subsection (1), the Electoral Commission may make any inquiries, and seek any assistance (including, without limitation, expert medical assistance), that the Electoral Commission considers necessary.
 
-(3) If, before the declaration of the result of the poll, the Returning Officer or Electoral Commission determines that the candidate became incapacitated in the circumstances set out in [section 153G(1)](#DLM309677), the Returning Officer or Electoral Commission must cancel the candidate’s nomination.
+(3) If, before the declaration of the result of the poll, the Electoral Commission determines that the candidate became incapacitated in the circumstances set out in [section 153G(1)](#DLM309677), the Electoral Commission must cancel the candidate’s nomination.
 
-(4) If the Returning Officer or Electoral Commission has not made a determination under subsection (1) before the declaration of the result of the poll, the application is to be treated as having been declined.
+(4) If the Electoral Commission has not made a determination under subsection (1) before the declaration of the result of the poll, the application is to be treated as having been declined.
 
-(5) As soon as practicable after making a determination under subsection (1), the Returning Officer or Electoral Commission must inform the applicant or applicants of that determination.
+(5) As soon as practicable after making a determination under subsection (1), the Electoral Commission must inform the applicant or applicants of that determination.
 
 <details><summary>Amendment history</summary>
 
 - Section 153H: inserted, on 28 February 2002, by [section 61](../2002/1-electoral-amendment-act-2002.md#DLM130629) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 153H(1): amended, on 20 December 2025, by [section 104(1)](../2025/82-electoral-amendment-act-2025.md#LMS1460136) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 153H(1): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 153H(2): amended, on 20 December 2025, by [section 104(2)](../2025/82-electoral-amendment-act-2025.md#LMS1460136) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 153H(2): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 153H(2): amended, on 1 October 2010, by [section 32(2)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 153H(3): amended, on 20 December 2025, by [section 104(2)](../2025/82-electoral-amendment-act-2025.md#LMS1460136) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 153H(3): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 153H(4): amended, on 20 December 2025, by [section 104(2)](../2025/82-electoral-amendment-act-2025.md#LMS1460136) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 153H(4): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 153H(5): amended, on 20 December 2025, by [section 104(2)](../2025/82-electoral-amendment-act-2025.md#LMS1460136) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 153H(5): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 
 </details>
@@ -7109,6 +7441,36 @@ The provisions of this Act as to an equality of votes between constituency candi
 <details><summary>Amendment history</summary>
 
 - Section 154(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
+### Scrutineers
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 20 December 2025, by [section 106](../2025/82-electoral-amendment-act-2025.md#LMS1460141) of the Electoral Amendment Act 2025 (2025 No 82).
+
+</details>
+
+<a id="LMS1564492"></a>
+
+#### 154A Appointment of scrutineers
+
+(1) A person may be appointed as a scrutineer under [section 160](#DLM309803), [172](#DLM309843), [174F](#DLM309869), [175](#DLM309874), or [183](#DLM310008), or any regulations made under this Act, if that person is not—
+
+- (a) a member of Parliament; or
+- (b) a candidate.
+
+(2) Before acting, a scrutineer must declare that they will comply with [section 203](#DLM310085).
+
+(3) The declaration must—
+
+- (a) be in a form that the Electoral Commission has approved; and
+- (b) be witnessed as specified in the form.
+
+<details><summary>Amendment history</summary>
+
+- Section 154A: inserted, on 20 December 2025, by [section 106](../2025/82-electoral-amendment-act-2025.md#LMS1460141) of the Electoral Amendment Act 2025 (2025 No 82).
 
 </details>
 
@@ -7187,13 +7549,14 @@ Commonwealth Electoral Act 1918 (Aust) s 205
 
 (2) The Returning Officer must ensure that there is displayed prominently in every polling place either—
 
-- (a) the name of each political party that submitted a list in accordance with [section 127](#DLM309429) and, under the name of each political party, the names of the political party’s list candidates in the political party’s order of preference (up to a maximum of 65 candidates); or
+- (a) the name of each political party that submitted a list in accordance with [section 127](#DLM309429) and, under the name of each political party, the names of the political party’s list candidates in the political party’s order of preference (up to a maximum of 120 candidates); or
 - (b) copies of the information published under [section 147(3)(a)](#DLM309632).
 
 <details><summary>Amendment history</summary>
 
 - Section 157: substituted, on 28 February 2002, by [section 63](../2002/1-electoral-amendment-act-2002.md#DLM130646) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 157(1)(d): amended, on 21 March 2017, by [section 77(1)](../2017/9-electoral-amendment-act-2017.md#DLM6963843) of the Electoral Amendment Act 2017 (2017 No 9).
+- Section 157(2)(a): amended, on 20 December 2025, by [section 105](../2025/82-electoral-amendment-act-2025.md#LMS1460137) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 157(2)(b): amended, on 21 March 2017, by [section 77(2)](../2017/9-electoral-amendment-act-2017.md#DLM6963843) of the Electoral Amendment Act 2017 (2017 No 9).
 
 </details>
@@ -7279,7 +7642,7 @@ Commonwealth Electoral Act 1918 (Aust) s 205
 
 <a id="DLM309803"></a>
 
-#### 160 Scrutineers
+#### 160 Scrutineers for polling places
 
 (1) Each constituency candidate may appoint 1 or more scrutineers for each polling place at any election.
 
@@ -7290,12 +7653,9 @@ Commonwealth Electoral Act 1918 (Aust) s 205
 - (a) must be in writing; and
 - (b) must be signed by the constituency candidate or, as the case requires, the secretary of the party.
 
-(4) Every scrutineer must, before being allowed to act, declare that he or she will comply with [section 203](#DLM310085).
+(4) *\[Repealed\]*
 
-(4A) The declaration must—
-
-- (a) be in a form that the Electoral Commission has approved; and
-- (b) be witnessed as specified in the form.
+(4A) *\[Repealed\]*
 
 (5) The number of scrutineers for a candidate or for a political party who may be present in a polling place may not exceed the number of issuing officers designated for the polling place.
 
@@ -7303,13 +7663,15 @@ Commonwealth Electoral Act 1918 (Aust) s 205
 
 (7) Nothing in this Act renders it unlawful for a scrutineer to communicate to a person information as to the names of persons who have voted.
 
-(8) No candidate may act as a scrutineer under this section.
+(8) In this section, **polling place** includes an advance polling place.
 
 <details><summary>Amendment history</summary>
 
 - Section 160: substituted, on 28 February 2002, by [section 63](../2002/1-electoral-amendment-act-2002.md#DLM130646) of the Electoral Amendment Act 2002 (2002 No 1).
-- Section 160(4): replaced, on 21 March 2017, by [section 79](../2017/9-electoral-amendment-act-2017.md#DLM6963845) of the Electoral Amendment Act 2017 (2017 No 9).
-- Section 160(4A): inserted, on 21 March 2017, by [section 79](../2017/9-electoral-amendment-act-2017.md#DLM6963845) of the Electoral Amendment Act 2017 (2017 No 9).
+- Section 160 heading: replaced, on 20 December 2025, by [section 107(1)](../2025/82-electoral-amendment-act-2025.md#LMS1460143) of the Electoral Amendment Act 2025 (2025 No 82).
+- Section 160(4): repealed, on 20 December 2025, by [section 107(2)](../2025/82-electoral-amendment-act-2025.md#LMS1460143) of the Electoral Amendment Act 2025 (2025 No 82).
+- Section 160(4A): repealed, on 20 December 2025, by [section 107(2)](../2025/82-electoral-amendment-act-2025.md#LMS1460143) of the Electoral Amendment Act 2025 (2025 No 82).
+- Section 160(8): replaced, on 20 December 2025, by [section 107(3)](../2025/82-electoral-amendment-act-2025.md#LMS1460143) of the Electoral Amendment Act 2025 (2025 No 82).
 
 </details>
 
@@ -7598,6 +7960,100 @@ provided that the ballot paper of any such person shall not be deposited in the 
 
 </details>
 
+### Advance voting
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 20 December 2025, by [section 40](../2025/82-electoral-amendment-act-2025.md#LMS1460012) of the Electoral Amendment Act 2025 (2025 No 82).
+
+</details>
+
+<a id="LMS1563529"></a>
+
+#### 171A Voting in advance of polling day
+
+During the advance polling period for an election in any district, an advance voter may—
+
+- (a) be issued with—
+  - (i) an ordinary ballot paper for the election under [section 167](#DLM309828) if the rolls can be marked (either manually or by electronic means) to indicate the person has applied to vote; or
+  - (ii) special vote ballot papers under [section 172](#DLM309843) in any other case; and
+- (b) vote at the election.
+
+<details><summary>Amendment history</summary>
+
+- Section 171A: inserted, on 20 December 2025, by [section 40](../2025/82-electoral-amendment-act-2025.md#LMS1460012) of the Electoral Amendment Act 2025 (2025 No 82).
+
+</details>
+
+<a id="LMS1563530"></a>
+
+#### 171B Advance polling period
+
+The **advance polling period** for an election in any district is the period of 12 consecutive days ending with the close of the day before polling day.
+
+<details><summary>Amendment history</summary>
+
+- Section 171B: inserted, on 20 December 2025, by [section 40](../2025/82-electoral-amendment-act-2025.md#LMS1460012) of the Electoral Amendment Act 2025 (2025 No 82).
+
+</details>
+
+<a id="LMS1563532"></a>
+
+#### 171C Advance polling period may be shortened or extended if unforeseen or unavoidable disruption occurs before commencement of advance polling period
+
+(1) This section applies if, before the commencement of the advance polling period, there is an unforeseen or unavoidable disruption in any electoral district or districts.
+
+(2) The Chief Electoral Officer may direct that the advance polling period in the electoral district or districts be—
+
+- (a) shortened to fewer than 12 consecutive days before polling day; or
+- (b) extended to more than 12 consecutive days before polling day.
+
+(3) Before making a direction under subsection (2), the Chief Electoral Officer must—
+
+- (a) consult—
+  - (i) the Prime Minister; and
+  - (ii) the Leader of the Opposition; and
+  - (iii) any person or organisation that in the Chief Electoral Officer’s opinion is able to give information about the scale and duration of the unforeseen or unavoidable disruption; and
+- (b) be satisfied that the direction is necessary in all of the circumstances.
+
+(4) The Chief Electoral Officer must, as soon as is reasonably practicable after making a direction under subsection (2), give public notice of the direction in any manner that the Chief Electoral Officer considers appropriate.
+
+(5) In this section and [section 171E](#LMS1563534), **unforeseen or unavoidable disruption** has the same meaning as that given in [section 195](#DLM310056) for [sections 195A](#LMS323969), [195B](#LMS323973), and [195D](#LMS323975).
+
+<details><summary>Amendment history</summary>
+
+- Section 171C: inserted, on 20 December 2025, by [section 40](../2025/82-electoral-amendment-act-2025.md#LMS1460012) of the Electoral Amendment Act 2025 (2025 No 82).
+
+</details>
+
+<a id="LMS1563533"></a>
+
+#### 171D Matters Chief Electoral Officer must have regard to when exercising discretion under section 171C
+
+The Chief Electoral Officer must have regard to the following matters when considering whether to exercise the discretion under [section 171C](#LMS1563532):
+
+- (a) the need to ensure the safety of voters and electoral officials; and
+- (b) the need to ensure that the election process is free from corrupt or illegal practices; and
+- (c) the need to ensure that the election process is concluded in a timely and expeditious manner.
+
+<details><summary>Amendment history</summary>
+
+- Section 171D: inserted, on 20 December 2025, by [section 40](../2025/82-electoral-amendment-act-2025.md#LMS1460012) of the Electoral Amendment Act 2025 (2025 No 82).
+
+</details>
+
+<a id="LMS1563534"></a>
+
+#### 171E Advance polling period may be curtailed if unforeseen or unavoidable disruption occurs after commencement of advance polling period
+
+The advance polling period in [section 171B](#LMS1563530) may be curtailed under [section 195B](#LMS323973) if an unforeseen or unavoidable disruption occurs after the commencement of the advance polling period.
+
+<details><summary>Amendment history</summary>
+
+- Section 171E: inserted, on 20 December 2025, by [section 40](../2025/82-electoral-amendment-act-2025.md#LMS1460012) of the Electoral Amendment Act 2025 (2025 No 82).
+
+</details>
+
 ### Special voting
 
 <a id="DLM309843"></a>
@@ -7614,16 +8070,13 @@ provided that the ballot paper of any such person shall not be deposited in the 
 
 (4) Each constituency candidate may, in writing, appoint 1 or more scrutineers to be present at the office of the Electoral Commission when the Commission is performing its duties in relation to special vote declarations for the district.
 
-(5) Every scrutineer must, before being allowed to act, declare that he or she will comply with [section 203](#DLM310085).
+(5) *\[Repealed\]*
 
-(5A) The declaration must—
-
-- (a) be in a form that the Electoral Commission has approved; and
-- (b) be witnessed as specified in the form.
+(5A) *\[Repealed\]*
 
 (6) If a constituency candidate appoints more than 1 scrutineer under subsection (4), not more than 1 scrutineer for that candidate may be present at any time at the office of the Electoral Commission when the Commission is performing its duties in relation to special vote declarations for the district.
 
-(7) No candidate shall act as scrutineer under this section.
+(7) *\[Repealed\]*
 
 (8) Subject to the provisions of this section and [section 61](#DLM308567), and to the provisions of any regulations made for the purposes of this section, all the provisions of this Act shall, as far as applicable and with the necessary modifications, apply with respect to voting by special voters and to their votes.
 
@@ -7634,9 +8087,10 @@ provided that the ballot paper of any such person shall not be deposited in the 
 - Section 172(3A): inserted, on 6 December 1995, by [section 50](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370857) of the Electoral Amendment Act (No 2) 1995 (1995 No 61).
 - Section 172(3A): amended, on 28 February 2002, by [section 101(1)](../2002/1-electoral-amendment-act-2002.md#DLM131138) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 172(4): replaced, on 21 March 2017, by [section 81(1)](../2017/9-electoral-amendment-act-2017.md#DLM6963847) of the Electoral Amendment Act 2017 (2017 No 9).
-- Section 172(5): replaced, on 21 March 2017, by [section 81(2)](../2017/9-electoral-amendment-act-2017.md#DLM6963847) of the Electoral Amendment Act 2017 (2017 No 9).
-- Section 172(5A): inserted, on 21 March 2017, by [section 81(2)](../2017/9-electoral-amendment-act-2017.md#DLM6963847) of the Electoral Amendment Act 2017 (2017 No 9).
+- Section 172(5): repealed, on 20 December 2025, by [section 108](../2025/82-electoral-amendment-act-2025.md#LMS1460144) of the Electoral Amendment Act 2025 (2025 No 82).
+- Section 172(5A): repealed, on 20 December 2025, by [section 108](../2025/82-electoral-amendment-act-2025.md#LMS1460144) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 172(6): replaced, on 21 March 2017, by [section 81(3)](../2017/9-electoral-amendment-act-2017.md#DLM6963847) of the Electoral Amendment Act 2017 (2017 No 9).
+- Section 172(7): repealed, on 20 December 2025, by [section 108](../2025/82-electoral-amendment-act-2025.md#LMS1460144) of the Electoral Amendment Act 2025 (2025 No 82).
 
 </details>
 
@@ -7663,6 +8117,25 @@ provided that the ballot paper of any such person shall not be deposited in the 
 </details>
 
 *\[Repealed\]*
+
+<a id="LMS1564440"></a>
+
+#### 173B Determining whether special voter qualified to vote
+
+(1) The Electoral Commission must, in accordance with any regulations made under this Act, examine each declaration made by a person in respect of a special vote to determine whether the person is qualified to vote.
+
+(2) An examination under subsection (1) may be commenced before—
+
+- (a) the close of polling:
+- (b) the scrutiny of the rolls under [section 175](#DLM309874).
+
+(3) Every scrutineer appointed under [section 172(4)](#DLM309843) may be present at the office of the Electoral Commission during an examination under subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 173B: inserted, on 20 December 2025, by [section 127](../2025/82-electoral-amendment-act-2025.md#LMS1460178) of the Electoral Amendment Act 2025 (2025 No 82).
+
+</details>
 
 ### Preliminary count of votes
 
@@ -7763,10 +8236,7 @@ provided that the ballot paper of any such person shall not be deposited in the 
 
 #### 174C Preliminary count of early votes
 
-(1) In this section and in [sections 174D to 174G](#DLM309865), **early votes** means special votes that—
-
-- (a) are delivered or sent to the Returning Officer on or before polling day; and
-- (b) were, in accordance with regulations made under this Act, issued in substantially the same manner as ordinary ballot papers are issued under [section 167](#DLM309828).
+(1) In this section and in [sections 174D to 174G](#DLM309865), **early votes** means votes cast by advance voters who have been issued with ordinary ballot papers under [section 167](#DLM309828).
 
 (2) The Returning Officer must, in the presence of any scrutineers appointed under [section 174F](#DLM309869) and any of the Returning Officer’s assistants, but of no other person, conduct (either manually or by electronic means), in accordance with this section, a preliminary count of early votes.
 
@@ -7793,6 +8263,7 @@ provided that the ballot paper of any such person shall not be deposited in the 
 <details><summary>Amendment history</summary>
 
 - Section 174C: inserted, on 28 February 2002, by [section 67(1)](../2002/1-electoral-amendment-act-2002.md#DLM130658) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 174C(1): replaced, on 20 December 2025, by [section 41](../2025/82-electoral-amendment-act-2025.md#LMS1460014) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 174C(2): amended, on 21 March 2017, by [section 82(1)](../2017/9-electoral-amendment-act-2017.md#DLM6963848) of the Electoral Amendment Act 2017 (2017 No 9).
 - Section 174C(5)(a): replaced, on 21 March 2017, by [section 82(2)](../2017/9-electoral-amendment-act-2017.md#DLM6963848) of the Electoral Amendment Act 2017 (2017 No 9).
 - Section 174C(5)(b): amended, on 21 March 2017, by [section 82(3)](../2017/9-electoral-amendment-act-2017.md#DLM6963848) of the Electoral Amendment Act 2017 (2017 No 9).
@@ -7857,12 +8328,9 @@ provided that the ballot paper of any such person shall not be deposited in the 
 - (a) must be in writing; and
 - (b) must be signed by the constituency candidate.
 
-(3) Every scrutineer must, before being allowed to act, declare that he or she will comply with [section 203](#DLM310085).
+(3) *\[Repealed\]*
 
-(3A) The declaration must—
-
-- (a) be in a form that the Electoral Commission has approved; and
-- (b) be witnessed as specified in the form.
+(3A) *\[Repealed\]*
 
 (4) If the count is conducted before the close of the poll, every scrutineer appointed under this section may enter and be present in the restricted area from the time on polling day that is 30 minutes before the time determined under [section 174C(5)(a)](#DLM309862) for the start of the count until the conclusion of the count.
 
@@ -7876,8 +8344,8 @@ provided that the ballot paper of any such person shall not be deposited in the 
 <details><summary>Amendment history</summary>
 
 - Section 174F: inserted, on 28 February 2002, by [section 67(1)](../2002/1-electoral-amendment-act-2002.md#DLM130658) of the Electoral Amendment Act 2002 (2002 No 1).
-- Section 174F(3): replaced, on 21 March 2017, by [section 84(1)](../2017/9-electoral-amendment-act-2017.md#DLM6963850) of the Electoral Amendment Act 2017 (2017 No 9).
-- Section 174F(3A): inserted, on 21 March 2017, by [section 84(1)](../2017/9-electoral-amendment-act-2017.md#DLM6963850) of the Electoral Amendment Act 2017 (2017 No 9).
+- Section 174F(3): repealed, on 20 December 2025, by [section 109](../2025/82-electoral-amendment-act-2025.md#LMS1460145) of the Electoral Amendment Act 2025 (2025 No 82).
+- Section 174F(3A): repealed, on 20 December 2025, by [section 109](../2025/82-electoral-amendment-act-2025.md#LMS1460145) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 174F(4): amended, on 21 March 2017, by [section 84(2)](../2017/9-electoral-amendment-act-2017.md#DLM6963850) of the Electoral Amendment Act 2017 (2017 No 9).
 
 </details>
@@ -7914,12 +8382,9 @@ provided that the ballot paper of any such person shall not be deposited in the 
 
 (2) Each constituency candidate may appoint 1 or more scrutineers to be present at the scrutiny of the rolls.
 
-(3) Every scrutineer must, before being allowed to act, declare that he or she will comply with [section 203](#DLM310085).
+(3) *\[Repealed\]*
 
-(3A) The declaration must—
-
-- (a) be in a form that the Electoral Commission has approved; and
-- (b) be witnessed as specified in the form.
+(3A) *\[Repealed\]*
 
 (4) Where a constituency candidate appoints more than 1 scrutineer to be present at the scrutiny of the rolls, only 1 scrutineer for that candidate, or such greater number as is permitted by the Returning Officer, shall be present at the scrutiny of the rolls at any time.
 
@@ -7931,7 +8396,7 @@ provided that the ballot paper of any such person shall not be deposited in the 
 - (d) any expert or technician who provides advice or support to the Electoral Commissioner or to the Returning Officer for the purpose of the scrutiny:
 - (e) any scrutineer.
 
-(6) No candidate shall act as scrutineer under this section.
+(6) *\[Repealed\]*
 
 (7) A scrutineer may be appointed under this section electronically.
 
@@ -7940,12 +8405,13 @@ provided that the ballot paper of any such person shall not be deposited in the 
 <details><summary>Amendment history</summary>
 
 - Section 175(2): replaced, on 25 March 2014, by [section 45](../2014/8-electoral-amendment-act-2014.md#DLM5559852) of the Electoral Amendment Act 2014 (2014 No 8).
-- Section 175(3): replaced, on 21 March 2017, by [section 85](../2017/9-electoral-amendment-act-2017.md#DLM6963851) of the Electoral Amendment Act 2017 (2017 No 9).
-- Section 175(3A): inserted, on 21 March 2017, by [section 85](../2017/9-electoral-amendment-act-2017.md#DLM6963851) of the Electoral Amendment Act 2017 (2017 No 9).
+- Section 175(3): repealed, on 20 December 2025, by [section 110](../2025/82-electoral-amendment-act-2025.md#LMS1460146) of the Electoral Amendment Act 2025 (2025 No 82).
+- Section 175(3A): repealed, on 20 December 2025, by [section 110](../2025/82-electoral-amendment-act-2025.md#LMS1460146) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 175(5): substituted, on 28 February 2002, by [section 68(2)](../2002/1-electoral-amendment-act-2002.md#DLM130668) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 175(5)(a): substituted, on 1 October 2010, by [section 32(2)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 175(5)(c): amended, on 1 October 2010, by [section 32(2)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 175(5)(d): amended, on 1 October 2010, by [section 32(2)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 175(6): repealed, on 20 December 2025, by [section 110](../2025/82-electoral-amendment-act-2025.md#LMS1460146) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 175(7): replaced, on 25 March 2014, by [section 45](../2014/8-electoral-amendment-act-2014.md#DLM5559852) of the Electoral Amendment Act 2014 (2014 No 8).
 
 </details>
@@ -8233,16 +8699,13 @@ may appoint 1 or more scrutineers to be present at any such recount.
 
 (3) Any political party listed in the part of the ballot paper that relates to the party vote may appoint 1 or more scrutineers to be present during the allocation of list seats by the Electoral Commission under [sections 191 to 193](#DLM310034).
 
-(4) Every scrutineer must, before being allowed to act, declare that he or she will comply with [section 203](#DLM310085).
+(4) *\[Repealed\]*
 
-(4A) The declaration must—
-
-- (a) be in a form that the Electoral Commission has approved; and
-- (b) be witnessed as specified in the form.
+(4A) *\[Repealed\]*
 
 (5) Where a political party appoints more than 1 scrutineer to be present during the allocation of list seats, only 1 scrutineer for that political party, or such greater number as is permitted by the Electoral Commission, shall be present at any one time.
 
-(6) No candidate shall act as a scrutineer under this section.
+(6) *\[Repealed\]*
 
 (7) *\[Repealed\]*
 
@@ -8250,9 +8713,10 @@ may appoint 1 or more scrutineers to be present at any such recount.
 
 - Section 183: substituted, on 6 December 1995, by [section 61](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370868) of the Electoral Amendment Act (No 2) 1995 (1995 No 61).
 - Section 183(3): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
-- Section 183(4): replaced, on 21 March 2017, by [section 90](../2017/9-electoral-amendment-act-2017.md#DLM6963856) of the Electoral Amendment Act 2017 (2017 No 9).
-- Section 183(4A): inserted, on 21 March 2017, by [section 90](../2017/9-electoral-amendment-act-2017.md#DLM6963856) of the Electoral Amendment Act 2017 (2017 No 9).
+- Section 183(4): repealed, on 20 December 2025, by [section 111](../2025/82-electoral-amendment-act-2025.md#LMS1460147) of the Electoral Amendment Act 2025 (2025 No 82).
+- Section 183(4A): repealed, on 20 December 2025, by [section 111](../2025/82-electoral-amendment-act-2025.md#LMS1460147) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 183(5): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 183(6): repealed, on 20 December 2025, by [section 111](../2025/82-electoral-amendment-act-2025.md#LMS1460147) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 183(7): repealed, on 1 January 2023, by [section 37](../2022/80-electoral-amendment-act-2022.md#LMS722485) of the Electoral Amendment Act 2022 (2022 No 80).
 
 </details>
@@ -8696,11 +9160,12 @@ provided that, before declaring any candidates to be elected under subsection (5
 
 (3) The alternative voting processes referred to in subsection (2) may modify or adapt any requirements, processes, or procedures specified by or prescribed under this Act (for example, the Chief Electoral Officer may extend the polling hours, or extend to voters in New Zealand the procedure for the electronic issue of voting papers that is available to voters outside New Zealand).
 
-(4) In this section, **advance polling place** has the same meaning given to it in [section 197A(10)](#DLM7205937).
+(4) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 195B: inserted, on 11 March 2020, by [section 17](../2020/2-electoral-amendment-act-2020.md#LMS234392) of the Electoral Amendment Act 2020 (2020 No 2).
+- Section 195B(4): repealed, on 20 December 2025, by [section 42](../2025/82-electoral-amendment-act-2025.md#LMS1460015) of the Electoral Amendment Act 2025 (2025 No 82).
 
 </details>
 
@@ -8758,12 +9223,14 @@ If, under [section 195A](#LMS323969), voting at any polling place is adjourned, 
 
 - (a) [section 197(1)(i) and (j)](#DLM310065) applies with all necessary modifications as if references in those paragraphs to any polling place were references to the polling place at which polling has resumed; and
 - (b) [section 197A](#DLM7205937) applies with all necessary modifications as if—
-  - (i) references in that section to an advance voting place were references to the polling place at which polling has resumed; and
-  - (ii) references in that section to a buffer zone for the advance voting place were references to the buffer zone for the polling place at which polling has resumed.
+  - (i) references in that section to an advance polling place were references to the polling place at which polling has resumed; and
+  - (ii) references in that section to a buffer zone for the advance polling place were references to the buffer zone for the polling place at which polling has resumed.
 
 <details><summary>Amendment history</summary>
 
 - Section 195E: inserted, on 11 March 2020, by [section 17](../2020/2-electoral-amendment-act-2020.md#LMS234392) of the Electoral Amendment Act 2020 (2020 No 2).
+- Section 195E(b)(i): amended, on 20 December 2025, by [section 43](../2025/82-electoral-amendment-act-2025.md#LMS1460016) of the Electoral Amendment Act 2025 (2025 No 82).
+- Section 195E(b)(ii): amended, on 20 December 2025, by [section 43](../2025/82-electoral-amendment-act-2025.md#LMS1460016) of the Electoral Amendment Act 2025 (2025 No 82).
 
 </details>
 
@@ -8852,7 +9319,7 @@ If, under [section 195A](#LMS323969), voting at any polling place is adjourned, 
 - (j) subject to any regulations made under this Act, at any time on polling day before the close of the poll, within, or at the entrance to, or in the vicinity of, any polling place,—
   - (i) gives or offers to give any person any written or oral information derived from a main or supplementary roll as to any name or number on the main roll or any supplementary roll being used at the election:
   - (ii) permits or offers to permit any person to examine any copy of the main roll or any supplementary roll being used at the election:
-- (k) in respect of an advance voting place or a buffer zone, as defined in [section 197A(10)](#DLM7205937), does any of the things prohibited in that section.
+- (k) in respect of an advance polling place or a buffer zone, as defined in [section 197A(10)](#DLM7205937), does any of the things prohibited in that section.
 
 (2) It shall be a defence to a prosecution for an offence against subsection (1)(g) that relates to the exhibition in or in view of a public place of a statement, name, emblem, slogan, or logo, if the defendant proves that—
 
@@ -8865,10 +9332,10 @@ If, under [section 195A](#LMS323969), voting at any polling place is adjourned, 
 - (b) the defendant did not operate or permit the operation of systems that cause the statement or material on the web site to be made available, on polling day, to persons other than persons who voluntarily access the web site; and
 - (c) the defendant did not, on polling day, distribute, broadcast, or exhibit in or in view of a public place, or publish, or at any time cause to be published, in an issue of a newspaper or magazine that is first issued on polling day any material promoting or advertising the web site.
 
-(2B) It is a defence to a prosecution for an offence against subsection (1)(k) that relates to the exhibition of a statement, name, emblem, slogan, or logo in an advance voting place or a buffer zone if the defendant proves that—
+(2B) It is a defence to a prosecution for an offence against subsection (1)(k) that relates to the exhibition of a statement, name, emblem, slogan, or logo in an advance polling place or a buffer zone if the defendant proves that—
 
 - (a) the exhibition was inadvertent; and
-- (b) the defendant caused the exhibition to cease as soon as the defendant was notified by the Electoral Commission or a manager of the advance voting place that the exhibition was taking place.
+- (b) the defendant caused the exhibition to cease as soon as the defendant was notified by the Electoral Commission or a manager of the advance polling place that the exhibition was taking place.
 
 (3) Nothing in this section shall apply to any official statement or announcement made or exhibited under the authority of this Act.
 
@@ -8885,9 +9352,11 @@ If, under [section 195A](#LMS323969), voting at any polling place is adjourned, 
 - Section 197(1)(h): amended, on 6 December 1995, by [section 69(2)](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370876) of the Electoral Amendment Act (No 2) 1995 (1995 No 61).
 - Section 197(1)(i): amended, on 28 February 2002, by [section 101(1)](../2002/1-electoral-amendment-act-2002.md#DLM131138) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 197(1)(k): inserted, on 21 March 2017, by [section 95(2)](../2017/9-electoral-amendment-act-2017.md#DLM6963861) of the Electoral Amendment Act 2017 (2017 No 9).
+- Section 197(1)(k): amended, on 20 December 2025, by [section 44](../2025/82-electoral-amendment-act-2025.md#LMS1460017) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 197(2)(b): amended, on 28 February 2002, by [section 101(1)](../2002/1-electoral-amendment-act-2002.md#DLM131138) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 197(2A): inserted, on 28 February 2002, by [section 80](../2002/1-electoral-amendment-act-2002.md#DLM130688) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 197(2B): inserted, on 21 March 2017, by [section 95(3)](../2017/9-electoral-amendment-act-2017.md#DLM6963861) of the Electoral Amendment Act 2017 (2017 No 9).
+- Section 197(2B): amended, on 20 December 2025, by [section 44](../2025/82-electoral-amendment-act-2025.md#LMS1460017) of the Electoral Amendment Act 2025 (2025 No 82).
 
 </details>
 
@@ -8895,7 +9364,7 @@ If, under [section 195A](#LMS323969), voting at any polling place is adjourned, 
 
 #### 197A Interfering with or influencing advance voters
 
-(1) A person must not do any of the things listed in subsection (2) in an advance voting place or in a buffer zone for that advance voting place while the advance voting place is open for voting.
+(1) A person must not do any of the things listed in subsection (2) in an advance polling place or in a buffer zone for that advance polling place while the advance polling place is open for voting.
 
 (2) A person must not—
 
@@ -8907,7 +9376,7 @@ If, under [section 195A](#LMS323969), voting at any polling place is adjourned, 
   - (iii) a party name, emblem, slogan, or logo; or
   - (iv) any ribbons, streamers, rosettes, or items of a similar nature in party colours.
 
-(3) Despite subsections (1) and (2), a person may do the things allowed by subsections (4) to (7) in an advance voting place or in a buffer zone for that advance voting place while the advance voting place is open for voting.
+(3) Despite subsections (1) and (2), a person may do the things allowed by subsections (4) to (7) in an advance polling place or in a buffer zone for that advance polling place while the advance polling place is open for voting.
 
 (4) A person may make a statement described in subsection (2)(b) if the statement is a publication by radio or television broadcast made by a broadcaster within the meaning of [section 2](../1989/25-broadcasting-act-1989.md#DLM155371) of the Broadcasting Act 1989 of—
 
@@ -8918,7 +9387,7 @@ If, under [section 195A](#LMS323969), voting at any polling place is adjourned, 
 (5) A person may exhibit a statement, party name, emblem, slogan, or logo described in subsection (2)(c) if—
 
 - (a) the statement or thing does not relate specifically to the election campaign; and
-- (b) before the advance voting place is first opened, the statement or thing is exhibited in a fixed position and in relation to the New Zealand or regional or campaign headquarters (not being mobile headquarters) of a political party.
+- (b) before the advance polling place is first opened, the statement or thing is exhibited in a fixed position and in relation to the New Zealand or regional or campaign headquarters (not being mobile headquarters) of a political party.
 
 (6) A person may wear, or display on a vehicle, ribbons, streamers, rosettes, or other items of a similar nature in party colours if the person is not an electoral official.
 
@@ -8926,19 +9395,24 @@ If, under [section 195A](#LMS323969), voting at any polling place is adjourned, 
 
 (8) Nothing in this section applies to an official statement or announcement made or exhibited under the authority of this Act.
 
-(9) The Electoral Commission may, at any time during the period when an advance voting place is maintained, cause to be removed or obliterated from the advance voting place or the buffer zone statements or things referred to in [section 198(1)(a) to (c)](#DLM310072), subject to section 198(2) and (3).
+(9) The Electoral Commission may, at any time during the period when an advance polling place is maintained, cause to be removed or obliterated from the advance polling place or the buffer zone statements or things referred to in [section 198(1)(a) to (c)](#DLM310072), subject to section 198(2) and (3).
 
 (10) In this section,—
 
-**advance voting place** means an office for advance special voters maintained by the Electoral Commission under regulations made under this Act, but does not include other facilities for special voting (for example, special voting facilities at a hospital)
+**buffer zone** means the area within 10 metres of any entrance, or any smaller buffer zone specified by the Electoral Commission for a particular advance polling place
 
-**buffer zone** means the area within 10 metres of any entrance, or any smaller buffer zone specified by the Electoral Commission for a particular advance voting place
-
-**entrance** means an entrance, used by voters, to the area of the advance voting place where voting papers are being issued, and the Electoral Commission may specify an entrance for a particular advance voting place.
+**entrance** means an entrance, used by voters, to the area of the advance polling place where voting papers are being issued, and the Electoral Commission may specify an entrance for a particular advance polling place.
 
 <details><summary>Amendment history</summary>
 
 - Section 197A: inserted, on 21 March 2017, by [section 96](../2017/9-electoral-amendment-act-2017.md#DLM7072007) of the Electoral Amendment Act 2017 (2017 No 9).
+- Section 197A(1): amended, on 20 December 2025, by [section 45(1)](../2025/82-electoral-amendment-act-2025.md#LMS1460021) of the Electoral Amendment Act 2025 (2025 No 82).
+- Section 197A(3): amended, on 20 December 2025, by [section 45(1)](../2025/82-electoral-amendment-act-2025.md#LMS1460021) of the Electoral Amendment Act 2025 (2025 No 82).
+- Section 197A(5)(b): amended, on 20 December 2025, by [section 45(1)](../2025/82-electoral-amendment-act-2025.md#LMS1460021) of the Electoral Amendment Act 2025 (2025 No 82).
+- Section 197A(9): amended, on 20 December 2025, by [section 45(1)](../2025/82-electoral-amendment-act-2025.md#LMS1460021) of the Electoral Amendment Act 2025 (2025 No 82).
+- Section 197A(10) **advance voting place**: repealed, on 20 December 2025, by [section 45(2)](../2025/82-electoral-amendment-act-2025.md#LMS1460021) of the Electoral Amendment Act 2025 (2025 No 82).
+- Section 197A(10) **buffer zone**: amended, on 20 December 2025, by [section 45(3)](../2025/82-electoral-amendment-act-2025.md#LMS1460021) of the Electoral Amendment Act 2025 (2025 No 82).
+- Section 197A(10) **entrance**: amended, on 20 December 2025, by [section 45(4)](../2025/82-electoral-amendment-act-2025.md#LMS1460021) of the Electoral Amendment Act 2025 (2025 No 82).
 
 </details>
 
@@ -9210,9 +9684,9 @@ In this Part, unless the context otherwise requires,—
 - (a) a party secretary:
 - (b) a candidate:
 - (c) a registered promoter:
-- (d) an unregistered promoter who does not incur advertising expenses exceeding $16,700 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)) in relation to election advertisements published during the regulated period.
+- (d) an unregistered promoter who does not incur advertising expenses exceeding the amount published on the Electoral Commission’s internet site under [section 266A](#DLM3491607) in relation to election advertisements published during the regulated period.
 
-(2) The amount in subsection (1)(d) is inclusive of goods and services tax.
+(2) The amount published on the Electoral Commission’s internet site is inclusive of goods and services tax.
 
 (3) Every person who wilfully promotes an election advertisement without being entitled to do so under subsection (1) is guilty of an illegal practice.
 
@@ -9221,7 +9695,8 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 204B: inserted, on 1 January 2011, by [section 7](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926341) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
-- Section 204B(1)(d): amended, on 1 July 2025, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/119-electoral-expenditure-limit-order-2025.md) of the Electoral (Expenditure Limit) Order 2025 (SL 2025/119).
+- Section 204B(1)(d): replaced, on 20 December 2025, by [section 50(1)](../2025/82-electoral-amendment-act-2025.md#LMS1460039) of the Electoral Amendment Act 2025 (2025 No 82).
+- Section 204B(2): replaced, on 20 December 2025, by [section 50(2)](../2025/82-electoral-amendment-act-2025.md#LMS1460039) of the Electoral Amendment Act 2025 (2025 No 82).
 
 </details>
 
@@ -9750,22 +10225,17 @@ Every person is guilty of—
 
 <a id="DLM1867445"></a>
 
-#### 205C Maximum amount of candidate's total election expenses
+#### 205C Maximum amount of candidate’s total election expenses
 
-(1) The total election expenses of a candidate in respect of any regulated period must not exceed—
+(1) The total election expenses of a candidate in respect of any regulated period for a general election must not exceed the amount published on the Electoral Commission’s internet site under [section 266A](#DLM3491607).
 
-- (a) $34,800 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)), in the case of a candidate at a general election; and
-- (b) $69,500 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)), in the case of a candidate at a by-election.
+(2) The total election expenses of a candidate in respect of any regulated period for a by-election must not exceed the amount published on the Electoral Commission’s internet site under [section 266A](#DLM3491607).
 
-(2) The amounts in subsection (1) are inclusive of goods and services tax.
-
-1993 No 87 s 205B (pre-1 January 2011)
+(3) The amounts published on the Electoral Commission’s internet site are inclusive of goods and services tax.
 
 <details><summary>Amendment history</summary>
 
-- Section 205C: substituted, on 1 January 2011, by [section 8](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926387) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
-- Section 205C(1)(a): amended, on 1 July 2025, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/119-electoral-expenditure-limit-order-2025.md) of the Electoral (Expenditure Limit) Order 2025 (SL 2025/119).
-- Section 205C(1)(b): amended, on 1 July 2025, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/119-electoral-expenditure-limit-order-2025.md) of the Electoral (Expenditure Limit) Order 2025 (SL 2025/119).
+- Section 205C: replaced, on 20 December 2025, by [section 51](../2025/82-electoral-amendment-act-2025.md#LMS1460041) of the Electoral Amendment Act 2025 (2025 No 82).
 
 </details>
 
@@ -10071,17 +10541,13 @@ If a candidate considers that there is no relevant information to disclose under
 
 <a id="DLM1867460"></a>
 
-#### 205R Return of candidate's election expenses to be publicly available
+#### 205R Return of candidate’s election expenses to be publicly available
 
-(1) The Electoral Commission may publish, in any manner that the Electoral Commission considers appropriate, every return filed under [section 205K](#DLM1867453).
-
-(2) During the public inspection period, the Electoral Commission must make available for public inspection a copy of every return filed under [section 205K](#DLM1867453).
-
-(3) The Electoral Commission may make inspection under subsection (2) subject to the payment of any charges that may be made under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784).
+During the public inspection period, the Electoral Commission must ensure that every return filed under [section 205K](#DLM1867453) is publicly available (free of charge) on the Electoral Commission’s internet site.
 
 <details><summary>Amendment history</summary>
 
-- Section 205R: substituted, on 1 October 2010, by [section 32(2)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 205R: replaced, on 20 December 2025, by [section 113](../2025/82-electoral-amendment-act-2025.md#LMS1460154) of the Electoral Amendment Act 2025 (2025 No 82).
 
 </details>
 
@@ -10183,25 +10649,20 @@ Every person is guilty of—
 
 <a id="DLM1867468"></a>
 
-#### 206C Maximum amount of party's total election expenses
+#### 206C Maximum amount of party’s total election expenses
 
 (1) If a party is listed in the part of the ballot paper that relates to the party vote, the total election expenses of that party in respect of any regulated period must not exceed—
 
-- (a) $1,480,000 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)); and
-- (b) $34,800 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)) for each electoral district contested by a candidate for the party.
+- (a) the amount published on the Electoral Commission’s internet site under [section 266A](#DLM3491607); and
+- (b) the amount published on the Electoral Commission’s internet site under [section 266A](#DLM3491607) for each electoral district contested by a candidate for the party.
 
-(2) If a party is not listed in the part of the ballot paper that relates to the party vote, the total election expenses of that party in respect of any regulated period must not exceed $34,800 for each electoral district contested by a candidate for the party.
+(2) If a party is not listed in the part of the ballot paper that relates to the party vote, the total election expenses of that party in respect of any regulated period must not exceed the amount published on the Electoral Commission’s internet site under [section 266A](#DLM3491607) for each electoral district contested by a candidate for the party.
 
-(3) The amounts in subsections (1) and (2) are inclusive of goods and services tax.
-
-1993 No 87 s 206B (pre-1 January 2011)
+(3) The amounts published on the Electoral Commission’s internet site are inclusive of goods and services tax.
 
 <details><summary>Amendment history</summary>
 
-- Section 206C: substituted, on 1 January 2011, by [section 12](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926410) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
-- Section 206C(1)(a): amended, on 1 July 2025, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/119-electoral-expenditure-limit-order-2025.md) of the Electoral (Expenditure Limit) Order 2025 (SL 2025/119).
-- Section 206C(1)(b): amended, on 1 July 2025, by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/119-electoral-expenditure-limit-order-2025.md) of the Electoral (Expenditure Limit) Order 2025 (SL 2025/119).
-- Section 206C(2): amended, on 1 July 2025, by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/119-electoral-expenditure-limit-order-2025.md) of the Electoral (Expenditure Limit) Order 2025 (SL 2025/119).
+- Section 206C: replaced, on 20 December 2025, by [section 52](../2025/82-electoral-amendment-act-2025.md#LMS1460043) of the Electoral Amendment Act 2025 (2025 No 82).
 
 </details>
 
@@ -10380,7 +10841,7 @@ Every payment made in respect of any election expenses of a party, other than a 
 (2) The return must be—
 
 - (a) in the form required by the Electoral Commission; and
-- (b) accompanied by an auditor's report obtained under [section 206L](#DLM1867477).
+- (b) accompanied by an auditor’s report obtained under [section 206L](#DLM1867477), if that section applies.
 
 1993 No 87 s 214C(1) (pre-20 December 2007); 2007 No 111 [s 106](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md)
 
@@ -10388,6 +10849,7 @@ Every payment made in respect of any election expenses of a party, other than a 
 
 - Section 206I: inserted, on 1 March 2009, by [section 6](../2009/1-electoral-amendment-act-2009.md#DLM1833631) of the Electoral Amendment Act 2009 (2009 No 1).
 - Section 206I(1): replaced, on 25 March 2014, by [section 31](../2014/8-electoral-amendment-act-2014.md#DLM5559806) of the Electoral Amendment Act 2014 (2014 No 8).
+- Section 206I(2)(b): replaced, on 20 December 2025, by [section 120](../2025/82-electoral-amendment-act-2025.md#LMS1460167) of the Electoral Amendment Act 2025 (2025 No 82).
 
 </details>
 
@@ -10470,6 +10932,8 @@ A person is eligible to be appointed as an auditor under [section 206J](#DLM1867
 
 #### 206L Auditor's report on return of party's election expenses
 
+(1AAA) This section applies if a party’s return of election expenses shows that the party’s total election expenses exceed $50,000.
+
 (1) A party secretary must, before the Electoral Commission receives the return required by [section 206I](#DLM1867474), obtain from the auditor appointed under [section 206J](#DLM1867475) a report on the return.
 
 (2) The auditor must state in the report—
@@ -10496,6 +10960,7 @@ A person is eligible to be appointed as an auditor under [section 206J](#DLM1867
 <details><summary>Amendment history</summary>
 
 - Section 206L: inserted, on 1 March 2009, by [section 6](../2009/1-electoral-amendment-act-2009.md#DLM1833631) of the Electoral Amendment Act 2009 (2009 No 1).
+- Section 206L(1AAA): inserted, on 20 December 2025, by [section 121](../2025/82-electoral-amendment-act-2025.md#LMS1460168) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 206L(2)(a): amended, on 17 August 2011, by [section 23](../2011/57-electoral-administration-amendment-act-2011.md#DLM3649606) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 
 </details>
@@ -10608,22 +11073,18 @@ If a party secretary considers that there is no relevant information to disclose
 
 <a id="DLM1867482"></a>
 
-#### 206Q Return of party's election expenses and return of party’s allocation expenses to be publicly available
+#### 206Q Return of party’s election expenses and return of party’s allocation expenses to be publicly available
 
-(1) The Electoral Commission may publish, in any manner that the Electoral Commission considers appropriate, every return and every accompanying auditor's report filed under [section 206I](#DLM1867474) or [206IA](#DLM7205964).
+During the public inspection period, the Electoral Commission must ensure that the following are publicly available (free of charge) on the Electoral Commission’s internet site:
 
-(2) During the public inspection period, the Electoral Commission must make available for public inspection a copy of every return and report referred to in subsection (1).
-
-(3) The Electoral Commission may make inspection under subsection (2) subject to the payment of any charges that may be made under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784).
-
-1993 No 87 s 214J(1), (2)(a) (pre-20 December 2007); 2007 No 111 [s 112](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md)
+- (a) a return filed under [section 206I](#DLM1867474); and
+- (b) an auditor’s report obtained under [section 206L](#DLM1867477) accompanying the return referred to in paragraph (a); and
+- (c) a return filed under [section 206IA](#DLM7205964); and
+- (d) an auditor’s report obtained under [section 206LA](#DLM7205967) accompanying the return referred to in paragraph (c).
 
 <details><summary>Amendment history</summary>
 
-- Section 206Q: inserted, on 1 March 2009, by [section 6](../2009/1-electoral-amendment-act-2009.md#DLM1833631) of the Electoral Amendment Act 2009 (2009 No 1).
-- Section 206Q heading: amended, on 21 March 2017, by [section 104(1)](../2017/9-electoral-amendment-act-2017.md#DLM7072024) of the Electoral Amendment Act 2017 (2017 No 9).
-- Section 206Q(1): amended, on 21 March 2017, by [section 104(2)](../2017/9-electoral-amendment-act-2017.md#DLM7072024) of the Electoral Amendment Act 2017 (2017 No 9).
-- Section 206Q compare note: amended, on 1 October 2010, by [section 14](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469758) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 206Q: replaced, on 20 December 2025, by [section 114](../2025/82-electoral-amendment-act-2025.md#LMS1460156) of the Electoral Amendment Act 2025 (2025 No 82).
 
 </details>
 
@@ -10714,16 +11175,15 @@ Every person is guilty of—
 
 <a id="DLM3489721"></a>
 
-#### 206V Maximum amount of registered promoter's total election expenses
+#### 206V Maximum amount of registered promoter’s total election expenses
 
-(1) The total election expenses of a registered promoter in respect of any regulated period must not exceed $417,000 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)).
+(1) The total election expenses of a registered promoter in respect of any regulated period must not exceed the amount published on the Electoral Commission’s internet site under [section 266A](#DLM3491607).
 
-(2) The amount in subsection (1) is inclusive of goods and services tax.
+(2) The amount published on the Electoral Commission’s internet site is inclusive of goods and services tax.
 
 <details><summary>Amendment history</summary>
 
-- Section 206V: inserted, on 1 January 2011, by [section 15](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM3383735) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
-- Section 206V(1): amended, on 1 July 2025, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/119-electoral-expenditure-limit-order-2025.md) of the Electoral (Expenditure Limit) Order 2025 (SL 2025/119).
+- Section 206V: replaced, on 20 December 2025, by [section 53](../2025/82-electoral-amendment-act-2025.md#LMS1460045) of the Electoral Amendment Act 2025 (2025 No 82).
 
 </details>
 
@@ -10964,19 +11424,13 @@ Every person is guilty of—
 
 <a id="DLM3489733"></a>
 
-#### 206ZH Return of registered promoter's election expenses to be publicly available
+#### 206ZH Return of registered promoter’s election expenses to be publicly available
 
-(1) The Electoral Commission may publish, in any manner that the Electoral Commission considers appropriate, every return filed under [section 206ZC](#DLM3489728).
-
-(2) During the public inspection period, the Electoral Commission must make available for public inspection a copy of every return filed under [section 206ZC](#DLM3489728).
-
-(3) The Electoral Commission may make inspection under subsection (2) subject to the payment of any charges that may be made under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784).
-
-2007 No 111 [s 133](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md)
+During the public inspection period, the Electoral Commission must ensure that every return filed under [section 206ZC](#DLM3489728) is publicly available (free of charge) on the Electoral Commission’s internet site.
 
 <details><summary>Amendment history</summary>
 
-- Section 206ZH: inserted, on 1 January 2011, by [section 15](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM3383735) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 206ZH: replaced, on 20 December 2025, by [section 115](../2025/82-electoral-amendment-act-2025.md#LMS1460158) of the Electoral Amendment Act 2025 (2025 No 82).
 
 </details>
 
@@ -11864,23 +12318,11 @@ If a candidate considers that there is no relevant information to disclose under
 
 #### 209E Return of candidate donations to be publicly available
 
-(1) The Electoral Commission may publish, in any manner that the Electoral Commission considers appropriate, every return filed under [section 209](#DLM310302).
-
-(2) *\[Repealed\]*
-
-(3) During the public inspection period, the Electoral Commission must make available for public inspection a copy of every return filed under [section 209](#DLM310302).
-
-(4) The Electoral Commission may make inspection under subsection (3) subject to the payment of any charges that may be made under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784).
-
-2007 No 111 [s 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md)
+During the public inspection period, the Electoral Commission must ensure that every return filed under [section 209](#DLM310302) is publicly available (free of charge) on the Electoral Commission’s internet site.
 
 <details><summary>Amendment history</summary>
 
-- Section 209E: inserted, on 1 March 2009, by [section 6](../2009/1-electoral-amendment-act-2009.md#DLM1833631) of the Electoral Amendment Act 2009 (2009 No 1).
-- Section 209E(1): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
-- Section 209E(2): repealed, on 1 October 2010, by [section 32(2)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
-- Section 209E(3): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
-- Section 209E(4): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 209E: replaced, on 20 December 2025, by [section 116](../2025/82-electoral-amendment-act-2025.md#LMS1460160) of the Electoral Amendment Act 2025 (2025 No 82).
 
 </details>
 
@@ -11982,7 +12424,13 @@ If a candidate considers that there is no relevant information to disclose under
 - (b) be in the form required by the Electoral Commission; and
 - (c) be accompanied by an auditor’s report, if an auditor’s report is required to be obtained under [section 210A](#DLM310311).
 
-(8) Despite anything in subsection (1), if a party secretary is required to file under that subsection a return of party donations that relates to the year in which the party became registered, that return is to relate to the period beginning with the date of registration of the party and ending with 31 December of that year.
+(8) Despite anything in subsection (1),—
+
+- (a) if a party secretary is required to file under that subsection a return of party donations that relates to the year in which the party became registered, that return is to relate to the period beginning with the date of registration of the party and ending on 31 December of that year:
+- (b) if a party secretary is required to file under that subsection a return of party donations that relates to the year in which the party’s registration was cancelled, that return is to relate to the period beginning on 1 January of that year and ending on the date of cancellation of the party’s registration:
+- (c) if a party secretary is required to file under that subsection a return of party donations that relates to the year in which the party became registered and the party’s registration was cancelled, that return is to relate to the period beginning with the date of registration of the party and ending on the date of cancellation of the party’s registration.
+
+(8A) The cancellation of a party’s registration before the close of 30 April in any year does not release the party secretary, or the person who most recently held that position, from the requirement under this section to file a return of party donations for the preceding year.
 
 (9) In this section, **year** means the period of 12 months starting on 1 January and ending with the close of 31 December.
 
@@ -12015,6 +12463,8 @@ If a candidate considers that there is no relevant information to disclose under
 - Section 210(6B): inserted, on 1 January 2023, by [section 6(3)](../2022/80-electoral-amendment-act-2022.md#LMS722409) of the Electoral Amendment Act 2022 (2022 No 80).
 - Section 210(7): replaced, on 25 March 2014, by [section 38(6)](../2014/8-electoral-amendment-act-2014.md#DLM5559816) of the Electoral Amendment Act 2014 (2014 No 8).
 - Section 210(7)(c): replaced, on 1 January 2023, by [section 6(4)](../2022/80-electoral-amendment-act-2022.md#LMS722409) of the Electoral Amendment Act 2022 (2022 No 80).
+- Section 210(8): replaced, on 20 December 2025, by [section 124](../2025/82-electoral-amendment-act-2025.md#LMS1460173) of the Electoral Amendment Act 2025 (2025 No 82).
+- Section 210(8A): inserted, on 20 December 2025, by [section 124](../2025/82-electoral-amendment-act-2025.md#LMS1460173) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 210(9): inserted, on 25 March 2014, by [section 38(7)](../2014/8-electoral-amendment-act-2014.md#DLM5559816) of the Electoral Amendment Act 2014 (2014 No 8).
 
 </details>
@@ -12193,21 +12643,15 @@ If a party secretary considers that there is no relevant information to disclose
 
 #### 210F Return of party donations to be publicly available
 
-(1) The Electoral Commission may publish, in any manner that the Electoral Commission considers appropriate, the following returns and reports:
+During the public inspection period, the Electoral Commission must ensure that the following are publicly available (free of charge) on the Electoral Commission’s internet site:
 
 - (a) a return filed under [section 210](#DLM310304); and
-- (b) a report obtained under [section 210A](#DLM310311) accompanying the return referred to in paragraph (a); and
+- (b) an auditor’s report obtained under [section 210A](#DLM310311) accompanying the return referred to in paragraph (a); and
 - (c) a return filed under [section 210C](#DLM1868348).
-
-(2) During the public inspection period, the Electoral Commission must make available for public inspection a copy of every return and report referred to in subsection (1).
-
-(3) The Electoral Commission may make inspection under subsection (2) subject to the payment of any charges that may be made under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784).
-
-2007 No 111 [s 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md)
 
 <details><summary>Amendment history</summary>
 
-- Section 210F: inserted, on 1 March 2009, by [section 6](../2009/1-electoral-amendment-act-2009.md#DLM1833631) of the Electoral Amendment Act 2009 (2009 No 1).
+- Section 210F: replaced, on 20 December 2025, by [section 117](../2025/82-electoral-amendment-act-2025.md#LMS1460162) of the Electoral Amendment Act 2025 (2025 No 82).
 
 </details>
 
@@ -12240,6 +12684,11 @@ If a party secretary considers that there is no relevant information to disclose
 
 (4) No annual financial statements that are in respect of any period before 1 January 2023 are required to be provided to the Electoral Commission under this section.
 
+(4A) If a party’s registration is cancelled in any year, the secretary of the party, or the person who most recently held that position, must provide to the Electoral Commission a copy of—
+
+- (a) the party’s annual financial statements next due under this section as if the party’s registration had not been cancelled; or
+- (b) the financial statements of the party for the period commencing on the day after the party’s last balance date and ending on the date of cancellation of the party’s registration.
+
 (5) In this section,—
 
 **default balance date** means 31 March in any year
@@ -12251,6 +12700,7 @@ If a party secretary considers that there is no relevant information to disclose
 <details><summary>Amendment history</summary>
 
 - Section 210G: inserted, on 1 January 2023, by [section 29](../2022/80-electoral-amendment-act-2022.md#LMS722476) of the Electoral Amendment Act 2022 (2022 No 80).
+- Section 210G(4A): inserted, on 20 December 2025, by [section 125](../2025/82-electoral-amendment-act-2025.md#LMS1460174) of the Electoral Amendment Act 2025 (2025 No 82).
 
 </details>
 
@@ -12556,7 +13006,13 @@ A person who enters into an agreement, arrangement, or understanding with any ot
 
 (6) In this section, **year** means the period of 12 months starting on 1 January and ending with the close of 31 December.
 
-(7) Despite anything in subsection (1), if a party secretary is required to file under that subsection a return of party loans that relates to the year in which the party became registered, that return is to relate to the period beginning with the date of registration of the party and ending with 31 December of that year.
+(7) Despite anything in subsection (1),—
+
+- (a) if a party secretary is required to file under that subsection a return of party loans that relates to the year in which the party became registered, that return is to relate to the period beginning with the date of registration of the party and ending on 31 December of that year:
+- (b) if a party secretary is required to file under that subsection a return of party loans that relates to the year in which the party’s registration was cancelled, that return is to relate to the period beginning on 1 January of that year and ending on the date of cancellation of the party’s registration:
+- (c) if a party secretary is required to file under that subsection a return of party loans that relates to the year in which the party became registered and the party’s registration was cancelled, that return is to relate to the period beginning with the date of registration of the party and ending on the date of cancellation of the party’s registration.
+
+(8) The cancellation of a party’s registration before the close of 30 April in any year does not release the party secretary, or the person who most recently held that position, from the requirement under this section to file a return of party loans for the preceding year.
 
 <details><summary>Amendment history</summary>
 
@@ -12565,6 +13021,8 @@ A person who enters into an agreement, arrangement, or understanding with any ot
 - Section 214C(1): amended, on 1 January 2023, by [section 13(2)](../2022/80-electoral-amendment-act-2022.md#LMS722428) of the Electoral Amendment Act 2022 (2022 No 80).
 - Section 214C(1)(a)(ii)(B): amended, on 1 January 2023, by [section 13(2)](../2022/80-electoral-amendment-act-2022.md#LMS722428) of the Electoral Amendment Act 2022 (2022 No 80).
 - Section 214C(5): amended, on 1 January 2023, by [section 13(2)](../2022/80-electoral-amendment-act-2022.md#LMS722428) of the Electoral Amendment Act 2022 (2022 No 80).
+- Section 214C(7): replaced, on 20 December 2025, by [section 126](../2025/82-electoral-amendment-act-2025.md#LMS1460175) of the Electoral Amendment Act 2025 (2025 No 82).
+- Section 214C(8): inserted, on 20 December 2025, by [section 126](../2025/82-electoral-amendment-act-2025.md#LMS1460175) of the Electoral Amendment Act 2025 (2025 No 82).
 
 </details>
 
@@ -12799,22 +13257,16 @@ If a candidate considers that there is no relevant information to disclose under
 
 #### 214J Returns of loans to be publicly available
 
-(1) The Electoral Commission may publish, in any manner that the Electoral Commission considers appropriate, the following returns and reports:
+During the public inspection period, the Electoral Commission must ensure that the following are publicly available (free of charge) on the Electoral Commission’s internet site:
 
 - (a) a return filed under [section 214C](#DLM310356); and
-- (b) a report obtained under [section 214D](#DLM310359) accompanying a return referred to in paragraph (a); and
+- (b) an auditor’s report obtained under [section 214D](#DLM310359) accompanying the return referred to in paragraph (a); and
 - (c) a return filed under [section 214F](#DLM310369); and
 - (d) a return filed under [section 214GA](#LMS807845).
 
-(2) During the public inspection period, the Electoral Commission must make available for public inspection a copy of every return and report referred to in subsection (1).
-
-(3) The Electoral Commission may make inspection under subsection (2) subject to the payment of any charges that may be made under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784).
-
 <details><summary>Amendment history</summary>
 
-- Section 214J: inserted, on 25 March 2014, by [section 41](../2014/8-electoral-amendment-act-2014.md#DLM5559820) of the Electoral Amendment Act 2014 (2014 No 8).
-- Section 214J heading: replaced, on 1 January 2023, by [section 20(1)](../2022/80-electoral-amendment-act-2022.md#LMS722438) of the Electoral Amendment Act 2022 (2022 No 80).
-- Section 214J(1)(d): inserted, on 1 January 2023, by [section 20(2)](../2022/80-electoral-amendment-act-2022.md#LMS722438) of the Electoral Amendment Act 2022 (2022 No 80).
+- Section 214J: replaced, on 20 December 2025, by [section 118](../2025/82-electoral-amendment-act-2025.md#LMS1460164) of the Electoral Amendment Act 2025 (2025 No 82).
 
 </details>
 
@@ -12879,18 +13331,35 @@ If a candidate considers that there is no relevant information to disclose under
 
 (1) Every person is guilty of a corrupt practice who commits the offence of bribery.
 
-(2) Every person commits the offence of bribery who, directly or indirectly, by himself or herself or by any other person on his or her behalf—
+(2) A person commits the offence of bribery if the person directly, indirectly, or by an agent—
 
-- (a) gives any money or procures any office to or for any voter, or to or for any other person on behalf of any voter, or to or for any other person, in order to induce any voter to vote or refrain from voting; or
-- (b) corruptly does any such act as aforesaid on account of any voter having voted or refrained from voting; or
-- (c) makes any such gift or procurement as aforesaid to or for any person in order to induce that person to procure, or endeavour to procure, the return of any person or candidates at an election or the vote of any voter,—
-
-or who, upon or in consequence of any such gift or procurement as aforesaid, procures, or engages, promises, or endeavours to procure, the return of any person or candidates at any election or the vote of any voter.
+- (a) gives any money to, or procures any benefit for, a voter to induce the voter to—
+  - (i) vote or refrain from voting; or
+  - (ii) refrain from registering as an elector of an electoral district; or
+  - (iii) register on the roll for a General electoral district and not a Māori electoral district, or register on the roll for a Māori electoral district and not a General electoral district; or
+- (b) gives any money to, or procures any benefit for, another person on behalf of any voter to induce the voter to—
+  - (i) vote or refrain from voting; or
+  - (ii) refrain from registering as an elector of an electoral district; or
+  - (iii) register on the roll for a General electoral district and not a Māori electoral district, or register on the roll for a Māori electoral district and not a General electoral district; or
+- (c) gives any money to, or procures any benefit for, any person for that person to induce any voter to—
+  - (i) vote or refrain from voting; or
+  - (ii) refrain from registering as an elector of an electoral district; or
+  - (iii) register on the roll for a General electoral district and not a Māori electoral district, or register on the roll for a Māori electoral district and not a General electoral district; or
+- (d) gives any money to, or procures any benefit for, any person, corruptly, on account of any voter having—
+  - (i) voted or refrained from voting; or
+  - (ii) refrained from registering as an elector of an electoral district; or
+  - (iii) registered on the roll for a General electoral district and not a Māori electoral district, or registered on the roll for a Māori electoral district and not a General electoral district; or
+- (e) gives any money to, or procures any benefit for, any other person to induce the other person to procure—
+  - (i) the return of any candidate or candidates at an election; or
+  - (ii) the vote of any voter; or
+- (f) receives any money, or obtains any benefit, for procuring or agreeing to procure—
+  - (i) the return of any candidate or candidates at an election; or
+  - (ii) the vote of any voter.
 
 (3) For the purposes of this section,—
 
 - (a) references to giving money shall include references to giving, lending, agreeing to give or lend, offering, promising, or promising to procure or endeavour to procure, any money or valuable consideration:
-- (b) references to procuring any office shall include references to giving, procuring, agreeing to give or procure, offering, promising, or promising to procure or to endeavour to procure, any office, place, or employment.
+- (b) references to procuring any benefit shall include references to giving, procuring, agreeing to give or procure, offering, promising, or promising to procure or to endeavour to procure, any office, place, or employment.
 
 (4) Every person commits the offence of bribery who—
 
@@ -12899,13 +13368,39 @@ or who, upon or in consequence of any such gift or procurement as aforesaid, pro
 
 (5) The foregoing provisions of this section shall not extend or be construed to extend to any money paid or agreed to be paid for or on account of any legal expenses incurred in good faith at or concerning an election.
 
-(6) A voter commits the offence of bribery if before or during an election he or she directly or indirectly, by himself or herself or by any other person on his or her behalf, receives, or agrees or contracts for, any money, gift, loan, or valuable consideration, office, place, or employment for himself or herself or for any other person for voting or agreeing to vote or for refraining or agreeing to refrain from voting.
+(6) A person commits the offence of bribery if the person directly, indirectly, or by an agent receives, or agrees to receive, any money, benefit, office, place, or employment for themselves, or any other person, for—
 
-(7) Every person commits the offence of bribery if after an election he or she directly or indirectly, by himself or herself or by any other person on his or her behalf, receives any money or valuable consideration on account of any person having voted or refrained from voting or having induced any other person to vote or refrain from voting.
+- (a) agreeing to vote, or voting; or
+- (b) agreeing to refrain from voting, or refraining from voting; or
+- (c) agreeing to refrain from registering as an elector of an electoral district, or refraining from registering as an elector of an electoral district; or
+- (d) agreeing to register, or registering, as an elector of a General electoral district and not a Māori electoral district, or as an elector of a Māori electoral district and not a General electoral district; or
+- (e) agreeing to induce, or inducing, a person to—
+  - (i) vote or refrain from voting; or
+  - (ii) refrain from registering as an elector of an electoral district; or
+  - (iii) register on the roll for a General electoral district and not a Māori electoral district, or register on the roll for a Māori electoral district and not a General electoral district.
+
+(7) A person commits the offence of bribery if the person directly, indirectly, or by an agent receives any money or benefit for having, or for any other person having,—
+
+- (a) voted or refrained from voting; or
+- (b) refrained from registering as an elector of an electoral district; or
+- (c) registered on the roll for a General electoral district and not a Māori electoral district, or registered on the roll for a Māori electoral district and not a General electoral district; or
+- (d) induced a person to—
+  - (i) vote or refrain from voting; or
+  - (ii) refrain from registering as an elector of an electoral district; or
+  - (iii) register on the roll for a General electoral district and not a Māori electoral district, or register on the roll for a Māori electoral district and not a General electoral district.
 
 (8) In this section the term **voter** includes any person who has or claims to have a right to vote.
 
 1956 No 107 s 141
+
+<details><summary>Amendment history</summary>
+
+- Section 216(2): replaced, on 20 December 2025, by [section 46(1)](../2025/82-electoral-amendment-act-2025.md#LMS1460023) of the Electoral Amendment Act 2025 (2025 No 82).
+- Section 216(3)(b): amended, on 20 December 2025, by [section 46(2)](../2025/82-electoral-amendment-act-2025.md#LMS1460023) of the Electoral Amendment Act 2025 (2025 No 82).
+- Section 216(6): replaced, on 20 December 2025, by [section 46(3)](../2025/82-electoral-amendment-act-2025.md#LMS1460023) of the Electoral Amendment Act 2025 (2025 No 82).
+- Section 216(7): replaced, on 20 December 2025, by [section 46(4)](../2025/82-electoral-amendment-act-2025.md#LMS1460023) of the Electoral Amendment Act 2025 (2025 No 82).
+
+</details>
 
 <a id="DLM310402"></a>
 
@@ -12913,18 +13408,24 @@ or who, upon or in consequence of any such gift or procurement as aforesaid, pro
 
 (1) Every person is guilty of a corrupt practice who commits the offence of treating.
 
-(2) Every person commits the offence of treating who corruptly, by himself or herself or by any other person on his or her behalf, either before, during, or after an election, directly or indirectly gives or provides, or pays wholly or in part the expense of giving or providing, any food, drink, entertainment, or provision to or for any person—
+(2) A person commits the offence of treating if at any time the person directly, indirectly, or by an agent corruptly gives, provides, or pays (in whole or in part) the expense of giving or providing, any food, drink, entertainment, or other thing to or for a person—
 
-- (a) for the purpose of corruptly influencing that person or any other person to vote or refrain from voting; or
-- (b) for the purpose of procuring himself or herself to be elected; or
-- (c) on account of that person or any other person having voted or refrained from voting, or being about to vote or refrain from voting.
+- (a) for the purpose of influencing that person, or any other person, to—
+  - (i) vote or refrain from voting; or
+  - (ii) refrain from registering as an elector of an electoral district; or
+  - (iii) register on the roll for a General electoral district and not a Māori electoral district, or register on the roll for a Māori electoral district and not a General electoral district; or
+- (b) for the purpose of procuring the vote of that person or any other person; or
+- (c) on account of that person, or any other person, having—
+  - (i) voted or refrained from voting; or
+  - (ii) refrained from registering as an elector of an electoral district; or
+  - (iii) registered on the roll for a General electoral district and not a Māori electoral district, or registered on the roll for a Māori electoral district and not a General electoral district.
 
 (3) Every person commits the offence of treating who, being the holder of a licence for the sale by retail of alcohol (within the meaning of [section 5(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339341) of the Sale and Supply of Alcohol Act 2012), knowingly supplies any food, drink, entertainment, or provision—
 
 - (a) to any person where the supply thereof is demanded for the purpose of treating, or for any corrupt or illegal practice; or
 - (b) to any persons, whether electors or not, for the purpose of procuring the return of a candidate or candidates at an election, and without receiving payment for it at the time when it is supplied.
 
-(4) Every elector who corruptly accepts or takes any such food, drink, entertainment, or provision also commits the offence of treating.
+(4) A person who corruptly accepts or takes any food, drink, entertainment, or other thing in any of the circumstances specified in subsection (2) also commits the offence of treating.
 
 (5) Notwithstanding anything in this section, the provision of a light supper after any election meeting shall be deemed not to constitute the offence of treating.
 
@@ -12932,7 +13433,9 @@ or who, upon or in consequence of any such gift or procurement as aforesaid, pro
 
 <details><summary>Amendment history</summary>
 
+- Section 217(2): replaced, on 20 December 2025, by [section 47(1)](../2025/82-electoral-amendment-act-2025.md#LMS1460024) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 217(3): amended, on 18 December 2013, by [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
+- Section 217(4): replaced, on 20 December 2025, by [section 47(2)](../2025/82-electoral-amendment-act-2025.md#LMS1460024) of the Electoral Amendment Act 2025 (2025 No 82).
 
 </details>
 
@@ -12942,14 +13445,66 @@ or who, upon or in consequence of any such gift or procurement as aforesaid, pro
 
 (1) Every person is guilty of a corrupt practice who commits the offence of undue influence.
 
-(2) Every person commits the offence of undue influence who—
+(2) A person commits the offence of undue influence if the person—
 
-- (a) directly or indirectly, by himself or herself or by any other person on his or her behalf, makes use of or threatens to make use of any force, violence, or restraint, or inflicts or threatens to inflict, by himself or herself or by any other person, any temporal or spiritual injury, damage, harm, or loss upon or against any person, in order to induce or compel that person to vote for or against a particular candidate or party or to vote or refrain from voting, or on account of that person having voted for or against a particular candidate or having voted or refrained from voting; or
-- (b) by abduction, duress, or any fraudulent device or contrivance, impedes or prevents the free exercise of the franchise of an elector, or thereby compels, induces, or prevails upon an elector either to vote or to refrain from voting.
+- (a) directly, indirectly, or by an agent uses, or threatens to use, any force, violence, or restraint, or inflicts or threatens to inflict any injury, damage, harm, or loss upon or against any other person to induce or compel that other person to—
+  - (i) vote or refrain from voting; or
+  - (ii) vote, or refrain from voting, for or against a particular candidate or party; or
+  - (iii) refrain from registering as an elector of an electoral district; or
+  - (iv) register on the roll for a General electoral district and not a Māori electoral district, or register on the roll for a Māori electoral district and not a General electoral district; or
+- (b) directly, indirectly, or by an agent uses, or threatens to use, any force, violence, or restraint, or inflicts or threatens to inflict any injury, damage, harm, or loss upon or against any other person on account of that other person having—
+  - (i) voted or refrained from voting; or
+  - (ii) voted, or refrained from voting, for or against a particular candidate or party; or
+  - (iii) refrained from registering as an elector of an electoral district; or
+  - (iv) registered on the roll for a General electoral district and not a Māori electoral district, or registered on the roll for a Māori electoral district and not a General electoral district; or
+- (c) by abduction, duress, or any fraudulent means—
+  - (i) impedes or prevents the free exercise of the franchise of an elector; or
+  - (ii) compels or induces an elector to vote or to refrain from voting; or
+  - (iii) compels or induces a person to refrain from registering as an elector of an electoral district; or
+  - (iv) compels or induces a person to register on the roll for a General electoral district and not a Māori electoral district, or to register on the roll for a Māori electoral district and not a General electoral district.
 
 1956 No 107 s 143
 
+<details><summary>Amendment history</summary>
+
+- Section 218(2): replaced, on 20 December 2025, by [section 48](../2025/82-electoral-amendment-act-2025.md#LMS1460025) of the Electoral Amendment Act 2025 (2025 No 82).
+
+</details>
+
 ### Illegal practices
+
+<a id="LMS1563699"></a>
+
+#### 218A Providing food, drink, or entertainment around polling places
+
+(1) During any voting period, a person must not provide, free of charge, any food, drink, or entertainment in an area around a polling place knowing that the area is a controlled area.
+
+(2) Subsection (1) does not apply to an entity that in its ordinary course of business provides, free of charge,—
+
+- (a) any food or drink in the controlled area around a polling place:
+- (b) entertainment—
+  - (i) in the controlled area around a polling place; or
+  - (ii) outside the controlled area around a polling place but that may be seen or heard in the controlled area around a polling place.
+
+(3) A person who, without reasonable excuse, contravenes subsection (1) is guilty of an illegal practice.
+
+(4) In this section,—
+
+**controlled area**, in relation to a polling place, means the area within 100 metres of any entrance to the polling place, or any smaller area specified by the Electoral Commission for a particular polling place
+
+**drink** excludes water
+
+**entertainment** includes music
+
+**polling place** includes an advance polling place
+
+**voting period**, in relation to a polling place, means any period during which electors may vote at the polling place.
+
+<details><summary>Amendment history</summary>
+
+- Section 218A: inserted, on 20 December 2025, by [section 49](../2025/82-electoral-amendment-act-2025.md#LMS1460037) of the Electoral Amendment Act 2025 (2025 No 82).
+
+</details>
 
 <a id="DLM1869247"></a>
 
@@ -13746,25 +14301,13 @@ At the conclusion of the trial of an election petition to which [section 258](#D
 
 #### 263 Service of notices
 
-(1) Any notice under this Act may be served on any person by delivering it to that person, and may be delivered to that person either personally or by leaving it at his or her place of residence as stated on the roll or by posting it by registered letter addressed to him or her at that place of residence.
-
-(2) A notice so posted shall be deemed to have been served at the time when the registered letter would in the ordinary course of post be delivered.
-
-(3) Where any notice is sent by registered letter addressed to any person at his or her place of residence as stated on the roll, with a special request that the letter be returned to the sender at the expiration of 15 days if the person to whom the letter is addressed cannot be found, the return of the letter by a person registered as a postal operator under the [Postal Services Act 1998](../1998/2-postal-services-act-1998.md#DLM423257) must be treated as sufficient proof that the person has quitted that place of residence.
-
-(4) **Registered letter** includes any service that—
-
-- (a) provides a system of recorded delivery; and
-- (b) is similar in nature to a registered post service provided by a person registered as a postal operator under the [Postal Services Act 1998](../1998/2-postal-services-act-1998.md#DLM423257).
-
-1956 No 107 s 184
-
 <details><summary>Amendment history</summary>
 
-- Section 263(3): amended, on 1 July 2012, by [section 51(1)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367679) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
-- Section 263(4): inserted, on 1 July 2012, by [section 51(2)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367679) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 263: repealed, on 20 December 2025, by [section 37](../2025/82-electoral-amendment-act-2025.md#LMS1459995) of the Electoral Amendment Act 2025 (2025 No 82).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM310476"></a>
 
@@ -13842,7 +14385,7 @@ At the conclusion of the trial of an election petition to which [section 258](#D
 - (b) the person’s date of birth:
 - (c) the person’s address of residence (if known):
 - (d) the person’s postal address (if known and if different from the address of residence in paragraph (c)):
-- (e) the person’s preferred honorific (if known):
+- (e) the person’s email address or phone numbers (if known):
 - (f) the date at which the information in paragraphs (a) to (e) held by the agency was last provided to the agency.
 
 (3) For the purposes of this section, a **specified agency** means—
@@ -13877,6 +14420,7 @@ At the conclusion of the trial of an election petition to which [section 258](#D
 
 - Section 263B: inserted, on 28 February 2002, by [section 97](../2002/1-electoral-amendment-act-2002.md#DLM131130) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 263B(1): amended, on 1 July 2012, by [section 52(18)(h)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 263B(2)(e): replaced, on 20 December 2025, by [section 23](../2025/82-electoral-amendment-act-2025.md#LMS1459974) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 263B(3)(a): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 263B(3)(b): amended, on 25 March 2014, by [section 45](../2014/8-electoral-amendment-act-2014.md#DLM5559852) of the Electoral Amendment Act 2014 (2014 No 8).
 - Section 263B(3)(c): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
@@ -13920,59 +14464,27 @@ Registrars of Electors shall be exempt from the payment of any court fees in res
 
 #### 266 Validation of irregularities
 
-Where anything is omitted to be done or cannot be done at the time required by or under this Act, or is done before or after that time, or is otherwise irregularly done in matter of form, or sufficient provision is not made by or under this Act, the Governor-General may, by Order in Council published in the *Gazette*, at any time before or after the time within which the thing is required to be done, extend that time, or validate anything so done before or after the time required or so irregularly done in matter of form, or make other provision for the case as he or she thinks fit:
+(1) The Governor-General may, by Order in Council, take any of the actions described in subsection (2) if—
 
-provided that this section shall not apply with respect to the presentation of an election petition or to the giving of security for costs in relation to an election petition.
+- (a) anything is omitted to be done by, at, on, or within the time required by or under this Act or any regulations made under this Act; or
+- (b) anything cannot be done by, at, on, or within the time required by or under this Act or any regulations made under this Act; or
+- (c) anything is done before or after the time required by or under this Act or any regulations made under this Act; or
+- (d) anything is otherwise irregularly done in matter of form; or
+- (e) sufficient provision is not made by or under this Act or any regulations made under this Act.
 
-1956 No 107 s 187
+(2) The actions are,—
 
-<details><summary>Amendment history</summary>
+- (a) at any time before or after the time within which anything is required to be done, to extend that time; or
+- (b) to validate anything done before or after the time required; or
+- (c) to validate anything irregularly done in matter of form; or
+- (d) to make such other provision for the case as the Governor-General thinks fit.
 
-- Section 266: amended, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+(3) Subsection (1) does not apply to—
 
-</details>
+- (a) the presentation of an election petition; or
+- (b) the giving of security for costs in relation to an election petition.
 
-<a id="DLM3491607"></a>
-
-#### 266A Expenditure limits to be adjusted each year by Order in Council
-
-(1) The Governor-General must, by Order in Council made on the recommendation of the Minister, in the manner provided in subsections (2) to (6), adjust the amounts specified in the following provisions:
-
-- (a) [section 204B(1)(d)](#DLM3486963) (which relates to the maximum amount of advertising expenses that may be incurred by an unregistered promoter):
-- (b) [section 205C](#DLM1867445) (which relates to the maximum amount of a candidate's election expenses):
-- (c) [section 206C](#DLM1867468) (which relates to the maximum amount of a party's election expenses):
-- (d) [section 206V](#DLM3489721) (which relates to the maximum amount of a registered promoter's election expenses).
-
-(2) The first Order in Council must—
-
-- (a) come into force on 1 July 2011; and
-- (b) adjust the amount referred to in [section 206C(1)(a)](#DLM1867468) to reflect the movement between the CPI for the quarter ending 30 September 2010 and the CPI for the quarter ending 31 March 2011.
-
-(3) Every subsequent Order in Council must—
-
-- (a) come into force on every following 1 July; and
-- (b) adjust the amounts referred to in subsection (1) to reflect the movement between the CPI for the quarter ending 31 March of the previous year and the CPI for the quarter ending 31 March of the current year.
-
-(4) If after adjustment in accordance with subsection (3)(b) any of the amounts specified in the following sections is not a whole number of hundred dollars, the adjusted amount must be rounded up to the next whole hundred dollars:
-
-- (a) [section 204B(1)(d)](#DLM3486963):
-- (b) [section 205C(1)(a) and (b)](#DLM1867445):
-- (c) [section 206C(1)(b) and (2)](#DLM1867468).
-
-(5) If after adjustment in accordance with subsection (2)(b) or (3)(b) the amount specified in [section 206C(1)(a)](#DLM1867468) or [206V](#DLM3489721) is not a whole number of thousand dollars, the adjusted amount must be rounded up to the next whole thousand dollars.
-
-(6) If an adjusted amount has been rounded up in accordance with subsection (4) or (5), the adjustment to that amount made the following year must be based on the adjusted amount as it was before it was rounded up.
-
-(6A) If in any year a regulated period for a general election or a by-election commences before 1 July and ends on or after that date,—
-
-- (a) the adjustments to the amounts referred to in subsection (1) made by the Order in Council that commences on 1 July of that year do not apply in respect of that election or by-election; and
-- (b) the adjustments to the amounts referred to in subsection (1) made by the Order in Council of the previous year apply to that election or by-election.
-
-(7) In this section, **CPI** means the Consumers Price Index (all groups) published by Statistics New Zealand or, if that index ceases to be published, any measure certified by the Government Statistician as being equivalent to that index.
-
-(8) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
-
-2007 No 111 [s 134](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md)
+(4) An Order in Council made under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104) for publication requirements).
 
 **Example**
 
@@ -13980,16 +14492,67 @@ provided that this section shall not apply with respect to the presentation of a
 | --- | --- | --- |
 | **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
 | **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
-- Section 266A: inserted, on 1 January 2011, by [section 34](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926449) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
-- Section 266A(6A): inserted, on 25 March 2014, by [section 43](../2014/8-electoral-amendment-act-2014.md#DLM5559850) of the Electoral Amendment Act 2014 (2014 No 8).
-- Section 266A(7): replaced, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
-- Section 266A(8): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 266: replaced, on 20 December 2025, by [section 133](../2025/82-electoral-amendment-act-2025.md#LMS1460194) of the Electoral Amendment Act 2025 (2025 No 82).
+
+</details>
+
+<a id="DLM3491607"></a>
+
+#### 266A Expenditure limits to be adjusted each election year
+
+(1) This section applies to the amounts referred to in the following provisions:
+
+- (a) [section 204B(1)(d)](#DLM3486963) (the maximum amount of advertising expenses that may be incurred by an unregistered promoter):
+- (b) [section 205C(1)](#DLM1867445) (the maximum amount of a candidate’s election expenses):
+- (c) [section 206C(1) and (2)](#DLM1867468) (the maximum amount of a party’s election expenses):
+- (d) [section 206V(1)](#DLM3489721) (the maximum amount of a registered promoter’s election expenses).
+
+(2) The amounts must be adjusted on 1 January of each election year by the Electoral Commission.
+
+(3) The first adjustment of the amounts must—
+
+- (a) come into effect on 1 January 2026; and
+- (b) be based on the adjusted amounts as they were before being rounded up for the purpose of the adjustment made on 1 July 2025 (the **2025 unrounded amounts**); and
+- (c) adjust the 2025 unrounded amounts to reflect the percentage movement between the CPI for the quarter ending 31 March 2025 and the CPI for the quarter ending 30 September 2025.
+
+(4) Every subsequent adjustment must—
+
+- (a) come into effect on 1 January of the next election year; and
+- (b) adjust the amounts to reflect the percentage movement between—
+  - (i) the CPI for the quarter ending 30 September of the year preceding the last election year; and
+  - (ii) the CPI for the quarter ending 30 September of the year preceding the election year in which the adjustment is being made.
+
+(5) If, after adjustment in accordance with subsection (3)(c) or (4)(b), an amount is not a whole number of thousand dollars, the adjusted amount must be rounded up to the next whole thousand dollars.
+
+(6) If an adjusted amount has been rounded up in accordance with subsection (5), the adjustment next made to that amount must be based on the adjusted amount as it was before it was rounded up.
+
+(7) Despite subsections (2) to (4), no adjustment is made—
+
+- (a) to an amount if, in respect of the amount, the effect of subsections (5) and (6) is that no adjustment is required; or
+- (b) to any of the amounts if there is no percentage movement upwards between the CPI quarters referred to in subsection (3)(c) or (4)(b).
+
+(8) No later than 31 December in the year preceding an election year, the Electoral Commission must publish on its internet site the amounts applying on 1 January of the election year, being—
+
+- (a) the amounts adjusted in accordance with subsections (3) to (6) that come into effect on that date; and
+- (b) any amounts that, in accordance with subsection (7), have not been adjusted and that came into effect (or applied) on 1 January of the previous election year.
+
+(9) If, for any election year, the regulated period for the general election or a by-election commences before 31 December of the previous year and ends after 1 January in the election year, the amounts applying in respect of the general election or by-election are the amounts that came into effect on 1 January of the last election year.
+
+(10) In this section,—
+
+**CPI** means the New Zealand Consumers Price Index (All Groups) published by Statistics New Zealand or, if that index ceases to be published, any measure certified by the Government Statistician as being equivalent to that index
+
+**election year** means the year in which the term of Parliament is due to expire.
+
+<details><summary>Amendment history</summary>
+
+- Section 266A: replaced, on 20 December 2025, by [section 54](../2025/82-electoral-amendment-act-2025.md#LMS1460052) of the Electoral Amendment Act 2025 (2025 No 82).
 
 </details>
 
@@ -14472,6 +15035,91 @@ Despite [section 8](../2022/80-electoral-amendment-act-2022.md#LMS722413) of the
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA clause 6: inserted, on 1 January 2023, by [section 40(a)](../2022/80-electoral-amendment-act-2022.md#LMS722489) of the Electoral Amendment Act 2022 (2022 No 80).
+
+</details>
+
+<a id="LMS1564481"></a>
+
+## Part 4 Provisions relating to Electoral Amendment Act 2025
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 4: inserted, on 20 December 2025, by [section 139(a)](../2025/82-electoral-amendment-act-2025.md#LMS1460203) of the Electoral Amendment Act 2025 (2025 No 82).
+
+</details>
+
+<a id="LMS1564477"></a>
+
+#### 7 Interpretation
+
+In this Part,—
+
+**amendment Act** means the [Electoral Amendment Act 2025](../2025/82-electoral-amendment-act-2025.md#LMS1459896)
+
+**commencement date**,—
+
+- (a) in [clauses 8](#LMS1564478) and [10](#LMS1564480), means the date on which this schedule comes into force; and
+- (b) in [clause 9](#LMS1564479), means 1 January 2026.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 7: inserted, on 20 December 2025, by [section 139(a)](../2025/82-electoral-amendment-act-2025.md#LMS1460203) of the Electoral Amendment Act 2025 (2025 No 82).
+
+</details>
+
+<a id="LMS1564478"></a>
+
+#### 8 Close of registration for by-election held between commencement date and next general election
+
+(1) This clause applies if a by-election is held—
+
+- (a) after the commencement date; and
+- (b) before the next general election.
+
+(2) [Sections 60](#DLM308564) and [88](#DLM308878), as in force immediately before the commencement date, continue to apply in respect of the by-election.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 8: inserted, on 20 December 2025, by [section 139(a)](../2025/82-electoral-amendment-act-2025.md#LMS1460203) of the Electoral Amendment Act 2025 (2025 No 82).
+
+</details>
+
+<a id="LMS1564479"></a>
+
+#### 9 Application for registration of eligible political party made but not determined before commencement date
+
+(1) This clause applies if, before the commencement date,—
+
+- (a) an application for registration of an eligible political party is made to the Electoral Commission under [section 63](#DLM6011514); and
+- (b) the Electoral Commission has not determined the application.
+
+(2) The Electoral Commission must determine the application as if—
+
+- (a) [section 63(2)(da)](#DLM6011514) had not been inserted by [section 59](../2025/82-electoral-amendment-act-2025.md#LMS1460064) of the amendment Act; and
+- (b) [section 71B](#DLM6011569) had not been replaced by [section 61](../2025/82-electoral-amendment-act-2025.md#LMS1460069) of the amendment Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 9: inserted, on 20 December 2025, by [section 139(a)](../2025/82-electoral-amendment-act-2025.md#LMS1460203) of the Electoral Amendment Act 2025 (2025 No 82).
+
+</details>
+
+<a id="LMS1564480"></a>
+
+#### 10 Hard copy special vote declaration forms printed before commencement date
+
+(1) This clause applies in respect of a special vote declaration form that is—
+
+- (a) printed before the commencement date; and
+- (b) issued by an Issuing Officer to a person before 31 December 2027.
+
+(2) The special vote declaration form may provide for the collection of the person’s occupation despite [section 83(2)(e)](#DLM308855) being replaced by [section 14](../2025/82-electoral-amendment-act-2025.md#LMS1459965) of the amendment Act.
+
+(3) A person who is issued with a special vote declaration form that provides for the collection of the details specified in subclause (2) need not provide those details.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 10: inserted, on 20 December 2025, by [section 139(a)](../2025/82-electoral-amendment-act-2025.md#LMS1460203) of the Electoral Amendment Act 2025 (2025 No 82).
 
 </details>
 
@@ -15201,11 +15849,11 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+[Electoral Amendment Act 2025](../2025/82-electoral-amendment-act-2025.md#LMS1459896) (2025 No 82)
+
 Statutes Amendment Act 2025 (2025 No 74): [Part 15](../2025/74-statutes-amendment-act-2025.md#LMS990681)
 
 Parliament (Repeals and Amendments) Act 2025 (2025 No 63): [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868)
-
-[Electoral (Expenditure Limit) Order 2025](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/119-electoral-expenditure-limit-order-2025.md) (SL 2025/119)
 
 [Electoral Amendment Act 2022](../2022/80-electoral-amendment-act-2022.md#LMS722393) (2022 No 80)
 
@@ -15273,8 +15921,6 @@ Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (20
 
 Sale and Supply of Alcohol Act 2012 (2012 No 120): [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984)
 
-Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
-
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Student Loan Scheme Act 2011 (2011 No 62): [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446)
@@ -15329,8 +15975,6 @@ Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54): 
 
 Electoral (Integrity) Amendment Act 2001 (2001 No 105)
 
-Health and Disability Services (Safety) Act 2001 (2001 No 93): [section 58(1)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905)
-
 Local Electoral Act 2001 (2001 No 35): [section 151](../2001/35-local-electoral-act-2001.md#DLM95330)
 
 New Zealand Public Health and Disability Act 2000 (2000 No 91): [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md)
@@ -15350,8 +15994,6 @@ Domestic Violence Act 1995 (1995 No 86): [section 132](https://github.com/joshmc
 [Electoral Amendment Act (No 2) 1995](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370803) (1995 No 61)
 
 Electoral Amendment Act 1995 (1995 No 60)
-
-Births, Deaths, and Marriages Registration Act 1995 (1995 No 16): [section 96](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md)
 
 Electoral Amendment Act 1993 (1993 No 98): section 31
 
