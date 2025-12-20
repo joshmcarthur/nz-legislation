@@ -10,7 +10,9 @@ gazetted: "2025-05-29"
 
 # Electoral (Expenditure Limit) Order 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/119-electoral-expenditure-limit-order-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2025/119-electoral-expenditure-limit-order-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2025/119-electoral-expenditure-limit-order-2025.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/119/en/2025-05-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/119-electoral-expenditure-limit-order-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2025/119-electoral-expenditure-limit-order-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2025/119-electoral-expenditure-limit-order-2025.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/119/en/2025-12-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 20 December 2025
 
 Cindy Kiro, Governor-General
 
@@ -19,6 +21,18 @@ Cindy Kiro, Governor-General
 At Wellington this 26th day of May 2025
 
 Present:<br>Her Excellency the Governor-General in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This order is administered by the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Electoral (Expenditure Limit) Order 2025: revoked, on 20 December 2025, by [section 159](../../../act/public/2025/82-electoral-amendment-act-2025.md#LMS1460231) of the Electoral Amendment Act 2025 (2025 No 82).
+
+</details>
 
 This order is made under [section 266A](../../../act/public/1993/87-electoral-act-1993.md#DLM3491607) of the [Electoral Act 1993](../../../act/public/1993/87-electoral-act-1993.md#DLM307518)—
 
@@ -144,4 +158,22 @@ Issued under the authority of the [Legislation Act 2019](../../../act/public/201
 
 Date of notification in *Gazette*: 29 May 2025.
 
-This order is administered by the Ministry of Justice.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Electoral (Expenditure Limit) Order 2025 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Electoral Amendment Act 2025 (2025 No 82): [section 159](../../../act/public/2025/82-electoral-amendment-act-2025.md#LMS1460231)
