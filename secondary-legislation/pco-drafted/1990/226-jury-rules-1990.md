@@ -10,9 +10,9 @@ gazetted: "1990-09-06"
 
 # Jury Rules 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/226-jury-rules-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1990/226-jury-rules-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1990/226-jury-rules-1990.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1990/226/en/2024-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/226-jury-rules-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1990/226-jury-rules-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1990/226-jury-rules-1990.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1990/226/en/2025-12-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 November 2024
+**Version as at:** 20 December 2025
 
 Paul Reeves, Governor-General
 
@@ -89,7 +89,7 @@ Every request for a jury list made by the chief executive to the Electoral Commi
 
 - (a) full name:
 - (b) address:
-- (c) occupation (if known):
+- (c) *\[Revoked\]*
 - (d) date of birth.
 
 (2) The names on the list must be arranged in alphabetical order, and be numbered consecutively starting from 1.
@@ -105,7 +105,7 @@ Every request for a jury list made by the chief executive to the Electoral Commi
 
 - Rule 4: substituted, on 30 July 2000, by [rule 3](../2000/100-jury-amendment-rules-2000.md#DLM4999) of the Jury Amendment Rules 2000 (SR 2000/100).
 - Rule 4(1): amended, on 1 July 2012, by [section 62(3)](../../../act/public/2011/57-electoral-administration-amendment-act-2011.md#DLM3367709) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
-- Rule 4(1)(c): amended, on 31 July 2020, by [rule 5](../2020/167-jury-amendment-rules-2020.md#LMS381271) of the Jury Amendment Rules 2020 (LI 2020/167).
+- Rule 4(1)(c): revoked, on 20 December 2025, by [section 158](../../../act/public/2025/82-electoral-amendment-act-2025.md#LMS1460230) of the Electoral Amendment Act 2025 (2025 No 82).
 - Rule 4(4): amended, on 1 July 2012, by [section 62(3)](../../../act/public/2011/57-electoral-administration-amendment-act-2011.md#DLM3367709) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 
 </details>
@@ -154,8 +154,8 @@ Every request for a jury list made by the chief executive to the Electoral Commi
 
 (6) The provisional panel is—
 
-- (a) the list of names recorded under this rule, along with the address, occupation (if known), and date of birth of each person whose name is on that list; and
-- (b) the list of names (if any) the Registrar includes in the panel in accordance with [section 14C(1)(c)](../../../act/public/1981/23-juries-act-1981.md#DLM3297212) of the Act, along with the address, occupation (if known), and date of birth of each person whose name is on that list.
+- (a) the list of names recorded under this rule, along with the address and date of birth of each person whose name is on that list; and
+- (b) the list of names (if any) the Registrar includes in the panel in accordance with [section 14C(1)(c)](../../../act/public/1981/23-juries-act-1981.md#DLM3297212) of the Act, along with the address and date of birth of each person whose name is on that list.
 
 <details><summary>Amendment history</summary>
 
@@ -163,8 +163,8 @@ Every request for a jury list made by the chief executive to the Electoral Commi
 - Rule 6(3A): inserted, on 4 October 2010, by [rule 5(1)](../2010/230-jury-deferral-of-jury-service-amendment-rules-2010.md#DLM3126140) of the Jury (Deferral of Jury Service) Amendment Rules 2010 (SR 2010/230).
 - Rule 6(3B): inserted, on 4 October 2010, by [rule 5(1)](../2010/230-jury-deferral-of-jury-service-amendment-rules-2010.md#DLM3126140) of the Jury (Deferral of Jury Service) Amendment Rules 2010 (SR 2010/230).
 - Rule 6(6): substituted, on 4 October 2010, by [rule 5(2)](../2010/230-jury-deferral-of-jury-service-amendment-rules-2010.md#DLM3126140) of the Jury (Deferral of Jury Service) Amendment Rules 2010 (SR 2010/230).
-- Rule 6(6)(a): amended, on 31 July 2020, by [rule 6](../2020/167-jury-amendment-rules-2020.md#LMS381272) of the Jury Amendment Rules 2020 (LI 2020/167).
-- Rule 6(6)(b): amended, on 31 July 2020, by [rule 6](../2020/167-jury-amendment-rules-2020.md#LMS381272) of the Jury Amendment Rules 2020 (LI 2020/167).
+- Rule 6(6)(a): amended, on 20 December 2025, by [section 158](../../../act/public/2025/82-electoral-amendment-act-2025.md#LMS1460230) of the Electoral Amendment Act 2025 (2025 No 82).
+- Rule 6(6)(b): amended, on 20 December 2025, by [section 158](../../../act/public/2025/82-electoral-amendment-act-2025.md#LMS1460230) of the Electoral Amendment Act 2025 (2025 No 82).
 
 </details>
 
@@ -184,8 +184,8 @@ Every request for a jury list made by the chief executive to the Electoral Commi
 
 (4) The provisional panel is—
 
-- (a) the list of names selected under this rule, along with the address, occupation (if known), and date of birth of each person whose name is on that list; and
-- (b) the list of names (if any) the Registrar includes in the panel in accordance with [section 14C(1)(c)](../../../act/public/1981/23-juries-act-1981.md#DLM3297212) of the Act, along with the address, occupation (if known), and date of birth of each person whose name is on that list.
+- (a) the list of names selected under this rule, along with the address and date of birth of each person whose name is on that list; and
+- (b) the list of names (if any) the Registrar includes in the panel in accordance with [section 14C(1)(c)](../../../act/public/1981/23-juries-act-1981.md#DLM3297212) of the Act, along with the address and date of birth of each person whose name is on that list.
 
 <details><summary>Amendment history</summary>
 
@@ -193,8 +193,8 @@ Every request for a jury list made by the chief executive to the Electoral Commi
 - Rule 7(1A): inserted, on 4 October 2010, by [rule 6(1)](../2010/230-jury-deferral-of-jury-service-amendment-rules-2010.md#DLM3126141) of the Jury (Deferral of Jury Service) Amendment Rules 2010 (SR 2010/230).
 - Rule 7(1B): inserted, on 4 October 2010, by [rule 6(1)](../2010/230-jury-deferral-of-jury-service-amendment-rules-2010.md#DLM3126141) of the Jury (Deferral of Jury Service) Amendment Rules 2010 (SR 2010/230).
 - Rule 7(4): substituted, on 4 October 2010, by [rule 6(2)](../2010/230-jury-deferral-of-jury-service-amendment-rules-2010.md#DLM3126141) of the Jury (Deferral of Jury Service) Amendment Rules 2010 (SR 2010/230).
-- Rule 7(4)(a): amended, on 31 July 2020, by [rule 7](../2020/167-jury-amendment-rules-2020.md#LMS381273) of the Jury Amendment Rules 2020 (LI 2020/167).
-- Rule 7(4)(b): amended, on 31 July 2020, by [rule 7](../2020/167-jury-amendment-rules-2020.md#LMS381273) of the Jury Amendment Rules 2020 (LI 2020/167).
+- Rule 7(4)(a): amended, on 20 December 2025, by [section 158](../../../act/public/2025/82-electoral-amendment-act-2025.md#LMS1460230) of the Electoral Amendment Act 2025 (2025 No 82).
+- Rule 7(4)(b): amended, on 20 December 2025, by [section 158](../../../act/public/2025/82-electoral-amendment-act-2025.md#LMS1460230) of the Electoral Amendment Act 2025 (2025 No 82).
 
 </details>
 
@@ -326,7 +326,7 @@ Every request for a jury list made by the chief executive to the Electoral Commi
 
 (2) The record must include, for every person summoned for jury service,—
 
-- (a) the person's full name, address, occupation (if known), and date of birth, and details of the summons:
+- (a) the person's full name, address, and date of birth, and details of the summons:
 - (b) details, recorded in accordance with [section 14C(1)(a)](../../../act/public/1981/23-juries-act-1981.md#DLM3297212) of the Act, of the exercise of the power under [section 14B(1)](../../../act/public/1981/23-juries-act-1981.md#DLM3297211) to permit deferral of jury service in respect of the summons:
 - (c) details of any excusal from jury service under [section 15](../../../act/public/1981/23-juries-act-1981.md#DLM44805) or [15A](../../../act/public/1981/23-juries-act-1981.md#DLM5165316) or [16](../../../act/public/1981/23-juries-act-1981.md#DLM44808) of the Act, and details of any cancellation under section 15A(3) of the Act of any former permanent excusal under section 15A(2) of the Act.
 
@@ -337,7 +337,7 @@ Every request for a jury list made by the chief executive to the Electoral Commi
 <details><summary>Amendment history</summary>
 
 - Rule 12: substituted, on 4 October 2010, by [rule 10](../2010/230-jury-deferral-of-jury-service-amendment-rules-2010.md#DLM3126118) of the Jury (Deferral of Jury Service) Amendment Rules 2010 (SR 2010/230).
-- Rule 12(2)(a): amended, on 31 July 2020, by [rule 10(1)](../2020/167-jury-amendment-rules-2020.md#LMS381276) of the Jury Amendment Rules 2020 (LI 2020/167).
+- Rule 12(2)(a): amended, on 20 December 2025, by [section 158](../../../act/public/2025/82-electoral-amendment-act-2025.md#LMS1460230) of the Electoral Amendment Act 2025 (2025 No 82).
 - Rule 12(2)(c): amended, on 29 April 2013, by [rule 6(a)](../2013/43-jury-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM5074623) of the Jury (Jury Service and Protection of Particulars of Jury List Information) Amendment Rules 2013 (SR 2013/43).
 - Rule 12(2)(c): amended, on 29 April 2013, by [rule 6(b)](../2013/43-jury-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM5074623) of the Jury (Jury Service and Protection of Particulars of Jury List Information) Amendment Rules 2013 (SR 2013/43).
 - Rule 12(2A): inserted, on 31 July 2020, by [rule 10(2)](../2020/167-jury-amendment-rules-2020.md#LMS381276) of the Jury Amendment Rules 2020 (LI 2020/167).
@@ -985,6 +985,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Electoral Amendment Act 2025 (2025 No 82): [section 158](../../../act/public/2025/82-electoral-amendment-act-2025.md#LMS1460230)
 
 COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16): [section 3](../../../act/public/2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839)
 
