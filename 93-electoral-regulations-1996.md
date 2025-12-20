@@ -10,9 +10,9 @@ gazetted: "1996-05-09"
 
 # Electoral Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/93/en/2022-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/93/en/2025-12-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2022
+**Version as at:** 20 December 2025
 
 Michael Hardie Boys, Governor-General
 
@@ -96,14 +96,13 @@ Pursuant to the [Electoral Act 1993](../../../act/public/1993/87-electoral-act-1
 
 #### 3 Application for registration
 
-Every application for registration as an elector made under [section 83(1)(a)](../../../act/public/1993/87-electoral-act-1993.md#DLM308855) of the Act must be in a form that the Electoral Commission has approved.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 3: replaced, on 25 March 2014, by [section 52](../../../act/public/2014/8-electoral-amendment-act-2014.md#DLM5559867) of the Electoral Amendment Act 2014 (2014 No 8).
-- Regulation 3: amended, on 21 March 2017, by [section 114](../../../act/public/2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
+- Regulation 3: revoked, on 20 December 2025, by [section 143](../../../act/public/2025/82-electoral-amendment-act-2025.md#LMS1460211) of the Electoral Amendment Act 2025 (2025 No 82).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM210009"></a>
 
@@ -135,15 +134,13 @@ Every inquiry under [section 89D(1)](../../../act/public/1993/87-electoral-act-1
 
 #### 4B Transfer of electors between electorates
 
-Every request, made pursuant to [section 89C(10)(a)](../../../act/public/1993/87-electoral-act-1993.md#DLM6011662) of the Act, for confirmation of an elector's new place of residence must be in a form that the Electoral Commission has approved.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 4B: inserted, on 18 March 2002, by [regulation 4](../2002/56-electoral-amendment-regulations-2002.md#DLM114783) of the Electoral Amendment Regulations 2002 (SR 2002/56).
-- Regulation 4B: amended, on 21 March 2017, by [section 114](../../../act/public/2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
-- Regulation 4B: amended, on 25 March 2014, by [section 54](../../../act/public/2014/8-electoral-amendment-act-2014.md#DLM5559870) of the Electoral Amendment Act 2014 (2014 No 8).
+- Regulation 4B: revoked, on 20 December 2025, by [section 144](../../../act/public/2025/82-electoral-amendment-act-2025.md#LMS1460212) of the Electoral Amendment Act 2025 (2025 No 82).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM210014"></a>
 
@@ -233,13 +230,14 @@ Every request, made pursuant to [section 89C(10)(a)](../../../act/public/1993/87
 
 #### 12 List of late enrolments
 
-(1) As soon as practicable after polling day, the Electoral Commission must send to the Returning Officer a list of those persons whose names have been entered on the electoral roll for the district after writ day and by the end of polling day under [section 88(3) or (4)](../../../act/public/1993/87-electoral-act-1993.md#DLM308878) of the Act.
+(1) As soon as practicable after the close of registration, the Electoral Commission must send to the Returning Officer a list of those persons whose names have been entered (under [section 88(3)](../../../act/public/1993/87-electoral-act-1993.md#DLM308878) of the Act) on the electoral roll for the district after writ day and before the close of registration.
 
-(2) Nothing in this regulation requires the Electoral Commission to complete processing all applications for registration received by the Electoral Commission under [section 88(3) or (4)](../../../act/public/1993/87-electoral-act-1993.md#DLM308878) of the Act before forwarding the list referred to in subclause (1) to the Returning Officer.
+(2) Nothing in this regulation requires the Electoral Commission to complete processing all applications for registration received by the Electoral Commission under [section 88(3)](../../../act/public/1993/87-electoral-act-1993.md#DLM308878) of the Act before forwarding the list referred to in subclause (1) to the Returning Officer.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 12(1): replaced, on 11 March 2020, by [section 19(1)](../../../act/public/2020/2-electoral-amendment-act-2020.md#LMS234396) of the Electoral Amendment Act 2020 (2020 No 2).
+- Regulation 12(1): replaced, on 20 December 2025, by [section 145(1)](../../../act/public/2025/82-electoral-amendment-act-2025.md#LMS1460213) of the Electoral Amendment Act 2025 (2025 No 82).
+- Regulation 12(2): amended, on 20 December 2025, by [section 145(2)](../../../act/public/2025/82-electoral-amendment-act-2025.md#LMS1460213) of the Electoral Amendment Act 2025 (2025 No 82).
 - Regulation 12(2): amended, on 11 March 2020, by [section 19(2)](../../../act/public/2020/2-electoral-amendment-act-2020.md#LMS234396) of the Electoral Amendment Act 2020 (2020 No 2).
 - Regulation 12(2): amended, on 21 March 2017, by [section 114](../../../act/public/2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
 
@@ -313,17 +311,13 @@ provided that the fee shall be reduced to $36.30 if the Electoral Commission is 
 
 #### 16 List of constituency candidates
 
-The Returning Officer's advice to the Electoral Commission under [section 147](../../../act/public/1993/87-electoral-act-1993.md#DLM309632) of the Act shall—
-
-- (a) state the names of the constituency candidates exactly as they are to be printed on the ballot paper; and
-- (b) state, in relation to the name of each constituency candidate, either the name of the candidate's political party or the word “INDEPENDENT”; and
-- (c) be accompanied by copies of the party logos (if any) submitted under [section 143(3A)](../../../act/public/1993/87-electoral-act-1993.md#DLM309493) of the Act in respect of the constituency candidates.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 16: amended, on 1 October 2010, by [section 32(1)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Regulation 16: revoked, on 20 December 2025, by [section 146](../../../act/public/2025/82-electoral-amendment-act-2025.md#LMS1460214) of the Electoral Amendment Act 2025 (2025 No 82).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM210037"></a>
 
@@ -351,7 +345,7 @@ The Returning Officer's advice to the Electoral Commission under [section 147](.
 
 (1) Where, for the purposes of any general election being conducted in accordance with the Act, lists of candidates (in this regulation called **party lists**) are submitted to the Electoral Commission under [section 127](../../../act/public/1993/87-electoral-act-1993.md#DLM309429) of the Act, the Electoral Commission must, as soon as reasonably practicable after nomination day for that election, send to each Returning Officer copies of each party list (not being a list rejected under [section 128](../../../act/public/1993/87-electoral-act-1993.md#DLM309442) of the Act).
 
-(2) Where the names of more than 65 candidates are included on a party list, only the first 65 of those names shall be included on each copy of that list sent under subclause (1) to each Returning Officer.
+(2) Where the names of more than 120 candidates are included on a party list, only the first 120 of those names shall be included on each copy of that list sent under subclause (1) to each Returning Officer.
 
 (3) *\[Revoked\]*
 
@@ -361,6 +355,7 @@ The Returning Officer's advice to the Electoral Commission under [section 147](.
 
 - Regulation 18(1): amended, on 1 October 2010, by [section 32(2)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Regulation 18(1): amended, on 16 May 2002, by [regulation 5(1)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120220) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
+- Regulation 18(2): amended, on 20 December 2025, by [section 147](../../../act/public/2025/82-electoral-amendment-act-2025.md#LMS1460215) of the Electoral Amendment Act 2025 (2025 No 82).
 - Regulation 18(3): revoked, on 16 May 2002, by [regulation 5(2)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120220) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
 - Regulation 18(4): revoked, on 16 May 2002, by [regulation 5(2)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120220) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
 
@@ -386,11 +381,11 @@ The Returning Officer's advice to the Electoral Commission under [section 147](.
 
 (3) Ballot papers and voting papers may be issued to special voters during the hours of polling by any Issuing Officer in a like manner as by Returning Officers.
 
-(4) It shall be the duty of every Returning Officer to ensure that, as far as practicable, facilities for special voting are made available at every hospital, maternity home, or institution for the reception or relief of persons requiring medical or surgical or other treatment or suffering from any illness, disease, or disability, or for convalescent, aged, infirm, incurable, destitute, or poor people.
+(4) It shall be the duty of every Returning Officer to ensure that, as far as practicable, facilities for special voting are made available at every hospital, maternity facility, or institution for the reception or relief of persons requiring medical or surgical or other treatment or suffering from any illness, disease, or disability, or for convalescent, aged, infirm, incurable, destitute, or poor people.
 
-(5) Without limiting the generality of subclause (3), for the purpose of enabling hospital votes to be exercised in accordance with [regulation 23](#DLM210057), the Returning Officer in whose district any such hospital, maternity home, or institution as aforesaid is situated shall ensure that, as far as practicable, there are provided at the hospital, maternity home, or institution the main and supplementary rolls, ballot papers, and voting papers for the districts ordinarily served by the hospital, maternity home, or institution, and a ballot box for each such district.
+(5) Without limiting the generality of subclause (3), for the purpose of enabling hospital votes to be exercised in accordance with [regulation 23](#DLM210057), the Returning Officer in whose district any such hospital, maternity facility, or institution as aforesaid is situated shall ensure that, as far as practicable, there are provided at the hospital, maternity facility, or institution the main and supplementary rolls, ballot papers, and voting papers for the districts ordinarily served by the hospital, maternity facility, or institution, and a ballot box for each such district.
 
-(6) Any person issuing ballot papers or voting papers in any hospital, maternity home, or institution may, with the approval of the chief executive officer or other person having charge of the hospital, maternity home, or institution, be accompanied by any persons appointed respectively by the local branches of political or other organisations interested in the election or poll; and if he or she is not accompanied by any such person he or she shall be accompanied by a person appointed by the Returning Officer.
+(6) Any person issuing ballot papers or voting papers in any hospital, maternity facility, or institution may, with the approval of the chief executive officer or other person having charge of the hospital, maternity facility, or institution, be accompanied by any persons appointed respectively by the local branches of political or other organisations interested in the election or poll; and if he or she is not accompanied by any such person he or she shall be accompanied by a person appointed by the Returning Officer.
 
 (7) Copies of party lists—
 
@@ -404,6 +399,9 @@ The Returning Officer's advice to the Electoral Commission under [section 147](.
 - Regulation 19(1)(b): amended, on 16 May 2002, by [regulation 6(1)(b)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120221) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
 - Regulation 19(2): replaced, on 1 June 2014, by [regulation 4](../2014/122-electoral-amendment-regulations-2014.md#DLM6042555) of the Electoral Amendment Regulations 2014 (LI 2014/122).
 - Regulation 19(3): amended, on 16 May 2002, by [regulation 6(2)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120221) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
+- Regulation 19(4): amended, on 20 December 2025, by [section 148](../../../act/public/2025/82-electoral-amendment-act-2025.md#LMS1460216) of the Electoral Amendment Act 2025 (2025 No 82).
+- Regulation 19(5): amended, on 20 December 2025, by [section 148](../../../act/public/2025/82-electoral-amendment-act-2025.md#LMS1460216) of the Electoral Amendment Act 2025 (2025 No 82).
+- Regulation 19(6): amended, on 20 December 2025, by [section 148](../../../act/public/2025/82-electoral-amendment-act-2025.md#LMS1460216) of the Electoral Amendment Act 2025 (2025 No 82).
 - Regulation 19(7): added, on 16 May 2002, by [regulation 6(3)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120221) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
 
 </details>
@@ -531,65 +529,40 @@ An application for a special vote may be made—
 
 #### 23 Hospital votes
 
-(1) In these regulations, the term **hospital vote** means a special vote exercised in accordance with this regulation.
+(1) This regulation applies if an elector—
 
-(2) Where under [regulation 20(a)](#DLM210047) an application for a special vote is made in person by an elector who is a patient in any hospital, maternity home, or institution referred to in [regulation 19(4)](#DLM210042), an Issuing Officer, instead of issuing a special ballot paper under [regulation 21(1)](#DLM210048), may issue a ballot paper in accordance with [section 167](../../../act/public/1993/87-electoral-act-1993.md#DLM309828) of the Act; and in any such case that section shall apply with the necessary modifications.
+- (a) is a patient in any hospital, maternity facility, or institution referred to in [regulation 19(4)](#DLM210042); and
+- (b) applies in person under [regulation 20(a)](#DLM210047) for a special vote.
 
-(3) The following provisions shall not apply in respect of a hospital vote:
+(2) Instead of issuing to the elector a special ballot paper under [regulation 21(1)](#DLM210048), an Issuing Officer may issue to the elector a ballot paper in accordance with [section 167](../../../act/public/1993/87-electoral-act-1993.md#DLM309828) of the Act.
 
-- (a) the provisions of [regulation 21](#DLM210048):
-- (b) the provisions of [regulations 24 to 42](#DLM210062).
+(3) If an elector is issued with an ordinary ballot paper under [section 167](../../../act/public/1993/87-electoral-act-1993.md#DLM309828) of the Act,—
 
-(4) *\[Revoked\]*
+- (a) the elector is not a special voter; and
+- (b) the vote cast by the elector is not a special vote; and
+- (c) [sections 168](../../../act/public/1993/87-electoral-act-1993.md#DLM309831) and [170](../../../act/public/1993/87-electoral-act-1993.md#DLM309836) of the Act apply so far as applicable with any necessary modifications; and
+- (d) [regulations 25 to 42](#DLM210066) do not apply.
 
-(5) Every elector who exercises a hospital vote shall alone and secretly—
+(4) When an elector who is issued with a ballot paper under this section is voting, then, unless [section 170](../../../act/public/1993/87-electoral-act-1993.md#DLM309836) of the Act applies, any other person present at the time—
 
-- (a) mark the party vote portion of the ballot paper with a tick within the circle immediately after the name of the party for which the voter wishes to vote; and
-- (b) mark the electorate vote portion of the ballot paper with a tick within the circle immediately before the name of the constituency candidate for whom the voter wishes to vote; and
-- (c) mark any voting paper in accordance with the instructions on that voting paper.
+- (a) must refrain from looking at or becoming acquainted with the elector’s vote; and
+- (b) must not in any way attempt to influence or interfere with the elector; and
+- (c) must not allow another person—
+  - (i) to see or become acquainted with the elector’s vote; or
+  - (ii) to assist the elector to vote; or
+  - (iii) to interfere in any way with the elector’s vote.
 
-(6) Where a hospital vote is exercised by a voter who—
-
-- (a) is wholly or partially blind; or
-- (b) whether because of physical handicap or otherwise, is unable to read or write; or
-- (c) has severe difficulty in reading or writing; or
-- (d) is not sufficiently familiar with the English language to vote without assistance,—
-
-[section 170](../../../act/public/1993/87-electoral-act-1993.md#DLM309836) of the Act shall apply, so far as it is applicable and with the necessary modifications.
-
-(7) Subject to subclause (6), every person present when a hospital vote is exercised by a voter—
-
-- (a) shall refrain from looking at or becoming acquainted with the vote given by the voter; and
-- (b) shall not in any way attempt to influence or interfere with the voter in the exercise of his or her vote; and
-- (c) shall not allow any person—
-  - (i) to see or become acquainted with the voter's vote; or
-  - (ii) to assist the voter to vote; or
-  - (iii) to interfere in any way with the voter in relation to his or her vote.
-
-(8) When a hospital vote under this regulation has been exercised by a voter, the voter—
-
-- (a) shall fold his or her ballot paper so that the contents cannot be seen; and
-- (b) shall fold any voting paper or voting papers so that the contents cannot be seen; and
-- (c) shall then deposit the ballot paper so folded and the voting paper or voting papers (if any) so folded in the ballot box for the appropriate district.
-
-(9) *\[Revoked\]*
-
-(10) Every Issuing Officer authorised to issue hospital votes must, in respect of each district and in accordance with the instructions of the Returning Officer,—
+(5) An Issuing Officer authorised to issue hospital votes must, in respect of each district and in accordance with the instructions of the Returning Officer,—
 
 - (a) make up into separate parcels, endorsed in accordance with [section 174A(1)(b)](../../../act/public/1993/87-electoral-act-1993.md#DLM309858) of the Act,—
   - (i) the certified copies of the main roll and supplementary rolls that have been marked by Issuing Officers to indicate the persons who applied to vote; and
   - (ii) all the counterfoils of ballot papers that have been issued to voters and all the unused ballot papers and voting papers; and
   - (iii) all the spoilt ballot papers and voting papers; and
-- (b) deliver into the possession of the Returning Officer the hospital votes and all parcels mentioned in paragraph (a).
-
-(11) *\[Revoked\]*
+- (b) deliver into the possession of the Returning Officer the hospital votes and all parcels referred to in paragraph (a).
 
 <details><summary>Amendment history</summary>
 
-- Regulation 23(4): revoked, on 16 May 2002, by [regulation 9(1)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120224) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
-- Regulation 23(9): revoked, on 16 May 2002, by [regulation 9(1)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120224) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
-- Regulation 23(10): substituted, on 16 May 2002, by [regulation 9(2)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120224) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
-- Regulation 23(11): revoked, on 16 May 2002, by [regulation 9(2)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120224) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
+- Regulation 23: replaced, on 20 December 2025, by [section 149](../../../act/public/2025/82-electoral-amendment-act-2025.md#LMS1460218) of the Electoral Amendment Act 2025 (2025 No 82).
 
 </details>
 
@@ -669,117 +642,25 @@ An application for a special vote may be made—
 
 #### 24 Special vote in district before polling day
 
-(1) Where under [regulation 20(a)](#DLM210047) an application for a special vote is made in person by an elector before polling day at an office maintained under [regulation 19(2)](#DLM210042) by the Returning Officer of the elector's own district, an Issuing Officer, instead of issuing a special ballot paper under [regulation 21(1)](#DLM210048), may issue a ballot paper in accordance with [section 167](../../../act/public/1993/87-electoral-act-1993.md#DLM309828) of the Act; and in any such case that section shall apply with the necessary modifications.
-
-(2) The following provisions shall not apply in respect of a special vote under this regulation:
-
-- (a) the provisions of [regulation 21](#DLM210048):
-- (b) the provisions of [regulations 25 to 42](#DLM210066).
-
-(3) *\[Revoked\]*
-
-(4) Every voter who exercises a vote under this regulation shall alone and secretly—
-
-- (a) mark the party vote portion of the ballot paper with a tick within the circle immediately after the name of the party for which the voter wishes to vote; and
-- (b) mark the electorate vote portion of the ballot paper with a tick within the circle immediately before the name of the constituency candidate for whom the voter wishes to vote; and
-- (c) mark any voting paper in accordance with the instructions on that voting paper.
-
-(5) Where a special vote under this regulation is exercised by a voter who—
-
-- (a) is wholly or partially blind; or
-- (b) whether because of physical handicap or otherwise, is unable to read or write; or
-- (c) has severe difficulty in reading or writing; or
-- (d) is not sufficiently familiar with the English language to vote without assistance,—
-
-[section 170](../../../act/public/1993/87-electoral-act-1993.md#DLM309836) of the Act shall apply, so far as it is applicable and with the necessary modifications.
-
-(6) Subject to subclause (5), every person present when a special vote under this regulation is exercised by a voter—
-
-- (a) shall refrain from looking at or becoming acquainted with the vote given by the voter; and
-- (b) shall not in any way attempt to influence or interfere with the voter in the exercise of his or her vote; and
-- (c) shall not allow any person,—
-  - (i) to see or become acquainted with the voter's vote; or
-  - (ii) to assist the voter to vote; or
-  - (iii) to interfere in any way with the voter in relation to his or her vote.
-
-(7) When a special vote under this regulation has been exercised by a voter, the voter—
-
-- (a) shall fold his or her ballot paper so that the contents cannot be seen; and
-- (b) shall fold any voting paper or voting papers so that the contents cannot be seen; and
-- (c) shall then deposit the ballot paper so folded and the voting paper or voting papers (if any) so folded in the ballot box for the appropriate district.
-
-(8) *\[Revoked\]*
-
-(9) At any time before 2 pm on polling day, every Issuing Officer authorised to issue special votes under this regulation must, in respect of each district,—
-
-- (a) make up into separate parcels, endorsed in accordance with [section 174A(1)(b)](../../../act/public/1993/87-electoral-act-1993.md#DLM309858) of the Act,—
-  - (i) the certified copies of the main roll and supplementary rolls that have been marked by Issuing Officers to indicate the persons who applied to vote; and
-  - (ii) all the counterfoils of ballot papers that have been issued to voters and all the unused ballot papers and voting papers; and
-  - (iii) all the spoilt ballot papers and voting papers; and
-- (b) deliver into the possession of the Returning Officer the sealed or locked ballot box and, if applicable, its key and all parcels mentioned in paragraph (a).
-
-(10) *\[Revoked\]*
-
 <details><summary>Amendment history</summary>
 
-- Regulation 24(1): amended, on 1 June 2014, by [regulation 7(1)](../2014/122-electoral-amendment-regulations-2014.md#DLM6042560) of the Electoral Amendment Regulations 2014 (LI 2014/122).
-- Regulation 24(2)(b): amended, on 1 January 2011, by [section 42(3)](../../../act/public/2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926461) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
-- Regulation 24(3): revoked, on 1 January 2011, by [section 42(4)](../../../act/public/2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926461) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
-- Regulation 24(4): amended, on 1 January 2011, by [section 42(5)](../../../act/public/2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926461) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
-- Regulation 24(8): revoked, on 16 May 2002, by [regulation 10(1)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120225) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
-- Regulation 24(9): substituted, on 16 May 2002, by [regulation 10(2)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120225) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
-- Regulation 24(9): amended, on 1 June 2014, by [regulation 7(2)](../2014/122-electoral-amendment-regulations-2014.md#DLM6042560) of the Electoral Amendment Regulations 2014 (LI 2014/122).
-- Regulation 24(9)(b): amended, on 1 January 2011, by [section 42(6)](../../../act/public/2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926461) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
-- Regulation 24(10): revoked, on 16 May 2002, by [regulation 10(2)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120225) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
+- Regulation 24: revoked, on 20 December 2025, by [section 150](../../../act/public/2025/82-electoral-amendment-act-2025.md#LMS1460219) of the Electoral Amendment Act 2025 (2025 No 82).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM6141816"></a>
 
 #### 24A Scrutineers at advance polling places
 
-(1) In this regulation, **advance polling place** means an office maintained by a Returning Officer under [regulation 19(2)](#DLM210042).
-
-(2) Each constituency candidate may at any election appoint 1 or more scrutineers for each advance polling place in a district.
-
-(3) No constituency candidate may be appointed a scrutineer under this regulation.
-
-(4) If, at any election in a district, no constituency candidate is standing for a political party that is listed in the part of the ballot paper that relates to the party vote, the secretary of the party may appoint 1 or more scrutineers for each advance polling place in a district.
-
-(5) Every appointment of a scrutineer must—
-
-- (a) be in writing; and
-- (b) be signed by the constituency candidate or, as the case requires, the secretary of the party.
-
-(6) The number of scrutineers for a constituency candidate or for a political party that may be present in an advance polling place may not exceed the number of Issuing Officers designated for that advance polling place.
-
-(7) Every scrutineer must, before being allowed to act, declare that he or she will comply with [section 203](../../../act/public/1993/87-electoral-act-1993.md#DLM310085).
-
-(7A) The declaration must—
-
-- (a) be in a form that the Electoral Commission has approved; and
-- (b) be witnessed as specified in the form.
-
-(8) A scrutineer appointed for an advance polling place may leave and re-enter the place at any time it is open.
-
-(9) A scrutineer must not communicate with any voter in an advance polling place either before or after the voter has given his or her vote and, if a scrutineer does so, the scrutineer—
-
-- (a) may be immediately removed from the advance polling place; and
-- (b) commits an offence and is liable on conviction to a fine not exceeding $400.
-
-(10) [Regulation 65](#DLM210569) applies, subject to the following modifications, to scrutineers appointed under subclause (2) or (4):
-
-- (a) the reference to the hours of polling must be read as if it were a reference to the hours the advance polling place is open:
-- (b) references to a polling place must be read as if they were references to an advance polling place:
-- (c) references to the manager of a polling place must be read as if they were references to the manager of the advance polling place.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 24A: inserted, on 1 June 2014, by [regulation 8](../2014/122-electoral-amendment-regulations-2014.md#DLM6042561) of the Electoral Amendment Regulations 2014 (LI 2014/122).
-- Regulation 24A(7): replaced, on 21 March 2017, by [section 114](../../../act/public/2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
-- Regulation 24A(7A): inserted, on 21 March 2017, by [section 114](../../../act/public/2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
+- Regulation 24A: revoked, on 20 December 2025, by [section 151](../../../act/public/2025/82-electoral-amendment-act-2025.md#LMS1460220) of the Electoral Amendment Act 2025 (2025 No 82).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS379833"></a>
 
@@ -909,7 +790,7 @@ An application for a special vote may be made—
 
 - (a) the person is making the declaration in a place other than—
   - (i) a polling place:
-  - (ii) a hospital, a maternity home, or an institution referred to in [regulation 19(4)](#DLM210042):
+  - (ii) a hospital, a maternity facility, or an institution referred to in [regulation 19(4)](#DLM210042):
   - (iii) a prison:
   - (iv) an MIQF; and
 - (b) the person has satisfied the Electoral Commission that, because of the person’s circumstances, it is not reasonable to require that their declaration be witnessed.
@@ -917,6 +798,7 @@ An application for a special vote may be made—
 <details><summary>Amendment history</summary>
 
 - Regulation 25: replaced, on 1 June 2022, by [regulation 7](../2022/141-electoral-amendment-regulations-2022.md#LMS688938) of the Electoral Amendment Regulations 2022 (SL 2022/141).
+- Regulation 25(3)(a)(ii): amended, on 20 December 2025, by [section 152](../../../act/public/2025/82-electoral-amendment-act-2025.md#LMS1460221) of the Electoral Amendment Act 2025 (2025 No 82).
 
 </details>
 
@@ -1046,6 +928,24 @@ he or she may vote in accordance with subclause (9) or subclause (10).
   - (i) to see or become acquainted with the elector's vote; or
   - (ii) to assist the elector to vote; or
   - (iii) to interfere in any way with the elector in relation to his or her vote.
+
+<a id="LMS1564761"></a>
+
+#### 28A Parcels of rolls and ordinary ballot papers issued to advance voters
+
+At any time before 2 pm on polling day, an Issuing Officer for a district in which ordinary ballot papers have been issued to advance voters under [section 171A(a)(i)](../../../act/public/1993/87-electoral-act-1993.md#LMS1563529) of the Act must—
+
+- (a) make up into separate parcels, endorsed in accordance with [section 174A(1)(b)](../../../act/public/1993/87-electoral-act-1993.md#DLM309858) of the Act,—
+  - (i) the certified copies of the main roll and supplementary rolls that have been marked by Issuing Officers to indicate the persons who applied to vote; and
+  - (ii) all the counterfoils of ballot papers that have been issued to voters and all the unused ballot papers and voting papers; and
+  - (iii) all the spoilt ballot papers and voting papers; and
+- (b) deliver into the possession of the Returning Officer the sealed or locked ballot box and, if applicable, its key and all parcels mentioned in paragraph (a).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28A: inserted, on 20 December 2025, by [section 153](../../../act/public/2025/82-electoral-amendment-act-2025.md#LMS1460223) of the Electoral Amendment Act 2025 (2025 No 82).
+
+</details>
 
 <a id="DLM210082"></a>
 
@@ -1192,17 +1092,22 @@ he or she may vote in accordance with subclause (9) or subclause (10).
 
 #### 35 Electoral Commission to determine whether person casting special vote is qualified to vote
 
-The Electoral Commission must—
+(1) At any time after receiving a special vote and declaration form in respect of the vote, the Electoral Commission must—
 
 - (a) examine each declaration for a special vote (not being a special vote that is disallowed because it has been received late) for the purpose of determining whether the person is qualified to vote; and
-- (b) ensure that the following words, as the case requires, are shown on the declaration:
+- (b) determine whether the person is qualified to vote and ensure that the following words, as the case requires, are shown on the declaration:
   - (i) “Qualified”:
   - (ii) “Not Qualified”:
   - (iii) “Party Vote Qualified”.
 
+(2) The examination under subclause (1)(a) may commence at any time after a special vote is received but a determination under subclause (1)(b) may not be completed until the process set out in [section 176(4)](../../../act/public/1993/87-electoral-act-1993.md#DLM309877) of the Act relating to post-writ deletions has been undertaken.
+
 <details><summary>Amendment history</summary>
 
 - Regulation 35: replaced, on 21 March 2017, by [section 114](../../../act/public/2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
+- Regulation 35(1): amended, on 20 December 2025, by [section 154(1)](../../../act/public/2025/82-electoral-amendment-act-2025.md#LMS1460224) of the Electoral Amendment Act 2025 (2025 No 82).
+- Regulation 35(1)(b): amended, on 20 December 2025, by [section 154(2)](../../../act/public/2025/82-electoral-amendment-act-2025.md#LMS1460224) of the Electoral Amendment Act 2025 (2025 No 82).
+- Regulation 35(2): inserted, on 20 December 2025, by [section 154(3)](../../../act/public/2025/82-electoral-amendment-act-2025.md#LMS1460224) of the Electoral Amendment Act 2025 (2025 No 82).
 
 </details>
 
@@ -1218,18 +1123,21 @@ The Electoral Commission must—
 (2) Without limiting any other steps that the Electoral Commission may take or the information it may use when making its determination, the Electoral Commission—
 
 - (a) must ascertain whether the name stated in the declaration appears on the roll for the district:
-- (b) must take into account, and may accept as sufficient evidence that the name stated in the declaration is that of a person qualified to vote, any endorsement made, under [regulation 21(6)](#DLM210048), on the declaration:
-- (c) must, where [section 60(b)](../../../act/public/1993/87-electoral-act-1993.md#DLM308564) of the Act may be applicable, check the applications for registration received by the Electoral Commission after writ day and before polling day:
+- (b) *\[Revoked\]*
+- (c) must, where [section 60(b)](../../../act/public/1993/87-electoral-act-1993.md#DLM308564) of the Act may be applicable, check the applications for registration received by the Electoral Commission after writ day and before the close of registration:
 - (d) must, where [section 60(c)](../../../act/public/1993/87-electoral-act-1993.md#DLM308564) of the Act may be applicable, ascertain whether the name stated in the declaration is that of a person who, at the time of the last election, was registered as an elector of the district, or, where a change of boundaries has intervened, of some other district in which the person's place of residence was then situated:
-- (e) must, where [section 60(d)](../../../act/public/1993/87-electoral-act-1993.md#DLM308564) of the Act may be applicable, ascertain whether the name stated in the declaration appears on a dormant roll for the district as it existed on the day before polling day:
+- (e) must, where [section 60(d)](../../../act/public/1993/87-electoral-act-1993.md#DLM308564) of the Act may be applicable, ascertain whether the name stated in the declaration appears on a dormant roll for the district as it existed on polling day:
 - (f) must, where [section 60(e)](../../../act/public/1993/87-electoral-act-1993.md#DLM308564) of the Act may be applicable, ascertain whether a resident or former resident of Campbell Island or Raoul Island has made the declaration:
-- (fa) must, where [section 60(g)](../../../act/public/1993/87-electoral-act-1993.md#DLM308564) of the Act may be applicable, check the applications for registration received by the Electoral Commission on polling day:
+- (fa) *\[Revoked\]*
 - (g) must, where [section 178(5A)](../../../act/public/1993/87-electoral-act-1993.md#DLM309885) of the Act may be applicable, ascertain whether the name stated in the declaration appears on the roll for any district.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 36: replaced, on 21 March 2017, by [section 114](../../../act/public/2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
-- Regulation 36(2)(fa): inserted, on 11 March 2020, by [section 22](../../../act/public/2020/2-electoral-amendment-act-2020.md#LMS234399) of the Electoral Amendment Act 2020 (2020 No 2).
+- Regulation 36(2)(b): revoked, on 20 December 2025, by [section 155(1)](../../../act/public/2025/82-electoral-amendment-act-2025.md#LMS1460225) of the Electoral Amendment Act 2025 (2025 No 82).
+- Regulation 36(2)(c): amended, on 20 December 2025, by [section 155(2)](../../../act/public/2025/82-electoral-amendment-act-2025.md#LMS1460225) of the Electoral Amendment Act 2025 (2025 No 82).
+- Regulation 36(2)(e): amended, on 20 December 2025, by [section 155(3)](../../../act/public/2025/82-electoral-amendment-act-2025.md#LMS1460225) of the Electoral Amendment Act 2025 (2025 No 82).
+- Regulation 36(2)(fa): revoked, on 20 December 2025, by [section 155(4)](../../../act/public/2025/82-electoral-amendment-act-2025.md#LMS1460225) of the Electoral Amendment Act 2025 (2025 No 82).
 
 </details>
 
@@ -1745,14 +1653,14 @@ and shall mark each parcel to show the nature of its contents.
 - (a) the Overseas Returning Officer, having compiled and certified as correct a list showing the consecutive numbers of all unused declarations, shall destroy all unused ballot papers and all unused voting papers and all unused declarations; and
 - (b) the Overseas Returning Officer shall enclose in 1 or more separate packets all the parcels containing spoilt ballot papers and spoilt voting papers and spoilt declarations; and
 - (c) the Overseas Returning Officer shall enclose in 1 or more separate packets all the parcels containing other papers in connection with the election (including the list compiled under subclause (1)(a)); and
-- (d) the Overseas Returning Officer shall endorse each such packet with a description of its contents, and shall sign the endorsement, and shall despatch the packets to the Electoral Commission at Wellington.
+- (d) the Overseas Returning Officer shall endorse each such packet with a description of its contents, and shall sign the endorsement, and shall despatch the packets to the head office of the Electoral Commission.
 
 (3) The Overseas Returning Officer shall, if the parcels contain papers relating to a by-election, deal with those parcels and the other parcels similarly made up by the Overseas Returning Officer as follows:
 
 - (a) the Overseas Returning Officer having compiled, and certified as correct, a list showing the consecutive numbers of all unused declarations, shall destroy all unused ballot papers and all unused declarations; and
 - (b) the Overseas Returning Officer shall enclose in 1 or more separate packets all the parcels containing spoilt ballot papers and spoilt declarations; and
 - (c) the Overseas Returning Officer shall enclose in 1 or more separate packets all the parcels containing other used papers in connection with the by-election (including the list compiled under subclause 1(a)); and
-- (d) the Overseas Returning Officer shall endorse each such packet with a description of its contents, and shall sign the endorsement, and shall despatch the packets to the Electoral Commission at Wellington.
+- (d) the Overseas Returning Officer shall endorse each such packet with a description of its contents, and shall sign the endorsement, and shall despatch the packets to the head office of the Electoral Commission.
 
 (4) An Electoral Commissioner, on behalf of the Electoral Commission, must—
 
@@ -1770,10 +1678,10 @@ and shall mark each parcel to show the nature of its contents.
 - Regulation 49(1)(b)(ii): revoked, on 16 May 2002, by [regulation 27](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120247) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
 - Regulation 49(2)(a): amended, on 11 March 2020, by [section 23](../../../act/public/2020/2-electoral-amendment-act-2020.md#LMS234400) of the Electoral Amendment Act 2020 (2020 No 2).
 - Regulation 49(2)(b): amended, on 11 March 2020, by [section 23](../../../act/public/2020/2-electoral-amendment-act-2020.md#LMS234400) of the Electoral Amendment Act 2020 (2020 No 2).
-- Regulation 49(2)(d): amended, on 1 October 2010, by [section 32(1)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Regulation 49(2)(d): amended, on 20 December 2025, by [section 156](../../../act/public/2025/82-electoral-amendment-act-2025.md#LMS1460226) of the Electoral Amendment Act 2025 (2025 No 82).
 - Regulation 49(3)(a): amended, on 11 March 2020, by [section 23](../../../act/public/2020/2-electoral-amendment-act-2020.md#LMS234400) of the Electoral Amendment Act 2020 (2020 No 2).
 - Regulation 49(3)(b): amended, on 11 March 2020, by [section 23](../../../act/public/2020/2-electoral-amendment-act-2020.md#LMS234400) of the Electoral Amendment Act 2020 (2020 No 2).
-- Regulation 49(3)(d): amended, on 1 October 2010, by [section 32(1)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Regulation 49(3)(d): amended, on 20 December 2025, by [section 156](../../../act/public/2025/82-electoral-amendment-act-2025.md#LMS1460226) of the Electoral Amendment Act 2025 (2025 No 82).
 - Regulation 49(4): substituted, on 1 October 2010, by [section 32(2)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Regulation 49(5): amended, on 1 October 2010, by [section 32(1)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 
@@ -2361,11 +2269,14 @@ This Part applies to—
 
 (3) Nothing in this regulation affects the duties or powers of the manager of a polling place under [section 194](../../../act/public/1993/87-electoral-act-1993.md#DLM310053) of the Act.
 
+(4) In this regulation, **polling place** includes an advance polling place.
+
 <details><summary>Amendment history</summary>
 
 - Regulation 65(1): amended, on 16 May 2002, by regulation [30(1)(a)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120266) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
 - Regulation 65(1): amended, on 16 May 2002, by regulation [30(1)(b)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120266) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
 - Regulation 65(3): amended, on 16 May 2002, by regulation [30(2)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120266) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
+- Regulation 65(4): inserted, on 20 December 2025, by [section 157](../../../act/public/2025/82-electoral-amendment-act-2025.md#LMS1460228) of the Electoral Amendment Act 2025 (2025 No 82).
 
 </details>
 
@@ -2841,6 +2752,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Electoral Amendment Act 2025 (2025 No 82): [sections 143–157](../../../act/public/2025/82-electoral-amendment-act-2025.md#LMS1460211)
 
 [Electoral Amendment Regulations (No 2) 2022](../2022/247-electoral-amendment-regulations-no-2-2022.md#LMS738419) (SL 2022/247)
 
