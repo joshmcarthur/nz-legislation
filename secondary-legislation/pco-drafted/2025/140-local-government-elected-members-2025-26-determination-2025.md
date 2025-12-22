@@ -10,9 +10,9 @@ gazetted: "2025-06-26"
 
 # Local Government Elected Members (2025/26) Determination 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/140-local-government-elected-members-2025-26-determination-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2025/140-local-government-elected-members-2025-26-determination-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2025/140-local-government-elected-members-2025-26-determination-2025.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/140/en/2025-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/140-local-government-elected-members-2025-26-determination-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2025/140-local-government-elected-members-2025-26-determination-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2025/140-local-government-elected-members-2025-26-determination-2025.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/140/en/2025-12-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2025
+**Version as at:** 22 December 2025
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -122,6 +122,12 @@ The transitional, savings, and related provisions set out in [Schedule 1](#LMS14
 
 (2) On and from the day after the date on which the official result of the 2025 election is declared under [section 86](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94704) of the Local Electoral Act 2001 in relation to a local authority, a member of that local authority or a board of that local authority is entitled to the applicable remuneration set out in [Schedule 3](#LMS1451080) (adjusted in accordance with [clause 10](#LMS1450217) if applicable).
 
+(2A) [Schedule 3](#LMS1451080) sets out the following:
+
+- (a) the offices held by members of the local authority or board (*see* the first column); and
+- (b) the remuneration payable to the holders of those offices (*see* the second column); and
+- (c) the date on and from which that remuneration is payable to those office-holders (*see* the third column).
+
 (3) If a member of a territorial authority is also elected or appointed to a board, the member is entitled only to the remuneration that is payable to the member as a member of the territorial authority.
 
 (3A) No member of a local authority or a board may receive remuneration for more than 1 office at any one time under any of the provisions of [Schedules 2](#LMS1450657) and [3](#LMS1451080) and, if a member holds 2 or more offices, the remuneration payable to that member is that payable for the office for which the highest annual remuneration is payable.
@@ -135,6 +141,7 @@ The transitional, savings, and related provisions set out in [Schedule 1](#LMS14
 
 <details><summary>Amendment history</summary>
 
+- Clause 8(2A): inserted (with effect on 12 October 2025), on 22 December 2025, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/327-local-government-elected-members-2025-26-amendment-determination-no-2-2025.md) of the Local Government Elected Members (2025/26) Amendment Determination (No 2) 2025 (SL 2025/327).
 - Clause 8(3A): inserted (with effect on 1 July 2025), on 31 July 2025, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/161-local-government-elected-members-2025-26-amendment-determination-2025.md) of the Local Government Elected Members (2025/26) Amendment Determination 2025 (SL 2025/161).
 
 </details>
@@ -3189,18 +3196,27 @@ The governance remuneration pool for the Whangarei District Council is $966,717.
 
 [cl 8(2)](#LMS1450205)
 
-<a id="LMS1450680"></a>
+<details><summary>Amendment history</summary>
+
+- Schedule 3: replaced (with effect on 12 October 2025), on 22 December 2025, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/327-local-government-elected-members-2025-26-amendment-determination-no-2-2025.md) of the Local Government Elected Members (2025/26) Amendment Determination (No 2) 2025 (SL 2025/327).
+
+</details>
+
+<a id="LMS1564907"></a>
 
 ### Part 1 Remuneration of members of regional councils
 
-<a id="LMS1450659"></a>
+<a id="LMS1564886"></a>
 
 #### Bay of Plenty Regional Council
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Regional Council Chairperson | 167,596 |
-| Councillor (minimum allowable remuneration) | 58,691 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Regional Council Chairperson | 167,596 | 18 October 2025 |
+| Regional Council Deputy Chairperson | 84,799 | 31 October 2025 |
+| Committee Chairs (6) | 73,710 | 19 November 2025 |
+| Councillor with no additional responsibilities | 65,230 | 18 October 2025 |
+| Councillor (minimum allowable remuneration) | 58,691 | 18 October 2025 |
 
 **Example**
 
@@ -3208,14 +3224,14 @@ The governance remuneration pool for the Whangarei District Council is $966,717.
 
 The governance remuneration pool for the Bay of Plenty Regional Council is $918,438. *See* the explanatory note to this determination for further information about the Remuneration Authority’s methodology when fixing members’ remuneration.
 
-<a id="LMS1450661"></a>
+<a id="LMS1564888"></a>
 
 #### Canterbury Regional Council
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Regional Council Chairperson | 206,541 |
-| Councillor (minimum allowable remuneration) | 70,106 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Regional Council Chairperson | 206,541 | 17 October 2025 |
+| Councillor (minimum allowable remuneration) | 70,106 | 17 October 2025 |
 
 **Example**
 
@@ -3223,14 +3239,14 @@ The governance remuneration pool for the Bay of Plenty Regional Council is $918,
 
 The governance remuneration pool for the Canterbury Regional Council is $1,121,698. *See* the explanatory note to this determination for further information about the Remuneration Authority’s methodology when fixing members’ remuneration.
 
-<a id="LMS1450663"></a>
+<a id="LMS1564890"></a>
 
 #### Hawke’s Bay Regional Council
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Regional Council Chairperson | 156,423 |
-| Councillor (minimum allowable remuneration) | 62,672 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Regional Council Chairperson | 156,423 | 18 October 2025 |
+| Councillor (minimum allowable remuneration) | 62,672 | 18 October 2025 |
 
 **Example**
 
@@ -3238,14 +3254,22 @@ The governance remuneration pool for the Canterbury Regional Council is $1,121,6
 
 The governance remuneration pool for the Hawke’s Bay Regional Council is $732,275. *See* the explanatory note to this determination for further information about the Remuneration Authority’s methodology when fixing members’ remuneration.
 
-<a id="LMS1450665"></a>
+<a id="LMS1564892"></a>
 
 #### Manawatū–Whanganui Regional Council
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Regional Council Chairperson | 164,237 |
-| Councillor (minimum allowable remuneration) | 52,756 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Regional Council Chairperson | 164,237 | 19 October 2025 |
+| Regional Council Deputy Chairperson | 70,802 | 13 November 2025 |
+| Audit, Risk, and Investment Committee Chair | 67,970 | 13 November 2025 |
+| Audit, Risk, and Investment Committee Deputy Chair | 56,642 | 13 November 2025 |
+| Integrated Catchment Committee Chair | 67,970 | 13 November 2025 |
+| Integrated Catchment Committee Deputy Chair | 65,138 | 13 November 2025 |
+| Passenger Transport Committee Chair | 67,970 | 13 November 2025 |
+| Passenger Transport Committee Deputy Chair | 56,642 | 13 November 2025 |
+| Councillor with no additional responsibilities | 56,642 | 19 October 2025 |
+| Councillor (minimum allowable remuneration) | 52,756 | 19 October 2025 |
 
 **Example**
 
@@ -3253,14 +3277,16 @@ The governance remuneration pool for the Hawke’s Bay Regional Council is $732,
 
 The governance remuneration pool for the Manawatū–Whanganui Regional Council is $792,985. *See* the explanatory note to this determination for further information about the Remuneration Authority’s methodology when fixing members’ remuneration.
 
-<a id="LMS1450667"></a>
+<a id="LMS1564894"></a>
 
 #### Northland Regional Council
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Regional Council Chairperson | 144,225 |
-| Councillor (minimum allowable remuneration) | 57,954 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Regional Council Chairperson | 144,225 | 18 October 2025 |
+| Regional Council Deputy Chairperson | 88,437 | 6 November 2025 |
+| Councillor with additional responsibilities (7) | 78,436 | 26 November 2025 |
+| Councillor (minimum allowable remuneration) | 57,954 | 18 October 2025 |
 
 **Example**
 
@@ -3268,14 +3294,16 @@ The governance remuneration pool for the Manawatū–Whanganui Regional Council 
 
 The governance remuneration pool for the Northland Regional Council is $637,493. *See* the explanatory note to this determination for further information about the Remuneration Authority’s methodology when fixing members’ remuneration.
 
-<a id="LMS1450669"></a>
+<a id="LMS1564896"></a>
 
 #### Otago Regional Council
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Regional Council Chairperson | 173,309 |
-| Councillor (minimum allowable remuneration) | 61,677 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Regional Council Chairperson | 173,309 | 19 October 2025 |
+| Regional Council Deputy Chairperson | 105,006 | 6 November 2025 |
+| Portfolio Lead (10) | 75,847 | 6 November 2025 |
+| Councillor (minimum allowable remuneration) | 61,677 | 19 October 2025 |
 
 **Example**
 
@@ -3283,14 +3311,14 @@ The governance remuneration pool for the Northland Regional Council is $637,493.
 
 The governance remuneration pool for the Otago Regional Council is $863,476. *See* the explanatory note to this determination for further information about the Remuneration Authority’s methodology when fixing members’ remuneration.
 
-<a id="LMS1450671"></a>
+<a id="LMS1564898"></a>
 
 #### Southland Regional Council
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Regional Council Chairperson | 136,773 |
-| Councillor (minimum allowable remuneration) | 41,953 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Regional Council Chairperson | 136,773 | 17 October 2025 |
+| Councillor (minimum allowable remuneration) | 41,953 | 17 October 2025 |
 
 **Example**
 
@@ -3298,14 +3326,14 @@ The governance remuneration pool for the Otago Regional Council is $863,476. *Se
 
 The governance remuneration pool for the Southland Regional Council is $587,345. *See* the explanatory note to this determination for further information about the Remuneration Authority’s methodology when fixing members’ remuneration.
 
-<a id="LMS1450673"></a>
+<a id="LMS1564900"></a>
 
 #### Taranaki Regional Council
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Regional Council Chairperson | 118,590 |
-| Councillor (minimum allowable remuneration) | 40,357 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Regional Council Chairperson | 118,590 | 18 October 2025 |
+| Councillor (minimum allowable remuneration) | 40,357 | 18 October 2025 |
 
 **Example**
 
@@ -3313,14 +3341,14 @@ The governance remuneration pool for the Southland Regional Council is $587,345.
 
 The governance remuneration pool for the Taranaki Regional Council is $500,449. *See* the explanatory note to this determination for further information about the Remuneration Authority’s methodology when fixing members’ remuneration.
 
-<a id="LMS1450675"></a>
+<a id="LMS1564902"></a>
 
 #### Waikato Regional Council
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Regional Council Chairperson | 185,306 |
-| Councillor (minimum allowable remuneration) | 63,121 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Regional Council Chairperson | 185,306 | 19 October 2025 |
+| Councillor (minimum allowable remuneration) | 63,121 | 19 October 2025 |
 
 **Example**
 
@@ -3328,14 +3356,17 @@ The governance remuneration pool for the Taranaki Regional Council is $500,449. 
 
 The governance remuneration pool for the Waikato Regional Council is $986,695. *See* the explanatory note to this determination for further information about the Remuneration Authority’s methodology when fixing members’ remuneration.
 
-<a id="LMS1450677"></a>
+<a id="LMS1564904"></a>
 
 #### Wellington Regional Council
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Regional Council Chairperson | 199,168 |
-| Councillor (minimum allowable remuneration) | 70,961 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Regional Council Chairperson | 199,168 | 19 October 2025 |
+| Deputy Regional Council Chair | 103,164 | 31 October 2025 |
+| Committee Chair (5) | 88,420 | 28 November 2025 |
+| Councillor with no additional responsibilities | 74,164 | 19 October 2025 |
+| Councillor (minimum allowable remuneration) | 70,961 | 19 October 2025 |
 
 **Example**
 
@@ -3343,14 +3374,16 @@ The governance remuneration pool for the Waikato Regional Council is $986,695. *
 
 The governance remuneration pool for the Wellington Regional Council is $1,064,412. *See* the explanatory note to this determination for further information about the Remuneration Authority’s methodology when fixing members’ remuneration.
 
-<a id="LMS1450679"></a>
+<a id="LMS1564906"></a>
 
 #### West Coast Regional Council
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Regional Council Chairperson | 110,914 |
-| Councillor (minimum allowable remuneration) | 42,073 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Regional Council Chairperson | 110,914 | 17 October 2025 |
+| Regional Council Deputy Chairperson | 72,093 | 30 October 2025 |
+| Councillor with no additional responsibilities | 61,313 | 17 October 2025 |
+| Councillor (minimum allowable remuneration) | 42,073 | 17 October 2025 |
 
 **Example**
 
@@ -3358,18 +3391,21 @@ The governance remuneration pool for the Wellington Regional Council is $1,064,4
 
 The governance remuneration pool for the West Coast Regional Council is $378,658. *See* the explanatory note to this determination for further information about the Remuneration Authority’s methodology when fixing members’ remuneration.
 
-<a id="LMS1451079"></a>
+<a id="LMS1565306"></a>
 
 ### Part 2 Remuneration of members of territorial authorities and their community or local boards
 
-<a id="LMS1450684"></a>
+<a id="LMS1564911"></a>
 
 #### Ashburton District Council
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Mayor | 148,924 |
-| Councillor (minimum allowable remuneration) | 40,869 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Mayor | 148,924 | 17 October 2025 |
+| Deputy Mayor | 57,420 | 6 November 2025 |
+| Executive Committee Member (3) | 57,420 | 6 November 2025 |
+| Councillor with no additional responsibilities | 52,149 | 17 October 2025 |
+| Councillor (minimum allowable remuneration) | 40,869 | 17 October 2025 |
 
 **Example**
 
@@ -3377,23 +3413,32 @@ The governance remuneration pool for the West Coast Regional Council is $378,658
 
 The governance remuneration pool for the Ashburton District Council is $490,425. *See* the explanatory note to this determination for further information about the Remuneration Authority’s methodology when fixing members’ remuneration.
 
-<a id="LMS1450682"></a>
+<a id="LMS1564909"></a>
 
 ##### Methven Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 6,466 |
-| Member | 3,233 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 6,466 | 17 October 2025 |
+| Member | 3,233 | 17 October 2025 |
 
-<a id="LMS1450728"></a>
+<a id="LMS1564955"></a>
 
 #### Auckland Council
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Mayor | 318,616 |
-| Councillor (minimum allowance remuneration) | 121,319 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Mayor | 318,616 | 19 October 2025 |
+| Deputy Mayor | 181,320 | 19 October 2025 |
+| Chair, Committee of the Whole (3) | 158,819 | 12 November 2025 |
+| Deputy Chair, Committee of the Whole with responsibility as Auckland Transport Director or Chair of Smaller Committee (3) | 148,120 | 12 November 2025 |
+| Chair, Decision-making Committee (3) | 143,509 | 12 November 2025 |
+| Deputy Chair, Decision-making Committee (3) | 128,939 | 12 November 2025 |
+| Deputy Chair, Decision-making Committee and Audit & Risk Committee | 128,939 | 12 November 2025 |
+| Chief Liaison Councillor | 128,319 | 12 November 2025 |
+| Portfolio Leader | 128,319 | 12 November 2025 |
+| Councillor with no additional responsibilities | 121,319 | 19 October 2025 |
+| Councillor (minimum allowance remuneration) | 121,319 | 19 October 2025 |
 
 **Example**
 
@@ -3401,224 +3446,224 @@ The governance remuneration pool for the Ashburton District Council is $490,425.
 
 The governance remuneration pool for the Auckland Council is $2,790,334. *See* the explanatory note to this determination for further information about the Remuneration Authority’s methodology when fixing members’ remuneration.
 
-<a id="LMS1450686"></a>
+<a id="LMS1564913"></a>
 
 ##### Albert–Eden Local Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 107,785 |
-| Deputy Chairperson | 64,671 |
-| Member | 53,893 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 107,785 | 19 October 2025 |
+| Deputy Chairperson | 64,671 | 19 October 2025 |
+| Member | 53,893 | 19 October 2025 |
 
-<a id="LMS1450688"></a>
+<a id="LMS1564915"></a>
 
 ##### Aotea / Great Barrier Local Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 67,623 |
-| Deputy Chairperson | 40,574 |
-| Member | 33,811 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 67,623 | 19 October 2025 |
+| Deputy Chairperson | 40,574 | 19 October 2025 |
+| Member | 33,811 | 19 October 2025 |
 
-<a id="LMS1450690"></a>
+<a id="LMS1564917"></a>
 
 ##### Devonport–Takapuna Local Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 101,816 |
-| Deputy Chairperson | 61,089 |
-| Member | 50,908 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 101,816 | 19 October 2025 |
+| Deputy Chairperson | 61,089 | 19 October 2025 |
+| Member | 50,908 | 19 October 2025 |
 
-<a id="LMS1450692"></a>
+<a id="LMS1564919"></a>
 
 ##### Franklin Local Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 108,067 |
-| Deputy Chairperson | 64,840 |
-| Member | 54,033 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 108,067 | 19 October 2025 |
+| Deputy Chairperson | 64,840 | 19 October 2025 |
+| Member | 54,033 | 19 October 2025 |
 
-<a id="LMS1450694"></a>
+<a id="LMS1564921"></a>
 
 ##### Henderson–Massey Local Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 119,783 |
-| Deputy Chairperson | 71,870 |
-| Member | 59,892 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 119,783 | 19 October 2025 |
+| Deputy Chairperson | 71,870 | 19 October 2025 |
+| Member | 59,892 | 19 October 2025 |
 
-<a id="LMS1450696"></a>
+<a id="LMS1564923"></a>
 
 ##### Hibiscus and Bays Local Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 108,718 |
-| Deputy Chairperson | 65,231 |
-| Member | 54,359 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 108,718 | 19 October 2025 |
+| Deputy Chairperson | 65,231 | 19 October 2025 |
+| Member | 54,359 | 19 October 2025 |
 
-<a id="LMS1450698"></a>
+<a id="LMS1564925"></a>
 
 ##### Howick Local Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 114,639 |
-| Deputy Chairperson | 68,784 |
-| Member | 57,320 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 114,639 | 19 October 2025 |
+| Deputy Chairperson | 68,784 | 19 October 2025 |
+| Member | 57,320 | 19 October 2025 |
 
-<a id="LMS1450700"></a>
+<a id="LMS1564927"></a>
 
 ##### Kaipātiki Local Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 107,557 |
-| Deputy Chairperson | 64,534 |
-| Member | 53,778 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 107,557 | 19 October 2025 |
+| Deputy Chairperson | 64,534 | 19 October 2025 |
+| Member | 53,778 | 19 October 2025 |
 
-<a id="LMS1450702"></a>
+<a id="LMS1564929"></a>
 
 ##### Māngere–Ōtāhuhu Local Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 120,440 |
-| Deputy Chairperson | 72,264 |
-| Member | 60,220 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 120,440 | 19 October 2025 |
+| Deputy Chairperson | 72,264 | 19 October 2025 |
+| Member | 60,220 | 19 October 2025 |
 
-<a id="LMS1450704"></a>
+<a id="LMS1564931"></a>
 
 ##### Manurewa Local Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 119,165 |
-| Deputy Chairperson | 71,499 |
-| Member | 59,582 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 119,165 | 19 October 2025 |
+| Deputy Chairperson | 71,499 | 19 October 2025 |
+| Member | 59,582 | 19 October 2025 |
 
-<a id="LMS1450706"></a>
+<a id="LMS1564933"></a>
 
 ##### Maungakiekie–Tāmaki Local Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 112,682 |
-| Deputy Chairperson | 67,609 |
-| Member | 56,341 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 112,682 | 19 October 2025 |
+| Deputy Chairperson | 67,609 | 19 October 2025 |
+| Member | 56,341 | 19 October 2025 |
 
-<a id="LMS1450708"></a>
+<a id="LMS1564935"></a>
 
 ##### Ōrākei Local Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 105,004 |
-| Deputy Chairperson | 63,002 |
-| Member | 52,502 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 105,004 | 19 October 2025 |
+| Deputy Chairperson | 63,002 | 19 October 2025 |
+| Member | 52,502 | 19 October 2025 |
 
-<a id="LMS1450710"></a>
+<a id="LMS1564937"></a>
 
 ##### Ōtara–Papatoetoe Local Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 121,319 |
-| Deputy Chairperson | 72,791 |
-| Member | 60,660 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 121,319 | 19 October 2025 |
+| Deputy Chairperson | 72,791 | 19 October 2025 |
+| Member | 60,660 | 19 October 2025 |
 
-<a id="LMS1450712"></a>
+<a id="LMS1564939"></a>
 
 ##### Papakura Local Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 112,302 |
-| Deputy Chairperson | 67,381 |
-| Member | 56,151 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 112,302 | 19 October 2025 |
+| Deputy Chairperson | 67,381 | 19 October 2025 |
+| Member | 56,151 | 19 October 2025 |
 
-<a id="LMS1450714"></a>
+<a id="LMS1564941"></a>
 
 ##### Puketāpapa Local Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 105,134 |
-| Deputy Chairperson | 63,081 |
-| Member | 52,567 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 105,134 | 19 October 2025 |
+| Deputy Chairperson | 63,081 | 19 October 2025 |
+| Member | 52,567 | 19 October 2025 |
 
-<a id="LMS1450716"></a>
+<a id="LMS1564943"></a>
 
 ##### Rodney Local Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 105,554 |
-| Deputy Chairperson | 63,332 |
-| Member | 52,777 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 105,554 | 19 October 2025 |
+| Deputy Chairperson | 63,332 | 19 October 2025 |
+| Member | 52,777 | 19 October 2025 |
 
-<a id="LMS1450718"></a>
+<a id="LMS1564945"></a>
 
 ##### Upper Harbour Local Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 103,744 |
-| Deputy Chairperson | 62,246 |
-| Member | 51,872 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 103,744 | 19 October 2025 |
+| Deputy Chairperson | 62,246 | 19 October 2025 |
+| Member | 51,872 | 19 October 2025 |
 
-<a id="LMS1450720"></a>
+<a id="LMS1564947"></a>
 
 ##### Waiheke Local Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 79,201 |
-| Deputy Chairperson | 47,521 |
-| Member | 39,601 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 79,201 | 19 October 2025 |
+| Deputy Chairperson | 47,521 | 19 October 2025 |
+| Member | 39,601 | 19 October 2025 |
 
-<a id="LMS1450722"></a>
+<a id="LMS1564949"></a>
 
 ##### Waitākere Ranges Local Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 101,935 |
-| Deputy Chairperson | 61,161 |
-| Member | 50,967 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 101,935 | 19 October 2025 |
+| Deputy Chairperson | 61,161 | 19 October 2025 |
+| Member | 50,967 | 19 October 2025 |
 
-<a id="LMS1450724"></a>
+<a id="LMS1564951"></a>
 
 ##### Waitematā Local Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 111,974 |
-| Deputy Chairperson | 67,185 |
-| Member | 55,987 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 111,974 | 19 October 2025 |
+| Deputy Chairperson | 67,185 | 19 October 2025 |
+| Member | 55,987 | 19 October 2025 |
 
-<a id="LMS1450726"></a>
+<a id="LMS1564953"></a>
 
 ##### Whau Local Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 111,134 |
-| Deputy Chairperson | 66,681 |
-| Member | 55,567 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 111,134 | 19 October 2025 |
+| Deputy Chairperson | 66,681 | 19 October 2025 |
+| Member | 55,567 | 19 October 2025 |
 
-<a id="LMS1450732"></a>
+<a id="LMS1564959"></a>
 
 #### Buller District Council
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Mayor | 131,959 |
-| Councillor (minimum allowable remuneration) | 27,954 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Mayor | 131,959 | 16 October 2025 |
+| Councillor (minimum allowable remuneration) | 27,954 | 16 October 2025 |
 
 **Example**
 
@@ -3626,23 +3671,25 @@ The governance remuneration pool for the Auckland Council is $2,790,334. *See* t
 
 The governance remuneration pool for the Buller District Council is $363,402. *See* the explanatory note to this determination for further information about the Remuneration Authority’s methodology when fixing members’ remuneration.
 
-<a id="LMS1450730"></a>
+<a id="LMS1564957"></a>
 
 ##### Inangahua Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 8,577 |
-| Member | 4,289 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 8,577 | 16 October 2025 |
+| Member | 4,289 | 16 October 2025 |
 
-<a id="LMS1450734"></a>
+<a id="LMS1564961"></a>
 
 #### Carterton District Council
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Mayor | 114,410 |
-| Councillor (minimum allowable remuneration) | 24,076 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Mayor | 114,410 | 17 October 2025 |
+| Deputy Mayor | 53,820 | 30 October 2025 |
+| Councillor with no additional responsibilities | 27,182 | 17 October 2025 |
+| Councillor (minimum allowable remuneration) | 24,076 | 17 October 2025 |
 
 **Example**
 
@@ -3650,14 +3697,14 @@ The governance remuneration pool for the Buller District Council is $363,402. *S
 
 The governance remuneration pool for the Carterton District Council is $244,092. *See* the explanatory note to this determination for further information about the Remuneration Authority’s methodology when fixing members’ remuneration.
 
-<a id="LMS1450736"></a>
+<a id="LMS1564963"></a>
 
 #### Central Hawke’s Bay District Council
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Mayor | 135,405 |
-| Councillor (minimum allowance remuneration) | 33,800 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Mayor | 135,405 | 17 October 2025 |
+| Councillor (minimum allowance remuneration) | 33,800 | 17 October 2025 |
 
 **Example**
 
@@ -3665,14 +3712,22 @@ The governance remuneration pool for the Carterton District Council is $244,092.
 
 The governance remuneration pool for the Central Hawke’s Bay District Council is $389,207. *See* the explanatory note to this determination for further information about the Remuneration Authority’s methodology when fixing members’ remuneration.
 
-<a id="LMS1450746"></a>
+<a id="LMS1564973"></a>
 
 #### Central Otago District Council
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Mayor | 139,677 |
-| Councillor (minimum allowance remuneration) | 32,399 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Mayor | 139,677 | 17 October 2025 |
+| Deputy Mayor, Portfolio Lead, Audit and Risk | 66,069 | 25 October 2025 |
+| Portfolio Lead, Community Board, Audit and Risk, Assessment Committee | 51,204 | 27 November 2025 |
+| Councillor, Portfolio Lead, Community Board | 46,249 | 27 November 2025 |
+| Councillor, Audit and Risk, Community Board | 44,597 | 27 November 2025 |
+| Councillor, Community Board | 41,293 | 27 November 2025 |
+| Councillor, Portfolio Lead | 37,990 | 27 November 2025 |
+| Councillor, Assessment Committee | 34,686 | 27 November 2025 |
+| Councillor with no additional responsibilities | 33,035 | 27 November 2025 |
+| Councillor (minimum allowance remuneration) | 32,399 | 17 October 2025 |
 
 **Example**
 
@@ -3680,50 +3735,50 @@ The governance remuneration pool for the Central Hawke’s Bay District Council 
 
 The governance remuneration pool for the Central Otago District Council is $421,193. *See* the explanatory note to this determination for further information about the Remuneration Authority’s methodology when fixing members’ remuneration.
 
-<a id="LMS1450738"></a>
+<a id="LMS1564965"></a>
 
 ##### Cromwell Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 17,069 |
-| Member | 8,535 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 17,069 | 17 October 2025 |
+| Member | 8,535 | 17 October 2025 |
 
-<a id="LMS1450740"></a>
+<a id="LMS1564967"></a>
 
 ##### Maniototo Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 8,278 |
-| Member | 4,139 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 8,278 | 17 October 2025 |
+| Member | 4,139 | 17 October 2025 |
 
-<a id="LMS1450742"></a>
+<a id="LMS1564969"></a>
 
 ##### Teviot Valley Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 8,278 |
-| Member | 4,139 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 8,278 | 17 October 2025 |
+| Member | 4,139 | 17 October 2025 |
 
-<a id="LMS1450744"></a>
+<a id="LMS1564971"></a>
 
 ##### Vincent Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 18,364 |
-| Member | 9,181 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 18,364 | 17 October 2025 |
+| Member | 9,181 | 17 October 2025 |
 
-<a id="LMS1450748"></a>
+<a id="LMS1564975"></a>
 
 #### Chatham Islands Council
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Mayor | 65,876 |
-| Councillor (minimum allowance remuneration) | 19,261 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Mayor | 65,876 | 30 October 2025 |
+| Councillor (minimum allowance remuneration) | 19,261 | 30 October 2025 |
 
 **Example**
 
@@ -3731,14 +3786,14 @@ The governance remuneration pool for the Central Otago District Council is $421,
 
 The governance remuneration pool for the Chatham Islands Council is $174,178. *See* the explanatory note to this determination for further information about the Remuneration Authority’s methodology when fixing members’ remuneration.
 
-<a id="LMS1450762"></a>
+<a id="LMS1564989"></a>
 
 #### Christchurch City Council
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Mayor | 220,000 |
-| Councillor (minimum allowance remuneration) | 107,940 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Mayor | 220,000 | 17 October 2025 |
+| Councillor (minimum allowance remuneration) | 107,940 | 17 October 2025 |
 
 **Example**
 
@@ -3746,68 +3801,71 @@ The governance remuneration pool for the Chatham Islands Council is $174,178. *S
 
 The governance remuneration pool for the Christchurch City Council is $2,045,171. *See* the explanatory note to this determination for further information about the Remuneration Authority’s methodology when fixing members’ remuneration.
 
-<a id="LMS1450750"></a>
+<a id="LMS1564977"></a>
 
 ##### Te Pātaka o Rākaihautū Banks Peninsula Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 23,640 |
-| Member | 11,821 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 23,640 | 17 October 2025 |
+| Member | 11,821 | 17 October 2025 |
 
-<a id="LMS1450752"></a>
+<a id="LMS1564979"></a>
 
 ##### Waihoro Spreydon–Cashmere–Heathcote Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 60,630 |
-| Member | 30,315 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 60,630 | 17 October 2025 |
+| Member | 30,315 | 17 October 2025 |
 
-<a id="LMS1450754"></a>
+<a id="LMS1564981"></a>
 
 ##### Waimāero Fendalton–Waimairi–Harewood Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 57,768 |
-| Member | 28,885 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 57,768 | 17 October 2025 |
+| Member | 28,885 | 17 October 2025 |
 
-<a id="LMS1450756"></a>
+<a id="LMS1564983"></a>
 
 ##### Waipapa Papanui–Innes–Central Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 55,160 |
-| Member | 27,581 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 55,160 | 17 October 2025 |
+| Member | 27,581 | 17 October 2025 |
 
-<a id="LMS1450758"></a>
+<a id="LMS1564985"></a>
 
 ##### Waipuna Halswell–Hornby–Riccarton Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 59,544 |
-| Member | 29,772 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 59,544 | 17 October 2025 |
+| Member | 29,772 | 17 October 2025 |
 
-<a id="LMS1450760"></a>
+<a id="LMS1564987"></a>
 
 ##### Waitai Coastal–Burwood–Linwood Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 57,991 |
-| Member | 28,995 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 57,991 | 17 October 2025 |
+| Member | 28,995 | 17 October 2025 |
 
-<a id="LMS1450768"></a>
+<a id="LMS1564995"></a>
 
 #### Clutha District Council
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Mayor | 138,742 |
-| Councillor (minimum allowance remuneration) | 35,019 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Mayor | 138,742 | 18 October 2025 |
+| Deputy Mayor | 54,574 | 30 October 2025 |
+| Additional Portfolio Holders (3) | 49,118 | 14 November 2025 |
+| Councillor with no additional responsibilities | 43,661 | 18 October 2025 |
+| Councillor (minimum allowance remuneration) | 35,019 | 18 October 2025 |
 
 **Example**
 
@@ -3815,32 +3873,35 @@ The governance remuneration pool for the Christchurch City Council is $2,045,171
 
 The governance remuneration pool for the Clutha District Council is $420,233. *See* the explanatory note to this determination for further information about the Remuneration Authority’s methodology when fixing members’ remuneration.
 
-<a id="LMS1450764"></a>
+<a id="LMS1564991"></a>
 
 ##### Lawrence–Tuapeka Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 6,983 |
-| Member | 3,491 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 6,983 | 18 October 2025 |
+| Member | 3,491 | 18 October 2025 |
 
-<a id="LMS1450766"></a>
+<a id="LMS1564993"></a>
 
 ##### West Otago Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 8,278 |
-| Member | 4,139 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 8,278 | 18 October 2025 |
+| Member | 4,139 | 18 October 2025 |
 
-<a id="LMS1450782"></a>
+<a id="LMS1565009"></a>
 
 #### Dunedin City Council
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Mayor | 190,006 |
-| Councillor (minimum allowance remuneration) | 84,496 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Mayor | 190,006 | 17 October 2025 |
+| Deputy Mayor | 145,008 | 18 October 2025 |
+| Councillor with additional responsibiliies (12) | 100,577 | 12 November 2025 |
+| Councillor with no additional responsibilities | 84,496 | 17 October 2025 |
+| Councillor (minimum allowance remuneration) | 84,496 | 17 October 2025 |
 
 **Example**
 
@@ -3848,68 +3909,68 @@ The governance remuneration pool for the Clutha District Council is $420,233. *S
 
 The governance remuneration pool for the Dunedin City Council is $1,436,428. *See* the explanatory note to this determination for further information about the Remuneration Authority’s methodology when fixing members’ remuneration.
 
-<a id="LMS1450770"></a>
+<a id="LMS1564997"></a>
 
 ##### Mosgiel–Taieri Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 23,050 |
-| Member | 11,525 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 23,050 | 17 October 2025 |
+| Member | 11,525 | 17 October 2025 |
 
-<a id="LMS1450772"></a>
+<a id="LMS1564999"></a>
 
 ##### Otago Peninsula Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 19,465 |
-| Member | 9,733 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 19,465 | 17 October 2025 |
+| Member | 9,733 | 17 October 2025 |
 
-<a id="LMS1450774"></a>
+<a id="LMS1565001"></a>
 
 ##### Saddle Hill Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 19,721 |
-| Member | 9,860 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 19,721 | 17 October 2025 |
+| Member | 9,860 | 17 October 2025 |
 
-<a id="LMS1450776"></a>
+<a id="LMS1565003"></a>
 
 ##### Strath Taieri Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 17,334 |
-| Member | 8,666 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 17,334 | 17 October 2025 |
+| Member | 8,666 | 17 October 2025 |
 
-<a id="LMS1450778"></a>
+<a id="LMS1565005"></a>
 
 ##### Waikouaiti Coast Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 19,208 |
-| Member | 9,603 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 19,208 | 17 October 2025 |
+| Member | 9,603 | 17 October 2025 |
 
-<a id="LMS1450780"></a>
+<a id="LMS1565007"></a>
 
 ##### West Harbour Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 19,721 |
-| Member | 9,860 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 19,721 | 17 October 2025 |
+| Member | 9,860 | 17 October 2025 |
 
-<a id="LMS1450790"></a>
+<a id="LMS1565017"></a>
 
 #### Far North District Council
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Mayor | 181,545 |
-| Councillor (minimum allowance remuneration) | 79,117 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Mayor | 181,545 | 18 October 2025 |
+| Councillor (minimum allowance remuneration) | 79,117 | 18 October 2025 |
 
 **Example**
 
@@ -3917,41 +3978,41 @@ The governance remuneration pool for the Dunedin City Council is $1,436,428. *Se
 
 The governance remuneration pool for the Far North District Council is $1,028,527. *See* the explanatory note to this determination for further information about the Remuneration Authority’s methodology when fixing members’ remuneration.
 
-<a id="LMS1450784"></a>
+<a id="LMS1565011"></a>
 
 ##### Bay of Islands–Whangaroa Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 37,473 |
-| Member | 18,736 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 37,473 | 18 October 2025 |
+| Member | 18,736 | 18 October 2025 |
 
-<a id="LMS1450786"></a>
+<a id="LMS1565013"></a>
 
 ##### Kaikohe–Hokianga Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 32,120 |
-| Member | 16,060 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 32,120 | 18 October 2025 |
+| Member | 16,060 | 18 October 2025 |
 
-<a id="LMS1450788"></a>
+<a id="LMS1565015"></a>
 
 ##### Te Hiku Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 32,789 |
-| Member | 16,395 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 32,789 | 18 October 2025 |
+| Member | 16,395 | 18 October 2025 |
 
-<a id="LMS1450792"></a>
+<a id="LMS1565019"></a>
 
 #### Gisborne District Council
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Mayor | 178,633 |
-| Councillor (minimum allowance remuneration) | 47,828 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Mayor | 178,633 | 18 October 2025 |
+| Councillor (minimum allowance remuneration) | 47,828 | 18 October 2025 |
 
 **Example**
 
@@ -3959,14 +4020,18 @@ The governance remuneration pool for the Far North District Council is $1,028,52
 
 The governance remuneration pool for the Gisborne District Council is $765,246. *See* the explanatory note to this determination for further information about the Remuneration Authority’s methodology when fixing members’ remuneration.
 
-<a id="LMS1450796"></a>
+<a id="LMS1565023"></a>
 
 #### Gore District Council
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Mayor | 128,211 |
-| Councillor (minimum allowance remuneration) | 24,076 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Mayor | 128,211 | 17 October 2025 |
+| Deputy Mayor | 32,054 | 29 October 2025 |
+| Portfolio Leads (4) | 32,054 | 12 November 2025 |
+| Co Portfolio Leads (4) | 30,229 | 12 November 2025 |
+| Councillor with no additional responsibilities | 27,077 | 17 October 2025 |
+| Councillor (minimum allowance remuneration) | 24,076 | 17 October 2025 |
 
 **Example**
 
@@ -3974,23 +4039,23 @@ The governance remuneration pool for the Gisborne District Council is $765,246. 
 
 The governance remuneration pool for the Gore District Council is $335,340. *See* the explanatory note to this determination for further information about the Remuneration Authority’s methodology when fixing members’ remuneration.
 
-<a id="LMS1450794"></a>
+<a id="LMS1565021"></a>
 
 ##### Mataura Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 4,939 |
-| Member | 2,470 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 4,939 | 17 October 2025 |
+| Member | 2,470 | 17 October 2025 |
 
-<a id="LMS1450798"></a>
+<a id="LMS1565025"></a>
 
 #### Grey District Council
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Mayor | 132,591 |
-| Councillor (minimum allowance remuneration) | 33,467 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Mayor | 132,591 | 17 October 2025 |
+| Councillor (minimum allowance remuneration) | 33,467 | 17 October 2025 |
 
 **Example**
 
@@ -3998,14 +4063,18 @@ The governance remuneration pool for the Gore District Council is $335,340. *See
 
 The governance remuneration pool for the Grey District Council is $368,138. *See* the explanatory note to this determination for further information about the Remuneration Authority’s methodology when fixing members’ remuneration.
 
-<a id="LMS1450800"></a>
+<a id="LMS1565027"></a>
 
 #### Hamilton City Council
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Mayor | 200,077 |
-| Councillor (minimum allowance remuneration) | 92,479 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Mayor | 200,077 | 18 October 2025 |
+| Deputy Mayor | 135,146 | 7 November 2025 |
+| Committee Chair (5) | 123,000 | 7 November 2025 |
+| Committee Deputy Chair (3) | 114,000 | 7 November 2025 |
+| Councillor with no additional responsibilities | 96,000 | 18 October 2025 |
+| Councillor (minimum allowance remuneration) | 92,479 | 18 October 2025 |
 
 **Example**
 
@@ -4013,14 +4082,14 @@ The governance remuneration pool for the Grey District Council is $368,138. *See
 
 The governance remuneration pool for the Hamilton City Council is $1,572,146. *See* the explanatory note to this determination for further information about the Remuneration Authority’s methodology when fixing members’ remuneration.
 
-<a id="LMS1450804"></a>
+<a id="LMS1565031"></a>
 
 #### Hastings District Council
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Mayor | 181,032 |
-| Councillor (minimum allowance remuneration) | 56,842 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Mayor | 181,032 | 17 October 2025 |
+| Councillor (minimum allowance remuneration) | 56,842 | 17 October 2025 |
 
 **Example**
 
@@ -4028,23 +4097,27 @@ The governance remuneration pool for the Hamilton City Council is $1,572,146. *S
 
 The governance remuneration pool for the Hastings District Council is $1,023,150. *See* the explanatory note to this determination for further information about the Remuneration Authority’s methodology when fixing members’ remuneration.
 
-<a id="LMS1450802"></a>
+<a id="LMS1565029"></a>
 
 ##### Hastings District Rural Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 18,016 |
-| Member | 9,009 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 18,016 | 17 October 2025 |
+| Member | 9,009 | 17 October 2025 |
 
-<a id="LMS1450806"></a>
+<a id="LMS1565033"></a>
 
 #### Hauraki District Council
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Mayor | 148,515 |
-| Councillor (minimum allowance remuneration) | 30,460 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Mayor | 148,515 | 18 October 2025 |
+| Deputy Mayor and Portfolio Holder—Community Development and Regulatory | 60,000 | 30 October 2025 |
+| Chair and Portfolio Holder—Communications and Corporate Services | 57,000 | 13 November 2025 |
+| Chair and Portfolio Holder—Service Delivery | 45,363 | 13 November 2025 |
+| Councillor with no additional responsibilities | 32,500 | 18 October 2025 |
+| Councillor (minimum allowance remuneration) | 30,460 | 18 October 2025 |
 
 **Example**
 
@@ -4052,14 +4125,14 @@ The governance remuneration pool for the Hastings District Council is $1,023,150
 
 The governance remuneration pool for the Hauraki District Council is $487,363. *See* the explanatory note to this determination for further information about the Remuneration Authority’s methodology when fixing members’ remuneration.
 
-<a id="LMS1450810"></a>
+<a id="LMS1565037"></a>
 
 #### Horowhenua District Council
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Mayor | 157,896 |
-| Councillor (minimum allowance remuneration) | 37,174 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Mayor | 157,896 | 17 October 2025 |
+| Councillor (minimum allowance remuneration) | 37,174 | 17 October 2025 |
 
 **Example**
 
@@ -4067,23 +4140,26 @@ The governance remuneration pool for the Hauraki District Council is $487,363. *
 
 The governance remuneration pool for the Horowhenua District Council is $557,603. *See* the explanatory note to this determination for further information about the Remuneration Authority’s methodology when fixing members’ remuneration.
 
-<a id="LMS1450808"></a>
+<a id="LMS1565035"></a>
 
 ##### Te Awahou Foxton Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 14,999 |
-| Member | 7,499 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 14,999 | 17 October 2025 |
+| Member | 7,499 | 17 October 2025 |
 
-<a id="LMS1450816"></a>
+<a id="LMS1565043"></a>
 
 #### Hurunui District Council
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Mayor | 128,965 |
-| Councillor (minimum allowance remuneration) | 26,694 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Mayor | 128,965 | 17 October 2025 |
+| Deputy Mayor and Standing Committee Chair | 44,204 | 31 October 2025 |
+| Standing Committee Chair (2) | 37,888 | 5 November 2025 |
+| Councillor with no additional responsibilities | 31,573 | 17 October 2025 |
+| Councillor (minimum allowance remuneration) | 26,694 | 17 October 2025 |
 
 **Example**
 
@@ -4091,32 +4167,38 @@ The governance remuneration pool for the Horowhenua District Council is $557,603
 
 The governance remuneration pool for the Hurunui District Council is $340,991. *See* the explanatory note to this determination for further information about the Remuneration Authority’s methodology when fixing members’ remuneration.
 
-<a id="LMS1450812"></a>
+<a id="LMS1565039"></a>
 
 ##### Hanmer Springs Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 9,616 |
-| Member | 4,808 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 9,616 | 17 October 2025 |
+| Member | 4,808 | 17 October 2025 |
 
-<a id="LMS1450814"></a>
+<a id="LMS1565041"></a>
 
 ##### South Ward Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 12,000 |
-| Member | 6,000 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 12,000 | 17 October 2025 |
+| Member | 6,000 | 17 October 2025 |
 
-<a id="LMS1450822"></a>
+<a id="LMS1565049"></a>
 
 #### Hutt City Council
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Mayor | 181,652 |
-| Councillor (minimum allowance remuneration) | 64,353 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Mayor | 181,652 | 17 October 2025 |
+| Deputy Mayor | 107,654 | 23 October 2025 |
+| Chair of Committee of the Whole (3) | 91,000 | 23 October 2025 |
+| Chair District Plan Subcommittee | 83,000 | 23 October 2025 |
+| Chair Hutt Valley Services Committee | 76,000 | 23 October 2025 |
+| Chair Age and Accessibility Subcommittee | 76,000 | 23 October 2025 |
+| Councillor with no additional responsibilities | 69,000 | 17 October 2025 |
+| Councillor (minimum allowance remuneration) | 64,353 | 17 October 2025 |
 
 **Example**
 
@@ -4124,32 +4206,36 @@ The governance remuneration pool for the Hurunui District Council is $340,991. *
 
 The governance remuneration pool for the Hutt City Council is $1,029,654. *See* the explanatory note to this determination for further information about the Remuneration Authority’s methodology when fixing members’ remuneration.
 
-<a id="LMS1450818"></a>
+<a id="LMS1565045"></a>
 
 ##### Eastbourne Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 16,214 |
-| Member | 8,107 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 16,214 | 17 October 2025 |
+| Member | 8,107 | 17 October 2025 |
 
-<a id="LMS1450820"></a>
+<a id="LMS1565047"></a>
 
 ##### Wainuiomata Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 20,334 |
-| Member | 10,167 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 20,334 | 17 October 2025 |
+| Member | 10,167 | 17 October 2025 |
 
-<a id="LMS1450826"></a>
+<a id="LMS1565053"></a>
 
 #### Invercargill City Council
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Mayor | 165,687 |
-| Councillor (minimum allowance remuneration) | 49,275 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Mayor | 165,687 | 17 October 2025 |
+| Deputy Mayor | 81,521 | 21 October 2025 |
+| Chair of a Council Committee (3) | 70,651 | 21 October 2025 |
+| Deputy Chair of a Council Committee (2) | 59,782 | 5 November 2025 |
+| Councillor with no additional responsibilities | 54,347 | 17 October 2025 |
+| Councillor (minimum allowance remuneration) | 49,275 | 17 October 2025 |
 
 **Example**
 
@@ -4157,23 +4243,25 @@ The governance remuneration pool for the Hutt City Council is $1,029,654. *See* 
 
 The governance remuneration pool for the Invercargill City Council is $739,120. *See* the explanatory note to this determination for further information about the Remuneration Authority’s methodology when fixing members’ remuneration.
 
-<a id="LMS1450824"></a>
+<a id="LMS1565051"></a>
 
 ##### Bluff Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 10,294 |
-| Member | 5,147 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 10,294 | 17 October 2025 |
+| Member | 5,147 | 17 October 2025 |
 
-<a id="LMS1450828"></a>
+<a id="LMS1565055"></a>
 
 #### Kaikoura District Council
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Mayor | 98,093 |
-| Councillor (minimum allowance remuneration) | 24,076 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Mayor | 98,093 | 17 October 2025 |
+| Deputy Mayor | 44,015 | 30 October 2025 |
+| Councillor with no additional responsibilities | 29,278 | 17 October 2025 |
+| Councillor (minimum allowance remuneration) | 24,076 | 17 October 2025 |
 
 **Example**
 
@@ -4181,14 +4269,14 @@ The governance remuneration pool for the Invercargill City Council is $739,120. 
 
 The governance remuneration pool for the Kaikoura District Council is $219,683. *See* the explanatory note to this determination for further information about the Remuneration Authority’s methodology when fixing members’ remuneration.
 
-<a id="LMS1450830"></a>
+<a id="LMS1565057"></a>
 
 #### Kaipara District Council
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Mayor | 149,686 |
-| Councillor (minimum allowance remuneration) | 45,102 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Mayor | 149,686 | 18 October 2025 |
+| Councillor (minimum allowance remuneration) | 45,102 | 18 October 2025 |
 
 **Example**
 
@@ -4196,14 +4284,18 @@ The governance remuneration pool for the Kaikoura District Council is $219,683. 
 
 The governance remuneration pool for the Kaipara District Council is $496,127. *See* the explanatory note to this determination for further information about the Remuneration Authority’s methodology when fixing members’ remuneration.
 
-<a id="LMS1450842"></a>
+<a id="LMS1565069"></a>
 
 #### Kapiti Coast District Council
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Mayor | 160,766 |
-| Councillor (minimum allowance remuneration) | 45,206 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Mayor | 160,766 | 18 October 2025 |
+| Deputy Mayor and Environment and Communities Committee Chair | 71,706 | 31 October 2025 |
+| Strategy and Policy Committee Chair | 64,606 | 7 November 2025 |
+| Chairs of Committees and Deputy Chairs of Committees of the Whole Council (4) | 61,406 | 7 November 2025 |
+| Councillor with additional responsibilities (4) | 51,437 | 7 November 2025 |
+| Councillor (minimum allowance remuneration) | 45,206 | 18 October 2025 |
 
 **Example**
 
@@ -4211,59 +4303,63 @@ The governance remuneration pool for the Kaipara District Council is $496,127. *
 
 The governance remuneration pool for the Kapiti Coast District Council is $587,684. *See* the explanatory note to this determination for further information about the Remuneration Authority’s methodology when fixing members’ remuneration.
 
-<a id="LMS1450832"></a>
+<a id="LMS1565059"></a>
 
 ##### Ōtaki Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 17,421 |
-| Member | 8,711 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 17,421 | 18 October 2025 |
+| Member | 8,711 | 18 October 2025 |
 
-<a id="LMS1450834"></a>
+<a id="LMS1565061"></a>
 
 ##### Paekākāriki Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 9,227 |
-| Member | 4,613 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 9,227 | 18 October 2025 |
+| Member | 4,613 | 18 October 2025 |
 
-<a id="LMS1450836"></a>
+<a id="LMS1565063"></a>
 
 ##### Paraparaumu Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 22,237 |
-| Member | 11,118 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 22,237 | 18 October 2025 |
+| Member | 11,118 | 18 October 2025 |
 
-<a id="LMS1450838"></a>
+<a id="LMS1565065"></a>
 
 ##### Raumati Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 16,944 |
-| Member | 8,472 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 16,944 | 18 October 2025 |
+| Member | 8,472 | 18 October 2025 |
 
-<a id="LMS1450840"></a>
+<a id="LMS1565067"></a>
 
 ##### Waikanae Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 20,227 |
-| Member | 10,113 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 20,227 | 18 October 2025 |
+| Member | 10,113 | 18 October 2025 |
 
-<a id="LMS1450844"></a>
+<a id="LMS1565071"></a>
 
 #### Kawerau District Council
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Mayor | 121,954 |
-| Councillor (minimum allowance remuneration) | 26,227 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Mayor | 121,954 | 18 October 2025 |
+| Deputy Mayor and Chair—Regulatory and Services Committee | 55,244 | 13 November 2025 |
+| Chair of Thriving Community Committee | 39,899 | 13 November 2025 |
+| Chair of Hearings Committee | 39,899 | 13 November 2025 |
+| Councillor with no additional responsibilities | 30,691 | 18 October 2025 |
+| Councillor (minimum allowance remuneration) | 26,227 | 18 October 2025 |
 
 **Example**
 
@@ -4271,14 +4367,14 @@ The governance remuneration pool for the Kapiti Coast District Council is $587,6
 
 The governance remuneration pool for the Kawerau District Council is $288,497. *See* the explanatory note to this determination for further information about the Remuneration Authority’s methodology when fixing members’ remuneration.
 
-<a id="LMS1450852"></a>
+<a id="LMS1565079"></a>
 
 #### Mackenzie District Council
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Mayor | 105,810 |
-| Councillor (minimum allowance remuneration) | 24,076 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Mayor | 105,810 | 17 October 2025 |
+| Councillor (minimum allowance remuneration) | 24,076 | 17 October 2025 |
 
 **Example**
 
@@ -4286,41 +4382,45 @@ The governance remuneration pool for the Kawerau District Council is $288,497. *
 
 The governance remuneration pool for the Mackenzie District Council is $222,816. *See* the explanatory note to this determination for further information about the Remuneration Authority’s methodology when fixing members’ remuneration.
 
-<a id="LMS1450846"></a>
+<a id="LMS1565073"></a>
 
 ##### Fairlie Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 4,793 |
-| Member | 2,397 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 4,793 | 17 October 2025 |
+| Member | 2,397 | 17 October 2025 |
 
-<a id="LMS1450848"></a>
+<a id="LMS1565075"></a>
 
 ##### Tekapo Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 4,793 |
-| Member | 2,397 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 4,793 | 17 October 2025 |
+| Member | 2,397 | 17 October 2025 |
 
-<a id="LMS1450850"></a>
+<a id="LMS1565077"></a>
 
 ##### Twizel Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 5,978 |
-| Member | 2,989 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 5,978 | 17 October 2025 |
+| Member | 2,989 | 17 October 2025 |
 
-<a id="LMS1450854"></a>
+<a id="LMS1565081"></a>
 
 #### Manawatu District Council
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Mayor | 148,038 |
-| Councillor (minimum allowance remuneration) | 35,955 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Mayor | 148,038 | 17 October 2025 |
+| Deputy Mayor | 57,643 | 29 October 2025 |
+| Chairs (District Development Committee and Hearings Committee) (2) | 45,291 | 29 October 2025 |
+| Submissions Assessment Panel Members (3) | 43,233 | 13 November 2025 |
+| Councillor with no additional responsibilities | 41,174 | 17 October 2025 |
+| Councillor (minimum allowance remuneration) | 35,955 | 17 October 2025 |
 
 **Example**
 
@@ -4328,14 +4428,19 @@ The governance remuneration pool for the Mackenzie District Council is $222,816.
 
 The governance remuneration pool for the Manawatu District Council is $483,793. *See* the explanatory note to this determination for further information about the Remuneration Authority’s methodology when fixing members’ remuneration.
 
-<a id="LMS1450856"></a>
+<a id="LMS1565083"></a>
 
 #### Marlborough District Council
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Mayor | 172,545 |
-| Councillor (minimum allowance remuneration) | 41,232 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Mayor | 172,545 | 17 October 2025 |
+| Deputy Mayor | 61,344 | 31 October 2025 |
+| Chairperson Standing Committee (3) | 54,700 | 31 October 2025 |
+| Chairperson Statutory/Joint Committee | 49,000 | 31 October 2025 |
+| Deputy Chairperson Standing Committee (2) | 47,500 | 31 October 2025 |
+| Councillor with no additional responsibilities | 44,500 | 17 October 2025 |
+| Councillor (minimum allowance remuneration) | 41,232 | 17 October 2025 |
 
 **Example**
 
@@ -4343,14 +4448,16 @@ The governance remuneration pool for the Manawatu District Council is $483,793. 
 
 The governance remuneration pool for the Marlborough District Council is $680,944. *See* the explanatory note to this determination for further information about the Remuneration Authority’s methodology when fixing members’ remuneration.
 
-<a id="LMS1450858"></a>
+<a id="LMS1565085"></a>
 
 #### Masterton District Council
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Mayor | 148,907 |
-| Councillor (minimum allowance remuneration) | 44,664 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Mayor | 148,907 | 17 October 2025 |
+| Deputy Mayor | 86,704 | 30 October 2025 |
+| Councillor with no additional responsibilities | 57,801 | 17 October 2025 |
+| Councillor (minimum allowance remuneration) | 44,664 | 17 October 2025 |
 
 **Example**
 
@@ -4358,14 +4465,20 @@ The governance remuneration pool for the Marlborough District Council is $680,94
 
 The governance remuneration pool for the Masterton District Council is $491,309. *See* the explanatory note to this determination for further information about the Remuneration Authority’s methodology when fixing members’ remuneration.
 
-<a id="LMS1450860"></a>
+<a id="LMS1565087"></a>
 
 #### Matamata–Piako District Council
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Mayor | 151,673 |
-| Councillor (minimum allowance remuneration) | 34,915 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Mayor | 151,673 | 17 October 2025 |
+| Deputy Mayor | 55,032 | 29 October 2025 |
+| Risk and Assurance Committee Member | 43,239 | 6 November 2025 |
+| Te Manawhenua Forum Member | 43,239 | 6 November 2025 |
+| Hauraki Gulf Forum Member | 43,239 | 6 November 2025 |
+| Member of 2 or more Committees (including Risk and Assurance, Te Manawhenua, Waharoa (Matamata) Aerodrome, Hauraki Gulf, Hauraki Scheme Subcommittee) (2) | 45,205 | 6 November 2025 |
+| Councillor with no additional responsibilities | 39,308 | 17 October 2025 |
+| Councillor (minimum allowance remuneration) | 34,915 | 17 October 2025 |
 
 **Example**
 
@@ -4373,14 +4486,21 @@ The governance remuneration pool for the Masterton District Council is $491,309.
 
 The governance remuneration pool for the Matamata–Piako District Council is $511,010. *See* the explanatory note to this determination for further information about the Remuneration Authority’s methodology when fixing members’ remuneration.
 
-<a id="LMS1450862"></a>
+<a id="LMS1565089"></a>
 
 #### Napier City Council
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Mayor | 171,317 |
-| Councillor (minimum allowance remuneration) | 65,809 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Mayor | 171,317 | 17 October 2025 |
+| Deputy Mayor, Chair of Standing Committee, and Deputy Chair of Specialist Committee | 115,400 | 7 November 2025 |
+| Chair Standing Committee and Chair Specialist Committee | 93,463 | 7 November 2025 |
+| Deputy Chair Standing Committee and Senior Councillor | 86,928 | 7 November 2025 |
+| Deputy Chair Standing Committee | 86,928 | 7 November 2025 |
+| Chair Subcommittee and Deputy Chair Specialist Committee | 84,451 | 7 November 2025 |
+| Chair Subcommittee | 83,502 | 7 November 2025 |
+| Portfolio Holder (5) | 74,130 | 7 November 2025 |
+| Councillor (minimum allowance remuneration) | 65,809 | 17 October 2025 |
 
 **Example**
 
@@ -4388,14 +4508,16 @@ The governance remuneration pool for the Matamata–Piako District Council is $5
 
 The governance remuneration pool for the Napier City Council is $921,322. *See* the explanatory note to this determination for further information about the Remuneration Authority’s methodology when fixing members’ remuneration.
 
-<a id="LMS1450864"></a>
+<a id="LMS1565091"></a>
 
 #### Nelson City Council
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Mayor | 172,013 |
-| Councillor (minimum allowance remuneration) | 44,905 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Mayor | 172,013 | 17 October 2025 |
+| Deputy Mayor | 70,951 | 31 October 2025 |
+| Councillor with additional responsibilities | 54,785 | 14 November 2025 |
+| Councillor (minimum allowance remuneration) | 44,905 | 17 October 2025 |
 
 **Example**
 
@@ -4403,14 +4525,14 @@ The governance remuneration pool for the Napier City Council is $921,322. *See* 
 
 The governance remuneration pool for the Nelson City Council is $673,582. *See* the explanatory note to this determination for further information about the Remuneration Authority’s methodology when fixing members’ remuneration.
 
-<a id="LMS1450876"></a>
+<a id="LMS1565103"></a>
 
 #### New Plymouth District Council
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Mayor | 178,736 |
-| Councillor (minimum allowance remuneration) | 58,770 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Mayor | 178,736 | 18 October 2025 |
+| Councillor (minimum allowance remuneration) | 58,770 | 18 October 2025 |
 
 **Example**
 
@@ -4418,59 +4540,59 @@ The governance remuneration pool for the Nelson City Council is $673,582. *See* 
 
 The governance remuneration pool for the New Plymouth District Council is $999,087. *See* the explanatory note to this determination for further information about the Remuneration Authority’s methodology when fixing members’ remuneration.
 
-<a id="LMS1450866"></a>
+<a id="LMS1565093"></a>
 
 ##### Clifton Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 14,674 |
-| Member | 7,336 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 14,674 | 18 October 2025 |
+| Member | 7,336 | 18 October 2025 |
 
-<a id="LMS1450868"></a>
+<a id="LMS1565095"></a>
 
 ##### Inglewood Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 20,448 |
-| Member | 10,224 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 20,448 | 18 October 2025 |
+| Member | 10,224 | 18 October 2025 |
 
-<a id="LMS1450870"></a>
+<a id="LMS1565097"></a>
 
 ##### Kaitake Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 17,710 |
-| Member | 8,855 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 17,710 | 18 October 2025 |
+| Member | 8,855 | 18 October 2025 |
 
-<a id="LMS1450872"></a>
+<a id="LMS1565099"></a>
 
 ##### Puketapu–Bell Block Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 19,709 |
-| Member | 9,855 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 19,709 | 18 October 2025 |
+| Member | 9,855 | 18 October 2025 |
 
-<a id="LMS1450874"></a>
+<a id="LMS1565101"></a>
 
 ##### Waitara Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 19,709 |
-| Member | 9,855 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 19,709 | 18 October 2025 |
+| Member | 9,855 | 18 October 2025 |
 
-<a id="LMS1450880"></a>
+<a id="LMS1565107"></a>
 
 #### Ōpōtiki District Council
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Mayor | 129,038 |
-| Councillor (minimum allowance remuneration) | 37,948 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Mayor | 129,038 | 18 October 2025 |
+| Councillor (minimum allowance remuneration) | 37,948 | 18 October 2025 |
 
 **Example**
 
@@ -4478,23 +4600,30 @@ The governance remuneration pool for the New Plymouth District Council is $999,0
 
 The governance remuneration pool for the Ōpōtiki District Council is $341,533. *See* the explanatory note to this determination for further information about the Remuneration Authority’s methodology when fixing members’ remuneration.
 
-<a id="LMS1450878"></a>
+<a id="LMS1565105"></a>
 
 ##### Coast Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 11,956 |
-| Member | 5,978 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 11,956 | 18 October 2025 |
+| Member | 5,978 | 18 October 2025 |
 
-<a id="LMS1450886"></a>
+<a id="LMS1565113"></a>
 
 #### Ōtorohanga District Council
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Mayor | 122,998 |
-| Councillor (minimum allowance remuneration) | 26,580 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Mayor | 122,998 | 17 October 2025 |
+| Deputy Mayor, Ōtorohanga Community Board Councillor and Grants & Awards Chair | 51,329 | 5 November 2025 |
+| Ōtorohanga Community Board Councillor and Grants & Awards Member | 33,559 | 26 November 2025 |
+| Grants & Awards Member and Risk & Assurance Member | 33,263 | 26 November 2025 |
+| Risk & Assurance Deputy Chair and Kāwhia Community Board Councillor | 34,462 | 26 November 2025 |
+| Risk & Assurance Member (2) | 30,602 | 26 November 2025 |
+| Grants & Awards Member | 29,271 | 26 November 2025 |
+| Councillor with no additional responsibilities | 26,610 | 17 October 2025 |
+| Councillor (minimum allowance remuneration) | 26,580 | 17 October 2025 |
 
 **Example**
 
@@ -4502,32 +4631,37 @@ The governance remuneration pool for the Ōpōtiki District Council is $341,533.
 
 The governance remuneration pool for the Ōtorohanga District Council is $296,308. *See* the explanatory note to this determination for further information about the Remuneration Authority’s methodology when fixing members’ remuneration.
 
-<a id="LMS1450882"></a>
+<a id="LMS1565109"></a>
 
 ##### Kāwhia Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 4,793 |
-| Member | 2,397 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 4,793 | 17 October 2025 |
+| Member | 2,397 | 17 October 2025 |
 
-<a id="LMS1450884"></a>
+<a id="LMS1565111"></a>
 
 ##### Ōtorohanga Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 17,152 |
-| Member | 8,576 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 17,152 | 17 October 2025 |
+| Member | 8,576 | 17 October 2025 |
 
-<a id="LMS1450888"></a>
+<a id="LMS1565115"></a>
 
 #### Palmerston North City Council
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Mayor | 176,081 |
-| Councillor (minimum allowance remuneration) | 53,959 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Mayor | 176,081 | 18 October 2025 |
+| Deputy Mayor | 73,100 | 6 November 2025 |
+| Chair—Monthly and Hearings | 68,862 | 13 November 2025 |
+| Chair—Monthly | 68,100 | 13 November 2025 |
+| Chair—Quarterly | 65,100 | 13 November 2025 |
+| Councillor with no additional responsibilities | 63,100 | 18 October 2025 |
+| Councillor (minimum allowance remuneration) | 53,959 | 18 October 2025 |
 
 **Example**
 
@@ -4535,14 +4669,14 @@ The governance remuneration pool for the Ōtorohanga District Council is $296,30
 
 The governance remuneration pool for the Palmerston North City Council is $971,262. *See* the explanatory note to this determination for further information about the Remuneration Authority’s methodology when fixing members’ remuneration.
 
-<a id="LMS1450890"></a>
+<a id="LMS1565117"></a>
 
 #### Porirua City Council
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Mayor | 170,195 |
-| Councillor (minimum allowance remuneration) | 59,971 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Mayor | 170,195 | 17 October 2025 |
+| Councillor (minimum allowance remuneration) | 59,971 | 17 October 2025 |
 
 **Example**
 
@@ -4550,14 +4684,14 @@ The governance remuneration pool for the Palmerston North City Council is $971,2
 
 The governance remuneration pool for the Porirua City Council is $779,626. *See* the explanatory note to this determination for further information about the Remuneration Authority’s methodology when fixing members’ remuneration.
 
-<a id="LMS1450894"></a>
+<a id="LMS1565121"></a>
 
 #### Queenstown–Lakes District Council
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Mayor | 165,197 |
-| Councillor (minimum allowance remuneration) | 52,480 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Mayor | 165,197 | 17 October 2025 |
+| Councillor (minimum allowance remuneration) | 52,480 | 17 October 2025 |
 
 **Example**
 
@@ -4565,23 +4699,23 @@ The governance remuneration pool for the Porirua City Council is $779,626. *See*
 
 The governance remuneration pool for the Queenstown–Lakes District Council is $734,716. *See* the explanatory note to this determination for further information about the Remuneration Authority’s methodology when fixing members’ remuneration.
 
-<a id="LMS1450892"></a>
+<a id="LMS1565119"></a>
 
 ##### Wānaka–Upper Clutha Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 28,710 |
-| Member | 14,354 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 28,710 | 17 October 2025 |
+| Member | 14,354 | 17 October 2025 |
 
-<a id="LMS1450900"></a>
+<a id="LMS1565127"></a>
 
 #### Rangitikei District Council
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Mayor | 138,375 |
-| Councillor (minimum allowance remuneration) | 29,389 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Mayor | 138,375 | 17 October 2025 |
+| Councillor (minimum allowance remuneration) | 29,389 | 17 October 2025 |
 
 **Example**
 
@@ -4589,32 +4723,32 @@ The governance remuneration pool for the Queenstown–Lakes District Council is 
 
 The governance remuneration pool for the Rangitikei District Council is $411,443. *See* the explanatory note to this determination for further information about the Remuneration Authority’s methodology when fixing members’ remuneration.
 
-<a id="LMS1450896"></a>
+<a id="LMS1565123"></a>
 
 ##### Rātana Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 5,095 |
-| Member | 2,548 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 5,095 | 17 October 2025 |
+| Member | 2,548 | 17 October 2025 |
 
-<a id="LMS1450898"></a>
+<a id="LMS1565125"></a>
 
 ##### Taihape Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 10,396 |
-| Member | 5,198 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 10,396 | 17 October 2025 |
+| Member | 5,198 | 17 October 2025 |
 
-<a id="LMS1450906"></a>
+<a id="LMS1565133"></a>
 
 #### Rotorua District Council
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Mayor | 177,369 |
-| Councillor (minimum allowance remuneration) | 75,750 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Mayor | 177,369 | 17 October 2025 |
+| Councillor (minimum allowance remuneration) | 75,750 | 17 October 2025 |
 
 **Example**
 
@@ -4622,32 +4756,34 @@ The governance remuneration pool for the Rangitikei District Council is $411,443
 
 The governance remuneration pool for the Rotorua District Council is $984,754. *See* the explanatory note to this determination for further information about the Remuneration Authority’s methodology when fixing members’ remuneration.
 
-<a id="LMS1450902"></a>
+<a id="LMS1565129"></a>
 
 ##### Rotorua Lakes Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 20,128 |
-| Member | 10,064 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 20,128 | 17 October 2025 |
+| Member | 10,064 | 17 October 2025 |
 
-<a id="LMS1450904"></a>
+<a id="LMS1565131"></a>
 
 ##### Rotorua Rural Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 22,494 |
-| Member | 11,248 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 22,494 | 17 October 2025 |
+| Member | 11,248 | 17 October 2025 |
 
-<a id="LMS1450914"></a>
+<a id="LMS1565141"></a>
 
 #### Ruapehu District Council
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Mayor | 137,377 |
-| Councillor (minimum allowance remuneration) | 33,664 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Mayor | 137,377 | 17 October 2025 |
+| Deputy Mayor | 56,161 | 31 October 2025 |
+| Councillor with no additional responsibilities | 43,476 | 17 October 2025 |
+| Councillor (minimum allowance remuneration) | 33,664 | 17 October 2025 |
 
 **Example**
 
@@ -4655,41 +4791,41 @@ The governance remuneration pool for the Rotorua District Council is $984,754. *
 
 The governance remuneration pool for the Ruapehu District Council is $403,969. *See* the explanatory note to this determination for further information about the Remuneration Authority’s methodology when fixing members’ remuneration.
 
-<a id="LMS1450908"></a>
+<a id="LMS1565135"></a>
 
 ##### Ōwhango–National Park Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 7,149 |
-| Member | 3,574 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 7,149 | 17 October 2025 |
+| Member | 3,574 | 17 October 2025 |
 
-<a id="LMS1450910"></a>
+<a id="LMS1565137"></a>
 
 ##### Taumarunui–Ōhura Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 16,194 |
-| Member | 8,097 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 16,194 | 17 October 2025 |
+| Member | 8,097 | 17 October 2025 |
 
-<a id="LMS1450912"></a>
+<a id="LMS1565139"></a>
 
 ##### Waimarino–Waiouru Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 16,194 |
-| Member | 8,097 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 16,194 | 17 October 2025 |
+| Member | 8,097 | 17 October 2025 |
 
-<a id="LMS1450918"></a>
+<a id="LMS1565145"></a>
 
 #### Selwyn District Council
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Mayor | 167,420 |
-| Councillor (minimum allowance remuneration) | 58,053 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Mayor | 167,420 | 17 October 2025 |
+| Councillor (minimum allowance remuneration) | 58,053 | 17 October 2025 |
 
 **Example**
 
@@ -4697,23 +4833,23 @@ The governance remuneration pool for the Ruapehu District Council is $403,969. *
 
 The governance remuneration pool for the Selwyn District Council is $754,690. *See* the explanatory note to this determination for further information about the Remuneration Authority’s methodology when fixing members’ remuneration.
 
-<a id="LMS1450916"></a>
+<a id="LMS1565143"></a>
 
 ##### Malvern Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 21,234 |
-| Member | 10,617 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 21,234 | 17 October 2025 |
+| Member | 10,617 | 17 October 2025 |
 
-<a id="LMS1450928"></a>
+<a id="LMS1565155"></a>
 
 #### South Taranaki District Council
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Mayor | 156,483 |
-| Councillor (minimum allowance remuneration) | 34,189 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Mayor | 156,483 | 18 October 2025 |
+| Councillor (minimum allowance remuneration) | 34,189 | 18 October 2025 |
 
 **Example**
 
@@ -4721,50 +4857,55 @@ The governance remuneration pool for the Selwyn District Council is $754,690. *S
 
 The governance remuneration pool for the South Taranaki District Council is $547,019. *See* the explanatory note to this determination for further information about the Remuneration Authority’s methodology when fixing members’ remuneration.
 
-<a id="LMS1450920"></a>
+<a id="LMS1565147"></a>
 
 ##### Eltham–Kaponga Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 13,659 |
-| Member | 6,830 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 13,659 | 18 October 2025 |
+| Member | 6,830 | 18 October 2025 |
 
-<a id="LMS1450922"></a>
+<a id="LMS1565149"></a>
 
 ##### Pātea Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 13,190 |
-| Member | 6,595 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 13,190 | 18 October 2025 |
+| Member | 6,595 | 18 October 2025 |
 
-<a id="LMS1450924"></a>
+<a id="LMS1565151"></a>
 
 ##### Taranaki Coastal Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 14,960 |
-| Member | 7,480 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 14,960 | 18 October 2025 |
+| Member | 7,480 | 18 October 2025 |
 
-<a id="LMS1450926"></a>
+<a id="LMS1565153"></a>
 
 ##### Te Hāwera Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 16,812 |
-| Member | 8,406 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 16,812 | 18 October 2025 |
+| Member | 8,406 | 18 October 2025 |
 
-<a id="LMS1450932"></a>
+<a id="LMS1565159"></a>
 
 #### South Waikato District Council
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Mayor | 151,535 |
-| Councillor (minimum allowance remuneration) | 39,229 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Mayor | 151,535 | 17 October 2025 |
+| Deputy Mayor | 65,973 | 30 October 2025 |
+| Local Services Committee Chair | 58,000 | 30 October 2025 |
+| Growth and Infrastructure Committee Chair | 58,000 | 30 October 2025 |
+| Community Engagement and Investment Committee Chair | 58,000 | 30 October 2025 |
+| Councillor with no additional responsibilities | 45,000 | 17 October 2025 |
+| Councillor (minimum allowance remuneration) | 39,229 | 17 October 2025 |
 
 **Example**
 
@@ -4772,23 +4913,25 @@ The governance remuneration pool for the South Taranaki District Council is $547
 
 The governance remuneration pool for the South Waikato District Council is $509,973. *See* the explanatory note to this determination for further information about the Remuneration Authority’s methodology when fixing members’ remuneration.
 
-<a id="LMS1450930"></a>
+<a id="LMS1565157"></a>
 
 ##### Tirau Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 8,018 |
-| Member | 4,008 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 8,018 | 17 October 2025 |
+| Member | 4,008 | 17 October 2025 |
 
-<a id="LMS1450940"></a>
+<a id="LMS1565167"></a>
 
 #### South Wairarapa District Council
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Mayor | 121,472 |
-| Councillor (minimum allowance remuneration) | 24,076 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Mayor | 121,472 | 17 October 2025 |
+| Deputy Mayor | 38,962 | 30 October 2025 |
+| Councillor with no additional responsibilities | 27,325 | 17 October 2025 |
+| Councillor (minimum allowance remuneration) | 24,076 | 17 October 2025 |
 
 **Example**
 
@@ -4796,41 +4939,43 @@ The governance remuneration pool for the South Waikato District Council is $509,
 
 The governance remuneration pool for the South Wairarapa District Council is $284,887. *See* the explanatory note to this determination for further information about the Remuneration Authority’s methodology when fixing members’ remuneration.
 
-<a id="LMS1450934"></a>
+<a id="LMS1565161"></a>
 
 ##### Featherston Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 7,796 |
-| Member | 3,898 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 7,796 | 17 October 2025 |
+| Member | 3,898 | 17 October 2025 |
 
-<a id="LMS1450936"></a>
+<a id="LMS1565163"></a>
 
 ##### Greytown Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 7,796 |
-| Member | 3,898 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 7,796 | 17 October 2025 |
+| Member | 3,898 | 17 October 2025 |
 
-<a id="LMS1450938"></a>
+<a id="LMS1565165"></a>
 
 ##### Martinborough Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 7,796 |
-| Member | 3,898 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 7,796 | 17 October 2025 |
+| Member | 3,898 | 17 October 2025 |
 
-<a id="LMS1450960"></a>
+<a id="LMS1565187"></a>
 
 #### Southland District Council
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Mayor | 152,473 |
-| Councillor (minimum allowance remuneration) | 34,467 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Mayor | 152,473 | 17 October 2025 |
+| Deputy Mayor | 62,040 | 30 October 2025 |
+| Councillor with no additional responsibilities | 41,360 | 17 October 2025 |
+| Councillor (minimum allowance remuneration) | 34,467 | 17 October 2025 |
 
 **Example**
 
@@ -4838,95 +4983,98 @@ The governance remuneration pool for the South Wairarapa District Council is $28
 
 The governance remuneration pool for the Southland District Council is $517,000. *See* the explanatory note to this determination for further information about the Remuneration Authority’s methodology when fixing members’ remuneration.
 
-<a id="LMS1450942"></a>
+<a id="LMS1565169"></a>
 
 ##### Ardlussa Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 8,966 |
-| Member | 4,483 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 8,966 | 17 October 2025 |
+| Member | 4,483 | 17 October 2025 |
 
-<a id="LMS1450944"></a>
+<a id="LMS1565171"></a>
 
 ##### Fiordland Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 11,024 |
-| Member | 5,512 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 11,024 | 17 October 2025 |
+| Member | 5,512 | 17 October 2025 |
 
-<a id="LMS1450946"></a>
+<a id="LMS1565173"></a>
 
 ##### Northern Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 8,670 |
-| Member | 4,334 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 8,670 | 17 October 2025 |
+| Member | 4,334 | 17 October 2025 |
 
-<a id="LMS1450948"></a>
+<a id="LMS1565175"></a>
 
 ##### Oraka Aparima Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 9,685 |
-| Member | 4,843 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 9,685 | 17 October 2025 |
+| Member | 4,843 | 17 October 2025 |
 
-<a id="LMS1450950"></a>
+<a id="LMS1565177"></a>
 
 ##### Oreti Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 12,479 |
-| Member | 6,240 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 12,479 | 17 October 2025 |
+| Member | 6,240 | 17 October 2025 |
 
-<a id="LMS1450952"></a>
+<a id="LMS1565179"></a>
 
 ##### Stewart Island/Rakiura Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 4,793 |
-| Member | 2,397 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 4,793 | 17 October 2025 |
+| Member | 2,397 | 17 October 2025 |
 
-<a id="LMS1450954"></a>
+<a id="LMS1565181"></a>
 
 ##### Tuatapere Te Waewae Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 8,459 |
-| Member | 4,230 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 8,459 | 17 October 2025 |
+| Member | 4,230 | 17 October 2025 |
 
-<a id="LMS1450956"></a>
+<a id="LMS1565183"></a>
 
 ##### Waihopai Toetoe Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 11,749 |
-| Member | 5,875 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 11,749 | 17 October 2025 |
+| Member | 5,875 | 17 October 2025 |
 
-<a id="LMS1450958"></a>
+<a id="LMS1565185"></a>
 
 ##### Wallace Takitimu Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 10,296 |
-| Member | 5,148 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 10,296 | 17 October 2025 |
+| Member | 5,148 | 17 October 2025 |
 
-<a id="LMS1450962"></a>
+<a id="LMS1565189"></a>
 
 #### Stratford District Council
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Mayor | 122,207 |
-| Councillor (minimum allowance remuneration) | 24,076 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Mayor | 122,207 | 18 October 2025 |
+| Deputy Mayor | 35,047 | 12 November 2025 |
+| Hearings Committee (2) | 27,537 | 12 November 2025 |
+| Councillor with no additional responsibilities | 25,034 | 18 October 2025 |
+| Councillor (minimum allowance remuneration) | 24,076 | 18 October 2025 |
 
 **Example**
 
@@ -4934,14 +5082,17 @@ The governance remuneration pool for the Southland District Council is $517,000.
 
 The governance remuneration pool for the Stratford District Council is $290,393. *See* the explanatory note to this determination for further information about the Remuneration Authority’s methodology when fixing members’ remuneration.
 
-<a id="LMS1450968"></a>
+<a id="LMS1565195"></a>
 
 #### Tararua District Council
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Mayor | 145,300 |
-| Councillor (minimum allowance remuneration) | 38,608 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Mayor | 145,300 | 17 October 2025 |
+| Deputy Mayor | 63,675 | 31 October 2025 |
+| Committee Chairperson (3) | 52,697 | 13 November 2025 |
+| Deputy Chair/Portfolio Lead (5) | 48,305 | 13 November 2025 |
+| Councillor (minimum allowance remuneration) | 38,608 | 17 October 2025 |
 
 **Example**
 
@@ -4949,32 +5100,36 @@ The governance remuneration pool for the Stratford District Council is $290,393.
 
 The governance remuneration pool for the Tararua District Council is $463,292. *See* the explanatory note to this determination for further information about the Remuneration Authority’s methodology when fixing members’ remuneration.
 
-<a id="LMS1450964"></a>
+<a id="LMS1565191"></a>
 
 ##### Dannevirke Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 13,967 |
-| Member | 6,983 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 13,967 | 17 October 2025 |
+| Member | 6,983 | 17 October 2025 |
 
-<a id="LMS1450966"></a>
+<a id="LMS1565193"></a>
 
 ##### Eketāhuna Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 9,052 |
-| Member | 4,526 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 9,052 | 17 October 2025 |
+| Member | 4,526 | 17 October 2025 |
 
-<a id="LMS1450974"></a>
+<a id="LMS1565201"></a>
 
 #### Tasman District Council
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Mayor | 181,375 |
-| Councillor (minimum allowance remuneration) | 50,201 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Mayor | 181,375 | 18 October 2025 |
+| Deputy Mayor | 69,381 | 31 October 2025 |
+| Standing Committee Chair (2) | 69,381 | 14 November 2025 |
+| Information Forum Chair | 61,375 | 14 November 2025 |
+| Councillor with no additional responsibilities | 53,370 | 18 October 2025 |
+| Councillor (minimum allowance remuneration) | 50,201 | 18 October 2025 |
 
 **Example**
 
@@ -4982,32 +5137,32 @@ The governance remuneration pool for the Tararua District Council is $463,292. *
 
 The governance remuneration pool for the Tasman District Council is $803,214. *See* the explanatory note to this determination for further information about the Remuneration Authority’s methodology when fixing members’ remuneration.
 
-<a id="LMS1450970"></a>
+<a id="LMS1565197"></a>
 
 ##### Golden Bay Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 15,702 |
-| Member | 7,850 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 15,702 | 18 October 2025 |
+| Member | 7,850 | 18 October 2025 |
 
-<a id="LMS1450972"></a>
+<a id="LMS1565199"></a>
 
 ##### Motueka Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 17,501 |
-| Member | 8,751 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 17,501 | 18 October 2025 |
+| Member | 8,751 | 18 October 2025 |
 
-<a id="LMS1450976"></a>
+<a id="LMS1565203"></a>
 
 #### Taupo District Council
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Mayor | 159,517 |
-| Councillor (minimum allowance remuneration) | 41,979 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Mayor | 159,517 | 18 October 2025 |
+| Councillor (minimum allowance remuneration) | 41,979 | 18 October 2025 |
 
 **Example**
 
@@ -5015,14 +5170,18 @@ The governance remuneration pool for the Tasman District Council is $803,214. *S
 
 The governance remuneration pool for the Taupo District Council is $569,734. *See* the explanatory note to this determination for further information about the Remuneration Authority’s methodology when fixing members’ remuneration.
 
-<a id="LMS1450978"></a>
+<a id="LMS1565205"></a>
 
 #### Tauranga City Council
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Mayor | 193,402 |
-| Councillor (minimum allowance remuneration) | 123,516 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Mayor | 193,402 | 12 October 2025 |
+| Deputy Mayor and Chairperson City Delivery Standing Committee | 178,192 | 12 October 2025 |
+| Chairperson City Future Standing Committee | 163,000 | 12 October 2025 |
+| Deputy Chairperson Standing Committee (3) | 163,000 | 12 October 2025 |
+| Councillor with no additional responsibilities | 163,000 | 12 October 2025 |
+| Councillor (minimum allowance remuneration) | 123,516 | 12 October 2025 |
 
 **Example**
 
@@ -5030,14 +5189,14 @@ The governance remuneration pool for the Taupo District Council is $569,734. *Se
 
 The governance remuneration pool for the Tauranga City Council is $1,482,192. *See* the explanatory note to this determination for further information about the Remuneration Authority’s methodology when fixing members’ remuneration.
 
-<a id="LMS1450990"></a>
+<a id="LMS1565217"></a>
 
 #### Thames–Coromandel District Council
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Mayor | 158,514 |
-| Councillor (minimum allowance remuneration) | 45,561 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Mayor | 158,514 | 18 October 2025 |
+| Councillor (minimum allowance remuneration) | 45,561 | 18 October 2025 |
 
 **Example**
 
@@ -5045,59 +5204,63 @@ The governance remuneration pool for the Tauranga City Council is $1,482,192. *S
 
 The governance remuneration pool for the Thames–Coromandel District Council is $562,227. *See* the explanatory note to this determination for further information about the Remuneration Authority’s methodology when fixing members’ remuneration.
 
-<a id="LMS1450980"></a>
+<a id="LMS1565207"></a>
 
 ##### Coromandel–Colville Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 18,829 |
-| Member | 9,414 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 18,829 | 18 October 2025 |
+| Member | 9,414 | 18 October 2025 |
 
-<a id="LMS1450982"></a>
+<a id="LMS1565209"></a>
 
 ##### Mercury Bay Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 22,529 |
-| Member | 11,264 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 22,529 | 18 October 2025 |
+| Member | 11,264 | 18 October 2025 |
 
-<a id="LMS1450984"></a>
+<a id="LMS1565211"></a>
 
 ##### Tairua–Pāuanui Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 18,829 |
-| Member | 9,414 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 18,829 | 18 October 2025 |
+| Member | 9,414 | 18 October 2025 |
 
-<a id="LMS1450986"></a>
+<a id="LMS1565213"></a>
 
 ##### Thames Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 23,874 |
-| Member | 11,937 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 23,874 | 18 October 2025 |
+| Member | 11,937 | 18 October 2025 |
 
-<a id="LMS1450988"></a>
+<a id="LMS1565215"></a>
 
 ##### Whangamatā Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 20,511 |
-| Member | 10,255 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 20,511 | 18 October 2025 |
+| Member | 10,255 | 18 October 2025 |
 
-<a id="LMS1450998"></a>
+<a id="LMS1565225"></a>
 
 #### Timaru District Council
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Mayor | 161,673 |
-| Councillor (minimum allowance remuneration) | 48,823 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Mayor | 161,673 | 17 October 2025 |
+| Deputy Mayor & Committee Chair | 84,502 | 29 October 2025 |
+| Committee Chair (2) | 73,235 | 5 November 2025 |
+| Committee Deputy Chair (3) | 61,968 | 5 November 2025 |
+| Councillor with no additional responsibilities | 56,334 | 17 October 2025 |
+| Councillor (minimum allowance remuneration) | 48,823 | 17 October 2025 |
 
 **Example**
 
@@ -5105,41 +5268,41 @@ The governance remuneration pool for the Thames–Coromandel District Council is
 
 The governance remuneration pool for the Timaru District Council is $585,878. *See* the explanatory note to this determination for further information about the Remuneration Authority’s methodology when fixing members’ remuneration.
 
-<a id="LMS1450992"></a>
+<a id="LMS1565219"></a>
 
 ##### Geraldine Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 13,190 |
-| Member | 6,595 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 13,190 | 17 October 2025 |
+| Member | 6,595 | 17 October 2025 |
 
-<a id="LMS1450994"></a>
+<a id="LMS1565221"></a>
 
 ##### Pleasant Point Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 10,344 |
-| Member | 5,172 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 10,344 | 17 October 2025 |
+| Member | 5,172 | 17 October 2025 |
 
-<a id="LMS1450996"></a>
+<a id="LMS1565223"></a>
 
 ##### Temuka Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 13,450 |
-| Member | 6,724 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 13,450 | 17 October 2025 |
+| Member | 6,724 | 17 October 2025 |
 
-<a id="LMS1451000"></a>
+<a id="LMS1565227"></a>
 
 #### Upper Hutt City Council
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Mayor | 153,926 |
-| Councillor (minimum allowance remuneration) | 40,606 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Mayor | 153,926 | 17 October 2025 |
+| Councillor (minimum allowance remuneration) | 40,606 | 17 October 2025 |
 
 **Example**
 
@@ -5147,14 +5310,20 @@ The governance remuneration pool for the Timaru District Council is $585,878. *S
 
 The governance remuneration pool for the Upper Hutt City Council is $527,877. *See* the explanatory note to this determination for further information about the Remuneration Authority’s methodology when fixing members’ remuneration.
 
-<a id="LMS1451014"></a>
+<a id="LMS1565241"></a>
 
 #### Waikato District Council
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Mayor | 175,383 |
-| Councillor (minimum allowance remuneration) | 60,246 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Mayor | 175,383 | 18 October 2025 |
+| Deputy Mayor and Chair, Assets & Infrastructure | 102,419 | 29 October 2025 |
+| Chair of All of Council Committees (Tier 1)—Chair Community Voice & Choice, Chair Strategy Growth & Finance (2) | 85,550 | 11 November 2025 |
+| Chair of Part Council Committees (Tier 2)—Chair Policy & Regulatory Committtee, Chair Roading Subcommittee (2) | 85,550 | 11 November 2025 |
+| Maaori Ward Councillors (2) | 72,898 | 11 November 2025 |
+| Deputy Chairs of Committees (2) | 66,271 | 11 November 2025 |
+| Councillor with no additional responsibilities | 60,246 | 18 October 2025 |
+| Councillor (minimum allowance remuneration) | 60,246 | 18 October 2025 |
 
 **Example**
 
@@ -5162,68 +5331,68 @@ The governance remuneration pool for the Upper Hutt City Council is $527,877. *S
 
 The governance remuneration pool for the Waikato District Council is $963,939. *See* the explanatory note to this determination for further information about the Remuneration Authority’s methodology when fixing members’ remuneration.
 
-<a id="LMS1451002"></a>
+<a id="LMS1565229"></a>
 
 ##### Huntly Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 12,850 |
-| Member | 6,424 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 12,850 | 18 October 2025 |
+| Member | 6,424 | 18 October 2025 |
 
-<a id="LMS1451004"></a>
+<a id="LMS1565231"></a>
 
 ##### Ngāruawāhia Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 12,986 |
-| Member | 6,493 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 12,986 | 18 October 2025 |
+| Member | 6,493 | 18 October 2025 |
 
-<a id="LMS1451006"></a>
+<a id="LMS1565233"></a>
 
 ##### Raglan Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 11,718 |
-| Member | 5,860 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 11,718 | 18 October 2025 |
+| Member | 5,860 | 18 October 2025 |
 
-<a id="LMS1451008"></a>
+<a id="LMS1565235"></a>
 
 ##### Rural–Port Waikato Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 11,072 |
-| Member | 5,536 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 11,072 | 18 October 2025 |
+| Member | 5,536 | 18 October 2025 |
 
-<a id="LMS1451010"></a>
+<a id="LMS1565237"></a>
 
 ##### Taupiri Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 5,141 |
-| Member | 2,570 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 5,141 | 18 October 2025 |
+| Member | 2,570 | 18 October 2025 |
 
-<a id="LMS1451012"></a>
+<a id="LMS1565239"></a>
 
 ##### Tuakau Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 12,556 |
-| Member | 6,277 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 12,556 | 18 October 2025 |
+| Member | 6,277 | 18 October 2025 |
 
-<a id="LMS1451024"></a>
+<a id="LMS1565251"></a>
 
 #### Waimakariri District Council
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Mayor | 164,728 |
-| Councillor (minimum allowance remuneration) | 56,193 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Mayor | 164,728 | 17 October 2025 |
+| Councillor (minimum allowance remuneration) | 56,193 | 17 October 2025 |
 
 **Example**
 
@@ -5231,50 +5400,52 @@ The governance remuneration pool for the Waikato District Council is $963,939. *
 
 The governance remuneration pool for the Waimakariri District Council is $730,505. *See* the explanatory note to this determination for further information about the Remuneration Authority’s methodology when fixing members’ remuneration.
 
-<a id="LMS1451016"></a>
+<a id="LMS1565243"></a>
 
 ##### Kaiapoi–Tuahiwi Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 20,945 |
-| Member | 10,472 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 20,945 | 17 October 2025 |
+| Member | 10,472 | 17 October 2025 |
 
-<a id="LMS1451018"></a>
+<a id="LMS1565245"></a>
 
 ##### Oxford–Ohoka Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 19,731 |
-| Member | 9,866 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 19,731 | 17 October 2025 |
+| Member | 9,866 | 17 October 2025 |
 
-<a id="LMS1451020"></a>
+<a id="LMS1565247"></a>
 
 ##### Rangiora–Ashley Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 27,017 |
-| Member | 13,508 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 27,017 | 17 October 2025 |
+| Member | 13,508 | 17 October 2025 |
 
-<a id="LMS1451022"></a>
+<a id="LMS1565249"></a>
 
 ##### Woodend–Sefton Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 17,305 |
-| Member | 8,652 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 17,305 | 17 October 2025 |
+| Member | 8,652 | 17 October 2025 |
 
-<a id="LMS1451026"></a>
+<a id="LMS1565253"></a>
 
 #### Waimate District Council
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Mayor | 117,280 |
-| Councillor (minimum allowance remuneration) | 24,076 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Mayor | 117,280 | 16 October 2025 |
+| Deputy Mayor | 39,044 | 1 November 2025 |
+| Councillor with no additional responsibilities | 31,235 | 16 October 2025 |
+| Councillor (minimum allowance remuneration) | 24,076 | 16 October 2025 |
 
 **Example**
 
@@ -5282,14 +5453,22 @@ The governance remuneration pool for the Waimakariri District Council is $730,50
 
 The governance remuneration pool for the Waimate District Council is $257,692. *See* the explanatory note to this determination for further information about the Remuneration Authority’s methodology when fixing members’ remuneration.
 
-<a id="LMS1451032"></a>
+<a id="LMS1565259"></a>
 
 #### Waipa District Council
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Mayor | 162,399 |
-| Councillor (minimum allowance remuneration) | 50,684 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Mayor | 162,399 | 17 October 2025 |
+| Deputy Mayor | 86,887 | 1 November 2025 |
+| Chair Strategic Planning and Policy Committee and Deputy Chair Finance and Corporate | 69,509 | 15 November 2025 |
+| Chair Service Delivery | 66,613 | 15 November 2025 |
+| Chair Regulatory Committee | 63,717 | 15 November 2025 |
+| Deputy Chair Service Delivery | 63,717 | 15 November 2025 |
+| Deputy Chair Audit and Risk Committee | 60,821 | 15 November 2025 |
+| Deputy Chair Regulatory Committee and Iwi Portfolio | 66,613 | 15 November 2025 |
+| Councillor with no additional responsibilities | 57,925 | 17 October 2025 |
+| Councillor (minimum allowance remuneration) | 50,684 | 17 October 2025 |
 
 **Example**
 
@@ -5297,32 +5476,32 @@ The governance remuneration pool for the Waimate District Council is $257,692. *
 
 The governance remuneration pool for the Waipa District Council is $709,576. *See* the explanatory note to this determination for further information about the Remuneration Authority’s methodology when fixing members’ remuneration.
 
-<a id="LMS1451028"></a>
+<a id="LMS1565255"></a>
 
 ##### Cambridge Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 22,502 |
-| Member | 11,251 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 22,502 | 17 October 2025 |
+| Member | 11,251 | 17 October 2025 |
 
-<a id="LMS1451030"></a>
+<a id="LMS1565257"></a>
 
 ##### Te Awamutu–Kihikihi Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 21,726 |
-| Member | 10,863 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 21,726 | 17 October 2025 |
+| Member | 10,863 | 17 October 2025 |
 
-<a id="LMS1451034"></a>
+<a id="LMS1565261"></a>
 
 #### Wairoa District Council
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Mayor | 135,360 |
-| Councillor (minimum allowance remuneration) | 42,883 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Mayor | 135,360 | 18 October 2025 |
+| Councillor (minimum allowance remuneration) | 42,883 | 18 October 2025 |
 
 **Example**
 
@@ -5330,14 +5509,14 @@ The governance remuneration pool for the Waipa District Council is $709,576. *Se
 
 The governance remuneration pool for the Wairoa District Council is $385,943. *See* the explanatory note to this determination for further information about the Remuneration Authority’s methodology when fixing members’ remuneration.
 
-<a id="LMS1451040"></a>
+<a id="LMS1565267"></a>
 
 #### Waitaki District Council
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Mayor | 146,010 |
-| Councillor (minimum allowance remuneration) | 36,046 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Mayor | 146,010 | 17 October 2025 |
+| Councillor (minimum allowance remuneration) | 36,046 | 17 October 2025 |
 
 **Example**
 
@@ -5345,32 +5524,32 @@ The governance remuneration pool for the Wairoa District Council is $385,943. *S
 
 The governance remuneration pool for the Waitaki District Council is $468,604. *See* the explanatory note to this determination for further information about the Remuneration Authority’s methodology when fixing members’ remuneration.
 
-<a id="LMS1451036"></a>
+<a id="LMS1565263"></a>
 
 ##### Ahuriri Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 13,946 |
-| Member | 6,973 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 13,946 | 17 October 2025 |
+| Member | 6,973 | 17 October 2025 |
 
-<a id="LMS1451038"></a>
+<a id="LMS1565265"></a>
 
 ##### Waihemo Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 14,484 |
-| Member | 7,241 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 14,484 | 17 October 2025 |
+| Member | 7,241 | 17 October 2025 |
 
-<a id="LMS1451042"></a>
+<a id="LMS1565269"></a>
 
 #### Waitomo District Council
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Mayor | 131,998 |
-| Councillor (minimum allowance remuneration) | 40,411 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Mayor | 131,998 | 17 October 2025 |
+| Councillor (minimum allowance remuneration) | 40,411 | 17 October 2025 |
 
 **Example**
 
@@ -5378,14 +5557,18 @@ The governance remuneration pool for the Waitaki District Council is $468,604. *
 
 The governance remuneration pool for the Waitomo District Council is $363,697. *See* the explanatory note to this determination for further information about the Remuneration Authority’s methodology when fixing members’ remuneration.
 
-<a id="LMS1451048"></a>
+<a id="LMS1565275"></a>
 
 #### Wellington City Council
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Mayor | 201,947 |
-| Councillor (minimum allowance remuneration) | 98,602 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Mayor | 201,947 | 17 October 2025 |
+| Deputy Mayor | 136,526 | 30 October 2025 |
+| Chair of Committees of the Whole (3) | 125,149 | 30 October 2025 |
+| Chair of Te Takere Regulatory Processes Committee | 125,149 | 30 October 2025 |
+| Councillor with no additional responsibilities | 113,772 | 17 October 2025 |
+| Councillor (minimum allowance remuneration) | 98,602 | 17 October 2025 |
 
 **Example**
 
@@ -5393,32 +5576,32 @@ The governance remuneration pool for the Waitomo District Council is $363,697. *
 
 The governance remuneration pool for the Wellington City Council is $1,774,842. *See* the explanatory note to this determination for further information about the Remuneration Authority’s methodology when fixing members’ remuneration.
 
-<a id="LMS1451044"></a>
+<a id="LMS1565271"></a>
 
 ##### Mākara–Ōhāriu Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 11,297 |
-| Member | 5,649 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 11,297 | 17 October 2025 |
+| Member | 5,649 | 17 October 2025 |
 
-<a id="LMS1451046"></a>
+<a id="LMS1565273"></a>
 
 ##### Tawa Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 22,539 |
-| Member | 11,269 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 22,539 | 17 October 2025 |
+| Member | 11,269 | 17 October 2025 |
 
-<a id="LMS1451060"></a>
+<a id="LMS1565287"></a>
 
 #### Western Bay of Plenty District Council
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Mayor | 164,382 |
-| Councillor (minimum allowance remuneration) | 51,957 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Mayor | 164,382 | 17 October 2025 |
+| Councillor (minimum allowance remuneration) | 51,957 | 17 October 2025 |
 
 **Example**
 
@@ -5426,59 +5609,61 @@ The governance remuneration pool for the Wellington City Council is $1,774,842. 
 
 The governance remuneration pool for the Western Bay of Plenty District Council is $727,395. *See* the explanatory note to this determination for further information about the Remuneration Authority’s methodology when fixing members’ remuneration.
 
-<a id="LMS1451050"></a>
+<a id="LMS1565277"></a>
 
 ##### Katikati Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 11,715 |
-| Member | 5,858 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 11,715 | 17 October 2025 |
+| Member | 5,858 | 17 October 2025 |
 
-<a id="LMS1451052"></a>
+<a id="LMS1565279"></a>
 
 ##### Maketu Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 8,057 |
-| Member | 4,028 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 8,057 | 17 October 2025 |
+| Member | 4,028 | 17 October 2025 |
 
-<a id="LMS1451054"></a>
+<a id="LMS1565281"></a>
 
 ##### Ōmokoroa–Kaimai Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 18,406 |
-| Member | 9,203 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 18,406 | 17 October 2025 |
+| Member | 9,203 | 17 October 2025 |
 
-<a id="LMS1451056"></a>
+<a id="LMS1565283"></a>
 
 ##### Te Puke–Eastern Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 18,389 |
-| Member | 9,195 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 18,389 | 17 October 2025 |
+| Member | 9,195 | 17 October 2025 |
 
-<a id="LMS1451058"></a>
+<a id="LMS1565285"></a>
 
 ##### Waihi Beach Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 10,519 |
-| Member | 5,260 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 10,519 | 17 October 2025 |
+| Member | 5,260 | 17 October 2025 |
 
-<a id="LMS1451062"></a>
+<a id="LMS1565289"></a>
 
 #### Westland District Council
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Mayor | 121,261 |
-| Councillor (minimum allowance remuneration) | 25,755 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Mayor | 121,261 | 17 October 2025 |
+| Deputy Mayor | 57,587 | 23 October 2025 |
+| Councillor with no additional responsibilities | 32,246 | 17 October 2025 |
+| Councillor (minimum allowance remuneration) | 25,755 | 17 October 2025 |
 
 **Example**
 
@@ -5486,14 +5671,18 @@ The governance remuneration pool for the Western Bay of Plenty District Council 
 
 The governance remuneration pool for the Westland District Council is $283,309. *See* the explanatory note to this determination for further information about the Remuneration Authority’s methodology when fixing members’ remuneration.
 
-<a id="LMS1451072"></a>
+<a id="LMS1565299"></a>
 
 #### Whakatane District Council
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Mayor | 160,725 |
-| Councillor (minimum allowance remuneration) | 44,521 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Mayor | 160,725 | 18 October 2025 |
+| Deputy Mayor | 80,293 | 7 November 2025 |
+| Committee Chair (4) | 62,525 | 20 November 2025 |
+| Deputy Chair (2) | 51,650 | 20 November 2025 |
+| Councillor with no additional responsibilities | 48,362 | 18 October 2025 |
+| Councillor (minimum allowance remuneration) | 44,521 | 18 October 2025 |
 
 **Example**
 
@@ -5501,50 +5690,50 @@ The governance remuneration pool for the Westland District Council is $283,309. 
 
 The governance remuneration pool for the Whakatane District Council is $578,779. *See* the explanatory note to this determination for further information about the Remuneration Authority’s methodology when fixing members’ remuneration.
 
-<a id="LMS1451064"></a>
+<a id="LMS1565291"></a>
 
 ##### Murupara Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 9,571 |
-| Member | 4,786 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 9,571 | 18 October 2025 |
+| Member | 4,786 | 18 October 2025 |
 
-<a id="LMS1451066"></a>
+<a id="LMS1565293"></a>
 
 ##### Rangitāiki Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 12,414 |
-| Member | 6,207 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 12,414 | 18 October 2025 |
+| Member | 6,207 | 18 October 2025 |
 
-<a id="LMS1451068"></a>
+<a id="LMS1565295"></a>
 
 ##### Tāneatua Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 9,571 |
-| Member | 4,786 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 9,571 | 18 October 2025 |
+| Member | 4,786 | 18 October 2025 |
 
-<a id="LMS1451070"></a>
+<a id="LMS1565297"></a>
 
 ##### Whakatāne–Ōhope Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 20,755 |
-| Member | 10,377 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 20,755 | 18 October 2025 |
+| Member | 10,377 | 18 October 2025 |
 
-<a id="LMS1451076"></a>
+<a id="LMS1565303"></a>
 
 #### Whanganui District Council
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Mayor | 166,304 |
-| Councillor (minimum allowance remuneration) | 49,644 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Mayor | 166,304 | 17 October 2025 |
+| Councillor (minimum allowance remuneration) | 49,644 | 17 October 2025 |
 
 **Example**
 
@@ -5552,23 +5741,28 @@ The governance remuneration pool for the Whakatane District Council is $578,779.
 
 The governance remuneration pool for the Whanganui District Council is $744,666. *See* the explanatory note to this determination for further information about the Remuneration Authority’s methodology when fixing members’ remuneration.
 
-<a id="LMS1451074"></a>
+<a id="LMS1565301"></a>
 
 ##### Whanganui Rural Community Board
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Chairperson | 13,450 |
-| Member | 6,724 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Chairperson | 13,450 | 17 October 2025 |
+| Member | 6,724 | 17 October 2025 |
 
-<a id="LMS1451078"></a>
+<a id="LMS1565305"></a>
 
 #### Whangarei District Council
 
-| **Office** | **Annual remuneration ($)** |
-| --- | --- |
-| Mayor | 181,720 |
-| Councillor (minimum allowance remuneration) | 64,398 |
+| **Office** | **Annual remuneration ($)** | **Applicable date** |
+| --- | --- | --- |
+| Mayor | 181,720 | 18 October 2025 |
+| Deputy Mayor | 104,340 | 29 October 2025 |
+| Chairs of Committees of the Whole and Te Karearea Standing Committee (5) | 84,777 | 29 October 2025 |
+| Deputy Chairs of Committees of the Whole (3) | 78,255 | 12 November 2025 |
+| Chair, Civic Honours (including citizenship ceremonies) | 71,734 | 29 October 2025 |
+| Councillor with no additional responsibilities | 65,213 | 18 October 2025 |
+| Councillor (minimum allowance remuneration) | 64,398 | 18 October 2025 |
 
 **Example**
 
@@ -5590,6 +5784,7 @@ Dallas Welch,<br>Member.
 
 **Note: The following explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to the:**
 
+- **Local Government Elected Members (2025/26) Amendment Determination (No 2) 2025**
 - **Local Government Elected Members (2025/26) Amendment Determination 2025**
 
 **This memorandum is not part of the determination but is intended to indicate its general effect.**
@@ -5666,6 +5861,7 @@ In making this determination for the remuneration of elected members of local au
 
 **Note: The preceding explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to the:**
 
+- **Local Government Elected Members (2025/26) Amendment Determination (No 2) 2025**
 - **Local Government Elected Members (2025/26) Amendment Determination 2025**
 
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
@@ -5689,5 +5885,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Local Government Elected Members (2025/26) Amendment Determination (No 2) 2025](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/327-local-government-elected-members-2025-26-amendment-determination-no-2-2025.md) (SL 2025/327)
 
 [Local Government Elected Members (2025/26) Amendment Determination 2025](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/161-local-government-elected-members-2025-26-amendment-determination-2025.md) (SL 2025/161)
