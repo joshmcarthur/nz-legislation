@@ -10,7 +10,9 @@ gazetted: "2025-03-06"
 
 # Civil Aviation (Offences) Regulations 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/25-civil-aviation-offences-regulations-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2025/25-civil-aviation-offences-regulations-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2025/25-civil-aviation-offences-regulations-2025.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/25/en/2025-03-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/25-civil-aviation-offences-regulations-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2025/25-civil-aviation-offences-regulations-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2025/25-civil-aviation-offences-regulations-2025.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/25/en/2025-12-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 22 December 2025
 
 Cindy Kiro, Governor-General
 
@@ -19,6 +21,12 @@ Cindy Kiro, Governor-General
 At Wellington this 3rd day of March 2025
 
 Present:<br>Her Excellency the Governor-General in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Ministry of Transport.
 
 These regulations are made under [section 407](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS50045) of the [Civil Aviation Act 2023](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS49344)—
 
@@ -717,12 +725,14 @@ There are no transitional, savings, or related provisions in these regulations a
 | **Part 101** | **Gyrogliders and parasails, unmanned aircraft (including balloons), kites, and rockets—operating rules** |  |  |  |  |
 | Rule 101.7(a) | Person must not operate unmanned aircraft, kite, rocket, gyroglider, or parasail within restricted area unless they have approval of responsible administering authority. | 2,500 | 15,000 | 1,000 | 6,000 |
 | Rule 101.7(b) | Person must not operate unmanned aircraft, kite, rocket, gyroglider, or parasail within military operating area unless they have approval of responsible administering authority. | 2,500 | 15,000 | 1,000 | 6,000 |
-| Rule 101.7(c) | Person must not operate gyroglider or parasail within danger area unless person has established that danger area activity will not adversely affect safety of flight. | 2,500 | 15,000 | 1,000 | 6,000 |
+| Rule 101.7(c) | Person must not operate unmanned aircraft, gyroglider, or parasail within designated danger area unless person has established that danger area activity will not adversely affect safety. | 2,500 | 15,000 | 1,000 | 6,000 |
 | Rule 101.9 | Person must not operate unmanned aircraft, kite, rocket, gyroglider, or parasail within low flying zone. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 101.11 | Person must not operate unmanned aircraft, kite, rocket, gyroglider, or parasail in controlled airspace without prior authorisation from responsible ATC unit. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 101.11(a) | Person must not operate unmanned aircraft, kite, rocket, gyroglider, or parasail in controlled airspace unless prior authorisation from responsible ATC unit is obtaimed or the conditions of a shielded operation are complied with. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 101.11(b) | Person operating unmanned aircraft in controlled airspace must comply with prescribed requirements. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 101.12 | Person operating unmanned aircraft, kite, rocket, gyroglider, or parasail must be aware of airspace designation or applicable airspace restrictions, or be under supervision of person who does. | 2,500 | 15,000 | 500 | 3,000 |
 | Rule 101.13 | Person must not operate unmanned aircraft, kite, rocket, gyroglider, or parasail without taking all practicable steps to minimise hazards to other aircraft, persons, and property. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 101.15 | Person operating unmanned aircraft, kite, rocket, gyroglider, or parasail must not allow object to be dropped in flight if it creates hazard to other persons or property. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 101.15(b) | Person operating unmanned aircraft, kite, rocket, gyroglider, or parasail must not allow object to be dropped in flight that creates hazard to other persons or property. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 101.15(c) | Person operating unmanned aircraft must not carry out aerial spraying, aerial topdressing, or application of vertebrate toxic agent. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 101.53 | Person must not operate moored balloon or kite in prescribed aerodrome area. | 2,500 | 15,000 | 1,000 | 6,000 |
 | Rule 101.55 | Person must not operate moored balloon or kite within 4 km of aerodrome boundary unless prescribed requirements are met. | 2,500 | 15,000 | 1,000 | 6,000 |
 | Rule 101.57(a) | Person operating moored balloon or kite above 400 feet AGL must comply with prescribed requirements. | 2,500 | 15,000 | 1,000 | 6,000 |
@@ -750,19 +760,15 @@ There are no transitional, savings, or related provisions in these regulations a
 | Rule 101.157 | Person operating rocket must comply with meteorological limitations. | 1,250 | 7,500 | 500 | 3,000 |
 | Rule 101.159 | Person must not operate rocket at night. | 2,500 | 15,000 | 1,000 | 6,000 |
 | Rule 101.161 | Person operating rocket must give pre-launch notice to New Zealand NOTAM office. | 1,250 | 7,500 | 500 | 3,000 |
-| Rule 101.203 | Person must not operate control line model aircraft with single or multiple wire system longer than 30 m. | 1,250 | 7,500 | 500 | 3,000 |
-| Rule 101.205(a) | Person must not operate remotely piloted aircraft or free flight model aircraft within 4 km of aerodrome. | 1,250 | 7,500 | 500 | 3,000 |
-| Rule 101.205(b) | Person must not operate prescribed aircraft on or over active movement area or active runway strip of aerodrome. | 1,250 | 7,500 | 500 | 3,000 |
-| Rule 101.207(a)(1)(i) | Person operating remotely piloted aircraft must avoid operating in airspace above person who has not given consent for aircraft to operate in that airspace. | 2,500 | 15,000 | 500 | 3,000 |
-| Rule 101.207(a)(1)(ii) | Person operating remotely piloted aircraft must avoid operating in airspace above property unless prior consent has been obtained from any persons occupying that property or property owner. | 2,500 | 15,000 | 500 | 3,000 |
-| Rule 101.207(a)(2) | Person operating remotely piloted aircraft must maintain observation of whole surrounding airspace in which aircraft is operating. | 2,500 | 15,000 | 500 | 3,000 |
-| Rule 101.207(a)(3) | Person operating remotely piloted aircraft must not operate aircraft at any height above 400 feet above ground level. | 2,500 | 15,000 | 500 | 3,000 |
-| Rule 101.207(c) | Person operating remotely piloted aircraft more than 4 km from aerodrome boundary and above 400 feet above ground level must comply with prescribed requirements. | 1,250 | 7,500 | 500 | 3,000 |
-| Rule 101.209 | Person operating remotely piloted aircraft or free flight model aircraft must operate with prescribed visual line of sight. | 1,250 | 7,500 | 500 | 3,000 |
-| Rule 101.211 | Person operating remotely piloted aircraft or free flight model aircraft at night must comply with prescribed limitations. | 2,500 | 15,000 | 1,000 | 6,000 |
-| Rule 101.213(a) | Person operating remotely piloted aircraft or control line model aircraft must give way to, and remain clear of, manned aircraft. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 101.213(b) | Person operating free flight model aircraft must remain clear of all manned aircraft on the ground and in flight during operation of aircraft. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 101.215(b) | Person operating remotely piloted aircraft with gross mass of between 15 kg and 25 kg must comply with prescribed requirements. | 2,500 | 15,000 | 500 | 3,000 |
+| Rule 101.203 | Person must not operate control line model aircraft with single or multiple wire system unless in accordance with prescribed requirements. | 1,250 | 7,500 | 500 | 3,000 |
+| Rule 101.205 | Person must not operate remotely piloted aircraft or free flight model aircraft within specified boundaries of aerodrome unless in compliance with prescribed requirements. | 1,250 | 7,500 | 500 | 3,000 |
+| Rule 101.207(a) | Person must not operate remotely piloted aircraft in airspace above persons or property unless in compliance with prescribed requirements. | 2,500 | 15,000 | 500 | 3,000 |
+| Rule 101.207(b) | Person must not operate remotely piloted aircraft above 400 feet above ground level unless in compliance with prescribed requirements. | 2,500 | 15,000 | 500 | 3,000 |
+| Rule 101.209 | Person operating remotely piloted aircraft or free flight model aircraft must operate within prescribed visual line of sight or in accordance with prescribed conditions. | 1,250 | 7,500 | 500 | 3,000 |
+| Rule 101.211 | Person must not operate remotely piloted aircraft or free flight model aircraft at night unless in accordance with prescribed conditions. | 2,500 | 15,000 | 1,000 | 6,000 |
+| Rule 101.213 | Person operating remotely piloted aircraft, control line model aircraft, or free flight model aircraft must comply with prescribed requirements regarding right of way. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 101.215(a) | Person must not operate remotely piloted aircraft, control line model aircraft, or free flight model aircraft that exceeds prescribed gross mass weight. | 2,500 | 15,000 | 500 | 3,000 |
+| Rule 101.215(b) | Person must not operate remotely piloted aircraft within prescribed gross mass limits unless in accordance with prescribed requirements. | 2,500 | 15,000 | 500 | 3,000 |
 | Rule 101.253(a) | Person operating gyroglider or parasail on or within 4 km of aerodrome boundary must comply with prescribed requirements. | 2,500 | 15,000 | 1,000 | 6,000 |
 | Rule 101.253(b) | Person must not operate gyroglider or parasail on or over aircraft movement area, or active runway or runway strip area. | 2,500 | 15,000 | 1,000 | 6,000 |
 | Rule 101.255 | Person operating gyroglider or parasail above 400 feet AGL must comply with prescribed requirements. | 2,500 | 15,000 | 1,000 | 6,000 |
@@ -872,6 +878,19 @@ There are no transitional, savings, or related provisions in these regulations a
 | Rule 106.57 | Person must not fly hang glider at night. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 106.59 | Hang glider pilot must launch from authorised launch site. | 5,000 |  | 2,000 |  |
 | Rule 106.65 | Hang glider pilot must use their pilot identification number for two-way radio communications with ATS. | 2,500 |  | 1,000 |  |
+| **Part 107** | **Research and Development Organisation Certification** |  |  |  |  |
+| Rule 107.5 | Person must not exercise the privileges under rule 107.11 except under authority of research and development organisation certificate. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 107.13 | Holder of research and development organisation certificate must only operate unmanned aircraft or manned aircraft in specified places and in accordance with specified conditions and procedures. | 5,000 | 30,000 | 1,000 | 6,000 |
+| Rule 107.19 | Holder of research and development organisation certificate must notify Director within 30 days of ceasing to offer research and development activities. | 1,250 | 7,500 | 500 | 3,000 |
+| Rule 107.101(1) | Holder of research and development organisation certificate must have complete and current copy of its exposition accessible to personnel at each work location specified in its exposition. | 1,250 | 7,500 | 500 | 3,000 |
+| Rule 107.101(2) | Holder of research and development organisation certificate must comply with procedures and systems detailed in its exposition. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 107.101.(3) | Holder of research and development organisation certificate must make applicable parts of exposition available to personnel. | 1,250 | 7,500 | 500 | 3,000 |
+| Rule 107.101(4) | Holder of research and development organisation certificate must continue to meet standards and comply with Subpart B certification requirements. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 107.103(a) | Holder of research and development organisation certificate must ensure exposition is amended as required. | 2,500 | 15,000 | 500 | 3,000 |
+| Rule 107.103(b)(1) | Certificate holder must ensure amendments to exposition meet applicable requirements of Part 107. | 2,500 | 15,000 | 500 | 3,000 |
+| Rule 107.103(b)(2) | Certificate holder must ensure amendments to exposition comply with amendment procedures in exposition. | 675 | 3,750 | 250 | 1,500 |
+| Rule 107.103(c) | Certificate holder must forward copy of each amendment to exposition to Director as soon as practicable after amendment is incorporated. | 2,500 | 15,000 | 500 | 3,000 |
+| Rule 107.103(d) | Certificate holder must obtain Director’s approval before changing specified matters. | 2,500 | 15,000 | 500 | 3,000 |
 | **Part 109** | **Regulated air cargo agent—certification** |  |  |  |  |
 | Rule 109.101(3) | Holder of regulated air cargo agent certificate must hold complete and current copy of exposition at prescribed locations. | 2,500 | 15,000 | 500 | 3,000 |
 | Rule 109.101(4) | Holder of regulated air cargo agent certificate must make each applicable part of exposition available to personnel. | 2,500 | 15,000 | 500 | 3,000 |
@@ -1860,6 +1879,14 @@ There are no transitional, savings, or related provisions in these regulations a
 | Rule 175.109(g) | Holder of aeronautical information service certificate must forward certificate to Director for endorsement of amendment if required. | 1,250 | 7,500 | 500 | 3,000 |
 | Rule 175.109(h) | Holder of aeronautical information service certificate must amend exposition as Director considers necessary in interests of safety. | 5,000 | 30,000 | 2,000 | 12,000 |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 3: amended, on 22 December 2025, by [regulation 4(1)](264-civil-aviation-offences-amendment-regulations-2025.md#LMS1542540) of the Civil Aviation (Offences) Amendment Regulations 2025 (SL 2025/264).
+- Schedule 3: amended, on 22 December 2025, by [regulation 4(2)](264-civil-aviation-offences-amendment-regulations-2025.md#LMS1542540) of the Civil Aviation (Offences) Amendment Regulations 2025 (SL 2025/264).
+- Schedule 3: amended, on 22 December 2025, by [regulation 4(3)](264-civil-aviation-offences-amendment-regulations-2025.md#LMS1542540) of the Civil Aviation (Offences) Amendment Regulations 2025 (SL 2025/264).
+
+</details>
+
 <a id="LMS1028965"></a>
 
 ## Schedule 4 Infringement notice for unruly passenger offence
@@ -2353,27 +2380,26 @@ In the presence of:
 
 Rachel Hayward,<br>Clerk of the Executive Council.
 
-<a id="LMS1028974"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations but is intended to indicate their general effect.**
-
-These regulations, which come into force on 5 April 2025, prescribe the breaches of the Civil Aviation Rules (the **rules**) that constitute offences and infringement offences under the [Civil Aviation Act 2023](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS49344) (the **Act)**.
-
-*[Schedule 2](#LMS1028961)* sets out the rules that, when breached, amount to offences and prescribes the maximum fines in respect of those offences.
-
-*[Schedule 3](#LMS1028963)* sets out the rules that, when breached, amount to infringement offences and prescribes the infringement fee payable and the maximum fine a court can impose in respect of those infringement offences.
-
-These regulations also prescribe the form and content of the following:
-
-- an infringement notice issued under [section 373](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS176679) of the Act in respect of an unruly passenger offence (*[Schedule 4](#LMS1028965)*):
-- an infringement notice issued under [section 373](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS176679) of the Act in respect of any other infringement offence (*[Schedule 5](#LMS1028967)*):
-- a reminder notice for the purposes of [section 378](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS826021) of the Act (*[Schedule 6](#LMS1028969)*):
-- a request and an undertaking by a pilot-in-command in relation to an unruly passenger offence under [section 392](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS49779) of the Act (*[Schedule 7](#LMS1028971)*).
-
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 6 March 2025.
 
-These regulations are administered by the Ministry of Transport.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Civil Aviation (Offences) Regulations 2025 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+[Civil Aviation (Offences) Amendment Regulations 2025](264-civil-aviation-offences-amendment-regulations-2025.md#LMS1542534) (SL 2025/264)
