@@ -10,9 +10,9 @@ gazetted: "2002-02-21"
 
 # Human Rights Review Tribunal Regulations 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/19-human-rights-review-tribunal-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/19-human-rights-review-tribunal-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/19-human-rights-review-tribunal-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/19/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/19-human-rights-review-tribunal-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/19-human-rights-review-tribunal-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/19-human-rights-review-tribunal-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/19/en/2025-12-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2020
+**Version as at:** 25 December 2025
 
 Silvia Cartwright, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 18th day of February 2002
 
 Present:<br>Her Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Justice.
 
@@ -274,14 +274,16 @@ The notice referred to in [regulation 12(b)](#DLM110851) must—
 - (b) state the place for the filing of a statement of reply and the time within which the statement of reply is required, by or under [regulation 15(1) or (2)](#DLM110856), to be filed; and
 - (c) warn the defendant that, if the statement of reply is not filed within the time required by or under [regulation 15(1) or (2)](#DLM110856), the Tribunal or the Chairperson or a Deputy Chairperson may proceed at once to fix a time and place for the hearing of the proceedings; and
 - (d) warn the defendant that the Tribunal may refuse to hear the defendant if, by the time of the hearing, the defendant—
-  - (i) has not filed a statement of reply within the time required by or under [regulation 15(1) or (2)](#DLM110856), or in accordance with leave of the Tribunal granted under regulation 15(3); and
-  - (ii) has not applied for the leave of the Tribunal, under [regulation 15(3)](#DLM110856), to file a statement of reply outside the time required by or under regulation 15(1) or (2).
+  - (i) has not filed a statement of reply within the time required by or under [regulation 15(1) or (2)](#DLM110856), or in accordance with leave of the Chairperson or a Deputy Chairperson granted under regulation 15(3); and
+  - (ii) has not applied for the leave of the Chairperson or a Deputy Chairperson, under [regulation 15(3)](#DLM110856), to file a statement of reply outside the time required by or under regulation 15(1) or (2).
 
 SR 1996/226 r 6(b)
 
 <details><summary>Amendment history</summary>
 
 - Regulation 13(c): amended, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Regulation 13(d)(i): amended, on 25 December 2025, by [regulation 4](../2025/270-human-rights-review-tribunal-amendment-regulations-2025.md#LMS1541928) of the Human Rights Review Tribunal Amendment Regulations 2025 (SL 2025/270).
+- Regulation 13(d)(ii): amended, on 25 December 2025, by [regulation 4](../2025/270-human-rights-review-tribunal-amendment-regulations-2025.md#LMS1541928) of the Human Rights Review Tribunal Amendment Regulations 2025 (SL 2025/270).
 
 </details>
 
@@ -328,9 +330,9 @@ SR 1996/226 r 6(c)
 
 (2) Despite subclause (1), in proceedings involving an alleged breach of information privacy principle 6 (set out in [section 22](../../../act/public/2020/31-privacy-act-2020.md#LMS23342)) of the Privacy Act 2020, including proceedings under [section 104](../../../act/public/2020/31-privacy-act-2020.md#LMS23480) of that Act, the Chairperson or a Deputy Chairperson may shorten the time for the filing of a statement of reply if, on an application for the purpose by the plaintiff in the proceedings, the Chairperson or a Deputy Chairperson is satisfied that the urgency of the case requires the Chairperson or a Deputy Chairperson to do so.
 
-(3) A defendant who fails to file a statement of reply within the time required by or under subclause (1) or (2) may do so only with the leave of the Tribunal.
+(3) A defendant who fails to file a statement of reply within the time required by or under subclause (1) or (2) may do so only with the leave of the Chairperson or a Deputy Chairperson.
 
-(4) Leave may be granted on any terms or conditions the Tribunal specifies.
+(4) Leave may be granted on any terms or conditions the Chairperson or the Deputy Chairperson specifies.
 
 SR 1996/226 r 7
 
@@ -340,6 +342,8 @@ SR 1996/226 r 7
 - Regulation 15(2): amended, on 1 December 2020, by [regulation 8](../2020/195-human-rights-review-tribunal-amendment-regulations-2020.md#LMS381832) of the Human Rights Review Tribunal Amendment Regulations 2020 (LI 2020/195).
 - Regulation 15(2): amended, on 1 December 2020, by [section 217](../../../act/public/2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Regulation 15(2): amended, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Regulation 15(3): amended, on 25 December 2025, by [regulation 5(1)](../2025/270-human-rights-review-tribunal-amendment-regulations-2025.md#LMS1541929) of the Human Rights Review Tribunal Amendment Regulations 2025 (SL 2025/270).
+- Regulation 15(4): amended, on 25 December 2025, by [regulation 5(2)](../2025/270-human-rights-review-tribunal-amendment-regulations-2025.md#LMS1541929) of the Human Rights Review Tribunal Amendment Regulations 2025 (SL 2025/270).
 
 </details>
 
@@ -451,10 +455,17 @@ SR 1996/226 r 10
 
 (4) The Tribunal may refuse to hear the defendant if, by the time of the hearing, the defendant—
 
-- (a) has not filed a statement of reply within the time required by or under [regulation 15(1) or (2)](#DLM110856), or in accordance with leave of the Tribunal granted under regulation 15(3); and
-- (b) has not applied for the leave of the Tribunal, under [regulation 15(3)](#DLM110856), to file a statement of reply outside the time required by or under regulation 15(1) or (2).
+- (a) has not filed a statement of reply within the time required by or under [regulation 15(1) or (2)](#DLM110856), or in accordance with leave of the Chairperson or a Deputy Chairperson granted under regulation 15(3); and
+- (b) has not applied for the leave of the Chairperson or a Deputy Chairperson, under [regulation 15(3)](#DLM110856), to file a statement of reply outside the time required by or under regulation 15(1) or (2).
 
 SR 1996/226 r 11
+
+<details><summary>Amendment history</summary>
+
+- Regulation 19(4)(a): amended, on 25 December 2025, by [regulation 6](../2025/270-human-rights-review-tribunal-amendment-regulations-2025.md#LMS1541930) of the Human Rights Review Tribunal Amendment Regulations 2025 (SL 2025/270).
+- Regulation 19(4)(b): amended, on 25 December 2025, by [regulation 6](../2025/270-human-rights-review-tribunal-amendment-regulations-2025.md#LMS1541930) of the Human Rights Review Tribunal Amendment Regulations 2025 (SL 2025/270).
+
+</details>
 
 <a id="DLM110862"></a>
 
@@ -512,25 +523,29 @@ The Complaints Review Tribunal Regulations 1996 (SR 1996/226) are consequentiall
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 21 February 2002.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Human Rights Review Tribunal Regulations 2002 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Human Rights Review Tribunal Regulations 2002 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+[Human Rights Review Tribunal Amendment Regulations 2025](../2025/270-human-rights-review-tribunal-amendment-regulations-2025.md#LMS1541922) (SL 2025/270)
 
 [Human Rights Review Tribunal Amendment Regulations 2020](../2020/195-human-rights-review-tribunal-amendment-regulations-2020.md#LMS381818) (LI 2020/195)
 
