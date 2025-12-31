@@ -10,7 +10,9 @@ gazetted: "2024-09-26"
 
 # Climate Change (Unique Emissions Factors) Amendment Regulations 2024
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/202-climate-change-unique-emissions-factors-amendment-regulations-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2024/202-climate-change-unique-emissions-factors-amendment-regulations-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2024/202-climate-change-unique-emissions-factors-amendment-regulations-2024.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2024/202/en/2024-09-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/202-climate-change-unique-emissions-factors-amendment-regulations-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2024/202-climate-change-unique-emissions-factors-amendment-regulations-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2024/202-climate-change-unique-emissions-factors-amendment-regulations-2024.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2024/202/en/2025-12-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 31 December 2025
 
 Cindy Kiro, Governor-General
 
@@ -19,6 +21,12 @@ Cindy Kiro, Governor-General
 At Wellington this 23rd day of September 2024
 
 Present:<br>Her Excellency the Governor-General in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Ministry for the Environment.
 
 These regulations are made under [sections 163](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662740) and [164](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662741) of the [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM158583)—
 
@@ -39,7 +47,13 @@ These regulations are the Climate Change (Unique Emissions Factors) Amendment Re
 
 (1) [Regulations 4](#LMS989361) and [5](#LMS989362) come into force on 1 January 2025.
 
-(2) [Regulations 6](#LMS989363), [7](#LMS989365), and [8](#LMS989366) come into force on 1 January 2026.
+(2) [Regulation 7](#LMS989365) comes into force on 1 January 2026.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 2(2): amended, on 31 December 2025, by [regulation 6](../2025/214-climate-change-unique-emissions-factors-amendment-regulations-2025.md#LMS1512746) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2025 (SL 2025/214).
+
+</details>
 
 <a id="LMS989357"></a>
 
@@ -57,7 +71,7 @@ Regulations 4 and 5
 
 [Climate Change (Unique Emissions Factors) Regulations 2009](../2009/286-climate-change-unique-emissions-factors-regulations-2009.md#DLM2378400)
 
-Regulations 6, 7, and 8
+Regulation 7
 
 <a id="LMS989361"></a>
 
@@ -152,9 +166,13 @@ Regulations 6, 7, and 8
 
 #### 6 Regulation 23C amended (Requirements relating to application for unique emissions factor approval in relation to LFG collection and destruction system)
 
-(1) In [regulation 23C](../2009/286-climate-change-unique-emissions-factors-regulations-2009.md#DLM3515125), after “facility”, insert “or other site where LFG is destroyed” in each place.
+<details><summary>Amendment history</summary>
 
-(2) In [regulation 23C(1)(g)](../2009/286-climate-change-unique-emissions-factors-regulations-2009.md#DLM3515125), formula, replace “0.91” with “1.023”.
+- Regulation 6: revoked, on 31 December 2025, by [regulation 6](../2025/214-climate-change-unique-emissions-factors-amendment-regulations-2025.md#LMS1512746) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2025 (SL 2025/214).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="LMS989365"></a>
 
@@ -172,7 +190,13 @@ Regulations 6, 7, and 8
 
 #### 8 Schedule 3 replaced
 
-Replace [Schedule 3](../2009/286-climate-change-unique-emissions-factors-regulations-2009.md#DLM3515161) with the Schedule 3 set out in the [Schedule](#LMS989370) of these regulations.
+<details><summary>Amendment history</summary>
+
+- Regulation 8: revoked, on 31 December 2025, by [regulation 6](../2025/214-climate-change-unique-emissions-factors-amendment-regulations-2025.md#LMS1512746) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2025 (SL 2025/214).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="LMS989370"></a>
 
@@ -198,29 +222,26 @@ Replace [Schedule 3](../2009/286-climate-change-unique-emissions-factors-regulat
 
 Nicola Purvis,<br>Acting Clerk of the Executive Council.
 
-<a id="LMS989371"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations but is intended to indicate their general effect.**
-
-These regulations amend the [Climate Change (Unique Emissions Factors) Regulations 2009](../2009/286-climate-change-unique-emissions-factors-regulations-2009.md#DLM2378400) (the **principal regulations**). [Regulations 4](#LMS989361) and [5](#LMS989362) come into force on 1 January 2025 and [regulations 6](#LMS989363), [7](#LMS989365), and [8](#LMS989366) come into force on 1 January 2026.
-
-*[Regulation 4](#LMS989361)* amends [regulation 16](../2009/286-climate-change-unique-emissions-factors-regulations-2009.md#DLM2378482) of the principal regulations by providing further methodologies for geothermal participants who wish to claim a unique emissions factor with an alternative method.
-
-*[Regulation 5](#LMS989362)* amends [regulation 17](../2009/286-climate-change-unique-emissions-factors-regulations-2009.md#DLM2378487) of the principal regulations by updating the references to EF<sub>fluid</sub> with references to EF<sub>B</sub>.
-
-*[Regulation 6](#LMS989363)* amends [regulation 23C](../2009/286-climate-change-unique-emissions-factors-regulations-2009.md#DLM3515125) of the principal regulations by—
-
-- changing the default emissions factor so it aligns with the factor as provided in the [Climate Change (Waste) Regulations 2010](../2010/338-climate-change-waste-regulations-2010.md#DLM3249507); and
-- providing that landfill gases may be disposed of at sites other than disposal facilities.
-
-*[Regulation 7](#LMS989365)* amends [Schedule 2](../2009/286-climate-change-unique-emissions-factors-regulations-2009.md#DLM3515159) of the principal regulations by adding an item to the list of destruction equipment or methods for landfill gas and updating the relevant column heading to reflect this addition.
-
-*[Regulation 8](#LMS989366)* and the *[Schedule](#LMS989370)* replace [Schedule 3](../2009/286-climate-change-unique-emissions-factors-regulations-2009.md#DLM3515161) of the principal regulations with *new Schedule 3*, which relates to first-order decay model parameters. The parameters are used in the calculations set out in [regulation 23C](../2009/286-climate-change-unique-emissions-factors-regulations-2009.md#DLM3515125) of the principal regulations, so as to provide more accurate results from those calculations.
-
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 26 September 2024.
 
-These regulations are administered by the Ministry for the Environment.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Climate Change (Unique Emissions Factors) Amendment Regulations 2024 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Climate Change (Unique Emissions Factors) Amendment Regulations 2025 (SL 2025/214): [regulation 6](../2025/214-climate-change-unique-emissions-factors-amendment-regulations-2025.md#LMS1512746)
