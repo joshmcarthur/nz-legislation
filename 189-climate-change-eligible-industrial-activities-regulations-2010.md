@@ -10,9 +10,9 @@ gazetted: "2010-07-08"
 
 # Climate Change (Eligible Industrial Activities) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/189/en/2025-04-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/189/en/2026-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 April 2025
+**Version as at:** 1 January 2026
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -131,12 +131,12 @@ The transitional, savings, and related provisions set out in [Schedule 1](#DLM70
 
 The allocation factor for electricity used to determine—
 
-- (a) the allocative baseline for each product specified in [Schedule 2](#LMS1018693) is 0.554 tonnes of CO<sub>2</sub>e per megawatt hour of electricity:
+- (a) the allocative baseline for each product specified in [Schedule 2](#LMS1018693) is 0.516 tonnes of CO<sub>2</sub>e per megawatt hour of electricity:
 - (b) the emissions intensity of each eligible industrial activity is 1 tonne of CO<sub>2</sub>e per megawatt hour of electricity.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 6(a): amended, on 1 January 2025, by [regulation 4](../2024/272-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2024.md#LMS1013816) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2024 (SL 2024/272).
+- Regulation 6(a): amended, on 1 January 2026, by [regulation 4](../2025/309-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2025.md#LMS1553385) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2025 (SL 2025/309).
 - Regulation 6(a): amended, on 27 October 2016, by [regulation 5](../2016/214-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2016.md#DLM6965734) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2016 (LI 2016/214).
 
 </details>
@@ -483,7 +483,7 @@ The allocation factor for electricity used to determine—
 
 (2) The products produced by the manufacture of carbon steel from cold ferrous feed that must be used as the basis of allocation are—
 
-- (a) product A, which consists of the total tonnes of continuously cast carbon steel products and ingots of carbon steel, whether or not subsequently hot-rolled, that—
+- (a) product A and product AA, which consist of the total tonnes of continuously cast carbon steel products and ingots of carbon steel, whether or not subsequently hot-rolled, that—
   - (i) are produced by carrying out the eligible industrial activity of manufacture of carbon steel from cold ferrous feed; and
   - (ii) are not a relevant product; and
   - (iii) are of saleable quality; and
@@ -495,6 +495,46 @@ The allocation factor for electricity used to determine—
   - (i) are produced by carrying out the eligible industrial activity of manufacture of carbon steel from cold ferrous feed; and
   - (ii) are not a relevant product; and
   - (iii) are of saleable quality.
+
+(2A) An eligible person who, in a year, produces the continuously cast products and ingots of carbon steel referred to in subclause (2)(a) must use the following methodology for calculating the total amount of product A and the total amount of product AA produced in the year:
+
+**Step 1: calculate total amount of products A and AA (T<sub>A & AA</sub>)**
+
+- (a) in accordance with [regulation 5](#DLM3075115), calculate the total amount (in tonnes) of those continuously cast products and ingots of carbon steel produced in the year:
+
+**Step 2: calculate total amount of cold and molten ferrous feed used (T<sub>C & M</sub>)**
+
+- (b) calculate the total amount (in tonnes) of cold ferrous feed and molten ferrous feed used to produce those continuously cast products and ingots of carbon steel in the year:
+
+**Step 3: calculate total amount of each product**
+
+- (c) use the following formula to calculate the total amount of product A produced in the year:
+
+  T<sub>A</sub> = T<sub>A & AA</sub> × (C÷ T<sub>C & M</sub>)
+
+  where—
+
+  *T<sub>A</sub>* is the total amount of product A produced in the year
+
+  *T<sub>A & AA</sub>* is the amount calculated in respect of the year at step 1
+
+  *C* is the total amount (in tonnes) of cold ferrous feed used to produce the continuously cast products and ingots of carbon steel referred to in subclause (2)(a) in the year
+
+  *T<sub>C & M</sub>* is the amount calculated in respect of the year at step 2:
+
+- (d) use the following formula to calculate the total amount of product AA produced in the year:
+
+  T<sub>AA</sub> = T<sub>A & AA</sub> × (M ÷ T<sub>C & M</sub>)
+
+  where—
+
+  *T<sub>AA</sub>* is the total amount of product AA produced in the year
+
+  *T<sub>A & AA</sub>* is the amount calculated in respect of the year at step 1
+
+  *M* is the total amount (in tonnes) of molten ferrous feed used to produce the continuously cast products and ingots of carbon steel referred to in subclause (2)(a) in the year
+
+  *T<sub>C & M</sub>* is the amount calculated in respect of the year at step 2.
 
 (3) Long products of hot-rolled carbon steel and flat products of hot-rolled carbon steel may each be counted as a product only once in relation to the carrying on of the eligible industrial activity of manufacture of carbon steel from cold ferrous feed.
 
@@ -535,6 +575,8 @@ The allocation factor for electricity used to determine—
 
 - Regulation 19: added, on 12 August 2010, by [regulation 4](237-climate-change-eligible-industrial-activities-amendment-regulations-2010.md#DLM3134607) of the Climate Change (Eligible Industrial Activities) Amendment Regulations 2010 (SR 2010/237).
 - Regulation 19(2): replaced, on 1 January 2014, by [regulation 4](../2013/466-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2013.md#DLM5736623) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2013 (SR 2013/466).
+- Regulation 19(2)(a): amended, on 1 January 2026, by [regulation 5(1)](../2025/309-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2025.md#LMS1553388) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2025 (SL 2025/309).
+- Regulation 19(2A): inserted, on 1 January 2026, by [regulation 5(2)](../2025/309-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2025.md#LMS1553388) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2025 (SL 2025/309).
 - Regulation 19(3): replaced, on 1 January 2014, by [regulation 4](../2013/466-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2013.md#DLM5736623) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2013 (SR 2013/466).
 - Regulation 19(4): inserted, on 1 January 2014, by [regulation 4](../2013/466-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2013.md#DLM5736623) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2013 (SR 2013/466).
 - Regulation 19(4): amended, on 27 October 2016, by [regulation 5](../2016/214-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2016.md#DLM6965734) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2016 (LI 2016/214).
@@ -943,6 +985,28 @@ These regulations, as amended by the [Climate Change (Eligible Industrial Activi
 
 </details>
 
+<a id="LMS1567226"></a>
+
+## Part 3 Provision relating to Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2025
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 3: inserted, on 1 January 2026, by [regulation 6(a)](../2025/309-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2025.md#LMS1553389) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2025 (SL 2025/309).
+
+</details>
+
+<a id="LMS1567225"></a>
+
+#### 3 Allocation for period beginning 1 January 2025
+
+These regulations, as amended by the [Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2025](../2025/309-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2025.md#LMS1553379), affect and are to be applied in determining the level of allocation that a person is entitled to receive for 2025, even if the person has received a provisional allocation for 2025.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 3: inserted, on 1 January 2026, by [regulation 6(a)](../2025/309-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2025.md#LMS1553389) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2025 (SL 2025/309).
+
+</details>
+
 <a id="LMS1018693"></a>
 
 ## Schedule 2 Prescribed emissions intensity and allocative baselines
@@ -951,57 +1015,58 @@ These regulations, as amended by the [Climate Change (Eligible Industrial Activi
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2: replaced, on 1 January 2025, by [regulation 10](../2024/272-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2024.md#LMS1013829) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2024 (SL 2024/272).
+- Schedule 2: replaced, on 1 January 2026, by [regulation 7](../2025/309-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2025.md#LMS1553390) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2025 (SL 2025/309).
 
 </details>
 
 | **Eligible industrial activity** | **Emissions intensity** | **Column A** | **Allocative baseline** | **Column B** |
 | --- | --- | --- | --- | --- |
-| Aluminium smelting |  | High |  | 10.2560 |
-| Manufacture of carbon steel from cold ferrous feed |  | High |  | Product A: 0.3693 |
-|  |  | Product B: 0.1470 |  |  |
-|  |  | Product C: 0.0940 |  |  |
-| Manufacture of iron and steel from iron sand |  | High |  | Product A: 3.1787 |
-|  |  | Product B: 0.1423 |  |  |
-|  |  | Product C: 0.2078 |  |  |
-|  |  | Product D: 0.1839 |  |  |
-|  |  | Product E: 0.1593 |  |  |
-|  |  | Product F: 0.1654 |  |  |
-| Production of burnt lime |  | High |  | 1.3028 |
-| Production of carbamide (urea) |  | High |  | Product A: 1.6152 |
-|  |  | Product B: 1.5581 |  |  |
-| Production of cartonboard |  | High |  | Product A: 0.7436 |
-|  |  | Product B: 0.6465 |  |  |
-|  |  | Product C: 0.0755 |  |  |
-| Production of caustic soda |  | High |  | 1.4962 |
-| Production of cementitious products |  | High |  | Product A: 0.8300 |
-|  |  | Product B: 0.0235 |  |  |
-| Production of clay bricks and field tiles |  | Moderate |  | Product A: 0.0726 |
-|  |  | Product B: 0.4156 |  |  |
+| Aluminium smelting |  | High |  | 9.6969 |
+| Manufacture of carbon steel from cold ferrous feed |  | High |  | Product A: 0.3465 |
+|  |  | Product AA: 0.0615 |  |  |
+|  |  | Product B: 0.1595 |  |  |
+|  |  | Product C: 0.1783 |  |  |
+| Manufacture of iron and steel from iron sand |  | High |  | Product A: 3.1368 |
+|  |  | Product B: 0.1381 |  |  |
+|  |  | Product C: 0.1936 |  |  |
+|  |  | Product D: 0.1780 |  |  |
+|  |  | Product E: 0.1540 |  |  |
+|  |  | Product F: 0.1592 |  |  |
+| Production of burnt lime |  | High |  | 1.3006 |
+| Production of carbamide (urea) |  | High |  | Product A: 1.6022 |
+|  |  | Product B: 1.5467 |  |  |
+| Production of cartonboard |  | High |  | Product A: 0.7220 |
+|  |  | Product B: 0.6021 |  |  |
+|  |  | Product C: 0.0703 |  |  |
+| Production of caustic soda |  | High |  | 1.3936 |
+| Production of cementitious products |  | High |  | Product A: 0.8273 |
+|  |  | Product B: 0.0219 |  |  |
+| Production of clay bricks and field tiles |  | Moderate |  | Product A: 0.0681 |
+|  |  | Product B: 0.4084 |  |  |
 |  |  | Product C: 0 |  |  |
 | Production of cut roses |  | High |  | 0.0004 |
-| Production of ethanol |  | Moderate |  | 1.8716 |
-| Production of fresh capsicums |  | Moderate |  | 3.0099 |
-| Production of fresh cucumbers |  | Moderate |  | 0.7714 |
-| Production of fresh tomatoes |  | Moderate |  | 1.4964 |
+| Production of ethanol |  | Moderate |  | 1.8509 |
+| Production of fresh capsicums |  | Moderate |  | 2.9874 |
+| Production of fresh cucumbers |  | Moderate |  | 0.7663 |
+| Production of fresh tomatoes |  | Moderate |  | 1.4863 |
 | Production of gelatine |  | Moderate |  | 0 |
-| Production of glass containers |  | Moderate |  | 0.6126 |
-| Production of hydrogen peroxide |  | High |  | 1.2862 |
-| Production of lactose |  | Moderate |  | 1.3084 |
-| Production of market pulp |  | High |  | Product A: 0.7323 |
+| Production of glass containers |  | Moderate |  | 0.5972 |
+| Production of hydrogen peroxide |  | High |  | 1.2562 |
+| Production of lactose |  | Moderate |  | 1.2728 |
+| Production of market pulp |  | High |  | Product A: 0.6914 |
 |  |  | Product B: 0 |  |  |
-|  |  | Product C: 0.8298 |  |  |
-| Production of methanol |  | High |  | 0.8191 |
+|  |  | Product C: 0.7754 |  |  |
+| Production of methanol |  | High |  | 0.8373 |
 | Production of newsprint |  | High |  | Product A: 0 |
 |  |  |  |  | Product B: 0 |
-| Production of packaging and industrial paper |  | High |  | Product A: 0.5422 |
-|  |  | Product B: 0.5270 |  |  |
-|  |  | Product C: 0.1110 |  |  |
-| Production of protein meal |  | Moderate |  | 1.1289 |
-| Production of reconstituted wood panels |  | Moderate |  | 0.2090 |
-| Production of tissue paper |  | Moderate |  | Product A: 0.9176 |
+| Production of packaging and industrial paper |  | High |  | Product A: 0.5149 |
+|  |  | Product B: 0.5009 |  |  |
+|  |  | Product C: 0.1041 |  |  |
+| Production of protein meal |  | Moderate |  | 1.1148 |
+| Production of reconstituted wood panels |  | Moderate |  | 0.1947 |
+| Production of tissue paper |  | Moderate |  | Product A: 0.8644 |
 |  |  | Product B: 0 |  |  |
-| Production of whey powder |  | Moderate |  | 0.6379 |
+| Production of whey powder |  | Moderate |  | 0.6179 |
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
@@ -1068,6 +1133,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2025](../2025/309-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2025.md#LMS1553379) (SL 2025/309)
 
 [Climate Change (Eligible Industrial Activities) Amendment Regulations 2025](../2025/49-climate-change-eligible-industrial-activities-amendment-regulations-2025.md#LMS1030362) (SL 2025/49)
 
