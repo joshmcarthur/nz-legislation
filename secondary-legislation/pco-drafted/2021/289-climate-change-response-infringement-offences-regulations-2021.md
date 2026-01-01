@@ -10,7 +10,9 @@ gazetted: "2021-09-30"
 
 # Climate Change Response (Infringement Offences) Regulations 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/289-climate-change-response-infringement-offences-regulations-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/289-climate-change-response-infringement-offences-regulations-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/289-climate-change-response-infringement-offences-regulations-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/289/en/2021-09-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/289-climate-change-response-infringement-offences-regulations-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/289-climate-change-response-infringement-offences-regulations-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/289-climate-change-response-infringement-offences-regulations-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/289/en/2026-01-01B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 January 2026
 
 Patsy Reddy, Governor-General
 
@@ -19,6 +21,12 @@ Patsy Reddy, Governor-General
 At Wellington this 27th day of September 2021
 
 Present:<br>Her Excellency the Governor-General in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Ministry for Cities, Environment, Regions, and Transport.
 
 These regulations are made under [section 30M](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS365033) of the [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM158583)—
 
@@ -59,7 +67,7 @@ The transitional, savings, and related provisions (if any) set out in [Schedule 
 
 #### 5 Offence in relation to collecting information for monitoring of emissions and removals
 
-(1) A person who is a participant in any year must comply with [section 62(a)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662492) of the Act.
+(1) A person who is a participant in any year must comply with [section 62(1)(a)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662492) of the Act.
 
 (2) A person who contravenes subclause (1) commits an infringement offence and is liable to—
 
@@ -71,12 +79,18 @@ The transitional, savings, and related provisions (if any) set out in [Schedule 
   - (ii) in any other case, $6,000.
 
 2002 No 40 [s 129(1)(a)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662698)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5(1): amended, on 1 January 2026, by [regulation 4](../2025/213-climate-change-response-infringement-offences-amendment-regulations-2025.md#LMS1511592) of the Climate Change Response (Infringement Offences) Amendment Regulations 2025 (SL 2025/213).
+
+</details>
 
 <a id="LMS546025"></a>
 
 #### 6 Offence in relation to verifying calculations for monitoring of emissions and removals
 
-(1) A person who is a participant in any year must comply with [section 62(c)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662492) of the Act.
+(1) A person who is a participant in any year must comply with [section 62(1)(c)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662492) of the Act.
 
 (2) A person who contravenes subclause (1) commits an infringement offence and is liable to—
 
@@ -88,12 +102,18 @@ The transitional, savings, and related provisions (if any) set out in [Schedule 
   - (ii) in any other case, $6,000.
 
 2002 No 40 [s 129(1)(a)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662698)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6(1): amended, on 1 January 2026, by [regulation 5](../2025/213-climate-change-response-infringement-offences-amendment-regulations-2025.md#LMS1511593) of the Climate Change Response (Infringement Offences) Amendment Regulations 2025 (SL 2025/213).
+
+</details>
 
 <a id="LMS546026"></a>
 
 #### 7 Offence in relation to keeping records relating to monitoring emissions and removals
 
-(1) A person who is a participant in any year must comply with [section 62(d)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662492) of the Act.
+(1) A person who is a participant in any year must comply with [section 62(1)(d)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662492) of the Act.
 
 (2) A person who contravenes subclause (1) commits an infringement offence and is liable to—
 
@@ -105,6 +125,12 @@ The transitional, savings, and related provisions (if any) set out in [Schedule 
   - (ii) in any other case, $6,000.
 
 2002 No 40 [s 129(1)(a)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662698)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7(1): amended, on 1 January 2026, by [regulation 6](../2025/213-climate-change-response-infringement-offences-amendment-regulations-2025.md#LMS1511594) of the Climate Change Response (Infringement Offences) Amendment Regulations 2025 (SL 2025/213).
+
+</details>
 
 <a id="LMS537661"></a>
 
@@ -131,9 +157,9 @@ The transitional, savings, and related provisions (if any) set out in [Schedule 
 
 - (a) [section 65](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662495):
 - (b) [section 118](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662686):
-- (c) [section 189](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662782):
-- (d) [section 191](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662790):
-- (e) [section 193](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662795).
+- (c) [section 183A](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM4973170):
+- (d) [section 186B](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM4973187):
+- (e) [section 187](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662780).
 
 (2) A person who contravenes subclause (1) commits an infringement offence and is liable to—
 
@@ -145,6 +171,14 @@ The transitional, savings, and related provisions (if any) set out in [Schedule 
   - (ii) in any other case, $6,000.
 
 2002 No 40 [s 129(1)(b)(ii)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662698)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9(1)(c): replaced, on 1 January 2026, by [regulation 7](../2025/213-climate-change-response-infringement-offences-amendment-regulations-2025.md#LMS1511595) of the Climate Change Response (Infringement Offences) Amendment Regulations 2025 (SL 2025/213).
+- Regulation 9(1)(d): replaced, on 1 January 2026, by [regulation 7](../2025/213-climate-change-response-infringement-offences-amendment-regulations-2025.md#LMS1511595) of the Climate Change Response (Infringement Offences) Amendment Regulations 2025 (SL 2025/213).
+- Regulation 9(1)(e): replaced, on 1 January 2026, by [regulation 7](../2025/213-climate-change-response-infringement-offences-amendment-regulations-2025.md#LMS1511595) of the Climate Change Response (Infringement Offences) Amendment Regulations 2025 (SL 2025/213).
+
+</details>
 
 <a id="LMS537670"></a>
 
@@ -191,7 +225,7 @@ The transitional, savings, and related provisions (if any) set out in [Schedule 
 
 - (a) [section 112](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662679):
 - (b) [section 84(2)(b)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662646):
-- (c) [section 192(3)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662791).
+- (c) [section 187(4)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662780).
 
 (2) A person who contravenes subclause (1) commits an infringement offence and is liable to—
 
@@ -203,6 +237,12 @@ The transitional, savings, and related provisions (if any) set out in [Schedule 
   - (ii) in any other case, $6,000.
 
 2002 No 40 [ss 129(1)(b)(iv) and (v)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662698)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12(1)(c): replaced, on 1 January 2026, by [regulation 8](../2025/213-climate-change-response-infringement-offences-amendment-regulations-2025.md#LMS1511596) of the Climate Change Response (Infringement Offences) Amendment Regulations 2025 (SL 2025/213).
+
+</details>
 
 <a id="LMS537673"></a>
 
@@ -261,7 +301,7 @@ A reminder notice for the purpose of [section 30V](../../../act/public/2002/40-c
 
 ## Schedule 1 Transitional, savings, and related provisions
 
-r 4
+[r 4](#LMS505833)
 
 <a id="LMS505821"></a>
 
@@ -273,13 +313,13 @@ There are no transitional, savings, or related provisions in these regulations a
 
 ## Schedule 2 Infringement notice
 
-r 15
+[r 15](#LMS505818)
 
 <a id="LMS506291"></a>
 
 ### Infringement notice
 
-Section 30Q, Climate Change Response Act 2002
+[Section 30Q](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS365106), Climate Change Response Act 2002
 
 |  |  |
 | --- | --- |
@@ -415,7 +455,7 @@ If there is anything in this statement you do not understand, you should consult
 
 ### 1 Reminder notice
 
-Section 30V, Climate Change Response Act
+[Section 30V](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS365127), Climate Change Response Act
 
 |  |  |
 | --- | --- |
@@ -546,23 +586,26 @@ If there is anything in this statement you do not understand, you should consult
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="LMS505825"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations, but is intended to indicate their general effect.**
-
-These regulations, which come into force on 1 January 2022, are made under the [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM158583) (the **Act**).
-
-These regulations—
-
-- prescribe certain obligations in relation to the New Zealand emissions trading scheme and the synthetic greenhouse gas levy that are similar to existing low-level offences in the Act; and
-- provide that a contravention of those obligations is an infringement offence; and
-- specify the associated infringement fee and maximum fine for those offences; and
-- prescribe the forms to be used for infringement notices and reminder notices.
-
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 30 September 2021.
 
-These regulations are administered by the Ministry for the Environment.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Climate Change Response (Infringement Offences) Regulations 2021 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+[Climate Change Response (Infringement Offences) Amendment Regulations 2025](../2025/213-climate-change-response-infringement-offences-amendment-regulations-2025.md#LMS1511586) (SL 2025/213)
