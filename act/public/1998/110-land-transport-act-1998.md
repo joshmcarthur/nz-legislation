@@ -9,9 +9,9 @@ assent: "1998-12-08"
 
 # Land Transport Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2025-12-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2026-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 December 2025
+**Version as at:** 1 January 2026
 
 **Assent:** 8 December 1998
 
@@ -12945,8 +12945,8 @@ is, in the absence of evidence to the contrary, sufficient evidence of the rule 
 - (i) prescribing, for the purposes of [section 174](#LMS649416), how the carbon dioxide emissions of an imported vehicle must be determined, which may be in accordance with a land transport rule:
 - (j) prescribing targets for the level of carbon dioxide emissions from light vehicles imported annually, and matters relating to those targets, including—
   - (i) separate targets for different classes of imported vehicles; and
-  - (ii) targets adjusted for vehicle weights; and
-  - (iii) formulas for calculating targets, including vehicle weight-adjusted targets; and
+  - (ii) *\[Repealed\]*
+  - (iii) formulas for calculating targets; and
   - (iv) targets in respect of any calendar year after 2024, beginning on 1 January of the relevant calendar year:
 - (k) requiring vehicle importers to include, among the vehicles they import in any given year, a minimum proportion of vehicles with zero carbon dioxide emissions:
 - (l) prescribing procedures and requirements for the purposes of banking and transferring carbon dioxide credits:
@@ -12996,6 +12996,8 @@ is, in the absence of evidence to the contrary, sufficient evidence of the rule 
 <details><summary>Amendment history</summary>
 
 - Section 167C: inserted, on 23 February 2022, by [section 8](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536289) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+- Section 167C(1)(j)(ii): repealed, on 1 January 2026, by [section 4(1)](../2025/73-land-transport-clean-vehicle-standard-amendment-act-2025.md#LMS1469491) of the Land Transport (Clean Vehicle Standard) Amendment Act 2025 (2025 No 73).
+- Section 167C(1)(j)(iii): replaced, on 1 January 2026, by [section 4(2)](../2025/73-land-transport-clean-vehicle-standard-amendment-act-2025.md#LMS1469491) of the Land Transport (Clean Vehicle Standard) Amendment Act 2025 (2025 No 73).
 - Section 167C(1)(j)(iv): amended, on 1 July 2024, by [section 6](../2024/26-land-transport-clean-vehicle-standard-amendment-act-2024.md#LMS965075) of the Land Transport (Clean Vehicle Standard) Amendment Act 2024 (2024 No 26).
 - Section 167C(1)(n): amended, on 26 November 2022, by [section 4(1)](../2022/64-land-transport-clean-vehicles-amendment-act-no-2-2022.md#LMS788072) of the Land Transport (Clean Vehicles) Amendment Act (No 2) 2022 (2022 No 64).
 - Section 167C(1)(o): amended, on 26 November 2022, by [section 4(2)](../2022/64-land-transport-clean-vehicles-amendment-act-no-2-2022.md#LMS788072) of the Land Transport (Clean Vehicles) Amendment Act (No 2) 2022 (2022 No 64).
@@ -13579,30 +13581,13 @@ For the purposes of this Part, a vehicle is **imported** into New Zealand at the
 
 #### 175 Targets for reducing carbon dioxide emissions
 
-(1) The targets for the purposes of calculating the weight-adjusted target applicable to each vehicle importer in accordance with the regulations are,—
-
-- (a) for the calendar year beginning on 1 January 2023,—
-  - (i) for Type A vehicles, 145 grams; and
-  - (ii) for Type B vehicles, 218.3 grams; and
-- (b) for the calendar year beginning on 1 January 2024,—
-  - (i) for Type A vehicles, 133.9 grams; and
-  - (ii) for Type B vehicles, 201.9 grams; and
-- (c) *\[Repealed\]*
-- (d) *\[Repealed\]*
-- (e) *\[Repealed\]*
-- (f) for any calendar year after 2024, any target set by regulations made under [section 167C(1)(j)(iv)](#LMS649475).
-
-(2) Every reference to **grams** in subsection (1) must be read as a reference to grams of carbon dioxide per kilometre.
-
 <details><summary>Amendment history</summary>
 
-- Section 175: inserted, on 23 February 2022, by [section 10](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536377) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
-- Section 175(1)(c): repealed, on 1 July 2024, by [section 7(1)](../2024/26-land-transport-clean-vehicle-standard-amendment-act-2024.md#LMS965076) of the Land Transport (Clean Vehicle Standard) Amendment Act 2024 (2024 No 26).
-- Section 175(1)(d): repealed, on 1 July 2024, by [section 7(1)](../2024/26-land-transport-clean-vehicle-standard-amendment-act-2024.md#LMS965076) of the Land Transport (Clean Vehicle Standard) Amendment Act 2024 (2024 No 26).
-- Section 175(1)(e): repealed, on 1 July 2024, by [section 7(1)](../2024/26-land-transport-clean-vehicle-standard-amendment-act-2024.md#LMS965076) of the Land Transport (Clean Vehicle Standard) Amendment Act 2024 (2024 No 26).
-- Section 175(1)(f): amended, on 1 July 2024, by [section 7(2)](../2024/26-land-transport-clean-vehicle-standard-amendment-act-2024.md#LMS965076) of the Land Transport (Clean Vehicle Standard) Amendment Act 2024 (2024 No 26).
+- Section 175: repealed, on 1 January 2026, by [section 5](../2025/73-land-transport-clean-vehicle-standard-amendment-act-2025.md#LMS1469492) of the Land Transport (Clean Vehicle Standard) Amendment Act 2025 (2025 No 73).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS649421"></a>
 
@@ -13659,10 +13644,13 @@ For the purposes of this Part, a vehicle is **imported** into New Zealand at the
 
 (2) The charges are,—
 
-- (a) from 1 January 2023,—
-  - (i) $22.50 per gram of carbon dioxide in excess multiplied by the number of used vehicles in the fleet; and
-  - (ii) $45.00 per gram of carbon dioxide in excess multiplied by the number of new vehicles in the fleet; and
-- (b) from 1 January 2025,—
+- (a) from 1 January 2025,—
+  - (i) $33.75 per gram of carbon dioxide in excess multiplied by the number of used vehicles in the fleet; and
+  - (ii) $67.50 per gram of carbon dioxide in excess multiplied by the number of new vehicles in the fleet; and
+- (b) from 1 January 2026,—
+  - (i) $7.50 per gram of carbon dioxide in excess multiplied by the number of used vehicles in the fleet; and
+  - (ii) $15.00 per gram of carbon dioxide in excess multiplied by the number of new vehicles in the fleet; and
+- (c) from 1 January 2028,—
   - (i) $33.75 per gram of carbon dioxide in excess multiplied by the number of used vehicles in the fleet; and
   - (ii) $67.50 per gram of carbon dioxide in excess multiplied by the number of new vehicles in the fleet.
 
@@ -13671,6 +13659,7 @@ For the purposes of this Part, a vehicle is **imported** into New Zealand at the
 <details><summary>Amendment history</summary>
 
 - Section 177: inserted, on 23 February 2022, by [section 10](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536377) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+- Section 177(2): replaced, on 1 January 2026, by [section 6](../2025/73-land-transport-clean-vehicle-standard-amendment-act-2025.md#LMS1550625) of the Land Transport (Clean Vehicle Standard) Amendment Act 2025 (2025 No 73).
 
 </details>
 
@@ -13682,11 +13671,15 @@ For the purposes of this Part, a vehicle is **imported** into New Zealand at the
 
 (2) Banking provides that the vehicle importer’s carbon dioxide account for the next obligation year will be credited by the amount carried forward.
 
-(3) Carbon dioxide credits banked in an importer’s carbon dioxide account expire 3 years from the end of the year in which the credits accrue.
+(3) Carbon dioxide credits banked in a vehicle importer’s carbon dioxide account expire on the later of—
+
+- (a) the close of 31 December 2028; and
+- (b) 4 years from the end of the year in which the credits accrue.
 
 <details><summary>Amendment history</summary>
 
 - Section 178: inserted, on 23 February 2022, by [section 10](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536377) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+- Section 178(3): replaced, on 1 January 2026, by [section 7](../2025/73-land-transport-clean-vehicle-standard-amendment-act-2025.md#LMS1550626) of the Land Transport (Clean Vehicle Standard) Amendment Act 2025 (2025 No 73).
 
 </details>
 
@@ -13694,7 +13687,7 @@ For the purposes of this Part, a vehicle is **imported** into New Zealand at the
 
 #### 179 Category 1 light vehicle importer may defer obligation
 
-(1) This section applies in relation to obligation years 2023, 2024, and 2025.
+(1) *\[Repealed\]*
 
 (2) A category 1 light vehicle importer may apply to the Director, in accordance with the regulations, to defer their obligation to meet the category 1 light vehicle importer fleet target for an applicable obligation year (**year 1**) until the following obligation year (**year 2**).
 
@@ -13705,6 +13698,7 @@ For the purposes of this Part, a vehicle is **imported** into New Zealand at the
 <details><summary>Amendment history</summary>
 
 - Section 179: inserted, on 23 February 2022, by [section 10](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536377) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+- Section 179(1): repealed, on 1 January 2026, by [section 8](../2025/73-land-transport-clean-vehicle-standard-amendment-act-2025.md#LMS1469494) of the Land Transport (Clean Vehicle Standard) Amendment Act 2025 (2025 No 73).
 
 </details>
 
@@ -13712,15 +13706,21 @@ For the purposes of this Part, a vehicle is **imported** into New Zealand at the
 
 #### 180 Category 1 light vehicle importer may transfer carbon dioxide credits
 
-(1) A category 1 light vehicle importer who imports new vehicles may transfer carbon dioxide credits in their carbon dioxide account to the carbon dioxide account of another light vehicle importer who imports new vehicles, in accordance with the regulations.
+(1) A category 1 light vehicle importer who imports new vehicles may transfer carbon dioxide credits in their carbon dioxide account to the carbon dioxide account of a light vehicle importer who imports new vehicles or a light vehicle importer who imports used vehicles, in accordance with the regulations.
 
-(2) A category 1 light vehicle importer who imports used vehicles may transfer carbon dioxide credits in their carbon dioxide account to the carbon dioxide account of another light vehicle importer who imports used vehicles, in accordance with the regulations.
+(2) A category 1 light vehicle importer who imports used vehicles may transfer carbon dioxide credits in their carbon dioxide account to the carbon dioxide account of a light vehicle importer who imports new vehicles or a light vehicle importer who imports used vehicles, in accordance with the regulations.
 
-(3) No transfer may be made under subsection (1) or (2) between a carbon dioxide account relating to new vehicles and a carbon dioxide account relating to used vehicles.
+(3) If a transfer under subsection (1) or (2) involves a transfer between a carbon dioxide account relating to new vehicles and a carbon dioxide account relating to used vehicles, the transfer must be calculated as follows:
+
+- (a) each credit transferred from a carbon dioxide account relating to new vehicles is receipted into a carbon dioxide account relating to used vehicles as 2 credits:
+- (b) each set of 2 credits transferred from a carbon dioxide account relating to used vehicles is receipted into a carbon dioxide account relating to new vehicles as 1 credit.
 
 <details><summary>Amendment history</summary>
 
 - Section 180: inserted, on 23 February 2022, by [section 10](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536377) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+- Section 180(1): amended, on 1 January 2026, by [section 9(1)](../2025/73-land-transport-clean-vehicle-standard-amendment-act-2025.md#LMS1469495) of the Land Transport (Clean Vehicle Standard) Amendment Act 2025 (2025 No 73).
+- Section 180(2): amended, on 1 January 2026, by [section 9(2)](../2025/73-land-transport-clean-vehicle-standard-amendment-act-2025.md#LMS1469495) of the Land Transport (Clean Vehicle Standard) Amendment Act 2025 (2025 No 73).
+- Section 180(3): replaced, on 1 January 2026, by [section 9(3)](../2025/73-land-transport-clean-vehicle-standard-amendment-act-2025.md#LMS1469495) of the Land Transport (Clean Vehicle Standard) Amendment Act 2025 (2025 No 73).
 
 </details>
 
@@ -13754,10 +13754,13 @@ For the purposes of this Part, a vehicle is **imported** into New Zealand at the
 
 (2) The charges are,—
 
-- (a) from 1 January 2023,—
-  - (i) $18.00 per gram of carbon dioxide by which a used vehicle exceeds its target; and
-  - (ii) $36.00 per gram of carbon dioxide by which a new imported vehicle exceeds its target; and
-- (b) from 1 January 2025,—
+- (a) from 1 January 2025,—
+  - (i) $27.00 per gram of carbon dioxide by which a used vehicle exceeds its target; and
+  - (ii) $54.00 per gram of carbon dioxide by which a new vehicle exceeds its target; and
+- (b) from 1 January 2026,—
+  - (i) $6.00 per gram of carbon dioxide by which a used vehicle exceeds its target; and
+  - (ii) $12.00 per gram of carbon dioxide by which a new vehicle exceeds its target; and
+- (c) from 1 January 2028,—
   - (i) $27.00 per gram of carbon dioxide by which a used vehicle exceeds its target; and
   - (ii) $54.00 per gram of carbon dioxide by which a new vehicle exceeds its target.
 
@@ -13766,6 +13769,7 @@ For the purposes of this Part, a vehicle is **imported** into New Zealand at the
 <details><summary>Amendment history</summary>
 
 - Section 182: inserted, on 23 February 2022, by [section 10](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536377) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+- Section 182(2): replaced, on 1 January 2026, by [section 10](../2025/73-land-transport-clean-vehicle-standard-amendment-act-2025.md#LMS1550627) of the Land Transport (Clean Vehicle Standard) Amendment Act 2025 (2025 No 73).
 
 </details>
 
@@ -13787,15 +13791,21 @@ For the purposes of this Part, a vehicle is **imported** into New Zealand at the
 
 #### 184 Category 2 light vehicle importer may transfer carbon dioxide credits
 
-(1) A category 2 light vehicle importer who imports new vehicles may transfer carbon dioxide credits in their carbon dioxide account to the carbon dioxide account of another light vehicle importer who imports new vehicles, in accordance with the regulations.
+(1) A category 2 light vehicle importer who imports new vehicles may transfer carbon dioxide credits in their carbon dioxide account to the carbon dioxide account of a light vehicle importer who imports new vehicles or a light vehicle importer who imports used vehicles, in accordance with the regulations.
 
-(2) A category 2 light vehicle importer who imports used vehicles may transfer carbon dioxide credits in their carbon dioxide account to the carbon dioxide account of another light vehicle importer who imports used vehicles, in accordance with the regulations.
+(2) A category 2 light vehicle importer who imports used vehicles may transfer carbon dioxide credits in their carbon dioxide account to the carbon dioxide account of a light vehicle importer who imports new vehicles or a light vehicle importer who imports used vehicles, in accordance with the regulations.
 
-(3) No transfer may be made under subsection (1) or (2) between a carbon dioxide account relating to new vehicles and a carbon dioxide account relating to used vehicles.
+(3) If a transfer under subsection (1) or (2) involves a transfer between a carbon dioxide account relating to new vehicles and a carbon dioxide account relating to used vehicles, the transfer must be calculated as follows:
+
+- (a) each credit transferred from a carbon dioxide account relating to new vehicles is receipted into a carbon dioxide account relating to used vehicles as 2 credits:
+- (b) each set of 2 credits transferred from a carbon dioxide account relating to used vehicles is receipted into a carbon dioxide account relating to new vehicles as 1 credit.
 
 <details><summary>Amendment history</summary>
 
 - Section 184: inserted, on 23 February 2022, by [section 10](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536377) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+- Section 184(1): amended, on 1 January 2026, by [section 11(1)](../2025/73-land-transport-clean-vehicle-standard-amendment-act-2025.md#LMS1469496) of the Land Transport (Clean Vehicle Standard) Amendment Act 2025 (2025 No 73).
+- Section 184(2): amended, on 1 January 2026, by [section 11(2)](../2025/73-land-transport-clean-vehicle-standard-amendment-act-2025.md#LMS1469496) of the Land Transport (Clean Vehicle Standard) Amendment Act 2025 (2025 No 73).
+- Section 184(3): replaced, on 1 January 2026, by [section 11(3)](../2025/73-land-transport-clean-vehicle-standard-amendment-act-2025.md#LMS1469496) of the Land Transport (Clean Vehicle Standard) Amendment Act 2025 (2025 No 73).
 
 </details>
 
@@ -17718,6 +17728,40 @@ This Act continues to apply, as if it had not been amended by [sections 4](../20
 
 </details>
 
+<a id="LMS1567701"></a>
+
+## Part 10 Provisions relating to Land Transport (Clean Vehicle Standard) Amendment Act 2025
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 10: inserted, on 1 January 2026, by [section 12](../2025/73-land-transport-clean-vehicle-standard-amendment-act-2025.md#LMS1550628) of the Land Transport (Clean Vehicle Standard) Amendment Act 2025 (2025 No 73).
+
+</details>
+
+<a id="LMS1567699"></a>
+
+#### 30 Interpretation
+
+In this Part, **amendment Act** means the [Land Transport (Clean Vehicle Standard) Amendment Act 2025](../2025/73-land-transport-clean-vehicle-standard-amendment-act-2025.md#LMS1469481).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 30: inserted, on 1 January 2026, by [section 12](../2025/73-land-transport-clean-vehicle-standard-amendment-act-2025.md#LMS1550628) of the Land Transport (Clean Vehicle Standard) Amendment Act 2025 (2025 No 73).
+
+</details>
+
+<a id="LMS1567700"></a>
+
+#### 31 Transitional arrangement for carbon dioxide credits banked in vehicle importer’s carbon dioxide account
+
+[Section 178(3)](#LMS649426) as amended by the amendment Act, and [section 183(2)](#LMS649434) as it has effect following that amendment, apply to credits banked in a vehicle importer’s carbon dioxide account regardless of whether the credits are banked before or after the amendment Act comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 31: inserted, on 1 January 2026, by [section 12](../2025/73-land-transport-clean-vehicle-standard-amendment-act-2025.md#LMS1550628) of the Land Transport (Clean Vehicle Standard) Amendment Act 2025 (2025 No 73).
+
+</details>
+
 <a id="DLM435679"></a>
 
 ## Schedule 1 Provisions concerning Land Transport Safety Authority of New Zealand
@@ -18194,6 +18238,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Land Transport (Clean Vehicle Standard) Amendment Act 2025 (2025 No 73): [Part 1](../2025/73-land-transport-clean-vehicle-standard-amendment-act-2025.md#LMS1469497)
 
 [Land Transport (Drug Driving) Amendment Act 2025](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965580) (2025 No 12)
 
