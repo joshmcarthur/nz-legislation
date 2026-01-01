@@ -9,9 +9,9 @@ assent: "1993-08-17"
 
 # Electoral Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/87-electoral-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/87-electoral-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/87-electoral-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/87/en/2025-12-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/87-electoral-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/87-electoral-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/87-electoral-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/87/en/2026-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 December 2025
+**Version as at:** 1 January 2026
 
 **Assent:** 17 August 1993
 
@@ -2481,6 +2481,9 @@ Subject to the provisions of this Act, the following persons, and no others, sha
 - (d) shall be accompanied by a declaration made by the secretary of the party in the manner provided by [section 9](../1957/88-oaths-and-declarations-act-1957.md#DLM314584) of the Oaths and Declarations Act 1957, which declaration shall—
   - (i) state whether the party is a party in respect of which there are 1 or more component parties; and
   - (ii) where the party has 1 or more component parties, state the name of each component party; and
+- (da) must be accompanied by a copy of—
+  - (i) the rules governing membership of the party; and
+  - (ii) the rules governing the selection of persons to represent the party as candidates for election as members of Parliament; and
 - (e) must be accompanied by the application fee payable under [section 63A](#DLM6011522).
 
 (3) Upon receipt of an application for the registration of a political party, the Electoral Commission shall deal with the application in accordance with this Part and determine whether the party can be registered.
@@ -2497,6 +2500,7 @@ Subject to the provisions of this Act, the following persons, and no others, sha
 - Section 63(2)(ca): inserted, on 28 February 2002, by [section 13(1)](../2002/1-electoral-amendment-act-2002.md#DLM130218) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 63(2)(d): added, on 6 December 1995, by [section 15(2)](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370822) of the Electoral Amendment Act (No 2) 1995 (1995 No 61).
 - Section 63(2)(d)(ii): amended, on 25 March 2014, by [section 6(1)](../2014/8-electoral-amendment-act-2014.md#DLM5559725) of the Electoral Amendment Act 2014 (2014 No 8).
+- Section 63(2)(da): inserted, on 1 January 2026, by [section 59](../2025/82-electoral-amendment-act-2025.md#LMS1460064) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 63(2)(e): inserted, on 25 March 2014, by [section 6(2)](../2014/8-electoral-amendment-act-2014.md#DLM5559725) of the Electoral Amendment Act 2014 (2014 No 8).
 - Section 63(4): added, on 6 December 1995, by [section 15(3)](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370822) of the Electoral Amendment Act (No 2) 1995 (1995 No 61).
 - Section 63(5): repealed, on 1 March 2009, by [section 14](../2009/1-electoral-amendment-act-2009.md#DLM1833696) of the Electoral Amendment Act 2009 (2009 No 1).
@@ -2522,22 +2526,14 @@ Subject to the provisions of this Act, the following persons, and no others, sha
 
 #### 64 Times when registration prohibited
 
-(1) At no time in the period that, in relation to a general election,—
+No action may be taken in relation to an application for the registration of a political party during the period that—
 
-- (a) commences on the date beginning with the issue of the writ for the election of members of Parliament for all electoral districts within New Zealand; and
-- (b) ends with the day appointed as the latest day for the return of the writ containing the names of constituency candidates who are elected,—
-
-shall action be taken in relation to any application for the registration of a political party.
-
-(2) *\[Repealed\]*
+- (a) begins with the commencement of the regulated period for a general election; and
+- (b) ends with the close of the latest day for the return of the writ for that general election.
 
 <details><summary>Amendment history</summary>
 
-- Section 64: substituted, on 6 December 1995, by [section 17](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370824) of the Electoral Amendment Act (No 2) 1995 (1995 No 61).
-- Section 64(1): amended, on 25 March 2014, by [section 8(1)](../2014/8-electoral-amendment-act-2014.md#DLM5559728) of the Electoral Amendment Act 2014 (2014 No 8).
-- Section 64(1)(a): amended, on 28 February 2002, by [section 101(1)](../2002/1-electoral-amendment-act-2002.md#DLM131138) of the Electoral Amendment Act 2002 (2002 No 1).
-- Section 64(1)(b): amended, on 28 February 2002, by [section 101(1)](../2002/1-electoral-amendment-act-2002.md#DLM131138) of the Electoral Amendment Act 2002 (2002 No 1).
-- Section 64(2): repealed, on 25 March 2014, by [section 8(2)](../2014/8-electoral-amendment-act-2014.md#DLM5559728) of the Electoral Amendment Act 2014 (2014 No 8).
+- Section 64: replaced, on 1 January 2026, by [section 60](../2025/82-electoral-amendment-act-2025.md#LMS1460066) of the Electoral Amendment Act 2025 (2025 No 82).
 
 </details>
 
@@ -2783,24 +2779,33 @@ The secretary of any political party registered under this Act must ensure that 
 
 <a id="DLM6011569"></a>
 
-#### 71B Obligation to provide copy of party membership rules and candidate selection rules
+#### 71B Obligation to provide copy of changes to party membership rules and candidate selection rules
 
-(1) The secretary of any political party registered under this Act must supply the Electoral Commission with the following:
+(1) The secretary of a political party registered under this Act must supply the Electoral Commission with a copy of any changes to the rules governing—
 
-- (a) a copy of the rules governing membership of the party:
-- (b) a copy of the rules governing the selection of persons to represent that party as candidates for election as members of Parliament:
-- (c) a copy of any changes to the rules referred to in paragraph (a) or paragraph (b).
+- (a) the membership of the party:
+- (b) the selection of persons to represent that party as candidates for election as members of Parliament.
 
-(2) The copies required by subsection (1)(a) and (b) must be supplied within 1 month after notice of the registration of the party is notified in the *Gazette* in accordance with [section 67(1)(c)](#DLM6011536).
-
-(3) The copies required by subsection (1)(c) must be supplied within 1 month after the date on which the changes to the rules are adopted by the party.
-
-(4) Members of the public are entitled to inspect the documents supplied to the Electoral Commission under this section. They may inspect them, without payment, at any time between 9 am and 5 pm on any day on which the office of the Electoral Commission is open.
+(2) Copies of any changes must be supplied within 1 month after the date on which the changes to the rules are adopted by the party.
 
 <details><summary>Amendment history</summary>
 
-- Section 71B: inserted, on 28 February 2002, by [section 19(1)](../2002/1-electoral-amendment-act-2002.md#DLM130224) of the Electoral Amendment Act 2002 (2002 No 1).
-- Section 71B(4): amended, on 1 October 2010, by [section 14](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469758) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 71B: replaced, on 1 January 2026, by [section 61](../2025/82-electoral-amendment-act-2025.md#LMS1460069) of the Electoral Amendment Act 2025 (2025 No 82).
+
+</details>
+
+<a id="LMS1567208"></a>
+
+#### 71BA Inspection of party rules
+
+Members of the public are entitled to inspect the following without payment at any time between 9 am and 5 pm on any day on which the office of the Electoral Commission is open:
+
+- (a) copies of the rules referred to in [section 63(2)(da)](#DLM6011514) accompanying a political party’s application for registration; and
+- (b) copies of any changes to those rules supplied by the secretary of a political party to the Electoral Commission under [section 71B](#DLM6011569).
+
+<details><summary>Amendment history</summary>
+
+- Section 71BA: inserted, on 1 January 2026, by [section 61](../2025/82-electoral-amendment-act-2025.md#LMS1460069) of the Electoral Amendment Act 2025 (2025 No 82).
 
 </details>
 
@@ -2884,18 +2889,18 @@ The secretary of any political party registered under this Act must ensure that 
 
 #### 71E Times when registration of party logos prohibited
 
-No action may be taken in relation to any application made under [section 71C](#DLM6011591) during the period that,—
+No action may be taken in relation to an application for the registration of a party logo during the period that,—
 
 - (a) in relation to a general election,—
-  - (i) commences on the date beginning with the issue of the writ for the election of members of Parliament for all electoral districts within New Zealand; and
-  - (ii) ends with the day appointed as the latest day for the return of the writ containing the names of constituency candidates who are elected; and
+  - (i) begins with the commencement of the regulated period for a general election; and
+  - (ii) ends with the close of the latest day for the return of the writ for that general election:
 - (b) in relation to a by-election,—
-  - (i) commences on the date beginning with the issue of the writ for the by-election; and
-  - (ii) ends with the day appointed as the latest day for the return of the writ for the by-election.
+  - (i) begins with the commencement of the regulated period for the by-election; and
+  - (ii) ends with the close of the latest day for the return of the writ for the by-election.
 
 <details><summary>Amendment history</summary>
 
-- Section 71E: inserted, on 25 March 2014, by [section 15](../2014/8-electoral-amendment-act-2014.md#DLM5559736) of the Electoral Amendment Act 2014 (2014 No 8).
+- Section 71E: replaced, on 1 January 2026, by [section 62](../2025/82-electoral-amendment-act-2025.md#LMS1460071) of the Electoral Amendment Act 2025 (2025 No 82).
 
 </details>
 
@@ -9629,11 +9634,13 @@ In this Part, unless the context otherwise requires,—
   - (i) the full street address of the body's principal place of business; or
   - (ii) the full street address of the body's head office
 
-**contact details** for a person means that person's—
+**contact details**, in relation to a person, means 1 or more of the following:
 
-- (a) address; and
-- (b) telephone numbers; and
-- (c) email address (if any)
+- (a) the person’s address:
+- (b) the person’s email address:
+- (c) the person’s post office box number:
+- (d) the person’s phone number:
+- (e) a link to a page on an internet site that contains 1 or more of the person’s contact details specified in paragraphs (a) to (d)
 
 **election advertisement** has the meaning given to it by [section 3A](#DLM3486918)
 
@@ -9662,6 +9669,7 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 204A: inserted, on 1 January 2011, by [section 7](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926341) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 204A **contact details**: replaced, on 1 January 2026, by [section 128](../2025/82-electoral-amendment-act-2025.md#LMS1460183) of the Electoral Amendment Act 2025 (2025 No 82).
 
 </details>
 
@@ -9772,9 +9780,9 @@ In this Part, unless the context otherwise requires,—
 
 (1) A person may publish or cause or permit to be published an election advertisement only if the advertisement includes a promoter statement.
 
-(2) A promoter statement referred to in subsection (1) must state the name and address of the promoter of the election advertisement.
+(2) A promoter statement referred to in subsection (1) must state the name and contact details of the promoter of the election advertisement.
 
-(3) If the promoter is a registered promoter, the name and address of the promoter stated in the promoter statement must be the same name and address of the promoter that appear in the register.
+(3) If the promoter is a registered promoter, the name of the promoter stated in the promoter statement must be the same name of the promoter that appears in the register.
 
 (4) If the promoter is an unregistered promoter and is a body corporate or unincorporated, the promoter statement must also include the name of a member of the body who is the duly authorised representative of the promoter.
 
@@ -9789,6 +9797,8 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 204F: inserted, on 1 January 2011, by [section 7](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926341) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 204F(2): amended, on 1 January 2026, by [section 129(1)](../2025/82-electoral-amendment-act-2025.md#LMS1460184) of the Electoral Amendment Act 2025 (2025 No 82).
+- Section 204F(3): replaced, on 1 January 2026, by [section 129(2)](../2025/82-electoral-amendment-act-2025.md#LMS1460184) of the Electoral Amendment Act 2025 (2025 No 82).
 
 </details>
 
@@ -9917,7 +9927,7 @@ A promoter (including a corporation sole, a body corporate, and an unincorporate
 
 (2) An application to be a registered promoter must be made in the form required by the Electoral Commission and set out—
 
-- (a) the name and contact details of—
+- (a) the name, address, phone numbers, and email address (if any) of—
   - (i) the promoter; and
   - (ii) the person described in subsection (1)(b) or (c) who made the application, if the promoter is not an individual; and
 - (b) the names of the persons occupying a position in the body that is comparable with that of a director of a company, if the promoter is not an individual or a company; and
@@ -9930,6 +9940,7 @@ A promoter (including a corporation sole, a body corporate, and an unincorporate
 <details><summary>Amendment history</summary>
 
 - Section 204L: inserted, on 1 January 2011, by [section 7](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926341) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 204L(2)(a): amended, on 1 January 2026, by [section 130](../2025/82-electoral-amendment-act-2025.md#LMS1460185) of the Electoral Amendment Act 2025 (2025 No 82).
 
 </details>
 
@@ -9977,7 +9988,7 @@ The Electoral Commission must refuse an application by a promoter to be register
 
 <a id="DLM3486977"></a>
 
-#### 204O Obligation to notify Electoral Commission of change in contact details
+#### 204O Obligation to notify Electoral Commission of change in registration details
 
 A registered promoter must give written notice to the Electoral Commission of any change in the information provided under [section 204L(2)](#DLM3486974) within 10 working days after the change.
 
@@ -9986,6 +9997,7 @@ A registered promoter must give written notice to the Electoral Commission of an
 <details><summary>Amendment history</summary>
 
 - Section 204O: inserted, on 1 January 2011, by [section 7](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926341) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 204O heading: amended, on 1 January 2026, by [section 131](../2025/82-electoral-amendment-act-2025.md#LMS1460186) of the Electoral Amendment Act 2025 (2025 No 82).
 
 </details>
 
@@ -12342,8 +12354,8 @@ During the public inspection period, the Electoral Commission must ensure that e
 
 (1) A party secretary must file with the Electoral Commission, for each year, a return of party donations setting out—
 
-- (a) the details specified in subsection (2) for every party donation (other than a donation of the kind referred to in paragraphs (c) to (e)) received by him or her that, either on its own or when aggregated with all other donations made by or on behalf of the same donor during the year, exceeds $5,000 in sum or value; and
-- (b) whether [section 207C](#DLM1868307) applies to any donation and, if so, and to the extent known or ascertainable from the information supplied under that section, the details specified in subsection (3) in respect of every contribution received from a New Zealand person that, either on its own or when aggregated with other contributions made by or on behalf of the same contributor to the donation, or to other donations during the year, exceeds $5,000 in sum or value; and
+- (a) the details specified in subsection (2) for every party donation (other than a donation of the kind referred to in paragraphs (c) to (e)) received by him or her that, either on its own or when aggregated with all other donations made by or on behalf of the same donor during the year, exceeds $6,000 in sum or value; and
+- (b) whether [section 207C](#DLM1868307) applies to any donation and, if so, and to the extent known or ascertainable from the information supplied under that section, the details specified in subsection (3) in respect of every contribution received from a New Zealand person that, either on its own or when aggregated with other contributions made by or on behalf of the same contributor to the donation, or to other donations during the year, exceeds $6,000 in sum or value; and
 - (c) the details specified in subsection (4) in respect of every anonymous party donation received by him or her—
   - (i) exceeding $50, in any case where the party secretary believes or has reasonable grounds to suspect the donor is an overseas person; or
   - (ii) exceeding $1,500, in any other case; and
@@ -12402,7 +12414,7 @@ During the public inspection period, the Electoral Commission must ensure that e
 - (b) in respect of all other party donations received of an amount not exceeding $1,500,—
   - (i) the number of donations; and
   - (ii) the total amount of the donations; and
-- (c) in respect of party donations received of an amount exceeding $1,500 but not exceeding $5,000,—
+- (c) in respect of party donations received of an amount exceeding $1,500 but not exceeding $6,000,—
   - (i) the number of donations; and
   - (ii) the total amount of the donations.
 
@@ -12440,10 +12452,9 @@ During the public inspection period, the Electoral Commission must ensure that e
 
 - Section 210: substituted, on 1 March 2009, by [section 6](../2009/1-electoral-amendment-act-2009.md#DLM1833631) of the Electoral Amendment Act 2009 (2009 No 1).
 - Section 210(1): amended, on 25 March 2014, by [section 38(1)](../2014/8-electoral-amendment-act-2014.md#DLM5559816) of the Electoral Amendment Act 2014 (2014 No 8).
-- Section 210(1)(a): amended, on 1 January 2023, by [section 6(1)](../2022/80-electoral-amendment-act-2022.md#LMS722409) of the Electoral Amendment Act 2022 (2022 No 80).
-- Section 210(1)(a): amended, on 1 January 2011, by [section 27(1)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926444) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 210(1)(a): amended, on 1 January 2026, by [section 122(1)](../2025/82-electoral-amendment-act-2025.md#LMS1460170) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 210(1)(b): replaced, on 25 March 2014, by [section 38(2)](../2014/8-electoral-amendment-act-2014.md#DLM5559816) of the Electoral Amendment Act 2014 (2014 No 8).
-- Section 210(1)(b): amended, on 1 January 2023, by [section 6(1)](../2022/80-electoral-amendment-act-2022.md#LMS722409) of the Electoral Amendment Act 2022 (2022 No 80).
+- Section 210(1)(b): amended, on 1 January 2026, by [section 122(1)](../2025/82-electoral-amendment-act-2025.md#LMS1460170) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 210(1)(b): amended, on 1 January 2020, by [section 14(1)](../2019/72-electoral-amendment-act-2019.md#LMS284966) of the Electoral Amendment Act 2019 (2019 No 72).
 - Section 210(1)(c): replaced, on 1 January 2020, by [section 14(2)](../2019/72-electoral-amendment-act-2019.md#LMS284966) of the Electoral Amendment Act 2019 (2019 No 72).
 - Section 210(1)(d): substituted, on 1 January 2011, by [section 27(3)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926444) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
@@ -12460,6 +12471,7 @@ During the public inspection period, the Electoral Commission must ensure that e
 - Section 210(5A): inserted, on 1 January 2011, by [section 27(6)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926444) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 - Section 210(5A)(c): amended, on 25 March 2014, by [section 38(5)](../2014/8-electoral-amendment-act-2014.md#DLM5559816) of the Electoral Amendment Act 2014 (2014 No 8).
 - Section 210(6A): replaced, on 1 January 2023, by [section 6(2)](../2022/80-electoral-amendment-act-2022.md#LMS722409) of the Electoral Amendment Act 2022 (2022 No 80).
+- Section 210(6A)(c): amended, on 1 January 2026, by [section 122(2)](../2025/82-electoral-amendment-act-2025.md#LMS1460170) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 210(6B): inserted, on 1 January 2023, by [section 6(3)](../2022/80-electoral-amendment-act-2022.md#LMS722409) of the Electoral Amendment Act 2022 (2022 No 80).
 - Section 210(7): replaced, on 25 March 2014, by [section 38(6)](../2014/8-electoral-amendment-act-2014.md#DLM5559816) of the Electoral Amendment Act 2014 (2014 No 8).
 - Section 210(7)(c): replaced, on 1 January 2023, by [section 6(4)](../2022/80-electoral-amendment-act-2022.md#LMS722409) of the Electoral Amendment Act 2022 (2022 No 80).
@@ -12563,7 +12575,7 @@ If a party secretary considers that there is no relevant information to disclose
 - (e) the date the donation was received; and
 - (f) the dates all previous donations were received.
 
-(6) A return must be filed under subsection (1)(a) or (b) within 10 working days of the donation being received by the party secretary.
+(6) A return must be filed under subsection (1)(a) or (b) within 20 working days of the donation being received by the party secretary.
 
 (7) In this section, **give public notice** means issue a media statement.
 
@@ -12581,6 +12593,7 @@ If a party secretary considers that there is no relevant information to disclose
 - Section 210C(4)(e): inserted, on 25 March 2014, by [section 39(2)](../2014/8-electoral-amendment-act-2014.md#DLM5812104) of the Electoral Amendment Act 2014 (2014 No 8).
 - Section 210C(4)(e): amended, on 1 January 2023, by [section 8(5)](../2022/80-electoral-amendment-act-2022.md#LMS722413) of the Electoral Amendment Act 2022 (2022 No 80).
 - Section 210C(5): amended, on 1 January 2023, by [section 8(6)](../2022/80-electoral-amendment-act-2022.md#LMS722413) of the Electoral Amendment Act 2022 (2022 No 80).
+- Section 210C(6): amended, on 1 January 2026, by [section 123](../2025/82-electoral-amendment-act-2025.md#LMS1460171) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 210C(6): amended, on 1 January 2023, by [section 8(7)](../2022/80-electoral-amendment-act-2022.md#LMS722413) of the Electoral Amendment Act 2022 (2022 No 80).
 - Section 210C(7): inserted, on 1 January 2023, by [section 8(8)](../2022/80-electoral-amendment-act-2022.md#LMS722413) of the Electoral Amendment Act 2022 (2022 No 80).
 
@@ -13559,7 +13572,7 @@ Where any person knowingly provides money for any purpose which is contrary to t
 (1) A person must not publish or cause or permit to be published in any medium, or broadcast or cause or permit to be broadcast in any medium, any advertisement relating to an election (not being an election advertisement as defined in [section 3A](#DLM3486918)) unless the advertisement includes a statement specifying—
 
 - (a) the true name of the person for whom or at whose direction it is published or broadcast; and
-- (b) the address of that person’s place of residence or business.
+- (b) the contact details of that person.
 
 (2) Subsection (1) does not apply to any advertisement published or broadcast, or caused or permitted to be published or broadcast, in any medium, by the Electoral Commission, or any other agency charged with responsibilities in relation to the conduct of any official publicity or information campaign to be conducted on behalf of the Government of New Zealand and relating to electoral matters or the conduct of any general election or by-election and which either contains a statement indicating that the advertisement has been authorised by that officer or agency, or contains a symbol indicating that the advertisement has been authorised by that officer or agency.
 
@@ -13571,17 +13584,22 @@ Where any person knowingly provides money for any purpose which is contrary to t
 - (b) applies to the editorial content of a publication on a news media Internet site; or
 - (c) applies to any publication on the Internet, or other electronic medium, of personal political views by an individual who does not make or receive a payment in respect of the publication of those views.
 
-(5) In this section, **medium** includes the Internet or any other electronic medium.
+(5) In this section,—
+
+**contact details**, in relation to a person, has the meaning given in [section 204A](#DLM3486947)
+
+**medium** includes the internet or any other electronic medium.
 
 <details><summary>Amendment history</summary>
 
 - Section 221A: inserted, on 6 December 1995, by [section 82](../1995/61-electoral-amendment-act-no-2-1995.md#DLM371012) of the Electoral Amendment Act (No 2) 1995 (1995 No 61).
 - Section 221A(1): replaced, on 1 January 2020, by [section 17(1)](../2019/72-electoral-amendment-act-2019.md#LMS284978) of the Electoral Amendment Act 2019 (2019 No 72).
+- Section 221A(1)(b): replaced, on 1 January 2026, by [section 132(1)](../2025/82-electoral-amendment-act-2025.md#LMS1460191) of the Electoral Amendment Act 2025 (2025 No 82).
 - Section 221A(2): amended, on 1 January 2020, by [section 17(2)](../2019/72-electoral-amendment-act-2019.md#LMS284978) of the Electoral Amendment Act 2019 (2019 No 72).
 - Section 221A(2): amended, on 1 July 2012, by [section 52(15)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 221A(2): amended, on 1 October 2010, by [section 32(2)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 221A(4): replaced, on 1 January 2020, by [section 17(3)](../2019/72-electoral-amendment-act-2019.md#LMS284978) of the Electoral Amendment Act 2019 (2019 No 72).
-- Section 221A(5): inserted, on 1 January 2020, by [section 17(3)](../2019/72-electoral-amendment-act-2019.md#LMS284978) of the Electoral Amendment Act 2019 (2019 No 72).
+- Section 221A(5): replaced, on 1 January 2026, by [section 132(2)](../2025/82-electoral-amendment-act-2025.md#LMS1460191) of the Electoral Amendment Act 2025 (2025 No 82).
 
 </details>
 
