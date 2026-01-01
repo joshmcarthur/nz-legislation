@@ -10,9 +10,9 @@ gazetted: "2022-09-29"
 
 # Climate Change (Forestry) Regulations 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/266-climate-change-forestry-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/266-climate-change-forestry-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/266-climate-change-forestry-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/266/en/2025-10-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/266-climate-change-forestry-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/266-climate-change-forestry-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/266-climate-change-forestry-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/266/en/2026-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 October 2025
+**Version as at:** 1 January 2026
 
 Cindy Kiro, Governor-General
 
@@ -60,8 +60,6 @@ These regulations come into force on 1 January 2023.
 In these regulations, unless the context otherwise requires,—
 
 **Act** means the [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM158583)
-
-**area**, in relation to the measurement of land, means the area of that land as determined by planimetric measurement
 
 **basal area** means the cross-sectional area of the stem of a tree measured over bark at a point that is 1.4 metres from ground level on the uphill side of the tree and expressed in square metres
 
@@ -183,6 +181,24 @@ In these regulations, unless the context otherwise requires,—
 
 SR 2008/355 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 3 **area**: revoked, on 1 January 2026, by [regulation 4](../2025/221-climate-change-forestry-amendment-regulations-2025.md#LMS1512664) of the Climate Change (Forestry) Amendment Regulations 2025 (SL 2025/221).
+
+</details>
+
+<a id="LMS1566602"></a>
+
+#### 3A Calculating area of land
+
+Ellipsoidal measurement is to be used in calculating the area of any land for the purposes of these regulations.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3A: inserted, on 1 January 2026, by [regulation 5](../2025/221-climate-change-forestry-amendment-regulations-2025.md#LMS1512666) of the Climate Change (Forestry) Amendment Regulations 2025 (SL 2025/221).
+
+</details>
+
 <a id="LMS709656"></a>
 
 #### 4 Meaning of sub-area
@@ -211,11 +227,11 @@ SR 2008/355 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (a) that has the same forest type; and
 - (b) that is in 1 region, if the forest type is *Pinus radiata* and the default tables are used; and
 - (c) where the trees of the forest type are the same age; and
-- (d) where, if the area contains above-ground residual wood and below-ground roots from cleared trees that are to be treated as decaying under [regulation 52(f)](#LMS709713), the trees that are decaying—
-  - (i) are the same forest type; and
-  - (ii) are in 1 region, if the trees cleared were *Pinus radiata* and the default tables are used; and
-  - (iii) were the same age when cleared; and
-  - (iv) were cleared in the same year.
+- (d) where, if the area contains above-ground residual wood and below-ground roots from cleared trees that are to be treated as decaying under [regulation 52(f)](#LMS709713), each of the following applies:
+  - (i) the predominant forest species of the trees that are decaying are of the same forest type:
+  - (ii) the trees that are decaying are in 1 region, if the trees cleared were *Pinus radiata* and the default tables are used; and
+  - (iii) the trees that are decaying were the same age when cleared; and
+  - (iv) the trees that are decaying were cleared in the same year.
 
 **Carbon accounting area (averaging) of post-1989 forest land**
 
@@ -244,11 +260,11 @@ The end of the emissions return period (31 December 2040) is after the settled N
 - (a) that has the same forest type; and
 - (b) that is in 1 region, if the forest type is *Pinus radiata* and the default tables are used; and
 - (c) where the trees of the forest type are the same age; and
-- (d) where, if the area contains above-ground residual wood and below-ground roots from cleared trees that are to be treated as decaying under [regulation 52(f)](#LMS709713), the trees that are decaying—
-  - (i) are of the same forest type; and
-  - (ii) are in 1 region, if the trees cleared were *Pinus radiata* and the default tables are used; and
-  - (iii) were the same age when cleared; and
-  - (iv) were cleared in the same year.
+- (d) where, if the area contains above-ground residual wood and below-ground roots from cleared trees that are to be treated as decaying under [regulation 52(f)](#LMS709713), each of the following applies:
+  - (i) the predominant forest species of the trees that are decaying are of the same forest type:
+  - (ii) the trees that are decaying are in 1 region, if the trees cleared were *Pinus radiata* and the default tables are used; and
+  - (iii) the trees that are decaying were the same age when cleared; and
+  - (iv) the trees that are decaying were cleared in the same year.
 
 (7) If the calculation is for a day on or after the land’s settled NACS day, **sub-area** means any relevant area of that land—
 
@@ -294,26 +310,24 @@ The end of the emissions return period (31 December 2040) is after the settled N
 
 SR 2008/355 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 4(4)(d): replaced, on 1 January 2026, by [regulation 6(1)](../2025/221-climate-change-forestry-amendment-regulations-2025.md#LMS1512667) of the Climate Change (Forestry) Amendment Regulations 2025 (SL 2025/221).
+- Regulation 4(6)(d): replaced, on 1 January 2026, by [regulation 6(2)](../2025/221-climate-change-forestry-amendment-regulations-2025.md#LMS1512667) of the Climate Change (Forestry) Amendment Regulations 2025 (SL 2025/221).
+
+</details>
+
 <a id="LMS709658"></a>
 
 #### 5 Modified sub-area for small areas
 
-(1) This regulation applies if any contiguous area of land (a **small area**) does not satisfy any definition of sub-area in [regulation 4](#LMS709656) (the **sub-area definition**) only because its area is less than 1 hectare (*see* regulation 4(2)).
+<details><summary>Amendment history</summary>
 
-**Small area included in existing sub-area**
+- Regulation 5: revoked, on 1 January 2026, by [regulation 7](../2025/221-climate-change-forestry-amendment-regulations-2025.md#LMS1512668) of the Climate Change (Forestry) Amendment Regulations 2025 (SL 2025/221).
 
-(2) The small area must be included in a sub-area—
+</details>
 
-- (a) that it is contiguous with; and
-- (b) that, of those 1 or more contiguous sub-areas, is the one that most closely shares with the small area the features described by the sub-area definition.
-
-(3) After the small area is included, it must be treated as having those same features that the sub-area had before the small area was included.
-
-**Small areas form new sub-area**
-
-(4) If the small area is not contiguous with any sub-area, a sub-area of 1 or more hectares must be formed by combining the small area with 1 or more other small areas with which it is contiguous.
-
-(5) After the small areas are combined, they must be treated as having the same features described by the sub-area definition that the largest of the small areas had before they were combined.
+*\[Revoked\]*
 
 <a id="LMS709878"></a>
 
@@ -1312,6 +1326,23 @@ A person who submits to the EPA a document specified in the first column of [Sch
 
 SR 2008/355 [r 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md)
 
+<a id="LMS1566638"></a>
+
+#### 48A Particulars of transferee’s holding account to be included with notice of transmission
+
+(1) For the purposes of [section 187(6)(b)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662780) of the Act, the notice of transmission that must be given by a transferor and transferee must be accompanied by—
+
+- (a) the account name of the holding account that the transferee is required to have under [section 61](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662491) of the Act as a participant; and
+- (b) the account number of that holding account.
+
+(2) *See also* [regulation 48](#LMS709705) and [Schedule 7](#LMS709940), which require geospatial mapping information about the carbon accounting area to be included with the notice if the transmitted interest relates to part of that area.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 48A: inserted, on 1 January 2026, by [regulation 8](../2025/221-climate-change-forestry-amendment-regulations-2025.md#LMS1512670) of the Climate Change (Forestry) Amendment Regulations 2025 (SL 2025/221).
+
+</details>
+
 <a id="LMS709706"></a>
 
 #### 49 Collection of information by post-1989 forest land participants
@@ -1381,7 +1412,7 @@ If a person uses a property-scale assessment to identify land, described in a re
 
 #### 49C EPA may issue mapping standards specifying how land must be mapped in relation to certain provisions
 
-(1) The EPA may issue mapping standards specifying how land must be mapped for any purpose in relation to [section 182AB](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS1540395), [182C(5)(a)(ii)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS808355), or 182C(5A), or to [sections 182CA to 182CD](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS1540400), or to [subpart 4A](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS1540426) or 4B of Part 5 of the Act.
+(1) The EPA may issue mapping standards specifying how land must be mapped for any purpose in relation to [section 182AB](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS1540395), [182C(5)(a)(ii)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS808355), or 182C(5A), or to [sections 182CA to 182CD](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS1540400), or to [subpart 4A](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS1540426) or [4B](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS1566890) of Part 5 of the Act.
 
 (2) Standards issued under this regulation are secondary legislation (*see* [Part 3](../../../act/public/2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -2395,6 +2426,214 @@ where—
 
 **mapping standard** means guidelines or standards issued under [regulation 14(2)](#LMS709662) (for the method and format for determining the spatial extent of an area of forest land).
 
+<a id="LMS1566716"></a>
+
+### Subpart 5A Ballots for LUC class 6 land permits
+
+<details><summary>Amendment history</summary>
+
+- Subpart 5A: inserted, on 1 January 2026, by [regulation 7](../2025/230-climate-change-forestry-amendment-regulations-no-2-2025.md#LMS1525020) of the Climate Change (Forestry) Amendment Regulations (No 2) 2025 (SL 2025/230).
+
+</details>
+
+### Time frames
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 January 2026, by [regulation 7](../2025/230-climate-change-forestry-amendment-regulations-no-2-2025.md#LMS1525020) of the Climate Change (Forestry) Amendment Regulations (No 2) 2025 (SL 2025/230).
+
+</details>
+
+<a id="LMS1566701"></a>
+
+#### 77A Making known opening date for first ballot applications
+
+At least 20 working days before the application period opens for that calendar year’s first ballot for LUC class 6 land permits, the EPA must—
+
+- (a) give public notice of the opening date; or
+- (b) publish the date in the *Gazette*; or
+- (c) make the date publicly available.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 77A: inserted, on 1 January 2026, by [regulation 7](../2025/230-climate-change-forestry-amendment-regulations-no-2-2025.md#LMS1525020) of the Climate Change (Forestry) Amendment Regulations (No 2) 2025 (SL 2025/230).
+
+</details>
+
+<a id="LMS1566702"></a>
+
+#### 77B Application period for first ballot
+
+(1) When the EPA makes known the opening date under [regulation 77A](#LMS1566701), the EPA must also specify how long the application period for the first ballot will remain open.
+
+(2) The application period—
+
+- (a) must not be shorter than 20 working days; and
+- (b) must close no later than 31 July in that year.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 77B: inserted, on 1 January 2026, by [regulation 7](../2025/230-climate-change-forestry-amendment-regulations-no-2-2025.md#LMS1525020) of the Climate Change (Forestry) Amendment Regulations (No 2) 2025 (SL 2025/230).
+
+</details>
+
+<a id="LMS1566703"></a>
+
+#### 77C Making known opening date for second ballot applications
+
+At least 10 working days before the application period opens for that calendar year’s second ballot for LUC class 6 land permits, the EPA must—
+
+- (a) give public notice of the date; or
+- (b) publish the date in the *Gazette*; or
+- (c) make the date publicly available.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 77C: inserted, on 1 January 2026, by [regulation 7](../2025/230-climate-change-forestry-amendment-regulations-no-2-2025.md#LMS1525020) of the Climate Change (Forestry) Amendment Regulations (No 2) 2025 (SL 2025/230).
+
+</details>
+
+<a id="LMS1566704"></a>
+
+#### 77D Application period for second ballot
+
+(1) The EPA must specify when the application period for the second ballot of a calendar year will close, by—
+
+- (a) giving public notice of the date; or
+- (b) publishing the date in the *Gazette*; or
+- (c) making the date publicly available.
+
+(2) The application period—
+
+- (a) must not be shorter than 10 working days; and
+- (b) must close no earlier than 10 working days after the date is specified by the EPA in accordance with subclause (1).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 77D: inserted, on 1 January 2026, by [regulation 7](../2025/230-climate-change-forestry-amendment-regulations-no-2-2025.md#LMS1525020) of the Climate Change (Forestry) Amendment Regulations (No 2) 2025 (SL 2025/230).
+
+</details>
+
+<a id="LMS1566705"></a>
+
+#### 77E Notifying applicants of successful applications
+
+The EPA must notify applicants whose applications are successful of the outcome of the ballot process as soon as practicable after a ballot closes.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 77E: inserted, on 1 January 2026, by [regulation 7](../2025/230-climate-change-forestry-amendment-regulations-no-2-2025.md#LMS1525020) of the Climate Change (Forestry) Amendment Regulations (No 2) 2025 (SL 2025/230).
+
+</details>
+
+### Apportioning hectares
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 January 2026, by [regulation 7](../2025/230-climate-change-forestry-amendment-regulations-no-2-2025.md#LMS1525020) of the Climate Change (Forestry) Amendment Regulations (No 2) 2025 (SL 2025/230).
+
+</details>
+
+<a id="LMS1566707"></a>
+
+#### 77F Apportioning annual hectare limit between first and second ballots
+
+Of the annual hectare limit for a calendar year, 7,500 hectares is available for each of the first and second ballots in that year.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 77F: inserted, on 1 January 2026, by [regulation 7](../2025/230-climate-change-forestry-amendment-regulations-no-2-2025.md#LMS1525020) of the Climate Change (Forestry) Amendment Regulations (No 2) 2025 (SL 2025/230).
+
+</details>
+
+<a id="LMS1566708"></a>
+
+#### 77G Hectares reserved for small applications
+
+For each of the first and second ballots of a calendar year, 2,000 hectares of the annual hectare limit must be reserved for small applications.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 77G: inserted, on 1 January 2026, by [regulation 7](../2025/230-climate-change-forestry-amendment-regulations-no-2-2025.md#LMS1525020) of the Climate Change (Forestry) Amendment Regulations (No 2) 2025 (SL 2025/230).
+
+</details>
+
+<a id="LMS1566709"></a>
+
+#### 77H Roll-over limit
+
+The maximum proportion of the annual hectare limit for a calendar year that can be rolled over from the second ballot of that year to the next calendar year is 25%.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 77H: inserted, on 1 January 2026, by [regulation 7](../2025/230-climate-change-forestry-amendment-regulations-no-2-2025.md#LMS1525020) of the Climate Change (Forestry) Amendment Regulations (No 2) 2025 (SL 2025/230).
+
+</details>
+
+<a id="LMS1566711"></a>
+
+#### 77I Small applications
+
+**Small applications** are applications that relate to a maximum area of LUC class 6 land of 100 hectares.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 77I: inserted, on 1 January 2026, by [regulation 7](../2025/230-climate-change-forestry-amendment-regulations-no-2-2025.md#LMS1525020) of the Climate Change (Forestry) Amendment Regulations (No 2) 2025 (SL 2025/230).
+
+</details>
+
+<a id="LMS1566712"></a>
+
+#### 77J Reallocation of hectares after first ballot
+
+Hectares included in the first ballot of a calendar year that are not included in the LUC class 6 land permits that are issued following the first ballot must be reallocated to the second ballot of that calendar year.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 77J: inserted, on 1 January 2026, by [regulation 7](../2025/230-climate-change-forestry-amendment-regulations-no-2-2025.md#LMS1525020) of the Climate Change (Forestry) Amendment Regulations (No 2) 2025 (SL 2025/230).
+
+</details>
+
+<a id="LMS1566713"></a>
+
+#### 77K Roll-over of hectares after second ballot
+
+Hectares included in the second ballot of a calendar year that are not included in the LUC class 6 land permits that are issued following the second ballot must be rolled over to the next calendar year, subject to [sections 190KK(2)(a) and (b)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS1566861) and [190KL](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS1566862) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 77K: inserted, on 1 January 2026, by [regulation 7](../2025/230-climate-change-forestry-amendment-regulations-no-2-2025.md#LMS1525020) of the Climate Change (Forestry) Amendment Regulations (No 2) 2025 (SL 2025/230).
+
+</details>
+
+### Eligible applications
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 January 2026, by [regulation 7](../2025/230-climate-change-forestry-amendment-regulations-no-2-2025.md#LMS1525020) of the Climate Change (Forestry) Amendment Regulations (No 2) 2025 (SL 2025/230).
+
+</details>
+
+<a id="LMS1566715"></a>
+
+#### 77L Information required for eligible application
+
+To enter an application into a ballot for a LUC class 6 land permit, an applicant must ensure that the application includes the following information:
+
+- (a) the total area of land, in hectares, described in each record of title included in the application:
+- (b) the total area of LUC class 6 land, in hectares, described in all the records of title included in the application:
+- (c) the basis for the land use capability classification calculation, that is, whether an NZLRI map or a property-scale map has been used:
+- (d) if a property-scale assessment has been used, a statement that covers—
+  - (i) who carried out the property-scale mapping; and
+  - (ii) when it was carried out; and
+  - (iii) the methodology used.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 77L: inserted, on 1 January 2026, by [regulation 7](../2025/230-climate-change-forestry-amendment-regulations-no-2-2025.md#LMS1525020) of the Climate Change (Forestry) Amendment Regulations (No 2) 2025 (SL 2025/230).
+
+</details>
+
 <a id="LMS709831"></a>
 
 ### Subpart 6 Averaging carbon accounting methodology
@@ -2708,13 +2947,23 @@ The stand-down period is until the end of the 15th year after the year of defore
 
 #### 89 Land declared to have first rotation forest
 
-(1) Land in a carbon accounting area (averaging) has a first rotation forest, for the purposes of [section 191C(3)(d)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS809649) of the Act, if it is forest land that is cleared and that, immediately before it is cleared,—
+(1) For the purposes of [section 191C(3)(d)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS809649) of the Act, land in a carbon accounting area (averaging) is declared to have a first rotation forest if it has been cleared since it became forest land and one of the following paragraphs applies:
 
-- (a) is first rotation forest to which [section 191C(3)(b) and (c)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS809649) of the Act does not apply; and
-- (b) has only forest species that were established by natural regeneration; and
-- (c) has not already reached its settled NACS day.
+- (a) immediately before the land was cleared or (if it has been cleared more than once since it became forest land) most recently cleared,—
+  - (i) it had a first rotation forest on it to which [section 191C(3)(b) and (c)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS809649) of the Act did not apply; and
+  - (ii) the forest species on it was or were established by natural regeneration only; and
+  - (iii) it had not reached its settled NACS day:
+- (b) immediately before the land was cleared or (if it has been cleared more than once since it became forest land) most recently cleared,—
+  - (i) it had a first rotation forest on it; and
+  - (ii) the nominal average age of the trees of the land’s forest type was 0 years.
 
 (2) The effect of this regulation is that the land continues to have a first rotation forest despite the clearing.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 89(1): replaced, on 1 January 2026, by [regulation 9](../2025/221-climate-change-forestry-amendment-regulations-2025.md#LMS1512671) of the Climate Change (Forestry) Amendment Regulations 2025 (SL 2025/221).
+
+</details>
 
 <a id="LMS709826"></a>
 
@@ -3184,12 +3433,13 @@ An input return may be submitted for an emissions return for any of the followin
 
 #### 114 Deadline for submitting input return
 
-(1) The deadline for submitting an input return, for the purposes of [section 194(3)(a)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662797) of the Act, is 7 days before the deadline for submitting the emissions return.
+For the purposes of [section 194(3)(a)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662797) of the Act, the deadline for submitting an input return for an emissions return is 11 pm on the day by which the emissions return must be provided under the Act.
 
-(2) However, the EPA may extend the deadline for submitting an input return—
+<details><summary>Amendment history</summary>
 
-- (a) by the same period by which the deadline for submitting the emissions return is extended under [section 119](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662687) of the Act (if any):
-- (b) to any time before the deadline for submitting the emissions return that the EPA is satisfied provides sufficient time for the input return to be processed.
+- Regulation 114: replaced, on 1 January 2026, by [regulation 10](../2025/221-climate-change-forestry-amendment-regulations-2025.md#LMS1512673) of the Climate Change (Forestry) Amendment Regulations 2025 (SL 2025/221).
+
+</details>
 
 <a id="LMS709859"></a>
 
@@ -3271,7 +3521,7 @@ An input return may be submitted for an emissions return for any of the followin
     - (B) if the forest type is *Pinus radiata* and the default tables are used, the region or regions in which the land is located:
     - (C) the age of the trees of the forest type cleared:
     - (D) the year in which the trees of the forest type were cleared:
-  - (iii) if the clearing of the specified cleared land did not end the first rotation because of [regulation 89](#LMS709825), that the forest species was or were established by natural regeneration:
+  - (iii) if the clearing of the specified cleared land did not end the first rotation because of [regulation 89(1)(a)](#LMS709825), that the forest species was or were established by natural regeneration:
 - (g) geospatial mapping information, or other information required by subclause (5), that is sufficiently detailed to enable the EPA to determine the area (in hectares) of the following areas for which information is required by another paragraph:
   - (i) the carbon accounting area:
   - (ii) the land of each forest type in the carbon accounting area:
@@ -3292,6 +3542,12 @@ An input return may be submitted for an emissions return for any of the followin
   - (ii) the clearing occurred 10 years or less before the start of the emissions return period.
 
 (5) The input return must set out information that fully defines the spatial extent of any land, instead of its geospatial mapping information, if the EPA prescribes the form or format of that information under [section 90](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662655) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 117(3)(f)(iii): amended, on 1 January 2026, by [regulation 11](../2025/221-climate-change-forestry-amendment-regulations-2025.md#LMS1512674) of the Climate Change (Forestry) Amendment Regulations 2025 (SL 2025/221).
+
+</details>
 
 <a id="LMS741220"></a>
 
@@ -3607,6 +3863,59 @@ If an extension was granted under [regulation 22LA](https://github.com/joshmcart
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 11: replaced, on 28 June 2024, by [regulation 4](../2024/126-climate-change-forestry-amendment-regulations-2024.md#LMS968720) of the Climate Change (Forestry) Amendment Regulations 2024 (SL 2024/126).
+
+</details>
+
+<a id="LMS1566674"></a>
+
+## Part 3 Provisions relating to Climate Change (Forestry) Amendment Regulations 2025
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 3: inserted, on 1 January 2026, by [regulation 12(a)](../2025/221-climate-change-forestry-amendment-regulations-2025.md#LMS1512675) of the Climate Change (Forestry) Amendment Regulations 2025 (SL 2025/221).
+
+</details>
+
+<a id="LMS1566671"></a>
+
+#### 12 Meaning of amendment regulations
+
+In this Part, **amendment regulations** means the [Climate Change (Forestry) Amendment Regulations 2025](../2025/221-climate-change-forestry-amendment-regulations-2025.md#LMS1512657).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 12: inserted, on 1 January 2026, by [regulation 12(a)](../2025/221-climate-change-forestry-amendment-regulations-2025.md#LMS1512675) of the Climate Change (Forestry) Amendment Regulations 2025 (SL 2025/221).
+
+</details>
+
+<a id="LMS1566672"></a>
+
+#### 13 Meaning of sub-area and merger of small areas for purposes of calculating carbon stock
+
+For the purposes of calculating carbon stock in respect of any period ending on or before 31 December 2025,—
+
+- (a) [regulation 4(4)(d) and (6)(d)](#LMS709656) (as in force before the commencement of the amendment regulations) continues to apply; and
+- (b) [regulation 4(4)(d) and (6)(d)](#LMS709656) (as replaced by the amendment regulations) does not apply; and
+- (c) [regulation 5](#LMS709658) (as in force before the commencement of the amendment regulations) continues to apply.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 13: inserted, on 1 January 2026, by [regulation 12(a)](../2025/221-climate-change-forestry-amendment-regulations-2025.md#LMS1512675) of the Climate Change (Forestry) Amendment Regulations 2025 (SL 2025/221).
+
+</details>
+
+<a id="LMS1566673"></a>
+
+#### 14 Determining area of land when calculating emissions or removals
+
+In determining the area of land for the purposes of calculating emissions or removals in respect of any period ending on or before 31 December 2025,—
+
+- (a) the definition of area in [regulation 3](#LMS709645) (as in force before the commencement of the amendment regulations) continues to apply; and
+- (b) [regulation 3A](#LMS1566602) (as inserted by the amendment regulations) does not apply.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 14: inserted, on 1 January 2026, by [regulation 12(a)](../2025/221-climate-change-forestry-amendment-regulations-2025.md#LMS1512675) of the Climate Change (Forestry) Amendment Regulations 2025 (SL 2025/221).
 
 </details>
 
@@ -4364,6 +4673,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 [Climate Change (Forestry) Amendment Regulations (No 2) 2025](../2025/230-climate-change-forestry-amendment-regulations-no-2-2025.md#LMS1524990) (SL 2025/230)
+
+[Climate Change (Forestry) Amendment Regulations 2025](../2025/221-climate-change-forestry-amendment-regulations-2025.md#LMS1512657) (SL 2025/221)
 
 [Climate Change (Forestry) Amendment Regulations (No 2) 2024](../2024/271-climate-change-forestry-amendment-regulations-no-2-2024.md#LMS1014494) (SL 2024/271)
 
