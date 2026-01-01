@@ -10,9 +10,9 @@ gazetted: "2009-12-03"
 
 # Climate Change (General Exemptions) Order 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/370-climate-change-general-exemptions-order-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/370-climate-change-general-exemptions-order-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/370-climate-change-general-exemptions-order-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/370/en/2024-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/370-climate-change-general-exemptions-order-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/370-climate-change-general-exemptions-order-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/370-climate-change-general-exemptions-order-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/370/en/2026-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 November 2024
+**Version as at:** 1 January 2026
 
 Anand Satyanand, Governor-General
 
@@ -26,7 +26,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-This order is administered by the Ministry for the Environment.
+This order is administered by the Ministry for Cities, Environment, Regions, and Transport.
 
 Pursuant to [section 60](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662490) of the [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM158583), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister for Climate Change Issues made after complying with the requirements of that section, makes the following order.
 
@@ -96,6 +96,18 @@ In this order, unless the context otherwise requires,—
 - Clause 3 **synthetic fertilisers containing nitrogen**: revoked, on 26 November 2024, by [section 37](../../../act/public/2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967650) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 - Clause 3 **underground gas storage facility**: inserted, on 24 May 2013, by [clause 4](../2013/198-climate-change-general-exemptions-amendment-order-2013.md#DLM5202015) of the Climate Change (General Exemptions) Amendment Order 2013 (SR 2013/198).
 - Clause 3 **vealer**: revoked, on 26 November 2024, by [section 37](../../../act/public/2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967650) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
+
+</details>
+
+<a id="LMS1566247"></a>
+
+#### 3A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS1566267) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Clause 3A: inserted, on 1 January 2026, by [clause 4](../2025/208-climate-change-general-exemptions-amendment-order-2025.md#LMS1513291) of the Climate Change (General Exemptions) Amendment Order 2025 (SL 2025/208).
 
 </details>
 
@@ -427,16 +439,60 @@ A person who carries out the activity of importing hydrofluorocarbons or perfluo
 (1) A person is exempt as a participant in respect of any part of the activity of deforesting that—
 
 - (a) complies with a heritage covenant or an authority described in subclause (2); and
-- (b) is carried out within the area specified in the heritage covenant or authority.
+- (b) is carried out within the area of forest land specified in the heritage covenant or authority.
 
 (2) The heritage covenant or authority—
 
-- (a) specifies the land it relates to, taking into account best practice forest management as referred to in [section 179A(1)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM4973148) of the Act; and
-- (b) includes geospatial mapping information about the land in accordance with the Geospatial Mapping Information Standard, Emissions Trading Scheme (Forestry), ETSMAPS.6, 24-06-2015.
+- (a) specifies the area it relates to, taking into account best practice forest management as referred to in [section 179A(1)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM4973148) of the Act; and
+- (b) contains geospatial mapping information about the area, including the spatial extent of that area determined in accordance with the mapping standards in force when the heritage covenant or authority is entered into or granted.
+
+(3) In this clause, **mapping standards** means guidelines or standards in relation to the method and format for determining the spatial extent of an area of forest land that are issued under [regulation 14(2)](../2022/266-climate-change-forestry-regulations-2022.md#LMS709662) of the Climate Change (Forestry) Regulations 2022.
 
 <details><summary>Amendment history</summary>
 
 - Clause 18: inserted, on 6 December 2018, by [clause 5](../2018/219-climate-change-general-exemptions-amendment-order-2018.md#LMS117527) of the Climate Change (General Exemptions) Amendment Order 2018 (LI 2018/219).
+- Clause 18(1)(b): amended, on 1 January 2026, by [clause 5(1)](../2025/208-climate-change-general-exemptions-amendment-order-2025.md#LMS1513293) of the Climate Change (General Exemptions) Amendment Order 2025 (SL 2025/208).
+- Clause 18(2)(a): amended, on 1 January 2026, by [clause 5(2)](../2025/208-climate-change-general-exemptions-amendment-order-2025.md#LMS1513293) of the Climate Change (General Exemptions) Amendment Order 2025 (SL 2025/208).
+- Clause 18(2)(b): replaced, on 1 January 2026, by [clause 5(3)](../2025/208-climate-change-general-exemptions-amendment-order-2025.md#LMS1513293) of the Climate Change (General Exemptions) Amendment Order 2025 (SL 2025/208).
+- Clause 18(3): inserted, on 1 January 2026, by [clause 5(4)](../2025/208-climate-change-general-exemptions-amendment-order-2025.md#LMS1513293) of the Climate Change (General Exemptions) Amendment Order 2025 (SL 2025/208).
+
+</details>
+
+<a id="LMS1566267"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[cl 3A](#LMS1566247)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 1 January 2026, by [clause 6](../2025/208-climate-change-general-exemptions-amendment-order-2025.md#LMS1513294) of the Climate Change (General Exemptions) Amendment Order 2025 (SL 2025/208).
+
+</details>
+
+<a id="LMS1566266"></a>
+
+## Part 1 Provision relating to Climate Change (General Exemptions) Amendment Order 2025
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 1: inserted, on 1 January 2026, by [clause 6](../2025/208-climate-change-general-exemptions-amendment-order-2025.md#LMS1513294) of the Climate Change (General Exemptions) Amendment Order 2025 (SL 2025/208).
+
+</details>
+
+<a id="LMS1566265"></a>
+
+#### 1 Exemption for activity of deforestation: geospatial mapping information
+
+(1) This clause applies to a heritage covenant or authority that was entered into or granted before 1 January 2026 if [clause 18](#LMS147865), as in force immediately before 1 January 2026, applied in relation to the heritage covenant or authority immediately before that date.
+
+(2) That clause continues to apply in relation to the heritage covenant or authority.
+
+(3) [Clause 18](#LMS147865), as amended on 1 January 2026, does not apply in relation to the heritage covenant or authority.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 1: inserted, on 1 January 2026, by [clause 6](../2025/208-climate-change-general-exemptions-amendment-order-2025.md#LMS1513294) of the Climate Change (General Exemptions) Amendment Order 2025 (SL 2025/208).
 
 </details>
 
@@ -541,6 +597,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Climate Change (General Exemptions) Amendment Order 2025](../2025/208-climate-change-general-exemptions-amendment-order-2025.md#LMS1513284) (SL 2025/208)
 
 Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50): [sections 37–39](../../../act/public/2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967650)
 
