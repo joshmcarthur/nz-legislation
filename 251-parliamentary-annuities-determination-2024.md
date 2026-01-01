@@ -10,9 +10,9 @@ gazetted: "2024-12-12"
 
 # Parliamentary Annuities Determination 2024
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/251-parliamentary-annuities-determination-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2024/251-parliamentary-annuities-determination-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2024/251-parliamentary-annuities-determination-2024.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2024/251/en/2025-12-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/251-parliamentary-annuities-determination-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2024/251-parliamentary-annuities-determination-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2024/251-parliamentary-annuities-determination-2024.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2024/251/en/2026-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 December 2025
+**Version as at:** 1 January 2026
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -20,7 +20,7 @@ Note 4 at the end of this version provides a list of the amendments included in 
 
 <details><summary>Amendment history</summary>
 
-- Parliamentary Annuities Determination 2024: expired, on 31 December 2025, by [clause 4](#LMS1013481).
+- Parliamentary Annuities Determination 2024: revoked (after expiring on 31 December 2025), on 1 January 2026, by [clause 5](../2025/314-parliamentary-annuities-determination-2025.md#LMS1556804) of the Parliamentary Annuities Determination 2025 (SL 2025/314).
 
 </details>
 
@@ -114,5 +114,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Parliamentary Annuities Determination 2025 (SL 2025/314): [clause 5](../2025/314-parliamentary-annuities-determination-2025.md#LMS1556804)
 
 Parliamentary Annuities Determination 2024 (SL 2024/251): [clause 4](#LMS1013481)
