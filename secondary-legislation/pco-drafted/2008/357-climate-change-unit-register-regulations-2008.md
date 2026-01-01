@@ -10,9 +10,9 @@ gazetted: "2008-10-02"
 
 # Climate Change (Unit Register) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/357-climate-change-unit-register-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/357-climate-change-unit-register-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/357-climate-change-unit-register-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/357/en/2025-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/357-climate-change-unit-register-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/357-climate-change-unit-register-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/357-climate-change-unit-register-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/357/en/2026-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2025
+**Version as at:** 1 January 2026
 
 Anand Satyanand, Governor-General
 
@@ -26,7 +26,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-These regulations are administered by the Ministry for the Environment.
+These regulations are administered by the Ministry for Cities, Environment, Regions, and Transport.
 
 Pursuant to [section 30G](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1661794) of the [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM158583), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -86,7 +86,8 @@ In these regulations, unless the context otherwise requires,—
 - (a) who is a member of an unincorporated body whose name is entered on a unit register kept for the purposes of [section 56](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662486) or [57](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662487) of the Act; or
 - (ab) who is a person, other than a person referred to in paragraph (a), whose name is entered on a unit register; or
 - (b) who is entitled to receive, or who has received, an allocation of New Zealand units free of charge in accordance with [subpart 2](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662498) of Part 4 of the Act; or
-- (ba) who is required to open a holding account under [section 186H(2)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM4973705) of the Act; or
+- (ba) who is required to open a holding account under [sections 181E(2)(a)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS807876) and [181R(1)(b)(iii)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS808170) of the Act; or
+- (bb) who is, or will be, required to have a holding account under [section 61](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662491) of the Act as a consequence of becoming a participant as referred to in [section 187A(2)(b)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM4973719) of the Act; or
 - (c) who, if an individual,—
   - (i) is 18 years of age or older; and
   - (ii) is not—
@@ -142,6 +143,8 @@ In these regulations, unless the context otherwise requires,—
 - Regulation 3 **qualified person** paragraph (ab): amended, on 1 January 2025, by [regulation 4](../2024/203-climate-change-unit-register-amendment-regulations-2024.md#LMS989796) of the Climate Change (Unit Register) Amendment Regulations 2024 (SL 2024/203).
 - Regulation 3 **qualified person** paragraph (b): amended, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Regulation 3 **qualified person** paragraph (ba): inserted, on 1 January 2013, by [section 103](../../../act/public/2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Regulation 3 **qualified person** paragraph (ba): amended, on 1 January 2026, by [regulation 4(1)](../2025/212-climate-change-unit-register-amendment-regulations-2025.md#LMS1513149) of the Climate Change (Unit Register) Amendment Regulations 2025 (SL 2025/212).
+- Regulation 3 **qualified person** paragraph (bb): inserted, on 1 January 2026, by [regulation 4(2)](../2025/212-climate-change-unit-register-amendment-regulations-2025.md#LMS1513149) of the Climate Change (Unit Register) Amendment Regulations 2025 (SL 2025/212).
 - Regulation 3 **qualified person** paragraph (c)(ii)(F): amended, on 1 December 2014, by [section 150](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Regulation 3 **registry user name**: revoked, on 1 January 2015, by [regulation 4](../2014/364-climate-change-unit-register-amendment-regulations-2014.md#DLM6283201) of the Climate Change (Unit Register) Amendment Regulations 2014 (LI 2014/364).
 - Regulation 3 **removal unit**: inserted, on 23 June 2020, by [section 279](../../../act/public/2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS146262) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
@@ -209,7 +212,11 @@ The international transaction body, for the purposes of [section 4](../../../act
 - (a) be a qualified person; and
 - (b) apply to open a holding account via the Registry's Internet site.
 
-(1A) A proposed account holder who does not meet the criteria for an individual or a person that is not an individual (as the case may be) in either paragraph (c) or (d) of the definition of qualified person in [regulation 3](#DLM1313003) may open a holding account under subclause (1) only for the purposes for which the proposed account holder must open a holding account under [section 56](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662486) or [57](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662487) of the Act or to hold allocated New Zealand units under [subpart 2](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662498) of Part 4 of the Act.
+(1A) A proposed account holder who does not meet the criteria for an individual or a person that is not an individual (as the case may be) in paragraph (c) or (d) of the definition of qualified person in [regulation 3](#DLM1313003) may open a holding account under subclause (1) only for the purposes for which the proposed account holder must open a holding account—
+
+- (a) under [section 56](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662486), [57](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662487), [181E(2)(a)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS807876), or [181R(1)(b)(iii)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS808170) of the Act; or
+- (b) as a consequence of becoming a participant as referred to in [section 187A(2)(b)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM4973719) of the Act; or
+- (c) to hold allocated New Zealand units under [subpart 2](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662498) of Part 4 of the Act.
 
 (2) The application procedure to open a holding account must require the proposed account holder to provide the following information:
 
@@ -236,7 +243,7 @@ The international transaction body, for the purposes of [section 4](../../../act
 
 <details><summary>Amendment history</summary>
 
-- Regulation 4(1A): inserted, on 1 January 2025, by [regulation 5](../2024/203-climate-change-unit-register-amendment-regulations-2024.md#LMS989797) of the Climate Change (Unit Register) Amendment Regulations 2024 (SL 2024/203).
+- Regulation 4(1A): replaced, on 1 January 2026, by [regulation 5](../2025/212-climate-change-unit-register-amendment-regulations-2025.md#LMS1513150) of the Climate Change (Unit Register) Amendment Regulations 2025 (SL 2025/212).
 - Regulation 4(2)(b)(vii): amended, on 1 January 2015, by [regulation 5](../2014/364-climate-change-unit-register-amendment-regulations-2014.md#DLM6283203) of the Climate Change (Unit Register) Amendment Regulations 2014 (LI 2014/364).
 
 </details>
@@ -271,11 +278,12 @@ The Registrar may require an applicant to provide any additional information rea
   - (i) the name of the holding account; and
   - (ii) the account number; and
   - (iii) the name and contact details of the person being added or removed; and
-- (c) the Registrar may not add or remove the person as an account holder unless the Registrar has received a declaration signed by the account holder that contains a statement that the account holder authorises the addition or removal of the person as an account holder.
+- (c) in the case of a person who wishes to be added as an account holder, the Registrar may add the person as an account holder only if the Registrar has received a declaration signed by the account holder that contains a statement that the account holder authorises that addition.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 6: substituted, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Regulation 6(6)(c): replaced, on 1 January 2026, by [regulation 6](../2025/212-climate-change-unit-register-amendment-regulations-2025.md#LMS1513151) of the Climate Change (Unit Register) Amendment Regulations 2025 (SL 2025/212).
 
 </details>
 
@@ -583,7 +591,13 @@ New Zealand units may not be retired.
 - (a) the name of the holding account; and
 - (b) the account number.
 
-(3) The Registrar may not close a holding account unless the Registrar has received a declaration signed by the account holder that contains a statement that the account holder authorises the closing of the holding account.
+(3) *\[Revoked\]*
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12(3): revoked, on 1 January 2026, by [regulation 7](../2025/212-climate-change-unit-register-amendment-regulations-2025.md#LMS1513152) of the Climate Change (Unit Register) Amendment Regulations 2025 (SL 2025/212).
+
+</details>
 
 <a id="DLM1313036"></a>
 
@@ -609,11 +623,15 @@ A holding account with units in it may be closed only if the EPA directs the Reg
 - (a) a qualified person who is an individual; and
 - (b) authorised by the account holder to operate the holding account on the account holder's behalf.
 
-(2) However, a primary representative who does not meet the criteria for an individual in paragraph (c) of the definition of qualified person in [regulation 3](#DLM1313003) may be authorised by the account holder to operate the holding account only for the purposes for which that primary representative must open a holding account under [section 56](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662486) or [57](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662487) of the Act or to hold allocated New Zealand units under [subpart 2](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662498) of Part 4 of the Act.
+(2) However, a primary representative who does not meet the criteria for an individual in paragraph (c) of the definition of qualified person in [regulation 3](#DLM1313003) may be authorised by the account holder to operate the holding account only for the purposes for which the account holder must open a holding account—
+
+- (a) under [section 56](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662486), [57](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662487), [181E(2)(a)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS807876), or [181R(1)(b)(iii)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS808170) of the Act; or
+- (b) as a consequence of becoming a participant as referred to in [section 187A(2)(b)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM4973719) of the Act; or
+- (c) to hold allocated New Zealand units under [subpart 2](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662498) of Part 4 of the Act.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 14(2): inserted, on 1 January 2025, by [regulation 6](../2024/203-climate-change-unit-register-amendment-regulations-2024.md#LMS989798) of the Climate Change (Unit Register) Amendment Regulations 2024 (SL 2024/203).
+- Regulation 14(2): replaced, on 1 January 2026, by [regulation 8](../2025/212-climate-change-unit-register-amendment-regulations-2025.md#LMS1513153) of the Climate Change (Unit Register) Amendment Regulations 2025 (SL 2025/212).
 
 </details>
 
@@ -683,11 +701,12 @@ The Registrar may require an account holder or proposed account holder to provid
 - (b) the account number; and
 - (c) the primary representative's full legal name.
 
-(3) The Registrar may not register the removal of a primary representative unless the Registrar has received a declaration signed by the account holder that contains a statement confirming that the account holder authorises the removal of the primary representative identified in the removal request.
+(3) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
 - Regulation 17(2)(c): amended, on 1 January 2015, by [regulation 8](../2014/364-climate-change-unit-register-amendment-regulations-2014.md#DLM6283205) of the Climate Change (Unit Register) Amendment Regulations 2014 (LI 2014/364).
+- Regulation 17(3): revoked, on 1 January 2026, by [regulation 9](../2025/212-climate-change-unit-register-amendment-regulations-2025.md#LMS1513154) of the Climate Change (Unit Register) Amendment Regulations 2025 (SL 2025/212).
 
 </details>
 
@@ -829,6 +848,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Climate Change (Unit Register) Amendment Regulations 2025](../2025/212-climate-change-unit-register-amendment-regulations-2025.md#LMS1513141) (SL 2025/212)
 
 [Climate Change (Unit Register) Amendment Regulations 2024](../2024/203-climate-change-unit-register-amendment-regulations-2024.md#LMS989789) (SL 2024/203)
 
