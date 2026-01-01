@@ -10,9 +10,9 @@ gazetted: "2020-09-24"
 
 # Climate Change (Auctions, Limits, and Price Controls for Units) Regulations 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/264-climate-change-auctions-limits-and-price-controls-for-units-regulations-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/264-climate-change-auctions-limits-and-price-controls-for-units-regulations-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/264-climate-change-auctions-limits-and-price-controls-for-units-regulations-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/264/en/2025-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/264-climate-change-auctions-limits-and-price-controls-for-units-regulations-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/264-climate-change-auctions-limits-and-price-controls-for-units-regulations-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/264-climate-change-auctions-limits-and-price-controls-for-units-regulations-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/264/en/2026-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2025
+**Version as at:** 1 January 2026
 
 Patsy Reddy, Governor-General
 
@@ -26,7 +26,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-These regulations are administered by the Ministry for the Environment.
+These regulations are administered by the Ministry for Cities, Environment, Regions, and Transport.
 
 These regulations are made under [sections 30GA](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM4970251) and [30GB](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM4970254) of the [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM158583)—
 
@@ -232,14 +232,14 @@ The auction operator must make available for sale, at each auction in a calendar
 
 <a id="LMS382835"></a>
 
-#### 13 Meanings of cumulative volume, distributed volume, and reserve volume
+#### 13 Meanings of cumulative volume, distributed volume, reserve volume, and rollover volume
 
 (1) In these regulations,—
 
 **cumulative volume**, in relation to an auction, means the number of New Zealand units that is calculated by—
 
 - (a) taking the distributed volume; and
-- (b) adding any New Zealand units, other than those in the reserve volume, that were available for sale in any previous auction in the same calendar year and that remain unsold
+- (b) adding any rollover volume
 
 **distributed volume**, in relation to an auction, means the number of New Zealand units that is calculated by—
 
@@ -252,13 +252,18 @@ The auction operator must make available for sale, at each auction in a calendar
 **reserve volume**, in relation to an auction and a trigger price, means the number of New Zealand units that is calculated by—
 
 - (a) taking the reserve amount of New Zealand units that is set for the trigger price by [regulation 15(1)(c)](#LMS376570); and
-- (b) subtracting any of that reserve amount that was released for sale and sold at any previous auction in the same calendar year.
+- (b) subtracting any of that reserve amount that was released for sale and sold at any previous auction in the same calendar year
+
+**rollover volume**, in relation to an auction, means the number of New Zealand units, other than those in the reserve volume, that were available for sale in any previous auction in the same calendar year and that remain unsold.
 
 (2) To avoid doubt, any New Zealand units that remain unsold after the last auction in a calendar year are not available for sale at any subsequent auction.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 13 heading: amended, on 1 January 2026, by [regulation 4(1)](../2025/209-climate-change-auctions-limits-and-price-controls-for-units-amendment.md#LMS1512955) of the Climate Change (Auctions, Limits, and Price Controls for Units) Amendment Regulations 2025 (SL 2025/209).
+- Regulation 13(1) **cumulative volume** paragraph (b): replaced, on 1 January 2026, by [regulation 4(3)](../2025/209-climate-change-auctions-limits-and-price-controls-for-units-amendment.md#LMS1512955) of the Climate Change (Auctions, Limits, and Price Controls for Units) Amendment Regulations 2025 (SL 2025/209).
 - Regulation 13(1) **reserve volume** paragraph (a): amended, on 1 November 2023, by [regulation 5](../2023/238-climate-change-auctions-limits-and-price-controls-for-units-amendment.md#LMS893583) of the Climate Change (Auctions, Limits, and Price Controls for Units) Amendment Regulations 2023 (SL 2023/238).
+- Regulation 13(1) **rollover volume**: inserted, on 1 January 2026, by [regulation 4(2)](../2025/209-climate-change-auctions-limits-and-price-controls-for-units-amendment.md#LMS1512955) of the Climate Change (Auctions, Limits, and Price Controls for Units) Amendment Regulations 2025 (SL 2025/209).
 
 </details>
 
@@ -409,7 +414,7 @@ The auction operator must make available for sale, at each auction in a calendar
 - (d) the prescribed minimum price for the auction:
 - (da) a statement that there may also be a confidential reserve price for the auction that is not known to bidders:
 - (e) a statement that only those who are registered bidders immediately before the start of the auction’s bidding window are eligible to submit a bid at the auction:
-- (f) the date by which collateral must be provided for bids at the auction (which must be 5 working days before the date of the auction):
+- (f) the date by which collateral must be provided for bids at the auction (which must be 3 working days before the date of the auction):
 - (g) a statement that the Crown (as defined in [regulation 19(2)](#LMS405846)) is not entitled to register as a bidder or submit a bid at the auction.
 
 (3) If the auction is postponed, the auction operator must make an updated auction notice publicly available as soon as practicable after a new date is set under [regulation 11](#LMS399891).
@@ -422,6 +427,7 @@ The auction operator must make available for sale, at each auction in a calendar
 <details><summary>Amendment history</summary>
 
 - Regulation 16(2)(da): inserted, on 15 March 2021, by [section 10](../../../act/public/2021/4-climate-change-response-auction-price-amendment-act-2021.md#LMS438656) of the Climate Change Response (Auction Price) Amendment Act 2021 (2021 No 4).
+- Regulation 16(2)(f): amended, on 1 January 2026, by [regulation 5](../2025/209-climate-change-auctions-limits-and-price-controls-for-units-amendment.md#LMS1512956) of the Climate Change (Auctions, Limits, and Price Controls for Units) Amendment Regulations 2025 (SL 2025/209).
 
 </details>
 
@@ -571,7 +577,7 @@ A bid at an auction must specify—
 
 #### 25 Requirement to provide collateral for bids
 
-(1) At least 5 working days before a person submits a bid at an auction, the person must provide to the auction operator—
+(1) At least 3 working days before a person submits a bid at an auction, the person must provide to the auction operator—
 
 - (a) collateral for the bid; and
 - (b) if the collateral is provided in the form of cash, details of the bank account to which the amount provided should be returned if necessary.
@@ -613,6 +619,7 @@ A bid at an auction must specify—
 
 <details><summary>Amendment history</summary>
 
+- Regulation 25(1): amended, on 1 January 2026, by [regulation 6](../2025/209-climate-change-auctions-limits-and-price-controls-for-units-amendment.md#LMS1512957) of the Climate Change (Auctions, Limits, and Price Controls for Units) Amendment Regulations 2025 (SL 2025/209).
 - Regulation 25(1)(a): replaced, on 1 January 2025, by [regulation 4(1)](../2024/198-climate-change-auctions-limits-and-price-controls-for-units-amendment.md#LMS989341) of the Climate Change (Auctions, Limits, and Price Controls for Units) Amendment Regulations 2024 (SL 2024/198).
 - Regulation 25(5)(a): replaced, on 1 January 2025, by [regulation 4(2)](../2024/198-climate-change-auctions-limits-and-price-controls-for-units-amendment.md#LMS989341) of the Climate Change (Auctions, Limits, and Price Controls for Units) Amendment Regulations 2024 (SL 2024/198).
 - Regulation 25(6) **collateral**: inserted, on 1 January 2025, by [regulation 4(3)](../2024/198-climate-change-auctions-limits-and-price-controls-for-units-amendment.md#LMS989341) of the Climate Change (Auctions, Limits, and Price Controls for Units) Amendment Regulations 2024 (SL 2024/198).
@@ -654,10 +661,16 @@ A bid at an auction must specify—
 
 - (a) the bid is not made in accordance with subclauses (1) and (2); or
 - (b) the auction operator cannot verify the bidder’s registration details; or
-- (c) the collateral required for the bid by [regulation 25](#LMS381177) was not provided at least 5 working days before the auction date; or
+- (c) the collateral required for the bid by [regulation 25](#LMS381177) was not provided at least 3 working days before the auction date; or
 - (d) the bidder did not agree to the auction terms and conditions before submitting the bid (*see* [regulation 26](#LMS399957)).
 
 (5) The auction operator must not reject a bid for any other reason.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 27(4)(c): amended, on 1 January 2026, by [regulation 7](../2025/209-climate-change-auctions-limits-and-price-controls-for-units-amendment.md#LMS1512958) of the Climate Change (Auctions, Limits, and Price Controls for Units) Amendment Regulations 2025 (SL 2025/209).
+
+</details>
 
 <a id="LMS382097"></a>
 
@@ -696,7 +709,7 @@ A bid at an auction must specify—
 
 #### 30 Process for determining auction results
 
-**Step 1: allocate cumulative volume and determine first interim clearing price**
+**Step 1: allocate distributed volume and determine first interim clearing price**
 
 (1) As soon as practicable after the end of an auction’s bidding window, the auction operator must—
 
@@ -704,35 +717,61 @@ A bid at an auction must specify—
   - (i) the highest-ranked bid is the bid with the highest bid price; and
   - (ii) the lowest-ranked bid is the bid with the lowest bid price; and
   - (iii) tied bids have the same rank; and
-- (b) allocate the cumulative volume to bids in accordance with [regulation 31](#LMS403288), starting with the highest-ranked bid; and
+- (b) allocate the distributed volume to bids in accordance with [regulation 31](#LMS403288), starting with the highest-ranked bid; and
 - (c) determine an interim clearing price in accordance with [regulation 32](#LMS382209).
 
-**Step 2: allocate reserve volume and redetermine interim clearing price**
+**Step 2: allocate rollover volume and determine interim clearing price**
 
-(2) If the interim clearing price determined under subclause (1)(c) is greater than or equal to the lowest trigger price, the auction operator must—
+(2) Subclause (3) applies if—
+
+- (a) the rollover volume is greater than zero; and
+- (b) in a case in which there is a confidential reserve price, the interim clearing price determined under subclause (1)(c) is greater than or equal to the confidential reserve price.
+
+(3) The auction operator must,—
+
+- (a) in accordance with [regulation 31](#LMS403288), and reassessing any bid that was allocated less than its bid volume at step 1, allocate the rollover volume to bids; and
+- (b) redetermine an interim clearing price in accordance with [regulation 32](#LMS382209).
+
+**Step 3: evaluating inclusion of rollover volume**
+
+(4) If the interim clearing price determined under subclause (3)(b) is less than the confidential reserve price (if any), the auction operator must—
+
+- (a) reverse the allocation of the rollover volume under subclause (3)(a); and
+- (b) proceed to step 4.
+
+**Step 4: allocate reserve volume and redetermine interim clearing price**
+
+(5) If the interim clearing price determined or redetermined under the applicable provision is greater than or equal to the lowest trigger price, the auction operator must—
 
 - (a) release for sale at the auction the reserve volume for that trigger price; and
-- (b) in accordance with [regulation 31](#LMS403288), and reassessing any bid that was allocated less than its bid volume at step 1, allocate to bids the reserve volume released under paragraph (a); and
+- (b) in accordance with [regulation 31](#LMS403288), and reassessing any bid that was allocated less than its bid volume at step 1 or 2, allocate to bids the reserve volume released under paragraph (a); and
 - (c) redetermine the interim clearing price in accordance with [regulation 32](#LMS382209).
 
-(3) If the interim clearing price determined under subclause (2)(c) is greater than or equal to the next lowest trigger price (if any), the auction operator must—
+(6) The **applicable provision** is—
+
+- (a) subclause (1)(c) if—
+  - (i) step 2 does not apply (*see* subclause (2)); or
+  - (ii) the allocation of the rollover volume is reversed at step 3 (*see* subclause (4)(a)); or
+- (b) subclause (3)(b) in any other case.
+
+(7) If the interim clearing price determined under subclause (5)(c) is greater than or equal to the next lowest trigger price (if any), the auction operator must—
 
 - (a) release for sale at the auction the reserve volume for that trigger price; and
-- (b) in accordance with [regulation 31](#LMS403288), and reassessing any bid that was allocated less than its bid volume in an earlier round at step 2, allocate to bids the reserve volume released under paragraph (a); and
+- (b) in accordance with [regulation 31](#LMS403288), and reassessing any bid that was allocated less than its bid volume in an earlier round at step 4, allocate to bids the reserve volume released under paragraph (a); and
 - (c) redetermine the interim clearing price in accordance with [regulation 32](#LMS382209).
 
-(4) The auction operator must reapply subclause (3) for each trigger price as necessary.
+(8) The auction operator must reapply subclause (7) for each trigger price as necessary.
 
-**Step 3: determine final clearing price and sell units**
+**Step 5: determine final clearing price and sell units**
 
-(5) As soon as practicable after completing step 2, the auction operator must—
+(9) As soon as practicable after completing step 4, the auction operator must—
 
 - (a) determine the final clearing price in accordance with [regulation 32](#LMS382209); and
 - (b) sell units at that price if required by [regulation 33](#LMS407774) (if there are successful bids under that regulation).
 
 <details><summary>Amendment history</summary>
 
-- Regulation 30(5)(b): replaced, on 15 March 2021, by [section 11](../../../act/public/2021/4-climate-change-response-auction-price-amendment-act-2021.md#LMS440343) of the Climate Change Response (Auction Price) Amendment Act 2021 (2021 No 4).
+- Regulation 30: replaced, on 1 January 2026, by [regulation 8](../2025/209-climate-change-auctions-limits-and-price-controls-for-units-amendment.md#LMS1512961) of the Climate Change (Auctions, Limits, and Price Controls for Units) Amendment Regulations 2025 (SL 2025/209).
 
 </details>
 
@@ -740,7 +779,7 @@ A bid at an auction must specify—
 
 #### 31 Allocating New Zealand units to bids
 
-(1) As required by [regulation 30](#LMS375260), the cumulative volume and any reserve volume released for sale must be allocated to bids at an auction as follows:
+(1) As required by [regulation 30](#LMS375260), the distributed volume, any rollover volume, and any reserve volume released for sale must be allocated to bids at an auction as follows:
 
 - (a) apply subclauses (2) to (7) (as applicable) to each bid in order of rank, starting with the highest-ranked bid; and
 - (b) if any bid is allocated less than its bid volume under subclause (3) or (6), allocate zero New Zealand units to every lower-ranked bid; and
@@ -782,9 +821,17 @@ A bid at an auction must specify—
 
 **remaining volume** means the number of New Zealand units that is calculated by—
 
-- (a) taking the cumulative volume; and
-- (b) adding any reserve volume released for sale; and
-- (c) subtracting the total number of New Zealand units already allocated to bids.
+- (a) taking the distributed volume (*see* step 1 of [regulation 30](#LMS375260)); and
+- (b) adding any rollover volume (*see* steps 2 and 3 of [regulation 30](#LMS375260)); and
+- (c) adding any reserve volume released for sale (*see* step 4 of [regulation 30](#LMS375260)); and
+- (d) subtracting the total number of New Zealand units already allocated to bids
+
+<details><summary>Amendment history</summary>
+
+- Regulation 31(1): amended, on 1 January 2026, by [regulation 9(1)](../2025/209-climate-change-auctions-limits-and-price-controls-for-units-amendment.md#LMS1512965) of the Climate Change (Auctions, Limits, and Price Controls for Units) Amendment Regulations 2025 (SL 2025/209).
+- Regulation 31(8) **remaining volume**: replaced, on 1 January 2026, by [regulation 9(2)](../2025/209-climate-change-auctions-limits-and-price-controls-for-units-amendment.md#LMS1512965) of the Climate Change (Auctions, Limits, and Price Controls for Units) Amendment Regulations 2025 (SL 2025/209).
+
+</details>
 
 <a id="LMS382209"></a>
 
@@ -792,8 +839,15 @@ A bid at an auction must specify—
 
 The clearing price for an auction is the bid price of the lowest-ranked bid (or tied bids) at the auction to be allocated a number of New Zealand units that is greater than zero—
 
-- (a) at step 1 or step 2 of the process set out in [regulation 30](#LMS375260) (an **interim clearing price**); or
-- (b) at step 3 of the process set out in [regulation 30](#LMS375260) (the **final clearing price**).
+- (a) at step 1, 2, or 4 of the process set out in [regulation 30](#LMS375260) (an **interim clearing price**); or
+- (b) at step 5 of the process set out in [regulation 30](#LMS375260) (the **final clearing price**).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 32(a): amended, on 1 January 2026, by [regulation 10(1)](../2025/209-climate-change-auctions-limits-and-price-controls-for-units-amendment.md#LMS1512966) of the Climate Change (Auctions, Limits, and Price Controls for Units) Amendment Regulations 2025 (SL 2025/209).
+- Regulation 32(b): amended, on 1 January 2026, by [regulation 10(2)](../2025/209-climate-change-auctions-limits-and-price-controls-for-units-amendment.md#LMS1512966) of the Climate Change (Auctions, Limits, and Price Controls for Units) Amendment Regulations 2025 (SL 2025/209).
+
+</details>
 
 <a id="LMS407774"></a>
 
@@ -1005,35 +1059,35 @@ If an auction is held within 30 days after the amendments commence, the notice u
 
 [rr 14](#LMS376564), [15](#LMS376570)
 
-<a id="LMS921906"></a>
+<details><summary>Amendment history</summary>
+
+- Schedule 3: replaced, on 1 January 2026, by [regulation 11](../2025/209-climate-change-auctions-limits-and-price-controls-for-units-amendment.md#LMS1512967) of the Climate Change (Auctions, Limits, and Price Controls for Units) Amendment Regulations 2025 (SL 2025/209).
+
+</details>
+
+<a id="LMS1566999"></a>
 
 ##### Limits
 
 | **Column 1**<br>**Calendar year** | **Column 2**<br>**New Zealand units available by auction**<br> **(millions)** | **Column 3**<br>**Approved overseas units used**<br> **(millions)** | **Column 4**<br>**Overall limit on units**<br> **(millions)** |
 | --- | --- | --- | --- |
-| 2025 | 13.1 | 0.0 | 19.1 |
-| 2026 | 11.7 | 0.0 | 17.4 |
-| 2027 | 10.2 | 0.0 | 15.9 |
-| 2028 | 8.6 | 0.0 | 14.2 |
-| 2029 | 7.1 | 0.0 | 12.6 |
+| 2026 | 11.7 | 0.0 | 16.3 |
+| 2027 | 10.2 | 0.0 | 14.6 |
+| 2028 | 8.6 | 0.0 | 12.7 |
+| 2029 | 7.1 | 0.0 | 11.1 |
+| 2030 | 5.6 | 0.0 | 9.6 |
 
-<a id="LMS921944"></a>
+<a id="LMS1567001"></a>
 
 ##### Price control settings
 
 | **Column 1**<br>**Calendar year** | **Column 2**<br>**Minimum price below which units must not be sold by auction**<br> **($)** | **Column 3**<br>**Trigger price for sale of reserve amount of New Zealand units**<br> **($)** | **Column 4**<br>**Reserve amount of New Zealand units**<br> **(millions)** |
 | --- | --- | --- | --- |
-| 2025 | 68 | 193<br>242 | 2.6<br>4.5 |
 | 2026 | 71 | 203<br>254 | 2.3<br>4.2 |
 | 2027 | 75 | 213<br>267 | 2.1<br>3.8 |
 | 2028 | 78 | 224<br>280 | 1.9<br>3.4 |
-| 2029 | 82 | 235<br>294 | 1.7<br>3.0 |
-
-<details><summary>Amendment history</summary>
-
-- Schedule 3: amended, on 1 January 2025, by [regulation 5](../2024/198-climate-change-auctions-limits-and-price-controls-for-units-amendment.md#LMS989342) of the Climate Change (Auctions, Limits, and Price Controls for Units) Amendment Regulations 2024 (SL 2024/198).
-
-</details>
+| 2029 | 82 | 236<br>295 | 1.7<br>3.0 |
+| 2030 | 87 | 248<br>309 | 1.4<br>2.5 |
 
 Michael Webster,<br>Clerk of the Executive Council.
 
@@ -1058,6 +1112,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Climate Change (Auctions, Limits, and Price Controls for Units) Amendment Regulations 2025](../2025/209-climate-change-auctions-limits-and-price-controls-for-units-amendment.md#LMS1512946) (SL 2025/209)
 
 [Climate Change (Auctions, Limits, and Price Controls for Units) Amendment Regulations 2024](../2024/198-climate-change-auctions-limits-and-price-controls-for-units-amendment.md#LMS989329) (SL 2024/198)
 
