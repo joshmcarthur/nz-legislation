@@ -9,9 +9,9 @@ assent: "1969-10-23"
 
 # Taratahi Agricultural Training Centre (Wairarapa) Act 1969
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/138-wairarapa-cadet-training-farm-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/138-wairarapa-cadet-training-farm-act-1969.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1969/138-wairarapa-cadet-training-farm-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/138/en/2025-10-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/138-wairarapa-cadet-training-farm-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/138-wairarapa-cadet-training-farm-act-1969.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1969/138-wairarapa-cadet-training-farm-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/138/en/2026-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 October 2025
+**Version as at:** 1 January 2026
 
 **Assent:** 24 October 1969
 
@@ -112,7 +112,7 @@ In this Act, unless the context otherwise requires,—
 - (a) 1 member to be appointed on the nomination of the committee of the Masterton Agricultural and Pastoral Association:
 - (b) 1 member to be appointed on the nomination of the committee of the Wairarapa and East Coast Pastoral and Agricultural Society:
 - (c) 1 member to be appointed on the nomination of the Federated Farmers of New Zealand Wairarapa Provincial District Incorporated:
-- (d) 1 member appointed on the nomination of the industry skills board or workforce development council (as applicable) whose specified industry coverage includes agriculture:
+- (d) 1 member appointed on the nomination of the industry skills board whose specified industry coverage includes agriculture:
 - (e) *\[Repealed\]*
 - (f) 1 member to be appointed on the nomination of the Minister of Education:
 - (g) the chief executive of the new Ministry:
@@ -146,6 +146,7 @@ provided that the members of the committee of trustees referred to in the Preamb
 - Section 3(1): amended, on 22 October 1981, pursuant to section 3(2)(b) of the Taratahi Agricultural Training Centre (Wairarapa) Amendment Act 1981 (1981 No 97).
 - Section 3(2): substituted, on 8 March 1985, by section 2 of the Taratahi Agricultural Training Centre (Wairarapa) Amendment Act 1985 (1985 No 39).
 - Section 3(2)(d): replaced, on 1 April 2020, by [section 78(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+- Section 3(2)(d): amended, on 1 January 2026, by [section 51](../2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438899) of the Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56).
 - Section 3(2)(d): amended, on 22 October 2025, by [section 51](../2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438899) of the Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56).
 - Section 3(2)(e): repealed, on 2 September 1996, by [section 2(1)(b)](../1996/148-taratahi-agricultural-training-centre-wairarapa-amendment-act-1996.md#DLM407217) of the Taratahi Agricultural Training Centre (Wairarapa) Amendment Act 1996 (1996 No 148).
 - Section 3(2)(g): amended, on 1 March 1998, pursuant to [section 5(1)(a)](../1997/100-ministries-of-agriculture-and-forestry-restructuring-act-1997.md#DLM418619) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
