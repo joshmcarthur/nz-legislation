@@ -10,9 +10,9 @@ gazetted: "2009-10-01"
 
 # Climate Change (Unique Emissions Factors) Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/286-climate-change-unique-emissions-factors-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/286-climate-change-unique-emissions-factors-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/286-climate-change-unique-emissions-factors-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/286/en/2025-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/286-climate-change-unique-emissions-factors-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/286-climate-change-unique-emissions-factors-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/286-climate-change-unique-emissions-factors-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/286/en/2026-01-01B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2025
+**Version as at:** 1 January 2026
 
 Rt Hon Sir Peter Blanchard, Administrator of the Government
 
@@ -26,7 +26,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-These regulations are administered by the Ministry for the Environment.
+These regulations are administered by the Ministry for Cities, Environment, Regions, and Transport.
 
 Pursuant to [sections 163](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662740) and [164](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662741) of the [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM158583), His Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister for Climate Change Issues, makes the following regulations.
 
@@ -232,7 +232,7 @@ These regulations come into force on 1 January 2010.
   - (iii) relates to importing or purchasing coal, the class must relate to—
     - (A) coal from a particular coalfield or a subset of coal from a particular coalfield; or
     - (B) coal that is combusted in particular equipment:
-  - (iv) relates to purchasing natural gas, the class must be a class or subset of a class of natural gas listed in [regulation 4(d)](285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md#DLM2391635) of the Climate Change (Stationary Energy and Industrial Processes) Regulations 2009 or a subset of natural gas mined at a field listed in [Table 10](285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md#LMS4241) of Schedule 2 of those regulations, that is combusted in particular equipment:
+  - (iv) relates to purchasing natural gas, the class must be a class or subset of a class of natural gas listed in [regulation 4(d)](285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md#DLM2391635) of the Climate Change (Stationary Energy and Industrial Processes) Regulations 2009 or a subset of natural gas mined at a field listed in [Table 10](285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md#LMS1567033) of Schedule 2 of those regulations, that is combusted in particular equipment:
   - (v) relates to using geothermal fluid, the class must relate to a particular plant or process that uses geothermal fluid (or geothermal steam from geothermal fluid):
   - (vi) relates to combusting used oil, waste oil, used tyres, or waste, the class must,—
     - (A) if the unique emissions factor is calculated in accordance with [regulation 20](#DLM2378494), be a class or subset of a class in [Table 7](285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md#DLM2390359) of Schedule 2 of the Climate Change (Stationary Energy and Industrial Processes) Regulations 2009; or
@@ -546,7 +546,7 @@ UEF = DEF<sub>fieldn</sub> − EF<sub>M+N</sub> + UEF<sub>M+N</sub>
 
 where—
 
-*DEF<sub>fieldn</sub>* is the default emissions factor that would otherwise apply to the class of natural gas specified in [Table 10](285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md#LMS4241) of Schedule 2 of the Climate Change (Stationary Energy and Industrial Processes) Regulations 2009
+*DEF<sub>fieldn</sub>* is the default emissions factor that would otherwise apply to the class of natural gas specified in [Table 10](285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md#LMS1567033) of Schedule 2 of the Climate Change (Stationary Energy and Industrial Processes) Regulations 2009
 
 *EF<sub>M+N</sub>* is the aggregate emissions factor for N<sub>2</sub>O and CH<sub>4</sub> for natural gas from [Table 4](#DLM2378527) of the Schedule
 
@@ -1123,13 +1123,13 @@ A waste participant who wishes to calculate a unique emissions factor that relat
 
 #### 23C Requirements relating to application for unique emissions factor approval in relation to LFG collection and destruction system
 
-(1) A waste participant who wishes to calculate a unique emissions factor that relates to the use of an LFG collection and destruction system at a disposal facility must,—
+(1) A waste participant who wishes to calculate a unique emissions factor that relates to the use of an LFG collection and destruction system at a disposal facility or other site where LFG is destroyed must,—
 
 - (a) using monitoring equipment over the period of 1 year, carry out representative measurements of the volumetric flow rate (in cubic metres per hour) of the LFG collected and conveyed to the destruction equipment; and
 - (b) obtain representative samples of the LFG collected and conveyed to the destruction equipment over the period of 1 year; and
 - (c) have tests carried out to measure the CH<sub>4</sub> concentration by volume in each of the samples taken under paragraph (b); and
 - (d) using the data collected under paragraphs (a) and (b) and the results of the tests done under paragraph (c), calculate the tonnes of CH<sub>4</sub> conveyed to the destruction equipment in the year; and
-- (e) estimate the gross amount of CH<sub>4</sub> in tonnes that the disposal facility (and any other area from which LFG is conveyed to the destruction equipment) is expected to generate in the year in accordance with subclause (2); and
+- (e) estimate the gross amount of CH<sub>4</sub> in tonnes that the disposal facility or other site where LFG is destroyed (and any other area from which LFG is conveyed to the destruction equipment) is expected to generate in the year in accordance with subclause (2); and
 - (f) calculate the estimated efficiency of the LFG collection and destruction system over the year in accordance with the following formula:
 
   C = D × Q ÷ G
@@ -1138,42 +1138,42 @@ A waste participant who wishes to calculate a unique emissions factor that relat
 
   *C* is the estimated efficiency of the LFG collection and destruction system
 
-  *D* is the destruction factor for the type of destruction equipment in use at the facility as documented in the manufacturer’s specifications for the equipment or, if such information is not available, the destruction factor in Schedule 2
+  *D* is the destruction factor for the type of destruction equipment in use at the facility or other site where LFG is destroyed as documented in the manufacturer’s specifications for the equipment or, if such information is not available, the destruction factor in Schedule 2
 
   *G* is the estimated gross generation of CH<sub>4</sub> for the year in tonnes calculated in accordance with subclause (2)
 
   *Q* is the tonnes of CH<sub>4</sub> conveyed to the destruction equipment in the year as determined in accordance with paragraph (d); and
 
-- (g) calculate a unique emissions factor for the facility in accordance with the following formula:
+- (g) calculate a unique emissions factor for the facility or other site where LFG is destroyed in accordance with the following formula:
 
-  UEF = 0.91 × (1 − C)
+  UEF = 1.023 × (1 − C)
 
   where—
 
   *C* is the lesser of—<br>- (i) 0.9; and<br>- (ii) the figure for the estimated efficiency of the LFG collection and destruction system determined under paragraph (f)
 
-  *UEF* is the unique emissions factor for the facility; and
+  *UEF* is the unique emissions factor for the facility or other site where LFG is destroyed; and
 
 - (h) submit the following material to a recognised verifier:
   - (i) a record of the measurement, sampling, and testing regime that complies with paragraphs (a) to (c); and
   - (ii) the calculations done under paragraphs (d), (f), and (g) and subclause (2); and
   - (iii) any other information required by the recognised verifier as necessary to provide verification of the unique emissions factor under [regulation 24](#DLM2378508).
 
-(2) The estimated gross methane generation for the disposal facility for a year must be calculated in accordance with either the IPCC waste model or another equivalent first-order decay model and in accordance with the following rules:
+(2) The estimated gross methane generation for the disposal facility or other site where LFG is destroyed for a year must be calculated in accordance with either the IPCC waste model or another equivalent first-order decay model and in accordance with the following rules:
 
 - (a) modelling must—
-  - (i) start from the date the facility started accepting waste for disposal; and
-  - (ii) include, in addition to the facility, any other area that generates LFG that is conveyed to the destruction equipment; and
+  - (i) start from the date the facility or other site where LFG is destroyed started accepting waste for disposal; and
+  - (ii) include, in addition to the facility or other site where LFG is destroyed, any other area that generates LFG that is conveyed to the destruction equipment; and
 - (b) if actual data in relation to waste composition and tonnage is not available in relation to any year and the participant—
   - (i) has historical data available for waste composition and tonnage, the participant must interpolate data for the year from the historical data if—
-    - (A) the historical data covers all waste disposed of at the facility or other area during the year in which the data was collected; and
+    - (A) the historical data covers all waste disposed of at the facility or other site where LFG is destroyed or other area during the year in which the data was collected; and
     - (B) there has been no material change in the composition of the waste since the year the data was collected; and
     - (C) the data was collected in accordance with, or substantially in accordance with, the same method as data is collected for the year in respect of which the estimated gross methane generation is being calculated:
   - (ii) does not have historical data available that meets the criteria in subparagraph (i), the participant must—
-    - (A) use the default figures for waste composition from the second column in [Schedule 3](#DLM3515161) for the year; and
-    - (B) base tonnage for the year either on the average filling rate over the life of the disposal facility or other area up to the first year in which the weighbridge data is available or on other data for the year that the EPA is satisfied enables a reasonably reliable estimate of tonnage; and
+    - (A) use the default figures for waste composition in [Schedule 3](#DLM3515161) for the year; and
+    - (B) base tonnage for the year either on the average filling rate over the life of the disposal facility or other site where LFG is destroyed or other area up to the first year in which the weighbridge data is available or on other data for the year that the EPA is satisfied enables a reasonably reliable estimate of tonnage; and
 - (c) a split of 50:50 by weight between garden and other putrescible waste must be assumed when inputting historical or interpolated data; and
-- (d) the estimated time for anaerobic generation to commence at the disposal facility or other area is 6 months; and
+- (d) the estimated time for anaerobic generation to commence at the disposal facility or other site where LFG is destroyed or other area is 6 months; and
 - (e) the following inputs must be used to the extent relevant when applying the model:
 
   | **Parameter** | **Input** |
@@ -1183,22 +1183,36 @@ A waste participant who wishes to calculate a unique emissions factor that relat
   | Fraction of LFG by volume that is methane | 0.5 |
   | Oxidation factor | 10% |
   | Density of methane at normal temperature and pressure | 0.668 kg per cubic metre |
-  | Equivalent methane generation potential | As per the third or fourth column of [Schedule 3](#DLM3515161) |
-  | Decay rate constant | As per the fifth column of [Schedule 3](#DLM3515161) |
+  | Equivalent methane generation potential | As per the fifth or sixth column of [Schedule 3](#DLM3515161) |
+  | Decay rate constant | As per the seventh column of [Schedule 3](#DLM3515161) |
 
 (3) For the purposes of the measurement in subclause (1)(a), measurements must be undertaken using devices that are regularly maintained and calibrated in accordance with the manufacturer's specifications.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 23C: inserted, on 1 January 2011, by [regulation 8](../2010/337-climate-change-unique-emissions-factors-amendment-regulations-2010.md#DLM3252822) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2010 (SR 2010/337).
+- Regulation 23C(1): amended, on 1 January 2026, by [regulation 4(1)](../2025/214-climate-change-unique-emissions-factors-amendment-regulations-2025.md#LMS1512744) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2025 (SL 2025/214).
+- Regulation 23C(1)(e): amended, on 1 January 2026, by [regulation 4(1)](../2025/214-climate-change-unique-emissions-factors-amendment-regulations-2025.md#LMS1512744) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2025 (SL 2025/214).
 - Regulation 23C(1)(e): amended, on 1 January 2018, by [regulation 5(1)](../2017/249-climate-change-unique-emissions-factors-amendment-regulations-2017.md#DLM7400519) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2017 (LI 2017/249).
+- Regulation 23C(1)(f) formula item D: amended, on 1 January 2026, by [regulation 4(1)](../2025/214-climate-change-unique-emissions-factors-amendment-regulations-2025.md#LMS1512744) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2025 (SL 2025/214).
+- Regulation 23C(1)(g): amended, on 1 January 2026, by [regulation 4(1)](../2025/214-climate-change-unique-emissions-factors-amendment-regulations-2025.md#LMS1512744) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2025 (SL 2025/214).
 - Regulation 23C(1)(g) formula: replaced, on 1 January 2016 (applying for the year commencing on that date and for each subsequent year), by [regulation 5(1)](../2015/219-climate-change-unique-emissions-factors-amendment-regulations-2015.md#DLM6586128) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2015 (LI 2015/219).
-- Regulation 23(1)(g) formula: amended, on 1 February 2022, by [regulation 4](../2021/284-climate-change-unique-emissions-factors-amendment-regulations-2021.md#LMS548305) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2021 (LI 2021/284).
+- Regulation 23C(1)(g) formula: amended, on 1 January 2026, by [regulation 4(2)](../2025/214-climate-change-unique-emissions-factors-amendment-regulations-2025.md#LMS1512744) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2025 (SL 2025/214).
+- Regulation 23C(1)(g) formula item UEF: amended, on 1 January 2026, by [regulation 4(1)](../2025/214-climate-change-unique-emissions-factors-amendment-regulations-2025.md#LMS1512744) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2025 (SL 2025/214).
+- Regulation 23C(2): amended, on 1 January 2026, by [regulation 4(1)](../2025/214-climate-change-unique-emissions-factors-amendment-regulations-2025.md#LMS1512744) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2025 (SL 2025/214).
 - Regulation 23C(2)(a): replaced, on 1 January 2018, by [regulation 5(2)](../2017/249-climate-change-unique-emissions-factors-amendment-regulations-2017.md#DLM7400519) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2017 (LI 2017/249).
+- Regulation 23C(2)(a)(i): amended, on 1 January 2026, by [regulation 4(1)](../2025/214-climate-change-unique-emissions-factors-amendment-regulations-2025.md#LMS1512744) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2025 (SL 2025/214).
+- Regulation 23C(2)(a)(ii): amended, on 1 January 2026, by [regulation 4(1)](../2025/214-climate-change-unique-emissions-factors-amendment-regulations-2025.md#LMS1512744) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2025 (SL 2025/214).
+- Regulation 23C(2)(b)(i)(A): amended, on 1 January 2026, by [regulation 4(1)](../2025/214-climate-change-unique-emissions-factors-amendment-regulations-2025.md#LMS1512744) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2025 (SL 2025/214).
 - Regulation 23C(2)(b)(i)(A): amended, on 1 January 2018, by [regulation 5(3)](../2017/249-climate-change-unique-emissions-factors-amendment-regulations-2017.md#DLM7400519) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2017 (LI 2017/249).
+- Regulation 23C(2)(b)(ii)(A): amended, on 1 January 2026, by [regulation 4(3)](../2025/214-climate-change-unique-emissions-factors-amendment-regulations-2025.md#LMS1512744) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2025 (SL 2025/214).
 - Regulation 23C(2)(b)(ii)(B): replaced, on 1 January 2016 (applying for the year commencing on that date and for each subsequent year), by [regulation 5(2)](../2015/219-climate-change-unique-emissions-factors-amendment-regulations-2015.md#DLM6586128) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2015 (LI 2015/219).
+- Regulation 23C(2)(b)(ii)(B): amended, on 1 January 2026, by [regulation 4(1)](../2025/214-climate-change-unique-emissions-factors-amendment-regulations-2025.md#LMS1512744) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2025 (SL 2025/214).
 - Regulation 23C(2)(b)(ii)(B): amended, on 1 January 2018, by [regulation 5(3)](../2017/249-climate-change-unique-emissions-factors-amendment-regulations-2017.md#DLM7400519) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2017 (LI 2017/249).
+- Regulation 23C(2)(d): amended, on 1 January 2026, by [regulation 4(1)](../2025/214-climate-change-unique-emissions-factors-amendment-regulations-2025.md#LMS1512744) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2025 (SL 2025/214).
 - Regulation 23C(2)(d): amended, on 1 January 2018, by [regulation 5(3)](../2017/249-climate-change-unique-emissions-factors-amendment-regulations-2017.md#DLM7400519) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2017 (LI 2017/249).
+- Regulation 23C(2)(e): amended, on 1 January 2026, by [regulation 4(4)](../2025/214-climate-change-unique-emissions-factors-amendment-regulations-2025.md#LMS1512744) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2025 (SL 2025/214).
+- Regulation 23C(2)(e): amended, on 1 January 2026, by [regulation 4(5)](../2025/214-climate-change-unique-emissions-factors-amendment-regulations-2025.md#LMS1512744) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2025 (SL 2025/214).
 
 </details>
 
@@ -1586,10 +1600,18 @@ The EPA may, if he or she thinks fit, cancel a notice of recognition, and issue 
 
 |  |  |
 | --- | --- |
-| **Destruction equipment** | **Destruction factor** |
+| **Destruction equipment or method** | **Destruction factor** |
 | Open flare | 0.5 |
 | Enclosed flare | 0.9 |
 | Internal combustion engines, gas turbines, and boilers | 0.9 |
+| Provided to be upgraded to biomethane | 0.99 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2: amended, on 1 January 2026, by [regulation 7(1)](../2024/202-climate-change-unique-emissions-factors-amendment-regulations-2024.md#LMS989365) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2024 (SL 2024/202).
+- Schedule 2: amended, on 1 January 2026, by [regulation 7(2)](../2024/202-climate-change-unique-emissions-factors-amendment-regulations-2024.md#LMS989365) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2024 (SL 2024/202).
+
+</details>
 
 <a id="DLM3515161"></a>
 
@@ -1599,26 +1621,21 @@ The EPA may, if he or she thinks fit, cancel a notice of recognition, and issue 
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3: added, on 1 January 2011, by [regulation 10](../2010/337-climate-change-unique-emissions-factors-amendment-regulations-2010.md#DLM3252835) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2010 (SR 2010/337).
+- Schedule 3: replaced, on 1 January 2026, by [regulation 5](../2025/214-climate-change-unique-emissions-factors-amendment-regulations-2025.md#LMS1512745) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2025 (SL 2025/214).
 
 </details>
 
-| **Waste stream component** | **Default waste composition data (SWAP)** | **IPCC DOC** | **Equivalent methane generation potential Lo (m<sup>3</sup> CH<sub>4</sub>/tonne)** | **Decay rate constant k** |
-| --- | --- | --- | --- | --- |
-| Garden | 5.7% | 0.20 | 100 | 0.100 |
-| Nappies and sanitary | 2.5% | 0.24 | 120 | 0.100 |
-| Putrescibles other than garden waste | 9.0% | 0.15 | 75 | 0.185 |
-| Paper | 5.9% | 0.40 | 200 | 0.060 |
-| Sewage sludge | 1.9% | 0.05 | 25 | 0.185 |
-| Timber | 12.6% | 0.43 | 215 | 0.030 |
-| Textile | 5.0% | 0.24 | 120 | 0.060 |
-| Inert | 57.3% | 0.00 | 0 | 0.000 |
-
-<details><summary>Amendment history</summary>
-
-- Schedule 3 table: replaced, on 1 January 2023, by [regulation 25](../2022/267-climate-change-emissions-trading-scheme-and-synthetic-greenhouse-gas-levies.md#LMS759157) of the Climate Change (Emissions Trading Scheme and Synthetic Greenhouse Gas Levies) Amendment Regulations 2022 (SL 2022/267).
-
-</details>
+|  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| **Waste stream component** | **Default waste composition (SWAP) (current)** | **Default waste composition (until 1 January 2023)** | **Default waste composition (until 1 January 2016)** | **IPCC DOC** | **Equivalent methane generation potential Lo (m<sup>3</sup> CH<sub>4</sub>/tonne)** | **Decay rate constant k** |
+| Food | 9.0% | 16.8% | 0.0% | 0.15 | 75 | 0.185 |
+| Garden | 5.7% | 8.3% | 23.3% | 0.20 | 100 | 0.100 |
+| Nappies and sanitary | 2.5% | 3.0% | 2.7% | 0.24 | 120 | 0.100 |
+| Paper | 5.9% | 10.7% | 14.9% | 0.40 | 200 | 0.060 |
+| Sewage sludge | 1.9% | 3.9% | 0.0% | 0.05 | 25 | 0.185 |
+| Textiles | 5.0% | 5.6% | 3.9% | 0.24 | 120 | 0.060 |
+| Timber | 12.6% | 11.9% | 13.9% | 0.43 | 215 | 0.030 |
+| Inert | 57.3% | 39.8% | 41.3% | 0.00 | 0 | 0.000 |
 
 Michael Webster,<br>for Clerk of the Executive Council.
 
@@ -1644,11 +1661,11 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+[Climate Change (Unique Emissions Factors) Amendment Regulations 2025](../2025/214-climate-change-unique-emissions-factors-amendment-regulations-2025.md#LMS1512738) (SL 2025/214)
+
 [Climate Change (Unique Emissions Factors) Amendment Regulations 2024](../2024/202-climate-change-unique-emissions-factors-amendment-regulations-2024.md#LMS989352) (SL 2024/202)
 
 Climate Change (Emissions Trading Scheme and Synthetic Greenhouse Gas Levies) Amendment Regulations 2022 (SL 2022/267): [Part 4](../2022/267-climate-change-emissions-trading-scheme-and-synthetic-greenhouse-gas-levies.md#LMS759158)
-
-[Climate Change (Unique Emissions Factors) Amendment Regulations 2021](../2021/284-climate-change-unique-emissions-factors-amendment-regulations-2021.md#LMS548299) (LI 2021/284)
 
 [Climate Change (Unique Emissions Factors) Amendment Regulations 2017](../2017/249-climate-change-unique-emissions-factors-amendment-regulations-2017.md#DLM7400510) (LI 2017/249)
 
