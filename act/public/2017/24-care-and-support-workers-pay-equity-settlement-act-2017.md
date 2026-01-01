@@ -9,9 +9,9 @@ assent: "2017-06-14"
 
 # Support Workers (Pay Equity) Settlements Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/24-care-and-support-workers-pay-equity-settlement-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/24-care-and-support-workers-pay-equity-settlement-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/24-care-and-support-workers-pay-equity-settlement-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/24/en/2025-10-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/24-care-and-support-workers-pay-equity-settlement-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/24-care-and-support-workers-pay-equity-settlement-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/24-care-and-support-workers-pay-equity-settlement-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/24/en/2026-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 October 2025
+**Version as at:** 1 January 2026
 
 **Former title:** Care and Support Workers (Pay Equity) Settlement Act 2017
 
@@ -176,17 +176,17 @@ In this Act, unless the context otherwise requires,—
 **level 2 qualification** means—
 
 - (a) a level 2 New Zealand Certificate in Health and Wellbeing issued by NZQA; or
-- (b) a qualification (whether from New Zealand or overseas) that is recognised by the relevant industry skills board or workforce development council (as established or continued for the time being under the [Education and Training Act 2020](../2020/38-education-and-training-act-2020.md#LMS170674)) as being equivalent to the qualification described in paragraph (a)
+- (b) a qualification (whether from New Zealand or overseas) that is recognised by the relevant industry skills board (as established under the [Education and Training Act 2020](../2020/38-education-and-training-act-2020.md#LMS170674)) as being equivalent to the qualification described in paragraph (a)
 
 **level 3 qualification** means—
 
 - (a) a level 3 New Zealand Certificate in Health and Wellbeing issued by NZQA; or
-- (b) a qualification (whether from New Zealand or overseas) that is recognised by the relevant industry skills board or workforce development council (as established or continued for the time being under the [Education and Training Act 2020](../2020/38-education-and-training-act-2020.md#LMS170674)) as being equivalent to the qualification described in paragraph (a)
+- (b) a qualification (whether from New Zealand or overseas) that is recognised by the relevant industry skills board (as established under the [Education and Training Act 2020](../2020/38-education-and-training-act-2020.md#LMS170674)) as being equivalent to the qualification described in paragraph (a)
 
 **level 4 qualification** means—
 
 - (a) a level 4 New Zealand Certificate in Health and Wellbeing issued by NZQA; or
-- (b) a qualification (whether from New Zealand or overseas) that is recognised by the relevant industry skills board or workforce development council (as established or continued for the time being under the [Education and Training Act 2020](../2020/38-education-and-training-act-2020.md#LMS170674)) as being equivalent to the qualification described in paragraph (a)
+- (b) a qualification (whether from New Zealand or overseas) that is recognised by the relevant industry skills board (as established under the [Education and Training Act 2020](../2020/38-education-and-training-act-2020.md#LMS170674)) as being equivalent to the qualification described in paragraph (a)
 
 **mental health and addiction support services**—
 
@@ -291,11 +291,11 @@ In this Act, unless the context otherwise requires,—
 - Section 5 **funding agreement** paragraph (a): amended, on 7 August 2020, by [section 7(6)(c)](../2020/50-support-workers-pay-equity-settlements-amendment-act-2020.md#LMS178705) of the Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50).
 - Section 5 **Health New Zealand**: inserted, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 5 **health practitioner**: inserted, on 7 August 2020, by [section 7(3)](../2020/50-support-workers-pay-equity-settlements-amendment-act-2020.md#LMS178705) of the Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50).
-- Section 5 **level 2 qualification** paragraph (b): amended, on 22 October 2025, by [section 51](../2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438899) of the Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56).
+- Section 5 **level 2 qualification** paragraph (b): amended, on 1 January 2026, by [section 51](../2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438899) of the Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56).
 - Section 5 **level 2 qualification** paragraph (b): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
-- Section 5 **level 3 qualification** paragraph (b): amended, on 22 October 2025, by [section 51](../2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438899) of the Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56).
+- Section 5 **level 3 qualification** paragraph (b): amended, on 1 January 2026, by [section 51](../2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438899) of the Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56).
 - Section 5 **level 3 qualification** paragraph (b): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
-- Section 5 **level 4 qualification** paragraph (b): amended, on 22 October 2025, by [section 51](../2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438899) of the Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56).
+- Section 5 **level 4 qualification** paragraph (b): amended, on 1 January 2026, by [section 51](../2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438899) of the Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56).
 - Section 5 **level 4 qualification** paragraph (b): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 5 **mental health and addiction support services**: inserted, on 7 August 2020, by [section 7(3)](../2020/50-support-workers-pay-equity-settlements-amendment-act-2020.md#LMS178705) of the Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50).
 - Section 5 **mental health and addiction support worker**: inserted, on 7 August 2020, by [section 7(3)](../2020/50-support-workers-pay-equity-settlements-amendment-act-2020.md#LMS178705) of the Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50).
