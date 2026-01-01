@@ -10,9 +10,9 @@ gazetted: "2009-10-01"
 
 # Real Estate Agents (Licensing) Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/282-real-estate-agents-licensing-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/282-real-estate-agents-licensing-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/282-real-estate-agents-licensing-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/282/en/2025-10-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/282-real-estate-agents-licensing-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/282-real-estate-agents-licensing-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/282-real-estate-agents-licensing-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/282/en/2026-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 October 2025
+**Version as at:** 1 January 2026
 
 Rt Hon Sir Peter Blanchard, Administrator of the Government
 
@@ -58,8 +58,6 @@ These regulations are the Real Estate Agents (Licensing) Regulations 2009.
 
 **Registrar** means the Registrar of the register of licensees appointed under [section 33](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1358220) of the Act
 
-**workforce development council** means the workforce development council for the real estate industry continued for the time being under [clause 170](../../../act/public/2020/38-education-and-training-act-2020.md#LMS1538294) of Schedule 1 of the Education and Training Act 2020.
-
 (2) A reference to a numbered form in these regulations is a reference to that form in [Schedule 1](#DLM2375708) or [2](#DLM2375710).
 
 (3) Unless the context otherwise requires, terms used in these regulations have the same meaning as in the Act.
@@ -68,8 +66,7 @@ These regulations are the Real Estate Agents (Licensing) Regulations 2009.
 
 - Regulation 3(1) **industry skills board**: inserted, on 22 October 2025, by [section 51](../../../act/public/2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438899) of the Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56).
 - Regulation 3(1) **industry training organisation**: revoked, on 1 April 2020, by [section 78(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
-- Regulation 3(1) **workforce development council**: inserted, on 1 April 2020, by [section 78(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
-- Regulation 3(1) **workforce development council**: amended, on 22 October 2025, by [section 51](../../../act/public/2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438899) of the Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56).
+- Regulation 3(1) **workforce development council**: revoked, on 1 January 2026, by [section 51](../../../act/public/2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438899) of the Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56).
 
 </details>
 
@@ -221,20 +218,20 @@ An applicant who wishes to respond under [section 41](../../../act/public/2008/6
 - (a) in the case of a person applying to be licensed as a salesperson,—
   - (i) the National Certificate in Real Estate (Salesperson) (Level 4):
   - (ii) the New Zealand Certificate in Real Estate (Salesperson) (Level 4):
-  - (iii) a qualification listed in [Schedule 3](#DLM2375767), together with the completion of an assessment, if any, that is required by the industry skills board or workforce development council (as applicable) to demonstrate sufficient knowledge of real estate agency work:
+  - (iii) a qualification listed in [Schedule 3](#DLM2375767), together with the completion of an assessment, if any, that is required by the industry skills board to demonstrate sufficient knowledge of real estate agency work:
   - (iv) a qualification listed under paragraph (b) or (c):
 - (b) in the case of a person applying to be licensed as a branch manager,—
   - (i) version 3, or a later version, of the National Certificate in Real Estate (Branch Manager) (Level 5):
   - (ii) the Graduate Diploma in Business Studies (Real Estate) conferred by Massey University:
   - (iii) the New Zealand Certificate in Real Estate (Branch Manager) (Level 5):
   - (iiia) the New Zealand Certificate in Real Estate (Level 5):
-  - (iv) a qualification listed in [Schedule 3](#DLM2375767), together with the completion of an assessment, if any, that is required by the industry skills board or workforce development council (as applicable) to demonstrate sufficient knowledge of real estate agency work:
+  - (iv) a qualification listed in [Schedule 3](#DLM2375767), together with the completion of an assessment, if any, that is required by the industry skills board to demonstrate sufficient knowledge of real estate agency work:
   - (v) a qualification listed under paragraph (c):
 - (c) in the case of a person applying to be licensed as an agent,—
   - (i) the National Diploma in Real Estate (Agent) (Level 5):
   - (ii) the Graduate Diploma in Business Studies (Real Estate) conferred by Massey University:
   - (iii) the New Zealand Certificate in Real Estate (Level 6):
-  - (iv) a qualification listed in Schedule 3, together with the completion of an assessment, if any, that is required by the industry skills board or workforce development council (as applicable) to demonstrate sufficient knowledge of real estate agency work.
+  - (iv) a qualification listed in Schedule 3, together with the completion of an assessment, if any, that is required by the industry skills board to demonstrate sufficient knowledge of real estate agency work.
 
 (2) The period within which a prescribed qualification must have been completed is,—
 
@@ -246,10 +243,13 @@ An applicant who wishes to respond under [section 41](../../../act/public/2008/6
 <details><summary>Amendment history</summary>
 
 - Regulation 12: replaced, on 15 September 2017, by [regulation 4](../2017/221-real-estate-agents-licensing-amendment-regulations-2017.md#DLM7389926) of the Real Estate Agents (Licensing) Amendment Regulations 2017 (LI 2017/221).
+- Regulation 12(1)(a)(iii): amended, on 1 January 2026, by [section 51](../../../act/public/2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438899) of the Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56).
 - Regulation 12(1)(a)(iii): amended, on 22 October 2025, by [section 51](../../../act/public/2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438899) of the Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56).
 - Regulation 12(1)(b)(iiia): inserted, on 1 February 2022, by [regulation 4(1)](../2021/399-real-estate-agents-licensing-amendment-regulations-2021.md#LMS603949) of the Real Estate Agents (Licensing) Amendment Regulations 2021 (SL 2021/399).
+- Regulation 12(1)(b)(iv): amended, on 1 January 2026, by [section 51](../../../act/public/2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438899) of the Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56).
 - Regulation 12(1)(b)(iv): amended, on 22 October 2025, by [section 51](../../../act/public/2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438899) of the Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56).
 - Regulation 12(1)(c)(iii): replaced, on 1 February 2022, by [regulation 4(2)](../2021/399-real-estate-agents-licensing-amendment-regulations-2021.md#LMS603949) of the Real Estate Agents (Licensing) Amendment Regulations 2021 (SL 2021/399).
+- Regulation 12(1)(c)(iv): amended, on 1 January 2026, by [section 51](../../../act/public/2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438899) of the Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56).
 - Regulation 12(1)(c)(iv): amended, on 22 October 2025, by [section 51](../../../act/public/2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438899) of the Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56).
 - Original regulation 12(2): expired, on 1 January 2011, by [regulation 4(3)](#DLM2377628).
 - Regulation 12(3): inserted, on 1 February 2022, by [regulation 4(3)](../2021/399-real-estate-agents-licensing-amendment-regulations-2021.md#LMS603949) of the Real Estate Agents (Licensing) Amendment Regulations 2021 (SL 2021/399).
