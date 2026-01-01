@@ -9,9 +9,9 @@ assent: "1983-11-29"
 
 # Arms Act 1983
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/44-arms-act-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1983/44-arms-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/44/en/2025-06-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/44-arms-act-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1983/44-arms-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/44/en/2026-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 June 2025
+**Version as at:** 1 January 2026
 
 **Assent:** 29 November 1983
 
@@ -6020,31 +6020,6 @@ Section 74C is repealed and any regulations made under it are revoked
 
 #### 74D Regulations providing for transitional matters relating to Arms Legislation Act 2020
 
-(1) The Governor-General may, by Order in Council made on the recommendation of the responsible Minister, make regulations—
-
-- (a) providing transitional and savings provisions concerning the coming into force of the amendment Act that may be in addition to, or in substitution for, the transitional and savings provisions in [Part 2](#LMS369060) of Schedule 1:
-- (b) providing that (subject to any conditions specified in the regulations), during a specified transitional period,—
-  - (i) specified provisions of this Act (including definitions or transitional and savings provisions) do not apply (or apply with modifications or additions):
-  - (ii) specified provisions repealed, revoked, or amended by the amendment Act continue to apply (or continue to apply with modifications or additions):
-  - (iii) specified terms have the meanings given to them by regulations:
-  - (iv) conditions for the possession and use of a specified item apply during the amnesty period:
-- (c) providing for any other matters necessary for facilitating or ensuring an orderly transition from the legislative regime that applies under this Act before the amendment Act comes fully into force to the legislative regime that applies when the amendment Act comes fully into force.
-
-(2) On the close of 31 December 2025,—
-
-- (a) this section is repealed; and
-- (b) any regulations made under it are revoked.
-
-(3) In this section,—
-
-**amendment Act** means the [Arms Legislation Act 2020](../2020/23-arms-legislation-act-2020.md#LMS256569)
-
-**amnesty period** has the meaning given in [clause 8](#LMS369046) of Schedule 1
-
-**specified item** has the meaning given in [clause 8](#LMS369046) of Schedule 1.
-
-(4) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
-
 2026-01-01
 
 [Arms Act 1983](#DLM72621)
@@ -6057,23 +6032,13 @@ Section 74D is repealed and any regulations made under it are revoked
 
 Section 74D is repealed and any regulations made under it are revoked
 
-**Example**
-
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
-
 <details><summary>Amendment history</summary>
 
-- Section 74D: inserted, on 25 June 2020, by [section 103](../2020/23-arms-legislation-act-2020.md#LMS301065) of the Arms Legislation Act 2020 (2020 No 23).
-- Section 74D(1): amended, on 29 June 2025, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/15-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-act-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Act 2025 (2025 No 15).
-- Section 74D(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 74D: repealed, on the close of 31 December 2025, by [section 74D(2)(a)](#DLM73366).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM73371"></a>
 
@@ -7539,4 +7504,4 @@ Crimes Amendment Act (No 2) 1986 (1986 No 71): section 7
 
 Arms Amendment Act 1985 (1985 No 5)
 
-Arms Act 1983 (1983 No 44): [sections 65H(1)(a)](#DLM73351), [65I(10)](#LMS350711), [74C(3)(a)](#LMS187495)
+Arms Act 1983 (1983 No 44): [sections 65H(1)(a)](#DLM73351), [65I(10)](#LMS350711), [74C(3)(a)](#LMS187495), [74D(2)(a)](#LMS368770)
