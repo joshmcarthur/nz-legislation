@@ -9,9 +9,9 @@ assent: "2020-08-06"
 
 # Public Service Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/40-public-service-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/40-public-service-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/40-public-service-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/40/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/40-public-service-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/40-public-service-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/40-public-service-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/40/en/2026-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 November 2025
+**Version as at:** 1 January 2026
 
 **Assent:** 6 August 2020
 
@@ -2825,12 +2825,6 @@ The Treasury
 
 | **Interdepartmental executive board** |  | **Departments in board’s remit (see [section 26(2)(b)](#LMS356887))** | **Servicing department** |
 | --- | --- | --- | --- |
-| Border Executive Board |  | Ministry of Business, Innovation, and Employment | New Zealand Customs Service |
-|  |  | Ministry of Foreign Affairs and Trade |  |
-|  |  | Ministry of Health |  |
-|  |  | Ministry for Primary Industries |  |
-|  |  | Ministry of Transport |  |
-|  |  | New Zealand Customs Service |  |
 | Climate Change Chief Executives Board |  | Department of Conservation | Ministry for the Environment |
 |  | Department of Internal Affairs |  |  |
 |  | Ministry of Business, Innovation, and Employment |  |  |
@@ -2859,7 +2853,7 @@ The Treasury
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 Part 3 Border Executive Board: inserted, on 11 January 2021, by [clause 3](../../../secondary-legislation/pco-drafted/2020/307-public-service-border-executive-board-order-2020.md#LMS436111) of the Public Service (Border Executive Board) Order 2020 (LI 2020/307).
+- Schedule 2 Part 3 Border Executive Board: repealed, on 1 January 2026, by [clause 4](../../../secondary-legislation/pco-drafted/2025/268-public-service-border-executive-board-order-2025.md#LMS1546547) of the Public Service (Border Executive Board) Order 2025 (SL 2025/268).
 - Schedule 2 Part 3 Climate Change Chief Executives Board: inserted, on 29 July 2022, by [clause 4](../../../secondary-legislation/pco-drafted/2022/197-public-service-climate-change-chief-executives-board-order-2022.md#LMS706231) of the Public Service (Climate Change Chief Executives Board) Order 2022 (SL 2022/197).
 - Schedule 2 Part 3 Climate Change Chief Executives Board: amended, on 12 May 2023, by [clause 4](../../../secondary-legislation/pco-drafted/2023/51-public-service-climate-change-chief-executives-board-order-2023.md#LMS819862) of the Public Service (Climate Change Chief Executives Board) Order 2023 (SL 2023/51).
 - Schedule 2 Part 3 Digital Executive Board: inserted, on 8 September 2022, by [clause 4](../../../secondary-legislation/pco-drafted/2022/227-public-service-digital-executive-board-order-2022.md#LMS726961) of the Public Service (Digital Executive Board) Order 2022 (SL 2022/227).
@@ -4174,6 +4168,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 Statutes Amendment Act 2025 (2025 No 74): [Part 32](../2025/74-statutes-amendment-act-2025.md#LMS990796)
 
+[Public Service (Border Executive Board) Order 2025](../../../secondary-legislation/pco-drafted/2025/268-public-service-border-executive-board-order-2025.md#LMS1546541) (SL 2025/268)
+
 [Public Service (National Emergency Management Agency) Order 2025](../../../secondary-legislation/pco-drafted/2025/159-public-service-national-emergency-management-agency-order-2025.md#LMS1458634) (SL 2025/159)
 
 Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34): [section 14](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002866)
@@ -4219,8 +4215,6 @@ Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-or
 [Public Service (Ministry for Ethnic Communities) Order 2021](../../../secondary-legislation/pco-drafted/2021/75-public-service-ministry-for-ethnic-communities-order-2021.md#LMS474747) (LI 2021/75)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
-
-[Public Service (Border Executive Board) Order 2020](../../../secondary-legislation/pco-drafted/2020/307-public-service-border-executive-board-order-2020.md#LMS436105) (LI 2020/307)
 
 Equal Pay Amendment Act 2020 (2020 No 45): [sections 30–32](45-equal-pay-amendment-act-2020.md#LMS378244)
 
