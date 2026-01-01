@@ -9,9 +9,9 @@ assent: "2001-04-06"
 
 # Public Audit Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/10-public-audit-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/10-public-audit-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/10-public-audit-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/10/en/2025-11-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/10-public-audit-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/10-public-audit-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/10-public-audit-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/10/en/2026-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 November 2025
+**Version as at:** 1 January 2026
 
 **Assent:** 6 April 2001
 
@@ -1252,8 +1252,6 @@ West Coast Development Trust
 
 Winston Churchill Memorial Trust
 
-Workforce development councils continued for the time being under [clause 170](../2020/38-education-and-training-act-2020.md#LMS1538294) of Schedule 1 of the Education and Training Act 2020
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2 A workforce development council established under section 479 of the Education Act 1989: repealed, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
@@ -1292,8 +1290,7 @@ Workforce development councils continued for the time being under [clause 170](.
 - Schedule 2 Veterans’ Medical Research Trust Fund: inserted, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
 - Schedule 2 War Pensions Advisory Board: repealed, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
 - Schedule 2 West Coast Development Trust: inserted, on 21 March 2002, by [clause 3](../../../secondary-legislation/pco-drafted/2002/17-public-audit-west-coast-development-trust-order-2002.md#DLM109398) of the Public Audit (West Coast Development Trust) Order 2002 (SR 2002/17).
-- Schedule 2 Workforce development councils continued for the time being under clause 170 of Schedule 1 of the Education and Training Act 2020: inserted, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
-- Schedule 2 Workforce development councils continued for the time being under clause 170 of Schedule 1 of the Education and Training Act 2020: amended, on 22 October 2025, by [section 51](../2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438899) of the Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56).
+- Schedule 2 Workforce development councils continued for the time being under clause 170 of Schedule 1 of the Education and Training Act 2020: repealed, on 1 January 2026, by [section 51](../2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438899) of the Education and Training (Vocational Education and Training) Act 2025 (2025 No 56).
 
 </details>
 
