@@ -9,9 +9,9 @@ made: "2016-10-18"
 
 # High Court Rules 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/225/en/2025-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/225/en/2026-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2025
+**Version as at:** 1 January 2026
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -32,7 +32,13 @@ These rules—
 
 <a id="DLM6951103"></a>
 
-### Subpart 1 Objective and interpretation
+### Subpart 1 Overriding objective, general duty to co-operate, and interpretation
+
+<details><summary>Amendment history</summary>
+
+- Subpart 1 heading: replaced, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+
+</details>
 
 <a id="DLM6951104"></a>
 
@@ -50,11 +56,43 @@ These rules are the High Court Rules.
 
 <a id="DLM6951105"></a>
 
-#### 1.2 Objective
+#### 1.2 Overriding objective
 
-The objective of these rules is to secure the just, speedy, and inexpensive determination of any proceeding or interlocutory application.
+(1) The overriding objective of these rules is to secure the just resolution of any proceeding or interlocutory application by proportionate means, including by securing its speedy and inexpensive determination.
 
-1908 No 89 Schedule 2 r 4
+(2) When deciding how subclause (1) applies in any case, the court may consider the following:
+
+- (a) how best to both fairly and expeditiously identify and resolve the issues in dispute:
+- (b) how best to deal with the proceeding in ways that are, and at a cost that is, proportionate to the nature of the dispute and the issues in dispute:
+- (c) the need to allocate the court’s resources fairly across the court's caseload.
+
+<details><summary>Amendment history</summary>
+
+- Rule 1.2: replaced, on 1 January 2026, by [rule 4](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457794) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+
+</details>
+
+<a id="LMS1566259"></a>
+
+#### 1.2A General duty to co-operate
+
+(1) The parties and their solicitors and counsel have a duty to co-operate with the other parties and their solicitors and counsel in accordance with the overriding objective in [rule 1.2](#DLM6951105).
+
+(2) The duty includes lawyers and counsel representing the parties having direct discussions with each other or, in the case of a self-represented litigant, with the litigant, to attempt to agree on how the proceeding will be conducted.
+
+(3) For specific duties to co-operate under these rules, *see* the following:
+
+- (a) [rule 7.5](#DLM6951598) (preparing for and participating in judicial issues conference):
+- (b) [rule 8.2](#DLM6951725) (disclosure):
+- (c) [rule 8.4A](#LMS1566379) (further disclosure):
+- (d) [rule 9.4](#DLM6951839) (preparing common bundle):
+- (e) [rule 11.22](#DLM6952061) (sale of property).
+
+<details><summary>Amendment history</summary>
+
+- Rule 1.2A: inserted, on 1 January 2026, by [rule 4](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457794) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+
+</details>
 
 <a id="DLM6951106"></a>
 
@@ -75,7 +113,7 @@ The objective of these rules is to secure the just, speedy, and inexpensive dete
 
 **application without notice** has the same meaning as in [rule 7.23](#DLM6951632)
 
-**case management conference** means a conference conducted under [subpart 1](#DLM6951567) of Part 7
+**case management conference** means a conference conducted by the court under these rules or an enactment (*see* [rule 7.1AA](#DLM6951569))
 
 **chattels** includes all things that are not land
 
@@ -99,6 +137,8 @@ The objective of these rules is to secure the just, speedy, and inexpensive dete
 the **Crown** has the same meaning as in [section 2(1)](../../../act/public/1950/54-crown-proceedings-act-1950.md#DLM261472) of the Crown Proceedings Act 1950
 
 **defendant** means a person served or intended to be served with a proceeding (other than a third or subsequent party served with a proceeding under [rule 4.12](#DLM6951313))
+
+**disclosure obligation** means a requirement to make disclosure under these rules or as directed by the court
 
 **document** means—
 
@@ -136,6 +176,10 @@ to **file**, in relation to any document, means to file the document pursuant to
 
 **Judge** means a Judge of the High Court; and includes an Associate Judge of the High Court exercising the jurisdiction conferred on an Associate Judge by the Act or by rules made under [section 22](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759330) of the Act
 
+**judicial conference** means a judicial issues conference or a case management conference
+
+**judicial issues conference** means a conference conducted under [subpart 1](#DLM6951567) of Part 7 in accordance with [rule 7.5](#DLM6951598)
+
 **land** includes any estate, right, title, or interest in land
 
 **lawyer** has the same meaning as in [section 6](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006
@@ -149,6 +193,10 @@ to **file**, in relation to any document, means to file the document pursuant to
 **opinion**, in relation to a statement offered in evidence, means a statement of opinion that tends to prove or disprove a fact
 
 **opposite party** means, in relation to any party, any other party whose interests are opposed to those of that party
+
+**ordinary proceeding** has the meaning given in [rule 6A.1](#LMS1566314)
+
+**overriding objective** means the overriding objective of the rules described in [rule 1.2](#DLM6951105)
 
 **party** means any person who is a plaintiff or a defendant or a person added to a proceeding
 
@@ -191,11 +239,16 @@ to **file**, in relation to any document, means to file the document pursuant to
 - Rule 1.3(1) **Act**: replaced, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Rule 1.3(1) **address for service**: amended, on 11 October 2013, by [rule 4](../2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5501493) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
 - Rule 1.3(1) **application without notice**: inserted, on 1 September 2017, by [rule 4](../2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md#DLM7374008) of the High Court Rules 2016 Amendment Rules (No 2) 2017 (LI 2017/191).
-- Rule 1.3(1) **case management conference**: amended, on 4 February 2013, by [rule 4](../2012/409-high-court-amendment-rules-no-2-2012.md#DLM4894884) of the High Court Amendment Rules (No 2) 2012 (SR 2012/409).
+- Rule 1.3(1) **case management conference**: replaced, on 1 January 2026, by [rule 5(1)](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457807) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
 - Rule 1.3(1) **court** paragraph (b): amended, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Rule 1.3(1) **disclosure obligation**: inserted, on 1 January 2026, by [rule 5(2)](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457807) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
 - Rule 1.3(1) **emergency**: inserted, on 7 April 2022, by [rule 4](../2022/59-high-court-amendment-rules-2022.md#LMS649878) of the High Court Amendment Rules 2022 (SL 2022/59).
 - Rule 1.3(1) to **file**: replaced, on 9 April 2020, by [rule 4](../2020/59-high-court-covid-19-preparedness-amendment-rules-2020.md#LMS332622) of the High Court (COVID-19 Preparedness) Amendment Rules 2020 (LI 2020/59).
 - Rule 1.3(1) **Judge**: amended, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Rule 1.3(1) **judicial conference**: inserted, on 1 January 2026, by [rule 5(2)](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457807) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+- Rule 1.3(1) **judicial issues conference**: inserted, on 1 January 2026, by [rule 5(2)](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457807) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+- Rule 1.3(1) **ordinary proceeding**: inserted, on 1 January 2026, by [rule 5(2)](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457807) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+- Rule 1.3(1) **overriding objective**: inserted, on 1 January 2026, by [rule 5(2)](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457807) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
 - Rule 1.3(1) **these rules**: amended, on 18 October 2016, by [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Rule 1.3(1) **working day** paragraph (a): replaced, on 23 June 2022, by [rule 14](../2022/154-court-rules-te-kahui-o-matariki-public-holiday-amendment-rules-2022.md#LMS690268) of the Court Rules (Te Kāhui o Matariki Public Holiday) Amendment Rules 2022 (SL 2022/154).
 - Rule 1.3(1) **working day** paragraph (b): amended, on 1 July 2015, by [rule 4(1)](../2015/102-high-court-amendment-rules-2015.md#DLM6467607) of the High Court Amendment Rules 2015 (LI 2015/102).
@@ -280,9 +333,15 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 
 (1) If any case arises for which no form of procedure is prescribed by any Act or rules or regulations or by these rules, the court must dispose of the case as nearly as may be practicable in accordance with the provisions of these rules affecting any similar case.
 
-(2) If there are no such rules, it must be disposed of in the manner that the court thinks is best calculated to promote the objective of these rules (*see* [rule 1.2](#DLM6951105)).
+(2) If there are no such rules, it must be disposed of in the manner that the court thinks is best calculated to promote the overriding objective in [rule 1.2](#DLM6951105).
 
 1908 No 89 Schedule 2 r 9
+
+<details><summary>Amendment history</summary>
+
+- Rule 1.6(2): amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+
+</details>
 
 <a id="DLM6951198"></a>
 
@@ -415,15 +474,17 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 
 #### 1.13 Failure to give notice
 
-A failure to comply with [rule 1.11](#DLM6951204) does not prevent a person speaking Māori at a case management conference or pre-trial conference or hearing, but—
+A failure to comply with [rule 1.11](#DLM6951204) does not prevent a person speaking Māori at a judicial conference or pre-trial conference or hearing, but—
 
-- (a) the court may adjourn the conference or hearing to enable the Registrar to arrange for a person who holds a certificate of competency under [clause 1(2)(a) or (c)](../../../act/public/2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6747357) of Schedule 6 of Te Ture mō Te Reo Māori 2016/the Māori Language Act 2016 or some other person competent to interpret Māori to be available at the adjourned case management conference or hearing:
+- (a) the court may adjourn the conference or hearing to enable the Registrar to arrange for a person who holds a certificate of competency under [clause 1(2)(a) or (c)](../../../act/public/2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6747357) of Schedule 6 of Te Ture mō Te Reo Māori 2016/the Māori Language Act 2016 or some other person competent to interpret Māori to be available at the adjourned conference or hearing:
 - (b) the court may treat the failure to comply as a relevant consideration in an award of costs.
 
 1908 No 89 Schedule 2 r 65B
 
 <details><summary>Amendment history</summary>
 
+- Rule 1.13: amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+- Rule 1.13(a): amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
 - Rule 1.13(a): amended, on 30 April 2016, by [section 50](../../../act/public/2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174613) of Te Ture mō Te Reo Māori 2016/the Māori Language Act 2016 (2016 No 17).
 
 </details>
@@ -457,7 +518,7 @@ A failure to comply with [rule 1.11](#DLM6951204) does not prevent a person spea
 
 #### 1.16 Sign language
 
-(1) Any person permitted by the [New Zealand Sign Language Act 2006](../../../act/public/2006/18-new-zealand-sign-language-act-2006.md#DLM372753) to use New Zealand Sign Language in a proceeding or at the hearing of any interlocutory application or at a case management or pre-trial conference must give the court and all other parties 10 working days' notice of that person’s intention to do so.
+(1) Any person permitted by the [New Zealand Sign Language Act 2006](../../../act/public/2006/18-new-zealand-sign-language-act-2006.md#DLM372753) to use New Zealand Sign Language in a proceeding or at the hearing of any interlocutory application or at a judicial or pre-trial conference must give the court and all other parties 10 working days' notice of that person’s intention to do so.
 
 (2) A Judge may at any time, on application by or on behalf of a party, make any order thought just relating to—
 
@@ -472,6 +533,12 @@ A failure to comply with [rule 1.11](#DLM6951204) does not prevent a person spea
 - (b) the Judge may adjourn the conference or hearing or trial to enable the Registrar to arrange for a competent interpreter to be available at the adjourned conference or hearing or trial.
 
 (4) In this rule, **competent interpreter** means an interpreter who meets the standards of competency specified in regulations made under the [New Zealand Sign Language Act 2006](../../../act/public/2006/18-new-zealand-sign-language-act-2006.md#DLM372753); and in the absence of such regulations means a person whom the Judge is satisfied is competent to translate from English or Māori (as the case requires) into New Zealand Sign Language and from New Zealand Sign Language into English or Māori (as the case requires).
+
+<details><summary>Amendment history</summary>
+
+- Rule 1.16(1): amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+
+</details>
 
 <a id="DLM6951215"></a>
 
@@ -2126,7 +2193,7 @@ In this rule and [rules 4.58 to 4.64](#DLM6951385), unless the context otherwise
 - (d) despite paragraphs (a) to (c), the court at Wellington in the case of proceedings that consist of or include 1 or more of the following kinds of action or application:
   - (i) an application for judicial review under the [Judicial Review Procedure Act 2016](../../../act/public/2016/50-judicial-review-procedure-act-2016.md#DLM6942104) that arises out of, or relates to, the making of a designation under the [Terrorism Suppression Act 2002](../../../act/public/2002/34-terrorism-suppression-act-2002.md#DLM151490):
   - (ii) an application for, or in the nature of, an extraordinary remedy under [Part 30](#DLM6952967) of these rules that arises out of, or relates to, the making of a designation under the [Terrorism Suppression Act 2002](../../../act/public/2002/34-terrorism-suppression-act-2002.md#DLM151490):
-  - (iii) an application under [section 35](../../../act/public/2002/34-terrorism-suppression-act-2002.md#DLM152772), [47E](../../../act/public/2002/34-terrorism-suppression-act-2002.md#DLM153309), or [55](../../../act/public/2002/34-terrorism-suppression-act-2002.md#DLM153324) of the Terrorism Suppression Act 2002:
+  - (iii) an application under [section 35](../../../act/public/2002/34-terrorism-suppression-act-2002.md#DLM152780), [47E](../../../act/public/2002/34-terrorism-suppression-act-2002.md#DLM153309), or [55](../../../act/public/2002/34-terrorism-suppression-act-2002.md#DLM153324) of the Terrorism Suppression Act 2002:
 - (e) despite paragraphs (a) to (c), the court at Wellington or the court at Auckland in the case of applications under the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300) in proceedings involving classified information.
 
 (2) Despite subclause (1)(a), if the place where the cause of action sued on, or some material part of it, arose is nearer to the place where the plaintiff or the plaintiff first-named in the statement of claim resides than to the place where the defendant resides, the proper registry of the court for the purposes of subclause (1) is, at the option of the plaintiff or the plaintiff first-named, as the case may be, the registry nearest to the residence of the plaintiff or the plaintiff first-named, as the case may be.
@@ -3048,7 +3115,7 @@ A party’s solicitor may not be accepted as surety for a security that the part
 (2) Unless otherwise ordered by the court,—
 
 - (a) the place for filing the statement of defence must be the registry of the court in which the statement of claim was filed or into which it has been transferred:
-- (b) the time within which the statement of defence is required to be filed is 25 working days after the day on which the statement of claim and notice of proceeding are served on the defendant.
+- (b) the time within which the statement of defence is required to be filed is 30 working days after the day on which the statement of claim and notice of proceeding are served on the defendant.
 
 (3) Subclause (2)(b) is subject to [rule 6.35](#DLM6951563) (which, unless the court otherwise orders, requires a defendant who has been served out of New Zealand to file a statement of defence within 30 working days from the date of service).
 
@@ -3056,6 +3123,7 @@ A party’s solicitor may not be accepted as surety for a security that the part
 
 <details><summary>Amendment history</summary>
 
+- Rule 5.47(2)(b): amended, on 1 January 2026, by [rule 6](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457808) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
 - Rule 5.47(3): inserted, on 11 October 2013, by [rule 10](../2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502005) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
 
 </details>
@@ -4229,6 +4297,39 @@ This subpart (which contains rules on service out of New Zealand) does not apply
 
 </details>
 
+<a id="LMS1566315"></a>
+
+## Part 6A Overview of steps in ordinary proceedings
+
+<details><summary>Amendment history</summary>
+
+- Part 6A: inserted, on 1 January 2026, by [rule 7](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457814) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+
+</details>
+
+<a id="LMS1566314"></a>
+
+#### 6A.1 Overview of steps in ordinary proceedings
+
+(1) For all ordinary proceedings,—
+
+- (a) the standard directions under [rule 7.4](#DLM6951595) apply following the filing of pleadings unless a Judge makes alternative directions under rule 7.4(10); and
+- (b) a judicial issues conference under [rule 7.5](#DLM6951598) must take place once the standard directions have been completed unless a Judge gives alternative directions under rule 7.5(2).
+
+(2) In these rules, **ordinary proceeding** means a proceeding commenced in accordance with [Part 5](#DLM6951392) of these rules, but excludes an application for judicial review.
+
+(3) The flow chart below gives further details of the steps prior to trial required by these rules for ordinary proceedings. The flow chart operates only as a guide. In the event of any inconsistency between the flow chart and any other provision of these rules or any other enactment, that other provision or enactment prevails.
+
+![First page of ordinary proceedings flowchart](225-high-court-rules-2016/highcourtg1v2.jpg)
+
+![Second page of ordinary proceedings flowchart](225-high-court-rules-2016/highcourtg2v2.jpg)
+
+<details><summary>Amendment history</summary>
+
+- Rule 6A.1: inserted, on 1 January 2026, by [rule 7](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457814) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+
+</details>
+
 <a id="DLM6951566"></a>
 
 ## Part 7 Case management, interlocutory applications, and interim relief
@@ -4243,40 +4344,37 @@ This subpart (which contains rules on service out of New Zealand) does not apply
 
 </details>
 
-<a id="DLM6951569"></a>
-
-#### 7.1AA Outline of case management procedures for different types of proceedings
-
-(1) An ordinary defended proceeding or a complex defended proceeding—
-
-- (a) is subject to a first case management review (*see* [rule 7.3](#DLM6951589)):
-- (aa) may be subject to a first case management conference (*see* [rule 7.3A](#DLM7438377)):
-- (b) may be the subject of 1 or more further case management conferences (*see* [rule 7.4](#DLM6951595)):
-- (c) may also be the subject of an issues conference (*see* [rule 7.5](#DLM6951598)):
-- (d) if the proceeding is being, or has been, allocated a hearing or trial date, may be the subject of a pre-trial conference (*see* [rule 7.8](#DLM6951604)).
-
-(2) An application for leave to appeal, or an appeal, under [Part 20](#DLM6952429) (Appeals), [Part 21](#DLM6952478) (Cases stated), or [Part 26](#DLM6952796) (Arbitration Act 1996) is subject to case management under different provisions (*see* [rules 7.14](#DLM6951616) and [7.15](#DLM6951619)).
-
-(3) A proceeding commenced by originating application is subject to limited case management through the ability of the parties to seek directions (*see* [rules 19.11](#DLM6952421) and [7.43A](#DLM6951655)).
-
-(4) *\[Revoked\]*
-
-(5) An application for judicial review may be subject to case management under [section 13](../../../act/public/2016/50-judicial-review-procedure-act-2016.md#DLM6942143) of the Judicial Review Procedure Act 2016 and any rules relating to the case management of those proceedings.
-
-(6) The following proceedings are not subject to case management:
-
-- (a) undefended proceedings:
-- (b) an application under [Part 24](#DLM6952630) (Insolvency) or [Part 31](#DLM6952973) (Companies: Liquidation).
-
-(7) This rule operates only as a guide, and if any other provision of these rules or any other enactment is inconsistent with this rule, that other provision or enactment prevails.
+### Case management overview
 
 <details><summary>Amendment history</summary>
 
-- Rule 7.1AA: inserted, on 11 November 2013, by [rule 10](../2013/425-high-court-amendment-rules-no-3-2013.md#DLM5618645) of the High Court Amendment Rules (No 3) 2013 (SR 2013/425).
-- Rule 7.1AA(1)(a): replaced, on 1 September 2017, by [rule 12](../2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md#DLM7374022) of the High Court Rules 2016 Amendment Rules (No 2) 2017 (LI 2017/191).
-- Rule 7.1AA(1)(aa): inserted, on 1 September 2017, by [rule 12](../2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md#DLM7374022) of the High Court Rules 2016 Amendment Rules (No 2) 2017 (LI 2017/191).
-- Rule 7.1AA(4): revoked, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
-- Rule 7.1AA(5): replaced, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Heading: inserted, on 1 January 2026, by [rule 8](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457817) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+
+</details>
+
+<a id="DLM6951569"></a>
+
+#### 7.1AA Case management procedures for different types of proceedings
+
+(1) An ordinary proceeding—
+
+- (a) is subject to a judicial issues conference unless alternative directions are given by a Judge (*see* [rule 7.5](#DLM6951598)):
+- (b) may be the subject of 1 or more case management conferences (*see* [rule 7.5C](#LMS1566399)):
+- (c) if the proceeding is being, or has been, allocated a hearing or trial date, may be the subject of a pre-trial conference (*see* [rule 7.8](#DLM6951604)).
+
+(2) A proceeding commenced under [Part 18](#DLM6952370) may be subject to case management under [rule 18.4A](#LMS1566567).
+
+(3) A proceeding commenced under [Part 19](#DLM6952397) may be subject to case management through the ability of the parties to seek directions under [rules 19.11](#DLM6952421) and [7.43A](#DLM6951655).
+
+(4) An application for judicial review under the [Judicial Review Procedure Act 2016](../../../act/public/2016/50-judicial-review-procedure-act-2016.md#DLM6942104) may be subject to case management under [section 13](../../../act/public/2016/50-judicial-review-procedure-act-2016.md#DLM6942143) of that Act and an application for an extraordinary remedy under [Part 30](#DLM6952967) may be subject to case management under [rule 30.3A](#LMS1566570) (and [rule 7.17](#DLM6951623) applies).
+
+(5) An application for leave to appeal, or an appeal, under [Part 20](#DLM6952429) (appeals), [Part 21](#DLM6952478) (cases stated), or [Part 26](#DLM6952796) (Arbitration Act 1996) is subject to case management under [rules 7.14](#DLM6951616) and [7.15](#DLM6951619).
+
+(6) This rule operates only as a guide. In the event of any inconsistency between this rule and any other provision of these rules or any other enactment, that other provision or enactment prevails.
+
+<details><summary>Amendment history</summary>
+
+- Rule 7.1AA: replaced, on 1 January 2026, by [rule 8](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457817) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
 
 </details>
 
@@ -4284,214 +4382,251 @@ This subpart (which contains rules on service out of New Zealand) does not apply
 
 #### 7.1 Proceedings subject of case management
 
-(1) Case management in accordance with this subpart will be applied to the following proceedings in order to promote their just, speedy, and inexpensive determination:
-
-- (a) ordinary or complex defended hearings:
-- (b) an application for leave to appeal, or an appeal, under [Part 20](#DLM6952429) (Appeals), [Part 21](#DLM6952478) (Cases stated), or [Part 26](#DLM6952796) (Arbitration Act 1996):
-- (c) a proceeding under [Part 30](#DLM6952967).
-
-(2) *\[Revoked\]*
-
-(3) The purpose of a case management conference is to enable the Judge to assist the parties—
-
-- (a) to identify, define, and refine the issues requiring judicial resolution; and
-- (b) to determine what steps need to be taken in order to prepare the proceeding for hearing or trial; and
-- (c) to decide how best to facilitate the conduct of the hearing or trial; and
-- (d) to ensure that the costs of the proceeding are proportionate to the subject matter of the proceeding.
-
-(4) In this rule,—
-
-**complex defended proceeding** means one that, in a Judge's opinion, needs intensive case management and therefore needs more than 1 case management conference before a fixture is allocated
-
-**ordinary defended proceeding** means one that, in a Judge's opinion, does not require intensive case management and therefore does not need more than 1 case management conference before a fixture is allocated.
-
-(5) For the purposes of this subpart, a proceeding must be classified as—
-
-- (a) an ordinary defended proceeding; or
-- (b) a complex defended proceeding; or
-- (c) an application under [Part 24](#DLM6952630) (Insolvency) or [Part 31](#DLM6952973) (Companies: Liquidation); or
-- (d) an application for leave to appeal, or an appeal, under [Part 20](#DLM6952429) (Appeals), [Part 21](#DLM6952478) (Cases stated), or [Part 26](#DLM6952796) (Arbitration Act 1996); or
-- (e) an undefended proceeding; or
-- (f) an application commenced by originating application under [Part 19](#DLM6952397) (originating applications); or
-- (g) *\[Revoked\]*
-- (h) a proceeding under [Part 30](#DLM6952967).
-
-(6) The proper classification of a proceeding as either an ordinary defended proceeding or a complex defended proceeding in terms of subclause (5) must be—
-
-- (a) resolved by a Judge not later than the date of the first case management conference; and
-- (b) promptly advised to the parties.
-
-(7) A Judge may at any time review the classification assigned under subclause (5) and decide whether to maintain or alter it.
-
-(8) Proceedings under subclause (5)(f) and (g) are subject to limited case management through the ability of the parties to seek directions.
-
-(9) The following proceedings are not subject to case management:
-
-- (a) undefended hearings:
-- (b) an application under [Part 24](#DLM6952630) (Insolvency) or [Part 31](#DLM6952973) (Companies: Liquidation).
-
-1908 No 89 Schedule 2 r 7.1 prior to 1 February 2013
-
 <details><summary>Amendment history</summary>
 
-- Rule 7.1: replaced, on 4 February 2013, by [rule 10](../2012/409-high-court-amendment-rules-no-2-2012.md#DLM4894893) of the High Court Amendment Rules (No 2) 2012 (SR 2012/409).
-- Rule 7.1(1): replaced, on 11 November 2013, by [rule 11(1)](../2013/425-high-court-amendment-rules-no-3-2013.md#DLM5618674) of the High Court Amendment Rules (No 3) 2013 (SR 2013/425).
-- Rule 7.1(1)(c): inserted, on 1 January 2015, by [rule 5(1)](../2014/348-high-court-amendment-rules-no-2-2014.md#DLM6312336) of the High Court Amendment Rules (No 2) 2014 (LI 2014/348).
-- Rule 7.1(2): revoked, on 11 November 2013, by [rule 11(1)](../2013/425-high-court-amendment-rules-no-3-2013.md#DLM5618674) of the High Court Amendment Rules (No 3) 2013 (SR 2013/425).
-- Rule 7.1(5)(d): amended, on 11 November 2013, by [rule 11(2)](../2013/425-high-court-amendment-rules-no-3-2013.md#DLM5618674) of the High Court Amendment Rules (No 3) 2013 (SR 2013/425).
-- Rule 7.1(5)(g): revoked, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
-- Rule 7.1(5)(h): inserted, on 1 January 2015, by [rule 5(3)](../2014/348-high-court-amendment-rules-no-2-2014.md#DLM6312336) of the High Court Amendment Rules (No 2) 2014 (LI 2014/348).
-- Rule 7.1(8): replaced, on 11 November 2013, by [rule 11(3)](../2013/425-high-court-amendment-rules-no-3-2013.md#DLM5618674) of the High Court Amendment Rules (No 3) 2013 (SR 2013/425).
-- Rule 7.1(9): inserted, on 11 November 2013, by [rule 11(3)](../2013/425-high-court-amendment-rules-no-3-2013.md#DLM5618674) of the High Court Amendment Rules (No 3) 2013 (SR 2013/425).
+- Rule 7.1: revoked, on 1 January 2026, by [rule 9](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457818) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM6951586"></a>
 
 #### 7.2 Case management conferences generally
 
-(1) A Judge may hold a case management conference at any time.
-
-(2) A case management conference may be held by a Judge on the Judge's own initiative or on the application of 1 or more of the parties.
-
-(3) At any case management conference, the Judge may give directions to secure the just, speedy, and inexpensive determination of the proceedings, including the fixing of timetables and directing how the hearing or trial is to be conducted.
-
-1908 No 89 Schedule 2 r 7.2 prior to 1 February 2013
-
 <details><summary>Amendment history</summary>
 
-- Rule 7.2: replaced, on 4 February 2013, by [rule 10](../2012/409-high-court-amendment-rules-no-2-2012.md#DLM4894893) of the High Court Amendment Rules (No 2) 2012 (SR 2012/409).
-- Rule 7.2(2): amended, on 1 January 2015, by [rule 6](../2014/348-high-court-amendment-rules-no-2-2014.md#DLM6312337) of the High Court Amendment Rules (No 2) 2014 (LI 2014/348).
+- Rule 7.2: revoked, on 1 January 2026, by [rule 9](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457818) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM6951589"></a>
 
 #### 7.3 First case management review
 
-**Application**
-
-(1) This rule applies unless—
-
-- (a) no statement of defence has been filed in a proceeding; or
-- (b) the proceeding is an appeal that falls within [rule 7.14](#DLM6951616).
-
-**Requirements for joint memorandum or separate memoranda**
-
-(2) Not later than 15 working days after the first statement of defence is filed, the parties must file a joint memorandum or each party must file a separate memorandum addressing the following matters:
-
-- (a) the [Schedule 5](#DLM6953330) matters; and
-- (b) the making of a discovery order under [rule 8.5](#DLM6951731); and
-- (c) the hearing and, if practicable, the disposal of any outstanding interlocutory application; and
-- (d) the fixing of—
-  - (i) a close of pleadings date; and
-  - (ii) a trial or hearing date for a proceeding that is classified as an ordinary defended proceeding and the making of appropriate trial directions; and
-  - (iii) a date and arrangements for any further case management conference, issues conference, or pre-trial conference; and
-- (e) other appropriate matters that the parties have already discussed.
-
-**Requirements for separate memoranda**
-
-(3) The following provisions apply if each party files a separate memorandum:
-
-- (a) the plaintiff must file the first memorandum not later than 15 working days after the statement of defence is filed:
-- (b) the plaintiff’s memorandum must state the plaintiff’s position on each of the matters specified in subclause (2):
-- (c) each other party to the proceeding must, not later than 5 working days after the plaintiff files the first memorandum, file a memorandum stating—
-  - (i) whether the party agrees or disagrees with the plaintiff’s statement on each matter; and
-  - (ii) in each case where the party disagrees, the reasons for disagreeing and the different position that the party contends for on the matter.
-
-(4) Separate memoranda filed under subclause (2) may also address matters that fall within subclause (2)(e).
-
-**Judge’s powers on consideration of memorandum or memoranda**
-
-(5) The Registrar must, as soon practicable after receiving the joint memorandum or separate memoranda, refer the memorandum or memoranda to a Judge to consider whether each document meets the requirements in subclause (2).
-
-(6) The Judge may, if the Judge is satisfied that the memorandum or memoranda meet the requirements in subclause (2),—
-
-- (a) allocate a trial date, in which case the Judge may also give the directions required (if any) to ready the proceeding for trial; or
-- (b) direct that a case management conference or issues conference be held and that there is no requirement for a first case management conference.
-
-(7) A case management conference or issues conference under subclause (6)(b) must be held—
-
-- (a) on the date that the Judge directs; or
-- (b) if the Judge does not give a direction as to the date on which the conference is to be held, within 25 working days after the date on which the Judge directs the Registrar to convene the conference.
-
-(8) *\[Revoked\]*
-
 <details><summary>Amendment history</summary>
 
-- Rule 7.3: replaced, on 1 September 2017, by [rule 13](../2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md#DLM7374023) of the High Court Rules 2016 Amendment Rules (No 2) 2017 (LI 2017/191).
-- Rule 7.3(8): revoked, on 9 April 2020, by [rule 10](../2020/59-high-court-covid-19-preparedness-amendment-rules-2020.md#LMS332639) of the High Court (COVID-19 Preparedness) Amendment Rules 2020 (LI 2020/59).
+- Rule 7.3: revoked, on 1 January 2026, by [rule 9](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457818) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM7438377"></a>
 
 #### 7.3A First case management conference
 
-(1) This rule applies if the Judge, after considering the joint memorandum or separate memoranda under [rule 7.3](#DLM6951589), is not satisfied that the memorandum or memoranda meet the requirements in rule 7.3(2).
+<details><summary>Amendment history</summary>
 
-(2) The Judge may direct the Registrar to convene a first case management conference.
+- Rule 7.3A: revoked, on 1 January 2026, by [rule 9](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457818) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
 
-(3) The Registrar must arrange for the first case management conference to be held not later than 15 working days after the Judge directs the Registrar to convene the conference.
+</details>
 
-(4) The agenda for the first case management conference is the matters specified in [rule 7.3(2)](#DLM6951589).
+*\[Revoked\]*
+
+### Standard directions for ordinary proceedings
 
 <details><summary>Amendment history</summary>
 
-- Rule 7.3A: inserted, on 1 September 2017, by [rule 13](../2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md#DLM7374023) of the High Court Rules 2016 Amendment Rules (No 2) 2017 (LI 2017/191).
+- Heading: inserted, on 1 January 2026, by [rule 10](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457822) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
 
 </details>
 
 <a id="DLM6951595"></a>
 
-#### 7.4 Further case management conferences
+#### 7.4 Standard directions prior to judicial issues conference for ordinary proceedings
 
-(1) The Judge at the first case management conference of any defended proceeding may require a further case management conference or order one on the application of a party.
+(1) Unless a Judge makes alternative directions under subclause (10), the following directions apply.
 
-(2) The agenda for a conference under this rule—
+(2) The directions apply to steps after the following:
 
-- (a) will be set out in the order directing the conference, but a party may add a further matter or matters (if practicable, giving advance notice to the other parties); and
-- (b) will include or adapt the [Schedule 5](#DLM6953330) matters; and
-- (c) may prescribe steps to be taken in preparation for the conference.
+- (a) the date of service of the pleading by the plaintiff:
+- (b) if an affirmative defence is pleaded or a counterclaim is made, the last pleading by a party responding to it.
 
-(3) The parties must file either a joint memorandum or separate memoranda addressing the matters in subclause (2).
+(3) If a party wishes to make an interlocutory application or apply for another matter listed in subclause (8),—
 
-(4) A joint memorandum under subclause (3) must be filed not later than 10 working days before the conference.
+- (a) they must give notice to the other party or parties and the court that they intend to do so no later than 10 working days—
+  - (i) from the date of service of the pleading by the defendant or, if there is more than 1 defendant, the last pleading by a defendant; or
+  - (ii) if an affirmative defence is pleaded or a counterclaim is made, from the date of service of the pleading responding to it or, if more than 1 party is the subject of it, the last pleading by a party responding to it; and
+- (b) they must file the application no later than 15 working days from the date that notice is given; and
+- (c) *see* [rule 7.33(1)](#DLM6951643) for allocation of a hearing date.
 
-(5) The following provisions apply if each party files a separate memorandum under subclause (3):
+(4) If no application is filed under subclause (3)(b), the following directions apply:
 
-- (a) the plaintiff must, not later than 10 working days before the conference, file and serve the first memorandum stating the plaintiff’s position on each of the matters in subclause (2):
-- (b) each other party must, not later than 5 working days after the plaintiff serves the first memorandum, file and serve a memorandum stating—
-  - (i) whether the party agrees or disagrees with the plaintiff’s position on each matter; and
-  - (ii) in each case where the party disagrees, the reasons for disagreeing and the different position that the party contends for on the matter.
+- (a) the plaintiff must serve the following on the defendant no later than 25 working days from the date referred to in subclause (3)(a)(i) or (ii):
+  - (i) factual witness statements (relating to their claim only, not any affirmative defence or counterclaim); and
+  - (ii) a draft chronology of events and facts in [form G 41](#LMS1566583) (a **draft chronology**) that—
+    - (A) refers to all pleaded material facts and any other events or facts of significance they intend to establish by the documentary record; and
+    - (B) includes a corresponding reference to the relevant document or documents in each case; and
+  - (iii) copies of any documents referred to in a witness statement or the draft chronology that were not disclosed in initial disclosure:
+- (b) the defendant must then serve the witness statements, draft chronology, and documents described in paragraph (a)(i) to (iii), including for any affirmative defence pleaded or counterclaim made, no later than 45 working days from the date they receive the plaintiff's evidence and draft chronology:
+- (c) if an affirmative defence is pleaded or a counterclaim is made, any party that is the subject of it must serve the documents described in paragraph (a)(i) to (iii) relating to the affirmative defence or counterclaim no later than 25 working days from the date they receive the defendant’s evidence and draft chronology.
 
-(6) [Rule 7.3(5) to (8)](#DLM6951589) applies to any memorandum filed under subclause (3), with any necessary modifications.
+(5) In the case of subclause (4)(c), the party—
+
+- (a) may amend the draft chronology, served previously by them under subclause (4)(a) or (b), to respond to the affirmative defence or counterclaim; and
+- (b) may serve new witness statements relating to the affirmative defence or counterclaim.
+
+(6) For proceedings with multiple parties,—
+
+- (a) if there is more than 1 plaintiff or defendant, the references to the plaintiff or the defendant in this rule apply to each of them:
+- (b) if there are 1 or more third or other parties, the references to the defendant in this rule apply to each of them.
+
+(7) The parties referred to in subclause (6) include any party joined to the proceeding by a decision on an interlocutory application.
+
+(8) The matters referred to in subclause (3) are the following:
+
+- (a) to strike out or add a party under [rule 4.56](#DLM6951374):
+- (b) for security of costs under [rule 5.45](#DLM6951460):
+- (c) applications concerning a protest to jurisdiction under [rule 5.49](#DLM6951468):
+- (d) for summary judgment under [Part 12](#DLM6952068) (including an application for leave, if required):
+- (e) to dismiss or stay without trial (strike out) under [rule 15.1](#DLM6952139) or the inherent jurisdiction.
+
+(9) If any interlocutory applications under subclause (3) need to be determined, the 25 working days in subclause (4)(a) run from the date of the last decision on an interlocutory application unless directed otherwise by a Judge.
+
+(10) A party may apply to the court to request alternative directions to those provided in this rule. A Judge may give alternative directions if satisfied that this will best achieve the overriding objective in [rule 1.2](#DLM6951105).
+
+(11) The plaintiff must advise the Registrar once all evidence and chronologies have been served by the parties but must confer with the other party or parties before doing so. The Registrar must then schedule a judicial issues conference. (However, *see* [rule 7.5C](#LMS1566399) for case management conferences.)
 
 <details><summary>Amendment history</summary>
 
-- Rule 7.4: replaced, on 24 July 2020, by [rule 6](../2020/125-high-court-amendment-rules-2020.md#LMS361271) of the High Court Amendment Rules 2020 (LI 2020/125).
+- Rule 7.4: replaced, on 1 January 2026, by [rule 10](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457822) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+
+</details>
+
+### Judicial conferences (judicial issues conferences and case management conferences)
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 January 2026, by [rule 11](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457829) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
 
 </details>
 
 <a id="DLM6951598"></a>
 
-#### 7.5 Issues conferences
+#### 7.5 Judicial issues conference for defended ordinary proceedings
 
-(1) The Judge may at any time, on the Judge's own initiative or if the parties agree, order an issues conference for any defended proceeding to advance the identification and refinement of the issues, and set the date and agenda for that issues conference.
+(1) A judicial issues conference must take place for all defended ordinary proceedings unless subclause (2) applies.
 
-(2) The Judge may issue a direction before an issues conference that requires the attendance at the conference of all or any of the following:
+(2) A Judge may determine that a judicial issues conference is not required in a particular case or cases and give alternative directions to best achieve the overriding objective in [rule 1.2](#DLM6951105) on—
+
+- (a) application by a party:
+- (b) their own initiative.
+
+(3) The parties and their solicitors and counsel have a duty to co-operate when preparing for and participating in a judicial issues conference and, when doing so, must have regard to the purposes of the conference set out in subclause (4).
+
+(4) The purposes of a judicial issues conference are to—
+
+- (a) identify the issues in the case, including issues that may be dispositive, and the position of the parties on those issues; and
+- (b) taking into account the overriding objective in [rule 1.2](#DLM6951105), consider—
+  - (i) the procedural requirements for the fair disposition of the case; and
+  - (ii) whether it is appropriate to seek to resolve the proceeding by alternative means, for example, by mediation.
+
+(5) A Judge may issue a direction before a judicial issues conference requiring the attendance at the conference of all or any of the following:
 
 - (a) instructing solicitors:
 - (b) all counsel engaged:
-- (c) the parties (or, in the case of corporate parties, their senior officers or authorised representatives).
+- (c) the parties (or, in the case of corporate parties, 1 or more of their senior officers or authorised representatives).
 
-(3) If any conflict arises between the pleadings and the issues as identified and refined before or at an issues conference, the pleadings prevail.
+(6) At a judicial issues conference, a Judge may give any directions they consider appropriate for the proceeding that will best achieve the overriding objective in [rule 1.2](#DLM6951105).
 
-1908 No 89 Schedule 2 r 7.3 prior to 1 February 2013
+(7) A Judge may direct that a further judicial issues conference take place.
 
 <details><summary>Amendment history</summary>
 
-- Rule 7.5: replaced, on 4 February 2013, by [rule 10](../2012/409-high-court-amendment-rules-no-2-2012.md#DLM4894893) of the High Court Amendment Rules (No 2) 2012 (SR 2012/409).
+- Rule 7.5: replaced, on 1 January 2026, by [rule 11](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457829) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+
+</details>
+
+<a id="LMS1566335"></a>
+
+#### 7.5A Agenda for judicial issues conference
+
+Unless a Judge directs otherwise, the agenda for the judicial issues conference is the following:
+
+- (a) identifying the issues and the position of the parties on those issues, including—
+  - (i) whether any amendment to the pleadings is appropriate:
+  - (ii) whether any supplementary witness statements are needed (*see* [rule 9.8](#DLM6951850)):
+- (b) whether any steps should be taken to settle the dispute by means of facilitation, mediation, or otherwise, and, if not,—
+  - (i) why this is the case:
+  - (ii) whether there are any steps that can be taken to maximise the chances the dispute might be able to be settled by means of facilitation, mediation, or otherwise:
+  - (iii) whether any steps should be taken to minimise the matters in dispute through facilitation, mediation, or otherwise:
+- (c) the nature of any significant facts that are disputed between the parties:
+- (d) whether any further disclosure is needed (*see* [rule 8.4A](#LMS1566379)):
+- (e) resolving, or timetabling and deciding the mode of hearing for, any interlocutory matters:
+- (f) whether there are any issues of tikanga raised in the proceedings, and what steps should be taken as a consequence:
+- (g) whether any expert evidence is to be relied upon and, if so, identifying the particular topics on which that evidence will be directed, timetabling expert witness statements, setting a date for an experts conference, timetabling joint expert statements, and the sequencing of the evidence at trial (*see* [rules 9.1A(3)](#LMS1566392), [9.36AAA](#LMS1567335), [9.36](#DLM6951893), and [9.43 to 9.46](#DLM6951902)):
+- (h) the manner and timing for finalising the parties’ draft chronologies under [rule 9.2](#DLM6951834) and combining these into a merged chronology for trial under [rule 9.9](#DLM6951852):
+- (i) preparing the common bundle (*see* [rules 9.2](#DLM6951834) and [9.4](#DLM6951839)), whether it will be an electronic bundle, and when it must be served (*see* [rule 9.3](#DLM6951837)):
+- (j) whether the proceedings can be set down for trial and, if so, allocation of key dates (*see* [rule 7.6](#DLM6951600)):
+- (k) categorising the proceedings for cost purposes under [rule 14.3](#DLM6952106):
+- (l) the requirements for trial, including—
+  - (i) the time required for trial, including closing submissions:
+  - (ii) the time required for reading days:
+  - (iii) any electronic requirements.
+
+<details><summary>Amendment history</summary>
+
+- Rule 7.5A: inserted, on 1 January 2026, by [rule 11](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457829) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+
+</details>
+
+<a id="LMS1566338"></a>
+
+#### 7.5B What parties must do before judicial issues conference
+
+(1) Unless directed otherwise by a Judge, the following directions apply:
+
+- (a) the plaintiff must file and serve the following no later than 10 working days before the conference:
+  - (i) a position paper:
+  - (ii) a bundle of the key materials that they wish to refer to at the conference:
+  - (iii) a draft timetable for trial:
+- (b) the defendant and any other party must file and serve the following no later than 5 working days before the conference:
+  - (i) a position paper:
+  - (ii) a bundle of the key materials that they wish to refer to at the conference.
+
+(2) A position paper must—
+
+- (a) explain the party’s case and what is required to fairly address it:
+- (b) state what directions they seek at the conference.
+
+(3) A position paper may not exceed 10 pages.
+
+(4) The plaintiff must seek input from the defendant when preparing the draft timetable for trial.
+
+(5) If a defendant or another party disagrees with the draft timetable for trial, they must set out their reasons in a memorandum filed with their position paper.
+
+(6) Each party must advise the Registrar of the number of persons attending for that party no later than 5 working days before the conference.
+
+(7) If there is more than 1 plaintiff or defendant, the references to the plaintiff or the defendant in subclause (1) apply to each of them.
+
+(8) If there are 1 or more third or other parties, the reference to the defendant in subclause (1) applies to each of them.
+
+<details><summary>Amendment history</summary>
+
+- Rule 7.5B: inserted, on 1 January 2026, by [rule 11](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457829) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+
+</details>
+
+<a id="LMS1566399"></a>
+
+#### 7.5C Case management conferences for ordinary proceedings
+
+The court may on its own initiative or on application by a party direct that a case management conference be scheduled.
+
+<details><summary>Amendment history</summary>
+
+- Rule 7.5C: inserted, on 1 January 2026, by [rule 11](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457829) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+
+</details>
+
+### Other case management provisions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 January 2026, by [rule 11](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457829) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
 
 </details>
 
@@ -4499,9 +4634,9 @@ This subpart (which contains rules on service out of New Zealand) does not apply
 
 #### 7.6 Allocation of key dates
 
-(1) If it appears to the Judge at the first case management conference that a proceeding can be readied for hearing or trial, the Judge must immediately allocate a date for hearing or trial.
+(1) If it appears to the Judge at a judicial conference that a proceeding can be readied for hearing or trial, the Judge must immediately allocate a date for hearing or trial.
 
-(2) If a proceeding has not been allocated a hearing or trial date at the first case management conference, the Judge must allocate a date for its hearing or trial when the Judge is satisfied that it can be readied for hearing or trial.
+(2) If a proceeding has not been allocated a hearing or trial date at a judicial conference, the Judge must allocate a date for its hearing or trial when the Judge is satisfied that it can be readied for hearing or trial.
 
 (3) A proceeding can be readied for hearing or trial for the purpose of subclauses (1) and (2) if it is reasonably anticipated that it will be able to proceed to hearing or trial without the need for—
 
@@ -4523,6 +4658,8 @@ This subpart (which contains rules on service out of New Zealand) does not apply
 <details><summary>Amendment history</summary>
 
 - Rule 7.6: replaced, on 4 February 2013, by [rule 10](../2012/409-high-court-amendment-rules-no-2-2012.md#DLM4894893) of the High Court Amendment Rules (No 2) 2012 (SR 2012/409).
+- Rule 7.6(1): amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+- Rule 7.6(2): amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
 - Rule 7.6(4A): inserted, on 1 September 2017, by [rule 14](../2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md#DLM7374026) of the High Court Rules 2016 Amendment Rules (No 2) 2017 (LI 2017/191).
 
 </details>
@@ -4561,11 +4698,12 @@ This subpart (which contains rules on service out of New Zealand) does not apply
 - (d) whether it will be helpful to direct the provision of lists of enactments and cases likely to be referred to:
 - (e) whether any oral evidence direction should be made under [rule 9.10](#DLM6951854).
 
-(3) The Judge at a pre-trial conference may give directions to secure the just, speedy, and inexpensive determination of the proceeding, including directions as to how the hearing or trial is to be conducted.
+(3) The Judge at a pre-trial conference may give directions that they consider will best achieve the overriding objective in [rule 1.2](#DLM6951105), including directions as to how the hearing or trial is to be conducted.
 
 <details><summary>Amendment history</summary>
 
 - Rule 7.8: replaced, on 4 February 2013, by [rule 10](../2012/409-high-court-amendment-rules-no-2-2012.md#DLM4894893) of the High Court Amendment Rules (No 2) 2012 (SR 2012/409).
+- Rule 7.8(3): amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
 
 </details>
 
@@ -4573,19 +4711,13 @@ This subpart (which contains rules on service out of New Zealand) does not apply
 
 #### 7.9 Cancellation of conference
 
-A Judge may cancel a case management or issues conference if, after reading the memoranda prepared for the conference, the Judge is satisfied that the parties have achieved the goals of this subpart and, in particular, that they have—
-
-- (a) identified, defined, and refined the issues requiring judicial resolution; and
-- (b) completed all steps needed to prepare the proceeding for hearing or trial; and
-- (c) devised an efficient way of conducting the hearing or trial that is proportionate to the subject matter.
-
-1908 No 89 Schedule 2 r 7.6 prior to 1 February 2013
-
 <details><summary>Amendment history</summary>
 
-- Rule 7.9: replaced, on 4 February 2013, by [rule 10](../2012/409-high-court-amendment-rules-no-2-2012.md#DLM4894893) of the High Court Amendment Rules (No 2) 2012 (SR 2012/409).
+- Rule 7.9: revoked, on 1 January 2026, by [rule 39](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457887) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM6951608"></a>
 
@@ -4609,13 +4741,15 @@ A Judge may cancel a case management or issues conference if, after reading the 
 
 The Registrar must—
 
-- (a) arrange the date of the first case management conference under [rule 7.3(2)](#DLM6951589):
-- (b) remind parties or their counsel of the timetable obligations associated with any case management or pre-trial conference:
+- (a) *\[Revoked\]*
+- (b) remind parties or their counsel of the timetable obligations associated with any judicial or pre-trial conference:
 - (c) communicate with parties or their counsel who have a duty to file a memorandum or other documents and remind them of that duty.
 
 <details><summary>Amendment history</summary>
 
 - Rule 7.11: replaced, on 4 February 2013, by [rule 10](../2012/409-high-court-amendment-rules-no-2-2012.md#DLM4894893) of the High Court Amendment Rules (No 2) 2012 (SR 2012/409).
+- Rule 7.11(a): revoked, on 1 January 2026, by [rule 39](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457887) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+- Rule 7.11(b): amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
 
 </details>
 
@@ -4626,13 +4760,14 @@ The Registrar must—
 The Registrar must cause the following lists to be kept:
 
 - (a) a list of proceedings that have been allocated a hearing or trial date under [rule 7.6(1) or (2)](#DLM6951600); and
-- (b) a list of proceedings that have had their first case management conference but have not been allocated a date for hearing or trial.
+- (b) a list of proceedings that have had a judicial conference but have not been allocated a date for hearing or trial.
 
 1908 No 89 Schedule 2 r 7.15 prior to 1 February 2013
 
 <details><summary>Amendment history</summary>
 
 - Rule 7.12: replaced, on 4 February 2013, by [rule 10](../2012/409-high-court-amendment-rules-no-2-2012.md#DLM4894893) of the High Court Amendment Rules (No 2) 2012 (SR 2012/409).
+- Rule 7.12(b): amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
 
 </details>
 
@@ -4704,7 +4839,7 @@ The Registrar must cause the following lists to be kept:
 - (d) in the case of an appeal under [Part 26](#DLM6952796),—
   - (i) as to the preparation of the record in accordance with [rule 26.10](#DLM6952818) or in any other manner the Judge thinks fit:
   - (ii) as to the transcription of the evidence in accordance with [rule 26.11](#DLM6952819):
-- (e) on any other matter for the purpose of best securing the just, speedy, and inexpensive determination of the appeal.
+- (e) on any other matter for the purpose of best achieving the overriding objective in [rule 1.2](#DLM6951105).
 
 (2) In the case of an appeal or reference by way of case stated under [Part 21](#DLM6952478), this rule and [rule 7.14](#DLM6951616) apply as if the appeal or reference were an appeal under [Part 20](#DLM6952429), except that the references in rule 7.14(5) and (6) to [Schedule 6](#DLM6953337) must be read as references to [Schedule 7](#DLM6953340).
 
@@ -4713,6 +4848,7 @@ The Registrar must cause the following lists to be kept:
 <details><summary>Amendment history</summary>
 
 - Rule 7.15: replaced, on 4 February 2013, by [rule 10](../2012/409-high-court-amendment-rules-no-2-2012.md#DLM4894893) of the High Court Amendment Rules (No 2) 2012 (SR 2012/409).
+- Rule 7.15(1)(e): amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
 
 </details>
 
@@ -4751,11 +4887,12 @@ If either party to a proceeding to which [section 16](../../../act/public/2016/4
 
 (5) A memorandum must address the issues set out in [Schedule 10](#DLM6953404).
 
-(6) At a case management conference, the Judge holding the conference will make orders and give directions relating to the proceeding.
+(6) At a case management conference, the Judge holding the conference will make orders and give directions relating to the proceeding that they consider will best achieve the overriding objective in [rule 1.2](#DLM6951105).
 
 <details><summary>Amendment history</summary>
 
 - Rule 7.17: replaced, on 1 January 2015, by [rule 7](../2014/348-high-court-amendment-rules-no-2-2014.md#DLM6312338) of the High Court Amendment Rules (No 2) 2014 (LI 2014/348).
+- Rule 7.17(6): amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
 
 </details>
 
@@ -4980,21 +5117,41 @@ An admission of a fact expressly made only for the purpose of an application bin
 
 <a id="DLM6951643"></a>
 
-#### 7.33 Allocation of hearing date
+#### 7.33 Hearing of interlocutory applications
 
-On or following the filing of an application (other than an application without notice), the Registrar must allocate a hearing date for the application.
+(1) If an application is made of the kind referred to in [rule 7.4(8)](#DLM6951595), the Registrar must allocate a date for an in-person hearing of the application.
 
-1908 No 89 Schedule 2 r 242(1)
+(2) If an application is made following, and in accordance with directions made at, a judicial issues conference, the Registrar must proceed in accordance with those directions.
+
+(3) In the case of an application not provided for in subclauses (1) and (2), the court must determine whether a hearing of the application is required or whether it will be determined on the papers.
+
+(4) When making a decision under subclause (3), the court must consider which option will best achieve the overriding objective in [rule 1.2](#DLM6951105).
+
+(5) The standard time for the hearing of an interlocutory application is 2 hours, except for applications that fall within subclause (1) or if a Judge directs otherwise.
+
+(6) This rule and [rule 7.34](#DLM6951644) are subject to [rule 7.36](#DLM6951646), which requires every application for summary judgment to be heard in open court.
+
+<details><summary>Amendment history</summary>
+
+- Rule 7.33: replaced, on 1 January 2026, by [rule 12](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457832) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+
+</details>
 
 <a id="DLM6951644"></a>
 
 #### 7.34 Mode of hearing
 
-(1) An interlocutory application for which a hearing is required must be heard in chambers unless a Judge otherwise directs.
+(1) An interlocutory application for which a hearing is required and that does not fall within [rule 7.33(1)](#DLM6951643) must be heard in chambers and may be heard remotely in accordance with the [Courts (Remote Participation) Act 2010](../../../act/public/2010/94-courts-remote-participation-act-2010.md#DLM2600700).
 
-(2) On the Judge’s own initiative or on the application of 1 or more of the parties, the Judge may conduct a hearing in chambers by telephone or video link.
+(2) However, for any interlocutory application referred to in [rule 7.33](#DLM6951643) for which a mode of hearing has been set, a party may request in writing to the court for an alternative mode of hearing if they do so no less than 5 working days before the allocated hearing date for a Judge to approve that alternative mode of hearing.
 
-1908 No 89 Schedule 2 r 251(2), (3), (5)
+(3) A Judge may accept an application under subclause (2) at a later time if the Judge considers there is good reason for the delay in making the application.
+
+<details><summary>Amendment history</summary>
+
+- Rule 7.34: replaced, on 1 January 2026, by [rule 12](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457832) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+
+</details>
 
 <a id="DLM6951645"></a>
 
@@ -5008,24 +5165,27 @@ Particulars of the hearing in chambers of an interlocutory application or of the
 
 #### 7.36 Application for summary judgment to be heard in open court
 
-Despite [rule 7.34(1)](#DLM6951644), every application for summary judgment must be heard in open court.
+Every application for summary judgment must be heard in open court.
 
 1908 No 89 Schedule 2 r 251(1)
+
+<details><summary>Amendment history</summary>
+
+- Rule 7.36: amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+
+</details>
 
 <a id="DLM6951647"></a>
 
 #### 7.37 No hearing required if respondents consent or do not oppose
 
-(1) Subclause (2) applies if each respondent to an interlocutory application has stated on the application or in a memorandum filed in the court that the respondent consents to, or does not oppose, the orders sought in the application.
+<details><summary>Amendment history</summary>
 
-(2) A Judge may—
+- Rule 7.37: revoked, on 1 January 2026, by [rule 39](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457887) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
 
-- (a) make the orders sought without holding a hearing; or
-- (b) direct that the application be heard on the hearing date allocated under [rule 7.33](#DLM6951643).
+</details>
 
-(3) If the Judge makes the orders without holding a hearing, the Registrar must promptly advise the parties of the orders made and the cancellation of the hearing date.
-
-1908 No 89 Schedule 2 r 250(1), (2)
+*\[Revoked\]*
 
 <a id="DLM6951648"></a>
 
@@ -5033,9 +5193,15 @@ Despite [rule 7.34(1)](#DLM6951644), every application for summary judgment must
 
 (1) If a hearing of an interlocutory application is held, a respondent need not attend the hearing if the respondent consents to, or does not oppose, the application and has notified the court in writing.
 
-(2) Subclause (1) does not apply if, on the hearing date allocated for the interlocutory application, a case management conference is also due to be held.
+(2) Subclause (1) does not apply if, on the hearing date allocated for the interlocutory application, a judicial conference is also due to be held.
 
 1908 No 89 Schedule 2 r 250(3), (4)
+
+<details><summary>Amendment history</summary>
+
+- Rule 7.38(2): amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+
+</details>
 
 <a id="DLM6951649"></a>
 
@@ -5108,7 +5274,7 @@ Despite [rule 7.34(1)](#DLM6951644), every application for summary judgment must
 
 - (a) all parties interested consent to the order sought; or
 - (b) these rules permit the application to be made without filing a notice of the application; or
-- (c) the order sought has been outlined in a memorandum filed for a case management conference, and no party will be unduly prejudiced by the absence of a formal notice of the application; or
+- (c) the order sought has been outlined in a position paper filed for a judicial issues conference or a memorandum filed for a case management conference, and no party will be unduly prejudiced by the absence of a formal notice of the application; or
 - (d) because of the nature of the order sought, no party will be unduly prejudiced by the absence of a formal notice.
 
 (2) If the Judge agrees to hear an oral application, the Judge may make any interlocutory order or grant any interlocutory relief the Judge could have made or granted on a formal notice of the application.
@@ -5116,6 +5282,12 @@ Despite [rule 7.34(1)](#DLM6951644), every application for summary judgment must
 (3) This rule overrides [rule 7.19](#DLM6951628).
 
 1908 No 89 Schedule 2 r 254
+
+<details><summary>Amendment history</summary>
+
+- Rule 7.41(1)(c): amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+
+</details>
 
 <a id="DLM6951653"></a>
 
@@ -5265,9 +5437,9 @@ A Judge may make an interlocutory order subject to any just terms or conditions,
 
 <a id="DLM6951662"></a>
 
-#### 7.48 Enforcement of interlocutory order
+#### 7.48 Enforcement of orders and requirements of rules
 
-(1) If a party (the **party in default**) fails to comply with an interlocutory order or any requirement imposed by or under [subpart 1](#DLM6951567) of Part 7 (case management), a Judge may, subject to any express provision of these rules, make any order that the Judge thinks just.
+(1) If a party (the **party in default**) fails to comply with an order or a requirement imposed by or under [subpart 1](#DLM6951567) of Part 7 or [Part 8](#DLM6951713), the Judge may, subject to any express provision of these rules, make any order the Judge thinks just.
 
 (2) The Judge may, for example, order—
 
@@ -5289,7 +5461,8 @@ A Judge may make an interlocutory order subject to any just terms or conditions,
 
 <details><summary>Amendment history</summary>
 
-- Rule 7.48(1): replaced, on 4 February 2013, by [rule 11](../2012/409-high-court-amendment-rules-no-2-2012.md#DLM4895515) of the High Court Amendment Rules (No 2) 2012 (SR 2012/409).
+- Rule 7.48 heading: replaced, on 1 January 2026, by [rule 13(1)](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457834) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+- Rule 7.48(1): replaced, on 1 January 2026, by [rule 13(2)](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457834) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
 - Rule 7.48(2)(d): amended, on 26 August 2020, by [rule 4(1)](../2020/124-high-court-contempt-of-court-amendment-rules-2020.md#LMS355443) of the High Court (Contempt of Court) Amendment Rules 2020 (LI 2020/124).
 - Rule 7.48(3): replaced, on 26 August 2020, by [rule 4(2)](../2020/124-high-court-contempt-of-court-amendment-rules-2020.md#LMS355443) of the High Court (Contempt of Court) Amendment Rules 2020 (LI 2020/124).
 
@@ -5878,7 +6051,7 @@ When an application is made under [rule 7.69](#DLM6951691), a Judge may give any
 (3) Subclause (1) does not apply to—
 
 - (a) an application for an interim payment under [subpart 5](#DLM6951688):
-- (b) an application for discovery under [subpart 3](#DLM6951823) of Part 8:
+- (b) an application for disclosure under [Part 8](#DLM6951713):
 - (c) an application in relation to evidence under [Part 9](#DLM6951829):
 - (d) an application for a freezing order under [Part 32](#DLM6953028).
 
@@ -5890,27 +6063,30 @@ When an application is made under [rule 7.69](#DLM6951691), a Judge may give any
 
 <details><summary>Amendment history</summary>
 
+- Rule 7.81(3)(b): amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
 - Rule 7.81(6): inserted, on 11 October 2013, by [rule 16](../2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502017) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
 
 </details>
 
 <a id="DLM6951713"></a>
 
-## Part 8 Discovery and inspection and interrogatories
+## Part 8 Disclosure and interrogatories
 
 <details><summary>Amendment history</summary>
 
 - Part 8: replaced, on 1 February 2012, by [rule 4](../2011/351-high-court-amendment-rules-no-2-2011.md#DLM4047947) of the High Court Amendment Rules (No 2) 2011 (SR 2011/351).
+- Part 8 heading: amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
 
 </details>
 
 <a id="DLM6951715"></a>
 
-### Subpart 1 Discovery and inspection
+### Subpart 1 Disclosure and inspection
 
 <details><summary>Amendment history</summary>
 
 - Part 8 subpart 1: replaced, on 1 February 2012, by [rule 4](../2011/351-high-court-amendment-rules-no-2-2011.md#DLM4047947) of the High Court Amendment Rules (No 2) 2011 (SR 2011/351).
+- Subpart 1 heading: amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
 
 </details>
 
@@ -5918,39 +6094,33 @@ When an application is made under [rule 7.69](#DLM6951691), a Judge may give any
 
 #### 8.1 Interpretation
 
-In this subpart,—
-
-**discovery order** means an order that requires each party to a proceeding to discover the existence of documents to every other party
-
-**standard discovery** means discovery that complies with [rule 8.7](#DLM6951737)
-
-**tailored discovery** means discovery that complies with [rule 8.8](#DLM6951739).
-
 <details><summary>Amendment history</summary>
 
-- Rule 8.1: replaced, on 1 February 2012, by [rule 4](../2011/351-high-court-amendment-rules-no-2-2011.md#DLM4047947) of the High Court Amendment Rules (No 2) 2011 (SR 2011/351).
+- Rule 8.1: revoked, on 1 January 2026, by [rule 39](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457887) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM6951725"></a>
 
 #### 8.2 Co-operation
 
-(1) The parties must co-operate to ensure that the processes of discovery and inspection are—
+(1) The parties must co-operate to ensure that the process of disclosure is conducted in accordance with the overriding objective in [rule 1.2](#DLM6951105) and, in particular, is—
 
-- (a) proportionate to the subject matter of the proceeding; and
+- (a) appropriately focused and proportionate to the subject matter of the proceeding; and
 - (b) facilitated by agreement on practical arrangements.
 
 (2) The parties must, when appropriate,—
 
-- (a) consider options to reduce the scope and burden of discovery; and
-- (b) achieve reciprocity in the electronic format and processes of discovery and inspection; and
+- (a) consider options to focus the scope of disclosure; and
+- (b) achieve reciprocity in the electronic format and processes of disclosure; and
 - (c) ensure technology is used efficiently and effectively; and
-- (d) employ a format compatible with the subsequent preparation of an electronic bundle of documents for use at trial.
+- (d) agree on and employ a format compatible with the subsequent preparation of an electronic bundle of documents for use at trial.
 
 <details><summary>Amendment history</summary>
 
-- Rule 8.2: replaced, on 1 February 2012, by [rule 4](../2011/351-high-court-amendment-rules-no-2-2011.md#DLM4047947) of the High Court Amendment Rules (No 2) 2011 (SR 2011/351).
+- Rule 8.2: replaced, on 1 January 2026, by [rule 14](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457836) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
 
 </details>
 
@@ -5958,13 +6128,15 @@ In this subpart,—
 
 #### 8.3 Preservation of documents
 
-(1) As soon as a proceeding is reasonably contemplated, a party or prospective party must take all reasonable steps to preserve documents that are, or are reasonably likely to be, discoverable in the proceeding.
+(1) As soon as a proceeding is reasonably contemplated, a party or prospective party must take all reasonable steps to preserve documents that are, or are reasonably likely to be, subject to disclosure obligations under these rules.
 
-(2) Without limiting the generality of subclause (1), documents in electronic form which are potentially discoverable must be preserved in readily retrievable form even if they would otherwise be deleted in the ordinary course of business.
+(2) Without limiting the generality of subclause (1), documents in electronic form which are potentially subject to disclosure obligations must be preserved in readily retrievable form even if they would otherwise be deleted in the ordinary course of business.
 
 <details><summary>Amendment history</summary>
 
 - Rule 8.3: replaced, on 1 February 2012, by [rule 4](../2011/351-high-court-amendment-rules-no-2-2011.md#DLM4047947) of the High Court Amendment Rules (No 2) 2011 (SR 2011/351).
+- Rule 8.3(1): amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+- Rule 8.3(2): amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
 
 </details>
 
@@ -5972,19 +6144,30 @@ In this subpart,—
 
 #### 8.4 Initial disclosure
 
-(1) After filing a pleading, a party must, unless subclause (2) applies, serve on the other parties, at the same time as the service of that pleading, a bundle consisting of—
+(1) Unless a Judge directs otherwise, a party to an ordinary proceeding must, at the same time as serving its first substantive pleading, serve on the other parties a bundle of documents verified by affidavit that complies with [rule 8.15(2)](#DLM6951757) and contains copies of all of the following documents that are in the party’s control:
 
-- (a) all the documents referred to in that pleading; and
-- (b) any additional principal documents in the filing party's control that that party has used when preparing the pleading and on which that party intends to rely at the trial or hearing.
+- (a) all the documents referred to in that pleading:
+- (b) any additional principal documents—
+  - (i) that they have used when preparing the pleading:
+  - (ii) on which they presently intend to rely at the trial or hearing:
+- (c) all adverse documents.
 
-(2) A party need not comply with subclause (1) if—
+(1A) An **adverse document** that must be disclosed under this rule is a document that—
 
-- (a) the circumstances make it impossible or impracticable to comply with subclause (1); and
-- (b) a certificate to that effect, setting out the reasons why compliance is impossible or impracticable, and signed by counsel for that party, is filed and served at the same time as the pleading.
+- (a) contains information that—
+  - (i) is adverse to the case of the party giving disclosure or another party’s case; or
+  - (ii) supports the case of another party; and
+- (b) the party giving disclosure—
+  - (i) knows the document exists; or
+  - (ii) has good reason to believe the document exists.
 
-(3) A party acting under subclause (2) must, unless the other parties agree that initial disclosure is not required, or that a longer period is acceptable, either serve the bundle referred to in subclause (1) within 10 working days from the service of the pleading or apply for a variation of that requirement within that period.
+(1B) A party must take reasonable steps to check for the existence of adverse documents.
 
-(4) If a party fails to comply with subclause (1) or (3), a Judge may make any of the orders specified in [rule 7.48](#DLM6951662).
+(2) *\[Revoked\]*
+
+(3) *\[Revoked\]*
+
+(4) If a party fails to comply with subclauses (1) to (1B), a Judge may make any of the orders specified in [rule 7.48](#DLM6951662).
 
 (5) Despite subclause (1), a party does not need to disclose any document in which the party claims privilege or that a party claims to be confidential.
 
@@ -5997,14 +6180,47 @@ In this subpart,—
 
 (8) The bundle of documents may be served either electronically or as a bundle of copies in hard copy form.
 
-(9) If an amended pleading is filed prior to the making of a discovery order, this rule applies to that amended pleading if it either—
+(9) If an amended pleading is filed, this rule applies to that amended pleading if it either—
 
 - (a) refers to documents not referred to in any earlier pleading filed by the party who files the amended pleading; or
 - (b) pleads additional facts.
 
+(10) *See* [rule 8.18](#DLM6951763) for continuing obligations to give disclosure.
+
 <details><summary>Amendment history</summary>
 
 - Rule 8.4: replaced, on 1 February 2012, by [rule 4](../2011/351-high-court-amendment-rules-no-2-2011.md#DLM4047947) of the High Court Amendment Rules (No 2) 2011 (SR 2011/351).
+- Rule 8.4(1): replaced, on 1 January 2026, by [rule 15(1)](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457838) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+- Rule 8.4(1A): inserted, on 1 January 2026, by [rule 15(1)](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457838) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+- Rule 8.4(1B): inserted, on 1 January 2026, by [rule 15(1)](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457838) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+- Rule 8.4(2): repealed, on 1 January 2026, by [rule 15(1)](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457838) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+- Rule 8.4(3): repealed, on 1 January 2026, by [rule 15(1)](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457838) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+- Rule 8.4(4): amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+- Rule 8.4(9): amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+- Rule 8.4(10): inserted, on 1 January 2026, by [rule 15(2)](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457838) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+
+</details>
+
+<a id="LMS1566379"></a>
+
+#### 8.4A Further disclosure
+
+(1) The parties may agree on what (if any) further disclosure is given.
+
+(2) A party may request that specific documents be disclosed to them by another party if the first party has good reason to believe that the documents exist, are relevant and material, and have not been provided under disclosure.
+
+(3) A party who receives a request for further disclosure of specific documents must respond to that request in accordance with the duty of co-operation in [rule 8.2](#DLM6951725).
+
+(4) Despite subclauses (1) to (3), a Judge may, if satisfied that this will best achieve the overriding objective in [rule 1.2](#DLM6951105), do either or both of the following:
+
+- (a) order further disclosure at any time:
+- (b) direct a party to search or make further checks for relevant and material documents.
+
+(5) If further disclosure is ordered, the Judge may also order that an affidavit verifying that disclosure be provided in a form directed by the Judge. (However, *see* [rules 8.15(1)(b)](#DLM6951757) and [8.16](#DLM6951759).)
+
+<details><summary>Amendment history</summary>
+
+- Rule 8.4A: inserted, on 1 January 2026, by [rule 16](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457840) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
 
 </details>
 
@@ -6012,164 +6228,113 @@ In this subpart,—
 
 #### 8.5 Discovery orders
 
-(1) A Judge must make a discovery order for a proceeding unless he or she considers that the proceeding can be justly disposed of without any discovery.
-
-(2) An order under subclause (1) must be made at the first case management review that is held for the proceeding under [rule 7.3](#DLM6951589), unless there is good reason for making the order later.
-
-(3) *\[Revoked\]*
-
 <details><summary>Amendment history</summary>
 
-- Rule 8.5: replaced, on 1 February 2012, by [rule 4](../2011/351-high-court-amendment-rules-no-2-2011.md#DLM4047947) of the High Court Amendment Rules (No 2) 2011 (SR 2011/351).
-- Rule 8.5 heading: amended, on 7 April 2022, by [rule 10(1)](../2022/59-high-court-amendment-rules-2022.md#LMS649889) of the High Court Amendment Rules 2022 (SL 2022/59)
-- Rule 8.5(1): amended, on 4 February 2013, by [rule 13(1)](../2012/409-high-court-amendment-rules-no-2-2012.md#DLM4895517) of the High Court Amendment Rules (No 2) 2012 (SR 2012/409).
-- Rule 8.5(2): amended, on 7 April 2022, by [rule 10(2)](../2022/59-high-court-amendment-rules-2022.md#LMS649889) of the High Court Amendment Rules 2022 (SL 2022/59)
-- Rule 8.5(3): revoked, on 4 February 2013, by [rule 13(2)](../2012/409-high-court-amendment-rules-no-2-2012.md#DLM4895517) of the High Court Amendment Rules (No 2) 2012 (SR 2012/409).
+- Rule 8.5: revoked, on 1 January 2026, by [rule 39](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457887) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM6951735"></a>
 
 #### 8.6 Two kinds of discovery
 
-Discovery orders made under this subpart may direct either—
-
-- (a) standard discovery; or
-- (b) tailored discovery.
-
 <details><summary>Amendment history</summary>
 
-- Rule 8.6: replaced, on 1 February 2012, by [rule 4](../2011/351-high-court-amendment-rules-no-2-2011.md#DLM4047947) of the High Court Amendment Rules (No 2) 2011 (SR 2011/351).
+- Rule 8.6: revoked, on 1 January 2026, by [rule 39](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457887) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM6951737"></a>
 
 #### 8.7 Standard discovery
 
-Standard discovery requires each party to disclose the documents that are or have been in that party's control and that are—
-
-- (a) documents on which the party relies; or
-- (b) documents that adversely affect that party's own case; or
-- (c) documents that adversely affect another party's case; or
-- (d) documents that support another party's case.
-
 <details><summary>Amendment history</summary>
 
-- Rule 8.7: replaced, on 1 February 2012, by [rule 4](../2011/351-high-court-amendment-rules-no-2-2011.md#DLM4047947) of the High Court Amendment Rules (No 2) 2011 (SR 2011/351).
+- Rule 8.7: revoked, on 1 January 2026, by [rule 39](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457887) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM6951739"></a>
 
 #### 8.8 Tailored discovery
 
-Tailored discovery must be ordered when the interests of justice require an order involving more or less discovery than standard discovery would involve.
-
 <details><summary>Amendment history</summary>
 
-- Rule 8.8: replaced, on 1 February 2012, by [rule 4](../2011/351-high-court-amendment-rules-no-2-2011.md#DLM4047947) of the High Court Amendment Rules (No 2) 2011 (SR 2011/351).
+- Rule 8.8: revoked, on 1 January 2026, by [rule 39](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457887) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM6951741"></a>
 
 #### 8.9 Presumption as to tailored discovery
 
-It is to be presumed, unless the Judge is satisfied to the contrary, that the interests of justice require tailored discovery in proceedings—
-
-- (a) where the costs of standard discovery would be disproportionately high in comparison with the matters at issue in the proceeding; or
-- (b) *\[Revoked\]*
-- (c) that involve 1 or more allegations of fraud or dishonesty; or
-- (d) in which the total of the sums in issue exceeds $2,500,000; or
-- (e) in which the total value of any assets in issue exceeds $2,500,000; or
-- (f) in which the parties agree that there should be tailored discovery.
-
 <details><summary>Amendment history</summary>
 
-- Rule 8.9: replaced, on 1 February 2012, by [rule 4](../2011/351-high-court-amendment-rules-no-2-2011.md#DLM4047947) of the High Court Amendment Rules (No 2) 2011 (SR 2011/351).
-- Rule 8.9(b): revoked, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Rule 8.9: revoked, on 1 January 2026, by [rule 39](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457887) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM6951744"></a>
 
 #### 8.10 Obligation of party ordered to make tailored discovery
 
-Tailored discovery requires a party against whom it is ordered to disclose the documents that are or have been in that party's control either in categories as indicated in [clause 3(2)](#DLM6953350) of Part 1 of Schedule 9 or under some other method of classification that facilitates the identification of particular documents.
-
 <details><summary>Amendment history</summary>
 
-- Rule 8.10: replaced, on 1 February 2012, by [rule 4](../2011/351-high-court-amendment-rules-no-2-2011.md#DLM4047947) of the High Court Amendment Rules (No 2) 2011 (SR 2011/351).
+- Rule 8.10: revoked, on 1 January 2026, by [rule 39](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457887) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM6951746"></a>
 
 #### 8.11 Preparation for first case management review
 
-(1) Subclause (1A) applies before the parties file the joint memorandum or separate memoranda under [rule 7.3](#DLM6951589).
-
-(1A) The parties must discuss and endeavour to agree on an appropriate discovery order, and the manner in which inspection will subsequently take place, having addressed the matters in the discovery checklist in accordance with [Part 1](#DLM6953347) of Schedule 9.
-
-(2) The joint memorandum, or separate memoranda, filed under [rule 7.3](#DLM6951589) must, in addition to the matters required to be addressed under rule 7.3(2), set out the terms of the discovery order that the Judge is requested to make and the reasons for a discovery order in those terms.
-
-(3) If the parties agree to vary the listing and exchange protocol set out in [Part 2](#DLM6953353) of Schedule 9, they need advise the Judge only that variation has been agreed, not the details of that variation.
-
 <details><summary>Amendment history</summary>
 
-- Rule 8.11: replaced, on 1 February 2012, by [rule 4](../2011/351-high-court-amendment-rules-no-2-2011.md#DLM4047947) of the High Court Amendment Rules (No 2) 2011 (SR 2011/351).
-- Rule 8.11 heading: amended, on 7 April 2022, by [rule 11(1)](../2022/59-high-court-amendment-rules-2022.md#LMS649890) of the High Court Amendment Rules 2022 (SL 2022/59).
-- Rule 8.11(1): replaced, on 7 April 2022, by [rule 11(2)](../2022/59-high-court-amendment-rules-2022.md#LMS649890) of the High Court Amendment Rules 2022 (SL 2022/59).
-- Rule 8.11(1A): inserted, on 7 April 2022, by [rule 11(2)](../2022/59-high-court-amendment-rules-2022.md#LMS649890) of the High Court Amendment Rules 2022 (SL 2022/59).
-- Rule 8.11(2): amended, on 1 September 2017, by [rule 16](../2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md#DLM7374029) of the High Court Rules 2016 Amendment Rules (No 2) 2017 (LI 2017/191).
-- Rule 8.11(2): amended, on 4 February 2013, by [rule 15(1)](../2012/409-high-court-amendment-rules-no-2-2012.md#DLM4895519) of the High Court Amendment Rules (No 2) 2012 (SR 2012/409).
+- Rule 8.11: revoked, on 1 January 2026, by [rule 39](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457887) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM6951750"></a>
 
 #### 8.12 Orders that may be made
 
-(1) The Judge may, under [rule 8.5](#DLM6951731), make—
-
-- (a) an order dispensing with discovery; or
-- (b) an order for standard discovery; or
-- (c) an order for tailored discovery, setting out categories (by, for example, subject headings and date periods) or another method of classification by which documents are to be identified.
-
-(2) The discovery order may—
-
-- (a) incorporate the listing and exchange protocol set out in [Part 2](#DLM6953353) of Schedule 9; or
-- (b) vary that protocol; or
-- (c) contain other obligations that are considered appropriate.
-
-(3) The discovery order may include specific directions as to the manner of discovery.
-
-(4) A discovery order does not require a party to discover electronically stored information that is not primary data.
-
-(5) Despite subclause (4), the Judge may order a party to discover electronically stored information that is not primary data if the Judge is satisfied that the need for, and the relevance and materiality of, the non-primary data sought justify the cost and burden of retrieving and producing that data.
-
-(6) For the purposes of this rule, **primary data** means active data and readily retrievable archival data.
-
 <details><summary>Amendment history</summary>
 
-- Rule 8.12: replaced, on 1 February 2012, by [rule 4](../2011/351-high-court-amendment-rules-no-2-2011.md#DLM4047947) of the High Court Amendment Rules (No 2) 2011 (SR 2011/351).
-- Rule 8.12(1): amended, on 7 April 2022, by [rule 12](../2022/59-high-court-amendment-rules-2022.md#LMS649891) of the High Court Amendment Rules 2022 (SL 2022/59).
+- Rule 8.12: revoked, on 1 January 2026, by [rule 39](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457887) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
 
 </details>
 
+*\[Revoked\]*
+
 <a id="DLM6951753"></a>
 
-#### 8.13 Solicitor's discovery obligations
+#### 8.13 Solicitor's disclosure obligations
 
-As soon as practicable after a party becomes bound to comply with a discovery order, the solicitor who acts for the party in the proceeding must take reasonable care to ensure that the party—
+As soon as practicable after a party becomes bound to comply with a disclosure obligation, the solicitor who acts for the party in the proceeding must take reasonable care to ensure that the party—
 
-- (a) understands the party's obligations under the order; and
+- (a) understands the party's obligations; and
 - (b) fulfils those obligations.
 
 <details><summary>Amendment history</summary>
 
 - Rule 8.13: replaced, on 1 February 2012, by [rule 4](../2011/351-high-court-amendment-rules-no-2-2011.md#DLM4047947) of the High Court Amendment Rules (No 2) 2011 (SR 2011/351).
+- Rule 8.13 heading: amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+- Rule 8.13: amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+- Rule 8.13(a): amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
 
 </details>
 
@@ -6177,77 +6342,86 @@ As soon as practicable after a party becomes bound to comply with a discovery or
 
 #### 8.14 Extent of search
 
-(1) A party must make a reasonable search for documents within the scope of the discovery order.
-
-(2) What amounts to a reasonable search depends on the circumstances, including the following factors:
-
-- (a) the nature and complexity of the proceeding; and
-- (b) the number of documents involved; and
-- (c) the ease and cost of retrieving a document; and
-- (d) the significance of any document likely to be found; and
-- (e) the need for discovery to be proportionate to the subject matter of the proceeding.
-
 <details><summary>Amendment history</summary>
 
-- Rule 8.14: replaced, on 1 February 2012, by [rule 4](../2011/351-high-court-amendment-rules-no-2-2011.md#DLM4047947) of the High Court Amendment Rules (No 2) 2011 (SR 2011/351).
+- Rule 8.14: revoked, on 1 January 2026, by [rule 39](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457887) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
 
 </details>
 
+*\[Revoked\]*
+
 <a id="DLM6951757"></a>
 
-#### 8.15 Affidavit of documents
+#### 8.15 Affidavit for disclosure
 
-(1) Each party must file and serve an affidavit of documents that complies with this rule, subject to any modifications or directions contained in a discovery order.
+(1) Each party must serve an affidavit for disclosure as follows:
 
-(2) In the affidavit of documents, the party must—
+- (a) for initial disclosure that accompanies a bundle of documents under [rule 8.4](#DLM6951729), the affidavit must comply with subclause (2):
+- (b) if further disclosure (under [rule 8.4A](#LMS1566379)) or particular disclosure (under [rule 8.19](#DLM6951765) or [8.21](#DLM6951769)) is ordered by a Judge, the Judge may also order that disclosure be verified by affidavit in a form, and filed and served by the time, directed by the Judge (*see also* [rule 8.16](#DLM6951759)).
 
-- (a) refer to the discovery order under which the affidavit is made; and
-- (b) state that the party understands the party's obligations under the order; and
-- (c) give particulars of the steps taken to fulfil those obligations; and
-- (d) state the categories or classes of documents that have not been searched, and the reason or reasons for not searching them; and
-- (e) list or otherwise identify the documents required to be discovered under the order in a schedule that complies with [rule 8.16](#DLM6951759) and [Part 2](#DLM6953353) of Schedule 9; and
-- (f) state any restrictions proposed to protect the claimed confidentiality of any document.
+(2) An affidavit for initial disclosure need not give a detailed description of any document but must—
 
-(3) The affidavit may be in [form G 37](#DLM6953164).
+- (a) include a list of all the documents contained in the bundle; and
+- (b) state that the party understands their obligations under [rule 8.4](#DLM6951729); and
+- (c) give brief particulars of the steps taken by the party to check for the existence of adverse documents; and
+- (d) give a brief description of any document or part of a document for which privilege or confidentiality is claimed and specify the ground on which the claim is based in each case; and
+- (e) include a list of any documents described in [rule 8.4(1)(a) to (c)](#DLM6951729) that are known to the party but are not in their control; and
+- (f) confirm that the party believes that the list of documents refers to, and the bundle contains, all documents that they are obliged to disclose under [rule 8.4](#DLM6951729), except those for which privilege or confidentiality is claimed.
 
-(4) Each party must file and serve the affidavit of documents within such time as the court directs or, if no direction is made, within 20 working days after the date on which the discovery order is made.
+(3) Documents of the same nature may be described as a group or groups, and, if so, [rule 8.16(3)](#DLM6951759) applies with any necessary modifications.
 
-1908 No 89 Schedule 2 r 8.20 prior to 1 February 2012
+(4) An affidavit may be in [form G 37](#DLM6953164), however, if it is not, it must refer to the categories of documents listed in [rule 8.4(1)(a) to (c)](#DLM6951729) in the statement required by subclause (2)(b).
 
 <details><summary>Amendment history</summary>
 
-- Rule 8.15: replaced, on 1 February 2012, by [rule 4](../2011/351-high-court-amendment-rules-no-2-2011.md#DLM4047947) of the High Court Amendment Rules (No 2) 2011 (SR 2011/351).
+- Rule 8.15: replaced, on 1 January 2026, by [rule 17](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457842) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
 
 </details>
 
 <a id="DLM6951759"></a>
 
-#### 8.16 Schedule appended to affidavit of documents
+#### 8.16 Schedule appended to affidavit for further or particular disclosure
 
-(1) The schedule referred to in [rule 8.15(2)(e)](#DLM6951757) must, in accordance with that discovery order, list or otherwise identify documents that—
+(1AAA) If a Judge makes an order for further or particular disclosure under [rule 8.4A](#LMS1566379), [8.19](#DLM6951765), or [8.21](#DLM6951769) and orders that disclosure to be verified by affidavit,—
 
-- (a) are in the control of the party giving discovery and for which the party does not claim privilege or confidentiality:
-- (b) are in the control of the party giving discovery for which privilege is claimed, stating the nature of the privilege claimed:
-- (c) are in the control of the party giving discovery for which confidentiality is claimed, stating the nature and extent of the confidentiality:
-- (d) have been, but are no longer, in the control of the party giving discovery, stating when the documents ceased to be in that control, and the person who now has control of them:
-- (e) have not been in the control of the party giving discovery but which that party knows would be discoverable if that party had control of them.
+- (a) the affidavit must list the documents to be disclosed under the order only, unless the Judge orders otherwise:
+- (b) the Judge may also order that the affidavit verifying the disclosure contain a schedule that complies with all or part of this rule.
 
-(2) Subject to [Part 2](#DLM6953353) of Schedule 9, documents of the same nature falling within subclause (1)(b), (d), or (e) may be described as a group or groups.
+(1) The schedule must list or otherwise identify documents that—
+
+- (a) are in the control of the party giving disclosure and for which the party does not claim privilege or confidentiality:
+- (b) are in the control of the party giving disclosure for which privilege is claimed, stating the nature of the privilege claimed:
+- (c) are in the control of the party giving disclosure for which confidentiality is claimed, stating the nature and extent of the confidentiality:
+- (d) have been, but are no longer, in the control of the party giving disclosure, stating when the documents ceased to be in that control, and the person who now has control of them:
+- (e) have not been in the control of the party giving disclosure but which that party knows would need to be disclosed if that party had control of them.
+
+(2) [Part 2](#DLM6953353) of Schedule 9 applies to a schedule under this rule, except that documents of the same nature falling within subclause (1)(b), (d), or (e) may be described as a group or groups.
 
 (3) The description of documents for which privilege is claimed under subclause (1)(b) must be sufficient to inform the other parties of the basis on which each document is included in a group under subclause (2).
 
-(4) The schedule must include documents that have previously been disclosed under [rule 8.4](#DLM6951729).
+(4) *\[Revoked\]*
 
 (5) The schedule need not include—
 
 - (a) documents filed in court; or
-- (b) correspondence that may reasonably be assumed to be in the possession of all parties.
+- (b) any documents that may reasonably be assumed to be in the possession of all parties.
 
 1908 No 89 Schedule 2 r 8.21 prior to 1 February 2012
 
 <details><summary>Amendment history</summary>
 
 - Rule 8.16: replaced, on 1 February 2012, by [rule 4](../2011/351-high-court-amendment-rules-no-2-2011.md#DLM4047947) of the High Court Amendment Rules (No 2) 2011 (SR 2011/351).
+- Rule 8.16 heading: amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+- Rule 8.16(1AAA): inserted, on 1 January 2026, by [rule 18(1)](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457843) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+- Rule 8.16(1): amended, on 1 January 2026, by [rule 18(2)](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457843) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+- Rule 8.16(1)(a): amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+- Rule 8.16(1)(b): amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+- Rule 8.16(1)(c): amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+- Rule 8.16(1)(d): amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+- Rule 8.16(1)(e): amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+- Rule 8.16(2): amended, on 1 January 2026, by [rule 18(3)](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457843) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+- Rule 8.16(4): revoked, on 1 January 2026, by [rule 39](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457887) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+- Rule 8.16(5)(b): amended, on 1 January 2026, by [rule 18(4)](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457843) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
 
 </details>
 
@@ -6255,63 +6429,57 @@ As soon as practicable after a party becomes bound to comply with a discovery or
 
 #### 8.17 Variation of discovery order
 
-(1) Subject to [rule 7.7](#DLM6951602), a party may apply for an order varying the terms of a discovery order.
-
-(2) The variation may be granted by a Judge on the ground that—
-
-- (a) compliance or attempted compliance with the terms of the order has revealed a need for a variation; or
-- (b) there has been a change of circumstances that justifies reconsideration.
-
-1908 No 89 Schedule 2 r 8.22 prior to 1 February 2012
-
 <details><summary>Amendment history</summary>
 
-- Rule 8.17: replaced, on 1 February 2012, by [rule 4](../2011/351-high-court-amendment-rules-no-2-2011.md#DLM4047947) of the High Court Amendment Rules (No 2) 2011 (SR 2011/351).
-- Rule 8.17(1): amended, on 24 July 2020, by [rule 10](../2020/125-high-court-amendment-rules-2020.md#LMS361276) of the High Court Amendment Rules 2020 (LI 2020/125).
+- Rule 8.17: revoked, on 1 January 2026, by [rule 39](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457887) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM6951763"></a>
 
 #### 8.18 Continuing obligations
 
-(1) Each party against whom a discovery order is made has a continuing obligation to give discovery and offer inspection at all stages of the proceeding, even if that party has filed and served an affidavit of documents that complies with this subpart.
+(1) A party must disclose any document they become aware of that is or becomes a document described in [rule 8.4(1)](#DLM6951729), including adverse documents.
 
-(2) A party must discover a document if, in the course of complying with an order for tailored discovery, that party becomes aware of a document that is not required to be discovered under the order, but that—
-
-- (a) adversely affects that party's own case; or
-- (b) adversely affects another party's case; or
-- (c) supports another party's case.
+(2) This obligation applies at all stages of a proceeding, including in the course of complying with any disclosure order.
 
 <details><summary>Amendment history</summary>
 
-- Rule 8.18: replaced, on 1 February 2012, by [rule 4](../2011/351-high-court-amendment-rules-no-2-2011.md#DLM4047947) of the High Court Amendment Rules (No 2) 2011 (SR 2011/351).
+- Rule 8.18: replaced, on 1 January 2026, by [rule 19](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457845) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
 
 </details>
 
 <a id="DLM6951765"></a>
 
-#### 8.19 Order for particular discovery against party after proceeding commenced
+#### 8.19 Order for particular disclosure against party after proceeding commenced
 
-If at any stage of the proceeding it appears to a Judge, from evidence or from the nature or circumstances of the case or from any document filed in the proceeding, that there are grounds for believing that a party has not discovered 1 or more documents or a group of documents that should have been discovered, the Judge may order that party—
+(1) If at any stage of the proceeding it appears to a Judge, from evidence or from the nature or circumstances of the case or from any document filed in the proceeding, that there are grounds for believing that a party has not disclosed 1 or more documents or a group of documents that should have been disclosed, the Judge may order that party—
 
-- (a) to file an affidavit stating—
+- (a) to file an affidavit in a form directed by the Judge stating—
   - (i) whether the documents are or have been in the party's control; and
   - (ii) if they have been but are no longer in the party's control, the party's best knowledge and belief as to when the documents ceased to be in the party's control and who now has control of them; and
 - (b) to serve the affidavit on the other party or parties; and
 - (c) if the documents are in the person's control, to make those documents available for inspection, in accordance with [rule 8.27](#DLM6951781), to the other party or parties.
+
+(2) For form of affidavit, *see* [rules 8.15(1)(b)](#DLM6951757) and [8.16](#DLM6951759).
 
 1908 No 89 Schedule 2 r 8.24 prior to 1 February 2012
 
 <details><summary>Amendment history</summary>
 
 - Rule 8.19: replaced, on 1 February 2012, by [rule 4](../2011/351-high-court-amendment-rules-no-2-2011.md#DLM4047947) of the High Court Amendment Rules (No 2) 2011 (SR 2011/351).
+- Rule 8.19 heading: amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+- Rule 8.19(1): amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+- Rule 8.19(1)(a): amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+- Rule 8.19(2): inserted, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
 
 </details>
 
 <a id="DLM6951767"></a>
 
-#### 8.20 Order for particular discovery before proceeding commenced
+#### 8.20 Order for particular disclosure before proceeding commenced
 
 (1) This rule applies if it appears to a Judge that—
 
@@ -6320,7 +6488,7 @@ If at any stage of the proceeding it appears to a Judge, from evidence or from t
 
 (2) The Judge may, on the application of the intending plaintiff made before any proceeding is brought, order the person—
 
-- (a) to file an affidavit stating—
+- (a) to file an affidavit in a form directed by the Judge stating—
   - (i) whether the documents are or have been in the person's control; and
   - (ii) if they have been but are no longer in the person's control, the person's best knowledge and belief as to when the documents ceased to be in the person's control and who now has control of them; and
 - (b) to serve the affidavit on the intending plaintiff; and
@@ -6338,22 +6506,26 @@ If at any stage of the proceeding it appears to a Judge, from evidence or from t
 <details><summary>Amendment history</summary>
 
 - Rule 8.20: replaced, on 1 February 2012, by [rule 4](../2011/351-high-court-amendment-rules-no-2-2011.md#DLM4047947) of the High Court Amendment Rules (No 2) 2011 (SR 2011/351).
+- Rule 8.20 heading: amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+- Rule 8.20(2)(a): amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
 
 </details>
 
 <a id="DLM6951769"></a>
 
-#### 8.21 Order for particular discovery against non-party after proceeding commenced
+#### 8.21 Order for particular disclosure against non-party after proceeding commenced
 
-(1) This rule applies if it appears to a Judge that a person who is not a party to a proceeding may be or may have been in the control of 1 or more documents or a group of documents that the person would have had to discover if the person were a party to the proceeding.
+(1) This rule applies if it appears to a Judge that a person who is not a party to a proceeding may be or may have been in the control of 1 or more documents or a group of documents that the person would have had to disclose if the person were a party to the proceeding.
 
 (2) The Judge may, on application, order the person—
 
-- (a) to file an affidavit stating—
+- (a) to file an affidavit in a form directed by the Judge stating—
   - (i) whether the documents are or have been in the person's control; and
   - (ii) if the documents have been but are no longer in the person's control, the person's best knowledge and belief as to when the documents ceased to be in the person's control and who now has control of them; and
 - (b) to serve the affidavit on a party or parties specified in the order; and
 - (c) if the documents are in the control of the person, to make those documents available for inspection, in accordance with [rule 8.27](#DLM6951781), to the party or parties specified in the order.
+
+(2A) For form of affidavit, *see* [rules 8.15(1)(b)](#DLM6951757) and [8.16](#DLM6951759).
 
 (3) An application for an order under subclause (2) must be made on notice to the person and to every other party who has filed an address for service.
 
@@ -6362,61 +6534,67 @@ If at any stage of the proceeding it appears to a Judge, from evidence or from t
 <details><summary>Amendment history</summary>
 
 - Rule 8.21: replaced, on 1 February 2012, by [rule 4](../2011/351-high-court-amendment-rules-no-2-2011.md#DLM4047947) of the High Court Amendment Rules (No 2) 2011 (SR 2011/351).
+- Rule 8.21 heading: amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+- Rule 8.21(1): amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+- Rule 8.21(2)(a): amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+- Rule 8.21(2A): inserted, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
 
 </details>
 
 <a id="DLM6951771"></a>
 
-#### 8.22 Costs of discovery
+#### 8.22 Costs of disclosure
 
 (1) If it is manifestly unjust for a party to have to meet the costs of complying with an order made under this subpart, a Judge may order that another party meet those costs, either in whole or in part, in advance or after the party has complied.
 
 (2) Despite subclause (1), the court may subsequently discharge or vary an order made under that subclause if satisfied that a different allocation of those costs would be just.
 
-(3) If an order is made under [rule 8.20(2)](#DLM6951767) or [8.21(2)](#DLM6951769), the Judge may, if the Judge thinks it just, order the applicant to pay to the person from whom discovery is sought the whole or part of that person's expenses (including solicitor and client costs) incurred in relation to the application and in complying with any order made on the application.
+(3) If an order is made under [rule 8.20(2)](#DLM6951767) or [8.21(2)](#DLM6951769), the Judge may, if the Judge thinks it just, order the applicant to pay to the person from whom disclosure is sought the whole or part of that person's expenses (including solicitor and client costs) incurred in relation to the application and in complying with any order made on the application.
 
 1908 No 89 Schedule 2 r 8.27 prior to 1 February 2012
 
 <details><summary>Amendment history</summary>
 
 - Rule 8.22: replaced, on 1 February 2012, by [rule 4](../2011/351-high-court-amendment-rules-no-2-2011.md#DLM4047947) of the High Court Amendment Rules (No 2) 2011 (SR 2011/351).
+- Rule 8.22 heading: amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+- Rule 8.22(3): amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
 
 </details>
 
 <a id="DLM6951773"></a>
 
-#### 8.23 Incorrect affidavit of documents to be amended
+#### 8.23 Incorrect affidavit for disclosure to be amended
 
-If, by reason of any change of circumstances or an error or omission, an affidavit of documents filed in response to a discovery order appears to the person making discovery to be defective or erroneous, the person must promptly file and serve an affidavit that corrects or supplements the affidavit of documents.
+If, by reason of any change of circumstances or an error or omission, an affidavit for disclosure filed to meet a disclosure obligation appears to the person making disclosure to be defective or erroneous, the person must promptly file and serve an affidavit that corrects or supplements the affidavit for disclosure.
 
 1908 No 89 Schedule 2 r 8.28 prior to 1 February 2012
 
 <details><summary>Amendment history</summary>
 
 - Rule 8.23: replaced, on 1 February 2012, by [rule 4](../2011/351-high-court-amendment-rules-no-2-2011.md#DLM4047947) of the High Court Amendment Rules (No 2) 2011 (SR 2011/351).
+- Rule 8.23 heading: amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+- Rule 8.23: amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
 
 </details>
 
 <a id="DLM6951775"></a>
 
-#### 8.24 Who may swear affidavit of documents
+#### 8.24 Who may swear affidavit for disclosure
 
-(1) When a Judge makes a discovery order, the Judge may—
+(1) If a Judge orders that an affidavit for disclosure be filed, they may—
 
-- (a) specify by name or otherwise the person who has to make the affidavit of documents; or
-- (b) specify by description or otherwise a group of persons or a class of persons each of whom may make the affidavit.
+- (a) specify, by name or otherwise, the person who must make the affidavit; or
+- (b) specify, by description or otherwise, a group or class of persons, any of whom may make the affidavit.
 
-(2) If the Judge does not specify the person or the group or class of persons, the affidavit of documents may be made as follows:
+(2) In any other case, the affidavit may be made by the following:
 
-- (a) if the person required to make discovery is an individual person, by that individual person:
-- (b) if the person required to make discovery is a corporation or a body of persons empowered by law to sue or be sued (whether in the name of the body or in the name of the holder of an office), by a person who meets the requirements of [rule 9.82](#DLM6951963):
-- (c) if the person required to make discovery is the Crown, or an officer of the Crown who sues or is sued in an official capacity, or as representing a government department, by an officer of the Crown.
-
-1908 No 89 Schedule 2 r 8.30 prior to 1 February 2012
+- (a) if the person required to make disclosure is an individual person, by that person:
+- (b) if the person required to make disclosure is a corporation or a body of persons empowered by law to sue or be sued (whether in the name of the body or in the name of the holder of an office), by a person who meets the requirements of [rule 9.82](#DLM6951963):
+- (c) if the person required to make disclosure is the Crown, or is an officer of the Crown who may sue or be sued in an official capacity, or is representing a government department, by an officer of the Crown.
 
 <details><summary>Amendment history</summary>
 
-- Rule 8.24: replaced, on 1 February 2012, by [rule 4](../2011/351-high-court-amendment-rules-no-2-2011.md#DLM4047947) of the High Court Amendment Rules (No 2) 2011 (SR 2011/351).
+- Rule 8.24: replaced, on 1 January 2026, by [rule 20](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457847) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
 
 </details>
 
@@ -6424,7 +6602,7 @@ If, by reason of any change of circumstances or an error or omission, an affidav
 
 #### 8.25 Challenge to privilege or confidentiality claim
 
-(1) If a party challenges a claim to privilege or confidentiality made in an affidavit of documents, the party may apply to the court for an order setting aside or modifying the claim.
+(1) If a party challenges a claim to privilege or confidentiality made in an affidavit for disclosure, the party may apply to the court for an order setting aside or modifying the claim.
 
 (2) In considering the application, a Judge may require the document under review to be produced to the Judge and may inspect it for the purpose of deciding the validity of the claim.
 
@@ -6440,6 +6618,7 @@ If, by reason of any change of circumstances or an error or omission, an affidav
 <details><summary>Amendment history</summary>
 
 - Rule 8.25: replaced, on 1 February 2012, by [rule 4](../2011/351-high-court-amendment-rules-no-2-2011.md#DLM4047947) of the High Court Amendment Rules (No 2) 2011 (SR 2011/351).
+- Rule 8.25(1): amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
 
 </details>
 
@@ -6466,23 +6645,27 @@ An order made under [section 27(1)](../../../act/public/1950/54-crown-proceeding
 
 #### 8.27 Inspection of documents
 
-(1) As soon as a party who is required to make discovery has filed and served an affidavit of documents, that party must, subject to [rule 8.28](#DLM6951783), make the documents that are listed in the affidavit and that are in that party's control available for inspection by way of exchange.
+(1) As soon as a party who is required to make disclosure has filed and served an affidavit for disclosure, that party must, subject to [rule 8.28](#DLM6951783), make the documents that are listed in the affidavit and that are in that party's control available for inspection by way of exchange.
 
 (2) Documents must be exchanged in accordance with the listing and exchange protocol in [Part 2](#DLM6953353) of Schedule 9.
 
-(3) If a discovery order exempts a party from giving discovery and inspection electronically, that party must make the documents listed in the affidavit of documents available for inspection in hard copy form, and must promptly make those documents available for copying if requested.
+(3) If a party is exempted from giving disclosure and inspection electronically, that party must make the documents listed in the affidavit for disclosure available for inspection in hard copy form, and must promptly make those documents available for copying if requested.
 
-(4) A party who has received a document electronically under this rule may, on giving reasonable notice in writing, require the person giving discovery to produce the original document for inspection.
+(4) A party who has received a document electronically under this rule may, on giving reasonable notice in writing, require the person giving disclosure to produce the original document for inspection.
 
 (5) This rule also applies to documents listed in an affidavit filed and served under [rule 8.20](#DLM6951767) or [8.21](#DLM6951769).
 
-(6) This rule is subject to the terms of any discovery order made under [rule 8.5](#DLM6951731).
+(6) *\[Revoked\]*
 
 1908 No 89 Schedule 2 r 8.33 prior to 1 February 2012
 
 <details><summary>Amendment history</summary>
 
 - Rule 8.27: replaced, on 1 February 2012, by [rule 4](../2011/351-high-court-amendment-rules-no-2-2011.md#DLM4047947) of the High Court Amendment Rules (No 2) 2011 (SR 2011/351).
+- Rule 8.27(1): amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+- Rule 8.27(3): amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+- Rule 8.27(4): amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+- Rule 8.27(6): revoked, on 1 January 2026, by [rule 39](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457887) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
 
 </details>
 
@@ -6494,11 +6677,12 @@ An order made under [section 27(1)](../../../act/public/1950/54-crown-proceeding
 
 (2) If a document contains both privileged and non-privileged information, a party must make the document available for inspection, but may redact the privileged information by rendering the privileged information in the document unreadable.
 
-(3) A party may limit inspection of confidential documents to the persons specified in the affidavit of documents, subject to the restrictions proposed in the affidavit.
+(3) A party may limit inspection of confidential documents to the persons specified in the affidavit for disclosure, subject to the restrictions proposed in the affidavit.
 
 <details><summary>Amendment history</summary>
 
 - Rule 8.28: replaced, on 1 February 2012, by [rule 4](../2011/351-high-court-amendment-rules-no-2-2011.md#DLM4047947) of the High Court Amendment Rules (No 2) 2011 (SR 2011/351).
+- Rule 8.28(3): amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
 
 </details>
 
@@ -6523,7 +6707,7 @@ An order made under [section 27(1)](../../../act/public/1950/54-crown-proceeding
 
 <a id="DLM6951787"></a>
 
-#### 8.30 Use of documents
+#### 8.30 Use of documents disclosed in the proceeding
 
 (1) A party to whom a document has been made available electronically or is produced for inspection under [rule 8.27](#DLM6951781) or [8.29](#DLM6951785) may make copies of the document.
 
@@ -6534,7 +6718,7 @@ An order made under [section 27(1)](../../../act/public/1950/54-crown-proceeding
 - (a) the applicant pay the reasonable expenses of the other party:
 - (b) the document be marked to the effect that it is a copy given for purposes of inspection only.
 
-(4) A party who obtains a document by way of inspection or who makes a copy of a document under this rule—
+(4) A party who obtains a document by way of disclosure or who makes a copy of a document under this rule—
 
 - (a) may use that document or copy only for the purposes of the proceeding; and
 - (b) except for the purposes of the proceeding, must not make it available to any other person (unless it has been read out in open court).
@@ -6544,6 +6728,8 @@ An order made under [section 27(1)](../../../act/public/1950/54-crown-proceeding
 <details><summary>Amendment history</summary>
 
 - Rule 8.30: replaced, on 1 February 2012, by [rule 4](../2011/351-high-court-amendment-rules-no-2-2011.md#DLM4047947) of the High Court Amendment Rules (No 2) 2011 (SR 2011/351).
+- Rule 8.30 heading: amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+- Rule 8.30(4): amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
 
 </details>
 
@@ -6551,15 +6737,13 @@ An order made under [section 27(1)](../../../act/public/1950/54-crown-proceeding
 
 #### 8.31 Effect of failure to include document
 
-A document that should have been included in a party's affidavit of documents may be produced in evidence at the hearing only with the consent of the other party or parties or the leave of the court.
-
-1908 No 89 Schedule 2 r 8.37 prior to 1 February 2012
-
 <details><summary>Amendment history</summary>
 
-- Rule 8.31: replaced, on 1 February 2012, by [rule 4](../2011/351-high-court-amendment-rules-no-2-2011.md#DLM4047947) of the High Court Amendment Rules (No 2) 2011 (SR 2011/351).
+- Rule 8.31: revoked, on 1 January 2026, by [rule 39](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457887) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM6951791"></a>
 
@@ -6581,15 +6765,17 @@ A document that should have been included in a party's affidavit of documents ma
 
 <a id="DLM6951793"></a>
 
-#### 8.33 Enforcement of order
+#### 8.33 Enforcement of orders and requirements of rules
 
-(1) A discovery order or other order made under this subpart may be enforced under [subpart 4](../../../act/public/2019/44-contempt-of-court-act-2019.md#LMS24824) of Part 2 of the Contempt of Court Act 2019 against any person who is required to comply with that order.
+(1) If a party fails to comply with an order or a requirement imposed by or under this Part, a Judge may enforce it under [rule 7.48](#DLM6951662) (which applies with any necessary modifications).
 
-(2) This rule does not limit or affect any power or authority of the court to punish a person for not complying with a court order.
+(2) An order made under this subpart may be enforced under [subpart 4](../../../act/public/2019/44-contempt-of-court-act-2019.md#LMS24824) of Part 2 of the Contempt of Court Act 2019 against any person who is required to comply with that order.
+
+(3) This rule does not limit or affect any power or authority of the court to punish a person for not complying with a court order.
 
 <details><summary>Amendment history</summary>
 
-- Rule 8.33: replaced, on 26 August 2020, by [rule 6](../2020/124-high-court-contempt-of-court-amendment-rules-2020.md#LMS355446) of the High Court (Contempt of Court) Amendment Rules 2020 (LI 2020/124).
+- Rule 8.33: replaced, on 1 January 2026, by [rule 21](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457849) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
 
 </details>
 
@@ -6905,49 +7091,80 @@ A judgment or order may be made on an admission of facts under [rule 15.15](#DLM
 
 <a id="DLM6951830"></a>
 
-### Subpart 1 Briefs, oral evidence directions, common bundles, and chronologies
+### Subpart 1 Witness statements, oral evidence directions, common bundles, and chronologies
 
 <details><summary>Amendment history</summary>
 
 - Part 9 subpart 1: replaced, on 4 February 2013, by [rule 20](../2012/409-high-court-amendment-rules-no-2-2012.md#DLM4895522) of the High Court Amendment Rules (No 2) 2012 (SR 2012/409).
+- Subpart 1 heading: amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
 
 </details>
 
 <a id="DLM6951832"></a>
 
-#### 9.1 Objective and scope
+#### 9.1 Overriding objective and scope
 
-(1) When applying the rules in this subpart to a proceeding, the court and the parties must pursue the just, speedy, and inexpensive determination of that proceeding.
+(1) When applying the rules in this subpart to a proceeding, the court and the parties must act in a manner that will best achieve the overriding objective of these rules in [rule 1.2](#DLM6951105).
 
-(2) The parties must also ensure that the briefs and the common bundle are commensurate with the goal of keeping the cost of the proceeding proportionate to the subject matter of the proceeding.
+(2) The parties must also ensure that the witness statements and the common bundle are commensurate with the goal of keeping the cost of the proceeding proportionate to the subject matter of the proceeding.
 
 (3) The documents to be produced at the trial or hearing and the evidence-in-chief of witnesses must be prepared, produced, and led in accordance with this subpart.
 
 <details><summary>Amendment history</summary>
 
 - Rule 9.1: replaced, on 4 February 2013, by [rule 20](../2012/409-high-court-amendment-rules-no-2-2012.md#DLM4895522) of the High Court Amendment Rules (No 2) 2012 (SR 2012/409).
+- Rule 9.1 heading: amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+- Rule 9.1(1): amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+- Rule 9.1(2): amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+
+</details>
+
+<a id="LMS1566392"></a>
+
+#### 9.1A Exchange of witness statements of factual evidence and expert evidence
+
+(1) Witness statements of the factual evidence that a party wishes to rely on at trial must be served by the date required by the directions in [rule 7.4](#DLM6951595) unless further time is given by a Judge under rule 7.4(10).
+
+(2) Those witness statements must meet the requirements of [rule 9.7(2)](#DLM6951847).
+
+(3) Statements of the expert evidence that a party wishes to rely on at trial must be served by the date and in accordance with directions given at the judicial issues conference or by another date otherwise directed by a Judge.
+
+(4) *See* [rule 9.43](#DLM6951902), which requires expert witnesses to comply with the code of conduct set out in [Schedule 4](#DLM6953324).
+
+<details><summary>Amendment history</summary>
+
+- Rule 9.1A: inserted, on 1 January 2026, by [rule 22](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457851) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
 
 </details>
 
 <a id="DLM6951834"></a>
 
-#### 9.2 Exchange of documents and index
+#### 9.2 Exchange of documents and index and finalising chronologies of parties
 
-(1) In this rule, **documents to be relied upon** means—
+(1) Each party must provide the party who will prepare the common bundle with an index of documents to be relied upon no later than the date directed at the judicial issues conference.
 
-- (a) documents referred to in a brief or to be referred to by a witness; and
-- (b) documents intended to be put to witnesses called by another party; and
-- (c) documents to be referred to in opening.
+(2) If the index refers to a document not previously disclosed, the party must—
 
-(2) When a party discloses documents to be relied upon at the trial or hearing, that party must supply a list of those documents incorporating any list previously supplied, so that the other parties always have an up-to-date list of the documents that party intends to rely upon. The list may be in any format and is to be labelled and referred to as that party's index.
+- (a) include a copy of the document with the index; and
+- (b) seek the leave of the court for it to be included in the common bundle (*see* [rule 9.4(5)(d)](#DLM6951839), which requires the document to be identified in the index as requiring leave to be included in the bundle).
 
-(3) Documents to be relied upon at the trial or hearing but additional to those already disclosed may be disclosed at any time, but not later than a date fixed by the court at a case management, issues, or pre-trial conference.
+(3) Each party must finalise their chronology (previously prepared as a draft under [rule 7.4](#DLM6951595)) and file and serve it no later than the date directed at the judicial issues conference.
 
-(4) Subclause (3) does not affect a party's ongoing obligations in relation to discovery.
+(4) In this rule, **documents to be relied upon** means any of the following:
+
+- (a) any document previously disclosed that is—
+  - (i) referred to in a witness statement:
+  - (ii) to be referred to by a witness:
+  - (iii) referred to in the final version of the party’s chronology:
+  - (iv) intended to be put to witnesses called by another party:
+  - (v) to be referred to in opening submissions filed under [rule 9.16](#DLM6951866):
+- (b) any document not previously disclosed for which leave is required under subclause (2) for it to be included in the common bundle.
+
+(5) Nothing in this rule affects a party’s continuing obligations to give disclosure under [rule 8.18](#DLM6951763).
 
 <details><summary>Amendment history</summary>
 
-- Rule 9.2: replaced, on 4 February 2013, by [rule 20](../2012/409-high-court-amendment-rules-no-2-2012.md#DLM4895522) of the High Court Amendment Rules (No 2) 2012 (SR 2012/409).
+- Rule 9.2: replaced, on 1 January 2026, by [rule 23](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457854) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
 
 </details>
 
@@ -6955,27 +7172,29 @@ A judgment or order may be made on an admission of facts under [rule 15.15](#DLM
 
 #### 9.3 Timing
 
-(1) Unless otherwise ordered by the court, a common bundle of documents must not be prepared until all the briefs of the parties have been served.
+(1) *\[Revoked\]*
 
-(2) The common bundle must be prepared by the plaintiff (or a different party, if the court so orders) and filed and served by a date fixed by the court at a case management, issues, or pre-trial conference.
+(2) The common bundle must be prepared by the plaintiff (or a different party, if the court so orders) and filed and served by a date fixed by the court at the judicial issues or pre-trial conference.
 
 <details><summary>Amendment history</summary>
 
 - Rule 9.3: replaced, on 4 February 2013, by [rule 20](../2012/409-high-court-amendment-rules-no-2-2012.md#DLM4895522) of the High Court Amendment Rules (No 2) 2012 (SR 2012/409).
+- Rule 9.3(1): revoked, on 1 January 2026, by [rule 39](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457887) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+- Rule 9.3(2): amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
 
 </details>
 
 <a id="DLM6951839"></a>
 
-#### 9.4 Preparation of common bundle
+#### 9.4 Preparing common bundle
 
 (1) The parties must co-operate in the preparation of a bundle of documents (in this subpart referred to as the **common bundle**).
 
-(2) The duty to co-operate includes—
+(2) The duty to co-operate includes each party—
 
-- (a) advising the plaintiff or the plaintiff's counsel promptly, after the date when the last brief of any party is served under [rule 9.7](#DLM6951847), of the documents that the party requires the plaintiff to include in the common bundle; and
+- (a) providing the other parties promptly, after the judicial issues conference and no later than the date directed by the Judge at the conference, with the index, documents, and final chronology required by [rule 9.2](#DLM6951834); and
 - (b) taking all practicable steps to assist the plaintiff in the preparation of the common bundle, for example, by making copies of documents available, or agreeing to the excision of part of a document if that part cannot be relevant; and
-- (c) conferring as to the format of the common bundle and, in particular, whether an electronic format of the common bundle is appropriate.
+- (c) conferring with the other parties about the format of the common bundle and, in particular, whether an electronic format of the common bundle is appropriate.
 
 (3) If a party other than the plaintiff has been ordered to prepare the common bundle, the references in subclause (2) to the plaintiff are to be read as references to that different party.
 
@@ -6983,26 +7202,21 @@ A judgment or order may be made on an admission of facts under [rule 15.15](#DLM
 
 (5) The common bundle must—
 
-- (a) arrange the documents chronologically, or in any other appropriate sequence or manner agreed by counsel and approved by the court:
-- (b) number each page of the common bundle in a consecutive sequence:
+- (a) arrange the documents chronologically, or in any other appropriate sequence or manner agreed by counsel and approved by a Judge:
+- (b) number each page in a consecutive sequence:
 - (c) set out before the first document a common bundle index that shows—
   - (i) a short description of each document:
   - (ii) the date of each document:
   - (iii) the party from whose custody each document has been produced:
   - (iv) the page number of each document as it appears in the common bundle:
-- (d) use a format that is, so far as possible, compatible with that used by the parties when listing documents under [rule 8.16](#DLM6951759) (schedule appended to affidavit of documents).
+- (d) identify in the index (for example, by colour coding) any document for which leave is required under [rule 9.2](#DLM6951834) to be included in the common bundle:
+- (e) if disclosure was provided by way of an affidavit with a schedule that complies with [rule 8.16](#DLM6951759), use a format that is, so far as possible, compatible with the format of that schedule.
 
-(5A) If the parties have agreed to use an electronic format for the common bundle, the parties must have regard to any practice note on electronic formats issued from time to time by the Chief High Court Judge.
-
-(6) Unless the court directs otherwise, the common bundle must be served not later than 15 working days after the date when the last brief of any party is served under [rule 9.7](#DLM6951847).
-
-1908 No 89 Schedule 2 r 9.13 prior to 1 February 2013
+(6) If the parties have agreed to use an electronic format for the common bundle, the parties must have regard to any practice note on electronic formats issued from time to time by the Chief High Court Judge.
 
 <details><summary>Amendment history</summary>
 
-- Rule 9.4: replaced, on 4 February 2013, by [rule 20](../2012/409-high-court-amendment-rules-no-2-2012.md#DLM4895522) of the High Court Amendment Rules (No 2) 2012 (SR 2012/409).
-- Rule 9.4(2)(c): amended, on 11 November 2013, by [rule 16(1)](../2013/425-high-court-amendment-rules-no-3-2013.md#DLM5618651) of the High Court Amendment Rules (No 3) 2013 (SR 2013/425).
-- Rule 9.4(5A): inserted, on 11 November 2013, by [rule 16(2)](../2013/425-high-court-amendment-rules-no-3-2013.md#DLM5618651) of the High Court Amendment Rules (No 3) 2013 (SR 2013/425).
+- Rule 9.4: replaced, on 1 January 2026, by [rule 24](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457857) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
 
 </details>
 
@@ -7010,30 +7224,47 @@ A judgment or order may be made on an admission of facts under [rule 15.15](#DLM
 
 #### 9.5 Consequences of incorporating document in common bundle
 
-(1) Each document contained in the common bundle is, unless the court otherwise directs, to be considered—
+(1) Each document contained in the common bundle is, unless a Judge directs otherwise, to be considered—
 
-- (a) to be admissible; and
-- (b) to be accurately described in the common bundle index; and
-- (c) to be what it appears to be; and
-- (d) to have been signed by any apparent signatory; and
-- (e) to have been sent by any apparent author and to have been received by any apparent addressee; and
-- (f) to have been produced by the party indicated in the common bundle index.
+- (a) to be accurately described in the common bundle index:
+- (b) to be what it appears to be:
+- (c) to have been signed by any apparent signatory:
+- (d) to have been sent by any apparent author and to have been received by any apparent addressee:
+- (e) to have been produced by the party indicated in the common bundle index.
 
-(2) If a party objects to the admissibility of a document included in the common bundle, or to the application of any of subclause (1)(b) to (f) to a document, the objection must, if practicable, be recorded in the common bundle, and must be determined by the court at the hearing or at any prior time that the court directs.
+(2) A document in the common bundle is automatically received into evidence and presumed to be admissible if—
 
-(3) The fact that a document has been included in the common bundle is not relevant to the determination under subclause (2) of an objection that relates to the document.
+- (a) it is referred to—
+  - (i) in a witness’s evidence:
+  - (ii) in a chronology provided to the court under [rule 9.2](#DLM6951834) or [9.9](#DLM6951852):
+  - (iii) in opening submissions filed under [rule 9.16](#DLM6951866); and
+- (b) no objection to admissibility under [rule 9.5A](#LMS1566545) is upheld.
 
-(4) A document in the common bundle is automatically received into evidence (subject to the resolution of any objection to admissibility) when a witness refers to it in evidence or when counsel refers to it in submissions (made otherwise than in a closing address).
+(3) However, subclauses (1) and (2) do not apply to a document for which leave is required under [rule 9.2](#DLM6951834) for it to be included in the common bundle, unless a Judge gives that leave.
 
-(5) A document in the common bundle may not be received in evidence except under subclause (4).
-
-(6) The court may direct that this rule or any part of it is not to apply to a particular document.
-
-1908 No 89 Schedule 2 r 9.14 prior to 1 February 2013
+(4) A Judge may direct that this rule or any part of it does not apply to a certain document or group of documents, including a document referred to in subclause (3).
 
 <details><summary>Amendment history</summary>
 
-- Rule 9.5: replaced, on 4 February 2013, by [rule 20](../2012/409-high-court-amendment-rules-no-2-2012.md#DLM4895522) of the High Court Amendment Rules (No 2) 2012 (SR 2012/409).
+- Rule 9.5: replaced, on 1 January 2026, by [rule 25](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457860) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+
+</details>
+
+<a id="LMS1566545"></a>
+
+#### 9.5A Objections to admissibility of documents in common bundle
+
+(1) A party may object to the admissibility of a document in the common bundle even though it is presumed to be admissible.
+
+(2) When considering an objection to admissibility, the Judge must have regard to the overriding objective in [rule 1.2](#DLM6951105) and may consider—
+
+- (a) whether any concerns are more sensibly dealt with as a matter of weight:
+- (b) if the objection is allowed, whether an opportunity will be given to the party to adduce the evidence by other means:
+- (c) whether any costs consequences will apply to the objection in light of the overriding objective.
+
+<details><summary>Amendment history</summary>
+
+- Rule 9.5A: inserted, on 1 January 2026, by [rule 25](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457860) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
 
 </details>
 
@@ -7043,109 +7274,105 @@ A judgment or order may be made on an admission of facts under [rule 15.15](#DLM
 
 (1) A document not incorporated in the common bundle may be produced at the trial or hearing only with the leave of the court.
 
-(2) The court may grant leave to produce a discovered document not so incorporated unless its production would cause an injustice.
+(2) The court may grant leave to produce a disclosed document not so incorporated unless its production would cause an injustice.
 
-(3) The court may refuse leave to produce a document not so incorporated and not discovered if its production might cause an injustice.
+(3) The court may refuse leave to produce a document not so incorporated and not disclosed if its production might cause an injustice.
 
 1908 No 89 Schedule 2 r 9.15 prior to 1 February 2013
 
 <details><summary>Amendment history</summary>
 
 - Rule 9.6: replaced, on 4 February 2013, by [rule 20](../2012/409-high-court-amendment-rules-no-2-2012.md#DLM4895522) of the High Court Amendment Rules (No 2) 2012 (SR 2012/409).
+- Rule 9.6(2): amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+- Rule 9.6(3): amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
 
 </details>
 
 <a id="DLM6951847"></a>
 
-#### 9.7 Requirements in relation to briefs
+#### 9.7 Requirements for witness statements of factual and expert evidence
 
-(1) In this subpart, **brief**, in relation to the evidence of a witness to be called by a party, means a written statement setting out evidence proposed to be given by that witness.
+(1) Whether or not some evidence is directed to be led orally, a witness statement of factual or expert evidence is a statement from the witness that contains the testimony intended to be taken from them.
 
-(2) The date by which the parties must complete and serve briefs upon each other, simultaneously or sequentially, must be determined by the court at a case management or issues conference, having regard to the needs of the case.
+(2) A witness statement of factual or expert evidence must—
 
-(3) Whether or not some evidence is directed to be led orally, the brief must contain the testimony intended to be taken from that witness on that subject.
+- (a) be prepared in a manner that is consistent with the overriding objective in [rule 1.2](#DLM6951105):
+- (b) be in the words of the witness and not in the words of the lawyer involved in drafting the witness statement:
+- (c) not contain evidence that is inadmissible in the proceeding:
+- (d) not contain any material in the nature of a submission or be argumentative:
+- (e) avoid repetition:
+- (f) avoid referencing documents unless the witness has relevant evidence to give relating to them:
+- (g) avoid reciting or summarising the contents of documents:
+- (h) be confined to the matters in issue and, in the case of a fact witness, matters on which the witness can assist the court by giving evidence on the basis of their personal knowledge.
 
-(4) Every brief—
+(3) A witness statement must—
 
-- (a) must be signed by the witness with a statement that the evidence is true and correct:
-- (b) must be in the words of the witness and not in the words of the lawyer involved in drafting the brief:
-- (c) must not contain evidence that is inadmissible in the proceeding:
-- (d) must not contain any material in the nature of a submission:
-- (e) must avoid repetition:
-- (f) must avoid the recital of the contents or a summary of documents that are to be produced in any event:
-- (g) must be confined to the matters in issue.
+- (a) be signed by the witness with a statement that the evidence is true and correct:
+- (b) in the case of an expert witness, also confirm that the witness has complied with the code of conduct for expert witnesses (*see* [rule 9.43](#DLM6951902) and [Schedule 4](#DLM6953324)).
 
-(5) If the brief does not comply with the requirements of subclause (4) the court, prior to or during the trial, may direct that it not be read in whole or in part, and may make such order as to costs as the court sees fit.
+(4) If a witness statement does not comply with the requirements of subclause (2), the court may, before or during the trial, direct that it not be read in whole or in part, and may make an order as to costs as the court sees fit.
 
-(6) A party intending to call a person as a witness must, if that person has not provided a brief,—
+(5) A party intending to call a person as a witness must, if that person has not provided a witness statement,—
 
-- (a) serve a notice on the other parties to the proceeding informing them that the party intends to call the person as a witness; and
-- (b) include the following information in the notice:
+- (a) serve a notice on the other parties informing them that the party intends to call the person as a witness; and
+- (b) include all of the following information in the notice:
   - (i) the name of the intended witness:
-  - (ii) the steps that have been taken to obtain a brief from the intended witness:
-  - (iii) the reasons for the intended witness not providing a brief:
+  - (ii) the steps that have been taken to obtain a witness statement from the intended witness:
+  - (iii) the reasons for the intended witness not providing a witness statement:
   - (iv) an explanation of the relevance of the evidence of the intended witness:
   - (v) details of the evidence that the party expects the intended witness to give.
 
-(7) At the trial or hearing, the person called as a witness must give his or evidence in accordance with [rules 9.10](#DLM6951854) and [9.12](#DLM6951858), subject to any directions that the court may give or any terms or conditions that the court may specify.
+(6) At the trial or hearing, the person called as a witness must give their evidence in accordance with [rules 9.10](#DLM6951854) and [9.12](#DLM6951858), subject to any directions that the court may give or any terms or conditions that the court may specify.
 
-(8) The party serving a brief or a notice under subclause (6) must, as soon as practicable after the brief or notice is served, advise the Registrar of what the party has served, on whom it was served, and the date of service.
-
-1908 No 89 Schedule 2 r 9.4 prior to 1 February 2013
+(7) The party serving a notice under subclause (5) must, as soon as practicable after it is served, advise the Registrar of whom it was served on and the date of service.
 
 <details><summary>Amendment history</summary>
 
-- Rule 9.7: replaced, on 4 February 2013, by [rule 20](../2012/409-high-court-amendment-rules-no-2-2012.md#DLM4895522) of the High Court Amendment Rules (No 2) 2012 (SR 2012/409).
-- Rule 9.7(4)(a): inserted, on 1 September 2025, by [rule 7](../2025/148-high-court-amendment-rules-2025.md#LMS1457562) of the High Court Amendment Rules 2025 (SL 2025/148).
-- Rule 9.7(6): replaced, on 1 September 2017, by [rule 17(2)](../2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md#DLM7374030) of the High Court Rules 2016 Amendment Rules (No 2) 2017 (LI 2017/191).
-- Rule 9.7(7): inserted, on 1 September 2017, by [rule 17(2)](../2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md#DLM7374030) of the High Court Rules 2016 Amendment Rules (No 2) 2017 (LI 2017/191).
-- Rule 9.7(8): inserted, on 1 September 2017, by [rule 17(2)](../2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md#DLM7374030) of the High Court Rules 2016 Amendment Rules (No 2) 2017 (LI 2017/191).
+- Rule 9.7: replaced, on 1 January 2026, by [rule 26](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457862) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
 
 </details>
 
 <a id="DLM6951850"></a>
 
-#### 9.8 Supplementary briefs
+#### 9.8 Supplementary witness statements
 
-(1) A party wishing to offer a supplementary brief must serve it as soon as possible.
+(1) A party wishing to offer a supplementary witness statement must serve it as soon as possible.
 
-(2) The acceptance and use of the supplementary brief in court will be at the discretion of the trial Judge.
+(2) The acceptance and use of the supplementary witness statement in court will be at the discretion of the trial Judge after taking account of the overriding objective in [rule 1.2](#DLM6951105).
 
 1908 No 89 Schedule 2 r 9.5 prior to 1 February 2013
 
 <details><summary>Amendment history</summary>
 
 - Rule 9.8: replaced, on 4 February 2013, by [rule 20](../2012/409-high-court-amendment-rules-no-2-2012.md#DLM4895522) of the High Court Amendment Rules (No 2) 2012 (SR 2012/409).
+- Rule 9.8 heading: amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+- Rule 9.8(1): amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+- Rule 9.8(2): amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
 
 </details>
 
 <a id="DLM6951852"></a>
 
-#### 9.9 Exchange of chronology of facts intended to be relied upon at trial or hearing
+#### 9.9 Merged chronology
 
-(1) The plaintiff must, not later than 15 working days after the common bundle has been served, file and serve a chronology of the facts it intends to rely upon at the trial or hearing.
+(1) A key purpose of the merged chronology (together with the common bundle) is to assist the court to identify—
 
-(2) In preparing the chronology, the plaintiff must—
+- (a) the events and facts that are agreed and can therefore be taken by the court as being established in evidence (*see also* [rule 9.5](#DLM6951843) relating to the common bundle); and
+- (b) the issues in dispute.
 
-- (a) set out the facts in chronological order; and
-- (b) cross-reference the facts to—
-  - (i) 1 or more documents; or
-  - (ii) 1 or more statements in written briefs; and
-- (c) include, when available, common bundle index references or page references.
+(2) The plaintiff must, by the time set out in subclause (3), file and serve a merged chronology incorporating the chronologies of the parties and indicating the following entries in an appropriate way (for example, by colour coding):
 
-(3) The other parties must, not later than 15 working days after service of the plaintiff's chronology, file and serve their responses to it, identifying which facts they dispute, and adding any other facts they intend to rely upon.
+- (a) entries that are agreed:
+- (b) entries that are not agreed and, in each case, which party asserts that the entry is incorrect.
 
-(4) In preparing their responses, the other parties must—
+(3) The merged chronology must be filed and served—
 
-- (a) cross-reference disputed facts to different or contradictory facts in the plaintiff's chronology; and
-- (b) list any additional facts; and
-- (c) comply with subclause (2)(b).
-
-(5) The court may modify the requirements of this rule at a conference under [rule 7.5](#DLM6951598).
+- (a) not later than 15 working days after the common bundle has been served; or
+- (b) by the time directed at the judicial issues conference.
 
 <details><summary>Amendment history</summary>
 
-- Rule 9.9: replaced, on 4 February 2013, by [rule 20](../2012/409-high-court-amendment-rules-no-2-2012.md#DLM4895522) of the High Court Amendment Rules (No 2) 2012 (SR 2012/409).
+- Rule 9.9: replaced, on 1 January 2026, by [rule 27](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457864) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
 
 </details>
 
@@ -7153,15 +7380,17 @@ A judgment or order may be made on an admission of facts under [rule 15.15](#DLM
 
 #### 9.10 Oral evidence directions
 
-(1) After the preparation and service of the chronologies of facts, the parties must bring significant facts that are disputed to the attention of the court.
+(1) *\[Revoked\]*
 
-(2) The obligation in subclause (1) may be discharged at a case management or issues or pre-trial conference, or at another time, but must, in any event, be discharged not later than 15 working days after service of the chronologies of fact has been completed.
+(2) *\[Revoked\]*
 
 (3) The court may, before the giving of evidence, and either before or at the trial or hearing, direct that evidence be given orally (an **oral evidence direction**).
 
 <details><summary>Amendment history</summary>
 
 - Rule 9.10: replaced, on 4 February 2013, by [rule 20](../2012/409-high-court-amendment-rules-no-2-2012.md#DLM4895522) of the High Court Amendment Rules (No 2) 2012 (SR 2012/409).
+- Rule 9.10(1): revoked, on 1 January 2026, by [rule 39](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457887) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+- Rule 9.10(2): revoked, on 1 January 2026, by [rule 39](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457887) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
 
 </details>
 
@@ -7169,13 +7398,14 @@ A judgment or order may be made on an admission of facts under [rule 15.15](#DLM
 
 #### 9.11 Compliance with Evidence Act 2006
 
-(1) Any challenge to the admissibility of a brief, in whole or in part, must be notified to the party or parties concerned within 20 working days after receipt of the brief by the challenging party.
+(1) Any challenge to the admissibility of a witness statement, in whole or in part, must be notified to the party or parties concerned within 20 working days after receipt of the witness statement by the challenging party.
 
 (2) If the issue is not resolved between counsel in a further 10 working days, notice that there is an admissibility issue must be given to the court by the challenging party.
 
 <details><summary>Amendment history</summary>
 
 - Rule 9.11: replaced, on 4 February 2013, by [rule 20](../2012/409-high-court-amendment-rules-no-2-2012.md#DLM4895522) of the High Court Amendment Rules (No 2) 2012 (SR 2012/409).
+- Rule 9.11(1): amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
 
 </details>
 
@@ -7183,57 +7413,60 @@ A judgment or order may be made on an admission of facts under [rule 15.15](#DLM
 
 #### 9.12 Evidence-in-chief at trial
 
-(1) A brief by a witness—
+The evidence-in-chief of a witness at trial may,—
 
-- (a) must, subject to the terms of an oral evidence direction made under [rule 9.10](#DLM6951854), be read by the witness at the trial as the witness's evidence-in-chief; and
-- (b) is, when read by the witness at the trial, the evidence-in-chief given by the witness at the trial; and
-- (c) must, after being read by the witness at the trial, be endorsed by or on behalf of the Registrar with the words “Given in evidence on \[*date*\]”.
-
-(2) Any portion of the brief that is the subject of an oral evidence direction under [rule 9.10](#DLM6951854) becomes part of the evidence-in-chief of the witness only if and when it is given orally.
-
-1908 No 89 Schedule 2 r 9.6 prior to 1 February 2013
+- (a) if the court so directs, be in the form of the witness statement taken as read if the witness confirms it is true and correct:
+- (b) if the court so directs, be given by the witness reading the witness statement as the witness’s evidence-in-chief:
+- (c) include further oral evidence permitted by the court:
+- (d) comprise any evidence given under an oral evidence direction under [rule 9.10](#DLM6951854):
+- (e) be in the form of a witness statement received by the court as the witness’s evidence without the witness confirming their witness statement under oath, provided that the witness statement is accompanied by a declaration that their witness statement is true and correct and is made under [section 9](../../../act/public/1957/88-oaths-and-declarations-act-1957.md#DLM314584) of the Oaths and Declarations Act 1957.
 
 <details><summary>Amendment history</summary>
 
-- Rule 9.12: replaced, on 4 February 2013, by [rule 20](../2012/409-high-court-amendment-rules-no-2-2012.md#DLM4895522) of the High Court Amendment Rules (No 2) 2012 (SR 2012/409).
-- Rule 9.12(1): amended, on 9 April 2020, by [rule 13](../2020/59-high-court-covid-19-preparedness-amendment-rules-2020.md#LMS332642) of the High Court (COVID-19 Preparedness) Amendment Rules 2020 (LI 2020/59).
+- Rule 9.12: replaced, on 1 January 2026, by [rule 28](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457866) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
 
 </details>
 
 <a id="DLM6951860"></a>
 
-#### 9.13 Briefs not given in evidence
+#### 9.13 Witness statements not given in evidence
 
-(1) If, by the time that a party opens the party's case, the brief of another party's witness has not been given in evidence, the party may, in opening, refer to that brief only with the leave of the trial Judge.
+(1) If, by the time that a party opens the party's case, the witness statement of another party's witness has not been given in evidence, the party may, in opening, refer to that witness statement only with the leave of the trial Judge.
 
-(2) When any part of the evidence contained in a brief is not given in evidence at the trial by the person to whose evidence that brief relates, any other party to the proceeding may, unless the trial Judge otherwise directs, put that part of the evidence to that person in cross-examination.
+(2) When any part of the evidence contained in a witness statement is not given in evidence at the trial by the person to whose evidence that witness statement relates, any other party to the proceeding may, unless the trial Judge otherwise directs, put that part of the evidence to that person in cross-examination.
 
 1908 No 89 Schedule 2 rr 9.8, 9.9 prior to 1 February 2013
 
 <details><summary>Amendment history</summary>
 
 - Rule 9.13: replaced, on 4 February 2013, by [rule 20](../2012/409-high-court-amendment-rules-no-2-2012.md#DLM4895522) of the High Court Amendment Rules (No 2) 2012 (SR 2012/409).
+- Rule 9.13 heading: amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+- Rule 9.13(1): amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+- Rule 9.13(2): amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
 - Rule 9.13(2): amended, on 9 April 2020, by [rule 14](../2020/59-high-court-covid-19-preparedness-amendment-rules-2020.md#LMS332643) of the High Court (COVID-19 Preparedness) Amendment Rules 2020 (LI 2020/59).
 
 </details>
 
 <a id="DLM6951862"></a>
 
-#### 9.14 Privilege and admissibility not affected by briefs
+#### 9.14 Privilege and admissibility not affected by witness statements
 
 Nothing in this subpart—
 
 - (a) deprives any party of that party's right to treat any communication as privileged; or
 - (b) changes inadmissible evidence into admissible evidence; or
 - (c) changes admissible evidence into inadmissible evidence; or
-- (d) deprives any party of that party's right to cross-examine any party to a proceeding on a brief, served under these rules, that is inconsistent with a statement previously made by that party; or
-- (e) allows a brief, served under these rules, to be made available, before it is given in evidence, for use for another purpose or proceeding.
+- (d) deprives any party of that party's right to cross-examine any party to a proceeding on a witness statement, served under these rules, that is inconsistent with a statement previously made by that party; or
+- (e) allows a witness statement, served under these rules, to be made available, before it is given in evidence, for use for another purpose or proceeding.
 
 1908 No 89 Schedule 2 r 9.10 prior to 1 February 2013
 
 <details><summary>Amendment history</summary>
 
 - Rule 9.14: replaced, on 4 February 2013, by [rule 20](../2012/409-high-court-amendment-rules-no-2-2012.md#DLM4895522) of the High Court Amendment Rules (No 2) 2012 (SR 2012/409).
+- Rule 9.14 heading: amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+- Rule 9.14(d): amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+- Rule 9.14(e): amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
 
 </details>
 
@@ -7241,25 +7474,27 @@ Nothing in this subpart—
 
 #### 9.15 Cross-examination duties
 
-The exchange of briefs under this subpart does not affect the cross-examination duties referred to in [section 92](../../../act/public/2006/69-evidence-act-2006.md#DLM393923) of the Evidence Act 2006.
-
-1908 No 89 Schedule 2 r 9.11 prior to 1 February 2013
+A party may raise with the court whether or the extent to which cross-examination of any witness by them is required by [section 92](../../../act/public/2006/69-evidence-act-2006.md#DLM393923) of the Evidence Act 2006, given what is known about the parties’ cases.
 
 <details><summary>Amendment history</summary>
 
-- Rule 9.15: replaced, on 4 February 2013, by [rule 20](../2012/409-high-court-amendment-rules-no-2-2012.md#DLM4895522) of the High Court Amendment Rules (No 2) 2012 (SR 2012/409).
+- Rule 9.15: replaced, on 1 January 2026, by [rule 29](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457868) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
 
 </details>
 
 <a id="DLM6951866"></a>
 
-#### 9.16 Plaintiff's synopsis of opening
+#### 9.16 Filing of plaintiff’s and defendant’s openings before trial
 
-The plaintiff must, not later than 2 working days before the trial or hearing, file in the court and serve on every other party to the proceeding a copy of the plaintiff's opening.
+(1) Any plaintiff must, not later than 10 working days before the trial or hearing, file in the court and serve on every other party a copy of their opening that includes a narrative of material facts and events.
+
+(2) Any defendant or third or other party must, not later than 5 working days before the trial or hearing, file in the court and serve on every other party a copy of their opening that includes a narrative of material facts and events.
+
+(3) A Judge may give alternative directions for the filing of an opening by a party or the parties if satisfied that this will best achieve the overriding objective in [rule 1.2](#DLM6951105).
 
 <details><summary>Amendment history</summary>
 
-- Rule 9.16: replaced, on 4 February 2013, by [rule 20](../2012/409-high-court-amendment-rules-no-2-2012.md#DLM4895522) of the High Court Amendment Rules (No 2) 2012 (SR 2012/409).
+- Rule 9.16: replaced, on 1 January 2026, by [rule 30](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457870) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
 
 </details>
 
@@ -7534,6 +7769,36 @@ A party applying for an order under [rule 9.34](#DLM6951889) must, so far as pra
 
 ### Subpart 5 Experts
 
+### Party-appointed expert witnesses
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 January 2026, by [rule 31](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457874) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+
+</details>
+
+<a id="LMS1567335"></a>
+
+#### 9.36AAA Calling of party-appointed expert witnesses
+
+(1) Unless a Judge otherwise directs, at or after the judicial issues conference, each party may call only 1 expert witness on each particular topic identified at the conference.
+
+(2) A Judge may make a direction under subclause (1) only if the Judge considers this will best achieve the overriding objective in [rule 1.2](#DLM6951105).
+
+<details><summary>Amendment history</summary>
+
+- Rule 9.36AAA: inserted, on 1 January 2026, by [rule 31](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457874) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+
+</details>
+
+### Court-appointed expert witnesses
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 January 2026, by [rule 31](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457874) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+
+</details>
+
 <a id="DLM6951893"></a>
 
 #### 9.36 Appointment of court expert
@@ -7544,11 +7809,17 @@ A party applying for an order under [rule 9.34](#DLM6951889) must, so far as pra
 
 (3) A court expert in a proceeding must, if possible, be a person agreed upon by the parties and, failing agreement, the court must appoint the court expert from persons named by the parties.
 
-(4) A person appointed as an independent expert in a proceeding under [rule 9.44(3)](#DLM6951903) may not be appointed as a court expert unless the parties agree.
+(4) A person appointed as the independent person who will convene a conference of expert witnesses under [rule 9.44](#DLM6951903) may not be appointed as a court expert unless the parties agree.
 
 (5) In this rule, **expert**, in relation to a question arising in a proceeding, means a person who has the knowledge or experience of, or in connection with, that question that makes that person’s opinion on it admissible in evidence.
 
 1908 No 89 Schedule 2 r 324
+
+<details><summary>Amendment history</summary>
+
+- Rule 9.36(4): amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+
+</details>
 
 <a id="DLM6951896"></a>
 
@@ -7625,11 +7896,21 @@ The question to be submitted to the court expert and the instructions (if any) g
 
 #### 9.42 Calling of expert witnesses
 
-(1) If a court expert is appointed in a proceeding or an interlocutory application, a party may call 1 expert witness, or with leave, more than 1, to give evidence on the question reported on by the court expert, if the party gives notice of the intention to do so a reasonable time before the trial.
+<details><summary>Amendment history</summary>
 
-(2) The court must not grant leave under subclause (1) unless the circumstances are exceptional.
+- Rule 9.42: revoked, on 1 January 2026, by [rule 39](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457887) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
 
-1908 No 89 Schedule 2 r 330
+</details>
+
+*\[Revoked\]*
+
+### Expert witnesses code of conduct
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 January 2026, by [rule 32](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457876) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+
+</details>
 
 <a id="DLM6951902"></a>
 
@@ -7639,41 +7920,59 @@ The question to be submitted to the court expert and the instructions (if any) g
 
 (2) An expert witness must—
 
-- (a) state in any written statement of the proposed evidence of the witness served under [rule 9.2](#DLM6951834) or [9.3](#DLM6951837), or at the time of giving any oral evidence, or in any affidavit containing the evidence of the expert witness, that the expert witness has read the code of conduct and agrees to comply with it:
-- (b) comply with the code of conduct in preparing any written statement of the proposed evidence of the witness to be served under [rule 9.2](#DLM6951834) or [9.3](#DLM6951837) or in giving any oral or affidavit evidence in any proceeding.
+- (a) state in any written statement of the proposed evidence of the witness, or at the time of giving any oral evidence, or in any affidavit containing the evidence of the expert witness, that the expert witness has read the code of conduct and agrees to comply with it:
+- (b) comply with the code of conduct in preparing any written statement of the proposed evidence of the witness or in giving any oral or affidavit evidence in any proceeding.
 
 (3) The evidence of an expert witness who has not complied with subclause (2)(a) may be offered only with the leave of the court.
 
 1908 No 89 Schedule 2 r 330A
 
+<details><summary>Amendment history</summary>
+
+- Rule 9.43(2)(a): amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+- Rule 9.43(2)(b): amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+
+</details>
+
+### Conference of expert witnesses and arrangements for trial
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 January 2026, by [rule 33](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457879) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+
+</details>
+
 <a id="DLM6951903"></a>
 
-#### 9.44 Court may direct conference of expert witnesses
+#### 9.44 Conference of expert witnesses
 
-(1) The court may, on its own initiative or on the application of a party to a proceeding, direct expert witnesses to—
+(1) The court must, unless it considers the overriding objective in [rule 1.2](#DLM6951105) is best achieved by a different direction, direct expert witnesses to confer, and may also direct them to do 1 or more of the following:
 
 - (a) confer on specified matters:
-- (b) confer in the absence of the legal advisers of the parties:
-- (c) try to reach agreement on matters in issue in the proceeding:
+- (b) confer in the absence of legal advisers of the parties:
+- (c) try to reach agreement on matters in the proceeding:
 - (d) prepare and sign a joint witness statement stating the matters on which the expert witnesses agree and the matters on which they do not agree, including the reasons for their disagreement:
-- (e) prepare the joint witness statement without the assistance of the legal advisers of the parties.
+- (e) prepare a joint witness statement without the assistance of the legal advisers of the parties.
 
-(2) The court must not give a direction under subclause (1)(b) or (e) unless the parties agree.
+(2) The court may, on its own initiative or on the application of a party,—
 
-(3) The court may, on its own initiative or on the application of a party to the proceeding,—
+- (a) appoint an independent person to convene and facilitate the conference of expert witnesses:
+- (b) give any directions for convening and facilitating the conference as the court thinks just.
 
-- (a) appoint an independent expert to convene and conduct the conference of expert witnesses:
-- (b) give any directions for convening and conducting the conference the court thinks just.
+(3) Subject to any subsequent order of the court for costs, the court may determine the remuneration of the independent person and which of the parties must pay all or part of that remuneration.
 
-(4) The court may not appoint an independent expert or give a direction under subclause (3) unless the parties agree.
+(4) The matters discussed at the conference must not be referred to at the hearing unless the parties by whom the expert witnesses have been engaged agree.
 
-(5) Subject to any subsequent order of the court as to costs, the court may determine the remuneration of an independent expert and the party by whom it must be paid.
+(5) An independent person appointed under subclause (2)—
 
-(6) The matters discussed at the conference of the expert witnesses must not be referred to at the hearing unless the parties by whom the expert witnesses have been engaged agree.
+- (a) need not be an expert on any of the matters likely to be discussed at the conference:
+- (b) may not give evidence at the hearing unless all of the parties agree.
 
-(7) An independent expert appointed under subclause (3) may not give evidence at the hearing unless the parties agree.
+<details><summary>Amendment history</summary>
 
-1908 No 89 Schedule 2 r 330B
+- Rule 9.44: replaced, on 1 January 2026, by [rule 33](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457879) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+
+</details>
 
 <a id="DLM6951904"></a>
 
@@ -7685,11 +7984,17 @@ The question to be submitted to the court expert and the instructions (if any) g
 - (b) may be produced in evidence by any expert witness who signed the statement; and
 - (c) may, if the parties to the proceeding agree, be produced in evidence without the need to call any of the expert witnesses who signed the statement.
 
-(2) [Rules 9.4 to 9.11](#DLM6951839) apply, with all necessary modifications, to a joint witness statement as if the statement were a written statement under [rule 9.2](#DLM6951834) or [9.3](#DLM6951837).
+(2) [Rules 9.4 to 9.11](#DLM6951839) apply, with all necessary modifications, to a joint witness statement as if the statement were a written statement.
 
 (3) An expert witness is not precluded from giving evidence on any matter at the hearing simply because the expert witness has participated in the preparation of a joint witness statement under [rule 9.44](#DLM6951903) or because the witness statement is evidence at the hearing under [rule 9.6](#DLM6951845).
 
 1908 No 89 Schedule 2 r 330C
+
+<details><summary>Amendment history</summary>
+
+- Rule 9.45(2): amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+
+</details>
 
 <a id="DLM6951905"></a>
 
@@ -7816,12 +8121,13 @@ An application for an order under [section 65](../../../act/public/2004/50-corre
 - (a) an opposite party desires the production of a witness for cross-examination; and
 - (b) the witness can be produced.
 
-(3) Subclause (2) is subject to any order made under [rule 7.2](#DLM6951586) or [7.8](#DLM6951604), as the case requires.
+(3) Subclause (2) is subject to any order made under [rule 7.5](#DLM6951598) or [7.8](#DLM6951604), as the case requires.
 
 1908 No 89 Schedule 2 r 501
 
 <details><summary>Amendment history</summary>
 
+- Rule 9.56(3): amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
 - Rule 9.56(3): amended, on 11 November 2013, by [rule 17](../2013/425-high-court-amendment-rules-no-3-2013.md#DLM5618679) of the High Court Amendment Rules (No 3) 2013 (SR 2013/425).
 
 </details>
@@ -8491,13 +8797,14 @@ Any verdict or judgment obtained when one party does not appear at the trial may
 
 (5) This rule applies subject—
 
-- (a) to any directions given under [rule 7.2](#DLM6951586) or [7.8](#DLM6951604), as the case requires; and
+- (a) to any directions given under [rule 7.5](#DLM6951598) or [7.8](#DLM6951604), as the case requires; and
 - (b) to the provisions of any Act.
 
 1908 No 89 Schedule 2 r 487
 
 <details><summary>Amendment history</summary>
 
+- Rule 10.10(5)(a): amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
 - Rule 10.10(5)(a): amended, on 11 November 2013, by [rule 18](../2013/425-high-court-amendment-rules-no-3-2013.md#DLM5618680) of the High Court Amendment Rules (No 3) 2013 (SR 2013/425).
 
 </details>
@@ -9265,22 +9572,20 @@ The court may give judgment on the issue of liability, and direct a trial of the
 
 (1) Application for judgment under [rule 12.2](#DLM6952070) or [12.3](#DLM6952072) must be made by interlocutory application.
 
-(2) An application by a plaintiff may be made either at the time the statement of claim is served on the defendant, or later with the leave of the court.
+(2) An application by a plaintiff must be made by the time required by [rule 7.4(3)](#DLM6951595), or later with the leave of the court.
 
 (2AA) The court may grant leave in respect of a second or subsequent application for summary judgment in the same proceeding if special circumstances exist.
 
-(2A) If an application by a plaintiff is made at the time that the statement of claim is served on the defendant in Australia under [section 13](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576333) of the Trans-Tasman Proceedings Act 2010, the hearing date allocated (under [rule 7.33](#DLM6951643)) for the application must be after the period (under [section 17(1)(a) or (b)](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576337) of that Act) within which the defendant may file an appearance or response document.
+(2A) For proceedings served on a defendant in Australia under [section 13](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576333) of the Trans-Tasman Proceedings Act 2010, the hearing date allocated (under [rule 7.33](#DLM6951643)) for the application must be after the period (under [section 17(1)(a) or (b)](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576337) of that Act) within which the defendant may file an appearance or response document.
 
-(3) An application by a defendant may be made either at the time the statement of defence is served on the plaintiff, or later with the leave of the court.
+(3) An application by a defendant must be made by the time required by [rule 7.4(3)](#DLM6951595), or later with the leave of the court.
 
 (4) The party making the application must file and serve on the other party the following documents:
 
 - (a) an interlocutory application on notice in [form G 31](#DLM6953155):
-- (b) a supporting affidavit:
-- (c) if the party is a plaintiff applying at the time the statement of claim is served,—
-  - (i) a notice of proceeding in [form G 13](#DLM6953111); and
-  - (ii) a statement of claim:
-- (d) if the party applying is a defendant applying at the time the statement of defence is served, a statement of defence.
+- (b) a supporting affidavit.
+- (c) *\[Revoked\]*
+- (d) *\[Revoked\]*
 
 (5) The affidavit—
 
@@ -9292,8 +9597,13 @@ The court may give judgment on the issue of liability, and direct a trial of the
 
 <details><summary>Amendment history</summary>
 
+- Rule 12.4(2): amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
 - Rule 12.4(2AA): inserted, on 24 July 2020, by [rule 11](../2020/125-high-court-amendment-rules-2020.md#LMS361277) of the High Court Amendment Rules 2020 (LI 2020/125).
 - Rule 12.4(2A): inserted, on 11 October 2013, by [rule 22](../2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502023) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
+- Rule 12.4(2A): amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+- Rule 12.4(3): amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+- Rule 12.4(4)(c): revoked, on 1 January 2026, by [rule 39](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457887) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+- Rule 12.4(4)(d): revoked, on 1 January 2026, by [rule 39](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457887) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
 
 </details>
 
@@ -9669,7 +9979,7 @@ For the purposes of [rule 14.2(1)(c)](#DLM6952105), the appropriate daily recove
   - (i) failing to comply with these rules or with a direction of the court; or
   - (ii) taking or pursuing an unnecessary step or an argument that lacks merit; or
   - (iii) failing, without reasonable justification, to admit facts, evidence, documents, or accept a legal argument; or
-  - (iv) failing, without reasonable justification, to comply with an order for discovery, a notice for further particulars, a notice for interrogatories, or other similar requirement under these rules; or
+  - (iv) failing, without reasonable justification, to comply with disclosure obligations, a notice for further particulars, a notice for interrogatories, or other similar requirement under these rules; or
   - (v) failing, without reasonable justification, to accept an offer of settlement whether in the form of an offer under [rule 14.10](#DLM6952116) or some other offer to settle or dispose of the proceeding; or
 - (c) the proceeding is of general importance to persons other than just the parties and it was reasonably necessary for the party claiming costs to bring it or participate in it in the interests of those affected; or
 - (d) some other reason exists which justifies the court making an order for increased costs despite the principle that the determination of costs should be predictable and expeditious.
@@ -9684,6 +9994,12 @@ For the purposes of [rule 14.2(1)(c)](#DLM6952105), the appropriate daily recove
 - (f) some other reason exists which justifies the court making an order for indemnity costs despite the principle that the determination of costs should be predictable and expeditious.
 
 1908 No 89 Schedule 2 r 48C
+
+<details><summary>Amendment history</summary>
+
+- Rule 14.6(3)(b)(iv): amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+
+</details>
 
 <a id="DLM6952113"></a>
 
@@ -9700,11 +10016,17 @@ Despite [rules 14.2 to 14.5](#DLM6952105), the court may refuse to make an order
   - (i) failing to comply with these rules or a direction of the court; or
   - (ii) taking or pursuing an unnecessary step or an argument that lacks merit; or
   - (iii) failing, without reasonable justification, to admit facts, evidence, or documents, or accept a legal argument; or
-  - (iv) failing, without reasonable justification, to comply with an order for discovery, a notice for further particulars, a notice for interrogatories, or other similar requirement under these rules; or
+  - (iv) failing, without reasonable justification, to comply with disclosure obligations, a notice for further particulars, a notice for interrogatories, or other similar requirement under these rules; or
   - (v) failing, without reasonable justification, to accept an offer of settlement whether in the form of an offer under [rule 14.10](#DLM6952116) or some other offer to settle or dispose of the proceeding; or
 - (g) some other reason exists which justifies the court refusing costs or reducing costs despite the principle that the determination of costs should be predictable and expeditious.
 
 1908 No 89 Schedule 2 r 48D
+
+<details><summary>Amendment history</summary>
+
+- Rule 14.7(f)(iv): amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+
+</details>
 
 <a id="DLM6952114"></a>
 
@@ -12272,7 +12594,7 @@ If a judgment orders a party to pay a sum of money and to deliver possession of 
 
 #### 17.89 Process for order to arrest and imprison defendant
 
-(1) An order to arrest and imprison a defendant under [section 40](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759350) of the Act of the Act must be—
+(1) An order to arrest and imprison a defendant under [section 40](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759350) of the Act must be—
 
 - (a) in [form E 11](#DLM6953198); or
 - (b) if [section 55(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Act applies, in [form E 12](#DLM6953200).
@@ -12295,7 +12617,7 @@ If a judgment orders a party to pay a sum of money and to deliver possession of 
 
 #### 17.90 Security by absconding debtor
 
-(1) The security to be given by a defendant to discharge an order to arrest and imprison him or her under [section 40](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759350) of the Act of the Act may be—
+(1) The security to be given by a defendant to discharge an order to arrest and imprison him or her under [section 40](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759350) of the Act may be—
 
 - (a) a deposit in court of the amount mentioned in the order; or
 - (b) a bond to the plaintiff by the defendant and 2 sufficient sureties; or
@@ -12447,6 +12769,20 @@ The application of this Part to a proceeding brought under an Act is subject to 
 
 - Rule 18.4(1)(b): replaced, on 11 November 2013, by [rule 22(1)](../2013/425-high-court-amendment-rules-no-3-2013.md#DLM5618647) of the High Court Amendment Rules (No 3) 2013 (SR 2013/425).
 - Rule 18.4(3): revoked, on 11 November 2013, by [rule 22(2)](../2013/425-high-court-amendment-rules-no-3-2013.md#DLM5618647) of the High Court Amendment Rules (No 3) 2013 (SR 2013/425).
+
+</details>
+
+<a id="LMS1566567"></a>
+
+#### 18.4A Case management
+
+(1) [Subpart 1](#DLM6951567) of Part 7 does not apply to proceedings filed under this Part.
+
+(2) The court may give directions for the case management of a proceeding under this Part as it thinks fit after considering what will best achieve the overriding objective in [rule 1.2](#DLM6951105).
+
+<details><summary>Amendment history</summary>
+
+- Rule 18.4A: inserted, on 1 January 2026, by [rule 34](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457881) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
 
 </details>
 
@@ -12682,7 +13018,7 @@ Applications to the court under the following enactments must be made by origina
 
 - (a) the [Arbitration Act 1996](../../../act/public/1996/99-arbitration-act-1996.md#DLM403276) (other than [article 35](../../../act/public/1996/99-arbitration-act-1996.md#DLM405760) of Schedule 1 and [clause 5](../../../act/public/1996/99-arbitration-act-1996.md#DLM405767) of Schedule 2 of that Act):
 - (b) [section 21(1)(a) and (b)](../../../act/public/1957/18-charitable-trusts-act-1957.md#DLM309939) and [Parts 3](../../../act/public/1957/18-charitable-trusts-act-1957.md#DLM309953), [4](../../../act/public/1957/18-charitable-trusts-act-1957.md#DLM309966), and [5](../../../act/public/1957/18-charitable-trusts-act-1957.md#DLM309982) of the Charitable Trusts Act 1957:
-- (c) [sections 228(1)(d)](../../../act/public/1993/105-companies-act-1993.md#DLM321171), [233(1)(c)](../../../act/public/1993/105-companies-act-1993.md#DLM321176), 233(2)(c), [236](../../../act/public/1993/105-companies-act-1993.md#DLM321187), [290](../../../act/public/1993/105-companies-act-1993.md#DLM321971), [294(5)](../../../act/public/1993/105-companies-act-1993.md#DLM322302), [295](../../../act/public/1993/105-companies-act-1993.md#DLM322303), [299](../../../act/public/1993/105-companies-act-1993.md#DLM322321), and [329](../../../act/public/1993/105-companies-act-1993.md#DLM322857), and [Part 15A](../../../act/public/1993/105-companies-act-1993.md#DLM321191) of the Companies Act 1993:
+- (c) [sections 228(1)(d)](../../../act/public/1993/105-companies-act-1993.md#DLM321171), [233(1)(c)](../../../act/public/1993/105-companies-act-1993.md#DLM321176), [233(2)(c)](../../../act/public/1993/105-companies-act-1993.md#DLM321176), [236](../../../act/public/1993/105-companies-act-1993.md#DLM321187), [290](../../../act/public/1993/105-companies-act-1993.md#DLM321971), [294(5)](../../../act/public/1993/105-companies-act-1993.md#DLM322302), [295](../../../act/public/1993/105-companies-act-1993.md#DLM322303), [299](../../../act/public/1993/105-companies-act-1993.md#DLM322321), and [329](../../../act/public/1993/105-companies-act-1993.md#DLM322857), and [Part 15A](../../../act/public/1993/105-companies-act-1993.md#DLM321191) of the Companies Act 1993:
 - (ca) [section 16(2)](../../../act/public/2019/44-contempt-of-court-act-2019.md#LMS24822) of the Contempt of Court Act 2019:
 - (d) [sections 34](../../../act/public/2006/38-coroners-act-2006.md#DLM377556), [41](../../../act/public/2006/38-coroners-act-2006.md#DLM377574), [75](../../../act/public/2006/38-coroners-act-2006.md#DLM377817), [95](../../../act/public/2006/38-coroners-act-2006.md#DLM377840), [97](../../../act/public/2006/38-coroners-act-2006.md#DLM377842), and [126](../../../act/public/2006/38-coroners-act-2006.md#DLM377880) of the Coroners Act 2006:
 - (e) [sections 58](../../../act/public/1989/11-corporations-investigation-and-management-act-1989.md#DLM144994) and [59](../../../act/public/1989/11-corporations-investigation-and-management-act-1989.md#DLM144995) of the Corporations (Investigation and Management) Act 1989:
@@ -12710,7 +13046,7 @@ Applications to the court under the following enactments must be made by origina
 - (x) [section 136](../../../act/public/2019/38-trusts-act-2019.md#DLM7383063) of the Trusts Act 2019:
 - (xaa) [section 8](../../../act/public/1967/35-trustee-companies-act-1967.md#DLM381456) of the Trustee Companies Act 1967:
 - (xa) [section 14](../../../act/public/2007/36-wills-act-2007.md#DLM413522) or [31](../../../act/public/2007/36-wills-act-2007.md#DLM413543) of the Wills Act 2007:
-- (y) [rule 7.81](#DLM6951710), [9.60](#DLM6951924), [24.11](#DLM6952650), [24.35](#DLM6952680), [24.44](#DLM6952695),  [24.56](#DLM6952712), [28.4](#DLM6952927), or [32.2](#DLM6953042) of these rules:
+- (y) [rule 7.81](#DLM6951710), [9.60](#DLM6951924), [24.11](#DLM6952650), [24.35](#DLM6952680), [24.44](#DLM6952695), [24.56](#DLM6952712), [28.4](#DLM6952927), or [32.2](#DLM6953042) of these rules:
 - (z) any repealed enactment if—
   - (i) the application under that enactment could have been made by originating application immediately before the commencement of these rules; and
   - (ii) the enactment continues to apply to the applicant:
@@ -18540,6 +18876,18 @@ In this Part, **extraordinary remedy** means—
 
 </details>
 
+<a id="LMS1566570"></a>
+
+#### 30.3A Case management
+
+[Subpart 1](#DLM6951567) of Part 7 does not apply to proceedings filed under this Part, except [rule 7.17](#DLM6951623) (which relates to case management).
+
+<details><summary>Amendment history</summary>
+
+- Rule 30.3A: inserted, on 1 January 2026, by [rule 35](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457883) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+
+</details>
+
 <a id="DLM6952972"></a>
 
 #### 30.4 Interim orders
@@ -19483,6 +19831,38 @@ The court may make a search order under [rule 33.2](#DLM6953068) only if the cou
 
 </details>
 
+<a id="LMS1566578"></a>
+
+## Part 3 Provisions relating to High Court (Improved Access to Civil Justice) Amendment Rules 2025
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 3: inserted, on 1 January 2026, by [rule 36(a)](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457884) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+
+</details>
+
+<a id="LMS1566577"></a>
+
+#### 4 Application of rules amended by High Court (Improved Access to Civil Justice) Amendment Rules 2025 to proceedings filed before commencement date
+
+(1) For any proceeding filed before the commencement date, these rules apply as if the amendment rules had not come into force, except as provided in subclause (2).
+
+(2) The court may direct that 1 or more, or all, of the amendment rules apply in a particular proceeding commenced before the commencement date.
+
+(3) Before making a direction under subclause (2), the court must consider what will best achieve the overriding objective in [rule 1.2](#DLM6951105).
+
+(4) In this clause,—
+
+**amendment rules** means the [High Court (Improved Access to Civil Justice) Amendment Rules 2025](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457786)
+
+**commencement date** means the date on which the amendment rules come into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 4: inserted, on 1 January 2026, by [rule 36(a)](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457884) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+
+</details>
+
 <a id="DLM6953078"></a>
 
 ## Schedule 1 Forms
@@ -19638,13 +20018,9 @@ And \[*full name, place of residence, occupation*\]
 | --- |
 | \*Select one. |
 
-**This document notifies you that** you must file in this registry of the court a statement of defence to the plaintiff's claim (a copy of which is served with this notice). You must do this within 25\* working days after the date on which you have been served with this notice. If you do not, the plaintiff may at once proceed to judgment on the plaintiff's claim, and judgment may be given in your absence.
+**This document notifies you that** you must file in this registry of the court a statement of defence to the plaintiff's claim (a copy of which is served with this notice). You must do this within 30 working days after the date on which you have been served with this notice. If you do not, the plaintiff may at once proceed to judgment on the plaintiff's claim, and judgment may be given in your absence.
 
 If a trial of the proceeding is necessary, it will be held in this court at \[*place*\] at a time to be fixed by the court.
-
-|  |
-| --- |
-| *\*Substitute “30”, in accordance with [rules 5.47(3)](#DLM6951465) and [6.35](#DLM6951563), if this notice is served out of New Zealand.* |
 
 Date:
 
@@ -19658,11 +20034,7 @@ Signature:
 
 If you file a statement of defence in the court, you must also provide the plaintiff with initial disclosure of documents in accordance with [rule 8.4](#DLM6951729).
 
-If you file a statement of defence in the court, you will be notified of the date and time of the first case management conference.
-
-The purpose of the conference is to assist the parties in the just, speedy, and inexpensive determination of the proceeding, to make directions as to the conduct of the proceeding, and, where practicable, to make interlocutory orders. The parties will also be assisted to identify, define, and refine the issues in dispute.
-
-You must prepare for and attend the first case management conference. You will be expected to have discussed with the plaintiff the matters set out in [Schedule 5](#DLM6953330) of the High Court Rules. You or your solicitor must file a memorandum relating to the procedural matters set out in [rule 7.3](#DLM6951589) of the High Court Rules.
+If you file a statement of defence in the court, you must then follow the standard directions in [rule 7.4](#DLM6951595). You will then be notified of the date of a judicial issues conference (*see* [rules 7.5 to 7.5B](#DLM6951598)).
 
 *Include the following paragraph if it applies, otherwise omit*.
 
@@ -19685,7 +20057,7 @@ Date:
 <details><summary>Amendment history</summary>
 
 - Schedule 1 form G 2: replaced, on 4 February 2013, by [rule 18](../2012/409-high-court-amendment-rules-no-2-2012.md#DLM4894859) of the High Court Amendment Rules (No 2) 2012 (SR 2012/409).
-- Schedule 1 form G 2: amended, on 11 October 2013, by [rule 25(1)](../2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502053) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
+- Schedule 1 form G 2: amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
 - Schedule 1 form G 2: amended, on 11 October 2013, by [rule 25(2)](../2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502053) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
 
 </details>
@@ -20178,17 +20550,17 @@ and
 
 *Select the statement that applies.*
 
-*Statement A*
+###### Statement A
 
-all case management conferences and hearings relating to the above proceeding.
+all hearings and conferences relating to the above proceeding.
 
 ###### Statement B
 
-all case management conferences and hearings relating to the above proceeding held after \[*specify particular case management conference or hearing after which the person wishes to speak Māori*\].
+all hearings and conferences relating to the above proceeding held after \[*specify date or particular hearing or conference after which the person wishes to speak Māori*\].
 
 ###### Statement C
 
-the case management conference/the hearing relating to the above proceeding\* to be held at \[*specify details of particular case management conference or hearing at which the person wishes to speak Māori*\].
+the hearing/conference\* relating to the above proceeding to be held on \[*specify date of particular hearing or conference at which the person wishes to speak Māori*\].
 
 |  |
 | --- |
@@ -20207,15 +20579,20 @@ Signature:
 ###### Notes
 
 - (1) “Te Ture mō Te Reo Māori 2016/the Māori Language Act 2016” entitles the following persons to speak Māori in legal proceedings: the parties to the proceedings, witnesses, counsel, and, with the leave of the court, other persons.
-- (2) If a person intends to speak Māori at all case management conferences and hearings relating to a proceeding or application, the person (or, if the person is a witness, the party intending to call the person as a witness) must, at least 10 working days before the first case management conference or hearing, file this notice in the registry of the court and serve a copy of the notice on every other party to the proceeding or application.
-- (3) If a person intends to speak Māori at all case management conferences and hearings after a particular case management conference or hearing, the person (or, if the person is a witness, the party intending to call the person as a witness) must, at least 10 working days before the first case management conference or hearing at which the person intends to speak Māori, file this notice in the registry of the court and serve a copy of the notice on every other party to the proceeding or application.
-- (4) If a person intends to speak Māori at a particular case management conference or hearing, the person (or, if the person is a witness, the party intending to call the person as a witness) must, at least 10 working days before the case management conference or hearing, file this notice in the registry of the court and serve a copy of the notice on every other party to the proceeding or application.
-- (5) Failure to give notice of intention to speak Māori does not prevent a person speaking Māori at a case management conference or hearing, but the court may—
-  - (a) adjourn the conference or hearing to enable the Registrar to arrange for an interpreter to be available at the adjourned case management conference or hearing; and
+- (2) If a person intends to speak Māori in a proceeding or at the hearing of an application, they (or, if the person is a witness, the party intending to call the person as a witness) must file this notice in the registry of the court and serve a copy of the notice on every other party to the proceeding or application by the time described in note 2A.
+- (2A) The notice must be filed and served at least 10 working days before—
+  - (a) the first hearing of an application; or
+  - (b) a judicial issues conference, case management conference, or pre-trial conference; or
+  - (c) the particular hearing or conference.
+- (3) *\[Revoked\]*
+- (4) *\[Revoked\]*
+- (5) Failure to give notice of intention to speak Māori does not prevent a person speaking Māori at a hearing or conference, but the court may—
+  - (a) adjourn the hearing or conference to enable the Registrar to arrange for an interpreter to be available; and
   - (b) treat the failure to give notice as a relevant consideration in an award of costs.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 form G 12: amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
 - Schedule 1 form G 12: amended, on 30 April 2016, by [section 50](../../../act/public/2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174613) of Te Ture mō Te Reo Māori 2016/the Māori Language Act 2016 (2016 No 17).
 
 </details>
@@ -21412,23 +21789,46 @@ Signature:
 
 <a id="DLM6953164"></a>
 
-### G 37 Affidavit of documents
+### G 37 Affidavit for disclosure
 
 [rr 8.15](#DLM6951757), [8.16](#DLM6951759)
 
 I, \[*full name, place of residence, occupation*\], swear—
 
 - (1) I am \[*state which party you are (or the capacity in which you make the affidavit) and your authority to make the affidavit*\].
-- (2) I make this affidavit under an order for standard discovery under [rule 8.7](#DLM6951737)/under an order for tailored discovery under [rule 8.10](#DLM6951744)\* on \[*date*\] (the discovery order).
+- (2) I make this affidavit for disclosure under [rule 8.4](#DLM6951729)/under an order for further disclosure under [rule 8.4A](#LMS1566379)/under an order for particular disclosure under [rule 8.19](#DLM6951765)/under an order for particular disclosure under [rule 8.21](#DLM6951769)\* on \[*date*\].
 
   |  |
   | --- |
   | \*Select one. |
 
-- (3) \[*Specify the content of the discovery order in terms of paragraph (a), (b), or (c) of [rule 8.12(2)](#DLM6951750) and, if paragraph (c) applies, state the obligations imposed by the order.*\]
-- (4) I understand the obligations imposed by the discovery order.
-- (5) In order to fulfil those obligations, I have diligently searched for all documents required to be discovered under the discovery order, and I have also taken the following particular steps: \[*specify steps taken, for example, inquiries made of named persons*\].
-- (6) In the Schedule of this affidavit, I list the documents that I am required to discover.
+- (3) *\[Revoked\]*
+- (4) I understand the obligations to make disclosure under [rule 8.4](#DLM6951729)/the disclosure order\*.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+- (5) *Include this paragraph if it applies, otherwise omit.*
+
+  I have complied with the obligations for initial disclosure under [rule 8.4](#DLM6951729) and, in order to do so,—
+
+  - (a) I have disclosed the following:
+    - (i) all documents referred to in the pleading; and
+    - (ii) any additional principal documents in my/the plaintiff's/the defendant’s\* control that have been used when preparing the pleading; and
+    - (iii) any additional principal documents in my/the plaintiff's/the defendant’s\* control on which I/the plaintiff/the defendant\* presently intend to rely at trial or hearing; and
+    - (iv) all adverse documents; and
+
+      |  |
+      | --- |
+      | \*Select one. |
+
+  - (b) I have also taken the following particular steps: \[*specify other steps taken, for example, inquiries made of named persons*\].
+- (5A) *Include this paragraph if it applies, otherwise omit.*
+
+  I have complied with the obligations under the disclosure order and, in order to do so, I have taken the following particular steps: \[*specify steps taken, for example, inquiries made of named persons*\].
+
+- (6) In the Schedule of this affidavit, I list the documents that I am required to disclose.
 - (7) In Part 1 of the Schedule, I list the documents that are in my control and for which I claim neither privilege nor confidentiality.
 - (8) *Include this paragraph if it applies, otherwise omit*.
 - In Part 2 of the Schedule, I list the documents that are in my control and for which I claim privilege and state in relation to each document the nature of the privilege that applies.
@@ -21437,8 +21837,12 @@ I, \[*full name, place of residence, occupation*\], swear—
 - (10) *Include this paragraph if it applies, otherwise omit*.
 - In Part 4 of the Schedule, I list documents that are no longer in my control and state when, to the best of my knowledge and belief, each document ceased to be in my control and the persons who, to the best of my knowledge and belief, now have control of each document.
 - (11) *Include this paragraph if it applies, otherwise omit*.
-- In Part 5 of the Schedule, I list other documents known to me that have never been in my control but that I know would be discoverable if I had control of them.
-- (12) To the best of my knowledge and belief, this affidavit is correct in all respects and carries out my obligations under the discovery order.
+- In Part 5 of the Schedule, I list other documents known to me that have never been in my control but that I know would need to be disclosed if I had control of them.
+- (12) To the best of my knowledge and belief, this affidavit is correct in all respects and carries out my disclosure obligations under [rule 8.4](#DLM6951729)/the disclosure order\*.
+
+  |  |
+  | --- |
+  | \*Select one. |
 
 Sworn at: \[*place, date*\]
 
@@ -21474,6 +21878,7 @@ Before me: \[*name, signature*\]
 <details><summary>Amendment history</summary>
 
 - Schedule 1 form G 37: replaced, on 1 February 2012, by [rule 15](../2011/351-high-court-amendment-rules-no-2-2011.md#DLM4047921) of the High Court Amendment Rules (No 2) 2011 (SR 2011/351).
+- Schedule 1 form G 37: amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
 
 </details>
 
@@ -21617,6 +22022,26 @@ Deputy Registrar
 <details><summary>Amendment history</summary>
 
 - Schedule 1 form G 40: inserted, on 1 January 2011, by [rule 23](../2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329005) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+
+</details>
+
+<a id="LMS1566583"></a>
+
+### G 41 Chronology of events and facts
+
+[r 7.4(4)(a)(ii)](#DLM6951595)
+
+*Use the template form as set out below:*
+
+| **Date** | **Pleaded material facts and other events or facts of significance intended to be established by documentary record** | **Supporting document(s)** |
+| --- | --- | --- |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form G 41: inserted, on 1 January 2026, by [rule 37](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457885) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
 
 </details>
 
@@ -24114,7 +24539,7 @@ No: \[*number of proceeding*\]
 
 In the estate of \[*full name, place of residence, occupation*\] (deceased)
 
-**To** \[*full name, place of residence, occupation*\] \[*state basis for entitlement to grant as specified in [rule 27.35(4)](#DLM6952903) that gives right to apply for administration, that is, the relationship to the deceased*\] .
+**To** \[*full name, place of residence, occupation*\] \[*state basis for entitlement to grant as specified in [rule 27.35(4)](#DLM6952903) that gives right to apply for administration, that is, the relationship to the deceased*\].
 
 - (1) The deceased, \[*full name*\], died at \[*place, country*\] on or about \[*date*\] without leaving a will.
 - (2) These letters of administration authorise you—
@@ -26670,20 +27095,27 @@ Deputy Registrar
 | 7 | Notice of appearance | 0.2 | 0.2 | 0.2 |
 | 8 | Notice of appearance with protest to jurisdiction | 0.3 | 0.6 | 2 |
 | 9 | Pleading in response to amended pleading (payable regardless of outcome except when formal or consented to) | 0.3 | 0.6 | 2 |
-|  | *Case management* |  |  |  |
-| 10 | Preparation for first case management conference (including discussion about discovery) | 0.2 | 0.4 | 1 |
-| 11 | Filing memorandum for first or subsequent case management conference or mentions hearing | 0.2 | 0.4 | 1 |
+|  | *Case management for any proceeding (including an ordinary proceeding)* |  |  |  |
+| 9A | Preparation for judicial issues conference | 1 | 2 | 3 |
+| 9B | Preparation of position paper and bundle for judicial issues conference | 1 | 2 | 3 |
+| 9C | Appearance at judicial issues conference | The time occupied by the hearing |  |  |
+| 10 | Preparation for case management conference | 0.2 | 0.4 | 1 |
+| 11 | Filing memorandum for case management conference or mentions hearing | 0.2 | 0.4 | 1 |
 | 12 | Appearance at mentions hearing or callover | 0.2 | 0.2 | 0.2 |
-| 13 | Appearance at first or subsequent case management conference | 0.3 | 0.3 | 0.7 |
-| 14 | Preparation for and appearance at issues conference | – | 0.5 | 1 |
+| 13 | Appearance at case management conference | 0.3 | 0.3 | 0.7 |
+| 14 | *\[Revoked\]* |  |  |  |
 | 15 | Preparation for and appearance at pre-trial conference | – | 0.5 | 1 |
-|  | *Interrogatories, discovery and inspection* |  |  |  |
+|  | *Interrogatories, disclosure, and inspection* |  |  |  |
 | 16 | Notice to answer interrogatories | 0.4 | 1 | 4 |
 | 17 | Answer to interrogatories | 0.4 | 1 | 4 |
 | 18 | Notice to admit facts | 0.4 | 0.8 | 2.4 |
 | 19 | Admissions of facts | 0.4 | 0.8 | 2.4 |
-| 20 | List of documents on discovery | 0.7 | 2.5 | 7 |
-| 21 | Inspection of documents | 0.5 | 1.5 | 6 |
+| 20 | Affidavit of initial disclosure | 0.5 | 1.5 | 3 |
+| 20A | Affidavit of further or particular disclosure | 0.2 | 1 | 2 |
+| 21 | Inspection of documents | 0.5 | 1.5 | 3 |
+|  | *Factual witness statements and draft chronology* |  |  |  |
+| 21A | Preparation of factual witness statements | 1 | 2 | 5 |
+| 21B | Preparation of draft chronology | 0.4 | 0.8 | 2 |
 |  | *Interlocutory applications (including applications for summary judgment and for review of interlocutory decisions)* |  |  |  |
 | 22 | Filing interlocutory application | 0.3 | 0.6 | 2 |
 | 23 | Filing opposition to interlocutory application | 0.3 | 0.6 | 2 |
@@ -26698,8 +27130,9 @@ Deputy Registrar
 | 31 | Additional allowance for whichever party prepared common bundle | 0.5 | 0.5 | 1 |
 | 32 | Preparation for hearing | All bands:<br>2 days for first hearing day:<br>1 per day for second to fifth hearing days:<br>0.75 per day from then on |  |  |
 |  | *Preparing for witness hearing* | *(calculated by length of hearing)* |  |  |
-| 33 | Preparation of briefs, list of issues, authorities, and agreeing common bundle | All bands:<br>1 per day for first to fifth hearing days:<br>0.75 per day from sixth to tenth hearing days:<br>0.5 per day from then on |  |  |
+| 33 | Finalisation of chronology of events, preparation of expert witness statements and any further factual witness statements, index of documents, authorities, and agreeing common bundle | All bands:<br>1 per day for first to fifth hearing days:<br>0.75 per day from sixth to tenth hearing days:<br>0.5 per day from then on |  |  |
 | 33A | Additional allowance for whichever party prepared common bundle | All bands: 0.5 |  |  |
+| 33AA | Additional allowance for preparing merged chronology | 0.2 | 0.5 | 0.8 |
 | 33B | Preparation for hearing | All bands:<br>1 per day for first to fifth hearing days:<br>0.75 per day for sixth to tenth hearing days:<br>0.5 per day from then on |  |  |
 |  | *Appearances at affidavit hearing or witness hearing and other steps* |  |  |  |
 | 34 | Appearance at hearing for sole or principal counsel | The time occupied by the hearing measured in quarter days |  |  |
@@ -26708,7 +27141,7 @@ Deputy Registrar
 |  | *Originating applications* |  |  |  |
 | 37 | Filing application and supporting affidavits | 1 | 2 | 6 |
 | 38 | Filing note of opposition and supporting affidavits | 1 | 2 | 6 |
-| 39 | Case management (as for ordinary proceeding) |  |  |  |
+| 39 | *\[Revoked\]* |  |  |  |
 | 40 | Preparation of written submissions | 0.5 | 1.5 | 3 |
 | 41 | Preparation by applicant of bundle for hearing | 0.4 | 0.6 | 1 |
 | 42 | Appearance at hearing for sole or principal counsel | The time occupied by the hearing measured in quarter days |  |  |
@@ -26726,7 +27159,7 @@ Deputy Registrar
 |  | *Appeals* |  |  |  |
 | 52 | Commencement of appeal or cross-appeal | 0.5 | 1 | 3 |
 | 53 | Commencement of response to appeal or cross-appeal | 0.3 | 0.5 | 1 |
-| 54 | Case management (as for ordinary proceeding) |  |  |  |
+| 54 | *\[Revoked\]* |  |  |  |
 | 55 | Preparation of Case on Appeal | 0.5 | 1 | 2 |
 | 56 | Preparation of written submissions | 1 | 3 | 6 |
 | 57 | Appearance at hearing for sole or principal counsel | The time occupied by the hearing measured in quarter days |  |  |
@@ -26741,8 +27174,33 @@ Deputy Registrar
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3: amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
 - Schedule 3: amended, on 1 August 2019, by [rule 12](../2019/150-high-court-amendment-rules-2019.md#LMS214592) of the High Court Amendment Rules 2019 (LI 2019/150).
 - Schedule 3: amended, on 11 October 2013, by [rule 32](../2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502033) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
+- Schedule 3 item 9A: inserted, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+- Schedule 3 item 9B: inserted, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+- Schedule 3 item 9C: inserted, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+- Schedule 3 item 10: replaced, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+- Schedule 3 item 11: replaced, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+- Schedule 3 item 12: replaced, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+- Schedule 3 item 13: replaced, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+- Schedule 3 item 14: revoked, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+- Schedule 3 item 20: replaced, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+- Schedule 3 item 20A: inserted, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+- Schedule 3 item 21: replaced, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+- Schedule 3 item 21A: inserted, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+- Schedule 3 item 21B: inserted, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+- Schedule 3 item 30: replaced, on 1 August 2019, by [rule 12](../2019/150-high-court-amendment-rules-2019.md#LMS214592) of the High Court Amendment Rules 2019 (LI 2019/150).
+- Schedule 3 item 31: replaced, on 1 August 2019, by [rule 12](../2019/150-high-court-amendment-rules-2019.md#LMS214592) of the High Court Amendment Rules 2019 (LI 2019/150).
+- Schedule 3 item 32: replaced, on 1 August 2019, by [rule 12](../2019/150-high-court-amendment-rules-2019.md#LMS214592) of the High Court Amendment Rules 2019 (LI 2019/150).
+- Schedule 3 item 33: replaced, on 1 August 2019, by [rule 12](../2019/150-high-court-amendment-rules-2019.md#LMS214592) of the High Court Amendment Rules 2019 (LI 2019/150).
+- Schedule 3 item 33: amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+- Schedule 3 item 33A: inserted, on 1 August 2019, by [rule 12](../2019/150-high-court-amendment-rules-2019.md#LMS214592) of the High Court Amendment Rules 2019 (LI 2019/150).
+- Schedule 3 item 33AA: inserted, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+- Schedule 3 item 33B: inserted, on 1 August 2019, by [rule 12](../2019/150-high-court-amendment-rules-2019.md#LMS214592) of the High Court Amendment Rules 2019 (LI 2019/150).
+- Schedule 3 item 39: revoked, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+- Schedule 3 item 54: revoked, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+- Schedule 3 item 58A: inserted, on 11 October 2013, by [rule 32](../2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502033) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
 
 </details>
 
@@ -26802,70 +27260,7 @@ Deputy Registrar
 
 <details><summary>Amendment history</summary>
 
-- Schedule 5: replaced, on 4 February 2013, by [rule 19](../2012/409-high-court-amendment-rules-no-2-2012.md#DLM4894861) of the High Court Amendment Rules (No 2) 2012 (SR 2012/409).
-
-</details>
-
-**Note**: The presiding Judge will expect the parties at the first case management conference to have—
-
-- (a) provided initial disclosure in accordance with [rule 8.4](#DLM6951729):
-- (b) carefully considered the pleadings and the principal documents disclosed with them:
-- (c) discussed and endeavoured to agree on an appropriate discovery order and the manner in which inspection will take place, in accordance with [rule 8.11](#DLM6951746):
-- (d) discussed and endeavoured to agree on the matters for consideration listed in this schedule:
-- (e) filed and served a joint memorandum or separate memoranda in accordance with [rules 7.3](#DLM6951589) and [8.11](#DLM6951746).
-
-<a id="DLM6953332"></a>
-
-###### Issues
-
-- (1) Resolution and refinement of the issues, and as a consequence whether the pleadings require amendment.
-- (2) Whether additional parties should be joined.
-- (3) Whether this proceeding has been appropriately categorised and is either an ordinary defended proceeding or a complex defended proceeding.
-
-<a id="DLM6953333"></a>
-
-###### Discovery and other interlocutory applications
-
-- (4) The scope, terms, and timetable for any discovery.
-- (5) If any interlocutory applications have been filed or will be filed, whether they can be heard and disposed of at the case management conference.
-
-<a id="DLM6953334"></a>
-
-###### Readiness for trial
-
-- (6) Is the case sufficiently ready for a fixture date to be allocated in the near future?
-- (7) If there are still outstanding issues, whether a further case management conference or an issues conference should be timetabled.
-
-<a id="DLM6953335"></a>
-
-###### Fixture or hearing
-
-- (8) If the proceeding is ready to go for a hearing or a trial,—
-  - (a) when should the close of pleadings date be?
-  - (b) should there be a pre-trial conference?
-  - (c) what is the estimated length of trial? (The Judge will estimate this by the number of witnesses and the estimate of duration of their testimony.)
-  - (d) what timetable is required for written briefs?
-  - (e) is expert evidence required and, if so, what are the proposals for that evidence, including prior exchange, whether expert witnesses should conference, and how expert evidence is to be given (ie, in the normal course of a party’s case, consecutively, or by way of panel)?
-  - (f) are any special resources or requirements needed for the hearing?
-  - (g) is an electronic common bundle and/or an electronic casebook to be prepared?
-  - (h) can the proceeding be placed on a short-notice list or put down as a back-up fixture?
-  - (i) is alternative dispute resolution suitable to try to facilitate settlement prior to trial?
-  - (j) what is the categorisation of the proceeding in relation to costs?
-
-<a id="DLM6953336"></a>
-
-###### Other
-
-- (9) Any other matters, provided that those matters have been discussed between the parties at least 5 working days before the conference.
-
-<details><summary>Amendment history</summary>
-
-- Schedule 5 clause 8(e): replaced, on 1 August 2019, by [rule 13](../2019/150-high-court-amendment-rules-2019.md#LMS214593) of the High Court Amendment Rules 2019 (LI 2019/150).
-- Schedule 5 clause 8(f): replaced, on 1 August 2019, by [rule 13](../2019/150-high-court-amendment-rules-2019.md#LMS214593) of the High Court Amendment Rules 2019 (LI 2019/150).
-- Schedule 5 clause 8(g): replaced, on 1 August 2019, by [rule 13](../2019/150-high-court-amendment-rules-2019.md#LMS214593) of the High Court Amendment Rules 2019 (LI 2019/150).
-- Schedule 5 clause 8(h): replaced, on 1 August 2019, by [rule 13](../2019/150-high-court-amendment-rules-2019.md#LMS214593) of the High Court Amendment Rules 2019 (LI 2019/150).
-- Schedule 5 clause 8(i): replaced, on 1 August 2019, by [rule 13](../2019/150-high-court-amendment-rules-2019.md#LMS214593) of the High Court Amendment Rules 2019 (LI 2019/150).
-- Schedule 5 clause 8(j): inserted, on 1 August 2019, by [rule 13](../2019/150-high-court-amendment-rules-2019.md#LMS214593) of the High Court Amendment Rules 2019 (LI 2019/150).
+- Schedule 5: revoked, on 1 January 2026, by [rule 39](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457887) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
 
 </details>
 
@@ -26958,101 +27353,131 @@ Deputy Registrar
 
 <a id="DLM6953345"></a>
 
-## Schedule 9 Discovery checklist and the listing and exchange protocol
+## Schedule 9 Disclosure considerations and the listing and exchange protocol
 
-[rr 8.10](#DLM6951744), [8.11](#DLM6951746), [8.12](#DLM6951750), [8.15](#DLM6951757), [8.16](#DLM6951759), [8.27](#DLM6951781)
+[rr 8.4](#DLM6951729), [8.4A](#LMS1566379), [8.15](#DLM6951757), [8.16](#DLM6951759), [8.27](#DLM6951781)
 
 <details><summary>Amendment history</summary>
 
 - Schedule 9: inserted, on 1 February 2012, by [rule 14](../2011/351-high-court-amendment-rules-no-2-2011.md#DLM4047919) of the High Court Amendment Rules (No 2) 2011 (SR 2011/351).
+- Schedule 9 heading: amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
 
 </details>
 
-The purpose of this schedule is to assist the parties in carrying out discovery in accordance with [subpart 1](#DLM6951715) of Part 8, and to specify detailed requirements for listing and exchanging documents when giving discovery.
+The purpose of this schedule is to assist the parties in carrying out disclosure in accordance with [subpart 1](#DLM6951715) of Part 8, and to specify detailed requirements for listing and exchanging documents when giving disclosure.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 9: amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+
+</details>
 
 <a id="DLM6953347"></a>
 
-## Part 1 Discovery checklist
+## Part 1 Disclosure considerations
+
+<details><summary>Amendment history</summary>
+
+- Schedule 9 Part 1 heading: replaced, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+
+</details>
 
 <a id="DLM6953348"></a>
 
-#### 1 Assessing proportionality
+#### 1 Initial disclosure
 
-The parties must—
+The parties must, before filing a pleading, review their pleading and any other pleading that has been filed to identify the documents that are required to be disclosed under [rule 8.4](#DLM6951729).
 
-- (a) review the pleadings to identify the categories of documents that would be required if a standard discovery order were made in the terms set out in [rule 8.7](#DLM6951737); and
-- (b) identify where those documents are likely to be located, including the following:
-  - (i) the individuals likely to have those documents or know where they might be located; and
-  - (ii) the location and likely volume of any documents held as hard copies or electronically; and
-  - (iii) whether other people have discoverable documents within the client's control (for example, lawyers, accountants); and
-- (c) estimate the likely volume and cost of discovering the above material, including the following matters:
-  - (i) the approximate number of hard copy and electronic documents; and
-  - (ii) the estimated cost of assembling and discovering those documents (including reviewing for relevance, privilege and confidentiality, and listing the documents); and
-  - (iii) whether specialist expertise is required to help the making of informed decisions (including an accurate assessment of the likely costs involved); and
-- (d) assess and discuss with the other parties whether that estimated cost is proportionate to the sums in issue or the value of the rights in issue in the proceeding. If the cost is disproportionate, or if, having regard to [rules 8.8](#DLM6951739) and [8.9](#DLM6951741), the interests of justice require the making of a tailored discovery order, parties should seek such an order.
+<details><summary>Amendment history</summary>
+
+- Schedule 9 clause 1: replaced, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+
+</details>
+
+<a id="LMS1567250"></a>
+
+#### 1A Extent of search for initial disclosure
+
+The parties must comply with the duty to co-operate in [rule 8.2](#DLM6951725) when doing the following:
+
+- (a) identifying the documents described in [rule 8.4(1)(a) and (b)](#DLM6951729); and
+- (b) taking reasonable steps to check for adverse documents under [rule 8.4(1)(c)](#DLM6951729).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 9 clause 1A: inserted, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+
+</details>
 
 <a id="DLM6953349"></a>
 
-#### 2 Extent of search
+#### 2 Further disclosure by agreement or following request
 
-The parties must—
+The parties must comply with the duty to co-operate in [rule 8.2](#DLM6951725) when making further disclosure under [rule 8.4A(1) to (3)](#LMS1566379).
 
-- (a) assess whether any of the methods identified in [clause 3(2)(a)(ii)](#DLM6953350) may assist in locating electronic material efficiently; and
-- (b) consider whether it would be appropriate to seek a tailored discovery order about the extent to which a party must search for documents to reflect the circumstances of the case, including (but not limited to) the following:
-  - (i) the number of documents involved; and
-  - (ii) the nature and complexity of the proceeding; and
-  - (iii) the ease and expense of retrieval of any particular document; and
-  - (iv) the significance of any document that is likely to be located during the search.
+<details><summary>Amendment history</summary>
+
+- Schedule 9 clause 2: replaced, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+
+</details>
 
 <a id="DLM6953350"></a>
 
-#### 3 Tailored discovery
+#### 3 Further disclosure, and particular disclosure, by order of court
 
-(1) This clause applies when tailored discovery is appropriate having regard to [rules 8.8](#DLM6951739) and [8.9](#DLM6951741), or when any party intends to apply for an order for tailored discovery.
+When further disclosure, or particular disclosure, is ordered by a Judge under [rule 8.4A(4)](#LMS1566379), [8.19](#DLM6951765), or [8.21](#DLM6951769), the parties must—
 
-(2) The parties must—
+- (a) comply with the duty to co-operate in [rule 8.2](#DLM6951725); and
+- (b) follow any directions given by the Judge.
 
-- (a) endeavour to agree a proposal in relation to the discovery order that should be made, with respect to the following:
-  - (i) *categories*: identify the categories of documents required to be discovered by the parties, and for each category seek to limit discovery to what is reasonable and proportionate. This may be done by, for example, specifying—
-    - (A) subject matter:
-    - (B) date range:
-    - (C) types of documents:
-    - (D) key individuals (for example, those who are company directors or are at a specified management level); and
-  - (ii) *methods and strategies for locating documents*: seek agreement on what methods and strategies are appropriate to conduct a reasonable and proportionate search for the documents as identified in paragraph (a), including (but not limited to) the following:
-    - (A) appropriate keyword searches; and
-    - (B) other automated searches and techniques for culling documents (including concept searching, clustering technology, document prioritisation technology, email threading, and any other new tool or technique); and
-    - (C) a method to be used to identify duplicate documents; and
-    - (D) whether specialist assistance is required to locate documents efficiently and accurately; and
-- (b) discuss whether a staged approach may be appropriate in conjunction with identifying the categories and methods to be adopted by the parties. Parties may agree on—
-  - (i) whether any different deadlines are appropriate; and
-  - (ii) whether to look initially at select categories (for example, date ranges or key individuals).
+<details><summary>Amendment history</summary>
+
+- Schedule 9 clause 3: replaced, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+
+</details>
 
 <a id="DLM6953351"></a>
 
 #### 4 Listing and exchange
 
-(1) Parties are required by [rules 8.12(2)](#DLM6951750) and [8.27(2)](#DLM6951781) to use the listing and exchange protocol in [Part 2](#DLM6953353) of this schedule unless a discovery order otherwise requires. Parties must—
+(1) Parties are required by rules [8.16](#DLM6951759) (if ordered by a Judge) and [8.27(2)](#DLM6951781) to use the listing and exchange protocol in [Part 2](#DLM6953353) of this schedule. Parties must, however, comply with the duty to co-operate in [rule 8.2](#DLM6951725) and—
 
-- (a) consider whether the listing and exchange protocol is appropriate and seek to agree any modifications; and
+- (a) consider whether the listing and exchange protocol in [Part 2](#DLM6953353) is appropriate and seek to agree any modifications; and
 - (b) if any electronic material contains relevant information that cannot be seen if provided to other parties in paper or image form, consider what special arrangements will be necessary for inspection (for example, unusual software licences are required).
 
-(2) If the parties agree to modify the listing and exchange protocol, the agreement between them must be recorded in writing. The discovery order must record that the parties have agreed to modify the listing and exchange protocol, but it is not necessary for the specific modifications to be contained in the discovery order or be considered by the Judge.
+(2) If the parties agree to modify the listing and exchange protocol, the agreement between them must be recorded in writing.
 
 (3) To reduce unnecessary costs of listing documents, parties are encouraged to—
 
 - (a) use native electronic versions of documents as much as possible; and
 - (b) use the extracted metadata from native electronic documents, instead of manually listing documents; and
-- (c) convert documents to image format only when it is decided they are to be produced for discovery; and
-- (d) if document images are to be numbered, only number those images if they are to be produced for discovery.
+- (c) convert documents to image format only when it is decided they are to be produced for disclosure or inspection; and
+- (d) if document images are to be numbered, only number those images if they are to be produced for disclosure or inspection.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 9 clause 4(1): amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+- Schedule 9 clause 4(1)(a): amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+- Schedule 9 clause 4(2): amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+- Schedule 9 clause 4(3)(c): amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+- Schedule 9 clause 4(3)(d): amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+
+</details>
 
 <a id="DLM6953352"></a>
 
 #### 5 Presenting documents at trial
 
-The parties must—
+The parties must comply with the duty to co-operate in [rule 8.2](#DLM6951725) and with [rule 9.4](#DLM6951839) and—
 
 - (a) consider with the other parties how documents will be used efficiently and effectively in preparation for and in the conduct of the trial (for example, whether an electronic bundle of documents will be used); and
 - (b) ensure the format adopted for listing and exchange of documents is compatible with any such uses.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 9 clause 5: amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+
+</details>
 
 <a id="DLM6953353"></a>
 
@@ -27103,9 +27528,15 @@ The parties must—
 
 (4) The parties may agree not to list face value descriptions for electronic documents, and instead use agreed metadata material that is extracted from the electronic files. In all cases, however, the method must be agreed. This is to ensure parties' descriptions are consistent with each other.
 
-(5) Any document ID used in any supplementary discovery must be unique and run sequentially from the last number used in the previous list.
+(5) Any document ID used in any supplementary disclosure must be unique and run sequentially from the last number used in the previous list.
 
 (6) The list must include all documents previously disclosed by that party in accordance with [rule 8.4](#DLM6951729).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 9 clause 7(5): amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+
+</details>
 
 <a id="DLM6953357"></a>
 
@@ -27115,7 +27546,7 @@ The parties must—
 
 (1) The following applies in relation to duplicate documents:
 
-- (a) parties must take reasonable steps to ensure exact duplicate documents are removed from the discovered documents:
+- (a) parties must take reasonable steps to ensure exact duplicate documents are removed from the disclosed documents:
 - (b) a copy or version of a document containing a material modification or an obliteration or other marking must be treated as a separate document:
 - (c) an email and attachment are to be considered a duplicate only if the entire email and attachment document group is contained elsewhere:
 - (d) a document attached to a document group is not to be classed as a duplicate if it is contained as a stand-alone document elsewhere:
@@ -27125,9 +27556,9 @@ The parties must—
 
 (2) The following applies in relation to emails:
 
-- (a) all individually discoverable emails must be listed separately:
+- (a) all emails individually subject to disclosure obligations must be listed separately:
 - (b) if an email is part of a chain, parties should make reasonable efforts (subject to issues of time, cost, and proportionality) to—
-  - (i) discover the top-level version of each relevant email contained within the chain; and
+  - (i) disclose the top-level version of each relevant email contained within the chain; and
   - (ii) investigate whether email chain technology may assist in directing parties to the end point of an email chain.
 
 **Attachments**
@@ -27157,7 +27588,16 @@ The parties must—
 (6) The following applies in relation to colour documents:
 
 - (a) colour versions of documents need to be created only if it will be evidentially significant to see colour in a document:
-- (b) if it is technically impracticable to reproduce a document in colour, the party giving discovery must make the original document available for inspection in its native file format.
+- (b) if it is technically impracticable to reproduce a document in colour, the party giving disclosure must make the original document available for inspection in its native file format.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 9 clause 8(1)(a): amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+- Schedule 9 clause 8(2)(a): amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+- Schedule 9 clause 8(2)(b)(i): amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+- Schedule 9 clause 8(6)(b): amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+
+</details>
 
 <a id="DLM6953358"></a>
 
@@ -27199,11 +27639,17 @@ The parties must—
 
 (5) The parties may agree to provide documents as searchable images.
 
-(6) If the software technology available to the party giving discovery makes it reasonably possible, all image documents must have the document ID clearly marked on at least the first page of the document.
+(6) If the software technology available to the party giving disclosure makes it reasonably possible, all image documents must have the document ID clearly marked on at least the first page of the document.
 
 (7) The spreadsheet and the folder with the documents should be provided on a media disk.
 
 (8) Parties should not place any restrictions on the spreadsheet or documents that prevent opposing parties from accessing them.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 9 clause 11(6): amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+
+</details>
 
 <a id="DLM6953361"></a>
 
@@ -27237,7 +27683,7 @@ In this schedule, unless the context otherwise requires,—
 
 **media disk** means a CD, DVD, USB flash drive, or any other portable media device
 
-**metadata** means data about data. In the case of an electronic document, metadata is typically embedded information about the document that is not readily accessible once the native electronic document has been converted into an electronic image or paper document, for example, the date on which the document was last printed or amended. Metadata may be created automatically by a computer system (system metadata) or may be created manually by a user (application metadata). Depending on the circumstances of the case, metadata may be discoverable
+**metadata** means data about data. In the case of an electronic document, metadata is typically embedded information about the document that is not readily accessible once the native electronic document has been converted into an electronic image or paper document, for example, the date on which the document was last printed or amended. Metadata may be created automatically by a computer system (system metadata) or may be created manually by a user (application metadata). Depending on the circumstances of the case, metadata may be subject to disclosure obligations
 
 **native electronic document** or **native file format** means an electronic document stored in the original form in which it was created by a computer software program
 
@@ -27247,9 +27693,16 @@ In this schedule, unless the context otherwise requires,—
 
 **PDF (portable document format)** is a file format that enables documents to be displayed or printed in a manner that preserves the formatting originally used by the author. A PDF file may be either a searchable image file or an unsearchable image file
 
-**redaction** means the process of rendering part of a document unreadable. It is sometimes referred to as masking. Redaction is typically used to render confidential or privileged portions of an otherwise discoverable document unreadable
+**redaction** means the process of rendering part of a document unreadable. It is sometimes referred to as masking. Redaction is typically used to render confidential or privileged portions of a document otherwise subject to disclosure obligations unreadable
 
 **searchable image** means an electronic image in which text-based contents can be searched electronically.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 9 **metadata**: amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+- Schedule 9 **redaction**: amended, on 1 January 2026, by [rule 38](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457886) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
+
+</details>
 
 <a id="DLM6953404"></a>
 
@@ -27265,7 +27718,7 @@ In this schedule, unless the context otherwise requires,—
 
 **Note:** The presiding Judge will expect the parties at the first case management conference to have—
 
-- (a) provided initial disclosure in accordance with [rule 8.4](#DLM6951729):
+- (a) *\[Revoked\]*
 - (b) carefully considered the pleadings and the principal documents disclosed with them.
 - (1) The date for filing the statement of defence.
 - (2) Any orders necessary relating to the production of the relevant records of the decision maker.
@@ -27282,6 +27735,7 @@ In this schedule, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Schedule 10: revoked, on 1 January 2026, by [rule 39](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457887) of the High Court (Improved Access to Civil Justice) Amendment Rules 2025 (SL 2025/149).
 - Schedule 10: amended, on 1 July 2015, by [rule 20](../2015/102-high-court-amendment-rules-2015.md#DLM6467625) of the High Court Amendment Rules 2015 (LI 2015/102).
 
 </details>
@@ -27303,6 +27757,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[High Court (Improved Access to Civil Justice) Amendment Rules 2025](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457786) (SL 2025/149)
 
 [High Court Amendment Rules 2025](../2025/148-high-court-amendment-rules-2025.md#LMS1457551) (SL 2025/148)
 
