@@ -9,9 +9,9 @@ assent: "2006-12-04"
 
 # Plumbers, Gasfitters, and Drainlayers Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/74/en/2025-10-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/74/en/2026-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 October 2025
+**Version as at:** 1 January 2026
 
 **Assent:** 4 December 2006
 
@@ -3993,21 +3993,17 @@ The Minister must present a copy of the annual report given to him or her under 
 
 <a id="DLM397764"></a>
 
-#### 157 Minister may require output agreement to include matters relating to Board’s relationship with industry skills board or workforce development council
+#### 157 Minister may require output agreement to include matters relating to Board’s relationship with industry skills board
 
-(1) The Minister may require the output agreement referred to in [section 156](#DLM397763) to include matters relating to the Board’s relationship with any industry skills board or workforce development council (as applicable).
+(1) The Minister may require the output agreement referred to in [section 156](#DLM397763) to include matters relating to the Board’s relationship with any industry skills board.
 
-(2) The purpose of the matters referred to in subsection (1) is to assist the Board and the industry skills board or workforce development council to clarify, align, and manage their respective expectations and responsibilities in relation to their respective functions and powers.
+(2) The purpose of the matters referred to in subsection (1) is to assist the Board and the industry skills board to clarify, align, and manage their respective expectations and responsibilities in relation to their respective functions and powers.
 
-(3) In this section,—
-
-**industry skills board** means an industry skills board established under [section 362](../2020/38-education-and-training-act-2020.md#LMS253763) of the Education and Training Act 2020
-
-**workforce development council** means a workforce development council continued for the time being under [clause 170](../2020/38-education-and-training-act-2020.md#LMS1538294) of Schedule 1 of the Education and Training Act 2020.
+(3) In this section, **industry skills board** means an industry skills board established under [section 362](../2020/38-education-and-training-act-2020.md#LMS253763) of the Education and Training Act 2020.
 
 <details><summary>Amendment history</summary>
 
-- Section 157: replaced, on 22 October 2025, by [section 51](../2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438899) of the Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56).
+- Section 157: replaced, on 1 January 2026, by [section 51](../2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438899) of the Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56).
 
 </details>
 
