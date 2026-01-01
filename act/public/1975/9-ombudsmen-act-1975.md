@@ -9,9 +9,9 @@ assent: "1975-06-26"
 
 # Ombudsmen Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2026-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 November 2025
+**Version as at:** 1 January 2026
 
 **Assent:** 26 June 1975
 
@@ -1324,14 +1324,13 @@ Treasury
 
 | **Interdepartmental executive board** | **Servicing department** |
 | --- | --- |
-| Border Executive Board | New Zealand Customs Service |
 | Climate Change Chief Executives Board | Ministry for the Environment |
 | Digital Executive Board | Department of Internal Affairs |
 | Executive Board for the Elimination of Family Violence and Sexual Violence | Ministry of Justice |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 Part 1B Border Executive Board: inserted, on 11 January 2021, by [clause 3](../../../secondary-legislation/pco-drafted/2020/306-ombudsmen-border-executive-board-order-2020.md#LMS436126) of the Ombudsmen (Border Executive Board) Order 2020 (LI 2020/306).
+- Schedule 1 Part 1B Border Executive Board: repealed, on 1 January 2026, by [clause 4](../../../secondary-legislation/pco-drafted/2025/269-ombudsmen-border-executive-board-order-2025.md#LMS1545020) of the Ombudsmen (Border Executive Board) Order 2025 (SL 2025/269).
 - Schedule 1 Part 1B Climate Change Chief Executives Board: inserted, on 29 July 2022, by [clause 4](../../../secondary-legislation/pco-drafted/2022/205-ombudsmen-climate-change-chief-executives-board-order-2022.md#LMS706295) of the Ombudsmen (Climate Change Chief Executives Board) Order 2022 (SL 2022/205).
 - Schedule 1 Part 1B Digital Executive Board: inserted, on 8 September 2022, by [clause 4](../../../secondary-legislation/pco-drafted/2022/229-ombudsmen-digital-executive-board-order-2022.md#LMS726939) of the Ombudsmen (Digital Executive Board) Order 2022 (SL 2022/229).
 - Schedule 1 Part 1B Executive Board for the Elimination of Family Violence and Sexual Violence: inserted, on 24 March 2022, by [clause 4](../../../secondary-legislation/pco-drafted/2022/43-ombudsmen-executive-board-for-the-elimination-of-family-violence-and-sexual.md#LMS641483) of the Ombudsmen (Executive Board for the Elimination of Family Violence and Sexual Violence) Order 2022 (SL 2022/43).
@@ -1659,8 +1658,6 @@ Vice-Chancellors Committee
 Wānanga established under [Part 4A](../2020/38-education-and-training-act-2020.md#LMS891809) of the Education and Training Act 2020
 
 Water Services Authority—Taumata Arowai
-
-Workforce development councils established under [section 363](../2020/38-education-and-training-act-2020.md#LMS253764) of the Education and Training Act 2020
 
 WorkSafe New Zealand
 
@@ -2014,7 +2011,7 @@ WorkSafe New Zealand
 - Schedule 1 Part 2 Water Resources Council: repealed, on 1 April 1984, by [section 2(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/151-water-and-soil-conservation-amendment-act-1983.md) of the Water and Soil Conservation Amendment Act 1983 (1983 No 151).
 - Schedule 1 Part 2 Water Services Authority—Taumata Arowai: inserted, on 27 August 2025, by [section 111(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Schedule 1 Part 2 Waterfront Industry Restructuring Authority: repealed, on 1 October 1992, by [section 51(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/66-waterfront-industry-restructuring-act-1989.md) of the Waterfront Industry Restructuring Act 1989 (1989 No 66).
-- Schedule 1 Part 2 Workforce development councils established under section 363 of the Education and Training Act 2020: inserted, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Schedule 1 Part 2 Workforce development councils established under section 363 of the Education and Training Act 2020: repealed, on 1 January 2026, by [section 51](../2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438899) of the Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56).
 - Schedule 1 Part 2 Works and Development Services Corporation (NZ) Limited: repealed, on 1 January 2003, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171048) of the Ombudsmen (Schedule 1) Order 2002 (SR 2002/385).
 - Schedule 1 Part 2 WorkSafe New Zealand: inserted, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 
@@ -2334,6 +2331,8 @@ Statutes Amendment Act 2025 (2025 No 74): [section 49](../2025/74-statutes-amend
 
 Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71): [section 17](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003105)
 
+[Ombudsmen (Border Executive Board) Order 2025](../../../secondary-legislation/pco-drafted/2025/269-ombudsmen-border-executive-board-order-2025.md#LMS1545014) (SL 2025/269)
+
 Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56): [section 45](../2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438889)
 
 Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43): [sections 111(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582), [172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775)
@@ -2409,8 +2408,6 @@ Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(1)](../2021/31-r
 [Ombudsmen (Ministry for Ethnic Communities) Order 2021](../../../secondary-legislation/pco-drafted/2021/79-ombudsmen-ministry-for-ethnic-communities-order-2021.md#LMS474731) (LI 2021/79)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
-
-[Ombudsmen (Border Executive Board) Order 2020](../../../secondary-legislation/pco-drafted/2020/306-ombudsmen-border-executive-board-order-2020.md#LMS436120) (LI 2020/306)
 
 Education (Name Change for NZIST) Order 2020 (LI 2020/260): [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md)
 
