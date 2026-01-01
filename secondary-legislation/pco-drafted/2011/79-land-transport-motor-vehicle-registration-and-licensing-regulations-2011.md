@@ -10,9 +10,9 @@ gazetted: "2011-03-31"
 
 # Land Transport (Motor Vehicle Registration and Licensing) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/79/en/2025-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/79/en/2026-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2025
+**Version as at:** 1 January 2026
 
 Anand Satyanand, Governor-General
 
@@ -2148,22 +2148,22 @@ In this schedule, **total piston displacement**, in relation to the motor of a m
 
 |  | **Vehicle type** | **Fee**<br>**($)** |
 | --- | --- | --- |
-| 1 | For a motorcycle (not being a motorcycle to which item 3 applies) | 38.50 |
-| 2 | For a moped (not being a moped to which item 3(a) applies) | 23.00 |
+| 1 | For a motorcycle (not being a motorcycle to which item 3 applies) | 52.50 |
+| 2 | For a moped (not being a moped to which item 3(a) applies) | 31.00 |
 | 3 | For a— |  |
-|  | - (a) veteran motor vehicle (including a motorcycle and a moped): | 16.50 |
-|  | - (b) vintage motor vehicle (including a motorcycle but not including a moped) | 30.50 |
-| 4 | For a trailer that, with the load it is for the time being carrying, does not weigh more than 2 000 kilograms | 38.50 |
-| 5 | For a tractor or self-propelled agricultural machine | 68.50 |
-| 6 | For a traction engine | 16.50 |
-| 7 | For an all-terrain vehicle | 38.50 |
-| 8 | For a motor vehicle not falling within any of the previous categories | 68.50 |
-| 9 | For any trade plate for use on a motorcycle or moped | 38.50 |
-| 10 | For any trade plate for use on any other motor vehicle | 68.50 |
+|  | - (a) veteran motor vehicle (including a motorcycle and a moped): | 22.50 |
+|  | - (b) vintage motor vehicle (including a motorcycle but not including a moped) | 42.00 |
+| 4 | For a trailer that, with the load it is for the time being carrying, does not weigh more than 2 000 kilograms | 52.50 |
+| 5 | For a tractor or self-propelled agricultural machine | 93.50 |
+| 6 | For a traction engine | 22.50 |
+| 7 | For an all-terrain vehicle | 52.50 |
+| 8 | For a motor vehicle not falling within any of the previous categories | 93.50 |
+| 9 | For any trade plate for use on a motorcycle or moped | 52.50 |
+| 10 | For any trade plate for use on any other motor vehicle | 93.50 |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 5 Part 2: replaced, on 1 January 2025, by [regulation 5](../2024/211-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#LMS991664) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations (No 2) 2024 (SL 2024/211).
+- Schedule 5 Part 2: replaced, on 1 January 2026, by [regulation 6](../2024/211-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#LMS991665) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations (No 2) 2024 (SL 2024/211).
 
 </details>
 
