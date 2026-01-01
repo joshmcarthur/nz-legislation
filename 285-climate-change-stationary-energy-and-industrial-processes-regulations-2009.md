@@ -10,9 +10,9 @@ gazetted: "2009-10-01"
 
 # Climate Change (Stationary Energy and Industrial Processes) Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/285/en/2025-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/285/en/2026-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2025
+**Version as at:** 1 January 2026
 
 Rt Hon Sir Peter Blanchard, Administrator of the Government
 
@@ -253,7 +253,7 @@ In these regulations, unless the context otherwise requires, **class**,—
 - (e) in relation to purchasing natural gas, means,—
   - (i) if there is no unique emissions factor in force in relation to the natural gas,—
     - (A) a class of natural gas listed in paragraph (d); or
-    - (B) a class of natural gas defined by reference to the field at which it is mined as specified in [table 10](#LMS4241) of Schedule 2:
+    - (B) a class of natural gas defined by reference to the field at which it is mined as specified in [table 10](#LMS1567033) of Schedule 2:
   - (ii) if a unique emissions factor is in force in relation to the natural gas, the class of natural gas to which the unique emissions factor relates:
 - (f) in relation to geothermal fluid, means,—
   - (i) if there is no unique emissions factor in force in relation to the geothermal fluid, a class of geothermal fluid described in the first column of Part A or Part B of [table 6](#DLM2394478) of Schedule 2:
@@ -677,7 +677,7 @@ where—
 
 #### 16 Collection and recording of information for purpose of calculating emissions from natural gas mined other than for export
 
-(1) The following information must be collected and recorded in relation to mined natural gas for the year from each field, including (but not limited to) a field listed in [table 10](#LMS4241) in Schedule 2:
+(1) The following information must be collected and recorded in relation to mined natural gas for the year from each field, including (but not limited to) a field listed in [table 10](#LMS1567033) in Schedule 2:
 
 - (a) the total number of tonnes of mined natural gas of each class sold by the person in the year (including for export), as measured at the point of sale; and
 - (b) the total number of tonnes of mined natural gas of each class exported by the person or a third party in the year, as recorded at the customs point; and
@@ -688,7 +688,7 @@ where—
   - (i) the mass fraction of carbon in the gas, as determined by reference to the results of the tests in subclause (3), or the accounting system referred to in subclause (4), as relevant; and
   - (ii) the total terajoules of the gas, as determined by reference to the results of the tests in subclause (3) or the accounting system referred to in subclause (4), as relevant.
 
-(2) The following information must be collected and recorded in relation to natural gas that is vented by the person in the year from each field, including (but not limited to) a field listed listed in [table 10](#LMS4241) in Schedule 2:
+(2) The following information must be collected and recorded in relation to natural gas that is vented by the person in the year from each field, including (but not limited to) a field listed listed in [table 10](#LMS1567033) in Schedule 2:
 
 - (a) the total number of tonnes of natural gas vented by the person before the point of sale in the year; and
 - (b) in respect of the natural gas referred to in paragraph (a),—
@@ -707,6 +707,13 @@ where—
   - (ii) any equivalent standards or test methods related to an organisation that is listed in [regulation 3(2)](286-climate-change-unique-emissions-factors-regulations-2009.md#DLM2378407) of the Climate Change (Unique Emissions Factors) Regulations 2009.
 
 (4) To obtain the information required by subclause (1)(e) (in respect of the natural gas referred to in subclause (1)(c) and (d)) and subclause (2)(b) (in respect of the natural gas referred to in subclause (2)(a)), the person must use a hydrocarbon accounting system.
+
+(4A) If the person complies with subclause (3)(a) by sampling the natural gas downstream of processing it, the information that they are required to collect and record in relation to the gas from the field concerned includes the total number of tonnes of carbon dioxide that is—
+
+- (a) removed in that processing, whether or not in the year; and
+- (b) sold by the person in the year (including for export), as measured at the point of sale.
+
+(4B) In subclause (4A), the **point of sale** is the point at which the sale of the carbon dioxide is deemed to have occurred in accordance with generally accepted accounting practice.
 
 (5) For the purposes of subclause (1)(ba) and [regulation 17](#DLM2390317), mined natural gas sold to an opt-in natural gas participant includes natural gas that—
 
@@ -730,6 +737,8 @@ where—
 - Regulation 16(2): amended, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Regulation 16(2A): inserted (with effect on 1 January 2010), on 25 September 2010, by [regulation 9](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256683) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
 - Regulation 16(3): amended, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Regulation 16(4A): inserted, on 1 January 2026, by [regulation 4](../2025/210-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#LMS1512076) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2025 (SL 2025/210).
+- Regulation 16(4B): inserted, on 1 January 2026, by [regulation 4](../2025/210-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#LMS1512076) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2025 (SL 2025/210).
 - Regulation 16(5): replaced, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Regulation 16(6): inserted, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 
@@ -739,7 +748,7 @@ where—
 
 #### 17 Method of calculating emissions from natural gas mined other than for export
 
-(1) Emissions for the year in relation to each field, including (but not limited to) a field listed in [table 10](#LMS4241) of Schedule 2, must be calculated by calculating the emissions from each of the following quantities of mined natural gas in accordance with the formula in subclause (2) and adding them together under subclause (4):
+(1) Emissions for the year in relation to each field, including (but not limited to) a field listed in [table 10](#LMS1567033) of Schedule 2, must be calculated by calculating the emissions from each of the following quantities of mined natural gas in accordance with the formula in subclause (2) and adding them together under subclause (4):
 
 - (a) each class of mined natural gas from the field sold by the person in the year (including for export), as recorded under [regulation 16(1)(a)](#DLM2390315); and
 - (b) each class of mined natural gas from the field exported by the person or a third party in the year, as recorded under [regulation 16(1)(b)](#DLM2390315); and
@@ -767,7 +776,7 @@ where—
 
 *OF<sub>GAS</sub>* is an oxidation factor—<br>- (a) of 1.0 for any class of natural gas that is injected into a high-pressure transmission pipeline:<br>- (b) from [table 5](#DLM2391207) of Schedule 2 for any other class or quantity of gas.
 
-(3) Emissions in relation to venting from each field, including (but not limited to) a field listed in [table 10](#LMS4241) of Schedule 2, by the person in the year must be calculated in accordance with the following formula:
+(3) Emissions in relation to venting from each field, including (but not limited to) a field listed in [table 10](#LMS1567033) of Schedule 2, by the person in the year must be calculated in accordance with the following formula:
 
 V = (m<sub>CO2</sub> + (28× m<sub>CH4</sub>)) × C
 
@@ -783,7 +792,7 @@ where—
 
 (4) Total emissions from each field for the year must be calculated as follows:
 
-E<sub>field</sub> = ∑(ES) + U + F + V − ∑(EE) − ∑(EO)
+E<sub>field</sub> = ∑(ES) + U + F + V − ∑(EE) − ∑(EO)+ G
 
 where—
 
@@ -799,7 +808,9 @@ where—
 
 *U* is the emissions from combusting natural gas from the field for own use before the point of sale by the person for the year, as calculated under subclause (2)
 
-*V* is the emissions from venting natural gas from the field for the year, as calculated under subclause (3).
+*V* is the emissions from venting natural gas from the field for the year, as calculated under subclause (3)
+
+*G* is the total number of tonnes of carbon dioxide that is removed in processing natural gas from the field, whether or not in the year, and sold by the person in the year (including for export), as recorded under [regulation 16(4A)](#DLM2390315).
 
 (5) An emissions return submitted by a person required to comply with this regulation must record the person's total emissions from the activity of mining natural gas other than for export, calculated by adding together the emissions from each field calculated under subclause (4).
 
@@ -814,8 +825,10 @@ where—
 - Regulation 17(3): amended, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Regulation 17(3) formula: amended, on 1 January 2023, by [regulation 12](../2022/267-climate-change-emissions-trading-scheme-and-synthetic-greenhouse-gas-levies.md#LMS759113) of the Climate Change (Emissions Trading Scheme and Synthetic Greenhouse Gas Levies) Amendment Regulations 2022 (SL 2022/267).
 - Regulation 17(4) formula: replaced, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Regulation 17(4) formula: amended, on 1 January 2026, by [regulation 5(1)](../2025/210-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#LMS1512077) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2025 (SL 2025/210).
 - Regulation 17(4) formula item EE: amended, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Regulation 17(4) formula item EO: inserted, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Regulation 17(4) formula item G: inserted, on 1 January 2026, by [regulation 5(2)](../2025/210-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#LMS1512077) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2025 (SL 2025/210).
 
 </details>
 
@@ -2006,7 +2019,7 @@ where—
 
 *m<sub>C</sub>* is the mass fraction of carbon in the quantity of gas as recorded under [regulation 49(1)(c)(ii)](#DLM2390337).
 
-(4) A person may calculate emissions for a class of opt-in natural gas under the following field specific formula, if the field is listed in [table 10](#LMS4241) in Schedule 2:
+(4) A person may calculate emissions for a class of opt-in natural gas under the following field specific formula, if the field is listed in [table 10](#LMS1567033) in Schedule 2:
 
 E = EF<sub>fieldn</sub> × D
 
@@ -2016,7 +2029,7 @@ where—
 
 *E* is the emissions from the quantity of natural gas
 
-*EF<sub>fieldn</sub>* is the emissions factor for the relevant natural gas field from [table 10](#LMS4241) in Schedule 2.
+*EF<sub>fieldn</sub>* is the emissions factor for the relevant natural gas field from [table 10](#LMS1567033) in Schedule 2.
 
 (4A) A person may calculate emissions for a class of opt-in natural gas under the following unique emissions factor formula, if the EPA has approved the use by that person of a unique emissions factor for calculating emissions in relation to that class of opt-in natural gas:
 
@@ -2064,7 +2077,7 @@ where—
 
 *EE* is the emissions from each class of opt-in natural gas exported by the person in the year, as calculated under subclause (3), (4), (4A), or (5)
 
-*EF<sub>avge</sub>* is the national average emissions factor for natural gas from [table 10](#LMS4241) of Schedule 2
+*EF<sub>avge</sub>* is the national average emissions factor for natural gas, which is 59.03
 
 *EP* is the emissions from each class of opt-in natural gas purchased by the person in the year, as calculated under subclause (3), (4), (4A), or (5)
 
@@ -2082,6 +2095,7 @@ where—
 - Regulation 50(7) formula: replaced (with effect on 1 January 2010), on 25 September 2010, by [regulation 14(1)](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256828) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
 - Regulation 50(7) formula item EE: amended, on 1 January 2016, by [regulation 6(4)](../2015/218-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM6586428) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2015 (LI 2015/218).
 - Regulation 50(7) formula item EF<sub>avge</sub>: inserted (with effect on 1 January 2010), on 25 September 2010, by [regulation 14(2)](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256828) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
+- Regulation 50(7) formula item EF<sub>avge</sub>: amended, on 1 January 2026, by [regulation 6](../2025/210-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#LMS1512078) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2025 (SL 2025/210).
 - Regulation 50(7) formula item EP: amended, on 1 January 2016, by [regulation 6(5)](../2015/218-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM6586428) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2015 (LI 2015/218).
 - Regulation 50(7) formula item S: replaced (with effect on 1 January 2010), on 25 September 2010, by [regulation 14(3)](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256828) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
 
@@ -2523,12 +2537,13 @@ In this schedule—
 | --- | --- | --- |
 | Lignite—Waimumu and Roxburgh fields | 91.53 | tCO<sub>2</sub>e/TJ |
 | Lignite—all other fields, or peat | 94.35 | tCO<sub>2</sub>e/TJ |
-| Sub-bitunimous | 90.43 | tCO<sub>2</sub>e/TJ |
+| Sub-bituminous | 90.43 | tCO<sub>2</sub>e/TJ |
 | Bituminous | 87.63 | tCO<sub>2</sub>e/TJ |
 
 <details><summary>Amendment history</summary>
 
 - Schedule 2 table 2: replaced, on 1 January 2023, by [regulation 16(1)](../2022/267-climate-change-emissions-trading-scheme-and-synthetic-greenhouse-gas-levies.md#LMS759139) of the Climate Change (Emissions Trading Scheme and Synthetic Greenhouse Gas Levies) Amendment Regulations 2022 (SL 2022/267).
+- Schedule 2 table 2: editorial change made by the PCO, on 29 April 2026, under [sections 86(1)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(i)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 
 </details>
 
@@ -2598,32 +2613,32 @@ In this schedule—
 
 ### Table 6 Geothermal fluid
 
-<a id="DLM2390355"></a>
+<a id="LMS1566970"></a>
 
 #### Part A
 
 | **Class—Geothermal fluid used by** | **Emissions factor** | **Unit** |
 | --- | --- | --- |
-| Kawerau II | 0.0125 | tCO<sub>e</sub>/t steam |
+| Kawerau II | 0.0147 | tCO<sub>e</sub>/t steam |
 | Kawerau Industrial | 0.0174 | tCO<sub>e</sub>/t steam |
-| Kawerau KA24 | 0.0131 | tCO<sub>e</sub>/t steam |
+| Kawerau KA24 | 0.0190 | tCO<sub>e</sub>/t steam |
 | Miraka Milk | 0.0053 | tCO<sub>e</sub>/t steam |
-| Mokai I and II | 0.0046 | tCO<sub>e</sub>/t steam |
-| Nga Awa Purua | 0.0082 | tCO<sub>e</sub>/t steam |
-| Ngā Tamariki | 0.0091 | tCO<sub>e</sub>/t steam |
-| Ngāwhā I and II | 0.0555 | tCO<sub>e</sub>/t steam |
-| Ngāwhā III | 0.0655 | tCO<sub>e</sub>/t steam |
-| Ohaaki | 0.0320 | tCO<sub>e</sub>/t steam |
+| Mokai I and II | 0.0058 | tCO<sub>e</sub>/t steam |
+| Nga Awa Purua | 0.0185 | tCO<sub>e</sub>/t steam |
+| Ngā Tamariki | 0.0070 | tCO<sub>e</sub>/t steam |
+| Ngāwhā I and II | 0.0495 | tCO<sub>e</sub>/t steam |
+| Ngāwhā III | 0.0218 | tCO<sub>e</sub>/t steam |
+| Ohaaki | 0.1490 | tCO<sub>e</sub>/t steam |
 | Poihipi Road | 0.0051 | tCO<sub>e</sub>/t steam |
-| Rotokawa I | 0.0128 | tCO<sub>e</sub>/t steam |
-| Te Ahi o Maui | 0.0101 | tCO<sub>e</sub>/t steam |
-| Te Huka | 0.0074 | tCO<sub>e</sub>/t steam |
-| Te Mihi | 0.0045 | tCO<sub>e</sub>/t steam |
-| TOPP1 | 0.0107 | tCO<sub>e</sub>/t steam |
-| Wairakei Station Site | 0.0021 | tCO<sub>e</sub>/t steam |
+| Rotokawa I | 0.0102 | tCO<sub>e</sub>/t steam |
+| Te Ahi o Maui | 0.0117 | tCO<sub>e</sub>/t steam |
+| Te Huka | 0.0016 | tCO<sub>e</sub>/t steam |
+| Te Mihi | 0.0058 | tCO<sub>e</sub>/t steam |
+| TOPP1 | 0.0094 | tCO<sub>e</sub>/t steam |
+| Wairakei Station Site | 0.0030 | tCO<sub>e</sub>/t steam |
 | Any other plant or process using geothermal steam to produce electricity or industrial heat | 0.0300 | tCO<sub>e</sub>/t steam |
 
-<a id="DLM2390357"></a>
+<a id="LMS1566986"></a>
 
 #### Part B
 
@@ -2635,7 +2650,7 @@ In this schedule—
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 table 6: replaced, on 1 January 2025, by [regulation 4(1)](../2024/200-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#LMS989206) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2024 (SL 2024/200).
+- Schedule 2 table 6: replaced, on 1 January 2026, by [regulation 7(1)](../2025/210-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#LMS1512086) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2025 (SL 2025/210).
 
 </details>
 
@@ -2696,36 +2711,36 @@ In this schedule—
 | EF<sub>LST</sub> | Uncalcined limestone (CaCO<sub>3</sub>) | 0.4397 | tCO<sub>2</sub>e/t |
 | EF<sub>DOL</sub> | Uncalcined dolomite (CaMg(CO<sub>3</sub>)<sub>2</sub>) | 0.4773 | tCO<sub>2</sub>e/t |
 
-<a id="LMS4241"></a>
+<a id="LMS1567033"></a>
 
 ### Table 10 Mining or purchasing natural gas
 
-| **Class** | **Emissions factor** | **Unit** |
+| **Field** | **Emissions factor** | **Unit** |
 | --- | --- | --- |
-| Cheal | 51.60 | tCO<sub>2</sub>e/TJ |
-| Cheal and Cardiff | 51.37 | tCO<sub>2</sub>e/TJ |
+| Cheal | 51.90 | tCO<sub>2</sub>e/TJ |
+| Cheal and Cardiff | 52.46 | tCO<sub>2</sub>e/TJ |
 | Copper Moki | 55.81 | tCO<sub>2</sub>e/TJ |
 | Kapuni | 53.40 | tCO<sub>2</sub>e/TJ |
-| Kapuni LTS | 83.80 | tCO<sub>2</sub>e/TJ |
-| Kowhai | 54.76 | tCO<sub>2</sub>e/TJ |
-| Kupe | 55.28 | tCO<sub>2</sub>e/TJ |
+| Kapuni LTS | 83.34 | tCO<sub>2</sub>e/TJ |
+| Kowhai | 55.35 | tCO<sub>2</sub>e/TJ |
+| Kupe | 55.46 | tCO<sub>2</sub>e/TJ |
 | Maari | 53.48 | tCO<sub>2</sub>e/TJ |
-| McKee | 54.32 | tCO<sub>2</sub>e/TJ |
-| Mangahewa | 54.38 | tCO<sub>2</sub>e/TJ |
-| Maui | 54.05 | tCO<sub>2</sub>e/TJ |
-| Ngatoro-Kaimiro | 54.49 | tCO<sub>2</sub>e/TJ |
-| Pohokura | 55.47 | tCO<sub>2</sub>e/TJ |
+| McKee | 54.45 | tCO<sub>2</sub>e/TJ |
+| Mangahewa | 54.51 | tCO<sub>2</sub>e/TJ |
+| Maui | 53.91 | tCO<sub>2</sub>e/TJ |
+| Ngatoro-Kaimiro | 54.61 | tCO<sub>2</sub>e/TJ |
+| Pohokura | 55.44 | tCO<sub>2</sub>e/TJ |
 | Radnor | 61.46 | tCO<sub>2</sub>e/TJ |
 | Rimū/Kauri | 50.89 | tCO<sub>2</sub>e/TJ |
-| Sidewinder | 53.35 | tCO<sub>2</sub>e/TJ |
+| Sidewinder | 53.19 | tCO<sub>2</sub>e/TJ |
 | Supplejack | 49.46 | tCO<sub>2</sub>e/TJ |
-| Turangi | 55.28 | tCO<sub>2</sub>e/TJ |
+| Tariki | 42.80 | tCO<sub>2</sub>e/TJ |
+| Turangi | 55.34 | tCO<sub>2</sub>e/TJ |
 | Waihapa | 52.47 | tCO<sub>2</sub>e/TJ |
-| National average | 55.53 | tCO<sub>2</sub>e/TJ |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 table 10: replaced, on 1 January 2025, by [regulation 4(2)](../2024/200-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#LMS989206) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2024 (SL 2024/200).
+- Schedule 2 table 10: replaced, on 1 January 2026, by [regulation 7(2)](../2025/210-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#LMS1512086) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2025 (SL 2025/210).
 
 </details>
 
@@ -2911,7 +2926,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-[Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2024](../2024/200-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#LMS989193) (SL 2024/200)
+[Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2025](../2025/210-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#LMS1512070) (SL 2025/210)
 
 Climate Change (Emissions Trading Scheme and Synthetic Greenhouse Gas Levies) Amendment Regulations 2022 (SL 2022/267): [Part 3](../2022/267-climate-change-emissions-trading-scheme-and-synthetic-greenhouse-gas-levies.md#LMS759143)
 
