@@ -10,9 +10,9 @@ gazetted: "2022-11-01"
 
 # Land Transport (Clean Vehicle Standard) Regulations 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/285-land-transport-clean-vehicle-standard-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/285-land-transport-clean-vehicle-standard-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/285-land-transport-clean-vehicle-standard-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/285/en/2025-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/285-land-transport-clean-vehicle-standard-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/285-land-transport-clean-vehicle-standard-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/285-land-transport-clean-vehicle-standard-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/285/en/2026-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2025
+**Version as at:** 1 January 2026
 
 Cindy Kiro, Governor-General
 
@@ -76,7 +76,7 @@ In these regulations, unless the context otherwise requires,—
 - (b) is modified to enable the person and the wheelchair to be safely restrained while the vehicle is moving; and
 - (c) has been inspected and approved as a disability vehicle by a person appointed under clause 2.2(1)(d) and (e) of the Land Transport Rule: Vehicle Standards Compliance 2002
 
-**expiry date**, in relation to a carbon dioxide credit, means the date, 3 years from the end of the year in which the credits accrue, on which the carbon dioxide credit expires under [section 178(3)](../../../act/public/1998/110-land-transport-act-1998.md#LMS649426) or [183(2)](../../../act/public/1998/110-land-transport-act-1998.md#LMS649434) of the Act
+**expiry date**, in relation to a carbon dioxide credit, means the date on which the carbon dioxide credit expires under [section 178(3)](../../../act/public/1998/110-land-transport-act-1998.md#LMS649426) or [183(2)](../../../act/public/1998/110-land-transport-act-1998.md#LMS649434) of the Act
 
 **imported** has the meaning given in [section 173](../../../act/public/1998/110-land-transport-act-1998.md#LMS649415) of the Act
 
@@ -107,6 +107,7 @@ In these regulations, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Regulation 3 **disability vehicle**: replaced, on 5 September 2024, by [regulation 4(1)](../2024/184-land-transport-clean-vehicle-standard-amendment-regulations-2024.md#LMS984801) of the Land Transport (Clean Vehicle Standard) Amendment Regulations 2024 (SL 2024/184).
+- Regulation 3 **expiry date**: replaced, on 1 January 2026, by [section 14](../../../act/public/2025/73-land-transport-clean-vehicle-standard-amendment-act-2025.md#LMS1550634) of the Land Transport (Clean Vehicle Standard) Amendment Act 2025 (2025 No 73).
 - Regulation 3 **Type B vehicle** paragraph (b): revoked, on 5 September 2024, by [regulation 4(2)](../2024/184-land-transport-clean-vehicle-standard-amendment-regulations-2024.md#LMS984801) of the Land Transport (Clean Vehicle Standard) Amendment Regulations 2024 (SL 2024/184).
 
 </details>
@@ -504,7 +505,13 @@ see 14(7) revoke 14(5),(6) and (7)
 (3) To avoid doubt, carbon dioxide credits—
 
 - (a) will be transferred in the form of grams of carbon dioxide per kilometre; and
-- (b) will expire 3 years from the end of the year in which they were originally accrued, in accordance with [section 178(3)](../../../act/public/1998/110-land-transport-act-1998.md#LMS649426) of the Act, despite the date of any subsequent transfer.
+- (b) will expire in accordance with [section 178(3)](../../../act/public/1998/110-land-transport-act-1998.md#LMS649426) or [183(2)](../../../act/public/1998/110-land-transport-act-1998.md#LMS649434) of the Act, despite the date of any transfer.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17(3)(b): replaced, on 1 January 2026, by [section 15](../../../act/public/2025/73-land-transport-clean-vehicle-standard-amendment-act-2025.md#LMS1550647) of the Land Transport (Clean Vehicle Standard) Amendment Act 2025 (2025 No 73).
+
+</details>
 
 ### Targets for reducing carbon dioxide emissions
 
@@ -927,6 +934,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Land Transport (Clean Vehicle Standard) Amendment Act 2025 (2025 No 73): [Part 2](../../../act/public/2025/73-land-transport-clean-vehicle-standard-amendment-act-2025.md#LMS1469502)
 
 [Land Transport (Clean Vehicle Standard) Amendment Regulations 2025](../2025/87-land-transport-clean-vehicle-standard-amendment-regulations-2025.md#LMS1436750) (SL 2025/87)
 
