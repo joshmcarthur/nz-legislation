@@ -9,9 +9,9 @@ assent: "2022-11-15"
 
 # Apple Transitional Export Quota Act 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/60-apple-transitional-export-quota-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/60-apple-transitional-export-quota-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/60-apple-transitional-export-quota-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/60/en/2023-05-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/60-apple-transitional-export-quota-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/60-apple-transitional-export-quota-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/60-apple-transitional-export-quota-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/60/en/2026-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 May 2023
+**Version as at:** 1 January 2026
 
 **Assent:** 15 November 2022
 
@@ -22,6 +22,12 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry for Primary Industries.
+
+<details><summary>Amendment history</summary>
+
+- Apple Transitional Export Quota Act 2022: repealed, at the end of 31 December 2025, by [section 3](#LMS781061).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -867,3 +873,5 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 [Apple Transitional Export Quota Act Commencement Order 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/107-apple-transitional-export-quota-act-commencement-order-2023.md) (SL 2023/107)
+
+Apple Transitional Export Quota Act 2022 (2022 No 60): [section 3](#LMS781061)
