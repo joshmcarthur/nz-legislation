@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2025-11-27B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2026-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 November 2025
+**Version as at:** 1 January 2026
 
 **Assent:** 1 November 2007
 
@@ -6792,7 +6792,7 @@ amount, depreciation recovery income, income
 - (ab) a liability is cancelled to the extent to which the person is released from it under the [Insolvency Act 2006](../2006/55-insolvency-act-2006.md#DLM385298), except by—
   - (i) being discharged from bankruptcy:
   - (ii) being released under [Part 5](../2006/55-insolvency-act-2006.md#DLM387545), other than [subpart 1](../2006/55-insolvency-act-2006.md#DLM387546), of the Insolvency Act 2006 from liability for each debt that is a provable debt under that Act and is not a debt of a type for which the person’s liability is specifically preserved by that Act:
-- (b) a liability is cancelled to the extent to which the person is released from it under  the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) or the laws of a country or territory other than New Zealand:
+- (b) a liability is cancelled to the extent to which the person is released from it under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) or the laws of a country or territory other than New Zealand:
 - (c) a liability is cancelled to the extent to which the person is released from it by a deed or agreement of composition with the person’s creditors:
 - (d) a liability is cancelled to the extent to which it is irrecoverable or unenforceable through lapse of time.
 
@@ -17081,9 +17081,7 @@ amount, capital limitation, depreciation loss
   - (ii) based on Articles 2.1 to 2.3 of the global anti-base erosion model rules:
   - (iii) based on Articles 2.4 to 2.6 of those model rules:
   - (iv) a qualified domestic minimum top-up tax, as defined in Article 10.1.1 of those model rules:
-  - (v) substantially the same as the tax that will be imposed by this Act—
-    - (A) when all the provisions of the [Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844212) (the **amendment Act**) listed in [section 2(31) and (33)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844221) of the amendment Act have come into force; and
-    - (B) because of the application of the modifications to Article 2.1 of the global anti-base erosion model rules made by [section 123(3)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844376) of the amendment Act:
+  - (v) substantially the same as multinational top-up tax payable because of the application of the modifications to Article 2.1 of the global anti-base erosion model rules set out in [schedule 25B](#LMS1022106), item 1B (Items modifying global anti-base erosion model rules):
 - (bb) an amount withheld under section 1471 or 1472 of the Internal Revenue Code of 1986 (USA), as amended from time to time:
 - (c) ancillary tax, unless listed in subsection (2):
 - (d) a civil penalty under [Part 9](../1994/166-tax-administration-act-1994.md#DLM356110) of the Tax Administration Act 1994:
@@ -17105,15 +17103,17 @@ amount, capital limitation, depreciation loss
 
 (3) This section overrides the general permission.
 
-ancillary tax, deduction, ESCT, FBT, general permission, global anti-base erosion model rules, income tax, New Zealand, NRWT, pay, PAYE, RWT, tax
+ancillary tax, deduction, ESCT, FBT, general permission, global anti-base erosion model rules, income tax, multinational top-up tax, New Zealand, NRWT, pay, PAYE, RWT, tax
 
 2004 No 35 s [DB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
 - Section DB 1(1)(b): replaced (with effect on 1 January 2024), on 28 March 2024, by [section 35(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844247) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section DB 1(1)(b)(v): replaced, on 1 January 2026, by [section 35(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844247) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section DB 1(1)(bb): inserted, on 1 July 2014, by [section 41](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736024) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section DB 1 list of defined terms **global anti-base erosion model rules**: inserted (with effect on 1 January 2024), on 28 March 2024, by [section 35(3)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844247) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section DB 1 list of defined terms **multinational top-up tax**: inserted, on 1 January 2026, by [section 35(4)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844247) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 
 </details>
 
@@ -64013,7 +64013,7 @@ In subpart FP, —
   - (ii) located in New Zealand:
 - (c) for an affected improvement to land, an improvement to farmland as described in [schedule 20](#DLM1523373), part A (Expenditure on farming, horticultural, aquacultural, and forestry improvements) or a listed horticultural plant located in New Zealand
 
-**suspended recovery income** —
+**suspended recovery income**—
 
 - (a) is defined in [section FP 6](#LMS1432177) for the purposes of affected revenue property:
 - (b) is defined in [section FP 9](#LMS1432184) for the purposes of an affected class of depreciable property:
@@ -79709,7 +79709,7 @@ amount, asset, charitable purpose, current market value, day of final decision, 
 - Section HR 12(2): replaced, on 1 April 2019, by [section 226(3)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55560) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section HR 12(3): amended, on 1 April 2019, by [section 226(4)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55560) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section HR 12(3)(a): replaced, on 1 April 2024, by [section 103(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844312) (and see [section 103(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844312) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
-- Section HR 12(3)(a)(ii): amended (with effect on 1 April 2024), on 29 March 2025, by [section 95(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS969335) (and see [section 95(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS969335)  for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section HR 12(3)(a)(ii): amended (with effect on 1 April 2024), on 29 March 2025, by [section 95(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS969335) (and see [section 95(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS969335) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section HR 12(3)(c): amended, on 1 April 2019, by [section 226(6)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55560) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section HR 12(3)(d): inserted (with effect on 14 April 2014), on 18 March 2019, by [section 226(7)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55560) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section HR 12(3)(d): amended, on 1 April 2023, by [section 82](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749745) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
@@ -80618,7 +80618,7 @@ company, consolidated group, group of companies, tax loss
 
 **Mining net losses**
 
-(7) The general rules do not apply to a net loss of a mineral miner to the extent to which the net loss relates to a permit area. The provisions that deal with these net losses are  [sections IS 1 to IS 4](#DLM1517824) and [IS 6](#DLM1517834) (which relate to mineral miner's tax losses).
+(7) The general rules do not apply to a net loss of a mineral miner to the extent to which the net loss relates to a permit area. The provisions that deal with these net losses are [sections IS 1 to IS 4](#DLM1517824) and [IS 6](#DLM1517834) (which relate to mineral miner's tax losses).
 
 **Petroleum net losses**
 
@@ -85556,19 +85556,23 @@ For the purposes of this Part, **foreign income tax**—
 - (a) means—
   - (i) an amount of a tax of another country meeting the requirements of [section YA 2(5)](#DLM1522977) (Meaning of income tax varied):
   - (ii) in relation to a double tax agreement providing relief from tax or double taxation, an amount of tax to which the double tax agreement applies; and
-- (b) includes an amount of a tax of another country that is a qualified domestic minimum top-up tax, as defined in Article 10.1.1 of the global anti-base erosion model rules; and
-- (c) includes an amount of a tax of another country that is of substantially the same nature as the tax that will be imposed by this Act—
-  - (i) when all the provisions of the [Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844212) (the **amendment Act**) listed in [section 2(31) and (33)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844221) of the amendment Act have come into force; and
-  - (ii) because of the application of the modifications to Article 2.1 of the global anti-base erosion model rules made by [section 123(3)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844376) of the amendment Act; and
+- (b) includes an amount of a tax of another country that is either or both of the following:
+  - (i) a qualified domestic minimum top-up tax, as defined in Article 10.1.1 of the global anti-base erosion model rules:
+  - (ii) of substantially the same nature as multinational top-up tax payable because of the application of the modifications to Article 2.1 of the global anti-base erosion model rules set out in [schedule 25B](#LMS1022106), item 1B (Items modifying global anti-base erosion model rules); and
+- (c) *\[Repealed\]*
 - (d) does not include an amount of a tax of another country that is based on—
   - (i) Articles 2.1 to 2.3 of the global anti-base erosion model rules; or
   - (ii) Articles 2.4 to 2.6 of those model rules.
 
-amount, amount of tax, double tax agreement, global anti-base erosion model rules, tax
+amount, amount of tax, double tax agreement, global anti-base erosion model rules, multinational top-up tax, pay, tax
 
 <details><summary>Amendment history</summary>
 
 - Section LJ 3: replaced (with effect on 1 January 2024), on 28 March 2024, by [section 105(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844319) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section LJ 3(b): replaced, on 1 January 2026, by [section 105(2)(a)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844319) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section LJ 3(c): repealed, on 1 January 2026, by [section 105(2)(a)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844319) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section LJ 3 list of defined terms **multinational top-up tax**: inserted, on 1 January 2026, by [section 105(2)(b)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844319) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section LJ 3 list of defined terms **pay**: inserted, on 1 January 2026, by [section 105(2)(b)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844319) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 
 </details>
 
@@ -93391,6 +93395,30 @@ amount, ICA company, imputation credit, pay, qualifying company election tax
 
 </details>
 
+<a id="LMS1567939"></a>
+
+#### OB 7BB ICA payment of multinational top-up tax
+
+**Credit**
+
+(1) An ICA company has an imputation credit for an amount of multinational top-up tax paid under [section HP 1](#LMS1022071) (Liability for multinational top-up tax) to the extent to which it was payable because of the application of the modifications to Article 2.1 of the global anti-base erosion model rules set out in [schedule 25B](#LMS1022106), item 1B (Items modifying global anti-base erosion model rules).
+
+**Table reference**
+
+(2) The imputation credit in subsection (1) is referred to in table O1: imputation credits, row 5BB (payment of multinational top-up tax).
+
+**Credit date**
+
+(3) The credit date is the day the multinational top-up tax is paid.
+
+amount, global anti-base erosion model rules, ICA company, imputation credit, multinational top-up tax, pay
+
+<details><summary>Amendment history</summary>
+
+- Section OB 7BB: inserted, on 1 January 2026, by [section 108](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844324) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+
+</details>
+
 <a id="DLM1631668"></a>
 
 #### OB 7C ICA expenditure on research and development
@@ -96360,6 +96388,7 @@ Commissioner, company, group of companies, imputation credit, notice, notify, pa
 | 4 | Transfer from tax pooling account | day of credit | [section OB 6](#DLM1518710) |
 | 5 | Payment of further income tax | day of payment | [section OB 7](#DLM1518712) |
 | 5B | Payment of qualifying company election tax | day of payment | [section OB 7B](#DLM1631666) |
+| 5BB | Payment of multinational top-up tax | day of payment | [section OB 7BB](#LMS1567939) |
 | 5C | *\[Repealed\]* |  |  |
 | 6 | Amount of tax withheld for resident passive income | day on which amount is withheld | [section OB 8](#DLM1518714) |
 | 7 | Imputation credit attached to dividend derived | day on which dividend is paid | [section OB 9](#DLM1518716) |
@@ -96396,6 +96425,7 @@ Commissioner, company, group of companies, imputation credit, notice, notify, pa
 - Table O1 row 2C: inserted, on 30 March 2022, by [section 139](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544132) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Table O1 row 2D: inserted, on 30 March 2022, by [section 139](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544132) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Table O1 row 5B: inserted, on 1 April 2008, by [section 497](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172837) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Table O1 row 5BB: inserted, on 1 January 2026, by [section 109](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844326) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Table O1 row 5C: repealed (with effect on 1 April 2009), on 30 March 2017, by [section 214(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832592) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Table O1 row 7B: substituted (with effect on 1 April 2009), on 6 October 2009, by [section 399(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400953) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Table O1 row 7C: inserted, on 1 April 2019, by [section 13](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110293) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
@@ -99747,6 +99777,30 @@ amount, consolidated imputation group, further income tax, imputation credit, pa
 
 2004 No 35 s [ME 11(1)(c), (2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
+<a id="LMS1568180"></a>
+
+#### OP 11BA Consolidated ICA payment of multinational top-up tax
+
+**Credit**
+
+(1) A consolidated imputation group has an imputation credit for an amount of multinational top-up tax paid under [section HP 1](#LMS1022071) (Liability for multinational top-up tax) to the extent to which it was payable because of the application of the modifications to Article 2.1 of the global anti-base erosion model rules set out in [schedule 25B](#LMS1022106), item 1B (Items modifying global anti-base erosion model rules).
+
+**Table reference**
+
+(2) The imputation credit in subsection (1) is referred to in table O19: imputation credits of consolidated imputation groups, row 6BA (multinational top-up tax paid for group tax liability).
+
+**Credit date**
+
+(3) The credit date is the day the multinational top-up tax is paid.
+
+amount, consolidated imputation group, global anti-base erosion model rules, imputation credit, multinational top-up tax, pay
+
+<details><summary>Amendment history</summary>
+
+- Section OP 11BA: inserted, on 1 January 2026, by [section 110](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844329) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+
+</details>
+
 <a id="DLM1632240"></a>
 
 #### OP 11B Consolidated ICA expenditure on research and development
@@ -100921,6 +100975,7 @@ amount, Australian ICA company, consolidated imputation group, imputation credit
 | 4 | Transfer from tax pooling account | day of credit or refund | [section OP 9](#DLM1519429) |
 | 5 | Allocation from excess company | day of notice of allocation | [section OP 10](#DLM1519431) |
 | 6 | Further income tax paid | day of payment | [section OP 11](#DLM1519433) |
+| 6BA | Multinational top-up tax paid for group tax liability | day of payment | [section OP 11BA](#LMS1568180) |
 | 6B | *\[Repealed\]* |  |  |
 | 6C | Research and development tax credits | day on which return of income for income year is filed | [section OP 11C](#LMS199454) |
 | 7 | Imputation credit attached to dividend derived | day on which dividend is paid | [section OP 12](#DLM1519435) |
@@ -100944,6 +100999,7 @@ amount, Australian ICA company, consolidated imputation group, imputation credit
 <details><summary>Amendment history</summary>
 
 - Table O19 row 1: repealed, on 29 March 2018 (with effect on 1 April 2008), by [section 177](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175426) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Table O19 row 6BA: inserted, on 1 January 2026, by [section 111](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844331) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Table O19 row 6B: repealed (with effect on 1 April 2009), on 30 March 2017, by [section 239(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832621) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Table O19 row 6C: inserted, on 1 April 2019, by [section 20](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110306) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
 - Table O19 row 8: repealed, on 1 April 2017, by [section 239(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832621) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
@@ -126241,7 +126297,7 @@ If a motor vehicle to which this schedule applies is 1 of a number of motor vehi
 
 In this schedule, a motor vehicle’s tax value in a quarter, tax year, or income year is—
 
-- (a) the value of the vehicle as determined under [subpart EE](#DLM1514489)  for the beginning of the tax year or income year, if paragraphs (b) and (c) do not apply; or
+- (a) the value of the vehicle as determined under [subpart EE](#DLM1514489) for the beginning of the tax year or income year, if paragraphs (b) and (c) do not apply; or
 - (b) the cost price of the vehicle, if the vehicle is acquired after the beginning of the tax year or income year, and paragraph (c) does not apply; or
 - (c) determined under clause 4 if, in the period of 2 years before the vehicle's acquisition by the person (**person A**) providing it to the employee, the vehicle is owned by person A or by a person (**person B**) associated with them.
 
@@ -127503,11 +127559,12 @@ that enterprise shall be deemed to have a permanent establishment in that State 
 
 ## Schedule 25B Items modifying global anti-base erosion model rules
 
-[s HP 3](#LMS1022075)
+[ss DB 1](#DLM1513572), [HP 3](#LMS1022075), [LJ 3](#DLM1518104), [OB 7BB](#LMS1567939), [OP 11BA](#LMS1568180)
 
 <details><summary>Amendment history</summary>
 
 - Schedule 25B: inserted, on 1 January 2025, by [section 123(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844376) (and see [section 123(5)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844376) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Schedule 25B heading: amended, on 1 January 2026, by [section 123(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844376) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 
 </details>
 
@@ -127515,6 +127572,9 @@ that enterprise shall be deemed to have a permanent establishment in that State 
   - (a) “\[insert name of implementing-jurisdiction\]”:
   - (b) “\[insert name of implementing-Jurisdiction\]”:
   - (c) “\[insert name of implementing jurisdiction\]”.
+- (1B) The following Articles are inserted after Article 2.1.6:
+  > - (2.1.7) A Parent Entity located in New Zealand that is a member of an MNE Group that includes an Ultimate Parent Entity located in New Zealand shall apply the provisions of Articles 2.1.1 to 2.1.5 with respect to a Low-Taxed Constituent Entity that is located in New Zealand. For this purpose, an Ultimate Parent Entity shall be treated as owning all Ownership Interests in itself.
+  > - (2.1.8) Article 2.1.7 does not apply to a Parent Entity of an MNE Group that is in the initial phase of its international activity (*see* Article 9.3.2).
 - (2) Articles 2.4.1 and 2.4.2 are replaced with:
   > - (2.4.1) Constituent Entities of an MNE Group located in New Zealand shall, for a Fiscal Year, pay a tax in an amount equal to the least of the following amounts:
   >   - (a) the amount that is equal to the sum of the UTPR Top-up Tax Amount for the Fiscal Year allocated to New Zealand and any amount carried forward to the Fiscal Year under Article 2.4.2:
@@ -127525,11 +127585,19 @@ that enterprise shall be deemed to have a permanent establishment in that State 
   > - (i) is a tax resident in the UPE Jurisdiction, or has a fixed establishment in the UPE Jurisdiction, or both; and
 - (4) Article 8.1 is disregarded.
 - (5) Article 8.3 is disregarded.
+- (5B) In Article 9.3.2, in the words before the paragraphs, “Article 9.3” is replaced with “Articles 2.1 and 9.3”.
 - (6) In Article 9.3.5, in the words before the paragraphs, the words “\[*Optional provision*\]” are disregarded.
 - (7) In Article 9.3.5(a), the words “\[*Optional provision*\]” are disregarded.
 - (8) Article 9.4 is disregarded.
 - (9) The following Article is inserted after Article 10.1.1:
   > - (10.1.2) The terms **annual gross income**, **annual total deduction**, **available tax loss**, **fixed establishment**, **income year**, and **tax year** have the same meanings as in the Income Tax Act 2007 (NZ).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 25B item 1B: inserted, on 1 January 2026, by [section 123(3)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844376) (and see [section 123(6)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844376) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Schedule 25B item 5B: inserted, on 1 January 2026, by [section 123(4)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844376) (and see [section 123(6)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844376) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+
+</details>
 
 <a id="DLM1523384"></a>
 
@@ -127677,7 +127745,7 @@ that enterprise shall be deemed to have a permanent establishment in that State 
 <details><summary>Amendment history</summary>
 
 - Schedule 29 part A item 4: replaced, on 23 October 2015, by [section 7](../2015/94-taxation-new-zealand-superannuation-and-retirement-income-act-2015.md#DLM6509512) of the Taxation (New Zealand Superannuation and Retirement Income) Act 2015 (2015 No 94).
-- Schedule 29 part A item 4BA: inserted, on  14 December 2019, by [section 17](../2019/77-new-zealand-superannuation-and-retirement-income-amendment-act-2019.md#LMS294704) of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
+- Schedule 29 part A item 4BA: inserted, on 14 December 2019, by [section 17](../2019/77-new-zealand-superannuation-and-retirement-income-amendment-act-2019.md#LMS294704) of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
 - Schedule 29 part A item 4B: replaced, on 5 June 2024, by [section 17](../2024/16-new-zealand-superannuation-and-retirement-income-controlling-interests.md#LMS777067) of the New Zealand Superannuation and Retirement Income (Controlling Interests) Amendment Act 2024 (2024 No 16).
 - Schedule 29 part A item 4BB: inserted, on 14 December 2019, by [section 17](../2019/77-new-zealand-superannuation-and-retirement-income-amendment-act-2019.md#LMS294704) of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
 - Schedule 29 part A item 4C: inserted, on 23 October 2015, by [section 7](../2015/94-taxation-new-zealand-superannuation-and-retirement-income-act-2015.md#DLM6509512) of the Taxation (New Zealand Superannuation and Retirement Income) Act 2015 (2015 No 94).
