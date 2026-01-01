@@ -9,9 +9,9 @@ assent: "2002-11-18"
 
 # Climate Change Response Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/40-climate-change-response-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/40-climate-change-response-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/40-climate-change-response-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/40/en/2025-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/40-climate-change-response-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/40-climate-change-response-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/40-climate-change-response-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/40/en/2026-01-01B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 December 2025
+**Version as at:** 1 January 2026
 
 **Assent:** 18 November 2002
 
@@ -269,6 +269,7 @@ In order to recognise and respect the Crown’s responsibility to give effect to
   - (xva) [section 180G](#LMS807748) (exemptions for deforestation of land with tree weeds):
   - (xvi) [section 181W](#LMS808338) (P90 offsetting):
   - (xvia) [section 190F](#LMS809578) (pecuniary penalty for clear-felling):
+  - (xviab) [section 190KZE](#LMS1566889) (regulations for changing annual hectare limit):
   - (xvib) [section 191I](#LMS809706) (averaging):
   - (xvic) [section 192U](#LMS811396) (P89 offsetting):
   - (xvid) [section 193R](#LMS811742) (temporary adverse event suspensions):
@@ -307,6 +308,7 @@ In order to recognise and respect the Crown’s responsibility to give effect to
 - Section 3A(b)(xva): inserted, on 1 January 2023, by [section 233(2)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325923) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 3A(b)(xvi): replaced, on 1 January 2023, by [section 233(2)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325923) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 3A(b)(xvia): inserted, on 1 January 2023, by [section 233(2)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325923) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 3A(b)(xviab): inserted, on 1 January 2026, by [section 4](../2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md#LMS1434654) of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
 - Section 3A(b)(xvib): inserted, on 1 January 2023, by [section 233(2)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325923) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 3A(b)(xvic): inserted, on 1 January 2023, by [section 233(2)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325923) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 3A(b)(xvid): inserted, on 1 January 2023, by [section 233(2)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325923) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
@@ -349,6 +351,7 @@ In order to recognise and respect the Crown’s responsibility to give effect to
 - (na) [section 180G](#LMS807748) (exemptions for deforestation of land with tree weeds):
 - (o) [section 181W](#LMS808338) (P90 offsetting):
 - (oa) [section 190F](#LMS809578) (pecuniary penalty for clear-felling):
+- (oab) [section 190KZE](#LMS1566889) (regulations for changing annual hectare limit):
 - (ob) [section 191I](#LMS809706) (averaging):
 - (oc) [section 192U](#LMS811396) (P89 offsetting):
 - (od) [section 193R](#LMS811742) (temporary adverse event suspensions):
@@ -393,6 +396,7 @@ In order to recognise and respect the Crown’s responsibility to give effect to
 - Section 3B(1)(na): inserted, on 1 January 2023, by [section 234(2)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325924) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 3B(1)(o): replaced, on 1 January 2023, by [section 234(2)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325924) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 3B(1)(oa): inserted, on 1 January 2023, by [section 234(2)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325924) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 3B(1)(oab): inserted, on 1 January 2026, by [section 5](../2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md#LMS1434655) of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
 - Section 3B(1)(ob): inserted, on 1 January 2023, by [section 234(2)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325924) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 3B(1)(oc): inserted, on 1 January 2023, by [section 234(2)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325924) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 3B(1)(od): inserted, on 1 January 2023, by [section 234(2)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325924) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
@@ -430,7 +434,7 @@ In order to recognise and respect the Crown’s responsibility to give effect to
 
 **annual financial statements of the Government** has the meaning given in [section 2(1)](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989
 
-**annual hectare limit**, in relation to a calendar year, means the hectare limit for that year as determined under section 190KH
+**annual hectare limit**, in relation to a calendar year, means the hectare limit for that year as determined under [section 190KH](#LMS1566858)
 
 **approved overseas unit** means a unit, other than a New Zealand unit, that is—
 
@@ -449,7 +453,7 @@ In order to recognise and respect the Crown’s responsibility to give effect to
 
 **auction** means an auction to sell New Zealand units under [section 6A](#DLM4970228)
 
-**ballot** means a first ballot or a second ballot conducted by the EPA in accordance with subpart 4B of Part 5
+**ballot** means a first ballot or a second ballot conducted by the EPA in accordance with [subpart 4B](#LMS1566890) of Part 5
 
 **biogenic methane** means all methane greenhouse gases produced from the agriculture and waste sectors (as reported in the New Zealand Greenhouse Gas Inventory)
 
@@ -757,7 +761,7 @@ In order to recognise and respect the Crown’s responsibility to give effect to
 - (a) on the NZLRI map; or
 - (b) by a property-scale assessment undertaken in accordance with any methodology specified in regulations
 
-**LUC class 6 land permit** means a permit issued by the EPA under subpart 4B of Part 5
+**LUC class 6 land permit** means a permit issued by the EPA under [subpart 4B](#LMS1566890) of Part 5
 
 **mandatory emissions return period** means any of the following periods:
 
@@ -983,7 +987,7 @@ In order to recognise and respect the Crown’s responsibility to give effect to
 
 **specified synthetic greenhouse gas** means a hydrofluorocarbon or perfluorocarbon specified in regulations made under [section 246(1)(a)](#DLM4974106)
 
-**standard duration of a LUC class 6 land permit** means the duration set out in section 190KY(1)
+**standard duration of a LUC class 6 land permit** means the duration set out in [section 190KY(1)](#LMS1566881)
 
 **standard forestry** means an activity listed in [Part 1](#LMS282074) of Schedule 4
 
@@ -8477,7 +8481,7 @@ Every person to whom [section 99(1)](#DLM1662665) applies who knowingly acts in 
   - (i) under [section 67](#DLM1662497) or [86D](#DLM2643109); or
   - (ii) *\[Repealed\]*
   - (iii) by the pre-1990 forest land allocation plan; or
-- (ea) knowingly fails to keep records as required by [section 182CD](#LMS1540407) or 190KP; or
+- (ea) knowingly fails to keep records as required by [section 182CD](#LMS1540407) or [190KP](#LMS1566867); or
 - (f) knowingly provides altered, false, incomplete, or misleading information (including emissions returns) to the Minister or the EPA or any other person in respect of any matter in the ETS participant provisions; or
 - (g) wilfully obstructs, hinders, resists, or deceives a person exercising a power conferred on that person under the ETS participant provisions; or
 - (h) wilfully interferes with any survey, investigation, test, or measurement carried out by an enforcement officer or a person assisting an enforcement officer under [section 100](#DLM1662666); or
@@ -8498,6 +8502,7 @@ Every person to whom [section 99(1)](#DLM1662665) applies who knowingly acts in 
 - Section 132(1)(e): substituted, on 8 December 2009, by [section 43(1)](../2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595533) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 132(1)(e)(ii): repealed, on 23 June 2020, by [section 117(2)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257331) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 132(1)(e)(iii): amended, on 23 June 2020, by [section 117(3)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257331) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 132(1)(ea): inserted (to the extent that it relates to LUC class 6 land permits), on 1 January 2026, by [section 8](../2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md#LMS1434746) of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
 - Section 132(1)(ea): inserted (except to the extent that it relates to LUC class 6 land permits), on 31 October 2025, by [section 8](../2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md#LMS1434746) (and see [section 2(3)](../2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md#LMS1434652) for exceptions) of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
 - Section 132(1)(f): amended, on 23 June 2020, by [section 117(4)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257331) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 132(1)(f): amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
@@ -8520,7 +8525,7 @@ Every person to whom [section 99(1)](#DLM1662665) applies who knowingly acts in 
   - (i) under [section 67](#DLM1662497) or [86D](#DLM2643109); or
   - (ii) *\[Repealed\]*
   - (iii) by the pre-1990 forest land allocation plan; or
-- (ca) fails to keep records as required by [section 182CD](#LMS1540407) or 190KP; or
+- (ca) fails to keep records as required by [section 182CD](#LMS1540407) or [190KP](#LMS1566867); or
 - (d) fails to provide information to the EPA or any other person when required to do so under the ETS participant provisions; or
 - (e) provides altered, false, incomplete, or misleading information (including emissions returns) to the Minister or the EPA or any other person in respect of a matter in the ETS participant provisions.
 
@@ -8539,6 +8544,7 @@ Every person to whom [section 99(1)](#DLM1662665) applies who knowingly acts in 
 - Section 133(1)(c): substituted, on 8 December 2009, by [section 44(1)](../2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595534) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 133(1)(c)(ii): repealed, on 23 June 2020, by [section 118(2)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257334) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 133(1)(c)(iii): amended, on 23 June 2020, by [section 118(3)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257334) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 133(1)(ca): inserted (to the extent that it relates to LUC class 6 land permits), on 1 January 2026, by [section 9](../2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md#LMS1434747) of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
 - Section 133(1)(ca): inserted (except to the extent that it relates to LUC class 6 land permits), on 31 October 2025, by [section 9](../2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md#LMS1434747) (and see [section 2(3)](../2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md#LMS1434652) for exceptions) of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
 - Section 133(1)(d): amended, on 23 June 2020, by [section 118(4)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257334) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 133(1)(d): amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
@@ -10921,7 +10927,7 @@ where—
 - (a) prescribing a methodology or methodologies for making a property-scale assessment of the land use capability classification of land described in a record of title:
 - (b) authorising the EPA to issue mapping standards specifying—
   - (i) how land that is to be assessed through property-scale assessment must be mapped; and
-  - (ii) how land must be mapped for any other purpose in relation to [section 182AB](#LMS1540395), [182C(5)(a)(ii)](#LMS808355), 182C(5A), or [182CA to 182CD](#LMS1540400), or to [subpart 4A](#LMS1540426) or 4B of Part 5.
+  - (ii) how land must be mapped for any other purpose in relation to [section 182AB](#LMS1540395), [182C(5)(a)(ii)](#LMS808355), 182C(5A), or [182CA to 182CD](#LMS1540400), or to [subpart 4A](#LMS1540426) or [4B](#LMS1566890) of Part 5.
 
 (2) Regulations made under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -10985,7 +10991,7 @@ where—
 **Other matters**
 
 - (k) specifying the circumstances in which part of the annual hectare limit of LUC class 6 land in a ballot or the unused hectares of an expired or a cancelled permit may be transferred to or added to a later year’s ballot:
-- (l) prescribing whether, how, and how many hectares that are not included in the LUC class 6 permits that are issued as the result of a ballot may be reallocated (except as provided in section 190KK(2)(a) or (b) or section 190KL), including in either or both of the following ways:
+- (l) prescribing whether, how, and how many hectares that are not included in the LUC class 6 permits that are issued as the result of a ballot may be reallocated (except as provided in [section 190KK(2)(a) or (b)](#LMS1566861) or [section 190KL](#LMS1566862)), including in either or both of the following ways:
   - (i) to another ballot:
   - (ii) to the allocation of hectares that are reserved or not reserved for small applications:
 - (m) prescribing any other matters that are necessary to ensure the proper functioning of a ballot.
@@ -11467,7 +11473,7 @@ where—
   - (iv) is used only for the purpose of implementing New Zealand's best practice forest management:
 - (b) in the case of pre-1990 forest land in relation to which a P90 offset application has been submitted under [section 181A](#LMS807801), the land may not be treated as deforested during the period—
   - (i) starting on the date on which the application is submitted; and
-  - (ii) ending on the P90 offset date for the land under [section 181F(3)](#LMS807896):
+  - (ii) ending on the P90 offset date for the land under [section 181F(5)](#LMS807896):
 - (c) in the case of post-1989 forest land, the post-1989 forest land that is cleared may not be treated as deforested if the cleared land—
   - (i) is contiguous with the edge of post-1989 forest land that existed on the date of the first registration of any person as a participant in standard forestry or permanent forestry in respect of the cleared land; and
   - (ii) is an area that is less than 1 hectare or that is less than 30 metres wide at its widest point; and
@@ -11485,6 +11491,7 @@ where—
 <details><summary>Amendment history</summary>
 
 - Section 179A: replaced, on 1 January 2023, by [section 272](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS326391) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 179A(1)(b)(ii): editorial change made by the PCO, on 11 March 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(1)(iii)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 
 </details>
 
@@ -12730,10 +12737,11 @@ where—
 
 #### 182AB Restriction on registration as participant in relation to restricted forest land
 
-A person may not be registered as a participant under [section 57](#DLM1662487) in respect of an activity of standard forestry or permanent forestry in relation to restricted forest land, except in accordance with [subpart 4A](#LMS1540426) or 4B.
+A person may not be registered as a participant under [section 57](#DLM1662487) in respect of an activity of standard forestry or permanent forestry in relation to restricted forest land, except in accordance with [subpart 4A](#LMS1540426) or [4B](#LMS1566890).
 
 <details><summary>Amendment history</summary>
 
+- Section 182AB: inserted (to the extent that it relates to LUC class 6 land permits), on 1 January 2026, by [section 14](../2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md#LMS1434756) of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
 - Section 182AB: inserted (except to the extent that it relates to LUC class 6 land permits), on 31 October 2025, by [section 14](../2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md#LMS1434756) (and see [section 2(3)](../2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md#LMS1434652) for exceptions) of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
 
 </details>
@@ -12784,7 +12792,7 @@ The EPA must give public notice of the criteria for assessing the risk of tree w
   - (i) the person would (if appropriate) qualify to be registered as a participant in respect of the carbon accounting area under [section 182A](#LMS808350); and
   - (ii) the carbon accounting area—
     - (A) is not restricted forest land; or
-    - (B) for restricted forest land, is permitted to be registered in accordance with [subpart 4A](#LMS1540426) or 4B; or
+    - (B) for restricted forest land, is permitted to be registered in accordance with [subpart 4A](#LMS1540426) or [4B](#LMS1566890); or
     - (C) meets subsubparagraphs (A) and (B); and
 - (b) where the forest species on that land is predominantly naturally regenerated tree weeds, the EPA is satisfied that the risk of tree weed spread from the land is low.
 
@@ -12808,7 +12816,8 @@ The EPA must give public notice of the criteria for assessing the risk of tree w
 
 - Section 182C: inserted, on 1 January 2023, by [section 272](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS326391) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 182C(1)(c)(i): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
-- Section 182C(5): replaced, except to the extent that it relates to LUC class 6 land permits, on 31 October 2025, by [section 15](../2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md#LMS1434757) (and see [section 2(3)](../2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md#LMS1434652) for exceptions) of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
+- Section 182C(5): replaced (to the extent that it relates to LUC class 6 land permits), on 1 January 2026, by [section 15](../2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md#LMS1434757) of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
+- Section 182C(5): replaced (except to the extent that it relates to LUC class 6 land permits), on 31 October 2025, by [section 15](../2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md#LMS1434757) (and see [section 2(3)](../2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md#LMS1434652) for exceptions) of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
 - Section 182C(5A): inserted, on 31 October 2025, by [section 15](../2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md#LMS1434757) of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
 
 </details>
@@ -14756,6 +14765,500 @@ If the landowner of an individual farm becomes the landowner of LUC class 1–6 
 <details><summary>Amendment history</summary>
 
 - Section 190KE: inserted, on 31 October 2025, by [section 17](../2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md#LMS1434803) of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
+
+</details>
+
+<a id="LMS1566890"></a>
+
+### Subpart 4B LUC class 6 land permits
+
+<details><summary>Amendment history</summary>
+
+- Subpart 4B: inserted, on 1 January 2026, by [section 17](../2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md#LMS1434803) of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
+
+</details>
+
+### Application of this subpart
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 January 2026, by [section 17](../2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md#LMS1434803) of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
+
+</details>
+
+<a id="LMS1566855"></a>
+
+#### 190KF Application of this subpart
+
+This subpart applies to LUC class 6 land.
+
+<details><summary>Amendment history</summary>
+
+- Section 190KF: inserted, on 1 January 2026, by [section 17](../2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md#LMS1434803) of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
+
+</details>
+
+### Ballots for LUC class 6 land permits
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 January 2026, by [section 17](../2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md#LMS1434803) of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
+
+</details>
+
+<a id="LMS1566857"></a>
+
+#### 190KG Permit allocation in addition to 25% allowance
+
+The number of hectares of LUC class 6 land that may be registered under a LUC class 6 land permit is in addition to any LUC class 6 land registered under the 25% allowance available to the permit holder under [subpart 4A](#LMS1540426) in relation to LUC class 6 land on the same individual farm.
+
+<details><summary>Amendment history</summary>
+
+- Section 190KG: inserted, on 1 January 2026, by [section 17](../2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md#LMS1434803) of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
+
+</details>
+
+<a id="LMS1566858"></a>
+
+#### 190KH Annual hectare limit
+
+The annual hectare limit of LUC class 6 land in total for the first and second ballots in a calendar year is,—
+
+- (a) if no regulations are made under [section 190KZE](#LMS1566889), 15,000 hectares; or
+- (b) if regulations are made under [section 190KZE](#LMS1566889), the limit specified in those regulations.
+
+<details><summary>Amendment history</summary>
+
+- Section 190KH: inserted, on 1 January 2026, by [section 17](../2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md#LMS1434803) of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
+
+</details>
+
+<a id="LMS1566859"></a>
+
+#### 190KI Ballots for LUC class 6 land permits
+
+(1) Each calendar year, the EPA must issue LUC class 6 land permits by conducting 2 ballots: the first ballot and the second ballot.
+
+(2) Each ballot must—
+
+- (a) be conducted so as to provide the prescribed amount of hectares that is reserved for small applications; and
+- (b) be completed within any prescribed time frames.
+
+(3) A small application that is not drawn from a ballot before the ballot’s reserve of hectares for small applications is fully used is included in that ballot with the remaining applications in that ballot.
+
+<details><summary>Amendment history</summary>
+
+- Section 190KI: inserted, on 1 January 2026, by [section 17](../2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md#LMS1434803) of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
+
+</details>
+
+<a id="LMS1566860"></a>
+
+#### 190KJ First ballot
+
+(1) The first ballot of a calendar year must include—
+
+- (a) its prescribed portion of the annual hectare limit; and
+- (b) its reserved allocation of hectares for small applications; and
+- (c) any hectares reallocated to the ballot in accordance with [section 190KK(2)](#LMS1566861).
+
+(2) Any hectares that are not included in the LUC class 6 permits that are issued following the first ballot may be reallocated as prescribed in regulations.
+
+<details><summary>Amendment history</summary>
+
+- Section 190KJ: inserted, on 1 January 2026, by [section 17](../2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md#LMS1434803) of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
+
+</details>
+
+<a id="LMS1566861"></a>
+
+#### 190KK Second ballot
+
+(1) In addition to any hectares referred to in [section 190KJ(2)](#LMS1566860), the second ballot must also include—
+
+- (a) its prescribed portion of the annual hectare limit; and
+- (b) its reserved allocation of hectares for small applications; and
+- (c) any hectares reallocated to the ballot in accordance with [section 190KL(1)](#LMS1566862).
+
+(2) Any hectares that are not included in the LUC class 6 permits that are issued following the second ballot may be reallocated as prescribed in regulations,—
+
+- (a) subject to the roll-over limit; and
+- (b) if reallocated to a later year, subject to no further reallocation to any later calendar year.
+
+<details><summary>Amendment history</summary>
+
+- Section 190KK: inserted, on 1 January 2026, by [section 17](../2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md#LMS1434803) of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
+
+</details>
+
+<a id="LMS1566862"></a>
+
+#### 190KL Reallocating unused small applications hectares
+
+(1) If the total number of hectares included in all of the eligible small applications that are drawn from the first ballot of a calendar year does not reach the reserved allocation for small applications in that ballot, the unused hectares must be reallocated into the second ballot of the year and made available as hectares that are not reserved for small applications.
+
+(2) If the total number of hectares included in all of the eligible small applications that are drawn from the second ballot of a calendar year does not reach the reserved allocation for small applications in that ballot, the unused hectares must be made available in that ballot as hectares that are not reserved for small applications.
+
+(3) When hectares are reallocated or made available under subsection (1) or (2), they do not affect or add to—
+
+- (a) the allocation reserved in the second ballot for small applications; or
+- (b) the prescribed portion of the annual hectare limit for that ballot.
+
+<details><summary>Amendment history</summary>
+
+- Section 190KL: inserted, on 1 January 2026, by [section 17](../2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md#LMS1434803) of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
+
+</details>
+
+### Ballot process
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 January 2026, by [section 17](../2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md#LMS1434803) of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
+
+</details>
+
+<a id="LMS1566864"></a>
+
+#### 190KM Conditions of eligibility
+
+To enter an application into a ballot for a LUC class 6 land permit, a person must—
+
+- (a) specify the record or records of title comprising the land on which the LUC class 6 land to which the application relates is located; and
+- (b) be the landowner of the land or provide the written consent of the landowner to make the application; and
+- (c) make no more than 1 application in respect of the same record or records of title in that ballot; and
+- (d) specify the number of hectares in respect of which the application is made, which must be no more than the area of LUC class 6 land contained in the record or records of title referred to in paragraph (a); and
+- (e) ensure that the application—
+  - (i) is in the form, if any, prescribed by the EPA for that purpose; and
+  - (ii) is accompanied by the prescribed fee, if any; and
+  - (iii) provides any other prescribed information.
+
+<details><summary>Amendment history</summary>
+
+- Section 190KM: inserted, on 1 January 2026, by [section 17](../2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md#LMS1434803) of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
+
+</details>
+
+<a id="LMS1566865"></a>
+
+#### 190KN Application ineligible if current permit includes record of title
+
+An application for a LUC class 6 land permit is not eligible to be entered into a ballot if the application contains a record of title that is included in a LUC class 6 land permit that contains that record of title and is currently valid under [section 190KY](#LMS1566881) or [190KZ](#LMS1566882).
+
+<details><summary>Amendment history</summary>
+
+- Section 190KN: inserted, on 1 January 2026, by [section 17](../2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md#LMS1434803) of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
+
+</details>
+
+<a id="LMS1566866"></a>
+
+#### 190KO Multiple applications with same record of title in common
+
+If a record of title is included in more than 1 eligible application for a LUC class 6 land permit and one of those applications is drawn from a ballot, all remaining applications in the ballot that include that record of title become ineligible and are wholly cancelled.
+
+<details><summary>Amendment history</summary>
+
+- Section 190KO: inserted, on 1 January 2026, by [section 17](../2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md#LMS1434803) of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
+
+</details>
+
+<a id="LMS1566867"></a>
+
+#### 190KP Retention of property-scale assessment records
+
+An applicant must keep property-scale assessment records for 20 years if the applicant has used a property-scale assessment of the land use capability classification of land described in a record of title in an application for a LUC class 6 land permit.
+
+<details><summary>Amendment history</summary>
+
+- Section 190KP: inserted, on 1 January 2026, by [section 17](../2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md#LMS1434803) of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
+
+</details>
+
+<a id="LMS1566868"></a>
+
+#### 190KQ Conducting ballot
+
+The EPA must conduct a ballot by random selection—
+
+- (a) in accordance with this Act and any regulations made under it; and
+- (b) by using electro-mechanical drawing equipment or any other equipment that the EPA may determine.
+
+<details><summary>Amendment history</summary>
+
+- Section 190KQ: inserted, on 1 January 2026, by [section 17](../2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md#LMS1434803) of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
+
+</details>
+
+<a id="LMS1566869"></a>
+
+#### 190KR Review and appeal not available for decisions about entering application into ballot
+
+There is no right of review or appeal under any of [sections 144 to 146](#DLM1662716) in relation to a decision by the EPA as to whether or not to enter an application into a ballot for a LUC class 6 land permit.
+
+<details><summary>Amendment history</summary>
+
+- Section 190KR: inserted, on 1 January 2026, by [section 17](../2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md#LMS1434803) of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
+
+</details>
+
+### Issuing permits
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 January 2026, by [section 17](../2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md#LMS1434803) of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
+
+</details>
+
+<a id="LMS1566871"></a>
+
+#### 190KS Effect of permit being issued
+
+(1) A person issued a LUC class 6 land permit may apply to be registered as a participant in relation to an activity of standard or permanent forestry in respect of LUC class 6 land or to add a carbon accounting area or areas to the post-1989 forest land in respect of which the person is recorded as a participant, as the case may be, up to the maximum number of hectares in respect of the LUC class 6 land permit.
+
+(2) The person may apply to register, or add, fewer hectares than the permit allows, but must not register or add more.
+
+<details><summary>Amendment history</summary>
+
+- Section 190KS: inserted, on 1 January 2026, by [section 17](../2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md#LMS1434803) of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
+
+</details>
+
+<a id="LMS1566872"></a>
+
+#### 190KT EPA may decline application
+
+(1) The EPA may decline an application if the application does not meet the conditions of eligibility set out in [section 190KM](#LMS1566864).
+
+(2) The EPA may decline an application partially in the circumstances set out in [section 190KU](#LMS1566873).
+
+<details><summary>Amendment history</summary>
+
+- Section 190KT: inserted, on 1 January 2026, by [section 17](../2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md#LMS1434803) of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
+
+</details>
+
+<a id="LMS1566873"></a>
+
+#### 190KU Exceeding remaining available hectares
+
+If the final successful application in a ballot partially exceeds the remaining hectares available for that ballot, the EPA may issue a LUC class 6 land permit to the applicant for those remaining hectares but not the full number of hectares sought in the application.
+
+<details><summary>Amendment history</summary>
+
+- Section 190KU: inserted, on 1 January 2026, by [section 17](../2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md#LMS1434803) of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
+
+</details>
+
+### Use of LUC class 6 land permit
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 January 2026, by [section 17](../2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md#LMS1434803) of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
+
+</details>
+
+<a id="LMS1566875"></a>
+
+#### 190KV Using LUC class 6 land permit
+
+(1) The holder of a LUC class 6 land permit must meet the requirements, conditions, and criteria under this Act in relation to applying for emissions trading scheme registration in respect of the LUC class 6 land, or adding that land to land that is already registered in the emissions trading scheme, as the case may be.
+
+(2) An application on the basis of a LUC class 6 land permit must also demonstrate to the EPA that the post-1989 forest land that the applicant seeks to register—
+
+- (a) is contained within the record or records of title to which the LUC class 6 land permit relates; and
+- (b) has an area equal to, or less than, the area of land in hectares that the LUC class 6 land permit provides.
+
+<details><summary>Amendment history</summary>
+
+- Section 190KV: inserted, on 1 January 2026, by [section 17](../2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md#LMS1434803) of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
+
+</details>
+
+<a id="LMS1566877"></a>
+
+#### 190KW Permit not transferable to other person
+
+(1) Except as provided in this section, a permit is unusable if it is purported to be transferred to a person other than the person specified in the LUC class 6 land permit application.
+
+(2) If the person who is issued a LUC class 6 land permit dies while the permit is valid, the person to whom their estate in the LUC class 6 land is transmitted becomes the permit holder.
+
+(3) If an unincorporated body is issued a LUC class 6 land permit, the permit remains usable by the body while at least 60% of the members of the body are the same as when the permit was issued to the body.
+
+(4) In this section, a permit is **usable** if it may be used to register forest land in the emissions trading scheme.
+
+<details><summary>Amendment history</summary>
+
+- Section 190KW: inserted, on 1 January 2026, by [section 17](../2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md#LMS1434803) of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
+
+</details>
+
+<a id="LMS1566878"></a>
+
+#### 190KX Permit not transferable to other land or when land subdivided
+
+(1) A LUC class 6 land permit cannot be used to register forest land in the emissions trading scheme other than land specified in the application for the LUC class 6 land permit.
+
+(2) If land described in a record or records of title to which a LUC class 6 land permit relates is subdivided, the permit is no longer valid.
+
+<details><summary>Amendment history</summary>
+
+- Section 190KX: inserted, on 1 January 2026, by [section 17](../2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md#LMS1434803) of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
+
+</details>
+
+### LUC class 6 land permit duration
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 January 2026, by [section 17](../2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md#LMS1434803) of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
+
+</details>
+
+<a id="LMS1566881"></a>
+
+#### 190KY LUC class 6 land permit duration
+
+(1) The **standard duration of a LUC class 6 land permit** is that it is valid until the close of 31 December of the year that is 3 full years after the year in which the permit was issued.
+
+(2) However, a valid LUC class 6 land permit remains valid until a decision to approve or decline an ETS application to register or add land is made, if—
+
+- (a) the permit is valid at the time the application is made; and
+- (b) the application is full and complete; and
+- (c) the application is made within the standard duration of a LUC class 6 land permit.
+
+(3) This section is subject to [sections 190KZ](#LMS1566882), [190KZA](#LMS1566883), and [190KZB](#LMS1566884).
+
+<details><summary>Amendment history</summary>
+
+- Section 190KY: inserted, on 1 January 2026, by [section 17](../2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md#LMS1434803) of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
+
+</details>
+
+<a id="LMS1566882"></a>
+
+#### 190KZ Extension of permit duration
+
+The EPA may accept an ETS application using a LUC class 6 land permit until the close of 31 December of the year that is 6 full years after the year in which the permit is issued if the EPA is satisfied that a temporary adverse weather event or similar circumstances materially disrupted the applicant’s ability to register forest land before the expiry date.
+
+<details><summary>Amendment history</summary>
+
+- Section 190KZ: inserted, on 1 January 2026, by [section 17](../2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md#LMS1434803) of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
+
+</details>
+
+<a id="LMS1566883"></a>
+
+#### 190KZA Expiry of LUC class 6 land permit through use
+
+(1) When the EPA approves or declines either of the following that is made using a LUC class 6 land permit, the permit expires:
+
+- (a) an application under [section 57](#DLM1662487) to be registered as a participant:
+- (b) an application under [section 182C(5)](#LMS808355) to add a carbon accounting area to the post-1989 forest land in respect of which a person is recorded as a participant.
+
+(2) The unused or partially unused area of an expired permit is not—
+
+- (a) able to be used by the holder under the expired permit; or
+- (b) added to future ballots, unless regulations allow this.
+
+<details><summary>Amendment history</summary>
+
+- Section 190KZA: inserted, on 1 January 2026, by [section 17](../2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md#LMS1434803) of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
+
+</details>
+
+<a id="LMS1566884"></a>
+
+#### 190KZB Holder of LUC class 6 land permit may cancel permit
+
+(1) The holder of a LUC class 6 land permit may cancel the permit by notifying the EPA in the prescribed form.
+
+(2) The permit is cancelled on the date that the EPA receives the notification.
+
+(3) If the permit holder is not the landowner of the land to which the permit relates,—
+
+- (a) the permit holder, when notifying the EPA, must provide the EPA with the landowner’s last known contact details; and
+- (b) the EPA must take reasonable steps to notify the landowner, using the contact details provided in accordance with paragraph (a).
+
+<details><summary>Amendment history</summary>
+
+- Section 190KZB: inserted, on 1 January 2026, by [section 17](../2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md#LMS1434803) of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
+
+</details>
+
+### EPA may report on ballots
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 January 2026, by [section 17](../2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md#LMS1434803) of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
+
+</details>
+
+<a id="LMS1566886"></a>
+
+#### 190KZC EPA may report publicly about ballots
+
+The EPA may report publicly on processes under this subpart, including information regarding receiving and approving applications and allocating the annual hectare limit.
+
+<details><summary>Amendment history</summary>
+
+- Section 190KZC: inserted, on 1 January 2026, by [section 17](../2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md#LMS1434803) of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
+
+</details>
+
+### Review of annual hectare limit
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 January 2026, by [section 17](../2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md#LMS1434803) of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
+
+</details>
+
+<a id="LMS1566888"></a>
+
+#### 190KZD Review of annual hectare limit
+
+(1) The Minister of Climate Change and the Minister of Agriculture, in consultation with the Minister of Forestry, may initiate a review of the annual hectare limit.
+
+(2) Reviews may take place in 2028, 2034, and at intervals of 5 years after 2034.
+
+<details><summary>Amendment history</summary>
+
+- Section 190KZD: inserted, on 1 January 2026, by [section 17](../2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md#LMS1434803) of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
+
+</details>
+
+<a id="LMS1566889"></a>
+
+#### 190KZE Regulations for changing annual hectare limit
+
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations to change the annual hectare limit.
+
+(2) The Minister may recommend the making of those regulations if that Minister and the Minister of Agriculture consider that the annual hectare limit should change, after they have undertaken consultation in accordance with [sections 3A(b)(xviab)](#DLM2636665) and [3B(1)(oab)](#LMS362413) and have considered the effect on the following matters of changing the limit:
+
+- (a) meeting emissions budgets and national emission reduction targets:
+- (b) the proper functioning of the emissions trading scheme:
+- (c) the pace and scale of current and projected rural land use change to forestry:
+- (d) economic considerations related to land use change:
+- (e) any other matters the Ministers consider relevant.
+
+(3) Regulations made under this section must state which ballot the changed annual hectare limit will apply from.
+
+(4) Regulations made under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 190KZE: inserted, on 1 January 2026, by [section 17](../2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md#LMS1434803) of the Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025 (2025 No 52).
 
 </details>
 
@@ -19058,7 +19561,7 @@ If [section 27](#DLM159556) applies to information immediately before its amendm
 - (a) was formed in respect of an activity or activities listed in [Part 1](#DLM1662842) or [1A](#DLM4974255) of Schedule 3 or [Part 1](#DLM1662865) of Schedule 4; and
 - (b) exists immediately before the commencement of this clause.
 
-(2) [Sections 150](#DLM1662725) and [151A](#DLM2643501) do not apply to an existing forestry consolidated group (so that no members or activities may be added to the group).
+(2) [Sections 151](#DLM1662726) and [151A](#DLM2643501) do not apply to an existing forestry consolidated group (so that no members or activities may be added to the group).
 
 (3) The nominated entity of an existing forestry consolidated group—
 
@@ -19073,6 +19576,7 @@ If [section 27](#DLM159556) applies to information immediately before its amendm
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA clause 12: inserted, on 23 June 2020, by [section 198](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325756) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Schedule 1AA clause 12(2): editorial change made by the PCO, on 11 March 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(1)(iii)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Schedule 1AA clause 12(3)(a): replaced, on 1 January 2023, by [section 274(3)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS326427) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 
 </details>
