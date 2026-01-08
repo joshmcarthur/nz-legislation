@@ -10,7 +10,9 @@ gazetted: "2024-08-01"
 
 # Resale Right for Visual Artists (Reciprocating Countries) Order 2024
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/156-resale-right-for-visual-artists-reciprocating-countries-order-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2024/156-resale-right-for-visual-artists-reciprocating-countries-order-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2024/156-resale-right-for-visual-artists-reciprocating-countries-order-2024.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2024/156/en/2024-07-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/156-resale-right-for-visual-artists-reciprocating-countries-order-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2024/156-resale-right-for-visual-artists-reciprocating-countries-order-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2024/156-resale-right-for-visual-artists-reciprocating-countries-order-2024.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2024/156/en/2026-01-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 8 January 2026
 
 Rt Hon Dame Helen Winkelmann, Administrator of the Government
 
@@ -19,6 +21,12 @@ Rt Hon Dame Helen Winkelmann, Administrator of the Government
 At Wellington this 29th day of July 2024
 
 Present:<br>Her Excellency the Administrator of the Government in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This order is administered by the Ministry for Culture and Heritage.
 
 This order is made under [section 29](../../../act/public/2023/59-resale-right-for-visual-artists-act-2023.md#LMS742086) of the [Resale Right for Visual Artists Act 2023](../../../act/public/2023/59-resale-right-for-visual-artists-act-2023.md#LMS742053)—
 
@@ -49,34 +57,76 @@ In this order, **Act** means the [Resale Right for Visual Artists Act 2023](../.
 
 #### 4 Reciprocating countries
 
-The following countries are reciprocating countries for the purposes of the Act:
+The countries listed in the [Schedule](#LMS1568310) are reciprocating countries for the purposes of the Act.
 
-- (a) Australia:
-- (b) United Kingdom of Great Britain and Northern Ireland.
+<details><summary>Amendment history</summary>
+
+- Clause 4: replaced, on 8 January 2026, by [clause 4](../2025/305-resale-right-for-visual-artists-reciprocating-countries-amendment-order-2025.md#LMS1545039) of the Resale Right for Visual Artists (Reciprocating Countries) Amendment Order 2025 (SL 2025/305).
+
+</details>
+
+<a id="LMS1568310"></a>
+
+## Schedule Reciprocating countries
+
+[cl 4](#LMS969598)
+
+<details><summary>Amendment history</summary>
+
+- Schedule: inserted, on 8 January 2026, by [clause 5](../2025/305-resale-right-for-visual-artists-reciprocating-countries-amendment-order-2025.md#LMS1545040) of the Resale Right for Visual Artists (Reciprocating Countries) Amendment Order 2025 (SL 2025/305).
+
+</details>
+
+Australia
+
+Austria
+
+Belgium
+
+Czechia
+
+Denmark
+
+France
+
+Germany
+
+Italy
+
+Lithuania
+
+Spain
+
+Sweden
+
+The Netherlands
+
+United Kingdom of Great Britain and Northern Ireland
+
+Uruguay
 
 Rachel Hayward,<br>Clerk of the Executive Council.
-
-<a id="LMS969602"></a>
-
-## Explanatory note
-
-**This note is not part of the order but is intended to indicate its general effect.**
-
-This order, which comes into force on 1 December 2024, specifies that Australia and the United Kingdom of Great Britain and Northern Ireland (the **UK**) are reciprocating countries for the purposes of the [Resale Right for Visual Artists Act 2023](../../../act/public/2023/59-resale-right-for-visual-artists-act-2023.md#LMS742053) (the **Act**).
-
-The main effect of this order is that an artist who is a citizen or subject of Australia or the UK, or who is domiciled or resident in Australia or the UK, has the right to be paid a royalty on the resale of their visual artwork if the conditions in [section 7(1)](../../../act/public/2023/59-resale-right-for-visual-artists-act-2023.md#LMS792721) of the Act are met.
-
-**Regulatory impact statement**
-
-The Ministry for Culture and Heritage produced a regulatory impact statement on 4 August 2022 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of this regulatory impact statement can be found at—
-
-- https://www.mch.govt.nz/publications/regulatory-impact-statement-resale-right-visual-artists-bill
-- https://treasury.govt.nz/publications/informationreleases/ris
 
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 1 August 2024.
 
-This order is administered by the Ministry for Culture and Heritage.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Resale Right for Visual Artists (Reciprocating Countries) Order 2024 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+[Resale Right for Visual Artists (Reciprocating Countries) Amendment Order 2025](../2025/305-resale-right-for-visual-artists-reciprocating-countries-amendment-order-2025.md#LMS1545032) (SL 2025/305)
