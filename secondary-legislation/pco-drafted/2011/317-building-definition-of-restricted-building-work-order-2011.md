@@ -10,9 +10,9 @@ gazetted: "2011-09-15"
 
 # Building (Definition of Restricted Building Work) Order 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/317-building-definition-of-restricted-building-work-order-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/317-building-definition-of-restricted-building-work-order-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/317-building-definition-of-restricted-building-work-order-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/317/en/2022-09-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/317-building-definition-of-restricted-building-work-order-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/317-building-definition-of-restricted-building-work-order-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/317-building-definition-of-restricted-building-work-order-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/317/en/2026-01-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 September 2022
+**Version as at:** 15 January 2026
 
 Jerry Mateparae, Governor-General
 
@@ -131,8 +131,8 @@ This order comes into force on 1 March 2012.
 (2) This clause applies to building work that is—
 
 - (a) the construction or alteration of—
-  - (i) the primary structure of a house or a small-to-medium apartment building; or
-  - (ii) the external moisture-management system of a house or a small-to-medium apartment building; and
+  - (i) the primary structure of a house (including a non-consented small stand-alone dwelling (within the meaning of [section 7(1)](../../../act/public/2004/72-building-act-2004.md#DLM306054) of the Building Act 2004)) or a small-to-medium apartment building; or
+  - (ii) the external moisture-management system of a house (including a non-consented small stand-alone dwelling (within the meaning of [section 7(1)](../../../act/public/2004/72-building-act-2004.md#DLM306054) of the Building Act 2004)) or a small-to-medium apartment building; and
 - (b) of a kind described in subclause (3); and
 - (c) of a kind for which a licensing class to carry out or supervise the work has been designated by Order in Council under [section 285](../../../act/public/2004/72-building-act-2004.md#DLM308297) of the Act.
 
@@ -147,6 +147,8 @@ This order comes into force on 1 March 2012.
 <details><summary>Amendment history</summary>
 
 - Clause 5: replaced, on 4 December 2014, by [clause 4](../2014/341-building-definition-of-restricted-building-work-amendment-order-2014.md#DLM6284626) of the Building (Definition of Restricted Building Work) Amendment Order 2014 (LI 2014/341).
+- Clause 5(2)(a)(i): amended, on 15 January 2026, by [section 47](../../../act/public/2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442242) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
+- Clause 5(2)(a)(ii): amended, on 15 January 2026, by [section 47](../../../act/public/2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442242) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
 
 </details>
 
@@ -160,8 +162,15 @@ This order comes into force on 1 March 2012.
 
 (2) The design work referred to in subclause (1) is the preparation of any drawing, specification, or other document, according to which—
 
-- (a) the primary structure of a house or a small-to-medium apartment building is proposed to be constructed or altered; or
-- (b) any external moisture-management system attached to or forming part of a house or a small-to-medium apartment building is proposed to be constructed or altered.
+- (a) the primary structure of a house (including a non-consented small stand-alone dwelling (within the meaning of [section 7(1)](../../../act/public/2004/72-building-act-2004.md#DLM306054) of the Building Act 2004)) or a small-to-medium apartment building is proposed to be constructed or altered; or
+- (b) any external moisture-management system attached to or forming part of a house (including a non-consented small stand-alone dwelling (within the meaning of [section 7(1)](../../../act/public/2004/72-building-act-2004.md#DLM306054) of the Building Act 2004)) or a small-to-medium apartment building is proposed to be constructed or altered.
+
+<details><summary>Amendment history</summary>
+
+- Clause 6(2)(a): amended, on 15 January 2026, by [section 48](../../../act/public/2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442243) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
+- Clause 6(2)(b): amended, on 15 January 2026, by [section 48](../../../act/public/2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442243) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
+
+</details>
 
 <a id="DLM3985408"></a>
 
@@ -192,6 +201,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59): [sections 47–48](../../../act/public/2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442242)
 
 Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21): Part 2 [subpart 2](../../../act/public/2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS286567)
 
