@@ -10,7 +10,9 @@ gazetted: "2010-03-04"
 
 # Plumbers, Gasfitters, and Drainlayers Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/47-plumbers-gasfitters-and-drainlayers-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/47-plumbers-gasfitters-and-drainlayers-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/47-plumbers-gasfitters-and-drainlayers-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/47/en/2010-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/47-plumbers-gasfitters-and-drainlayers-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/47-plumbers-gasfitters-and-drainlayers-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/47-plumbers-gasfitters-and-drainlayers-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/47/en/2026-01-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 15 January 2026
 
 Anand Satyanand, Governor-General
 
@@ -20,7 +22,13 @@ At Wellington this 1st day of March 2010
 
 Present:<br>His Excellency the Governor-General in Council
 
-Pursuant to [section 172](../../../act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397783) of the Plumbers, Gasfitters, and Drainlayers Act 2006, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Department of Building and Housing.
+
+Pursuant to [section 172](../../../act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397783) of the [Plumbers, Gasfitters, and Drainlayers Act 2006](../../../act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM396777), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -127,26 +135,230 @@ The register may be searched by reference to any, or any combination, of the fol
 
 Every complaint made to the Board under [section 90](../../../act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397187) of the Act must be made in writing and be addressed to the Registrar.
 
+### Prescribed sanitary plumbing or drainlaying in connection with non-consented small stand-alone dwellings
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 15 January 2026, by [regulation 4](../2025/323-plumbers-gasfitters-and-drainlayers-amendment-regulations-2025.md#LMS1555344) of the Plumbers, Gasfitters, and Drainlayers Amendment Regulations 2025 (SL 2025/323).
+
+</details>
+
+<a id="LMS1569035"></a>
+
+#### 10 Prescribed sanitary plumbing or drainlaying
+
+Sanitary plumbing or drainlaying carried out or supervised in connection with the construction of a non-consented small stand-alone dwelling is prescribed sanitary plumbing or drainlaying for the purposes of [section 27A](../../../act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#LMS1539614) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10: inserted, on 15 January 2026, by [regulation 4](../2025/323-plumbers-gasfitters-and-drainlayers-amendment-regulations-2025.md#LMS1555344) of the Plumbers, Gasfitters, and Drainlayers Amendment Regulations 2025 (SL 2025/323).
+
+</details>
+
+<a id="LMS1569036"></a>
+
+#### 11 Form for record of work
+
+A record of work provided under [section 27A](../../../act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#LMS1539614) of the Act must be in the form set out in the [Schedule](#LMS1569030).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11: inserted, on 15 January 2026, by [regulation 4](../2025/323-plumbers-gasfitters-and-drainlayers-amendment-regulations-2025.md#LMS1555344) of the Plumbers, Gasfitters, and Drainlayers Amendment Regulations 2025 (SL 2025/323).
+
+</details>
+
+<a id="LMS1569030"></a>
+
+## Schedule Forms
+
+[r 11](#LMS1569036)
+
+<details><summary>Amendment history</summary>
+
+- Schedule: inserted, on 15 January 2026, by [regulation 5](../2025/323-plumbers-gasfitters-and-drainlayers-amendment-regulations-2025.md#LMS1555345) of the Plumbers, Gasfitters, and Drainlayers Amendment Regulations 2025 (SL 2025/323).
+
+</details>
+
+<a id="LMS1569029"></a>
+
+### Record of work: sanitary plumbing and drainlaying for non-consented small stand-alone dwelling
+
+[Section 27A](../../../act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#LMS1539614), Plumbers, Gasfitters, and Drainlayers Act 2006
+
+###### Owner details
+
+Name:
+
+Address:
+
+Email address:
+
+Phone No:
+
+Date:
+
+###### Building details
+
+Street address:
+
+Total floor area:
+
+On-site systems: \[*briefly describe whether the owner is using on-site systems or public utilities*\]
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **Count of fixture units** |  |  |  |
+| **Note**: A maximum of 30 fixture units (**FU**) is permitted. |  |  |  |
+| **Description of work** | **FU** \[*specify number of FU for each category*\] | **Description of work** | **FU** \[*specify number of FU for each category*\] |
+| Bathroom group (shower, toilet, basin, bath) (6 FU) |  | Kitchen sinks (3 FU) |  |
+| Separate toilet (4 FU) |  | Dishwasher (3 FU) |  |
+| Separate basin (1 FU) |  | Laundry tub (3 FU) |  |
+| Other |  | Washing machine (5 FU) |  |
+| Total fixture units: \[*specify*\] |  |  |  |
+|  |  |  |  |
+| **Hot water system** (tick as applicable) |  |  |  |
+| Hot water heater | - (□) Electric storage<br>- (□) Gas storage<br>- (□) Heat pump storage<br>- (□) Gas instantaneous (continuous flow)<br>- (□) Electric instantaneous (continuous flow)<br>- (□) Other: \[*specify*\] |  |  |
+| Temperature control device | - (□) Tempering valve<br>- (□) Thermostatic mixing valve |  |  |
+
+###### Details of person(s) who completed work
+
+###### Plumber details
+
+Name:
+
+Address:
+
+Email address:
+
+Phone No:
+
+Plumbers, Gasfitters, and Drainlayers Board registration No:
+
+Date:
+
+Nature of work (tick as applicable):
+
+- □ carried out work
+- □ supervised work
+
+*Include the following details only if the drainlayer is not also the plumber.*
+
+###### Drainlayer details
+
+Name:
+
+Address:
+
+Email address:
+
+Phone No:
+
+Plumbers, Gasfitters, and Drainlayers Board registration No:
+
+Date:
+
+Nature of work (tick as applicable):
+
+- □ carried out work
+- □ supervised work
+
+###### Description of work carried out or supervised
+
+|  |  |  |
+| --- | --- | --- |
+| **Drainage**: \_\_\_\_ Compliance pathway (G13): AS1/AS2/AS3 |  |  |
+| Description of works (include materials used and general location of works): |  |  |
+| Test that was performed (provide test pressure and duration in notes) | Water/Air | Notes: |
+| Is an inspection opening supplied at the network utility operator connection? | Yes/No/Not applicable | Notes: |
+| Was an on-site system installed (eg, septic tank)? | Yes/No | Notes: |
+| - If yes, please provide a copy of the specifications and plans provided by the supplier for the on-site system that was installed | To be attached with form |  |
+
+|  |  |  |
+| --- | --- | --- |
+| **Water supply**: \_\_\_\_ Compliance pathway (G12): AS1/AS3 |  |  |
+| Description of works (include materials used and general location of works): |  |  |
+| Have the pressure expansion valves (eg, temperature pressure relief and cold water expansion) been tested? | Yes/No/Not applicable | Notes: |
+| Was a pressure test completed? (Provide test pressure and duration in notes) | Yes/No | Notes: |
+| If a hot water cylinder was installed, has a safe tray and seismic blocking or strapping been installed? | Yes/No | Notes: |
+| Was an on-site system installed (eg, potable water tank, bore supply)? | Yes/No/Not applicable | Notes: |
+| - If yes, please provide a copy of the specifications and plans provided by the supplier for the on-site system installed | To be attached with form | Notes: |
+| Has the drinking water supply been tested? | Yes/No | Notes: |
+| Has the temperature control valve been installed? | Yes/No | Notes: |
+
+|  |  |  |
+| --- | --- | --- |
+| **Plumbing**: \_\_\_\_ Compliance pathway (G13): AS1/AS2/AS3 |  |  |
+| Description of works (include materials used and general location of works): |  |  |
+| Test that was performed (provide test pressure and duration in notes) | Water/Air | Notes: |
+| Was overflow protection provided where appropriate? | Yes/No | Notes: |
+| Was an overflow relief gully to the building provided? | Yes/No | Notes: |
+
+|  |  |  |
+| --- | --- | --- |
+| **Stormwater**: \_\_\_\_ Compliance pathway (E1): AS1/AS2/VM1 |  |  |
+| Description of works (include materials used and general location of works): |  |  |
+| Were downpipes installed? | Yes/No | Notes: |
+| Was a threshold drain installed? | Yes/No | Notes: |
+| Was an on-site system installed, (eg, soak pit, rainwater collection)? | Yes/No | Notes: |
+| - If yes, please provide a copy of the specifications and plans provided by the supplier for the on-site system installed | To be attached with form |  |
+
+###### Declaration(s)
+
+I, \[*name*\], carried out or supervised the prescribed sanitary plumbing/plumbing and drainlaying\* recorded on this form.
+
+|  |
+| --- |
+| \*Select one. |
+
+Date:
+
+Signature:
+
+*Include the following declaration only if the drainlayer is not also the plumber.*
+
+I, \[*name*\], carried out or supervised the prescribed sanitary drainlaying recorded on this form.
+
+Date:
+
+Signature:
+
+###### Supporting information
+
+Provide any or all of the following (if applicable) if it will assist in stating the work that has been carried out or supervised:
+
+- a copy of the final design plans, as either combined or separate drawings, demonstrating the prescribed sanitary plumbing or drainlaying (eg, plans showing the sanitary plumbing and drainage, water supply, and stormwater that has been installed):
+- producer statements:
+- testing reports:
+- supporting information for new or existing on-site systems (eg, specifications, drawings, or resource consent requirements).
+
+<details><summary>Amendment history</summary>
+
+- Schedule form: inserted, on 15 January 2026, by [regulation 5](../2025/323-plumbers-gasfitters-and-drainlayers-amendment-regulations-2025.md#LMS1555345) of the Plumbers, Gasfitters, and Drainlayers Amendment Regulations 2025 (SL 2025/323).
+
+</details>
+
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-<a id="DLM2758336"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations come into force on 1 April 2010, at the same time as the commencement of the provisions of the [Plumbers, Gasfitters, and Drainlayers Act 2006](../../../act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM396777) (the **Act**) that are not yet in force.
-
-The Act regulates, and ensures the competence of, persons engaged in the provision of sanitary plumbing, gasfitting, and drainlaying services.
-
-These regulations prescribe requirements in relation to the system of operation to be maintained by employer licence holders. They also designate a class of persons as approved persons for the purposes of certifying systems of operation. *[Regulation 5](#DLM2758313)* prescribes the manner in which an approved person may certify a system of operation.
-
-*[Regulation 7](#DLM2758315)* sets out the circumstances in which the Registrar may suspend access to the register of plumbers, gasfitters, and drainlayers, and *[regulation 8](#DLM2758317)* prescribes search criteria for the register.
-
-*[Regulation 9](#DLM2758319)* prescribes the manner in which complaints may be made to the Registrar.
-
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 4 March 2010.
 
-These regulations are administered by the Department of Building and Housing.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Plumbers, Gasfitters, and Drainlayers Regulations 2010 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+[Plumbers, Gasfitters, and Drainlayers Amendment Regulations 2025](../2025/323-plumbers-gasfitters-and-drainlayers-amendment-regulations-2025.md#LMS1555335) (SL 2025/323)
