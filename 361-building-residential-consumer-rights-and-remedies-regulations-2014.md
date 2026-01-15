@@ -10,9 +10,9 @@ gazetted: "2014-12-04"
 
 # Building (Residential Consumer Rights and Remedies) Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/361-building-residential-consumer-rights-and-remedies-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/361-building-residential-consumer-rights-and-remedies-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/361-building-residential-consumer-rights-and-remedies-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/361/en/2022-09-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/361-building-residential-consumer-rights-and-remedies-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/361-building-residential-consumer-rights-and-remedies-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/361-building-residential-consumer-rights-and-remedies-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/361/en/2026-01-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 September 2022
+**Version as at:** 15 January 2026
 
 Jerry Mateparae, Governor-General
 
@@ -119,7 +119,7 @@ The transitional, savings, and related provisions (if any) set out in [Schedule 
   - (i) the materials and products to be used (if known); and
   - (ii) the person or persons who will be carrying out the building work; and
   - (iii) the person or persons who will be supervising the building work (if applicable); and
-  - (iv) which party will be responsible for obtaining the building consents and any other approvals required to carry out the building work; and
+  - (iv) which party will be responsible for obtaining the building consents (if any) and any other approvals required to carry out the building work; and
 - (f) the expected start date of the building work; and
 - (g) the expected completion date of the building work; and
 - (h) the contract price or the method by which the contract price will be calculated (for example, fixed hourly rate with materials invoiced separately); and
@@ -145,6 +145,7 @@ The transitional, savings, and related provisions (if any) set out in [Schedule 
 
 <details><summary>Amendment history</summary>
 
+- Regulation 6(2)(e)(iv): amended, on 15 January 2026, by [section 52](../../../act/public/2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442250) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
 - Regulation 6(3): inserted, on 7 September 2022, by [regulation 6](../2022/174-building-residential-consumer-rights-and-remedies-amendment-regulations-2022.md#LMS698554) of the Building (Residential Consumer Rights and Remedies) Amendment Regulations 2022 (SL 2022/174).
 
 </details>
@@ -592,5 +593,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59): [section 52](../../../act/public/2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442250)
 
 [Building (Residential Consumer Rights and Remedies) Amendment Regulations 2022](../2022/174-building-residential-consumer-rights-and-remedies-amendment-regulations-2022.md#LMS698545) (SL 2022/174)
