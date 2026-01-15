@@ -10,9 +10,9 @@ gazetted: "2010-03-04"
 
 # Electricity (Safety) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/2025-11-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/2026-01-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 November 2025
+**Version as at:** 15 January 2026
 
 Anand Satyanand, Governor-General
 
@@ -257,6 +257,8 @@ SR 1997/60 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 - (a) means mining electrical equipment that is designed to be moved while it is connected to or powered by an electricity supply (whether or not the equipment needs or uses electricity in order to move); and
 - (b) may include hand-held equipment
 
+**non-consented small stand-alone dwelling** has the same meaning as in [section 7(1)](../../../act/public/2004/72-building-act-2004.md#DLM306054) of the Building Act 2004
+
 **opencast mining operation** has the meaning given to it in [regulation 3(1)](../2016/17-health-and-safety-at-work-mining-operations-and-quarrying-operations.md#DLM6732687) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Regulations 2016
 
 **patient treatment** means the diagnosis, treatment, prevention, monitoring, or alleviation of a medical or dental condition, or of a disability, in humans
@@ -391,6 +393,7 @@ SR 1997/60 [r 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 - Regulation 4(1) **mining operation**: inserted, on 31 December 2013, by [regulation 5(2)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806010) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
 - Regulation 4(1) **mining operation**: amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Regulation 4(1) **mobile mining electrical equipment**: inserted, on 31 December 2013, by [regulation 5(2)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806010) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+- Regulation 4(1) **non-consented small stand-alone dwelling**: inserted, on 15 January 2026, by [section 56](../../../act/public/2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1459859) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
 - Regulation 4(1) **opencast mining operation**: replaced, on 18 July 2022, by [regulation 129](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699033) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
 - Regulation 4(1) **plug**: inserted, on 31 December 2013, by [regulation 5(2)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806010) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
 - Regulation 4(1) **quarry operator**: inserted, on 31 December 2013, by [regulation 5(2)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806010) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
@@ -2619,6 +2622,11 @@ A person commits an offence and is liable on conviction to a level 2 penalty if 
 
 (2) The responsible person must, within 20 days after completing the work, provide a copy of the certificate of compliance for prescribed electrical work to the person who contracted for the work or, if that person is not readily available, to the occupier or owner of the place or thing in which the installation or part installation is located.
 
+(2A) Despite subclause (2), where the work is carried out in connection with a non-consented small stand-alone dwelling, the responsible person must provide a copy of the certificate of compliance for prescribed electrical work to—
+
+- (a) the person who contracted for the work, if that person is readily available; and
+- (b) the owner of the dwelling in which the installation or part installation is located.
+
 (3) The responsible person must retain a copy, whether in hard copy or electronically, of every certificate of compliance for at least 7 years.
 
 (4) A responsible person must, on request by any of the following, provide a copy of the certificate to the requester within 10 working days after the request:
@@ -2644,6 +2652,7 @@ A person commits an offence and is liable on conviction to a level 2 penalty if 
 - Regulation 74E: inserted, on 1 July 2013, by [regulation 11](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747058) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 - Regulation 74E(1) **responsible person** paragraph (c): revoked, on 31 December 2013, by [regulation 23(1)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806090) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
 - Regulation 74E(2): amended, on 31 December 2013, by [regulation 23(2)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806090) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+- Regulation 74E(2A): inserted, on 15 January 2026, by [section 57](../../../act/public/2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442256) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
 - Regulation 74E(4)(a): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Regulation 74E(5): amended, on 31 December 2013, by [regulation 23(3)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806090) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
 - Regulation 74E(5)(a): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
@@ -2676,7 +2685,9 @@ A person commits an offence and is liable on conviction to a level 2 penalty if 
 
 (1) A person who issues an electrical safety certificate must—
 
-- (a) provide a copy of it, within 20 working days after it is issued, to the person who contracted for the prescribed electrical work or, if that person is not readily available, to the owner or occupier of the place or thing in which the installation or part installation is located; and
+- (a) provide a copy of it, within 20 working days after it is issued,—
+  - (i) unless subparagraph (ii) applies, to the person who contracted for the prescribed electrical work or, if that person is not readily available, to the owner or occupier of the place or thing in which the installation or part installation is located:
+  - (ii) if the work was done in connection with a non-consented small stand-alone dwelling, to the person who contracted for the prescribed electrical work, if that person is readily available, and to the owner of the dwelling in which the installation or part installation is located; and
 - (b) retain a copy, whether in hard copy or electronically, for at least 7 years.
 
 (2) A person who issues an electrical safety certificate must, on request by any of the following, provide a copy of the certificate to the requester within 10 working days after the request:
@@ -2698,6 +2709,7 @@ A person commits an offence and is liable on conviction to a level 2 penalty if 
 <details><summary>Amendment history</summary>
 
 - Regulation 74G: inserted, on 1 July 2013, by [regulation 11](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747058) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+- Regulation 74G(1)(a): replaced, on 15 January 2026, by [section 58](../../../act/public/2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442257) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
 - Regulation 74G(2): amended, on 31 December 2013, by [regulation 25(1)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806093) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
 - Regulation 74G(2)(a): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Regulation 74G(3): replaced, on 31 December 2013, by [regulation 25(2)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806093) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
@@ -6941,6 +6953,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59): [sections 56–58](../../../act/public/2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1459859)
 
 [Electricity (Safety) Amendment Regulations 2025](../2025/225-electricity-safety-amendment-regulations-2025.md#LMS1525379) (SL 2025/225)
 
