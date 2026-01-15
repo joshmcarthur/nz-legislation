@@ -9,9 +9,9 @@ assent: "2002-12-24"
 
 # Local Government Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2026-01-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 November 2025
+**Version as at:** 15 January 2026
 
 **Assent:** 24 December 2002
 
@@ -211,6 +211,8 @@ In order to recognise and respect the Crown's responsibility to take appropriate
 
 **network infrastructure** has the meaning set out in [section 197(2)](#DLM173499)
 
+**non-consented small stand-alone dwelling** has the same meaning as in [section 7(1)](../2004/72-building-act-2004.md#DLM306054) of the Building Act 2004
+
 **operating expenses** and **operating revenues** have the same meaning as under generally accepted accounting practice
 
 **pecuniary interest**, in relation to a member, means a matter or activity of financial benefit to the member
@@ -367,6 +369,7 @@ In order to recognise and respect the Crown's responsibility to take appropriate
 - Section 5(1) **natural hazard**: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 5(1) **network assets of Watercare Services Limited**: repealed, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 5(1) **network infrastructure**: amended, on 5 December 2012, by [section 5(7)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499213) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Section 5(1) **non-consented small stand-alone dwelling**: inserted, on 15 January 2026, by [section 28](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442215) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
 - Section 5(1) **pecuniary interest**: inserted, on 20 November 2022, by [section 5](../2022/24-local-government-pecuniary-interests-register-amendment-act-2022.md#LMS514947) of the Local Government (Pecuniary Interests Register) Amendment Act 2022 (2022 No 24).
 - Section 5(1) **pecuniary interest return**: inserted, on 20 November 2022, by [section 5](../2022/24-local-government-pecuniary-interests-register-amendment-act-2022.md#LMS514947) of the Local Government (Pecuniary Interests Register) Amendment Act 2022 (2022 No 24).
 - Section 5(1) **permanent committee**: inserted, on 22 October 2019, by [section 4(1)](../2019/54-local-government-act-2002-amendment-act-2019.md#DLM6868116) of the Local Government Act 2002 Amendment Act 2019 (2019 No 54).
@@ -7288,6 +7291,7 @@ The purpose of the development contributions provisions in this Act is to enable
 
 - (a) a resource consent is granted under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) for a development within its district:
 - (b) a building consent is granted under the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035) for building work situated in its district (whether by the territorial authority or a building consent authority):
+- (ba) a project information memorandum is issued under the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035) for building work in connection with a non-consented small stand-alone dwelling within its district:
 - (c) an authorisation for a service connection is granted.
 
 (2) A territorial authority may only require the development contribution as provided for in a policy adopted under [section 102(1)](#DLM172359) that is consistent with [section 201](#DLM173839).
@@ -7319,6 +7323,7 @@ The purpose of the development contributions provisions in this Act is to enable
 - Section 198(1): amended, on 28 June 2006, by [section 23(1)](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373956) of the Local Government Act 2002 Amendment Act 2006 (2006 No 26).
 - Section 198(1)(a): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 198(1)(b): amended, on 28 June 2006, by [section 23(2)](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373956) of the Local Government Act 2002 Amendment Act 2006 (2006 No 26).
+- Section 198(1)(ba): inserted, on 15 January 2026, by [section 29](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442216) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
 - Section 198(2): amended, on 8 August 2014, by [section 52(1)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707262) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 198(2): amended, on 27 November 2010, by [section 49](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922484) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 198(2A): inserted, on 8 August 2014, by [section 52(2)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707262) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
@@ -7663,7 +7668,7 @@ A territorial authority must supply all secretarial and administrative services 
 
 - (a) it has, under [section 108(2)(a)](../1991/69-resource-management-act-1991.md#DLM234810) of the Resource Management Act 1991, imposed a condition on a resource consent in relation to the same development for the same purpose; or
 - (b) the developer will fund or otherwise provide for the same reserve, network infrastructure, or community infrastructure; or
-- (ba) the territorial authority has already required a development contribution for the same purpose in respect of the same building work, whether on the granting of a building consent or a certificate of acceptance; or
+- (ba) the territorial authority has already required a development contribution for the same purpose in respect of the same building work, whether on the granting of a building consent or a certificate of acceptance or for a project information memorandum for building work in connection with a non-consented small stand-alone dwelling situated within its district; or
 - (c) a third party has funded or provided, or undertaken to fund or provide, the same reserve, network infrastructure, or community infrastructure.
 
 (2) This subpart does not prevent a territorial authority from accepting from a person, with that person's agreement, additional contributions for reserves, network infrastructures, or community infrastructures.
@@ -7703,6 +7708,7 @@ A territorial authority must supply all secretarial and administrative services 
 
 - Section 200(1)(a): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 200(1)(ba): inserted, on 8 August 2014, by [section 56(1)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707281) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 200(1)(ba): amended, on 15 January 2026, by [section 30](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442217) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
 - Section 200(1)(c): replaced, on 8 August 2014, by [section 56(2)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707281) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 200(3): inserted, on 8 August 2014, by [section 56(3)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707281) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 200(3)(a)(v): amended, on 27 June 2018, by [section 10(3)](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24704) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
@@ -7788,10 +7794,11 @@ A territorial authority must supply all secretarial and administrative services 
   - (i) reserves; and
   - (ii) network infrastructure; and
   - (iii) community infrastructure; and
-- (b) the event that will give rise to a requirement for a development contribution under [section 198](#DLM173823), whether upon granting—
-  - (i) a resource consent under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); or
-  - (ii) a building consent under the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035); or
-  - (iii) an authorisation for a service connection.
+- (b) the event that will give rise to a requirement for a development contribution under [section 198](#DLM173823), whether on—
+  - (i) granting a resource consent under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); or
+  - (ii) granting a building consent under the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035); or
+  - (iii) granting an authorisation for a service connection; or
+  - (iv) issuing a project information memorandum for a non-consented small stand-alone dwelling.
 
 (2) If different development contributions are payable in different parts of the district, subsection (1) applies in relation to the parts of the district.
 
@@ -7800,8 +7807,7 @@ A territorial authority must supply all secretarial and administrative services 
 <details><summary>Amendment history</summary>
 
 - Section 202 heading: amended, on 8 August 2014, by [section 58](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707284) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
-- Section 202(1)(b)(i): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
-- Section 202(1)(b)(ii): amended, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
+- Section 202(1)(b): replaced, on 15 January 2026, by [section 31](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442218) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
 
 </details>
 
@@ -8108,13 +8114,21 @@ Despite [sections 197AB(d)](#DLM6240117) and [205](#DLM173845), if the territori
 - (c) the development or building in respect of which the resource consent or building consent was granted does not proceed; or
 - (d) the territorial authority does not provide the reserve, network infrastructure, or community infrastructure for which the development contribution was required.
 
-(2) A territorial authority may retain any portion of a development contribution or land referred to in subsection (1) of a value equivalent to the costs incurred by the territorial authority in relation to the development or building and its discontinuance.
+(1A) A territorial authority must refund or return to the applicant for a project information memorandum for a non-consented small stand-alone dwelling, or to their personal representative, a development contribution paid or land set aside under this subpart if—
+
+- (a) the project information memorandum lapses (*see* [section 34A](../2004/72-building-act-2004.md#LMS1568433) of the Building Act 2004); or
+- (b) the development or building in respect of which the project information memorandum was granted does not proceed; or
+- (c) the territorial authority does not provide the reserve, network infrastructure, or community infrastructure for which the development contribution was required.
+
+(2) A territorial authority may retain any portion of a development contribution or land referred to in subsection (1) or (1A), of a value equivalent to the costs incurred by the territorial authority in relation to the development or building and its discontinuance.
 
 <details><summary>Amendment history</summary>
 
 - Section 209(1)(a)(i): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 209(1)(a)(ii): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 209(1)(b): amended, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
+- Section 209(1A): inserted, on 15 January 2026, by [section 32(1)](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442219) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
+- Section 209(2): amended, on 15 January 2026, by [section 32(2)](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442219) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
 
 </details>
 
@@ -8877,12 +8891,12 @@ Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-a
 
 **infringement fee**,—
 
-- (a) in relation to an infringement offence specified as such by regulations under [section 259(a)](#DLM174083), means the amount prescribed by regulations under section 259(b) as the infringement fee for the offence; and
-- (b) in relation to a breach of an alcohol ban, means the amount prescribed by regulations under [section 259(b)](#DLM174083) as the infringement fee for the breach
+- (a) in relation to an infringement offence specified as such by regulations under [section 259(1)(a)](#DLM174083), means the amount prescribed by regulations under [section 259(1)(b)](#DLM174083) as the infringement fee for the offence; and
+- (b) in relation to a breach of an alcohol ban, means the amount prescribed by regulations under [section 259(1)(b)](#DLM174083) as the infringement fee for the breach
 
 **infringement offence**—
 
-- (a) means an offence specified as such by regulations under [section 259(a)](#DLM174083); and
+- (a) means an offence specified as such by regulations under [section 259(1)(a)](#DLM174083); and
 - (b) includes a breach of an alcohol ban.
 
 (2) The definition in subsection (1) of **enforcement officer** overrides the definition of that term in [section 5](#DLM170881).
@@ -8890,6 +8904,9 @@ Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-a
 <details><summary>Amendment history</summary>
 
 - Section 243: replaced, on 18 December 2013, by [section 7](../2012/121-local-government-alcohol-reform-amendment-act-2012.md#DLM4925735) of the Local Government (Alcohol Reform) Amendment Act 2012 (2012 No 121).
+- Section 243(1) **infringement fee** paragraph (a): editorial changes made by the PCO, on 12 March 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(1)(iii)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 243(1) **infringement fee** paragraph (b): editorial change made by the PCO, on 12 March 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(1)(iii)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 243(1) **infringement offence** paragraph (a): editorial change made by the PCO, on 12 March 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(1)(iii)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 
 </details>
 
@@ -11210,10 +11227,19 @@ The power that a local authority has, under [section 198](#DLM173823), to requir
 - (a) the requirement is made in respect of the granting, on or after 1 July 2003, of—
   - (i) a resource consent; or
   - (ii) a building consent; or
-  - (iii) an authorisation for a service connection; and
-- (b) the application for the resource consent, building, consent, or authorisation—
+  - (iii) an authorisation for a service connection; or
+- (aa) the requirement is made in respect of the issuing, on and after the commencement of this paragraph, of a project information memorandum for a non-consented small stand-alone dwelling; and
+- (b) the application for the resource consent, building, consent, authorisation, or issue of a project information memorandum—
   - (i) is made on or after 1 July 2003; or
   - (ii) was made in the period beginning on 19 December 2001 and ending with the close of 30 June 2003.
+
+<details><summary>Amendment history</summary>
+
+- Section 290(a)(iii): amended, on 15 January 2026, by [section 33(1)](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442220) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
+- Section 290(aa): inserted, on 15 January 2026, by [section 33(2)](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442220) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
+- Section 290(b): amended, on 15 January 2026, by [section 33(3)](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442220) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
+
+</details>
 
 <a id="DLM174221"></a>
 
@@ -12733,6 +12759,38 @@ In this Part,—
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA clause 62: inserted, on 27 August 2025, by [section 55(a)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463457) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+</details>
+
+<a id="LMS1568765"></a>
+
+## Part 11 Provisions relating to Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 11: inserted, on 15 January 2026, by [section 34(a)](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442221) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
+
+</details>
+
+<a id="LMS1568764"></a>
+
+#### 63 Territorial authorities may require development contributions for small stand-alone dwellings even where not authorised by policy
+
+(1) This clause applies during the period beginning with the commencement of this Part of [Schedule 1AA](#DLM6241709) and expiring 3 years after that date.
+
+(2) A territorial authority may require a development contribution to be paid in respect of a non-consented small stand-alone dwelling, even if this is not authorised by, or is contrary to, the relevant policies of the territorial authority.
+
+(3) [Subpart 5](#DLM173498) of Part 8 applies, subject to this clause and with any necessary modifications.
+
+2029-01-15
+
+[Local Government Act 2002](#DLM170872)
+
+This clause expires 3 years after coming into force. Though, it may come into force earlier by OIC.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 63: inserted, on 15 January 2026, by [section 34(a)](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442221) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
 
 </details>
 
@@ -23835,6 +23893,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Statutes Amendment Act 2025 (2025 No 74): [Part 24](../2025/74-statutes-amendment-act-2025.md#LMS990740)
+
+Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59): [sections 28–34](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442215)
 
 Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43): [Part 5](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463461) and [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775)
 
