@@ -10,9 +10,9 @@ gazetted: "2007-12-20"
 
 # Building (Infringement Offences, Fees, and Forms) Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/403-building-infringement-offences-fees-and-forms-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/403-building-infringement-offences-fees-and-forms-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/403-building-infringement-offences-fees-and-forms-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/403/en/2024-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/403-building-infringement-offences-fees-and-forms-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/403-building-infringement-offences-fees-and-forms-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/403-building-infringement-offences-fees-and-forms-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/403/en/2026-01-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 November 2024
+**Version as at:** 15 January 2026
 
 Anand Satyanand, Governor-General
 
@@ -81,6 +81,7 @@ The fees specified in the third column of [Schedule 1](#DLM6340509) are the infr
 |  | *General building offences* |  |
 | [s 40](../../../act/public/2004/72-building-act-2004.md#DLM306376) | Failing to comply with the requirement that building work must be carried out in accordance with a building consent | 1,000 |
 | [s 42](../../../act/public/2004/72-building-act-2004.md#DLM306378) | Failing to apply for a certificate of acceptance for urgent building work as soon as practicable after completion of building work | 500 |
+| [s 42B](../../../act/public/2004/72-building-act-2004.md#LMS1568512) | Failure of owner to supply territorial authority with specified information | 500 |
 | [s 85(1)](../../../act/public/2004/72-building-act-2004.md#DLM306835) | Person who is not licensed building practitioner carrying out restricted building work without supervision of licensed building practitioner with appropriate licence | 750 |
 | [s 85(2)(a)](../../../act/public/2004/72-building-act-2004.md#DLM306835) | Licensed building practitioner carrying out restricted building work without appropriate licence | 500 |
 | [s 85(2)(b)](../../../act/public/2004/72-building-act-2004.md#DLM306835) | Licensed building practitioner supervising restricted building work without appropriate licence | 500 |
@@ -124,6 +125,7 @@ The fees specified in the third column of [Schedule 1](#DLM6340509) are the infr
 <details><summary>Amendment history</summary>
 
 - Schedule 1: amended, on 1 July 2017, by [regulation 4(2)](../2017/137-building-infringement-offences-fees-and-forms-amendment-regulations-2017.md#DLM7296876) of the Building (Infringement Offences, Fees, and Forms) Amendment Regulations 2017 (LI 2017/137).
+- Schedule 1 item relating to s 42B: inserted, on 15 January 2026, by [section 50](../../../act/public/2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442247) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
 - Schedule 1 item relating to s 108(5)(aa): amended, on 26 November 2024, by [section 32(1)](../../../act/public/2024/49-building-earthquake-prone-building-deadlines-and-other-matters-amendment-act.md#LMS982131) of the Building (Earthquake-prone Building Deadlines and Other Matters) Amendment Act 2024 (2024 No 49).
 - Schedule 1 item relating to s 108(5)(a): amended, on 26 November 2024, by [section 32(2)](../../../act/public/2024/49-building-earthquake-prone-building-deadlines-and-other-matters-amendment-act.md#LMS982131) of the Building (Earthquake-prone Building Deadlines and Other Matters) Amendment Act 2024 (2024 No 49).
 - Schedule 1 item relating to s 124: amended, on 1 July 2017, by [regulation 4(1)](../2017/137-building-infringement-offences-fees-and-forms-amendment-regulations-2017.md#DLM7296876) of the Building (Infringement Offences, Fees, and Forms) Amendment Regulations 2017 (LI 2017/137).
@@ -463,6 +465,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59): [section 50](../../../act/public/2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442247)
 
 Building (Earthquake-prone Building Deadlines and Other Matters) Amendment Act 2024 (2024 No 49): [Part 2](../../../act/public/2024/49-building-earthquake-prone-building-deadlines-and-other-matters-amendment-act.md#LMS982132)
 
