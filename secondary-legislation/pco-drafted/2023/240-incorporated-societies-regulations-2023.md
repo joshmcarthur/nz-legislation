@@ -10,9 +10,9 @@ gazetted: "2023-09-07"
 
 # Incorporated Societies Regulations 2023
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/240-incorporated-societies-regulations-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/240-incorporated-societies-regulations-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2023/240-incorporated-societies-regulations-2023.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/240/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/240-incorporated-societies-regulations-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/240-incorporated-societies-regulations-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2023/240-incorporated-societies-regulations-2023.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/240/en/2026-01-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 November 2025
+**Version as at:** 15 January 2026
 
 Cindy Kiro, Governor-General
 
@@ -819,6 +819,131 @@ For the purposes of [clause 5(3)(a)](../../../act/public/2022/12-incorporated-so
 
 (3) [Sections 28](../../../act/public/2022/12-incorporated-societies-act-2022.md#LMS100893) and [29](../../../act/public/2022/12-incorporated-societies-act-2022.md#LMS100895) of the Act do not apply to the extent that they would prevent a society from relying on this regulation.
 
+<a id="LMS1568688"></a>
+
+## Part 2 Provisions relating to disposal of communal facilities as surplus assets to members
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2: inserted, on 15 January 2026, by [regulation 4](../2025/324-incorporated-societies-transitional-arrangementsdisposal-of-surplus-assets-to.md#LMS1557197) of the Incorporated Societies (Transitional Arrangements—Disposal of Surplus Assets to Members) Amendment Regulations 2025 (SL 2025/324).
+
+</details>
+
+<a id="LMS1568683"></a>
+
+#### 8 Interpretation
+
+For the purposes of this Part,—
+
+**communal facilities** means the following facilities that are owned (in whole or in part) by a society or an existing society:
+
+- (a) any land, or any right over, or interest in, land within a development designated for use by owners or occupiers of developed properties within the development, invitees, or certain classes of those persons:
+- (b) buildings, goods, fixtures, fittings, plant, equipment, and other amenities within the development designated for use by owners or occupiers of developed properties within the development, invitees, or certain classes of those persons:
+- (c) utilities
+
+**developed property** means a property within a development for which a record of title has been or will be issued or created—
+
+- (a) for an estate in fee simple or a leasehold estate under the [Land Transfer Act 2017](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731002); or
+- (b) for a stratum estate under the [Unit Titles Act 2010](../../../act/public/2010/22-unit-titles-act-2010.md#DLM1160400)
+
+**development** means a real property development undertaken within 1 or more areas of land
+
+**existing society** has the same meaning as in [clause 3(1)](../../../act/public/2022/12-incorporated-societies-act-2022.md#LMS155261) of Schedule 1 of the Act
+
+**record of title** has the same meaning as in [section 5(1)](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731040) of the Land Transfer Act 2017
+
+**specified society** means a society to which this Part applies (*see* [clause 9](#LMS1568684) of this schedule)
+
+**specified surplus asset provision** means,—
+
+- (a) in relation to an existing society, a provision in the existing society’s rules that provides for the existing society’s surplus assets to be disposed of, after the payment of all the existing society’s costs, debts, and liabilities, to 1 or more of the existing society’s members on liquidation of the existing society or on dissolution of the existing society by the Registrar under the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md); and
+- (b) in relation to a society, a provision in the society’s constitution that provides for the society’s surplus assets to be disposed of, after the payment of all the society’s costs, debts, and liabilities, to 1 or more of the society’s members if the society has been removed from the register under [subpart 1](../../../act/public/2022/12-incorporated-societies-act-2022.md#LMS101084) of Part 5 of the Act or is in liquidation, or for the purposes of [section 176(1)(a)](../../../act/public/2022/12-incorporated-societies-act-2022.md#LMS254737) of the Act
+
+**transitional period** means the period that begins on 15 January 2026 and ends on the close of 5 October 2028
+
+**utilities** means the following utilities and services:
+
+- (a) access over any roading within a development (including public or private access roads connecting to any highway, road, or access way):
+- (b) gas and drainage reticulation connecting 1 or more developed properties to any gas supply, sewage treatment plant, or disposal system:
+- (c) wastewater and stormwater disposal systems:
+- (d) service lines connecting 1 or more developed properties to appropriate supply networks:
+- (e) domestic and irrigation water supply reticulation connecting 1 or more developed properties to any water supply system (including storage tanks and treatment facilities):
+- (f) any other utilities or services ancillary to the use of developed properties or the development by owners or occupiers of developed properties, invitees, or certain classes of those persons.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 8: inserted, on 15 January 2026, by [regulation 4](../2025/324-incorporated-societies-transitional-arrangementsdisposal-of-surplus-assets-to.md#LMS1557197) of the Incorporated Societies (Transitional Arrangements—Disposal of Surplus Assets to Members) Amendment Regulations 2025 (SL 2025/324).
+
+</details>
+
+<a id="LMS1568684"></a>
+
+#### 9 Application of this Part
+
+This Part applies to a society during the transitional period if,—
+
+- (a) immediately before 15 January 2026,—
+  - (i) the society is an existing society that owns communal facilities; and
+  - (ii) its rules include a specified surplus asset provision; and
+- (b) the society gives notice to the Registrar, at the time of applying for reregistration as a society under the Act, that it intends to rely on this Part.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 9: inserted, on 15 January 2026, by [regulation 4](../2025/324-incorporated-societies-transitional-arrangementsdisposal-of-surplus-assets-to.md#LMS1557197) of the Incorporated Societies (Transitional Arrangements—Disposal of Surplus Assets to Members) Amendment Regulations 2025 (SL 2025/324).
+
+</details>
+
+<a id="LMS1568685"></a>
+
+#### 10 Constitution of specified societies may contain specified surplus asset provision during transitional period
+
+(1) During the transitional period,—
+
+- (a) [section 26(1)(l)](../../../act/public/2022/12-incorporated-societies-act-2022.md#LMS100892) of the Act does not apply to a specified society; and
+- (b) a specified society’s constitution may instead include a specified surplus asset provision.
+
+(2) [Sections 27](../../../act/public/2022/12-incorporated-societies-act-2022.md#LMS246373) and [77](../../../act/public/2022/12-incorporated-societies-act-2022.md#LMS100957) of the Act do not apply during the transitional period to the extent that they would prevent a person from relying on this Part.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 10: inserted, on 15 January 2026, by [regulation 4](../2025/324-incorporated-societies-transitional-arrangementsdisposal-of-surplus-assets-to.md#LMS1557197) of the Incorporated Societies (Transitional Arrangements—Disposal of Surplus Assets to Members) Amendment Regulations 2025 (SL 2025/324).
+
+</details>
+
+<a id="LMS1568686"></a>
+
+#### 11 Specified societies may dispose of communal facilities as surplus assets to members during transitional period
+
+(1) This clause applies in relation to a specified society during the transitional period.
+
+(2) The reference in [section 216(1)](../../../act/public/2022/12-incorporated-societies-act-2022.md#LMS101110) of the Act to “disposed of to 1 or more not-for-profit entities” must be read as a reference to “disposed of”.
+
+(3) Subclause (4) applies instead of [section 216(1)(a) and (b)](../../../act/public/2022/12-incorporated-societies-act-2022.md#LMS101110) of the Act (and a reference in the Act to section 216(1)(a) and (b) must be read a reference to subclause (4)).
+
+(4) The relevant person (as defined in [section 215(2)](../../../act/public/2022/12-incorporated-societies-act-2022.md#LMS258507) of the Act) must take reasonable steps to ensure that any surplus assets of the specified society after the payment of all costs, debts, and liabilities are disposed of in the manner provided by the society’s constitution.
+
+(5) The reference in [section 216(1)(d)](../../../act/public/2022/12-incorporated-societies-act-2022.md#LMS101110) of the Act to “constitution under section 26(1)(l)” must be read as a reference to “constitution”.
+
+(6) [Sections 216(3)](../../../act/public/2022/12-incorporated-societies-act-2022.md#LMS101110), [218(a)](../../../act/public/2022/12-incorporated-societies-act-2022.md#LMS254747), and [219](../../../act/public/2022/12-incorporated-societies-act-2022.md#LMS254746) of the Act do not apply.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 11: inserted, on 15 January 2026, by [regulation 4](../2025/324-incorporated-societies-transitional-arrangementsdisposal-of-surplus-assets-to.md#LMS1557197) of the Incorporated Societies (Transitional Arrangements—Disposal of Surplus Assets to Members) Amendment Regulations 2025 (SL 2025/324).
+
+</details>
+
+<a id="LMS1568687"></a>
+
+#### 12 Specified society not being carried on for financial gain merely because of specified surplus asset provision
+
+A specified society does not have a purpose of being carried on, and is not being carried on, for the financial gain of any of its members merely because it will or may have its surplus assets distributed in accordance with a specified surplus asset provision to 1 or more members during the transitional period.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 12: inserted, on 15 January 2026, by [regulation 4](../2025/324-incorporated-societies-transitional-arrangementsdisposal-of-surplus-assets-to.md#LMS1557197) of the Incorporated Societies (Transitional Arrangements—Disposal of Surplus Assets to Members) Amendment Regulations 2025 (SL 2025/324).
+
+</details>
+
 <a id="LMS891633"></a>
 
 ## Schedule 2 Infringement fees
@@ -1144,6 +1269,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Incorporated Societies (Transitional Arrangements—Disposal of Surplus Assets to Members) Amendment Regulations 2025](../2025/324-incorporated-societies-transitional-arrangementsdisposal-of-surplus-assets-to.md#LMS1557191) (SL 2025/324)
 
 Statutes Amendment Act 2025 (2025 No 74): [sections 74](../../../act/public/2025/74-statutes-amendment-act-2025.md#LMS990712), [75](../../../act/public/2025/74-statutes-amendment-act-2025.md#LMS990713)
 
