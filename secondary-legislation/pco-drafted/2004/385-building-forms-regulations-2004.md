@@ -10,9 +10,9 @@ gazetted: "2004-11-11"
 
 # Building (Forms) Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/385-building-forms-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/385-building-forms-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/385-building-forms-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/385/en/2024-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/385-building-forms-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/385-building-forms-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/385-building-forms-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/385/en/2026-01-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 September 2024
+**Version as at:** 15 January 2026
 
 Silvia Cartwright, Governor-General
 
@@ -94,7 +94,11 @@ The forms specified in the first column of the following table must be used in r
 | **Form** | **Relevant section(s) of Act** | **Matter** |
 | --- | --- | --- |
 | [2](#DLM1904105) | [33](../../../act/public/2004/72-building-act-2004.md#DLM306364), [45](../../../act/public/2004/72-building-act-2004.md#DLM306381) | Application for project information memorandum and/or building consent |
+| [2AA](#LMS1568370) | [33](../../../act/public/2004/72-building-act-2004.md#DLM306364) | Application for project information memorandum for non-consented small stand-alone dwelling |
+| [2AAB](#LMS1568382) | [35](../../../act/public/2004/72-building-act-2004.md#DLM306366) | Project information memorandum for non-consented small stand-alone dwelling |
+| [2AAC](#LMS1568383) | [35A](../../../act/public/2004/72-building-act-2004.md#LMS1568438) | Additional information to accompany project information memorandum for non-consented small stand-alone dwelling |
 | [3](#DLM1904106) | [36](../../../act/public/2004/72-building-act-2004.md#DLM306371) | Development contribution notice |
+| [3A](#LMS1568376) | [36(2A)](../../../act/public/2004/72-building-act-2004.md#DLM306371) | Development contribution notice: non-consented small stand-alone dwelling |
 | [4](#DLM1904107) | [37](../../../act/public/2004/72-building-act-2004.md#DLM306372) | Certificate attached to project information memorandum |
 | [5](#DLM1904108) | [51](../../../act/public/2004/72-building-act-2004.md#DLM306387) | Building consent |
 | [6](#DLM1904109) | [92](../../../act/public/2004/72-building-act-2004.md#DLM306849) | Application for code compliance certificate |
@@ -113,6 +117,10 @@ The forms specified in the first column of the following table must be used in r
 
 <details><summary>Amendment history</summary>
 
+- Regulation 5 table item 2AA: inserted, on 15 January 2026, by [regulation 4(1)](../2025/322-building-forms-amendment-regulations-2025.md#LMS1555436) of the Building (Forms) Amendment Regulations 2025 (SL 2025/322).
+- Regulation 5 table item 2AAB: inserted, on 15 January 2026, by [regulation 4(1)](../2025/322-building-forms-amendment-regulations-2025.md#LMS1555436) of the Building (Forms) Amendment Regulations 2025 (SL 2025/322).
+- Regulation 5 table item 2AAC: inserted, on 15 January 2026, by [regulation 4(1)](../2025/322-building-forms-amendment-regulations-2025.md#LMS1555436) of the Building (Forms) Amendment Regulations 2025 (SL 2025/322).
+- Regulation 5 table item 3A: inserted, on 15 January 2026, by [regulation 4(2)](../2025/322-building-forms-amendment-regulations-2025.md#LMS1555436) of the Building (Forms) Amendment Regulations 2025 (SL 2025/322).
 - Regulation 5 table item 12A: inserted, on 31 March 2005, by [regulation 3](../2005/31-building-forms-amendment-regulations-2005.md#DLM313957) of the Building (Forms) Amendment Regulations 2005 (SR 2005/31).
 - Regulation 5 table item 14A: inserted, on 10 January 2020, by [regulation 5](../2019/309-building-forms-amendment-regulations-2019.md#LMS288897) of the Building (Forms) Amendment Regulations 2019 (LI 2019/309).
 - Regulation 5 table item 15: added, on 21 July 2005, by [regulation 3](../2005/170-building-forms-amendment-regulations-no-2-2005.md#DLM334360) of the Building (Forms) Amendment Regulations (No 2) 2005 (SR 2005/170).
@@ -550,11 +558,374 @@ The following documents are attached to this application:
 
 </details>
 
+<a id="LMS1568370"></a>
+
+### 2AA Application for project information memorandum for non-consented small stand-alone dwelling
+
+[Section 33](../../../act/public/2004/72-building-act-2004.md#DLM306364), Building Act 2004
+
+###### Building
+
+Street address of site:
+
+Proposed location of building within site:
+
+Total floor area:
+
+###### Owner
+
+Name: \[*include preferred form of address, eg, Mr, Miss, Ms, Mrs, Dr, if an individual*\]
+
+\*Contact person:
+
+|  |
+| --- |
+| \*Omit if the applicant is an individual. |
+
+Mailing address:
+
+Street address/Registered office\*:
+
+|  |
+| --- |
+| \*Select one. |
+
+Phone: \[*specify preferred contact number for owner (mobile telephone or landline)*\]
+
+Email address:
+
+\*Internet site:
+
+|  |
+| --- |
+| \*Omit if owner does not have an internet site. |
+
+The following evidence of ownership is attached to this application: \[*copy of record of title, lease, agreement for sale and purchase, or other document showing full name of legal owner(s) of building*\]
+
+###### \*Agent
+
+|  |
+| --- |
+| \*Omit all details under this heading if the owner is not represented by an agent. |
+
+Name:
+
+†Contact person:
+
+|  |
+| --- |
+| †Omit if the agent is an individual. |
+
+Mailing address:
+
+Street address/Registered office\*:
+
+|  |
+| --- |
+| \*Select one. |
+
+Phone: \[*specify preferred contact number for agent (mobile telephone or landline)*\]
+
+Email address:
+
+\*Internet site:
+
+|  |
+| --- |
+| \*Omit if agent does not have an internet site. |
+
+Relationship to owner: \[*give details of authorisation from owner to make application on owner’s behalf*\]
+
+First point of contact for communications with territorial authority: \[*specify full name, mailing address, phone number(s), and email address(es)*‡\]
+
+|  |
+| --- |
+| ‡Points of contact must be in New Zealand. |
+
+###### Application
+
+I request that you issue a project information memorandum for the non-consented small stand-alone dwelling described in this application.
+
+Date:
+
+Signature:
+
+(owner/agent on behalf of and with authority of owner\*)
+
+|  |
+| --- |
+| \*Select one. |
+
+*Space for territorial authority use*
+
+###### Project
+
+Description of proposed building work:\*
+
+|  |
+| --- |
+| \*Include information about known natural hazards and how they are accounted for in designs and plans, and information about how the dwelling meets the requirements of a small stand-alone dwelling set out in [clause 1](../../../act/public/2004/72-building-act-2004.md#LMS1568534) of Schedule 1A of the Building Act 2004, that is, that the dwelling has the following characteristics:<br>- is stand-alone:<br>- is new:<br>- has a floor area of 70 square metres or less:<br>- has a single storey. |
+
+Previously issued building consents or project information memoranda (if any): \[*list*\]
+
+Estimated value of building work: \[*specify estimated value as defined in [section 7(1)](../../../act/public/2004/72-building-act-2004.md#DLM306054) of Building Act 2004*\]:
+
+Name of builder (if known):
+
+###### Project information memorandum
+
+The following matters are involved in the proposed project:
+
+\*Alterations to land contours
+
+\*New or altered connections to public utilities
+
+\*New or altered access for vehicles
+
+\*Disposal of stormwater
+
+\*Disposal of wastewater
+
+\*Building work over any existing drains or sewers, or in close proximity to wells or water mains
+
+\*Other matters known to the applicant that may require authorisations from the territorial authority: \[*specify*\]
+
+|  |
+| --- |
+| \*Select those matters that apply. |
+
+###### Attachments
+
+*Attach the documents specified below.*
+
+The following documents are attached to this application:
+
+Preliminary design plans for the proposed building work (which must include site plans, elevations, and basic sections and may also include floor plans)
+
+\*Product certificates
+
+|  |
+| --- |
+| \*Omit if not applicable. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 2 form 2AA: inserted, on 15 January 2026, by [regulation 5(1)](../2025/322-building-forms-amendment-regulations-2025.md#LMS1555438) of the Building (Forms) Amendment Regulations 2025 (SL 2025/322).
+
+</details>
+
+<a id="LMS1568382"></a>
+
+### 2AAB Project information memorandum for non-consented small stand-alone dwelling
+
+[Section 35](../../../act/public/2004/72-building-act-2004.md#DLM306366), Building Act 2004
+
+###### Building
+
+Territorial authority project information memorandum record number:
+
+Street address of site:
+
+Legal description of land where building is proposed to be located:
+
+###### Owner
+
+Name:
+
+###### \*Agent
+
+\*Name:
+
+|  |
+| --- |
+| \*Omit if not applicable. |
+
+###### Project information memorandum
+
+\[*Set out the information likely to be relevant to the proposed building work—*
+
+- *that identifies the heritage status of the building (if any):*
+- *that identifies each special feature of the land (if any):*
+- *that, in terms of any other Act, has been notified to the territorial authority by a statutory authority.*\]
+
+*Omit the following paragraph if it does not apply.*
+
+\*The \[*name of issuing territorial authority*\] considers that the owner is likely to be required, under [section 76](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678644) of the Fire and Emergency New Zealand Act 2017, to make provision for a scheme that provides for evacuation from the scene of a fire.
+
+*Omit the following paragraph if it does not apply.*
+
+\*The \[*name of issuing territorial authority*\] considers that notification to Heritage New Zealand Pouhere Taonga is likely to be required under [section 39](../../../act/public/2004/72-building-act-2004.md#DLM306374) of the Building Act 2004.
+
+###### Authorisations required or received
+
+\[*Set out the following:*
+
+- *details of any existing stormwater or wastewater utility systems that relate to the proposed building work or are on, or adjacent to, the proposed building site:*
+- *details of any authorisations in respect of the proposed building work that the territorial authority can require or refuse (or that are available, are currently being considered, or have been received) (on its own behalf or on behalf of a network utility operator) under any Act other than the [Building Act 2004](../../../act/public/2004/72-building-act-2004.md#DLM306035). Include a statement of the requirements and the conditions of each authorisation. Note: this includes authorisations relating to drinking water, wastewater, and stormwater:*
+- *any information likely to be relevant to the proposed building work that has been notified to the territorial authority from a regional council or a water organisation.*\]
+
+###### Next steps
+
+If you intend to proceed with the building work, please note that all building work must be completed within 2 years after this project information memorandum is issued. If you require additional time, you must seek an extension to that time frame from the \[*name of issuing territorial authority*\]. Failure to comply with this condition may result in a notice to fix being issued.
+
+Building work is considered complete once you have received all relevant records of work (including for plumbing and drainlaying work), certificates of compliance, and safety certificates for gas and electrical work. Once complete, you must provide those records, along with the final design plans and certificate(s) of design work, within 20 working days to the \[*name of issuing territorial authority*\] and pay any development contributions that have been charged alongside this project information memorandum.
+
+If you do not proceed with any building work, please let the \[*name of issuing territorial authority*\] know as soon as possible.
+
+Please note that a copy of the project information memorandum and additional information provided to you will now be on the property file and will appear on future land information memoranda.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 2 form 2AAB: inserted, on 15 January 2026, by [regulation 5(1)](../2025/322-building-forms-amendment-regulations-2025.md#LMS1555438) of the Building (Forms) Amendment Regulations 2025 (SL 2025/322).
+
+</details>
+
+<a id="LMS1568383"></a>
+
+### 2AAC Additional information to accompany project information memorandum for non-consented small stand-alone dwelling
+
+[Section 35A](../../../act/public/2004/72-building-act-2004.md#LMS1568438), Building Act 2004
+
+###### Building
+
+Territorial authority project information memorandum record number:
+
+Street address of site:
+
+###### Owner
+
+Name:
+
+###### \*Agent
+
+\*Name:
+
+|  |
+| --- |
+| \*Omit if not applicable. |
+
+###### Information on characteristics of non-consented small stand-alone dwelling
+
+*For this paragraph, select the statement that applies.*
+
+The \[*name of issuing territorial authority*\] considers that the proposed building work is likely/unlikely\* to have the characteristics required by [clause 1](../../../act/public/2004/72-building-act-2004.md#LMS1568534) of Schedule 1A of the Building Act 2004, which are that the building is stand-alone, is new, has a floor area that is equal to or less than 70 square metres, and has a single storey only.
+
+|  |
+| --- |
+| \*Select one. |
+
+**or**
+
+The \[*name of issuing territorial authority*\] considers that it is unclear if the proposed building work is likely to have the characteristics required by [clause 1](../../../act/public/2004/72-building-act-2004.md#LMS1568534) of Schedule 1A of the Building Act 2004, which are that the building is stand-alone, is new, has a floor area that is equal to or less than 70 square metres, and has a single storey only.
+
+###### Information on natural hazards
+
+*For this paragraph, select the statement that applies.*
+
+The \[*name of issuing territorial authority*\] considers/does not consider\* that the construction of the dwelling is proposed to occur on land that is, or is likely to be, subject to 1 or more natural hazards (within the meaning of [section 71(3)](../../../act/public/2004/72-building-act-2004.md#DLM306818) of the Building Act 2004).
+
+|  |
+| --- |
+| \*Select one. |
+
+**or**
+
+The \[*name of issuing territorial authority*\] considers that it is unclear whether the construction of the dwelling is proposed to occur on land that is, or is likely to be, subject to 1 or more natural hazards (within the meaning of [section 71(3)](../../../act/public/2004/72-building-act-2004.md#DLM306818) of the Building Act 2004).
+
+*Include the following paragraph only if the territorial authority considers the land is or is likely to be subject to 1 or more natural hazards (within the meaning of section 71(3) of the Building Act 2004).*
+
+The natural hazard(s) that the \[*name of territorial authority*\] considers the land is likely to be subject to are—
+
+\*erosion (including coastal erosion, bank erosion, and sheet erosion)
+
+\*falling debris (including soil, rock, snow, and ice)
+
+\*subsidence
+
+\*inundation (including flooding, overland flow, storm surge, tidal effects, and ponding)
+
+\*slippage
+
+|  |
+| --- |
+| \*Select the hazards that apply. |
+
+*For this paragraph, select the statement that applies.*
+
+The \[*name of issuing territorial authority*\] considers/does not consider\* that the construction of the dwelling is likely to accelerate, worsen, or result in a natural hazard on that land or any other property.
+
+|  |
+| --- |
+| \*Select one. |
+
+**or**
+
+The \[*name of issuing territorial authority*\] considers that it is unclear whether the construction of the dwelling is likely to accelerate, worsen, or result in a natural hazard on that land or any other property.
+
+*Include the following paragraph only if the territorial authority considers that the construction of the dwelling is likely to accelerate, worsen, or result in a natural hazard on that land or any other property.*
+
+The natural hazard(s) that the \[*name of territorial authority*\] considers the construction of the dwelling is likely to accelerate, worsen, or result in on that land or any other property are—
+
+\*erosion (including coastal erosion, bank erosion, and sheet erosion)
+
+\*falling debris (including soil, rock, snow, and ice)
+
+\*subsidence
+
+\*inundation (including flooding, overland flow, storm surge, tidal effects, and ponding)
+
+\*slippage
+
+|  |
+| --- |
+| \*Select the hazards that apply. |
+
+*Include the following paragraph only if the territorial authority advises that there is or is likely to be a natural hazard present on the relevant land, or that the construction of the dwelling is likely to accelerate, worsen, or result in a natural hazard on the land or any other property.*
+
+[Section 71(2)](../../../act/public/2004/72-building-act-2004.md#DLM306818) of the Building Act 2004 would/would not\* apply to the construction work if [Schedule 1A](../../../act/public/2004/72-building-act-2004.md#LMS1568571) of that Act (which concerns small stand-alone dwellings that are exempt from the requirement for a building consent) did not apply.
+
+|  |
+| --- |
+| \*Select one. |
+
+*Include the following paragraph only if [section 71(2)](../../../act/public/2004/72-building-act-2004.md#DLM306818) of the Building Act 2004 would not apply.*
+
+A building consent may be required, or the preliminary design plans may need to be amended, or both, to adequately protect the land, building work, or other property from the natural hazard.
+
+###### Other information
+
+\[*Describe any bylaws that may affect the design, construction, or location of the dwelling.*\]
+
+\[*Set out any other information concerning the land that the territorial authority considers to be relevant, for example—*
+
+- *information in the district plan and regional plan:*
+- *utility restrictions:*
+- *distance from power lines that may be present:*
+- *potentially contaminated ground:*
+- *allotments or internal boundaries that may be present on the land:*
+- *land covenants.*\]
+
+###### Issuer
+
+Date:
+
+Signature:
+
+Position:
+
+On behalf of: \[*name of territorial authority*\]
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 2 form 2AAC: inserted, on 15 January 2026, by [regulation 5(1)](../2025/322-building-forms-amendment-regulations-2025.md#LMS1555438) of the Building (Forms) Amendment Regulations 2025 (SL 2025/322).
+
+</details>
+
 <a id="DLM4334504"></a>
 
 ### 2A Memorandum from licensed building practitioner (certificate of design work)
 
-[Section 30C](../../../act/public/2004/72-building-act-2004.md#DLM2719419) or [45](../../../act/public/2004/72-building-act-2004.md#DLM306381), Building Act 2004
+[Section 30C](../../../act/public/2004/72-building-act-2004.md#DLM2719419), [45](../../../act/public/2004/72-building-act-2004.md#DLM306381), or [45AA](../../../act/public/2004/72-building-act-2004.md#LMS1568518), Building Act 2004
 
 ###### The building
 
@@ -643,7 +1014,7 @@ Internet site:
 I, \[*name of licensed building practitioner*\], certify that the design work that is restricted building work recorded on this form—
 
 - (a) complies with the building code; or
-- (b) complies with the building code subject to any waiver or modification of the building code recorded on this form.
+- (b) if applicable, complies with the building code subject to any waiver or modification of the building code recorded on this form.
 
 Date:
 
@@ -652,6 +1023,8 @@ Signature:
 <details><summary>Amendment history</summary>
 
 - Schedule 2 Part 2 form 2A: inserted, on 1 March 2012, by [regulation 5](../2011/418-building-forms-amendment-regulations-2011.md#DLM4154511) of the Building (Forms) Amendment Regulations 2011 (SR 2011/418).
+- Schedule 2 Part 2 form 2A: amended, on 15 January 2026, by [regulation 5(2)](../2025/322-building-forms-amendment-regulations-2025.md#LMS1555438) of the Building (Forms) Amendment Regulations 2025 (SL 2025/322).
+- Schedule 2 Part 2 form 2A: amended, on 15 January 2026, by [regulation 5(3)](../2025/322-building-forms-amendment-regulations-2025.md#LMS1555438) of the Building (Forms) Amendment Regulations 2025 (SL 2025/322).
 
 </details>
 
@@ -913,6 +1286,39 @@ Date:
 <details><summary>Amendment history</summary>
 
 - Schedule 2 Part 2 form 3: amended, on 12 November 2018, by [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
+
+<a id="LMS1568376"></a>
+
+### 3A Development contribution notice: non-consented small stand-alone dwelling
+
+[Section 36(2A)](../../../act/public/2004/72-building-act-2004.md#DLM306371), Building Act 2004
+
+**To**: \[*name and address of owner*\]
+
+For the non-consented small stand-alone dwelling referred to in the attached project information memorandum, the development contribution of $\[*contribution amount*\] must be paid within 20 working days after the completion of building work.
+
+**Note**: Building work is considered complete when you have received all relevant records from relevant tradespeople (*see* [section 42B(6)](../../../act/public/2004/72-building-act-2004.md#LMS1568512) of the Building Act 2004). This includes records of work for building, plumbing, and drainlaying work and certificates of compliance and safety certificates for gas and electrical work.
+
+The development contribution must be paid to \[*name of territorial authority and address(es) of place(s) where payment can be made*\].
+
+If the development contribution is not paid,—
+
+- (a) the \[*name of territorial authority*\] may, under [section 252](../../../act/public/2002/84-local-government-act-2002.md#DLM174072) of the Local Government Act 2002, recover money payable by a person to the local authority as a development contribution as a debt:
+- (b) the \[*name of territorial authority*\] may, under [section 208(1)(d)](../../../act/public/2002/84-local-government-act-2002.md#DLM173850) of the Local Government Act 2002, register the development contribution under [subpart 5](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731268) of Part 3 of the Land Transfer Act 2017 as a charge on the title of the land in respect of which the development contribution was required.
+
+Date:
+
+Signature:
+
+Position:
+
+On behalf of: \[*name of territorial authority*\]
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 2 form 3A: inserted, on 15 January 2026, by [regulation 5(4)](../2025/322-building-forms-amendment-regulations-2025.md#LMS1555438) of the Building (Forms) Amendment Regulations 2025 (SL 2025/322).
 
 </details>
 
@@ -1192,7 +1598,15 @@ Street address of building:
 
 ###### The project
 
-Building consent number:
+\*Building consent number:
+
+**or**
+
+\*Project information memorandum record number for non-consented small stand-alone dwelling:
+
+|  |
+| --- |
+| \*Select one. |
 
 ###### The owner
 
@@ -1268,6 +1682,7 @@ Signature:
 <details><summary>Amendment history</summary>
 
 - Schedule 2 Part 2 form 6A: inserted, on 1 March 2012, by [regulation 5](../2011/418-building-forms-amendment-regulations-2011.md#DLM4154511) of the Building (Forms) Amendment Regulations 2011 (SR 2011/418).
+- Schedule 2 Part 2 form 6A: amended, on 15 January 2026, by [regulation 5(5)](../2025/322-building-forms-amendment-regulations-2025.md#LMS1555438) of the Building (Forms) Amendment Regulations 2025 (SL 2025/322).
 
 </details>
 
@@ -2073,6 +2488,7 @@ I apply for a determination in relation to the following matter/s: \[*include, f
   - (†(iii) amend the compliance schedule for the building in the following manner: \[*state details of the building work*\]
   - (†(iiia) †issue/†refuse to issue a certificate for public use for the following †premises/†part of premises \[*state details of the premises or part of premises*\]
   - (†(iv) †issue/†amend/†impose a condition on a notice to fix for the following building work: \[*state details of the building work*\]
+  - (†(v) †allow/†refuse to allow an extension of the period during which the building work in connection with a non-consented small stand-alone dwelling must be completed before the project information memorandum lapses: \[*state details of the building work*\]
 - (†(d) \[*Name of territorial authority*\]’s exercise of its power to require the following building work as the result of an alteration to or change of use of the building: \[*state details of the building work*\]
 - (†(e) The issue of a certificate under [section 224(f)](../../../act/public/1991/69-resource-management-act-1991.md#DLM237221) of the Resource Management Act 1991 by the \[*name of territorial authority*\] that the building complies or will comply with the [building code](../1992/150-building-regulations-1992.md#DLM162576): \[*state details of the subdivision and the effect it will have on the building*\]
 - (†(f) \[*Name of territorial authority*\]’s †exercise of/†failure to exercise its power to deal with a †dangerous/†earthquake-prone/†insanitary building as follows: \[*state details of the building work*\]
@@ -2102,6 +2518,7 @@ Date:
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 Part 2 form 14: amended, on 15 January 2026, by [regulation 5(6)](../2025/322-building-forms-amendment-regulations-2025.md#LMS1555438) of the Building (Forms) Amendment Regulations 2025 (SL 2025/322).
 - Schedule 2 Part 2 form 14: amended, on 23 December 2023, by [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Schedule 2 Part 2 form 14: amended, on 10 January 2020, by [regulation 6(3)(a)](../2019/309-building-forms-amendment-regulations-2019.md#LMS288898) of the Building (Forms) Amendment Regulations 2019 (LI 2019/309).
 - Schedule 2 Part 2 form 14: amended, on 10 January 2020, by [regulation 6(3)(b)](../2019/309-building-forms-amendment-regulations-2019.md#LMS288898) of the Building (Forms) Amendment Regulations 2019 (LI 2019/309).
@@ -2430,6 +2847,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Building (Forms) Amendment Regulations 2025](../2025/322-building-forms-amendment-regulations-2025.md#LMS1555428) (SL 2025/322)
 
 [Building (Forms) Amendment Regulations 2024](../2024/148-building-forms-amendment-regulations-2024.md#LMS979113) (SL 2024/148)
 
