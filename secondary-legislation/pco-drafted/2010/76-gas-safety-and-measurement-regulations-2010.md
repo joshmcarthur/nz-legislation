@@ -10,9 +10,9 @@ gazetted: "2010-04-01"
 
 # Gas (Safety and Measurement) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/76/en/2025-11-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/76/en/2026-01-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 November 2025
+**Version as at:** 15 January 2026
 
 Anand Satyanand, Governor-General
 
@@ -140,6 +140,8 @@ These regulations are the Gas (Safety and Measurement) Regulations 2010.
 
 **maintenance** includes repair
 
+**non-consented small stand-alone dwelling** has the same meaning as in [section 7(1)](../../../act/public/2004/72-building-act-2004.md#DLM306054) of the Building Act 2004
+
 **non-reticulated gas** means gas supplied to a consumer other than by means of a gas distribution system
 
 **point of supply** has the meaning given in [regulation 5](#DLM2359565)
@@ -212,6 +214,7 @@ These regulations are the Gas (Safety and Measurement) Regulations 2010.
 - Regulation 3(1) **location**: inserted, on 1 July 2013, by [regulation 4(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751338) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 - Regulation 3(1) **low-risk gasfitting**: inserted, on 1 July 2013, by [regulation 4(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751338) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 - Regulation 3(1) **maintenance**: inserted, on 1 July 2013, by [regulation 4(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751338) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+- Regulation 3(1) **non-consented small stand-alone dwelling**: inserted, on 15 January 2026, by [section 60](../../../act/public/2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1460654) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
 - Regulation 3(1) **non-reticulated gas**: substituted, on 10 November 2011, by [regulation 4(5)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981408) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
 - Regulation 3(1) **reasonably practicable**: inserted, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Regulation 3(1) **safety management system**: replaced, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
@@ -1663,6 +1666,11 @@ Every person commits an offence and is liable on conviction to a level 2 penalty
 
 (2) The responsible person must provide a copy of the certificate of compliance for gasfitting work to the person who contracted for the work to be done or, if that person is not readily available, to the occupier or owner of the place or thing in which the gas installation or part installation is located.
 
+(2A) Despite subclause (2), where the work is carried out in connection with a non-consented small stand-alone dwelling, the responsible person must provide a copy of the certificate of compliance for gasfitting work to—
+
+- (a) the person who contracted for the work, if that person is readily available; and
+- (b) the owner of the dwelling in which the installation or part installation is located; and
+
 (3) The responsible person must retain a copy, whether in hard copy or electronically, of every certificate of compliance for at least 7 years.
 
 (4) A responsible person must, on request by any of the following, provide a copy of the certificate to the requester within 10 working days after the request:
@@ -1686,6 +1694,7 @@ Every person commits an offence and is liable on conviction to a level 2 penalty
 <details><summary>Amendment history</summary>
 
 - Regulation 52G: inserted, on 1 July 2013, by [regulation 13](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751391) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+- Regulation 52G(2A): inserted, on 15 January 2026, by [section 61](../../../act/public/2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442260) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
 - Regulation 52G(4)(a): replaced, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Regulation 52G(5): amended, on 31 July 2014, by [regulation 13](../2014/205-gas-safety-and-measurement-amendment-regulations-2014.md#DLM6154606) of the Gas (Safety and Measurement) Amendment Regulations 2014 (LI 2014/205).
 - Regulation 52G(5)(a): replaced, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
@@ -1716,7 +1725,9 @@ Every person commits an offence and is liable on conviction to a level 2 penalty
 
 (1) A person who issues a gas safety certificate must—
 
-- (a) provide a copy of it, within 20 working days after it is issued, to the person who contracted for the gasfitting work or, if that person is not readily available, to the owner or occupier of the place or thing in which the gas installation or part installation is located; and
+- (a) provide a copy of it, within 20 working days after it is issued,—
+  - (i) unless subparagraph (ii) applies, to the person who contracted for the gasfitting work or, if that person is not readily available, to the owner or occupier of the place or thing in which the gas installation or part installation is located:
+  - (ii) if the work was done in connection with a non-consented small stand-alone dwelling, to the person who contracted for the gasfitting work, if that person is readily available, and to the owner of the dwelling in which the gas installation or part installation is located; and
 - (b) retain a copy, whether in hard copy or electronically, for at least 7 years.
 
 (2) A person who issues a gas safety certificate must, on request by any of the following, provide a copy of the certificate to the requester within 7 working days after the request:
@@ -1738,6 +1749,7 @@ Every person commits an offence and is liable on conviction to a level 2 penalty
 <details><summary>Amendment history</summary>
 
 - Regulation 52I: inserted, on 1 July 2013, by [regulation 13](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751391) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+- Regulation 52I(1)(a): replaced, on 15 January 2026, by [section 62](../../../act/public/2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442261) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
 - Regulation 52I(2)(a): replaced, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Regulation 52I(3): amended, on 31 July 2014, by [regulation 14](../2014/205-gas-safety-and-measurement-amendment-regulations-2014.md#DLM6154607) of the Gas (Safety and Measurement) Amendment Regulations 2014 (LI 2014/205).
 - Regulation 52I(3)(a): replaced, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
@@ -4126,6 +4138,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59): [sections 60–62](../../../act/public/2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1460654)
 
 [Gas (Safety and Measurement) Amendment Regulations 2025](../2025/226-gas-safety-and-measurement-amendment-regulations-2025.md#LMS1525327) (SL 2025/226)
 
