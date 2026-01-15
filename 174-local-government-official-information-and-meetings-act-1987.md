@@ -9,9 +9,9 @@ assent: "1987-07-17"
 
 # Local Government Official Information and Meetings Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/174/en/2025-10-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/174/en/2026-01-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 October 2025
+**Version as at:** 15 January 2026
 
 **Assent:** 17 July 1987
 
@@ -73,6 +73,8 @@ and, in both cases, includes—
 **member**, in relation to a local authority, means any person elected or appointed to that local authority or to any committee or subcommittee of that local authority, and includes the presiding member of that local authority or of any committee or subcommittee of that local authority
 
 **natural hazard** has the meaning given in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
+
+**non-consented small stand-alone dwelling** has the same meaning as in [section 7(1)](../2004/72-building-act-2004.md#DLM306054) of the Building Act 2004
 
 **official information**—
 
@@ -139,6 +141,7 @@ and, in both cases, includes—
 - Section 2(1) **enactment** paragraph (a)(ii): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) **Internet site**: inserted, on 21 March 2019, by [section 29(1)](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49085) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
 - Section 2(1) **natural hazard**: inserted, on 1 July 2025, by [section 4](../2023/41-local-government-official-information-and-meetings-amendment-act-2023.md#LMS748469) of the Local Government Official Information and Meetings Amendment Act 2023 (2023 No 41).
+- Section 2(1) **non-consented small stand-alone dwelling**: inserted, on 15 January 2026, by [section 36](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1459821) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
 - Section 2(1) **official information** paragraph (b): amended, on 1 July 1993, by [section 2(1)](../1993/37-local-government-official-information-and-meetings-amendment-act-1993.md#DLM300503) of the Local Government Official Information and Meetings Amendment Act 1993 (1993 No 37).
 - Section 2(1) **official information** paragraph (c): added, on 1 July 1993, by [section 2(2)](../1993/37-local-government-official-information-and-meetings-amendment-act-1993.md#DLM300503) of the Local Government Official Information and Meetings Amendment Act 1993 (1993 No 37).
 - Section 2(1) **official information** paragraph (c): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
@@ -1191,6 +1194,7 @@ Except as expressly provided in this Act, nothing in this Act shall derogate fro
   - (ii) how liability for targeted rates under that Act on the land is calculated; and
   - (iii) amounts of any unpaid targeted rates under that Act:
 - (d) information concerning any consent, certificate, notice, order, or requisition affecting the land or any building on the land previously issued by the territorial authority (whether under the Building Act 1991, the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035), or any other Act):
+- (daa) information relating to non-consented small stand-alone dwellings:
 - (da) the information required to be provided to a territorial authority under [section 362T(2)](../2004/72-building-act-2004.md#DLM6371148) of the Building Act 2004:
 - (e) information concerning any certificate issued by a building certifier pursuant to the Building Act 1991 or the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035):
 - (ea) information notified to the territorial authority under [section 124](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM404178) of the Weathertight Homes Resolution Services Act 2006:
@@ -1220,6 +1224,7 @@ Except as expressly provided in this Act, nothing in this Act shall derogate fro
 - Section 44A(2)(ca): inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
 - Section 44A(2)(cb): inserted, on 7 August 2020, by [section 300](../2020/42-urban-development-act-2020.md#LMS291480) of the Urban Development Act 2020 (2020 No 42).
 - Section 44A(2)(d): amended, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
+- Section 44A(2)(daa): inserted, on 15 January 2026, by [section 37](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442224) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
 - Section 44A(2)(da): inserted, on 28 November 2013, by [section 77](../2013/100-building-amendment-act-2013.md#DLM3957686) of the Building Amendment Act 2013 (2013 No 100).
 - Section 44A(2)(e): amended, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
 - Section 44A(2)(ea): inserted, on 1 April 2007, by [section 127(5)](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM404184) of the Weathertight Homes Resolution Services Act 2006 (2006 No 84).
@@ -1278,7 +1283,7 @@ Except as expressly provided in this Act, nothing in this Act shall derogate fro
 
 (1) A territorial authority, regional council, or water organisation is not liable in civil or criminal proceedings for making available in good faith,—
 
-- (a) in the case of a territorial authority, information in a land information memorandum under [section 44A(2)(a)](#DLM123065); or
+- (a) in the case of a territorial authority, information in a land information memorandum under [section 44A(2)(a) or (daa)](#DLM123065); or
 - (b) in the case of a regional council, information to a territorial authority under [section 44C](#LMS1456112); or
 - (c) in the case of a water organisation, information provided to a territorial authority under [section 108](../2025/42-local-government-water-services-act-2025.md#LMS1446535) of the Local Government (Water Services) Act 2025.
 
@@ -1289,6 +1294,7 @@ Except as expressly provided in this Act, nothing in this Act shall derogate fro
 - Section 44D: inserted, on 1 July 2025, by [section 8](../2023/41-local-government-official-information-and-meetings-amendment-act-2023.md#LMS748481) of the Local Government Official Information and Meetings Amendment Act 2023 (2023 No 41).
 - Section 44D heading: amended, on 27 August 2025, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 44D(1): amended, on 27 August 2025, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 44D(1)(a): amended, on 15 January 2026, by [section 38](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1460649) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
 - Section 44D(1)(c): inserted, on 27 August 2025, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 44D(2): inserted, on 27 August 2025, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 
@@ -1894,10 +1900,9 @@ Fish and game councils
 
 Provincial Patriotic Councils
 
-Regional Co-ordinating Committees established under section 22 of the Noxious Plants Act 1978
-
 <details><summary>Amendment history</summary>
 
+- Schedule 2 Part 1: editorial change made by the PCO, on 12 March 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(o)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Schedule 2 Part 1: amended, on 22 October 2025, by [section 43](../2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438886) of the Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56).
 - Schedule 2 Part 1: amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Schedule 2 Part 1: amended, on 1 April 2000, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/141-childrens-health-camps-board-dissolution-act-1999.md) of the Children's Health Camps Board Dissolution Act 1999 (1999 No 141).
@@ -2258,6 +2263,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59): [sections 36–38](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1459821)
 
 Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56): [section 43](../2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438886)
 
