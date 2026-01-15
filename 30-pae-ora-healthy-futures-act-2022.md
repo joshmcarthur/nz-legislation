@@ -9,9 +9,9 @@ assent: "2022-06-14"
 
 # Pae Ora (Healthy Futures) Act 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/30-pae-ora-healthy-futures-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/30-pae-ora-healthy-futures-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/30-pae-ora-healthy-futures-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/30/en/2024-10-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/30-pae-ora-healthy-futures-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/30-pae-ora-healthy-futures-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/30-pae-ora-healthy-futures-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/30/en/2026-01-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 October 2024
+**Version as at:** 15 January 2026
 
 **Assent:** 14 June 2022
 
@@ -4321,6 +4321,13 @@ In [regulation 2(1)](../../../secondary-legislation/pco-drafted/1998/277-student
 | Ātiawa Toa | Te Upoko o te Ika Greater Wellington/Hutt |
 | Te Kāhui Hauora o Te Tau Ihu | Nelson–Marlborough |
 | Te Tauraki | Ngāi Tahu |
+| Te Pūhana Ora | Rēkohu/Wharekauri/Chatham Islands |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 Part 1: amended, on 15 January 2026, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2025/317-pae-ora-iwi-maori-partnership-boards-order-2025.md#LMS1538576) of the Pae Ora (Iwi-Māori Partnership Boards) Order 2025 (SL 2025/317).
+
+</details>
 
 <a id="LMS813354"></a>
 
@@ -5150,6 +5157,42 @@ The following map is indicative only, and if there is any inconsistency between 
 
 ![Map of Ngāi Tahu area](30-pae-ora-healthy-futures-act-2022/ngaitahusch4g1v1.jpg)
 
+<a id="LMS1568350"></a>
+
+#### Te Pūhana Ora
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 15 January 2026, by [clause 4(2)](../../../secondary-legislation/pco-drafted/2025/317-pae-ora-iwi-maori-partnership-boards-order-2025.md#LMS1538576) of the Pae Ora (Iwi-Māori Partnership Boards) Order 2025 (SL 2025/317).
+
+</details>
+
+<a id="LMS1568351"></a>
+
+#### 15 Description of Rēkohu/Wharekauri/Chatham Islands area
+
+The Rēkohu/Wharekauri/Chatham Islands area consists of the area constituted as The Chatham Islands Territory in [section 5](../1995/41-chatham-islands-council-act-1995.md#DLM367694) of the Chatham Islands Council Act 1995.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 15: inserted, on 15 January 2026, by [clause 4(2)](../../../secondary-legislation/pco-drafted/2025/317-pae-ora-iwi-maori-partnership-boards-order-2025.md#LMS1538576) of the Pae Ora (Iwi-Māori Partnership Boards) Order 2025 (SL 2025/317).
+
+</details>
+
+<a id="LMS1568357"></a>
+
+##### Map of Rēkohu/Wharekauri/Chatham Islands area
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 15 January 2026, by [clause 4(2)](../../../secondary-legislation/pco-drafted/2025/317-pae-ora-iwi-maori-partnership-boards-order-2025.md#LMS1538576) of the Pae Ora (Iwi-Māori Partnership Boards) Order 2025 (SL 2025/317).
+
+</details>
+
+The following map is indicative only, and if there is any inconsistency between the map and the description in [clause 15](#LMS1568351), the description in clause 15 prevails.
+
+![Map of Rēkohu/Wharekauri/Chatham Islands area](30-pae-ora-healthy-futures-act-2022/paeorasch4g1v2.jpg)
+
 <a id="LMS575993"></a>
 
 ## Schedule 5 Provisions applying to mortality review committees
@@ -5451,6 +5494,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Pae Ora (Iwi-Māori Partnership Boards) Order 2025](../../../secondary-legislation/pco-drafted/2025/317-pae-ora-iwi-maori-partnership-boards-order-2025.md#LMS1538569) (SL 2025/317)
 
 [Pae Ora (Healthy Futures) (Improving Mental Health Outcomes) Amendment Act 2024](../2024/45-pae-ora-healthy-futures-improving-mental-health-outcomes-amendment-act-2024.md#LMS896032) (2024 No 45)
 
