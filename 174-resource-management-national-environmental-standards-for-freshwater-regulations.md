@@ -10,9 +10,9 @@ gazetted: "2020-08-05"
 
 # Resource Management (National Environmental Standards for Freshwater) Regulations 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/174-resource-management-national-environmental-standards-for-freshwater-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/174-resource-management-national-environmental-standards-for-freshwater-regulations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/174-resource-management-national-environmental-standards-for-freshwater-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/174/en/2025-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/174-resource-management-national-environmental-standards-for-freshwater-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/174-resource-management-national-environmental-standards-for-freshwater-regulations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/174-resource-management-national-environmental-standards-for-freshwater-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/174/en/2026-01-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2025
+**Version as at:** 15 January 2026
 
 Patsy Reddy, Governor-General
 
@@ -186,6 +186,8 @@ In these regulations, unless the context otherwise requires,—
 
 **non-passive flap gate** means a flap gate whose opening and closing is controlled by an automated and powered system (for example, electric or hydraulic) when the water reaches certain levels
 
+**operational need** has the meaning given by the National Planning Standards 2019
+
 **other infrastructure** means infrastructure, other than specified infrastructure, that was lawfully established before, and in place at, the close of 2 September 2020
 
 **passive flap gate** means a flap gate whose opening or closing—
@@ -299,6 +301,7 @@ In these regulations, unless the context otherwise requires,—
 - Regulation 3 **landfill**: inserted, on 5 January 2023, by [regulation 4(2)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786446) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
 - Regulation 3 **natural inland wetland**: inserted, on 5 January 2023, by [regulation 4(2)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786446) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
 - Regulation 3 **natural wetland**: revoked, on 5 January 2023, by [regulation 4(1)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786446) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 3 **operational need**: inserted, on 15 January 2026, by [regulation 4](../2025/316-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS1556173) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations 2025 (SL 2025/316).
 - Regulation 3 **pugging**: replaced, on 28 August 2020, by [regulation 4](228-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS398424) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations 2020 (LI 2020/228).
 - Regulation 3 **quarrying activities**: inserted, on 5 January 2023, by [regulation 4(2)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786446) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
 - Regulation 3 **setback**: amended, on 5 January 2023, by [regulation 4(3)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786446) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
@@ -1486,12 +1489,13 @@ In this subpart, a requirement to **apply the effects management hierarchy** inc
 (6) A resource consent for a discretionary activity under this regulation must not be granted unless the consent authority has first—
 
 - (a) satisfied itself that the quarrying activity will provide significant national or regional benefits; and
-- (b) satisfied itself that there is a functional need for the quarrying activity in that location; and
+- (b) satisfied itself that there is a functional need or an operational need for the quarrying activity in that location; and
 - (c) applied the effects management hierarchy.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 45A: inserted, on 5 January 2023, by [regulation 20](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786473) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 45A(6)(b): amended, on 15 January 2026, by [regulation 5](../2025/316-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS1556174) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations 2025 (SL 2025/316).
 
 </details>
 
@@ -1664,7 +1668,7 @@ Subclauses (8), (9), and (10) revoked on 8 December 2027; see r 45C(10).
 (6) A resource consent for a discretionary activity under this regulation must not be granted unless the consent authority has first—
 
 - (a) satisfied itself that the extraction of the minerals will provide significant national or regional benefits; and
-- (b) satisfied itself that there is a functional need for the extraction of minerals and ancillary activities in that location; and
+- (b) satisfied itself that there is a functional need or an operational need for the extraction of minerals and ancillary activities in that location; and
 - (c) applied the effects management hierarchy.
 
 (7) *\[Revoked\]*
@@ -1674,6 +1678,7 @@ Subclauses (8), (9), and (10) revoked on 8 December 2027; see r 45C(10).
 <details><summary>Amendment history</summary>
 
 - Regulation 45D: inserted, on 5 January 2023, by [regulation 20](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786473) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 45D(6)(b): amended, on 15 January 2026, by [regulation 6](../2025/316-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS1556175) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations 2025 (SL 2025/316).
 - Regulation 45D(7): revoked, on 25 October 2024, by [section 30](../../../act/public/2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962930) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
 - Regulation 45D(8): revoked, on 25 October 2024, by [section 30](../../../act/public/2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962930) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
 
@@ -2910,6 +2915,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Resource Management (National Environmental Standards for Freshwater) Amendment Regulations 2025](../2025/316-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS1556165) (SL 2025/316)
 
 Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43): [section 30](../../../act/public/2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962930)
 
