@@ -9,9 +9,9 @@ assent: "2004-08-24"
 
 # Building Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2026-01-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 November 2025
+**Version as at:** 15 January 2026
 
 **Assent:** 24 August 2004
 
@@ -677,7 +677,7 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 - (a) has a water surface area of 5 m<sup>2</sup> or less; and
 - (b) is designed for therapeutic or recreational use
 
-**small stand-alone dwelling** has the meaning set out in clause 1 of Schedule 1A
+**small stand-alone dwelling** has the meaning set out in [clause 1](#LMS1568534) of Schedule 1A
 
 **specialised accommodation** means a building that is declared by the Governor-General, by Order in Council, to be specialised accommodation for the purposes of this Act (*see* subsection (2))
 
@@ -1160,7 +1160,8 @@ Under this Act, the chief executive—
 - (a) performs the functions of a building consent authority set out in subsection (1)(a) (including the issue of building consents subject to a waiver or modification of the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576)) if—
   - (i) the territorial authority is also a building consent authority; and
   - (ii) an owner applies to the territorial authority for a building consent; and
-- (b) issues project information memoranda; and
+- (b) issues project information memoranda (including memoranda in relation to non-consented small stand-alone dwellings); and
+- (ba) issues documents under [section 35A](#LMS1568438); and
 - (c) grants exemptions under [clause 2](#DLM5770967) of Schedule 1; and
 - (d) grants waivers and modifications of the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576); and
 - (e) issues certificates of acceptance; and
@@ -1178,6 +1179,8 @@ Under this Act, the chief executive—
 
 <details><summary>Amendment history</summary>
 
+- Section 12(2)(b): replaced, on 15 January 2026, by [section 5(1)](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442183) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
+- Section 12(2)(ba): inserted, on 15 January 2026, by [section 5(2)](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442183) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
 - Section 12(2)(c): amended, on 30 May 2017, by [section 4](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972115) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
 - Section 12(2)(j): replaced, on 17 December 2019, by [section 7](../2019/27-building-amendment-act-2019.md#LMS73642) of the Building Amendment Act 2019 (2019 No 27).
 - Section 12(2)(ja): inserted, on 1 January 2017, by [section 8](../2016/71-building-pools-amendment-act-2016.md#DLM6817310) of the Building (Pools) Amendment Act 2016 (2016 No 71).
@@ -2092,24 +2095,40 @@ If the chief executive is not satisfied of the matters in [section 30F](#DLM2719
 
 #### 32 Owner may apply for project information memorandum
 
-An owner may apply to a territorial authority for a project information memorandum for building work if—
+(1) An owner may apply to a territorial authority for a project information memorandum for building work if—
 
 - (a) the owner is considering carrying out building work; and
-- (b) a building consent is required for that work.
+- (b) either—
+  - (i) building consent is required for that work; or
+  - (ii) the building work is in connection with a non-consented small stand-alone dwelling.
+
+(2) No building work may begin on the building of a non-consented small stand-alone dwelling before a project information memorandum for that dwelling in relation to its final site has been issued under [section 34](#DLM306365) by the relevant territorial authority.
 
 1991 No 150 s 30(1)
+
+<details><summary>Amendment history</summary>
+
+- Section 32(1)(b): replaced, on 15 January 2026, by [section 6(1)](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442184) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
+- Section 32(2): inserted, on 15 January 2026, by [section 6(2)](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442184) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
+
+</details>
 
 <a id="DLM306364"></a>
 
 #### 33 Content of application
 
-(1) An application for a project information memorandum must be in the prescribed form and be accompanied by—
+(1) An application for a project information memorandum must be in the appropriate prescribed form and be accompanied by—
 
 - (a) any fees and charges imposed by the territorial authority under [section 219](#DLM307862); and
 - (b) any information that the territorial authority reasonably requires in relation to authorisations or requirements (if any) that—
   - (i) the territorial authority is authorised to refuse or impose under any Act (except this Act); and
   - (ii) are likely to be relevant to the design and construction of the proposed building; and
 - (c) any other information that the territorial authority (acting as agent for a network utility operator by prior agreement with that network utility operator) requires in respect of proposed connections to public utilities from the proposed building work.
+
+(1A) In the case of a project information memorandum for building work in connection with a non-consented small stand-alone dwelling, the application must, in addition to complying with subsection (1), contain the following information:
+
+- (a) a description of the proposed building work; and
+- (b) preliminary design plans for the proposed building work.
 
 (2) The territorial authority may not make a requirement under subsection (1)(b) if more than 10 working days have elapsed since the date on which the territorial authority received the application.
 
@@ -2127,7 +2146,9 @@ An owner may apply to a territorial authority for a project information memorand
 
 <details><summary>Amendment history</summary>
 
+- Section 33(1): amended, on 15 January 2026, by [section 7(1)](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442185) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
 - Section 33(1)(a): replaced, on 13 March 2012, by [section 14](../2012/23-building-amendment-act-2012.md#DLM4330804) of the Building Amendment Act 2012 (2012 No 23).
+- Section 33(1A): inserted, on 15 January 2026, by [section 7(2)](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442185) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
 
 </details>
 
@@ -2135,24 +2156,53 @@ An owner may apply to a territorial authority for a project information memorand
 
 #### 34 Issue of project information memorandum
 
-(1) A territorial authority must issue a project information memorandum within 20 working days after receiving an application under [section 31(1)(a)](#DLM306362) or [section 32](#DLM306363).
+(1) A territorial authority must issue a project information memorandum—
 
-(2) However, if the territorial authority requires any information under [section 33(1)(b) or (c)](#DLM306364), the period specified in subsection (1) is suspended until it receives the information.
+- (a) within 10 working days after receiving an application in relation to a non-consented small stand-alone dwelling; or
+- (b) in any other case, within 20 working days after receiving an application under [section 31(1)(a)](#DLM306362) or [32](#DLM306363).
+
+(2) However, if the territorial authority requires any information under [section 33(1)(b) or (c)](#DLM306364), the relevant period specified in subsection (1) is suspended until it receives the information.
 
 (3) The territorial authority must issue the project information memorandum within 10 working days after receiving that information.
 
-(4) A territorial authority may, within the period specified in subsection (1) or, if applicable, in subsection (3), reissue a project information memorandum if the territorial authority—
+(4) A territorial authority may, within the relevant period specified in subsection (1) or, if applicable, in subsection (3), reissue a project information memorandum if the territorial authority—
 
 - (a) considers, on reasonable grounds, that the project information memorandum contains an error or omission; or
 - (b) receives information that affects the project information memorandum.
 
+(5) If a project information memorandum is issued for building work in connection with a non-consented small stand-alone dwelling on a particular site (the **final site**), no further project information memorandum is required just because the place where the dwelling is constructed is in a different location from the dwelling’s final site (for example, a dwelling that is constructed in a factory and then transported to the final site).
+
 1991 No 150 s 31(1)
+
+<details><summary>Amendment history</summary>
+
+- Section 34(1): replaced, on 15 January 2026, by [section 8(1)](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442186) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
+- Section 34(2): amended, on 15 January 2026, by [section 8(2)](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442186) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
+- Section 34(4): amended, on 15 January 2026, by [section 8(3)](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442186) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
+- Section 34(5): inserted, on 15 January 2026, by [section 8(4)](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442186) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
+
+</details>
+
+<a id="LMS1568433"></a>
+
+#### 34A Lapse of project information memorandum for non-consented small stand-alone dwelling
+
+A project information memorandum for building work in connection with a non-consented small stand-alone dwelling lapses and is of no effect if the building work to which it relates has not been completed within—
+
+- (a) 2 years after the date of issue of the project information memorandum; or
+- (b) any further period that the territorial authority may allow.
+
+<details><summary>Amendment history</summary>
+
+- Section 34A: inserted, on 15 January 2026, by [section 9](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442188) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
+
+</details>
 
 <a id="DLM306366"></a>
 
 #### 35 Content of project information memorandum
 
-(1AA) A project information memorandum must be issued in the prescribed form (if any).
+(1AA) A project information memorandum must be issued in the appropriate prescribed form (if any) for building work in connection with a non-consented small stand-alone dwelling, or in a different prescribed form (if any), in the case of other proposed building work.
 
 (1) A project information memorandum must include—
 
@@ -2168,7 +2218,7 @@ An owner may apply to a territorial authority for a project information memorand
   - (ii) the conditions to which an authorisation will be subject; and
 - (e) if the territorial authority considers that the owner of the building or proposed building to which the project information memorandum relates is likely to be required, under [section 76](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678644) of the Fire and Emergency New Zealand Act 2017, to make provision for a scheme that provides for evacuation from the scene of a fire, a statement to that effect; and
 - (f) if the territorial authority considers that notification to Heritage New Zealand Pouhere Taonga is likely to be required under [section 39](#DLM306374), a statement to that effect; and
-- (g) either—
+- (g) unless the memorandum relates to a non-consented small stand-alone dwelling, either—
   - (i) confirmation, subject to this Act, that building work may be carried out subject to the requirements of a building consent and subject also to all other necessary authorisations being obtained; or
   - (ii) notification that building work may not be carried out because any necessary authorisation has been refused, despite the issue of any building consent; and
 - (h) if [section 75](#DLM306823) applies, the statement referred to in [section 75(2)](#DLM306823); and
@@ -2194,11 +2244,40 @@ An owner may apply to a territorial authority for a project information memorand
 <details><summary>Amendment history</summary>
 
 - Section 35(1AA): inserted, on 1 February 2010, by [section 11](../2009/25-building-amendment-act-2009.md#DLM1524738) of the Building Amendment Act 2009 (2009 No 25).
+- Section 35(1AA): amended, on 15 January 2026, by [section 10(1)](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442189) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
 - Section 35(1)(e): amended, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 35(1)(f): amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Section 35(1)(g): amended, on 15 January 2026, by [section 10(2)](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442189) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
 - Section 35(1)(h): amended, on 15 March 2008, by [section 10](../2008/4-building-amendment-act-2008.md#DLM1149769) of the Building Amendment Act 2008 (2008 No 4).
 - Section 35(1)(i): inserted, on 15 March 2008, by [section 10](../2008/4-building-amendment-act-2008.md#DLM1149769) of the Building Amendment Act 2008 (2008 No 4).
 - Section 35(2) **special feature of the land concerned** paragraph (c): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+
+</details>
+
+<a id="LMS1568438"></a>
+
+#### 35A Additional information to be supplied in certain circumstances
+
+(1) This section applies if a project information memorandum is issued by a territorial authority for building work in connection with a non-consented small stand-alone dwelling.
+
+(2) The memorandum must be accompanied by an attached document, in the prescribed form, containing—
+
+- (a) a statement indicating whether—
+  - (i) the proposed building work is likely or unlikely to satisfy the characteristics of [clause 1](#LMS1568534) of Schedule 1A; or
+  - (ii) it is unclear if the proposed building work is likely to satisfy those characteristics; and
+- (b) a statement indicating whether the territorial authority considers that the construction of the dwelling—
+  - (i) is proposed to occur on land that is, or is likely to be, subject to 1 or more natural hazards (within the meaning of [section 71(3)](#DLM306818)) or that it is unclear whether that is likely to be the case; or
+  - (ii) is likely to accelerate, worsen, or result in a natural hazard on that land or any other property, or that it is unclear whether that effect is likely to occur; and
+- (c) if the territorial authority advises under paragraph (b) that there is or is likely to be a natural hazard present on the relevant land, or that the construction of the dwelling is likely to accelerate, worsen, or result in a natural hazard on the land or any other property,—
+  - (i) a statement as to whether [section 71(2)](#DLM306818) would apply if [Schedule 1A](#LMS1568571) did not apply; and
+  - (ii) if a statement is made under subparagraph (i) that [section 71(2)](#DLM306818) would not apply if [Schedule 1A](#LMS1568571) did not apply, a statement that a building consent may be required, or that the preliminary design plans may need to be amended to adequately protect the land, building work, or other property from the natural hazard; and
+- (d) a description of any bylaws that may affect the design, construction, or location of the non-consented small stand-alone dwelling (for example, bylaws relating to wastewater or stormwater pipes).
+
+(3) The document may contain any other information concerning the land that the territorial authority considers, at its discretion, to be relevant (including relevant information in the district plan and regional plan).
+
+<details><summary>Amendment history</summary>
+
+- Section 35A: inserted, on 15 January 2026, by [section 11](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442191) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
 
 </details>
 
@@ -2210,6 +2289,11 @@ An owner may apply to a territorial authority for a project information memorand
 
 (2) The territorial authority must issue a notice, in the prescribed form, to the effect that a code compliance certificate for the building work will not be issued unless the development contribution is paid (**development contribution notice**).
 
+(2A) Subsection (2) does not apply in the case of a project information memorandum for building work in connection with a non-consented small stand-alone dwelling, but if an application is made for a project information memorandum for building work in connection with a small stand-alone dwelling of that kind and the territorial authority considers that a development contribution under the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) is payable by the owner, the territorial authority must issue a development contribution notice—
+
+- (a) in the prescribed form; and
+- (b) stating that the development contribution is required to be paid by the owner within 20 working days after the completion of the building work (as described in [section 42B(6)](#LMS1568512)).
+
 (3) The development contribution notice must be—
 
 - (a) attached to the project information memorandum; or
@@ -2218,6 +2302,7 @@ An owner may apply to a territorial authority for a project information memorand
 <details><summary>Amendment history</summary>
 
 - Section 36: replaced, on 1 February 2010, by [section 12](../2009/25-building-amendment-act-2009.md#DLM1524739) of the Building Amendment Act 2009 (2009 No 25).
+- Section 36(2A): inserted, on 15 January 2026, by [section 12](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442192) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
 
 </details>
 
@@ -2240,6 +2325,8 @@ An owner may apply to a territorial authority for a project information memorand
 - (a) attached to the project information memorandum; or
 - (b) if no project information memorandum has been applied for, provided to the building consent authority.
 
+(4) This section does not apply in respect of building work in connection with a non-consented small stand-alone dwelling.
+
 1991 No 150 s 35(1A)
 
 <details><summary>Amendment history</summary>
@@ -2249,6 +2336,7 @@ An owner may apply to a territorial authority for a project information memorand
 - Section 37(1)(b): amended, on 1 February 2010, by [section 13(2)](../2009/25-building-amendment-act-2009.md#DLM1524742) of the Building Amendment Act 2009 (2009 No 25).
 - Section 37(2): amended, on 1 February 2010, by [section 13(3)](../2009/25-building-amendment-act-2009.md#DLM1524742) of the Building Amendment Act 2009 (2009 No 25).
 - Section 37(3): inserted, on 1 February 2010, by [section 13(4)](../2009/25-building-amendment-act-2009.md#DLM1524742) of the Building Amendment Act 2009 (2009 No 25).
+- Section 37(4): inserted, on 15 January 2026, by [section 13](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442193) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
 
 </details>
 
@@ -2312,7 +2400,7 @@ If a project information memorandum contains information previously supplied to 
 (1) Despite [section 40](#DLM306376), a building consent is not required in relation to—
 
 - (a) a Crown building or Crown building work to which, under [section 6](#DLM306051), this Act does not apply; or
-- (b) any building work described in [Schedule 1](#DLM5770963) for which a building consent is not required (*see* [section 42A](#DLM5767750)); or
+- (b) any building work described in [Schedule 1](#DLM5770963) or [Schedule 1A](#LMS1568571) for which a building consent is not required (*see* [sections 42A](#DLM5767750) and [42B](#LMS1568512)); or
 - (c) any building work in respect of which a building consent cannot practicably be obtained in advance because the building work has to be carried out urgently—
   - (i) for the purpose of saving or protecting life or health or preventing serious damage to property; or
   - (ii) in order to ensure that a specified system in a building that is covered by a compliance schedule, or would be covered if a compliance schedule were issued in respect of the building, is maintained in a safe condition or is made safe; or
@@ -2332,6 +2420,8 @@ If a project information memorandum contains information previously supplied to 
 - (b) extending or clarifying the scope of any building work or class of building work listed in [Schedule 1](#DLM5770963) as building work for which a building consent is not required:
 - (c) restating, for the purpose of clarity, any building work or class of building work listed in [Schedule 1](#DLM5770963).
 
+(2A) The Governor-General may, by Order in Council made on the recommendation of the Minister, amend [Schedule 1A](#LMS1568571) by adding to, removing, or amending any requirements for a small stand-alone dwelling or other provisions in [clauses 2](#LMS1568535) and [3](#LMS1568570) of Schedule 1A.
+
 (3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 1991 No 150 s 32(2), (3)
@@ -2348,13 +2438,14 @@ If a project information memorandum contains information previously supplied to 
 
 <details><summary>Amendment history</summary>
 
-- Section 41(1)(b): replaced, on 28 November 2013, by [section 17(1)](../2013/100-building-amendment-act-2013.md#DLM3957274) of the Building Amendment Act 2013 (2013 No 100).
+- Section 41(1)(b): replaced, on 15 January 2026, by [section 14(1)](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442194) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
 - Section 41(1)(ca): inserted, on 17 December 2019, by [section 9](../2019/27-building-amendment-act-2019.md#LMS73644) of the Building Amendment Act 2019 (2019 No 27).
 - Section 41(1)(cb): inserted, on 17 December 2019, by [section 9](../2019/27-building-amendment-act-2019.md#LMS73644) of the Building Amendment Act 2019 (2019 No 27).
 - Section 41(1)(cc): inserted, on 17 December 2019, by [section 9](../2019/27-building-amendment-act-2019.md#LMS73644) of the Building Amendment Act 2019 (2019 No 27).
 - Section 41(1)(f): inserted, on 7 September 2022, by [section 20](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS307885) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 - Section 41(2): replaced, on 28 November 2013, by [section 17(2)](../2013/100-building-amendment-act-2013.md#DLM3957274) of the Building Amendment Act 2013 (2013 No 100).
 - Section 41(2)(aa): inserted, on 25 October 2025, by [section 14(2)](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442194) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
+- Section 41(2A): inserted, on 15 January 2026, by [section 14(3)](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442194) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
 - Section 41(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -2407,6 +2498,58 @@ If a project information memorandum contains information previously supplied to 
 
 - Section 42A: inserted, on 28 November 2013, by [section 18](../2013/100-building-amendment-act-2013.md#DLM3957275) of the Building Amendment Act 2013 (2013 No 100).
 - Section 42A(2)(d): replaced, on 1 December 2017, by [section 55](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565020) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+
+</details>
+
+<a id="LMS1568512"></a>
+
+#### 42B Building work for which building consent is not required under Schedule 1A
+
+(1) Despite [section 40](#DLM306376), a building consent is not required for building work specified in [Schedule 1A](#LMS1568571), subject to the conditions set out in subsection (3) and whether or not a building consent would otherwise have been required.
+
+(2) Despite subsection (1), an owner who wishes to obtain a building consent for the work described in [clause 1](#LMS1568534) of Schedule 1A, which defines a small stand-alone dwelling, and the other work described in that schedule, may apply for a building consent for that work, and in that case this Act applies as if the work required a building consent.
+
+(3) The exemption created by subsection (1) is subject to the following conditions:
+
+- (a) the building work complies with the building code to the extent required by this Act:
+- (b) all building work (including all design work described in paragraph (b) of the definition of restricted building work in [section 7(1)](#DLM306054)), sanitary plumbing, drainlaying, electrical work, or gasfitting is carried out in accordance with the requirements of this Act and, where applicable, the [Plumbers, Gasfitters, and Drainlayers Act 2006](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM396777), the [Electricity Act 1992](../1992/122-electricity-act-1992.md#DLM281857), or the [Gas Act 1992](../1992/124-gas-act-1992.md#DLM285411), by a person who is authorised to do the work:
+- (c) no building work on a non-consented small stand-alone dwelling may be carried out before a project information memorandum for that dwelling in relation to its final site has been issued under [section 34](#DLM306365) by the relevant territorial authority and building work may continue only until the project information memorandum lapses:
+- (d) the building work is carried out on land that is not subject to a natural hazard (as advised by the relevant territorial authority) or, where a natural hazard (within the meaning of [section 71(3)](#DLM306818)) is present or is likely to be present on the relevant land or construction of the dwelling is likely to accelerate, worsen, or result in a natural hazard on the land or any other property, building work is not carried out unless adequate provision has been made to protect the land, building work, or other property from the natural hazard:
+- (e) the small stand-alone dwelling is not constructed over a boundary on land that comprises or partly comprises 2 or more allotments of 1 or more existing subdivisions (whether comprised in the same record of title or not).
+
+(4) The owner of a non-consented small stand-alone dwelling must send to the territorial authority that issued the relevant project information memorandum, within 20 working days after completion of the building work (as defined in subsection (6)),—
+
+- (a) the records of work and other documents described in subsection (6)(a) to (d):
+- (b) a set of final design plans for building, sanitary plumbing, and drainlaying work and the certificate of work required by [section 45AA](#LMS1568518).
+
+(5) A person who contravenes subsection (4) commits an infringement offence and is liable to a fine not exceeding $1,000.
+
+(6) For the purposes of this Act, building work in connection with a non-consented small stand-alone dwelling is **complete** when the owner of the building has received from the relevant designers, builders, plumbers, drainlayers, electricians, and gasfitters—
+
+- (a) the records of work required under [section 88](#DLM306841) for restricted building work:
+- (b) the records of work required under [section 27A](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#LMS1539614) of the Plumbers, Gasfitters, and Drainlayers Act 2006 for prescribed sanitary plumbing and drainlaying:
+- (c) all certificates of compliance and electrical safety certificates required under the [Electricity Act 1992](../1992/122-electricity-act-1992.md#DLM281857) or the [Electricity (Safety) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md#DLM2763500) for electrical work or any corresponding document under subsequent legislation that amends or replaces that Act or those regulations:
+- (d) all certificates of compliance and gas safety certificates required under the [Gas Act 1992](../1992/124-gas-act-1992.md#DLM285411) or the [Gas (Safety and Measurement) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md#DLM2359500) for gasfitting work or any corresponding document under subsequent legislation that amends or replaces that Act or those regulations.
+
+(7) To avoid doubt, building work, sanitary plumbing, and drainlaying undertaken in connection with a non-consented small stand-alone dwelling must comply with applicable requirements under other legislation or documents under that legislation (for example, the New Zealand Electrical Code of Practice for Electrical Safe Distances (NZECP 34:2001)), unless the context otherwise requires.
+
+<details><summary>Amendment history</summary>
+
+- Section 42B: inserted, on 15 January 2026, by [section 15](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442198) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
+
+</details>
+
+<a id="LMS1568514"></a>
+
+#### 42C Purpose of section 42B(4)
+
+(1) The purpose of [section 42B(4)](#LMS1568512) is to ensure that the owner and future owners of a non-consented small stand-alone dwelling know who carried out the building work, sanitary plumbing, drainlaying, electrical, and gasfitting work, as applicable, and have access to information or knowledge about the ongoing maintenance requirements of the building.
+
+(2) [Section 42B(4)](#LMS1568512) does not place a territorial authority under any duty or obligation to assess or inquire into any information supplied to it under that provision.
+
+<details><summary>Amendment history</summary>
+
+- Section 42C: inserted, on 15 January 2026, by [section 15](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442198) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
 
 </details>
 
@@ -2513,6 +2656,31 @@ If a project information memorandum contains information previously supplied to 
 - Section 45(3A): inserted, on 28 November 2013, by [section 19(3)](../2013/100-building-amendment-act-2013.md#DLM4818921) of the Building Amendment Act 2013 (2013 No 100).
 - Section 45(4): replaced, on 1 February 2010, by [section 15(2)](../2009/25-building-amendment-act-2009.md#DLM1524745) of the Building Amendment Act 2009 (2009 No 25).
 - Section 45(5): replaced, on 13 March 2012, by [section 18(1)](../2012/23-building-amendment-act-2012.md#DLM3841812) of the Building Amendment Act 2012 (2012 No 23).
+
+</details>
+
+<a id="LMS1568518"></a>
+
+#### 45AA Certificate of work required for non-consented small stand-alone dwelling
+
+(1) This section applies if final design plans are submitted by a person under [section 42B(4)(b)](#LMS1568512) in connection with the building work for a non-consented small stand-alone dwelling.
+
+(2) The final design plans containing design work for building work that is restricted building work must be accompanied by a certificate of work.
+
+(3) The certificate of work must—
+
+- (a) be provided by 1 or more licensed building practitioners who carried out or supervised that design work; and
+- (b) identify work described in paragraph (b) of the definition of restricted building work in [section 7(1)](#DLM306054); and
+- (c) state that the design work complies with the building code.
+
+(4) A certificate of work provided under [section 42B(4)(b)](#LMS1568512) does not, of itself,—
+
+- (a) create any liability in relation to any matter to which the certificate of work relates; or
+- (b) give rise to any civil liability to the owner that would not otherwise exist if the licensed building practitioner were not required to provide the certificate of work.
+
+<details><summary>Amendment history</summary>
+
+- Section 45AA: inserted, on 15 January 2026, by [section 16](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442200) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
 
 </details>
 
@@ -3569,6 +3737,8 @@ All restricted building work must be carried out or supervised by a licensed bui
 
 (1) Each licensed building practitioner who carries out (other than as an owner-builder) or supervises restricted building work under a building consent must, on completion of the restricted building work, provide the persons specified in subsection (2) with a record of work, in the prescribed form, stating what restricted building work the licensed building practitioner carried out or supervised.
 
+(1A) Each licensed building practitioner who carries out or supervises restricted building work on a non-consented small stand-alone dwelling must, on completion of the restricted building work, provide the owner and the territorial authority that issued the project information memorandum for the dwelling under [section 34](#DLM306365) with a record of work, in the prescribed form (if applicable), stating what restricted building work the licensed building practitioner carried out or supervised.
+
 (2) The persons are—
 
 - (a) the owner; and
@@ -3576,7 +3746,7 @@ All restricted building work must be carried out or supervised by a licensed bui
 
 (3) *\[Repealed\]*
 
-(4) A record of work given under subsection (1) does not, of itself,—
+(4) A record of work given under subsection (1) or (1A) does not, of itself,—
 
 - (a) create any liability in relation to any matter to which the record of work relates; or
 - (b) give rise to any civil liability to the owner that would not otherwise exist if the licensed building practitioner were not required to provide the record of work.
@@ -3587,8 +3757,10 @@ All restricted building work must be carried out or supervised by a licensed bui
 
 - Section 88 heading: amended, on 13 March 2012, by [section 27(1)](../2012/23-building-amendment-act-2012.md#DLM3387843) of the Building Amendment Act 2012 (2012 No 23).
 - Section 88(1): replaced, on 13 March 2012, by [section 27(2)](../2012/23-building-amendment-act-2012.md#DLM3387843) of the Building Amendment Act 2012 (2012 No 23).
+- Section 88(1A): inserted, on 15 January 2026, by [section 17(1)](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442201) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
 - Section 88(3): repealed, on 13 March 2012, by [section 27(3)](../2012/23-building-amendment-act-2012.md#DLM3387843) of the Building Amendment Act 2012 (2012 No 23).
 - Section 88(4): replaced, on 13 March 2012, by [section 27(4)](../2012/23-building-amendment-act-2012.md#DLM3387843) of the Building Amendment Act 2012 (2012 No 23).
+- Section 88(4): amended, on 15 January 2026, by [section 17(2)](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442201) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
 - Section 88(5): amended, on 1 January 2015, by [section 20](../2013/100-building-amendment-act-2013.md#DLM4818922) of the Building Amendment Act 2013 (2013 No 100).
 
 </details>
@@ -3688,11 +3860,14 @@ For the purposes of [section 90B(1)(a)](#DLM4357112), **relevant interest**, in 
 
 (1) A person who is an owner-builder in relation to restricted building work may carry out that restricted building work without being supervised by a licensed building practitioner.
 
+(1A) Subsection (1) does not apply to building work in connection with a non-consented small stand-alone dwelling.
+
 (2) Subsection (1) does not apply if the restricted building work in question is low-risk building work under a low-risk building consent, simple residential building work under a simple residential building consent, or commercial building work under a commercial building consent.
 
 <details><summary>Amendment history</summary>
 
 - Section 90D: inserted, on 13 March 2012, by [section 29](../2012/23-building-amendment-act-2012.md#DLM3387846) of the Building Amendment Act 2012 (2012 No 23).
+- Section 90D(1A): inserted, on 15 January 2026, by [section 18](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442202) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
 
 </details>
 
@@ -8269,6 +8444,7 @@ In [sections 177 to 190](#DLM307374), **party**, in relation to a determination,
 
 (3) Subsection (1)(b) applies to any power of decision of a territorial authority in respect of, or under, all or any of the following:
 
+- (aaa) an extension under [section 34A(b)](#LMS1568433) of the period during which building work must be completed before the project information memorandum lapses:
 - (a) any waiver or modification under [section 67](#DLM306812) or [67A](#DLM7083794):
 - (b) a certificate of acceptance under [section 96](#DLM306854):
 - (c) an exemption from building consent requirements under [clause 2](#DLM5770967) of Schedule 1:
@@ -8300,6 +8476,7 @@ In [sections 177 to 190](#DLM307374), **party**, in relation to a determination,
 
 - Section 177: replaced, on 7 July 2010, by [section 4](../2010/50-building-amendment-act-2010.md#DLM3040005) of the Building Amendment Act 2010 (2010 No 50).
 - Section 177(1)(b): amended, on 17 December 2019, by [section 17(1)](../2019/27-building-amendment-act-2019.md#LMS73733) of the Building Amendment Act 2019 (2019 No 27).
+- Section 177(3)(aaa): inserted, on 15 January 2026, by [section 19](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442203) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
 - Section 177(3)(a): amended, on 27 November 2025, by [section 22](../2025/74-statutes-amendment-act-2025.md#LMS990607) of the Statutes Amendment Act 2025 (2025 No 74).
 - Section 177(3)(c): amended, on 30 May 2017, by [section 6](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972117) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
 - Section 177(3)(f): amended, on 1 July 2017, by [section 29(1)](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616155) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
@@ -9806,13 +9983,20 @@ A territorial authority must, for the purpose of ensuring that it complies with 
   - (ii) building consents:
   - (iii) if applicable, the specified intended life of the building:
   - (iv) code compliance certificates:
-  - (iva) records of work and certificates of work provided by licensed building practitioners under [section 45(2)](#DLM306381) or [88(1)(a)](#DLM306841):
+  - (iva) records of work and certificates of work provided by licensed building practitioners under [section 45(2)](#DLM306381) or [88](#DLM306841):
   - (ivb) statutory declarations provided by owner-builders:
   - (ivc) *\[Repealed\]*
   - (v) compliance schedules:
   - (vi) building warrants of fitness:
   - (vii) energy work certificates relating to building work:
   - (viii) any other records that relate to the information referred to in subparagraphs (i) to (vii); and
+- (ba) all information it has issued or received in relation to a non-consented small stand-alone dwelling, including—
+  - (i) the additional information it provides under [section 35A](#LMS1568438); and
+  - (ii) the information described in [section 42B(6)(a) to (d)](#LMS1568512); and
+  - (iii) all preliminary design plans; and
+  - (iv) the set of final design plans for the building, plumbing, and drainlaying work; and
+  - (v) any certificate of work provided under [section 45AA](#LMS1568518); and
+  - (vi) the project information memorandum issued in respect of the building work to be carried out on the dwelling; and
 - (c) any orders issued by the District Court under [section 126](#DLM307302) in respect of a building; and
 - (d) any records of any information on any land or building received by the territorial authority from a statutory authority; and
 - (e) a summary of written complaints received by the territorial authority concerning alleged breaches of this Act or the former Act; and
@@ -9829,9 +10013,11 @@ A territorial authority must, for the purpose of ensuring that it complies with 
 <details><summary>Amendment history</summary>
 
 - Section 216(2)(b)(iva): inserted, on 15 March 2008, by [section 40](../2008/4-building-amendment-act-2008.md#DLM1149807) of the Building Amendment Act 2008 (2008 No 4).
+- Section 216(2)(b)(iva): amended, on 15 January 2026, by [section 20(1)](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442204) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
 - Section 216(2)(b)(iva): amended, on 13 March 2012, by [section 57(1)](../2012/23-building-amendment-act-2012.md#DLM3387888) of the Building Amendment Act 2012 (2012 No 23).
 - Section 216(2)(b)(ivb): inserted, on 13 March 2012, by [section 57(2)](../2012/23-building-amendment-act-2012.md#DLM3387888) of the Building Amendment Act 2012 (2012 No 23).
 - Section 216(2)(b)(ivc): repealed, on 1 July 2017, by [section 31](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5719551) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+- Section 216(2)(ba): inserted, on 15 January 2026, by [section 20(2)](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442204) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
 
 </details>
 
@@ -13666,6 +13852,7 @@ A licensed building practitioner must—
 - (da) a licensed building practitioner has failed, without good reason, in respect of a building consent that relates to restricted building work that he or she is to carry out (other than as an owner-builder) or supervise, or has carried out (other than as an owner-builder) or supervised, (as the case may be),—
   - (i) to provide a certificate of work about any plans and specifications required to accompany the building consent application; or
   - (ii) to provide the persons specified in [section 88(2)](#DLM306841) with a record of work, on completion of the restricted building work, in accordance with section 88(1); or
+- (daa) a licensed building practitioner has failed, without good reason, in respect of restricted building work in connection with a non-consented small stand-alone dwelling that they have carried out or supervised (as the case may be), to provide the owner of the dwelling and the relevant territorial authority with a record of work, on completion of the restricted building work, in accordance with [section 88(1A)](#DLM306841) or a certificate of work issued under [section 45AA](#LMS1568518) relating to the final design plans for the building; or
 - (db) a licensed building practitioner has held himself or herself out as being licensed to carry out or supervise building work or building inspection work of a type that, at that time, he or she was not licensed to carry out or supervise; or
 - (e) a licensed building practitioner has, for the purpose of becoming licensed himself or herself, or for the purpose of any other person becoming licensed,—
   - (i) either orally or in writing, made any declaration or representation, knowing it to be false or misleading in a material particular; or
@@ -13689,6 +13876,7 @@ A licensed building practitioner must—
 - Section 317(1)(da): amended, on 13 March 2012, by [section 70(2)(b)](../2012/23-building-amendment-act-2012.md#DLM3387900) of the Building Amendment Act 2012 (2012 No 23).
 - Section 317(1)(da)(i): amended, on 13 March 2012, by [section 70(3)](../2012/23-building-amendment-act-2012.md#DLM3387900) of the Building Amendment Act 2012 (2012 No 23).
 - Section 317(1)(da)(ii): amended, on 13 March 2012, by [section 70(4)](../2012/23-building-amendment-act-2012.md#DLM3387900) of the Building Amendment Act 2012 (2012 No 23).
+- Section 317(1)(daa): inserted, on 15 January 2026, by [section 21](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442205) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
 - Section 317(1)(db): inserted, on 15 March 2008, by [section 80(2)](../2008/4-building-amendment-act-2008.md#DLM1149862) of the Building Amendment Act 2008 (2008 No 4).
 - Section 317(1)(e): amended, on 15 March 2008, by [section 80(3)](../2008/4-building-amendment-act-2008.md#DLM1149862) of the Building Amendment Act 2008 (2008 No 4).
 - Section 317(1)(e)(iii): amended, on 13 March 2012, by [section 70(5)](../2012/23-building-amendment-act-2012.md#DLM3387900) of the Building Amendment Act 2012 (2012 No 23).
@@ -14587,7 +14775,7 @@ Nothing in this Part limits or derogates from the provisions of the [Fair Tradin
 
 - (a) that the building work will be carried out—
   - (i) in a proper and competent manner; and
-  - (ii) in accordance with the plans and specifications set out in the contract; and
+  - (ii) in accordance with the plans and specifications set out in the contract or, in the case of a non-consented small stand-alone dwelling, in accordance with the final design plans; and
   - (iii) in accordance with the relevant building consent (if any):
 - (b) that all building products to be supplied for use in the building work—
   - (i) will be suitable for the purpose for which they will be used; and
@@ -14606,6 +14794,7 @@ Nothing in this Part limits or derogates from the provisions of the [Fair Tradin
 <details><summary>Amendment history</summary>
 
 - Section 362I: inserted, on 1 January 2015, by [section 56](../2013/100-building-amendment-act-2013.md#DLM3957621) of the Building Amendment Act 2013 (2013 No 100).
+- Section 362I(1)(a)(ii): amended, on 15 January 2026, by [section 22](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1459793) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
 - Section 362I(1)(a)(iii): amended, on 7 September 2022, by [section 79(1)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308056) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 - Section 362I(1)(b): amended, on 7 September 2022, by [section 79(2)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308056) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 - Section 362I(1)(f): amended, on 7 September 2022, by [section 79(2)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308056) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
@@ -14942,6 +15131,8 @@ The purpose of regulations prescribing information and documentation under [sect
   - (ii) subsections (1) and (2) are amended by omitting “code compliance certificate” and substituting “consent completion certificate”; and
 - (b) second, this subsection is repealed.
 
+(7) This section does not apply to a non-consented small stand-alone dwelling.
+
 <details><summary>Amendment history</summary>
 
 - Section 362V: inserted, on 1 January 2015, by [section 56](../2013/100-building-amendment-act-2013.md#DLM3957621) of the Building Amendment Act 2013 (2013 No 100).
@@ -14950,6 +15141,7 @@ The purpose of regulations prescribing information and documentation under [sect
 - Section 362V(1)(b): amended, on 8 June 2021, by [section 83(3)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308271) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 - Section 362V(3): replaced, on 8 June 2021, by [section 83(4)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308271) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 - Section 362V(4A): inserted, on 8 June 2021, by [section 83(5)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308271) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
+- Section 362V(7): inserted, on 15 January 2026, by [section 23](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1459794) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
 
 </details>
 
@@ -15944,6 +16136,21 @@ Any civil proceedings against a building consent authority in respect of the per
 - Section 392(4)(a): amended, on 14 April 2005, by [section 16(2)(p)](../2005/31-building-amendment-act-2005.md#DLM340868) of the Building Amendment Act 2005 (2005 No 31).
 - Section 392(4)(b): amended, on 14 April 2005, by [section 16(2)(p)](../2005/31-building-amendment-act-2005.md#DLM340868) of the Building Amendment Act 2005 (2005 No 31).
 - Section 392(5): inserted, on 8 August 2025, by [section 15(3)](../2025/19-building-overseas-building-products-standards-and-certification-schemes.md#LMS986794) of the Building (Overseas Building Products, Standards, and Certification Schemes) Amendment Act 2025 (2025 No 19).
+
+</details>
+
+<a id="LMS1568530"></a>
+
+#### 392A Territorial authority not liable
+
+No civil proceedings may be brought against a territorial authority or any member, employee, or agent of that authority for anything in good faith—
+
+- (a) stated in, or omitted from, a statement or description required by or provided under [section 35A](#LMS1568438); or
+- (b) done or omitted to be done in relation to the information supplied to it under [section 42B(4)](#LMS1568512) or [88(1A)](#DLM306841).
+
+<details><summary>Amendment history</summary>
+
+- Section 392A: inserted, on 15 January 2026, by [section 24](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442207) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
 
 </details>
 
@@ -18616,6 +18823,133 @@ The removal of any of the structures referred to in [clauses 39 to 49](#DLM57718
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 50: inserted, on 31 August 2020, by [clause 15](../../../secondary-legislation/pco-drafted/2020/171-building-exempt-building-work-order-2020.md#LMS375373) of the Building (Exempt Building Work) Order 2020 (LI 2020/171).
+
+</details>
+
+<a id="LMS1568571"></a>
+
+## Schedule 1A Other building work for which building consent not required
+
+[ss 7](#DLM306054), [35A](#LMS1568438), [41](#DLM306377), [42B](#LMS1568512)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A: inserted, on 15 January 2026, by [section 26](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442209) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
+
+</details>
+
+<a id="LMS1568534"></a>
+
+#### 1 Characteristics of small stand-alone dwelling
+
+This schedule applies to building work in connection with a small stand-alone dwelling. A **small stand-alone dwelling** is a building that has all of the following characteristics:
+
+- (a) it is stand-alone:
+- (b) it is new (that is, it is wholly new and not an addition or alteration to existing building work or an existing building):
+- (c) it has a floor area that is equal to or less than 70 square metres:
+- (d) it has a single storey only.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A clause 1: inserted, on 15 January 2026, by [section 26](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442209) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
+
+</details>
+
+<a id="LMS1568535"></a>
+
+#### 2 Requirements for small stand-alone dwelling
+
+(1) A small stand-alone dwelling must be constructed in accordance with the following requirements:
+
+- (a) it meets the requirements for a detached dwelling, as defined in clause A1 of the building code:
+- (b) it has a maximum height of 4 metres above the floor:
+- (c) it has a floor level of up to 1 metre above the supporting ground:
+- (d) it must not contain a mezzanine floor:
+- (e) it has a frame made of lightweight building products (being steel or timber):
+- (f) it is at least 2 metres away from any other residential building or any legal boundary:
+- (g) it is built using lightweight building products for the roof that have a maximum weight of 20 kilograms per square metre:
+- (h) its wall cladding has a maximum weight of 220 kilograms per square metre or less:
+- (i) its water supply, sanitary plumbing, and drainage must—
+  - (i) be designed and built in accordance with the following acceptable solutions or verification methods for compliance with clauses E1, G12, and G13 of the building code:
+    - (A) E1/AS1, E1/AS2, or E1/VM1 for its surface water system; and
+    - (B) G12/AS1 or G12/AS3 for its water supply system; and
+    - (C) both G13/AS1 and G13/AS2 or G13/AS3 for its foul water drainage system; and
+  - (ii) connect to network utility operator systems (**NUO systems**), if those systems are available, or, if not available (within the meaning of [clause 3](#LMS1568570)), connect to on-site systems:
+- (j) an on-site system referred to in paragraph (i)(ii) must be designed and built in accordance with—
+  - (i) any applicable acceptable solution specified in paragraph (i)(i) of this clause of this schedule; or
+  - (ii) verification methods E1/VM1 and G13/VM4 (if applicable):
+- (k) it must have an independent source of supply for electricity and, if gas is to be used in the dwelling, an independent source of supply for gas:
+- (l) where heaters are installed, they must be either electric or gas heaters:
+- (m) it does not have a level entry shower requiring a waterproof membrane.
+
+(2) The following additional requirements apply to the water supply, sanitary plumbing, and drainage systems for a small stand-alone dwelling (but do not apply to on-site systems):
+
+- (a) there must be no more than 30 fixture units, as defined by AS/NZS 3500.0.2021 and rated under clause 6.3 of AS/NZS 3500.2.2025:
+- (b) there must be no pumped systems within the dwelling:
+- (c) the main drain must be no less than DN100, at a grade of 1:60:
+- (d) all branch drains must be no less than DN65, at a grade of 1:40:
+- (e) upstream vents in connection with any branch or main drain must be no less than DN65:
+- (f) there must be no uncontrolled water heating.
+
+(3) For the purposes of subclause (1)(i) and (j),—
+
+- (a) a connection to an NUO system or an on-site system does not require a building consent:
+- (b) building work in connection with an on-site system does not require a building consent.
+
+(4) A small stand-alone dwelling can include a garage with internal access if the characteristics in [clause 1](#LMS1568534) and requirements in [clause 2](#LMS1568535) are met.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A clause 2: inserted, on 15 January 2026, by [section 26](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442209) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
+
+</details>
+
+<a id="LMS1568570"></a>
+
+#### 3 Interpretation
+
+In this schedule, unless the context otherwise requires,—
+
+**AS/NZS 3500.0.2021** means AS/NZS 3500.0.2021 Australian/New Zealand Standard—Plumbing and Drainage—Part 0: Glossary of terms
+
+**AS/NZS 3500.2.2025** means AS/NZS 3500.2.2025 Australian/New Zealand Standard—Plumbing and Drainage—Part 2: Sanitary Plumbing and Drainage
+
+**branch drain** has the same meaning as in AS/NZS 3500.0.2021
+
+**E1/AS1** means Acceptable Solution E1/AS1 as set out in the Acceptable Solutions for New Zealand Building Code Clause E1 Surface Water, issued by the chief executive under [section 22](#DLM306347) and available on the Ministry’s Internet site, as in force on 2 November 2023
+
+**E1/AS2** means Acceptable Solution E1/AS2 as set out in the Acceptable Solutions for New Zealand Building Code Clause E1 Surface Water, issued by the chief executive under [section 22](#DLM306347) and available on the Ministry’s Internet site, as in force on 2 November 2023
+
+**E1/VM1** means Verification Method E1/VM1 as set out in the Verification Methods for New Zealand Building Code Clause E1 Surface Water, issued by the chief executive under [section 22](#DLM306347) and available on the Ministry’s Internet site, as in force on 2 November 2023
+
+**floor area**, in relation to a small stand-alone dwelling, means the overall internal dimensions measured between the finished internal faces of the external walls of the building
+
+**G12/AS1** means Acceptable Solution G12/AS1 as set out in the Acceptable Solutions for New Zealand Building Code Clause G12 Water Supplies, issued by the chief executive under [section 22](#DLM306347) and available on the Ministry’s Internet site, as in force on 2 November 2024
+
+**G12/AS3** means Acceptable Solution G12/AS3 as set out in the Acceptable Solutions for New Zealand Building Code Clause G12 Water Supplies, issued by the chief executive under [section 22](#DLM306347) and available on the Ministry’s Internet site, as in force on 2 November 2024
+
+**G13/AS1** means Acceptable Solution G13/AS1 as set out in the Acceptable Solutions for New Zealand Building Code Clause G13 Foul Water, issued by the chief executive under [section 22](#DLM306347) and available on the Ministry’s Internet site, as in force on 2 November 2023
+
+**G13/AS2** means Acceptable Solution G13/AS2 as set out in the Acceptable Solutions for New Zealand Building Code Clause G13 Foul Water, issued by the chief executive under [section 22](#DLM306347) and available on the Ministry’s Internet site, as in force on 2 November 2023
+
+**G13/AS3** means Acceptable Solution G13/AS3 as set out in the Acceptable Solutions for New Zealand Building Code Clause G13 Foul Water, issued by the chief executive under [section 22](#DLM306347) and available on the Ministry’s Internet site, as in force on 2 November 2023
+
+**G13/VM4** means Verification Method G13/VM4 as set out in the Verification Methods for New Zealand Building Code Clause G13 Foul Water, issued by the chief executive under [section 22](#DLM306347) and available on the Ministry’s Internet site, as in force on 2 November 2023
+
+**main drain** has the same meaning as in AS/NZS 3500.0.2021
+
+**not available**, in relation to an NUO system, means—
+
+- (a) there is no NUO system sufficiently close to the relevant small stand-alone dwelling to enable a connection to be made between that dwelling and an NUO system; or
+- (b) there is an NUO system (as certified in the project information memorandum) that is sufficiently close to the relevant small stand-alone dwelling to enable a connection to be made between the dwelling and the NUO system, but the network utility operator informs the owner of the dwelling that the NUO system does not have sufficient capacity to allow a connection to be made
+
+**on-site system** means a system for the independent management of stormwater, wastewater, or water supply that does not connect to an NUO system
+
+**upstream vent** has the same meaning as in AS/NZS 3500.0.2021.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A clause 3: inserted, on 15 January 2026, by [section 26](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442209) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
 
 </details>
 
