@@ -9,9 +9,9 @@ assent: "2006-12-04"
 
 # Plumbers, Gasfitters, and Drainlayers Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/74/en/2026-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/74/en/2026-01-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2026
+**Version as at:** 15 January 2026
 
 **Assent:** 4 December 2006
 
@@ -488,6 +488,8 @@ A body corporate that is responsible for any sanitary plumbing, gasfitting, or d
 
 (6) Neither subsection (1) nor [section 17](#DLM397091) prohibits any person from completing any sanitary plumbing that the person has lawfully commenced.
 
+(6A) However, subsection (1) does not apply in respect of any sanitary plumbing done in connection with a non-consented small stand-alone dwelling.
+
 (7) A determination under subsection (4)—
 
 - (a) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named places; or
@@ -508,6 +510,7 @@ A body corporate that is responsible for any sanitary plumbing, gasfitting, or d
 <details><summary>Amendment history</summary>
 
 - Section 15(4): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 15(6A): inserted, on 15 January 2026, by [section 41](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442232) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
 - Section 15(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -530,6 +533,8 @@ A body corporate that is responsible for any sanitary plumbing, gasfitting, or d
 - (a) the variation or revocation of a notice under this section; or
 - (b) [section 17](#DLM397091).
 
+(4A) However, subsection (1) does not apply in respect of any sanitary plumbing done in connection with a non-consented small stand-alone dwelling.
+
 (5) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 1976 No 69 [s 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/69-plumbers-gasfitters-and-drainlayers-act-1976.md)
@@ -547,6 +552,7 @@ A body corporate that is responsible for any sanitary plumbing, gasfitting, or d
 <details><summary>Amendment history</summary>
 
 - Section 16(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 16(4A): inserted, on 15 January 2026, by [section 42](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442233) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
 - Section 16(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
