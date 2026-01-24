@@ -9,9 +9,9 @@ assent: "1988-07-28"
 
 # Disputes Tribunal Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/110-disputes-tribunals-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/110-disputes-tribunals-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/110-disputes-tribunals-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/110/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/110-disputes-tribunals-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/110-disputes-tribunals-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/110-disputes-tribunals-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/110/en/2026-01-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 April 2025
+**Version as at:** 24 January 2026
 
 **Former title:** Disputes Tribunals Act 1988
 
@@ -490,11 +490,11 @@ that, in the opinion of the Governor-General, will not impair the proper dischar
 (1A) The Tribunal has jurisdiction to exercise any power conferred on a court by any enactment listed in [Part 1](#DLM134177) of Schedule 1 if—
 
 - (a) the occasion for the exercise of the power arises in the course of proceedings properly before the Tribunal; and
-- (b) the total amount sought in the proceedings does not exceed $30,000.
+- (b) the total amount sought in the proceedings does not exceed $60,000.
 
 (2) The Tribunal shall have such other jurisdiction as is conferred upon it by any of the enactments specified in [Part 2](#DLM134178) of Schedule 1.
 
-(3) For the purposes of subsection (1), a claim is within the jurisdiction of the Tribunal only if the total amount in respect of which an order of the Tribunal is sought does not exceed $30,000, including,—
+(3) For the purposes of subsection (1), a claim is within the jurisdiction of the Tribunal only if the total amount in respect of which an order of the Tribunal is sought does not exceed $60,000, including,—
 
 - (a) where a claim is made for the recovery of property, the value of that property; and
 - (b) where a claim is made for a work order, the value of the work sought to be included in the order.
@@ -513,10 +513,11 @@ that, in the opinion of the Governor-General, will not impair the proper dischar
 - Section 10(1A): inserted, on 19 December 2002, by [section 3(1)](../2002/80-disputes-tribunals-amendment-act-2002.md#DLM169827) of the Disputes Tribunals Amendment Act 2002 (2002 No 80).
 - Section 10(1A): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 10(1A)(b): replaced, on 29 October 2019, by [section 35(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374223) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 10(1A)(b): amended, on 24 January 2026, by [section 4(1)](../2025/60-disputes-tribunal-amendment-act-2025.md#LMS1006169) of the Disputes Tribunal Amendment Act 2025 (2025 No 60).
 - Section 10(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 10(2): amended, on 19 December 2002, by [section 3(2)](../2002/80-disputes-tribunals-amendment-act-2002.md#DLM169827) of the Disputes Tribunals Amendment Act 2002 (2002 No 80).
+- Section 10(3): amended, on 24 January 2026, by [section 4(2)](../2025/60-disputes-tribunal-amendment-act-2025.md#LMS1006169) of the Disputes Tribunal Amendment Act 2025 (2025 No 60).
 - Section 10(3): amended, on 29 October 2019, by [section 35(3)(a)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374223) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
-- Section 10(3): amended, on 29 October 2019, by [section 35(3)(b)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374223) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 10(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 10(5): substituted, on 1 January 2011, by [section 58](../2010/110-limitation-act-2010.md#DLM2033287) of the Limitation Act 2010 (2010 No 110).
 
@@ -611,7 +612,7 @@ that, in the opinion of the Governor-General, will not impair the proper dischar
 
 #### 14 Abandonment to bring claim within jurisdiction
 
-A person may abandon so much of a claim as exceeds $30,000 in order to bring the claim within the jurisdiction of the Tribunal; and in that event the approval of an agreed settlement under [section 18(3)](#DLM133656) or, as the case may require, an order of the Tribunal under this Act or any other enactment, in relation to the claim, shall operate to discharge from liability in respect of the amount so abandoned any other person—
+A person may abandon so much of a claim as exceeds $60,000 in order to bring the claim within the jurisdiction of the Tribunal; and in that event the approval of an agreed settlement under [section 18(3)](#DLM133656) or, as the case may require, an order of the Tribunal under this Act or any other enactment, in relation to the claim, shall operate to discharge from liability in respect of the amount so abandoned any other person—
 
 - (a) who is a party to that agreed settlement; or
 - (b) against whom the claim and the subsequent order are made.
@@ -620,7 +621,7 @@ A person may abandon so much of a claim as exceeds $30,000 in order to bring the
 
 <details><summary>Amendment history</summary>
 
-- Section 14: amended, on 29 October 2019, by [section 38](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374226) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 14: amended, on 24 January 2026, by [section 5](../2025/60-disputes-tribunal-amendment-act-2025.md#LMS1006170) of the Disputes Tribunal Amendment Act 2025 (2025 No 60).
 - Section 14: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
@@ -788,13 +789,13 @@ the Tribunal shall proceed to determine the dispute.
 
 (5) The monetary restrictions that apply for the purposes of subsection (4) are as follows:
 
-- (a) an order under subsection (1)(a) or under [section 47(3)(b)](#DLM133698) shall not require payment of money exceeding $30,000:
-- (b) a declaration under subsection (1)(b) shall not relate to a claim or demand exceeding $30,000:
-- (c) an order under subsection (1)(c) shall not relate to any property exceeding $30,000 in value:
-- (d) the work to be done or matters to be attended to under a work order shall not exceed $30,000 in value:
-- (e) an order under paragraph (e) or paragraph (f) of subsection (1) shall not be made in respect of an agreement if the total amount in respect of which an order of the Tribunal is sought exceeds $30,000.
+- (a) an order under subsection (1)(a) or under [section 47(3)(b)](#DLM133698) shall not require payment of money exceeding $60,000:
+- (b) a declaration under subsection (1)(b) shall not relate to a claim or demand exceeding $60,000:
+- (c) an order under subsection (1)(c) shall not relate to any property exceeding $60,000 in value:
+- (d) the work to be done or matters to be attended to under a work order shall not exceed $60,000 in value:
+- (e) an order under paragraph (e) or paragraph (f) of subsection (1) shall not be made in respect of an agreement if the total amount in respect of which an order of the Tribunal is sought exceeds $60,000.
 
-(6) Except as provided in subsection (3), the Tribunal shall not, in respect of a claim, make more than 1 of the orders authorised by paragraphs (a) to (d) of subsection (1), or by any other enactment, if the aggregate amount or value of those orders exceeds $30,000, and every order so made contrary to this subsection shall be entirely of no effect.
+(6) Except as provided in subsection (3), the Tribunal shall not, in respect of a claim, make more than 1 of the orders authorised by paragraphs (a) to (d) of subsection (1), or by any other enactment, if the aggregate amount or value of those orders exceeds $60,000, and every order so made contrary to this subsection shall be entirely of no effect.
 
 (7) *\[Repealed\]*
 
@@ -820,13 +821,13 @@ the Tribunal shall proceed to determine the dispute.
 - Section 19(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 19(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 19(5): amended, on 29 October 2019, by [section 40(2)(a)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374228) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
-- Section 19(5)(a): amended, on 29 October 2019, by [section 40(2)(b)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374228) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
-- Section 19(5)(b): amended, on 29 October 2019, by [section 40(2)(b)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374228) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
-- Section 19(5)(c): amended, on 29 October 2019, by [section 40(2)(b)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374228) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
-- Section 19(5)(d): amended, on 29 October 2019, by [section 40(2)(b)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374228) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
-- Section 19(5)(e): amended, on 29 October 2019, by [section 40(2)(b)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374228) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 19(5)(a): amended, on 24 January 2026, by [section 6(1)](../2025/60-disputes-tribunal-amendment-act-2025.md#LMS1006171) of the Disputes Tribunal Amendment Act 2025 (2025 No 60).
+- Section 19(5)(b): amended, on 24 January 2026, by [section 6(1)](../2025/60-disputes-tribunal-amendment-act-2025.md#LMS1006171) of the Disputes Tribunal Amendment Act 2025 (2025 No 60).
+- Section 19(5)(c): amended, on 24 January 2026, by [section 6(1)](../2025/60-disputes-tribunal-amendment-act-2025.md#LMS1006171) of the Disputes Tribunal Amendment Act 2025 (2025 No 60).
+- Section 19(5)(d): amended, on 24 January 2026, by [section 6(1)](../2025/60-disputes-tribunal-amendment-act-2025.md#LMS1006171) of the Disputes Tribunal Amendment Act 2025 (2025 No 60).
+- Section 19(5)(e): amended, on 24 January 2026, by [section 6(1)](../2025/60-disputes-tribunal-amendment-act-2025.md#LMS1006171) of the Disputes Tribunal Amendment Act 2025 (2025 No 60).
+- Section 19(6): amended, on 24 January 2026, by [section 6(2)](../2025/60-disputes-tribunal-amendment-act-2025.md#LMS1006171) of the Disputes Tribunal Amendment Act 2025 (2025 No 60).
 - Section 19(6): amended, on 29 October 2019, by [section 40(3)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374228) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
-- Section 19(6): amended, on 29 October 2019, by [section 40(4)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374228) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 19(6): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 19(7): repealed, on 29 October 2019, by [section 40(5)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374228) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 19(8): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
@@ -2311,6 +2312,40 @@ Every reference to a Small Claims Tribunal in any enactment (other than an enact
 
 </details>
 
+<a id="LMS1569089"></a>
+
+## Part 3 Provisions relating to Disputes Tribunal Amendment Act 2025
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 3: inserted, on 24 January 2026, by [section 7(a)](../2025/60-disputes-tribunal-amendment-act-2025.md#LMS1006172) of the Disputes Tribunal Amendment Act 2025 (2025 No 60).
+
+</details>
+
+<a id="LMS1569088"></a>
+
+#### 3 Jurisdictional limit of claims made before commencement date
+
+(1) This clause applies to a person who, before the commencement date,—
+
+- (a) makes a claim under this Act; and
+- (b) abandons under [section 14](#DLM133651) so much of the claim as exceeds $30,000 in order to bring the claim within the jurisdiction of the Tribunal.
+
+(2) If the claim has not been disposed of before the commencement date, the person may not, on or after the commencement date,—
+
+- (a) amend the claim to include any of the amount of the claim that the person abandoned under [section 14](#DLM133651); or
+- (b) withdraw, or ask the Disputes Tribunal to strike out, the claim in order to make a new claim seeking—
+  - (i) the amount originally claimed; and
+  - (ii) the amount, in whole or in part, that the person had abandoned under [section 14](#DLM133651).
+
+(3) In this clause, **commencement date** means the date on which this clause comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 3: inserted, on 24 January 2026, by [section 7(a)](../2025/60-disputes-tribunal-amendment-act-2025.md#LMS1006172) of the Disputes Tribunal Amendment Act 2025 (2025 No 60).
+
+</details>
+
 <a id="DLM134172"></a>
 
 ## Schedule 1 Powers and jurisdiction of Disputes Tribunal
@@ -2439,6 +2474,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Disputes Tribunal Amendment Act 2025 (2025 No 60): [Part 1](../2025/60-disputes-tribunal-amendment-act-2025.md#LMS1006173)
 
 Customer and Product Data Act 2025 (2025 No 14): [section 148](../2025/14-customer-and-product-data-act-2025.md#LMS943712)
 
