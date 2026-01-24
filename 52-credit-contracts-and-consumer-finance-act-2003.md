@@ -9,9 +9,9 @@ assent: "2003-10-13"
 
 # Credit Contracts and Consumer Finance Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/52/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/52/en/2026-01-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 November 2025
+**Version as at:** 24 January 2026
 
 **Assent:** 13 October 2003
 
@@ -4485,16 +4485,16 @@ The High Court may hear and determine the following matters:
 
 #### 87 Jurisdiction of Disputes Tribunal
 
-(1) The Disputes Tribunal established under [section 4](../1988/110-disputes-tribunals-act-1988.md#DLM133619) of the Disputes Tribunal Act 1988 has jurisdiction to hear and determine applications for orders under [sections 90](#DLM213167), [93](#DLM213172), [94A](#DLM6503174), [120](#DLM213510), and [122](#DLM213512) if the total amount in respect of which an order of the Tribunal is sought is not more than $30,000.
+(1) The Disputes Tribunal established under [section 4](../1988/110-disputes-tribunals-act-1988.md#DLM133619) of the Disputes Tribunal Act 1988 has jurisdiction to hear and determine applications for orders under [sections 90](#DLM213167), [93](#DLM213172), [94A](#DLM6503174), [120](#DLM213510), and [122](#DLM213512) if the total amount in respect of which an order of the Tribunal is sought is not more than $60,000.
 
-(2) The Disputes Tribunal established under [section 4](../1988/110-disputes-tribunals-act-1988.md#DLM133619) of the Disputes Tribunal Act 1988 has jurisdiction to hear and determine applications for orders under [sections 58](#DLM213122) and [59](#DLM213123) if, at the date that the claim is lodged with the Tribunal, the unpaid balance under the consumer credit contract does not exceed $30,000.
+(2) The Disputes Tribunal established under [section 4](../1988/110-disputes-tribunals-act-1988.md#DLM133619) of the Disputes Tribunal Act 1988 has jurisdiction to hear and determine applications for orders under [sections 58](#DLM213122) and [59](#DLM213123) if, at the date that the claim is lodged with the Tribunal, the unpaid balance under the consumer credit contract does not exceed $60,000.
 
 (3) An order of the Disputes Tribunal under this Act must not—
 
-- (a) require a person to pay an amount exceeding $30,000:
-- (b) declare a person not liable to another person for an amount exceeding $30,000:
-- (c) vest any property exceeding $30,000 in value in any person:
-- (d) direct the transfer or assignment or delivery of possession of any property exceeding $30,000 in value.
+- (a) require a person to pay an amount exceeding $60,000:
+- (b) declare a person not liable to another person for an amount exceeding $60,000:
+- (c) vest any property exceeding $60,000 in value in any person:
+- (d) direct the transfer or assignment or delivery of possession of any property exceeding $60,000 in value.
 
 (4) An order of the Tribunal that exceeds any restriction specified in subsection (3) is entirely of no effect.
 
@@ -4505,16 +4505,16 @@ The High Court may hear and determine the following matters:
 <details><summary>Amendment history</summary>
 
 - Section 87 heading: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
-- Section 87(1): amended, on 29 October 2019, by [section 340(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 87(1): amended, on 24 January 2026, by [section 10](../2025/60-disputes-tribunal-amendment-act-2025.md#LMS1006178) of the Disputes Tribunal Amendment Act 2025 (2025 No 60).
 - Section 87(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 87(1): amended, on 6 June 2015, by [section 53](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109150) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
-- Section 87(2): amended, on 29 October 2019, by [section 340(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 87(2): amended, on 24 January 2026, by [section 10](../2025/60-disputes-tribunal-amendment-act-2025.md#LMS1006178) of the Disputes Tribunal Amendment Act 2025 (2025 No 60).
 - Section 87(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 87(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
-- Section 87(3)(a): amended, on 29 October 2019, by [section 340(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
-- Section 87(3)(b): amended, on 29 October 2019, by [section 340(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
-- Section 87(3)(c): amended, on 29 October 2019, by [section 340(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
-- Section 87(3)(d): amended, on 29 October 2019, by [section 340(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 87(3)(a): amended, on 24 January 2026, by [section 10](../2025/60-disputes-tribunal-amendment-act-2025.md#LMS1006178) of the Disputes Tribunal Amendment Act 2025 (2025 No 60).
+- Section 87(3)(b): amended, on 24 January 2026, by [section 10](../2025/60-disputes-tribunal-amendment-act-2025.md#LMS1006178) of the Disputes Tribunal Amendment Act 2025 (2025 No 60).
+- Section 87(3)(c): amended, on 24 January 2026, by [section 10](../2025/60-disputes-tribunal-amendment-act-2025.md#LMS1006178) of the Disputes Tribunal Amendment Act 2025 (2025 No 60).
+- Section 87(3)(d): amended, on 24 January 2026, by [section 10](../2025/60-disputes-tribunal-amendment-act-2025.md#LMS1006178) of the Disputes Tribunal Amendment Act 2025 (2025 No 60).
 - Section 87(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 87(5): repealed, on 29 October 2019, by [section 340(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
@@ -7956,6 +7956,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Statutes Amendment Act 2025 (2025 No 74): [Part 10](../2025/74-statutes-amendment-act-2025.md#LMS990640)
+
+Disputes Tribunal Amendment Act 2025 (2025 No 60): [section 10](../2025/60-disputes-tribunal-amendment-act-2025.md#LMS1006178)
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
