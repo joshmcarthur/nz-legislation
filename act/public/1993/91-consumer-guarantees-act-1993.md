@@ -9,17 +9,17 @@ assent: "1993-08-20"
 
 # Consumer Guarantees Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/91-consumer-guarantees-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/91-consumer-guarantees-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/91-consumer-guarantees-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/91/en/2019-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/91-consumer-guarantees-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/91-consumer-guarantees-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/91-consumer-guarantees-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/91/en/2026-01-24B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 October 2019
+**Version as at:** 24 January 2026
 
 **Assent:** 20 August 1993
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Business, Innovation, and Employment.
 
@@ -695,9 +695,15 @@ Notwithstanding [section 25](#DLM312834), there shall be no right of redress aga
   - (i) an act or default or omission of, or any representation made by, any person other than the manufacturer or a servant or agent of the manufacturer; or
   - (ii) a cause independent of human control, occurring after the goods have left the control of the manufacturer; or
   - (iii) the price charged by the supplier being higher than the manufacturer's recommended retail price or the average retail price:
-- (b) fail to correspond with the guarantee as to correspondence with description because of—
+- (b) fail to comply with the guarantee as to correspondence with description because of—
   - (i) an act or default or omission of a person other than the manufacturer or a servant or agent of the manufacturer; or
   - (ii) a cause independent of human control, occurring after the goods have left the control of the manufacturer.
+
+<details><summary>Amendment history</summary>
+
+- Section 26(b): editorial change made by the PCO, on 11 March 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(i)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 ### Remedies
 
@@ -1166,14 +1172,14 @@ The damages that a consumer may recover for a failure of goods supplied under a 
 - (c) direct the transfer or assignment or delivery of possession of any property exceeding $350,000 in value:
 - (d) permit a supplier to retain any money paid or other consideration provided in excess of an aggregate value of $350,000.
 
-(4) The Disputes Tribunal shall have jurisdiction to hear and determine any claim referred to in subsection (1) where the claim does not exceed $30,000.
+(4) The Disputes Tribunal shall have jurisdiction to hear and determine any claim referred to in subsection (1) where the claim does not exceed $60,000.
 
 (5) The Disputes Tribunal may make an order under [section 23A](#DLM5840604) or [39](#DLM312853) if the order does not—
 
-- (a) require a person to pay an amount exceeding $30,000:
-- (b) vest any property exceeding $30,000 in value:
-- (c) direct the transfer or assignment or delivery of possession of any property exceeding $30,000 in value:
-- (d) permit a supplier to retain any money paid or other consideration provided in excess of an aggregate value of $30,000.
+- (a) require a person to pay an amount exceeding $60,000:
+- (b) vest any property exceeding $60,000 in value:
+- (c) direct the transfer or assignment or delivery of possession of any property exceeding $60,000 in value:
+- (d) permit a supplier to retain any money paid or other consideration provided in excess of an aggregate value of $60,000.
 
 (6) *\[Repealed\]*
 
@@ -1190,15 +1196,15 @@ The damages that a consumer may recover for a failure of goods supplied under a 
 - Section 47(3)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 47(3)(c): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 47(3)(d): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
-- Section 47(4): amended, on 29 October 2019, by [section 340(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 47(4): amended, on 24 January 2026, by [section 10](../2025/60-disputes-tribunal-amendment-act-2025.md#LMS1006178) of the Disputes Tribunal Amendment Act 2025 (2025 No 60).
 - Section 47(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 47(5): amended, on 29 October 2019, by [section 340(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 47(5): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 47(5): amended, on 18 December 2013, by [section 15(2)](../2013/144-consumer-guarantees-amendment-act-2013.md#DLM5787657) of the Consumer Guarantees Amendment Act 2013 (2013 No 144).
-- Section 47(5)(a): amended, on 29 October 2019, by [section 340(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
-- Section 47(5)(b): amended, on 29 October 2019, by [section 340(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
-- Section 47(5)(c): amended, on 29 October 2019, by [section 340(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
-- Section 47(5)(d): amended, on 29 October 2019, by [section 340(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 47(5)(a): amended, on 24 January 2026, by [section 10](../2025/60-disputes-tribunal-amendment-act-2025.md#LMS1006178) of the Disputes Tribunal Amendment Act 2025 (2025 No 60).
+- Section 47(5)(b): amended, on 24 January 2026, by [section 10](../2025/60-disputes-tribunal-amendment-act-2025.md#LMS1006178) of the Disputes Tribunal Amendment Act 2025 (2025 No 60).
+- Section 47(5)(c): amended, on 24 January 2026, by [section 10](../2025/60-disputes-tribunal-amendment-act-2025.md#LMS1006178) of the Disputes Tribunal Amendment Act 2025 (2025 No 60).
+- Section 47(5)(d): amended, on 24 January 2026, by [section 10](../2025/60-disputes-tribunal-amendment-act-2025.md#LMS1006178) of the Disputes Tribunal Amendment Act 2025 (2025 No 60).
 - Section 47(6): repealed, on 29 October 2019, by [section 340(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
@@ -1283,21 +1289,25 @@ This Act does not apply to any contract for the supply of goods or services made
 
 1979 No 11 [s 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md); 1982 No 132 [s 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/132-contracts-privity-act-1982.md)
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Consumer Guarantees Act 1993 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Consumer Guarantees Act 1993 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Disputes Tribunal Amendment Act 2025 (2025 No 60): [section 10](../2025/60-disputes-tribunal-amendment-act-2025.md#LMS1006178)
 
 Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): [section 340(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725)
 
