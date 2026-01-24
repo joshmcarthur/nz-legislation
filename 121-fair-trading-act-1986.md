@@ -9,9 +9,9 @@ assent: "1986-12-17"
 
 # Fair Trading Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/121-fair-trading-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/121-fair-trading-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/121-fair-trading-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/121/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/121-fair-trading-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/121-fair-trading-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/121-fair-trading-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/121/en/2026-01-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 November 2025
+**Version as at:** 24 January 2026
 
 **Assent:** 17 December 1986
 
@@ -1987,7 +1987,7 @@ The purpose of this Part is to set out in one place the rules applying to—
   - (i) 3 or more instalments; or
   - (ii) if the agreement specifies that it is a layby sale agreement, 2 or more instalments.
 
-(2) However, a layby sale agreement does not include an agreement for the supply of goods that have a purchase price that is more than $30,000 or, if greater, the amount specified in [section 10(1A)(b)](../1988/110-disputes-tribunals-act-1988.md#DLM133638) of the Disputes Tribunal Act 1988.
+(2) However, a layby sale agreement does not include an agreement for the supply of goods that have a purchase price that is more than $60,000 or, if greater, the amount specified in [section 10(1A)(b)](../1988/110-disputes-tribunals-act-1988.md#DLM133638) of the Disputes Tribunal Act 1988.
 
 (3) For the purposes of subsection (1)(b), a deposit paid by the consumer for the goods is an instalment.
 
@@ -1998,7 +1998,7 @@ The purpose of this Part is to set out in one place the rules applying to—
 <details><summary>Amendment history</summary>
 
 - Section 36B: inserted, on 17 June 2014, by [section 23](../2013/143-fair-trading-amendment-act-2013.md#DLM3672994) of the Fair Trading Amendment Act 2013 (2013 No 143).
-- Section 36B(2): amended, on 29 October 2019, by [section 340(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 36B(2): amended, on 24 January 2026, by [section 10](../2025/60-disputes-tribunal-amendment-act-2025.md#LMS1006178) of the Disputes Tribunal Amendment Act 2025 (2025 No 60).
 - Section 36B(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 36B(4): repealed, on 1 June 2020, by [section 57](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184319) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 - Section 36B(5): repealed, on 1 June 2020, by [section 57](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184319) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
@@ -3298,7 +3298,7 @@ A person may apply to a court or the Disputes Tribunal for an order under [secti
 
 (2) The Disputes Tribunal must not make an order under [section 43](#DLM97304) if a value or amount described in subsection (3) exceeds whichever is the greatest of the following:
 
-- (a) $30,000:
+- (a) $60,000:
 - (b) the amount specified in [section 10(1A)(b)](../1988/110-disputes-tribunals-act-1988.md#DLM133638) of the Disputes Tribunal Act 1988.
 - (c) *\[Repealed\]*
 
@@ -3315,7 +3315,7 @@ A person may apply to a court or the Disputes Tribunal for an order under [secti
 - Section 43B: inserted, on 18 December 2013, by [section 32](../2013/143-fair-trading-amendment-act-2013.md#DLM3673075) of the Fair Trading Amendment Act 2013 (2013 No 143).
 - Section 43B(1): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 43B(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
-- Section 43B(2)(a): amended, on 29 October 2019, by [section 340(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 43B(2)(a): amended, on 24 January 2026, by [section 10](../2025/60-disputes-tribunal-amendment-act-2025.md#LMS1006178) of the Disputes Tribunal Amendment Act 2025 (2025 No 60).
 - Section 43B(2)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 43B(2)(c): repealed, on 29 October 2019, by [section 340(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
@@ -4834,6 +4834,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71): [section 17](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003105)
+
+Disputes Tribunal Amendment Act 2025 (2025 No 60): [section 10](../2025/60-disputes-tribunal-amendment-act-2025.md#LMS1006178)
 
 Contracts of Insurance (Repeals and Amendments) Act 2024 (2024 No 47): [section 12(1)](../2024/47-contracts-of-insurance-repeals-and-amendments-act-2024.md#LMS1000751)
 
