@@ -9,9 +9,9 @@ assent: "2003-10-30"
 
 # Retirement Villages Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/112-retirement-villages-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/112-retirement-villages-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/112-retirement-villages-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/112/en/2022-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/112-retirement-villages-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/112-retirement-villages-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/112-retirement-villages-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/112/en/2026-01-24B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 November 2022
+**Version as at:** 24 January 2026
 
 **Assent:** 30 October 2003
 
@@ -1802,9 +1802,9 @@ In accordance with [sections 76 to 83](#DLM220937), the Disputes Tribunal establ
 
 (2) In the exercise of its jurisdiction under [section 82](#DLM220944), the Disputes Tribunal must not—
 
-- (a) make an order under [section 82(3)(c)](#DLM220944) directing a person to refund money or return property if the amount of money or the value of the property exceeds $30,000:
-- (b) make an order under [section 82(3)(d)](#DLM220944) requiring a person to pay an amount exceeding $30,000:
-- (c) make an order under [section 82(3)(e)](#DLM220944) directing a person to supply services if the value of the services exceeds $30,000.
+- (a) make an order under [section 82(3)(c)](#DLM220944) directing a person to refund money or return property if the amount of money or the value of the property exceeds $60,000:
+- (b) make an order under [section 82(3)(d)](#DLM220944) requiring a person to pay an amount exceeding $60,000:
+- (c) make an order under [section 82(3)(e)](#DLM220944) directing a person to supply services if the value of the services exceeds $60,000.
 
 (3) *\[Repealed\]*
 
@@ -1819,9 +1819,9 @@ In accordance with [sections 76 to 83](#DLM220937), the Disputes Tribunal establ
 - Section 83(1)(d): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 83(1)(e): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 83(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
-- Section 83(2)(a): amended, on 29 October 2019, by [section 340(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
-- Section 83(2)(b): amended, on 29 October 2019, by [section 340(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
-- Section 83(2)(c): amended, on 29 October 2019, by [section 340(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 83(2)(a): amended, on 24 January 2026, by [section 10](../2025/60-disputes-tribunal-amendment-act-2025.md#LMS1006178) of the Disputes Tribunal Amendment Act 2025 (2025 No 60).
+- Section 83(2)(b): amended, on 24 January 2026, by [section 10](../2025/60-disputes-tribunal-amendment-act-2025.md#LMS1006178) of the Disputes Tribunal Amendment Act 2025 (2025 No 60).
+- Section 83(2)(c): amended, on 24 January 2026, by [section 10](../2025/60-disputes-tribunal-amendment-act-2025.md#LMS1006178) of the Disputes Tribunal Amendment Act 2025 (2025 No 60).
 - Section 83(3): repealed, on 29 October 2019, by [section 340(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
@@ -3013,7 +3013,7 @@ The code of practice must specify minimum requirements to be given effect to in 
 
 #### 1 Staffing of retirement village
 
-The matters that must be addressed in the code of practice area—
+The matters that must be addressed in the code of practice are—
 
 - (a) the qualifications and experience of staff at each retirement village:
 - (b) arrangements for the training and ongoing supervision of those staff.
@@ -3185,6 +3185,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Disputes Tribunal Amendment Act 2025 (2025 No 60): [section 10](../2025/60-disputes-tribunal-amendment-act-2025.md#LMS1006178)
 
 Statutes Amendment Act 2022 (2022 No 75): [Part 36](../2022/75-statutes-amendment-act-2022.md#LMS600237)
 
