@@ -9,11 +9,19 @@ assent: "2025-03-29"
 
 # Customer and Product Data Act 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/14-customer-and-product-data-act-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/14-customer-and-product-data-act-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/14-customer-and-product-data-act-2025.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/14/en/2025-03-29B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/14-customer-and-product-data-act-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/14-customer-and-product-data-act-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/14-customer-and-product-data-act-2025.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/14/en/2026-01-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 24 January 2026
 
 **Assent:** 29 March 2025
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -1432,7 +1440,13 @@ A declaration of contravention must state the following:
 
 **Guidance note**
 
-[Section 94](#LMS943714) provides for the Disputes Tribunal’s jurisdiction under this section. In particular, the Disputes Tribunal may hear and determine an application for compensation only if the amount claimed does not exceed $30,000.
+[Section 94](#LMS943714) provides for the Disputes Tribunal’s jurisdiction under this section. In particular, the Disputes Tribunal may hear and determine an application for compensation only if the amount claimed does not exceed $60,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 78 guidance note: amended, on 24 January 2026, by [section 10](60-disputes-tribunal-amendment-act-2025.md#LMS1006178) of the Disputes Tribunal Amendment Act 2025 (2025 No 60).
+
+</details>
 
 <a id="LMS911714"></a>
 
@@ -1635,14 +1649,22 @@ The District Court may hear and determine applications for orders, or for a cour
 
 #### 94 Jurisdiction of Disputes Tribunal
 
-(1) The Disputes Tribunal established under [section 4](../1988/110-disputes-tribunals-act-1988.md#DLM133619) of the Disputes Tribunal Act 1988 may hear and determine applications for orders to pay compensation under [sections 78](#LMS911712) and [79](#LMS911714) if the amount claimed does not exceed $30,000.
+(1) The Disputes Tribunal established under [section 4](../1988/110-disputes-tribunals-act-1988.md#DLM133619) of the Disputes Tribunal Act 1988 may hear and determine applications for orders to pay compensation under [sections 78](#LMS911712) and [79](#LMS911714) if the amount claimed does not exceed $60,000.
 
 (2) An order of the Disputes Tribunal under this Act must not—
 
-- (a) require a person to pay an amount exceeding $30,000; or
-- (b) declare a person not liable to another person for an amount exceeding $30,000.
+- (a) require a person to pay an amount exceeding $60,000; or
+- (b) declare a person not liable to another person for an amount exceeding $60,000.
 
 (3) An order of the Tribunal that exceeds any restriction specified in subsection (2) is entirely of no effect.
+
+<details><summary>Amendment history</summary>
+
+- Section 94(1): amended, on 24 January 2026, by [section 10](60-disputes-tribunal-amendment-act-2025.md#LMS1006178) of the Disputes Tribunal Amendment Act 2025 (2025 No 60).
+- Section 94(2)(a): amended, on 24 January 2026, by [section 10](60-disputes-tribunal-amendment-act-2025.md#LMS1006178) of the Disputes Tribunal Amendment Act 2025 (2025 No 60).
+- Section 94(2)(b): amended, on 24 January 2026, by [section 10](60-disputes-tribunal-amendment-act-2025.md#LMS1006178) of the Disputes Tribunal Amendment Act 2025 (2025 No 60).
+
+</details>
 
 <a id="LMS700287"></a>
 
@@ -2739,18 +2761,22 @@ In [section 2(1)](../1957/87-summary-proceedings-act-1957.md#DLM310749), definit
 
 That requirement does not apply to material issued before the commencement of this clause.
 
-**Legislative history**
+**Notes**
 
-2024-05-16 Introduction (Bill 44–1)
+### 1 General
 
-2024-07-23 First reading and referral to Economic Development, Science and Innovation Committee
+This is a consolidation of the Customer and Product Data Act 2025 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2024-12-23 Reported from Economic Development, Science and Innovation Committee (Bill 44–2)
+### 2 Legal status
 
-2025-03-06 Second reading
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-2025-03-25 Committee of the whole House, third reading
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-2025-03-29 Royal assent
+### 3 Editorial and format changes
 
-This Act is administered by the Ministry of Business, Innovation, and Employment.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Disputes Tribunal Amendment Act 2025 (2025 No 60): [section 10](60-disputes-tribunal-amendment-act-2025.md#LMS1006178)
