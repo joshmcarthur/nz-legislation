@@ -9,9 +9,9 @@ assent: "1978-10-15"
 
 # Fencing Act 1978
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/50-fencing-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/50-fencing-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/50-fencing-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/50/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/50-fencing-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/50-fencing-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/50-fencing-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/50/en/2026-01-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 24 January 2026
 
 **Assent:** 16 October 1978
 
@@ -449,11 +449,11 @@ provided that, where a fence is supported by or formed about posts, the posts sh
 (2) In the exercise of its jurisdiction under subsection (1), the Disputes Tribunal shall not—
 
 - (a) make an order under [section 24(2)(a)](#DLM21877)—
-  - (i) requiring a person to pay an amount exceeding $30,000:
-  - (ii) requiring a person to incur any expense that exceeds $30,000:
-  - (iii) declaring a person not liable to another for an amount exceeding $30,000:
-  - (iv) requiring a person to remove a fence where the value of the fence exceeds $30,000:
-- (b) enter judgment under [section 24(2)(b)](#DLM21877) for an amount exceeding $30,000—
+  - (i) requiring a person to pay an amount exceeding $60,000:
+  - (ii) requiring a person to incur any expense that exceeds $60,000:
+  - (iii) declaring a person not liable to another for an amount exceeding $60,000:
+  - (iv) requiring a person to remove a fence where the value of the fence exceeds $60,000:
+- (b) enter judgment under [section 24(2)(b)](#DLM21877) for an amount exceeding $60,000—
 
 and an order or judgment of the Tribunal that exceeds any such restriction shall be entirely of no effect.
 
@@ -466,11 +466,11 @@ and an order or judgment of the Tribunal that exceeds any such restriction shall
 - Section 24A(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 24A(2): amended, on 29 October 2019, by [section 340(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 24A(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
-- Section 24A(2)(a)(i): amended, on 29 October 2019, by [section 340(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
-- Section 24A(2)(a)(ii): amended, on 29 October 2019, by [section 340(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
-- Section 24A(2)(a)(iii): amended, on 29 October 2019, by [section 340(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
-- Section 24A(2)(a)(iv): amended, on 29 October 2019, by [section 340(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
-- Section 24A(2)(b): amended, on 29 October 2019, by [section 340(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 24A(2)(a)(i): amended, on 24 January 2026, by [section 10](../2025/60-disputes-tribunal-amendment-act-2025.md#LMS1006178) of the Disputes Tribunal Amendment Act 2025 (2025 No 60).
+- Section 24A(2)(a)(ii): amended, on 24 January 2026, by [section 10](../2025/60-disputes-tribunal-amendment-act-2025.md#LMS1006178) of the Disputes Tribunal Amendment Act 2025 (2025 No 60).
+- Section 24A(2)(a)(iii): amended, on 24 January 2026, by [section 10](../2025/60-disputes-tribunal-amendment-act-2025.md#LMS1006178) of the Disputes Tribunal Amendment Act 2025 (2025 No 60).
+- Section 24A(2)(a)(iv): amended, on 24 January 2026, by [section 10](../2025/60-disputes-tribunal-amendment-act-2025.md#LMS1006178) of the Disputes Tribunal Amendment Act 2025 (2025 No 60).
+- Section 24A(2)(b): amended, on 24 January 2026, by [section 10](../2025/60-disputes-tribunal-amendment-act-2025.md#LMS1006178) of the Disputes Tribunal Amendment Act 2025 (2025 No 60).
 - Section 24A(3): repealed, on 29 October 2019, by [section 340(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
@@ -686,6 +686,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Disputes Tribunal Amendment Act 2025 (2025 No 60): [section 10](../2025/60-disputes-tribunal-amendment-act-2025.md#LMS1006178)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
