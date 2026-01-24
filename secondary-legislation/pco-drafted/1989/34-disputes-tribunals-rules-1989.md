@@ -10,9 +10,9 @@ gazetted: "1989-02-23"
 
 # Disputes Tribunal Rules 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/34-disputes-tribunals-rules-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1989/34-disputes-tribunals-rules-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1989/34-disputes-tribunals-rules-1989.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1989/34/en/2025-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/34-disputes-tribunals-rules-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1989/34-disputes-tribunals-rules-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1989/34-disputes-tribunals-rules-1989.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1989/34/en/2026-01-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2025
+**Version as at:** 24 January 2026
 
 **Former title:** Disputes Tribunals Rules 1989
 
@@ -137,7 +137,8 @@ These rules apply to all proceedings under the Act.
 
 - (a) $61, if the total amount in respect of which an order of the Tribunal is sought under the claim is less than $2,000:
 - (b) $121, if the total amount in respect of which an order of the Tribunal is sought under the claim is $2,000 or more but less than $5,000:
-- (c) $243, if the total amount in respect of which an order of the Tribunal is sought under the claim is $5,000 or more.
+- (c) $243, if the total amount in respect of which an order of the Tribunal is sought under the claim is $5,000 or more but less than $30,001:
+- (d) $468, if the total amount in respect of which an order of the Tribunal is sought under the claim is $30,001 or more.
 
 (2) No fee is payable in respect of any claim lodged under [rule 26(3)(b)](#DLM128883).
 
@@ -150,8 +151,10 @@ These rules apply to all proceedings under the Act.
 - Rule 5(1)(a): amended, on 14 September 2018, by [rule 9](../2018/139-disputes-tribunal-amendment-rules-2018.md#LMS71547) of the Disputes Tribunal Amendment Rules 2018 (LI 2018/139).
 - Rule 5(1)(b): amended, on 1 July 2025, by [rule 4(2)](../2025/100-disputes-tribunal-amendment-rules-2025.md#LMS1437047) of the Disputes Tribunal Amendment Rules 2025 (SL 2025/100).
 - Rule 5(1)(b): amended, on 14 September 2018, by [rule 9](../2018/139-disputes-tribunal-amendment-rules-2018.md#LMS71547) of the Disputes Tribunal Amendment Rules 2018 (LI 2018/139).
+- Rule 5(1)(c): amended, on 24 January 2026, by [section 9(1)](../../../act/public/2025/60-disputes-tribunal-amendment-act-2025.md#LMS1006176) of the Disputes Tribunal Amendment Act 2025 (2025 No 60).
 - Rule 5(1)(c): amended, on 1 July 2025, by [rule 4(3)](../2025/100-disputes-tribunal-amendment-rules-2025.md#LMS1437047) of the Disputes Tribunal Amendment Rules 2025 (SL 2025/100).
 - Rule 5(1)(c): amended, on 14 September 2018, by [rule 9](../2018/139-disputes-tribunal-amendment-rules-2018.md#LMS71547) of the Disputes Tribunal Amendment Rules 2018 (LI 2018/139).
+- Rule 5(1)(d): inserted, on 24 January 2026, by [section 9(2)](../../../act/public/2025/60-disputes-tribunal-amendment-act-2025.md#LMS1006176) of the Disputes Tribunal Amendment Act 2025 (2025 No 60).
 
 </details>
 
@@ -1060,6 +1063,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Disputes Tribunal Amendment Act 2025 (2025 No 60): [section 9](../../../act/public/2025/60-disputes-tribunal-amendment-act-2025.md#LMS1006176)
 
 [Disputes Tribunal Amendment Rules 2025](../2025/100-disputes-tribunal-amendment-rules-2025.md#LMS1437041) (SL 2025/100)
 
