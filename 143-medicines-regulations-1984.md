@@ -10,9 +10,9 @@ gazetted: "1984-06-07"
 
 # Medicines Regulations 1984
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1984/143/en/2025-12-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1984/143/en/2026-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 December 2025
+**Version as at:** 1 February 2026
 
 David Beattie, Governor-General
 
@@ -185,15 +185,15 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS
 
 #### 3 Classification of medicines
 
-(1) All medicines and classes of medicines specified in [Part 1](#DLM96877) of Schedule 1 are hereby declared to be prescription medicines.
+(1) All medicines and classes of medicines specified in [Part 1](#LMS542062) of Schedule 1 are hereby declared to be prescription medicines.
 
 (1A) *\[Revoked\]*
 
 (1B) *\[Revoked\]*
 
-(2) All medicines and classes of medicines specified in [Part 2](#DLM96879) of Schedule 1 are hereby declared to be restricted medicines.
+(2) All medicines and classes of medicines specified in [Part 2](#LMS542063) of Schedule 1 are hereby declared to be restricted medicines.
 
-(3) Subject to subclause (4), all medicines and classes of medicines specified in [Part 3](#DLM96881) of Schedule 1 are hereby declared to be pharmacy-only medicines.
+(3) Subject to subclause (4), all medicines and classes of medicines specified in [Part 3](#LMS542064) of Schedule 1 are hereby declared to be pharmacy-only medicines.
 
 (4) Nothing in subclause (3) shall apply to a remedy that is, and is described as, homoeopathic.
 
@@ -1088,19 +1088,19 @@ A person must not import into New Zealand any CBD product (regardless of whether
 
 #### 39A Limit on period of supply of prescription medicines
 
-(1) An authorised prescriber may not on any occasion prescribe for any patient a quantity of any prescription medicine that exceeds—
-
-- (a) 6 months' supply in the case of an oral contraceptive; or
-- (b) 3 months' supply in any other case.
+(1) An authorised prescriber may not on any occasion prescribe for any patient a quantity of any prescription medicine that exceeds 12 months’ supply.
 
 (2) However, the Director-General may, at his or her discretion, authorise—
 
-- (a) an authorised prescriber to prescribe for any patient, or any specified class or classes of patients, a quantity of a prescription medicine exceeding the period of supply in subclause (1)(a) or (b):
-- (b) a class of authorised prescribers to prescribe for any patient, or any specified class or classes of patients, a quantity of a prescription medicine exceeding the period of supply in subclause (1)(a) or (b).
+- (a) an authorised prescriber to prescribe for any patient, or any specified class or classes of patients, a quantity of a prescription medicine exceeding 12 months’ supply:
+- (b) a class of authorised prescribers to prescribe for any patient, or any specified class or classes of patients, a quantity of a prescription medicine exceeding 12 months’ supply.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 39A: inserted, on 1 December 2011, by [regulation 15](../2011/245-medicines-amendment-regulations-2011.md#DLM3831946) of the Medicines Amendment Regulations 2011 (SR 2011/245).
+- Regulation 39A(1): replaced, on 1 February 2026, by [regulation 4(1)](../2025/203-medicines-increasing-the-period-of-supply-amendment-regulations-2025.md#LMS1512609) of the Medicines (Increasing the Period of Supply) Amendment Regulations 2025 (SL 2025/203).
+- Regulation 39A(2)(a): amended, on 1 February 2026, by [regulation 4(2)](../2025/203-medicines-increasing-the-period-of-supply-amendment-regulations-2025.md#LMS1512609) of the Medicines (Increasing the Period of Supply) Amendment Regulations 2025 (SL 2025/203).
+- Regulation 39A(2)(b): amended, on 1 February 2026, by [regulation 4(2)](../2025/203-medicines-increasing-the-period-of-supply-amendment-regulations-2025.md#LMS1512609) of the Medicines (Increasing the Period of Supply) Amendment Regulations 2025 (SL 2025/203).
 
 </details>
 
@@ -1224,8 +1224,11 @@ A person must not import into New Zealand any CBD product (regardless of whether
   - (ii) the date on which the prescription is dispensed; and
   - (iii) the quantity of medicine dispensed; and
   - (iv) a unique identifying number or code for the prescription:
-- (c) a prescription for a medicine other than an oral contraceptive must not be dispensed on any occasion after 6 months have elapsed from the date on which the prescription was issued or, if given under [regulation 40A(1)](#DLM96532), communicated orally:
-- (d) a prescription for a medicine that is an oral contraceptive must not be dispensed on any occasion after 9 months have elapsed from the date on which the prescription was issued or, if given under [regulation 40A(1)](#DLM96532), communicated orally:
+- (c) a prescription for a medicine must not be dispensed for the first time after 3 months have elapsed from the date on which the prescription was issued or, if given under [regulation 40A(1)](#DLM96532), communicated orally:
+- (d) a prescription for a medicine must not be dispensed on any occasion after 12 months have elapsed from the date on which the prescription was issued or, if given under [regulation 40A(1)](#DLM96532), communicated orally:
+- (da) a prescription for a medicine must not, unless requested in accordance with authorisation under [regulation 43(1)(c)](#DLM96551), be dispensed on any occasion in a quantity that exceeds—
+  - (i) 6 months’ supply in the case of an oral contraceptive; or
+  - (ii) 3 months’ supply in any other case:
 - (e) every paper prescription must be retained for a period of 3 years by the pharmacist on the premises on which it was dispensed or at a place approved by the Medical Officer of Health and must be kept in an orderly and consecutive manner so as to be readily available for inspection.
 
 (4) If an authorised prescriber or a veterinarian refers in a prescription to a medicine by its trade mark or trade name, or by reference to the name of its manufacturer, a pharmacist may supply an alternative brand of medicine, provided that—
@@ -1251,8 +1254,9 @@ A person must not import into New Zealand any CBD product (regardless of whether
 - Regulation 42(2): amended, on 1 August 2011, by [regulation 19(1)](../2011/245-medicines-amendment-regulations-2011.md#DLM3831951) of the Medicines Amendment Regulations 2011 (SR 2011/245).
 - Regulation 42(3): substituted, on 1 August 2011, by [regulation 19(2)](../2011/245-medicines-amendment-regulations-2011.md#DLM3831951) of the Medicines Amendment Regulations 2011 (SR 2011/245).
 - Regulation 42(3)(a): amended, on 22 December 2022, by [regulation 6(1)](../2022/304-medicines-amendment-regulations-no-2-2022.md#LMS784263) of the Medicines Amendment Regulations (No 2) 2022 (SL 2022/304).
-- Regulation 42(3)(c): amended, on 22 December 2022, by [regulation 6(2)](../2022/304-medicines-amendment-regulations-no-2-2022.md#LMS784263) of the Medicines Amendment Regulations (No 2) 2022 (SL 2022/304).
-- Regulation 42(3)(d): amended, on 22 December 2022, by [regulation 6(2)](../2022/304-medicines-amendment-regulations-no-2-2022.md#LMS784263) of the Medicines Amendment Regulations (No 2) 2022 (SL 2022/304).
+- Regulation 42(3)(c): replaced, on 1 February 2026, by [regulation 5](../2025/203-medicines-increasing-the-period-of-supply-amendment-regulations-2025.md#LMS1512610) of the Medicines (Increasing the Period of Supply) Amendment Regulations 2025 (SL 2025/203).
+- Regulation 42(3)(d): replaced, on 1 February 2026, by [regulation 5](../2025/203-medicines-increasing-the-period-of-supply-amendment-regulations-2025.md#LMS1512610) of the Medicines (Increasing the Period of Supply) Amendment Regulations 2025 (SL 2025/203).
+- Regulation 42(3)(da): inserted, on 1 February 2026, by [regulation 5](../2025/203-medicines-increasing-the-period-of-supply-amendment-regulations-2025.md#LMS1512610) of the Medicines (Increasing the Period of Supply) Amendment Regulations 2025 (SL 2025/203).
 - Regulation 42(3)(e): amended, on 22 December 2022, by [regulation 6(3)](../2022/304-medicines-amendment-regulations-no-2-2022.md#LMS784263) of the Medicines Amendment Regulations (No 2) 2022 (SL 2022/304).
 - Regulation 42(4): substituted, on 1 August 2011, by [regulation 19(2)](../2011/245-medicines-amendment-regulations-2011.md#DLM3831951) of the Medicines Amendment Regulations 2011 (SR 2011/245).
 - Regulation 42(4)(f): amended, on 22 December 2022, by [regulation 6(4)](../2022/304-medicines-amendment-regulations-no-2-2022.md#LMS784263) of the Medicines Amendment Regulations (No 2) 2022 (SL 2022/304).
@@ -1268,13 +1272,17 @@ A person must not import into New Zealand any CBD product (regardless of whether
 (1) Despite the requirements in [regulations 41](#DLM96538) and [42](#DLM96539), the Director-General may, at his or her discretion,—
 
 - (a) authorise a form of prescription that does not comply with all or any of the requirements in [regulation 41](#DLM96538), but that is subject to any other requirements that he or she thinks fit; and
-- (b) authorise the dispensing of prescription medicines in a manner that does not comply with all or any of the requirements in [regulation 42](#DLM96539), but that is subject to any other requirements that he or she thinks fit.
+- (b) authorise the dispensing of prescription medicines in a manner that does not comply with all or any of the requirements in [regulation 42](#DLM96539), but that is subject to any other requirements that he or she thinks fit; and
+- (c) authorise—
+  - (i) an authorised prescriber to request dispensing for any patient, or any specified class or classes of patients, a quantity of a prescription medicine exceeding the period of supply in [regulation 42(3)(da)(i) or (ii)](#DLM96539):
+  - (ii) a class of authorised prescribers to request dispensing for any patient, or any specified class or classes of patients, a quantity of a prescription medicine exceeding the period of supply in [regulation 42(3)(da)(i) or (ii)](#DLM96539).
 
 (2) A form of prescription that may be authorised under subclause (1)(a) includes, but is not limited to, an electronic form of prescription.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 43: substituted, on 1 August 2011, by [regulation 20](../2011/245-medicines-amendment-regulations-2011.md#DLM3831952) of the Medicines Amendment Regulations 2011 (SR 2011/245).
+- Regulation 43(1)(c): inserted, on 1 February 2026, by [regulation 6](../2025/203-medicines-increasing-the-period-of-supply-amendment-regulations-2025.md#LMS1512611) of the Medicines (Increasing the Period of Supply) Amendment Regulations 2025 (SL 2025/203).
 
 </details>
 
@@ -5900,6 +5908,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 [Medicines (Restriction on Prescribing Gonadotropin-releasing Hormone Analogues) Amendment Regulations (No 2) 2025](../2025/302-medicines-restriction-on-prescribing-gonadotropin-releasing-hormone-analogues.md#LMS1554789) (SL 2025/302)
 
 [Medicines (Restriction on Prescribing Gonadotropin-releasing Hormone Analogues) Amendment Regulations 2025](../2025/256-medicines-restriction-on-prescribing-gonadotropin-releasing-hormone-analogues.md#LMS1542784) (SL 2025/256)
+
+[Medicines (Increasing the Period of Supply) Amendment Regulations 2025](../2025/203-medicines-increasing-the-period-of-supply-amendment-regulations-2025.md#LMS1512603) (SL 2025/203)
 
 Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129): [regulations 49–52](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969801)
 
