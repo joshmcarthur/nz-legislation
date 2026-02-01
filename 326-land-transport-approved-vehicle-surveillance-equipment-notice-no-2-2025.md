@@ -10,7 +10,15 @@ gazetted: "2025-12-22"
 
 # Land Transport (Approved Vehicle Surveillance Equipment) Notice (No 2) 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/326-land-transport-approved-vehicle-surveillance-equipment-notice-no-2-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2025/326-land-transport-approved-vehicle-surveillance-equipment-notice-no-2-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2025/326-land-transport-approved-vehicle-surveillance-equipment-notice-no-2-2025.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/326/en/2025-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/326-land-transport-approved-vehicle-surveillance-equipment-notice-no-2-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2025/326-land-transport-approved-vehicle-surveillance-equipment-notice-no-2-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2025/326-land-transport-approved-vehicle-surveillance-equipment-notice-no-2-2025.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/326/en/2026-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 February 2026
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This notice is administered by the Ministry of Transport.
 
 This notice is made by the Minister of Transport under [section 2(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM433619) of the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612).
 
@@ -155,43 +163,44 @@ The following notices are revoked:
 
 #### 13 Consequential amendment
 
-(1) Subclause (2) amends the [Land Transport (Point-to-point Average Speed Systems) Notice 2023](../2023/269-land-transport-point-to-point-average-speed-systems-notice-2023.md#LMS896522) (SL 2023/269).
-
-(2) In [clause 3(3)(a)](../2023/269-land-transport-point-to-point-average-speed-systems-notice-2023.md#LMS896528), replace “Land Transport (Approved Vehicle Surveillance Equipment) Notice 2023” with “Land Transport (Approved Vehicle Surveillance Equipment) Notice (No 2) 2025”.
-
-(3) This clause is revoked on the close of 31 January 2026.
-
 2026-02-01
 
 [Land Transport (Approved Vehicle Surveillance Equipment) Notice (No 2) 2025](#LMS1558249)
 
 Clause 13 is revoked by clause 13(3) on the close of 31 January 2026
 
-2026-02-01
+<details><summary>Amendment history</summary>
 
-[Land Transport (Point-to-point Average Speed Systems) Notice 2023](../2023/269-land-transport-point-to-point-average-speed-systems-notice-2023.md#LMS896522)
+- Clause 13: revoked, on the close of 31 January 2026, by clause 13(3).
 
-email sent to Mel to confirm clause 13(3) revocation date. Mel has confirmed that it is an incorrect date for the revocation and will deal with this in January 2026. (Doreen 22/12/25)
+</details>
+
+*\[Revoked\]*
 
 Dated at Wellington this 16th day of December 2025.
 
 Hon Chris Bishop,<br> Minister of Transport.
 
-<a id="LMS1558275"></a>
-
-## Explanatory note
-
-**This note is not part of the notice but is intended to indicate its general effect.**
-
-This notice, which comes into force on 1 February 2026, is made under [section 2(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998 (the **Act**).
-
-This notice replaces 4 existing notices that approve specified equipment as vehicle surveillance equipment for the purposes of the Act. It incorporates and updates the content of those existing 4 notices and also includes the following new approvals:
-
-- Redspeed Sentio Core camera systems configured to detect fixed spot speed and red-light offences *([clause 10](#LMS1558270))*:
-- Redspeed Sentio Scope camera systems configured to detect point-to-point average speed offences *([clause 11](#LMS1558271))*.
-
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 22 December 2025.
 
-This notice is administered by the Ministry of Transport.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Land Transport (Approved Vehicle Surveillance Equipment) Notice (No 2) 2025 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Land Transport (Approved Vehicle Surveillance Equipment) Notice (No 2) 2025 (SL 2025/326): [clause 13(3)](#LMS1558273)
