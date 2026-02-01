@@ -9,7 +9,7 @@ assent: "2026-02-01"
 
 # Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2026
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2026/1-child-protection-child-sex-offender-government-agency-registration-amendment.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2026/1-child-protection-child-sex-offender-government-agency-registration-amendment.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2026/1-child-protection-child-sex-offender-government-agency-registration-amendment.md) · [Official version](https://www.legislation.govt.nz/act/public/2026/1/en/2026-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2026/1-child-protection-child-sex-offender-government-agency-registration-amendment.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2026/1-child-protection-child-sex-offender-government-agency-registration-amendment.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2026/1-child-protection-child-sex-offender-government-agency-registration-amendment.md) · [Official version](https://www.legislation.govt.nz/act/public/2026/1/en/2026-02-01B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 1 February 2026
 
@@ -27,7 +27,13 @@ This Act is the Child Protection (Child Sex Offender Government Agency Registrat
 
 #### 2 Commencement
 
-This Act comes into force 3 months after Royal assent.
+This Act comes into force on 1 May 2026.
+
+<details><summary>Amendment history</summary>
+
+- Section 2: editorial change made by the PCO, on 4 March 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(m) and (q)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS993855"></a>
 
@@ -51,7 +57,7 @@ This Act amends the [Child Protection (Child Sex Offender Government Agency Regi
 
 #### 4 Section 3 amended (Purpose)
 
-Replace section 3(a) with:
+Replace [section 3(a)](../2016/42-child-protection-child-sex-offender-government-agency-registration-act-2016.md#DLM6463919) with:
 
 > - (a) providing government agencies with the information needed to monitor, and manage the risk posed by, child sex offenders in the community, including after the completion of their sentence; and
 
@@ -137,7 +143,7 @@ Replace [section 7](../2016/42-child-protection-child-sex-offender-government-ag
 
 #### 7 Subpart 1 heading in Part 2 replaced
 
-In [Part 2](../2016/42-child-protection-child-sex-offender-government-agency-registration-act-2016.md#DLM6463980), replace the [subpart 1](../2016/42-child-protection-child-sex-offender-government-agency-registration-act-2016.md#DLM6463981) heading with:
+In [Part 2](../2016/42-child-protection-child-sex-offender-government-agency-registration-act-2016.md#DLM6463980), replace the subpart 1 heading with:
 
 > ### Subpart 1 Register established
 
@@ -618,7 +624,7 @@ In [section 33(2)](../2016/42-child-protection-child-sex-offender-government-age
 
 #### 24 Section 34 amended (When reporting obligations begin)
 
-In section 34(c), replace “resident’s visa” with “residence class visa” in each place.
+In [section 34(c)](../2016/42-child-protection-child-sex-offender-government-agency-registration-act-2016.md#DLM6464016), replace “resident’s visa” with “residence class visa” in each place.
 
 <a id="LMS993925"></a>
 
@@ -646,7 +652,7 @@ After [section 40](../2016/42-child-protection-child-sex-offender-government-age
 
 #### 27 Subpart 3 heading in Part 2 replaced
 
-In Part 2, replace the [subpart 3](../2016/42-child-protection-child-sex-offender-government-agency-registration-act-2016.md#DLM6464023) heading with:
+In [Part 2](../2016/42-child-protection-child-sex-offender-government-agency-registration-act-2016.md#DLM6463980), replace the subpart 3 heading with:
 
 > ### Subpart 1 Access to register and sharing information about registrable offender
 
@@ -843,7 +849,7 @@ Replace [section 55](../2016/42-child-protection-child-sex-offender-government-a
 > - (a) providing for anything this Act says may or must be provided for by regulations:
 > - (b) providing for anything incidental that is necessary for carrying out, or giving full effect to, this Act.
 >
-> (2) Regulations made under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104) for publication requirements).
+> (2) Regulations made under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 >
 > **Example**
 >
@@ -863,7 +869,7 @@ Replace [section 55](../2016/42-child-protection-child-sex-offender-government-a
 >
 > (3) In this section, **public sector agency** has the meaning given in section 7(1) of the Privacy Act 2020.
 >
-> (4) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104) for publication requirements).
+> (4) A notice under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 >
 > **Example**
 >
@@ -896,7 +902,7 @@ Replace [section 55](../2016/42-child-protection-child-sex-offender-government-a
 
 In [Schedule 1](../2016/42-child-protection-child-sex-offender-government-agency-registration-act-2016.md#DLM6775613),—
 
-- (a) insert the Part set out in Schedule 1 of this Act as the last Part; and
+- (a) insert the Part set out in [Schedule 1](#LMS994000) of this Act as the last Part; and
 - (b) make all necessary consequential amendments.
 
 <a id="LMS993968"></a>
@@ -950,7 +956,7 @@ In [Schedule 1](../2016/42-child-protection-child-sex-offender-government-agency
 
 #### 44 Minor amendments to principal Act
 
-Amend the principal Act as set out in [Schedule 2](../2016/42-child-protection-child-sex-offender-government-agency-registration-act-2016.md#DLM6464048).
+Amend the principal Act as set out in [Schedule 2](#LMS994006).
 
 <a id="LMS994000"></a>
 
