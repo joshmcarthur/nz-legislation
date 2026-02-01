@@ -9,9 +9,9 @@ made: "2016-10-18"
 
 # High Court Rules 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/225/en/2026-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/225/en/2026-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2026
+**Version as at:** 1 February 2026
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -650,7 +650,7 @@ When the time for doing any act at a registry of the court expires on a day on w
 (3) Despite subclause (1), an Associate Judge does not have jurisdiction or powers—
 
 - (a) in relation to the matters specified in [section 22(4)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759330) of the Act; or
-- (b) under [rules 5.35A to 5.35C](#DLM7438351).
+- (b) under [sections 164A](../../../act/public/2016/48-senior-courts-act-2016.md#LMS1569812) and [164B](../../../act/public/2016/48-senior-courts-act-2016.md#LMS1569813) of the Act.
 
 1908 No 89 Schedule 2 r 61A
 
@@ -658,6 +658,7 @@ When the time for doing any act at a registry of the court expires on a day on w
 
 - Rule 2.1(2): amended, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Rule 2.1(3): replaced, on 1 September 2017, by [rule 5](../2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md#DLM7374011) of the High Court Rules 2016 Amendment Rules (No 2) 2017 (LI 2017/191).
+- Rule 2.1(3)(b): replaced, on 1 February 2026, by [section 27](../../../act/public/2025/85-judicature-timeliness-legislation-amendment-act-2025.md#LMS1441752) of the Judicature (Timeliness) Legislation Amendment Act 2025 (2025 No 85).
 
 </details>
 
@@ -2764,7 +2765,7 @@ A party to a proceeding who sues or is sued in a representative capacity must sh
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 September 2017, by [rule 8](../2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md#DLM7374014) of the High Court Rules 2016 Amendment Rules (No 2) 2017 (LI 2017/191).
+- Heading: revoked, on 1 February 2026, by [section 28](../../../act/public/2025/85-judicature-timeliness-legislation-amendment-act-2025.md#LMS1441753) of the Judicature (Timeliness) Legislation Amendment Act 2025 (2025 No 85).
 
 </details>
 
@@ -2772,60 +2773,37 @@ A party to a proceeding who sues or is sued in a representative capacity must sh
 
 #### 5.35A Registrar may refer plainly abusive proceeding to Judge before service
 
-(1) This rule applies if a Registrar believes that, on the face of a proceeding tendered for filing, the proceeding is plainly an abuse of the process of the court.
-
-(2) The Registrar must accept the proceeding for filing if it meets the formal requirements for documents set out in [rules 5.3 to 5.16](#DLM6951398).
-
-(3) However, the Registrar may,—
-
-- (a) as soon as practicable after accepting the proceeding for filing, refer it to a Judge for consideration under [rule 5.35B](#DLM7438352); and
-- (b) until a Judge has considered the proceeding under that rule, decline to sign and release the notice of proceeding and attached memorandum for the plaintiff or the applicant (as appropriate) to serve the proceeding.
-
 <details><summary>Amendment history</summary>
 
-- Rule 5.35A: inserted, on 1 September 2017, by [rule 8](../2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md#DLM7374014) of the High Court Rules 2016 Amendment Rules (No 2) 2017 (LI 2017/191).
+- Rule 5.35A: revoked, on 1 February 2026, by [section 28](../../../act/public/2025/85-judicature-timeliness-legislation-amendment-act-2025.md#LMS1441753) of the Judicature (Timeliness) Legislation Amendment Act 2025 (2025 No 85).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM7438352"></a>
 
 #### 5.35B Judge’s powers to make orders and give directions before service
 
-(1) This rule applies if a Judge to whom a Registrar refers a proceeding under [rule 5.35A](#DLM7438351) is satisfied that the proceeding is plainly an abuse of the process of the court.
-
-(2) The Judge may, on his or her own initiative, make an order or give directions to ensure that the proceeding is disposed of or, as the case may be, proceeds in a way that complies with these rules, including (without limitation) an order under [rule 15.1](#DLM6952139) that—
-
-- (a) the proceeding be struck out:
-- (b) the proceeding be stayed until further order:
-- (c) documents for service be kept by the court and not be served until the stay is lifted:
-- (d) no application to lift the stay be heard until the person who filed the proceeding files further documents as specified in the order (for example, an amended statement of claim or particulars of claim).
-
-(3) [Rule 7.43(3)](#DLM6951654) does not apply. However, if a Judge makes an order on the Judge’s own initiative without giving the person who filed the proceeding an opportunity to be heard, the order must contain a statement of that person’s right to appeal against the decision.
-
-(4) A copy of a Judge’s decision to strike out a proceeding must, if practicable, also be served on the person named as a party or, if more than 1 person is named, those persons named as parties to the proceeding.
-
-(5) *See* [rule 2.1(3)(b)](#DLM6951229) concerning the exclusion of the jurisdiction and powers of a Judge under this rule from the jurisdiction and powers of an Associate Judge.
-
 <details><summary>Amendment history</summary>
 
-- Rule 5.35B: inserted, on 1 September 2017, by [rule 8](../2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md#DLM7374014) of the High Court Rules 2016 Amendment Rules (No 2) 2017 (LI 2017/191).
+- Rule 5.35B: revoked, on 1 February 2026, by [section 28](../../../act/public/2025/85-judicature-timeliness-legislation-amendment-act-2025.md#LMS1441753) of the Judicature (Timeliness) Legislation Amendment Act 2025 (2025 No 85).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM7438353"></a>
 
 #### 5.35C Requirement for signature and release of proceeding in certain circumstances
 
-The Registrar must, after a Judge has considered a proceeding under [rule 5.35B](#DLM7438352), release the notice of proceeding and attached memorandum for service if—
-
-- (a) the Judge decides not to exercise the discretion in [rule 5.35B](#DLM7438352); or
-- (b) the Judge makes an order or gives directions under which the proceeding must be released for service.
-
 <details><summary>Amendment history</summary>
 
-- Rule 5.35C: inserted, on 1 September 2017, by [rule 8](../2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md#DLM7374014) of the High Court Rules 2016 Amendment Rules (No 2) 2017 (LI 2017/191).
+- Rule 5.35C: revoked, on 1 February 2026, by [section 28](../../../act/public/2025/85-judicature-timeliness-legislation-amendment-act-2025.md#LMS1441753) of the Judicature (Timeliness) Legislation Amendment Act 2025 (2025 No 85).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM6951440"></a>
 
@@ -19863,6 +19841,32 @@ The court may make a search order under [rule 33.2](#DLM6953068) only if the cou
 
 </details>
 
+<a id="LMS1570027"></a>
+
+## Part 4 Provision relating to Judicature (Timeliness) Legislation Amendment Act 2025
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 4: inserted, on 1 February 2026, by [section 29](../../../act/public/2025/85-judicature-timeliness-legislation-amendment-act-2025.md#LMS1441754) of the Judicature (Timeliness) Legislation Amendment Act 2025 (2025 No 85).
+
+</details>
+
+<a id="LMS1570026"></a>
+
+#### 5 Continuation of rules relating to plainly abusive proceedings
+
+(1) This clause applies to a proceeding tendered for filing before the commencement date.
+
+(2) [Rules 2.1](#DLM6951229) and [5.35A to 5.35C](#DLM7438351), as in force immediately before the commencement date, continue to apply to the proceeding.
+
+(3) In this clause, **commencement date** means the date on which the [Judicature (Timeliness) Legislation Amendment Act 2025](../../../act/public/2025/85-judicature-timeliness-legislation-amendment-act-2025.md#LMS1441691) comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 5: inserted, on 1 February 2026, by [section 29](../../../act/public/2025/85-judicature-timeliness-legislation-amendment-act-2025.md#LMS1441754) of the Judicature (Timeliness) Legislation Amendment Act 2025 (2025 No 85).
+
+</details>
+
 <a id="DLM6953078"></a>
 
 ## Schedule 1 Forms
@@ -27757,6 +27761,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Judicature (Timeliness) Legislation Amendment Act 2025 (2025 No 85): Part 2 [subpart 3](../../../act/public/2025/85-judicature-timeliness-legislation-amendment-act-2025.md#LMS1441755)
 
 [High Court (Improved Access to Civil Justice) Amendment Rules 2025](../2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md#LMS1457786) (SL 2025/149)
 
