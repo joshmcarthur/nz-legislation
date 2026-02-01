@@ -9,9 +9,9 @@ assent: "2011-10-17"
 
 # Criminal Procedure Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/81-criminal-procedure-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/81/en/2025-12-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/81-criminal-procedure-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/81/en/2026-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 December 2025
+**Version as at:** 1 February 2026
 
 **Assent:** 17 October 2011
 
@@ -911,13 +911,15 @@ If the Registrar accepts a charging document for filing under [section 26](#DLM3
 
 - (a) [section 114(2)](#DLM3360201); and
 - (b) any order made under [section 72](../2016/49-district-court-act-2016.md#DLM6942365) of the District Court Act 2016 or under [section 157](#DLM3360268) of this Act; and
-- (c) [section 139](#DLM3360229).
+- (c) [section 139](#DLM3360229); and
+- (d) any direction made under [section 156A](#LMS1570721).
 
 <details><summary>Amendment history</summary>
 
 - Section 35(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 35(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 35(3)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 35(3)(d): inserted, on 1 February 2026, by [section 11](../2025/85-judicature-timeliness-legislation-amendment-act-2025.md#LMS1441728) of the Judicature (Timeliness) Legislation Amendment Act 2025 (2025 No 85).
 
 </details>
 
@@ -3465,6 +3467,36 @@ An order for a retrial under [section 151](#DLM3360243) or [154](#DLM3360264) ma
 (2) Subsection (1) overrides [sections 45 to 48](#DLM3360093) and any other enactment or rule of law.
 
 1961 No 43 [s 378F](../1961/43-crimes-act-1961.md#DLM1399249)
+
+### Management of pre-trial processes if defendant charged in respect of 2 or more offences in different District Court offices
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 February 2026, by [section 12](../2025/85-judicature-timeliness-legislation-amendment-act-2025.md#LMS1441731) of the Judicature (Timeliness) Legislation Amendment Act 2025 (2025 No 85).
+
+</details>
+
+<a id="LMS1570721"></a>
+
+#### 156A Pre-trial processes for 2 or more proceedings in different District Court offices may be managed in single office
+
+(1) This section applies if—
+
+- (a) a defendant is charged with 2 or more offences; and
+- (b) proceedings in respect of the offences have been commenced in 2 or more offices of the District Court.
+
+(2) A District Court Judge, on the Judge’s own initiative or on the application of the prosecutor or the defendant, may direct that the pre-trial processes in respect of some or all of the proceedings be managed in one of the offices of the District Court in which proceedings have been commenced.
+
+(3) A direction under subsection (2) may only be made if the Judge is satisfied that the management in 1 office of the District Court of the pre-trial processes for all of the proceedings subject to the direction would—
+
+- (a) ensure the just, timely, and efficient determination of all of the proceedings; and
+- (b) not be contrary to the interests of justice.
+
+<details><summary>Amendment history</summary>
+
+- Section 156A: inserted, on 1 February 2026, by [section 12](../2025/85-judicature-timeliness-legislation-amendment-act-2025.md#LMS1441731) of the Judicature (Timeliness) Legislation Amendment Act 2025 (2025 No 85).
+
+</details>
 
 ### Transfer of proceedings to court at different place
 
@@ -6587,6 +6619,32 @@ The Solicitor-General may, with the leave of the Supreme Court, refer a question
 
 ### Subpart 12 Further provisions
 
+### Court of Appeal Judge may remit first appeals to High Court
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 February 2026, by [section 13](../2025/85-judicature-timeliness-legislation-amendment-act-2025.md#LMS1441734) of the Judicature (Timeliness) Legislation Amendment Act 2025 (2025 No 85).
+
+</details>
+
+<a id="LMS1570735"></a>
+
+#### 319A Judge of Court of Appeal may remit first appeal, or application for leave to appeal to first appeal court, to High Court
+
+(1) This section applies to a first appeal or an application for leave to appeal made to the Court of Appeal as the first appeal court under this Part that is against a decision (including a ruling, conviction entered, or sentence imposed) of the District Court.
+
+(2) A Judge of the Court of Appeal, acting alone and on their own initiative, may, if they consider it appropriate, remit to the High Court for determination the first appeal or the application for leave to appeal.
+
+(3) If a matter is remitted to the High Court under subsection (2), the High Court is treated as the first appeal court for the purposes of the subpart of this Part to which the first appeal applies, with all necessary modifications.
+
+(4) No party may appeal against a decision under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 319A: inserted, on 1 February 2026, by [section 13](../2025/85-judicature-timeliness-legislation-amendment-act-2025.md#LMS1441734) of the Judicature (Timeliness) Legislation Amendment Act 2025 (2025 No 85).
+
+</details>
+
 ### Procedure for determining jurisdiction where appeals lie to different appeal courts
 
 <a id="DLM3360511"></a>
@@ -8678,6 +8736,46 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA clause 7: inserted, on 28 November 2023, by [section 31(2)(b)](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782088) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+
+</details>
+
+<a id="LMS1570750"></a>
+
+## Part 5 Provisions relating to Judicature (Timeliness) Legislation Amendment Act 2025
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 5: inserted, on 1 February 2026, by [section 14(a)](../2025/85-judicature-timeliness-legislation-amendment-act-2025.md#LMS1441735) of the Judicature (Timeliness) Legislation Amendment Act 2025 (2025 No 85).
+
+</details>
+
+<a id="LMS1570748"></a>
+
+#### 8 Interpretation
+
+In this Part, unless the context otherwise requires,—
+
+**amendment Act** means the [Judicature (Timeliness) Legislation Amendment Act 2025](../2025/85-judicature-timeliness-legislation-amendment-act-2025.md#LMS1441691)
+
+**commencement date** means the date on which the amendment Act comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 8: inserted, on 1 February 2026, by [section 14(a)](../2025/85-judicature-timeliness-legislation-amendment-act-2025.md#LMS1441735) of the Judicature (Timeliness) Legislation Amendment Act 2025 (2025 No 85).
+
+</details>
+
+<a id="LMS1570749"></a>
+
+#### 9 Amendment Act not to apply to existing proceedings
+
+(1) A direction under [section 156A](#LMS1570721) may not be made in respect of proceedings commenced before the commencement date.
+
+(2) [Section 319A](#LMS1570735) does not apply to appeals or applications for leave to appeal made to the Court of Appeal before the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 9: inserted, on 1 February 2026, by [section 14(a)](../2025/85-judicature-timeliness-legislation-amendment-act-2025.md#LMS1441735) of the Judicature (Timeliness) Legislation Amendment Act 2025 (2025 No 85).
 
 </details>
 
@@ -18144,6 +18242,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Judicature (Timeliness) Legislation Amendment Act 2025 (2025 No 85): Part 2 [subpart 1](../2025/85-judicature-timeliness-legislation-amendment-act-2025.md#LMS1441736)
 
 Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71): [section 17](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003105)
 
