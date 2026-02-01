@@ -9,9 +9,9 @@ assent: "2006-09-06"
 
 # KiwiSaver Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2025-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2026-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2025
+**Version as at:** 1 February 2026
 
 **Assent:** 6 September 2006
 
@@ -295,6 +295,8 @@ This Act is the KiwiSaver Act 2006.
 - (b) a QROPS:
 - (c) a superannuation scheme constituted outside New Zealand that is a qualifying recognised overseas pension scheme for the purposes of the Finance Act 2004 (UK)
 
+**rate reduction**, for a person, means a period on or after 1 April 2026 for which the deduction of contributions is to be made from their salary or wages at the rate set out in [section 64(1)(c)](#DLM379037) in accordance with [subpart 3B](#LMS1569998) of Part 3
+
 **register of managed investment schemes** means the register of managed investment schemes kept under [Schedule 2](../2013/69-financial-markets-conduct-act-2013.md#DLM4092497) of the Financial Markets Conduct Act 2013
 
 **restricted scheme** has the same meaning as in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013
@@ -414,6 +416,7 @@ This Act is the KiwiSaver Act 2006.
 - Section 4(1) **promoter**: repealed, on 1 December 2014, by [section 75(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) **QROPS**: inserted, on 1 April 2025, by [section 242(4)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS980706) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 4(1) **QROPS accumulation**: inserted, on 1 April 2025, by [section 242(5)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS980706) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section 4(1) **rate reduction**: inserted, on 1 February 2026, by [section 18](../2025/26-taxation-budget-measures-act-2025.md#LMS1441535) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
 - Section 4(1) **register of managed investment schemes**: inserted, on 1 December 2014, by [section 75(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) **registered superannuation scheme**: repealed, on 1 December 2014, by [section 75(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) **related company**: repealed, on 1 December 2014, by [section 75(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
@@ -843,6 +846,7 @@ An opt-out notice given in respect of one employment terminates the application 
 - (b) his or her tax file number; and
 - (c) whether or not he or she is already a member of a KiwiSaver scheme and, if that person is a member, must either—
   - (i) notify his or her employer of their KiwiSaver status; or
+  - (ia) give or show to his or her employer a copy of a notice given by the Commissioner under [section 101N](#LMS1569988) that grants a rate reduction that has not yet ended; or
   - (ii) give or show to his or her employer a copy of a notice given by the Commissioner under [section 105](#DLM379107) that grants a savings suspension that has not yet ended; or
   - (iii) give his or her employer a non-deduction notice.
 
@@ -856,6 +860,7 @@ An opt-out notice given in respect of one employment terminates the application 
 - Section 22(1)(a): replaced, on 1 April 2020, by [section 7](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS261273) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 22(1)(ab): inserted, on 1 April 2020, by [section 7](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS261273) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 22(1)(c)(i): replaced, on 1 April 2019, by [section 376(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175832) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 22(1)(c)(ia): inserted, on 1 February 2026, by [section 19](../2025/26-taxation-budget-measures-act-2025.md#LMS1441536) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
 - Section 22(1)(c)(ii): amended, on 1 April 2019, by [section 321](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55668) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 22(1)(c)(ii): amended (with effect on 1 July 2012), on 2 November 2012, by [section 229](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505235) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 22(1)(c)(iii): inserted (with effect on 1 July 2012), on 2 November 2012, by [section 229](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505235) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
@@ -1999,7 +2004,8 @@ An employer who makes a deduction under this subpart must specify the amount of 
   - (ii) [section 66A](#DLM1233453) applied in respect of the employee immediately before 1 April 2009; or
   - (iii) the employee is on a 2% contribution rate immediately before the first pay period that starts on or after 1 April 2013 because they chose 2% under subsection (2); or
 - (ab) 4% of the employee's gross salary or wages, if [section 60(1)(a)](#DLM379032), (b) or (c) first applied in respect of the employee before 1 April 2009 and the employee has not given his or her employer a notice under paragraph (b); or
-- (b) 8% of the employee’s gross salary or wages if the employee gives his or her employer a notice requiring contributions to be deducted at that rate.
+- (b) 8% of the employee’s gross salary or wages if the employee gives his or her employer a notice requiring contributions to be deducted at that rate; or
+- (c) 3% of the employee’s gross salary or wages if the payment of salary or wages is calculated on or after 1 April 2026 and the employee has a rate reduction under [subpart 3B](#LMS1569998).
 
 (2) Despite subsection (1), the employee may choose a contribution rate of 3%, 4%, 6%, 8%, or 10% of their gross salary or wages by giving notice of the rate they choose to—
 
@@ -2034,6 +2040,7 @@ An employer who makes a deduction under this subpart must specify the amount of 
 - Section 64(1)(a): amended, on 1 April 2013 (applying for payments of salary or wages for pay periods that start on or after that date), by [section 231(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986035) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 64(1)(a)(iii): inserted, on 1 April 2013 (applying for payments of salary or wages for pay periods that start on or after that date), by [section 231(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986035) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 64(1)(ab): inserted, on 1 April 2009, by [section 43(1)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764994) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section 64(1)(c): inserted, on 1 February 2026, by [section 20(3)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441537) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
 - Section 64(2): replaced, on 1 April 2022, by [section 20(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217733) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 64(2B): inserted, on 1 April 2022, by [section 20(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217733) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 64(2C): inserted, on 1 April 2022, by [section 20(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217733) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
@@ -3223,6 +3230,191 @@ For a payment of gross salary or wages to an employee, an employer does not have
 </details>
 
 *\[Repealed\]*
+
+<a id="LMS1569998"></a>
+
+### Subpart 3B Rate reduction
+
+<details><summary>Amendment history</summary>
+
+- Subpart 3B: inserted, on 1 February 2026, by [section 23](../2025/26-taxation-budget-measures-act-2025.md#LMS1441554) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
+
+</details>
+
+### Applications for rate reduction
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 February 2026, by [section 23](../2025/26-taxation-budget-measures-act-2025.md#LMS1441554) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
+
+</details>
+
+<a id="LMS1569986"></a>
+
+#### 101L How to apply for rate reduction
+
+(1) A person to whom [subpart 1](#DLM379030) of Part 3 applies may apply to the Commissioner for a rate reduction by any means that the Commissioner accepts.
+
+(2) The application must include the following:
+
+- (a) the person’s name and address; and
+- (b) the person’s tax file number; and
+- (c) the period for which the rate reduction is required; and
+- (d) any other information the Commissioner requires.
+
+(3) For the purposes of subsection (2)(c), the period for which the rate reduction is required must be no less than 92 days and no more than 1 year.
+
+<details><summary>Amendment history</summary>
+
+- Section 101L: inserted, on 1 February 2026, by [section 23](../2025/26-taxation-budget-measures-act-2025.md#LMS1441554) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
+
+</details>
+
+<a id="LMS1569987"></a>
+
+#### 101M Grant of rate reduction
+
+The Commissioner must grant a rate reduction for the period specified in the application if the application is made in accordance with [section 101L](#LMS1569986).
+
+<details><summary>Amendment history</summary>
+
+- Section 101M: inserted, on 1 February 2026, by [section 23](../2025/26-taxation-budget-measures-act-2025.md#LMS1441554) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
+
+</details>
+
+<a id="LMS1569988"></a>
+
+#### 101N Commissioner must give notice of grant of rate reduction
+
+The Commissioner must, as soon as practicable after granting a rate reduction, give notice—
+
+- (a) to the person who applied for the rate reduction—
+  - (i) that the rate reduction has been granted; and
+  - (ii) of the date on which the rate reduction will end; and
+- (b) to each employer for whom the rate reduction will apply—
+  - (i) that a rate reduction has been granted for the person; and
+  - (ii) that the employer must make deductions of contributions from the salary or wages of the person at the rate set out in [section 64(1)(c)](#DLM379037); and
+  - (iii) of the date on which the rate reduction will end.
+
+<details><summary>Amendment history</summary>
+
+- Section 101N: inserted, on 1 February 2026, by [section 23](../2025/26-taxation-budget-measures-act-2025.md#LMS1441554) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
+
+</details>
+
+<a id="LMS1569989"></a>
+
+#### 101O Deductions at specified rate
+
+If an employer is notified under [section 101N](#LMS1569988) for a person, the employer must make deductions of contributions from the salary or wages of the person at the rate set out in [section 64(1)(c)](#DLM379037) with effect from the next payment of salary or wages that the employer calculates.
+
+<details><summary>Amendment history</summary>
+
+- Section 101O: inserted, on 1 February 2026, by [section 23](../2025/26-taxation-budget-measures-act-2025.md#LMS1441554) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
+
+</details>
+
+### End of rate reduction
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 February 2026, by [section 23](../2025/26-taxation-budget-measures-act-2025.md#LMS1441554) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
+
+</details>
+
+<a id="LMS1569991"></a>
+
+#### 101P Commissioner must give notice before rate reduction ends
+
+Before a rate reduction ends, the Commissioner must give notice of the date it ends to the person granted the rate reduction.
+
+<details><summary>Amendment history</summary>
+
+- Section 101P: inserted, on 1 February 2026, by [section 23](../2025/26-taxation-budget-measures-act-2025.md#LMS1441554) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
+
+</details>
+
+<a id="LMS1569992"></a>
+
+#### 101Q Commissioner must give notice to employer of end of rate reduction
+
+The Commissioner must give notice to each affected employer known to the Commissioner, as soon as practicable after the end of a rate reduction,—
+
+- (a) of the date on which the rate reduction ended; and
+- (b) that the employer must cease making deductions of contributions from the salary or wages of the person at the rate set out in [section 64(1)(c)](#DLM379037).
+
+<details><summary>Amendment history</summary>
+
+- Section 101Q: inserted, on 1 February 2026, by [section 23](../2025/26-taxation-budget-measures-act-2025.md#LMS1441554) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
+
+</details>
+
+<a id="LMS1569993"></a>
+
+#### 101R Deductions at applicable rate
+
+(1) If an employer is notified under [section 101Q](#LMS1569992) about the end of a person’s rate reduction or under [section 101S](#LMS1569995) about the revocation of a person’s rate reduction, the employer must cease making deductions of contributions from the salary or wages of the person at the rate set out in [section 64(1)(c)](#DLM379037) and must start making deductions at the contribution rate that applies under section 64.
+
+(2) Subsection (1) applies with effect from the next payment of salary or wages that the employer calculates after the date on which the employer receives the notice referred to in that subsection.
+
+(3) This section is subject to any new rate reduction that is granted under this subpart.
+
+<details><summary>Amendment history</summary>
+
+- Section 101R: inserted, on 1 February 2026, by [section 23](../2025/26-taxation-budget-measures-act-2025.md#LMS1441554) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
+
+</details>
+
+### Revocations and refunds
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 February 2026, by [section 23](../2025/26-taxation-budget-measures-act-2025.md#LMS1441554) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
+
+</details>
+
+<a id="LMS1569995"></a>
+
+#### 101S Revocation of rate reduction
+
+(1) Subject to subsection (2), a person may at any time revoke their rate reduction for an employer by giving notice to the employer requiring the employer to cease making deductions of contributions from their salary or wages at the rate set out in [section 64(1)(c)](#DLM379037) and to start making deductions at the applicable contribution rate under section 64(1)(a), (ab), (b), or (2).
+
+(2) No rate reduction may be used for an employer for less than 92 days unless the employer agrees.
+
+<details><summary>Amendment history</summary>
+
+- Section 101S: inserted, on 1 February 2026, by [section 23](../2025/26-taxation-budget-measures-act-2025.md#LMS1441554) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
+
+</details>
+
+<a id="LMS1569997"></a>
+
+#### 101T Refund if person cannot comply
+
+(1) This section applies if a person—
+
+- (a) has a rate reduction that has not yet ended; and
+- (b) starts new employment but cannot comply with [section 22(1)(c)(ia)](#DLM378854).
+
+(2) The employer may, at any time after the person complies with [section 22(1)(c)(ia)](#DLM378854), refund to the person the amount determined under the following formula:
+
+contributions deducted − rate reduction amount.
+
+(3) The items in the formula are defined in subsections (4) and (5).
+
+(4) **Contributions deducted** is the total amount of contributions deducted by the employer from the person’s salary or wages at a contribution rate other than the rate set out in [section 64(1)(c)](#DLM379037).
+
+(5) **Rate reduction amount** is the amount the contributions deducted in subsection (4) would have totalled if the employer had deducted those contributions at the rate set out in [section 64(1)(c)](#DLM379037).
+
+(6) The Commissioner may refund the amount determined under subsection (2) to the person if the money is held by the Commissioner.
+
+(7) This section is subject to [section 91B](#LMS672908).
+
+<details><summary>Amendment history</summary>
+
+- Section 101T: inserted, on 1 February 2026, by [section 23](../2025/26-taxation-budget-measures-act-2025.md#LMS1441554) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
+
+</details>
 
 <a id="DLM379102"></a>
 
@@ -7356,6 +7548,18 @@ An employee member may, at any time, take a savings suspension in accordance wit
 
 - Schedule 1 clause 15 heading: replaced, on 1 April 2019, by [section 321](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55668) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Schedule 1 clause 15: amended, on 1 April 2019, by [section 321](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55668) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS1570031"></a>
+
+#### 15B Rate reduction
+
+An employee member may, at any time, take a rate reduction in accordance with [subpart 3B](#LMS1569998) of Part 3.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 15B: inserted, on 1 February 2026, by [section 26](../2025/26-taxation-budget-measures-act-2025.md#LMS1441559) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
 
 </details>
 
