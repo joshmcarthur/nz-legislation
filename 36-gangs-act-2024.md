@@ -9,9 +9,9 @@ assent: "2024-09-23"
 
 # Gangs Act 2024
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/36-gangs-act-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2024/36-gangs-act-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2024/36-gangs-act-2024.md) · [Official version](https://www.legislation.govt.nz/act/public/2024/36/en/2025-11-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/36-gangs-act-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2024/36-gangs-act-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2024/36-gangs-act-2024.md) · [Official version](https://www.legislation.govt.nz/act/public/2024/36/en/2026-02-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 November 2025
+**Version as at:** 2 February 2026
 
 **Assent:** 23 September 2024
 
@@ -771,6 +771,7 @@ There are no transitional, savings, or related provisions in this Act as enacted
 - (14) Hells Angels MC
 - (15) Highway 61 MC
 - (16) HTOWN07
+- (16A) Immortal Souls MC
 - (17) Killerbeez
 - (18) King Cobra
 - (19) Kuki Squad
@@ -782,7 +783,7 @@ There are no transitional, savings, or related provisions in this Act as enacted
 - (25) Outcasts MC
 - (26) Outlaws MC
 - (27) Rebels MC
-- (28) Road Knights MC
+- (28) *\[Repealed\]*
 - (29) Satans Slaves MC
 - (30) Stormtrooper
 - (31) Taupiri MC
@@ -795,6 +796,8 @@ There are no transitional, savings, or related provisions in this Act as enacted
 <details><summary>Amendment history</summary>
 
 - Schedule 2 item 4A: inserted, on 3 February 2025, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2024/270-gangs-identified-gangs-order-2024.md#LMS1016815) of the Gangs (Identified Gangs) Order 2024 (SL 2024/270).
+- Schedule 2 item 16A: inserted, on 2 February 2026, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2025/308-gangs-identified-gangs-order-2025.md#LMS1554336) of the Gangs (Identified Gangs) Order 2025 (SL 2025/308).
+- Schedule 2 item 28: repealed, on 2 February 2026, by [clause 4(2)](../../../secondary-legislation/pco-drafted/2025/308-gangs-identified-gangs-order-2025.md#LMS1554336) of the Gangs (Identified Gangs) Order 2025 (SL 2025/308).
 - Schedule 2 item 33A: inserted, on 3 February 2025, by [clause 4(2)](../../../secondary-legislation/pco-drafted/2024/270-gangs-identified-gangs-order-2024.md#LMS1016815) of the Gangs (Identified Gangs) Order 2024 (SL 2024/270).
 
 </details>
@@ -842,6 +845,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Gangs (Identified Gangs) Order 2025](../../../secondary-legislation/pco-drafted/2025/308-gangs-identified-gangs-order-2025.md#LMS1554329) (SL 2025/308)
 
 Parliament (Repeals and Amendments) Act 2025 (2025 No 63): [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868)
 
