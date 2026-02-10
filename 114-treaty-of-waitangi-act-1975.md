@@ -9,9 +9,9 @@ assent: "1975-10-10"
 
 # Treaty of Waitangi Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/114/en/2025-11-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/114/en/2026-02-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 November 2025
+**Version as at:** 10 February 2026
 
 **Assent:** 10 October 1975
 
@@ -1515,6 +1515,8 @@ Ngāti Awa Claims Settlement Act 2005, [section 15(3) and (4)](../2005/28-ngati-
 
 Ngāti Hauā Claims Settlement Act 2014, [section 15(4) and (5)](../2014/75-ngati-haua-claims-settlement-act-2014.md#DLM5658034)
 
+Ngāti Hāua Claims Settlement Act 2026, [section 16(4) and (5)](../2026/2-ngati-haua-claims-settlement-act-2026.md#LMS987828)
+
 Ngāti Hinerangi Claims Settlement Act 2021, [section 15(4) and (5)](../2021/11-ngati-hinerangi-claims-settlement-act-2021.md#LMS252222)
 
 Ngāti Kahungunu ki Wairarapa Tāmaki nui-a-Rua Claims Settlement Act 2022, [section 15(4) and (5)](../2022/78-ngati-kahungunu-ki-wairarapa-tamaki-nui-a-rua-claims-settlement-act-2022.md#LMS15100)
@@ -1619,6 +1621,7 @@ Whakatōhea Claims Settlement Act 2024, [section 15(4) to (6)](../2024/15-whakat
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3: amended, on 10 February 2026, by [section 17(2)](../2026/2-ngati-haua-claims-settlement-act-2026.md#LMS987830) of the Ngāti Hāua Claims Settlement Act 2026 (2026 No 2).
 - Schedule 3: amended, on 13 November 2025, by [section 16(2)](../2025/61-ngati-paoa-claims-settlement-act-2025.md#LMS797655) of the Ngāti Pāoa Claims Settlement Act 2025 (2025 No 61).
 - Schedule 3: amended, on 22 May 2025, by [section 15(2)](../2025/24-nga-hapu-o-ngati-ranginui-claims-settlement-act-2025.md#LMS950038) of the Ngā Hapū o Ngāti Ranginui Claims Settlement Act 2025 (2025 No 24).
 - Schedule 3: amended, on 13 March 2025, by [section 16(2)](../2025/5-te-korowai-o-wainuiarua-claims-settlement-act-2025.md#LMS890777) of the Te Korowai o Wainuiārua Claims Settlement Act 2025 (2025 No 5).
@@ -1699,6 +1702,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Ngāti Hāua Claims Settlement Act 2026 (2026 No 2): [section 17(2)](../2026/2-ngati-haua-claims-settlement-act-2026.md#LMS987830)
 
 Ngāti Pāoa Claims Settlement Act 2025 (2025 No 61): [section 16(2)](../2025/61-ngati-paoa-claims-settlement-act-2025.md#LMS797655)
 
