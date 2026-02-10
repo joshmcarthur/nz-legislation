@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2025-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2026-02-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 December 2025
+**Version as at:** 10 February 2026
 
 **Assent:** 22 July 1991
 
@@ -35947,6 +35947,8 @@ Where an esplanade strip is created for public recreational use, the instrument 
 
 [Ngāti Hauā Claims Settlement Act 2014](../2014/75-ngati-haua-claims-settlement-act-2014.md#DLM5657901)
 
+[Ngāti Hāua Claims Settlement Act 2026](../2026/2-ngati-haua-claims-settlement-act-2026.md#LMS987702)
+
 [Ngāti Hinerangi Claims Settlement Act 2021](../2021/11-ngati-hinerangi-claims-settlement-act-2021.md#LMS252107)
 
 [Ngāti Kahungunu ki Wairarapa Tāmaki nui-a-Rua Claims Settlement Act 2022](../2022/78-ngati-kahungunu-ki-wairarapa-tamaki-nui-a-rua-claims-settlement-act-2022.md#LMS14999)
@@ -36059,6 +36061,7 @@ Where an esplanade strip is created for public recreational use, the instrument 
 - Schedule 11 Ngāti Apa (North Island) Claims Settlement Act 2010: inserted, on 16 December 2010, by [section 41](../2010/129-ngati-apa-north-island-claims-settlement-act-2010.md#DLM2274922) of the Ngāti Apa (North Island) Claims Settlement Act 2010 (2010 No 129).
 - Schedule 11 Ngāti Awa Claims Settlement Act 2005: inserted, on 25 March 2005, by [section 58](../2005/28-ngati-awa-claims-settlement-act-2005.md#DLM339735) of the Ngāti Awa Claims Settlement Act 2005 (2005 No 28).
 - Schedule 11 Ngāti Hauā Claims Settlement Act 2014: inserted, on 16 December 2014, by [section 43(2)](../2014/75-ngati-haua-claims-settlement-act-2014.md#DLM5658092) of the Ngāti Hauā Claims Settlement Act 2014 (2014 No 75).
+- Schedule 11 Ngāti Hāua Claims Settlement Act 2026: inserted, on 10 February 2026, by [section 46(2)](../2026/2-ngati-haua-claims-settlement-act-2026.md#LMS987906) of the Ngāti Hāua Claims Settlement Act 2026 (2026 No 2).
 - Schedule 11 Ngāti Hinerangi Claims Settlement Act 2021: inserted, on 13 April 2021, by [section 47(2)](../2021/11-ngati-hinerangi-claims-settlement-act-2021.md#LMS252297) of the Ngāti Hinerangi Claims Settlement Act 2021 (2021 No 11).
 - Schedule 11 Ngāti Kahungunu ki Wairarapa Tāmaki nui-a-Rua Claims Settlement Act 2022: inserted, on 17 December 2022, by [section 39(2)](../2022/78-ngati-kahungunu-ki-wairarapa-tamaki-nui-a-rua-claims-settlement-act-2022.md#LMS15158) of the Ngāti Kahungunu ki Wairarapa Tāmaki nui-a-Rua Claims Settlement Act 2022 (2022 No 78).
 - Schedule 11 Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014: inserted, on 23 April 2014, by [section 55](../2014/20-ngati-koata-ngati-rarua-ngati-tama-ki-te-tau-ihu-and-te-atiawa-o-te-waka-a-maui.md#DLM5954900) of the Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014 (2014 No 20).
@@ -37909,6 +37912,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Ngāti Hāua Claims Settlement Act 2026 (2026 No 2): [section 46](../2026/2-ngati-haua-claims-settlement-act-2026.md#LMS987906)
 
 [Resource Management (Duration of Consents) Amendment Act 2025](../2025/77-resource-management-duration-of-consents-amendment-act-2025.md#LMS1556929) (2025 No 77)
 
