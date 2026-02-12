@@ -9,9 +9,9 @@ assent: "2006-03-20"
 
 # Lawyers and Conveyancers Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/1/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/1/en/2026-02-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 12 February 2026
 
 **Assent:** 20 March 2006
 
@@ -7719,102 +7719,85 @@ If any proceedings to which [section 353](#DLM367856) applies have not been dete
 
 #### 363 Continuation of Part 9 of Law Practitioners Act 1982
 
-Despite the repeal of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) by [section 349](#DLM367851), the provisions of [Part 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the Law Practitioners Act 1982 and of the [Solicitors' Guarantee Fund Rules 1936](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1936/60-solicitors-guarantee-fund-rules-1936.md) (SR 1936/60) are, subject to [sections 364 to 369](#DLM367869), to continue to be in force until [section 370](#DLM367875) comes into force.
+<details><summary>Amendment history</summary>
+
+- Section 363: repealed, on 12 February 2026, by [section 370(1)](#DLM367875).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM367869"></a>
 
 #### 364 Money payable into Solicitors' Fidelity Guarantee Fund
 
-For the purposes of [section 363](#DLM367868), [section 160](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the Law Practitioners Act 1982 must be read as if, for paragraphs (a) and (aa), there were substituted the following paragraphs:
+<details><summary>Amendment history</summary>
 
-> - (aa) all sums standing to the credit of the fund on the repeal of the Law Practitioners Act 1982 by section 349 of the Lawyers and Conveyancers Act 2006:
-> - (a) all sums paid to or on account of the fund by solicitors, either as annual contributions or as levies, in accordance with this Part of this Act:
+- Section 364: repealed, on 12 February 2026, by [section 370(1)](#DLM367875).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM367870"></a>
 
 #### 365 Claims in relation to Solicitors' Fidelity Guarantee Fund
 
-(1) No person has any claim against the Solicitors' Fidelity Guarantee Fund in relation to any theft committed on or after the date on which the repeal of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) takes effect.
+<details><summary>Amendment history</summary>
 
-(2) No person has any claim against the Solicitors' Fidelity Guarantee Fund in respect of any theft committed before the date on which the repeal of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) takes effect unless that person has, on or before the last date for submitting claims, given notice of the claim in writing to the Council of the New Zealand Law Society or to the Management Committee appointed under [Part 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the Law Practitioners Act 1982.
+- Section 365: repealed, on 12 February 2026, by [section 370(1)](#DLM367875).
 
-(3) The last date for submitting a claim is the last day of the period of 12 months beginning with the date on which a report under [section 367](#DLM367872) is submitted by the New Zealand Law Society to the Minister.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM367871"></a>
 
 #### 366 Public notice of last day for making claims
 
-(1) The New Zealand Law Society must give public notice of the last date for submitting any claim against the Solicitors' Fidelity Guarantee Fund in respect of any theft committed before the date on which the repeal of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) takes effect.
+<details><summary>Amendment history</summary>
 
-(2) The public notice under subsection (1) must be given at least twice before that last date, the first such notice being given not less than 3 months before that date and the second being given not more than 1 month and not less than 14 days before that date.
+- Section 366: repealed, on 12 February 2026, by [section 370(1)](#DLM367875).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM367872"></a>
 
 #### 367 Winding up of Solicitors' Fidelity Guarantee Fund
 
-(1) If the Council of the New Zealand Law Society or the Management Committee appointed under [Part 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the Law Practitioners Act 1982 forms the opinion that all claims against the Solicitors' Fidelity Guarantee Fund that it is aware of have been received and fully dealt with, it must submit a report to the Minister stating that opinion and outlining the reasons for that opinion.
-
-(2) If, in the period of 12 months beginning with the date on which the Council of the New Zealand Law Society or the Management Committee appointed under [Part 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the Law Practitioners Act 1982 submits a report under subsection (1), further claims against the Solicitors' Fidelity Guarantee Fund are submitted to the Council or the Committee, it must receive, and deal with, those claims.
-
-(3) After the expiration of the period of 12 months referred to in subsection (2), the Council of the New Zealand Law Society and the Management Committee appointed under [Part 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the Law Practitioners Act 1982 must decline to receive any further claims against the Solicitors' Fidelity Guarantee Fund.
-
-(4) If—
-
-- (a) no further claims against the Solicitor's Fidelity Guarantee Fund are received in the period referred to in subsection (2); or
-- (b) the Council of the New Zealand Law Society or the Management Committee appointed under [Part 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the Law Practitioners Act 1982 has fully dealt with any further claims against the Solicitor's Fidelity Guarantee Fund that were received in the period referred to in subsection (2),—
-
-the New Zealand Law Society must so inform the Minister and submit to the Minister its final report and final audited accounts in respect of the Fund.
-
-(5) The Minister may, on receiving that report and those accounts, recommend to the Governor-General the making of an Order in Council declaring that the Solicitors' Fidelity Guarantee Fund is deemed to be wound up.
-
-(6) An order under subsection (5) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
-
-**Example**
-
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
-
 <details><summary>Amendment history</summary>
 
-- Section 367(6): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 367: repealed, on 12 February 2026, by [section 370(1)](#DLM367875).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM367873"></a>
 
 #### 368 Completion of determination of claim
 
-(1) For the purposes of [section 367](#DLM367872), a claim is fully dealt with when—
+<details><summary>Amendment history</summary>
 
-- (a) the Council of the New Zealand Law Society or the Management Committee within the meaning of [Part 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the Law Practitioners Act 1982 has notified a claimant of its final determination in relation to the claim; and
-- (b) either—
-  - (i) the claimant does not, in the manner prescribed by subsection (2) or subsection (3), lodge an objection to the determination within 90 days after the date on which a copy of the determination is given to the claimant; or
-  - (ii) any objection lodged, in the manner prescribed by subsection (2) or subsection (3), is finally disposed of.
+- Section 368: repealed, on 12 February 2026, by [section 370(1)](#DLM367875).
 
-(2) If, before a copy of the determination is given to the claimant, the claimant has commenced proceedings against the New Zealand Law Society in relation to the claim, the claimant may,—
+</details>
 
-- (a) if the originating document in relation to the proceedings has been served on the New Zealand Law Society before the copy of the determination is given to the claimant, lodge an objection to the determination only by serving on the New Zealand Law Society a written notice stating that the claimant both objects to the determination and intends to proceed with the proceedings; or
-- (b) if the originating document in relation to the proceedings has not been served on the New Zealand Law Society before the copy of the determination is given to the claimant, lodge an objection to the determination only by serving that document on the New Zealand Law Society.
-
-(3) In any case to which subsection (2) does not apply, the claimant may lodge an objection to the determination only by commencing proceedings against the New Zealand Law Society in relation to the claim and serving a copy of the originating document in relation to those proceedings on that society.
-
-(4) If the claimant lodges, in accordance with subsection (2) or subsection (3), an objection to the determination, the determination is not to be treated as having been fully dealt with until the proceedings commenced by the claimant have been finally disposed of or discontinued.
+*\[Repealed\]*
 
 <a id="DLM367874"></a>
 
 #### 369 Application of Solicitors' Fidelity Guarantee Fund on winding up
 
-(1) From the commencement of the date on which the Solicitors' Fidelity Guarantee Fund is deemed to be wound up, any remaining assets of the fund cease to be held by the New Zealand Law Society in trust for the purposes appearing in [Part 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the Law Practitioners Act 1982 and must be applied by the New Zealand Law Society in accordance with subsection (2).
+<details><summary>Amendment history</summary>
 
-(2) The residue of the fund and any other money produced by the realisation of the other remaining assets of the fund must be applied as follows:
+- Section 369: repealed, on 12 February 2026, by [section 370(1)](#DLM367875).
 
-- (a) one-third must be paid into the Lawyers' Fidelity Fund to be held and applied as part of that fund:
-- (b) the other two-thirds must be held in trust by the New Zealand Law Society to be applied by that society in carrying out its functions under [section 66](#DLM365788) (representative functions).
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM367875"></a>
 
@@ -9776,5 +9759,7 @@ Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act
 Evidence Act 2006 (2006 No 69): [section 216](69-evidence-act-2006.md#DLM394552)
 
 Insolvency Act 2006 (2006 No 55): [section 445](55-insolvency-act-2006.md#DLM387857)
+
+Lawyers and Conveyancers Act 2006 (2006 No 1): [section 370](#DLM367875)
 
 Public Finance Act 1989 (1989 No 44): [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942)
