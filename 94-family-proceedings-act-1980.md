@@ -9,9 +9,9 @@ assent: "1981-01-21"
 
 # Family Proceedings Act 1980
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/94-family-proceedings-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/94-family-proceedings-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/94-family-proceedings-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/94/en/2025-10-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/94-family-proceedings-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/94-family-proceedings-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/94-family-proceedings-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/94/en/2026-02-17B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 October 2025
+**Version as at:** 17 February 2026
 
 **Assent:** 21 January 1981
 
@@ -4213,12 +4213,15 @@ In any proceedings under this Act (other than criminal proceedings), a court may
 
 (2) The District Court or the Family Court may, if it is satisfied that a person has persistently instituted vexatious proceedings under this Act or any former Act (whether against the same person or against different persons), after giving the first-mentioned person an opportunity of being heard, order that no proceedings under this Act, or no such proceedings of any specified kind or against any specified person, shall be commenced by the first-mentioned person without the leave of the court.
 
+(3) Nothing in this section limits [section 12B](161-family-courts-act-1980.md#LMS1573911) of the Family Court Act 1980 or [section 216A](../2016/49-district-court-act-2016.md#LMS1573725) of the District Court Act 2016.
+
 1968 No 62 s 113
 
 <details><summary>Amendment history</summary>
 
 - Section 163(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 163(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 163(3): inserted, on 17 February 2026, by [section 14](../2025/2-victims-of-family-violence-strengthening-legal-protections-legislation-act-2025.md#LMS883149) of the Victims of Family Violence (Strengthening Legal Protections) Legislation Act 2025 (2025 No 2).
 
 </details>
 
@@ -5161,6 +5164,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Victims of Family Violence (Strengthening Legal Protections) Legislation Act 2025 (2025 No 2): [section 14](../2025/2-victims-of-family-violence-strengthening-legal-protections-legislation-act-2025.md#LMS883149)
 
 [Family Proceedings (Dissolution of Marriage or Civil Union for Family Violence) Amendment Act 2024](../2024/42-family-proceedings-dissolution-of-marriage-or-civil-union-for-family-violence.md#LMS841527) (2024 No 42)
 
