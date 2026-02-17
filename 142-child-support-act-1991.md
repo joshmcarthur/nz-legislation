@@ -9,9 +9,9 @@ assent: "1991-12-18"
 
 # Child Support Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2025-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2026-02-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 March 2025
+**Version as at:** 17 February 2026
 
 **Assent:** 18 December 1991
 
@@ -9009,12 +9009,15 @@ In any proceedings under this Act (other than criminal proceedings), a court may
 
 (2) The Family Court or District Court may, if it is satisfied that a person has persistently instituted vexatious proceedings under this Act or any former Act (whether against the same person or against different persons), after giving the first-mentioned person an opportunity of being heard, order that no proceeding under this Act, or no such proceeding of any specified kind or against any specified person, shall be commenced by the first-mentioned person without the leave of the court.
 
+(3) Nothing in this section limits [section 12B](../1980/161-family-courts-act-1980.md#LMS1573911) of the Family Court Act 1980 or [section 216A](../2016/49-district-court-act-2016.md#LMS1573725) of the District Court Act 2016.
+
 1980 No 94 [s 163](../1980/94-family-proceedings-act-1980.md#DLM41846)
 
 <details><summary>Amendment history</summary>
 
 - Section 227(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 227(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 227(3): inserted, on 17 February 2026, by [section 16](../2025/2-victims-of-family-violence-strengthening-legal-protections-legislation-act-2025.md#LMS883152) of the Victims of Family Violence (Strengthening Legal Protections) Legislation Act 2025 (2025 No 2).
 
 </details>
 
@@ -11262,6 +11265,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9): [section 264](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS978265)
+
+Victims of Family Violence (Strengthening Legal Protections) Legislation Act 2025 (2025 No 2): Part 2 [subpart 2](../2025/2-victims-of-family-violence-strengthening-legal-protections-legislation-act-2025.md#LMS883153)
 
 Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11): [sections 173](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844419), [174](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844420)
 
