@@ -9,9 +9,9 @@ assent: "2004-11-21"
 
 # Care of Children Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/90-care-of-children-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/90-care-of-children-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/90-care-of-children-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/90/en/2023-10-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/90-care-of-children-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/90-care-of-children-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/90-care-of-children-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/90/en/2026-02-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 October 2023
+**Version as at:** 17 February 2026
 
 **Assent:** 21 November 2004
 
@@ -4080,7 +4080,12 @@ The court may dismiss proceedings before it under this Act if it is satisfied—
 - (a) proceedings under this Act of any kind:
 - (b) proceedings under this Act of any specified kind or in respect of any specified person or matter.
 
-(3) Nothing in this section limits [sections 166 to 169](../2016/48-senior-courts-act-2016.md#DLM5759526) of the Senior Courts Act 2016 (which empowers the High Court to make orders restricting the institution or continuation of vexatious proceedings).
+(3) Nothing in this section limits—
+
+- (a) [sections 166 to 169](../2016/48-senior-courts-act-2016.md#DLM5759526) of the Senior Courts Act 2016 (which empowers the High Court to make orders restricting the institution or continuation of vexatious proceedings); or
+- (b) [section 12B](../1980/161-family-courts-act-1980.md#LMS1573911) of the Family Court Act 1980 (which empowers the Family Court to make orders restricting the commencement or continuation of proceedings under specified Acts where there has been litigant abuse); or
+- (c) [section 216A](../2016/49-district-court-act-2016.md#LMS1573725) of the District Court Act 2016 (which empowers the District Court to make orders restricting the commencement or continuation of proceedings under specified Acts where there has been litigant abuse); or
+- (d) [section 169A](../2016/48-senior-courts-act-2016.md#LMS1573769) of the Senior Courts Act 2016 (which empower the High Court, the Court of Appeal, and the Supreme Court to make orders restricting the commencement or continuation of proceedings under specified Acts where there has been litigant abuse).
 
 1980 No 94 [s 163](../1980/94-family-proceedings-act-1980.md#DLM41846); 1989 No 24 [s 207](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM151672)
 
@@ -4089,7 +4094,7 @@ The court may dismiss proceedings before it under this Act if it is satisfied—
 - Section 141 heading: amended, on 31 March 2014, by [section 34](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897382) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
 - Section 141(1): amended, on 6 October 2023, by [section 32(1)](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716063) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
 - Section 141(2): replaced, on 6 October 2023, by [section 32(2)](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716063) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
-- Section 141(3): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Section 141(3): replaced, on 17 February 2026, by [section 18](../2025/2-victims-of-family-violence-strengthening-legal-protections-legislation-act-2025.md#LMS960186) of the Victims of Family Violence (Strengthening Legal Protections) Legislation Act 2025 (2025 No 2).
 
 </details>
 
@@ -5197,6 +5202,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Victims of Family Violence (Strengthening Legal Protections) Legislation Act 2025 (2025 No 2): Part 2 [subpart 3](../2025/2-victims-of-family-violence-strengthening-legal-protections-legislation-act-2025.md#LMS883156)
 
 Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25): Part 2 [subpart 2](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716064)
 
