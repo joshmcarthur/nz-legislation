@@ -9,9 +9,9 @@ assent: "1966-10-13"
 
 # Anzac Day Act 1966
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/44-anzac-day-act-1966.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1966/44-anzac-day-act-1966.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1966/44-anzac-day-act-1966.md) · [Official version](https://www.legislation.govt.nz/act/public/1966/44/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/44-anzac-day-act-1966.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1966/44-anzac-day-act-1966.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1966/44-anzac-day-act-1966.md) · [Official version](https://www.legislation.govt.nz/act/public/1966/44/en/2026-02-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 21 February 2026
 
 **Assent:** 14 October 1966
 
@@ -33,36 +33,15 @@ This Act may be cited as the Anzac Day Act 1966.
 
 <a id="DLM379811"></a>
 
-#### 2 Anzac Day to be a day of commemoration
+#### 2 Anzac Day to be day of commemoration
 
-(1) In commemoration of the part taken by New Zealand servicemen and servicewomen in—
+(1) In commemoration of the contribution of all those who have served New Zealand in time of war and in warlike conflicts (including those who died), and of all those who have died in New Zealand military service, or whose death was connected with New Zealand military service, at any other time, 25 April in each year (being the anniversary of the first landing of troops from New Zealand, Australia, and other allied forces on Gallipoli) is to be known as Anzac Day, and is to be a day of commemoration.
 
-- (a) the First and Second World Wars; and
-- (b) the South African War; and
-- (c) the Korean War; and
-- (d) the war in Malaya/Borneo; and
-- (e) the war in South Vietnam—
-
-and in memory of those who at any time have given their lives for New Zealand and the British Empire or Commonwealth of Nations, 25 April in each year (being the anniversary of the first landing of troops from the United Kingdom, Australia, and New Zealand on Gallipoli) shall be known as Anzac Day, and shall be a day of commemoration.
-
-(2) The Governor-General may from time to time, by Order in Council, amend subsection (1) by adding to the list of conflicts referred to in that subsection.
-
-(3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
-
-**Example**
-
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+(2) In this section, a person serves in a **warlike conflict** if they serve in response to an armed conflict that has occurred, is occurring, or may occur or recur.
 
 <details><summary>Amendment history</summary>
 
-- Section 2: substituted, on 2 September 1996, by section 2 of the Anzac Day Amendment Act 1996 (1996 No 107).
-- Section 2(3): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 2: replaced, on 21 February 2026, by [section 4](../2026/3-anzac-day-amendment-act-2026.md#LMS1032006) of the Anzac Day Amendment Act 2026 (2026 No 3).
 
 </details>
 
@@ -144,12 +123,10 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
+[Anzac Day Amendment Act 2026](../2026/3-anzac-day-amendment-act-2026.md#LMS1031997) (2026 No 3)
 
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 6](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929203)
 
 Holidays Act 2003 (2003 No 129): [section 91(1)](../2003/129-holidays-act-2003.md#DLM237502)
-
-Anzac Day Amendment Act 1996 (1996 No 107)
 
 Shop Trading Hours Act Repeal Act 1990 (1990 No 57): [section 6(2)](../1990/57-shop-trading-hours-act-repeal-act-1990.md#DLM212369)
