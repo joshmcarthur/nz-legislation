@@ -9,9 +9,9 @@ assent: "2000-08-19"
 
 # Employment Relations Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2025-11-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2026-02-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 November 2025
+**Version as at:** 21 February 2026
 
 **Assent:** 19 August 2000
 
@@ -205,6 +205,8 @@ In this Act, unless the context otherwise requires,—
 
 **agreed hours of work** means the hours of work specified in accordance with [section 67C(1)](#DLM6803000)
 
+**annual remuneration**, in relation to an employee, has the meaning given to it by [section 67I(4)](#LMS1575784)
+
 **applicable collective agreement** means the collective agreement that is binding on the relevant union and employer, at the relevant point in time in relation to an employee of the employer who is a member of the union
 
 **Authority** means the Employment Relations Authority established by [section 156](#DLM60932)
@@ -333,6 +335,8 @@ In this Act, unless the context otherwise requires,—
 - (a) in [sections 223A](#DLM3642204) and [223B](#DLM3642205), means the Acts specified in [section 223(1)](#DLM61444), except [section 69LA](#DLM6405924) of this Act:
 - (b) in [sections 223D to 223F](#DLM3641367), means the Acts specified in [section 223(1)](#DLM61444), except [Part 5](#DLM58658) and [section 69LA](#DLM6405924) of this Act
 
+**specified remuneration threshold** has the meaning given to it by [section 113B](#LMS1576386)
+
 **strike** has the meaning given to it by [section 81](#DLM59966)
 
 **union** means a union registered under [Part 4](#DLM58631)
@@ -350,6 +354,7 @@ In this Act, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 5 **agreed hours of work**: inserted, on 1 April 2016, by [section 6(1)](../2016/9-employment-relations-amendment-act-2016.md#DLM6774114) of the Employment Relations Amendment Act 2016 (2016 No 9).
+- Section 5 **annual remuneration**: inserted, on 21 February 2026, by [section 9](../2026/4-employment-relations-amendment-act-2026.md#LMS1426101) of the Employment Relations Amendment Act 2026 (2026 No 4).
 - Section 5 **controlling third party**: inserted, on 27 June 2020, by [section 4](../2019/36-employment-relations-triangular-employment-amendment-act-2019.md#DLM4427108) of the Employment Relations (Triangular Employment) Amendment Act 2019 (2019 No 36).
 - Section 5 **coverage clause** paragraph (a): substituted, on 1 December 2004, by [section 7(1)](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM315920) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
 - Section 5 **dwellinghouse**: substituted, on 1 December 2004, by [section 7(2)](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM315920) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
@@ -365,6 +370,7 @@ In this Act, unless the context otherwise requires,—
 - Section 5 **minimum entitlements**: repealed, on 1 April 2016, by [section 6(2)](../2016/9-employment-relations-amendment-act-2016.md#DLM6774114) of the Employment Relations Amendment Act 2016 (2016 No 9).
 - Section 5 **reinstatement**: inserted, on 12 December 2018, by [section 46](../2018/53-employment-relations-amendment-act-2018.md#LMS8203) of the Employment Relations Amendment Act 2018 (2018 No 53).
 - Section 5 **relevant Acts**: replaced, on 6 March 2015, by [section 5](../2014/61-employment-relations-amendment-act-2014.md#DLM5160214) of the Employment Relations Amendment Act 2014 (2014 No 61).
+- Section 5 **specified remuneration threshold**: inserted, on 21 February 2026, by [section 9](../2026/4-employment-relations-amendment-act-2026.md#LMS1426101) of the Employment Relations Amendment Act 2026 (2026 No 4).
 - Section 5 **wages**: inserted, on 12 December 2018, by [section 4](../2018/53-employment-relations-amendment-act-2018.md#LMS73231) of the Employment Relations Amendment Act 2018 (2018 No 53).
 
 </details>
@@ -393,7 +399,8 @@ In this Act, unless the context otherwise requires,—
   - (ii) a person intending to work; but
 - (c) excludes a volunteer who—
   - (i) does not expect to be rewarded for work to be performed as a volunteer; and
-  - (ii) receives no reward for work performed as a volunteer.
+  - (ii) receives no reward for work performed as a volunteer; and
+- (d) excludes a specified contractor.
 - (d) *\[Repealed\]*
 
 (1A) *\[Repealed\]*
@@ -421,15 +428,34 @@ In this Act, unless the context otherwise requires,—
   - (ii) has consented in writing to another person applying for the order; and
 - (b) the other person who is alleged to be the employer of the person is a party to the application or has an opportunity to be heard on the application.
 
+(7) In this section, **specified contractor** means a person (**person A**) who has entered into an arrangement with another person (**person B**) under which person A either performs work for person B or performs work for a third party that is facilitated by person B, and—
+
+- (a) that arrangement includes a written agreement that specifies that person A—
+  - (i) is an independent contractor; or
+  - (ii) is not an employee; and
+- (b) person A is not restricted from performing work for any other person, except while performing work for person B or facilitated by person B; and
+- (c) either—
+  - (i) person A is not required to perform, or be available to perform, work for person B or facilitated by person B at a specified time or on a specified day or for a minimum period; or
+  - (ii) person A is allowed to subcontract the work for person B or facilitated by person B to another person (**person C**) and person B—
+    - (A) does not require person C to undergo vetting before being subcontracted by person A; or
+    - (B) requires person C to undergo vetting before being subcontracted by person A, but only to ensure compliance with any relevant statutory requirements, or, if justified by the nature of the work, to check for a relevant qualification or criminal record, or both (as the case may be); and
+- (d) the arrangement may not be terminated for the reason that person A declines any work offered to them by person B (whether for or facilitated by person B) that is additional to the work that person A agreed to perform under the arrangement; and
+- (e) person A had a reasonable opportunity to seek independent advice before entering into the arrangement.
+
 (7) *\[Repealed\]*
+
+(8) Person A is not restricted from performing work for any other person under subsection (7)(b) if the hours of work for person B or facilitated by person B are such that they have the effect of restricting person A’s ability to perform work for any other person.
 
 <details><summary>Amendment history</summary>
 
+- Section 6(1)(d): inserted, on 21 February 2026, by [section 4(1)](../2026/4-employment-relations-amendment-act-2026.md#LMS1034736) of the Employment Relations Amendment Act 2026 (2026 No 4).
 - Section 6(1)(d): repealed, on 30 December 2022, by [section 101(1)](../2022/52-screen-industry-workers-act-2022.md#LMS239080) of the Screen Industry Workers Act 2022 (2022 No 52).
 - Section 6(1A): repealed, on 30 December 2022, by [section 101(1)](../2022/52-screen-industry-workers-act-2022.md#LMS239080) of the Screen Industry Workers Act 2022 (2022 No 52).
 - Section 6(4): amended, on 16 November 2009, by [section 173](../2008/66-real-estate-agents-act-2008.md#DLM1152186) of the Real Estate Agents Act 2008 (2008 No 66).
 - Section 6(4A): inserted, on 30 December 2022, by [section 101(2)](../2022/52-screen-industry-workers-act-2022.md#LMS239080) of the Screen Industry Workers Act 2022 (2022 No 52).
+- Section 6(7): inserted, on 21 February 2026, by [section 4(2)](../2026/4-employment-relations-amendment-act-2026.md#LMS1034736) of the Employment Relations Amendment Act 2026 (2026 No 4).
 - Section 6(7): repealed, on 30 December 2022, by [section 101(3)](../2022/52-screen-industry-workers-act-2022.md#LMS239080) of the Screen Industry Workers Act 2022 (2022 No 52).
+- Section 6(8): inserted, on 21 February 2026, by [section 4(2)](../2026/4-employment-relations-amendment-act-2026.md#LMS1034736) of the Employment Relations Amendment Act 2026 (2026 No 4).
 
 </details>
 
@@ -940,7 +966,7 @@ Every person commits an offence and is liable on conviction by the court to a fi
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 6 May 2019, by [section 11](../2018/53-employment-relations-amendment-act-2018.md#LMS73151) of the Employment Relations Amendment Act 2018 (2018 No 53).
+- Heading: repealed, on 21 February 2026, by [section 12](../2026/4-employment-relations-amendment-act-2026.md#LMS1093530) of the Employment Relations Amendment Act 2026 (2026 No 4).
 
 </details>
 
@@ -948,36 +974,13 @@ Every person commits an offence and is liable on conviction by the court to a fi
 
 #### 30A Union may provide employer with information about role and functions of union to pass on to prospective employees
 
-(1) A union that is a party to a collective agreement may, at any time, request an employer that is a party to the agreement to provide certain specified information about the role and functions of the union to prospective employees under [section 63B(3)(b)](#LMS195979).
-
-(2) The union must—
-
-- (a) specify the information that the union requests the employer to provide to prospective employees; and
-- (b) specify the form in which the union requests the employer to provide the information to prospective employees; and
-- (c) provide the information to the employer in the specified form.
-
-(3) The employer or a representative of the employer may refuse to comply with the request only if—
-
-- (a) the information is confidential; or
-- (b) the information—
-  - (i) is about the employer; and
-  - (ii) would, or is likely to, mislead or deceive the prospective employee; and
-  - (iii) would significantly undermine bargaining between the employer and the prospective employee.
-
-(4) An employer who agrees to comply with the request must provide the information to prospective employees under [section 63B(3)(b)](#LMS195979) in the specified form.
-
-(5) An employer must be treated as having agreed to comply with the request if the employer or a representative of the employer does not respond to the request within 15 working days.
-
-(6) If the union requests under subsection (2)(b) that the employer provide hard copies of the information to prospective employees,—
-
-- (a) the union must supply to the employer any hard copies of the information that the employer is requested to provide to prospective employees; and
-- (b) the employer must notify the union in writing when the employer requires further hard copies of the information to comply with the request.
-
 <details><summary>Amendment history</summary>
 
-- Section 30A: inserted, on 6 May 2019, by [section 11](../2018/53-employment-relations-amendment-act-2018.md#LMS73151) of the Employment Relations Amendment Act 2018 (2018 No 53).
+- Section 30A: repealed, on 21 February 2026, by [section 12](../2026/4-employment-relations-amendment-act-2026.md#LMS1093530) of the Employment Relations Amendment Act 2026 (2026 No 4).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM58658"></a>
 
@@ -2081,20 +2084,32 @@ The object of this Part is—
 
 (2) For the purposes of subsection (1)(a), a collective agreement that includes a coverage clause referring to named employees, or the work done by named employees, to whom the collective agreement applies must be treated as covering the work or type of work done by the named employees (whether done by those employees or any other employees).
 
-(3) For the first 30 days after the new employee commences employment with the employer, the employee's terms and conditions of employment comprise—
+(3) At the time when the employee enters into an individual employment agreement with an employer, the employer must—
 
-- (a) the terms and conditions in the collective agreement that would bind the employee if the employee were a member of the union (other than any bargaining fee payable under [Part 6B](#DLM59913)); and
-- (b) any additional terms and conditions mutually agreed to by the employee and employer that are no less favourable to the employee than the terms and conditions in the collective agreement.
+- (a) inform the employee—
+  - (i) that the collective agreement exists and covers work to be done by the employee; and
+  - (ii) that the employee may join the union that is a party to the collective agreement; and
+  - (iii) about how to contact the union; and
+  - (iv) that, if the employee joins the union, the employee will be bound by the collective agreement; and
+- (b) give the employee a copy of the collective agreement; and
+- (c) if the employee agrees, inform the union as soon as practicable that the employee has entered into an individual employment agreement with the employer.
 
-(4) If the work to be done by the new employee is covered by more than 1 collective agreement, subsection (3)(a) applies to the collective agreement that binds the greatest number of the employer's employees in relation to the work the employee will be performing.
+(4) If the work to be done by the employee is covered by more than 1 collective agreement, the employer must—
 
-(5) No term or condition of employment may be expressed to alter automatically after the 30-day period in a way that makes it less favourable to the employee than the collective agreement.
+- (a) comply with subsection (3) in relation to the collective agreement that binds more of the employer’s employees in relation to the work that the new employee will be performing than any of the other collective agreements; and
+- (b) inform the employee of the existence of the other agreement or agreements.
 
-(6) For an employee who holds a minimum wage exemption permit under [section 8](../1983/115-minimum-wage-act-1983.md#DLM74421) of the Minimum Wage Act 1983, the terms and conditions under subsection (3) are subject to the terms of the permit relating to the wages to be paid.
+(5) An employer who fails to comply with this section is liable to a penalty imposed by the Authority.
+
+(6) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 62: replaced, on 6 May 2019, by [section 22](../2018/53-employment-relations-amendment-act-2018.md#LMS8147) of the Employment Relations Amendment Act 2018 (2018 No 53).
+- Section 62(3): replaced, on 21 February 2026, by [section 13(1)](../2026/4-employment-relations-amendment-act-2026.md#LMS1087264) of the Employment Relations Amendment Act 2026 (2026 No 4).
+- Section 62(4): replaced, on 21 February 2026, by [section 13(1)](../2026/4-employment-relations-amendment-act-2026.md#LMS1087264) of the Employment Relations Amendment Act 2026 (2026 No 4).
+- Section 62(5): replaced, on 21 February 2026, by [section 13(1)](../2026/4-employment-relations-amendment-act-2026.md#LMS1087264) of the Employment Relations Amendment Act 2026 (2026 No 4).
+- Section 62(6): repealed, on 21 February 2026, by [section 13(2)](../2026/4-employment-relations-amendment-act-2026.md#LMS1087264) of the Employment Relations Amendment Act 2026 (2026 No 4).
 
 </details>
 
@@ -2102,59 +2117,25 @@ The object of this Part is—
 
 #### 62A Employer must share new employee information with union unless employee objects
 
-(1) This section applies to an employer who enters into an individual employment agreement with a new employee under [section 62](#DLM59143).
-
-(2) The employer must, within 10 days after the employee commences employment with the employer, provide the employee with a form approved by the chief executive under [section 237AA](#DLM6408481) that the employee may complete and return in accordance with subsection (4) for the purposes of—
-
-- (a) notifying the employer whether the employee intends to join a union (or a particular union):
-- (b) objecting to the employer providing information about the employee to,—
-  - (i) if the employee does not intend to join a union, any union; or
-  - (ii) if the employee intends to join a particular union, any other union.
-
-(3) The form must be accompanied by a notice that—
-
-- (a) specifies the period during which the employee may complete and return the form, which is the period described in subsection (4); and
-- (b) explains that, unless the employee objects in accordance with this section, the employer will provide the following information to each union that is a party to a collective agreement that covers the work to be done by the employee:
-  - (i) the name of the employee:
-  - (ii) whether the employee has, during the period,—
-    - (A) notified the employer that the employee intends to join the union; or
-    - (B) notified the employer that the employee does not intend to join the union; or
-    - (C) not completed and returned the form.
-
-(4) The employee may complete and return the form during the period that—
-
-- (a) starts when the employee receives the form; and
-- (b) ends 30 days after the employee commences employment with the employer.
-
-(5) The employer must, within 10 working days of the expiry of the period described in subsection (4), provide the following to each union that is a party to a collective agreement that covers the work to be done by the employee (unless the employee has objected in accordance with this section):
-
-- (a) the name of the employee:
-- (b) if the employee completes and returns a form in accordance with this section, the completed form:
-- (c) if the employee does not complete and return the form in accordance with this section, notice that the employee did not complete and return the form.
-
-(6) Nothing in this section limits or affects the right of an employee to become, or not to become, a member of a union or a particular union at any time.
-
-(7) An employer who fails to comply with this section is liable to a penalty imposed by the Authority.
-
 <details><summary>Amendment history</summary>
 
-- Section 62A: inserted, on 6 May 2019, by [section 22](../2018/53-employment-relations-amendment-act-2018.md#LMS8147) of the Employment Relations Amendment Act 2018 (2018 No 53).
+- Section 62A: repealed, on 21 February 2026, by [section 14](../2026/4-employment-relations-amendment-act-2026.md#LMS1097248) of the Employment Relations Amendment Act 2026 (2026 No 4).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS195873"></a>
 
 #### 63 Terms and conditions of employment of employee who is not member of union after expiry of 30-day period
 
-(1) This section applies after the expiry of the 30-day period described in [section 62(3)](#DLM59143) to an employee who is not a member of a union that is a party to a collective agreement that covers the work done by the employee.
-
-(2) The employee and the employee’s employer may, by mutual agreement, vary the individual employment agreement entered into under [section 62](#DLM59143) as they think fit.
-
 <details><summary>Amendment history</summary>
 
-- Section 63: inserted, on 6 May 2019, by [section 22](../2018/53-employment-relations-amendment-act-2018.md#LMS8147) of the Employment Relations Amendment Act 2018 (2018 No 53).
+- Section 63: repealed, on 21 February 2026, by [section 15](../2026/4-employment-relations-amendment-act-2026.md#LMS1092409) of the Employment Relations Amendment Act 2026 (2026 No 4).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM59147"></a>
 
@@ -2186,9 +2167,9 @@ The object of this Part is—
 - (b) under [section 61(2)](#DLM59142), in relation to—
   - (i) additional terms and conditions to the collective agreement on which the individual employment agreement is based; and
   - (ii) variations to the individual employment agreement in subparagraph (i):
-- (c) under [section 62(3)](#DLM59143), in relation to additional terms and conditions for the first 30 days of an employee’s employment:
 - (c) *\[Repealed\]*
-- (d) under [section 63(2)](#LMS195873), in relation to variations to terms and conditions of an individual employment agreement after the 30-day period:
+- (c) *\[Repealed\]*
+- (d) *\[Repealed\]*
 - (d) *\[Repealed\]*
 - (e) in relation to the terms and conditions of an individual employment agreement (including any variations to that agreement) for an employee if no collective agreement covers the work done, or to be done, by the employee:
 - (f) where a fixed term of employment, or probationary or trial period of employment, is proposed:
@@ -2217,9 +2198,9 @@ The object of this Part is—
 <details><summary>Amendment history</summary>
 
 - Section 63A: inserted, on 1 December 2004, by [section 23](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM315959) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
-- Section 63A(1)(c): inserted, on 6 May 2019, by [section 23(1)](../2018/53-employment-relations-amendment-act-2018.md#LMS8148) of the Employment Relations Amendment Act 2018 (2018 No 53).
+- Section 63A(1)(c): repealed, on 21 February 2026, by [section 16](../2026/4-employment-relations-amendment-act-2026.md#LMS1444304) of the Employment Relations Amendment Act 2026 (2026 No 4).
 - Section 63A(1)(c): repealed, on 6 March 2015, by [section 19(1)](../2014/61-employment-relations-amendment-act-2014.md#DLM5160236) of the Employment Relations Amendment Act 2014 (2014 No 61).
-- Section 63A(1)(d): inserted, on 6 May 2019, by [section 23(1)](../2018/53-employment-relations-amendment-act-2018.md#LMS8148) of the Employment Relations Amendment Act 2018 (2018 No 53).
+- Section 63A(1)(d): repealed, on 21 February 2026, by [section 16](../2026/4-employment-relations-amendment-act-2026.md#LMS1444304) of the Employment Relations Amendment Act 2026 (2026 No 4).
 - Section 63A(1)(d): repealed, on 6 March 2015, by [section 19(1)](../2014/61-employment-relations-amendment-act-2014.md#DLM5160236) of the Employment Relations Amendment Act 2014 (2014 No 61).
 - Section 63A(1)(e): replaced, on 6 May 2019, by [section 23(2)](../2018/53-employment-relations-amendment-act-2018.md#LMS8148) of the Employment Relations Amendment Act 2018 (2018 No 53).
 - Section 63A(1)(g): amended, on 6 March 2015, by [section 19(3)](../2014/61-employment-relations-amendment-act-2014.md#DLM5160236) of the Employment Relations Amendment Act 2014 (2014 No 61).
@@ -2235,30 +2216,13 @@ The object of this Part is—
 
 #### 63B Additional employer obligations when bargaining for terms and conditions of employment under section 62
 
-(1) This section applies to an employer who is bargaining with a prospective employee for terms and conditions of employment for the first 30 days of an individual employment agreement under [section 62(3)](#DLM59143).
-
-(2) The employer must, in addition to doing the things described in [section 63A(2)](#DLM59152), inform the prospective employee—
-
-- (a) that a collective agreement exists and covers work to be done by the prospective employee; and
-- (b) that the prospective employee may join a union that is a party to the collective agreement; and
-- (c) how to contact the union; and
-- (d) that, if the prospective employee joins the union, the prospective employee will be bound by the collective agreement; and
-- (e) that, if the prospective employee enters into an individual employment agreement with the employer, the prospective employee's terms and conditions of employment will, during the first 30 days of the prospective employee's employment, comprise—
-  - (i) the terms and conditions in the collective agreement that would bind the prospective employee if the prospective employee were a member of the union; and
-  - (ii) any additional terms and conditions mutually agreed to by the prospective employee and employer that are no less favourable to the employee than the terms and conditions in the collective agreement.
-
-(3) The employer must also provide to the prospective employee—
-
-- (a) a copy of the collective agreement; and
-- (b) any information about the role and functions of the union that the employer is required to provide to prospective employees in accordance with a request by a union under [section 30A](#LMS195842).
-
-(4) An employer who fails to comply with this section is liable to a penalty imposed by the Authority.
-
 <details><summary>Amendment history</summary>
 
-- Section 63B: inserted, on 6 May 2019, by [section 24](../2018/53-employment-relations-amendment-act-2018.md#LMS71070) of the Employment Relations Amendment Act 2018 (2018 No 53).
+- Section 63B: repealed, on 21 February 2026, by [section 17](../2026/4-employment-relations-amendment-act-2026.md#LMS1092614) of the Employment Relations Amendment Act 2026 (2026 No 4).
 
 </details>
+
+*\[Repealed\]*
 
 ### Individual employment agreements
 
@@ -2465,23 +2429,29 @@ The object of this Part is—
 
 (1) This section applies if an employer terminates an employment agreement containing a trial provision under [section 67A](#DLM1867204) by giving the employee notice of the termination before the end of the trial period, whether the termination takes effect before, at, or after the end of the trial period.
 
-(2) An employee whose employment agreement is terminated in accordance with subsection (1) may not bring a personal grievance or legal proceedings in respect of the dismissal.
+(2) An employee whose employment agreement is terminated in accordance with subsection (1) may not bring a personal grievance or legal proceedings in respect of the dismissal, including—
 
-(3) Neither this section nor a trial provision prevents an employee from bringing a personal grievance or legal proceedings on any of the grounds specified in [section 103(1)(b) to (k)](#DLM60322).
+- (a) a personal grievance on the ground specified in [section 103(1)(a)](#DLM60322):
+- (b) a personal grievance on the ground specified in [section 103(1)(b)](#DLM60322) if the ground relates to the dismissal.
+
+(3) Neither this section nor a trial provision prevents an employee from bringing a personal grievance or legal proceedings—
+
+- (a) on the ground specified in [section 103(1)(b)](#DLM60322) if the ground does not relate to the dismissal:
+- (b) on any of the grounds specified in [section 103(1)(c) to (k)](#DLM60322).
 
 (4) An employee whose employment agreement contains a trial provision is, in all other respects (including access to mediation services), to be treated no differently from an employee whose employment agreement contains no trial provision or contains a trial provision that has ceased to have effect.
 
 (5) Subsection (4) applies subject to the following provisions:
 
-- (a) in observing the obligation in [section 4](#DLM58328) of dealing in good faith with the employee, the employer is not required to comply with section 4(1A)(c) in making a decision whether to terminate an employment agreement under this section; and
+- (a) in observing the obligation in [section 4](#DLM58328) of dealing in good faith with the employee, the employer is not required to comply with [section 4(1A)(c)](#DLM58328) in making a decision whether to terminate an employment agreement under this section; and
 - (b) the employer is not required to comply with a request under [section 120](#DLM60360) that relates to terminating an employment agreement under this section.
 
 <details><summary>Amendment history</summary>
 
 - Section 67B: inserted, on 1 March 2009, by [section 7](../2008/106-employment-relations-amendment-act-2008.md#DLM1765617) of the Employment Relations Amendment Act 2008 (2008 No 106).
 - Section 67B(1): amended, on 23 December 2023, by [section 5(1)](../2023/69-employment-relations-trial-periods-amendment-act-2023.md#LMS896169) of the Employment Relations (Trial Periods) Amendment Act 2023 (2023 No 69).
-- Section 67B(3): amended, on 1 July 2022, by [section 40](../2022/20-protected-disclosures-protection-of-whistleblowers-act-2022.md#LMS310207) of the Protected Disclosures (Protection of Whistleblowers) Act 2022 (2022 No 20).
-- Section 67B(3): amended, on 31 March 2017, by [section 4](../2017/13-regulatory-systems-workplace-relations-amendment-act-2017.md#DLM7148301) of the Regulatory Systems (Workplace Relations) Amendment Act 2017 (2017 No 13).
+- Section 67B(2): replaced, on 21 February 2026, by [section 18(1)](../2026/4-employment-relations-amendment-act-2026.md#LMS1425909) of the Employment Relations Amendment Act 2026 (2026 No 4).
+- Section 67B(3): replaced, on 21 February 2026, by [section 18(2)](../2026/4-employment-relations-amendment-act-2026.md#LMS1425909) of the Employment Relations Amendment Act 2026 (2026 No 4).
 - Section 67B(5)(a): amended, on 23 December 2023, by [section 5(2)](../2023/69-employment-relations-trial-periods-amendment-act-2023.md#LMS896169) of the Employment Relations (Trial Periods) Amendment Act 2023 (2023 No 69).
 - Section 67B(5)(b): amended, on 23 December 2023, by [section 5(2)](../2023/69-employment-relations-trial-periods-amendment-act-2023.md#LMS896169) of the Employment Relations (Trial Periods) Amendment Act 2023 (2023 No 69).
 
@@ -2666,6 +2636,51 @@ An employee is entitled to refuse to perform work in addition to any guaranteed 
 <details><summary>Amendment history</summary>
 
 - Section 67H: inserted, on 1 April 2016, by [section 9](../2016/9-employment-relations-amendment-act-2016.md#DLM6774124) of the Employment Relations Amendment Act 2016 (2016 No 9).
+
+</details>
+
+<a id="LMS1575784"></a>
+
+#### 67I Termination of employment of employee whose annual remuneration meets or exceeds specified threshold
+
+(1) This section applies to an employee if the employee’s annual remuneration meets or exceeds the specified remuneration threshold.
+
+(2) The employer, in making a decision whether to terminate the employee’s employment agreement, is not required to comply with [section 4(1A)(c)](#DLM58328) in observing the obligation in section 4 to deal in good faith with the employee.
+
+(3) If the employer terminates the employee’s employment agreement, the employer is not required to comply with a request under [section 120](#DLM60360) that relates to the employee.
+
+(4) An employee’s **annual remuneration** is calculated as follows:
+
+ar = (r ÷ d) × 364
+
+where—
+
+*ar* is the employee’s annual remuneration
+
+*r* is the total remuneration that the employer has paid to the employee in the period that consists of the pay periods that start and end within the 364 days immediately before the first day of the pay period within which the employer notifies the employee of the dismissal
+
+*d* is the number of part or full days for which the employee has held the position with the employer in the 364 days immediately before the first day of the pay period within which the employer notifies the employee of the dismissal.
+
+(5) For the purposes of the definition of annual remuneration (*see* subsection (4)), **remuneration** includes—
+
+- (a) a PAYE income payment (as that term is defined in [section RD 3(1)](../2007/97-income-tax-act-2007.md#DLM1519941) of the Income Tax Act 2007) that is made by the employer, other than an accident compensation earnings-related payment:
+- (b) any other benefit arising from an employee share scheme under [section CE 2](../2007/97-income-tax-act-2007.md#DLM1512781) of the Income Tax Act 2007.
+
+<details><summary>Amendment history</summary>
+
+- Section 67I: inserted, on 21 February 2026, by [section 10](../2026/4-employment-relations-amendment-act-2026.md#LMS1426098) of the Employment Relations Amendment Act 2026 (2026 No 4).
+
+</details>
+
+<a id="LMS1576376"></a>
+
+#### 67J Employer and employee may agree that sections 67I and 113A do not apply
+
+Despite [section 238](#DLM61485), an employer and employee may agree in writing, as a term of the employee’s employment, that both sections [67I](#LMS1575784) and [113A](#LMS1575932) do not apply.
+
+<details><summary>Amendment history</summary>
+
+- Section 67J: inserted, on 21 February 2026, by [section 10](../2026/4-employment-relations-amendment-act-2026.md#LMS1426098) of the Employment Relations Amendment Act 2026 (2026 No 4).
 
 </details>
 
@@ -6523,18 +6538,20 @@ An employee who believes that he or she has a personal grievance may pursue that
 - (a) whether, having regard to the resources available to the employer, the employer sufficiently investigated the allegations against the employee before dismissing or taking action against the employee; and
 - (b) whether the employer raised the concerns that the employer had with the employee before dismissing or taking action against the employee; and
 - (c) whether the employer gave the employee a reasonable opportunity to respond to the employer's concerns before dismissing or taking action against the employee; and
-- (d) whether the employer genuinely considered the employee's explanation (if any) in relation to the allegations against the employee before dismissing or taking action against the employee.
+- (d) whether the employer genuinely considered the employee's explanation (if any) in relation to the allegations against the employee before dismissing or taking action against the employee; and
+- (e) whether the employer was obstructed by the employee from taking—
+  - (i) an action specified in any of paragraphs (a) to (d):
+  - (ii) an action that relates to any other factor that the Authority or the court considers in accordance with subsection (4).
 
 (4) In addition to the factors described in subsection (3), the Authority or the court may consider any other factors it thinks appropriate.
 
-(5) The Authority or the court must not determine a dismissal or an action to be unjustifiable under this section solely because of defects in the process followed by the employer if the defects were—
-
-- (a) minor; and
-- (b) did not result in the employee being treated unfairly.
+(5) The Authority or the court must not determine a dismissal or an action to be unjustifiable under this section solely because of defects in the process followed by the employer if the defects did not result in the employee being treated unfairly.
 
 <details><summary>Amendment history</summary>
 
 - Section 103A: substituted, on 1 April 2011, by [section 15](../2010/125-employment-relations-amendment-act-2010.md#DLM3172530) of the Employment Relations Amendment Act 2010 (2010 No 125).
+- Section 103A(3)(e): inserted, on 21 February 2026, by [section 19(1)](../2026/4-employment-relations-amendment-act-2026.md#LMS1366547) of the Employment Relations Amendment Act 2026 (2026 No 4).
+- Section 103A(5): replaced, on 21 February 2026, by [section 19(2)](../2026/4-employment-relations-amendment-act-2026.md#LMS1366547) of the Employment Relations Amendment Act 2026 (2026 No 4).
 
 </details>
 
@@ -6928,6 +6945,81 @@ Each of the terms **personal grievance**, **discrimination**, **sexual harassmen
 - (b) wages or other money relating to the employment prior to the dismissal; or
 - (c) other money payable on dismissal.
 
+<a id="LMS1575932"></a>
+
+#### 113A Employee whose annual remuneration meets or exceeds specified threshold may not pursue personal grievance for unjustified dismissal or unjustified disadvantage
+
+(1) This section applies to an employee if—
+
+- (a) the employee is dismissed by their employer; and
+- (b) the employee’s annual remuneration meets or exceeds the specified remuneration threshold.
+
+(2) The employee may not bring a personal grievance or legal proceedings in respect of the dismissal, including—
+
+- (a) a personal grievance on the ground specified in [section 103(1)(a)](#DLM60322):
+- (b) a personal grievance on the ground specified in [section 103(1)(b)](#DLM60322) if the ground relates to the dismissal.
+
+(3) This section does not prevent the employee from bringing a personal grievance or legal proceedings—
+
+- (a) on the ground specified in [section 103(1)(b)](#DLM60322) if the ground does not relate to the dismissal:
+- (b) on any of the grounds specified in [section 103(1)(c) to (k)](#DLM60322).
+
+<details><summary>Amendment history</summary>
+
+- Section 113A: inserted, on 21 February 2026, by [section 11](../2026/4-employment-relations-amendment-act-2026.md#LMS1426039) of the Employment Relations Amendment Act 2026 (2026 No 4).
+
+</details>
+
+<a id="LMS1576386"></a>
+
+#### 113B Specified remuneration threshold
+
+(1) The **specified remuneration threshold** is—
+
+- (a) $200,000; or
+- (b) if an increase has occurred under this section, the amount that resulted from the last increase.
+
+**Increases to specified remuneration threshold**
+
+(2) The specified remuneration threshold must increase in a given year if the amount of average ordinary weekly earnings for the first quarter of that year, as specified in the relevant Quarterly Employment Survey, is more than the amount of average ordinary weekly earnings for the first quarter of the year in which the specified remuneration threshold last increased (the **year of last increase**), as specified in the relevant Quarterly Employment Survey.
+
+(3) The specified remuneration threshold must be increased by the percentage that results from the following formula:
+
+a = ((b − c) ÷ c) × 100
+
+where—
+
+*a* is the percentage by which the specified remuneration threshold must increase
+
+*b* is the amount of average ordinary weekly earnings for the first quarter of the given year, as specified in the relevant Quarterly Employment Survey
+
+*c* is the average ordinary weekly earnings for the year of last increase, as specified in the relevant Quarterly Employment Survey.
+
+(4) If the amount that results from the percentage increase is not a whole number, it must be rounded to the nearest whole number.
+
+(5) The amount that results from the application of subsection (3) and, if applicable, subsection (4)—
+
+- (a) takes effect as the specified remuneration threshold on 1 July of the given year; and
+- (b) continues to have effect until the threshold is next increased under this section.
+
+(6) Before the amount that results from the application of subsection (3) and, if applicable, subsection (4) takes effect as the specified remuneration threshold, the chief executive must publish that amount on an Internet site maintained by or on behalf of the department.
+
+(7) Any correction that is made to the amount of average ordinary weekly earnings for the first quarter of the given year must be disregarded until the next increase to the specified remuneration threshold, which must reflect the corrected amount in the calculation of that increase and must otherwise be made in accordance with subsections (2) and (3).
+
+(8) In this section,—
+
+**average ordinary weekly earnings**, in relation to the Quarterly Employment Survey, means the average ordinary weekly earnings per full-time equivalent employee (seasonally adjusted, total industries) or any measure that is equivalent to that measure
+
+**first quarter** means the period beginning on 1 January and ending on the close of 31 March
+
+**Quarterly Employment Survey** means the Quarterly Employment Survey published by Statistics New Zealand or, if that survey ceases to be published, any measure certified by the Government Statistician as being equivalent to that survey.
+
+<details><summary>Amendment history</summary>
+
+- Section 113B: inserted, on 21 February 2026, by [section 11](../2026/4-employment-relations-amendment-act-2026.md#LMS1426039) of the Employment Relations Amendment Act 2026 (2026 No 4).
+
+</details>
+
 <a id="DLM60354"></a>
 
 #### 114 Raising personal grievance
@@ -7127,6 +7219,8 @@ Nothing in this Part or in any employment agreement prevents a finding that a pe
 
 (2) When making an order under subsection (1)(b) or (c), the Authority or the court may order payment to the employee by instalments, but only if the financial position of the employer requires it.
 
+(3) This section is subject to [sections 123B](#LMS1574733) and [123C](#LMS1576387).
+
 1991 No 22 s 40
 
 <details><summary>Amendment history</summary>
@@ -7135,6 +7229,7 @@ Nothing in this Part or in any employment agreement prevents a finding that a pe
 - Section 123(1)(d): replaced, on 1 April 2019, by [section 11](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50952) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
 - Section 123(1)(d): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 - Section 123(2): added, on 1 December 2004, by [section 42(2)](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM316439) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
+- Section 123(3): inserted, on 21 February 2026, by [section 5](../2026/4-employment-relations-amendment-act-2026.md#LMS1366108) of the Employment Relations Amendment Act 2026 (2026 No 4).
 
 </details>
 
@@ -7154,6 +7249,13 @@ Nothing in this Part or in any employment agreement prevents a finding that a pe
 
 (4) The Authority or the court must award any remedies against the employer under [section 123](#DLM60364) and against the controlling third party under subsection (2) in a way that reflects the extent to which the actions of each contributed to the situation that gave rise to the personal grievance.
 
+(4A) The Authority or the court must not make an order under subsection (2) awarding—
+
+- (a) the remedy in [section 123(1)(b)](#DLM60364) against the controlling third party if the Authority or the court determines that—
+  - (i) an action of the employee contributed to the situation that gave rise to the personal grievance; and
+  - (ii) that action amounts to serious misconduct (*see* [section 123B](#LMS1574733)):
+- (b) the remedy in [section 123(1)(c)](#DLM60364) against the controlling third party if the Authority or the court determines that an action of the employee contributed to the situation that gave rise to the personal grievance (*see* [sections 123B](#LMS1574733) and [123C](#LMS1576387)).
+
 (5) The Authority or the court may, if making an order under subsection (2), order payment to the employee by instalments, but only if the financial position of the controlling third party requires it.
 
 (6) Subsection (2) applies subject to subsections (3) to (5).
@@ -7161,19 +7263,59 @@ Nothing in this Part or in any employment agreement prevents a finding that a pe
 <details><summary>Amendment history</summary>
 
 - Section 123A: inserted, on 27 June 2020, by [section 8](../2019/36-employment-relations-triangular-employment-amendment-act-2019.md#LMS124536) of the Employment Relations (Triangular Employment) Amendment Act 2019 (2019 No 36).
+- Section 123A(4A): inserted, on 21 February 2026, by [section 6](../2026/4-employment-relations-amendment-act-2026.md#LMS1430109) of the Employment Relations Amendment Act 2026 (2026 No 4).
+
+</details>
+
+<a id="LMS1574733"></a>
+
+#### 123B Remedies not available if contributing behaviour by employee amounts to serious misconduct
+
+Despite [section 123](#DLM60364), the Authority or the court must not provide for any remedy if the Authority or the court determines that—
+
+- (a) an action of the employee contributed to the situation that gave rise to the personal grievance; and
+- (b) that action amounts to serious misconduct.
+
+<details><summary>Amendment history</summary>
+
+- Section 123B: inserted, on 21 February 2026, by [section 7](../2026/4-employment-relations-amendment-act-2026.md#LMS1152601) of the Employment Relations Amendment Act 2026 (2026 No 4).
+
+</details>
+
+<a id="LMS1576387"></a>
+
+#### 123C Reinstatement and compensation not available if contributing behaviour by employee
+
+Despite [section 123](#DLM60364), the Authority or the court must not provide for any of the following remedies if the Authority or the court determines that an action of the employee contributed to the situation that gave rise to the personal grievance:
+
+- (a) the remedy in [section 123(1)(a)](#DLM60364):
+- (b) the remedy in [section 123(1)(c)](#DLM60364).
+
+<details><summary>Amendment history</summary>
+
+- Section 123C: inserted, on 21 February 2026, by [section 7](../2026/4-employment-relations-amendment-act-2026.md#LMS1152601) of the Employment Relations Amendment Act 2026 (2026 No 4).
 
 </details>
 
 <a id="DLM60367"></a>
 
-#### 124 Remedy reduced if contributing behaviour by employee
+#### 124 Available remedies reduced if contributing behaviour by employee
 
-Where the Authority or the court determines that an employee has a personal grievance, the Authority or the court must, in deciding both the nature and the extent of the remedies to be provided in respect of that personal grievance,—
+(1) Where the Authority or the court determines that an employee has a personal grievance, the Authority or the court must, in deciding both the nature and the extent of the remedies to be provided in respect of that personal grievance,—
 
 - (a) consider the extent to which the actions of the employee contributed towards the situation that gave rise to the personal grievance; and
 - (b) if those actions so require, reduce the remedies that would otherwise have been awarded accordingly.
 
+(2) Remedies may be reduced in accordance with subsection (1) by up to 100%.
+
 1991 No 22 ss 40(2), 41(3)
+
+<details><summary>Amendment history</summary>
+
+- Section 124 heading: amended, on 21 February 2026, by [section 8(1)](../2026/4-employment-relations-amendment-act-2026.md#LMS1366208) of the Employment Relations Amendment Act 2026 (2026 No 4).
+- Section 124(2): inserted, on 21 February 2026, by [section 8(2)](../2026/4-employment-relations-amendment-act-2026.md#LMS1366208) of the Employment Relations Amendment Act 2026 (2026 No 4).
+
+</details>
 
 <a id="DLM60368"></a>
 
@@ -9591,11 +9733,12 @@ The Authority is to have a seal, which is to be judicially noticed by all courts
 
 #### 178AA Removal to court of proceeding involving national security information
 
-If the Attorney-General gives written notice to the Authority that the Crown intends to make an SI application (under [section 32](../2022/71-security-information-in-proceedings-act-2022.md#LMS417907) of the Security Information in Proceedings Act 2022) in connection with proceedings before the Authority, [section 44](../2022/71-security-information-in-proceedings-act-2022.md#LMS417919) of that Act applies as if a reference in that section to the District Court were a reference to the Authority and a reference to the High Court were a reference to the Employment Court.
+If the Attorney-General gives written notice to the Authority that the Crown intends to make an SI application (under [section 32](../2022/71-security-information-in-proceedings-act-2022.md#LMS417907) of the Security Information in Proceedings Act 2022) in connection with proceedings before the Authority, [section 46](../2022/71-security-information-in-proceedings-act-2022.md#LMS417924) of that Act applies as if a reference in that section to the District Court were a reference to the Authority and a reference to the High Court were a reference to the Employment Court.
 
 <details><summary>Amendment history</summary>
 
 - Section 178AA: inserted, on 28 November 2023, by [section 90](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782242) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+- Section 178AA: editorial change made by the PCO, on 17 March 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(iii)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 
 </details>
 
@@ -12567,6 +12710,161 @@ In this Part,—
 
 </details>
 
+<a id="LMS1576355"></a>
+
+## Part 9 Provisions relating to Employment Relations Amendment Act 2026
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 9: inserted, on 21 February 2026, by [section 20(a)](../2026/4-employment-relations-amendment-act-2026.md#LMS1033487) of the Employment Relations Amendment Act 2026 (2026 No 4).
+
+</details>
+
+<a id="LMS1576341"></a>
+
+#### 26 Interpretation
+
+In this Part,—
+
+**2026 amendment Act** means the [Employment Relations Amendment Act 2026](../2026/4-employment-relations-amendment-act-2026.md#LMS1033479)
+
+**commencement date** means the date on which the 2026 amendment Act comes into force
+
+**different position**, in relation to an employee, means a position that is different from the position that the employee held immediately before the commencement date
+
+**same position**, in relation to an employee, means the position that the employee held immediately before the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 26: inserted, on 21 February 2026, by [section 20(a)](../2026/4-employment-relations-amendment-act-2026.md#LMS1033487) of the Employment Relations Amendment Act 2026 (2026 No 4).
+
+</details>
+
+### Provision relating to specified contractors
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA heading: inserted, on 21 February 2026, by [section 20(a)](../2026/4-employment-relations-amendment-act-2026.md#LMS1033487) of the Employment Relations Amendment Act 2026 (2026 No 4).
+
+</details>
+
+<a id="LMS1576348"></a>
+
+#### 27 Person is specified contractor on and from commencement date unless proceedings brought before commencement
+
+(1) This clause applies to a person—
+
+- (a) who, on the commencement date, meets the definition of a specified contractor in relation to an arrangement that the person entered into before the commencement date; but
+- (b) only if, as at the commencement date, proceedings under [section 6](#DLM58619) have not been brought before the Authority or the court in respect of the person to determine whether the person is an employee in relation to the arrangement.
+
+(2) The person is a specified contractor in relation to the arrangement on and from the commencement date.
+
+(3) Subclause (2) applies even if, on or after the commencement date,—
+
+- (a) the person (or another person on the person’s behalf) brings proceedings under [section 6](#DLM58619) before the Authority to determine whether the person is an employee in relation to the arrangement; and
+- (b) the Authority determines that the person is an employee in relation to the period of the arrangement that falls before the commencement date.
+
+(4) In this clause,—
+
+**arrangement** means an arrangement under which a person agrees with another person (**person B**) to perform work for person B or facilitated by person B
+
+**specified contractor** has the meaning given to it by [section 6(7)](#DLM58619).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 27: inserted, on 21 February 2026, by [section 20(a)](../2026/4-employment-relations-amendment-act-2026.md#LMS1033487) of the Employment Relations Amendment Act 2026 (2026 No 4).
+
+</details>
+
+### Provisions relating to specified remuneration threshold
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA heading: inserted, on 21 February 2026, by [section 20(a)](../2026/4-employment-relations-amendment-act-2026.md#LMS1033487) of the Employment Relations Amendment Act 2026 (2026 No 4).
+
+</details>
+
+<a id="LMS1576350"></a>
+
+#### 28 Section 67I does not apply to certain employees for period of up to 12 months
+
+(1) [Section 67I](#LMS1575784) does not apply in respect of an employee whose annual remuneration meets or exceeds the specified remuneration threshold if the employee—
+
+- (a) holds the same position with the employer by whom they were employed immediately before the commencement date; or
+- (b) as a result of a restructuring, holds a different position with the employer by whom they were employed immediately before the commencement date; or
+- (c) as a result of a restructuring, holds a different position with an employer other than the employer by whom they were employed immediately before the commencement date.
+
+(2) Subclause (1) applies in respect of the employee for as long as subclause (1)(a), (b), or (c) applies to the employee or for a period of 12 months from the commencement date, whichever ends first.
+
+(3) Despite subclauses (1) and (2), the employee and their employer may agree in writing, as a term of the employee’s employment, that [section 67I](#LMS1575784) applies in respect of the employee.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 28: inserted, on 21 February 2026, by [section 20(a)](../2026/4-employment-relations-amendment-act-2026.md#LMS1033487) of the Employment Relations Amendment Act 2026 (2026 No 4).
+
+</details>
+
+<a id="LMS1576351"></a>
+
+#### 29 Section 113A does not apply to certain employees dismissed within 12 months of commencement
+
+(1) [Section 113A](#LMS1575932) does not apply in respect of an employee whose annual remuneration meets or exceeds the specified remuneration threshold if—
+
+- (a) the employee is dismissed by their employer within 12 months of the commencement date; and
+- (b) at the time of the dismissal, the employee—
+  - (i) holds the same position with the employer by whom they were employed immediately before the commencement date; or
+  - (ii) as a result of a restructuring, holds a different position with the employer by whom they were employed immediately before the commencement date; or
+  - (iii) as a result of a restructuring, holds a different position with an employer other than the employer by whom they were employed immediately before the commencement date.
+
+(2) Despite subclause (1), the employee and their employer may agree in writing, as a term of the employee’s employment, that [section 113A](#LMS1575932) applies in respect of the employee.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 29: inserted, on 21 February 2026, by [section 20(a)](../2026/4-employment-relations-amendment-act-2026.md#LMS1033487) of the Employment Relations Amendment Act 2026 (2026 No 4).
+
+</details>
+
+<a id="LMS1576352"></a>
+
+#### 30 Application of dispute resolution procedures that enable employees to bring personal grievance or legal proceedings
+
+(1) This clause applies in respect of a dispute resolution procedure—
+
+- (a) that is contained in an employment agreement that was entered into before the commencement date; and
+- (b) that has the effect of enabling an employee, who may not bring a personal grievance or legal proceedings in respect of a dismissal under this Act as amended by the 2026 amendment Act, to bring a personal grievance or legal proceedings in respect of a dismissal.
+
+(2) The dispute resolution procedure applies on and from the commencement date as if the procedure did not have the effect of enabling the employee to bring a personal grievance or legal proceedings in respect of a dismissal.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 30: inserted, on 21 February 2026, by [section 20(a)](../2026/4-employment-relations-amendment-act-2026.md#LMS1033487) of the Employment Relations Amendment Act 2026 (2026 No 4).
+
+</details>
+
+<a id="LMS1576353"></a>
+
+#### 31 Specified remuneration threshold must not increase before 1 July 2027
+
+Despite [section 113B(2)](#LMS1576386), the specified remuneration threshold must not increase before 1 July 2027.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 31: inserted, on 21 February 2026, by [section 20(a)](../2026/4-employment-relations-amendment-act-2026.md#LMS1033487) of the Employment Relations Amendment Act 2026 (2026 No 4).
+
+</details>
+
+<a id="LMS1576354"></a>
+
+#### 32 Application of section 113B to first increase of specified remuneration threshold
+
+[Section 113B](#LMS1576386) applies in respect of the first increase of the specified remuneration threshold as if a reference to the year of last increase were a reference to the year in which the 2026 amendment Act commenced.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 32: inserted, on 21 February 2026, by [section 20(a)](../2026/4-employment-relations-amendment-act-2026.md#LMS1033487) of the Employment Relations Amendment Act 2026 (2026 No 4).
+
+</details>
+
 <a id="DLM61702"></a>
 
 ## Schedule 1 Essential services
@@ -14885,6 +15183,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Employment Relations Amendment Act 2026](../2026/4-employment-relations-amendment-act-2026.md#LMS1033479) (2026 No 4)
 
 Parliament (Repeals and Amendments) Act 2025 (2025 No 63): [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868)
 
