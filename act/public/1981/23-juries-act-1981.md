@@ -9,9 +9,9 @@ assent: "1981-09-03"
 
 # Juries Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/23-juries-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/23-juries-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/23-juries-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/23/en/2025-12-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/23-juries-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/23-juries-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/23-juries-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/23/en/2026-02-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 December 2025
+**Version as at:** 21 February 2026
 
 **Assent:** 3 September 1981
 
@@ -124,6 +124,18 @@ An Act to consolidate and reform the law relating to juries
 - Section 2(1) **Registrar**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 2(1) **traffic officer**: replaced, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) of the Land Transport Act 1998 (1998 No 110).
 - Section 2(2): inserted, on 14 November 2018, by [section 141(2)](../2018/50-courts-matters-act-2018.md#DLM7371856) of the Courts Matters Act 2018 (2018 No 50).
+
+</details>
+
+<a id="LMS1574776"></a>
+
+#### 2A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS1574787) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 2A: inserted, on 21 February 2026, by [section 4](../2026/5-juries-age-of-excusal-amendment-act-2026.md#LMS1459635) of the Juries (Age of Excusal) Amendment Act 2026 (2026 No 5).
 
 </details>
 
@@ -680,7 +692,7 @@ A jury list remains current until it is replaced by a new list provided by the E
 (2) The Registrar must excuse a person summoned to attend as a juror on an occasion from attending on that occasion if satisfied, on a written application for the purpose made by or on behalf of the person, that the person—
 
 - (a) is a practising member of a religious sect or order that holds service as a juror to be incompatible with its tenets; or
-- (aa) is of or over the age of 65 years; or
+- (aa) is of or over the age of 72 years; or
 - (b) has served, or (having been summoned) has attended for service, as a juror at any time within the preceding period of 2 years; or
 - (c) has been excused from jury service for a period that has not yet expired.
 
@@ -699,7 +711,7 @@ A jury list remains current until it is replaced by a new list provided by the E
 - Section 15(1B): inserted, on 4 October 2010, by [section 12(1)](../2008/40-juries-amendment-act-2008.md#DLM1379229) of the Juries Amendment Act 2008 (2008 No 40).
 - Section 15(2): amended, on 29 April 2013, by [section 10(2)](../2012/75-juries-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM3608419) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
 - Section 15(2)(aa): inserted, on 30 July 2000, by [section 9(2)](../2000/2-juries-amendment-act-2000.md#DLM53433) of the Juries Amendment Act 2000 (2000 No 2).
-- Section 15(2)(aa): amended, on 29 April 2013, by [section 10(3)](../2012/75-juries-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM3608419) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
+- Section 15(2)(aa): amended, on 21 February 2026, by [section 5](../2026/5-juries-age-of-excusal-amendment-act-2026.md#LMS1023528) of the Juries (Age of Excusal) Amendment Act 2026 (2026 No 5).
 - Section 15(3): replaced, on 29 April 2013, by [section 10(4)](../2012/75-juries-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM3608419) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
 - Section 15(4): amended, on 4 October 2010, by [section 12(4)](../2008/40-juries-amendment-act-2008.md#DLM1379229) of the Juries Amendment Act 2008 (2008 No 40).
 
@@ -711,7 +723,7 @@ A jury list remains current until it is replaced by a new list provided by the E
 
 (1) The Registrar may excuse a person summoned to attend as a juror on an occasion from attending in any court on any occasion if satisfied, on a written application for the purpose made by or on behalf of the person, that, because of the person's disability or state of health, the person would not, if required to attend as a juror in any court on any occasion, be able to perform a juror's duties satisfactorily.
 
-(2) The Registrar must excuse a person summoned to attend as a juror on an occasion from attending in any court on any occasion if satisfied, on a written application for the purpose made by or on behalf of the person, that the person is of or over the age of 65 years.
+(2) The Registrar must excuse a person summoned to attend as a juror on an occasion from attending in any court on any occasion if satisfied, on a written application for the purpose made by or on behalf of the person, that the person is of or over the age of 72 years.
 
 (3) The Registrar must cancel a person's permanent excusal under subsection (2) promptly after receiving a written application for the purpose made by or on behalf of the person.
 
@@ -722,6 +734,7 @@ A jury list remains current until it is replaced by a new list provided by the E
 <details><summary>Amendment history</summary>
 
 - Section 15A: inserted, on 29 April 2013, by [section 11](../2012/75-juries-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM3608420) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
+- Section 15A(2): amended, on 21 February 2026, by [section 6](../2026/5-juries-age-of-excusal-amendment-act-2026.md#LMS1023529) of the Juries (Age of Excusal) Amendment Act 2026 (2026 No 5).
 
 </details>
 
@@ -1574,6 +1587,49 @@ Sections 38 and 39, the cross-heading above section 38, and remainder of Schedul
 
 </details>
 
+<a id="LMS1574787"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[s 2A](#LMS1574776)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 21 February 2026, by [section 7](../2026/5-juries-age-of-excusal-amendment-act-2026.md#LMS1459638) of the Juries (Age of Excusal) Amendment Act 2026 (2026 No 5).
+
+</details>
+
+<a id="LMS1574786"></a>
+
+## Part 1 Provisions relating to Juries (Age of Excusal) Amendment Act 2026
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 1: inserted, on 21 February 2026, by [section 7](../2026/5-juries-age-of-excusal-amendment-act-2026.md#LMS1459638) of the Juries (Age of Excusal) Amendment Act 2026 (2026 No 5).
+
+</details>
+
+<a id="LMS1574785"></a>
+
+#### 1 Amendment to age of excusal does not apply to certain summonses
+
+(1) The amendments to [sections 15](#DLM44805) and [15A](#DLM5165316) of this Act by the [Juries (Age of Excusal) Amendment Act 2026](../2026/5-juries-age-of-excusal-amendment-act-2026.md#LMS1023521) do not apply to a person in respect of a summons issued to that person before the commencement date.
+
+(2) In this clause,—
+
+**commencement date** means the date on which the [Juries (Age of Excusal) Amendment Act 2026](../2026/5-juries-age-of-excusal-amendment-act-2026.md#LMS1023521) comes into force
+
+**summons** means—
+
+- (a) a summons issued under [section 13(1)](#DLM44801) of this Act; or
+- (b) a replacement summons referred to in [section 14C(1)(c)](#DLM3297212) or [clause 19(4)(b)](#LMS684241) of Schedule 2 of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 1: inserted, on 21 February 2026, by [section 7](../2026/5-juries-age-of-excusal-amendment-act-2026.md#LMS1459638) of the Juries (Age of Excusal) Amendment Act 2026 (2026 No 5).
+
+</details>
+
 <a id="DLM1924408"></a>
 
 ## Schedule 1 Enactments repealed
@@ -2191,6 +2247,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Juries (Age of Excusal) Amendment Act 2026](../2026/5-juries-age-of-excusal-amendment-act-2026.md#LMS1023521) (2026 No 5)
 
 Electoral Amendment Act 2025 (2025 No 82): [section 141](../2025/82-electoral-amendment-act-2025.md#LMS1460208)
 
