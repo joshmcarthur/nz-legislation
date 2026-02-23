@@ -10,9 +10,9 @@ gazetted: "2008-07-10"
 
 # Education (Playgroups) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/205-education-playgroups-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/205-education-playgroups-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/205-education-playgroups-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/205/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/205-education-playgroups-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/205-education-playgroups-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/205-education-playgroups-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/205/en/2026-02-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 23 February 2026
 
 Anand Satyanand, Governor-General
 
@@ -93,17 +93,31 @@ In these regulations, unless the context otherwise requires,—
 
 (2) An application for a certificate for a playgroup must—
 
-- (a) be made in a form approved by the Secretary; and
+- (a) be made in a form approved by the Director of Regulation; and
 - (b) include the information required by [regulation 5](#DLM1396427) and be accompanied by the statement required by [regulation 6](#DLM1396428); and
-- (c) include information of any other kind required by the Secretary.
+- (c) include information of any other kind required by the Director of Regulation.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4(2)(a): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+- Regulation 4(2)(c): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+
+</details>
 
 <a id="DLM1396427"></a>
 
 #### 5 What details must be included in applications
 
-(1) Every application for a certificate must nominate a person involved with the playgroup who is able to respond to the Secretary in a timely way.
+(1) Every application for a certificate must nominate a person involved with the playgroup who is able to respond to the Director of Regulation in a timely way.
 
-(2) Every application for a certificate must be accompanied by evidence satisfactory to the Secretary that the playgroup does, or is likely to, comply with all the standards set out in [Part 2](#DLM1396441).
+(2) Every application for a certificate must be accompanied by evidence satisfactory to the Director of Regulation that the playgroup does, or is likely to, comply with all the standards set out in [Part 2](#DLM1396441).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5(1): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+- Regulation 5(2): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+
+</details>
 
 <a id="DLM1396428"></a>
 
@@ -121,18 +135,27 @@ An application for a certificate, or for an amendment to or renewal of a certifi
 
 #### 7 Issue of interim certificate
 
-(1) The Secretary must issue an interim certificate for any playgroup that does not hold a certificate if, and only if, satisfied on reasonable grounds that—
+(1) The Director of Regulation must issue an interim certificate for any playgroup that does not hold a certificate if, and only if, satisfied on reasonable grounds that—
 
 - (a) the curriculum, health and safety practices, management and administration, and ratios of the playgroup are likely to comply with the standards set out in [regulations 18](#DLM1396444), [19](#DLM1396445), [21](#DLM1396447), and [22](#DLM1396448); and
 - (b) the premises and facilities used by the playgroup comply with the standard set out in [regulation 20](#DLM1396446).
 
-(2) If satisfied that the information contained in the application is complete, the Secretary must take all reasonably practicable steps to ensure that the decision to issue or refuse to issue an interim certificate in respect of the playgroup is made within 30 working days.
+(2) If satisfied that the information contained in the application is complete, the Director of Regulation must take all reasonably practicable steps to ensure that the decision to issue or refuse to issue an interim certificate in respect of the playgroup is made within 30 working days.
 
 (3) Unless earlier withdrawn, every interim certificate remains in force for the period specified in the certificate (which must not exceed 12 months from the date of issue), and then expires.
 
-(4) At any time before the interim certificate expires, the Secretary may, on the application of the playgroup, issue a full certificate.
+(4) At any time before the interim certificate expires, the Director of Regulation may, on the application of the playgroup, issue a full certificate.
 
-(5) To avoid doubt, it is not necessary for the Secretary to issue an interim certificate for a playgroup before issuing a full certificate for that playgroup.
+(5) To avoid doubt, it is not necessary for the Director of Regulation to issue an interim certificate for a playgroup before issuing a full certificate for that playgroup.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7(1): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+- Regulation 7(2): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+- Regulation 7(4): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+- Regulation 7(5): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+
+</details>
 
 ### Full certificate
 
@@ -140,7 +163,13 @@ An application for a certificate, or for an amendment to or renewal of a certifi
 
 #### 8 Issue of full certificate
 
-The Secretary must issue a full certificate for a playgroup if, and only if, satisfied on reasonable grounds that the playgroup complies with all the standards set out in [Part 2](#DLM1396441).
+The Director of Regulation must issue a full certificate for a playgroup if, and only if, satisfied on reasonable grounds that the playgroup complies with all the standards set out in [Part 2](#DLM1396441).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8: amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+
+</details>
 
 <a id="DLM1396433"></a>
 
@@ -165,15 +194,22 @@ The Secretary must issue a full certificate for a playgroup if, and only if, sat
 - (b) the premises for which the certificate has been issued:
 - (c) the date of issue of the certificate:
 - (d) the date of expiry of the certificate:
-- (e) any other details included at the direction of the Secretary.
+- (e) any other details included at the direction of the Director of Regulation.
 
-(2) Subject to subclause (1), certificates may be in any form the Secretary thinks fit.
+(2) Subject to subclause (1), certificates may be in any form the Director of Regulation thinks fit.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10(1)(e): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+- Regulation 10(2): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+
+</details>
 
 <a id="DLM1396436"></a>
 
 #### 11 Power to issue directions and require action plan
 
-(1) The Secretary may issue a direction requiring a certified playgroup holding an interim certificate or a full certificate to implement an action plan prepared by the Secretary if any aspect of the operation of the playgroup does not comply with—
+(1) The Director of Regulation may issue a direction requiring a certified playgroup holding an interim certificate or a full certificate to implement an action plan prepared by the Director of Regulation if any aspect of the operation of the playgroup does not comply with—
 
 - (a) these regulations; or
 - (b) the relevant standards set out in [Part 2](#DLM1396441).
@@ -183,24 +219,30 @@ The Secretary must issue a full certificate for a playgroup if, and only if, sat
 - (a) these regulations; and
 - (b) the relevant standards set out in [Part 2](#DLM1396441).
 
-(3) The period for compliance specified in the plan is a period specified by the Secretary in his or her direction that—
+(3) The period for compliance specified in the plan is a period specified by the Director of Regulation in his or her direction that—
 
-- (a) the Secretary considers reasonable in the circumstances; but
+- (a) the Director of Regulation considers reasonable in the circumstances; but
 - (b) does not expire after the expiry of the certificate held by the playgroup.
 
-(4) The Secretary—
+(4) The Director of Regulation—
 
 - (a) may amend an action plan at any time while it is in force; and
 - (b) must notify the playgroup of any amendment to the action plan as soon as is reasonably practicable.
 
 (5) The service provider who operates a playgroup must—
 
-- (a) comply with any direction issued by the Secretary under this regulation; and
-- (b) ensure that the non-compliance referred to in the direction is remedied within the period specified by the Secretary.
+- (a) comply with any direction issued by the Director of Regulation under this regulation; and
+- (b) ensure that the non-compliance referred to in the direction is remedied within the period specified by the Director of Regulation.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 11(1): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
 - Regulation 11(1): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Regulation 11(3): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+- Regulation 11(3)(a): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+- Regulation 11(4): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+- Regulation 11(5)(a): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+- Regulation 11(5)(b): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
 
 </details>
 
@@ -208,34 +250,46 @@ The Secretary must issue a full certificate for a playgroup if, and only if, sat
 
 #### 12 Withdrawal of certificates
 
-(1) Subject to subclause (3), the Secretary must, by written notice delivered to the service provider, withdraw a certificate for a playgroup if—
+(1) Subject to subclause (3), the Director of Regulation must, by written notice delivered to the service provider, withdraw a certificate for a playgroup if—
 
 - (a) the playgroup has permanently ceased to operate; or
-- (b) the playgroup does not comply with the Act or these regulations or the relevant standards set out in [Part 2](#DLM1396441), and the service provider has received a direction from the Secretary under [regulation 11(1)](#DLM1396436) and has either—
+- (b) the playgroup does not comply with the Act or these regulations or the relevant standards set out in [Part 2](#DLM1396441), and the service provider has received a direction from the Director of Regulation under [regulation 11(1)](#DLM1396436) and has either—
   - (i) failed to implement an action plan; or
-  - (ii) failed to ensure that the non-compliance referred to in the direction is remedied within the period specified by the Secretary.
+  - (ii) failed to ensure that the non-compliance referred to in the direction is remedied within the period specified by the Director of Regulation.
 
-(2) Subject to subclause (3), the Secretary may, by written notice delivered to the service provider, withdraw a certificate for a playgroup if, in the opinion of the Secretary, continued participation by children in the playgroup poses an immediate health or safety risk to those children.
+(2) Subject to subclause (3), the Director of Regulation may, by written notice delivered to the service provider, withdraw a certificate for a playgroup if, in the opinion of the Director of Regulation, continued participation by children in the playgroup poses an immediate health or safety risk to those children.
 
-(3) The Secretary may not withdraw a certificate under subclause (1) or (2) unless—
+(3) The Director of Regulation may not withdraw a certificate under subclause (1) or (2) unless—
 
-- (a) the Secretary has taken all reasonable steps to give the service provider for the playgroup concerned written notice of the Secretary’s intention to do so and the Secretary—
+- (a) the Director of Regulation has taken all reasonable steps to give the service provider for the playgroup concerned written notice of the Director of Regulation’s intention to do so and the Director of Regulation—
   - (i) has not been able to do so; or
   - (ii) has taken into account all representations received from the service provider within a reasonable time of the service provider being given notice; or
-- (b) if subclause (2) applies, the Secretary is satisfied that it is desirable in the interests of the children’s safety to withdraw the certificate immediately.
+- (b) if subclause (2) applies, the Director of Regulation is satisfied that it is desirable in the interests of the children’s safety to withdraw the certificate immediately.
 
 (4) Withdrawal of a certificate takes effect on the date of withdrawal specified in the notice issued under subclause (1) or (2).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12(1): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+- Regulation 12(1)(b): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+- Regulation 12(1)(b)(ii): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+- Regulation 12(2): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+- Regulation 12(3): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+- Regulation 12(3)(a): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+- Regulation 12(3)(b): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+
+</details>
 
 <a id="DLM1396438"></a>
 
 #### 13 Amendment of certificates
 
-(1) The service provider for a certified playgroup must apply to the Secretary for an amendment to the certificate if—
+(1) The service provider for a certified playgroup must apply to the Director of Regulation for an amendment to the certificate if—
 
 - (a) the service provider wants to make any alterations to the operation of the playgroup that would have affected the decision to issue the certificate; or
 - (b) the service provider wants to make any changes to the operation of the playgroup that would make any matter specified in the certificate incorrect.
 
-(2) If subclause (1) applies, the Secretary must review the certificate and, as seems appropriate,—
+(2) If subclause (1) applies, the Director of Regulation must review the certificate and, as seems appropriate,—
 
 - (a) confirm it; or
 - (b) amend any of the particulars specified in it; or
@@ -243,7 +297,9 @@ The Secretary must issue a full certificate for a playgroup if, and only if, sat
 
 <details><summary>Amendment history</summary>
 
+- Regulation 13(1): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
 - Regulation 13(1): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Regulation 13(2): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
 
 </details>
 
@@ -251,7 +307,13 @@ The Secretary must issue a full certificate for a playgroup if, and only if, sat
 
 #### 14 Replacement certificates
 
-If satisfied that a certificate is lost, stolen, defaced, or destroyed, or that it contains an error, the Secretary may grant a replacement certificate.
+If satisfied that a certificate is lost, stolen, defaced, or destroyed, or that it contains an error, the Director of Regulation may grant a replacement certificate.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14: amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+
+</details>
 
 <a id="DLM1396440"></a>
 
@@ -298,11 +360,18 @@ If satisfied that a certificate is lost, stolen, defaced, or destroyed, or that 
 
 #### 17 Minister may prescribe criteria
 
-(1) The Minister may, after consultation with those organisations that appear to the Minister to be substantially affected by these regulations, by notice prescribe criteria to be used by the Secretary to assess compliance with the minimum standards imposed by [regulations 18 to 22](#DLM1396444), or any of them.
+(1) The Minister may, after consultation with the Director of Regulation and those organisations that appear to the Minister to be substantially affected by these regulations, by notice prescribe criteria to be used by the Director of Regulation to assess compliance with the minimum standards imposed by [regulations 18 to 22](#DLM1396444), or any of them.
+
+> (1A) For the purposes of this regulation, the Secretary is the Minister’s principal policy adviser.
+>
+> (1B) The Secretary’s advice to the Minister—
+>
+> - (a) must set out the effects of the proposed criteria, including who will be affected by the criteria; and
+> - (b) may include any other information that the Secretary thinks fit.
 
 (2) A notice made under this regulation is secondary legislation (*see* [Part 3](../../../act/public/2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
-(3) By way of explanation and elaboration, the purpose of criteria prescribed by the Minister is to enable those criteria to be used by the Secretary to assess whether service providers have complied with the minimum standards.
+(3) By way of explanation and elaboration, the purpose of criteria prescribed by the Minister is to enable those criteria to be used by the Director of Regulation to assess whether service providers have complied with the minimum standards.
 
 **Example**
 
@@ -318,8 +387,12 @@ If satisfied that a certificate is lost, stolen, defaced, or destroyed, or that 
 
 <details><summary>Amendment history</summary>
 
+- Regulation 17(1): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
 - Regulation 17(1): amended, on 28 October 2021, by [regulation 102(1)](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS473431) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
+- Regulation 17(1A): inserted, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+- Regulation 17(1B): inserted, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
 - Regulation 17(2): replaced, on 28 October 2021, by [regulation 102(2)](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS473431) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
+- Regulation 17(3): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
 
 </details>
 
@@ -437,6 +510,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70): [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581)
 
 Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248): [regulation 102](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS473431)
 
