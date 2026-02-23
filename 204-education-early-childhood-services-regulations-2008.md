@@ -10,9 +10,9 @@ gazetted: "2008-07-10"
 
 # Education (Early Childhood Services) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/204/en/2025-11-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/204/en/2026-02-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 November 2025
+**Version as at:** 23 February 2026
 
 Anand Satyanand, Governor-General
 
@@ -67,8 +67,8 @@ In these regulations, unless the context otherwise requires,—
 
 **contact person** means a person, nominated by a service provider to represent its management, who—
 
-- (a) is able to respond to the Secretary as soon as practicable on any issue relating to licensing; and
-- (b) has authority to act on behalf of the service provider when dealing with the Secretary; and
+- (a) is able to respond to the Director of Regulation as soon as practicable on any issue relating to licensing; and
+- (b) has authority to act on behalf of the service provider when dealing with the Director of Regulation; and
 - (c) resides locally
 
 **early childhood service** has the same meaning as in [section 10(1)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171311) of the Act
@@ -147,6 +147,8 @@ In these regulations, unless the context otherwise requires,—
 - Regulation 3 **Act**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Regulation 3 **applicant**: replaced, on 1 October 2024, by [section 77](../../../act/public/2024/40-education-and-training-amendment-act-2024.md#LMS965405) of the Education and Training Amendment Act 2024 (2024 No 40).
 - Regulation 3 **centre**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Regulation 3 **contact person** paragraph (a): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+- Regulation 3 **contact person** paragraph (b): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
 - Regulation 3 **early childhood service**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Regulation 3 **excluded early childhood service**: revoked, on 1 October 2024, by [section 77](../../../act/public/2024/40-education-and-training-amendment-act-2024.md#LMS965405) of the Education and Training Amendment Act 2024 (2024 No 40).
 - Regulation 3 **excluded service**: inserted, on 26 February 2024, by [regulation 4(1)](../2023/200-education-early-childhood-services-amendment-regulations-no-2-2023.md#LMS880049) of the Education (Early Childhood Services) Amendment Regulations (No 2) 2023 (SL 2023/200).
@@ -194,7 +196,7 @@ In these regulations, unless the context otherwise requires,—
 
 #### 5 Applications for licences and application fees
 
-(1) Every application for a licence must be made by the applicant on a form provided by the Secretary for the purpose.
+(1) Every application for a licence must be made by the applicant on a form provided by the Director of Regulation for the purpose.
 
 (2) The application must be accompanied by an application fee of $2,817.50.
 
@@ -204,6 +206,7 @@ In these regulations, unless the context otherwise requires,—
 
 - Regulation 5 heading: amended, on 30 July 2021, by [regulation 4(1)](../2021/169-education-early-childhood-services-amendment-regulations-2021.md#LMS510064) of the Education (Early Childhood Services) Amendment Regulations 2021 (LI 2021/169).
 - Regulation 5(1): replaced, on 1 February 2023, by [section 74](../../../act/public/2022/38-education-and-training-amendment-act-2022.md#LMS608107) of the Education and Training Amendment Act 2022 (2022 No 38).
+- Regulation 5(1): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
 - Regulation 5(2): inserted, on 30 July 2021, by [regulation 4(2)](../2021/169-education-early-childhood-services-amendment-regulations-2021.md#LMS510064) of the Education (Early Childhood Services) Amendment Regulations 2021 (LI 2021/169).
 - Regulation 5(3): inserted, on 30 July 2021, by [regulation 4(2)](../2021/169-education-early-childhood-services-amendment-regulations-2021.md#LMS510064) of the Education (Early Childhood Services) Amendment Regulations 2021 (LI 2021/169).
 
@@ -221,7 +224,7 @@ In these regulations, unless the context otherwise requires,—
 
 (2) Every application for a licence must nominate a contact person.
 
-(3) Every application for a licence must be accompanied by evidence satisfactory to the Secretary that—
+(3) Every application for a licence must be accompanied by evidence satisfactory to the Director of Regulation that—
 
 - (aaa) *\[Revoked\]*
 - (a) the service is likely to comply with the relevant provisions of [Part 2](#DLM1412603); and
@@ -229,6 +232,7 @@ In these regulations, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Regulation 6(3): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
 - Regulation 6(3)(aaa): revoked, on 1 October 2024, by [section 77](../../../act/public/2024/40-education-and-training-amendment-act-2024.md#LMS965405) of the Education and Training Amendment Act 2024 (2024 No 40).
 - Regulation 6(3)(b): replaced, on 1 February 2023, by [section 74](../../../act/public/2022/38-education-and-training-amendment-act-2022.md#LMS608107) of the Education and Training Amendment Act 2022 (2022 No 38).
 
@@ -254,11 +258,12 @@ Every application must be accompanied by a declaration made by the applicant set
 - (j) any previous involvement in an early childhood service in respect of which—
   - (i) an application for a licence was refused; or
   - (ii) a licence was suspended or cancelled:
-- (k) any other matter the Secretary considers relevant and in respect of which the Secretary requires a declaration.
+- (k) any other matter the Director of Regulation considers relevant and in respect of which the Director of Regulation requires a declaration.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 7: replaced, on 1 February 2023, by [section 74](../../../act/public/2022/38-education-and-training-amendment-act-2022.md#LMS608107) of the Education and Training Amendment Act 2022 (2022 No 38).
+- Regulation 7(k): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
 
 </details>
 
@@ -266,11 +271,11 @@ Every application must be accompanied by a declaration made by the applicant set
 
 #### 8 Fit and proper persons
 
-For the purpose of determining whether the individual who is the applicant and each individual who is involved in the governance of the proposed service is a fit and proper person to be involved in the governance of the proposed service, the Secretary may have regard, in relation to all those individuals, to the following matters:
+For the purpose of determining whether the individual who is the applicant and each individual who is involved in the governance of the proposed service is a fit and proper person to be involved in the governance of the proposed service, the Director of Regulation may have regard, in relation to all those individuals, to the following matters:
 
 - (a) whether the individual has had a satisfactory Police vet for the purposes of the application:
-- (b) any previous conviction for any offence that the Secretary considers is relevant to providing an early childhood service (for example, an offence involving harm to children, violence, or fraud):
-- (c) any involvement in or association with an organisation that has been convicted of an offence that the Secretary considers is relevant to providing an early childhood service:
+- (b) any previous conviction for any offence that the Director of Regulation considers is relevant to providing an early childhood service (for example, an offence involving harm to children, violence, or fraud):
+- (c) any involvement in or association with an organisation that has been convicted of an offence that the Director of Regulation considers is relevant to providing an early childhood service:
 - (d) any history of health conditions that may affect the individual’s ability to comply with the Act, these regulations, and any regulations made under [section 636](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171321) of the Act:
 - (e) any property order or personal order under the [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527) to which the individual is, or has been, subject:
 - (f) any sum of money owed, or previously owed, to the Crown, including in respect of bodies that the individual has been involved in managing:
@@ -283,11 +288,15 @@ For the purpose of determining whether the individual who is the applicant and e
 - (k) any previous involvement in an early childhood service in respect of which—
   - (i) an application for a licence was refused; or
   - (ii) a licence was suspended or cancelled:
-- (l) any other matter that the Secretary considers relevant.
+- (l) any other matter that the Director of Regulation considers relevant.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 8: replaced, on 1 February 2023, by [section 74](../../../act/public/2022/38-education-and-training-amendment-act-2022.md#LMS608107) of the Education and Training Amendment Act 2022 (2022 No 38).
+- Regulation 8: amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+- Regulation 8(b): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+- Regulation 8(c): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+- Regulation 8(l): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
 
 </details>
 
@@ -300,7 +309,7 @@ For the purpose of determining whether the individual who is the applicant and e
 (1) Every application for a licence to operate a centre must also be accompanied by—
 
 - (a) a floor plan of the buildings concerned and a site plan of the premises concerned, showing dimensions and clearly indicating the uses to which each part of the buildings and the entire premises (whether indoor or outdoor) will be put; and
-- (b) evidence satisfactory to the Secretary that the centre complies with the premises and facilities standard set out in [regulation 45](#DLM1412618), and the requirements of [regulation 20A](#DLM3902707) (which relates to premises), and is suitable for use as a centre; and
+- (b) evidence satisfactory to the Director of Regulation that the centre complies with the premises and facilities standard set out in [regulation 45](#DLM1412618), and the requirements of [regulation 20A](#DLM3902707) (which relates to premises), and is suitable for use as a centre; and
 - (c) a copy of an operative evacuation scheme for public safety that meets the requirements of [section 76](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678644) of the Fire and Emergency New Zealand Act 2017 and [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/123-fire-safety-and-evacuation-of-buildings-regulations-2006.md) of the Fire Safety and Evacuation of Buildings Regulations 2006; and
 - (d) evidence that the premises comply with the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) in respect of their use as a centre; and
 - (e) if the [Building Act 2004](../../../act/public/2004/72-building-act-2004.md#DLM306035) applies, evidence that the premises comply with that Act in respect of their use as a centre and, if applicable, a copy of—
@@ -315,6 +324,7 @@ For the purpose of determining whether the individual who is the applicant and e
 
 <details><summary>Amendment history</summary>
 
+- Regulation 9(1)(b): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
 - Regulation 9(1)(b): amended, on 1 July 2011, by [regulation 5](../2011/198-education-early-childhood-services-amendment-regulations-2011.md#DLM3773553) of the Education (Early Childhood Services) Amendment Regulations 2011 (SR 2011/198).
 - Regulation 9(1)(b): amended, on 1 February 2009, by [regulation 5(1)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808308) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
 - Regulation 9(1)(c): amended, on 1 July 2017, by [section 197](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
@@ -329,11 +339,12 @@ For the purpose of determining whether the individual who is the applicant and e
 
 #### 9A Additional requirement where application relates to hospital-based education and care service
 
-Every application for a licence to operate a hospital-based education and care service must be accompanied by evidence satisfactory to the Secretary that the hospital-based education and care service complies with the requirements of [regulation 20A](#DLM3902707) (which relates to premises).
+Every application for a licence to operate a hospital-based education and care service must be accompanied by evidence satisfactory to the Director of Regulation that the hospital-based education and care service complies with the requirements of [regulation 20A](#DLM3902707) (which relates to premises).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 9A: inserted, on 1 July 2011, by [regulation 6](../2011/198-education-early-childhood-services-amendment-regulations-2011.md#DLM3773554) of the Education (Early Childhood Services) Amendment Regulations 2011 (SR 2011/198).
+- Regulation 9A: amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
 
 </details>
 
@@ -349,25 +360,29 @@ Every application for a licence to operate a home-based education and care servi
 
 #### 11 Grant of probationary licence
 
-(1) Subject to [regulations 12](#DLM1412568) and [15](#DLM1412573), the Secretary must grant a probationary licence for any early childhood service that is not a licensed early childhood service if, and only if, satisfied on reasonable grounds that—
+(1) Subject to [regulations 12](#DLM1412568) and [15](#DLM1412573), the Director of Regulation must grant a probationary licence for any early childhood service that is not a licensed early childhood service if, and only if, satisfied on reasonable grounds that—
 
 - (a) the service complies with the qualifications, ratios, and service-size standard set out in [regulation 44](#DLM1412611) and the premises and facilities standard set out in [regulation 45](#DLM1412618), and if the service is a centre, that the premises and facilities to be used are suitable for use as a centre; and
-- (b) having regard to the information provided by the applicant and any other information the Secretary considers relevant, the service is likely to comply with the curriculum standard set out in [regulation 43](#DLM1412610), the health and safety practices standard set out in [regulation 46](#DLM1412619), and the governance, management, and administration standard set out in [regulation 47](#DLM1412620); and
+- (b) having regard to the information provided by the applicant and any other information the Director of Regulation considers relevant, the service is likely to comply with the curriculum standard set out in [regulation 43](#DLM1412610), the health and safety practices standard set out in [regulation 46](#DLM1412619), and the governance, management, and administration standard set out in [regulation 47](#DLM1412620); and
 - (c) the applicant and each individual who is involved in the governance of the proposed service is a fit and proper person to be involved in the governance of the proposed service; and
 - (d) if [regulation 9](#DLM1412564) or [10](#DLM1412565) applies, the application complies with it.
 
-(2) If satisfied that the information contained in the application is complete, the Secretary must take all reasonably practicable steps to ensure that the decision to grant or refuse to grant a probationary licence in respect of the early childhood service is made within 30 working days.
+(2) If satisfied that the information contained in the application is complete, the Director of Regulation must take all reasonably practicable steps to ensure that the decision to grant or refuse to grant a probationary licence in respect of the early childhood service is made within 30 working days.
 
 (3) Unless earlier cancelled or suspended, every probationary licence remains in force for a period specified in the licence (not exceeding 12 months from the date of issue), and then expires.
 
-(4) At any time before the probationary licence expires, the Secretary may, on the application of the licensed service provider, grant a full licence.
+(4) At any time before the probationary licence expires, the Director of Regulation may, on the application of the licensed service provider, grant a full licence.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 11(1): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
 - Regulation 11(1)(a): amended, on 1 February 2009, by [regulation 6(1)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808309) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
+- Regulation 11(1)(b): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
 - Regulation 11(1)(b): amended, on 1 February 2022, by [regulation 7](../2021/169-education-early-childhood-services-amendment-regulations-2021.md#LMS510067) of the Education (Early Childhood Services) Amendment Regulations 2021 (LI 2021/169).
 - Regulation 11(1)(b): amended, on 1 February 2009, by [regulation 6(2)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808309) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
 - Regulation 11(1)(c): replaced, on 1 February 2023, by [section 74](../../../act/public/2022/38-education-and-training-amendment-act-2022.md#LMS608107) of the Education and Training Amendment Act 2022 (2022 No 38).
+- Regulation 11(2): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+- Regulation 11(4): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
 
 </details>
 
@@ -375,10 +390,16 @@ Every application for a licence to operate a home-based education and care servi
 
 #### 12 Probationary licence not to follow transitional licence or full licence
 
-The Secretary must not grant a probationary licence to an early childhood service if—
+The Director of Regulation must not grant a probationary licence to an early childhood service if—
 
 - (a) a transitional licence or full licence for that service is still in force; or
 - (b) the licence most recently in force in respect of that service was a transitional licence or full licence.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12: amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+
+</details>
 
 ### Full licence
 
@@ -386,7 +407,7 @@ The Secretary must not grant a probationary licence to an early childhood servic
 
 #### 13 Grant of full licence
 
-Subject to [regulation 14](#DLM1412571), the Secretary must grant a full licence for an early childhood service if, and only if, satisfied on reasonable grounds that—
+Subject to [regulation 14](#DLM1412571), the Director of Regulation must grant a full licence for an early childhood service if, and only if, satisfied on reasonable grounds that—
 
 - (a) the service provider complies with the curriculum standard set out in [regulation 43](#DLM1412610), the qualifications, ratios, and service-size standard set out in [regulation 44](#DLM1412611), the health and safety practices standard set out in [regulation 46](#DLM1412619), and the governance, management, and administration standard set out in [regulation 47](#DLM1412620); and
 - (b) the premises and facilities provided by the service provider—
@@ -396,6 +417,7 @@ Subject to [regulation 14](#DLM1412571), the Secretary must grant a full licence
 
 <details><summary>Amendment history</summary>
 
+- Regulation 13: amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
 - Regulation 13(a): amended, on 1 February 2009, by [regulation 7(1)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808310) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
 - Regulation 13(b)(i): amended, on 1 February 2009, by [regulation 7(2)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808310) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
 - Regulation 13(c): replaced, on 1 February 2023, by [section 74](../../../act/public/2022/38-education-and-training-amendment-act-2022.md#LMS608107) of the Education and Training Amendment Act 2022 (2022 No 38).
@@ -418,18 +440,18 @@ Subject to [regulation 14](#DLM1412571), the Secretary must grant a full licence
 
 <a id="DLM1412573"></a>
 
-#### 15 Secretary may reclassify licence as provisional licence
+#### 15 Director of Regulation may reclassify licence as provisional licence
 
-(1) The Secretary may, by written notice to the service provider for a licensed service, reclassify a probationary licence or a full licence as a provisional licence, if satisfied that—
+(1) The Director of Regulation may, by written notice to the service provider for a licensed service, reclassify a probationary licence or a full licence as a provisional licence, if satisfied that—
 
 - (a) the early childhood service for which the licence was issued does not comply with these regulations; or
 - (b) the early childhood service for which the licence was issued does not comply with all the conditions subject to which its licence was issued; or
-- (c) a complaint has been lodged against the service provider alleging non-compliance with these regulations, and the Secretary considers that the complaint warrants investigation; or
-- (ca) an incident involving a child has occurred at the early childhood service for which the licence was issued, and the Secretary considers that the incident warrants investigation; or
-- (d) the service provider for a licensed early childhood service has not complied with a written direction from the Secretary under these regulations (other than a written direction issued under [regulation 54A](#LMS528223)) within a reasonable time; or
-- (e) the service provider for a licensed early childhood service has not complied with a written direction from the Secretary under [regulation 54A](#LMS528223) within the time specified in that direction.
+- (c) a complaint has been lodged against the service provider alleging non-compliance with these regulations, and the Director of Regulation considers that the complaint warrants investigation; or
+- (ca) an incident involving a child has occurred at the early childhood service for which the licence was issued, and the Director of Regulation considers that the incident warrants investigation; or
+- (d) the service provider for a licensed early childhood service has not complied with a written direction from the Director of Regulation under these regulations (other than a written direction issued under [regulation 54A](#LMS528223)) within a reasonable time; or
+- (e) the service provider for a licensed early childhood service has not complied with a written direction from the Director of Regulation under [regulation 54A](#LMS528223) within the time specified in that direction.
 
-(2) If the Secretary reclassifies a licence under subclause (1), the Secretary must immediately forward to the service provider a provisional licence.
+(2) If the Director of Regulation reclassifies a licence under subclause (1), the Director of Regulation must immediately forward to the service provider a provisional licence.
 
 (3) A written notice of reclassification may be given under subclause (1) at any time until the licence being reclassified has expired (including during any period while the licence remains in force after an application for renewing that licence has been made under [regulation 37](#DLM1412600)).
 
@@ -437,10 +459,17 @@ Subject to [regulation 14](#DLM1412571), the Secretary must grant a full licence
 
 <details><summary>Amendment history</summary>
 
+- Regulation 15 heading: amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+- Regulation 15(1): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+- Regulation 15(1)(c): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
 - Regulation 15(1)(ca): inserted, on 30 July 2021, by [regulation 8(1)](../2021/169-education-early-childhood-services-amendment-regulations-2021.md#LMS510068) of the Education (Early Childhood Services) Amendment Regulations 2021 (LI 2021/169).
+- Regulation 15(1)(ca): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
 - Regulation 15(1)(d): replaced, on 30 July 2021, by [regulation 8(2)](../2021/169-education-early-childhood-services-amendment-regulations-2021.md#LMS510068) of the Education (Early Childhood Services) Amendment Regulations 2021 (LI 2021/169).
+- Regulation 15(1)(d): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
 - Regulation 15(1)(e): inserted, on 30 July 2021, by [regulation 8(2)](../2021/169-education-early-childhood-services-amendment-regulations-2021.md#LMS510068) of the Education (Early Childhood Services) Amendment Regulations 2021 (LI 2021/169).
+- Regulation 15(1)(e): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
 - Regulation 15(2): replaced, on 30 July 2021, by [regulation 8(3)](../2021/169-education-early-childhood-services-amendment-regulations-2021.md#LMS510068) of the Education (Early Childhood Services) Amendment Regulations 2021 (LI 2021/169).
+- Regulation 15(2): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
 - Regulation 15(4): revoked, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 
 </details>
@@ -454,7 +483,7 @@ Subject to [regulation 14](#DLM1412571), the Secretary must grant a full licence
 - (a) specify the conditions that must be complied with for the revocation of the provisional licence and the return of the probationary licence or full licence, as the case may be; and
 - (b) specify for each condition the date by which the condition must be complied with.
 
-(1A) If the Secretary is satisfied that there has been any additional instance of a type described in [regulation 15(1)(a) to (e)](#DLM1412573) after reclassifying a probationary licence or a full licence as a provisional licence, the Secretary—
+(1A) If the Director of Regulation is satisfied that there has been any additional instance of a type described in [regulation 15(1)(a) to (e)](#DLM1412573) after reclassifying a probationary licence or a full licence as a provisional licence, the Director of Regulation—
 
 - (a) may, by written notice to the service provider, specify additional conditions that must be complied with for the revocation of the provisional licence and the return of the probationary licence or full licence, as the case may be; and
 - (b) must, in the notice, specify for each condition the date by which the condition must be complied with.
@@ -463,18 +492,21 @@ Subject to [regulation 14](#DLM1412571), the Secretary must grant a full licence
 
 (2A) A date specified under subclause (1A)(b) will usually be a date not more than 3 months after the day on which the notice under subclause (1A)(a) was given to the service provider.
 
-(3) The Secretary may, at any time until the last permitted date for extension, extend a date specified under subclause (1)(b) or (1A)(b) by specifying a later date.
+(3) The Director of Regulation may, at any time until the last permitted date for extension, extend a date specified under subclause (1)(b) or (1A)(b) by specifying a later date.
 
 (4) A date specified under subclause (1)(b), (1A)(b), or (3) may not be later than 12 months after the date on which the notice under [regulation 15(1)](#DLM1412573) was given to the service provider.
 
-(5) This regulation does not limit the powers of the Secretary to suspend a licence under [regulation 30(1)](#DLM1412592).
+(5) This regulation does not limit the powers of the Director of Regulation to suspend a licence under [regulation 30(1)](#DLM1412592).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 16(1A): inserted, on 26 February 2024, by [regulation 5(1)](../2023/200-education-early-childhood-services-amendment-regulations-no-2-2023.md#LMS880050) of the Education (Early Childhood Services) Amendment Regulations (No 2) 2023 (SL 2023/200).
+- Regulation 16(1A): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
 - Regulation 16(2A): inserted, on 26 February 2024, by [regulation 5(2)](../2023/200-education-early-childhood-services-amendment-regulations-no-2-2023.md#LMS880050) of the Education (Early Childhood Services) Amendment Regulations (No 2) 2023 (SL 2023/200).
+- Regulation 16(3): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
 - Regulation 16(3): amended, on 26 February 2024, by [regulation 5(3)](../2023/200-education-early-childhood-services-amendment-regulations-no-2-2023.md#LMS880050) of the Education (Early Childhood Services) Amendment Regulations (No 2) 2023 (SL 2023/200).
 - Regulation 16(4): amended, on 26 February 2024, by [regulation 5(4)](../2023/200-education-early-childhood-services-amendment-regulations-no-2-2023.md#LMS880050) of the Education (Early Childhood Services) Amendment Regulations (No 2) 2023 (SL 2023/200).
+- Regulation 16(5): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
 
 </details>
 
@@ -482,29 +514,33 @@ Subject to [regulation 14](#DLM1412571), the Secretary must grant a full licence
 
 #### 17 Duration of provisional licence
 
-(1) A provisional licence remains in force until the Secretary either—
+(1) A provisional licence remains in force until the Director of Regulation either—
 
 - (a) revokes the provisional licence and returns the service's full or probationary licence, or issues a full licence, under subclause (2); or
 - (b) cancels the service's provisional licence under subclause (4).
 
-(2) The Secretary must revoke a provisional licence and, subject to subclause (3), return a full or probationary licence, or instead issue a full licence, if—
+(2) The Director of Regulation must revoke a provisional licence and, subject to subclause (3), return a full or probationary licence, or instead issue a full licence, if—
 
 - (a) he or she is satisfied that every condition specified under [regulation 16(1)(a)](#DLM1412574) has either—
   - (i) been complied with by the date specified for compliance; or
   - (ii) no longer needs to be complied with; and
 - (b) the provisional licence has not been cancelled.
 
-(3) For the purposes of subclause (2), if a full or probationary licence expires before a provisional licence is revoked under that subclause, the Secretary must issue a new full licence, which is deemed to have taken effect on the day after the date of expiry of the previous licence.
+(3) For the purposes of subclause (2), if a full or probationary licence expires before a provisional licence is revoked under that subclause, the Director of Regulation must issue a new full licence, which is deemed to have taken effect on the day after the date of expiry of the previous licence.
 
-(4) The Secretary must cancel a provisional licence by written notice to the service provider if he or she is satisfied that—
+(4) The Director of Regulation must cancel a provisional licence by written notice to the service provider if he or she is satisfied that—
 
 - (a) any condition specified under [regulation 16(1)(a)](#DLM1412574) has not been complied with by the date specified for compliance; and
 - (b) compliance with the condition is still required.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 17(1): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
 - Regulation 17(1)(a): amended, on 1 February 2009, by [regulation 9(1)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808312) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
 - Regulation 17(1)(b): amended, on 1 February 2009, by [regulation 9(2)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808312) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
+- Regulation 17(2): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+- Regulation 17(3): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+- Regulation 17(4): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
 
 </details>
 
@@ -514,14 +550,14 @@ Subject to [regulation 14](#DLM1412571), the Secretary must grant a full licence
 
 #### 18 Grant of temporary relocation licence
 
-(1) The Secretary may grant a temporary relocation licence for any licensed early childhood service (other than a home-based education and care service) if, and only if,—
+(1) The Director of Regulation may grant a temporary relocation licence for any licensed early childhood service (other than a home-based education and care service) if, and only if,—
 
 - (a) the service provider needs to temporarily relocate the service to other premises (whether because of renovations to the premises usually occupied or otherwise); and
 - (b) the new premises either—
   - (i) comply with the premises and facilities standard set out in [regulation 45](#DLM1412618); or
-  - (ii) do not comply with that standard but are likely to comply with any condition imposed by the Secretary under subclause (2).
+  - (ii) do not comply with that standard but are likely to comply with any condition imposed by the Director of Regulation under subclause (2).
 
-(2) The Secretary may impose any condition he or she considers appropriate in respect of a temporary relocation licence (including conditions of varying duration in relation to different conditions).
+(2) The Director of Regulation may impose any condition he or she considers appropriate in respect of a temporary relocation licence (including conditions of varying duration in relation to different conditions).
 
 (3) Unless earlier cancelled or suspended, every temporary relocation licence remains in force for the period specified in the licence (being a date no later than 10 months from the date of issue of that licence).
 
@@ -529,7 +565,10 @@ Subject to [regulation 14](#DLM1412571), the Secretary must grant a full licence
 
 <details><summary>Amendment history</summary>
 
+- Regulation 18(1): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
 - Regulation 18(1)(b)(i): amended, on 1 February 2009, by [regulation 10](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808313) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
+- Regulation 18(1)(b)(ii): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+- Regulation 18(2): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
 
 </details>
 
@@ -545,19 +584,22 @@ Subject to [regulation 14](#DLM1412571), the Secretary must grant a full licence
 
 #### 19 Temporary closure of early childhood services
 
-(1) The Secretary may, on application by the service provider of an early childhood service, do any of the following:
+(1) The Director of Regulation may, on application by the service provider of an early childhood service, do any of the following:
 
 - (a) allow the provider to temporarily close their service for a period that is no longer than 3 months:
 - (b) extend the period for which the provider may temporarily close their service under paragraph (a) to a period that is no longer than 6 months in total:
-- (c) further extend the period for which the provider may temporarily close their service under paragraph (a) (following an extension under paragraph (b)) to a period that is no longer than 12 months in total, but only if the Secretary is satisfied that—
+- (c) further extend the period for which the provider may temporarily close their service under paragraph (a) (following an extension under paragraph (b)) to a period that is no longer than 12 months in total, but only if the Director of Regulation is satisfied that—
   - (i) the provider has shown that they intend to reopen the service before the period expires; and
   - (ii) the provider is not able to be granted a temporary relocation licence under [regulation 18](#DLM1412577).
 
-(2) However, the Secretary must not exercise a discretion under subclause (1) if the Secretary is satisfied that the service provider’s licence has been, or is likely to be, suspended.
+(2) However, the Director of Regulation must not exercise a discretion under subclause (1) if the Director of Regulation is satisfied that the service provider’s licence has been, or is likely to be, suspended.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 19: inserted, on 26 February 2024, by [regulation 6](../2023/200-education-early-childhood-services-amendment-regulations-no-2-2023.md#LMS880053) of the Education (Early Childhood Services) Amendment Regulations (No 2) 2023 (SL 2023/200).
+- Regulation 19(1): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+- Regulation 19(1)(c): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+- Regulation 19(2): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
 
 </details>
 
@@ -587,11 +629,12 @@ Subject to [regulation 14](#DLM1412571), the Secretary must grant a full licence
 
 #### 20 Consents under Resource Management Act 1991
 
-The Secretary must not grant any licence for an early childhood education and care centre unless satisfied that the use of the premises in respect of their use as a centre complies with the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264).
+The Director of Regulation must not grant any licence for an early childhood education and care centre unless satisfied that the use of the premises in respect of their use as a centre complies with the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 20: replaced, on 23 December 2023, by [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Regulation 20: amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
 
 </details>
 
@@ -599,7 +642,7 @@ The Secretary must not grant any licence for an early childhood education and ca
 
 #### 20A Requirements for premises of centre and hospital-based education and care service
 
-(1) Before granting any licence for a centre or hospital-based education and care service, the Secretary must be satisfied that the premises comply with this regulation.
+(1) Before granting any licence for a centre or hospital-based education and care service, the Director of Regulation must be satisfied that the premises comply with this regulation.
 
 (2) The premises must—
 
@@ -620,6 +663,7 @@ The Secretary must not grant any licence for an early childhood education and ca
 <details><summary>Amendment history</summary>
 
 - Regulation 20A: inserted, on 1 July 2011, by [regulation 7](../2011/198-education-early-childhood-services-amendment-regulations-2011.md#DLM3773540) of the Education (Early Childhood Services) Amendment Regulations 2011 (SR 2011/198).
+- Regulation 20A(1): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
 
 </details>
 
@@ -660,7 +704,7 @@ Every licence must be—
 
 (4) A licence for a home-based education and care service or a hospital-based education and care service may only authorise the provision of teacher led education and care.
 
-(5) Every licence may be subject to any special conditions imposed by the Secretary—
+(5) Every licence may be subject to any special conditions imposed by the Director of Regulation—
 
 - (a) that are designed to ensure that the service provider complies with any relevant requirements or conditions imposed by or under any other enactment:
 - (b) limiting the numbers of children, or of children of particular ages, that may attend or participate in the service during all or any specified times:
@@ -675,6 +719,7 @@ Every licence must be—
 - Regulation 22(1)(d): revoked, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Regulation 22(2)(d): revoked, on 1 February 2009, by [regulation 11(1)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808314) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
 - Regulation 22(3): amended, on 1 February 2009, by [regulation 11(2)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808314) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
+- Regulation 22(5): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
 - Regulation 22(5)(d): added, on 1 July 2011, by [regulation 8](../2011/198-education-early-childhood-services-amendment-regulations-2011.md#DLM3773538) of the Education (Early Childhood Services) Amendment Regulations 2011 (SR 2011/198).
 - Regulation 22(5)(e): revoked, on 1 October 2024, by [section 77](../../../act/public/2024/40-education-and-training-amendment-act-2024.md#LMS965405) of the Education and Training Amendment Act 2024 (2024 No 40).
 - Regulation 22(5)(f): revoked, on 1 October 2024, by [section 77](../../../act/public/2024/40-education-and-training-amendment-act-2024.md#LMS965405) of the Education and Training Amendment Act 2024 (2024 No 40).
@@ -691,17 +736,21 @@ Every licence must be—
 - (a) early childhood education and care centres; and
 - (b) hospital-based education and care services.
 
-(2) No more than 25 children under 2 years may attend any centre or hospital-based education and care service at the same time without the Secretary's approval (which may be given under subclause (3)).
+(2) No more than 25 children under 2 years may attend any centre or hospital-based education and care service at the same time without the approval of the Director of Regulation (which may be given under subclause (3)).
 
-(3) The Secretary may approve up to 75 children under 2 years to attend any centre or hospital-based education and care service at the same time if—
+(3) The Director of Regulation may approve up to 75 children under 2 years to attend any centre or hospital-based education and care service at the same time if—
 
 - (a) the centre or hospital-based education and care service is providing or intends to provide its services exclusively for children under 2 years; and
-- (b) the Secretary is satisfied that all the children will be adequately cared for; and
-- (c) the Secretary is satisfied that the centre or hospital-based education and care service is able to maintain a ratio of 1 adult to every 5 children (as indicated in [Schedule 2](#DLM1412637)) with the increased number of children.
+- (b) the Director of Regulation is satisfied that all the children will be adequately cared for; and
+- (c) the Director of Regulation is satisfied that the centre or hospital-based education and care service is able to maintain a ratio of 1 adult to every 5 children (as indicated in [Schedule 2](#DLM1412637)) with the increased number of children.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 22A: inserted, on 1 July 2011, by [regulation 9](../2011/198-education-early-childhood-services-amendment-regulations-2011.md#DLM3773532) of the Education (Early Childhood Services) Amendment Regulations 2011 (SR 2011/198).
+- Regulation 22A(2): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+- Regulation 22A(3): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+- Regulation 22A(3)(b): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+- Regulation 22A(3)(c): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
 
 </details>
 
@@ -714,24 +763,28 @@ Every licence must be—
 - (a) early childhood education and care centres; and
 - (b) hospital-based education and care services.
 
-(2) If children aged under 2 years and 2 years or over attend the same centre or participate in the same hospital-based education and care service, no more than 50 children may attend at the same time without the Secretary’s approval.
+(2) If children aged under 2 years and 2 years or over attend the same centre or participate in the same hospital-based education and care service, no more than 50 children may attend at the same time without the approval of the Director of Regulation.
 
-(3) The Secretary may approve, for any centre or hospital-based education and care service intending to have a mixture of children aged under 2 years and 2 years or over, a maximum roll of 150 if—
+(3) The Director of Regulation may approve, for any centre or hospital-based education and care service intending to have a mixture of children aged under 2 years and 2 years or over, a maximum roll of 150 if—
 
 - (a) the number of children under 2 years who will be attending does not exceed 75; and
-- (b) the Secretary is satisfied that the service will be organised in a way that—
+- (b) the Director of Regulation is satisfied that the service will be organised in a way that—
   - (i) ensures all the children will be adequately cared for; and
   - (ii) reflects the different needs of the children attending.
 
-(4) The Secretary may at any time, by notice in writing to the service provider, withdraw or amend an approval given under subclause (3) if satisfied that it is necessary to do so to ensure that all children will be adequately cared for.
+(4) The Director of Regulation may at any time, by notice in writing to the service provider, withdraw or amend an approval given under subclause (3) if satisfied that it is necessary to do so to ensure that all children will be adequately cared for.
 
 (5) A notice issued under subclause (4) comes into force on a date specified in the notice (being a date that is at least 21 days after the notice is given).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 23(1)(a): amended, on 1 February 2009, by [regulation 12](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808315) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
+- Regulation 23(2): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
 - Regulation 23(2): amended, on 1 July 2011, by [regulation 10(1)](../2011/198-education-early-childhood-services-amendment-regulations-2011.md#DLM3773535) of the Education (Early Childhood Services) Amendment Regulations 2011 (SR 2011/198).
 - Regulation 23(3): substituted, on 1 July 2011, by [regulation 10(2)](../2011/198-education-early-childhood-services-amendment-regulations-2011.md#DLM3773535) of the Education (Early Childhood Services) Amendment Regulations 2011 (SR 2011/198).
+- Regulation 23(3): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+- Regulation 23(3)(b): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+- Regulation 23(4): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
 - Regulation 23(4): amended, on 1 July 2011, by [regulation 10(3)](../2011/198-education-early-childhood-services-amendment-regulations-2011.md#DLM3773535) of the Education (Early Childhood Services) Amendment Regulations 2011 (SR 2011/198).
 
 </details>
@@ -740,7 +793,7 @@ Every licence must be—
 
 #### 24 Issue of licences
 
-(1) Subject to subclause (2) and [regulations 26](#DLM1412587), [27](#DLM1412588), and [28](#DLM1412589), licences may be in any form the Secretary thinks fit.
+(1) Subject to subclause (2) and [regulations 26](#DLM1412587), [27](#DLM1412588), and [28](#DLM1412589), licences may be in any form the Director of Regulation thinks fit.
 
 (2) Every licence must state—
 
@@ -758,6 +811,7 @@ Every licence must be—
 
 <details><summary>Amendment history</summary>
 
+- Regulation 24(1): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
 - Regulation 24(2)(e): amended, on 1 February 2009, by [regulation 13](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808316) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
 
 </details>
@@ -785,8 +839,8 @@ Every licence must be—
 - (c) the premises for which the licence is granted:
 - (d) the maximum number of children who may attend the centre at any one time, which may not exceed—
   - (i) 150, if all the children who may attend the centre at any one time are 2 years or over:
-  - (ii) 25, if all the children who may attend the centre at any one time are under 2 years, unless a higher maximum number (not exceeding 75) is authorised by the Secretary under [regulation 22A(3)](#DLM3902717):
-  - (iii) 50, if children of mixed ages may attend the centre at any one time, unless a higher maximum number (not exceeding 150) is authorised by the Secretary under [regulation 23(3)](#DLM1412584):
+  - (ii) 25, if all the children who may attend the centre at any one time are under 2 years, unless a higher maximum number (not exceeding 75) is authorised by the Director of Regulation under [regulation 22A(3)](#DLM3902717):
+  - (iii) 50, if children of mixed ages may attend the centre at any one time, unless a higher maximum number (not exceeding 150) is authorised by the Director of Regulation under [regulation 23(3)](#DLM1412584):
 - (e) that—
   - (i) no children under 2 years may attend the centre; or
   - (ii) no children 2 years or over may attend the centre; or
@@ -795,7 +849,7 @@ Every licence must be—
 
 (2) Every licence for a centre relates only to the licensed service provider named in the licence and to the premises for which it has been issued.
 
-(3) Nothing in subclause (1)(d) and (e) limits or affects the power of the Secretary to attach to a licence (under [regulation 22(5)](#DLM1412583)) conditions relating to the maximum numbers of children or of children of particular ages who may attend a centre at any one time.
+(3) Nothing in subclause (1)(d) and (e) limits or affects the power of the Director of Regulation to attach to a licence (under [regulation 22(5)](#DLM1412583)) conditions relating to the maximum numbers of children or of children of particular ages who may attend a centre at any one time.
 
 (4) The service provider for a centre must ensure that at all times the numbers and ages of children comply with—
 
@@ -807,6 +861,9 @@ Every licence must be—
 - Regulation 26(1)(a): amended, on 1 February 2009, by [regulation 14(1)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808317) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
 - Regulation 26(1)(b): amended, on 1 February 2009, by [regulation 14(2)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808317) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
 - Regulation 26(1)(d): substituted, on 1 July 2011, by [regulation 11](../2011/198-education-early-childhood-services-amendment-regulations-2011.md#DLM3773528) of the Education (Early Childhood Services) Amendment Regulations 2011 (SR 2011/198).
+- Regulation 26(1)(d)(ii): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+- Regulation 26(1)(d)(iii): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+- Regulation 26(3): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
 
 </details>
 
@@ -821,8 +878,8 @@ Every licence must be—
 - (c) whether it is an all-day, sessional, or mixed licence:
 - (d) the maximum number of children who may attend the service at any one time, which may not exceed—
   - (i) 150, if all the children who may attend the service at any one time are 2 years or over:
-  - (ii) 25, if all the children who may attend the service at any one time are under 2 years, unless a higher maximum number (not exceeding 75) is authorised by the Secretary under [regulation 22A(3)](#DLM3902717):
-  - (iii) 50, if children of mixed ages may attend the service at any one time, unless a higher maximum number (not exceeding 150) is authorised by the Secretary under [regulation 23(3)](#DLM1412584):
+  - (ii) 25, if all the children who may attend the service at any one time are under 2 years, unless a higher maximum number (not exceeding 75) is authorised by the Director of Regulation under [regulation 22A(3)](#DLM3902717):
+  - (iii) 50, if children of mixed ages may attend the service at any one time, unless a higher maximum number (not exceeding 150) is authorised by the Director of Regulation under [regulation 23(3)](#DLM1412584):
 - (e) that—
   - (i) no children under 2 years may attend the service; or
   - (ii) no children 2 years or over may attend the service; or
@@ -830,7 +887,7 @@ Every licence must be—
 
 (2) Every licence for a hospital-based education and care service relates only to the licensed service provider named in the licence and to the hospital for which it has been issued.
 
-(3) Nothing in subclause (1)(d) and (e) limits or affects the power of the Secretary to attach to a licence (under [regulation 22(5)](#DLM1412583)) conditions relating to the maximum numbers of children or of children of particular ages who may participate in the service at any one time.
+(3) Nothing in subclause (1)(d) and (e) limits or affects the power of the Director of Regulation to attach to a licence (under [regulation 22(5)](#DLM1412583)) conditions relating to the maximum numbers of children or of children of particular ages who may participate in the service at any one time.
 
 (4) The service provider for a licensed hospital-based education and care service must ensure that at all times the numbers and ages of children comply with—
 
@@ -839,7 +896,10 @@ Every licence must be—
 
 <details><summary>Amendment history</summary>
 
-- Regulation 26(1)(d): substituted, on 1 July 2011, by [regulation 12](../2011/198-education-early-childhood-services-amendment-regulations-2011.md#DLM3773530) of the Education (Early Childhood Services) Amendment Regulations 2011 (SR 2011/198).
+- Regulation 27(1)(d): substituted, on 1 July 2011, by [regulation 12](../2011/198-education-early-childhood-services-amendment-regulations-2011.md#DLM3773530) of the Education (Early Childhood Services) Amendment Regulations 2011 (SR 2011/198).
+- Regulation 27(1)(d)(ii): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+- Regulation 27(1)(d)(iii): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+- Regulation 27(3): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
 
 </details>
 
@@ -849,7 +909,7 @@ Every licence must be—
 
 (1) A service provider who operates a licensed home-based education and care service must—
 
-- (a) maintain a list of the homes used in connection with the service and make it available on request to the Secretary; and
+- (a) maintain a list of the homes used in connection with the service and make it available on request to the Director of Regulation; and
 - (b) ensure that the requirements of these regulations are being complied with in respect of each home used in connection with the service; and
 - (c) ensure that he, she, or it can cease to provide the service at any home in respect of which the requirements of these regulations are not being satisfied; and
 - (d) ensure that he, she, or it has access to all premises while children are participating in the service at those premises; and
@@ -867,6 +927,7 @@ Every licence must be—
 
 <details><summary>Amendment history</summary>
 
+- Regulation 28(1)(a): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
 - Regulation 28(1)(e): replaced, on 1 January 2025, by [regulation 4](../2024/243-education-early-childhood-services-amendment-regulations-no-2-2024.md#LMS1006601) of the Education (Early Childhood Services) Amendment Regulations (No 2) 2024 (SL 2024/243).
 
 </details>
@@ -890,7 +951,7 @@ Every licence must be—
 
 #### 30 Suspension of licences
 
-(1) The Secretary may, by written notice to the licensed service provider, suspend the service’s licence, if satisfied on reasonable grounds that—
+(1) The Director of Regulation may, by written notice to the licensed service provider, suspend the service’s licence, if satisfied on reasonable grounds that—
 
 - (a) it is not in the interests of the children attending or participating in the service for the service to continue to operate; or
 - (b) the service provider has—
@@ -901,12 +962,14 @@ Every licence must be—
   - (i) capable of being passed on to children; and
   - (ii) likely to have a detrimental effect on children if passed on to them.
 
-(2) If satisfied that a licensed early childhood service is no longer under the control of its licensed service provider, the Secretary may, by written notice to the licensed service provider, suspend the service’s licence.
+(2) If satisfied that a licensed early childhood service is no longer under the control of its licensed service provider, the Director of Regulation may, by written notice to the licensed service provider, suspend the service’s licence.
 
 (3) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
+- Regulation 30(1): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+- Regulation 30(2): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
 - Regulation 30(3): revoked, on 30 July 2021, by [regulation 10](../2021/169-education-early-childhood-services-amendment-regulations-2021.md#LMS510070) of the Education (Early Childhood Services) Amendment Regulations 2021 (LI 2021/169).
 
 </details>
@@ -921,17 +984,20 @@ Every licence must be—
 
 (3) A notice suspending a licence must specify the conditions under which the suspension will be revoked.
 
-(4) A person who has custody of a licence and becomes aware that it has been suspended under [regulation 30](#DLM1412592) must give it to the Secretary.
+(4) A person who has custody of a licence and becomes aware that it has been suspended under [regulation 30](#DLM1412592) must give it to the Director of Regulation.
 
-(5) If the Secretary is satisfied that the conditions specified in the notice suspending a licence have been complied with, or no longer need to be complied with, and the licence has not been cancelled, the Secretary must either—
+(5) If the Director of Regulation is satisfied that the conditions specified in the notice suspending a licence have been complied with, or no longer need to be complied with, and the licence has not been cancelled, the Director of Regulation must either—
 
-- (a) revoke the suspension and (if the Secretary has custody of the licence) return the licence to the service provider; or
+- (a) revoke the suspension and (if the Director of Regulation has custody of the licence) return the licence to the service provider; or
 - (b) revoke the suspension and reclassify the licence as a provisional licence under [regulation 15](#DLM1412573).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 31(1): amended, on 30 July 2021, by [regulation 11(1)](../2021/169-education-early-childhood-services-amendment-regulations-2021.md#LMS510071) of the Education (Early Childhood Services) Amendment Regulations 2021 (LI 2021/169).
 - Regulation 31(2): revoked, on 30 July 2021, by [regulation 11(2)](../2021/169-education-early-childhood-services-amendment-regulations-2021.md#LMS510071) of the Education (Early Childhood Services) Amendment Regulations 2021 (LI 2021/169).
+- Regulation 31(4): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+- Regulation 31(5): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+- Regulation 31(5)(a): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
 
 </details>
 
@@ -941,7 +1007,7 @@ Every licence must be—
 
 #### 32 Cancellation of licences
 
-(1) Subject to subclause (2), the Secretary must, by notice in the *Gazette*, cancel the licence for an early childhood service if the Secretary is satisfied that—
+(1) Subject to subclause (2), the Director of Regulation must, by notice in the *Gazette*, cancel the licence for an early childhood service if the Director of Regulation is satisfied that—
 
 - (a) in the case of a centre, children have attended the centre while its licence is suspended; or
 - (b) a reasonable time has passed since the suspension of the service’s licence, and the conditions specified in the notice effecting the suspension have not been complied with; or
@@ -950,13 +1016,13 @@ Every licence must be—
   - (i) *\[Revoked\]*
   - (ii) has ceased to be an early childhood service; or
   - (iii) if applicable, has ceased to operate in the premises specified in the licence and has not been issued with a temporary relocation licence; or
-- (da) the service provider has notified the Secretary that it has permanently ceased to operate; or
+- (da) the service provider has notified the Director of Regulation that it has permanently ceased to operate; or
 - (db) at least 2 of the following situations apply with regard to the service for a period of at least 3 months:
   - (i) there are no children enrolled in, or attending or participating in, the service:
   - (ii) there are no staff employed or engaged in the service:
   - (iii) the service provider has not claimed any grant that would ordinarily be available in respect of the service; or
 - (e) the service provider for a licensed early childhood service—
-  - (i) has previously had a probationary or full licence reclassified as a provisional licence (unless the licence was reclassified on a ground listed in [regulation 15(1)(c) or (ca)](#DLM1412573) and the Secretary was not in that case satisfied that non-compliance with these regulations had occurred); and
+  - (i) has previously had a probationary or full licence reclassified as a provisional licence (unless the licence was reclassified on a ground listed in [regulation 15(1)(c) or (ca)](#DLM1412573) and the Director of Regulation was not in that case satisfied that non-compliance with these regulations had occurred); and
   - (ii) is currently not compliant with 1 or more of the following:
     - (A) the curriculum standard: general set out in [regulation 43](#DLM1412610):
     - (B) the qualifications, ratios, and service-size standard: general set out in [regulation 44](#DLM1412611):
@@ -965,26 +1031,36 @@ Every licence must be—
     - (E) the governance, management, and administration standard: general set out in [regulation 47](#DLM1412620); and
   - (iii) is not likely to comply with those standards in the future.
 
-(2) The Secretary may not cancel a licence under subclause (1) unless—
+(2) The Director of Regulation may not cancel a licence under subclause (1) unless—
 
-- (a) the Secretary has taken all reasonable steps to give the licensed service provider for the licensed early childhood service concerned notice of the Secretary’s intention to do so; and
+- (a) the Director of Regulation has taken all reasonable steps to give the licensed service provider for the licensed early childhood service concerned notice of the Director of Regulation’s intention to do so; and
 - (b) either—
-  - (i) the Secretary has not been able to do so; or
-  - (ii) the Secretary has taken into account all representations received from the service provider within a reasonable time of the service provider being given notice.
+  - (i) the Director of Regulation has not been able to do so; or
+  - (ii) the Director of Regulation has taken into account all representations received from the service provider within a reasonable time of the service provider being given notice.
 
-(2A) The Secretary must not cancel a licence under subclause (1)(d) or (db) if the only reason that subclause applies is because the service provider has temporarily closed their service pursuant to an application granted under [regulation 19](#LMS939259).
+(2A) The Director of Regulation must not cancel a licence under subclause (1)(d) or (db) if the only reason that subclause applies is because the service provider has temporarily closed their service pursuant to an application granted under [regulation 19](#LMS939259).
 
-(3) A person who has custody of a licence and becomes aware that it has been cancelled under this regulation must give it to the Secretary.
+(3) A person who has custody of a licence and becomes aware that it has been cancelled under this regulation must give it to the Director of Regulation.
 
 (4) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
+- Regulation 32(1): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
 - Regulation 32(1)(d)(i): revoked, on 26 February 2024, by [regulation 7(1)](../2023/200-education-early-childhood-services-amendment-regulations-no-2-2023.md#LMS880054) of the Education (Early Childhood Services) Amendment Regulations (No 2) 2023 (SL 2023/200).
 - Regulation 32(1)(da): inserted, on 26 February 2024, by [regulation 7(2)](../2023/200-education-early-childhood-services-amendment-regulations-no-2-2023.md#LMS880054) of the Education (Early Childhood Services) Amendment Regulations (No 2) 2023 (SL 2023/200).
+- Regulation 32(1)(da): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
 - Regulation 32(1)(db): inserted, on 26 February 2024, by [regulation 7(2)](../2023/200-education-early-childhood-services-amendment-regulations-no-2-2023.md#LMS880054) of the Education (Early Childhood Services) Amendment Regulations (No 2) 2023 (SL 2023/200).
 - Regulation 32(1)(e): inserted, on 1 February 2022, by [regulation 12](../2021/169-education-early-childhood-services-amendment-regulations-2021.md#LMS510072) of the Education (Early Childhood Services) Amendment Regulations 2021 (LI 2021/169).
+- Regulation 32(1)(e)(i): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+- Regulation 32(2): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+- Regulation 32(2)(a): editorial change made by the PCO, on 29 April 2026, under [sections 86(1)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(i)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Regulation 32(2)(a): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+- Regulation 32(2)(b)(i): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+- Regulation 32(2)(b)(ii): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
 - Regulation 32(2A): inserted, on 26 February 2024, by [regulation 7(3)](../2023/200-education-early-childhood-services-amendment-regulations-no-2-2023.md#LMS880054) of the Education (Early Childhood Services) Amendment Regulations (No 2) 2023 (SL 2023/200).
+- Regulation 32(2A): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+- Regulation 32(3): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
 - Regulation 32(4): revoked, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 
 </details>
@@ -993,7 +1069,7 @@ Every licence must be—
 
 #### 33 Amendment of licences
 
-(1) The service provider for a licensed early childhood service must apply to the Secretary for an amendment to the licence if—
+(1) The service provider for a licensed early childhood service must apply to the Director of Regulation for an amendment to the licence if—
 
 - (a) the service provider wants to make any alterations to the service that would affect the conditions of the licence; or
 - (b) the service provider wants to make any changes to the operation of the service that would make any matter specified in the licence incorrect; or
@@ -1002,22 +1078,22 @@ Every licence must be—
   - (i) wants to move permanently to new premises; and
   - (ii) meets the requirements of subclause (7).
 
-(2) If subclause (1) applies, the Secretary must review the licence and, as seems appropriate, confirm it, suspend or cancel it, amend any of the particulars specified in it, or decline to amend the licence.
+(2) If subclause (1) applies, the Director of Regulation must review the licence and, as seems appropriate, confirm it, suspend or cancel it, amend any of the particulars specified in it, or decline to amend the licence.
 
-(3) The service provider who operates a licensed early childhood service must apply to the Secretary for an amendment to the licence if—
+(3) The service provider who operates a licensed early childhood service must apply to the Director of Regulation for an amendment to the licence if—
 
 - (a) the person named in the licence as the contact person ceases to represent the service provider in relation to the service; or
 - (b) the licensed service provider wants any new person to become the contact person.
 
-(4) If subclause (1)(c) applies, and the Secretary is satisfied that any proposed person is a fit and proper person (within the meaning of [regulation 8](#DLM1412562)) to hold a licence, the Secretary must review the licence and, as seems appropriate, confirm the licence, suspend or cancel it under these regulations, amend any of the particulars specified in it, or decline to amend the licence.
+(4) If subclause (1)(c) applies, and the Director of Regulation is satisfied that any proposed person is a fit and proper person (within the meaning of [regulation 8](#DLM1412562)) to hold a licence, the Director of Regulation must review the licence and, as seems appropriate, confirm the licence, suspend or cancel it under these regulations, amend any of the particulars specified in it, or decline to amend the licence.
 
-(4A) In reviewing a licence under subclause (2) or (4), the Secretary may consider, to the extent relevant, any matter referred to in [regulations 11(1)](#DLM1412567) and [13](#DLM1412570).
+(4A) In reviewing a licence under subclause (2) or (4), the Director of Regulation may consider, to the extent relevant, any matter referred to in [regulations 11(1)](#DLM1412567) and [13](#DLM1412570).
 
 (5) *\[Revoked\]*
 
 (6) *\[Revoked\]*
 
-(7) The Secretary may amend a licence to authorise the service provider to move permanently to new premises if, and only if,—
+(7) The Director of Regulation may amend a licence to authorise the service provider to move permanently to new premises if, and only if,—
 
 - (a) the service provider’s existing premises are situated on land acquired under—
   - (i) [Part 2](../../../act/public/1981/35-public-works-act-1981.md#DLM45772) of the Public Works Act 1981; or
@@ -1029,15 +1105,21 @@ Every licence must be—
 
 <details><summary>Amendment history</summary>
 
+- Regulation 33(1): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
 - Regulation 33(1)(c): replaced, on 1 February 2022, by [regulation 13(1)](../2021/169-education-early-childhood-services-amendment-regulations-2021.md#LMS510073) of the Education (Early Childhood Services) Amendment Regulations 2021 (LI 2021/169).
 - Regulation 33(1)(d): inserted, on 28 August 2023, by [regulation 4(1)](../2023/177-education-early-childhood-services-amendment-regulations-2023.md#LMS870941) of the Education (Early Childhood Services) Amendment Regulations 2023 (SL 2023/177).
+- Regulation 33(2): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
 - Regulation 33(2): amended, on 1 February 2022, by [regulation 13(2)](../2021/169-education-early-childhood-services-amendment-regulations-2021.md#LMS510073) of the Education (Early Childhood Services) Amendment Regulations 2021 (LI 2021/169).
+- Regulation 33(3): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+- Regulation 33(4): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
 - Regulation 33(4): amended, on 1 February 2022, by [regulation 13(3)](../2021/169-education-early-childhood-services-amendment-regulations-2021.md#LMS510073) of the Education (Early Childhood Services) Amendment Regulations 2021 (LI 2021/169).
 - Regulation 33(4A): inserted, on 1 February 2022, by [regulation 13(4)](../2021/169-education-early-childhood-services-amendment-regulations-2021.md#LMS510073) of the Education (Early Childhood Services) Amendment Regulations 2021 (LI 2021/169).
+- Regulation 33(4A): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
 - Regulation 33(4A): amended, on 28 August 2023, by [regulation 4(2)](../2023/177-education-early-childhood-services-amendment-regulations-2023.md#LMS870941) of the Education (Early Childhood Services) Amendment Regulations 2023 (SL 2023/177).
 - Regulation 33(5): revoked, on 1 October 2024, by [section 77](../../../act/public/2024/40-education-and-training-amendment-act-2024.md#LMS965405) of the Education and Training Amendment Act 2024 (2024 No 40).
 - Regulation 33(6): revoked, on 1 October 2024, by [section 77](../../../act/public/2024/40-education-and-training-amendment-act-2024.md#LMS965405) of the Education and Training Amendment Act 2024 (2024 No 40).
 - Regulation 33(7): inserted, on 28 August 2023, by [regulation 4(3)](../2023/177-education-early-childhood-services-amendment-regulations-2023.md#LMS870941) of the Education (Early Childhood Services) Amendment Regulations 2023 (SL 2023/177).
+- Regulation 33(7): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
 - Regulation 33(7)(c): revoked, on 1 October 2024, by [section 77](../../../act/public/2024/40-education-and-training-amendment-act-2024.md#LMS965405) of the Education and Training Amendment Act 2024 (2024 No 40).
 
 </details>
@@ -1058,15 +1140,28 @@ Every licence must be—
 
 #### 35 Continuing duty to advise of change of circumstances
 
-(1) A service provider who has applied for a licence or who is the holder of a licence currently in force must, as soon as practicable, advise the Secretary of any change of circumstances of the kind referred to in [regulation 7](#DLM1412561).
+(1) A service provider who has applied for a licence or who is the holder of a licence currently in force must, as soon as practicable, advise the Director of Regulation of any change of circumstances of the kind referred to in [regulation 7](#DLM1412561).
 
-(2) If subclause (1) applies, the Secretary must review the licence, and, as seems appropriate, confirm it, suspend it, or cancel it, or amend particulars specified in it.
+(2) If subclause (1) applies, the Director of Regulation must review the licence, and, as seems appropriate, confirm it, suspend it, or cancel it, or amend particulars specified in it.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 35(1): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+- Regulation 35(2): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+
+</details>
 
 <a id="DLM1412599"></a>
 
 #### 36 Replacement licences
 
-If satisfied that a licence is lost, stolen, defaced, or destroyed, or that it contains an error, the Secretary may grant a replacement licence.
+If satisfied that a licence is lost, stolen, defaced, or destroyed, or that it contains an error, the Director of Regulation may grant a replacement licence.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 36: amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+
+</details>
 
 <a id="DLM1412600"></a>
 
@@ -1099,11 +1194,18 @@ Every person commits an offence and is liable on conviction to a fine not exceed
 
 #### 39 Appeals
 
-(1) Any person affected by any decision or direction of the Secretary under these regulations may, within 14 days after getting notice of the decision or direction, or within any further time the court allows, appeal against the decision or direction to a District Court with civil jurisdiction.
+(1) Any person affected by any decision or direction of the Director of Regulation under these regulations may, within 14 days after getting notice of the decision or direction, or within any further time the court allows, appeal against the decision or direction to a District Court with civil jurisdiction.
 
 (2) For the purposes of hearing the appeal, the court has all the powers vested in it in its civil jurisdiction, and may make any order it thinks fit.
 
-(3) Unless the Secretary gives the court notice to the contrary, a decision or direction appealed against remains in full force until the court has reached its decision.
+(3) Unless the Director of Regulation gives the court notice to the contrary, a decision or direction appealed against remains in full force until the court has reached its decision.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 39(1): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+- Regulation 39(3): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+
+</details>
 
 ### Exceptional circumstances
 
@@ -1115,16 +1217,16 @@ Every person commits an offence and is liable on conviction to a fine not exceed
 
 <a id="LMS338438"></a>
 
-#### 39A Powers of Secretary in exceptional circumstances
+#### 39A Powers of Director of Regulation in exceptional circumstances
 
-(1) The purpose of this regulation is to enable the Secretary to respond to and mitigate the practical effects on service providers of a state of emergency or an epidemic notice, while ensuring that the safety of children is not compromised.
+(1) The purpose of this regulation is to enable the Director of Regulation to respond to and mitigate the practical effects on service providers of a state of emergency or an epidemic notice, while ensuring that the safety of children is not compromised.
 
 (2) This regulation applies in the following periods of time:
 
 - (a) the period beginning on the first day on which a state of emergency is in force and ending 3 months after the day on which the state of emergency expires or is terminated:
 - (b) the period beginning on the first day on which an epidemic notice is in force and ending 3 months after the day on which the epidemic notice expires or is revoked.
 
-(3) The Secretary may exercise 1 or more of the following powers:
+(3) The Director of Regulation may exercise 1 or more of the following powers:
 
 - (a) extend, by not more than 3 months, the period for processing an application for a probationary licence under [regulation 11(2)](#DLM1412567):
 - (b) extend, by not more than 3 months, the period for which a probationary licence or temporary relocation licence remains in force, which may exceed the maximum period specified in [regulation 11(3)](#DLM1412567) or [18(3)](#DLM1412577):
@@ -1133,9 +1235,9 @@ Every person commits an offence and is liable on conviction to a fine not exceed
 - (e) impose additional special conditions on a licence under [regulation 22(5)](#DLM1412583) that apply for a period not exceeding 3 months:
 - (f) suspend, for a period not exceeding 3 months, compliance with 1 or more of the requirements specified in [regulation 28](#DLM1412589) for licensed home-based education and care services:
 - (g) suspend, for a period not exceeding 3 months, compliance with 1 or more criteria prescribed under [regulation 41(1)](#DLM1412606):
-- (h) defer taking action under these regulations that is otherwise required of the Secretary, for a period not exceeding 3 months.
+- (h) defer taking action under these regulations that is otherwise required of the Director of Regulation, for a period not exceeding 3 months.
 
-(4) If the Secretary exercises any of the powers, the Secretary must give written notice to the service provider, or class of service providers, affected by the exercise of the powers.
+(4) If the Director of Regulation exercises any of the powers, the Director of Regulation must give written notice to the service provider, or class of service providers, affected by the exercise of the powers.
 
 (5) The notice must—
 
@@ -1147,7 +1249,7 @@ Every person commits an offence and is liable on conviction to a fine not exceed
   - (iv) subclause (3)(g), specify the 1 or more prescribed criteria and the period for which compliance with the criteria is suspended; and
   - (v) subclause (3)(h), specify the regulation and the period for which the action under the regulation is deferred.
 
-(6) The Secretary may give more than 1 written notice.
+(6) The Director of Regulation may give more than 1 written notice.
 
 (7) For the purpose of this regulation,—
 
@@ -1157,7 +1259,13 @@ Every person commits an offence and is liable on conviction to a fine not exceed
 
 <details><summary>Amendment history</summary>
 
+- Regulation 39A heading: amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
 - Regulation 39A: inserted, on 22 April 2020, by [regulation 4](../2020/66-education-early-childhood-services-amendment-regulations-2020.md#LMS337039) of the Education (Early Childhood Services) Amendment Regulations 2020 (LI 2020/66).
+- Regulation 39A(1): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+- Regulation 39A(3): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+- Regulation 39A(3)(h): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+- Regulation 39A(4): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+- Regulation 39A(6): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
 
 </details>
 
@@ -1196,15 +1304,22 @@ Every person commits an offence and is liable on conviction to a fine not exceed
 
 #### 41 Minister may prescribe criteria
 
-(1) The Minister, after consultation with those organisations that appear to the Minister to be substantially affected by these regulations, may by notice prescribe criteria to be used by the Secretary to assess compliance with the minimum standards imposed by [regulations 43 to 47](#DLM1412610), or any of those standards.
+(1) The Minister, after consultation with the Director of Regulation and those organisations that appear to the Minister to be substantially affected by these regulations, may by notice prescribe criteria to be used by the Director of Regulation to assess compliance with the minimum standards imposed by [regulations 43 to 47](#DLM1412610), or any of those standards.
+
+(1A) For the purposes of this regulation, the Secretary is the Minister’s principal policy adviser.
+
+(1B) The Secretary’s advice to the Minister—
+
+- (a) must set out the effects of the proposed criteria, including who will be affected by the criteria; and
+- (b) may include any other information that the Secretary thinks fit.
 
 (2) *\[Revoked\]*
 
 (3) A notice made under this regulation is secondary legislation (*see* [Part 3](../../../act/public/2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
-(4) By way of explanation and elaboration, the purpose of criteria prescribed by the Minister is to enable those criteria to be used by the Secretary to assess whether service providers have complied with the minimum standards prescribed under [regulations 43 to 47](#DLM1412610).
+(4) By way of explanation and elaboration, the purpose of criteria prescribed by the Minister is to enable those criteria to be used by the Director of Regulation to assess whether service providers have complied with the minimum standards prescribed under [regulations 43 to 47](#DLM1412610).
 
-(5) In this regulation **specified period** means a period specified by the Minister that does not expire after 30 November 2020.
+(5) *\[Revoked\]*
 
 **Example**
 
@@ -1220,11 +1335,16 @@ Every person commits an offence and is liable on conviction to a fine not exceed
 
 <details><summary>Amendment history</summary>
 
+- Regulation 41(1): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
 - Regulation 41(1): amended, on 28 October 2021, by [regulation 100(1)](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS473430) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
 - Regulation 41(1): amended, on 1 February 2009, by [regulation 19(1)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808322) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
+- Regulation 41(1A): inserted, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+- Regulation 41(1B): inserted, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
 - Regulation 41(2): revoked, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Regulation 41(3): replaced, on 28 October 2021, by [regulation 100(2)](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS473430) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
+- Regulation 41(4): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
 - Regulation 41(4): amended, on 1 February 2009, by [regulation 19(2)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808322) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
+- Regulation 41(5): revoked, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
 
 </details>
 
@@ -1503,12 +1623,12 @@ This subpart applies to each licensed service provider.
   - (ii) any standards made under or referred to in that Act; but
 - (b) required to comply with standards imposed by these regulations to the extent that they deal with matters not covered in the HDSS Act and any standards made under or referred to in that Act.
 
-(2) The Secretary may direct a service provider to staff a service otherwise than in accordance with [regulation 44(1)(b)](#DLM1412611) and [Schedule 2](#DLM1412637) by increasing the level or kind of staffing required beyond that required by Schedule 2 if the Secretary considers it necessary to do so, having regard to—
+(2) The Director of Regulation may direct a service provider to staff a service otherwise than in accordance with [regulation 44(1)(b)](#DLM1412611) and [Schedule 2](#DLM1412637) by increasing the level or kind of staffing required beyond that required by Schedule 2 if the Director of Regulation considers it necessary to do so, having regard to—
 
 - (a) the needs and ages of the children; and
 - (b) the design and construction of the premises where the service operates.
 
-(3) The Secretary may direct that the outdoor area requirements that apply to a centre under [regulation 45(1)(b)](#DLM1412618) and [Schedule 4](#DLM1412645) be relaxed in a manner and to an extent specified by the Secretary, or dispensed with, if no child attends the centre for more than 2 hours on any one day.
+(3) The Director of Regulation may direct that the outdoor area requirements that apply to a centre under [regulation 45(1)(b)](#DLM1412618) and [Schedule 4](#DLM1412645) be relaxed in a manner and to an extent specified by the Director of Regulation, or dispensed with, if no child attends the centre for more than 2 hours on any one day.
 
 (4) The service provider of a licensed home-based education and care service must ensure that—
 
@@ -1519,42 +1639,50 @@ This subpart applies to each licensed service provider.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 54(2): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
 - Regulation 54(2): amended, on 1 February 2009, by [regulation 24(1)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808328) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
+- Regulation 54(3): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
 - Regulation 54(5): amended, on 1 February 2009, by [regulation 24(2)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808328) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
 
 </details>
 
 <a id="LMS528223"></a>
 
-#### 54A Secretary may direct service provider to remedy immediate health and safety risk
+#### 54A Director of Regulation may direct service provider to remedy immediate health and safety risk
 
-(1) The Secretary may, in writing, direct the service provider of a licensed service to remedy any thing or activity that is an immediate risk to the health and safety of any person (an **immediate health and safety risk**) and that, in the opinion of the Secretary,—
+(1) The Director of Regulation may, in writing, direct the service provider of a licensed service to remedy any thing or activity that is an immediate risk to the health and safety of any person (an **immediate health and safety risk**) and that, in the opinion of the Director of Regulation,—
 
 - (a) is, or is likely to be, a breach of these regulations; and
 - (b) is capable of being remedied safely while the relevant early childhood service continues to operate.
 
-(2) In directing the service provider of a licensed service to remedy an immediate health and safety risk, the Secretary may impose any conditions that the Secretary thinks fit relating to the risk and the continued operation of the service.
+(2) In directing the service provider of a licensed service to remedy an immediate health and safety risk, the Director of Regulation may impose any conditions that the Director of Regulation thinks fit relating to the risk and the continued operation of the service.
 
 (3) The direction must include the date by which the service provider is to have remedied the immediate health and safety risk, which must be a date no later than 10 working days after the date of the direction.
 
 (4) For the avoidance of doubt, a failure to comply with a written direction under this regulation may result in the reclassification of the service’s licence as a provisional licence under [regulation 15](#DLM1412573) or the suspension of the service’s licence under [regulation 30](#DLM1412592).
 
-(5) This regulation does not limit the powers of the Secretary to reclassify a licence as a provisional licence under [regulation 15](#DLM1412573) or suspend a licence under [regulation 30](#DLM1412592).
+(5) This regulation does not limit the powers of the Director of Regulation to reclassify a licence as a provisional licence under [regulation 15](#DLM1412573) or suspend a licence under [regulation 30](#DLM1412592).
 
 <details><summary>Amendment history</summary>
 
+- Regulation 54A heading: amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
 - Regulation 54A: inserted, on 30 July 2021, by [regulation 14](../2021/169-education-early-childhood-services-amendment-regulations-2021.md#LMS510076) of the Education (Early Childhood Services) Amendment Regulations 2021 (LI 2021/169).
+- Regulation 54A(1): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+- Regulation 54A(2): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+- Regulation 54A(5): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
 
 </details>
 
 <a id="DLM1412630"></a>
 
-#### 55 Secretary may request health reports
+#### 55 Director of Regulation may request health reports
 
-In determining whether the premises and facilities standard set out in [regulation 45](#DLM1412618) or the health and safety practices standard set out in [regulation 46](#DLM1412619) has been or is likely to be complied with, the Secretary may direct the service provider of a licensed service to obtain a report from the Director-General of Health or a person nominated by the Director-General of Health for that purpose.
+In determining whether the premises and facilities standard set out in [regulation 45](#DLM1412618) or the health and safety practices standard set out in [regulation 46](#DLM1412619) has been or is likely to be complied with, the Director of Regulation may direct the service provider of a licensed service to obtain a report from the Director-General of Health or a person nominated by the Director-General of Health for that purpose.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 55 heading: amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+- Regulation 55: amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
 - Regulation 55: amended, on 1 February 2009, by [regulation 25](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808329) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
 
 </details>
@@ -1811,10 +1939,16 @@ A person responsible for a licensed hospital-based education and care service mu
 | **Adult-to-child ratios are subject to exceptions** |  |
 | The adult-to-child ratios described in this schedule are subject to— |  |
 | (a) | special rules about siblings set out in [regulation 54(4)](#DLM1412629); and |
-| (b) | any increase authorised by the Secretary under [regulation 22A(3)](#DLM3902717) or [23(3)](#DLM1412584) relating to the maximum number of children who may attend. |
+| (b) | any increase authorised by the Director of Regulation under [regulation 22A(3)](#DLM3902717) or [23(3)](#DLM1412584) relating to the maximum number of children who may attend. |
 |  |  |
 | **Spare capacity for children under 2 can be set off against number of children 2 or over in some circumstances** |  |
 | [Regulation 44A](#DLM2384504) allows some mixed-age early childhood education and care centres and hospital-based education and care services to take spare capacity for children under 2 into account in determining the staffing required for children aged 2 or over. |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2: amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+
+</details>
 
 <a id="DLM1412642"></a>
 
@@ -1826,8 +1960,8 @@ A person responsible for a licensed hospital-based education and care service mu
 | --- | --- |
 | **Service** | **Number of children attending** |
 | Early childhood education and care centre and hospital-based education and care service | No more than 150 children aged 2 years and over attending at any one time |
-|  | No more than 25 children under 2 years attending at any one time unless otherwise approved by the Secretary under [regulation 22A(3)](#DLM3902717) |
-|  | No more than 50 children attending at any one time if children are a mixture of those under 2 years and those 2 years and over, unless otherwise approved by the Secretary under [regulation 23(3)](#DLM1412584) |
+|  | No more than 25 children under 2 years attending at any one time unless otherwise approved by the Director of Regulation under [regulation 22A(3)](#DLM3902717) |
+|  | No more than 50 children attending at any one time if children are a mixture of those under 2 years and those 2 years and over, unless otherwise approved by the Director of Regulation under [regulation 23(3)](#DLM1412584) |
 | Early childhood education and care centre | No more than 16 children attending overnight |
 | Home-based education and care service | No more than 100 children attending at any one time |
 
@@ -1847,6 +1981,7 @@ A person responsible for a licensed hospital-based education and care service mu
 <details><summary>Amendment history</summary>
 
 - Schedule 3 heading: amended, on 1 February 2009, by [regulation 28(1)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808332) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
+- Schedule 3: amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
 - Schedule 3: amended, on 26 February 2024, by [regulation 12](../2023/200-education-early-childhood-services-amendment-regulations-no-2-2023.md#LMS880067) of the Education (Early Childhood Services) Amendment Regulations (No 2) 2023 (SL 2023/200).
 - Schedule 3: amended, on 1 July 2011, by [regulation 15(1)](../2011/198-education-early-childhood-services-amendment-regulations-2011.md#DLM3773562) of the Education (Early Childhood Services) Amendment Regulations 2011 (SR 2011/198).
 - Schedule 3: amended, on 1 July 2011, by [regulation 15(2)](../2011/198-education-early-childhood-services-amendment-regulations-2011.md#DLM3773562) of the Education (Early Childhood Services) Amendment Regulations 2011 (SR 2011/198).
@@ -1950,6 +2085,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70): [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581)
 
 Education and Training Amendment Act 2025 (2025 No 65): [section 35](../../../act/public/2025/65-education-and-training-amendment-act-2025.md#LMS1426342)
 
