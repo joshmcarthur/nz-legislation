@@ -9,9 +9,9 @@ assent: "2020-07-31"
 
 # Education and Training Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/38-education-and-training-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/38-education-and-training-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/38-education-and-training-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/38/en/2025-11-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/38-education-and-training-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/38-education-and-training-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/38-education-and-training-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/38/en/2026-02-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 November 2025
+**Version as at:** 23 February 2026
 
 **Assent:** 31 July 2020
 
@@ -378,6 +378,8 @@ The purpose of this Act is to establish and regulate an education system that—
 
 **designated character school** means a school designated in accordance with [sections 204](#LMS278599) and [205](#LMS278600)
 
+**Director of Regulation** or **Director** means the person appointed under [section 27A](#LMS1575066)
+
 **Directory of Assessment and Skill Standards** means the Directory of Assessment and Skill Standards described in [section 437](#LMS172277)
 
 **disciplinary body** means either or both of the Complaints Assessment Committee and the Disciplinary Tribunal
@@ -403,6 +405,11 @@ The purpose of this Act is to establish and regulate an education system that—
 **DRS** means the student contract dispute resolution scheme established under [section 536](#LMS267818)
 
 **DRS operator** means a person or an organisation appointed under [section 536(4)](#LMS267818)
+
+**early childhood education**, in relation to [Part 2](#LMS171362), means education and care services provided by—
+
+- (a) an early childhood service; and
+- (b) a playgroup that opts to be certified under this Act
 
 **early childhood education and care centre**—
 
@@ -1123,12 +1130,14 @@ The purpose of this Act is to establish and regulate an education system that—
 - Section 10(1) **converting school**: inserted, on 1 October 2024, by [section 4(4)](../2024/40-education-and-training-amendment-act-2024.md#LMS965283) of the Education and Training Amendment Act 2024 (2024 No 40).
 - Section 10(1) **council**: replaced, on 22 October 2025, by [section 39](../2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438876) of the Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56).
 - Section 10(1) **Crown agent**: inserted, on 1 October 2024, by [section 4(4)](../2024/40-education-and-training-amendment-act-2024.md#LMS965283) of the Education and Training Amendment Act 2024 (2024 No 40).
+- Section 10(1) **Director of Regulation** or **Director**: inserted, on 23 February 2026, by [section 4](../2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461561) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
 - Section 10(1) **Directory of Assessment Standards**: repealed, on 1 August 2022, by [section 6(5)](../2022/38-education-and-training-amendment-act-2022.md#LMS608006) of the Education and Training Amendment Act 2022 (2022 No 38).
 - Section 10(1) **Directory of Assessment and Skill Standards**: inserted, on 1 August 2022, by [section 6(5)](../2022/38-education-and-training-amendment-act-2022.md#LMS608006) of the Education and Training Amendment Act 2022 (2022 No 38).
 - Section 10(1) **domestic student** paragraph (b): amended, on 23 August 2023, by [section 19(1)](../2023/45-education-and-training-amendment-act-2023.md#LMS823941) of the Education and Training Amendment Act 2023 (2023 No 45).
 - Section 10(1) **domestic student** paragraph (c): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 10(1) **domestic tertiary student** paragraph (a)(iii): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 10(1) **DRS operator**: amended, on 1 August 2022, by [section 73](../2022/38-education-and-training-amendment-act-2022.md#LMS608105) of the Education and Training Amendment Act 2022 (2022 No 38).
+- Section 10(1) **early childhood education**: inserted, on 23 February 2026, by [section 4](../2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461561) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
 - Section 10(1) **early childhood education and care centre** paragraph (c)(iv): replaced, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 10(1) **early childhood education and care centre** paragraph (c)(iv): amended, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 10(1) **educational outcome**: replaced, on 1 August 2022, by [section 73](../2022/38-education-and-training-amendment-act-2022.md#LMS608105) of the Education and Training Amendment Act 2022 (2022 No 38).
@@ -1232,11 +1241,34 @@ This Act binds the Crown.
 
 #### 14 Purpose of Part 2
 
-The purpose of this Part is to regulate an early childhood education system where all children are able to participate and receive a strong foundation for learning, positive well-being, and life outcomes by—
+The purpose of this Part is to regulate an early childhood education system to—
 
-- (a) setting standards to support quality provision and learning; and
-- (b) supporting the health, safety, and well-being of children; and
-- (c) enabling parental choice by providing for licensing and funding of different types of provision.
+- (a) set and implement minimum standards to provide for quality early childhood education that allows all children to establish strong foundations for learning, well-being, and life outcomes; and
+- (b) support the choice of parents and caregivers to participate in the labour market.
+
+<details><summary>Amendment history</summary>
+
+- Section 14: replaced, on 23 February 2026, by [section 5](../2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461564) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+
+</details>
+
+<a id="LMS1575049"></a>
+
+#### 14A Objectives of Part 2
+
+The objectives of this Part are to support the purpose in [section 14](#LMS278474) by—
+
+- (a) protecting the health, safety, and well-being of children receiving early childhood education; and
+- (b) improving educational and developmental outcomes for those children; and
+- (c) supporting accessibility and choice for parents and caregivers, including by providing for licensing and certification of different types of services and enabling their funding; and
+- (d) providing information to parents, caregivers, and others to improve knowledge about the quality of early childhood education, including to inform parental choice; and
+- (e) implementing a licensing and certification system that provides service providers, parents, and caregivers with certainty and clarity, as far as is reasonably practicable, regarding minimum standards for quality services.
+
+<details><summary>Amendment history</summary>
+
+- Section 14A: inserted, on 23 February 2026, by [section 5](../2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461564) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+
+</details>
 
 <a id="LMS255336"></a>
 
@@ -1413,7 +1445,7 @@ A service provider who operates a playgroup may, but need not, apply for a certi
 
 #### 22 Records
 
-The service provider of a licensed early childhood service must keep, and make available to the Secretary on request,—
+The service provider of a licensed early childhood service must keep, and make available to the Secretary or the Director of Regulation on request,—
 
 - (a) a register of the children who attend or have attended the service, specifying the date of birth of each; and
 - (b) a record of the attendance of children at the service; and
@@ -1422,6 +1454,12 @@ The service provider of a licensed early childhood service must keep, and make a
 - (e) any other records that are necessary to enable the service’s performance to be monitored adequately.
 
 1989 No 80 [s 313](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 22: amended, on 23 February 2026, by [section 6](../2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461565) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+
+</details>
 
 <a id="LMS257116"></a>
 
@@ -1523,6 +1561,158 @@ The parent of a child has a right to enter the premises of a licensed early chil
 
 1989 No 80 [s 319A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
+### Director of Regulation
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 23 February 2026, by [section 7](../2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461572) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+
+</details>
+
+<a id="LMS1575066"></a>
+
+#### 27A Director of Regulation
+
+(1) The Secretary must appoint a person to be the Director of Regulation.
+
+(2) The Secretary must be satisfied that the person has the appropriate experience and expertise to perform and exercise the functions, duties, and powers of the Director of Regulation.
+
+(3) The person must be employed by the Ministry but need not be a current employee of the Ministry at the time of appointment.
+
+(4) When performing or exercising a function, duty, or power under this Act, the Director—
+
+- (a) does so as an employee of the Ministry; but
+- (b) must exercise independent judgement if this Act requires the Director to do so (for example, if there is a requirement to act independently of the Minister or any other person).
+
+<details><summary>Amendment history</summary>
+
+- Section 27A: inserted, on 23 February 2026, by [section 7](../2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461572) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+
+</details>
+
+<a id="LMS1575067"></a>
+
+#### 27B Functions of Director of Regulation
+
+The functions of the Director of Regulation are to—
+
+**Statutorily independent functions**
+
+- (a) issue licences to early childhood services and certify playgroups:
+- (b) enforce compliance by service providers with applicable requirements under this Act, including by undertaking investigations and prosecutions, as appropriate:
+
+**Other functions**
+
+- (c) provide support, information, and guidance to service providers about applicable requirements under this Act:
+- (d) provide information to parents, caregivers, and other interested parties on the compliance by service providers with applicable requirements under this Act:
+- (e) carry out proactive, regular, risk-based monitoring of compliance by service providers with applicable requirements under this Act:
+- (f) help improve the knowledge of parents, caregivers, and other interested parties about the quality of early childhood education:
+- (g) assess and respond to—
+  - (i) complaints about licensed early childhood services and certified playgroups:
+  - (ii) complaints and appeals from service providers regarding decisions under this Act:
+  - (iii) incidents at licensed early childhood services and certified playgroups:
+- (h) collect and provide information to the Secretary that is necessary for the Secretary to perform and exercise their functions, duties, and powers under this Act and other legislation, including in relation to system stewardship, monitoring, funding, and child protection:
+- (i) publish and regularly update information about the Director’s general regulatory approach, including a regulatory strategy:
+- (j) collaborate with other agencies involved in regulating early childhood services and playgroups, including by sharing information with those agencies if permitted or authorised by or under law:
+- (k) carry out any other functions conferred or imposed on the Director under this Act or any other legislation.
+
+<details><summary>Amendment history</summary>
+
+- Section 27B: inserted, on 23 February 2026, by [section 7](../2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461572) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+
+</details>
+
+<a id="LMS1575068"></a>
+
+#### 27C Performance and exercise of Director’s functions, duties, and powers
+
+(1) In performing and exercising their functions, duties, and powers, the Director of Regulation must give effect to—
+
+- (a) the purpose set out in [section 14](#LMS278474); and
+- (b) the objectives set out in [section 14A](#LMS1575049).
+
+(2) In performing the functions set out in [section 27B(a) and (b)](#LMS1575067), the Director of Regulation must act independently of the Minister and the Minister must not give directions to the Director in relation to performing those functions.
+
+(3) The Director of Regulation is accountable to the Secretary for the performance of their functions and duties, and for the exercise of their powers.
+
+(4) The Director of Regulation must have arrangements in place to avoid or manage conflicts of interest relating to the performance of their functions and duties, and the exercise of their powers.
+
+<details><summary>Amendment history</summary>
+
+- Section 27C: inserted, on 23 February 2026, by [section 7](../2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461572) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+
+</details>
+
+<a id="LMS1575069"></a>
+
+#### 27D Principles guiding performance and exercise of Director’s functions, duties, and powers
+
+The Director of Regulation must have regard to the following principles when performing or exercising a function, duty, or power under this Act:
+
+- (a) the health, safety, and well-being of children receiving early childhood education is paramount:
+- (b) the learning and development of those children is essential and supports their readiness to transition to school:
+- (c) the role of parents and caregivers in the early childhood education of their children is recognised and supported:
+- (d) principles relating to good regulatory practice, including (without limitation) decision-making that—
+  - (i) is risk-based, proportionate, fair, and transparent; and
+  - (ii) avoids imposing unnecessary costs on parents, caregivers, and service providers.
+
+<details><summary>Amendment history</summary>
+
+- Section 27D: inserted, on 23 February 2026, by [section 7](../2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461572) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+
+</details>
+
+<a id="LMS1575076"></a>
+
+#### 27E Delegation of Director’s functions, duties, and powers
+
+(1) The Director of Regulation may, either generally or specifically, delegate to a person any of their functions, duties, or powers.
+
+(2) A delegation—
+
+- (a) must be in writing; and
+- (b) may be revoked at will in writing; and
+- (c) may be subject to instructions or conditions.
+
+(3) Despite subsection (1), the Director of Regulation—
+
+**Delegation to person within public service who is not Ministry employee**
+
+- (a) may delegate their functions, duties, or powers to a person described in subsection (4) only if—
+  - (i) the Secretary consents in writing to that delegation; and
+  - (ii) the delegation is for a specified period; and
+
+**Delegation to person outside public service**
+
+- (b) may delegate a clearly identified function, duty, or power to a person outside the public service only if—
+  - (i) the Secretary consents in writing to that delegation; and
+  - (ii) the delegation is for a specified period; and
+  - (iii) the Director is satisfied that any conflicts of interest will be avoided or managed; but
+- (c) must not delegate the general power of delegation.
+
+(4) For the purposes of subsection (3)(a), the person is a person who—
+
+- (a) is not an employee of the Ministry; but
+- (b) is a public service employee, or an individual working in the public service as a contractor or as a secondee from elsewhere in the State services in relation to a function of the public service.
+
+(5) The person to whom any functions, duties, or powers are delegated may perform or exercise those functions, duties, or powers in the same manner, subject to the same restrictions, and with the same effect as if they had been conferred on that person directly by this Act (subject to any instructions given or conditions imposed by the Director of Regulation).
+
+(6) A person purporting to act under a delegation is, in the absence of proof to the contrary, presumed to be acting in accordance with the terms of the delegation.
+
+(7) In this section,—
+
+**public service** has the meaning given in [section 10](40-public-service-act-2020.md#LMS223340) of the Public Service Act 2020
+
+**public service employee** has the meaning given in [section 65](40-public-service-act-2020.md#LMS261330) of the Public Service Act 2020
+
+**State services** has the meaning given in [section 5](40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020.
+
+<details><summary>Amendment history</summary>
+
+- Section 27E: inserted, on 23 February 2026, by [section 7](../2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461572) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+
+</details>
+
 <a id="LMS255906"></a>
 
 ### Subpart 3 Offences
@@ -1534,8 +1724,8 @@ The parent of a child has a right to enter the premises of a licensed early chil
 (1) Every service provider who operates an early childhood education and care centre commits an offence if the service provider—
 
 - (a) operates the centre without holding a current licence to operate the centre; or
-- (b) ceases to operate a centre for which it holds a current licence to operate the centre, in circumstances other than an emergency, without first telling the Secretary that it intends to stop operating the centre; or
-- (c) ceases to operate the centre for which it holds a current licence to operate the centre, in circumstances involving an emergency, and fails to tell the Secretary as soon as practicable after the closure.
+- (b) ceases to operate a centre for which it holds a current licence to operate the centre, in circumstances other than an emergency, without first telling the Secretary and the Director of Regulation that it intends to stop operating the centre; or
+- (c) ceases to operate the centre for which it holds a current licence to operate the centre, in circumstances involving an emergency, and fails to tell the Secretary and the Director of Regulation as soon as practicable after the closure.
 
 (2) A person who commits an offence against subsection (1) is liable on conviction,—
 
@@ -1543,6 +1733,13 @@ The parent of a child has a right to enter the premises of a licensed early chil
 - (b) in the case of an offence against subsection (1)(b) or (c), to a fine not exceeding $200.
 
 1989 No 80 [s 315(2), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 28(1)(b): amended, on 23 February 2026, by [section 8](../2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461573) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+- Section 28(1)(c): amended, on 23 February 2026, by [section 8](../2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461573) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+
+</details>
 
 <a id="LMS171360"></a>
 
@@ -18419,6 +18616,27 @@ The council, for just cause or excuse, may remove the chief executive from offic
 
 </details>
 
+<a id="LMS1575098"></a>
+
+#### 619A Director of Regulation may require information for administration of Part 2
+
+(1) The Director of Regulation may, by written notice, require information from a service provider who operates—
+
+- (a) a licensed early childhood service; or
+- (b) a certified playgroup.
+
+(2) The notice must specify the information required and the date by which it must be provided.
+
+(3) The service provider must provide the information in writing by the date specified in the notice.
+
+(4) Information that identifies individuals may only be used for statistical purposes.
+
+<details><summary>Amendment history</summary>
+
+- Section 619A: inserted, on 23 February 2026, by [section 9](../2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461575) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+
+</details>
+
 <a id="LMS172514"></a>
 
 #### 620 Report on performance of school sector
@@ -18528,7 +18746,7 @@ A review officer who enters any place under the authority of [section 624](#LMS1
 - (a) leave at the premises a list of the documents removed; and
 - (b) return the documents, or a copy of them, to the premises as soon as practicable, unless to do so would prejudice any investigation being or to be carried out by the Ministry.
 
-(3) The Secretary may authorise in writing any person who, in the Secretary’s opinion, is suitably qualified and trained in the exercise of powers under subsection (1) to exercise those powers.
+(3) The Secretary or the Director of Regulation may authorise in writing any person who, in the Secretary’s opinion or the Director of Regulation’s opinion, is suitably qualified and trained in the exercise of powers under subsection (1) to exercise those powers.
 
 (4) An authorisation under subsection (3) must contain—
 
@@ -18544,6 +18762,13 @@ A review officer who enters any place under the authority of [section 624](#LMS1
 (6) For the purposes of this section and [section 627](#LMS267831), **inspection**, in relation to any premises, includes observing any children present there.
 
 1989 No 80 [s 319B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 626(3): amended, on 23 February 2026, by [section 10(a)](../2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461576) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+- Section 626(3): amended, on 23 February 2026, by [section 10(b)](../2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461576) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+
+</details>
 
 <a id="LMS267831"></a>
 
@@ -18837,10 +19062,19 @@ The right of parents who have children in early childhood centres to enter the p
   - (v) practices in relation to behaviour management and limits on the use of physical restraint:
   - (vi) communication and consultation with parents:
   - (vii) the operation or administration of licensed early childhood services:
-- (b) authorise the Minister, after consultation with those organisations that appear to the Minister to be representative of persons likely to be substantially affected by the regulations, to prescribe criteria to be used by the Secretary to assess compliance with the minimum standards imposed by the regulations:
+- (b) authorise the Minister, after consultation with the Director of Regulation and those organisations that appear to the Minister to be representative of persons likely to be substantially affected by the regulations, to prescribe criteria to be used by the Director of Regulation to assess compliance with the minimum standards imposed by the regulations:
 - (c) *\[Repealed\]*
 - (d) limit or regulate the number of children who may attend licensed early childhood education and care centres or any premises used to provide a licensed home-based education and care service or a licensed hospital-based education and care service:
 - (e) provide for the grant or refusal to grant, duration, expiry, renewal, suspension, transfer, reclassification, and cancellation of licences of 1 or more specified kinds for service providers for each kind of early childhood service, and prescribe the conditions under which licences may be granted, renewed, suspended, or transferred and the fees payable in respect of the grant, renewal, suspension, or transfer of the licences, or do any of those things:
+- (ea) provide for the Director of Regulation to take 1 or more actions in relation to a licence held by a service provider of a licensed early childhood service, including—
+  - (i) making a record of non-compliance; and
+  - (ii) issuing a formal warning or a written direction; and
+  - (iii) requiring the provider to employ or engage specialist help or prepare, implement, and complete an improvement plan:
+- (eb) enable or require the Director of Regulation to publicly notify action taken by the Director in relation to a non-compliance by a service provider of a licensed early childhood service with—
+  - (i) a condition of their licence; or
+  - (ii) a requirement of regulations:
+- (ec) enable the Director of Regulation to give public notice of an investigation into a complaint against a service provider of a licensed early childhood service or an incident involving the service provider:
+- (ed) enable the Director of Regulation to require a service provider of a licensed early childhood service to inform parents or caregivers of children attending the service that an investigation into a complaint or incident is being carried out by the Director or licensed service provider, or both:
 - (f) prescribe conditions governing licensed early childhood services and the duties of their service providers:
 - (g) prescribe the records to be kept by service providers in respect of children attending licensed early childhood education and care centres, licensed home-based education and care services, and licensed hospital-based education and care services:
 - (h) regulate, including by authorising the Secretary to issue a notice recognising a qualification, the qualifications to be held by any specified number or proportion of persons carrying out the following activities:
@@ -18861,6 +19095,8 @@ The right of parents who have children in early childhood centres to enter the p
   - (ii) different kinds of licences; and
   - (iii) different minimum standards.
 - (b) *\[Repealed\]*
+
+(4A) Regulations made under subsection (2)(b) must contain a statement that the Secretary is the Minister’s principal policy adviser in relation to any criteria that are prescribed.
 
 (5) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -18897,9 +19133,16 @@ The right of parents who have children in early childhood centres to enter the p
 - Section 636(1)(aa): inserted, on 16 December 2021, by [section 9(1)](../2021/58-education-and-training-amendment-act-2021.md#LMS485346) of the Education and Training Amendment Act 2021 (2021 No 58).
 - Section 636(1)(e): repealed, on 16 December 2021, by [section 9(2)](../2021/58-education-and-training-amendment-act-2021.md#LMS485346) of the Education and Training Amendment Act 2021 (2021 No 58).
 - Section 636(2): amended, on 16 December 2021, by [section 9(3)](../2021/58-education-and-training-amendment-act-2021.md#LMS485346) of the Education and Training Amendment Act 2021 (2021 No 58).
+- Section 636(2)(b): amended, on 23 February 2026, by [section 11(1)(a)](../2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461577) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+- Section 636(2)(b): amended, on 23 February 2026, by [section 11(1)(b)](../2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461577) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
 - Section 636(2)(c): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 636(2)(ea): inserted, on 23 February 2026, by [section 11(2)](../2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461577) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+- Section 636(2)(eb): inserted, on 23 February 2026, by [section 11(2)](../2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461577) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+- Section 636(2)(ec): inserted, on 23 February 2026, by [section 11(2)](../2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461577) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+- Section 636(2)(ed): inserted, on 23 February 2026, by [section 11(2)](../2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461577) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
 - Section 636(2)(h): amended, on 1 August 2022, by [section 63](../2022/38-education-and-training-amendment-act-2022.md#LMS608091) of the Education and Training Amendment Act 2022 (2022 No 38).
 - Section 636(4)(b): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 636(4A): inserted, on 23 February 2026, by [section 11(3)](../2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461577) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
 - Section 636(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 636(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
@@ -18921,7 +19164,7 @@ The right of parents who have children in early childhood centres to enter the p
   - (v) practices in relation to behaviour management and limits on the use of physical restraint:
   - (vi) communication and consultation with parents:
   - (vii) the operation and administration of playgroups:
-- (b) authorise the Minister, after consultation with those organisations that appear to the Minister to be representative of persons likely to be substantially affected by the regulations, to prescribe criteria to be used by the Secretary to assess compliance with the minimum standards imposed by the regulations:
+- (b) authorise the Minister, after consultation with the Director of Regulation and those organisations that appear to the Minister to be representative of persons likely to be substantially affected by the regulations, to prescribe criteria to be used by the Director of Regulation to assess compliance with the minimum standards imposed by the regulations:
 - (c) *\[Repealed\]*
 - (d) limit or regulate the number of children who may attend certified playgroups:
 - (e) provide for the grant, duration, expiry, renewal, suspension, transfer, reclassification, and cancellation of certificates of 1 or more specified kinds for playgroups, and prescribe the conditions under which certificates may be granted, renewed, or transferred and the fees payable in respect of the grant, renewal, or transfer of the certificates:
@@ -18938,6 +19181,8 @@ The right of parents who have children in early childhood centres to enter the p
   - (i) different kinds of certificates; and
   - (ii) different minimum standards.
 - (b) *\[Repealed\]*
+
+(3A) Regulations made under subsection (2)(b) must contain a statement that the Secretary is the Minister’s principal policy adviser in relation to any criteria that are prescribed.
 
 (4) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -18970,8 +19215,11 @@ The right of parents who have children in early childhood centres to enter the p
 
 <details><summary>Amendment history</summary>
 
+- Section 637(2)(b): amended, on 23 February 2026, by [section 12(1)(a)](../2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461578) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+- Section 637(2)(b): amended, on 23 February 2026, by [section 12(1)(b)](../2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461578) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
 - Section 637(2)(c): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 637(3)(b): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 637(3A): inserted, on 23 February 2026, by [section 12(2)](../2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461578) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
 - Section 637(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 637(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
@@ -24709,6 +24957,95 @@ The council of a university is not required to adopt a statement on freedom of e
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 199: inserted, on 19 November 2025, by [section 28(a)](../2025/65-education-and-training-amendment-act-2025.md#LMS1426333) of the Education and Training Amendment Act 2025 (2025 No 65).
+
+</details>
+
+<a id="LMS1575126"></a>
+
+## Part 9 Provisions relating to Education and Training (Early Childhood Education Reform) Amendment Act 2025
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 9: inserted, on 23 February 2026, by [section 13(a)](../2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461579) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+
+</details>
+
+<a id="LMS1575121"></a>
+
+#### 200 Interpretation
+
+In this Part,—
+
+**amendment Act** means the [Education and Training (Early Childhood Education Reform) Amendment Act 2025](../2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461536)
+
+**commencement date** means the date on which the amendment Act comes into force
+
+**Director of Regulation function** means a function, duty, or power of the Secretary under this Act that becomes a function, duty, or power of the Director of Regulation on and after the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 200: inserted, on 23 February 2026, by [section 13(a)](../2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461579) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+
+</details>
+
+<a id="LMS1575123"></a>
+
+#### 201 Effect of transfer of functions to Director of Regulation on matters, documents, and decisions
+
+(1) This clause applies if, before the commencement date,—
+
+- (a) a person has applied to the Secretary and the application relates to a Director of Regulation function, for example, a licence to operate an early childhood service, but the application has not been considered; or
+- (b) the Secretary has commenced a matter or process in relation to a Director of Regulation function, for example, an investigation into a service provider’s non-compliance with their licence, but the investigation has not been completed; or
+- (c) a person has appealed to the District Court against, or applied for judicial review of, a decision or direction of the Secretary in relation to early childhood education.
+
+(2) The Director of Regulation, in place of the Secretary, must consider the application or complete the matter or process on or after the commencement date.
+
+(3) If subclause (1)(c) applies, the Director, in place of the Secretary, is treated as a respondent to the appeal or application for judicial review on and after the commencement date.
+
+(4) A document or notice given by the Secretary under this Act is treated as a document or notice given by the Director of Regulation if—
+
+- (a) it relates to a Director of Regulation function; and
+- (b) it was given before the commencement date.
+
+(5) The transfer of a Director of Regulation function to the Director of Regulation does not, of itself, affect—
+
+- (a) a decision made, or anything done or omitted to be done, by the Secretary in relation to the Director of Regulation function before the commencement date; or
+- (b) any other matter or thing arising out of the Secretary performing the Director of Regulation function before the commencement date.
+
+(6) In this section, **applied for judicial review** means—
+
+- (a) to have applied for review of the decision or direction under the [Judicial Review Procedure Act 2016](../2016/50-judicial-review-procedure-act-2016.md#DLM6942104); or
+- (b) to have instituted proceedings seeking any writ or order of, or in the nature of, mandamus, prohibition, or certiorari, or a declaration or injunction, in respect of that decision or direction.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 201: inserted, on 23 February 2026, by [section 13(a)](../2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461579) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+
+</details>
+
+<a id="LMS1575124"></a>
+
+#### 202 Personal information
+
+Personal information that was held by the Secretary before the commencement date when performing a Director of Regulation function is to be treated on and after the commencement date as having been held by the Director of Regulation.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 202: inserted, on 23 February 2026, by [section 13(a)](../2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461579) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+
+</details>
+
+<a id="LMS1575125"></a>
+
+#### 203 References to Secretary
+
+(1) On and after the commencement date, a reference to the Secretary in any legislation (other than this Act), notice, instrument, contract, or other document must, in relation to a Director of Regulation function, be read as a reference to the Director of Regulation.
+
+(2) This clause applies unless the context otherwise requires.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 203: inserted, on 23 February 2026, by [section 13(a)](../2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461579) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
 
 </details>
 
@@ -34844,6 +35181,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70): [Part 1](../2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461580)
 
 Education and Training Amendment Act 2025 (2025 No 65): [Part 1](../2025/65-education-and-training-amendment-act-2025.md#LMS1426341)
 
