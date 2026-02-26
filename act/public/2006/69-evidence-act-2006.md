@@ -9,9 +9,9 @@ assent: "2006-12-04"
 
 # Evidence Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/69-evidence-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/69-evidence-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/69-evidence-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/69/en/2025-06-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/69-evidence-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/69-evidence-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/69-evidence-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/69/en/2026-02-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 June 2025
+**Version as at:** 26 February 2026
 
 **Assent:** 4 December 2006
 
@@ -126,12 +126,27 @@ This Act binds the Crown.
 
 **expert evidence** means the evidence of an expert based on the specialised knowledge or skill of that expert and includes evidence given in the form of an opinion
 
+**Family Court proceeding**, in [sections 106BA to 106BC](#LMS1576565), includes a proceeding in the District Court under—
+
+- (a) [section 15](../1980/161-family-courts-act-1980.md#DLM42292) of the Family Court Act 1980; or
+- (b) [section 151](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM151058) of the Oranga Tamariki Act 1989
+
 **family violence** has the same meaning as in [section 9](../2018/46-family-violence-act-2018.md#LMS112966) of the Family Violence Act 2018
 
 **family violence case**—
 
 - (a) means a criminal proceeding in which a person is charged with, or is waiting to be sentenced or otherwise dealt with for, a family violence offence; but
 - (b) does not include a sexual case
+
+**family violence evidence**, in [sections 106BA to 106BC](#LMS1576565), in relation to a witness, means evidence—
+
+- (a) given or to be given by the witness orally in a Family Court proceeding (whether evidence in chief, evidence given in cross-examination, or evidence in re-examination given about matters arising out of evidence given in cross-examination); and
+- (b) of family violence that the witness experienced as a person against whom the family violence was inflicted; and
+- (c) that is not a Police video record—
+  - (i) of an interview with the witness; and
+  - (ii) made under regulations made under [section 201](#DLM394532) to be offered by the prosecution as the witness’s evidence in chief in a criminal proceeding under [section 106](#DLM393939); and
+  - (iii) that a Family Court Judge under those regulations orders access to, or disclosure of, for a Family Court proceeding; and
+- (d) that is not the wishes or views of a child or young person ascertained by the court or Judge (at, or apart from, any hearing of any application or proceeding) under any Act or rules of court
 
 **family violence offence** means an offence—
 
@@ -270,8 +285,10 @@ This amends note was missed in the amending Act section 55(4). I am including he
 - Section 4(1) **court**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 4(1) **District Court**: replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 4(1) **domestic violence**: repealed, on 3 December 2018, by [section 55(1)](../2018/47-family-violence-amendments-act-2018.md#LMS113557) of the Family Violence (Amendments) Act 2018 (2018 No 47).
+- Section 4(1) **Family Court proceeding**: inserted, on 26 February 2026, by [section 4](../2025/44-evidence-giving-family-violence-evidence-in-family-court-proceedings-amendment.md#LMS1033225) of the Evidence (Giving Family Violence Evidence in Family Court Proceedings) Amendment Act 2025 (2025 No 44).
 - Section 4(1) **family violence**: inserted, on 3 December 2018, by [section 55(2)](../2018/47-family-violence-amendments-act-2018.md#LMS113557) of the Family Violence (Amendments) Act 2018 (2018 No 47).
 - Section 4(1) **family violence case**: inserted, on 3 December 2018, by [section 55(2)](../2018/47-family-violence-amendments-act-2018.md#LMS113557) of the Family Violence (Amendments) Act 2018 (2018 No 47).
+- Section 4(1) **family violence evidence**: inserted, on 26 February 2026, by [section 4](../2025/44-evidence-giving-family-violence-evidence-in-family-court-proceedings-amendment.md#LMS1033225) of the Evidence (Giving Family Violence Evidence in Family Court Proceedings) Amendment Act 2025 (2025 No 44).
 - Section 4(1) **family violence offence**: inserted, on 3 December 2018, by [section 55(2)](../2018/47-family-violence-amendments-act-2018.md#LMS113557) of the Family Violence (Amendments) Act 2018 (2018 No 47).
 - Section 4(1) **lawyer**: amended, on 8 January 2017, by [section 4(2)](../2016/44-evidence-amendment-act-2016.md#DLM6488715) of the Evidence Amendment Act 2016 (2016 No 44).
 - Section 4(1) **Police employee**: inserted, on 3 December 2018, by [section 55(2)](../2018/47-family-violence-amendments-act-2018.md#LMS113557) of the Family Violence (Amendments) Act 2018 (2018 No 47).
@@ -2300,6 +2317,7 @@ In any proceeding, the party who calls a witness may, if the Judge determines th
 [Sections 103 to 106](#DLM393936) (which provide for alternative ways of giving evidence) are subject to the following provisions (which deal with specific situations):
 
 - (a) [sections 106AA to 106B](#LMS805232) (which relate to family violence complainants):
+- (aa) [sections 106BA to 106BC](#LMS1576565) (which relate to witnesses giving family violence evidence in Family Court proceedings):
 - (b) [sections 106C to 106J](#LMS805375) (which relate to sexual case complainants or propensity witnesses):
 - (ba) [sections 109A](#LMS924728) and [109B](#LMS924729) (which relate to intelligence officers and intelligence sources):
 - (c) [sections 107AA to 107B](#LMS805439) (which relate to child witnesses in criminal proceedings):
@@ -2309,6 +2327,7 @@ In any proceeding, the party who calls a witness may, if the Judge determines th
 <details><summary>Amendment history</summary>
 
 - Section 102: replaced, on 21 December 2022, by [section 12](../2021/60-sexual-violence-legislation-act-2021.md#LMS268272) of the Sexual Violence Legislation Act 2021 (2021 No 60).
+- Section 102(aa): inserted, on 26 February 2026, by [section 5](../2025/44-evidence-giving-family-violence-evidence-in-family-court-proceedings-amendment.md#LMS1033217) of the Evidence (Giving Family Violence Evidence in Family Court Proceedings) Amendment Act 2025 (2025 No 44).
 - Section 102(ba): inserted, on 28 November 2023, by [section 94](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782249) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 
 </details>
@@ -2522,6 +2541,93 @@ If an application for directions is made under [section 103](#DLM393936), before
 <details><summary>Amendment history</summary>
 
 - Section 106B: inserted, on 3 December 2018, by [section 60](../2018/47-family-violence-amendments-act-2018.md#LMS113566) of the Family Violence (Amendments) Act 2018 (2018 No 48).
+
+</details>
+
+### Giving of family violence evidence by witnesses in Family Court proceedings
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 26 February 2026, by [section 6](../2025/44-evidence-giving-family-violence-evidence-in-family-court-proceedings-amendment.md#LMS1033220) of the Evidence (Giving Family Violence Evidence in Family Court Proceedings) Amendment Act 2025 (2025 No 44).
+
+</details>
+
+<a id="LMS1576565"></a>
+
+#### 106BA Sections 106BB and 106BC apply to witnesses giving family violence evidence in Family Court proceedings
+
+[Sections 106BB](#LMS1576566) and [106BC](#LMS1576603) apply to a witness who is to give or is giving family violence evidence in a Family Court proceeding.
+
+<details><summary>Amendment history</summary>
+
+- Section 106BA: inserted, on 26 February 2026, by [section 6](../2025/44-evidence-giving-family-violence-evidence-in-family-court-proceedings-amendment.md#LMS1033220) of the Evidence (Giving Family Violence Evidence in Family Court Proceedings) Amendment Act 2025 (2025 No 44).
+
+</details>
+
+<a id="LMS1576566"></a>
+
+#### 106BB Giving family violence evidence in Family Court proceedings
+
+(1) A witness in a Family Court proceeding who is to give or is giving family violence evidence is entitled to give evidence in 1 or more alternative ways so that—
+
+- (a) the witness gives evidence in either or both of the following ways:
+  - (i) while in the courtroom but unable to see 1 or more other persons to whom the evidence relates (for example, another witness, a party or another party to the proceeding, or both):
+  - (ii) from an appropriate place outside the courtroom, either in New Zealand or elsewhere:
+- (b) by use of any appropriate practical and technical means the Judge and any lawyers can see and hear the witness giving evidence, in accordance with any regulations made under [section 201](#DLM394532):
+- (c) the parties can see and hear the witness, unless the Judge directs otherwise.
+
+(2) A witness who gives evidence of any kind in one way is entitled to give the other parts of their evidence in 1 or more other ways.
+
+(3) Any party intending to call a witness in a Family Court proceeding who will give family violence evidence must provide every other party and the court with a written notice stating the 1 or more ways in which the witness will give their evidence (which may be or include the ordinary way).
+
+(4) Unless a Judge permits otherwise, the notice required under subsection (3) must be given—
+
+- (a) as early as practicable; and
+- (b) in any event, no later than 28 days before the hearing.
+
+(5) If a party has given notice under subsection (3) and it is no longer possible or desirable for the witness to give evidence by the means stated in the notice, the party—
+
+- (a) may file an amended notice; but
+- (b) must do so as early as practicable.
+
+<details><summary>Amendment history</summary>
+
+- Section 106BB: inserted, on 26 February 2026, by [section 6](../2025/44-evidence-giving-family-violence-evidence-in-family-court-proceedings-amendment.md#LMS1033220) of the Evidence (Giving Family Violence Evidence in Family Court Proceedings) Amendment Act 2025 (2025 No 44).
+
+</details>
+
+<a id="LMS1576603"></a>
+
+#### 106BC Direction that family violence evidence be given in ordinary way or different alternative way
+
+(1) Despite [section 106BB](#LMS1576566), if a notice given under section 106BB(3) states that a witness is to give all or any part of their evidence in an alternative way, the Judge may give a direction that the witness give evidence or that part of their evidence—
+
+- (a) in the ordinary way under [section 83](#DLM393914); or
+- (b) in a different alternative way under [section 106BB](#LMS1576566).
+
+(2) A direction under subsection (1) may be made—
+
+- (a) on an application made by any other party; or
+- (b) on the Judge’s own initiative.
+
+(3) An application for a direction under subsection (1) must be made—
+
+- (a) as early as practicable before the hearing; or
+- (b) at a later time permitted by a Judge.
+
+(4) Before giving a direction under this section, the Judge—
+
+- (a) must give each party an opportunity to be heard in chambers; and
+- (b) may call for and receive a report, from any person considered by the Judge to be qualified to advise, on the effect on the witness of giving evidence in the ordinary way or any alternative way.
+
+(5) When considering whether to give a direction under this section, the Judge must, in addition to any other matter that the Judge considers relevant, have regard to—
+
+- (a) whether the interests of justice require a departure from the usual procedure under [section 106BB(1)](#LMS1576566) in the particular case; and
+- (b) the matters in [section 103(3) and (4)](#DLM393936).
+
+<details><summary>Amendment history</summary>
+
+- Section 106BC: inserted, on 26 February 2026, by [section 6](../2025/44-evidence-giving-family-violence-evidence-in-family-court-proceedings-amendment.md#LMS1033220) of the Evidence (Giving Family Violence Evidence in Family Court Proceedings) Amendment Act 2025 (2025 No 44).
 
 </details>
 
@@ -5419,6 +5525,30 @@ In this Part, unless the context otherwise requires,—
 
 </details>
 
+<a id="LMS1575978"></a>
+
+## Part 3 Provision relating to Evidence (Giving Family Violence Evidence in Family Court Proceedings) Amendment Act 2025
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 3: inserted, on 26 February 2026, by [section 7(a)](../2025/44-evidence-giving-family-violence-evidence-in-family-court-proceedings-amendment.md#LMS1033216) of the Evidence (Giving Family Violence Evidence in Family Court Proceedings) Amendment Act 2025 (2025 No 44).
+
+</details>
+
+<a id="LMS1575977"></a>
+
+#### 4 Proceedings affected by Evidence (Giving Family Violence Evidence in Family Court Proceedings) Amendment Act 2025
+
+(1) Amendments made by a provision of the [Evidence (Giving Family Violence Evidence in Family Court Proceedings) Amendment Act 2025](../2025/44-evidence-giving-family-violence-evidence-in-family-court-proceedings-amendment.md#LMS942291) (except for this clause) apply only to proceedings commenced on or after the commencement of that provision.
+
+(2) Proceedings commenced before that commencement, and not finally determined (including any rehearing or appeal) before that commencement, continue as if those amendments had not been enacted.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 4: inserted, on 26 February 2026, by [section 7(a)](../2025/44-evidence-giving-family-violence-evidence-in-family-court-proceedings-amendment.md#LMS1033216) of the Evidence (Giving Family Violence Evidence in Family Court Proceedings) Amendment Act 2025 (2025 No 44).
+
+</details>
+
 <a id="DLM394553"></a>
 
 ## Schedule 1 Enactments repealed
@@ -5832,6 +5962,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Evidence (Giving Family Violence Evidence in Family Court Proceedings) Amendment Act 2025 (2025 No 44): [Part 1](../2025/44-evidence-giving-family-violence-evidence-in-family-court-proceedings-amendment.md#LMS1033212)
 
 Sentencing (Reinstating Three Strikes) Amendment Act 2024 (2024 No 54): Part 2 [subpart 3](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS970192)
 
