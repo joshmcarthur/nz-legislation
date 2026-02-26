@@ -10,9 +10,9 @@ gazetted: "2025-06-26"
 
 # Local Government Elected Members (2025/26) Determination 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/140-local-government-elected-members-2025-26-determination-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2025/140-local-government-elected-members-2025-26-determination-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2025/140-local-government-elected-members-2025-26-determination-2025.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/140/en/2025-12-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/140-local-government-elected-members-2025-26-determination-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2025/140-local-government-elected-members-2025-26-determination-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2025/140-local-government-elected-members-2025-26-determination-2025.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/140/en/2026-02-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 December 2025
+**Version as at:** 26 February 2026
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -3231,6 +3231,7 @@ The governance remuneration pool for the Bay of Plenty Regional Council is $918,
 | **Office** | **Annual remuneration ($)** | **Applicable date** |
 | --- | --- | --- |
 | Regional Council Chairperson | 206,541 | 17 October 2025 |
+| Councillor with no additional responsibilities | 86,284 | 17 October 2025 |
 | Councillor (minimum allowable remuneration) | 70,106 | 17 October 2025 |
 
 **Example**
@@ -3246,6 +3247,12 @@ The governance remuneration pool for the Canterbury Regional Council is $1,121,6
 | **Office** | **Annual remuneration ($)** | **Applicable date** |
 | --- | --- | --- |
 | Regional Council Chairperson | 156,423 | 18 October 2025 |
+| Regional Council Deputy Chairperson | 79,455 | 30 October 2025 |
+| Chair, Regional Transport Committee | 79,455 | 13 November 2025 |
+| Chair, Environment Committee | 79,455 | 13 November 2025 |
+| Chair, Investment Strategy Committee | 79,455 | 13 November 2025 |
+| Co-Chair, Regional Planning Committee | 79,455 | 13 November 2025 |
+| Councillor with no additional responsibilities | 67,000 | 18 October 2025 |
 | Councillor (minimum allowable remuneration) | 62,672 | 18 October 2025 |
 
 **Example**
@@ -3318,6 +3325,12 @@ The governance remuneration pool for the Otago Regional Council is $863,476. *Se
 | **Office** | **Annual remuneration ($)** | **Applicable date** |
 | --- | --- | --- |
 | Regional Council Chairperson | 136,773 | 17 October 2025 |
+| Regional Council Deputy Chairperson and Chair of Regional Transport Committee | 66,313 | 29 October 2025 |
+| Chair Strategy and Policy Committee | 61,576 | 21 November 2025 |
+| Chair Integrated Catchment Management Committee | 61,576 | 21 November 2025 |
+| Chair Regulatory Committee | 56,840 | 21 November 2025 |
+| Chair Finance and Performance Committee | 56,840 | 21 November 2025 |
+| Councillor with no additional responsibilities | 47,367 | 17 October 2025 |
 | Councillor (minimum allowable remuneration) | 41,953 | 17 October 2025 |
 
 **Example**
@@ -3333,6 +3346,11 @@ The governance remuneration pool for the Southland Regional Council is $587,345.
 | **Office** | **Annual remuneration ($)** | **Applicable date** |
 | --- | --- | --- |
 | Regional Council Chairperson | 118,590 | 18 October 2025 |
+| Regional Council Deputy Chairperson and Policy and Planning Chairperson | 68,669 | 5 November 2025 |
+| Executive, Audit and Risk Chairperson | 68,669 | 5 November 2025 |
+| Operations and Regulatory Chairperson | 68,669 | 5 November 2025 |
+| Regional Transport Committee Chairperson | 52,300 | 5 November 2025 |
+| Councillor with no additional responsibilities | 40,357 | 18 October 2025 |
 | Councillor (minimum allowable remuneration) | 40,357 | 18 October 2025 |
 
 **Example**
@@ -3348,6 +3366,12 @@ The governance remuneration pool for the Taranaki Regional Council is $500,449. 
 | **Office** | **Annual remuneration ($)** | **Applicable date** |
 | --- | --- | --- |
 | Regional Council Chairperson | 185,306 | 19 October 2025 |
+| Regional Council Deputy Chairperson | 83,618 | 30 October 2025 |
+| High Complexity Leadership (2) | 80,273 | 19 December 2025 |
+| Multiple Leadership (3) | 76,929 | 19 December 2025 |
+| Single Major Chair (2) | 76,929 | 19 December 2025 |
+| Standard Chair/Co-Chair (2) | 73,584 | 19 December 2025 |
+| Single Deputy Chair (3) | 70,239 | 19 December 2025 |
 | Councillor (minimum allowable remuneration) | 63,121 | 19 October 2025 |
 
 **Example**
@@ -3390,6 +3414,16 @@ The governance remuneration pool for the Wellington Regional Council is $1,064,4
 **Guidance note**
 
 The governance remuneration pool for the West Coast Regional Council is $378,658. *See* the explanatory note to this determination for further information about the Remuneration Authority’s methodology when fixing members’ remuneration.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 1 Canterbury Regional Council: amended (with effect on 12 October 2025), on 26 February 2026, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2026/34-local-government-elected-members-2025-26-amendment-determination-2026.md) of the Local Government Elected Members (2025/26) Amendment Determination 2026 (SL 2026/34).
+- Schedule 3 Part 1 Hawke’s Bay Regional Council: amended (with effect on 12 October 2025), on 26 February 2026, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2026/34-local-government-elected-members-2025-26-amendment-determination-2026.md) of the Local Government Elected Members (2025/26) Amendment Determination 2026 (SL 2026/34).
+- Schedule 3 Part 1 Southland Regional Council: amended (with effect on 12 October 2025), on 26 February 2026, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2026/34-local-government-elected-members-2025-26-amendment-determination-2026.md) of the Local Government Elected Members (2025/26) Amendment Determination 2026 (SL 2026/34).
+- Schedule 3 Part 1 Taranaki Regional Council: amended (with effect on 12 October 2025), on 26 February 2026, by [clause 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2026/34-local-government-elected-members-2025-26-amendment-determination-2026.md) of the Local Government Elected Members (2025/26) Amendment Determination 2026 (SL 2026/34).
+- Schedule 3 Part 1 Waikato Regional Council: amended (with effect on 12 October 2025), on 26 February 2026, by [clause 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2026/34-local-government-elected-members-2025-26-amendment-determination-2026.md) of the Local Government Elected Members (2025/26) Amendment Determination 2026 (SL 2026/34).
+
+</details>
 
 <a id="LMS1565306"></a>
 
@@ -3574,6 +3608,8 @@ The governance remuneration pool for the Auckland Council is $2,790,334. *See* t
 | --- | --- | --- |
 | Chairperson | 121,319 | 19 October 2025 |
 | Deputy Chairperson | 72,791 | 19 October 2025 |
+| Lead Member—Governance and Co-ordination | 84,900 | 21 January 2026 |
+| Enhanced Member Role—Additional Representative Responsibilities (2) | 75,800 | 21 January 2026 |
 | Member | 60,660 | 19 October 2025 |
 
 <a id="LMS1564939"></a>
@@ -3663,6 +3699,9 @@ The governance remuneration pool for the Auckland Council is $2,790,334. *See* t
 | **Office** | **Annual remuneration ($)** | **Applicable date** |
 | --- | --- | --- |
 | Mayor | 131,959 | 16 October 2025 |
+| Deputy Mayor and Chair of the Community Committee | 48,402 | 30 October 2025 |
+| Chair of Regulatory Hearings Committee | 37,000 | 18 December 2025 |
+| Councillor with no additional responsibilities | 34,750 | 16 October 2025 |
 | Councillor (minimum allowable remuneration) | 27,954 | 16 October 2025 |
 
 **Example**
@@ -3704,6 +3743,14 @@ The governance remuneration pool for the Carterton District Council is $244,092.
 | **Office** | **Annual remuneration ($)** | **Applicable date** |
 | --- | --- | --- |
 | Mayor | 135,405 | 17 October 2025 |
+| Deputy Mayor | 54,626 | 29 October 2025 |
+| Councillors with Committee Chair responsibilities (2) | 51,211 | 12 December 2025 |
+| Councillor with Committee Deputy Chair responsibilities | 40,969 | 12 December 2025 |
+| Councillor with Subcommittee Chair responsibilities | 40,969 | 12 December 2025 |
+| Councillors with 2 Deputy Chair responsibilities | 42,676 | 12 December 2025 |
+| Councillors with 2 committee responsibilities | 37,555 | 12 December 2025 |
+| Councillor with a committee responsibility | 35,848 | 12 December 2025 |
+| Councillor with no additional responsibilities | 34,141 | 17 October 2025 |
 | Councillor (minimum allowance remuneration) | 33,800 | 17 October 2025 |
 
 **Example**
@@ -3778,6 +3825,8 @@ The governance remuneration pool for the Central Otago District Council is $421,
 | **Office** | **Annual remuneration ($)** | **Applicable date** |
 | --- | --- | --- |
 | Mayor | 65,876 | 30 October 2025 |
+| Deputy Mayor | 30,678 | 6 November 2025 |
+| Councillor with no additional responsibilities | 20,500 | 30 October 2025 |
 | Councillor (minimum allowance remuneration) | 19,261 | 30 October 2025 |
 
 **Example**
@@ -3793,6 +3842,8 @@ The governance remuneration pool for the Chatham Islands Council is $174,178. *S
 | **Office** | **Annual remuneration ($)** | **Applicable date** |
 | --- | --- | --- |
 | Mayor | 220,000 | 17 October 2025 |
+| Deputy Mayor | 145,631 | 31 October 2025 |
+| Councillor with no additional responsibilities | 126,636 | 17 October 2025 |
 | Councillor (minimum allowance remuneration) | 107,940 | 17 October 2025 |
 
 **Example**
@@ -3970,6 +4021,9 @@ The governance remuneration pool for the Dunedin City Council is $1,436,428. *Se
 | **Office** | **Annual remuneration ($)** | **Applicable date** |
 | --- | --- | --- |
 | Mayor | 181,545 | 18 October 2025 |
+| Deputy Mayor | 160,007 | 30 October 2025 |
+| Commitee Chairperson (4) | 110,005 | 30 October 2025 |
+| Councillor with no additional responsibilities | 85,700 | 18 October 2025 |
 | Councillor (minimum allowance remuneration) | 79,117 | 18 October 2025 |
 
 **Example**
@@ -4012,6 +4066,13 @@ The governance remuneration pool for the Far North District Council is $1,028,52
 | **Office** | **Annual remuneration ($)** | **Applicable date** |
 | --- | --- | --- |
 | Mayor | 178,633 | 18 October 2025 |
+| Deputy Mayor | 76,525 | 31 October 2025 |
+| Chair Environment and Communities Committee | 65,593 | 13 November 2025 |
+| Chair Local Transport Committee | 60,126 | 13 November 2025 |
+| Chair Regional Transport Committee | 60,126 | 13 November 2025 |
+| Chair Bylaw Submissions Hearing Panel | 60,126 | 13 November 2025 |
+| Chair Wastewater Management Committee | 60,126 | 13 November 2025 |
+| Councillor with no additional responsibilities | 54,660 | 18 October 2025 |
 | Councillor (minimum allowance remuneration) | 47,828 | 18 October 2025 |
 
 **Example**
@@ -4055,6 +4116,8 @@ The governance remuneration pool for the Gore District Council is $335,340. *See
 | **Office** | **Annual remuneration ($)** | **Applicable date** |
 | --- | --- | --- |
 | Mayor | 132,591 | 17 October 2025 |
+| Deputy Mayor | 53,036 | 15 November 2025 |
+| Councillor with no additional responsibilities | 45,015 | 17 October 2025 |
 | Councillor (minimum allowance remuneration) | 33,467 | 17 October 2025 |
 
 **Example**
@@ -4089,6 +4152,12 @@ The governance remuneration pool for the Hamilton City Council is $1,572,146. *S
 | **Office** | **Annual remuneration ($)** | **Applicable date** |
 | --- | --- | --- |
 | Mayor | 181,032 | 17 October 2025 |
+| Deputy Mayor and Chair of Committee (whole Council) | 100,016 | 12 November 2025 |
+| Chair of Committee (whole Council) | 80,137 | 3 December 2025 |
+| Deputy Chair of Committee (whole Council) (2) | 68,334 | 3 December 2025 |
+| Chair of Subcommittee (2) | 72,062 | 3 December 2025 |
+| Deputy Chair of Risk and Assurance | 65,228 | 3 December 2025 |
+| Councillor with no additional responsibilities | 62,122 | 17 October 2025 |
 | Councillor (minimum allowance remuneration) | 56,842 | 17 October 2025 |
 
 **Example**
@@ -4132,6 +4201,13 @@ The governance remuneration pool for the Hauraki District Council is $487,363. *
 | **Office** | **Annual remuneration ($)** | **Applicable date** |
 | --- | --- | --- |
 | Mayor | 157,896 | 17 October 2025 |
+| Deputy Mayor | 66,288 | 30 October 2025 |
+| Chair of Risk and Assurance Committee | 56,540 | 11 December 2025 |
+| Chair of Hearings and Regulatory Committee | 52,641 | 11 December 2025 |
+| Chair of Community Wellbeing Committee | 52,641 | 11 December 2025 |
+| Chair of Community Funding and Recognition Committee | 48,742 | 11 December 2025 |
+| Member—Chief Executive Employment and Performance Committee and Procurement Review Group (not otherwise Chair of Committee) | 46,792 | 11 December 2025 |
+| Councillor with no additional responsibilities | 38,993 | 17 October 2025 |
 | Councillor (minimum allowance remuneration) | 37,174 | 17 October 2025 |
 
 **Example**
@@ -4276,6 +4352,8 @@ The governance remuneration pool for the Kaikoura District Council is $219,683. 
 | **Office** | **Annual remuneration ($)** | **Applicable date** |
 | --- | --- | --- |
 | Mayor | 149,686 | 18 October 2025 |
+| Deputy Mayor | 79,516 | 13 November 2026 |
+| Councillors (7) | 59,516 | 13 November 2026 |
 | Councillor (minimum allowance remuneration) | 45,102 | 18 October 2025 |
 
 **Example**
@@ -4374,6 +4452,8 @@ The governance remuneration pool for the Kawerau District Council is $288,497. *
 | **Office** | **Annual remuneration ($)** | **Applicable date** |
 | --- | --- | --- |
 | Mayor | 105,810 | 17 October 2025 |
+| Deputy Mayor | 42,816 | 26 November 2026 |
+| Councillors (6) | 30,000 | 26 November 2026 |
 | Councillor (minimum allowance remuneration) | 24,076 | 17 October 2025 |
 
 **Example**
@@ -4532,6 +4612,11 @@ The governance remuneration pool for the Nelson City Council is $673,582. *See* 
 | **Office** | **Annual remuneration ($)** | **Applicable date** |
 | --- | --- | --- |
 | Mayor | 178,736 | 18 October 2025 |
+| Deputy Mayor | 89,424 | 7 November 2025 |
+| Standing Committee Chairperson (2) | 89,424 | 7 November 2025 |
+| Standing Committee Deputy Chairperson (3) | 74,006 | 11 December 2025 |
+| Councillors appointed to community boards (5) | 64,756 | 11 December 2025 |
+| Councillor with no additional responsibilities | 61,672 | 18 October 2025 |
 | Councillor (minimum allowance remuneration) | 58,770 | 18 October 2025 |
 
 **Example**
@@ -4592,6 +4677,11 @@ The governance remuneration pool for the New Plymouth District Council is $999,0
 | **Office** | **Annual remuneration ($)** | **Applicable date** |
 | --- | --- | --- |
 | Mayor | 129,038 | 18 October 2025 |
+| Deputy Mayor | 56,533 | 29 October 2025 |
+| Chair, Ōpōtiki Harbour Management Committee | 50,500 | 19 November 2025 |
+| Chair, Performance and Delivery Committee | 50,500 | 19 November 2025 |
+| Chair, Coast Community Board | 50,500 | 19 November 2025 |
+| Councillor with no additional responsibilities | 44,500 | 18 October 2025 |
 | Councillor (minimum allowance remuneration) | 37,948 | 18 October 2025 |
 
 **Example**
@@ -4676,6 +4766,10 @@ The governance remuneration pool for the Palmerston North City Council is $971,2
 | **Office** | **Annual remuneration ($)** | **Applicable date** |
 | --- | --- | --- |
 | Mayor | 170,195 | 17 October 2025 |
+| Deputy Mayor | 93,555 | 26 November 2025 |
+| Chair, Te Puna Kōrero (2) | 85,759 | 12 December 2025 |
+| Chair, CE Employment | 77,963 | 12 December 2025 |
+| Councillor with no additional responsibilities | 72,765 | 17 October 2025 |
 | Councillor (minimum allowance remuneration) | 59,971 | 17 October 2025 |
 
 **Example**
@@ -4691,6 +4785,9 @@ The governance remuneration pool for the Porirua City Council is $779,626. *See*
 | **Office** | **Annual remuneration ($)** | **Applicable date** |
 | --- | --- | --- |
 | Mayor | 165,197 | 17 October 2025 |
+| Deputy Mayor | 77,516 | 31 October 2025 |
+| Committee Chair (6) | 69,000 | 28 November 2025 |
+| Committee Deputy Chair (4) | 60,800 | 28 November 2025 |
 | Councillor (minimum allowance remuneration) | 52,480 | 17 October 2025 |
 
 **Example**
@@ -4715,6 +4812,10 @@ The governance remuneration pool for the Queenstown–Lakes District Council is 
 | **Office** | **Annual remuneration ($)** | **Applicable date** |
 | --- | --- | --- |
 | Mayor | 138,375 | 17 October 2025 |
+| Deputy Mayor/Chair Assets/Infrastructure | 49,585 | 24 October 2025 |
+| Chair of Finance/Performance Committee | 42,589 | 28 November 2025 |
+| Chair of Policy/Planning Committee | 42,589 | 28 November 2025 |
+| Councillor with no additional responsibilities | 34,585 | 17 October 2025 |
 | Councillor (minimum allowance remuneration) | 29,389 | 17 October 2025 |
 
 **Example**
@@ -4748,6 +4849,14 @@ The governance remuneration pool for the Rangitikei District Council is $411,443
 | **Office** | **Annual remuneration ($)** | **Applicable date** |
 | --- | --- | --- |
 | Mayor | 177,369 | 17 October 2025 |
+| Deputy Mayor—Deputy Chairperson Council, Deputy Chairperson Audit and Risk Committee | 155,254 | 27 November 2025 |
+| Chairperson Infrastructure Committee | 110,250 | 27 November 2025 |
+| Deputy Chairperson Infrastructure Committee | 110,250 | 27 November 2025 |
+| Chairperson Te Arawa Vision 2050 Committee | 88,500 | 27 November 2025 |
+| Deputy Chairperson Te Arawa Vision 2050 Committee | 88,500 | 27 November 2025 |
+| Cultural Ambassador | 90,000 | 27 November 2025 |
+| Community Ambassador | 90,000 | 27 November 2025 |
+| Councillor with no additional responsibilities | 84,000 | 17 October 2025 |
 | Councillor (minimum allowance remuneration) | 75,750 | 17 October 2025 |
 
 **Example**
@@ -4825,6 +4934,9 @@ The governance remuneration pool for the Ruapehu District Council is $403,969. *
 | **Office** | **Annual remuneration ($)** | **Applicable date** |
 | --- | --- | --- |
 | Mayor | 167,420 | 17 October 2025 |
+| Deputy Mayor | 86,515 | 30 October 2025 |
+| Chairperson of Finance and Performance Committee | 79,151 | 13 November 2025 |
+| Councillor with no additional responsibilities | 73,628 | 17 October 2025 |
 | Councillor (minimum allowance remuneration) | 58,053 | 17 October 2025 |
 
 **Example**
@@ -4849,6 +4961,11 @@ The governance remuneration pool for the Selwyn District Council is $754,690. *S
 | **Office** | **Annual remuneration ($)** | **Applicable date** |
 | --- | --- | --- |
 | Mayor | 156,483 | 18 October 2025 |
+| Deputy Mayor | 60,203 | 24 October 2025 |
+| Risk and Assurance Committee Member (3) | 42,943 | 30 October 2025 |
+| Water Services Committee Chairperson | 42,553 | 30 October 2025 |
+| Water Services Committee Member (2) | 40,600 | 30 October 2025 |
+| Councillor with no additional responsibilities | 39,039 | 18 October 2025 |
 | Councillor (minimum allowance remuneration) | 34,189 | 18 October 2025 |
 
 **Example**
@@ -5162,6 +5279,11 @@ The governance remuneration pool for the Tasman District Council is $803,214. *S
 | **Office** | **Annual remuneration ($)** | **Applicable date** |
 | --- | --- | --- |
 | Mayor | 159,517 | 18 October 2025 |
+| Deputy Mayor and Deputy Chairperson Water Services Committee | 69,321 | 1 November 2025 |
+| Chairperson Regulatory Committee | 51,991 | 26 November 2025 |
+| Chairperson Chief Executive Review Committee | 51,991 | 26 November 2025 |
+| Deputy Chairperson Risk and Assurance Committee | 49,825 | 17 December 2025 |
+| Councillor with no additional responsibilities | 43,326 | 18 October 2025 |
 | Councillor (minimum allowance remuneration) | 41,979 | 18 October 2025 |
 
 **Example**
@@ -5196,6 +5318,8 @@ The governance remuneration pool for the Tauranga City Council is $1,482,192. *S
 | **Office** | **Annual remuneration ($)** | **Applicable date** |
 | --- | --- | --- |
 | Mayor | 158,514 | 18 October 2025 |
+| Deputy Mayor | 85,227 | 1 November 2025 |
+| Councillor with no additional responsibilities | 53,000 | 18 October 2025 |
 | Councillor (minimum allowance remuneration) | 45,561 | 18 October 2025 |
 
 **Example**
@@ -5302,6 +5426,12 @@ The governance remuneration pool for the Timaru District Council is $585,878. *S
 | **Office** | **Annual remuneration ($)** | **Applicable date** |
 | --- | --- | --- |
 | Mayor | 153,926 | 17 October 2025 |
+| Deputy Mayor | 68,854 | 31 October 2025 |
+| Chair of City Planning, Infrastructure and Environment | 62,886 | 11 December 2025 |
+| Chair of Community and Economy | 61,050 | 11 December 2025 |
+| Chair of Regulatory Processes | 52,789 | 11 December 2025 |
+| Chair of Hutt Valley Services (Joint) Committee | 52,789 | 11 December 2025 |
+| Councillor with no additional responsibilities | 45,902 | 17 October 2025 |
 | Councillor (minimum allowance remuneration) | 40,606 | 17 October 2025 |
 
 **Example**
@@ -5392,6 +5522,8 @@ The governance remuneration pool for the Waikato District Council is $963,939. *
 | **Office** | **Annual remuneration ($)** | **Applicable date** |
 | --- | --- | --- |
 | Mayor | 164,728 | 17 October 2025 |
+| Deputy Mayor | 91,271 | 30 October 2025 |
+| Councillor with responsibilities (9) | 71,026 | 5 November 2025 |
 | Councillor (minimum allowance remuneration) | 56,193 | 17 October 2025 |
 
 **Example**
@@ -5465,7 +5597,7 @@ The governance remuneration pool for the Waimate District Council is $257,692. *
 | Chair Service Delivery | 66,613 | 15 November 2025 |
 | Chair Regulatory Committee | 63,717 | 15 November 2025 |
 | Deputy Chair Service Delivery | 63,717 | 15 November 2025 |
-| Deputy Chair Audit and Risk Committee | 60,821 | 15 November 2025 |
+| Deputy Chair Risk and Assurance Committee | 60,821 | 15 November 2025 |
 | Deputy Chair Regulatory Committee and Iwi Portfolio | 66,613 | 15 November 2025 |
 | Councillor with no additional responsibilities | 57,925 | 17 October 2025 |
 | Councillor (minimum allowance remuneration) | 50,684 | 17 October 2025 |
@@ -5501,6 +5633,8 @@ The governance remuneration pool for the Waipa District Council is $709,576. *Se
 | **Office** | **Annual remuneration ($)** | **Applicable date** |
 | --- | --- | --- |
 | Mayor | 135,360 | 18 October 2025 |
+| Deputy Mayor | 90,243 | 30 October 2025 |
+| Councillor with no additional responsibilities | 59,140 | 18 October 2025 |
 | Councillor (minimum allowance remuneration) | 42,883 | 18 October 2025 |
 
 **Example**
@@ -5516,6 +5650,9 @@ The governance remuneration pool for the Wairoa District Council is $385,943. *S
 | **Office** | **Annual remuneration ($)** | **Applicable date** |
 | --- | --- | --- |
 | Mayor | 146,010 | 17 October 2025 |
+| Deputy Mayor | 55,597 | 5 November 2025 |
+| Councillor and Committee Chair (5) | 47,655 | 10 December 2025 |
+| Councillor and Committee Member or Portfolio Holder (4) | 43,683 | 10 December 2025 |
 | Councillor (minimum allowance remuneration) | 36,046 | 17 October 2025 |
 
 **Example**
@@ -5549,6 +5686,8 @@ The governance remuneration pool for the Waitaki District Council is $468,604. *
 | **Office** | **Annual remuneration ($)** | **Applicable date** |
 | --- | --- | --- |
 | Mayor | 131,998 | 17 October 2025 |
+| Deputy Mayor | 83,930 | 29 October 2025 |
+| Councillor with no additional responsibilities | 55,953 | 17 October 2025 |
 | Councillor (minimum allowance remuneration) | 40,411 | 17 October 2025 |
 
 **Example**
@@ -5601,6 +5740,9 @@ The governance remuneration pool for the Wellington City Council is $1,774,842. 
 | **Office** | **Annual remuneration ($)** | **Applicable date** |
 | --- | --- | --- |
 | Mayor | 164,382 | 17 October 2025 |
+| Deputy Mayor | 100,000 | 6 November 2025 |
+| Committee Chairperson (2) | 85,000 | 26 November 2025 |
+| Councillor with no additional responsibilities | 76,233 | 17 October 2025 |
 | Councillor (minimum allowance remuneration) | 51,957 | 17 October 2025 |
 
 **Example**
@@ -5733,6 +5875,16 @@ The governance remuneration pool for the Whakatane District Council is $578,779.
 | **Office** | **Annual remuneration ($)** | **Applicable date** |
 | --- | --- | --- |
 | Mayor | 166,304 | 17 October 2025 |
+| Deputy Mayor and Deputy Chair—Council Controlled Organisation and Economic Growth | 77,082 | 20 November 2025 |
+| Chair—Strategy and Policy and Chair—CE Performance | 66,070 | 20 November 2025 |
+| Chair—Operations and Performance | 66,070 | 20 November 2025 |
+| Chair Mentor | 61,941 | 20 November 2025 |
+| Chair—Regulatory and Chair—Portfolios | 61,941 | 20 November 2025 |
+| Deputy Chair—Strategy and Policy | 61,941 | 26 November 2025 |
+| Deputy Co-Chair—Operations and Performance and Deputy Chair—Regulatory | 61,941 | 26 November 2025 |
+| Deputy Co-Chair—Operations and Performance | 61,941 | 26 November 2025 |
+| Deputy Chair—Risk and Assurance | 60,564 | 26 November 2025 |
+| Councillor with no additional responsibilities | 55,058 | 17 October 2025 |
 | Councillor (minimum allowance remuneration) | 49,644 | 17 October 2025 |
 
 **Example**
@@ -5770,6 +5922,41 @@ The governance remuneration pool for the Whanganui District Council is $744,666.
 
 The governance remuneration pool for the Whangarei District Council is $1,030,361. *See* the explanatory note to this determination for further information about the Remuneration Authority’s methodology when fixing members’ remuneration.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 2 Auckland Council: amended (with effect on 12 October 2025), on 26 February 2026, by [clause 4(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2026/34-local-government-elected-members-2025-26-amendment-determination-2026.md) of the Local Government Elected Members (2025/26) Amendment Determination 2026 (SL 2026/34).
+- Schedule 3 Part 2 Buller District Council: amended (with effect on 12 October 2025), on 26 February 2026, by [clause 4(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2026/34-local-government-elected-members-2025-26-amendment-determination-2026.md) of the Local Government Elected Members (2025/26) Amendment Determination 2026 (SL 2026/34).
+- Schedule 3 Part 2 Central Hawke’s Bay District Council: amended (with effect on 12 October 2025), on 26 February 2026, by [clause 4(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2026/34-local-government-elected-members-2025-26-amendment-determination-2026.md) of the Local Government Elected Members (2025/26) Amendment Determination 2026 (SL 2026/34).
+- Schedule 3 Part 2 Chatham Islands Council: amended (with effect on 12 October 2025), on 26 February 2026, by [clause 4(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2026/34-local-government-elected-members-2025-26-amendment-determination-2026.md) of the Local Government Elected Members (2025/26) Amendment Determination 2026 (SL 2026/34).
+- Schedule 3 Part 2 Christchurch City Council: amended (with effect on 12 October 2025), on 26 February 2026, by [clause 4(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2026/34-local-government-elected-members-2025-26-amendment-determination-2026.md) of the Local Government Elected Members (2025/26) Amendment Determination 2026 (SL 2026/34).
+- Schedule 3 Part 2 Far North District Council: amended (with effect on 12 October 2025), on 26 February 2026, by [clause 4(12)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2026/34-local-government-elected-members-2025-26-amendment-determination-2026.md) of the Local Government Elected Members (2025/26) Amendment Determination 2026 (SL 2026/34).
+- Schedule 3 Part 2 Gisborne District Council: amended (with effect on 12 October 2025), on 26 February 2026, by [clause 4(13)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2026/34-local-government-elected-members-2025-26-amendment-determination-2026.md) of the Local Government Elected Members (2025/26) Amendment Determination 2026 (SL 2026/34).
+- Schedule 3 Part 2 Grey District Council: amended (with effect on 12 October 2025), on 26 February 2026, by [clause 4(14)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2026/34-local-government-elected-members-2025-26-amendment-determination-2026.md) of the Local Government Elected Members (2025/26) Amendment Determination 2026 (SL 2026/34).
+- Schedule 3 Part 2 Hastings District Council: amended (with effect on 12 October 2025), on 26 February 2026, by [clause 4(15)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2026/34-local-government-elected-members-2025-26-amendment-determination-2026.md) of the Local Government Elected Members (2025/26) Amendment Determination 2026 (SL 2026/34).
+- Schedule 3 Part 2 Horowhenua District Council: amended (with effect on 12 October 2025), on 26 February 2026, by [clause 4(16)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2026/34-local-government-elected-members-2025-26-amendment-determination-2026.md) of the Local Government Elected Members (2025/26) Amendment Determination 2026 (SL 2026/34).
+- Schedule 3 Part 2 Kaipara District Council: amended (with effect on 12 October 2025), on 26 February 2026, by [clause 4(17)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2026/34-local-government-elected-members-2025-26-amendment-determination-2026.md) of the Local Government Elected Members (2025/26) Amendment Determination 2026 (SL 2026/34).
+- Schedule 3 Part 2 Mackenzie District Council: amended (with effect on 12 October 2025), on 26 February 2026, by [clause 4(18)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2026/34-local-government-elected-members-2025-26-amendment-determination-2026.md) of the Local Government Elected Members (2025/26) Amendment Determination 2026 (SL 2026/34).
+- Schedule 3 Part 2 New Plymouth District Council: amended (with effect on 12 October 2025), on 26 February 2026, by [clause 4(19)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2026/34-local-government-elected-members-2025-26-amendment-determination-2026.md) of the Local Government Elected Members (2025/26) Amendment Determination 2026 (SL 2026/34).
+- Schedule 3 Part 2 Ōpōtiki District Council: amended (with effect on 12 October 2025), on 26 February 2026, by [clause 4(20)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2026/34-local-government-elected-members-2025-26-amendment-determination-2026.md) of the Local Government Elected Members (2025/26) Amendment Determination 2026 (SL 2026/34).
+- Schedule 3 Part 2 Porirua City Council: amended (with effect on 12 October 2025), on 26 February 2026, by [clause 4(21)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2026/34-local-government-elected-members-2025-26-amendment-determination-2026.md) of the Local Government Elected Members (2025/26) Amendment Determination 2026 (SL 2026/34).
+- Schedule 3 Part 2 Queenstown–Lakes District Council: amended (with effect on 12 October 2025), on 26 February 2026, by [clause 4(22)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2026/34-local-government-elected-members-2025-26-amendment-determination-2026.md) of the Local Government Elected Members (2025/26) Amendment Determination 2026 (SL 2026/34).
+- Schedule 3 Part 2 Rangitikei District Council: amended (with effect on 12 October 2025), on 26 February 2026, by [clause 4(23)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2026/34-local-government-elected-members-2025-26-amendment-determination-2026.md) of the Local Government Elected Members (2025/26) Amendment Determination 2026 (SL 2026/34).
+- Schedule 3 Part 2 Rotorua District Council: amended (with effect on 12 October 2025), on 26 February 2026, by [clause 4(24)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2026/34-local-government-elected-members-2025-26-amendment-determination-2026.md) of the Local Government Elected Members (2025/26) Amendment Determination 2026 (SL 2026/34).
+- Schedule 3 Part 2 Selwyn District Council: amended (with effect on 12 October 2025), on 26 February 2026, by [clause 4(25)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2026/34-local-government-elected-members-2025-26-amendment-determination-2026.md) of the Local Government Elected Members (2025/26) Amendment Determination 2026 (SL 2026/34).
+- Schedule 3 Part 2 South Taranaki District Council: amended (with effect on 12 October 2025), on 26 February 2026, by [clause 4(26)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2026/34-local-government-elected-members-2025-26-amendment-determination-2026.md) of the Local Government Elected Members (2025/26) Amendment Determination 2026 (SL 2026/34).
+- Schedule 3 Part 2 Taupo District Council: amended (with effect on 12 October 2025), on 26 February 2026, by [clause 4(27)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2026/34-local-government-elected-members-2025-26-amendment-determination-2026.md) of the Local Government Elected Members (2025/26) Amendment Determination 2026 (SL 2026/34).
+- Schedule 3 Part 2 Thames–Coromandel District Council: amended (with effect on 12 October 2025), on 26 February 2026, by [clause 4(28)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2026/34-local-government-elected-members-2025-26-amendment-determination-2026.md) of the Local Government Elected Members (2025/26) Amendment Determination 2026 (SL 2026/34).
+- Schedule 3 Part 2 Upper Hutt City Council: amended (with effect on 12 October 2025), on 26 February 2026, by [clause 4(29)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2026/34-local-government-elected-members-2025-26-amendment-determination-2026.md) of the Local Government Elected Members (2025/26) Amendment Determination 2026 (SL 2026/34).
+- Schedule 3 Part 2 Waimakariri District Council: amended (with effect on 12 October 2025), on 26 February 2026, by [clause 4(30)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2026/34-local-government-elected-members-2025-26-amendment-determination-2026.md) of the Local Government Elected Members (2025/26) Amendment Determination 2026 (SL 2026/34).
+- Schedule 3 Part 2 Waipa District Council: amended (with effect on 12 October 2025), on 26 February 2026, by [clause 4(31)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2026/34-local-government-elected-members-2025-26-amendment-determination-2026.md) of the Local Government Elected Members (2025/26) Amendment Determination 2026 (SL 2026/34).
+- Schedule 3 Part 2 Wairoa District Council: amended (with effect on 12 October 2025), on 26 February 2026, by [clause 4(32)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2026/34-local-government-elected-members-2025-26-amendment-determination-2026.md) of the Local Government Elected Members (2025/26) Amendment Determination 2026 (SL 2026/34).
+- Schedule 3 Part 2 Waitaki District Council: amended (with effect on 12 October 2025), on 26 February 2026, by [clause 4(33)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2026/34-local-government-elected-members-2025-26-amendment-determination-2026.md) of the Local Government Elected Members (2025/26) Amendment Determination 2026 (SL 2026/34).
+- Schedule 3 Part 2 Waitomo District Council: amended (with effect on 12 October 2025), on 26 February 2026, by [clause 4(34)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2026/34-local-government-elected-members-2025-26-amendment-determination-2026.md) of the Local Government Elected Members (2025/26) Amendment Determination 2026 (SL 2026/34).
+- Schedule 3 Part 2 Western Bay of Plenty District Council: amended (with effect on 12 October 2025), on 26 February 2026, by [clause 4(35)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2026/34-local-government-elected-members-2025-26-amendment-determination-2026.md) of the Local Government Elected Members (2025/26) Amendment Determination 2026 (SL 2026/34).
+- Schedule 3 Part 2 Whanganui District Council: amended (with effect on 12 October 2025), on 26 February 2026, by [clause 4(36)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2026/34-local-government-elected-members-2025-26-amendment-determination-2026.md) of the Local Government Elected Members (2025/26) Amendment Determination 2026 (SL 2026/34).
+
+</details>
+
 Dated at Wellington this 24th day of June 2025.
 
 Geoff Summers,<br>Chairperson.
@@ -5784,6 +5971,7 @@ Dallas Welch,<br>Member.
 
 **Note: The following explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to the:**
 
+- **Local Government Elected Members (2025/26) Amendment Determination 2026**
 - **Local Government Elected Members (2025/26) Amendment Determination (No 2) 2025**
 - **Local Government Elected Members (2025/26) Amendment Determination 2025**
 
@@ -5861,6 +6049,7 @@ In making this determination for the remuneration of elected members of local au
 
 **Note: The preceding explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to the:**
 
+- **Local Government Elected Members (2025/26) Amendment Determination 2026**
 - **Local Government Elected Members (2025/26) Amendment Determination (No 2) 2025**
 - **Local Government Elected Members (2025/26) Amendment Determination 2025**
 
@@ -5885,6 +6074,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Local Government Elected Members (2025/26) Amendment Determination 2026](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2026/34-local-government-elected-members-2025-26-amendment-determination-2026.md) (SL 2026/34)
 
 [Local Government Elected Members (2025/26) Amendment Determination (No 2) 2025](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/327-local-government-elected-members-2025-26-amendment-determination-no-2-2025.md) (SL 2025/327)
 
