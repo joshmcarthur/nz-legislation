@@ -10,9 +10,9 @@ gazetted: "2002-09-19"
 
 # Family Court Rules 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/261/en/2025-10-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/261/en/2026-02-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 October 2025
+**Version as at:** 26 February 2026
 
 **Former title:** Family Courts Rules 2002
 
@@ -221,6 +221,18 @@ A rule in the [District Court Rules 2014](../2014/179-district-courts-rules-2014
 
 </details>
 
+<a id="LMS1576021"></a>
+
+#### 7A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS1576034) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Rule 7A: inserted, on 26 February 2026, by [section 9](../../../act/public/2025/44-evidence-giving-family-violence-evidence-in-family-court-proceedings-amendment.md#LMS1033243) of the Evidence (Giving Family Violence Evidence in Family Court Proceedings) Amendment Act 2025 (2025 No 44).
+
+</details>
+
 ### Interpretation
 
 <a id="DLM144114"></a>
@@ -323,7 +335,7 @@ A rule in the [District Court Rules 2014](../2014/179-district-courts-rules-2014
 **Registrar’s list of applications for dissolution orders** means a list on which a Registrar enters applications for an order dissolving a marriage or civil union made under—
 
 - (a) [section 37](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40295) of the Family Proceedings Act 1980 (that is, applications for a dissolution order: irreconcilable breakdown); and
-- (b) [section 39A](../../../act/public/1980/94-family-proceedings-act-1980.md#LMS1532275)of the Family Proceedings Act 1980 (that is, applications for a dissolution order: protected person under protection order)
+- (b) [section 39A](../../../act/public/1980/94-family-proceedings-act-1980.md#LMS1532275) of the Family Proceedings Act 1980 (that is, applications for a dissolution order: protected person under protection order)
 
 **representative** means—
 
@@ -1303,13 +1315,32 @@ SR 1992/109 [r 141](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 #### 48 Evidence at hearing generally to be by affidavit
 
-(1) Evidence given in support of a party's case at any hearing of an application must be given by affidavit.
+**General rule: evidence in support of party’s case must be given by affidavit**
 
-(2) Subclause (1) does not apply if a Judge, on their own initiative or on an interlocutory application for the purpose, directs that some or all of that evidence may be given orally.
+(1) Evidence given in support of a party’s case at any hearing of an application must be given by affidavit (*see* [section 83(1)(c)(i)](../../../act/public/2006/69-evidence-act-2006.md#DLM393914) of the Evidence Act 2006).
+
+**Exception: judicial direction that relevant evidence be given orally**
+
+(2) Subclause (1) does not apply if a Judge, on their own initiative or on an interlocutory application for the purpose, directs that some or all of the evidence may be given orally.
+
+**Exception: proceedings under Oranga Tamariki Act 1989**
+
+(3) In proceedings under the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087), the application of this rule is, as provided in [rules 18(3)](#DLM144170) and [239(2)](#DLM147519), modified by [rule 299](#DLM148204) (evidence at hearing of certain proceedings generally to be given orally).
+
+**Witness’s entitlement to give family violence evidence in alternative way**
+
+(4) Sections 106BB and 106BC of the Evidence Act 2006 apply to a witness who is to give or is giving family violence evidence in a Family Court proceeding (as those terms are defined in [section 4(1)](../../../act/public/2006/69-evidence-act-2006.md#DLM393471) of that Act).
 
 <details><summary>Amendment history</summary>
 
-- Rule 48(2): amended, on 2 May 2024, by [rule 17](../2024/35-family-court-amendment-rules-2024.md#LMS946722) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 48(1) heading: inserted, on 26 February 2026, by [section 10](../../../act/public/2025/44-evidence-giving-family-violence-evidence-in-family-court-proceedings-amendment.md#LMS1033219) of the Evidence (Giving Family Violence Evidence in Family Court Proceedings) Amendment Act 2025 (2025 No 44).
+- Rule 48(1): replaced, on 26 February 2026, by [section 10](../../../act/public/2025/44-evidence-giving-family-violence-evidence-in-family-court-proceedings-amendment.md#LMS1033219) of the Evidence (Giving Family Violence Evidence in Family Court Proceedings) Amendment Act 2025 (2025 No 44).
+- Rule 48(2) heading: inserted, on 26 February 2026, by [section 10](../../../act/public/2025/44-evidence-giving-family-violence-evidence-in-family-court-proceedings-amendment.md#LMS1033219) of the Evidence (Giving Family Violence Evidence in Family Court Proceedings) Amendment Act 2025 (2025 No 44).
+- Rule 48(2): replaced, on 26 February 2026, by [section 10](../../../act/public/2025/44-evidence-giving-family-violence-evidence-in-family-court-proceedings-amendment.md#LMS1033219) of the Evidence (Giving Family Violence Evidence in Family Court Proceedings) Amendment Act 2025 (2025 No 44).
+- Rule 48(3) heading: inserted, on 26 February 2026, by [section 10](../../../act/public/2025/44-evidence-giving-family-violence-evidence-in-family-court-proceedings-amendment.md#LMS1033219) of the Evidence (Giving Family Violence Evidence in Family Court Proceedings) Amendment Act 2025 (2025 No 44).
+- Rule 48(3): inserted, on 26 February 2026, by [section 10](../../../act/public/2025/44-evidence-giving-family-violence-evidence-in-family-court-proceedings-amendment.md#LMS1033219) of the Evidence (Giving Family Violence Evidence in Family Court Proceedings) Amendment Act 2025 (2025 No 44).
+- Rule 48(4) heading: inserted, on 26 February 2026, by [section 10](../../../act/public/2025/44-evidence-giving-family-violence-evidence-in-family-court-proceedings-amendment.md#LMS1033219) of the Evidence (Giving Family Violence Evidence in Family Court Proceedings) Amendment Act 2025 (2025 No 44).
+- Rule 48(4): inserted, on 26 February 2026, by [section 10](../../../act/public/2025/44-evidence-giving-family-violence-evidence-in-family-court-proceedings-amendment.md#LMS1033219) of the Evidence (Giving Family Violence Evidence in Family Court Proceedings) Amendment Act 2025 (2025 No 44).
 
 </details>
 
@@ -1535,7 +1566,7 @@ After receiving a notice under [rule 52A(2)(c)(i)](#DLM3004205) or [52B(5)(a)](#
 
 #### 54 Ascertaining wishes or views of child or young person
 
-If the court is required, or considers it necessary or desirable, to ascertain the wishes of a child or young person at any hearing of any application, the court may—
+If the court is required, or considers it necessary or desirable, to ascertain the wishes or views of a child or young person at any hearing of any application, the court may—
 
 - (a) order that any party to the proceedings, and the lawyers or other persons representing a party or the child or young person, be excluded from the hearing for so long as may be necessary to ascertain those wishes or views; or
 - (b) direct when and where the Judge will ascertain those wishes or views.
@@ -1543,6 +1574,7 @@ If the court is required, or considers it necessary or desirable, to ascertain t
 <details><summary>Amendment history</summary>
 
 - Rule 54 heading: amended, on 1 July 2005, by [rule 10(1)](../2005/101-family-courts-amendment-rules-2005.md#DLM326616) of the Family Courts Amendment Rules 2005 (SR 2005/101).
+- Rule 54: amended, on 26 February 2026, by [section 11](../../../act/public/2025/44-evidence-giving-family-violence-evidence-in-family-court-proceedings-amendment.md#LMS1035464) of the Evidence (Giving Family Violence Evidence in Family Court Proceedings) Amendment Act 2025 (2025 No 44).
 - Rule 54: amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 54(a): amended, on 1 July 2005, by [rule 10(2)](../2005/101-family-courts-amendment-rules-2005.md#DLM326616) of the Family Courts Amendment Rules 2005 (SR 2005/101).
 - Rule 54(b): amended, on 1 July 2005, by [rule 10(2)](../2005/101-family-courts-amendment-rules-2005.md#DLM326616) of the Family Courts Amendment Rules 2005 (SR 2005/101).
@@ -7349,23 +7381,41 @@ SR 1989/295 [r 43(1), (4)](../1989/295-children-young-persons-and-their-families
 
 #### 299 Evidence at hearing of certain proceedings generally to be given orally
 
-(1) At the hearing of proceedings (other than interlocutory proceedings) on an application for a care or protection order under [section 68](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150052) of the Act, or an application under [section 125](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150486) of the Act, evidence must be given orally.
+**General rule: for certain applications, evidence must be given orally**
+
+(1) Evidence must be given orally at the hearing of proceedings (other than interlocutory proceedings) on an application—
+
+- (a) for a care or protection order under [section 68](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150052) of the Act; or
+- (b) under [section 125](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150486) of the Act.
+
+**Exception: court order that evidence be given by affidavit or in another form**
 
 (2) However, the court may, at any stage of the proceedings, order that certain evidence be given by affidavit or in another form that it directs.
 
-(3) Nothing in this rule affects—
+**Relationship of rule with other rules and orders**
+
+(3) This rule, as provided in [rules 18(3)](#DLM144170) and [239(2)](#DLM147519), modifies the application of [rule 48](#DLM144725) (evidence at hearing generally to be by affidavit), but nothing in this rule affects—
 
 - (a) an order made under [rule 170](#DLM146704) (pre-hearing rulings on evidence):
 - (b) [rule 171](#DLM146705) (evidence by deposition: [District Court Rules 2014](../2014/179-district-courts-rules-2014.md#DLM6129566) apply):
 - (c) [rule 172](#DLM146706) (taking evidence outside New Zealand: [District Court Rules 2014](../2014/179-district-courts-rules-2014.md#DLM6129566) apply).
 
+**Witness’s entitlement to give family violence evidence in alternative way**
+
+(4) Sections 106BB and 106BC of the Evidence Act 2006 apply to a witness who is to give or is giving family violence evidence in a Family Court proceeding (as those terms are defined in [section 4(1)](../../../act/public/2006/69-evidence-act-2006.md#DLM393471) of that Act).
+
 SR 1989/295 [r 58](../1989/295-children-young-persons-and-their-families-rules-1989.md#DLM132495)
 
 <details><summary>Amendment history</summary>
 
-- Rule 299(1): amended, on 13 August 2020, by [rule 16](../2020/150-family-court-amendment-rules-no-2-2020.md#LMS362133) of the Family Court Amendment Rules (No 2) 2020 (LI 2020/150).
-- Rule 299(3)(b): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
-- Rule 299(3)(c): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 299(1) heading: inserted, on 26 February 2026, by [section 12](../../../act/public/2025/44-evidence-giving-family-violence-evidence-in-family-court-proceedings-amendment.md#LMS1033238) of the Evidence (Giving Family Violence Evidence in Family Court Proceedings) Amendment Act 2025 (2025 No 44).
+- Rule 299(1): replaced, on 26 February 2026, by [section 12](../../../act/public/2025/44-evidence-giving-family-violence-evidence-in-family-court-proceedings-amendment.md#LMS1033238) of the Evidence (Giving Family Violence Evidence in Family Court Proceedings) Amendment Act 2025 (2025 No 44).
+- Rule 299(2) heading: inserted, on 26 February 2026, by [section 12](../../../act/public/2025/44-evidence-giving-family-violence-evidence-in-family-court-proceedings-amendment.md#LMS1033238) of the Evidence (Giving Family Violence Evidence in Family Court Proceedings) Amendment Act 2025 (2025 No 44).
+- Rule 299(2): replaced, on 26 February 2026, by [section 12](../../../act/public/2025/44-evidence-giving-family-violence-evidence-in-family-court-proceedings-amendment.md#LMS1033238) of the Evidence (Giving Family Violence Evidence in Family Court Proceedings) Amendment Act 2025 (2025 No 44).
+- Rule 299(3) heading: inserted, on 26 February 2026, by [section 12](../../../act/public/2025/44-evidence-giving-family-violence-evidence-in-family-court-proceedings-amendment.md#LMS1033238) of the Evidence (Giving Family Violence Evidence in Family Court Proceedings) Amendment Act 2025 (2025 No 44).
+- Rule 299(3): replaced, on 26 February 2026, by [section 12](../../../act/public/2025/44-evidence-giving-family-violence-evidence-in-family-court-proceedings-amendment.md#LMS1033238) of the Evidence (Giving Family Violence Evidence in Family Court Proceedings) Amendment Act 2025 (2025 No 44).
+- Rule 299(4) heading: inserted, on 26 February 2026, by [section 12](../../../act/public/2025/44-evidence-giving-family-violence-evidence-in-family-court-proceedings-amendment.md#LMS1033238) of the Evidence (Giving Family Violence Evidence in Family Court Proceedings) Amendment Act 2025 (2025 No 44).
+- Rule 299(4): inserted, on 26 February 2026, by [section 12](../../../act/public/2025/44-evidence-giving-family-violence-evidence-in-family-court-proceedings-amendment.md#LMS1033238) of the Evidence (Giving Family Violence Evidence in Family Court Proceedings) Amendment Act 2025 (2025 No 44).
 
 </details>
 
@@ -11688,6 +11738,42 @@ SR 1992/109 [r 677](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - Rule 435(1): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 435(4): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 435(5): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
+
+<a id="LMS1576034"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[r 7A](#LMS1576021)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 26 February 2026, by [section 13](../../../act/public/2025/44-evidence-giving-family-violence-evidence-in-family-court-proceedings-amendment.md#LMS1033239) of the Evidence (Giving Family Violence Evidence in Family Court Proceedings) Amendment Act 2025 (2025 No 44).
+
+</details>
+
+<a id="LMS1576038"></a>
+
+## Part 1 Provision relating to Evidence (Giving Family Violence Evidence in Family Court Proceedings) Amendment Act 2025
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 1: inserted, on 26 February 2026, by [section 13](../../../act/public/2025/44-evidence-giving-family-violence-evidence-in-family-court-proceedings-amendment.md#LMS1033239) of the Evidence (Giving Family Violence Evidence in Family Court Proceedings) Amendment Act 2025 (2025 No 44).
+
+</details>
+
+<a id="LMS1576037"></a>
+
+#### 1 Proceedings affected by Evidence (Giving Family Violence Evidence in Family Court Proceedings) Amendment Act 2025
+
+(1) Amendments made by a provision of the [Evidence (Giving Family Violence Evidence in Family Court Proceedings) Amendment Act 2025](../../../act/public/2025/44-evidence-giving-family-violence-evidence-in-family-court-proceedings-amendment.md#LMS942291) (except for this clause) apply only to proceedings commenced on or after the commencement of that provision.
+
+(2) Proceedings commenced before that commencement, and not finally determined (including any rehearing or appeal) before that commencement, continue as if those amendments had not been enacted.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 1: inserted, on 26 February 2026, by [section 13](../../../act/public/2025/44-evidence-giving-family-violence-evidence-in-family-court-proceedings-amendment.md#LMS1033239) of the Evidence (Giving Family Violence Evidence in Family Court Proceedings) Amendment Act 2025 (2025 No 44).
 
 </details>
 
@@ -23922,6 +24008,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 [Family Court Amendment Rules 2025](../2025/205-family-court-amendment-rules-2025.md#LMS1508856) (SL 2025/205)
 
 Adoption Amendment Act 2025 (2025 No 49): [sections 19–20](../../../act/public/2025/49-adoption-amendment-act-2025.md#LMS1513896)
+
+Evidence (Giving Family Violence Evidence in Family Court Proceedings) Amendment Act 2025 (2025 No 44): [Part 2](../../../act/public/2025/44-evidence-giving-family-violence-evidence-in-family-court-proceedings-amendment.md#LMS1033213)
 
 Sentencing (Reform) Amendment Act 2025 (2025 No 13):[Part 2](../../../act/public/2025/13-sentencing-reform-amendment-act-2025.md#LMS990033)
 
