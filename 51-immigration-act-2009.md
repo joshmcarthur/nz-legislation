@@ -9,9 +9,9 @@ assent: "2009-11-16"
 
 # Immigration Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/51-immigration-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/51-immigration-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/51-immigration-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/51/en/2025-11-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/51-immigration-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/51-immigration-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/51-immigration-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/51/en/2026-02-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 November 2025
+**Version as at:** 27 February 2026
 
 **Assent:** 16 November 2009
 
@@ -323,7 +323,7 @@ In this Act, unless the context otherwise requires,—
 **irregular entry into New Zealand** includes, without limitation, entry into New Zealand by a person if—
 
 - (a) the identity of the person is unknown; or
-- (b) in the circumstances referred to in [section 324E(6)(a)](#LMS1561287), the person’s identity has not been established to the satisfaction of a District Court Judge; or
+- (b) in the circumstances referred to in [sections 317AA(3)(a)](#LMS1576856) and [324E(6)(a)](#LMS1561287), the person’s identity has not been established to the satisfaction of a District Court Judge; or
 - (c) the person has used false or fraudulently obtained documents, or other deceptive or fraudulent means, to gain entry; or
 - (d) the person has failed to observe border control or other immigration formalities; or
 - (e) the person has used a deceptive or clandestine method of entry (for example, as a stowaway or by entering outside of official points of entry, including closed or unauthorised entry points); or
@@ -497,7 +497,7 @@ In this Act, unless the context otherwise requires,—
 
 **warrant of commitment**—
 
-- (a) means a warrant of commitment issued under [section 317](#DLM1441109), [318](#DLM1441110), or [323](#DLM1441115); and
+- (a) means a warrant of commitment issued under [section 317](#DLM1441109), [317AA](#LMS1576856), [318](#DLM1441110), or [323](#DLM1441115); and
 - (b) includes—
   - (i) a mass arrival warrant issued under [section 317B](#DLM5296637) (in respect of all or specified members of a mass arrival group); and
   - (ii) a further warrant of commitment issued under [section 317E(1)(a)](#DLM5296640) (in respect of all or specified members of a mass arrival group)
@@ -535,6 +535,7 @@ In this Act, unless the context otherwise requires,—
 - Section 4 **infringement fee**: replaced, on 6 January 2024, by [section 13](../2023/36-worker-protection-migrant-and-other-employees-act-2023.md#LMS761175) of the Worker Protection (Migrant and Other Employees) Act 2023 (2023 No 36).
 - Section 4 **international visitor conservation and tourism levy**: inserted, on 1 July 2019, by [section 5(1)](../2019/24-immigration-international-visitor-conservation-and-tourism-levy-amendment-act.md#LMS206964) of the Immigration (International Visitor Conservation and Tourism Levy) Amendment Act 2019 (2019 No 24).
 - Section 4 **irregular entry into New Zealand**: inserted, on 28 November 2025, by [section 4(1)](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425780) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+- Section 4 **irregular entry into New Zealand** paragraph (b): amended, on 27 February 2026, by [section 4(2)](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425780) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 - Section 4 **mass arrival group**: inserted, on 19 June 2013, by [section 4(1)](../2013/39-immigration-amendment-act-2013.md#DLM4439217) of the Immigration Amendment Act 2013 (2013 No 39).
 - Section 4 **Minister**: amended, on 1 July 2019, by [section 5(2)(a)](../2019/24-immigration-international-visitor-conservation-and-tourism-levy-amendment-act.md#LMS206964) of the Immigration (International Visitor Conservation and Tourism Levy) Amendment Act 2019 (2019 No 24).
 - Section 4 **Minister**: amended, on 1 July 2019, by [section 5(2)(b)](../2019/24-immigration-international-visitor-conservation-and-tourism-levy-amendment-act.md#LMS206964) of the Immigration (International Visitor Conservation and Tourism Levy) Amendment Act 2019 (2019 No 24).
@@ -548,6 +549,7 @@ In this Act, unless the context otherwise requires,—
 - Section 4 **transit passenger**: inserted, on 6 November 2015, by [section 4(5)](../2015/48-immigration-amendment-act-2015.md#DLM5655027) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 4 **transit period**: replaced, on 6 November 2015, by [section 4(6)](../2015/48-immigration-amendment-act-2015.md#DLM5655027) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 4 **warrant of commitment**: replaced, on 19 June 2013, by [section 4(2)](../2013/39-immigration-amendment-act-2013.md#DLM4439217) of the Immigration Amendment Act 2013 (2013 No 39).
+- Section 4 **warrant of commitment** paragraph (a): amended, on 27 February 2026, by [section 4(3)](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425780) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 
 </details>
 
@@ -3807,8 +3809,8 @@ A constable may arrest a person, and present him or her to an immigration office
 - (a) the expiry of 72 hours after the person (including a stowaway) first reports or presents to an immigration officer after arriving in New Zealand, unless that person is sooner arrested and detained or otherwise dealt with under [Part 9](#DLM1441096):
 - (b) in the case of a person whose visa is deemed to be cancelled under [section 64(1)(d)(ii)](#DLM1440676), 72 hours after the time when the person is physically located by an immigration officer or a constable following the person’s leaving the immigration control area in contravention of the instruction of an immigration officer, unless the person is sooner arrested and detained or otherwise dealt with under [Part 9](#DLM1441096):
 - (c) the person being granted a visa and entry permission:
-- (d) the expiry of a warrant of commitment issued under [section 317](#DLM1441109) or [318](#DLM1441110), unless a further warrant of commitment is issued or the person is released on conditions under [Part 9](#DLM1441096) or agrees to residence and reporting requirements under [section 315](#DLM1441106):
-- (e) in the case of a person detained under a mass arrival warrant issued under [section 317B](#DLM5296637), the expiry of the mass arrival warrant, unless a further warrant of commitment is issued under [section 317](#DLM1441109), [317E](#DLM5296640), [318](#DLM1441110), or [323](#DLM1441115) or the person is released on conditions under [Part 9](#DLM1441096), or agrees to residence and reporting requirements under [section 315](#DLM1441106).
+- (d) the expiry of a warrant of commitment issued under [section 317](#DLM1441109), [317AA](#LMS1576856), or [318](#DLM1441110), unless a further warrant of commitment is issued or the person is released on conditions under [Part 9](#DLM1441096) or agrees to residence and reporting requirements under [section 315](#DLM1441106):
+- (e) in the case of a person detained under a mass arrival warrant issued under [section 317B](#DLM5296637), the expiry of the mass arrival warrant, unless a further warrant of commitment is issued under [section 317](#DLM1441109), [317AA](#LMS1576856), [317E](#DLM5296640), [318](#DLM1441110), or [323](#DLM1441115) or the person is released on conditions under [Part 9](#DLM1441096), or agrees to residence and reporting requirements under [section 315](#DLM1441106).
 
 (2) This section is subject to [section 117](#DLM1440764).
 
@@ -3818,7 +3820,9 @@ A constable may arrest a person, and present him or her to an immigration office
 
 <details><summary>Amendment history</summary>
 
+- Section 116(1)(d): amended, on 27 February 2026, by [section 16(1)](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425802) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 - Section 116(1)(e): inserted, on 19 June 2013, by [section 17](../2013/39-immigration-amendment-act-2013.md#DLM4439248) of the Immigration Amendment Act 2013 (2013 No 39).
+- Section 116(1)(e): amended, on 27 February 2026, by [section 16(2)](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425802) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 
 </details>
 
@@ -3838,13 +3842,15 @@ A constable may arrest a person, and present him or her to an immigration office
 (4) The person remains liable for turnaround until the earliest of the following:
 
 - (a) the person is granted a visa and entry permission:
-- (b) the expiry of a warrant of commitment issued under [section 317](#DLM1441109) or [318](#DLM1441110), unless a further warrant of commitment is issued or the person is released on conditions under [Part 9](#DLM1441096) or agrees to residence and reporting requirements under [section 315](#DLM1441106):
-- (c) in the case of a person detained under a mass arrival warrant issued under [section 317B](#DLM5296637), the expiry of the mass arrival warrant, unless a further warrant of commitment is issued under [section 317](#DLM1441109), [317E](#DLM5296640), [318](#DLM1441110), or [323](#DLM1441115) or the person is released on conditions under [Part 9](#DLM1441096), or agrees to residence and reporting requirements under [section 315](#DLM1441106).
+- (b) the expiry of a warrant of commitment issued under [section 317](#DLM1441109), [317AA](#LMS1576856), or [318](#DLM1441110), unless a further warrant of commitment is issued or the person is released on conditions under [Part 9](#DLM1441096) or agrees to residence and reporting requirements under [section 315](#DLM1441106):
+- (c) in the case of a person detained under a mass arrival warrant issued under [section 317B](#DLM5296637), the expiry of the mass arrival warrant, unless a further warrant of commitment is issued under [section 317](#DLM1441109), [317AA](#LMS1576856), [317E](#DLM5296640), [318](#DLM1441110), or [323](#DLM1441115) or the person is released on conditions under [Part 9](#DLM1441096), or agrees to residence and reporting requirements under [section 315](#DLM1441106).
 
 <details><summary>Amendment history</summary>
 
 - Section 117(4): amended, on 19 June 2013, by [section 17](../2013/39-immigration-amendment-act-2013.md#DLM4439248) of the Immigration Amendment Act 2013 (2013 No 39).
+- Section 117(4)(b): amended, on 27 February 2026, by [section 17(1)](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425803) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 - Section 117(4)(c): inserted, on 19 June 2013, by [section 17](../2013/39-immigration-amendment-act-2013.md#DLM4439248) of the Immigration Amendment Act 2013 (2013 No 39).
+- Section 117(4)(c): amended, on 27 February 2026, by [section 17(2)](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425803) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 
 </details>
 
@@ -9033,10 +9039,11 @@ The powers of arrest and detention under this Part may be exercised for the foll
 - (d) in the case of a person—
   - (i) who is suspected of constituting a threat or risk to security, to detain the person pending the making of a deportation order; or
   - (ii) who is subject to a deportation order under [section 163](#DLM1440851), to deport the person by placing him or her on the first available craft leaving New Zealand:
-- (e) in the case of a person who has breached residence and reporting requirements agreed under [section 315](#DLM1441106) or conditions imposed under [section 324F](#LMS1561290), to detain the person pending a determination by a District Court Judge under [section 317](#DLM1441109), [318](#DLM1441110), or [324F](#LMS1561290).
+- (e) in the case of a person who has breached residence and reporting requirements agreed under [section 315](#DLM1441106) or conditions imposed under [section 324F](#LMS1561290), to detain the person pending a determination by a District Court Judge under [section 317](#DLM1441109), [317AA](#LMS1576856), [318](#DLM1441110), or [324F](#LMS1561290).
 
 <details><summary>Amendment history</summary>
 
+- Section 310(e): amended, on 27 February 2026, by [section 34(2)](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425823) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 - Section 310(e): amended, on 28 November 2025, by [section 34(1)(a)](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425823) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 - Section 310(e): amended, on 28 November 2025, by [section 34(1)(b)](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425823) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 
@@ -9170,15 +9177,23 @@ A person liable to arrest and detention under this Part may be detained by an im
 - (b) must include a statement of the reasons why the person should be the subject of a warrant of commitment; and
 - (c) may include any other supporting evidence.
 
-(3) The Judge must determine the application under [section 317](#DLM1441109), [318](#DLM1441110), or [323](#DLM1441115), as appropriate.
+(3) The Judge must determine the application under [section 317](#DLM1441109), [317AA](#LMS1576856), [318](#DLM1441110), or [323](#DLM1441115), as appropriate.
 
 1987 No 74 [s 128(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 316(3): amended, on 27 February 2026, by [section 37](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425826) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+
+</details>
+
 <a id="DLM1441109"></a>
 
-#### 317 Decision on application for warrant of commitment
+#### 317 Decision on application for warrant of commitment (non-claimant)
 
-(1) On an application for a warrant of commitment, a District Court Judge—
+(1AA) This section applies to a person who a District Court Judge is satisfied is not a claimant.
+
+(1) On an application for a warrant of commitment in respect of a person to whom this section applies, a District Court Judge—
 
 - (a) must, if satisfied on the balance of probabilities that the person is not the person named in the application for the warrant of commitment, order that the person be released from custody immediately:
 - (b) may, in any other case, either—
@@ -9209,9 +9224,54 @@ A person liable to arrest and detention under this Part may be detained by an im
 
 <details><summary>Amendment history</summary>
 
+- Section 317 heading: amended, on 27 February 2026, by [section 38(1)](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425827) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+- Section 317(1AA): inserted, on 27 February 2026, by [section 38(2)](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425827) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+- Section 317(1): amended, on 27 February 2026, by [section 38(3)](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425827) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 - Section 317(1)(b)(ii): amended, on 28 November 2025, by [section 38(4)](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425827) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 - Section 317(3): amended, on 28 November 2025, by [section 38(5)](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425827) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 - Section 317(5)(d): repealed, on 28 November 2025, by [section 38(6)](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425827) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+
+</details>
+
+<a id="LMS1576856"></a>
+
+#### 317AA Decision on application for warrant of commitment (claimant)
+
+(1) This section—
+
+- (a) applies in respect of a person who a District Court Judge is satisfied is a claimant:
+- (b) does not apply in respect of a person who is subject to a mass arrival warrant under [section 317A](#DLM5296635).
+
+(2) On an application for a warrant of commitment in respect of a person to whom this section applies, a District Court Judge—
+
+- (a) must, if satisfied on the balance of probabilities that the person is not the person named in the application for the warrant of commitment, order that the person be released from custody immediately:
+- (b) may, in any other case,—
+  - (i) issue a warrant of commitment in the prescribed form authorising the person’s detention, in a place named in the warrant, for a period of up to 28 days, if satisfied that,—
+    - (A) on the basis of the application and the information contained in it, the person poses a clearly articulated threat or risk; and
+    - (B) detention is reasonable in all the circumstances, proportionate, and the least restrictive measure necessary to manage that threat or risk; or
+  - (ii) order the person’s release from custody on conditions under [section 324F](#LMS1561290), if the Judge is not satisfied that detention is warranted.
+
+(3) A Judge—
+
+- (a) may consider a person’s irregular entry into New Zealand when assessing whether the person poses a clearly articulated threat or risk; but
+- (b) may not be satisfied that the person poses a clearly articulated threat or risk solely on the ground that the person entered New Zealand irregularly.
+
+(4) In this section,—
+
+**threat or risk** includes, without limitation, a threat or risk to—
+
+- (a) public order:
+- (b) public health:
+- (c) security
+
+**threat or risk to public order** includes, in relation to a person and without limitation, a threat or risk of the person—
+
+- (a) absconding for the purpose of avoiding compliance with this Act:
+- (b) failing to comply with this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 317AA: inserted, on 27 February 2026, by [section 39](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425833) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 
 </details>
 
@@ -9492,7 +9552,7 @@ A person liable to arrest and detention under this Part may be detained by an im
 - (a) the person ceases to be liable to arrest and detention under this Part; and
 - (b) an immigration officer must give written notice of that fact,—
   - (i) in the case of a person being detained under a warrant of commitment, to the manager or other person in charge of the prison or premises identified in the warrant; or
-  - (ii) in the case of a person released on conditions under [section 317(1)(b)(ii)](#DLM1441109), [318(3)(b)](#DLM1441110), [323(3)](#DLM1441115), [324A(6)(b)](#DLM5297329), [324D](#LMS1561286), [324E](#LMS1561287), or [324F](#LMS1561290), to the person.
+  - (ii) in the case of a person released on conditions under [section 317(1)(b)(ii)](#DLM1441109), [317AA](#LMS1576856), [318(3)(b)](#DLM1441110), [323(3)](#DLM1441115), [324A(6)(b)](#DLM5297329), [324D](#LMS1561286), [324E](#LMS1561287), or [324F](#LMS1561290), to the person.
 
 1987 No 74 [s 79](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
 
@@ -9501,6 +9561,7 @@ A person liable to arrest and detention under this Part may be detained by an im
 - Section 322(1)(a): amended, on 19 June 2013, by [section 17](../2013/39-immigration-amendment-act-2013.md#DLM4439248) of the Immigration Amendment Act 2013 (2013 No 39).
 - Section 322(1)(b): amended, on 28 November 2025, by [section 43(1)](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425838) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 - Section 322(2)(b): replaced, on 28 November 2025, by [section 43(2)](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425838) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+- Section 322(2)(b)(ii): amended, on 27 February 2026, by [section 43(3)](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425838) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 
 </details>
 
@@ -9593,7 +9654,7 @@ A person liable to arrest and detention under this Part may be detained by an im
 - (a) is material to the person’s ongoing detention or release on conditions; and
 - (b) was unavailable at the time the warrant of commitment or the decision to release on conditions was made.
 
-(6) An application for a review of a warrant of commitment or release on conditions must be considered having regard to [section 317](#DLM1441109), [318](#DLM1441110), or [323](#DLM1441115), as appropriate.
+(6) An application for a review of a warrant of commitment or release on conditions must be considered having regard to [section 317](#DLM1441109), [317AA](#LMS1576856), [318](#DLM1441110), or [323](#DLM1441115), as appropriate.
 
 <details><summary>Amendment history</summary>
 
@@ -9601,6 +9662,7 @@ A person liable to arrest and detention under this Part may be detained by an im
 - Section 324(1)(b): amended, on 28 November 2025, by [section 45(1)](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425840) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 - Section 324(2): amended, on 28 November 2025, by [section 45(2)](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425840) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 - Section 324(3)(b): amended, on 28 November 2025, by [section 45(3)](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425840) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+- Section 324(6): amended, on 27 February 2026, by [section 45(4)](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425840) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 - Section 324(6): amended, on 19 June 2013, by [section 13(2)](../2013/39-immigration-amendment-act-2013.md#DLM4439241) of the Immigration Amendment Act 2013 (2013 No 39).
 
 </details>
@@ -9645,7 +9707,7 @@ A person liable to arrest and detention under this Part may be detained by an im
 
 (7) An application for a warrant of commitment under subsection (6)(a) must be made under [section 316](#DLM1441108) and determined by a District Court Judge in accordance with subsection (3) of that section.
 
-(8) An application for release on conditions under subsection (6)(b) must be considered having regard to [section 317](#DLM1441109), [318](#DLM1441110), or [323](#DLM1441115), as appropriate.
+(8) An application for release on conditions under subsection (6)(b) must be considered having regard to [section 317](#DLM1441109), [317AA](#LMS1576856), [318](#DLM1441110), or [323](#DLM1441115), as appropriate.
 
 (9) If a member of a mass arrival group is dealt with under subsection (6),—
 
@@ -9660,7 +9722,8 @@ A person liable to arrest and detention under this Part may be detained by an im
 
 - Section 324A: inserted, on 19 June 2013, by [section 14](../2013/39-immigration-amendment-act-2013.md#DLM4439243) of the Immigration Amendment Act 2013 (2013 No 39).
 - Section 324A(4A): inserted, on 5 June 2024, by [section 13](../2024/17-immigration-mass-arrivals-amendment-act-2024.md#LMS963117) of the Immigration (Mass Arrivals) Amendment Act 2024 (2024 No 17).
-- Secrtion 324A(6)(b): amended, on 28 November 2025, by [section 46(1)](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425841) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+- Section 324A(6)(b): amended, on 28 November 2025, by [section 46(1)](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425841) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+- Section 324A(8): amended, on 27 February 2026, by [section 46(2)](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425841) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 
 </details>
 
@@ -9796,7 +9859,7 @@ A person liable to arrest and detention under this Part may be detained by an im
 
 #### 324F Release on conditions
 
-(1) This section applies if a District Court Judge orders a person’s release under [section 317(1)(b)(ii)](#DLM1441109), [318(3)(b)](#DLM1441110), [323(3)](#DLM1441115), [324A(6)(b)](#DLM5297329), [324D](#LMS1561286), or [324E](#LMS1561287) on conditions.
+(1) This section applies if a District Court Judge orders a person’s release under [section 317(1)(b)(ii)](#DLM1441109), [317AA(2)(b)(ii)](#LMS1576856), [318(3)(b)](#DLM1441110), [323(3)](#DLM1441115), [324A(6)(b)](#DLM5297329), [324D](#LMS1561286), or [324E](#LMS1561287) on conditions.
 
 (2) The Judge must impose the following conditions:
 
@@ -9848,6 +9911,7 @@ A person liable to arrest and detention under this Part may be detained by an im
 <details><summary>Amendment history</summary>
 
 - Section 324F: inserted, on 28 November 2025, by [section 47](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425850) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+- Section 324F(1): amended, on 27 February 2026, by [section 50](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425851) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 
 </details>
 
@@ -9894,7 +9958,7 @@ A person may be detained under [section 312](#DLM1441103) or arrested and detain
 Conditions imposed under [section 324F](#LMS1561290) or varied under [section 324G](#LMS1561291) lapse, and the person subject to the conditions ceases to be bound by them,—
 
 - (a) if the person—
-  - (i) is detained under [section 313](#DLM1441104) or under a warrant of commitment under [section 317](#DLM1441109); or
+  - (i) is detained under [section 313](#DLM1441104) or under a warrant of commitment under [section 317](#DLM1441109) or [317AA](#LMS1576856); or
   - (ii) leaves New Zealand; or
   - (iii) otherwise ceases to be liable to arrest and detention under this Part:
 - (b) on the final expiry of any term for which the condition applies.
@@ -9902,6 +9966,7 @@ Conditions imposed under [section 324F](#LMS1561290) or varied under [section 32
 <details><summary>Amendment history</summary>
 
 - Section 324I: inserted, on 28 November 2025, by [section 47](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425850) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+- Section 324I(a)(i): amended, on 27 February 2026, by [section 52](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1550498) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 
 </details>
 
@@ -9935,12 +10000,14 @@ Conditions imposed under [section 324F](#LMS1561290) or varied under [section 32
 
 (2) In determining the application,—
 
-- (a) [sections 317](#DLM1441109), [318](#DLM1441110), [324F](#LMS1561290), [321](#DLM1441113), [323](#DLM1441115), and [324](#DLM1441118) apply as appropriate, with the necessary modifications; and
+- (a) [sections 317](#DLM1441109), [317AA](#LMS1576856), [318](#DLM1441110), [321](#DLM1441113), [323](#DLM1441115), [324](#DLM1441118), and [324F](#LMS1561290) apply as appropriate, with the necessary modifications; and
 - (b) it is not the role of the nominated Judge to determine the matters described in [section 243(1)](#DLM1440972); and
 - (c) the classified information must be treated as accurate.
 
 <details><summary>Amendment history</summary>
 
+- Section 326(2)(a): editorial change made by the PCO, on 29 April 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(i) and (iv)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 326(2)(a): amended, on 27 February 2026, by [section 54(1)](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425857) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 - Section 326(2)(a): amended, on 28 November 2025, by [section 54(2)](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425857) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 
 </details>
