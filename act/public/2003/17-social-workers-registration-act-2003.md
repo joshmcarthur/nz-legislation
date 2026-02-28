@@ -9,9 +9,9 @@ assent: "2003-04-09"
 
 # Social Workers Registration Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/17-social-workers-registration-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/17-social-workers-registration-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/17-social-workers-registration-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/17/en/2025-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/17-social-workers-registration-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/17-social-workers-registration-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/17-social-workers-registration-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/17/en/2026-02-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2025
+**Version as at:** 28 February 2026
 
 **Assent:** 9 April 2003
 
@@ -600,7 +600,7 @@ If an authorisation includes a condition referred to in [section 8B(3)(a)](#LMS4
 
 #### 8F Decisions of Board on registration
 
-(1) If the Board authorises an individual scope of practice for an applicant who meets the criteria in [section 6](#DLM189970), [7](#DLM189971), [14](#DLM189980), or [15](#DLM189981) (as relevant), the applicant is entitled to be registered as a social worker, and the Registrar must promptly register the applicant by entering in the Register the information about the applicant required under section 123.
+(1) If the Board authorises an individual scope of practice for an applicant who meets the criteria in [section 6](#DLM189970), [7](#DLM189971), [14](#DLM189980), or [15](#DLM189981) (as relevant), the applicant is entitled to be registered as a social worker, and the Registrar must promptly register the applicant by entering in the Register the information about the applicant required under [section 123](#DLM190620).
 
 (2) The Registrar must promptly notify an applicant who has been registered of the fact of their registration, the contents of the authorisation by the Board (and any applicable general conditions) that form their individual scope of practice, and the reasons for any condition that has been included.
 
@@ -738,37 +738,13 @@ If an authorisation includes a condition referred to in [section 8B(3)(a)](#LMS4
 
 #### 13 Board may recognise practical experience in certain cases
 
-(1) The Board may decide that the applicant should be registered fully if—
-
-- (a) the applicant has neither a prescribed qualification nor an overseas qualification equivalent to a prescribed qualification; but
-- (b) the Board is satisfied that—
-  - (i) the applicant’s practical experience in practising as a social worker in New Zealand is enough to compensate for the lack of such a qualification; and
-  - (ii) the applicant’s competence to practise as a social worker has been found satisfactory under [Part 3](#DLM190207); and
-  - (iii) the applicant is a fit and proper person to practise as a social worker; and
-  - (iv) that (whether as a result of the applicant’s satisfactory completion of a course or courses of training, or because the applicant’s practical experience in practising as a social worker in New Zealand is enough to compensate for not having completed such a course) the applicant—
-    - (A) is competent to practise as a social worker with Māori; and
-    - (B) is competent to practise as a social worker with various ethnic and cultural groups in New Zealand.
-
-(2) Subsection (1) overrides [section 8F](#LMS456477).
-
 <details><summary>Amendment history</summary>
 
-- Section 13(1)(a): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
-- Section 13(1)(a): amended, on 30 March 2025, by [section 6(1)](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968613) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
-- Section 13(1)(b)(i): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
-- Section 13(1)(b)(i): amended, on 27 February 2021, by [section 144(2)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
-- Section 13(1)(b)(ii): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
-- Section 13(1)(b)(ii): amended, on 27 February 2021, by [section 144(2)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
-- Section 13(1)(b)(iii): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
-- Section 13(1)(b)(iii): amended, on 27 February 2021, by [section 144(2)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
-- Section 13(1)(b)(iv): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
-- Section 13(1)(b)(iv): amended, on 27 February 2021, by [section 144(2)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
-- Section 13(1)(b)(iv)(A): amended, on 27 February 2021, by [section 144(2)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
-- Section 13(1)(b)(iv)(B): amended, on 30 March 2025, by [section 22](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968631) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
-- Section 13(1)(b)(iv)(B): amended, on 27 February 2021, by [section 144(2)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
-- Section 13(2): amended, on 30 March 2025, by [section 6(2)](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968613) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+- Section 13: repealed, on 28 February 2026, by [section 24](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396640) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM189980"></a>
 
@@ -4646,7 +4622,7 @@ The enactments specified in [Schedule 3](#DLM191216) are amended in the manner i
 
 (3) On and after the commencement date, the person is—
 
-- (a) to be treated as being authorised under section 8A to practise within a scope of practice of the social work profession notified under [section 5A](#LMS165940) in relation to any social work service listed in that scope of practice that was undertaken by them prior to the commencement date; and
+- (a) to be treated as being authorised under [section 8A](#LMS456467) to practise within a scope of practice of the social work profession notified under [section 5A](#LMS165940) in relation to any social work service listed in that scope of practice that was undertaken by them prior to the commencement date; and
 - (b) permitted to continue to perform that social work service.
 
 (4) If the practice of a social work service referred to in subclause (3)(a) was subject to a condition on a social worker’s practising certificate immediately before the repeal date, the authorisation under that subclause is to be treated as being subject to that same condition.
