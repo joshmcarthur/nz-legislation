@@ -10,9 +10,9 @@ gazetted: "1998-09-24"
 
 # Student Allowances Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/277/en/2025-10-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/277/en/2026-03-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 October 2025
+**Version as at:** 2 March 2026
 
 Michael Hardie Boys, Governor-General
 
@@ -1274,7 +1274,14 @@ SR 1991/295 r 35
 - (a) received sole parent support under the [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md#DLM6783102); and
 - (b) was entitled to receive, and had been granted, an accommodation supplement.
 
-(3) For the purposes of subclause (2), the appropriate rate of accommodation supplement must be determined in accordance with [section 65](../../../act/public/2018/32-social-security-act-2018.md#DLM6783242) of the Social Security Act 2018 (see in particular section 65(1)(b) of that Act, which states that MSD may grant a person (**P**), for the period that MSD determines, an accommodation supplement if P meets the assets requirement (as set out in regulations made under [section 423](../../../act/public/2018/32-social-security-act-2018.md#DLM6783993) of that Act)).
+(3) For the purposes of subclause (2), the appropriate rate of accommodation supplement must be determined as provided in subclauses (3A) and (3B).
+
+(3A) If, under [section 65(1)(b)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783242) of the Social Security Act 2018, the student does not meet the assets requirement (as set out in regulations made under [section 423](../../../act/public/2018/32-social-security-act-2018.md#DLM6783993) of that Act), the appropriate rate of accommodation supplement is zero.
+
+(3B) If, under [section 65(1)(b](../../../act/public/2018/32-social-security-act-2018.md#DLM6783242)) of the Social Security Act 2018, the student meets the assets requirement (as set out in regulations made under [section 423](../../../act/public/2018/32-social-security-act-2018.md#DLM6783993) of that Act), the appropriate rate of accommodation supplement must be determined in accordance with the following legislation:
+
+- (a) [section 17](../../../act/public/2018/32-social-security-act-2018.md#DLM6783141) and [Part 7](../../../act/public/2018/32-social-security-act-2018.md#DLM6784877) of Schedule 4 of that Act; and
+- (b) regulations made under [section 423](../../../act/public/2018/32-social-security-act-2018.md#DLM6783993) of that Act.
 
 (4) In this regulation, **beneficiary** has the meaning given in [Schedule 2](../../../act/public/2018/32-social-security-act-2018.md#DLM6784375) of the Social Security Act 2018.
 
@@ -1282,7 +1289,9 @@ SR 1991/295 r 35
 
 - Regulation 24A: inserted, on 1 July 2015, by [regulation 9](../2015/135-student-allowances-amendment-regulations-no-2-2015.md#DLM6486045) of the Student Allowances Amendment Regulations (No 2) 2015 (LI 2015/135).
 - Regulation 24A(2)(a): amended, on 26 November 2018, by [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
-- Regulation 24A(3): amended, on 26 November 2018, by [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Regulation 24A(3): replaced, on 2 March 2026, by [regulation 4](../2025/307-student-allowances-amendment-regulations-no-2-2025.md#LMS1554545) of the Student Allowances Amendment Regulations (No 2) 2025 (SL 2025/307).
+- Regulation 24A(3A): inserted, on 2 March 2026, by [regulation 4](../2025/307-student-allowances-amendment-regulations-no-2-2025.md#LMS1554545) of the Student Allowances Amendment Regulations (No 2) 2025 (SL 2025/307).
+- Regulation 24A(3B): inserted, on 2 March 2026, by [regulation 4](../2025/307-student-allowances-amendment-regulations-no-2-2025.md#LMS1554545) of the Student Allowances Amendment Regulations (No 2) 2025 (SL 2025/307).
 - Regulation 24A(4): amended, on 26 November 2018, by [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 
 </details>
@@ -2017,6 +2026,69 @@ SR 1991/295 r 52
 
 </details>
 
+<a id="LMS1577652"></a>
+
+## Part 8 Provisions relating to Student Allowances Amendment Regulations (No 2) 2025
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 8: inserted, on 2 March 2026, by [regulation 5(a)](../2025/307-student-allowances-amendment-regulations-no-2-2025.md#LMS1554546) of the Student Allowances Amendment Regulations (No 2) 2025 (SL 2025/307).
+
+</details>
+
+<a id="LMS1577649"></a>
+
+#### 8 Interpretation
+
+In this Part, **amendment regulations** means the [Student Allowances Amendment Regulations (No 2) 2025](../2025/307-student-allowances-amendment-regulations-no-2-2025.md#LMS1554539).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 8: inserted, on 2 March 2026, by [regulation 5(a)](../2025/307-student-allowances-amendment-regulations-no-2-2025.md#LMS1554546) of the Student Allowances Amendment Regulations (No 2) 2025 (SL 2025/307).
+
+</details>
+
+<a id="LMS1577650"></a>
+
+#### 9 How Ministry must decide accommodation benefit application made, but not decided, before 2 March 2026
+
+(1) This clause applies if, before 2 March 2026,—
+
+- (a) an application for an accommodation benefit was made; and
+- (b) the application—
+  - (i) was not withdrawn; and
+  - (ii) did not lapse; and
+- (c) the Ministry did not make a decision in relation to the application.
+
+(2) The amendment made to [regulation 24A](#DLM6530648) by the amendment regulations does not apply for the purposes of the Ministry deciding the application.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 9: inserted, on 2 March 2026, by [regulation 5(a)](../2025/307-student-allowances-amendment-regulations-no-2-2025.md#LMS1554546) of the Student Allowances Amendment Regulations (No 2) 2025 (SL 2025/307).
+
+</details>
+
+<a id="LMS1577651"></a>
+
+#### 10 Transitional provision for persons granted accommodation benefit before 2 March 2026
+
+(1) This clause applies to a person who—
+
+- (a) was receiving an accommodation benefit under these regulations immediately before 2 March 2026; or
+- (b) was granted an accommodation benefit under these regulations before 2 March 2026 that—
+  - (i) commences on or after 2 March 2026; or
+  - (ii) immediately before 2 March 2026, was subject to a suspension.
+
+(2) The amendment made to [regulation 24A](#DLM6530648) by the amendment regulations applies to the person for weeks starting on or after 2 March 2026.
+
+(3) This clause is subject to [clause 9](#LMS1577650).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 10: inserted, on 2 March 2026, by [regulation 5(a)](../2025/307-student-allowances-amendment-regulations-no-2-2025.md#LMS1554546) of the Student Allowances Amendment Regulations (No 2) 2025 (SL 2025/307).
+
+</details>
+
 <a id="DLM260819"></a>
 
 ## Schedule 2 Amounts of certain grants
@@ -2391,6 +2463,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Student Allowances Amendment Regulations (No 2) 2025](../2025/307-student-allowances-amendment-regulations-no-2-2025.md#LMS1554539) (SL 2025/307)
 
 Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56): [section 51](../../../act/public/2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438899)
 
