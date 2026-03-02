@@ -10,9 +10,9 @@ gazetted: "2018-10-18"
 
 # Social Security Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2025-11-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2026-03-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 November 2025
+**Version as at:** 2 March 2026
 
 Patsy Reddy, Governor-General
 
@@ -1292,8 +1292,6 @@ In this subpart, unless the context otherwise requires,—
 
 **ACC earner levies** means levies payable under [section 219(1)](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102835) of the Accident Compensation Act 2001
 
-**accommodation costs** has the meaning given to it by [section 65(2)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783242) of the Act
-
 **allowable costs**, in relation to an applicant, and subject to [section 186](../../../act/public/2018/32-social-security-act-2018.md#DLM6783493) of the Act (benefit may be subject to repayment of insurance payment), has the meaning given to it by [regulation 71](#LMS96441)
 
 **beneficiary** means a person who is being paid a specified benefit
@@ -1377,12 +1375,15 @@ In this subpart, unless the context otherwise requires,—
 
 **temporary additional support** means support of that kind under [section 96](../../../act/public/2018/32-social-security-act-2018.md#DLM6783290) of the Act
 
-**upper limit** has the meaning given to it in [regulation 62(3)](#LMS96404) or [63(2)](#LMS96406), whichever is applicable.
+**upper limit** has the meaning given to it in [regulation 62(3)](#LMS96404) or [63(2)](#LMS96406), whichever is applicable
+
+**weekly qualifying accommodation costs** has the meaning given to it by clause 7 of [Part 7](../../../act/public/2018/32-social-security-act-2018.md#DLM6784877) of Schedule 4 of the Act.
 
 SR 2005/334 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md)
 
 <details><summary>Amendment history</summary>
 
+- Regulation 57 **accommodation costs**: revoked, on 2 March 2026, by [regulation 4(1)](../2023/208-social-security-temporary-additional-supportnorth-island-weather-events-taa.md#LMS882108) of the Social Security Amendment Regulations (No 3) 2025 (SL 2025/306).
 - Regulation 57 **Canterbury earthquake**: revoked, on 4 September 2023, by [regulation 4(1)](../2023/208-social-security-temporary-additional-supportnorth-island-weather-events-taa.md#LMS882108) of the Social Security (Temporary Additional Support—North Island Weather Events TAA Programme) Amendment Regulations 2023 (SL 2023/208).
 - Regulation 57 **Canterbury earthquake-related temporary accommodation costs**: revoked, on 4 September 2023, by [regulation 4(1)](../2023/208-social-security-temporary-additional-supportnorth-island-weather-events-taa.md#LMS882108) of the Social Security (Temporary Additional Support—North Island Weather Events TAA Programme) Amendment Regulations 2023 (SL 2023/208).
 - Regulation 57 **Canterbury Earthquake TAA Programme**: revoked, on 4 September 2023, by [regulation 4(1)](../2023/208-social-security-temporary-additional-supportnorth-island-weather-events-taa.md#LMS882108) of the Social Security (Temporary Additional Support—North Island Weather Events TAA Programme) Amendment Regulations 2023 (SL 2023/208).
@@ -1395,6 +1396,7 @@ SR 2005/334 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - Regulation 57 **severe weather events-related temporary accommodation costs**: inserted, on 25 September 2023, by [regulation 4(2)](../2023/255-social-security-temporary-additional-supportsevere-weather-events-taa-programme.md#LMS904687) of the Social Security (Temporary Additional Support—Severe Weather Events TAA Programme) Amendment Regulations 2023 (SL 2023/255).
 - Regulation 57 **Severe Weather Events TAA Programme**: inserted, on 25 September 2023, by [regulation 4(2)](../2023/255-social-security-temporary-additional-supportsevere-weather-events-taa-programme.md#LMS904687) of the Social Security (Temporary Additional Support—Severe Weather Events TAA Programme) Amendment Regulations 2023 (SL 2023/255).
 - Regulation 57 **temporary accommodation costs**: replaced, on 1 April 2024, by [regulation 4(3)](../2024/26-social-security-temporary-additional-supportsevere-weather-events-taa-programme.md#LMS945647) of the Social Security (Temporary Additional Support—Severe Weather Events TAA Programme) Amendment Regulations 2024 (SL 2024/26).
+- Regulation 57 **weekly qualifying accommodation costs**: inserted, on 2 March 2026, by [regulation 4(2)](../2023/208-social-security-temporary-additional-supportnorth-island-weather-events-taa.md#LMS882108) of the Social Security Amendment Regulations (No 3) 2025 (SL 2025/306).
 
 </details>
 
@@ -1620,7 +1622,7 @@ P is a single jobseeker support beneficiary with 2 dependent children, both of w
 |  | $62.00 | accommodation supplement for a resident renting in area 1; and |
 |  | $63.22 | disability allowance (paid at the maximum). |
 | 2 | P’s weekly allowable costs are $308.87, and are made up of— |  |
-|  | $200.00 | rent in area 1 (deduct $26.05 loading from accommodation costs); and |
+|  | $200.00 | rent in area 1 (deduct $26.05 loading from weekly qualifying accommodation costs); and |
 |  | $134.92 | disability costs via disability allowance. |
 | 3 | P’s disposable income is therefore $354.69, which is the remainder (a positive amount) obtained by subtracting— |  |
 |  | $308.87 | P’s weekly allowable costs; from |
@@ -1648,7 +1650,7 @@ S is a married jobseeker support beneficiary with 3 dependent children, all of w
 |  | $295.54 | family tax credit—a credit of tax under subparts MA to MG and MZ of the Income Tax Act 2007; and |
 |  | $126.44 | disability allowance × 2 (paid at the maximum). |
 | 2 | S’s weekly allowable costs are $459.05, and are made up of— |  |
-|  | $200.00 | Housing New Zealand rent in area 1 (deduct $26.05 loading from accommodation costs); and |
+|  | $200.00 | Housing New Zealand rent in area 1 (deduct $26.05 loading from weekly qualifying accommodation costs); and |
 |  | $285.10 | disability costs via disability allowance. |
 | 3 | S’s disposable income is therefore $347.43, which is the remainder (a positive amount) obtained by subtracting— |  |
 |  | $459.05 | S’s weekly allowable costs; from |
@@ -1684,7 +1686,7 @@ X is a single jobseeker support beneficiary who is 26 years of age and has no de
 |  | $215.34 | net jobseeker support; and |
 |  | $23.62 | disability allowance. |
 | 2 | X’s weekly allowable costs are $158.01, and are made up of— |  |
-|  | $130.00 | Housing New Zealand rent in area 1 (deduct $26.05 loading from accommodation costs); and |
+|  | $130.00 | Housing New Zealand rent in area 1 (deduct $26.05 loading from weekly qualifying accommodation costs); and |
 |  | $23.62 | disability costs via disability allowance; and |
 |  | $30.44 | consumer credit contracts. |
 | 3 | X’s disposable income is therefore $80.95, which is the remainder (a positive amount) obtained by subtracting— |  |
@@ -1702,9 +1704,12 @@ SR 2005/334 [r 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 <details><summary>Amendment history</summary>
 
+- Regulation 66 example 1: amended, on 2 March 2026, by [regulation 5](../2025/306-social-security-amendment-regulations-no-3-2025.md#LMS1554614) of the Social Security Amendment Regulations (No 3) 2025 (SL 2025/306).
+- Regulation 66 example 2: amended, on 2 March 2026, by [regulation 5](../2025/306-social-security-amendment-regulations-no-3-2025.md#LMS1554614) of the Social Security Amendment Regulations (No 3) 2025 (SL 2025/306).
 - Regulation 66 example 2: amended, on 1 July 2021, by [regulation 6(1)](../2021/121-social-security-amendment-regulations-no-2-2021.md#LMS492666) of the Social Security Amendment Regulations (No 2) 2021 (LI 2021/121).
 - Regulation 66 example 2: amended, on 1 July 2021, by [regulation 6(2)](../2021/121-social-security-amendment-regulations-no-2-2021.md#LMS492666) of the Social Security Amendment Regulations (No 2) 2021 (LI 2021/121).
 - Regulation 66 example 2: amended, on 1 July 2021, by [regulation 6(3)](../2021/121-social-security-amendment-regulations-no-2-2021.md#LMS492666) of the Social Security Amendment Regulations (No 2) 2021 (LI 2021/121).
+- Regulation 66 example 3: amended, on 2 March 2026, by [regulation 5](../2025/306-social-security-amendment-regulations-no-3-2025.md#LMS1554614) of the Social Security Amendment Regulations (No 3) 2025 (SL 2025/306).
 
 </details>
 
@@ -1886,7 +1891,7 @@ SR 2005/334 Schedule 1, [cls 5AA](https://github.com/joshmcarthur/nz-legislation
 
 (3) The kinds of expenses and limits referred to in subclause (2) are as follows:
 
-- (a) the person’s accommodation costs (as defined in subclause (5)) less $33.10:
+- (a) the person’s weekly qualifying accommodation costs (as defined in subclause (5)) less $33.10:
 - (b) agreed period payments (as defined in subclause (6)), not exceeding the maximum weekly amount in column 3 of the following table, and made in connection with the acquisition of any of the items in column 1 of that table (within the maximum number of those items in column 2 of that table):
 
   **Payments for essential household items**
@@ -1935,7 +1940,7 @@ SR 2005/334 Schedule 1, [cls 5AA](https://github.com/joshmcarthur/nz-legislation
 - (a) when the item was acquired, neither the applicant nor the applicant’s spouse or partner (if any) was a beneficiary (whether or not either of them was a beneficiary, or both of them were beneficiaries, at any time before the item was acquired); and
 - (b) at the time of the application for temporary additional support, the applicant or the applicant’s spouse or partner (if any) is a beneficiary, or both of them are beneficiaries, or neither of them is a beneficiary at that time but one or both of them became a beneficiary after the item was acquired.
 
-(5) For the purposes of subclause (3)(a), a person’s **accommodation costs** are that person’s accommodation costs as defined in [regulation 57](#LMS96392) but—
+(5) For the purposes of subclause (3)(a), a person’s **weekly qualifying accommodation costs** are that person’s weekly qualifying accommodation costs as defined in [regulation 57](#LMS96392) but—
 
 - (a) do not include the following costs:
   - (i) any costs of residential care services in respect of which temporary additional support must not be granted under [section 96(2)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783290) of the Act; and
@@ -1985,12 +1990,14 @@ SR 2005/334 [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/gui
 
 <details><summary>Amendment history</summary>
 
+- Regulation 71(3)(a): amended, on 2 March 2026, by [regulation 6(1)](../2025/306-social-security-amendment-regulations-no-3-2025.md#LMS1554615) of the Social Security Amendment Regulations (No 3) 2025 (SL 2025/306).
 - Regulation 71(3)(a): amended, on 1 April 2025, by [regulation 5(1)](../2025/10-social-security-amendment-regulations-2025.md#LMS1025920) of the Social Security Amendment Regulations 2025 (SL 2025/10).
 - Regulation 71(3)(b) table: replaced, on 1 April 2025, by [regulation 5(2)](../2025/10-social-security-amendment-regulations-2025.md#LMS1025920) of the Social Security Amendment Regulations 2025 (SL 2025/10).
 - Regulation 71(3)(d): amended, on 1 April 2025, by [regulation 5(3)](../2025/10-social-security-amendment-regulations-2025.md#LMS1025920) of the Social Security Amendment Regulations 2025 (SL 2025/10).
 - Regulation 71(3)(h): amended, on 1 April 2025, by [regulation 5(4)](../2025/10-social-security-amendment-regulations-2025.md#LMS1025920) of the Social Security Amendment Regulations 2025 (SL 2025/10).
 - Regulation 71(3)(i): amended, on 1 April 2025, by [regulation 5(4)](../2025/10-social-security-amendment-regulations-2025.md#LMS1025920) of the Social Security Amendment Regulations 2025 (SL 2025/10).
 - Regulation 71(3)(n): inserted, on 1 July 2023, by [section 53](../../../act/public/2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825435) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Regulation 71(5): amended, on 2 March 2026, by [regulation 6(2)](../2025/306-social-security-amendment-regulations-no-3-2025.md#LMS1554615) of the Social Security Amendment Regulations (No 3) 2025 (SL 2025/306).
 - Regulation 71(5)(a)(ii): replaced, on 4 September 2023, by [regulation 6](../2023/208-social-security-temporary-additional-supportnorth-island-weather-events-taa.md#LMS882110) of the Social Security (Temporary Additional Support—North Island Weather Events TAA Programme) Amendment Regulations 2023 (SL 2023/208).
 - Regulation 71(5)(a)(ii): amended, on 25 September 2023, by [regulation 6(a)](../2023/255-social-security-temporary-additional-supportsevere-weather-events-taa-programme.md#LMS904689) of the Social Security (Temporary Additional Support—Severe Weather Events TAA Programme) Amendment Regulations 2023 (SL 2023/255).
 - Regulation 71(5)(a)(ii): amended, on 25 September 2023, by [regulation 6(b)](../2023/255-social-security-temporary-additional-supportsevere-weather-events-taa-programme.md#LMS904689) of the Social Security (Temporary Additional Support—Severe Weather Events TAA Programme) Amendment Regulations 2023 (SL 2023/255).
@@ -3901,6 +3908,7 @@ SR 2013/253, [rr 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide
 [Part 6](#LMS96864) deals with various topics as follows:
 
 - (a) [subpart 1](#LMS96692) ([regulations 166 to 176](#LMS96673)) deals with the application process for benefits, including an applicant’s or beneficiary’s travelling expenses and allowances:
+- (aa) [subpart 1A](#LMS1577476) ([regulations 176A](#LMS1577474) and [176B](#LMS1577475)) deals with mandatory reviews:
 - (b) [subpart 2](#LMS96723) ([regulations 177 to 185](#LMS96694)) deals with exemptions from, and the period of, stand down:
 - (c) [subpart 3](#LMS96730) ([regulations 186 to 190P](#LMS96724)) deals with expiry and regrant of benefits:
 - (d) [subpart 4](#LMS96734) ([regulations 191](#LMS96732) and [192](#LMS96733)) deals with apportionment and payments on the death of a beneficiary:
@@ -3918,6 +3926,7 @@ SR 2013/253, [rr 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide
 
 <details><summary>Amendment history</summary>
 
+- Regulation 165(aa): inserted, on 2 March 2026, by [regulation 4](../2025/250-social-security-mandatory-reviews-amendment-regulations-2025.md#LMS1524904) of the Social Security (Mandatory Reviews) Amendment Regulations 2025 (SL 2025/250).
 - Regulation 165(c): amended, on 1 July 2025, by [section 68](../../../act/public/2025/25-social-security-amendment-act-2025.md#LMS1014421) of the Social Security Amendment Act 2025 (2025 No 25).
 - Regulation 165(da): inserted, on 26 May 2025, by [section 69](../../../act/public/2025/25-social-security-amendment-act-2025.md#LMS1014422) of the Social Security Amendment Act 2025 (2025 No 25).
 - Regulation 165(e): amended, on 26 May 2025, by [section 75](../../../act/public/2025/25-social-security-amendment-act-2025.md#LMS1014455) of the Social Security Amendment Act 2025 (2025 No 25).
@@ -4059,11 +4068,24 @@ The application form required by [regulation 166](#LMS96673)—
 
 #### 173 Supporting evidence if youth support payment appropriate
 
-(1) MSD may require as supporting evidence, if MSD considers that the appropriate benefit for an applicant is a youth support payment, evidence of the applicant’s accommodation costs and service costs (within the meaning of [section 65](../../../act/public/2018/32-social-security-act-2018.md#DLM6783242) of the Act), debts, and other liabilities.
+(1) MSD may require as supporting evidence, if MSD considers that the appropriate benefit for an applicant is a youth support payment, evidence of the applicant’s accommodation costs and service costs, debts, and other liabilities.
 
 (2) This regulation does not limit [regulation 166(1)(b)](#LMS96673).
 
+(3) In this regulation,—
+
+**accommodation costs** has the meaning given to it by [section 162(2)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783420) of the Act
+
+**service costs** has the meaning given to it by [section 65AAA](../../../act/public/2018/32-social-security-act-2018.md#LMS1576889) of the Act.
+
 1964 No 136 [s 11D(3A), (3B)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 173(1): amended, on 2 March 2026, by [regulation 7(1)](../2025/306-social-security-amendment-regulations-no-3-2025.md#LMS1554620) of the Social Security Amendment Regulations (No 3) 2025 (SL 2025/306).
+- Regulation 173(3): inserted, on 2 March 2026, by [regulation 7(2)](../2025/306-social-security-amendment-regulations-no-3-2025.md#LMS1554620) of the Social Security Amendment Regulations (No 3) 2025 (SL 2025/306).
+
+</details>
 
 <a id="LMS96689"></a>
 
@@ -4117,6 +4139,85 @@ SR 2007/229 [r 7(1)–(4), (7), (8)](https://github.com/joshmcarthur/nz-legislat
 - (b) in any special circumstances, within any extended time MSD thinks reasonable.
 
 SR 2007/229 [r 7(5), (6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/229-social-security-monetary-benefits-regulations-2007.md)
+
+<a id="LMS1577476"></a>
+
+### Subpart 1A Mandatory reviews
+
+<details><summary>Amendment history</summary>
+
+- Subpart 1A: inserted, on 2 March 2026, by [regulation 5](../2025/250-social-security-mandatory-reviews-amendment-regulations-2025.md#LMS1524908) of the Social Security (Mandatory Reviews) Amendment Regulations 2025 (SL 2025/250).
+
+</details>
+
+<a id="LMS1577474"></a>
+
+#### 176A Benefits designated as specified benefits
+
+**What this regulation does**
+
+(1) This regulation designates the benefits or kinds of benefits that are a specified benefit or specified benefits for the purposes of [subpart 3A](../../../act/public/2018/32-social-security-act-2018.md#LMS867964) of Part 6 of the Act (*see* the definition of specified benefit in [section 310A](../../../act/public/2018/32-social-security-act-2018.md#LMS1577258) of the Act).
+
+**Benefits or kinds of benefits designated**
+
+(2) This regulation designates each of the following benefits or kinds of benefits:
+
+- (a) a supported living payment, whether that benefit or kind of benefit is granted—
+  - (i) under [section 34](../../../act/public/2018/32-social-security-act-2018.md#DLM6783175) of the Act on the ground of restricted work capacity or total blindness; or
+  - (ii) under [section 40](../../../act/public/2018/32-social-security-act-2018.md#DLM6783188) of the Act on the ground of caring for another person:
+- (b) an emergency benefit, whether that benefit or kind of benefit is granted—
+  - (i) under [section 63](../../../act/public/2018/32-social-security-act-2018.md#DLM6783236) of the Act (discretionary grant on ground of hardship); or
+  - (ii) under [section 64](../../../act/public/2018/32-social-security-act-2018.md#DLM6783240) of the Act (grant during epidemic in New Zealand):
+- (c) an accommodation supplement granted under [section 65](../../../act/public/2018/32-social-security-act-2018.md#DLM6783242) of the Act:
+- (d) a disability allowance granted under [section 85](../../../act/public/2018/32-social-security-act-2018.md#DLM6783280) of the Act:
+- (e) New Zealand superannuation.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 176A: inserted, on 2 March 2026, by [regulation 5](../2025/250-social-security-mandatory-reviews-amendment-regulations-2025.md#LMS1524908) of the Social Security (Mandatory Reviews) Amendment Regulations 2025 (SL 2025/250).
+
+</details>
+
+<a id="LMS1577475"></a>
+
+#### 176B Circumstances prescribed for exception from requirement for MSD to undertake mandatory review
+
+**What this regulation does**
+
+(1) This regulation prescribes circumstances for the exception under [section 310E(1)](../../../act/public/2018/32-social-security-act-2018.md#LMS1577270) of the Act from the requirement for MSD to undertake a mandatory review under [section 310B(1)](../../../act/public/2018/32-social-security-act-2018.md#LMS1577261) of the Act (*see* [section 310E(1)(b)(ii)](../../../act/public/2018/32-social-security-act-2018.md#LMS1577270), and the definition of prescribed circumstances in [section 310E(2)](../../../act/public/2018/32-social-security-act-2018.md#LMS1577270), of the Act).
+
+**Circumstances prescribed**
+
+(2) This regulation prescribes each of the following circumstances:
+
+- (a) the beneficiary’s specified benefit is a supported living payment (whether granted under [section 34](../../../act/public/2018/32-social-security-act-2018.md#DLM6783175) of the Act on the ground of restricted work capacity or total blindness, or under [section 40](../../../act/public/2018/32-social-security-act-2018.md#DLM6783188) of the Act on the ground of caring for another person), and is payable—
+  - (i) to a beneficiary who is ordinarily resident in a country other than New Zealand; and
+  - (ii) as provided in a reciprocity agreement—
+    - (A) with the Government of the country in which the beneficiary is ordinarily resident; and
+    - (B) adopted by an order made under [section 380](../../../act/public/2018/32-social-security-act-2018.md#DLM6783894) of the Act:
+- (b) the beneficiary’s specified benefit is an emergency benefit granted—
+  - (i) under [section 63](../../../act/public/2018/32-social-security-act-2018.md#DLM6783236) of the Act (discretionary grant on ground of hardship) or [section 64](../../../act/public/2018/32-social-security-act-2018.md#DLM6783240) of the Act (grant during epidemic in New Zealand); and
+  - (ii) with an expiry date that is earlier than, or is exactly, 52 weeks after the commencement of the benefit:
+- (c) the beneficiary’s specified benefit is an accommodation supplement granted under [section 65](../../../act/public/2018/32-social-security-act-2018.md#DLM6783242) of the Act, and is received by a person who is receiving—
+  - (i) a youth payment; or
+  - (ii) a young parent payment:
+- (d) the beneficiary’s specified benefit is a disability allowance granted under [section 85](../../../act/public/2018/32-social-security-act-2018.md#DLM6783280) of the Act, and is received by a person who—
+  - (i) is receiving jobseeker support or sole parent support; and
+  - (ii) has been notified or advised under [section 335](../../../act/public/2018/32-social-security-act-2018.md#DLM6783818) of the Act that their entitlement to that benefit will cease unless they reapply for that benefit and it is regranted; and
+  - (iii) has informed MSD, in the 44 weeks before the date of the notification or advice mentioned in subparagraph (ii), of the person’s additional expenses of an ongoing kind arising from the person’s disability (for the purposes of [section 85(2)(d)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783280) of the Act):
+- (e) the beneficiary’s specified benefit is New Zealand superannuation, and is payable at a rate other than a non-standard couple rate under [Part 3](#LMS96507) (*see* [clauses 4](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#LMS424461) and [7 to 10](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#LMS424472)) of [Schedule 1AA](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#LMS153483) of the New Zealand Superannuation and Retirement Income Act 2001, and to a beneficiary who is, or is not, absent from New Zealand (so this paragraph does not apply if the beneficiary’s specified benefit is New Zealand superannuation that is payable at that non-standard couple rate, for example, that is payable at that rate to a beneficiary who is absent from New Zealand, and as provided in any of [sections 22 to 25](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM114252) of that Act):
+- (f) the beneficiary—
+  - (i) is a patient in hospital care within the meaning of [section 4(1)](../../../act/public/2001/93-health-and-disability-services-safety-act-2001.md#DLM119982) of the Health and Disability Services (Safety) Act 2001; and
+  - (ii) has been in hospital for a period of more than 13 weeks:
+- (g) the beneficiary is in residential disability care or rest home care within the meaning of [section 4(1)](../../../act/public/2001/93-health-and-disability-services-safety-act-2001.md#DLM119982) of the Health and Disability Services (Safety) Act 2001:
+- (h) the beneficiary resides in, or is present in and cannot reasonably leave, an area in respect of which a state of local emergency or state of national emergency is in force under [Part 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002:
+- (i) the beneficiary resides in, or is present in and cannot reasonably leave, an area that is or may be affected by an outbreak of a quarantinable disease in respect of which an epidemic notice has been given, and is in force, under [section 5(1)](../../../act/public/2006/85-epidemic-preparedness-act-2006.md#DLM404483) of the Epidemic Preparedness Act 2006.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 176B: inserted, on 2 March 2026, by [regulation 5](../2025/250-social-security-mandatory-reviews-amendment-regulations-2025.md#LMS1524904) of the Social Security (Mandatory Reviews) Amendment Regulations 2025 (SL 2025/250).
+
+</details>
 
 <a id="LMS96723"></a>
 
@@ -8041,6 +8142,89 @@ In this Part, unless the context otherwise requires,—
 
 </details>
 
+<a id="LMS1577668"></a>
+
+## Part 15 Provisions relating to Social Security Amendment Regulations (No 3) 2025
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 15: inserted, on 2 March 2026, by [regulation 8(a)](../2025/306-social-security-amendment-regulations-no-3-2025.md#LMS1554621) of the Social Security Amendment Regulations (No 3) 2025 (SL 2025/306).
+
+</details>
+
+<a id="LMS1577664"></a>
+
+#### 26 Interpretation
+
+In this Part, **amendment regulations** means the [Social Security Amendment Regulations (No 3) 2025](../2025/306-social-security-amendment-regulations-no-3-2025.md#LMS1554604).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 26: inserted, on 2 March 2026, by [regulation 8(a)](../2025/306-social-security-amendment-regulations-no-3-2025.md#LMS1554621) of the Social Security Amendment Regulations (No 3) 2025 (SL 2025/306).
+
+</details>
+
+<a id="LMS1577665"></a>
+
+#### 27 How MSD must decide temporary additional support application made, but not decided, before 2 March 2026
+
+(1) This clause applies if, before 2 March 2026,—
+
+- (a) an application for temporary additional support was made; and
+- (b) the application—
+  - (i) was not withdrawn; and
+  - (ii) did not lapse; and
+- (c) MSD did not make a decision under [section 301](../../../act/public/2018/32-social-security-act-2018.md#DLM6783770) of the Act in relation to the application.
+
+(2) The amendments made to [regulations 57](#LMS96392), [66](#LMS96416), and [71](#LMS96441) by the amendment regulations do not apply for the purposes of the decision required to be made under [section 301](../../../act/public/2018/32-social-security-act-2018.md#DLM6783770) of the Act in relation to the application.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 27: inserted, on 2 March 2026, by [regulation 8(a)](../2025/306-social-security-amendment-regulations-no-3-2025.md#LMS1554621) of the Social Security Amendment Regulations (No 3) 2025 (SL 2025/306).
+
+</details>
+
+<a id="LMS1577666"></a>
+
+#### 28 Transitional provision for persons granted temporary additional support before 2 March 2026
+
+(1) This clause applies to a person who—
+
+- (a) was receiving temporary additional support immediately before 2 March 2026; or
+- (b) was granted temporary additional support before 2 March 2026 that—
+  - (i) commences on or after 2 March 2026; or
+  - (ii) immediately before 2 March 2026, was subject to a suspension.
+
+(2) The amendments made to [regulations 57](#LMS96392), [66](#LMS96416), and [71](#LMS96441) by the amendment regulations apply to the person for weeks starting on or after 2 March 2026.
+
+(3) This clause is subject to [clause 27](#LMS96305).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 28: inserted, on 2 March 2026, by [regulation 8(a)](../2025/306-social-security-amendment-regulations-no-3-2025.md#LMS1554621) of the Social Security Amendment Regulations (No 3) 2025 (SL 2025/306).
+
+</details>
+
+<a id="LMS1577667"></a>
+
+#### 29 How MSD must decide youth support payment application made, but not decided, before 2 March 2026
+
+(1) This clause applies if, before 2 March 2026,—
+
+- (a) an application for a youth support payment was made; and
+- (b) the application—
+  - (i) was not withdrawn; and
+  - (ii) did not lapse; and
+- (c) MSD did not make a decision under [section 301](../../../act/public/2018/32-social-security-act-2018.md#DLM6783770) of the Act in relation to the application.
+
+(2) The amendments made to [regulation 173](#LMS96688) by the amendment regulations do not apply for the purposes of the decision required to be made under [section 301](../../../act/public/2018/32-social-security-act-2018.md#DLM6783770) of the Act in relation to the application.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 29: inserted, on 2 March 2026, by [regulation 8(a)](../2025/306-social-security-amendment-regulations-no-3-2025.md#LMS1554621) of the Social Security Amendment Regulations (No 3) 2025 (SL 2025/306).
+
+</details>
+
 <a id="LMS96977"></a>
 
 ## Schedule 2 Rates of childcare and OSCAR subsidies
@@ -9804,6 +9988,10 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Social Security Amendment Regulations (No 3) 2025](../2025/306-social-security-amendment-regulations-no-3-2025.md#LMS1554604) (SL 2025/306)
+
+[Social Security (Mandatory Reviews) Amendment Regulations 2025](../2025/250-social-security-mandatory-reviews-amendment-regulations-2025.md#LMS1524898) (SL 2025/250)
 
 [Social Security (Youth Money Management) Amendment Regulations 2025](../2025/223-social-security-youth-money-management-amendment-regulations-2025.md#LMS1525833) (SL 2025/223)
 
