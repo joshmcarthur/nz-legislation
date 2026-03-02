@@ -10,9 +10,9 @@ gazetted: "2018-09-27"
 
 # Public and Community Housing Management (Prescribed Elements of Calculation Mechanism) Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/173-housing-restructuring-and-tenancy-matters-prescribed-elements-of-calculation.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/173-housing-restructuring-and-tenancy-matters-prescribed-elements-of-calculation.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/173-housing-restructuring-and-tenancy-matters-prescribed-elements-of-calculation.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/173/en/2023-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/173-housing-restructuring-and-tenancy-matters-prescribed-elements-of-calculation.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/173-housing-restructuring-and-tenancy-matters-prescribed-elements-of-calculation.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/173-housing-restructuring-and-tenancy-matters-prescribed-elements-of-calculation.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/173/en/2026-03-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2023
+**Version as at:** 2 March 2026
 
 **Former title:** Housing Restructuring and Tenancy Matters (Prescribed Elements of Calculation Mechanism) Regulations 2018
 
@@ -165,23 +165,35 @@ For the purpose of [section 107(3)(a)](../../../act/public/1992/76-housing-restr
 
 ### Contributions by additional residents
 
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 2 March 2026, by [section 28](../../../act/public/2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443063) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
+
+</details>
+
 <a id="LMS84479"></a>
 
 #### 11 Application
 
-This regulation applies to social housing if, and only if, in the agency’s opinion, the applicable persons’ principal source of income is contributions from additional residents.
+<details><summary>Amendment history</summary>
+
+- Regulation 11: revoked, on 2 March 2026, by [section 28](../../../act/public/2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443063) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="LMS84480"></a>
 
 #### 12 Extent to which contributions included in income
 
-For the purpose of [section 109(2)](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM6090032),—
+<details><summary>Amendment history</summary>
 
-- (a) if [regulation 11](#LMS84479) applies to social housing, the weekly income of the applicable persons includes all contributions from additional residents:
-- (b) if [regulation 11](#LMS84479) does not apply to social housing and the applicable persons receive contributions from fewer than 3 additional residents, their weekly income does not include any contributions from additional residents:
-- (c) if [regulation 11](#LMS84479) does not apply to social housing and the applicable persons receive contributions from 3 or more additional residents, their weekly income—
-  - (i) does not include any contributions from the 2 additional residents making the greatest contributions; and
-  - (ii) includes only 62% of the sum of the contributions from the other additional resident or residents.
+- Regulation 12: revoked, on 2 March 2026, by [section 28](../../../act/public/2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443063) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
+
+</details>
+
+*\[Revoked\]*
 
 ### Payments included in or excluded from income
 
@@ -222,6 +234,13 @@ For the purpose of [section 110(1)(b)](../../../act/public/1992/76-housing-restr
   - (iv) of a kind stated in [clause 4](202-social-security-regulations-2018.md#LMS97001) of Schedule 8 of the Social Security Regulations 2018, except for a child support payment to which—
     - (A) item 30 of [clause 4](202-social-security-regulations-2018.md#LMS97001) and [clause 63](202-social-security-regulations-2018.md#LMS866718) of Schedule 8 of the Social Security Regulations 2018 applies; or
     - (B) item 31 of [clause 4](202-social-security-regulations-2018.md#LMS97001) and [clause 64](202-social-security-regulations-2018.md#LMS866720) of Schedule 8 of the Social Security Regulations 2018 applies; or
+- (aa) for a person who is an applicable person in relation to any social housing,—
+  - (i) the value of any goods or services provided or paid for—
+    - (A) by an additional resident; and
+    - (B) for any 1 or more of the reasons set out in paragraphs (a) to (c) of the definition of contributions in [section 2(1)](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM269435) of the Act:
+  - (ii) any payment made to the person—
+    - (A) by an additional resident; and
+    - (B) for any 1 or more of the reasons set out in paragraphs (a) to (c) of the definition of contributions in [section 2(1)](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM269435) of the Act; or
 - (b) for a person with a disability (**A**),—
   - (i) the value of any regular disability support services supplied to A:
   - (ii) any direct payment of disability support made by or on behalf of the Crown to A, or a person on A’s behalf, for the purposes of purchasing or obtaining disability support services for A; or
@@ -235,6 +254,7 @@ For the purpose of [section 110(1)(b)](../../../act/public/1992/76-housing-restr
 - Regulation 14(a)(i): amended, on 30 November 2018, by [regulation 5(1)](237-housing-restructuring-and-tenancy-matters-prescribed-elements-of-calculation.md#LMS130124) of the Housing Restructuring and Tenancy Matters (Prescribed Elements of Calculation Mechanism) Amendment Regulations 2018 (LI 2018/237).
 - Regulation 14(a)(iii): replaced, on 1 July 2023, by [section 70(2)](../../../act/public/2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825500) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Regulation 14(a)(iv): replaced, on 1 July 2023, by [section 70(2)](../../../act/public/2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825500) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Regulation 14(aa): inserted, on 2 March 2026, by [section 29](../../../act/public/2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443064) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
 
 </details>
 
@@ -366,6 +386,71 @@ The revocation of [regulation 13(a)(ia)](#LMS84482) does not affect its operatio
 
 </details>
 
+<a id="LMS1577490"></a>
+
+## Part 4 Provisions relating to Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 4: inserted, on 2 March 2026, by [section 30(a)](../../../act/public/2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443065) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
+
+</details>
+
+<a id="LMS1577486"></a>
+
+#### 5 Meaning of amendments
+
+In this Part, **amendments** means the amendments made to these regulations by [sections 28](../../../act/public/2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443063) and [29](../../../act/public/2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443064) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 5: inserted, on 2 March 2026, by [section 30(a)](../../../act/public/2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443065) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
+
+</details>
+
+<a id="LMS1577487"></a>
+
+#### 6 Application of amendments: general rule
+
+(1) The amendments apply for weeks starting on or after 2 March 2026.
+
+(2) This clause is subject to [clauses 7](#LMS1577488) and [8](#LMS1577489).
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 6: inserted, on 2 March 2026, by [section 30(a)](../../../act/public/2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443065) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
+
+</details>
+
+<a id="LMS1577488"></a>
+
+#### 7 How agency must make income-related rent calculation applied for, but not made, before 2 March 2026
+
+(1) This clause applies if,—
+
+- (a) before 2 March 2026, a tenant has applied to the agency for it to calculate an income-related rent; and
+- (b) the agency is required under [section 104(2)](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM6090026) to calculate the income-related rent for the time being for the tenant, but did not do so before 2 March 2026.
+
+(2) The amendments do not apply for the purposes of the calculation the agency is required to make under [section 104(2)](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM6090026).
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 7: inserted, on 2 March 2026, by [section 30(a)](../../../act/public/2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443065) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
+
+</details>
+
+<a id="LMS1577489"></a>
+
+#### 8 Application of amendments to reviews of income-related rents begun before 2 March 2026
+
+The amendments do not apply for the purposes of any review under [section 116](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM6091003) (reviews of income-related rents) begun before 2 March 2026.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 8: inserted, on 2 March 2026, by [section 30(a)](../../../act/public/2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443065) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
+
+</details>
+
 Michael Webster,<br>Clerk of the Executive Council.
 
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
@@ -389,6 +474,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27): Part 2 [subpart 2](../../../act/public/2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443066)
 
 Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27): Part 2 [subpart 4](../../../act/public/2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825503)
 
