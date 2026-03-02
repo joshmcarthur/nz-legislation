@@ -9,9 +9,9 @@ assent: "1992-08-18"
 
 # Public and Community Housing Management Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/76-housing-restructuring-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/76-housing-restructuring-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/76-housing-restructuring-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/76/en/2023-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/76-housing-restructuring-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/76-housing-restructuring-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/76-housing-restructuring-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/76/en/2026-03-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2023
+**Version as at:** 2 March 2026
 
 **Former title:** Housing Restructuring and Tenancy Matters Act 1992
 
@@ -1693,13 +1693,17 @@ In this Part, unless the context otherwise requires,—
 
 (3) In the case of a reduction in rent, the notice has effect as a variation of the tenancy agreement for the housing whether or not the tenant signs it.
 
-(4) In the case of an increase in rent, the notice must comply with [section 24](../1986/120-residential-tenancies-act-1986.md#DLM95057) of the Residential Tenancies Act 1986 except to the extent that [section 74](#DLM6089247) of this Act provides otherwise.
+(4) In the case of an increase in rent, the notice must comply with [section 24](../1986/120-residential-tenancies-act-1986.md#DLM95057) of the Residential Tenancies Act 1986, except—
+
+- (a) subsections (1)(d) to (h) and (1A) of that section do not apply to the increase in rent if Kāinga Ora–Homes and Communities has received a notification from the agency under [sections 106](#DLM6090028) and [118A(3)](#LMS1576874) of this Act that the rent for the housing must be its market rent for the time being:
+- (b) to the extent that [section 74](#DLM6089247) of this Act provides otherwise, in any other case.
 
 <details><summary>Amendment history</summary>
 
 - Section 73: inserted, on 14 April 2014, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 73(1): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 73(2): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 73(4): replaced, on 2 March 2026, by [section 20](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443050) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
 
 </details>
 
@@ -2321,11 +2325,15 @@ In this Part, unless the context otherwise requires,—
 
 (3) In the case of a reduction in rent, the notice has effect as a variation of the tenancy agreement for the housing whether or not the tenant signs it.
 
-(4) In the case of an increase in rent, the notice must comply with [section 24](../1986/120-residential-tenancies-act-1986.md#DLM95057) of the Residential Tenancies Act 1986 except to the extent that [section 94](#DLM6089284) provides otherwise.
+(4) In the case of an increase in rent, the notice must comply with [section 24](../1986/120-residential-tenancies-act-1986.md#DLM95057) of the Residential Tenancies Act 1986, except—
+
+- (a) subsections (1)(d) to (h) and (1A) of that section do not apply to the increase in rent if the registered community housing provider has received a notification from the agency under [sections 106](#DLM6090028) and [118A(3)](#LMS1576874) of this Act that the rent for the housing may be determined by the provider but must not exceed its market rent for the time being:
+- (b) to the extent that [section 94](#DLM6089284) of this Act provides otherwise, in any other case.
 
 <details><summary>Amendment history</summary>
 
 - Section 93: inserted, on 14 April 2014, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 93(4): replaced, on 2 March 2026, by [section 21](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443051) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
 
 </details>
 
@@ -2728,7 +2736,10 @@ The functions of the agency include the following:
 - (a) must update the notification following any change to the income-related rent calculated or notified for the tenant, including any change where the agency's assessment is that the income-related rent should be equal to the market rent; and
 - (b) may update a notification following an investigation under this Part.
 
-(3) An updated notification must state whether the change in income-related rent is due to a change in the tenant’s circumstances or the circumstances of any other applicable person and, if so, the date the change in circumstances occurred.
+(3) An updated notification must state—
+
+- (a) whether the change in income-related rent is due to a change in the tenant’s circumstances or the circumstances of any other applicable person and, if so, the date the change in circumstances occurred; and
+- (b) whether the change in income-related rent is required or permitted under [section 118A(3)](#LMS1576874).
 
 (4) A social housing provider is entitled to rely on a notification given under this section.
 
@@ -2737,6 +2748,7 @@ The functions of the agency include the following:
 <details><summary>Amendment history</summary>
 
 - Section 106: inserted, on 14 April 2014, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 106(3): replaced, on 2 March 2026, by [section 22](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443052) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
 - Section 106(5): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
 
 </details>
@@ -2755,28 +2767,36 @@ The functions of the agency include the following:
 
 (1) An income-related rent (calculated on a weekly basis) is the higher of the following rents:
 
-- (a) a rent calculated by reference to household income under subsection (2):
-- (b) a rent calculated by reference to benefit levels under subsection (3).
+- (a) a rent calculated under subsection (2):
+- (b) a rent calculated under subsection (3).
 
-(2) A rent calculated by reference to household income is the sum of—
+(2) A rent referred to in subsection (1)(a) is the sum of—
 
 - (a) the prescribed proportion of the sum of the assessable incomes of the applicable persons concerned, up to the prescribed threshold (or the threshold prescribed for tenants of a category to which the tenant belongs); and
 - (b) the prescribed proportion of any amount by which that sum is greater than that threshold; and
-- (c) if any of the applicable persons is eligible to receive family tax credits under subparts MA to MF and MZ of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300), the prescribed proportion of the lesser of—
+- (c) if any of the applicable persons is eligible to receive family tax credits under [subparts MA to MF](../2007/97-income-tax-act-2007.md#DLM1518406) and [MZ](../2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007, the prescribed proportion of the lesser of—
   - (i) the total of the amounts that the applicable persons are eligible to receive as family tax credits under those subparts; and
-  - (ii) a prescribed amount (or an amount calculated by a prescribed means).
+  - (ii) a prescribed amount (or an amount calculated by a prescribed means); and
+- (d) if the applicable persons receive contributions from additional residents, 62% of the sum of the contributions from the additional residents.
 
-(3) A rent calculated by reference to benefit levels is the sum of—
+(3) A rent referred to in subsection (1)(b) is the sum of—
 
 - (a) the prescribed proportion of the rate (before reduction on account of income) of jobseeker support stated in clause 1(b) to (j) of [Part 1](../2018/32-social-security-act-2018.md#DLM6784850) of Schedule 4 of the Social Security Act 2018 that would be appropriate if the tenant were a beneficiary; and
-- (b) if any of the applicable persons is eligible to receive family tax credits under subparts MA to MF and MZ of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300), the prescribed proportion of the lesser of—
+- (b) if any of the applicable persons is eligible to receive family tax credits under [subparts MA to MF](../2007/97-income-tax-act-2007.md#DLM1518406) and [MZ](../2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007, the prescribed proportion of the lesser of—
   - (i) the total of the amounts that the applicable persons are eligible to receive as family tax credits under those subparts; and
-  - (ii) a prescribed amount (or an amount calculated by a prescribed means).
+  - (ii) a prescribed amount (or an amount calculated by a prescribed means); and
+- (c) if the applicable persons receive contributions from additional residents, 62% of the sum of the contributions from the additional residents.
 
 <details><summary>Amendment history</summary>
 
 - Section 107: inserted, on 14 April 2014, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 107(1)(a): amended, on 2 March 2026, by [section 23(1)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443053) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
+- Section 107(1)(b): amended, on 2 March 2026, by [section 23(2)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443053) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
+- Section 107(2): amended, on 2 March 2026, by [section 23(3)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443053) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
+- Section 107(2)(d): inserted, on 2 March 2026, by [section 23(4)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443053) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
+- Section 107(3): amended, on 2 March 2026, by [section 23(5)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443053) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
 - Section 107(3)(a): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 107(3)(c): inserted, on 2 March 2026, by [section 23(6)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443053) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
 
 </details>
 
@@ -2811,16 +2831,18 @@ The assessable income of an applicable person is the agency's estimate of the pe
 - (a) the appropriate weekly proportion of any periodical payment, whether capital or not, made to the person on a regular basis by any other person for income-related purposes and used by the person for income-related purposes; and
 - (b) the appropriate weekly proportion of the value of any goods, service, transport, or accommodation (other than accommodation provided by Kāinga Ora–Homes and Communities or a registered community housing provider) supplied to the person on a regular basis by any other person.
 
-(2) A person's weekly income includes contributions from additional residents to the extent only required by the calculation mechanism.
+(2) *\[Repealed\]*
 
 (3) Subsection (1) does not limit [section 108](#DLM6090031).
 
-(4) Subsection (2) overrides subsection (1) and [section 108](#DLM6090031).
+(4) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 109: inserted, on 14 April 2014, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 109(1)(b): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 109(2): repealed, on 2 March 2026, by [section 24](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443054) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
+- Section 109(4): repealed, on 2 March 2026, by [section 24](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443054) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
 
 </details>
 
@@ -3152,6 +3174,39 @@ For the purposes of [section 108](#DLM6090031), a person's weekly income is the 
 <details><summary>Amendment history</summary>
 
 - Section 118: inserted, on 14 April 2014, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+
+</details>
+
+<a id="LMS1576874"></a>
+
+#### 118A Discrepancies in information received relevant to income-related rent
+
+(1) This section applies if—
+
+- (a) the agency identifies a discrepancy between—
+  - (i) information received by the agency from a tenant of social housing (**A**) who pays an income-related rent; and
+  - (ii) information received by the agency from another person (**B**) who is receiving housing assistance; and
+- (b) the discrepancy is in information that is relevant for the purposes of ascertaining either or both of the following:
+  - (i) whether the income-related rent that A is paying or some other income-related rent is now appropriate:
+  - (ii) whether the income-related rent that A was paying at some earlier time or some other income-related rent was appropriate; and
+- (c) the discrepancy is not resolved to the agency’s satisfaction, within 1 working day after the agency identified the discrepancy, as a result of the agency doing either or both of the following:
+  - (i) checking with A that the information that the agency received from A correctly reflects what A intended to provide to the agency:
+  - (ii) checking with B that the information that the agency received from B correctly reflects what B intended to provide to the agency.
+
+(2) The agency must notify A and B of the particulars of the discrepancy as soon as reasonably practicable.
+
+(3) If the discrepancy is not resolved to the agency’s satisfaction within 10 working days from the date on which the agency notified A and B of the particulars of the discrepancy, the agency must, on the first working day after the end of that 10-working-day period, provide notification to the social housing provider under [section 106](#DLM6090028) that, as applicable,—
+
+- (a) the rent for the housing must be its market rent for the time being, in accordance with [section 72(3)](#DLM6089245); or
+- (b) the rent for the housing may be determined by the registered community housing provider but must not exceed its market rent for the time being, in accordance with [section 92(3)](#DLM6089281).
+
+(4) If there is an inconsistency between this section and another provision of this Act, this section prevails.
+
+(5) In this section, **housing assistance** has the same meaning as in [section 108A(6)](../2018/32-social-security-act-2018.md#LMS1576990) of the Social Security Act 2018.
+
+<details><summary>Amendment history</summary>
+
+- Section 118A: inserted, on 2 March 2026, by [section 25](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443059) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
 
 </details>
 
@@ -3606,7 +3661,7 @@ If the agency is not the Ministry and regulations under [section 136(1)(a)](#DLM
 
 - (a) for the purposes of [section 133](#DLM6091028),—
   - (i) establishing a body to dispose of appeals under that section, prescribing how its members are to be appointed, and prescribing how it is to hear and dispose of appeals; or
-  - (ii) providing that such appeals are to be made to the social security appeal authority established by or under [section 401](../2018/32-social-security-act-2018.md#DLM6783957) and [Schedule 8](../2018/32-social-security-act-2018.md#DLM6784949) of the Social Security Act 2018 as if they were appeals against decisions or determinations under that Act, and providing that [sections 395 to 410](../2018/32-social-security-act-2018.md#DLM6783939), regulations made under [section 451](../2018/32-social-security-act-2018.md#DLM6784024), and Schedule 8 of that Act apply, with or without modification, to the hearing and disposal of appeals; or
+  - (ii) providing that such appeals are to be made to the social security appeal authority established by or under [section 401](../2018/32-social-security-act-2018.md#DLM6783957) and [Schedule 8](../2018/32-social-security-act-2018.md#DLM6784949) of the Social Security Act 2018 as if they were appeals against decisions or determinations under that Act, and providing that [sections 395 to 410](../2018/32-social-security-act-2018.md#DLM6783939), regulations made under [section 451](../2018/32-social-security-act-2018.md#DLM6784024), and [Schedule 8](../2018/32-social-security-act-2018.md#DLM6784949) of that Act apply, with or without modification, to the hearing and disposal of appeals; or
   - (iii) providing, if the agency is not the Ministry, that such appeals are to be made to the District Court, and providing that the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200) and the rules of the District Court apply, with or without modification, to the hearing and disposal of appeals; or
 - (b) providing for any other matters contemplated by the provisions of this Part (other than [sections 107 to 113](#DLM6090030)), necessary for their administration, or necessary for giving them full effect.
 
@@ -4088,7 +4143,7 @@ In any case where a third party deducts, under a deduction notice, any money pay
 
 (1) Despite anything in [sections 146 to 151](#DLM6091149), where a deduction notice is issued to an employer of a tenant, the employer must not, in making deductions under the deduction notice, reduce the amount paid to the tenant by way of salary or wages in respect of any week to an amount that is less than 60% of the amount calculated as being the tenant's net ordinary weekly pay for a week.
 
-(2) For the purposes of this section, the tenant's net ordinary weekly pay for a week is the balance left after deducting from the tenant's ordinary weekly pay (as defined in [section 8](../2003/129-holidays-act-2003.md#DLM236852) of the Holidays Act 2003) the amount of tax required to be withheld or deducted in accordance with the PAYE rules of the Income Tax Act 2007 if that ordinary weekly pay were the only salary or wages paid to the tenant by the employer in respect of a week.
+(2) For the purposes of this section, the tenant's net ordinary weekly pay for a week is the balance left after deducting from the tenant's ordinary weekly pay (as defined in [section 8](../2003/129-holidays-act-2003.md#DLM236852) of the Holidays Act 2003) the amount of tax required to be withheld or deducted in accordance with the PAYE rules of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) if that ordinary weekly pay were the only salary or wages paid to the tenant by the employer in respect of a week.
 
 1964 No 136 [s 86G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
@@ -5915,6 +5970,71 @@ Every reference in any enactment and in any document to the Housing Restructurin
 
 </details>
 
+<a id="LMS1576897"></a>
+
+## Part 6 Provisions relating to Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 Part 6: inserted, on 2 March 2026, by [section 26(a)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443060) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
+
+</details>
+
+<a id="LMS1576893"></a>
+
+#### 24 Meaning of amendments
+
+In this Part, **amendments** means the amendments made to this Act by [sections 23](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443053) and [24](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443054) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 24: inserted, on 2 March 2026, by [section 26(a)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443060) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
+
+</details>
+
+<a id="LMS1576894"></a>
+
+#### 25 Application of amendments: general rule
+
+(1) The amendments apply for weeks starting on or after 2 March 2026.
+
+(2) This clause is subject to [clauses 26](#LMS1576895) and [27](#LMS1576896).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 25: inserted, on 2 March 2026, by [section 26(a)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443060) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
+
+</details>
+
+<a id="LMS1576895"></a>
+
+#### 26 How agency must make income-related rent calculation applied for, but not made, before 2 March 2026
+
+(1) This clause applies if,—
+
+- (a) before 2 March 2026, a tenant has applied to the agency for it to calculate an income-related rent; and
+- (b) the agency is required under [section 104(2)](#DLM6090026) to calculate the income-related rent for the time being for the tenant, but did not do so before 2 March 2026.
+
+(2) The amendments do not apply for the purposes of the calculation the agency is required to make under [section 104(2)](#DLM6090026).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 26: inserted, on 2 March 2026, by [section 26(a)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443060) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
+
+</details>
+
+<a id="LMS1576896"></a>
+
+#### 27 Application of amendments to reviews of income-related rents begun before 2 March 2026
+
+The amendments do not apply for the purposes of any review under [section 116](#DLM6091003) (reviews of income-related rents) begun before 2 March 2026.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 27: inserted, on 2 March 2026, by [section 26(a)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443060) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
+
+</details>
+
 **Housing New Zealand Limited Vesting Order 1993**
 
 Catherine A Tizard, Governor-General
@@ -5963,7 +6083,9 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27): Part 2 [Subpart 3](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825496)
+Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27): Part 2 [subpart 1](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443061)
+
+Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27): Part 2 [subpart 3](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825496)
 
 Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
 
