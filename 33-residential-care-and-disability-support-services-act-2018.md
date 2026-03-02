@@ -9,9 +9,9 @@ assent: "2018-09-28"
 
 # Residential Care and Disability Support Services Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/33-residential-care-and-disability-support-services-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/33-residential-care-and-disability-support-services-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/33-residential-care-and-disability-support-services-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/33/en/2025-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/33-residential-care-and-disability-support-services-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/33-residential-care-and-disability-support-services-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/33-residential-care-and-disability-support-services-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/33/en/2026-03-02B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2025
+**Version as at:** 2 March 2026
 
 **Assent:** 28 September 2018
 
@@ -84,7 +84,7 @@ This Act—
 
 In this Act and in [Schedules 1 to 3](#LMS41699), unless the context otherwise requires,—
 
-**accommodation costs** has the same meaning as in [section 65](32-social-security-act-2018.md#DLM6783242) of the Social Security Act 2018
+**accommodation costs** has the same meaning as in [section 65AAA](32-social-security-act-2018.md#LMS1576889) of the Social Security Act 2018
 
 **applicable asset threshold** means the applicable asset threshold (which is the value of assets that is applied to determine whether a resident assessed as requiring care must use the resident’s assets to pay the maximum contribution towards the cost of LTR contracted care provided to the resident) set out in [Part 1](#LMS41706) of Schedule 2
 
@@ -173,6 +173,7 @@ In this Act and in [Schedules 1 to 3](#LMS41699), unless the context otherwise r
 
 <details><summary>Amendment history</summary>
 
+- Section 5 **accommodation costs**: amended, on 2 March 2026, by [section 17](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443046) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
 - Section 5 **DHB**: repealed, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 5 **Health New Zealand**: inserted, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 5 **funder**: amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
@@ -1453,12 +1454,13 @@ Regulations made under [section 132D](https://github.com/joshmcarthur/nz-legisla
 (3) Threshold B is $159,810 and applies to every qualifying person or special case person (**P**)—
 
 - (a) whose spouse or partner is not a qualifying person or special case person; and
-- (b) who has not elected, under [clause 2](#LMS41704), to have Threshold A apply to R.
+- (b) who has not elected, under [clause 2](#LMS41704), to have Threshold A apply to P.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 clause 1(2): amended, on 1 July 2025, by [regulation 4(1)](../../../secondary-legislation/pco-drafted/2025/122-residential-care-and-disability-support-services-annual-adjustment-of.md#LMS1439942) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2025 (2025/122).
-- Schedule 2 clause 1(3): amended, on 1 July 2025, by [regulation 4(2)](../../../secondary-legislation/pco-drafted/2025/122-residential-care-and-disability-support-services-annual-adjustment-of.md#LMS1439942) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2025 (2025/122).
+- Schedule 2 clause 1(2): amended, on 1 July 2025, by [regulation 4(1)](../../../secondary-legislation/pco-drafted/2025/122-residential-care-and-disability-support-services-annual-adjustment-of.md#LMS1439942) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2025 (SL 2025/122).
+- Schedule 2 clause 1(3): amended, on 1 July 2025, by [regulation 4(2)](../../../secondary-legislation/pco-drafted/2025/122-residential-care-and-disability-support-services-annual-adjustment-of.md#LMS1439942) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2025 (SL 2025/122).
+- Schedule 2 clause 1(3)(b): editorial change made by the PCO, on 24 April 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(i)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 
 </details>
 
@@ -1538,9 +1540,9 @@ but does not include the following:
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 clause 5 **income-from-assets exemption** paragraph (a): amended, on 1 July 2025, by [regulation 4(3)(a)](../../../secondary-legislation/pco-drafted/2025/122-residential-care-and-disability-support-services-annual-adjustment-of.md#LMS1439942) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2025 (2025/122).
-- Schedule 2 clause 5 **income-from-assets exemption** paragraph (b): amended, on 1 July 2025, by [regulation 4(3)(b)](../../../secondary-legislation/pco-drafted/2025/122-residential-care-and-disability-support-services-annual-adjustment-of.md#LMS1439942) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2025 (2025/122).
-- Schedule 2 clause 5 **income-from-assets exemption** paragraph (c): amended, on 1 July 2025, by [regulation 4(3)(c)](../../../secondary-legislation/pco-drafted/2025/122-residential-care-and-disability-support-services-annual-adjustment-of.md#LMS1439942) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2025 (2025/122).
+- Schedule 2 clause 5 **income-from-assets exemption** paragraph (a): amended, on 1 July 2025, by [regulation 4(3)(a)](../../../secondary-legislation/pco-drafted/2025/122-residential-care-and-disability-support-services-annual-adjustment-of.md#LMS1439942) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2025 (SL 2025/122).
+- Schedule 2 clause 5 **income-from-assets exemption** paragraph (b): amended, on 1 July 2025, by [regulation 4(3)(b)](../../../secondary-legislation/pco-drafted/2025/122-residential-care-and-disability-support-services-annual-adjustment-of.md#LMS1439942) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2025 (SL 2025/122).
+- Schedule 2 clause 5 **income-from-assets exemption** paragraph (c): amended, on 1 July 2025, by [regulation 4(3)(c)](../../../secondary-legislation/pco-drafted/2025/122-residential-care-and-disability-support-services-annual-adjustment-of.md#LMS1439942) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2025 (SL 2025/122).
 
 </details>
 
@@ -1581,10 +1583,16 @@ In this schedule, **specified outgoings**, in relation to a person, means the an
   - (ii) contributions to any superannuation scheme:
   - (iii) contributions to any employee welfare fund:
   - (iv) any other essential costs of that employment (not including travel to and from work) to the extent that they are not reimbursed by the employer:
-- (d) the person's accommodation costs (as defined in [section 65](32-social-security-act-2018.md#DLM6783242) of the Social Security Act 2018 for the purposes of [subpart 10](32-social-security-act-2018.md#DLM6783241) of Part 2 and [Part 7](32-social-security-act-2018.md#DLM6784877) of Schedule 4 of that Act (accommodation supplement)):
+- (d) the person's accommodation costs (as defined in [section 65AAA](32-social-security-act-2018.md#LMS1576889) of the Social Security Act 2018 for the purposes of [subpart 10](32-social-security-act-2018.md#DLM6783241) of Part 2 and [Part 7](32-social-security-act-2018.md#DLM6784877) of Schedule 4 of that Act (accommodation supplement)):
 - (e) the person's telephone rental (being the standard line charge and base user charge including hire of a basic telephone applicable to a person living in the place where the person lives), calculated on an annual basis:
 - (f) the cost of the person's ongoing and regular medical and pharmaceutical expenses, calculated on an annual basis:
 - (g) the cost of the person's regular essential expenses (being expenses other than the cost of food, clothing, travel, running a motor vehicle, life insurance, house and contents insurance, hire purchase, entertainment, and personal savings), calculated on an annual basis.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 1(d): amended, on 2 March 2026, by [section 18](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443047) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
+
+</details>
 
 <a id="LMS41725"></a>
 
@@ -1633,6 +1641,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27): [sections 17](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443046), [18](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443047)
 
 [Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2025](../../../secondary-legislation/pco-drafted/2025/122-residential-care-and-disability-support-services-annual-adjustment-of.md#LMS1439935) (SL 2025/122)
 
