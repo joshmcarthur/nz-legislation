@@ -9,9 +9,9 @@ assent: "2018-09-28"
 
 # Social Security Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/32-social-security-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/32-social-security-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/32-social-security-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/32/en/2025-10-20B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/32-social-security-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/32-social-security-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/32-social-security-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/32/en/2026-03-02B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 October 2025
+**Version as at:** 2 March 2026
 
 **Assent:** 28 September 2018
 
@@ -1272,11 +1272,51 @@ MSD may grant a young parent payment to a young person (**P**) who meets all of 
 
 ### Subpart 10 Accommodation supplement
 
+<a id="LMS1576889"></a>
+
+#### 65AAA Accommodation supplement: interpretation
+
+In this subpart and [Part 7](#DLM6784877) of Schedule 4, unless the context otherwise requires,—
+
+**accommodation costs**, for a person (**P**) and a period, means,—
+
+- (a) if P owns the premises at which P resides and paragraph (b) does not apply, the total amount of all payments (including essential repairs and maintenance, local authority rates, and house insurance premiums, but excluding any service costs and any arrears) that,—
+  - (i) subject to [clause 18](#DLM6784844) of Schedule 3, are required to be made for the period under any mortgage security for money advanced under that security to acquire those premises, or to repay advances similarly secured; or
+  - (ii) MSD is satisfied are reasonably required to be made in relation to those premises for the period:
+- (b) if P resides at premises that P owns as a joint tenant, or as a tenant in common, with another person or other persons residing at those premises, the share of the total amount described in paragraph (a) that MSD is satisfied that P is paying:
+- (c) if P resides at any social housing in relation to which P is an additional resident, 62% of P’s contributions for the period (excluding any arrears):
+- (d) if P is a boarder, 62% of the amount paid by P for the period for board and lodgings at the premises at which P resides (excluding any arrears):
+- (e) in any other case, the amount of rent that MSD is satisfied that P has paid for the period in respect of the premises at which P resides (excluding any service costs and any arrears)
+
+**boarder**—
+
+- (a) means a person—
+  - (i) who resides, and pays for board and lodgings, at a boarding house; or
+  - (ii) who—
+    - (A) resides at any other premises; and
+    - (B) makes payments for board and lodgings at those other premises that do not include a separately identifiable component that is paid for lodgings; but
+- (b) does not include a person who resides at any social housing
+
+**boarding house** has the same meaning as in [section 66B](../1986/120-residential-tenancies-act-1986.md#DLM3280887) of the Residential Tenancies Act 1986
+
+**contributions** has the same meaning as in [section 2(1)](../1992/76-housing-restructuring-act-1992.md#DLM269435) of the Public and Community Housing Management Act 1992
+
+**service costs**, in relation to any premises,—
+
+- (a) means the cost as reasonably determined by MSD of any services (for example, electricity supply, gas supply, telephone network connection, or broadband Internet connection) provided to or in connection with the premises for consumption or use by the occupants of the premises; but
+- (b) does not include the cost of water supplied to the premises.
+
+<details><summary>Amendment history</summary>
+
+- Section 65AAA: inserted, on 2 March 2026, by [section 4](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1442953) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
+
+</details>
+
 <a id="DLM6783242"></a>
 
-#### 65 Accommodation supplement: discretionary grant
+#### 65 Accommodation supplement: requirements
 
-(1) MSD may grant a person (**P**), for the period that MSD determines, an accommodation supplement if—
+(1) A person (**P**) is entitled to an accommodation supplement if—
 
 - (a) P has accommodation costs; and
 - (b) P meets the assets requirement (as set out in regulations made under [section 423](#DLM6783993)); and
@@ -1284,66 +1324,48 @@ MSD may grant a young parent payment to a young person (**P**) who meets all of 
   - (i) the social housing exclusion:
   - (ii) the other funding exclusion.
 
-(2) In this subpart, unless the context otherwise requires,—
-
-**accommodation costs**, in relation to any person for any given period, means,—
-
-- (a) in relation to premises rented by the person, the amount payable by the person for rent of the premises, excluding any service costs included in that rent and any arrears:
-- (b) in relation to premises that are owned by the person, the total amount of all payments (including essential repairs and maintenance, local authority rates, and house insurance premiums, but excluding any service costs and any arrears) that,—
-  - (i) subject to [clause 18](#DLM6784844) of Schedule 3, are required to be made under any mortgage security for money advanced under that security to acquire the premises, or to repay advances similarly secured; or
-  - (ii) MSD is satisfied are reasonably required to be made:
-- (c) in relation to a person who is a boarder or lodger in any premises, 62% of the amount paid for board or lodging (excluding any arrears):
-- (d) if a person is a joint tenant of, or an owner in common of, any premises with another person or other persons living in the premises, that applicant’s accommodation costs are the share of the total accommodation costs of the jointly tenanted, or commonly owned, premises that MSD is satisfied the person is paying
-
-**service costs**, in relation to any premises,—
-
-- (a) means the cost as reasonably determined by MSD of any services (for example, electricity supply, gas supply, telephone network connection, or broadband Internet connection) provided to or in connection with the premises for consumption or use by the occupants of the premises; but
-- (b) does not include the cost of water supplied to the premises.
+(2) *\[Repealed\]*
 
 1964 No 136 [ss 61E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [61EA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [61EC(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 65 heading: amended, on 2 March 2026, by [section 5(1)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1442956) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
+- Section 65(1): amended, on 2 March 2026, by [section 5(2)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1442956) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
+- Section 65(2): repealed, on 2 March 2026, by [section 5(3)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1442956) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
+
+</details>
+
 <a id="DLM6783244"></a>
 
-#### 66 Social housing exclusion
+#### 66 Accommodation supplement: social housing exclusion
 
-(1) A person is ineligible for an accommodation supplement (on the ground of the **social housing exclusion**) if the person’s accommodation costs (as defined in [section 65](#DLM6783242)) include—
+(1) A person is ineligible for an accommodation supplement (on the ground of the **social housing exclusion**) if the person’s accommodation costs (as defined in [section 65AAA](#LMS1576889)) include—
 
 - (a) rent paid in respect of premises let by or on behalf of Kāinga Ora–Homes and Communities; or
 - (b) rent paid in respect of premises let by or on behalf of a registered community housing provider (but only if that person has been allocated those premises as social housing); or
 - (c) payments, required to be made under a mortgage security to Kāinga Ora–Homes and Communities or the Crown in right of Te Puni Kōkiri, that MSD believes are required to be made at a concessionary rate.
 
-(2) In this section,—
+(2) *\[Repealed\]*
 
-**Kāinga Ora–Homes and Communities** means Kāinga Ora–Homes and Communities established by the [Kāinga Ora–Homes and Communities Act 2019](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS169171)
-
-**registered community housing provider** has the same meaning as in [section 2](../1992/76-housing-restructuring-act-1992.md#DLM269435) of the Public and Community Housing Management Act 1992
-
-**social housing** has the same meaning as in [section 2](../1992/76-housing-restructuring-act-1992.md#DLM269435) of the Public and Community Housing Management Act 1992.
-
-(3) In this section and [section 68](#DLM6783259),—
-
-**premises**, in relation to a person,—
-
-- (a) means the place that the person occupies as a home; and
-- (b) if the person is a boarder or lodger, includes a room, or other accommodation, that the person occupies as a home
-
-**tenant**, in relation to rented premises, includes a person who pays rent, whether or not the person is a party to the tenancy agreement or lease of the premises.
+(3) *\[Repealed\]*
 
 1964 No 136 [ss 61E(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [61EA(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
 <details><summary>Amendment history</summary>
 
+- Section 66 heading: replaced, on 2 March 2026, by [section 6(1)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1442957) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
+- Section 66(1): amended, on 2 March 2026, by [section 6(2)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1442957) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
 - Section 66(1)(a): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 66(1)(c): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
-- Section 66(2) **Kāinga Ora–Homes and Communities**: inserted, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
-- Section 66(2) **registered community housing provider**: amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
-- Section 66(2) **social housing**: amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 66(2): repealed, on 2 March 2026, by [section 6(3)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1442957) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
+- Section 66(3): repealed, on 2 March 2026, by [section 6(3)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1442957) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
 
 </details>
 
 <a id="DLM6783256"></a>
 
-#### 67 Other funding exclusion
+#### 67 Accommodation supplement: other funding exclusion
 
 A person (**P**) is ineligible for an accommodation supplement (on the ground of the **other funding exclusion**) if—
 
@@ -1364,6 +1386,7 @@ A person (**P**) is ineligible for an accommodation supplement (on the ground of
 
 <details><summary>Amendment history</summary>
 
+- Section 67 heading: replaced, on 2 March 2026, by [section 7](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1442958) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
 - Section 67(b)(i): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 67(d)(i): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 67(e): replaced, on 26 November 2022, by [section 5](../2022/65-social-security-accommodation-supplement-amendment-act-2022.md#LMS787964) of the Social Security (Accommodation Supplement) Amendment Act 2022 (2022 No 65).
@@ -1374,23 +1397,37 @@ A person (**P**) is ineligible for an accommodation supplement (on the ground of
 
 #### 68 Accommodation supplement: special rules for joint tenants who are in relationship
 
-(1) If premises are occupied by 2 or more joint tenants that include 1 or more couples who are in a relationship, then, for the purposes of determining the rate of an accommodation supplement,—
+(1) If premises are occupied as a residence by 2 or more joint tenants that include 1 or more couples who are in a relationship, then, for the purposes of determining the rate of an accommodation supplement,—
 
 - (a) each couple is treated as 1 joint tenant; and
-- (b) despite the definition of accommodation costs in [section 65](#DLM6783242), the accommodation costs of that 1 joint tenant are the total of the accommodation costs of both members of the couple; and
+- (b) despite the definition of weekly qualifying accommodation costs in clause 7 of [Part 7](#DLM6784877) of Schedule 4, the weekly qualifying accommodation costs of that 1 joint tenant are the total of the weekly qualifying accommodation costs of both members of the couple; and
 - (c) the cash assets and income of that 1 joint tenant are the total of the cash assets and income respectively of both members of the couple.
 
-(2) In this section, **cash assets**—
+(2) In this section,—
+
+**cash assets**—
 
 - (a) means—
   - (i) money saved with a bank or other institution, money invested with a bank or other institution, or money banked with a bank or other institution:
   - (ii) money invested in securities, bonds, or debentures, or advanced on mortgage:
   - (iii) money withdrawn from a KiwiSaver scheme registered under [subpart 2](../2013/69-financial-markets-conduct-act-2013.md#DLM4091105) of Part 4 of the Financial Markets Conduct Act 2013:
   - (iv) money invested in shares in a partnership or limited liability company or other incorporated or unincorporated body; but
-- (b) does not include any contributions to, or any member’s interest in, any KiwiSaver scheme that is registered under subpart 2 of Part 4 of the Financial Markets Conduct Act 2013; and
-- (c) does not include any item or kind of cash assets or any amount of cash assets exempted by regulations made under [section 423(1)(b)](#DLM6783993).
+- (b) does not include—
+  - (i) any contributions to, or any member’s interest in, any KiwiSaver scheme that is registered under [subpart 2](../2013/69-financial-markets-conduct-act-2013.md#DLM4091105) of Part 4 of the Financial Markets Conduct Act 2013; or
+  - (ii) any item or kind of cash assets or any amount of cash assets exempted by regulations made under [section 423(1)(b)](#DLM6783993)
+
+**tenant**, in relation to rented premises, includes a person who pays rent in respect of the premises, whether or not the person is a party to the tenancy agreement or lease of the premises.
 
 1964 No 136 [ss 61E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [61EB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 68(1): amended, on 2 March 2026, by [section 8(1)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1442963) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
+- Section 68(1)(b): amended, on 2 March 2026, by [section 8(2)(a)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1442963) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
+- Section 68(1)(b): amended, on 2 March 2026, by [section 8(2)(b)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1442963) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
+- Section 68(2): replaced, on 2 March 2026, by [section 8(3)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1442963) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
+
+</details>
 
 <a id="DLM6783260"></a>
 
@@ -1413,6 +1450,10 @@ A person (**P**) is ineligible for an accommodation supplement (on the ground of
 
 (3) For the period of 12 months after A or A’s spouse or partner receives a specified lump sum payment, subsection (1) does not apply to that specified lump sum payment.
 
+(3A) MSD must refuse to grant an accommodation supplement if MSD is satisfied that it would, if granted, be payable at a rate of zero.
+
+(3B) MSD must cancel an accommodation supplement that has been granted if it has been payable at a rate of zero for 8 consecutive weeks.
+
 (4) This section does not limit MSD’s discretion to refuse to grant, to reduce the rate of, or to cancel an accommodation supplement in accordance with the other provisions of this Act.
 
 (5) In this section, **specified lump sum payment** means—
@@ -1427,6 +1468,8 @@ A person (**P**) is ineligible for an accommodation supplement (on the ground of
 - Section 69(2): replaced, on 26 November 2022, by [section 6](../2022/65-social-security-accommodation-supplement-amendment-act-2022.md#LMS787966) of the Social Security (Accommodation Supplement) Amendment Act 2022 (2022 No 65).
 - Section 69(2A): inserted, on 26 November 2022, by [section 6](../2022/65-social-security-accommodation-supplement-amendment-act-2022.md#LMS787966) of the Social Security (Accommodation Supplement) Amendment Act 2022 (2022 No 65).
 - Section 69(2B): inserted, on 26 November 2022, by [section 6](../2022/65-social-security-accommodation-supplement-amendment-act-2022.md#LMS787966) of the Social Security (Accommodation Supplement) Amendment Act 2022 (2022 No 65).
+- Section 69(3A): inserted, on 2 March 2026, by [section 9](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1442964) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
+- Section 69(3B): inserted, on 2 March 2026, by [section 9](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1442964) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
 
 </details>
 
@@ -2177,6 +2220,68 @@ MSD must take reasonable and appropriate steps to explain, to every person who i
 MSD must take all reasonable steps to assist any person to comply with that person’s obligations under [sections 173](#DLM6783464) and [177](#DLM6783471).
 
 1964 No 136 [s 69I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+### Obligations in relation to discrepancies in information received
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 2 March 2026, by [section 10](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1442975) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
+
+</details>
+
+<a id="LMS1576990"></a>
+
+#### 108A Obligations in relation to discrepancies in information received relevant to housing assistance
+
+(1) This section applies if—
+
+- (a) MSD identifies a discrepancy between—
+  - (i) information received by MSD from a beneficiary (**A**) who is receiving housing assistance; and
+  - (ii) information received by MSD from—
+    - (A) another beneficiary (**B**) who is receiving housing assistance; or
+    - (B) a tenant of social housing (**B**) who pays an income-related rent; and
+- (b) the discrepancy is in information that is relevant for the purposes of ascertaining—
+  - (i) either or both of the following:
+    - (A) whether A is, or remains, entitled to receive housing assistance, or the rate of housing assistance, that is being paid to A:
+    - (B) whether A was not entitled to receive housing assistance, or the rate of housing assistance, that was paid to A; and
+  - (ii) any 1 or more of the following:
+    - (A) whether B is, or remains, entitled to receive housing assistance, or the rate of housing assistance, that is being paid to B:
+    - (B) whether B was not entitled to receive housing assistance, or the rate of housing assistance, that was paid to B:
+    - (C) whether the income-related rent that B is paying or some other income-related rent is now appropriate:
+    - (D) whether the income-related rent that B was paying at some earlier time or some other income-related rent was appropriate; and
+- (c) the discrepancy is not resolved to MSD’s satisfaction, within 1 working day after MSD identified the discrepancy, as a result of MSD doing either or both of the following:
+  - (i) checking with A that the information that MSD received from A correctly reflects what A intended to provide to MSD:
+  - (ii) checking with B that the information that MSD received from B correctly reflects what B intended to provide to MSD.
+
+(2) MSD must notify A and B of the particulars of the discrepancy as soon as reasonably practicable.
+
+(3) If the discrepancy is not resolved to MSD’s satisfaction within 10 working days from the date on which MSD notified A and B of the particulars of the discrepancy, MSD must suspend, with effect starting on the first working day after the end of that 10-working-day period,—
+
+- (a) any housing assistance that is payable to A; and
+- (b) any housing assistance that is payable to B.
+
+(4) If the discrepancy is not resolved to MSD’s satisfaction within 8 weeks of the date on which the suspensions took effect, MSD must cancel—
+
+- (a) any housing assistance that has been granted to A; and
+- (b) any housing assistance that has been granted to B.
+
+(5) If there is an inconsistency between this section and another provision of this Act, this section prevails.
+
+(6) In this section,—
+
+**housing assistance** means a benefit that is—
+
+- (a) an accommodation supplement; or
+- (b) temporary additional support; or
+- (c) a special benefit continued under [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (as that section is saved by [clause 19](#DLM6784319) of Schedule 1 of this Act)
+
+**income-related rent** and **tenant** have the same meanings as in [section 2(1)](../1992/76-housing-restructuring-act-1992.md#DLM269435) of the Public and Community Housing Management Act 1992.
+
+<details><summary>Amendment history</summary>
+
+- Section 108A: inserted, on 2 March 2026, by [section 10](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1442975) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
+
+</details>
 
 <a id="DLM6783328"></a>
 
@@ -3049,9 +3154,12 @@ The procedure for the granting of an exemption under [section 158](#DLM6783415),
 
 (2) In this section,—
 
-**accommodation costs**, in relation to any young person, has the same meaning as in [section 65](#DLM6783242) except that, in relation to a person who is a boarder or lodger in any premises, it means 100% of the amount paid for board or lodging
+**accommodation costs**, for a young person and a period, has the same meaning as in [section 65AAA](#LMS1576889) except that,—
 
-**service costs** has the same meaning as in [section 65](#DLM6783242).
+- (a) if the person resides at any social housing in relation to which the person is an additional resident, it means 100% of the person’s contributions (as defined in [section 65AAA](#LMS1576889)) for the period; and
+- (b) if the person is a boarder, it means 100% of the amount paid by the person for the period for board and lodgings at the premises at which they reside
+
+**service costs** has the same meaning as in [section 65AAA](#LMS1576889).
 
 (3) In this section and in [sections 166](#DLM6783439) and [167](#DLM6783441),—
 
@@ -3071,6 +3179,8 @@ The procedure for the granting of an exemption under [section 158](#DLM6783415),
 <details><summary>Amendment history</summary>
 
 - Section 162(1)(i)(ii): amended, on 26 May 2025, by [section 61](../2025/25-social-security-amendment-act-2025.md#LMS1014401) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 162(2) **accommodation costs**: replaced, on 2 March 2026, by [section 11(1)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1442980) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
+- Section 162(2) **service costs**: amended, on 2 March 2026, by [section 11(2)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1442980) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
 - Section 162(3) **full-time course** paragraph (b): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 
 </details>
@@ -7054,6 +7164,228 @@ After the review, MSD may terminate a winter energy payment under [section 75](#
 
 1964 No 136 [s 68A(6), (7), (8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
+<a id="LMS1577256"></a>
+
+### Subpart 3A Mandatory reviews
+
+<details><summary>Amendment history</summary>
+
+- Subpart 3A: inserted, on 2 March 2026, by [section 4](../2025/30-social-security-mandatory-reviews-amendment-act-2025.md#LMS1441601) of the Social Security (Mandatory Reviews) Amendment Act 2025 (2025 No 30).
+
+</details>
+
+<a id="LMS1577258"></a>
+
+#### 310A Meaning of specified benefit
+
+In this subpart, **specified benefit** means a benefit designated by regulations made under [section 438A](#LMS1577331) to be a specified benefit for the purposes of this subpart.
+
+<details><summary>Amendment history</summary>
+
+- Section 310A: inserted, on 2 March 2026, by [section 4](../2025/30-social-security-mandatory-reviews-amendment-act-2025.md#LMS1441601) of the Social Security (Mandatory Reviews) Amendment Act 2025 (2025 No 30).
+
+</details>
+
+<a id="LMS1577261"></a>
+
+#### 310B MSD must review eligibility for, and rate of, specified benefits
+
+(1) MSD must, for the purpose set out in subsection (2), review a specified benefit that has been granted—
+
+- (a) within 52 weeks after the date on which the benefit commences; and
+- (b) within 52 weeks after the date of completion of the most recent review of the benefit under this subpart or [section 304](#DLM6783774) for that purpose.
+
+(2) The purpose referred to in subsection (1) is to ascertain whether the beneficiary—
+
+- (a) is, or remains, entitled to receive the benefit, or the rate of benefit, that is being paid to the beneficiary; or
+- (b) was not entitled to receive the benefit, or the rate of benefit, that was paid to the beneficiary.
+
+(3) MSD must review all specified benefits when undertaking a mandatory review and must review those specified benefits no later than 52 weeks after the later of the following dates:
+
+- (a) if the client receives a main benefit that is a specified benefit,—
+  - (i) the date on which the beneficiary’s main benefit commenced; or
+  - (ii) the date on which the beneficiary’s main benefit was last reviewed:
+- (b) if the client does not receive a main benefit that is a specified benefit,—
+  - (i) the date on which the beneficiary’s last specified benefit that is a supplementary benefit commenced; or
+  - (ii) the date on which the beneficiary’s last specified benefit that is a supplementary benefit was last reviewed.
+
+(4) Subsections (1) to (3) are subject to [sections 310C to 310G](#LMS1577264).
+
+(5) To avoid doubt, a beneficiary remains entitled to receive the specified benefit, and the rate of the specified benefit, that the beneficiary received immediately before the review if the review determines that the beneficiary’s circumstances are unchanged.
+
+<details><summary>Amendment history</summary>
+
+- Section 310B: inserted, on 2 March 2026, by [section 4](../2025/30-social-security-mandatory-reviews-amendment-act-2025.md#LMS1441601) of the Social Security (Mandatory Reviews) Amendment Act 2025 (2025 No 30).
+
+</details>
+
+<a id="LMS1577264"></a>
+
+#### 310C Information for mandatory reviews of specified benefits
+
+(1) For the purposes of the mandatory review specified in [section 310B](#LMS1577261), the beneficiary must, before the date by which MSD is required under section 310B(1) to have reviewed a specified benefit, provide MSD with—
+
+- (a) the information that MSD has notified the beneficiary under [section 310D](#LMS1577265) that MSD requires for the review:
+- (b) the answers to questions that MSD has notified the beneficiary under [section 310D](#LMS1577265) that MSD requires for the review.
+
+(2) If, as a result of giving information or answers in response to a notification described in subsection (1), MSD determines that the beneficiary’s circumstances have changed, MSD may require the beneficiary to provide information or answers—
+
+- (a) in a way that MSD specifies; and
+- (b) by a reasonable deadline that MSD specifies.
+
+(3) If, in the case of a mandatory review of a specified benefit for the purpose set out in [section 310B(2)](#LMS1577261), the beneficiary contacts MSD before the specified deadline, MSD may extend the time allowed under subsection (1) by up to 20 working days if MSD is satisfied that the beneficiary has a good and sufficient reason for not being able to provide the information, or answer the questions, in the specified way by the specified deadline.
+
+(4) If the beneficiary fails to comply with a requirement under this section, MSD must suspend, with effect from the end of the day before the relevant deadline set out in subsection (5), every benefit or special assistance granted under [section 100](#DLM6783310) or [101](#DLM6783311) that—
+
+- (a) the beneficiary is receiving; and
+- (b) is not of a kind listed in subsection (6).
+
+(5) The **relevant deadline** referred to in subsections (4) and (8)(a) and (b) is,—
+
+- (a) if MSD does not require information under subsection (2) and has not granted the beneficiary an extension under subsection (3), the deadline specified in subsection (1):
+- (b) if MSD has not granted the beneficiary an extension under subsection (3), the deadline MSD has specified under subsection (2):
+- (c) if MSD has granted the beneficiary an extension under subsection (3), the extended deadline.
+
+(6) The kinds of benefits referred to in subsection (4)(b) are the following:
+
+- (a) a child disability allowance:
+- (b) an orphan’s benefit:
+- (c) an unsupported child’s benefit:
+- (d) a youth payment:
+- (e) a young parent payment:
+- (f) childcare assistance:
+- (g) New Zealand superannuation (other than New Zealand superannuation that is being paid at a rate specified in clause 1 of [Part 2](../2001/84-new-zealand-superannuation-act-2001.md#LMS424862) of Schedule 1 of the New Zealand Superannuation and Retirement Income Act 2001):
+- (h) a veteran’s pension:
+- (i) assistance paid under the guaranteed childcare assistance programme.
+
+(7) If MSD suspends a benefit under subsection (4) and the beneficiary does not provide the information required under subsection (1) or (2) within the relevant period set out in subsection (8), MSD must cancel the benefit or special assistance granted under [section 100](#DLM6783310) or [101](#DLM6783311).
+
+(8) The **relevant period** referred to in subsection (7) is,—
+
+- (a) if the suspended benefit is not New Zealand superannuation paid at the rate specified in clause 1 of [Part 2](../2001/84-new-zealand-superannuation-act-2001.md#LMS424862) of Schedule 1 of the New Zealand Superannuation and Retirement Income Act 2001, a period of 8 weeks starting immediately after the relevant deadline set out in subsection (5):
+- (b) if the suspended benefit is New Zealand superannuation paid at the rate specified in clause 1 of [Part 2](../2001/84-new-zealand-superannuation-act-2001.md#LMS424862) of Schedule 1 of the New Zealand Superannuation and Retirement Income Act 2001, a period of 2 years starting immediately after the relevant deadline set out in subsection (5).
+
+(9) This section does not limit [sections 113](#DLM6783340), [290](#DLM6783747), and [300](#DLM6783768), and [clause 2](#DLM6784901) of Schedule 6.
+
+<details><summary>Amendment history</summary>
+
+- Section 310C: inserted, on 2 March 2026, by [section 4](../2025/30-social-security-mandatory-reviews-amendment-act-2025.md#LMS1441601) of the Social Security (Mandatory Reviews) Amendment Act 2025 (2025 No 30).
+
+</details>
+
+<a id="LMS1577265"></a>
+
+#### 310D MSD must notify or advise beneficiaries
+
+(1) For the purposes of the mandatory review specified in [section 310B](#LMS1577261), MSD must, at least 20 working days before the date by which MSD is required under section 310B(1) to have reviewed a specified benefit, inform the beneficiary of—
+
+- (a) the information that it requires for the review:
+- (b) the questions for which it requires answers for the review.
+
+(2) When requiring information under subsection (1), MSD must give the beneficiary a notice that—
+
+- (a) states—
+  - (i) that MSD is required to review the specified benefit in accordance with [section 310B](#LMS1577261); and
+  - (ii) the date by which the beneficiary is required to provide the information or answer questions; and
+  - (iii) that, unless an exception, exemption, or extension applies, the beneficiary’s benefit will be suspended if the beneficiary fails to provide the information by the deadline specified in [section 310C(1) or (2)](#LMS1577264) or the date specified in an extension given under section 310C(3); and
+- (b) specifies—
+  - (i) any information that MSD, under [section 310C](#LMS1577264), requires the beneficiary to provide for the mandatory review; and
+  - (ii) the way in which that information must be provided; and
+  - (iii) any questions that MSD, under [section 310C](#LMS1577264), requires the beneficiary to answer for the mandatory review; and
+  - (iv) the way in which those questions must be answered; and
+  - (v) the deadline for providing that information or answering those questions.
+
+(3) Subsections (1) and (2) do not apply if, at the time that MSD is required to give a notice under that subsection, the specified benefit—
+
+- (a) is suspended; or
+- (b) is not for the time being payable under this Act, for example, under—
+  - (i) [section 217](#DLM6783577) (benefit not payable during custody in prison or on remand); or
+  - (ii) [section 219](#DLM6783585) (general rule: benefit not payable while beneficiary absent from New Zealand).
+
+(4) However, if the suspension ends and the specified benefit becomes payable under this Act, or the specified benefit otherwise becomes payable under this Act, MSD must, as soon as practicable, take reasonable steps to advise the beneficiary of the matters set out in subsection (2).
+
+<details><summary>Amendment history</summary>
+
+- Section 310D: inserted, on 2 March 2026, by [section 4](../2025/30-social-security-mandatory-reviews-amendment-act-2025.md#LMS1441601) of the Social Security (Mandatory Reviews) Amendment Act 2025 (2025 No 30).
+
+</details>
+
+<a id="LMS1577270"></a>
+
+#### 310E Exceptions to requirement to review specified benefits
+
+(1) MSD is not required to undertake or complete a review that MSD would, but for this section, be required to undertake and complete under [section 310B(1)](#LMS1577261) if,—
+
+- (a) at the mandatory review deadline, the specified benefit—
+  - (i) is suspended; or
+  - (ii) is not for the time being payable under this Act; or
+- (b) at any time or times, or at all times, in the period that starts at least 20 working days before the mandatory review deadline and ends on the mandatory review deadline,—
+  - (i) there is a disruption to an automated electronic system used for mandatory reviews by MSD of specified benefits; or
+  - (ii) 1 or more of the prescribed circumstances apply to the beneficiary.
+
+(2) In this section,—
+
+**mandatory review deadline** means the date by which MSD would, but for this section, be required to undertake the mandatory review
+
+**prescribed circumstances** means any circumstances that are—
+
+- (a) circumstances in which MSD is not required under this section to undertake a mandatory review that MSD would, but for this section, be required to undertake under [section 310B(1)](#LMS1577261); and
+- (b) prescribed for the purposes of this section by regulations made under [section 438A](#LMS1577331).
+
+<details><summary>Amendment history</summary>
+
+- Section 310E: inserted, on 2 March 2026, by [section 4](../2025/30-social-security-mandatory-reviews-amendment-act-2025.md#LMS1441601) of the Social Security (Mandatory Reviews) Amendment Act 2025 (2025 No 30).
+
+</details>
+
+<a id="LMS1577271"></a>
+
+#### 310F Exemption from mandatory review
+
+MSD is not required to undertake or complete a review that MSD would, but for [section 310E](#LMS1577270), be required to undertake and complete under [section 310B(1)](#LMS1577261) if MSD is satisfied that, owing to the beneficiary’s circumstances, a mandatory review should not be undertaken or completed (for example, the circumstances specified in [sections 326 to 330](#DLM6783803)).
+
+<details><summary>Amendment history</summary>
+
+- Section 310F: inserted, on 2 March 2026, by [section 4](../2025/30-social-security-mandatory-reviews-amendment-act-2025.md#LMS1441601) of the Social Security (Mandatory Reviews) Amendment Act 2025 (2025 No 30).
+
+</details>
+
+<a id="LMS1577272"></a>
+
+#### 310G When MSD must review specified benefit that was suspended or otherwise not payable at mandatory review deadline
+
+(1) This section applies if,—
+
+- (a) because [section 310E(1)(a)](#LMS1577270) applies, MSD is not required to undertake or complete a review that MSD would, but for that section, be required to undertake and complete under [section 310B(1)](#LMS1577261); and
+- (b) the suspension ends and the specified benefit becomes payable under this Act, or the specified benefit otherwise becomes payable under this Act, after the mandatory review deadline (as defined in [section 310E(2)](#LMS1577270)).
+
+(2) MSD must, as soon as practicable, review the specified benefit for the purpose set out in [section 310B(2)](#LMS1577261).
+
+<details><summary>Amendment history</summary>
+
+- Section 310G: inserted, on 2 March 2026, by [section 4](../2025/30-social-security-mandatory-reviews-amendment-act-2025.md#LMS1441601) of the Social Security (Mandatory Reviews) Amendment Act 2025 (2025 No 30).
+
+</details>
+
+<a id="LMS1577273"></a>
+
+#### 310H Application of certain provisions in subpart 3 of this Part to this subpart
+
+The following provisions in [subpart 3](#DLM6783773) of this Part apply, with all necessary modifications, to mandatory reviews under this subpart:
+
+- (a) [section 304(3)](#DLM6783774) (review of, or appeal against, decision on review under subpart):
+- (b) [section 306](#DLM6783776) (no entitlement, or entitlement only at different rate):
+- (c) [section 307](#DLM6783777) (benefit on another eligibility ground more appropriate):
+- (d) [section 308](#DLM6783778) (another benefit more appropriate):
+- (e) [section 309](#LMS4707) (termination of winter energy payment):
+- (f) [section 310](#DLM6783779) (certain benefits granted, or granted at rate, not taking into account certain insurance payments).
+
+<details><summary>Amendment history</summary>
+
+- Section 310H: inserted, on 2 March 2026, by [section 4](../2025/30-social-security-mandatory-reviews-amendment-act-2025.md#LMS1441601) of the Social Security (Mandatory Reviews) Amendment Act 2025 (2025 No 30).
+
+</details>
+
 <a id="DLM6783781"></a>
 
 ### Subpart 4 Commencement, stand downs, ending, and expiry and regrant
@@ -8211,14 +8543,16 @@ Recovery under [section 362](#DLM6783865) of a debt is not prevented by the foll
 
 **What specified provision must be about**
 
-(3) The specified provision must be about—
+(3) The specified provision must—
 
-- (a) how an information share child support payment is or affects any person’s assets, income, or other means of any kind (however described), for the purposes of, or for any purpose related to,—
+- (a) be about how an information share child support payment is or affects any person’s assets, income, or other means of any kind (however described), for the purposes of, or for any purpose related to,—
   - (i) a benefit; or
   - (ii) any other assistance under this Act; or
-- (b) sanctions for breach of obligations other than young person or young parent obligations; or
-- (c) sanctions for breach of young person or young parent obligations; or
-- (d) expiry and regrant of specified benefits.
+- (b) be about sanctions for breach of—
+  - (i) young person or young parent obligations; or
+  - (ii) obligations other than young person or young parent obligations; or
+- (c) be about mandatory reviews by MSD of specified benefits (as defined in [section 310A(1)](#LMS1577258)); or
+- (d) be about expiry and regrant of specified benefits (as defined in [section 331(1)](#DLM6783809)).
 
 **Requirements for approval**
 
@@ -8252,8 +8586,7 @@ Recovery under [section 362](#DLM6783865) of a debt is not prevented by the foll
 
 - Section 363A: inserted, on 1 July 2023, by [section 34](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825327) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Section 363A(3) heading: replaced, on 26 May 2025, by [section 57(1)](../2025/25-social-security-amendment-act-2025.md#LMS1014397) of the Social Security Amendment Act 2025 (2025 No 25).
-- Section 363A(3): replaced, on 26 May 2025, by [section 57(2)](../2025/25-social-security-amendment-act-2025.md#LMS1014397) of the Social Security Amendment Act 2025 (2025 No 25).
-- Section 363A(3)(d): inserted, on 1 July 2025, by [section 58](../2025/25-social-security-amendment-act-2025.md#LMS1014398) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 363A(3): replaced, on 2 March 2026, by [section 5](../2025/30-social-security-mandatory-reviews-amendment-act-2025.md#LMS1441602) of the Social Security (Mandatory Reviews) Amendment Act 2025 (2025 No 30).
 
 </details>
 
@@ -10352,6 +10685,33 @@ A power in this Part to make any Orders in Council is not limited by any power o
 
 </details>
 
+<a id="LMS1577331"></a>
+
+#### 438A Regulations: requirement regarding specified benefits
+
+(1) The Governor-General may, by Order in Council, make regulations for either or both of the following purposes:
+
+- (a) designating the benefits or kinds of benefits that are a specified benefit or specified benefits for the purposes of [subpart 3A](#LMS1577256) of Part 6:
+- (b) prescribing circumstances for the exception under section [310E(1)](#LMS1577270) from the requirement for MSD to undertake a mandatory review under [section 310B(1)](#LMS1577261).
+
+(2) Regulations made under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 438A: inserted, on 2 March 2026, by [section 6](../2025/30-social-security-mandatory-reviews-amendment-act-2025.md#LMS1441605) of the Social Security (Mandatory Reviews) Amendment Act 2025 (2025 No 30).
+
+</details>
+
 <a id="DLM6784011"></a>
 
 #### 439 Regulations: certain benefits granted, or granted at rate, not taking into account certain insurance payments
@@ -10944,6 +11304,12 @@ A power in this Part to make any Orders in Council is not limited by any power o
 (8) An order under this section must also be confirmed by an Act (*see* [subpart 3](../2019/58-legislation-act-2019.md#DLM7298438) of Part 5 of the Legislation Act 2019).
 
 1964 No 136 [s 61H(1), (1A), (2), (7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), Schedule 32, [cl 3(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+2027-07-01
+
+[Social Security (Rates of Benefits and Allowances) Order 2026](../../../secondary-legislation/pco-drafted/2026/36-social-security-rates-of-benefits-and-allowances-order-2026.md#LMS1573990)
+
+Revoked by s452(8) on the close of 30 June 2027, unless confirmed prior.
 
 **Example**
 
@@ -12849,6 +13215,151 @@ In this Part, unless the context otherwise requires,—
 
 </details>
 
+<a id="LMS1577030"></a>
+
+## Part 11 Provisions relating to Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 11: inserted, on 2 March 2026, by [section 12(a)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1442981) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
+
+</details>
+
+<a id="LMS1577028"></a>
+
+#### 104 How MSD must decide accommodation supplement application made, but not decided, before 2 March 2026
+
+(1) This clause applies if, before 2 March 2026,—
+
+- (a) an application for an accommodation supplement was made; and
+- (b) the application—
+  - (i) was not withdrawn; and
+  - (ii) did not lapse; and
+- (c) MSD did not make a decision under [section 301](#DLM6783770) in relation to the application.
+
+(2) [Section 65AAA](#LMS1576889) and the amendments to [sections 65](#DLM6783242), [66](#DLM6783244), and [69](#DLM6783260) made by [sections 5](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1442956), [6](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1442957), and [9](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1442964) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 do not apply for the purposes of the decision required to be made under [section 301](#DLM6783770) in relation to the application.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 104: inserted, on 2 March 2026, by [section 12(a)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1442981) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
+
+</details>
+
+<a id="LMS1577029"></a>
+
+#### 105 Transitional provision for persons granted benefit or other assistance before 2 March 2026
+
+(1) This clause applies to a person who—
+
+- (a) was receiving a benefit or other assistance under this Act immediately before 2 March 2026; or
+- (b) was granted a benefit or other assistance under this Act before 2 March 2026 that—
+  - (i) commences on or after 2 March 2026; or
+  - (ii) immediately before 2 March 2026, was subject to a suspension.
+
+(2) [Section 65AAA](#LMS1576889) and the amendments to [section 68](#DLM6783259), [clause 18](#DLM6784844) of Schedule 3, and [Schedule 4](#DLM6784849) made by [sections 8](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1442963), [14(3)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443032), and [15](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443042) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 apply to the person for weeks starting on or after 2 March 2026.
+
+(3) This clause is subject to [clause 104](#LMS1577028).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 105: inserted, on 2 March 2026, by [section 12(a)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1442981) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
+
+</details>
+
+<a id="LMS1577342"></a>
+
+## Part 12 Provisions relating to Social Security (Mandatory Reviews) Amendment Act 2025
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 12: inserted, on 2 March 2026, by [section 7](../2025/30-social-security-mandatory-reviews-amendment-act-2025.md#LMS1441606) of the Social Security (Mandatory Reviews) Amendment Act 2025 (2025 No 30).
+
+</details>
+
+<a id="LMS1577338"></a>
+
+#### 106 Interpretation
+
+In this Part,—
+
+**amendment Act** means the [Social Security (Mandatory Reviews) Amendment Act 2025](../2025/30-social-security-mandatory-reviews-amendment-act-2025.md#LMS1441570)
+
+**commencement date** means the date on which the amendment Act comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 106: inserted, on 2 March 2026, by [section 7](../2025/30-social-security-mandatory-reviews-amendment-act-2025.md#LMS1441606) of the Social Security (Mandatory Reviews) Amendment Act 2025 (2025 No 30).
+
+</details>
+
+<a id="LMS1577339"></a>
+
+#### 107 First mandatory review date for specified benefit granted and commences before commencement date
+
+(1) This clause applies if, before the commencement date,—
+
+- (a) MSD grants a beneficiary a specified benefit or specified benefits; and
+- (b) the specified benefit or specified benefits have commenced.
+
+(2) MSD must undertake the beneficiary’s first mandatory review for the purposes of [subpart 3A](#LMS1577256) of Part 6 no later than 52 weeks after the later of the following dates:
+
+- (a) the date on which the specified benefit or specified benefits commenced; or
+- (b) the date on which the beneficiary’s last review for the purposes of [subpart 3](#DLM6783773) of Part 6 was completed; or
+- (c) the date on which MSD last contacted the beneficiary to confirm whether the information MSD holds regarding the beneficiary’s circumstances is correct.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 107: inserted, on 2 March 2026, by [section 7](../2025/30-social-security-mandatory-reviews-amendment-act-2025.md#LMS1441606) of the Social Security (Mandatory Reviews) Amendment Act 2025 (2025 No 30).
+
+</details>
+
+<a id="LMS1577340"></a>
+
+#### 108 First mandatory review date for specified benefit granted but not commenced before commencement date
+
+(1) This clause applies if, before the commencement date,—
+
+- (a) MSD grants a beneficiary a specified benefit or specified benefits; but
+- (b) the specified benefit or specified benefits have not commenced.
+
+(2) MSD must undertake the beneficiary’s first mandatory review for the purposes of [subpart 3A](#LMS1577256) of Part 6 no later than 52 weeks after the date on which the beneficiary’s last specified benefit commenced.
+
+(3) However, if the beneficiary is also receiving a specified benefit to which [clause 107](#LMS1577339) applies, the beneficiary’s first mandatory review for the specified benefit or specified benefits to which this clause applies must—
+
+- (a) be part of the mandatory review for the specified benefit to which [clause 107](#LMS1577339) applies; and
+- (b) commence as specified in [clause 107](#LMS1577339).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 108: inserted, on 2 March 2026, by [section 7](../2025/30-social-security-mandatory-reviews-amendment-act-2025.md#LMS1441606) of the Social Security (Mandatory Reviews) Amendment Act 2025 (2025 No 30).
+
+</details>
+
+<a id="LMS1577341"></a>
+
+#### 109 First mandatory review date if clauses 107 and 108 both apply
+
+(1) Despite anything in [clauses 107](#LMS1577339) and [108](#LMS1577340), this clause applies if a beneficiary has—
+
+- (a) a specified benefit or specified benefits to which [clause 107](#LMS1577339) applies; and
+- (b) a specified benefit or specified benefits to which [clause 108](#LMS1577340) applies.
+
+(2) The beneficiary’s first mandatory review for the specified benefit to which [clause 108](#LMS1577340) applies must—
+
+- (a) be part of the mandatory review for the specified benefit to which [clause 107](#LMS1577339) applies; and
+- (b) commence as specified in [clause 107](#LMS1577339).
+
+(3) However, if a specified benefit to which [clause 108](#LMS1577340) applies is the beneficiary’s main benefit, the beneficiary’s first mandatory review for the specified benefit or specified benefits to which [clause 107](#LMS1577339) applies must—
+
+- (a) be part of the mandatory review for the specified benefit to which [clause 108](#LMS1577340) applies; and
+- (b) commence as specified in [clause 108](#LMS1577340).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 109: inserted, on 2 March 2026, by [section 7](../2025/30-social-security-mandatory-reviews-amendment-act-2025.md#LMS1441606) of the Social Security (Mandatory Reviews) Amendment Act 2025 (2025 No 30).
+
+</details>
+
 <a id="DLM6784375"></a>
 
 ## Schedule 2 Dictionary
@@ -12867,9 +13378,11 @@ In this Act, unless the context otherwise requires,—
 
 **accommodation costs**—
 
-- (a) is defined in [section 65(2)](#DLM6783242) for the purposes of [subpart 10](#DLM6783241) of Part 2 and [Part 7](#DLM6784877) of Schedule 4 (accommodation supplement); and
+- (a) is defined in [section 65AAA](#LMS1576889) for the purposes of [subpart 10](#DLM6783241) of Part 2 and [Part 7](#DLM6784877) of Schedule 4 (accommodation supplement); and
 - (b) is defined in [section 162](#DLM6783420) (obligations of young person granted youth support payment) for the purposes of that section; but
 - (c) is modified, for both of those purposes, by [clause 18](#DLM6784844) of Schedule 3 (how accommodation costs affected by debt insurance payment in relation to mortgage security)
+
+**accommodation income** is defined in clause 7 of [Part 7](#DLM6784877) of Schedule 4 for the purposes of that Part
 
 **action or inaction on MSD’s part**, in [section 318](#DLM6783790), includes the meaning given to it by section 318(3)
 
@@ -12877,7 +13390,11 @@ In this Act, unless the context otherwise requires,—
 
 **addiction treatment** is defined in [section 250(2)](#DLM6783653) for the purposes of section 250(1)
 
+**additional resident** has the same meaning as in [section 2(1)](../1992/76-housing-restructuring-act-1992.md#DLM269435) of the Public and Community Housing Management Act 1992
+
 **advantage** is defined in [section 290(3)](#DLM6783747) for the purposes of section 290
+
+**agency** is defined in [clause 8(3)](#DLM6784823) of Schedule 3 for the purposes of clause 8 of Schedule 3
 
 **allowable costs** is defined in [section 98](#DLM6783293) for the purposes of [subpart 16](#DLM6783288) of Part 2 and [section 428(2)(c)](#DLM6783998)
 
@@ -12919,7 +13436,7 @@ In this Act, unless the context otherwise requires,—
 
 **assessable estate** is defined in [section 90(2)](#DLM6783287) for the purposes of [subpart 15](#DLM6783286) of Part 2 (funeral grants)
 
-**automated electronic system** is defined in [section 304A](#LMS867384) for the purposes of that section
+**automated electronic system** is defined in [section 304A](#LMS867384) for the purposes of that section and [section 310E(1)(b)(i)](#LMS1577270)
 
 **bank account** is defined in [section 111(2)](#DLM6783333) for the purposes of section 111(1)
 
@@ -12980,6 +13497,10 @@ In this Act, unless the context otherwise requires,—
 - (b) is defined in [section 229](#DLM6783601) for the purposes of [sections 225 to 229](#DLM6783595); and
 - (c) is defined in [section 310(3)](#DLM6783779) for the purposes of section 310; and
 - (d) is defined in [clause 13(6)](#DLM6784923) of Schedule 6 for the purposes of clause 13 of Schedule 6
+
+**boarder** is defined in [section 65AAA](#LMS1576889) for the purposes of [subpart 10](#DLM6783241) of Part 2 and [Part 7](#DLM6784877) of Schedule 4 (accommodation supplement)
+
+**boarding house** is defined in [section 65AAA](#LMS1576889) for the purposes of [subpart 10](#DLM6783241) of Part 2 and [Part 7](#DLM6784877) of Schedule 4 (accommodation supplement)
 
 **capacity for work** means, in relation to a person, the person’s capacity to engage in employment, as determined having regard to any health condition, injury, or disability the person may have
 
@@ -13051,6 +13572,8 @@ In this Act, unless the context otherwise requires,—
 
 **contracted service provider** has the same meaning as in [section 373(1)](#DLM6783883)
 
+**contributions** is defined in [section 65AAA](#LMS1576889) for the purposes of [subpart 10](#DLM6783241) of Part 2 and [Part 7](#DLM6784877) of Schedule 4 (accommodation supplement)
+
 **controlled drug**—
 
 - (a) is defined in [section 152](#DLM6783394) for the purposes of [sections 147 to 152](#DLM6783388); and
@@ -13115,7 +13638,7 @@ In this Act, unless the context otherwise requires,—
 
 **disability** is defined in [section 84](#DLM6783278) for the purposes of [subpart 14](#DLM6783277) of Part 2
 
-**disruption**, to an automated electronic system, is defined in [section 304A](#LMS867384) for the purposes of that section
+**disruption**, to an automated electronic system, is defined in [section 304A](#LMS867384) for the purposes of that section and [section 310E(1)(b)(i)](#LMS1577270)
 
 **document** means any of the following:
 
@@ -13278,6 +13801,8 @@ In this Act, unless the context otherwise requires,—
 - (a) means a hospital care institution as defined in [section 58(4)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001; but
 - (b) in [sections 206](#DLM6783545) and [207](#DLM6783547), means a hospital operated by Health New Zealand within the meaning of [section 4](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Pae Ora (Healthy Futures) Act 2022
 
+**housing assistance** is defined in [section 108A(6)](#LMS1576990) for the purposes of section 108A
+
 **in a relationship**, for a person, means that the person is—
 
 - (a) married; or
@@ -13307,6 +13832,8 @@ In this Act, unless the context otherwise requires,—
 - (b) maintaining the person or a member of the person’s family; or
 - (c) purchasing, for the person, or for a member of the person’s family, goods or services of a kind that are commonly paid for from income; or
 - (d) enabling the person to make payments that the person is liable to make and that are commonly made from income
+
+**income-related rent** has the same meaning as in [section 2(1)](../1992/76-housing-restructuring-act-1992.md#DLM269435) of the Public and Community Housing Management Act 1992
 
 **income tax** means income tax under the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300)
 
@@ -13343,6 +13870,10 @@ In this Act, unless the context otherwise requires,—
 
 **jobseeker profile** is defined in [section 183A(4)](#LMS1444236) for the purposes of [sections 183A to 183D](#LMS1444236)
 
+**Kāinga Ora–Homes and Communities** means Kāinga Ora–Homes and Communities established by the [Kāinga Ora–Homes and Communities Act 2019](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS169171)
+
+**Kāinga Ora housing** is defined in [clause 8(3)](#DLM6784823) of Schedule 3 for the purposes of clause 8 of Schedule 3
+
 **lawyer** is defined in clause 4(7) of Schedule 6 for the purposes of [clauses 4](#DLM6784905) and [9](#DLM6784917) of Schedule 6
 
 **liable parent** has the same meaning as in [section 2(1)](../1991/142-child-support-act-1991.md#DLM253157) of the Child Support Act 1991
@@ -13363,7 +13894,11 @@ In this Act, unless the context otherwise requires,—
 
 **maintenance debt** is defined in [clause 49](#DLM6784351) of Schedule 1 for the purposes of that clause
 
+**mandatory review deadline** is defined in [section 310E(2)](#LMS1577270)
+
 **Maori** is defined in [section 438(2)(f)(i)](#DLM6784010) for the purposes of section 438(2)(f)
+
+**market rent** is defined in [clause 8(3)](#DLM6784823) of Schedule 3 for the purposes of clause 8 of Schedule 3
 
 **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
 
@@ -13517,11 +14052,12 @@ In this Act, unless the context otherwise requires,—
 
 **preferred supply contract** is defined in section 368(6) for the purposes of [sections 368](#DLM6783876) and [370](#DLM6783879)
 
-**premises** is defined in section 66(3) for the purposes of [sections 66](#DLM6783244) and [68](#DLM6783259)
-
 **prescribed** means prescribed by or under an enactment (for example, prescribed by applicable regulations made under this Act)
 
-**prescribed circumstances** is defined in [section 334(5)](#DLM6783816) for the purposes of section 334
+**prescribed circumstances** is defined in—
+
+- (a) [section 310E(2)](#LMS1577270) for the purposes of section 310E(1)(b)(ii):
+- (b) [section 334(5)](#DLM6783816) for the purposes of section 334
 
 **prescribed health practitioner**, for a provision, means a health practitioner—
 
@@ -13569,7 +14105,7 @@ In this Act, unless the context otherwise requires,—
 
 **record** is defined in [clause 4(4)](#DLM6784905) of Schedule 6 for the purposes of clause 4(3) of Schedule 6
 
-**registered community housing provider** is defined in [section 66](#DLM6783244) for the purposes of that section
+**registered community housing provider** has the same meaning as in [section 2(1)](../1992/76-housing-restructuring-act-1992.md#DLM269435) of the Public and Community Housing Management Act 1992
 
 **registered school** is defined in regulations made under [section 430](#DLM6784001) for the purposes of [sections 131 to 134](#DLM6783366) (*see also* [section 137](#DLM6783374))
 
@@ -13630,14 +14166,14 @@ In this Act, unless the context otherwise requires,—
 
 **service costs**—
 
-- (a) is defined in [section 65](#DLM6783242)for the purposes of [subpart 10](#DLM6783241) of Part 2 and [Part 7](#DLM6784877) of Schedule 4 (accommodation supplement); and
+- (a) is defined in [section 65AAA](#LMS1576889) for the purposes of [subpart 10](#DLM6783241) of Part 2 and [Part 7](#DLM6784877) of Schedule 4 (accommodation supplement); and
 - (b) is defined in [section 162](#DLM6783420) (obligations of young person granted youth support payment) for the purposes of that section
 
 **sheltered employment** includes employment in a sheltered workshop within the meaning of the Disabled Persons Employment Promotion Act 1960
 
 **single** means not in a relationship (as that expression is defined in this schedule)
 
-**social housing** is defined in [section 66](#DLM6783244) for the purposes of that section
+**social housing** has the same meaning as in [section 2(1)](../1992/76-housing-restructuring-act-1992.md#DLM269435) of the Public and Community Housing Management Act 1992
 
 **social security debt** is defined in [section 382](#DLM6783897) for the purposes of [subpart 7](#DLM6783892) of Part 6
 
@@ -13667,6 +14203,7 @@ In this Act, unless the context otherwise requires,—
 
 - (a) is defined in [section 198(3)](#DLM6783521) for the purposes of section 198; and
 - (aa) is defined in [section 207(4)](#DLM6783547) for the purposes of section 207; and
+- (ab) is defined in [section 310A](#LMS1577258) for the purposes of [subpart 3A](#LMS1577256) of Part 6; and
 - (b) is defined in [section 331](#DLM6783809) for the purposes of [sections 331 to 336](#DLM6783809)
 
 **specified lump sum payment** is defined in [section 69(5)](#DLM6783260) for the purposes of section 69
@@ -13725,7 +14262,10 @@ In this Act, unless the context otherwise requires,—
 - (a) is the principal temporary caregiver of the child; and
 - (b) is entitled to and receiving an orphan’s benefit or an unsupported child’s benefit for the child (including under [section 329(b)](#DLM6783806))
 
-**tenant** is defined in section 66(3) for the purposes of [sections 66](#DLM6783244) and [68](#DLM6783259)
+**tenant**—
+
+- (a) is defined in [section 68(2)](#DLM6783259) for the purposes of section 68; and
+- (b) is defined in [clause 8(3)](#DLM6784823) of Schedule 3 for the purposes of clause 8 of Schedule 3
 
 **third failure**—
 
@@ -13747,6 +14287,8 @@ In this Act, unless the context otherwise requires,—
 **violence** is defined in [section 193(2)](#DLM6783510) for the purposes of section 193(1)(c)
 
 **weekly loss of earnings compensation** is defined in [section 198(3)](#DLM6783521) for the purposes of section 198
+
+**weekly qualifying accommodation costs** is defined in clause 7 of [Part 7](#DLM6784877) of Schedule 4 for the purposes of that Part
 
 **WFF tax credit** has, in [sections 341(3)(b)](#DLM6783826) and [344(3)(c)](#DLM6783831), the same meaning as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
@@ -13848,8 +14390,15 @@ The person’s obligation under [section 147(1)](#DLM6783388) to undertake and p
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 **accommodation costs**: amended, on 2 March 2026, by [section 13(1)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443018) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
+- Schedule 2 **accommodation income**: inserted, on 2 March 2026, by [section 13(2)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443018) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
+- Schedule 2 **additional resident**: inserted, on 2 March 2026, by [section 13(2)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443018) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
+- Schedule 2 **agency**: inserted, on 2 March 2026, by [section 13(2)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443018) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
 - Schedule 2 **automated electronic system**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Schedule 2 **automated electronic system**: amended, on 2 March 2026, by [section 8(1)](../2025/30-social-security-mandatory-reviews-amendment-act-2025.md#LMS1441615) of the Social Security (Mandatory Reviews) Amendment Act 2025 (2025 No 30).
 - Schedule 2 **average ordinary time weekly earnings**: repealed, on 22 February 2024, by [section 7(1)](../2024/3-social-security-benefits-adjustment-and-income-tax-minimum-family-tax-credit.md#LMS937104) of the Social Security (Benefits Adjustment) and Income Tax (Minimum Family Tax Credit) Amendment Act 2024 (2024 No 3).
+- Schedule 2 **boarder**: inserted, on 2 March 2026, by [section 13(2)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443018) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
+- Schedule 2 **boarding house**: inserted, on 2 March 2026, by [section 13(2)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443018) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
 - Schedule 2 **child support**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 2 **child support debt recovery by reduced further payments of child support**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 2 **child support deduction**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
@@ -13858,12 +14407,14 @@ The person’s obligation under [section 147(1)](#DLM6783388) to undertake and p
 - Schedule 2 **Commissioner of Inland Revenue**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 2 **community spouse or partner**: inserted, on 26 November 2022, by [section 8](../2022/65-social-security-accommodation-supplement-amendment-act-2022.md#LMS787972) of the Social Security (Accommodation Supplement) Amendment Act 2022 (2022 No 65).
 - Schedule 2 **community work experience**: inserted, on 26 May 2025, by [section 63(1)](../2025/25-social-security-amendment-act-2025.md#LMS1014414) of the Social Security Amendment Act 2025 (2025 No 25).
+- Schedule 2 **contributions**: inserted, on 2 March 2026, by [section 13(2)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443018) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
 - Schedule 2 **COVID-19 income relief payment**: repealed, on 11 February 2021, by [clause 80(2)](#LMS353711) of Schedule 1.
 - Schedule 2 **COVID-19 Income Relief Payment Programme**: repealed, on 11 February 2021, by [clause 80(2)](#LMS353711) of Schedule 1.
 - Schedule 2 **debtor’s payer** paragraph (c): replaced, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Schedule 2 **deemed receipt**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 2 **default amount of main benefit payable**: inserted, on 26 May 2025, by [section 63(1)](../2025/25-social-security-amendment-act-2025.md#LMS1014414) of the Social Security Amendment Act 2025 (2025 No 25).
 - Schedule 2 **disruption**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Schedule 2 **disruption**: amended, on 2 March 2026, by [section 8(2)](../2025/30-social-security-mandatory-reviews-amendment-act-2025.md#LMS1441615) of the Social Security (Mandatory Reviews) Amendment Act 2025 (2025 No 30).
 - Schedule 2 **drug-testing obligation**: amended, on 20 October 2025, by [section 63(3)](../2025/25-social-security-amendment-act-2025.md#LMS1014414) of the Social Security Amendment Act 2025 (2025 No 25).
 - Schedule 2 **drug-testing obligation**: amended, on 26 May 2025, by [section 63(2)(a)](../2025/25-social-security-amendment-act-2025.md#LMS1014414) of the Social Security Amendment Act 2025 (2025 No 25).
 - Schedule 2 **drug-testing obligation**: amended, on 26 May 2025, by [section 63(2)(b)](../2025/25-social-security-amendment-act-2025.md#LMS1014414) of the Social Security Amendment Act 2025 (2025 No 25).
@@ -13873,7 +14424,9 @@ The person’s obligation under [section 147(1)](#DLM6783388) to undertake and p
 - Schedule 2 **full-time student** paragraph (a)(ii): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Schedule 2 **general provisions child support payment**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 2 **hospital** paragraph (b): replaced, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Schedule 2 **housing assistance**: inserted, on 2 March 2026, by [section 13(2)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443018) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
 - Schedule 2 **incentive payment**: amended, on 22 February 2024, by [section 7(2)](../2024/3-social-security-benefits-adjustment-and-income-tax-minimum-family-tax-credit.md#LMS937104) of the Social Security (Benefits Adjustment) and Income Tax (Minimum Family Tax Credit) Amendment Act 2024 (2024 No 3).
+- Schedule 2 **income-related rent**: inserted, on 2 March 2026, by [section 13(2)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443018) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
 - Schedule 2 **Income Test 1** paragraph (a): amended, on 1 April 2021, by [clause 3(1)(a)](../../../secondary-legislation/pco-drafted/2021/16-social-security-definitions-of-income-test-1-income-test-2-income-test-3-and.md#LMS453385) of the Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2021 (LI 2021/16).
 - Schedule 2 **Income Test 1** paragraph (a): amended, on 1 April 2021, by [clause 3(1)(b)](../../../secondary-legislation/pco-drafted/2021/16-social-security-definitions-of-income-test-1-income-test-2-income-test-3-and.md#LMS453385) of the Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2021 (LI 2021/16).
 - Schedule 2 **Income Test 1** paragraph (b): amended, on 1 April 2021, by [clause 3(2)](../../../secondary-legislation/pco-drafted/2021/16-social-security-definitions-of-income-test-1-income-test-2-income-test-3-and.md#LMS453385) of the Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2021 (LI 2021/16).
@@ -13889,8 +14442,12 @@ The person’s obligation under [section 147(1)](#DLM6783388) to undertake and p
 - Schedule 2 **information share child support payment**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 2 **job-search activity**: replaced, on 20 October 2025, by [section 63(4)](../2025/25-social-security-amendment-act-2025.md#LMS1014414) of the Social Security Amendment Act 2025 (2025 No 25).
 - Schedule 2 **jobseeker profile**: inserted, on 26 May 2025, by [section 63(1)](../2025/25-social-security-amendment-act-2025.md#LMS1014414) of the Social Security Amendment Act 2025 (2025 No 25).
+- Schedule 2 **Kāinga Ora–Homes and Communities**: inserted, on 2 March 2026, by [section 13(2)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443018) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
+- Schedule 2 **Kāinga Ora housing**: inserted, on 2 March 2026, by [section 13(2)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443018) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
 - Schedule 2 **liable parent**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 2 **main benefit under this Act** or **main benefit**: replaced, on 30 March 2021, by [section 142](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352696) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Schedule 2 **mandatory review deadline**: inserted, on 2 March 2026, by [section 8(3)](../2025/30-social-security-mandatory-reviews-amendment-act-2025.md#LMS1441615) of the Social Security (Mandatory Reviews) Amendment Act 2025 (2025 No 30).
+- Schedule 2 **market rent**: inserted, on 2 March 2026, by [section 13(2)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443018) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
 - Schedule 2 **mixed child support payment**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 2 **money management**: inserted, on 26 May 2025, by [section 63(1)](../2025/25-social-security-amendment-act-2025.md#LMS1014414) of the Social Security Amendment Act 2025 (2025 No 25).
 - Schedule 2 **money management manner of payment**: repealed, on 26 May 2025, by [section 63(7)](../2025/25-social-security-amendment-act-2025.md#LMS1014414) of the Social Security Amendment Act 2025 (2025 No 25).
@@ -13898,24 +14455,31 @@ The person’s obligation under [section 147(1)](#DLM6783388) to undertake and p
 - Schedule 2 **NCEA level 2**: amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Schedule 2 **non-financial sanction**: replaced, on 20 October 2025, by [section 63(5)](../2025/25-social-security-amendment-act-2025.md#LMS1014414) of the Social Security Amendment Act 2025 (2025 No 25).
 - Schedule 2 **offset child support payment**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
-- Schedule 2 **prescribed circumstances**: replaced, on 1 July 2025, by [section 63(8)](../2025/25-social-security-amendment-act-2025.md#LMS1014414) of the Social Security Amendment Act 2025 (2025 No 25).
+- Schedule 2 **premises**: repealed, on 2 March 2026, by [section 13(3)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443018) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
+- Schedule 2 **prescribed circumstances**: replaced, on 2 March 2026, by [section 8(4)](../2025/30-social-security-mandatory-reviews-amendment-act-2025.md#LMS1441615) of the Social Security (Mandatory Reviews) Amendment Act 2025 (2025 No 30).
 - Schedule 2 **principal temporary caregiver**: inserted, on 1 July 2021, by [section 6](../2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md#LMS475448) of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
 - Schedule 2 **receiving carer**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Schedule 2 **registered community housing provider**: replaced, on 2 March 2026, by [section 13(4)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443018) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
 - Schedule 2 **residential care services** paragraph (g): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Schedule 2 **responsible department** paragraph (b): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Schedule 2 **report job search**: inserted, on 20 October 2025, by [section 63(6)](../2025/25-social-security-amendment-act-2025.md#LMS1014414) of the Social Security Amendment Act 2025 (2025 No 25).
 - Schedule 2 **section 252A notice**: inserted, on 26 May 2025, by [section 63(1)](../2025/25-social-security-amendment-act-2025.md#LMS1014414) of the Social Security Amendment Act 2025 (2025 No 25).
+- Schedule 2 **service costs** paragraph (a): amended, on 2 March 2026, by [section 13(5)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443018) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
+- Schedule 2 **social housing**: replaced, on 2 March 2026, by [section 13(6)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443018) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
 - Schedule 2 **specified abatement exemptions**: inserted, on 26 November 2022, by [section 8](../2022/65-social-security-accommodation-supplement-amendment-act-2022.md#LMS787972) of the Social Security (Accommodation Supplement) Amendment Act 2022 (2022 No 65).
 - Schedule 2 **specified approved information sharing agreement**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 2 **specified benefit** paragraph (aa): inserted, on 9 November 2020, by [section 42(2)](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242839) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+- Schedule 2 **specified benefit** paragraph (ab): inserted, on 2 March 2026, by [section 8(5)](../2025/30-social-security-mandatory-reviews-amendment-act-2025.md#LMS1441615) of the Social Security (Mandatory Reviews) Amendment Act 2025 (2025 No 30).
 - Schedule 2 **specified person**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 2 **specified provision** paragraph (b): replaced, on 1 July 2023, by [section 37(2)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 2 **specified provision** paragraph (c): inserted, on 1 July 2023, by [section 37(2)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 2 **standard tax**: repealed, on 22 February 2024, by [section 7(1)](../2024/3-social-security-benefits-adjustment-and-income-tax-minimum-family-tax-credit.md#LMS937104) of the Social Security (Benefits Adjustment) and Income Tax (Minimum Family Tax Credit) Amendment Act 2024 (2024 No 3).
 - Schedule 2 **student allowance**: amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Schedule 2 **temporary OB or UCB caregiver**: inserted, on 1 July 2021, by [section 6](../2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md#LMS475448) of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
+- Schedule 2 **tenant**: replaced, on 2 March 2026, by [section 13(7)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443018) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
 - Schedule 2 **UCB beneficiary**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 2 **upskilling**: inserted, on 20 October 2025, by [section 63(6)](../2025/25-social-security-amendment-act-2025.md#LMS1014414) of the Social Security Amendment Act 2025 (2025 No 25).
+- Schedule 2 **weekly qualifying accommodation costs**: inserted, on 2 March 2026, by [section 13(2)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443018) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
 - Schedule 2 **working day** paragraph (a)(i): amended, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 - Schedule 2 **youth money management manner of payment**: inserted, on 26 May 2025, by [section 63(1)](../2025/25-social-security-amendment-act-2025.md#LMS1014414) of the Social Security Amendment Act 2025 (2025 No 25).
 
@@ -14120,7 +14684,7 @@ A person’s income includes the following payments made to the person:
 
 #### 8 Income excludes specified benefits, payments, interests acquired, etc
 
-A person’s income excludes the following amounts or payments:
+(1) A person’s income excludes the following amounts or payments:
 
 - (a) any benefit, grant, allowance, or concession received by the person under this Act, [Part 6](../2014/56-veterans-support-act-2014.md#DLM5537987) of the Veterans’ Support Act 2014, or [Part 1](../2001/84-new-zealand-superannuation-act-2001.md#DLM113985) of the New Zealand Superannuation and Retirement Income Act 2001:
 - (b) any pension or allowance (other than weekly income compensation or weekly compensation) under the [Veterans’ Support Act 2014](../2014/56-veterans-support-act-2014.md#DLM5537772) received by any person because of the person’s own disablement:
@@ -14144,19 +14708,73 @@ A person’s income excludes the following amounts or payments:
 - (n) a child support deduction for a receiving carer who is a UCB beneficiary:
 - (na) a child support excess payment (which includes, without limitation, a mixed child support payment):
 - (o) any amount of output tax charged in respect of a supply of goods and services made by that person:
-- (p) any amount of goods and services tax payable by the Commissioner of Inland Revenue to that person.
+- (p) any amount of goods and services tax payable by the Commissioner of Inland Revenue to that person:
+- (q) if the person is an applicable person (as defined in [section 2(1)](../1992/76-housing-restructuring-act-1992.md#DLM269435) of the Public and Community Housing Management Act 1992) in relation to any social housing,—
+  - (i) 38% of the value of any goods or services provided or paid for—
+    - (A) by an additional resident; and
+    - (B) for any 1 or more of the reasons set out in paragraphs (a) to (c) of the definition of contributions in [section 2(1)](../1992/76-housing-restructuring-act-1992.md#DLM269435) of the Public and Community Housing Management Act 1992:
+  - (ii) 38% of any payment made to the person—
+    - (A) by an additional resident; and
+    - (B) for any 1 or more of the reasons set out in paragraphs (a) to (c) of the definition of contributions in [section 2(1)](../1992/76-housing-restructuring-act-1992.md#DLM269435) of the Public and Community Housing Management Act 1992:
+- (r) 38% of any amount that—
+  - (i) is received by the person from a boarder (as defined in [section 65AAA](#LMS1576889)) for board and lodgings at the premises at which the person resides; and
+  - (ii) is not derived by the person from a business carried on by the person.
+
+(2) In addition, the income of a person who has accommodation income for a period excludes the person’s accommodation income for the period to the extent that it does not exceed,—
+
+- (a) if the person resides at any social housing and is not an additional resident in relation to that housing, the market rent for that housing for the period; or
+- (b) in any other case, the amount calculated in accordance with the following formula:
+
+  a × (1 − ((b + c + d) ÷ e))
+
+  where—
+
+  *a* is the person’s accommodation costs for the period
+
+  *b* is,—<br>- (i) if the person does not use any separately identifiable part of the premises at which they reside primarily for business purposes during the period, zero; or<br>- (ii) if paragraph (i) does not apply, the sum of the areas of each separately identifiable part of the premises at which the person resides that the person uses primarily for business purposes during the period
+
+  *c* is,—<br>- (i) if, during the period, the person does not let any self-contained part of the premises at which they reside to another person or other persons who reside at those premises, zero; or<br>- (ii) if paragraph (i) does not apply, the sum of the areas of each self-contained part of the premises at which the person resides that, during the period, the person lets to another person or other persons who reside at those premises
+
+  *d* is,—<br>- (i) if, during the period, the person does not let any separately identifiable part of the premises at which they reside to another person or other persons who do not reside at those premises, zero; or<br>- (ii) if paragraph (i) does not apply, the sum of the areas of each separately identifiable part of the premises at which the person resides that, during the period, the person lets to another person or other persons who do not reside at those premises
+
+  *e* is the total area of the premises at which the person resides.
+
+(3) In this clause,—
+
+**accommodation costs** has the meaning given to it by [section 65AAA](#LMS1576889)
+
+**accommodation income** has the meaning given to it by clause 7 of [Part 7](#DLM6784877) of Schedule 4
+
+**agency** has the same meaning as in [section 2(1)](../1992/76-housing-restructuring-act-1992.md#DLM269435) of the Public and Community Housing Management Act 1992
+
+**Kāinga Ora housing** has the same meaning as in [section 2(1)](../1992/76-housing-restructuring-act-1992.md#DLM269435) of the Public and Community Housing Management Act 1992
+
+**market rent**,—
+
+- (a) for Kāinga Ora housing and for a period, means the rent notified to the agency by Kāinga Ora–Homes and Communities—
+  - (i) as being the market rent for that housing; and
+  - (ii) most recently before the agency last calculated or reviewed an income-related rent for a tenant of that housing before the start of the period:
+- (b) for housing provided by a registered community housing provider and for a period, means the rent notified to the agency by the provider—
+  - (i) as being the market rent for that housing; and
+  - (ii) most recently before the agency last calculated or reviewed an income-related rent for a tenant of that housing before the start of the period
+
+**tenant** has the same meaning as in [section 2(1)](../1992/76-housing-restructuring-act-1992.md#DLM269435) of the Public and Community Housing Management Act 1992.
 
 1964 No 136 [s 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), definition of income, paragraph (f)(i) to (xi), (xiii), (xvi), (xviii)
 
 <details><summary>Amendment history</summary>
 
 - Schedule 3 clause 8 heading: replaced, on 1 July 2023, by [section 40(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825375) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
-- Schedule 3 clause 8: amended, on 1 July 2023, by [section 40(2)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825375) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
-- Schedule 3 clause 8(a): amended, on 11 February 2021, by [clause 80(3)](#LMS353711) of Schedule 1.
-- Schedule 3 clause 8(k): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
-- Schedule 3 clause 8(m): replaced, on 1 July 2023, by [section 40(3)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825375) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
-- Schedule 3 clause 8(n): replaced, on 1 July 2023, by [section 40(3)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825375) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
-- Schedule 3 clause 8(na): inserted, on 1 July 2023, by [section 40(3)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825375) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Schedule 3 clause 8(1): amended, on 1 July 2023, by [section 40(2)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825375) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Schedule 3 clause 8(1)(a): amended, on 11 February 2021, by [clause 80(3)](#LMS353711) of Schedule 1.
+- Schedule 3 clause 8(1)(k): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Schedule 3 clause 8(1)(m): replaced, on 1 July 2023, by [section 40(3)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825375) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Schedule 3 clause 8(1)(n): replaced, on 1 July 2023, by [section 40(3)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825375) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Schedule 3 clause 8(1)(na): inserted, on 1 July 2023, by [section 40(3)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825375) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Schedule 3 clause 8(1)(q): inserted, on 2 March 2026, by [section 14(1)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443032) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
+- Schedule 3 clause 8(1)(r): inserted, on 2 March 2026, by [section 14(1)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443032) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
+- Schedule 3 clause 8(2): inserted, on 2 March 2026, by [section 14(2)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443032) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
+- Schedule 3 clause 8(3): inserted, on 2 March 2026, by [section 14(2)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443032) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
 
 </details>
 
@@ -14814,9 +15432,15 @@ For a person’s in-cycle payment or out-of-cycle payment, income charging start
 - (a) on the person’s behalf; or
 - (b) for the person’s benefit.
 
-(2) For the purposes of the definition in [section 65](#DLM6783242) of accommodation costs, the payments required to be made by that person under that mortgage security are taken to be reduced by the amount of the debt insurance payment.
+(2) For the purposes of the definition in [section 65AAA](#LMS1576889) of accommodation costs, the payments required to be made by that person under that mortgage security are taken to be reduced by the amount of the debt insurance payment.
 
 1964 No 136 [s 68A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 18(2): amended, on 2 March 2026, by [section 14(3)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443032) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
+
+</details>
 
 <a id="DLM6784845"></a>
 
@@ -15227,14 +15851,14 @@ For a person’s in-cycle payment or out-of-cycle payment, income charging start
 
 |  |  |  |
 | --- | --- | --- |
-| 1 | To a person who has 1 or more dependent children and who is in a relationship, or a sole parent with 2 or more dependent children, whose accommodation costs are rent or payments for board and lodgings | 70% of the amount by which an applicant's weekly accommodation costs exceeds 25% of the base rate, but not more than—<br>- (a) $305 a week, if the applicant resides in Area 1:<br>- (b) $220 a week, if the applicant resides in Area 2:<br>- (c) $160 a week, if the applicant resides in Area 3:<br>- (d) $120 a week, if the applicant resides in Area 4 |
-| 2 | To a person who has no dependent children and who is in a relationship, or a sole parent with 1 dependent child, whose accommodation costs are rent or payments for board and lodgings | 70% of the amount by which an applicant's weekly accommodation costs exceeds 25% of the base rate, but not more than—<br>- (a) $235 a week, if the applicant resides in Area 1:<br>- (b) $155 a week, if the applicant resides in Area 2:<br>- (c) $105 a week, if the applicant resides in Area 3:<br>- (d) $80 a week, if the applicant resides in Area 4 |
-| 3 | To any other person whose accommodation costs are rent or payments for board and lodgings | 70% of the amount by which an applicant's weekly accommodation costs exceeds 25% of the base rate, but not more than—<br>- (a) $165 a week, if the applicant resides in Area 1:<br>- (b) $105 a week, if the applicant resides in Area 2:<br>- (c) $80 a week, if the applicant resides in Area 3:<br>- (d) $70 a week, if the applicant resides in Area 4 |
-| 4 | To a person who has 1 or more dependent children and who is in a relationship, or a sole parent with 2 or more dependent children, whose accommodation costs are the sum of payments required under any mortgage security, and other payments that the chief executive is satisfied are reasonably required to be made in respect of the person's home | 70% of the amount by which an applicant's weekly accommodation costs exceeds 30% of the base rate, but not more than—<br>- (a) $305 a week, if the applicant resides in Area 1:<br>- (b) $220 a week, if the applicant resides in Area 2:<br>- (c) $160 a week, if the applicant resides in Area 3:<br>- (d) $120 a week, if the applicant resides in Area 4 |
-| 5 | To a person who has no dependent children and who is in a relationship, or a sole parent with 1 dependent child, whose accommodation costs are the sum of payments required under any mortgage security, and other payments that the chief executive is satisfied are reasonably required to be made in respect of the person's home | 70% of the amount by which an applicant's weekly accommodation costs exceeds 30% of the base rate, but not more than—<br>- (a) $235 a week, if the applicant resides in Area 1:<br>- (b) $155 a week, if the applicant resides in Area 2:<br>- (c) $105 a week, if the applicant resides in Area 3:<br>- (d) $80 a week, if the applicant resides in Area 4 |
-| 6 | To any other person whose accommodation costs are the sum of payments required under any mortgage security, and other payments that the chief executive is satisfied are reasonably required to be made in respect of the person's home | 70% of the amount by which an applicant's weekly accommodation costs exceeds 30% of the base rate, but not more than—<br>- (a) $165 a week, if the applicant resides in Area 1:<br>- (b) $105 a week, if the applicant resides in Area 2:<br>- (c) $80 a week, if the applicant resides in Area 3:<br>- (d) $70 a week, if the applicant resides in Area 4 |
+| 1 | To a person who has 1 or more dependent children and who is in a relationship, or a sole parent with 2 or more dependent children, whose accommodation costs are rent, contributions, or payments for board and lodgings | 70% of the amount by which an applicant's weekly qualifying accommodation costs exceeds 25% of the base rate, but not more than—<br>- (a) $305 a week, if the applicant resides in Area 1:<br>- (b) $220 a week, if the applicant resides in Area 2:<br>- (c) $160 a week, if the applicant resides in Area 3:<br>- (d) $120 a week, if the applicant resides in Area 4 |
+| 2 | To a person who has no dependent children and who is in a relationship, or a sole parent with 1 dependent child, whose accommodation costs are rent, contributions, or payments for board and lodgings | 70% of the amount by which an applicant's weekly qualifying accommodation costs exceeds 25% of the base rate, but not more than—<br>- (a) $235 a week, if the applicant resides in Area 1:<br>- (b) $155 a week, if the applicant resides in Area 2:<br>- (c) $105 a week, if the applicant resides in Area 3:<br>- (d) $80 a week, if the applicant resides in Area 4 |
+| 3 | To any other person whose accommodation costs are rent, contributions, or payments for board and lodgings | 70% of the amount by which an applicant's weekly qualifying accommodation costs exceeds 25% of the base rate, but not more than—<br>- (a) $165 a week, if the applicant resides in Area 1:<br>- (b) $105 a week, if the applicant resides in Area 2:<br>- (c) $80 a week, if the applicant resides in Area 3:<br>- (d) $70 a week, if the applicant resides in Area 4 |
+| 4 | To a person who has 1 or more dependent children and who is in a relationship, or a sole parent with 2 or more dependent children, whose accommodation costs are the sum of payments required under any mortgage security, and other payments that the chief executive is satisfied are reasonably required to be made in respect of the person's home | 70% of the amount by which an applicant's weekly qualifying accommodation costs exceeds 30% of the base rate, but not more than—<br>- (a) $305 a week, if the applicant resides in Area 1:<br>- (b) $220 a week, if the applicant resides in Area 2:<br>- (c) $160 a week, if the applicant resides in Area 3:<br>- (d) $120 a week, if the applicant resides in Area 4 |
+| 5 | To a person who has no dependent children and who is in a relationship, or a sole parent with 1 dependent child, whose accommodation costs are the sum of payments required under any mortgage security, and other payments that the chief executive is satisfied are reasonably required to be made in respect of the person's home | 70% of the amount by which an applicant's weekly qualifying accommodation costs exceeds 30% of the base rate, but not more than—<br>- (a) $235 a week, if the applicant resides in Area 1:<br>- (b) $155 a week, if the applicant resides in Area 2:<br>- (c) $105 a week, if the applicant resides in Area 3:<br>- (d) $80 a week, if the applicant resides in Area 4 |
+| 6 | To any other person whose accommodation costs are the sum of payments required under any mortgage security, and other payments that the chief executive is satisfied are reasonably required to be made in respect of the person's home | 70% of the amount by which an applicant's weekly qualifying accommodation costs exceeds 30% of the base rate, but not more than—<br>- (a) $165 a week, if the applicant resides in Area 1:<br>- (b) $105 a week, if the applicant resides in Area 2:<br>- (c) $80 a week, if the applicant resides in Area 3:<br>- (d) $70 a week, if the applicant resides in Area 4 |
 | 6A | The rate of accommodation supplement payable to a community spouse or partner (as defined in Schedule 2) is the rate in items 1 to 6 that would apply to them if they were single (and their other circumstances were unchanged). |  |
-| 7 | In this Part, **dependent child** (as defined in [Schedule 2](#DLM6784375)) excludes a child in respect of whom an orphan’s benefit or an unsupported child’s benefit is being paid. |  |
+| 7 | In this Part,—<br>**accommodation income**, for a person (**P**) and a period, means the sum of—<br>- (a) all rent paid to P for the period by other persons (not being additional residents or boarders) residing at the premises at which P resides in consideration of the right to occupy those premises or a non-self-contained part of those premises (excluding any service costs, any arrears, and any rent that is income from a business carried on by P); and<br>- (b) 62% of all contributions received by P for the period from additional residents residing at the premises at which P resides (excluding any arrears); and<br>- (c) 62% of the total amount of all payments for board and lodgings at those premises made to P for the period by boarders residing at those premises (excluding any arrears and any payments that are income from a business carried on by P)<br>**dependent child** (as defined in [Schedule 2](#DLM6784375)) excludes a child in respect of whom an orphan’s benefit or an unsupported child’s benefit is being paid<br>**weekly qualifying accommodation costs**, for a person, means the greater of zero and the amount calculated in accordance with the following formula:<br>a × (1 − ((b + c + d) ÷ e)) − f<br>where—<br>*a* is the person’s weekly accommodation costs<br>*b* is,—<br>- (a) if the person does not use any separately identifiable part of the premises at which they reside primarily for business purposes, zero; or<br>- (b) if paragraph (a) does not apply, the sum of the areas of each separately identifiable part of the premises at which the person resides that the person uses primarily for business purposes<br>*c* is,—<br>- (a) if the person does not let any self-contained part of the premises at which they reside to another person or other persons who reside at those premises, zero; or<br>- (b) if paragraph (a) does not apply, the sum of the areas of each self-contained part of the premises at which the person resides that the person lets to another person or other persons who reside at those premises<br>*d* is,—<br>- (a) if the person does not let any separately identifiable part of the premises at which they reside to another person or other persons who do not reside at those premises, zero; or<br>- (b) if paragraph (a) does not apply, the sum of the areas of each separately identifiable part of the premises at which the person resides that the person lets to another person or other persons who do not reside at those premises<br>*e* is the total area of the premises at which the person resides<br>*f* is the person’s weekly accommodation income. |  |
 | 8 | For the purposes of [subpart 10](#DLM6783241) of Part 2 and of this Part of this schedule,— |  |
 |  | **Area 1** means the following parts of New Zealand (as on 26 June 2017 defined by the Government Statistician): |  |
 |  | Arrowtown urban area |  |
@@ -15408,7 +16032,17 @@ For a person’s in-cycle payment or out-of-cycle payment, income charging start
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4 Part 7 clause 1: amended, on 2 March 2026, by [section 15(1)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443042) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
+- Schedule 4 Part 7 clause 1: amended, on 2 March 2026, by [section 15(2)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443042) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
+- Schedule 4 Part 7 clause 2: amended, on 2 March 2026, by [section 15(1)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443042) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
+- Schedule 4 Part 7 clause 2: amended, on 2 March 2026, by [section 15(2)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443042) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
+- Schedule 4 Part 7 clause 3: amended, on 2 March 2026, by [section 15(1)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443042) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
+- Schedule 4 Part 7 clause 3: amended, on 2 March 2026, by [section 15(2)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443042) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
+- Schedule 4 Part 7 clause 4: amended, on 2 March 2026, by [section 15(2)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443042) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
+- Schedule 4 Part 7 clause 5: amended, on 2 March 2026, by [section 15(2)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443042) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
+- Schedule 4 Part 7 clause 6: amended, on 2 March 2026, by [section 15(2)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443042) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
 - Schedule 4 Part 7 clause 6A: inserted, on 26 November 2022, by [section 9](../2022/65-social-security-accommodation-supplement-amendment-act-2022.md#LMS787974) of the Social Security (Accommodation Supplement) Amendment Act 2022 (2022 No 65).
+- Schedule 4 Part 7 clause 7: replaced, on 2 March 2026, by [section 15(3)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443042) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
 
 </details>
 
@@ -19020,6 +19654,10 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Social Security (Mandatory Reviews) Amendment Act 2025](../2025/30-social-security-mandatory-reviews-amendment-act-2025.md#LMS1441570) (2025 No 30)
+
+Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27): [Part 1](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443048)
 
 Social Security Amendment Act 2025 (2025 No 25): [Part 1](../2025/25-social-security-amendment-act-2025.md#LMS1014415)
 
