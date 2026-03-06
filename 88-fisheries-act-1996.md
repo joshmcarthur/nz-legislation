@@ -9,9 +9,9 @@ assent: "1996-08-13"
 
 # Fisheries Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2025-09-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2026-03-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 September 2025
+**Version as at:** 6 March 2026
 
 **Assent:** 13 August 1996
 
@@ -3027,12 +3027,13 @@ The criteria for an overseas investment in fishing quota are all of the followin
 
 - (a) the investor test is met:
 - (b) the overseas investment will, or is likely to, benefit New Zealand (or any part of it or group of New Zealanders) to the extent required by [section 16A(1A)](../2005/82-overseas-investment-act-2005.md#LMS110592) of the Overseas Investment Act 2005, as determined by the relevant Ministers under [section 57H](#DLM396316):
-- (c) if the overseas investment in fishing quota is a transaction of national interest, the Minister has not declined consent to the transaction (*see* [section 20C](../2005/82-overseas-investment-act-2005.md#LMS357521) of the Overseas Investment Act 2005):
+- (c) if the overseas investment in fishing quota is a transaction of national interest, the national interest test is met under [section 19(b) or (c)](../2005/82-overseas-investment-act-2005.md#LMS1579094) of the Overseas Investment Act 2005:
 - (d) the interest in fishing quota is capable of being registered in the Quota Register or the Annual Catch Entitlement Register.
 
 <details><summary>Amendment history</summary>
 
 - Section 57G: replaced, on 24 November 2021, by [section 38](../2021/17-overseas-investment-amendment-act-2021.md#LMS342750) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+- Section 57G(c): replaced, on 6 March 2026, by [section 41](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449619) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
 
 </details>
 
@@ -21245,6 +21246,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81): [section 41](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449619)
 
 Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18): [Part 1](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819724)
 
