@@ -10,9 +10,9 @@ gazetted: "2005-08-04"
 
 # Overseas Investment Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/220/en/2025-08-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/220/en/2026-03-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 August 2025
+**Version as at:** 6 March 2026
 
 Silvia Cartwright, Governor-General
 
@@ -257,6 +257,23 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 <details><summary>Amendment history</summary>
 
 - Regulation 3E: replaced, on 7 June 2021, by [regulation 6](../2021/116-overseas-investment-commencement-of-permanent-call-in-regime-amendment.md#LMS495282) of the Overseas Investment (Commencement of Permanent Call-in Regime) Amendment Regulations 2021 (LI 2021/116).
+
+</details>
+
+<a id="LMS1578450"></a>
+
+#### 3F Qualifying investor visas
+
+(1) This regulation is made for the purposes of [sections 16(1)(b)(iii)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358027) (criteria for consent for overseas investments in sensitive land) and [19E](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS1579113) (when qualifying investor visa may be relied on under national interest test) of the Act.
+
+(2) The following residence class visas granted under the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300) are **qualifying investor visas**:
+
+- (a) a visa granted under the Active Investor Plus visa category (as described in the immigration instructions certified under [section 22](../../../act/public/2009/51-immigration-act-2009.md#DLM1440613) of that Act):
+- (b) a visa granted either as an Investor 1 category visa or an Investor 2 category visa (as described in those instructions that were current until 28 July 2022).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3F: inserted, on 6 March 2026, by [regulation 4](../2026/3-overseas-investment-amendment-regulations-2026.md#LMS1568847) of the Overseas Investment Amendment Regulations 2026 (SL 2026/3).
 
 </details>
 
@@ -891,7 +908,7 @@ For the purposes of [clause 7(2)(a)](../../../act/public/2005/82-overseas-invest
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 22 October 2018, by [regulation 6](../2018/154-overseas-investment-amendment-regulations-2018.md#LMS77006) of the Overseas Investment Amendment Regulations 2018 (LI 2018/154).
+- Heading: revoked, on 6 March 2026, by [regulation 5](../2026/3-overseas-investment-amendment-regulations-2026.md#LMS1568848) of the Overseas Investment Amendment Regulations 2026 (SL 2026/3).
 
 </details>
 
@@ -899,80 +916,13 @@ For the purposes of [clause 7(2)(a)](../../../act/public/2005/82-overseas-invest
 
 #### 29 Special test may be applied and requirements to be met
 
-**Special test may be applied**
-
-(1) For the purposes of [section 16A(4)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS110592) of the Act, the benefit to New Zealand test is also met if the relevant Ministers are satisfied of the matters listed in section 16A(4)(a) to (g).
-
-**Requirements for purposes of section 16A(4)(d) of Act**
-
-(2) For the purposes of [section 16A(4)(d)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS110592) of the Act, the requirements that must be met after the overseas investment is given effect to are as follows:
-
-- (a) any existing arrangement in respect of the relevant land, or any part of the relevant land, that is for 1 or more specified purposes will be implemented and maintained, or will continue to be implemented and maintained:
-- (b) anything that any existing conditions of a consent require to be done, or prohibit from being done, in respect of the relevant land, or any part of the relevant land, for 1 or more specified purposes will be done or not be done, or will continue to be done or not to be done:
-- (c) logs will be supplied, or will continue to be supplied, as required by any existing supply obligation (so long as the obligation remains in place).
-
-(3) Subclause (2)(a) does not apply to an arrangement to the extent that the arrangement will (in any event) have to be implemented and maintained, or continued to be implemented and maintained, after the overseas investment is given effect to because of—
-
-- (a) a requirement imposed by or under an enactment, other than the Act or these regulations:
-- (b) an interest in the relevant land, or any part of the relevant land, that is recorded in the register under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or the [Land Transfer Act 2017](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731002) and that benefits or burdens the relevant land or the part of it.
-
-(4) Subclause (2)(b)—
-
-- (a) does not limit subclause (2)(a):
-- (b) applies in relation to a consent even if, because of the overseas investment or otherwise, the consent holder will cease to own or control (directly or indirectly) any interest in the relevant land or any part of the relevant land.
-
-(5) In subclause (2) (and this subclause),—
-
-**arrangement**—
-
-- (a) means an agreement or other arrangement or understanding, whether or not legally binding; and
-- (b) includes (without limitation) a commitment that—
-  - (i) is given by a person to an organisation whose functions are or include the setting of standards or other requirements for 1 or more specified purposes; and
-  - (ii) is a commitment to comply with a standard or other requirement set by the organisation for 1 or more specified purposes; but
-- (c) does not include an agreement or other arrangement or understanding, or a commitment, that is exclusively oral
-
-**existing**, in relation to an arrangement, the conditions of a consent, or a supply obligation, means the arrangement, conditions, or supply obligation is or are in place—
-
-- (a) immediately before the overseas investment transaction is entered into; or
-- (b) if the application for consent for the overseas investment transaction is made before the overseas investment transaction is entered into, immediately before the application is made
-
-**specified purpose** means any of the following:
-
-- (a) protecting areas of indigenous vegetation or habitats of indigenous fauna:
-- (b) protecting areas of habitats of trout, salmon, wildlife protected under [section 3](../../../act/public/1953/31-wildlife-act-1953.md#DLM277090) of the Wildlife Act 1953, or game as defined in [section 2(1)](../../../act/public/1953/31-wildlife-act-1953.md#DLM276819) of that Act:
-- (c) protecting any historic place or historic area that is entered on the New Zealand Heritage List/Rārangi Kōrero under the [Heritage New Zealand Pouhere Taonga Act 2014](../../../act/public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005402):
-- (d) protecting any wāhi tapu or wāhi tapu area that—
-  - (i) is entered on the New Zealand Heritage List/Rārangi Kōrero under the [Heritage New Zealand Pouhere Taonga Act 2014](../../../act/public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005402); or
-  - (ii) is identified in the terms of any lease or forestry right, if the lease or forestry right is, in relation to the overseas investment, the interest in land, or one of the interests in land, described in [section 12(a)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358017) of the Act:
-- (e) protecting any land that is set apart as Māori reservation and that is wāhi tapu under [section 338](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292881) of Te Ture Whenua Maori Act 1993:
-- (f) providing access to land for members of the public or any section of the public
-
-**supply obligation** means a contractual obligation under which logs from trees harvested on the relevant land must be supplied to a person who intends to have the logs processed in New Zealand.
-
-(6) In paragraphs (c) and (d) of the definition of specified purpose in subclause (5), terms defined in [section 6](../../../act/public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005423) of the Heritage New Zealand Pouhere Taonga Act 2014 have the meanings given in that section.
-
-(7) For the purposes of the definition of existing in subclause (5), when deciding when the overseas investment transaction is entered into,—
-
-- (a) entering into a contract or an arrangement is a transaction that must be treated as being entered into when the contract or arrangement is actually entered into even if it is subject to a condition precedent:
-- (b) [clause 1(5)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS111964) of Schedule 1AA of the Act applies with any necessary modifications.
-
-(8) Paragraph (b) of the definition of existing in subclause (5) does not apply where a standing consent under [clause 3](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS111258) of Schedule 4 of the Act is being relied on for the overseas investment.
-
-(9) *\[Revoked\]*
-
-(10) *\[Revoked\]*
-
-(11) *\[Revoked\]*
-
 <details><summary>Amendment history</summary>
 
-- Regulation 29: inserted, on 22 October 2018, by [regulation 6](../2018/154-overseas-investment-amendment-regulations-2018.md#LMS77006) of the Overseas Investment Amendment Regulations 2018 (LI 2018/154).
-- Regulation 29(9) heading: revoked, on 24 November 2021, by [regulation 6](../2021/330-overseas-investment-fresh-or-seawater-areas-and-time-frames-amendment.md#LMS572196) of the Overseas Investment (Fresh or Seawater Areas and Time Frames) Amendment Regulations 2021 (LI 2021/330).
-- Regulation 29(9): revoked, on 24 November 2021, by [regulation 6](../2021/330-overseas-investment-fresh-or-seawater-areas-and-time-frames-amendment.md#LMS572196) of the Overseas Investment (Fresh or Seawater Areas and Time Frames) Amendment Regulations 2021 (LI 2021/330).
-- Regulation 29(10): revoked, on 24 November 2021, by [regulation 6](../2021/330-overseas-investment-fresh-or-seawater-areas-and-time-frames-amendment.md#LMS572196) of the Overseas Investment (Fresh or Seawater Areas and Time Frames) Amendment Regulations 2021 (LI 2021/330).
-- Regulation 29(11): revoked, on 24 November 2021, by [regulation 6](../2021/330-overseas-investment-fresh-or-seawater-areas-and-time-frames-amendment.md#LMS572196) of the Overseas Investment (Fresh or Seawater Areas and Time Frames) Amendment Regulations 2021 (LI 2021/330).
+- Regulation 29: revoked, on 6 March 2026, by [regulation 5](../2026/3-overseas-investment-amendment-regulations-2026.md#LMS1568848) of the Overseas Investment Amendment Regulations 2026 (SL 2026/3).
 
 </details>
+
+*\[Revoked\]*
 
 ### Matters relating to sensitive land that is residential land
 
@@ -1156,22 +1106,26 @@ For the purposes of [section 52](../../../act/public/2005/82-overseas-investment
 
 <a id="DLM341942"></a>
 
-#### 36 Administrative penalty for retrospective consent
+#### 36 Administrative penalty for retrospective consent or retrospective exemption
 
-(1) For the purposes of [section 53](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358073) of the Act, the administrative penalty that the regulator may require an applicant for a retrospective consent to pay is an amount calculated in accordance with the following table:
+(1) For the purposes of [section 53](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358073) of the Act, the administrative penalty that the regulator may require an applicant for a retrospective consent or retrospective exemption to pay is an amount calculated in accordance with the following table:
 
-| **Consideration provided for overseas investment** | **For consent for transaction on basis that only commitment to reside in New Zealand test is met** | **Administrative penalties** | **All other cases** |  |
+| **Consideration provided for overseas investment** | **For consent or exemption for transaction on basis that only commitment to reside in New Zealand test is met** | **Administrative penalties** | **All other cases** |  |
 | --- | --- | --- | --- | --- |
 | If the value of the consideration provided for the overseas investment is less than $2 million |  | $5,000 |  | $20,000 |
 | If the value of the consideration provided for the overseas investment is $2 million or more but not more than $10 million |  | $10,000 |  | $30,000 |
 | If the value of the consideration provided for the overseas investment is more than $10 million |  | $10,000 |  | $40,000 |
 
-(2) In determining whether to impose an administrative penalty under subclause (1), the regulator must consider whether requiring the applicant to pay that amount would be unduly harsh or oppressive given the nature of, and the reasons for, the retrospective consent.
+(2) In determining whether to impose an administrative penalty under subclause (1), the regulator must consider whether requiring the applicant to pay that amount would be unduly harsh or oppressive given the nature of, and the reasons for, the retrospective consent or retrospective exemption.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 36: replaced, on 22 October 2018, by [regulation 9](../2018/154-overseas-investment-amendment-regulations-2018.md#LMS77014) of the Overseas Investment Amendment Regulations 2018 (LI 2018/154).
 - Regulation 36 regulation number: replaced, on 22 October 2018, by [regulation 9](../2018/154-overseas-investment-amendment-regulations-2018.md#LMS77014) of the Overseas Investment Amendment Regulations 2018 (LI 2018/154).
+- Regulation 36 heading: amended, on 6 March 2026, by [regulation 6(1)](../2026/3-overseas-investment-amendment-regulations-2026.md#LMS1568849) of the Overseas Investment Amendment Regulations 2026 (SL 2026/3).
+- Regulation 36(1): amended, on 6 March 2026, by [regulation 6(2)](../2026/3-overseas-investment-amendment-regulations-2026.md#LMS1568849) of the Overseas Investment Amendment Regulations 2026 (SL 2026/3).
+- Regulation 36(1) table: amended, on 6 March 2026, by [regulation 6(3)](../2026/3-overseas-investment-amendment-regulations-2026.md#LMS1568849) of the Overseas Investment Amendment Regulations 2026 (SL 2026/3).
+- Regulation 36(2): amended, on 6 March 2026, by [regulation 6(4)](../2026/3-overseas-investment-amendment-regulations-2026.md#LMS1568849) of the Overseas Investment Amendment Regulations 2026 (SL 2026/3).
 
 </details>
 
@@ -1864,10 +1818,8 @@ The requirement to obtain consent under [section 10(1)(a)](../../../act/public/2
 
 (7) If subclause (11) will apply (*see* subclause (10)), the rights conferred by the new forestry right—
 
-- (a) must be sufficient to enable any relevant conditions of a consent to continue to be complied with:
-- (b) must not include any right that was not conferred by the forestry right to which the consent related, if the absence of that right from that forestry right was the basis (wholly or partly)—
-  - (i) on which the relevant Ministers, when they granted the consent, did not apply or modified a requirement under [section 16A(8)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS110592) of the Act; or
-  - (ii) if the consent is a standing consent under [clause 3](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS111258) of Schedule 4 of the Act, on which the relevant Ministers varied the conditions of the consent under clause 3(10) of that schedule in relation to a requirement set out in regulations made for the purposes of [section 16A(4)(d)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS110592) of the Act.
+- (a) must be sufficient to enable any relevant conditions of a consent to continue to be complied with.
+- (b) *\[Revoked\]*
 
 **Reapplication of exemption**
 
@@ -1913,6 +1865,7 @@ The requirement to obtain consent under [section 10(1)(a)](../../../act/public/2
 <details><summary>Amendment history</summary>
 
 - Regulation 54: inserted, on 22 October 2018, by [regulation 13](../2018/154-overseas-investment-amendment-regulations-2018.md#LMS77088) of the Overseas Investment Amendment Regulations 2018 (LI 2018/154).
+- Regulation 54(7)(b): revoked, on 6 March 2026, by [regulation 7](../2026/3-overseas-investment-amendment-regulations-2026.md#LMS1568850) of the Overseas Investment Amendment Regulations 2026 (SL 2026/3).
 
 </details>
 
@@ -3863,10 +3816,10 @@ In this Part, **type 1 investor**—
 
 - (a) means any of the following who is also a type 2 service supplier:
   - (i) a type A individual or a Hong Kong individual :
-  - (ii) a type A enterprise or a Hong Kong enterprise  if the enterprise—
+  - (ii) a type A enterprise or a Hong Kong enterprise if the enterprise—
     - (A) has substantial business activities in a type A territory or the Hong Kong area ; or
     - (B) meets the ownership and control test:
-  - (iii) a non-NZ enterprise that is acting through a type A branch or a Hong Kong branch  of the enterprise if—
+  - (iii) a non-NZ enterprise that is acting through a type A branch or a Hong Kong branch of the enterprise if—
     - (A) the branch has substantial business activities in a type A territory or the Hong Kong area ; or
     - (B) the enterprise meets the ownership and control test; but
 - (b) does not include—
@@ -3882,7 +3835,7 @@ In this Part, **type 1 investor**—
 
 (3) In subclause (2),—
 
-**commercial presence** means any type of business or professional establishment, including through the constitution, acquisition, or maintenance of an enterprise, including a representative office within the Hong Kong area  for the purpose of supplying a service
+**commercial presence** means any type of business or professional establishment, including through the constitution, acquisition, or maintenance of an enterprise, including a representative office within the Hong Kong area for the purpose of supplying a service
 
 **supply**, in relation to a service, includes the production, distribution, marketing, sale, and delivery of a service.
 
@@ -5150,42 +5103,49 @@ The fees and charges in this Part apply to applications relating to transactions
 |  | - (a) payable on making application | 0 |
 |  | - (b) payable after acceptance of application | 8,100 |
 |  | - (c) payable for monitoring compliance | 8,800 |
-| 3 | For consent for a transaction involving a land decision only, on the basis of [section 16(1)(b)(i)(B)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358027) of the Act (the increased housing test), if the investor test does not apply to the overseas investment because circumstance 2 in section 16(3)(b) of the Act applies, payable on making application | 2,040 |
+| 3 | For consent for a transaction involving a land decision only, on the basis of [section 16(1)(b)(i)(B)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358027) of the Act (the increased housing test), if the investor test does not apply to the overseas investment because circumstance 2 in [section 16(3)(b)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358027) of the Act applies, payable on making application | 2,040 |
 | 4 | For a waiver relating to a trigger event under [clause 8](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS112326) of Schedule 2 of the Act, payable on making application | 3,400 |
 | 5 | For an exemption certificate under [clause 4(2)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS111210) of Schedule 3 (dwellings in large apartment developments that are purchased off plans), payable on making application | 14,200 |
-| 6 | For consent for a transaction involving a land decision only, on the basis of 1 or more of the tests in [section 16(1)(b)(i)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358027) of the Act (the commitment to reside in New Zealand test, the increased housing test, the large rental development test, the non-residential use test, and the incidental residential use test), other than where any of items 1 or 3 of this Schedule apply,— |  |
+| 6 | For consent for a transaction involving a land decision only, on the basis of 1 or more of the tests in [section 16(1)(b)(i)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358027) of the Act (the commitment to reside in New Zealand test, the increased housing test, the large rental development test, the non-residential use test, and the incidental residential use test), other than where any of items 1, 3, or 6A of this Schedule apply,— |  |
 |  | - (a) payable on making application | 13,300 |
 |  | - (b) payable after acceptance of application | 16,800 |
 |  | - (c) payable for monitoring compliance | 4,900 |
+| 6A | For consent for a transaction involving a land decision only, on the basis of the test in [section 16(1)(b)(iii)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358027) of the Act (the national interest test in reliance on a qualifying investor visa in accordance with [section 19E](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS1579113) of the Act),— |  |
+|  | - (a) if the agreed purchase price for the relevant land (including goods and services tax, if any) is more than $5 million | 2,040 |
+|  | - (b) if the relevant overseas person plans to construct a new residential dwelling on the relevant land, if the sum of the agreed purchase price for the relevant land and the cost of construction of the new residential dwelling on the relevant land (including goods and services tax, if any) will be more than $5 million | 3,500 |
 | 7 | For a standing consent under [clause 2](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS111255) of Schedule 4 of the Act (the increased housing test, the large rental development test, the non-residential use test, or the incidental residential use test),— |  |
 |  | - (a) payable on making application | 13,300 |
 |  | - (b) payable after acceptance of application | 40,700 |
 |  | - (c) payable for monitoring compliance | 3,500 |
-|  | - (d) for each transaction of which the regulator must be notified under a condition imposed under [clause 2(3)(c)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS111255) of Schedule 4 of the Act, payable when the transaction must be notified | 16,800 |
+|  | - (d) for each notification of 1 or more transactions of which the regulator must be notified under a condition imposed under [clause 2(3)(c)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS111255) of Schedule 4 of the Act, payable when the notification is made | 16,800 |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 Part 1 item 6: amended, on 6 March 2026, by [regulation 8(1)](../2026/3-overseas-investment-amendment-regulations-2026.md#LMS1568859) of the Overseas Investment Amendment Regulations 2026 (SL 2026/3).
 - Schedule 2 Part 1 item 6: amended, on 25 February 2025, by [section 9(1)](../../../act/public/2025/4-overseas-investment-build-to-rent-and-similar-rental-developments-amendment-act.md#LMS967553) of the Overseas Investment (Build-to-rent and Similar Rental Developments) Amendment Act 2025 (2025 No 4).
 - Schedule 2 Part 1 item 6: amended, on 28 October 2021, by [regulation 10](../2021/330-overseas-investment-fresh-or-seawater-areas-and-time-frames-amendment.md#LMS572203) of the Overseas Investment (Fresh or Seawater Areas and Time Frames) Amendment Regulations 2021 (LI 2021/330).
+- Schedule 2 Part 1 item 6A: inserted, on 6 March 2026, by [regulation 8(2)](../2026/3-overseas-investment-amendment-regulations-2026.md#LMS1568859) of the Overseas Investment Amendment Regulations 2026 (SL 2026/3).
 - Schedule 2 Part 1 item 7: amended, on 25 February 2025, by [section 9(2)](../../../act/public/2025/4-overseas-investment-build-to-rent-and-similar-rental-developments-amendment-act.md#LMS967553) of the Overseas Investment (Build-to-rent and Similar Rental Developments) Amendment Act 2025 (2025 No 4).
+- Schedule 2 Part 1 item 7(d): replaced, on 6 March 2026, by [regulation 8(3)](../2026/3-overseas-investment-amendment-regulations-2026.md#LMS1568859) of the Overseas Investment Amendment Regulations 2026 (SL 2026/3).
 
 </details>
 
 <a id="LMS547117"></a>
 
-## Part 2 Applications relating to transaction in category of overseas investment in sensitive land only—forestry activities and *profits à prendre*
+## Part 2 Applications relating to transaction in category of overseas investment in sensitive land only *profits à prendre*
 
 <details><summary>Amendment history</summary>
 
 - Schedule 2 Part 2: replaced, on 13 September 2021, by [regulation 6](../2021/206-overseas-investment-fees-amendment-regulations-2021.md#LMS528052) of the Overseas Investment (Fees) Amendment Regulations 2021 (LI 2021/206).
+- Schedule 2 Part 2 heading: amended, on 6 March 2026, by [regulation 8(4)](../2026/3-overseas-investment-amendment-regulations-2026.md#LMS1568859) of the Overseas Investment Amendment Regulations 2026 (SL 2026/3).
 
 </details>
 
 The fees and charges in this Part apply to applications relating to transactions that will result in an overseas investment in sensitive land only, where 1 or more of the following applies:
 
 - (a) *\[Revoked\]*
-- (b) the special test relating to forestry activities in [section 16A(4)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS110592) of the Act applies:
-- (c) the application is for a standing consent on the basis of [clause 3](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS111258) of Schedule 4 of the Act (which relates to forestry activities):
+- (b) *\[Revoked\]*
+- (c) *\[Revoked\]*
 - (d) the [section 12](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358017) interest is 1 or more regulated *profits à prendre*.
 
 |  | **Matter for which fee or charge payable and when and how payable** | **($)** |
@@ -5195,30 +5155,28 @@ The fees and charges in this Part apply to applications relating to transactions
 |  | - (d) after acceptance of application if the application is complex | 42,700 |
 |  | - (e) after acceptance of application if the application is not complex | 17,300 |
 |  | - (f) for monitoring compliance | 3,000 |
-| 9 | For consent for a transaction involving a land decision only, on the basis of [section 16A(4)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS110592) of the Act (the special test relating to forestry activities), payable— |  |
-|  | - (a) on making application | 13,300 |
-|  | - (b) after acceptance of application | 17,500 |
-|  | - (c) for monitoring compliance | 3,000 |
-| 10 | For a standing consent under [clause 3](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS111258) of Schedule 4 of the Act (forestry activities), payable— |  |
-|  | - (a) on making application | 13,300 |
-|  | - (b) after acceptance of application | 38,500 |
-|  | - (c) for monitoring compliance | 3,000 |
-|  | - (d) for each transaction of which the regulator must be notified under a condition imposed under [clause 3(3)(c)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS111258) of Schedule 4 of the Act, payable when the transaction must be notified | 11,200 |
+| 9 | *\[Revoked\]* |  |
+| 10 | *\[Revoked\]* |  |
 
 <details><summary>Amendment history</summary>
 
 - Schedule 2 Part 2 paragraph (a): revoked, on 27 July 2023, by [regulation 10(1)](../2023/154-overseas-investment-amendment-regulations-2023.md#LMS857161) of the Overseas Investment Amendment Regulations 2023 (SL 2023/154).
+- Schedule 2 Part 2 paragraph (b): revoked, on 6 March 2026, by [regulation 8(5)](../2026/3-overseas-investment-amendment-regulations-2026.md#LMS1568859) of the Overseas Investment Amendment Regulations 2026 (SL 2026/3).
+- Schedule 2 Part 2 paragraph (c): revoked, on 6 March 2026, by [regulation 8(5)](../2026/3-overseas-investment-amendment-regulations-2026.md#LMS1568859) of the Overseas Investment Amendment Regulations 2026 (SL 2026/3).
 - Schedule 2 Part 2 item 8(b): revoked, on 27 July 2023, by [regulation 10(2)](../2023/154-overseas-investment-amendment-regulations-2023.md#LMS857161) of the Overseas Investment Amendment Regulations 2023 (SL 2023/154).
+- Schedule 2 Part 2 item 9: revoked, on 6 March 2026, by [regulation 8(6)](../2026/3-overseas-investment-amendment-regulations-2026.md#LMS1568859) of the Overseas Investment Amendment Regulations 2026 (SL 2026/3).
+- Schedule 2 Part 2 item 10: revoked, on 6 March 2026, by [regulation 8(7)](../2026/3-overseas-investment-amendment-regulations-2026.md#LMS1568859) of the Overseas Investment Amendment Regulations 2026 (SL 2026/3).
 
 </details>
 
 <a id="LMS547120"></a>
 
-## Part 3 Applications relating to transaction in category of overseas investment in sensitive land only, significant business assets only, or sensitive land and significant business assets only
+## Part 3 Certain applications relating to transaction in category of overseas investment in sensitive land only or relating to sensitive land and significant business assets only
 
 <details><summary>Amendment history</summary>
 
 - Schedule 2 Part 3: replaced, on 13 September 2021, by [regulation 6](../2021/206-overseas-investment-fees-amendment-regulations-2021.md#LMS528052) of the Overseas Investment (Fees) Amendment Regulations 2021 (LI 2021/206).
+- Schedule 2 Part 3 heading: replaced, on 6 March 2026, by [regulation 8(8)](../2026/3-overseas-investment-amendment-regulations-2026.md#LMS1568859) of the Overseas Investment Amendment Regulations 2026 (SL 2026/3).
 
 </details>
 
@@ -5255,12 +5213,12 @@ In this Part, a matter is on the basis of the **modified benefit test for farm l
 |  | - (d) after acceptance of application if the application is complex | 119,600 |
 |  | - (e) after acceptance of application if the application is not complex | 51,700 |
 |  | - (f) for monitoring compliance | 9,000 |
-| 16 | For consent for a transaction involving—<br>- (a) any other land decision on the basis of the benefit to New Zealand test (other than on the basis of [section 16A(4)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS110592) of the Act (the special test relating to forestry activities)); and<br>- (b) a business decision,—<br>payable— |  |
+| 16 | For consent for a transaction involving—<br>- (a) any other land decision on the basis of the benefit to New Zealand test; and<br>- (b) a business decision,—<br>payable— |  |
 |  | - (c) on making application | 13,300 |
 |  | - (d) after acceptance of application if the application is complex | 67,900 |
 |  | - (e) after acceptance of application if the application is not complex | 27,900 |
 |  | - (f) for monitoring compliance | 4,400 |
-| 17 | For consent for a transaction involving—<br>- (a) any other land decision that is either on the basis of [section 16A(4)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS110592) of the Act (the special test relating to forestry activities) or not on the basis of the benefit to New Zealand test; and<br>- (b) a business decision,—<br>payable— |  |
+| 17 | For consent for a transaction involving—<br>- (a) any other land decision that is not on the basis of the benefit to New Zealand test; and<br>- (b) a business decision,—<br>payable— |  |
 |  | - (c) on making application | 13,300 |
 |  | - (d) after acceptance of application | 27,900 |
 |  | - (e) for monitoring compliance | 4,400 |
@@ -5273,6 +5231,8 @@ In this Part, a matter is on the basis of the **modified benefit test for farm l
 
 - Schedule 2 Part 3 item 12: amended, on 27 July 2023, by [regulation 10(3)](../2023/154-overseas-investment-amendment-regulations-2023.md#LMS857161) of the Overseas Investment Amendment Regulations 2023 (SL 2023/154).
 - Schedule 2 Part 3 item 13: amended, on 27 July 2023, by [regulation 10(4)](../2023/154-overseas-investment-amendment-regulations-2023.md#LMS857161) of the Overseas Investment Amendment Regulations 2023 (SL 2023/154).
+- Schedule 2 Part 3 item 16: amended, on 6 March 2026, by [regulation 8(9)](../2026/3-overseas-investment-amendment-regulations-2026.md#LMS1568859) of the Overseas Investment Amendment Regulations 2026 (SL 2026/3).
+- Schedule 2 Part 3 item 17: amended, on 6 March 2026, by [regulation 8(10)](../2026/3-overseas-investment-amendment-regulations-2026.md#LMS1568859) of the Overseas Investment Amendment Regulations 2026 (SL 2026/3).
 
 </details>
 
@@ -5295,6 +5255,21 @@ The fees and charges in this Part apply to applications relating to transactions
 |  | - (b) after acceptance of application | 119,600 |
 |  | - (c) for monitoring compliance | 3,400 |
 
+<a id="LMS1579454"></a>
+
+## Part 4A Applications relating to national interest test
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 4A: inserted, on 6 March 2026, by [regulation 8(11)](../2026/3-overseas-investment-amendment-regulations-2026.md#LMS1568859) of the Overseas Investment Amendment Regulations 2026 (SL 2026/3).
+
+</details>
+
+|  | **Matter for which fee payable and when and how payable** | **($)** |
+| --- | --- | --- |
+| 19A | For an initial national interest risk assessment in the case of an application that is being considered under the national interest test under [sections 16(1)(i)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358027) and [19A](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS1579095) of the Act | 22,800 |
+| 19B | For a national interest assessment under [section 19B](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS1579096) of the Act, *see* Part 5 of the Act |  |
+
 <a id="LMS547124"></a>
 
 ## Part 5 Applications relating to transaction of national interest
@@ -5310,6 +5285,13 @@ The fee in this Part is payable in addition to any fee for consent for a transac
 |  | **Matter for which fee payable and when and how payable** | **($)** |
 | --- | --- | --- |
 | 20 | For consent for a transaction of national interest, payable—<br>- (a) if the transaction is identified as a transaction of national interest by the applicant in the application, after acceptance of application; or<br>- (b) if the Minister notifies the applicant under [section 20A(2)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS357515) or [20B(1)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS357519) of the Act,—<br>- (i) on the issue of an invoice by or on behalf of the regulator; and<br>- (ii) within the time frame specified in the invoice | 83,700 |
+| 20A | Discount to be deducted from the fee payable under Part 5 if—<br>- (a) the person has been assessed as a repeat investor under [section 29B(2)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS1579222) of the Act; and<br>- (b) the regulator relies on that assessment of risk under [section 29B(3)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS1579222) of the Act when making a subsequent decision under [section 19B(1)(c)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS1579096) about investor risk factors; and<br>- (c) the regulator is satisfied that there has been no substantive change to the individual or individuals with ownership or control of the relevant overseas person since that assessment of risk was made | 12,500 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 5 item 20A: inserted, on 6 March 2026, by [regulation 8(12)](../2026/3-overseas-investment-amendment-regulations-2026.md#LMS1568859) of the Overseas Investment Amendment Regulations 2026 (SL 2026/3).
+
+</details>
 
 <a id="LMS547126"></a>
 
@@ -5325,10 +5307,19 @@ The fee in this Part is payable in addition to any fee for consent for a transac
 | --- | --- | --- |
 | 21 | For an exemption under [section 20AA(3)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS518903) of the Act (exemptions from definition), payable on making application | 25,500 |
 | 22 | For an exemption by way of addition to [Schedule 3](#DLM341972) (which relates to portfolio investors) or [Schedule 4](#DLM341980) (which relates to New Zealand controlled persons), payable on the issue of an invoice by or on behalf of the regulator and within the time frame specified in the invoice | $560 per hour spent considering the application or monitoring compliance |
+| 22A | For an exemption under [section 61D](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS112019) of the Act (Minister may grant individual exemptions), payable on making application,—<br>- (a) if all of the relevant land is residential land that is used, or to be used, for residential purposes; and<br>- (b) if the overseas person already has an estate or interest in some or all of the relevant land (the **existing interest**) and either—<br>- (i) no consent was required to acquire the existing interest; or<br>- (ii) the existing interest was acquired under a transaction for which consent was granted and to which [Part 1](#LMS547115), [2](#LMS547117), or [4](#LMS547122) of this Schedule applied; or<br>- (iii) the existing interest was acquired under a transaction that was exempt from the requirement for consent | 11,800 |
 | 23 | For any other exemption under [section 61D](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS112019) of the Act (Minister may grant individual exemptions), payable on making application | 37,100 |
-| 24 | For a variation of consent or a condition of consent (including addition to and revocation of a condition of consent), where the consent was granted on the basis of [section 16(1)(b)(i)(A)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358027) or section 16(1)(d)(i) of the Act (the commitment to reside in New Zealand test), or [clause 1](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS111254) of Schedule 4 of the Act (residential land: commitment to reside in New Zealand standing consents), payable on making application | 3,400 |
+| 24 | For a variation of consent or a condition of consent (including addition to and revocation of a condition of consent), where the consent was granted on the basis of [section 16(1)(b)(i)(A)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358027) or section 16(1)(d)(i) of the Act (the commitment to reside in New Zealand test) or [sections 16(1)(b)(iii)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358027) and [19E](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS1579113) of the Act (qualifying investor visa), or [clause 1](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS111254) of Schedule 4 of the Act (residential land: commitment to reside in New Zealand standing consents), payable on making application | 2,040 |
 | 25 | For a variation of consent or a condition of consent, where the only variation is to extend the specified period within which a matter must occur or to extend the use-by-date of the consent and where item 24 does not apply, payable on making application | 10,400 |
 | 26 | For any other variation of consent or condition of consent (including addition to and revocation of condition of consent), payable on making application | 23,000 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 6 item 22A: inserted, on 6 March 2026, by [regulation 8(13)](../2026/3-overseas-investment-amendment-regulations-2026.md#LMS1568859) of the Overseas Investment Amendment Regulations 2026 (SL 2026/3).
+- Schedule 2 Part 6 item 24: amended, on 6 March 2026, by [regulation 8(14)](../2026/3-overseas-investment-amendment-regulations-2026.md#LMS1568859) of the Overseas Investment Amendment Regulations 2026 (SL 2026/3).
+- Schedule 2 Part 6 item 24: amended, on 6 March 2026, by [regulation 8(15)](../2026/3-overseas-investment-amendment-regulations-2026.md#LMS1568859) of the Overseas Investment Amendment Regulations 2026 (SL 2026/3).
+
+</details>
 
 <a id="LMS547129"></a>
 
@@ -5344,12 +5335,20 @@ A fee or charge under this Part is payable on making the application.
 
 |  | **Matter for which fee or charge payable and when and how payable** | **($)** |
 | --- | --- | --- |
-| 27 | For an exemption under [section 20(5)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358031) of the Act (exemptions from farm land offer criterion) | 13,000 |
+| 27 | For an exemption under [section 18B(5)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358031) of the Act (exemptions from farm land offer criterion) | 13,000 |
 | 28 | For an assessment under [section 29A(1)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS518920) of the Act if a person or persons (**A**) have previously met the investor test (whether under [section 18A](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS468073) or section 29A(1)) and the assessment is either or both of the following:<br>- (a) a reassessment of A because of a change in the extent to which investor test factors were established or not established since the investor test was last met:<br>- (b) an assessment of persons that could apply under [section 29A(7)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS518920) with A | 13,000 |
 | 29 | For any other assessment under [section 29A](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS518920) of the Act | 25,500 |
 | 30 | Discount to be deducted from the total fees in this schedule relating to an application for consent, for any application— | 12,500 |
 |  | - (a) in respect of which all of the persons that are required to meet the investor test in respect of the overseas investment (*see* [section 18A(2)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS468073) of the Act) have previously met the investor test; and |  |
 |  | - (b) to which [section 29A(3) and (4)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS518920) of the Act applies |  |
+| 30A | Discount to be deducted from the total fees in this schedule relating to an application for consent, for any application—<br>- (a) in respect of which all of the persons that are required to meet the investor test in respect of the overseas investment (*see* [section 18A(2)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS468073) of the Act) have previously met the investor test; and<br>- (b) to which [section 29B](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS1579222) of the Act applies | 12,500 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 7 item 27: amended, on 6 March 2026, by [regulation 8(16)](../2026/3-overseas-investment-amendment-regulations-2026.md#LMS1568859) of the Overseas Investment Amendment Regulations 2026 (SL 2026/3).
+- Schedule 2 Part 7 item 30A: inserted, on 6 March 2026, by [regulation 8(17)](../2026/3-overseas-investment-amendment-regulations-2026.md#LMS1568859) of the Overseas Investment Amendment Regulations 2026 (SL 2026/3).
+
+</details>
 
 <a id="LMS547131"></a>
 
@@ -5448,10 +5447,11 @@ Infratil Limited
 | --- | --- |
 | 200 working days | Application for consent relating to an overseas investment in fishing quota ([section 57D](../../../act/public/1996/88-fisheries-act-1996.md#DLM396304) of the Fisheries Act 1996) |
 | 100 working days | Application for consent where the modified benefit test for farm land applies ([section 16A(1C)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS110592) of the Act)<br>Application for a standing consent ([section 23A](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS111133) of the Act) |
-| 70 working days | Application for consent where the benefit to New Zealand test applies (other than where [section 16A(1C) or (4)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS110592) of the Act applies)<br>Application for a variation of consent or a condition of consent, other than a variation for which the total time frame is 30 working days (*see below*) |
-| 55 working days | Application for consent where a test in [section 16(1)(b)(i)(B) to (D)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623494) of the Act applies (the increased housing test, the large rental development test, the non-residential use test, and the incidental residential use test)<br>Application for consent relating to a transaction of national interest ([section 20A](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS357515) or [20B](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS357519) of the Act)<br>Application for consent where the special test relating to forestry activities in [section 16A(4)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS110592) of the Act applies<br>Application for exemption, exemption certificate, or waiver, other than under [section 20](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623499) of the Act<br>Application for consent where [section 16(1)(c)(i)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623494) of the Act applies |
+| 70 working days | Application for consent where the benefit to New Zealand test applies (other than where [section 16A(1C)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS110592) of the Act applies)<br>Application for a variation of consent or a condition of consent, other than a variation for which the total time frame is 30 working days (*see below*) |
+| 55 working days | Application for consent where a test in [section 16(1)(b)(i)(B) to (D)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623494) of the Act applies (the increased housing test, the large rental development test, the non-residential use test, and the incidental residential use test)<br>Application for consent relating to a transaction of national interest ([sections 19B to 19D](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS1579096) and [20A](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS357515) and [20B](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS357519) of the Act). *Note*: this is additional to the 15-working-day time frame for applications if [section 19A(1)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS1579095) of the Act applies<br>Application for exemption, exemption certificate, or waiver, other than under [section 18B](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358031) of the Act<br>Application for consent where [section 16(1)(c)(i)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623494) of the Act applies |
 | 35 working days | Application for consent relating to an overseas investment in significant business assets ([section 13](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623489) of the Act) |
-| 30 working days | Application for consent where [section 16(1)(d)(i)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623494) of the Act applies (the commitment to reside in New Zealand test)<br>Application for exemption under [section 20](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623499) of the Act (exemptions from farm land offer criterion)<br>Application for a variation of consent or a condition of consent, where the only variation is to extend the specified period within which a matter must occur or to extend the use-by date of the consent<br>Application for an assessment of whether a person meets the investor test ([section 29A(1)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS518920) of the Act) |
+| 30 working days | Application for consent where [section 16(1)(d)(i)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623494) of the Act applies (the commitment to reside in New Zealand test)<br>Application for exemption under [section 18B](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358031) of the Act (exemptions from farm land offer criterion)<br>Application for a variation of consent or a condition of consent, where the only variation is to extend the specified period within which a matter must occur or to extend the use-by date of the consent<br>Application for an assessment of whether a person meets the investor test ([section 29A(1)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS518920) of the Act) |
+| 15 working days | Application for consent where [section 19A(1)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS1579095) of the Act applies (that is, for an initial national risk assessment) |
 | 10 working days | Application for consent where [section 16(1)(b)(i)(A)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623494) of the Act applies (the commitment to reside in New Zealand test) |
 
 (2) However, if an application is of 2 or more types, the applicable total time frame is the longer of the time frames that apply (for example, if an application for consent relating to an overseas investment in fishing quota relates to a transaction of national interest, the total time frame will be 200 working days, that is, the longer of 55 working days and 200 working days).
@@ -5459,8 +5459,13 @@ Infratil Limited
 <details><summary>Amendment history</summary>
 
 - Schedule 5 clause 2: inserted, on 24 November 2021, by [regulation 11](../2021/330-overseas-investment-fresh-or-seawater-areas-and-time-frames-amendment.md#LMS572204) of the Overseas Investment (Fresh or Seawater Areas and Time Frames) Amendment Regulations 2021 (LI 2021/330).
+- Schedule 5 clause 2(1): amended, on 6 March 2026, by [regulation 9(1)](../2026/3-overseas-investment-amendment-regulations-2026.md#LMS1568861) of the Overseas Investment Amendment Regulations 2026 (SL 2026/3).
+- Schedule 5 clause 2(1): amended, on 6 March 2026, by [regulation 9(2)](../2026/3-overseas-investment-amendment-regulations-2026.md#LMS1568861) of the Overseas Investment Amendment Regulations 2026 (SL 2026/3).
+- Schedule 5 clause 2(1): amended, on 6 March 2026, by [regulation 9(3)](../2026/3-overseas-investment-amendment-regulations-2026.md#LMS1568861) of the Overseas Investment Amendment Regulations 2026 (SL 2026/3).
+- Schedule 5 clause 2(1): amended, on 6 March 2026, by [regulation 9(4)](../2026/3-overseas-investment-amendment-regulations-2026.md#LMS1568861) of the Overseas Investment Amendment Regulations 2026 (SL 2026/3).
+- Schedule 5 clause 2(1): amended, on 6 March 2026, by [regulation 9(5)](../2026/3-overseas-investment-amendment-regulations-2026.md#LMS1568861) of the Overseas Investment Amendment Regulations 2026 (SL 2026/3).
+- Schedule 5 clause 2(1): amended, on 6 March 2026, by [regulation 9(6)](../2026/3-overseas-investment-amendment-regulations-2026.md#LMS1568861) of the Overseas Investment Amendment Regulations 2026 (SL 2026/3).
 - Schedule 5 clause 2(1): amended, on 25 February 2025, by [section 10](../../../act/public/2025/4-overseas-investment-build-to-rent-and-similar-rental-developments-amendment-act.md#LMS967554) of the Overseas Investment (Build-to-rent and Similar Rental Developments) Amendment Act 2025 (2025 No 4).
-- Schedule 5 clause 2(1): amended, on 27 July 2023, by [regulation 11(1)](../2023/154-overseas-investment-amendment-regulations-2023.md#LMS857162) of the Overseas Investment Amendment Regulations 2023 (SL 2023/154).
 - Schedule 5 clause 2(1): amended, on 27 July 2023, by [regulation 11(2)](../2023/154-overseas-investment-amendment-regulations-2023.md#LMS857162) of the Overseas Investment Amendment Regulations 2023 (SL 2023/154).
 
 </details>
@@ -5518,9 +5523,12 @@ Each total time frame commences on the working day after the day on which the re
 
 (2) In this case, the total time frame will pause on the making of the request or requirement or the issue of the invoice (as the case may be) and will resume only on the working day after the regulator receives the information or fee or the applicant meets the requirements (as the case may be).
 
+(3) This clause does not apply to an application for consent where [section 19A(1)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS1579095) of the Act applies (that is, for an initial national risk assessment).
+
 <details><summary>Amendment history</summary>
 
 - Schedule 5 clause 5: inserted, on 24 November 2021, by [regulation 11](../2021/330-overseas-investment-fresh-or-seawater-areas-and-time-frames-amendment.md#LMS572204) of the Overseas Investment (Fresh or Seawater Areas and Time Frames) Amendment Regulations 2021 (LI 2021/330).
+- Schedule 5 clause 5(3): inserted, on 6 March 2026, by [regulation 9(7)](../2026/3-overseas-investment-amendment-regulations-2026.md#LMS1568861) of the Overseas Investment Amendment Regulations 2026 (SL 2026/3).
 
 </details>
 
@@ -5537,9 +5545,12 @@ Each total time frame commences on the working day after the day on which the re
 
 (3) However, at the point when the applicant exceeds that period in responding to the request or requirement, the time frame will pause and will resume only on the working day after the regulator receives the information or the applicant meets the requirements (as the case may be).
 
+(4) This clause does not apply to an application for consent where [section 19A(1)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS1579095) of the Act applies (that is, for an initial national risk assessment).
+
 <details><summary>Amendment history</summary>
 
 - Schedule 5 clause 6: inserted, on 24 November 2021, by [regulation 11](../2021/330-overseas-investment-fresh-or-seawater-areas-and-time-frames-amendment.md#LMS572204) of the Overseas Investment (Fresh or Seawater Areas and Time Frames) Amendment Regulations 2021 (LI 2021/330).
+- Schedule 5 clause 6(4): inserted, on 6 March 2026, by [regulation 9(8)](../2026/3-overseas-investment-amendment-regulations-2026.md#LMS1568861) of the Overseas Investment Amendment Regulations 2026 (SL 2026/3).
 
 </details>
 
@@ -5547,7 +5558,7 @@ Each total time frame commences on the working day after the day on which the re
 
 #### 7 Extension circumstances
 
-The total time frame is extended by 30 working days if the regulator needs to take any of the following actions:
+(1) The total time frame is extended by 30 working days if the regulator needs to take any of the following actions:
 
 - (a) consider significant new information obtained after the 15-working-day initial assessment period (whether provided by the applicant or otherwise):
 - (b) carry out third party consultation or consider third party submissions:
@@ -5556,9 +5567,12 @@ The total time frame is extended by 30 working days if the regulator needs to ta
 - (e) enable the relevant Minister to decide an application that would ordinarily be subject to a delegated decision-making power that is called in for decision by the relevant Minister:
 - (f) enable the relevant Minister to consider an application that is called in for a national interest assessment under [section 20B](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS357519) of the Act.
 
+(2) This clause does not apply to an application for consent where [section 19A(1)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS1579095) of the Act applies (that is, for an initial national risk assessment).
+
 <details><summary>Amendment history</summary>
 
 - Schedule 5 clause 7: inserted, on 24 November 2021, by [regulation 11](../2021/330-overseas-investment-fresh-or-seawater-areas-and-time-frames-amendment.md#LMS572204) of the Overseas Investment (Fresh or Seawater Areas and Time Frames) Amendment Regulations 2021 (LI 2021/330).
+- Schedule 5 clause 7(2): inserted, on 6 March 2026, by [regulation 9(9)](../2026/3-overseas-investment-amendment-regulations-2026.md#LMS1568861) of the Overseas Investment Amendment Regulations 2026 (SL 2026/3).
 
 </details>
 
@@ -5921,6 +5935,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Overseas Investment Amendment Regulations 2026](../2026/3-overseas-investment-amendment-regulations-2026.md#LMS1568839) (SL 2026/3)
 
 United Arab Emirates Comprehensive Economic Partnership Agreement Legislation Amendment Act 2025 (2025 No 37): Part 1 [subpart 2](../../../act/public/2025/37-united-arab-emirates-comprehensive-economic-partnership-agreement-legislation.md#LMS1028164)
 
