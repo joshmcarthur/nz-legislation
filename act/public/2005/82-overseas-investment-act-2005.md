@@ -9,9 +9,9 @@ assent: "2005-06-21"
 
 # Overseas Investment Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/82-overseas-investment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/82-overseas-investment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/82-overseas-investment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/82/en/2025-08-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/82-overseas-investment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/82-overseas-investment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/82-overseas-investment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/82/en/2026-03-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 August 2025
+**Version as at:** 6 March 2026
 
 **Assent:** 21 June 2005
 
@@ -66,14 +66,15 @@ This Act is the Overseas Investment Act 2005.
 
 (1) The purpose of this Act is to acknowledge that it is a privilege for overseas persons to own or control sensitive New Zealand assets by—
 
-- (a) requiring overseas investments in those assets, before being made, to meet criteria for consent; and
-- (b) imposing conditions on those overseas investments.
+- (a) providing for notification or consent for any overseas investments in those assets before the investment is made; and
+- (b) imposing appropriate conditions on those overseas investments; and
+- (c) managing the risks to New Zealand’s national interest that are associated with overseas investment transactions, including national security and public order risks.
 
-(2) This Act also has the purpose of managing certain risks, such as national security and public order risks, associated with transactions by overseas persons.
+(2) This Act also has the purpose of recognising the role of overseas investment in increasing economic opportunity by enabling the timely consent of less sensitive investments through an initial national interest risk assessment.
 
 <details><summary>Amendment history</summary>
 
-- Section 3(2): inserted, on 16 June 2020, by [section 4](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342295) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 3: replaced, on 6 March 2026, by [section 4](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449560) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
 
 </details>
 
@@ -202,11 +203,18 @@ This Act is the Overseas Investment Act 2005.
 
 **exemption certificate** means a certificate granted under [clause 4](#LMS111210) of Schedule 3 (dwellings in large apartment developments that are purchased off-the-plans)
 
-**farm land** means land (other than residential (but not otherwise sensitive) land) used exclusively or principally for agricultural, horticultural, or pastoral purposes, or for the keeping of bees, poultry, or livestock (which, to avoid doubt, do not include forestry activities within the meaning of [section 16A(9)](#LMS110592))
+**farm land** means land (other than residential (but not otherwise sensitive) land) used exclusively or principally for agricultural, horticultural, or pastoral purposes, or for the keeping of bees, poultry, or livestock (which, to avoid doubt, do not include forestry activities)
 
 **fishing quota decision** means a decision under [sections 56 to 58B](../1996/88-fisheries-act-1996.md#DLM396068) of the Fisheries Act 1996 on whether or not to consent to an overseas investment in fishing quota
 
 **foreshore, seabed** has the same meaning as marine and coastal area
+
+**forestry activities** means any of the following activities in respect of any trees (whether exotic or native) that are to be harvested to provide wood:
+
+- (a) maintaining a crop of trees:
+- (b) harvesting a crop of trees:
+- (c) maintaining the land during the period between harvesting a crop of trees and establishing a new crop of trees:
+- (d) establishing a crop of trees
 
 **forestry right** means—
 
@@ -248,6 +256,8 @@ This Act is the Overseas Investment Act 2005.
 **increased housing test** means the test set out in [clause 11](#LMS112335) of Schedule 2
 
 **individuals with control of the relevant overseas person** has the meaning set out in [section 15](#DLM358023)
+
+**initial national interest risk assessment** means the process referred to in [section 19A](#LMS1579095)
 
 **intelligence or security agency** means—
 
@@ -304,15 +314,21 @@ where terms used in this definition have the same meanings as in the [Financial 
 
 **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
+**Ministerial directive letter** means a letter referred to in [section 34](#DLM358047)
+
 **more than 25% ownership or control interest** has the meaning set out in subsection (4)
 
 **more than 25% subsidiary** has the meaning set out in subsection (5)
+
+**national interest assessment** means the assessment required by [section 19B](#LMS1579096)
+
+**national interest test** means the test set out in [section 19](#LMS1579094)
 
 **natural and physical resources** has the meaning set out in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
 
 **natural environment** includes land, water, air, soil, all forms of plants and animals (whether native to New Zealand or introduced), and ecosystems and their constituent parts
 
-**New Zealand listed issuer** means a listed issuer that is incorporated in New Zealand or, in the case of a managed investment scheme, established under New Zealand law
+**New Zealand listed issuer** means a listed issuer that is incorporated in New Zealand or, in the case of a limited partnership, registered under [section 51](../2008/1-limited-partnerships-act-2008.md#DLM1139205) of the Limited Partnerships Act 2008 or, in the case of a managed investment scheme, established under New Zealand law
 
 **non-occupation outcome** has the meaning set out in [clause 17](#LMS112356) of Schedule 2
 
@@ -484,7 +500,8 @@ where terms used in this definition have the same meanings as in the [Financial 
 - (i) in [section 20A](#LMS357515) (relating to transactions of national interest),—
   - (i) a business of a class set out in regulations that is involved in an irrigation scheme:
   - (ii) any other business of a class set out in regulations that is involved in a strategically important industry or that owns or controls high-risk critical national infrastructure:
-- (j) in [section 82(2)](#LMS358451) (definition of overseas investment in SIB assets), a business of a class set out in regulations that develops, produces, maintains, or otherwise has access to sensitive information
+- (j) in [section 82(2)](#LMS358451) (definition of overseas investment in SIB assets), a business of a class set out in regulations that develops, produces, maintains, or otherwise has access to sensitive information:
+- (k) a business prescribed to be a strategically important business by regulations made under [section 127(1)(c)](#LMS359910)
 
 **strategic goods list** means the list of all goods and classes of goods whose exportation is prohibited under [section 96](../2018/4-customs-and-excise-act-2018.md#DLM7039309) of the Customs and Excise Act 2018 because they have or may have a strategic use (within the meaning of section 96(11) of that Act) that the Secretary is required to publish under section 96(7) of that Act
 
@@ -515,17 +532,17 @@ where terms used in this definition have the same meanings as in the [Financial 
 - (a) for the purposes of a transaction that will result in an overseas investment in sensitive land where the relevant land is or includes residential land, and related matters, if the person—
   - (i) holds a residence class visa granted under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300); and
   - (ii) has been residing in New Zealand for at least the immediately preceding 12 months; and
-  - (iii) is tax resident in New Zealand (*see* subsection (2A)); and
-  - (iv) has been present in New Zealand for 183 days or more in total in the immediately preceding 12 months (counting presence in New Zealand for part of a day as a presence for a whole day):
+  - (iii) is tax resident in New Zealand (*see* subsection (2A)):
+  - (iv) *\[Repealed\]*
 - (b) for the purposes of a transaction that will not result in an overseas investment in sensitive land where the relevant land is or includes residential land, and related matters, if the person—
   - (i) holds a residence class visa granted under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300); and
   - (ii) is in one of the following categories:
     - (A) is domiciled in New Zealand; or
-    - (B) is residing in New Zealand with the intention of residing there indefinitely, and has done for the immediately preceding 12 months (*see* subsection (3)).
+    - (B) is residing in New Zealand with the intention of residing there indefinitely and has been residing in New Zealand for at least the immediately preceding 12 months and has been present in New Zealand for more than 183 days in the immediately preceding 12 months.
 
 (2A) In subsection (2)(a)(iii), **tax resident in New Zealand** means a person who is a New Zealand resident under [section YD 1(3)](../2007/97-income-tax-act-2007.md#DLM1523134) of the Income Tax Act 2007, where the reference in section YD 1(3) to a 12-month period is treated as the immediately preceding 12 months (disregarding the rules in section YD 1(4) to (6) of that Act).
 
-(3) Absence from New Zealand for no more than 183 days in aggregate in the last 12 months (counting presence in New Zealand for part of a day as presence for a whole day) does not prevent a person from satisfying the requirement for residing in New Zealand for the last 12 months under subsection (2)(b)(ii)(B).
+(3) *\[Repealed\]*
 
 (4) In this Act, a person (**A**) has a **more than 25% ownership or control interest** in another person (**B**) if A has—
 
@@ -587,10 +604,12 @@ and references to other ownership or control interests (for example, of 10% or m
 - Section 6(1) **excluded accommodation facility** paragraph (b): replaced, on 5 July 2021, by [section 4(2)](../2021/17-overseas-investment-amendment-act-2021.md#LMS342686) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 - Section 6(1) **exempted interest**: replaced, on 22 October 2018, by [section 6(1)](../2018/25-overseas-investment-amendment-act-2018.md#LMS45775) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 6(1) **exemption certificate**: inserted, on 22 October 2018, by [section 8(1)](../2018/25-overseas-investment-amendment-act-2018.md#DLM7512926) of the Overseas Investment Amendment Act 2018 (2018 No 25).
+- Section 6(1) **farm land**: amended, on 6 March 2026, by [section 5(2)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449574) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
 - Section 6(1) **farm land**: amended, on 5 July 2021, by [section 4(3)](../2021/17-overseas-investment-amendment-act-2021.md#LMS342686) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 - Section 6(1) **farm land**: amended, on 22 October 2018, by [section 8(3)](../2018/25-overseas-investment-amendment-act-2018.md#DLM7512926) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 6(1) **foreshore, seabed**: inserted, on 16 June 2020, by [section 6(3)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342381) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(1) **foreshore or seabed**: repealed, on 16 June 2020, by [section 6(1)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342381) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 6(1) **forestry activities**: inserted, on 6 March 2026, by [section 5(1)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449574) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
 - Section 6(1) **forestry right**: inserted, on 22 October 2018, by [section 6(2)](../2018/25-overseas-investment-amendment-act-2018.md#LMS45775) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 6(1) **fresh or seawater area**: inserted, on 5 July 2021, by [section 4(1)](../2021/17-overseas-investment-amendment-act-2021.md#LMS342686) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 - Section 6(1) **fresh or seawater interest**: inserted, on 5 July 2021, by [section 4(1)](../2021/17-overseas-investment-amendment-act-2021.md#LMS342686) of the Overseas Investment Amendment Act 2021 (2021 No 17).
@@ -600,6 +619,7 @@ and references to other ownership or control interests (for example, of 10% or m
 - Section 6(1) **historic heritage**: inserted, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 6(1) **incidental residential use test**: inserted, on 22 October 2018, by [section 8(1)](../2018/25-overseas-investment-amendment-act-2018.md#DLM7512926) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 6(1) **increased housing test**: inserted, on 22 October 2018, by [section 8(1)](../2018/25-overseas-investment-amendment-act-2018.md#DLM7512926) of the Overseas Investment Amendment Act 2018 (2018 No 25).
+- Section 6(1) **initial national interest risk assessment**: inserted, on 6 March 2026, by [section 5(1)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449574) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
 - Section 6(1) **intelligence or security agency**: inserted, on 16 June 2020, by [section 6(3)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342381) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(1) **interim direction order**: inserted, on 16 June 2020, by [section 6(3)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342381) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(1) **investor test**: replaced, on 22 March 2021, by [section 6(4)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342381) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
@@ -616,11 +636,15 @@ and references to other ownership or control interests (for example, of 10% or m
 - Section 6(1) **marine and coastal area**: inserted, on 16 June 2020, by [section 6(3)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342381) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(1) **media business with significant impact**: inserted, on 16 June 2020, by [section 6(3)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342381) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(1) **military or dual-use technology**: inserted, on 16 June 2020, by [section 6(3)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342381) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 6(1) **Ministerial directive letter**: inserted, on 6 March 2026, by [section 5(1)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449574) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
 - Section 6(1) **more than 25% ownership or control interest**: inserted, on 16 June 2020, by [section 6(3)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342381) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(1) **more than 25% subsidiary**: inserted, on 16 June 2020, by [section 6(3)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342381) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 6(1) **national interest assessment**: inserted, on 6 March 2026, by [section 5(1)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449574) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
+- Section 6(1) **national interest test**: inserted, on 6 March 2026, by [section 5(1)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449574) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
 - Section 6(1) **natural and physical resources**: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 6(1) **natural environment**: inserted, on 5 July 2021, by [section 4(1)](../2021/17-overseas-investment-amendment-act-2021.md#LMS342686) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 - Section 6(1) **New Zealand listed issuer**: inserted, on 16 June 2020, by [section 6(3)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342381) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 6(1) **New Zealand listed issuer**: amended, on 6 March 2026, by [section 5(3)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449574) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
 - Section 6(1) **New Zealand listed issuer**: amended, on 5 July 2021, by [section 4(7)](../2021/17-overseas-investment-amendment-act-2021.md#LMS342686) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 - Section 6(1) **non-NZ government investor**: inserted, on 16 June 2020, by [section 6(3)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342381) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(1) **non-occupation outcome**: inserted, on 22 October 2018, by [section 8(1)](../2018/25-overseas-investment-amendment-act-2018.md#DLM7512926) of the Overseas Investment Amendment Act 2018 (2018 No 25).
@@ -647,6 +671,7 @@ and references to other ownership or control interests (for example, of 10% or m
 - Section 6(1) **sensitive information**: inserted, on 16 June 2020, by [section 6(3)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342381) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(1) **SIB**, or **strategically important business**: inserted, on 16 June 2020, by [section 6(3)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342381) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(1) **SIB**, or **strategically important business** paragraph (j): inserted, on 7 June 2021, by [section 53(14)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342569) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 6(1) **SIB**, or **strategically important business** paragraph (k): inserted, on 6 March 2026, by [section 5(4)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449574) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
 - Section 6(1) **strategic goods list**: inserted, on 16 June 2020, by [section 6(3)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342381) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(1) **transaction of national interest**: inserted, on 16 June 2020, by [section 6(3)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342381) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(1) **unpublished CDS**: inserted, on 16 June 2020, by [section 6(3)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342381) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
@@ -654,8 +679,10 @@ and references to other ownership or control interests (for example, of 10% or m
 - Section 6(1) **working day** paragraph (ab): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 6(2): replaced, on 22 October 2018, by [section 8(4)](../2018/25-overseas-investment-amendment-act-2018.md#DLM7512926) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 6(2)(a)(iii): amended, on 16 June 2020, by [section 6(7)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342381) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 6(2)(a)(iv): repealed, on 6 March 2026, by [section 5(5)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449574) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
+- Section 6(2)(b)(ii)(B): replaced, on 6 March 2026, by [section 5(6)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449574) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
 - Section 6(2A): inserted, on 22 October 2018, by [section 8(5)](../2018/25-overseas-investment-amendment-act-2018.md#DLM7512926) of the Overseas Investment Amendment Act 2018 (2018 No 25).
-- Section 6(3): amended, on 22 October 2018, by [section 8(6)](../2018/25-overseas-investment-amendment-act-2018.md#DLM7512926) of the Overseas Investment Amendment Act 2018 (2018 No 25).
+- Section 6(3): repealed, on 6 March 2026, by [section 5(7)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449574) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
 - Section 6(4): amended, on 16 June 2020, by [section 6(8)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342381) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(4)(a): amended, on 16 June 2020, by [section 6(9)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342381) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(4)(b): amended, on 16 June 2020, by [section 6(9)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342381) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
@@ -684,6 +711,9 @@ and references to other ownership or control interests (for example, of 10% or m
 - (c) a body corporate—
   - (i) that is a New Zealand listed issuer; and
   - (ii) that meets the ownership test in subsection (3)(a), or the control test in subsection (3)(b), or both; or
+- (ca) a limited partnership—
+  - (i) that is a New Zealand listed issuer; and
+  - (ii) that meets the ownership test in subsection (3A)(a), or the control test in subsection (3A)(b), or both; or
 - (d) a body corporate (**A**) (other than a New Zealand listed issuer) if an overseas person or persons have—
   - (i) more than 25% of any class of A’s securities; or
   - (ii) the power to control the composition of more than 25% of A’s governing body; or
@@ -707,7 +737,7 @@ and references to other ownership or control interests (for example, of 10% or m
   - (i) the manager or the trustee (as the case may be) is an overseas person; or
   - (ii) more than 25% of the value of the investment products in the managed investment scheme is invested on behalf of overseas persons; or
 - (j) an overseas limited partnership within the meaning set out in [section 4](../2008/1-limited-partnerships-act-2008.md#DLM1139110) of the Limited Partnerships Act 2008; or
-- (k) any other limited partnership registered under the [Limited Partnerships Act 2008](../2008/1-limited-partnerships-act-2008.md#DLM1139100) (**A**) if—
+- (k) any other limited partnership registered under the [Limited Partnerships Act 2008](../2008/1-limited-partnerships-act-2008.md#DLM1139100) (**A**) (other than a New Zealand listed issuer) if—
   - (i) a general partner of A is an overseas person; or
   - (ii) more than 25% of the persons having the right to control the composition of the governing body of A are overseas persons; or
   - (iii) more than 25% of the partnership interests (as defined in that Act) of the partners of A are held by overseas persons; or
@@ -722,6 +752,15 @@ and references to other ownership or control interests (for example, of 10% or m
     - (A) control the composition of 50% or more of A’s governing body; or
     - (B) exercise or control the exercise of more than 25% of the voting power at a meeting of A.
 
+(3A) For the purpose of applying subsection (2)(ca)(ii) to a New Zealand listed issuer that is a limited partnership (**A**),—
+
+- (a) the **ownership test** is that an overseas person has, or 2 or more overseas persons cumulatively have, a beneficial entitlement to, or a beneficial interest in, 50% or more of A’s partnership interests (as defined in the [Limited Partnerships Act 2008](../2008/1-limited-partnerships-act-2008.md#DLM1139100)):
+- (b) the **control test** is that—
+  - (i) at least 1 overseas person (alone or together with its associates) has 10% or more ownership or control interest in a general partner of A; and
+  - (ii) when the interests of each overseas person to which subparagraph (i) applies are added together, those overseas persons cumulatively have the right to—
+    - (A) control the composition of 25% or more of a general partner of A; or
+    - (B) exercise or control the exercise of more than 25% of the voting power at a meeting of a general partner of A.
+
 (4) For the purpose of applying subsection (2)(h)(ii) to a New Zealand listed issuer that is a managed investment scheme (**A**),—
 
 - (a) the **ownership test** is that 50% or more of the value of the managed investment products in A is invested on behalf of overseas persons:
@@ -733,7 +772,10 @@ and references to other ownership or control interests (for example, of 10% or m
 
 - Section 7(1): repealed, on 5 July 2021, by [section 5(1)](../2021/17-overseas-investment-amendment-act-2021.md#LMS342695) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 - Section 7(2): replaced, on 5 July 2021, by [section 5(2)](../2021/17-overseas-investment-amendment-act-2021.md#LMS342695) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+- Section 7(2)(ca): inserted, on 6 March 2026, by [section 6(1)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1511159) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
+- Section 7(2)(k): amended, on 6 March 2026, by [section 6(2)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1511159) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
 - Section 7(3): inserted, on 5 July 2021, by [section 5(2)](../2021/17-overseas-investment-amendment-act-2021.md#LMS342695) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+- Section 7(3A): inserted, on 6 March 2026, by [section 6(3)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1511159) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
 - Section 7(4): inserted, on 5 July 2021, by [section 5(2)](../2021/17-overseas-investment-amendment-act-2021.md#LMS342695) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 - Section 7(5): inserted, on 5 July 2021, by [section 5(2)](../2021/17-overseas-investment-amendment-act-2021.md#LMS342695) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 
@@ -874,11 +916,12 @@ This Act binds the Crown.
 - (b) rights or interests in securities of a person (**A**) if A owns or controls (directly or indirectly) an estate or interest in land described in paragraph (a) and, as a result of the acquisition,—
   - (i) the overseas person or the associate (either alone or together with its associates) has a more than 25% ownership or control interest in A; or
   - (ii) the overseas person or the associate (either alone or together with its associates) has an increase in an existing more than 25% ownership or control interest in A that—
-    - (A) results in an ownership or control interest in A that equals or exceeds their ownership or control interest limit as set out in subsection (2); or
+    - (A) results in an ownership or control interest in A that equals or exceeds their ownership or control interest limit as set out in subsection (2) (if any); or
     - (B) is in securities of A of a different class to the class in which their existing interest is held; or
     - (C) gives the overseas person or the associate (either alone or together with its associates) any or more disproportionate access to or control of a strategically important business; or
   - (iii) A becomes an overseas person in any of the following circumstances:
     - (A) A is a body corporate that is a New Zealand listed issuer and meets the control test in [section 7(3)(b)](#DLM357794):
+    - (AA) A is a limited partnership that is a New Zealand listed issuer and meets the control test in [section 7(3A)(b)](#DLM357794):
     - (B) A is a managed investment scheme that is a New Zealand listed issuer and meets the control test in [section 7(4)(b)](#DLM357794):
     - (C) A is not a New Zealand listed issuer.
 
@@ -886,11 +929,14 @@ This Act binds the Crown.
 
 - (a) if their existing ownership or control interest in A amounts to more than 25% but less than 50%, their ownership or control interest limit is 50%:
 - (b) if their existing ownership or control interest in A amounts to 50% or more but less than 75%, their ownership or control interest limit is 75%:
-- (c) if their existing ownership or control interest in A amounts to 75% or more, their ownership or control interest limit is 100%.
+- (c) if their existing ownership or control interest in A amounts to 75% or more, their ownership or control interest limit is 100% but only if A is a strategically important business.
 
 <details><summary>Amendment history</summary>
 
 - Section 12: replaced, on 5 July 2021, by [section 6](../2021/17-overseas-investment-amendment-act-2021.md#LMS342701) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+- Section 12(1)(b)(ii)(A): amended, on 6 March 2026, by [section 7(1)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449575) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
+- Section 12(1)(b)(iii)(AA): inserted, on 6 March 2026, by [section 7(2)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449575) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
+- Section 12(2)(c): amended, on 6 March 2026, by [section 7(3)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449575) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
 
 </details>
 
@@ -927,16 +973,28 @@ This Act binds the Crown.
 
 #### 14 Approach to criteria for consent
 
-(1) The relevant Minister or Ministers, in considering whether or not to grant consent to an overseas investment transaction,—
+(1) The relevant Minister or Ministers or the regulator, in considering whether or not to grant consent to an overseas investment transaction,—
 
 - (a) must have regard to only the criteria and factors that apply to the relevant category of overseas investment under this subpart (subject to this section); and
-- (b) may consult with any other person or persons, as the Minister or Ministers think appropriate; and
+- (b) may consult with any other person or persons, as the Minister or Ministers or the regulator think appropriate; and
 - (c) must grant consent if satisfied that all of the criteria in [section 16](#DLM358027) or [section 18](#DLM358029) (as the case may be) are met; and
 - (d) must decline to grant consent if not satisfied that all of the criteria in [section 16](#DLM358027) or [section 18](#DLM358029) are met.
 
-(2) For a transaction that is in more than 1 category of overseas investment, the relevant Ministers must have regard to the criteria that apply to all of the relevant categories.
+(2) For a transaction that is in more than 1 category of overseas investment, the relevant Ministers or, if applicable, the regulator in relation to the national interest test must have regard to the criteria that apply to all of the relevant categories.
 
-(3) However, if the criteria are the same, the relevant Ministers only need to consider the same criteria once (and not consider them under each relevant category).
+(3) However, if the criteria are the same, the relevant Ministers or, if applicable, the regulator in relation to the national interest test only need to consider the same criteria once (and not consider them under each relevant category).
+
+(4) Subject to subsection (2), if the national interest test is met under [section 19](#LMS1579094) and if the transaction is not contrary to the national interest, the regulator must grant consent.
+
+<details><summary>Amendment history</summary>
+
+- Section 14(1): amended, on 6 March 2026, by [section 8(1)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449576) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
+- Section 14(1)(b): amended, on 6 March 2026, by [section 8(1)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449576) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
+- Section 14(2): amended, on 6 March 2026, by [section 8(2)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449576) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
+- Section 14(3): amended, on 6 March 2026, by [section 8(2)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449576) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
+- Section 14(4): inserted, on 6 March 2026, by [section 8(3)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449576) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
+
+</details>
 
 <a id="DLM358023"></a>
 
@@ -978,13 +1036,20 @@ This Act binds the Crown.
     - (BA) the large rental development test:
     - (C) the non-residential use test:
     - (D) the incidental residential use test; or
-  - (ii) the benefit to New Zealand test is met:
+  - (ii) the benefit to New Zealand test is met; or
+  - (iii) if the applicant relies on a qualifying investor visa in accordance with [section 19E](#LMS1579113), the national interest test is met:
 
-**Criteria if relevant land is exclusively non-residential land that is sensitive**
+**Criteria if relevant land is exclusively non-residential land that is or includes farm land**
 
-- (c) if the relevant land is sensitive (but not residential) land,—
+- (c) if the relevant land is or includes farm land (but not residential land),—
   - (i) the relevant overseas person is, or (if that person is not an individual) each of the individuals with control of the relevant overseas person is, a New Zealand citizen, ordinarily resident in New Zealand, or intending to reside in New Zealand indefinitely; or
   - (ii) the benefit to New Zealand test is met:
+
+  **Example**
+
+  **Example**
+
+  The relevant land is all farm land.
 
 **Criteria if relevant land is all residential and some or all is sensitive for some other reason**
 
@@ -992,21 +1057,53 @@ This Act binds the Crown.
   - (i) the commitment to reside in New Zealand test is met; or
   - (ii) the benefit to New Zealand test is met:
 
+  **Example**
+
+  **Example**
+
+  The relevant land is residential land exceeding 0.4 hectares on Waiheke Island.
+
 **Criteria if some relevant land is residential and some or all is sensitive for some other reason**
 
-- (e) if the relevant land is not described in paragraphs (b) to (d), the benefit to New Zealand test is met:
+- (e) if some relevant land is residential and some or all is sensitive for some other reason, the benefit to New Zealand test is met:
+
+  **Example**
+
+  **Example**
+
+  The relevant land is a mix of sensitive (but not residential) land and residential land. *See* the example in [section 16B](#LMS111995).
+
+**Criteria if relevant land used exclusively, or nearly exclusively, for forestry activities and includes residential land**
+
+- (f) if the relevant land is used exclusively, or nearly exclusively, for forestry activities and includes residential land, the national interest test is met:
 
 **Additional criteria if land includes farm land**
 
-- (f) if the relevant land is or includes farm land, before a transaction is entered into with the relevant overseas person, the farm land or section 12 interest has been offered for acquisition on the open market to persons who are not overseas persons as required by the regulations (but *see* [section 20](#DLM358031)):
+- (g) if the relevant land is or includes farm land, before a transaction is entered into with the relevant overseas person, the farm land or [section 12](#DLM358017) interest has been offered for acquisition on the open market to persons who are not overseas persons as required by the regulations (but *see* [section 18B](#DLM358031)):
 
 **Additional criteria for transaction of national interest**
 
-- (g) if the overseas investment in sensitive land is a transaction of national interest, the Minister has not declined consent to the transaction (*see* [section 20C](#LMS357521)).
+- (h) if the overseas investment in sensitive land is a transaction of national interest, the national interest test is met under [section 19(b) or (c)](#LMS1579094):
+
+  **Example**
+
+  **Example**
+
+  Residential land is being acquired by a non-NZ government investor.
+
+**Default criteria: for land that is sensitive but neither residential land nor farm land**
+
+- (i) if the relevant land is not described in paragraphs (b) to (f), the national interest test is met.
+
+  **Example**
+
+  **Example**
+
+  The land is neither residential land nor farm land.
 
 (2) *\[Repealed\]*
 
-(3) The investor test does not apply to an overseas investment in sensitive land if either of the following circumstances applies:
+(3) The investor test does not apply to an overseas investment in sensitive land if any of the following circumstances applies:
 
 - (a) **Circumstance 1**:
   - (i) the application for consent is under the commitment to reside in New Zealand test only; and
@@ -1015,7 +1112,9 @@ This Act binds the Crown.
   - (i) the application for consent is under the increased housing test only; and
   - (ii) the increased housing outcome under the test is to be met by a development described in [clause 4(1)](#LMS111210) of Schedule 3 (large apartment developments); and
   - (iii) the estate or interest in land relates to 1 or more new residential dwellings in that development; and
-  - (iv) the transaction is entered into before the construction of the dwelling is complete.
+  - (iv) the transaction is entered into before the construction of the dwelling is complete:
+- (c) **Circumstance 3**:
+  - (i) the application for consent is under the national interest test (*see* subsection (1)(b)(iii), (f), (h), and (i)).
 
 (4) *See also* [clause 4(5)](#LMS112303) of Schedule 2 (which relates to the commitment to reside in New Zealand test and relationship property) for a circumstance in which an individual with control of the relevant overseas person can be disregarded in determining whether the investor test is met.
 
@@ -1028,20 +1127,28 @@ This Act binds the Crown.
 - Section 16(1)(b) heading: inserted, on 16 June 2020, by [section 12(2)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342392) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 16(1)(b): replaced, on 22 October 2018, by [section 12(1)](../2018/25-overseas-investment-amendment-act-2018.md#LMS39730) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 16(1)(b)(i)(BA): inserted, on 25 February 2025, by [section 5](../2025/4-overseas-investment-build-to-rent-and-similar-rental-developments-amendment-act.md#LMS967543) of the Overseas Investment (Build-to-rent and Similar Rental Developments) Amendment Act 2025 (2025 No 4).
-- Section 16(1)(c) heading: inserted, on 16 June 2020, by [section 12(3)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342392) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
-- Section 16(1)(c): replaced, on 22 October 2018, by [section 12(1)](../2018/25-overseas-investment-amendment-act-2018.md#LMS39730) of the Overseas Investment Amendment Act 2018 (2018 No 25).
-- Section 16(1)(d) heading: inserted, on 16 June 2020, by [section 12(4)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342392) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
-- Section 16(1)(d): replaced, on 22 October 2018, by [section 12(1)](../2018/25-overseas-investment-amendment-act-2018.md#LMS39730) of the Overseas Investment Amendment Act 2018 (2018 No 25).
-- Section 16(1)(e) heading: inserted, on 16 June 2020, by [section 12(5)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342392) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
-- Section 16(1)(e): replaced, on 22 October 2018, by [section 12(1)](../2018/25-overseas-investment-amendment-act-2018.md#LMS39730) of the Overseas Investment Amendment Act 2018 (2018 No 25).
-- Section 16(1)(f) heading: inserted, on 24 November 2021, by [section 8](../2021/17-overseas-investment-amendment-act-2021.md#LMS342702) of the Overseas Investment Amendment Act 2021 (2021 No 17).
-- Section 16(1)(f): replaced, on 24 November 2021, by [section 8](../2021/17-overseas-investment-amendment-act-2021.md#LMS342702) of the Overseas Investment Amendment Act 2021 (2021 No 17).
-- Section 16(1)(g) heading: inserted, on 16 June 2020, by [section 12(6)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342392) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
-- Section 16(1)(g): inserted, on 16 June 2020, by [section 12(6)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342392) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 16(1)(b)(ii): amended, on 6 March 2026, by [section 9(1)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1518271) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
+- Section 16(1)(b)(iii): inserted, on 6 March 2026, by [section 9(2)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1518271) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
+- Section 16(1)(c) heading: replaced, on 6 March 2026, by [section 9(3)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1518271) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
+- Section 16(1)(c): replaced, on 6 March 2026, by [section 9(3)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1518271) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
+- Section 16(1)(d) heading: replaced, on 6 March 2026, by [section 9(3)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1518271) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
+- Section 16(1)(d): replaced, on 6 March 2026, by [section 9(3)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1518271) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
+- Section 16(1)(e) heading: replaced, on 6 March 2026, by [section 9(3)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1518271) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
+- Section 16(1)(e): replaced, on 6 March 2026, by [section 9(3)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1518271) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
+- Section 16(1)(f) heading: replaced, on 6 March 2026, by [section 9(3)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1518271) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
+- Section 16(1)(f): replaced, on 6 March 2026, by [section 9(3)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1518271) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
+- Section 16(1)(g) heading: replaced, on 6 March 2026, by [section 9(3)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1518271) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
+- Section 16(1)(g): replaced, on 6 March 2026, by [section 9(3)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1518271) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
+- Section 16(1)(h) heading: inserted, on 6 March 2026, by [section 9(3)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1518271) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
+- Section 16(1)(h): inserted, on 6 March 2026, by [section 9(3)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1518271) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
+- Section 16(1)(i) heading: inserted, on 6 March 2026, by [section 9(3)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1518271) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
+- Section 16(1)(i): inserted, on 6 March 2026, by [section 9(3)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1518271) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
 - Section 16(2): repealed, on 22 March 2021, by [section 12(7)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342392) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 16(3): inserted, on 22 October 2018, by [section 12(2)](../2018/25-overseas-investment-amendment-act-2018.md#LMS39730) of the Overseas Investment Amendment Act 2018 (2018 No 25).
+- Section 16(3): amended, on 6 March 2026, by [section 9(4)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1518271) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
 - Section 16(3): amended, on 22 March 2021, by [section 12(8)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342392) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 16(3)(b)(iii): amended, on 16 June 2020, by [section 12(9)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342392) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 16(3)(c): inserted, on 6 March 2026, by [section 9(5)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1518271) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
 - Section 16(4): inserted, on 22 October 2018, by [section 12(2)](../2018/25-overseas-investment-amendment-act-2018.md#LMS39730) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 16(5): repealed, on 22 March 2021, by [section 12(7)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342392) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 
@@ -1059,7 +1166,6 @@ This Act binds the Crown.
 | --- | --- | --- |
 | General test | Subsections (1), (1A) | Subsection (1A)(a) |
 | Modified benefit test if relevant land is or includes farm land described in subsection (1C) | Subsections (1), (1A), (1C), (1D), (1E), (2) | Subsection (1A)(a) |
-| Special benefit test relating to forestry activities | Subsections (4) to (9) | N/a |
 
 **General test**
 
@@ -1075,7 +1181,7 @@ This Act binds the Crown.
   - (i) the sensitivity of the land (for example, the importance to New Zealand of the purpose for which the land is used, the size and value of the land, any sensitive features associated with the land, and the level of interest that the public have in the land) or the fishing quota; and
   - (ii) the nature of the overseas investment transaction (for example, the estate or interest being acquired, whether the estate or interest is temporary or permanent, and the degree of overseas ownership or control of the land or of the estate or interest in land).
 
-(1B) However, subsection (1A) does not apply if subsection (4) applies.
+(1B) *\[Repealed\]*
 
 **Modified benefit test if relevant land is or includes farm land**
 
@@ -1102,64 +1208,37 @@ This Act binds the Crown.
 
 (3) *\[Repealed\]*
 
-**Special test relating to forestry activities**
+(4) *\[Repealed\]*
 
-(4) Regulations may provide that the benefit to New Zealand test is also met if the relevant Ministers are satisfied—
+(4A) *\[Repealed\]*
 
-- (a) that the relevant land is already used when the transaction is entered into, and will continue to be used, exclusively, or nearly exclusively, for forestry activities; and
-- (b) that—
-  - (i) the relevant land is not residential land only; and
-  - (ii) if the relevant land includes any residential land, the residential land adjoins other land that is included in the relevant land but is not residential land; and
-- (c) that the non-occupation outcome will, or is likely to, occur in relation to the relevant land (where that outcome in [clause 17(3) to (5)](#LMS112356) of Schedule 2 applies with necessary modifications as if the reference to residential land were a reference to the relevant land); and
-- (d) that any requirements set out in regulations in accordance with subsection (5) will be, or are likely to be, met (subject to subsection (8)); and
-- (e) that, whenever a crop of trees is harvested on the relevant land, a new crop will be, or is likely to be, established on the relevant land to replace the crop that is harvested (subject to subsection (7)); and
-- (f) *\[Repealed\]*
-- (g) that any other requirements set out in regulations are met.
+(5) *\[Repealed\]*
 
-(4A) To avoid doubt, the reference in subsection (2)(a) to the use of the farm land and the reference in subsection (4)(a) to the use of the relevant land mean the use that arises under the estate or interest referred to in [section 12(1)(a)](#DLM358017).
-
-(5) Regulations may, for the purposes of subsection (4)(d), set out requirements that must be met after the overseas investment is given effect to.
-
-(6) Requirements set out in regulations for the purposes of subsection (4)(d) may (without limitation) be about 1 or more of the following:
-
-- (a) activities that must, or must not, be carried out on the relevant land:
-- (b) the maintenance or protection of things that exist when or before the overseas investment transaction is entered into (including (without limitation) the maintenance of existing arrangements relating to historic heritage, biodiversity, environmental matters, public access, or the supply of logs):
-- (c) outcomes that must result from the overseas investment.
+(6) *\[Repealed\]*
 
 **Powers not to apply, or to modify, certain requirements**
 
 (7) The relevant Ministers may decide—
 
-- (a) not to apply the requirement set out in subsection (2)(b) or (4)(e) if satisfied that the relevant overseas person (together with the relevant overseas person’s associates) will not have sufficient ownership or control (direct or indirect) of rights in respect of the relevant land to ensure that the requirement will be met:
-- (b) to modify the requirement set out in subsection (2)(b) or (4)(e) by not applying the requirement for a part of the relevant land if satisfied that the relevant overseas person (together with the relevant overseas person’s associates) will not have sufficient ownership or control (direct or indirect) of rights in respect of that part of the relevant land to ensure that the requirement will be met for that part of the relevant land.
+- (a) not to apply the requirement set out in subsection (2)(b) if satisfied that the relevant overseas person (together with the relevant overseas person’s associates) will not have sufficient ownership or control (direct or indirect) of rights in respect of the relevant land to ensure that the requirement will be met:
+- (b) to modify the requirement set out in subsection (2)(b) by not applying the requirement for a part of the relevant land if satisfied that the relevant overseas person (together with the relevant overseas person’s associates) will not have sufficient ownership or control (direct or indirect) of rights in respect of that part of the relevant land to ensure that the requirement will be met for that part of the relevant land.
 
-(8) The relevant Ministers may decide not to apply, or may modify, any requirement set out in regulations for the purposes of subsection (4)(d) if satisfied that the relevant overseas person (together with the relevant overseas person’s associates) will not have sufficient ownership or control (direct or indirect) of rights in respect of the relevant land to ensure that the requirement will be met.
+(8) *\[Repealed\]*
 
-**Definitions**
-
-(9) In this section,—
-
-**adjoins** includes separated only by a public road (including a motorway or a State highway, and whether or not the road is formed)
-
-**forestry activities** means any of the following activities in respect of any trees (whether exotic or native) that are to be harvested to provide wood:
-
-- (a) maintaining a crop of trees:
-- (b) harvesting a crop of trees:
-- (c) maintaining the land during the period between harvesting a crop of trees and establishing a new crop of trees:
-- (d) establishing a crop of trees.
+(9) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 16A: inserted, on 22 October 2018, by [section 13](../2018/25-overseas-investment-amendment-act-2018.md#DLM7512956) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 16A(1AA) heading: inserted, on 24 November 2021, by [section 9(1)](../2021/17-overseas-investment-amendment-act-2021.md#LMS342706) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 - Section 16A(1AA): inserted, on 24 November 2021, by [section 9(1)](../2021/17-overseas-investment-amendment-act-2021.md#LMS342706) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+- Section 16A(1AA) table: amended, on 6 March 2026, by [section 10(1)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449578) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
 - Section 16A(1AA) table: amended, on 16 August 2022, by [section 4(1)(a)](../2022/42-overseas-investment-forestry-amendment-act-2022.md#LMS697270) of the Overseas Investment (Forestry) Amendment Act 2022 (2022 No 42).
 - Section 16A(1AA) table: amended, on 16 August 2022, by [section 4(1)(b)](../2022/42-overseas-investment-forestry-amendment-act-2022.md#LMS697270) of the Overseas Investment (Forestry) Amendment Act 2022 (2022 No 42).
 - Section 16A(1) heading: replaced, on 24 November 2021, by [section 9(1)](../2021/17-overseas-investment-amendment-act-2021.md#LMS342706) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 - Section 16A(1): replaced, on 24 November 2021, by [section 9(1)](../2021/17-overseas-investment-amendment-act-2021.md#LMS342706) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 - Section 16A(1A): inserted, on 24 November 2021, by [section 9(1)](../2021/17-overseas-investment-amendment-act-2021.md#LMS342706) of the Overseas Investment Amendment Act 2021 (2021 No 17).
-- Section 16A(1B): inserted, on 24 November 2021, by [section 9(1)](../2021/17-overseas-investment-amendment-act-2021.md#LMS342706) of the Overseas Investment Amendment Act 2021 (2021 No 17).
-- Section 16A(1B): amended, on 16 August 2022, by [section 4(2)](../2022/42-overseas-investment-forestry-amendment-act-2022.md#LMS697270) of the Overseas Investment (Forestry) Amendment Act 2022 (2022 No 42).
+- Section 16A(1B): repealed, on 6 March 2026, by [section 10(2)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449578) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
 - Section 16A(1C) heading: inserted, on 24 November 2021, by [section 9(1)](../2021/17-overseas-investment-amendment-act-2021.md#LMS342706) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 - Section 16A(1C): inserted, on 24 November 2021, by [section 9(1)](../2021/17-overseas-investment-amendment-act-2021.md#LMS342706) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 - Section 16A(1D): inserted, on 24 November 2021, by [section 9(1)](../2021/17-overseas-investment-amendment-act-2021.md#LMS342706) of the Overseas Investment Amendment Act 2021 (2021 No 17).
@@ -1167,15 +1246,18 @@ This Act binds the Crown.
 - Section 16A(2) heading: repealed, on 16 August 2022, by [section 4(3)](../2022/42-overseas-investment-forestry-amendment-act-2022.md#LMS697270) of the Overseas Investment (Forestry) Amendment Act 2022 (2022 No 42).
 - Section 16A(2): replaced, on 16 August 2022, by [section 4(3)](../2022/42-overseas-investment-forestry-amendment-act-2022.md#LMS697270) of the Overseas Investment (Forestry) Amendment Act 2022 (2022 No 42).
 - Section 16A(3): repealed, on 16 August 2022, by [section 4(3)](../2022/42-overseas-investment-forestry-amendment-act-2022.md#LMS697270) of the Overseas Investment (Forestry) Amendment Act 2022 (2022 No 42).
-- Section 16A(4)(a): replaced, on 16 August 2022, by [section 4(4)](../2022/42-overseas-investment-forestry-amendment-act-2022.md#LMS697270) of the Overseas Investment (Forestry) Amendment Act 2022 (2022 No 42).
-- Section 16A(4)(c): replaced, on 16 August 2022, by [section 4(5)](../2022/42-overseas-investment-forestry-amendment-act-2022.md#LMS697270) of the Overseas Investment (Forestry) Amendment Act 2022 (2022 No 42).
-- Section 16A(4)(f): repealed, on 24 November 2021, by [section 9(3)](../2021/17-overseas-investment-amendment-act-2021.md#LMS342706) of the Overseas Investment Amendment Act 2021 (2021 No 17).
-- Section 16A(4A): inserted, on 16 August 2022, by [section 4(6)](../2022/42-overseas-investment-forestry-amendment-act-2022.md#LMS697270) of the Overseas Investment (Forestry) Amendment Act 2022 (2022 No 42).
-- Section 16A(6)(b): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 16A(4) heading: repealed, on 6 March 2026, by [section 10(3)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449578) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
+- Section 16A(4): repealed, on 6 March 2026, by [section 10(3)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449578) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
+- Section 16A(4A): repealed, on 6 March 2026, by [section 10(4)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449578) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
+- Section 16A(5): repealed, on 6 March 2026, by [section 10(4)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449578) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
+- Section 16A(6): repealed, on 6 March 2026, by [section 10(4)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449578) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
+- Section 16A(7)(a): amended, on 6 March 2026, by [section 10(5)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449578) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
 - Section 16A(7)(a): amended, on 16 August 2022, by [section 4(7)](../2022/42-overseas-investment-forestry-amendment-act-2022.md#LMS697270) of the Overseas Investment (Forestry) Amendment Act 2022 (2022 No 42).
+- Section 16A(7)(b): amended, on 6 March 2026, by [section 10(5)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449578) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
 - Section 16A(7)(b): amended, on 16 August 2022, by [section 4(7)](../2022/42-overseas-investment-forestry-amendment-act-2022.md#LMS697270) of the Overseas Investment (Forestry) Amendment Act 2022 (2022 No 42).
-- Section 16A(9) **forestry activities**: replaced, on 16 August 2022, by [section 4(8)](../2022/42-overseas-investment-forestry-amendment-act-2022.md#LMS697270) of the Overseas Investment (Forestry) Amendment Act 2022 (2022 No 42).
-- Section 16A(9) **special land**: repealed, on 24 November 2021, by [section 9(4)](../2021/17-overseas-investment-amendment-act-2021.md#LMS342706) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+- Section 16A(8): repealed, on 6 March 2026, by [section 10(4)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449578) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
+- Section 16A(9) heading: repealed, on 6 March 2026, pursuant to [section 10(4)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449578) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
+- Section 16A(9): repealed, on 6 March 2026, by [section 10(4)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449578) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
 
 </details>
 
@@ -1187,8 +1269,8 @@ This Act binds the Crown.
 
 (2) However, this section does not apply (and *see* instead [section 16C](#LMS111996))—
 
-- (a) to the extent that the relevant land is farm land and the relevant Ministers are satisfied in accordance with [section 16A(2)](#LMS110592); or
-- (b) where the application is being considered in accordance with [section 16A(4)](#LMS110592).
+- (a) to the extent that the relevant land is farm land and the relevant Ministers are satisfied in accordance with [section 16A(2)](#LMS110592).
+- (b) *\[Repealed\]*
 
 (3) If consent is granted, to the extent that the consent relates to the residential land,—
 
@@ -1233,6 +1315,7 @@ If consent is granted, each part of the residential land will be covered by a se
 
 - Section 16B: inserted, on 22 October 2018, by [section 13](../2018/25-overseas-investment-amendment-act-2018.md#DLM7512956) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 16B(2): replaced, on 16 August 2022, by [section 5(1)](../2022/42-overseas-investment-forestry-amendment-act-2022.md#LMS697271) of the Overseas Investment (Forestry) Amendment Act 2022 (2022 No 42).
+- Section 16B(2)(b): repealed, on 6 March 2026, by [section 11](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449579) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
 - Section 16B example: amended, on 16 August 2022, by [section 5(2)](../2022/42-overseas-investment-forestry-amendment-act-2022.md#LMS697271) of the Overseas Investment (Forestry) Amendment Act 2022 (2022 No 42).
 
 </details>
@@ -1245,21 +1328,20 @@ If consent is granted, each part of the residential land will be covered by a se
 
 (2) If granted, the consent must be made subject to conditions for the purpose of ensuring that the requirements set out in [section 16A(2)](#LMS110592) will be met, subject to section 16A(7).
 
-(3) Subsection (4) applies if an application for consent for an overseas investment in sensitive land is being considered under the benefit to New Zealand test in accordance with [section 16A(4)](#LMS110592).
+(3) *\[Repealed\]*
 
-(4) If granted, the consent must be made subject to conditions for the purpose of ensuring that the following requirements will be met:
+(4) *\[Repealed\]*
 
-- (a) the requirements set out in [section 16A(4)(a) and (c)](#LMS110592):
-- (b) the requirements set out in regulations made for the purposes of [section 16A(4)(d)](#LMS110592), subject to section 16A(8):
-- (c) the requirement set out in [section 16A(4)(e)](#LMS110592), subject to section 16A(7).
-
-(5) A condition imposed in relation to the requirement set out in [section 16A(2)(b) or (4)(e)](#LMS110592) may require the replacement of a crop of trees that is harvested to be on a like-for-like basis or on any similar basis.
+(5) A condition imposed in relation to the requirement set out in [section 16A(2)(b)](#LMS110592) may require the replacement of a crop of trees that is harvested to be on a like-for-like basis or on any similar basis.
 
 <details><summary>Amendment history</summary>
 
 - Section 16C: inserted, on 22 October 2018, by [section 13](../2018/25-overseas-investment-amendment-act-2018.md#DLM7512956) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 16C(1): replaced, on 16 August 2022, by [section 6(1)](../2022/42-overseas-investment-forestry-amendment-act-2022.md#LMS697272) of the Overseas Investment (Forestry) Amendment Act 2022 (2022 No 42).
 - Section 16C(2): replaced, on 16 August 2022, by [section 6(1)](../2022/42-overseas-investment-forestry-amendment-act-2022.md#LMS697272) of the Overseas Investment (Forestry) Amendment Act 2022 (2022 No 42).
+- Section 16C(3): repealed, on 6 March 2026, by [section 12(1)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449580) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
+- Section 16C(4): repealed, on 6 March 2026, by [section 12(1)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449580) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
+- Section 16C(5): amended, on 6 March 2026, by [section 12(2)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449580) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
 - Section 16C(5): amended, on 16 August 2022, by [section 6(2)](../2022/42-overseas-investment-forestry-amendment-act-2022.md#LMS697272) of the Overseas Investment (Forestry) Amendment Act 2022 (2022 No 42).
 
 </details>
@@ -1267,6 +1349,8 @@ If consent is granted, each part of the residential land will be covered by a se
 <a id="DLM358028"></a>
 
 #### 17 Factors for assessing benefit of overseas investments in sensitive land
+
+(1AAA) This section applies if an application for consent for an overseas investment in sensitive land is being considered under the benefit to New Zealand test.
 
 **What are the factors**
 
@@ -1305,33 +1389,29 @@ If consent is granted, each part of the residential land will be covered by a se
 
   - (iii) must determine the relative importance to be given to each relevant factor or particular benefit arising under a factor, subject to [section 16A(1C)](#LMS110592).
 
-(3) If the overseas investment involves the extraction of water for bottling, or other extraction of water in bulk for human consumption,—
-
-- (a) an additional factor is whether the overseas investment will, or is likely to, result in a negative impact on water quality or sustainability; and
-- (b) the relevant Ministers must determine the relative importance to be given to this factor and deduct that from any overall benefit to New Zealand that has been determined under [section 16A(1)(a)](#LMS110592).
+(3) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 17: replaced, on 24 November 2021, by [section 10](../2021/17-overseas-investment-amendment-act-2021.md#LMS342708) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+- Section 17(1AAA): inserted, on 6 March 2026, by [section 13(1)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449581) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
 - Section 17(1)(c): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 17(1)(d): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 17(2): amended, on 16 August 2022, by [section 7](../2022/42-overseas-investment-forestry-amendment-act-2022.md#LMS697273) of the Overseas Investment (Forestry) Amendment Act 2022 (2022 No 42).
 - Section 17(2)(b): amended, on 16 August 2022, by [section 7](../2022/42-overseas-investment-forestry-amendment-act-2022.md#LMS697273) of the Overseas Investment (Forestry) Amendment Act 2022 (2022 No 42).
+- Section 17(3): repealed, on 6 March 2026, by [section 13(2)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449581) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
 
 </details>
 
 <a id="DLM358029"></a>
 
-#### 18 Criteria for consent for overseas investments in significant business assets
+#### 18 Criterion for consent for overseas investments in significant business assets
 
-The criteria for an overseas investment in significant business assets are both of the following:
-
-- (a) the investor test is met:
-- (b) if the overseas investment in significant business assets is a transaction of national interest, the Minister has not declined consent to the transaction (*see* [section 20C](#LMS357521)).
+The criterion for an overseas investment in significant business assets is that the national interest test is met.
 
 <details><summary>Amendment history</summary>
 
-- Section 18: replaced, on 22 March 2021, by [section 14(2)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342396) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 18: replaced, on 6 March 2026, by [section 14](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449583) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
 
 </details>
 
@@ -1394,21 +1474,9 @@ The criteria for an overseas investment in significant business assets are both 
 
 </details>
 
-<a id="DLM358030"></a>
-
-#### 19 Applying good character and Immigration Act 2009 criteria
-
-<details><summary>Amendment history</summary>
-
-- Section 19: repealed, on 22 March 2021, by [section 16](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342405) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
-
-</details>
-
-*\[Repealed\]*
-
 <a id="DLM358031"></a>
 
-#### 20 Exemptions from farm land offer criterion
+#### 18B Exemptions from farm land offer criterion
 
 **Powers to exempt**
 
@@ -1472,7 +1540,177 @@ The criteria for an overseas investment in significant business assets are both 
 
 <details><summary>Amendment history</summary>
 
-- Section 20: replaced, on 24 November 2021, by [section 11](../2021/17-overseas-investment-amendment-act-2021.md#LMS432772) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+- Section 18B: replaced, on 24 November 2021, by [section 11](../2021/17-overseas-investment-amendment-act-2021.md#LMS432772) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+- Section 18B (former section 20): renumbered, on 6 March 2026, by [section 15](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449584) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
+
+</details>
+
+### National interest test
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 6 March 2026, by [section 16](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449591) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
+
+</details>
+
+<a id="LMS1579094"></a>
+
+#### 19 National interest test
+
+The national interest test is met in respect of an overseas investment—
+
+- (a) if, after completing an initial national interest risk assessment, the regulator considers that a national interest assessment is not required; or
+- (b) if, after a national interest assessment has been completed, the application is not referred to the Minister under [section 19B(3)](#LMS1579096); or
+- (c) if, after consideration under [section 19D](#LMS1579100), the Minister considers the transaction is not contrary to the national interest.
+
+<details><summary>Amendment history</summary>
+
+- Section 19: inserted, on 6 March 2026, by [section 16](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449591) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
+
+</details>
+
+<a id="DLM358030"></a>
+
+#### 19 Applying good character and Immigration Act 2009 criteria
+
+<details><summary>Amendment history</summary>
+
+- Section 19: repealed, on 22 March 2021, by [section 16](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342405) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="LMS1579095"></a>
+
+#### 19A Stage 1: initial national interest risk assessment
+
+(1) The regulator must complete an initial national interest risk assessment in the case of an application that is being considered under the national interest test to establish—
+
+- (a) that the national interest test is met because a national interest assessment is not required; or
+- (b) that a national interest assessment is required.
+
+(2) If, after completing an initial national interest risk assessment, the regulator has reasonable grounds to consider that the transaction may include a risk to New Zealand’s national interest, the transaction becomes a transaction of national interest and a national interest assessment is required.
+
+(3) However, if [section 20A](#LMS357515) (which relates to transactions of national interest) already applies, subsection (1) does not require an initial national interest risk assessment and [section 19B](#LMS1579096) applies in accordance with [section 20C](#LMS357521).
+
+(4) *See* [section 34](#DLM358047), which provides that a Ministerial directive letter may direct the regulator about the risks or factors that suggest that a national interest assessment is required under subsection (2) and that the regulator must comply with the direction.
+
+<details><summary>Amendment history</summary>
+
+- Section 19A: inserted, on 6 March 2026, by [section 16](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449591) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
+
+</details>
+
+<a id="LMS1579096"></a>
+
+#### 19B Stage 2: national interest assessment by regulator
+
+(1) In undertaking a national interest assessment, the regulator—
+
+- (a) must comply with any relevant directions included in a Ministerial directive letter; and
+- (b) must have regard to the mandatory factors in [section 19C(1)](#LMS1579099); and
+- (c) may have regard to 1 or more of the non-mandatory factors in [section 19C(2)](#LMS1579099).
+
+(2) The regulator cannot decline consent at this stage.
+
+(3) If the regulator has reasonable grounds to consider that the transaction may be contrary to New Zealand’s national interest, the regulator must refer the application to the Minister and [section 19D](#LMS1579100) applies.
+
+<details><summary>Amendment history</summary>
+
+- Section 19B: inserted, on 6 March 2026, by [section 16](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449591) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
+
+</details>
+
+<a id="LMS1579099"></a>
+
+#### 19C Factors for national interest assessment
+
+(1) The **mandatory factors** for a national interest assessment are both of the following:
+
+- (a) the risk of the overseas investment transaction to the national interest, including its impact on national security or public order; and
+- (b) whether an identified risk to the national interest can be adequately managed by another regulatory regime.
+
+(2) The **non-mandatory factors** for a national interest assessment are all of the following:
+
+- (a) investor risk factors; and
+- (b) whether a national interest risk may be adequately managed by a condition imposed on the investment; and
+- (c) whether a risk that is contrary to the national interest may be offset by the benefits of the transaction.
+
+<details><summary>Amendment history</summary>
+
+- Section 19C: inserted, on 6 March 2026, by [section 16](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449591) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
+
+</details>
+
+<a id="LMS1579100"></a>
+
+#### 19D Stage 3: decisions under national interest test by Minister
+
+(1) The Minister may decline consent to a transaction of national interest if the Minister considers that the transaction is contrary to New Zealand’s national interest.
+
+(2) In making a decision under this section, the Minister—
+
+- (a) must have regard to any relevant directions included in the Ministerial directive letter; and
+- (b) must have regard to the mandatory factors in [section 19C(1)](#LMS1579099); and
+- (c) may have regard to 1 or more of the non-mandatory factors in [section 19C(2)](#LMS1579099).
+
+(3) The regulator, or the person making a decision under [section 24](#DLM358036) in relation to a particular application, cannot exercise the Minister’s power to decline consent under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 19D: inserted, on 6 March 2026, by [section 16](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449591) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
+
+</details>
+
+<a id="LMS1579113"></a>
+
+#### 19E When qualifying investor visa may be relied on under national interest test
+
+(1) An applicant may rely on a qualifying investor visa for the purposes of [section 16(1)(b)(iii)](#DLM358027) in respect of relevant land that is residential (but not otherwise sensitive) land if—
+
+- (a) either the relevant land is or includes a residential dwelling or the relevant overseas person plans to construct a new residential dwelling on the relevant land; and
+- (b) either—
+  - (i) the agreed purchase price for the relevant land (including goods and services tax, if any) is more than $5 million; or
+  - (ii) if the relevant overseas person plans to construct a new residential dwelling on the relevant land, the sum of the agreed purchase price for the relevant land and the cost of construction of the new residential dwelling on the relevant land (including goods and services tax, if any) will be more than $5 million; and
+- (c) the relevant overseas person is—
+  - (i) an individual (**A**) who holds a residence class visa granted under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300) of a category that is listed in the regulations for the purposes of this section (a **qualifying investor visa**) or another qualifying individual; or
+  - (ii) a body corporate in which—
+    - (A) either A has, or A and A’s spouse, civil union partner, or de facto partner (**B**) jointly have, a more than 25% ownership or control interest; and
+    - (B) overseas persons (other than qualifying individuals) cumulatively do not have a more than 25% ownership or control interest; or
+  - (iii) a trust (other than a unit trust) in respect of which—
+    - (A) no overseas person other than A or an immediate family member of A has a beneficial interest in, or entitlement to, the trust property; and
+    - (B) no person other than a qualifying individual or an exempt individual has the right to amend, or control the amendment of, the trust deed of the trust; and
+    - (C) no person other than a qualifying individual or an exempt individual has the right to control the composition of the trustees of the trust; and
+- (d) A will not have any beneficial interest in, or beneficial entitlement to, more than 1 property as a result of any person relying on A’s qualifying investor visa.
+
+(2) In this section and [section 16(1)(b)(iii)](#DLM358027), unless the context otherwise requires,—
+
+**exempt individual** means an individual determined by the regulator to be an exempt individual because of the circumstances relating to the particular relevant overseas person and the purpose of the overseas investment; which determination may be made only if the regulator is satisfied of both of the following:
+
+- (a) that the individual will not have any beneficial interest in, or beneficial entitlement to, the relevant interest in the residential land; and
+- (b) if the relevant overseas person is a trust, that the individual is not a person who may (directly or indirectly) benefit under the trust at the discretion of the trustees and is not likely to become such a person
+
+**immediate family**, in relation to A,—
+
+- (a) means B and any child of A or B; and
+- (b) includes any other person who is treated by A as, and acknowledged by A to be, a member of A’s immediate family
+
+**qualifying individual**, for the overseas investment, means any of the following:
+
+- (a) A:
+- (b) B, if the relevant section 12 interest in the residential land will be jointly owned by A and B:
+- (c) a person who is not an overseas person
+
+**qualifying investor visa** has the meaning given in subsection (1)(c).
+
+(3) The Minister may not recommend that the regulations list a visa as a qualifying investor visa for the purposes of this section unless the Minister is satisfied that the visa requires an amount to be invested in New Zealand that will result in economic benefits for New Zealand.
+
+(4) If some or all of the cost of construction of a new residential dwelling is taken into account under subsection (1)(b)(ii) in determining whether the $5 million threshold is met under this section (the **threshold costs**), the regulator must impose conditions requiring the outcome that those threshold costs are incurred in the construction of the new residential dwelling.
+
+<details><summary>Amendment history</summary>
+
+- Section 19E: inserted, on 6 March 2026, by [section 16](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449591) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
 
 </details>
 
@@ -1488,8 +1726,6 @@ The criteria for an overseas investment in significant business assets are both 
 
 #### 20A Transactions that are transactions of national interest
 
-**Transactions involving non-NZ government investors or SIB**
-
 (1) The following kinds of overseas investment transactions are transactions of national interest:
 
 **Investment by non-NZ government investors**
@@ -1501,7 +1737,12 @@ The criteria for an overseas investment in significant business assets are both 
 
 - (c) a transaction of a kind described in [section 12(1)(a)](#DLM358017) where the estate or interest in land is used in carrying on a SIB:
 - (d) a transaction of a kind described in [section 12(1)(b)(i) or (ii)](#DLM358017) or [13(1)(a)](#DLM358019) where A is carrying on a SIB:
-- (e) a transaction of a kind described in [section 13(1)(c)](#DLM358019) where the acquisition is of or includes property (including goodwill and other intangible assets) in New Zealand used in carrying on a SIB.
+- (e) a transaction of a kind described in [section 13(1)(c)](#DLM358019) where the acquisition is of or includes property (including goodwill and other intangible assets) in New Zealand used in carrying on a SIB:
+
+**Other transactions**
+
+- (f) a transaction that requires a national interest assessment under [section 19A(2)](#LMS1579095):
+- (g) a transaction required to be treated as a transaction of national interest by regulations made under [section 61(1)(c)](#DLM358084).
 
 (1A) However, for the purpose of subsection (1)(a) and (b), references to a “relevant government investor or investors” in the definition of relevant government enterprise in [section 6(1)](#DLM356891) include only relevant government investors from the same country.
 
@@ -1511,7 +1752,7 @@ The criteria for an overseas investment in significant business assets are both 
 
 An acquisition by a company of which a New South Wales Government pension fund owns 15% and a Victorian Government pension fund owns 15% is a transaction of national interest (because Australia is the single country). But an acquisition by a company of which a New South Wales Government pension fund owns 15% and a Belgian Government pension fund owns 15% is not a transaction of national interest.
 
-(2) The Minister must notify an applicant if the Minister considers that an application for consent involves a transaction of the kind set out in subsection (1), unless the applicant has already identified this in their application.
+(2) The Minister must notify an applicant if the Minister considers that an application for consent involves a transaction of the kind set out in subsection (1)(a) to (g), unless the applicant has already identified this in their application.
 
 (3) However, failure to notify an applicant does not affect a transaction’s status as a transaction of national interest and does not invalidate any action taken by the Minister in reliance on a transaction’s status as a transaction of national interest.
 
@@ -1520,9 +1761,14 @@ An acquisition by a company of which a New South Wales Government pension fund o
 <details><summary>Amendment history</summary>
 
 - Section 20A: inserted, on 16 June 2020, by [section 17](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342421) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 20A(1) heading: repealed, on 6 March 2026, by [section 17(1)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449592) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
 - Section 20A(1)(b): amended, on 5 July 2021, by [section 12(1)](../2021/17-overseas-investment-amendment-act-2021.md#LMS432669) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 - Section 20A(1)(e): replaced, on 5 July 2021, by [section 12(2)](../2021/17-overseas-investment-amendment-act-2021.md#LMS432669) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+- Section 20A(1)(f) heading: inserted, on 6 March 2026, by [section 17(2)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449592) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
+- Section 20A(1)(f): inserted, on 6 March 2026, by [section 17(2)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449592) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
+- Section 20A(1)(g): inserted, on 6 March 2026, by [section 17(2)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449592) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
 - Section 20A(1A): inserted, on 5 July 2021, by [section 12(3)](../2021/17-overseas-investment-amendment-act-2021.md#LMS432669) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+- Section 20A(2): amended, on 6 March 2026, by [section 17(3)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449592) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
 
 </details>
 
@@ -1570,18 +1816,17 @@ An acquisition by a company of which a New South Wales Government pension fund o
 
 <a id="LMS357521"></a>
 
-#### 20C Consent may be declined if transaction contrary to national interest
+#### 20C How transactions of national interest under section 20A or 20B are dealt with
 
-(1) The Minister may decline consent to a transaction of national interest if the Minister considers that the transaction is contrary to New Zealand’s national interest.
+If a transaction is a transaction of national interest under [section 20A](#LMS357515) or [20B](#LMS357519),—
 
-(2) The person making a decision under [section 24](#DLM358036) in relation to a particular application cannot exercise the Minister’s power under subsection (1) in relation to that application.
-
-(3) If the Minister does not decline consent to a transaction of national interest, the Minister may impose any conditions on any consent that may be granted under this Act, and [section 25A](#LMS111141) applies with necessary modifications.
+- (a) the regulator must undertake a national interest assessment under [section 19B](#LMS1579096); and
+- (b) [section 19D](#LMS1579100) applies if the regulator has reasonable grounds to consider that the transaction may be contrary to New Zealand’s national interest; but
+- (c) [section 19D](#LMS1579100) always applies to a transaction of national interest under [section 20B](#LMS357519).
 
 <details><summary>Amendment history</summary>
 
-- Section 20C: inserted, on 16 June 2020, by [section 17](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342421) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
-- Section 20C(3): inserted, on 5 July 2021, by [section 14](../2021/17-overseas-investment-amendment-act-2021.md#LMS432670) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+- Section 20C: replaced, on 6 March 2026, by [section 18](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449594) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
 
 </details>
 
@@ -1799,7 +2044,13 @@ An application for consent must be made in accordance with this Act and regulati
 - (c) in the case of a fishing quota decision, by the Minister and the Minister of Fisheries:
 - (d) in the case of a decision that is in more than 1 of the above categories, by all of the Ministers that are relevant to those categories.
 
-(2) However, a Minister or Ministers may delegate the power to decide (*see* [section 32](#DLM358045)).
+(2) However, *see* [section 32](#DLM358045) (which relates to delegation of powers and functions).
+
+<details><summary>Amendment history</summary>
+
+- Section 24(2): replaced, on 6 March 2026, by [section 38](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449615) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
+
+</details>
 
 <a id="DLM358037"></a>
 
@@ -1827,20 +2078,29 @@ An application for consent must be made in accordance with this Act and regulati
 
 #### 25A Conditions of consent
 
-(1) A consent granted under this Act may, in addition to the automatic conditions in [sections 25B](#LMS111997), [25C](#LMS357667), and [25D](#LMS623448) and any conditions that this Act requires be imposed on the consent, be made subject to such other conditions (if any) that the relevant Minister or Ministers think appropriate.
+(1) A consent granted under this Act may, in addition to the automatic conditions in [sections 25B](#LMS111997), [25C](#LMS357667), and [25D](#LMS623448) and any conditions that this Act requires be imposed on the consent, be made subject to such other conditions (if any) that the regulator or relevant Minister or Ministers think appropriate.
 
-(2) Nothing in this Act limits the discretion of the relevant Minister or Ministers under subsection (1). For example, conditions of a consent may—
+(2) Nothing in this Act limits the discretion of the regulator or relevant Minister or Ministers under subsection (1). For example, conditions of a consent may—
 
 - (a) expand on, or be similar to, conditions that this Act requires be imposed on the consent (if any):
 - (b) expand on, be similar to, or be the same as conditions that this Act requires be imposed on other consents:
 - (c) require the consent holder to dispose of property in certain circumstances (for example, if a condition of consent is breached).
 
-(3) For the purpose of enforcing a condition, the relevant Minister or Ministers may enter into a contract or deed with an applicant (including a mortgage or other security arrangement).
+(3) For the purpose of enforcing a condition, the regulator or relevant Minister or Ministers may enter into a contract or deed with an applicant (including a mortgage or other security arrangement).
+
+(4) The regulator or Minister may apply conditions to manage a risk to New Zealand’s national interest only if—
+
+- (a) a national interest assessment has been completed under [section 19B](#LMS1579096) (*see* [section 19C(2)(b)](#LMS1579099)); and
+- (b) the conditions are no broader than necessary to manage the identified risk.
 
 <details><summary>Amendment history</summary>
 
 - Section 25A: inserted, on 22 October 2018, by [section 18](../2018/25-overseas-investment-amendment-act-2018.md#DLM7512984) of the Overseas Investment Amendment Act 2018 (2018 No 25).
+- Section 25A(1): amended, on 6 March 2026, by [section 19(1)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449595) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
 - Section 25A(1): amended, on 5 July 2021, by [section 16](../2021/17-overseas-investment-amendment-act-2021.md#LMS342711) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+- Section 25A(2): amended, on 6 March 2026, by [section 19(1)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449595) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
+- Section 25A(3): amended, on 6 March 2026, by [section 19(1)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449595) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
+- Section 25A(4): inserted, on 6 March 2026, by [section 19(2)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449595) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
 
 </details>
 
@@ -1879,13 +2139,14 @@ It is a condition of every consent relating to a transaction of national interes
 
 - (a) an overseas person or their associate obtains consent for an overseas investment in sensitive land; and
 - (b) the section 12 interest to be acquired is or includes a fresh or seawater interest; and
-- (c) the criteria that were satisfied as part of the application for consent included the benefit to New Zealand test.
+- (c) the criteria that were satisfied as part of the application for consent included the benefit to New Zealand test or the national interest test.
 
 (2) If [Schedule 5](#LMS623503) applies, it is a condition of every consent, whether or not it is stated in the consent, that each consent holder must comply with the provisions of that schedule.
 
 <details><summary>Amendment history</summary>
 
 - Section 25D: inserted, on 24 November 2021, by [section 17](../2021/17-overseas-investment-amendment-act-2021.md#LMS342713) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+- Section 25D(1)(c): amended, on 6 March 2026, by [section 20](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1511156) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
 
 </details>
 
@@ -2016,6 +2277,24 @@ The Minister may revoke a consent for an overseas investment transaction before 
 
 </details>
 
+<a id="LMS1579222"></a>
+
+#### 29B National interest test applications where no substantive change in ownership or control
+
+(1) A person (**A**) may apply to be assessed as a repeat investor for the purpose of applications that are to be considered under the national interest test.
+
+(2) The regulator may assess A as a repeat investor if the regulator has no reasonable cause to consider that A may pose a risk to the national interest.
+
+(3) If a person is assessed as a repeat investor, the regulator may rely on its assessment of risk under subsection (2) when making a subsequent decision under [section 19B(1)(c)](#LMS1579096) about investor risk factors, but only if the regulator is satisfied that there has been no substantive change to the individual or individuals with ownership or control of the relevant overseas person since that assessment of risk was made.
+
+(4) Nothing in this section applies to an application for an overseas investment transaction that is an investment in a strategically important business.
+
+<details><summary>Amendment history</summary>
+
+- Section 29B: inserted, on 6 March 2026, by [section 21](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449598) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
+
+</details>
+
 <a id="DLM358042"></a>
 
 ### Subpart 3 Administration
@@ -2034,7 +2313,7 @@ The Minister may revoke a consent for an overseas investment transaction before 
 
 The regulator's functions are to—
 
-- (a) consider each application and advise the relevant Minister or Ministers on how the application should be determined:
+- (a) *\[Repealed\]*
 - (b) exercise any of the powers or functions that have been delegated to him or her under this Act or regulations:
 - (c) in relation to an application, consult as the regulator thinks appropriate:
 - (d) monitor compliance with consents or orders made under this Act:
@@ -2051,6 +2330,7 @@ The regulator's functions are to—
 
 <details><summary>Amendment history</summary>
 
+- Section 31(a): repealed, on 6 March 2026, by [section 22](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449599) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
 - Section 31(d): replaced, on 16 June 2020, by [section 21(1)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342426) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 31(ha): inserted, on 22 October 2018, by [section 22](../2018/25-overseas-investment-amendment-act-2018.md#DLM7512988) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 31(i): amended, on 16 June 2020, by [section 21(2)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342426) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
@@ -2059,23 +2339,33 @@ The regulator's functions are to—
 
 <a id="DLM358045"></a>
 
-#### 32 Delegation by relevant Minister or Ministers
+#### 32 Delegation of powers and functions
 
-(1) The relevant Minister or Ministers may delegate to the regulator or any other person any of his or her or their powers or functions under this Act or regulations (including this power of delegation).
+**Statutory delegation**
 
-(2) However, the following cannot be delegated in accordance with subsection (1):
+(1) This subsection delegates to the regulator all of the powers and functions of the relevant Minister or Ministers under this Act or the regulations (including the power of delegation) other than—
 
-- (a) a decision under [section 20B](#LMS357519) to advise an applicant that a transaction is a transaction of national interest:
-- (b) a decision under [section 20C](#LMS357521) that a transaction of national interest is contrary to New Zealand’s national interest:
-- (c) a decision under [section 88](#LMS358767), [90](#LMS358771), [92](#LMS358847), [93](#LMS358851), or [96](#LMS358859) that a call-in transaction, or an event, or the actions of an overseas person or their associate, gives rise, or is likely to give rise, to a risk referred to in [section 81](#LMS358415):
+- (a) the powers and functions that cannot be delegated under subsection (4); and
+- (b) any powers and functions that the relevant Minister or Ministers have notified the regulator are exempted from the delegation under this subsection, or that they wish to delegate under subsection (3), (either in whole or in part).
+
+(2) The delegation in subsection (1) has the effect that the regulator may exercise all of the relevant powers and functions as if the relevant Minister or Ministers had delegated those powers and functions (rather than that subsection).
+
+**Express power to delegate**
+
+(3) The relevant Minister or Ministers may delegate to the regulator or any other person any of their powers or functions under this Act or the regulations (including this power of delegation) other than the powers and functions that cannot be delegated under subsection (4).
+
+**Powers and functions that cannot be delegated**
+
+(4) The following cannot be delegated:
+
+- (a) a decision under [section 19D](#LMS1579100):
+- (b) a decision under [section 20B](#LMS357519) to advise an applicant that a transaction is a transaction of national interest:
+- (c) a decision under [section 88](#LMS358767), [90](#LMS358771), [92](#LMS358847), [93](#LMS358851), or [96](#LMS358859) that a call-in transaction, an event, or the actions of an overseas person or their associate give rise, or are likely to give rise, to a risk referred to in [section 81](#LMS358415):
 - (d) a decision under [section 92](#LMS358847), [93](#LMS358851), or [96](#LMS358859) that a risk referred to in [section 81](#LMS358415) cannot be adequately managed in another manner or that the risk is too significant to allow a transaction to be given effect to.
-
-(3) *See* also [section 20B(2)](#LMS357519) or [20C(2)](#LMS357521) (a person making a decision under [section 24](#DLM358036) cannot also exercise the Minister’s power under section 20B(1) or 20C(1)).
 
 <details><summary>Amendment history</summary>
 
-- Section 32(2): inserted, on 16 June 2020, by [section 22](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342427) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
-- Section 32(3): inserted, on 16 June 2020, by [section 22](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342427) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 32: replaced, on 6 March 2026, by [section 23](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449601) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
 
 </details>
 
@@ -2083,7 +2373,7 @@ The regulator's functions are to—
 
 #### 33 Rules that apply to delegation under this Act or regulations
 
-(1) The delegation—
+(1) A notice of delegation under [section 32(3)](#DLM358045) or a notice of exemption under section 32(1)(b)—
 
 - (a) must be in writing:
 - (b) in the case of delegation by the Minister, may (but does not have to) be made in a Ministerial directive letter:
@@ -2093,6 +2383,7 @@ The regulator's functions are to—
   - (ii) persons of a specified class; or
   - (iii) the holder for the time being of a specified office or appointment; or
   - (iv) the holders of offices or appointments of a specified class:
+- (da) in the case of a notice of exemption, may specify which powers and functions are exempt under [section 32(1)(b)](#DLM358045):
 - (e) may be revoked at any time.
 
 (2) The delegation may be made subject to any conditions or restrictions that the delegator thinks appropriate.
@@ -2102,6 +2393,13 @@ The regulator's functions are to—
 (4) A person who purports to act under a delegation is presumed to act in accordance with the terms of the delegation, unless the contrary is proved.
 
 (5) A delegation does not prevent the delegator from exercising the power or function that has been delegated.
+
+<details><summary>Amendment history</summary>
+
+- Section 33(1): amended, on 6 March 2026, by [section 39(1)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449616) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
+- Section 33(1)(da): inserted, on 6 March 2026, by [section 39(2)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449616) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
+
+</details>
 
 <a id="DLM358047"></a>
 
@@ -2114,6 +2412,10 @@ The regulator's functions are to—
 (3) A Ministerial directive letter may direct the regulator about the following things:
 
 - (a) the Government's general policy approach to overseas investment in sensitive New Zealand assets, including the relative importance of different criteria or factors in relation to particular assets:
+- (aa) the risks or factors that suggest that a national interest assessment is required under [section 19A(2)](#LMS1579095):
+- (ab) the Government’s preferred approach to undertaking a national interest assessment:
+- (ac) the risks or factors that suggest that an application should be referred under [section 19B(3)](#LMS1579096):
+- (ad) requirements and conditions for applications relating to transactions where the relevant land is used for forestry activities:
 - (b) the asset types, value thresholds, and area thresholds over which the regulator has power to make decisions:
 - (ba) conditions of consents or direction orders, including conditions that this Act requires be imposed:
 - (c) the level of monitoring required in relation to conditions of consent:
@@ -2135,6 +2437,10 @@ The regulator's functions are to—
 
 <details><summary>Amendment history</summary>
 
+- Section 34(3)(aa): inserted, on 6 March 2026, by [section 24](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449602) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
+- Section 34(3)(ab): inserted, on 6 March 2026, by [section 24](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449602) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
+- Section 34(3)(ac): inserted, on 6 March 2026, by [section 24](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449602) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
+- Section 34(3)(ad): inserted, on 6 March 2026, by [section 24](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449602) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
 - Section 34(3)(ba): replaced, on 16 June 2020, by [section 23](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342428) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 34(3)(d): repealed, on 5 July 2021, by [section 20(2)](../2021/17-overseas-investment-amendment-act-2021.md#LMS342720) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 - Section 34(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
@@ -2234,6 +2540,8 @@ The regulator's functions are to—
 
 (4) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
+(5) A time frame for a decision under [section 19A](#LMS1579095) (which relates to initial national interest risk assessments) must not be more than 15 working days.
+
 **Example**
 
 |  |  |  |
@@ -2248,6 +2556,7 @@ The regulator's functions are to—
 
 - Section 37B: inserted, on 16 June 2020, by [section 25](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342432) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 37B(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 37B(5): inserted, on 6 March 2026, by [section 25](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449603) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
 
 </details>
 
@@ -3166,7 +3475,9 @@ The regulator may defer or dispense with publication of a matter under this subp
 (4) The statement—
 
 - (a) may be in a single document; or
-- (b) may be included as part of another document (for example, an agreement for sale and purchase) if this is authorised by the regulator.
+- (b) may be included as part of another document (for example, an agreement for sale and purchase) if this is authorised by the regulator; or
+- (c) may be in a digital format or part of another digital document; or
+- (d) may be stored in a digital format.
 
 (5) A must, before the instrument is lodged, provide the statement, or a copy of the statement, to the conveyancer who will lodge, or direct the lodgement of, the instrument.
 
@@ -3186,6 +3497,8 @@ The regulator may defer or dispense with publication of a matter under this subp
 - Section 51A: inserted, on 22 October 2018, by [section 43](../2018/25-overseas-investment-amendment-act-2018.md#LMS33478) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 51A heading: amended, on 16 June 2020, by [section 43(1)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342466) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 51A(1): replaced, on 16 June 2020, by [section 43(2)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342466) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 51A(4)(c): inserted, on 6 March 2026, by [section 26](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449604) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
+- Section 51A(4)(d): inserted, on 6 March 2026, by [section 26](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449604) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
 
 </details>
 
@@ -3235,11 +3548,14 @@ The regulator may defer or dispense with publication of a matter under this subp
 
 (2) The conveyancer must take reasonable steps to ensure that a copy of the statement is kept for a period of at least 7 years after the date on which the instrument is lodged.
 
+(2A) The conveyancer may comply with this section by keeping the statement in digital form or by contracting with a third party to meet its obligations under this section.
+
 (3) [Sections 41F](#LMS112004), [45](#DLM358061), and [47](#DLM358064) do not apply in respect of a contravention of this section (but a conveyancer may be liable to a civil pecuniary penalty under [section 48](#DLM358067)).
 
 <details><summary>Amendment history</summary>
 
 - Section 51C: inserted, on 22 October 2018, by [section 43](../2018/25-overseas-investment-amendment-act-2018.md#LMS33478) of the Overseas Investment Amendment Act 2018 (2018 No 25).
+- Section 51C(2A): inserted, on 6 March 2026, by [section 27](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449605) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
 - Section 51C(3): amended, on 16 June 2020, by [section 44](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342467) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 
 </details>
@@ -3264,9 +3580,18 @@ The regulator may defer or dispense with publication of a matter under this subp
 
 <a id="DLM358073"></a>
 
-#### 53 Administrative penalty for retrospective consent
+#### 53 Administrative penalty for retrospective consent or exemption
 
-The regulator may require the applicant for a retrospective consent to pay an administrative penalty before the consent is granted.
+(1) The regulator may require the applicant for a retrospective consent to pay an administrative penalty before the consent is granted.
+
+(2) The regulator may require the applicant for a retrospective exemption to pay an administrative penalty before the exemption is granted.
+
+<details><summary>Amendment history</summary>
+
+- Section 53 heading: amended, on 6 March 2026, by [section 28(1)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1511157) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
+- Section 53(2): inserted, on 6 March 2026, by [section 28(2)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1511157) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
+
+</details>
 
 ### Giving, providing, or serving notices or documents
 
@@ -3498,7 +3823,8 @@ The court must not refuse to make an order under [sections 47 to 51](#DLM358064)
 - (aac) prescribing classes of *profits à prendre* not to be treated as regulated *profits à prendre* in this Act:
 - (a) determining how to measure value or apply the value thresholds under [section 13](#DLM358019):
 - (b) prescribing, for the purposes of the criteria in [section 16(1)(f)](#DLM358027), when and how farm land or [section 12](#DLM358017) interests must be advertised for acquisition to persons who are not overseas persons (including what is required for open market advertising):
-- (ba) making provision referred to in [section 16A(4)](#LMS110592):
+- (ba) *\[Repealed\]*
+- (c) prescribing additional classes of transactions that are transactions of national interest under this Act:
 - (c) *\[Repealed\]*
 - (ca) *\[Repealed\]*
 - (d) *\[Repealed\]*
@@ -3524,7 +3850,7 @@ The court must not refuse to make an order under [sections 47 to 51](#DLM358064)
 
 (2) Regulations under this Act (including regulations for prescribing fees, charges, bonds, or administrative penalties) may make different provisions for different cases on any differential basis.
 
-(3) Any exemptions made in respect of the matters in subsection (1)(lc) are revoked on the 42nd day after the date on which the Overseas Investment Amendment Act (No 3) 2020 receives the Royal assent.
+(3) *\[Repealed\]*
 
 (4) The Minister must, at least once in every period of 4 financial years, commence a review of fees and charges set under subsection (1)(e).
 
@@ -3561,8 +3887,8 @@ The court must not refuse to make an order under [sections 47 to 51](#DLM358064)
 - Section 61(1)(aab): inserted, on 22 October 2018, by [section 46(1)](../2018/25-overseas-investment-amendment-act-2018.md#DLM7513032) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 61(1)(aac): inserted, on 22 October 2018, by [section 46(1)](../2018/25-overseas-investment-amendment-act-2018.md#DLM7513032) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 61(1)(b): replaced, on 5 July 2021, by [section 25(1)](../2021/17-overseas-investment-amendment-act-2021.md#LMS342726) of the Overseas Investment Amendment Act 2021 (2021 No 17).
-- Section 61(1)(ba): inserted, on 22 October 2018, by [section 46(2)](../2018/25-overseas-investment-amendment-act-2018.md#DLM7513032) of the Overseas Investment Amendment Act 2018 (2018 No 25).
-- Section 61(1)(ba): amended, on 5 July 2021, by [section 25(2)](../2021/17-overseas-investment-amendment-act-2021.md#LMS342726) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+- Section 61(1)(ba): repealed, on 6 March 2026, by [section 29(1)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449606) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
+- Section 61(1)(c): inserted, on 6 March 2026, by [section 29(1)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449606) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
 - Section 61(1)(c): repealed, on 5 July 2021, by [section 25(3)](../2021/17-overseas-investment-amendment-act-2021.md#LMS342726) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 - Section 61(1)(ca): repealed, on 5 July 2021, by [section 25(3)](../2021/17-overseas-investment-amendment-act-2021.md#LMS342726) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 - Section 61(1)(d): repealed, on 5 July 2021, by [section 25(3)](../2021/17-overseas-investment-amendment-act-2021.md#LMS342726) of the Overseas Investment Amendment Act 2021 (2021 No 17).
@@ -3578,7 +3904,7 @@ The court must not refuse to make an order under [sections 47 to 51](#DLM358064)
 - Section 61(1)(lb): replaced, on 5 July 2021, by [section 25(6)](../2021/17-overseas-investment-amendment-act-2021.md#LMS342726) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 - Section 61(1)(lc): repealed, on 5 July 2021, by [section 25(3)](../2021/17-overseas-investment-amendment-act-2021.md#LMS342726) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 - Section 61(2): replaced, on 22 October 2018, by [section 46(6)](../2018/25-overseas-investment-amendment-act-2018.md#DLM7513032) of the Overseas Investment Amendment Act 2018 (2018 No 25).
-- Section 61(3): inserted, on 16 June 2020, by [section 48(2)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342471) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 61(3): repealed, on 6 March 2026, by [section 29(2)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449606) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
 - Section 61(4): inserted, on 5 July 2021, by [section 25(7)](../2021/17-overseas-investment-amendment-act-2021.md#LMS342726) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 - Section 61(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 61(6): inserted, on 28 October 2021, by [regulation 112](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS504333) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
@@ -3710,6 +4036,10 @@ The purpose of [sections 61C](#LMS112018) and [61D](#LMS112019) is to—
 
 (1) The Minister may exempt any transaction, person, interest, right, or assets from the requirement for consent or from the definition of overseas person or associate or associated land.
 
+(1A) An exemption under subsection (1) may be granted with retrospective effect.
+
+(1B) A transaction may not be cancelled under [section 29(1)(c)](#DLM358041) if the Minister has retrospectively exempted the transaction from the requirement for consent.
+
 (2) *See* [sections 61E](#LMS112020) (criteria for all exemptions) and [61F](#LMS112021) (other provisions applying to all exemptions).
 
 (3) The Minister must publish each exemption granted under subsection (1) on an Internet site maintained by or for the regulator, unless [section 61F(6)](#LMS112021) applies.
@@ -3717,6 +4047,8 @@ The purpose of [sections 61C](#LMS112018) and [61D](#LMS112019) is to—
 <details><summary>Amendment history</summary>
 
 - Section 61D: inserted, on 22 October 2018, by [section 47](../2018/25-overseas-investment-amendment-act-2018.md#LMS35265) of the Overseas Investment Amendment Act 2018 (2018 No 25).
+- Section 61D(1A): inserted, on 6 March 2026, by [section 30](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449607) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
+- Section 61D(1B): inserted, on 6 March 2026, by [section 30](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449607) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
 - Section 61D(3): amended, on 16 June 2020, by [section 50](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342473) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 
 </details>
@@ -3824,43 +4156,71 @@ The purpose of [sections 61C](#LMS112018) and [61D](#LMS112019) is to—
 
 ### Dissolution of Commission
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 6 March 2026, by [section 31](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449608) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
+
+</details>
+
 <a id="DLM358088"></a>
 
 #### 63 Commission dissolved
 
-The Commission is dissolved.
+<details><summary>Amendment history</summary>
+
+- Section 63: repealed, on 6 March 2026, by [section 31](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449608) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM358089"></a>
 
 #### 64 Assets and liabilities vest in the Crown
 
-All rights, assets, liabilities, and debts that the Commission had immediately before the commencement of [section 63](#DLM358088) must be treated as the rights, assets, liabilities, and debts of the Crown on that commencement.
+<details><summary>Amendment history</summary>
+
+- Section 64: repealed, on 6 March 2026, by [section 31](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449608) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM358090"></a>
 
 #### 65 No compensation for loss of office
 
-The Crown is not liable to make a payment to, or otherwise compensate, any person in respect of that person ceasing to hold any office established by or under the Overseas Investment Act 1973.
+<details><summary>Amendment history</summary>
+
+- Section 65: repealed, on 6 March 2026, by [section 31](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449608) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM358091"></a>
 
 #### 66 Transfer to LINZ
 
-A person who was employed by the Reserve Bank in a position with the Commission immediately before the commencement of [section 63](#DLM358088) and who has given a written notice of transfer of employment to the chief executive of LINZ is entitled on the commencement of section 63 to be transferred to LINZ.
+<details><summary>Amendment history</summary>
+
+- Section 66: repealed, on 6 March 2026, by [section 31](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449608) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM358092"></a>
 
 #### 67 Transferring employee must be employed in equivalent employment
 
-(1) An employee who transfers to LINZ under [section 66](#DLM358091) must be employed in equivalent employment to his or her employment immediately before the commencement of [section 63](#DLM358088).
+<details><summary>Amendment history</summary>
 
-(2) In subsection (1), **equivalent employment** means employment by LINZ of the employee—
+- Section 67: repealed, on 6 March 2026, by [section 31](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449608) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
 
-- (a) in substantially the same position; and
-- (b) in the same general locality; and
-- (c) on terms and conditions that are no less favourable.
+</details>
 
-(3) The requirement that the terms and conditions of the employee's employment with LINZ are no less favourable continues to apply until those terms and conditions are varied by agreement between the employee and the chief executive of LINZ.
+*\[Repealed\]*
 
 <a id="DLM358094"></a>
 
@@ -3877,32 +4237,49 @@ A person who was employed by the Reserve Bank in a position with the Commission 
 
 #### 69 No compensation for technical redundancy
 
-A transferring employee is not entitled to receive any payment or any other benefit on the ground that—
+<details><summary>Amendment history</summary>
 
-- (a) the position held by the person with the Reserve Bank has ceased to exist (as a result of the dissolution of the Commission); or
-- (b) the person has ceased (as a result of the transfer to LINZ) to be an employee of the Reserve Bank.
+- Section 69: repealed, on 6 March 2026, by [section 31](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449608) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM358096"></a>
 
 #### 70 Final report
 
-(1) Before the commencement of [section 63](#DLM358088), the Commission must prepare and submit to the Minister a final report of its operations for the period beginning on 1 July 2005 and ending with the close of the day before the commencement of section 63.
+<details><summary>Amendment history</summary>
 
-(2) The Minister must present a copy of the report to the House of Representatives not more than 6 sitting days after receiving it.
+- Section 70: repealed, on 6 March 2026, by [section 31](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449608) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM358097"></a>
 
 #### 71 References to Commission
 
-Unless the context otherwise requires, every reference to the Commission in any enactment, agreement, deed, instrument, application, notice, or any other document in force immediately before the commencement of [section 63](#DLM358088), on and after that commencement, must be read as a reference to the regulator.
+<details><summary>Amendment history</summary>
+
+- Section 71: repealed, on 6 March 2026, by [section 31](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449608) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM358098"></a>
 
 #### 72 Proceedings of Commission
 
-(1) Any proceedings to which the Commission is a party before the commencement of [section 63](#DLM358088) may be continued, completed, and enforced by or against the Crown.
+<details><summary>Amendment history</summary>
 
-(2) This section is for the avoidance of doubt.
+- Section 72: repealed, on 6 March 2026, by [section 31](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449608) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
+
+</details>
+
+*\[Repealed\]*
 
 ### Amendments to Fisheries Act 1996
 
@@ -4200,12 +4577,13 @@ The Minister may determine which 1 or more of the following persons is the **rel
 
 <a id="LMS358555"></a>
 
-#### 85 Military or dual-use technology and critical direct supplier call-in transactions
+#### 85 Mandatory notification of certain call-in transactions relating to strategically important businesses
 
 (1) This section applies to a call-in transaction relating to a SIB that is—
 
 - (a) a business that researches, develops, produces, or maintains military or dual-use technology; or
-- (b) a critical direct supplier.
+- (b) a critical direct supplier; or
+- (c) a transaction that the regulations prescribe as a transaction to which this section applies.
 
 (2) Each overseas person or associate making the overseas investment in SIB assets must notify the regulator before giving effect to the call-in transaction.
 
@@ -4221,6 +4599,8 @@ The Minister may determine which 1 or more of the following persons is the **rel
 <details><summary>Amendment history</summary>
 
 - Section 85: replaced, on 7 June 2021, by [section 53(7)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342569) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 85 heading: replaced, on 6 March 2026, by [section 32(1)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449609) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
+- Section 85(1)(c): inserted, on 6 March 2026, by [section 32(2)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449609) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
 - Section 85(4)(a): amended, on 5 July 2021, by [section 29(2)](../2021/17-overseas-investment-amendment-act-2021.md#LMS447327) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 
 </details>
@@ -4243,6 +4623,8 @@ The Minister may determine which 1 or more of the following persons is the **rel
 
 #### 87 Requirements for notification of call-in transaction
 
+(1AAA) The purpose of requiring a notification under [section 85](#LMS358555) or [86](#LMS358557), or information under subsection (4) or (5) of this section, is to assess risks to New Zealand’s national security or public order.
+
 (1) The Minister must, by notice, authorise the manner in which a notification under [section 85](#LMS358555) or [86](#LMS358557) must be given, including by doing any of the following:
 
 - (a) specifying the required content of the notification, which may include any information that the Minister thinks relevant:
@@ -4259,6 +4641,10 @@ The Minister may determine which 1 or more of the following persons is the **rel
 
 (6) A notification under [section 85](#LMS358555) or [86](#LMS358557) must be accompanied by the relevant fee (if any), unless this has already been paid.
 
+(7) A notification made under [section 86](#LMS358557) may specify that the information is provided to the Crown in confidence (however, a failure to specify this does not imply that it is not provided in confidence).
+
+(8) In considering whether to release information acquired under [section 85](#LMS358555) or [86](#LMS358557), or subsection (4) or (5) of this section, the Minister or the regulator, as the case may be, must consider whether the information may be withheld under [section 6(a)](../1982/156-official-information-act-1982.md#DLM65366) or [9(2)(ba)](../1982/156-official-information-act-1982.md#DLM65371) of the Official Information Act 1982.
+
 **Example**
 
 |  |  |  |
@@ -4274,6 +4660,7 @@ The Minister may determine which 1 or more of the following persons is the **rel
 <details><summary>Amendment history</summary>
 
 - Section 87: inserted, on 16 June 2020, by [section 52](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342559) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 87(1AAA): inserted, on 6 March 2026, by [section 33(1)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449610) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
 - Section 87(1): amended, on 7 June 2021, by [section 53(9)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342569) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 87(1)(c): amended, on 7 June 2021, by [section 53(10)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342569) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 87(2): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
@@ -4281,6 +4668,8 @@ The Minister may determine which 1 or more of the following persons is the **rel
 - Section 87(4): amended, on 7 June 2021, by [section 53(9)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342569) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 87(5): amended, on 7 June 2021, by [section 53(9)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342569) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 87(6): amended, on 7 June 2021, by [section 53(9)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342569) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 87(7): inserted, on 6 March 2026, by [section 33(2)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449610) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
+- Section 87(8): inserted, on 6 March 2026, by [section 33(2)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449610) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
 
 </details>
 
@@ -5200,6 +5589,7 @@ The Minister may only make a disposal order or a recommendation that a person be
   - (ii) call-in transactions:
   - (iii) overseas investments covered by the emergency notification regime:
   - (iv) overseas investments in SIB assets:
+- (da) prescribing additional classes of transactions to which [section 85](#LMS358555) applies:
 - (e) prescribing a date for notification for the purposes of [section 86](#LMS358557).
 
 (2) The Minister must have regard to New Zealand’s international obligations when making a recommendation relating to a regulation for the purposes set out in subsection (1)(a) to (e).
@@ -5227,6 +5617,7 @@ The Minister may only make a disposal order or a recommendation that a person be
 <details><summary>Amendment history</summary>
 
 - Section 127: inserted, on 16 June 2020, by [section 52](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342559) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 127(1)(da): inserted, on 6 March 2026, by [section 34](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449611) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
 - Section 127(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -6228,6 +6619,59 @@ In this Part, unless the context otherwise requires,—
 
 </details>
 
+<a id="LMS1579277"></a>
+
+## Part 9 Provisions relating to Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 9: inserted, on 6 March 2026, by [section 35(a)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449612) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
+
+</details>
+
+<a id="LMS1579275"></a>
+
+#### 57 Interpretation in this Part
+
+(1) In this Part, unless the context otherwise requires,—
+
+**commencement** means the date on which the [Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449547) comes into force
+
+**new Act** means this Act as it reads immediately after commencement
+
+**old Act** means this Act as it read immediately before commencement.
+
+(2) [Part 1](#LMS111984) of this schedule applies when determining whether a transaction is entered into before commencement or on or after commencement (*see* [clause 1(4) and (5)](#LMS111964)).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 57: inserted, on 6 March 2026, by [section 35(a)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449612) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
+
+</details>
+
+<a id="LMS1579276"></a>
+
+#### 58 Existing transactions and applications, etc
+
+(1) This clause applies for the purposes of applying a provision of this Act that relates to—
+
+- (a) determining who are overseas persons, what are overseas investments in sensitive assets, sensitive land, and other matters in [Part 1](#DLM356886) of this Act; and
+- (b) determining when consent is required and the criteria for consent under [subpart 1](#DLM358012) of Part 2 of this Act; and
+- (c) the making of applications for consent and for granting consent under [subpart 2](#DLM358032) of Part 2 of this Act; and
+- (d) granting exemptions under [section 61D](#LMS112019) of this Act.
+
+(2) An exemption granted retrospectively cannot apply to a period before commencement.
+
+(3) The old Act continues to apply to applications received by the regulator, and consents granted, before commencement (regardless of when the transaction is or was entered into or whether it has been given effect to) and any other matters that relate to events or circumstances before commencement.
+
+(4) In other cases, the new Act applies (including to transactions entered into but not given effect to).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 58: inserted, on 6 March 2026, by [section 35(a)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449612) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
+
+</details>
+
 <a id="DLM358552"></a>
 
 ## Schedule 1 Sensitive land
@@ -6545,7 +6989,7 @@ then B is not a key individual for the overseas investment.
   - (i) every key individual is a qualifying individual; and
   - (ii) the purpose of acquiring the relevant interest in the residential land is the acquisition of 1 dwelling (whether that dwelling is constructed on, or is being or will be constructed on, the residential land) for all of the key individuals to occupy as their main home or residence; and
 - (b) every key individual who is an overseas person (an **OP**) (if any) provides a statutory declaration that the OP intends,—
-  - (i) at least until the declaration end date, to be present in New Zealand for at least 183 days in every 12-month period beginning on the date of consent or its anniversary in any year; and
+  - (i) at least until the declaration end date, to be present in New Zealand for more than 183 days in every 12-month period beginning on the date of consent or its anniversary in any year; and
   - (ii) (if not already tax resident in New Zealand) to become tax resident in New Zealand; and
   - (iii) to remain tax resident in New Zealand at least until the declaration end date.
 
@@ -6561,6 +7005,12 @@ then B is not a key individual for the overseas investment.
 **dwelling** means a residential dwelling or a dwelling in a long-term accommodation facility
 
 **tax resident in New Zealand** means a person who is a New Zealand resident under [section YD 1](../2007/97-income-tax-act-2007.md#DLM1523134) of the Income Tax Act 2007.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 5(1)(b)(i): amended, on 6 March 2026, by [section 36(1)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1511158) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
+
+</details>
 
 <a id="LMS112316"></a>
 
@@ -6855,9 +7305,9 @@ A applies for consent on the basis of the commitment to reside in New Zealand te
 
 (4) However, subclause (3)(c) to (e) do not apply to a person who is entitled to occupy the land under any consent or any exemption in this Act or the regulations (for example, a person who has consent on the basis of the commitment to reside in New Zealand test may be entitled to lease a new dwelling in respect of which the developer is subject to a non-occupation outcome under the increased housing test).
 
-(5) For the purposes of [section 16A(2)(c) and (4)(c)](#LMS110592), subclause (3)(c) does not apply to the extent that—
+(5) For the purposes of [section 16A(2)(c)](#LMS110592), subclause (3)(c) does not apply to the extent that—
 
-- (a) accommodation is being provided for the purpose only of supporting forestry activities (as defined in [section 16A(9)](#LMS110592)) being carried out on the farm land (in the case of section 16A(2)(c)) or the relevant land (in the case of section 16A(4)(c)); and
+- (a) accommodation is being provided for the purpose only of supporting forestry activities being carried out on the farm land (in the case of [section 16A(2)(c)](#LMS110592)); and
 - (b) all the buildings being used for that accommodation are located on land on which some or all of those forestry activities are being carried out or on land that adjoins land on which some or all of those forestry activities are being carried out.
 
 <details><summary>Amendment history</summary>
@@ -6865,6 +7315,9 @@ A applies for consent on the basis of the commitment to reside in New Zealand te
 - Schedule 2 clause 17(3): amended, on 5 July 2021, by [section 34(2)](../2021/17-overseas-investment-amendment-act-2021.md#LMS342734) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 - Schedule 2 clause 17(3)(b): amended, on 16 June 2020, by [section 55(2)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342572) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Schedule 2 clause 17(5): inserted, on 16 August 2022, by [section 9](../2022/42-overseas-investment-forestry-amendment-act-2022.md#LMS715867) of the Overseas Investment (Forestry) Amendment Act 2022 (2022 No 42).
+- Schedule 2 clause 17(5): amended, on 6 March 2026, by [section 36(2)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1511158) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
+- Schedule 2 clause 17(5)(a): amended, on 6 March 2026, by [section 36(3)(a)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1511158) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
+- Schedule 2 clause 17(5)(a): amended, on 6 March 2026, by [section 36(3)(b)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1511158) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
 
 </details>
 
@@ -7389,91 +7842,13 @@ OP2 later buys a different apartment to which the exemption certificate does not
 
 #### 3 Forestry activities
 
-**Application**
-
-(1) A person may apply for a standing consent for transactions in respect of overseas investments in sensitive land for which the benefit to New Zealand test will be met in accordance with [section 16A(4)](#LMS110592).
-
-**Criteria for grant of standing consent**
-
-(2) The relevant Ministers may, despite [section 14(1)](#DLM358022), grant a standing consent if the relevant Ministers are satisfied—
-
-- (a) that the investor test is met; and
-- (b) that the conditions referred to in subclauses (3) and (4) will be, or are likely to be, met; and
-- (c) without limiting paragraph (b), that the applicant has, and will continue to have, adequate processes in place for meeting, at all relevant times, the requirements set out in regulations made for the purposes of [section 16A(4)(d)](#LMS110592); and
-- (d) without limiting paragraph (b), that the persons referred to in subclause (2A) have a strong record of 1 or both of the following or of the following taken together:
-  - (i) compliance with this Act and with conditions and other requirements imposed under it (including providing the regulator with complete and accurate information):
-  - (ii) compliance with corresponding laws, and with conditions and other requirements imposed under corresponding laws, in territories other than New Zealand (including providing regulators with complete and accurate information).
-
-(2A) For the purposes of subclause (2)(d), the persons are the following (viewed as a group):
-
-- (a) the applicant:
-- (b) the applicant’s associates:
-- (c) the individuals with control of the relevant overseas person.
-
-**Conditions**
-
-(3) The standing consent must be granted subject to the following conditions:
-
-- (a) conditions for the purpose of ensuring that the benefit to New Zealand test is met in accordance with [section 16A(4)](#LMS110592) for each overseas investment to which the consent will apply (subject to subclauses (5) and (6)):
-- (b) for an overseas investment where the relevant land is or includes farm land, a condition that effect must not be given to the overseas investment in reliance on the consent unless the criterion in [section 16(1)(f)](#DLM358027) has been met:
-- (c) a condition—
-  - (i) that at the time, and in the manner, specified in the consent, the regulator must be notified—
-    - (A) of each transaction to which the consent will apply; and
-    - (B) in relation to each such transaction, of how the requirements set out in regulations made for the purposes of [section 16A(4)(d)](#LMS110592) will be met for each overseas investment resulting from the transaction; and
-  - (ii) that the notification of a transaction must include any other information required by the regulator in relation to the transaction.
-
-(4) The standing consent may be granted subject to additional conditions, which may include—
-
-- (a) conditions about the land in relation to which the consent may apply (for example, limits by total land area, location of land, and geographic type of land); and
-- (b) limits on the number of overseas investments for which the standing consent can be relied on.
-
-(5) For an overseas investment that involves a forestry right, the conditions of the standing consent may provide that, to the extent set out in the conditions, the requirement in [section 16A(4)(e)](#LMS110592) does not have to be met in relation to a crop of trees that is harvested under the forestry right if the forestry right expires—
-
-- (a) upon the completion of the harvesting; or
-- (b) after a short period (as determined in accordance with the conditions) following the completion of the harvesting.
-
-(6) For the purposes of subclause (5), an overseas investment **involves** a forestry right if the overseas investment is the acquisition of—
-
-- (a) the forestry right; or
-- (b) rights or interests in securities of a person who owns or controls (directly or indirectly) the forestry right.
-
-**Variation of conditions following notification of transaction**
-
-(7) After the regulator is notified of a transaction as referred to in subclause (3)(c), the relevant Ministers may, in relation to an overseas investment that results (or will result) from the transaction, vary the conditions of the standing consent to reflect any information provided as referred to in subclause (3)(c)(i)(B).
-
-**Variation of conditions on ground that consent holder does not have sufficient ownership or control of relevant land**
-
-(8) The holder of the standing consent may, before an overseas investment is given effect to in reliance on the consent, apply to the relevant Ministers for a variation of the conditions of the standing consent in relation to the overseas investment.
-
-(9) The application may be made only on the ground that the holder of the standing consent (together with the holder’s associates) will not have sufficient ownership or control (direct or indirect) of rights in respect of the relevant land to ensure—
-
-- (a) that a requirement set out in regulations made for the purposes of [section 16A(4)(d)](#LMS110592) will be met; or
-- (b) that the requirement set out in [section 16A(4)(e)](#LMS110592) will be met.
-
-(10) If satisfied of that ground, the relevant Ministers may, in relation to the overseas investment, vary the conditions of the standing consent in a way that is consistent with their power under [section 16A(7) or (8)](#LMS110592).
-
-**Variation of conditions to reflect new regulations, etc**
-
-(11) Subclause (12) applies if, after the standing consent is granted, there come into force any new regulations, or any amendment or revocation of any regulations, that make any provision referred to in [section 16A(4)](#LMS110592).
-
-(12) The relevant Ministers may vary the conditions of the standing consent to reflect the new regulations or the amendment or revocation.
-
-(13) *See also* [clause 6](#LMS111262), which applies in relation to a variation under subclause (12).
-
-**Meaning of vary**
-
-(14) In subclauses (7) to (13), **vary**, in relation to the conditions of the standing consent, includes to add or revoke 1 or more conditions.
-
-**Use-by date**
-
-(15) The standing consent may specify a use-by date.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 4 clause 3(2)(d): amended, on 16 August 2022, by [section 11(1)](../2022/42-overseas-investment-forestry-amendment-act-2022.md#LMS716227) of the Overseas Investment (Forestry) Amendment Act 2022 (2022 No 42).
-- Schedule 4 clause 3(2A): inserted, on 16 August 2022, by [section 11(2)](../2022/42-overseas-investment-forestry-amendment-act-2022.md#LMS716227) of the Overseas Investment (Forestry) Amendment Act 2022 (2022 No 42).
+- Schedule 4 clause 3: repealed, on 6 March 2026, by [section 37(1)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449613) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
 
 </details>
+
+*\[Repealed\]*
 
 ### Provisions applying to all standing consents
 
@@ -7498,9 +7873,15 @@ The relevant Ministers may revoke or vary a standing consent (including by varyi
 
 #### 6 Effect of revocation or variation of standing consents
 
-(1) The revocation or variation of a standing consent under [clause 3(12)](#LMS111258) or [4](#LMS111260) does not apply to any transaction entered into in reliance on the consent before the revocation or variation.
+(1) The revocation or variation of a standing consent under clause [4](#LMS111260) does not apply to any transaction entered into in reliance on the consent before the revocation or variation.
 
 (2) [Clause 1(4) and (5)](#LMS111964) of Schedule 1AA applies with any necessary modifications when deciding when a transaction is entered into.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 6(1): amended, on 6 March 2026, by [section 37(2)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449613) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
+
+</details>
 
 <a id="LMS111263"></a>
 
@@ -8023,6 +8404,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449547) (2025 No 81)
 
 United Arab Emirates Comprehensive Economic Partnership Agreement Legislation Amendment Act 2025 (2025 No 37): Part 1 [subpart 1](../2025/37-united-arab-emirates-comprehensive-economic-partnership-agreement-legislation.md#LMS1028130)
 
