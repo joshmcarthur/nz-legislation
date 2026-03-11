@@ -9,9 +9,9 @@ assent: "2018-09-28"
 
 # Social Security Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/32-social-security-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/32-social-security-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/32-social-security-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/32/en/2026-03-02B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/32-social-security-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/32-social-security-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/32-social-security-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/32/en/2026-03-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 March 2026
+**Version as at:** 11 March 2026
 
 **Assent:** 28 September 2018
 
@@ -4094,6 +4094,15 @@ For the purposes of deciding under [section 195(3)(a)](#DLM6783514) which parent
 
 #### 198 Loss of earnings compensation under Accident Compensation Act 2001
 
+**Purpose of this section**
+
+(1AAA) The purpose of this section is to require MSD, before a specified benefit payable to a person (**P**) is paid, to reduce the rate of that specified benefit that would, but for this section, be payable to P, in order to prevent the situation that is the occurrence of both of the following:
+
+- (a) P receives, in respect of a period, the rate of the specified benefit that would, but for this section, be payable to P; and
+- (b) P or P’s spouse or partner receives, in respect of all or part of the same period, amounts of weekly loss of earnings compensation.
+
+**When this section applies**
+
 (1) This section applies if—
 
 - (a) a person (**P**) is entitled to a specified benefit as defined in subsection (3); and
@@ -4101,15 +4110,90 @@ For the purposes of deciding under [section 195(3)(a)](#DLM6783514) which parent
   - (i) P, on P’s own account or in respect of P’s spouse or partner or of P’s dependent child:
   - (ii) P’s spouse or partner.
 
+**Duty to reduce rate of specified benefit by amount of weekly loss of earnings compensation**
+
 (2) MSD must reduce the rate of the specified benefit payable to P by the amount of weekly loss of earnings compensation received by P or P’s spouse or partner (unless this subsection does not apply because of the exception in [clause 31](#DLM6959017) of Schedule 1).
 
-(3) In this section,—
+**Meanings of specified benefit and weekly loss of earnings compensation**
+
+(3) In this section and [section 198A](#LMS1578844),—
 
 **specified benefit** means a main benefit under this Act, an orphan’s benefit, an unsupported child’s benefit, and a veteran’s pension subject to abatement under [section 171](../2014/56-veterans-support-act-2014.md#DLM5537722) of the Veterans’ Support Act 2014
 
 **weekly loss of earnings compensation** means weekly compensation for loss of earnings or loss of potential earning capacity payable to a person under the Accident Compensation Act 2001.
 
+**This section does not limit section 252 of Accident Compensation Act 2001, etc**
+
+(4) This section does not limit—
+
+- (a) [section 252](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103121) of the Accident Compensation Act 2001 (under which a specified benefit, after it is received in respect of a period, is regarded as having been paid in respect of a later-established claim to an entitlement from the Accident Compensation Corporation in respect of all or part of the same period); or
+- (b) [section 198A](#LMS1578844) of this Act (how [section 252](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103121) of Accident Compensation Act 2001 affects entitlement to, and rate of, specified supplementary assistance).
+
 1964 No 136 [s 71A(1)–(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 198(1AAA) heading: inserted, on 11 March 2026, by [section 4(1)](../2026/6-social-security-accident-compensation-and-calculation-of-weekly-income.md#LMS1572739) of the Social Security (Accident Compensation and Calculation of Weekly Income) Amendment Act 2026 (2026 No 6).
+- Section 198(1AAA): inserted, on 11 March 2026, by [section 4(1)](../2026/6-social-security-accident-compensation-and-calculation-of-weekly-income.md#LMS1572739) of the Social Security (Accident Compensation and Calculation of Weekly Income) Amendment Act 2026 (2026 No 6).
+- Section 198(1) heading: inserted, on 11 March 2026, by [section 4(1)](../2026/6-social-security-accident-compensation-and-calculation-of-weekly-income.md#LMS1572739) of the Social Security (Accident Compensation and Calculation of Weekly Income) Amendment Act 2026 (2026 No 6).
+- Section 198(2) heading: inserted, on 11 March 2026, by [section 4(2)](../2026/6-social-security-accident-compensation-and-calculation-of-weekly-income.md#LMS1572739) of the Social Security (Accident Compensation and Calculation of Weekly Income) Amendment Act 2026 (2026 No 6).
+- Section 198(3) heading: inserted, on 11 March 2026, by [section 4(3)](../2026/6-social-security-accident-compensation-and-calculation-of-weekly-income.md#LMS1572739) of the Social Security (Accident Compensation and Calculation of Weekly Income) Amendment Act 2026 (2026 No 6).
+- Section 198(3): amended, on 11 March 2026, by [section 4(4)](../2026/6-social-security-accident-compensation-and-calculation-of-weekly-income.md#LMS1572739) of the Social Security (Accident Compensation and Calculation of Weekly Income) Amendment Act 2026 (2026 No 6).
+- Section 198(4) heading: inserted, on 11 March 2026, by [section 4(5)](../2026/6-social-security-accident-compensation-and-calculation-of-weekly-income.md#LMS1572739) of the Social Security (Accident Compensation and Calculation of Weekly Income) Amendment Act 2026 (2026 No 6).
+- Section 198(4): inserted, on 11 March 2026, by [section 4(5)](../2026/6-social-security-accident-compensation-and-calculation-of-weekly-income.md#LMS1572739) of the Social Security (Accident Compensation and Calculation of Weekly Income) Amendment Act 2026 (2026 No 6).
+
+</details>
+
+<a id="LMS1578844"></a>
+
+#### 198A How section 252 of Accident Compensation Act 2001 affects entitlement to, and rate of, specified supplementary assistance
+
+**When this section applies**
+
+(1) This section applies only if MSD is satisfied that—
+
+- (a) a beneficiary has received a payment of an instalment of a specified benefit in respect of a period under [section 252(1)(a)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103121) of the Accident Compensation Act 2001; and
+- (b) the beneficiary has later established a claim to an entitlement from the Accident Compensation Corporation in respect of all or part of the same period under [section 252(1)(b)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103121) of that Act; and
+- (c) all of the payment of the instalment is an excess benefit payment under [section 252(2), (3), and (5)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103121) of that Act and is refunded, or is required to be refunded, under [section 252(4)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103121) of that Act; and
+- (d) the beneficiary has received 1 or more payments of specified supplementary assistance in respect of the same period under this Act.
+
+**Review of entitlement to, and rate of, specified supplementary assistance**
+
+(2) MSD must assess the following matters:
+
+- (a) whether the beneficiary was entitled to receive the specified supplementary assistance that was paid to them:
+- (b) whether the beneficiary was entitled to receive the rate of specified supplementary assistance that was paid to them.
+
+(3) MSD must assess those matters—
+
+- (a) in a review under [section 304](#DLM6783774) or [310B](#LMS1577261) if MSD is satisfied because of the review that this section applies; or
+- (b) in any other case, in a review under [section 304](#DLM6783774) that this paragraph requires MSD to carry out if MSD is satisfied that this section applies.
+
+(4) In assessing those matters, MSD (and the appeal authority, or a court, on an appeal against a decision made by MSD) must take the beneficiary—
+
+- (a) not to have been entitled to the instalment of the specified benefit; and
+- (b) not to have received the instalment of the specified benefit.
+
+**Meaning of specified supplementary assistance**
+
+(5) In this section, **specified supplementary assistance** means all or any of the following assistance:
+
+- (a) accommodation supplement:
+- (b) winter energy payment:
+- (c) disability allowance under [subpart 14](#DLM6783277) of Part 2 (whether it is—
+  - (i) disability allowance under [section 85](#DLM6783280); or
+  - (ii) special disability allowance under [section 89](#DLM6783285)):
+- (d) temporary additional support:
+- (e) a special benefit continued under [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (as that section is saved by [clause 19](#DLM6784319) of Schedule 1 of this Act):
+- (f) special assistance under the Temporary GST Assistance Programme—
+  - (i) approved and established under [section 124(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 on 27 August 2010; and
+  - (ii) saved by [clause 21](#DLM6784321) of Schedule 1 of this Act as if it were approved and established under [section 101](#DLM6783311) of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 198A: inserted, on 11 March 2026, by [section 5](../2026/6-social-security-accident-compensation-and-calculation-of-weekly-income.md#LMS1572742) of the Social Security (Accident Compensation and Calculation of Weekly Income) Amendment Act 2026 (2026 No 6).
+
+</details>
 
 ### Factors affecting benefit: veteran's entitlement
 
@@ -13360,6 +13444,185 @@ In this Part,—
 
 </details>
 
+<a id="LMS1578899"></a>
+
+## Part 13 Provisions relating to Social Security (Accident Compensation and Calculation of Weekly Income) Amendment Act 2026
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 13: inserted, on 11 March 2026, by [section 8](../2026/6-social-security-accident-compensation-and-calculation-of-weekly-income.md#LMS1572755) of the Social Security (Accident Compensation and Calculation of Weekly Income) Amendment Act 2026 (2026 No 6).
+
+</details>
+
+<a id="LMS1578894"></a>
+
+#### 110 Definitions for this Part
+
+In this Part, unless the context otherwise requires,—
+
+**amendment Act** means the [Social Security (Accident Compensation and Calculation of Weekly Income) Amendment Act 2026](../2026/6-social-security-accident-compensation-and-calculation-of-weekly-income.md#LMS1572723)
+
+**amendments** means the amendments made by the amendment Act
+
+**changeover** means 2 pm on 17 February 2026
+
+**commencement** means the amendment Act’s commencement
+
+**proceedings**, before a benefits review committee, the appeal authority, or a court, means proceedings before a benefits review committee, the appeal authority, or the court on—
+
+- (a) a review by a benefits review committee under, and begun in accordance with,—
+  - (i) this Act and regulations made under this Act (*see* [sections 391 to 394](#DLM6783930) and regulations made under [section 451](#DLM6784024)); or
+  - (ii) corresponding former legislation; or
+- (b) an appeal to the authority under, and begun in accordance with,—
+  - (i) this Act and regulations made under this Act (*see* [sections 397 to 400](#DLM6783942) and [403](#DLM6783960) and regulations made under [section 451](#DLM6784024)); or
+  - (ii) corresponding former legislation; or
+- (c) an appeal to the court under, and begun in accordance with,—
+  - (i) this Act and regulations made under this Act (*see* [sections 405 to 407](#DLM6783964), [409](#DLM6783969), and [410](#DLM6783971) and regulations made under [section 451](#DLM6784024)) and applicable rules of court; or
+  - (ii) corresponding former legislation
+
+**specified benefit** has the meaning given to it by [section 198(3)](#DLM6783521)
+
+**specified supplementary assistance** has the meaning given to it by [section 198A(5)](#LMS1578844).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 110: inserted, on 11 March 2026, by [section 8](../2026/6-social-security-accident-compensation-and-calculation-of-weekly-income.md#LMS1572755) of the Social Security (Accident Compensation and Calculation of Weekly Income) Amendment Act 2026 (2026 No 6).
+
+</details>
+
+<a id="LMS1578895"></a>
+
+#### 111 Benefits, supplementary assistance, and income affected
+
+**Specified benefits and specified supplementary assistance affected**
+
+(1) The amendments apply, after commencement, to a specified benefit and to specified supplementary assistance, whether that benefit or assistance is—
+
+- (a) granted before, on, or after commencement:
+- (b) payable before, on, or after commencement.
+
+(2) A reference in [section 198](#DLM6783521) or [198A](#LMS1578844) to any specified benefit or specified supplementary assistance includes a reference to former assistance—
+
+- (a) that corresponds to the specified benefit or to the specified supplementary assistance; and
+- (b) under former corresponding legislation.
+
+**Accident compensation entitlement before, on, or after commencement**
+
+(3) This clause applies to the specified benefit or specified supplementary assistance regardless of whether the following happened, in whole or in part, before, on, or after commencement (under any accident compensation legislation in force at the relevant time):
+
+- (a) the period or periods in which, or in respect of which, an entitlement from the Accident Compensation Corporation arose (for example, an entitlement to weekly loss of earnings compensation):
+- (b) the establishment of the claim to an entitlement of that kind:
+- (c) receipt, acquisition, payment, provision, or supply of an entitlement of that kind.
+
+**Income affected**
+
+(4) [Clause 13(1A) to (3E)](#DLM6784833) of Schedule 3 (as inserted by the amendments) applies, after it commences, to income regardless of whether the following happened, in whole or in part, before, on, or after commencement:
+
+- (a) the income was earned:
+- (b) entitlement to the income otherwise arose:
+- (c) the income was otherwise received, acquired, paid, provided, or supplied.
+
+(5) [Clause 13(1A) to (3E)](#DLM6784833) of Schedule 3 (as inserted by the amendments) applies, after it commences, to income regardless of whether the income is—
+
+- (a) income for the purposes of this Act; or
+- (b) income for the purposes of former corresponding legislation.
+
+**Relationship with related clauses**
+
+(6) This clause is subject to [clauses 112 to 114](#LMS1578896).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 111: inserted, on 11 March 2026, by [section 8](../2026/6-social-security-accident-compensation-and-calculation-of-weekly-income.md#LMS1572755) of the Social Security (Accident Compensation and Calculation of Weekly Income) Amendment Act 2026 (2026 No 6).
+
+</details>
+
+<a id="LMS1578896"></a>
+
+#### 112 Validation of certain pre-commencement decisions
+
+**Validation**
+
+(1) A decision by MSD that is made before commencement is valid from when the decision is made if subclause (2) or (3) applies to the decision.
+
+**Would be lawful if amendments were in force when it was made**
+
+(2) This subclause applies to the decision if it—
+
+- (a) was, or may have been, unlawful when it was made; but
+- (b) would be lawful if the amendments were in force when it was made.
+
+**Would be lawful if inconsistency with specified decisions were required to be disregarded when it was made**
+
+(3) This subclause applies to the decision if it—
+
+- (a) was, or may have been, unlawful when it was made; but
+- (b) would be lawful if inconsistency with the following were required to be disregarded when it was made:
+  - (i) the decisions specified in [clause 113(2)(a) to (c)](#LMS1578897):
+  - (ii) any other decisions—
+    - (A) of the appeal authority or a court; and
+    - (B) to the same effect, or to materially similar effect, in substance.
+
+**Relationship with related clauses**
+
+(4) This clause is subject to [clauses 113](#LMS1578897) and [114](#LMS1578898).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 112: inserted, on 11 March 2026, by [section 8](../2026/6-social-security-accident-compensation-and-calculation-of-weekly-income.md#LMS1572755) of the Social Security (Accident Compensation and Calculation of Weekly Income) Amendment Act 2026 (2026 No 6).
+
+</details>
+
+<a id="LMS1578897"></a>
+
+#### 113 Contrary decisions overridden
+
+**Clauses apply despite contrary decisions**
+
+(1) [Clauses 111](#LMS1578895) and [112](#LMS1578896) apply despite any contrary decision of the appeal authority or a court in proceedings begun, whether or not they are finally determined (including any rehearing, retrial, or appeal), before the changeover.
+
+**Examples of contrary decisions**
+
+(2) Examples of any contrary decision (*see* subclause (1)) include—
+
+- (a) *Chief Executive of Ministry of Social Development v B* \[2025\] NZHC 3042:
+- (b) *Appeal to Social Security Appeal Authority* \[2024\] NZSSAA 12:
+- (c) *Appeal to Social Security Appeal Authority* \[2024\] NZSSAA 10.
+
+**Clause does not affect saving for proceedings begun before changeover**
+
+(3) This clause does not affect—
+
+- (a) [clause 114(2)](#LMS1578898) ([clauses 111 to 113](#LMS1578895) do not apply to proceedings begun, whether or not they are finally determined (including any rehearing, retrial, or appeal), before the changeover); or
+- (b) the position of any particular party under any contrary decision in proceedings begun, whether or not they are finally determined (including any rehearing, retrial, or appeal), before the changeover.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 113: inserted, on 11 March 2026, by [section 8](../2026/6-social-security-accident-compensation-and-calculation-of-weekly-income.md#LMS1572755) of the Social Security (Accident Compensation and Calculation of Weekly Income) Amendment Act 2026 (2026 No 6).
+
+</details>
+
+<a id="LMS1578898"></a>
+
+#### 114 Effect on proceedings
+
+**New law applies only to proceedings begun on or after changeover**
+
+(1) [Clauses 111 to 113](#LMS1578895) apply to proceedings before a benefits review committee, the appeal authority, or a court only if those proceedings are begun on or after the changeover.
+
+**Old law saved for proceedings begun before changeover**
+
+(2) Proceedings before a benefits review committee, the appeal authority, or a court that are begun, whether or not they are finally determined (including any rehearing, retrial, or appeal), before the changeover—
+
+- (a) are not subject to [clauses 111 to 113](#LMS1578895); and
+- (b) continue as if the amendments (apart from this clause) had not been enacted.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 114: inserted, on 11 March 2026, by [section 8](../2026/6-social-security-accident-compensation-and-calculation-of-weekly-income.md#LMS1572755) of the Social Security (Accident Compensation and Calculation of Weekly Income) Amendment Act 2026 (2026 No 6).
+
+</details>
+
 <a id="DLM6784375"></a>
 
 ## Schedule 2 Dictionary
@@ -13375,6 +13638,8 @@ In this Part,—
 In this Act, unless the context otherwise requires,—
 
 **abatement rate** means the rate at which a rate of benefit (for example, specified in [Schedule 4](#DLM6784849)) must, under the appropriate income test, be reduced on account of income
+
+**Accident Compensation Corporation** means the Accident Compensation Corporation continued by [section 259](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103134) of the Accident Compensation Act 2001
 
 **accommodation costs**—
 
@@ -13612,7 +13877,7 @@ In this Act, unless the context otherwise requires,—
 **debtor’s payer**, in relation to a debtor, means any of the following:
 
 - (a) a person who is or becomes liable to pay a sum of money to the debtor:
-- (b) the Accident Compensation Corporation (continued by [section 259](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103134) of the Accident Compensation Act 2001) or an accredited employer (as defined in [section 6(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100103) of that Act) in respect of weekly compensation payable to the debtor under that Act:
+- (b) the Accident Compensation Corporation or an accredited employer (as defined in [section 6(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100103) of the Accident Compensation Act 2001) in respect of weekly compensation payable to the debtor under that Act:
 - (c) a department (as defined in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020) or an interdepartmental venture (as defined in section 5 of that Act) in respect of salary or wages payable to a debtor as an employee of the department or interdepartmental venture
 
 **deemed receipt**, of an information share child support payment, has the meaning given to it in [clause 15D](#LMS867953) of Schedule 3
@@ -14201,7 +14466,7 @@ In this Act, unless the context otherwise requires,—
 
 **specified benefit**—
 
-- (a) is defined in [section 198(3)](#DLM6783521) for the purposes of section 198; and
+- (a) is defined in [section 198(3)](#DLM6783521) for the purposes of [sections 198](#DLM6783521) and [198A](#LMS1578844) and [Part 13](#LMS1578899) of Schedule 1; and
 - (aa) is defined in [section 207(4)](#DLM6783547) for the purposes of section 207; and
 - (ab) is defined in [section 310A](#LMS1577258) for the purposes of [subpart 3A](#LMS1577256) of Part 6; and
 - (b) is defined in [section 331](#DLM6783809) for the purposes of [sections 331 to 336](#DLM6783809)
@@ -14219,6 +14484,8 @@ In this Act, unless the context otherwise requires,—
 - (c) in relation to a reference to income for a period,—
   - (i) is defined in [clause 11](#DLM6784827) of Schedule 3 for the purposes of [clauses 12 to 14](#DLM6784832) of Schedule 3; and
   - (ii) is defined in [clause 15C](#LMS867950) of Schedule 3 for the purposes of [Part 3A](#LMS867964) of Schedule 3
+
+**specified supplementary assistance** is defined in [section 198A(5)](#LMS1578844) for the purposes of [section 198A](#LMS1578844) and [Part 13](#LMS1578899) of Schedule 1
 
 **specified termination payments** means any of the following payments that a person receives in relation to the termination of the person’s employment:
 
@@ -14285,6 +14552,8 @@ In this Act, unless the context otherwise requires,—
 **veteran’s pension** means a veteran’s pension payable under [Part 6](../2014/56-veterans-support-act-2014.md#DLM5537987) of the Veterans’ Support Act 2014
 
 **violence** is defined in [section 193(2)](#DLM6783510) for the purposes of section 193(1)(c)
+
+**week day** is defined in [clause 13(3E)](#DLM6784833) of Schedule 3 for the purposes of clause 13(3D)(c) of Schedule 3
 
 **weekly loss of earnings compensation** is defined in [section 198(3)](#DLM6783521) for the purposes of section 198
 
@@ -14390,6 +14659,7 @@ The person’s obligation under [section 147(1)](#DLM6783388) to undertake and p
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 **Accident Compensation Corporation**: inserted, on 11 March 2026, by [section 6(1)](../2026/6-social-security-accident-compensation-and-calculation-of-weekly-income.md#LMS1572751) of the Social Security (Accident Compensation and Calculation of Weekly Income) Amendment Act 2026 (2026 No 6).
 - Schedule 2 **accommodation costs**: amended, on 2 March 2026, by [section 13(1)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443018) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
 - Schedule 2 **accommodation income**: inserted, on 2 March 2026, by [section 13(2)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443018) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
 - Schedule 2 **additional resident**: inserted, on 2 March 2026, by [section 13(2)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443018) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
@@ -14410,6 +14680,7 @@ The person’s obligation under [section 147(1)](#DLM6783388) to undertake and p
 - Schedule 2 **contributions**: inserted, on 2 March 2026, by [section 13(2)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443018) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
 - Schedule 2 **COVID-19 income relief payment**: repealed, on 11 February 2021, by [clause 80(2)](#LMS353711) of Schedule 1.
 - Schedule 2 **COVID-19 Income Relief Payment Programme**: repealed, on 11 February 2021, by [clause 80(2)](#LMS353711) of Schedule 1.
+- Schedule 2 **debtor’s payer** paragraph (b): replaced, on 11 March 2026, by [section 6(2)](../2026/6-social-security-accident-compensation-and-calculation-of-weekly-income.md#LMS1572751) of the Social Security (Accident Compensation and Calculation of Weekly Income) Amendment Act 2026 (2026 No 6).
 - Schedule 2 **debtor’s payer** paragraph (c): replaced, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Schedule 2 **deemed receipt**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 2 **default amount of main benefit payable**: inserted, on 26 May 2025, by [section 63(1)](../2025/25-social-security-amendment-act-2025.md#LMS1014414) of the Social Security Amendment Act 2025 (2025 No 25).
@@ -14468,17 +14739,20 @@ The person’s obligation under [section 147(1)](#DLM6783388) to undertake and p
 - Schedule 2 **social housing**: replaced, on 2 March 2026, by [section 13(6)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443018) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
 - Schedule 2 **specified abatement exemptions**: inserted, on 26 November 2022, by [section 8](../2022/65-social-security-accommodation-supplement-amendment-act-2022.md#LMS787972) of the Social Security (Accommodation Supplement) Amendment Act 2022 (2022 No 65).
 - Schedule 2 **specified approved information sharing agreement**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Schedule 2 **specified benefit** paragraph (a): amended, on 11 March 2026, by [section 6(3)](../2026/6-social-security-accident-compensation-and-calculation-of-weekly-income.md#LMS1572751) of the Social Security (Accident Compensation and Calculation of Weekly Income) Amendment Act 2026 (2026 No 6).
 - Schedule 2 **specified benefit** paragraph (aa): inserted, on 9 November 2020, by [section 42(2)](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242839) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 - Schedule 2 **specified benefit** paragraph (ab): inserted, on 2 March 2026, by [section 8(5)](../2025/30-social-security-mandatory-reviews-amendment-act-2025.md#LMS1441615) of the Social Security (Mandatory Reviews) Amendment Act 2025 (2025 No 30).
 - Schedule 2 **specified person**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 2 **specified provision** paragraph (b): replaced, on 1 July 2023, by [section 37(2)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 2 **specified provision** paragraph (c): inserted, on 1 July 2023, by [section 37(2)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Schedule 2 **specified supplementary assistance**: inserted, on 11 March 2026, by [section 6(1)](../2026/6-social-security-accident-compensation-and-calculation-of-weekly-income.md#LMS1572751) of the Social Security (Accident Compensation and Calculation of Weekly Income) Amendment Act 2026 (2026 No 6).
 - Schedule 2 **standard tax**: repealed, on 22 February 2024, by [section 7(1)](../2024/3-social-security-benefits-adjustment-and-income-tax-minimum-family-tax-credit.md#LMS937104) of the Social Security (Benefits Adjustment) and Income Tax (Minimum Family Tax Credit) Amendment Act 2024 (2024 No 3).
 - Schedule 2 **student allowance**: amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Schedule 2 **temporary OB or UCB caregiver**: inserted, on 1 July 2021, by [section 6](../2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md#LMS475448) of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
 - Schedule 2 **tenant**: replaced, on 2 March 2026, by [section 13(7)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443018) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
 - Schedule 2 **UCB beneficiary**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 2 **upskilling**: inserted, on 20 October 2025, by [section 63(6)](../2025/25-social-security-amendment-act-2025.md#LMS1014414) of the Social Security Amendment Act 2025 (2025 No 25).
+- Schedule 2 **week day**: inserted, on 11 March 2026, by [section 6(1)](../2026/6-social-security-accident-compensation-and-calculation-of-weekly-income.md#LMS1572751) of the Social Security (Accident Compensation and Calculation of Weekly Income) Amendment Act 2026 (2026 No 6).
 - Schedule 2 **weekly qualifying accommodation costs**: inserted, on 2 March 2026, by [section 13(2)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443018) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
 - Schedule 2 **working day** paragraph (a)(i): amended, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 - Schedule 2 **youth money management manner of payment**: inserted, on 26 May 2025, by [section 63(1)](../2025/25-social-security-amendment-act-2025.md#LMS1014414) of the Social Security Amendment Act 2025 (2025 No 25).
@@ -14872,15 +15146,62 @@ In [clauses 12 to 14](#DLM6784832),—
 
 #### 13 How weekly income is calculated: general
 
+**How weekly income is calculated**
+
 (1) A person’s weekly income, for the rate of benefit, or as referred to in a specified provision, is (unless the context otherwise requires) the person’s weekly income calculated by dividing the person’s total income over the appropriate number of weeks by that number of weeks.
 
-(2) MSD may, in calculating a person’s weekly income under subclause (1), determine the period or periods to which any income relates, having regard to—
+**Periods to which income (other than annual holiday pay income) relates**
+
+(1A) MSD must, in calculating a person’s weekly income under subclause (1), determine the period or periods to which any income (other than annual holiday pay income) relates based only on—
 
 - (a) the extent to which it was earned in that period or those periods; or
-- (b) the extent to which any other entitlement to it arose in, or in respect of, that period or those periods; or
-- (c) the period or periods for which it was otherwise received, acquired, paid, provided, or supplied.
+- (b) the extent to which any other entitlement to it arose in, or in respect of, that period or those periods.
 
-(3) MSD’s determination under subclause (2) is not limited to, or by, the exact time or times of the relevant earning, entitlement, receipt, acquisition, payment, provision, or supply, referred to in subclause (2)(a) to (c).
+  **Example**
+
+  **Example**
+
+  *Period based only on when entitlement to income arose*
+
+  A person (**P**) receives income that is a lump sum of weekly loss of earnings compensation (as defined in [section 198(3)](#DLM6783521)).
+
+  P’s entitlement to the compensation arose in, or in respect of, a period some or all of which is earlier than the following times:
+
+  - the time at which P established the claim for the compensation:
+  - the time at which P received the compensation.
+
+  MSD must determine the period or periods to which the income relates based only on the extent to which P’s entitlement to it arose in, or in respect of, that period or those periods.
+
+(2) If MSD cannot determine the period or periods to which any income relates under subclause (1A), MSD may, in calculating a person’s weekly income under subclause (1), determine the period or periods to which any income relates having regard to the period or periods for which it was otherwise received, acquired, paid, provided, or supplied.
+
+(3) MSD’s determination under subclause (1A) or (2) is not limited to, or by, the exact time or times of the relevant earning, entitlement, receipt, acquisition, payment, provision, or supply referred to in that subclause.
+
+**Periods to which annual holiday pay income relates**
+
+(3A) MSD must, in calculating a person’s weekly income under subclause (1), determine the period or periods to which annual holiday pay income relates based only on the extent to which, in that period or those periods, the person does, or is treated as having done, any of the 3 things set out in subclause (3B), (3C), or (3D).
+
+(3B) The first thing is that the person takes the annual holidays concerned during their employment (regardless of whether and, if so, when the person is paid, and receives, the annual holiday pay income).
+
+(3C) The second thing is that the person receives the annual holiday pay income, if—
+
+- (a) the person does not take the annual holidays concerned during their employment; and
+- (b) the annual holiday pay income is paid to and received by the person before the time that their employment ends; and
+- (c) the annual holiday pay income is not paid to and received by the person in relation to termination of their employment.
+
+(3D) The third thing is that the person is under paragraph (c) of this subclause treated as having taken the annual holidays concerned, if—
+
+- (a) the person does not take the annual holidays concerned during their employment; and
+- (b) the annual holiday pay income is paid to and received by the person—
+  - (i) after the time that their employment ends; or
+  - (ii) before or at the time that their employment ends and in relation to termination of their employment; and therefore
+- (c) this paragraph requires the person to be treated for the purposes only of subclause (3A) as if they had taken the annual holidays concerned starting on the first week day after their employment ends.
+
+(3E) In subclause (3D)(c), a **week day** means a day—
+
+- (a) that is a day of the week other than a Saturday or a Sunday; and
+- (b) whether or not a public holiday falls on that day.
+
+**This clause does not apply to information share child support payments**
 
 (4) Nothing in this clause applies to any information share child support payment (*see* [Part 3A](#LMS867964) of this schedule).
 
@@ -14889,6 +15210,18 @@ In [clauses 12 to 14](#DLM6784832),—
 <details><summary>Amendment history</summary>
 
 - Schedule 3 clause 13 heading: replaced, on 1 July 2023, by [section 44(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825381) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Schedule 3 clause 13(1) heading: inserted, on 11 March 2026, by [section 7(1)](../2026/6-social-security-accident-compensation-and-calculation-of-weekly-income.md#LMS1572753) of the Social Security (Accident Compensation and Calculation of Weekly Income) Amendment Act 2026 (2026 No 6).
+- Schedule 3 clause 13(1A) heading: inserted, on 11 March 2026, by [section 7(2)](../2026/6-social-security-accident-compensation-and-calculation-of-weekly-income.md#LMS1572753) of the Social Security (Accident Compensation and Calculation of Weekly Income) Amendment Act 2026 (2026 No 6).
+- Schedule 3 clause 13(1A): inserted, on 11 March 2026, by [section 7(2)](../2026/6-social-security-accident-compensation-and-calculation-of-weekly-income.md#LMS1572753) of the Social Security (Accident Compensation and Calculation of Weekly Income) Amendment Act 2026 (2026 No 6).
+- Schedule 3 clause 13(2): replaced, on 11 March 2026, by [section 7(2)](../2026/6-social-security-accident-compensation-and-calculation-of-weekly-income.md#LMS1572753) of the Social Security (Accident Compensation and Calculation of Weekly Income) Amendment Act 2026 (2026 No 6).
+- Schedule 3 clause 13(3): replaced, on 11 March 2026, by [section 7(2)](../2026/6-social-security-accident-compensation-and-calculation-of-weekly-income.md#LMS1572753) of the Social Security (Accident Compensation and Calculation of Weekly Income) Amendment Act 2026 (2026 No 6).
+- Schedule 3 clause 13(3A) heading: inserted, on 11 March 2026, by [section 7(2)](../2026/6-social-security-accident-compensation-and-calculation-of-weekly-income.md#LMS1572753) of the Social Security (Accident Compensation and Calculation of Weekly Income) Amendment Act 2026 (2026 No 6).
+- Schedule 3 clause 13(3A): inserted, on 11 March 2026, by [section 7(2)](../2026/6-social-security-accident-compensation-and-calculation-of-weekly-income.md#LMS1572753) of the Social Security (Accident Compensation and Calculation of Weekly Income) Amendment Act 2026 (2026 No 6).
+- Schedule 3 clause 13(3B): inserted, on 11 March 2026, by [section 7(2)](../2026/6-social-security-accident-compensation-and-calculation-of-weekly-income.md#LMS1572753) of the Social Security (Accident Compensation and Calculation of Weekly Income) Amendment Act 2026 (2026 No 6).
+- Schedule 3 clause 13(3C): inserted, on 11 March 2026, by [section 7(2)](../2026/6-social-security-accident-compensation-and-calculation-of-weekly-income.md#LMS1572753) of the Social Security (Accident Compensation and Calculation of Weekly Income) Amendment Act 2026 (2026 No 6).
+- Schedule 3 clause 13(3D): inserted, on 11 March 2026, by [section 7(2)](../2026/6-social-security-accident-compensation-and-calculation-of-weekly-income.md#LMS1572753) of the Social Security (Accident Compensation and Calculation of Weekly Income) Amendment Act 2026 (2026 No 6).
+- Schedule 3 clause 13(3E): inserted, on 11 March 2026, by [section 7(2)](../2026/6-social-security-accident-compensation-and-calculation-of-weekly-income.md#LMS1572753) of the Social Security (Accident Compensation and Calculation of Weekly Income) Amendment Act 2026 (2026 No 6).
+- Schedule 3 clause 13(4) heading: inserted, on 11 March 2026, by [section 7(2)](../2026/6-social-security-accident-compensation-and-calculation-of-weekly-income.md#LMS1572753) of the Social Security (Accident Compensation and Calculation of Weekly Income) Amendment Act 2026 (2026 No 6).
 - Schedule 3 clause 13(4): inserted, on 1 July 2023, by [section 44(2)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825381) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 
 </details>
@@ -19654,6 +19987,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Social Security (Accident Compensation and Calculation of Weekly Income) Amendment Act 2026](../2026/6-social-security-accident-compensation-and-calculation-of-weekly-income.md#LMS1572723) (2026 No 6)
 
 [Social Security (Mandatory Reviews) Amendment Act 2025](../2025/30-social-security-mandatory-reviews-amendment-act-2025.md#LMS1441570) (2025 No 30)
 
