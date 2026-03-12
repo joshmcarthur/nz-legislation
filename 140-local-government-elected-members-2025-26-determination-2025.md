@@ -10,9 +10,9 @@ gazetted: "2025-06-26"
 
 # Local Government Elected Members (2025/26) Determination 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/140-local-government-elected-members-2025-26-determination-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2025/140-local-government-elected-members-2025-26-determination-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2025/140-local-government-elected-members-2025-26-determination-2025.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/140/en/2026-02-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/140-local-government-elected-members-2025-26-determination-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2025/140-local-government-elected-members-2025-26-determination-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2025/140-local-government-elected-members-2025-26-determination-2025.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/140/en/2026-03-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 February 2026
+**Version as at:** 12 March 2026
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -4352,8 +4352,8 @@ The governance remuneration pool for the Kaikoura District Council is $219,683. 
 | **Office** | **Annual remuneration ($)** | **Applicable date** |
 | --- | --- | --- |
 | Mayor | 149,686 | 18 October 2025 |
-| Deputy Mayor | 79,516 | 13 November 2026 |
-| Councillors (7) | 59,516 | 13 November 2026 |
+| Deputy Mayor | 79,516 | 13 November 2025 |
+| Councillors (7) | 59,516 | 13 November 2025 |
 | Councillor (minimum allowance remuneration) | 45,102 | 18 October 2025 |
 
 **Example**
@@ -4452,8 +4452,8 @@ The governance remuneration pool for the Kawerau District Council is $288,497. *
 | **Office** | **Annual remuneration ($)** | **Applicable date** |
 | --- | --- | --- |
 | Mayor | 105,810 | 17 October 2025 |
-| Deputy Mayor | 42,816 | 26 November 2026 |
-| Councillors (6) | 30,000 | 26 November 2026 |
+| Deputy Mayor | 42,816 | 26 November 2025 |
+| Councillors (6) | 30,000 | 26 November 2025 |
 | Councillor (minimum allowance remuneration) | 24,076 | 17 October 2025 |
 
 **Example**
@@ -5934,7 +5934,9 @@ The governance remuneration pool for the Whangarei District Council is $1,030,36
 - Schedule 3 Part 2 Grey District Council: amended (with effect on 12 October 2025), on 26 February 2026, by [clause 4(14)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2026/34-local-government-elected-members-2025-26-amendment-determination-2026.md) of the Local Government Elected Members (2025/26) Amendment Determination 2026 (SL 2026/34).
 - Schedule 3 Part 2 Hastings District Council: amended (with effect on 12 October 2025), on 26 February 2026, by [clause 4(15)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2026/34-local-government-elected-members-2025-26-amendment-determination-2026.md) of the Local Government Elected Members (2025/26) Amendment Determination 2026 (SL 2026/34).
 - Schedule 3 Part 2 Horowhenua District Council: amended (with effect on 12 October 2025), on 26 February 2026, by [clause 4(16)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2026/34-local-government-elected-members-2025-26-amendment-determination-2026.md) of the Local Government Elected Members (2025/26) Amendment Determination 2026 (SL 2026/34).
+- Schedule 3 Part 2 Kaipara District Council: amended (with effect on 12 October 2025), on 12 March 2026, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2026/48-local-government-elected-members-2025-26-amendment-determination-no-2-2026.md) of the Local Government Elected Members (2025/26) Amendment Determination (No 2) 2026 (SL 2026/48).
 - Schedule 3 Part 2 Kaipara District Council: amended (with effect on 12 October 2025), on 26 February 2026, by [clause 4(17)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2026/34-local-government-elected-members-2025-26-amendment-determination-2026.md) of the Local Government Elected Members (2025/26) Amendment Determination 2026 (SL 2026/34).
+- Schedule 3 Part 2 Mackenzie District Council: amended (with effect on 12 October 2025), on 12 March 2026, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2026/48-local-government-elected-members-2025-26-amendment-determination-no-2-2026.md) of the Local Government Elected Members (2025/26) Amendment Determination (No 2) 2026 (SL 2026/48).
 - Schedule 3 Part 2 Mackenzie District Council: amended (with effect on 12 October 2025), on 26 February 2026, by [clause 4(18)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2026/34-local-government-elected-members-2025-26-amendment-determination-2026.md) of the Local Government Elected Members (2025/26) Amendment Determination 2026 (SL 2026/34).
 - Schedule 3 Part 2 New Plymouth District Council: amended (with effect on 12 October 2025), on 26 February 2026, by [clause 4(19)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2026/34-local-government-elected-members-2025-26-amendment-determination-2026.md) of the Local Government Elected Members (2025/26) Amendment Determination 2026 (SL 2026/34).
 - Schedule 3 Part 2 Ōpōtiki District Council: amended (with effect on 12 October 2025), on 26 February 2026, by [clause 4(20)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2026/34-local-government-elected-members-2025-26-amendment-determination-2026.md) of the Local Government Elected Members (2025/26) Amendment Determination 2026 (SL 2026/34).
@@ -5971,6 +5973,7 @@ Dallas Welch,<br>Member.
 
 **Note: The following explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to the:**
 
+- **Local Government Elected Members (2025/26) Amendment Determination (No 2) 2026**
 - **Local Government Elected Members (2025/26) Amendment Determination 2026**
 - **Local Government Elected Members (2025/26) Amendment Determination (No 2) 2025**
 - **Local Government Elected Members (2025/26) Amendment Determination 2025**
@@ -6049,6 +6052,7 @@ In making this determination for the remuneration of elected members of local au
 
 **Note: The preceding explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to the:**
 
+- **Local Government Elected Members (2025/26) Amendment Determination (No 2) 2026**
 - **Local Government Elected Members (2025/26) Amendment Determination 2026**
 - **Local Government Elected Members (2025/26) Amendment Determination (No 2) 2025**
 - **Local Government Elected Members (2025/26) Amendment Determination 2025**
@@ -6074,6 +6078,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Local Government Elected Members (2025/26) Amendment Determination (No 2) 2026](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2026/48-local-government-elected-members-2025-26-amendment-determination-no-2-2026.md) (SL 2026/48)
 
 [Local Government Elected Members (2025/26) Amendment Determination 2026](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2026/34-local-government-elected-members-2025-26-amendment-determination-2026.md) (SL 2026/34)
 
