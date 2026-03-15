@@ -10,7 +10,21 @@ gazetted: "2020-12-18"
 
 # Financial Markets Conduct (Australian Licensees) Exemption Notice 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/325-financial-markets-conduct-australian-licensees-exemption-notice-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/325-financial-markets-conduct-australian-licensees-exemption-notice-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/325-financial-markets-conduct-australian-licensees-exemption-notice-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/325/en/2020-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/325-financial-markets-conduct-australian-licensees-exemption-notice-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/325-financial-markets-conduct-australian-licensees-exemption-notice-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/325-financial-markets-conduct-australian-licensees-exemption-notice-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/325/en/2026-03-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 15 March 2026
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This notice is administered by the Financial Markets Authority.
+
+<details><summary>Amendment history</summary>
+
+- Financial Markets Conduct (Australian Licensees) Exemption Notice 2020: revoked, on the close of 14 March 2026, by [clause 3](#LMS436985).
+
+</details>
 
 Pursuant to [section 556](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091821) of the [Financial Markets Conduct Act 2013](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090503), the Financial Markets Authority, being satisfied of the matters set out in [section 557](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091822) of that Act, gives the following notice.
 
@@ -81,7 +95,7 @@ In this notice, unless the context otherwise requires,—
 - (b) the individual is registered on the Register of Relevant Providers (as defined in the Corporations Act) that is maintained by ASIC:
 - (c) the individual is or will be engaged by the Australian licensee to give exempt financial advice on behalf of the Australian licensee to retail clients in New Zealand from a place of business in Australia:
 - (d) the individual has no place of business in New Zealand:
-- (e) the individual is not registered under section 22C of the FSP Act (which relates to financial advisers):
+- (e) the individual is not registered under [section 22C](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#LMS464647) of the FSP Act (which relates to financial advisers):
 - (f) the individual is not otherwise registered for a financial advice service under the FSP Act.
 
 <a id="LMS437006"></a>
@@ -109,11 +123,11 @@ In this notice, unless the context otherwise requires,—
 
 (1) An Australian licensee is exempted from the following provisions of the Act in respect of an exempt financial advice service provided to a retail client and exempt financial advice given to the retail client under that service:
 
-- (a) [sections 388(ba)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091564), 431G(a), 431I, 431M, and 431O; and
-- (b) section 431F(2) to the extent that it requires the Australian licensee to not allow a specified representative of the Australian licensee to give advice in contravention of section 431F(1); and
-- (c) section 431Q to the extent that it requires the Australian licensee to take all reasonable steps to ensure that a specified representative of the Australian licensee complies with the provisions from which the representative is exempted under subclause (2).
+- (a) [sections 388(ba)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091564), [431G(a)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#LMS465798), [431I](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#LMS465810), [431M](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#LMS465817), and [431O](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#LMS465822); and
+- (b) [section 431F(2)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#LMS465797) to the extent that it requires the Australian licensee to not allow a specified representative of the Australian licensee to give advice in contravention of section 431F(1); and
+- (c) [section 431Q](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#LMS465825) to the extent that it requires the Australian licensee to take all reasonable steps to ensure that a specified representative of the Australian licensee complies with the provisions from which the representative is exempted under subclause (2).
 
-(2) A specified representative of an Australian licensee is exempted from sections 431F(1), 431G(a), 431I, 431M, and 431O of the Act in respect of an exempt financial advice service provided to a retail client and exempt financial advice given to the retail client under that service.
+(2) A specified representative of an Australian licensee is exempted from [sections 431F(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#LMS465797), [431G(a)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#LMS465798), [431I](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#LMS465810), [431M](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#LMS465817), and [431O](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#LMS465822) of the Act in respect of an exempt financial advice service provided to a retail client and exempt financial advice given to the retail client under that service.
 
 <a id="LMS437008"></a>
 
@@ -134,7 +148,7 @@ In this notice, unless the context otherwise requires,—
 - (a) the Australian licensee has been granted an exemption from the requirement to be licensed as a financial advice provider in New Zealand:
 - (b) the Australian licensee holds an Australian financial services licence granted by the Australian Securities and Investments Commission (ASIC) under the Corporations Act 2001 that licenses or authorises the Australian licensee to provide financial product advice to retail clients:
 - (c) the Australian licensee and the Australian licensee’s specified representatives are regulated by ASIC under Australian law, which differs from New Zealand law:
-- (d) the Australian licensee and the Australian licensee’s specified representatives remain subject to certain statutory duties under New Zealand law including the requirements in sections 431J, 431K, and 431L of the Financial Markets Conduct Act 2013 to—
+- (d) the Australian licensee and the Australian licensee’s specified representatives remain subject to certain statutory duties under New Zealand law including the requirements in [sections 431J](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#LMS465811), [431K](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#LMS465815), and [431L](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#LMS465816) of the Financial Markets Conduct Act 2013 to—
   - (i) ensure clients understand the nature and scope of advice being given; and
   - (ii) give priority to the client’s interests; and
   - (iii) exercise care, diligence, and skill:
@@ -183,7 +197,7 @@ In this notice, unless the context otherwise requires,—
 - (b) the duty under subclause (2)(d) may be remedied by having the adequate procedures referred to in that paragraph:
 - (c) the duty under subclause (2)(e) may be remedied by maintaining the list referred to in that paragraph.
 
-(4) Subclause (2)(a)(ii) and (c) does not apply to information provided under clause 5.
+(4) Subclause (2)(a)(ii) and (c) does not apply to information provided under [clause 5](#LMS437006).
 
 Dated at Auckland this 16th day of December 2020.
 
@@ -224,8 +238,26 @@ The Financial Markets Authority (the **FMA**), after satisfying itself as to the
 - as such, the FMA is satisfied that granting the exemptions is desirable in order to promote a number of purposes of the FMC Act, specifically promoting the confident and informed participation of businesses and consumers in financial markets, and avoiding unnecessary compliance costs; and
 - the exemptions only apply in limited circumstances, specifically to Australian licensees without a New Zealand place of business that provide limited financial advice services to certain retail clients in New Zealand from offshore and who do not engage in conduct that is intended or likely to induce or solicit retail clients in New Zealand to use their services. As such, the FMA is satisfied that the exemptions are not broader than is reasonably necessary to address the matters that gave rise to the exemptions.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 18 December 2020.
 
-This notice is administered by the Financial Markets Authority.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Financial Markets Conduct (Australian Licensees) Exemption Notice 2020 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Financial Markets Conduct (Australian Licensees) Exemption Notice 2020 (LI 2020/325): [clause 3](#LMS436985)
