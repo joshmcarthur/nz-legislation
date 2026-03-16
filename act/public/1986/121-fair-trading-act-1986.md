@@ -9,9 +9,9 @@ assent: "1986-12-17"
 
 # Fair Trading Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/121-fair-trading-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/121-fair-trading-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/121-fair-trading-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/121/en/2026-01-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/121-fair-trading-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/121-fair-trading-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/121-fair-trading-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/121/en/2026-03-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 January 2026
+**Version as at:** 16 March 2026
 
 **Assent:** 17 December 1986
 
@@ -1958,11 +1958,13 @@ The purpose of this Part is to set out in one place the rules applying to—
 - (a) layby sale agreements; and
 - (b) uninvited direct sale agreements; and
 - (c) extended warranty agreements; and
+- (ca) gift card expiry dates; and
 - (d) auctions.
 
 <details><summary>Amendment history</summary>
 
 - Section 36A: inserted, on 17 June 2014, by [section 23](../2013/143-fair-trading-amendment-act-2013.md#DLM3672994) of the Fair Trading Amendment Act 2013 (2013 No 143).
+- Section 36A(ca): inserted, on 16 March 2026, by [section 4](../2024/35-fair-trading-gift-card-expiry-amendment-act-2024.md#LMS946680) of the Fair Trading (Gift Card Expiry) Amendment Act 2024 (2024 No 35).
 
 </details>
 
@@ -2667,6 +2669,72 @@ In this subpart,—
 
 </details>
 
+<a id="LMS1579784"></a>
+
+### Subpart 3A Gift card expiry dates
+
+<details><summary>Amendment history</summary>
+
+- Subpart 3A: inserted, on 16 March 2026, by [section 5](../2024/35-fair-trading-gift-card-expiry-amendment-act-2024.md#LMS946059) of the Fair Trading (Gift Card Expiry) Amendment Act 2024 (2024 No 35).
+
+</details>
+
+<a id="LMS1579781"></a>
+
+#### 36WA Definitions
+
+In this subpart, unless the context otherwise requires,—
+
+**expiry date**, in relation to a gift card, means the date on which the gift card ceases to be redeemable
+
+**gift card** means a card or voucher (in whatever form) that is redeemable for goods or services, but does not include—
+
+- (a) a card or voucher supplied in substitution for goods returned to the supplier of the goods; or
+- (b) a prepaid card or voucher redeemable only for telecommunication services, public transport, or electricity, gas, or water services; or
+- (c) a debit card, credit card, prepaid travel card, or other similar card that allows cash withdrawals; or
+- (d) a card or voucher supplied as part of a customer loyalty programme (other than a card or voucher supplied in exchange for a reduction in customer loyalty points); or
+- (e) a card or voucher redeemable only for goods or services available at a time-limited event (such as a festival, concert, or similar event); or
+- (f) a card or voucher sold principally to raise funds for a charitable purpose.
+
+<details><summary>Amendment history</summary>
+
+- Section 36WA: inserted, on 16 March 2026, by [section 5](../2024/35-fair-trading-gift-card-expiry-amendment-act-2024.md#LMS946059) of the Fair Trading (Gift Card Expiry) Amendment Act 2024 (2024 No 35).
+
+</details>
+
+<a id="LMS1579782"></a>
+
+#### 36WB Gift card expiry date must not be less than 3 years
+
+(1) A person must not, in trade, sell to a consumer a gift card with an expiry date that is less than 3 years after the date of sale of the gift card.
+
+(2) A term or condition of a gift card sold to a consumer is void to the extent that it contravenes subsection (1).
+
+(3) If the expiry date of a gift card is void because of subsection (2), the expiry date is taken to be 3 years after the date of sale of the gift card.
+
+<details><summary>Amendment history</summary>
+
+- Section 36WB: inserted, on 16 March 2026, by [section 5](../2024/35-fair-trading-gift-card-expiry-amendment-act-2024.md#LMS946059) of the Fair Trading (Gift Card Expiry) Amendment Act 2024 (2024 No 35).
+
+</details>
+
+<a id="LMS1579783"></a>
+
+#### 36WC Expiry date must appear prominently on gift card
+
+A person must not, in trade, sell to a consumer a gift card unless the card states prominently when it ceases to be redeemable by reference to one of the following:
+
+- (a) the expiry date:
+- (b) the month and year the gift card ceases to be redeemable:
+- (c) the date the gift card is sold and a statement that identifies the period during which the gift card is redeemable:
+- (d) the words “no expiry date” or words to that effect.
+
+<details><summary>Amendment history</summary>
+
+- Section 36WC: inserted, on 16 March 2026, by [section 5](../2024/35-fair-trading-gift-card-expiry-amendment-act-2024.md#LMS946059) of the Fair Trading (Gift Card Expiry) Amendment Act 2024 (2024 No 35).
+
+</details>
+
 <a id="DLM6156658"></a>
 
 ### Subpart 4 Auctions
@@ -3021,11 +3089,15 @@ In this Act, unless the context otherwise requires,—
   - (i) [section 36C](#DLM6156623) (layby disclosure requirements):
   - (ii) [section 36D](#DLM6156624) (further layby disclosure requirements):
   - (iii) [section 36L](#DLM6156640) (uninvited direct sale disclosure requirements):
-  - (iv) [section 36U](#DLM6156655) (extended warranty disclosure requirements).
+  - (iv) [section 36U](#DLM6156655) (extended warranty disclosure requirements):
+  - (v) [section 36WB](#LMS1579782) (gift card expiry date must not be less than 3 years):
+  - (vi) [section 36WC](#LMS1579783) (expiry date must appear prominently on gift card).
 
 <details><summary>Amendment history</summary>
 
 - Section 40B: inserted, on 17 June 2014, by [section 29](../2013/143-fair-trading-amendment-act-2013.md#DLM3673060) of the Fair Trading Amendment Act 2013 (2013 No 143).
+- Section 40B **infringement offence** paragraph (d)(v): inserted, on 16 March 2026, by [section 6](../2024/35-fair-trading-gift-card-expiry-amendment-act-2024.md#LMS950325) of the Fair Trading (Gift Card Expiry) Amendment Act 2024 (2024 No 35).
+- Section 40B **infringement offence** paragraph (d)(vi): inserted, on 16 March 2026, by [section 6](../2024/35-fair-trading-gift-card-expiry-amendment-act-2024.md#LMS950325) of the Fair Trading (Gift Card Expiry) Amendment Act 2024 (2024 No 35).
 
 </details>
 
@@ -3162,11 +3234,11 @@ If an infringement notice is issued, a criminal record must not be created in re
 
 <a id="DLM97300"></a>
 
-#### 41 Injunctions may be granted by court for contravention of Part 1, Part 2, Part 3, and Part 4
+#### 41 Injunctions may be granted by court for contravention of specified provisions
 
 (1) The court may, on the application of the Commission or any other person, grant an injunction restraining a person from engaging in conduct that constitutes or would constitute any of the following—
 
-- (a) a contravention of any of the provisions of [Parts 1 to 4](#DLM96901):
+- (a) a contravention of any of the provisions of [Parts 1 to 4](#DLM96901) or [section 36WB](#LMS1579782) or [36WC](#LMS1579783):
 - (b) any attempt to contravene such a provision:
 - (c) aiding, abetting, counselling, or procuring any other person to contravene such a provision:
 - (d) inducing, or attempting to induce, any other person, whether by threats, promises or otherwise, to contravene such a provision:
@@ -3197,6 +3269,8 @@ whether or not the person has previously engaged in conduct of that kind and whe
 
 <details><summary>Amendment history</summary>
 
+- Section 41 heading: amended, on 16 March 2026, by [section 7(1)](../2024/35-fair-trading-gift-card-expiry-amendment-act-2024.md#LMS952476) of the Fair Trading (Gift Card Expiry) Amendment Act 2024 (2024 No 35).
+- Section 41(1)(a): amended, on 16 March 2026, by [section 7(2)](../2024/35-fair-trading-gift-card-expiry-amendment-act-2024.md#LMS952476) of the Fair Trading (Gift Card Expiry) Amendment Act 2024 (2024 No 35).
 - Section 41(5): added, on 8 July 2003, by [section 10](../2003/31-fair-trading-amendment-act-2003.md#DLM198385) of the Fair Trading Amendment Act 2003 (2003 No 31).
 - Section 41(6): added, on 8 July 2003, by [section 10](../2003/31-fair-trading-amendment-act-2003.md#DLM198385) of the Fair Trading Amendment Act 2003 (2003 No 31).
 - Section 41 compare note: amended, on 8 July 2003, by [section 10](../2003/31-fair-trading-amendment-act-2003.md#DLM198385) of the Fair Trading Amendment Act 2003 (2003 No 31).
@@ -3207,7 +3281,7 @@ whether or not the person has previously engaged in conduct of that kind and whe
 
 #### 42 Order to disclose information or publish advertisement
 
-(1) Where, on the application of the Commission, the court is satisfied that a person has engaged in conduct constituting a contravention of any of the provisions of [Parts 1 to 4](#DLM96901), the court may (whether or not that person has previously engaged in such conduct), make either or both of the following orders:
+(1) Where, on the application of the Commission, the court is satisfied that a person has engaged in conduct constituting a contravention of any of the provisions of [Parts 1 to 4](#DLM96901) or [section 36WB](#LMS1579782) or [36WC](#LMS1579783), the court may (whether or not that person has previously engaged in such conduct), make either or both of the following orders:
 
 - (a) an order requiring that person, or any other person involved in the contravention, to disclose, at that person's own expense, to the public, or to a particular person or to persons included in a particular class of persons, in such manner as is specified in the order, such information, or information of such a kind, as is so specified, being information that is in the possession of the person to whom the order is directed or to which that person has access:
 - (b) an order requiring that person, or any other person involved in the contravention, to publish, at that person's own expense, in such manner and at such times as are specified in the order, corrective statements the terms of which are specified in, or are to be determined in accordance with, the order.
@@ -3220,6 +3294,7 @@ Trade Practices Act 1974 s 80A(1) (Aust)
 
 <details><summary>Amendment history</summary>
 
+- Section 42(1): amended, on 16 March 2026, by [section 8](../2024/35-fair-trading-gift-card-expiry-amendment-act-2024.md#LMS952477) of the Fair Trading (Gift Card Expiry) Amendment Act 2024 (2024 No 35).
 - Section 42(2): added, on 8 July 2003, by [section 11](../2003/31-fair-trading-amendment-act-2003.md#DLM198386) of the Fair Trading Amendment Act 2003 (2003 No 31).
 - Section 42(3): repealed, on 18 December 2013, by [section 31](../2013/143-fair-trading-amendment-act-2013.md#DLM4777841) of the Fair Trading Amendment Act 2013 (2013 No 143).
 
@@ -4656,6 +4731,28 @@ Nothing in [sections 48B to 48L](#DLM4854605) or any co-operation arrangement pr
 
 </details>
 
+<a id="LMS1579800"></a>
+
+## Part 3 Provision relating to Fair Trading (Gift Card Expiry) Amendment Act 2024
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 3: inserted, on 16 March 2026, by [section 9(a)](../2024/35-fair-trading-gift-card-expiry-amendment-act-2024.md#LMS946891) of the Fair Trading (Gift Card Expiry) Amendment Act 2024 (2024 No 35).
+
+</details>
+
+<a id="LMS1579799"></a>
+
+#### 3 Amendments do not apply to existing gift cards
+
+The amendments made by the [Fair Trading (Gift Card Expiry) Amendment Act 2024](../2024/35-fair-trading-gift-card-expiry-amendment-act-2024.md#LMS781905) do not apply to a gift card sold before the commencement of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 3: inserted, on 16 March 2026, by [section 9(a)](../2024/35-fair-trading-gift-card-expiry-amendment-act-2024.md#LMS946891) of the Fair Trading (Gift Card Expiry) Amendment Act 2024 (2024 No 35).
+
+</details>
+
 <a id="DLM97352"></a>
 
 ## Schedule 1 Enactment amended
@@ -4838,6 +4935,8 @@ Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71): [secti
 Disputes Tribunal Amendment Act 2025 (2025 No 60): [section 10](../2025/60-disputes-tribunal-amendment-act-2025.md#LMS1006178)
 
 Contracts of Insurance (Repeals and Amendments) Act 2024 (2024 No 47): [section 12(1)](../2024/47-contracts-of-insurance-repeals-and-amendments-act-2024.md#LMS1000751)
+
+[Fair Trading (Gift Card Expiry) Amendment Act 2024](../2024/35-fair-trading-gift-card-expiry-amendment-act-2024.md#LMS781905) (2024 No 35)
 
 Grocery Industry Competition Act 2023 (2023 No 31): [sections 203–215](../2023/31-grocery-industry-competition-act-2023.md#LMS748240)
 
