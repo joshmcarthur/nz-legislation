@@ -10,7 +10,9 @@ gazetted: "2014-07-10"
 
 # Fair Trading (Infringement Offences) Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/229-fair-trading-infringement-offences-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/229-fair-trading-infringement-offences-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/229-fair-trading-infringement-offences-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/229/en/2014-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/229-fair-trading-infringement-offences-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/229-fair-trading-infringement-offences-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/229-fair-trading-infringement-offences-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/229/en/2026-03-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 16 March 2026
 
 Jerry Mateparae, Governor-General
 
@@ -20,7 +22,13 @@ At Wellington this 7th day of July 2014
 
 Present:<br>The Right Hon John Key presiding in Council
 
-Pursuant to [section 40H](../../../act/public/1986/121-fair-trading-act-1986.md#DLM6156688) of the Fair Trading Act 1986, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister of Consumer Affairs, makes the following regulations.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
+
+Pursuant to [section 40H](../../../act/public/1986/121-fair-trading-act-1986.md#DLM6156688) of the [Fair Trading Act 1986](../../../act/public/1986/121-fair-trading-act-1986.md#DLM96438), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister of Consumer Affairs, makes the following regulations.
 
 **Regulations**
 
@@ -54,7 +62,7 @@ In these regulations, **Act** means the [Fair Trading Act 1986](../../../act/pub
 
 #### 5 Infringement notices
 
-An infringement notice issued under [section 40D(1)](../../../act/public/1986/121-fair-trading-act-1986.md#DLM6156683) of the Act must be in form 1 set out in the Schedule.
+An infringement notice issued under [section 40D(1)](../../../act/public/1986/121-fair-trading-act-1986.md#DLM6156683) of the Act must be in [form 1](#DLM6174849) set out in the Schedule.
 
 <a id="DLM6174810"></a>
 
@@ -112,7 +120,9 @@ You are alleged to have committed an infringement offence against [section 40(1)
 - contravening [section 36C](../../../act/public/1986/121-fair-trading-act-1986.md#DLM6156623) of the Act (layby disclosure requirements)†
 - contravening [section 36D](../../../act/public/1986/121-fair-trading-act-1986.md#DLM6156624) of the Act (further layby disclosure requirements)†
 - contravening [section 36L](../../../act/public/1986/121-fair-trading-act-1986.md#DLM6156640) of the Act (uninvited direct sale disclosure requirements)†
-- contravening [section 36U](../../../act/public/1986/121-fair-trading-act-1986.md#DLM6156655) of the Act (extended warranty disclosure requirements)†.
+- contravening [section 36U](../../../act/public/1986/121-fair-trading-act-1986.md#DLM6156655) of the Act (extended warranty disclosure requirements)†
+- contravening [section 36WB](../../../act/public/1986/121-fair-trading-act-1986.md#LMS1579782) of the Act (gift card expiry date must not be less than 3 years)†
+- contravening [section 36WC](../../../act/public/1986/121-fair-trading-act-1986.md#LMS1579783) of the Act (expiry date must appear prominently on gift card)†.
 
 |  |
 | --- |
@@ -208,6 +218,12 @@ Payments by cheque must be made payable to the New Zealand Commerce Commission a
 
 - (13) Further information about infringement offences and fees is contained in [section 21](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957 and [section 375](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360592) of the Criminal Procedure Act 2011. If there is anything in this notice that you do not understand, you should contact a lawyer.
 
+<details><summary>Amendment history</summary>
+
+- Schedule form 1 **Alleged infringement offence**: amended, on 16 March 2026, by [section 10](../../../act/public/2024/35-fair-trading-gift-card-expiry-amendment-act-2024.md#LMS947313) of the Fair Trading (Gift Card Expiry) Amendment Act 2024 (2024 No 35).
+
+</details>
+
 <a id="DLM6174806"></a>
 
 ### 2 Reminder notice in respect of infringement offence
@@ -250,7 +266,9 @@ You are alleged to have committed an infringement offence against [section 40(1)
 - contravening [section 36C](../../../act/public/1986/121-fair-trading-act-1986.md#DLM6156623) of the Act (layby disclosure requirements)†
 - contravening [section 36D](../../../act/public/1986/121-fair-trading-act-1986.md#DLM6156624) of the Act (further layby disclosure requirements)†
 - contravening [section 36L](../../../act/public/1986/121-fair-trading-act-1986.md#DLM6156640) of the Act (uninvited direct sale disclosure requirements)†
-- contravening [section 36U](../../../act/public/1986/121-fair-trading-act-1986.md#DLM6156655) of the Act (extended warranty disclosure requirements)†.
+- contravening [section 36U](../../../act/public/1986/121-fair-trading-act-1986.md#DLM6156655) of the Act (extended warranty disclosure requirements)†
+- contravening [section 36WB](../../../act/public/1986/121-fair-trading-act-1986.md#LMS1579782) of the Act (gift card expiry date must not be less than 3 years)†
+- contravening [section 36WC](../../../act/public/1986/121-fair-trading-act-1986.md#LMS1579783) of the Act (expiry date must appear prominently on gift card)†.
 
 |  |
 | --- |
@@ -368,26 +386,34 @@ Payments by cheque must be made payable to the New Zealand Commerce Commission a
 
 - (14) Further information about infringement offences and fees is contained in [section 21](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957 and [section 375](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360592) of the Criminal Procedure Act 2011. If there is anything in this notice that you do not understand, you should contact a lawyer.
 
+<details><summary>Amendment history</summary>
+
+- Schedule form 2 **Alleged infringement offence**: amended, on 16 March 2026, by [section 10](../../../act/public/2024/35-fair-trading-gift-card-expiry-amendment-act-2024.md#LMS947313) of the Fair Trading (Gift Card Expiry) Amendment Act 2024 (2024 No 35).
+
+</details>
+
 Martin Bell,<br>for Clerk of the Executive Council.
 
-<a id="DLM6174851"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 8 August 2014, prescribe infringement fees for infringement offences prescribed in the [Fair Trading Act 1986](../../../act/public/1986/121-fair-trading-act-1986.md#DLM96438).
-
-The regulations also prescribe the form of infringement notices and reminder notices for those infringement offences.
-
-**Regulatory impact statement**
-
-The Ministry of Consumer Affairs produced a regulatory impact statement in February 2011 to help inform the decisions taken by the Government relating to the contents of this legislative instrument.
-
-A copy of this regulatory impact statement can be found at http://www.consumeraffairs.govt.nz/pdf-library/legislation-policy-pdfs/CLR-EGI-RIS-February-2011.pdf
-
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 10 July 2014.
 
-These regulations are administered by the Ministry of Business, Innovation, and Employment.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Fair Trading (Infringement Offences) Regulations 2014 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Fair Trading (Gift Card Expiry) Amendment Act 2024 (2024 No 35): [section 10](../../../act/public/2024/35-fair-trading-gift-card-expiry-amendment-act-2024.md#LMS947313)
