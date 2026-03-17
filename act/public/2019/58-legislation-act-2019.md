@@ -9,9 +9,9 @@ assent: "2019-10-28"
 
 # Legislation Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/58-legislation-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/58-legislation-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/58-legislation-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/58/en/2025-11-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/58-legislation-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/58-legislation-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/58-legislation-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/58/en/2026-03-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 November 2025
+**Version as at:** 17 March 2026
 
 **Assent:** 28 October 2019
 
@@ -102,7 +102,7 @@ This Act is the Legislation Act 2019.
   - (i) setting drafting and publication responsibilities; and
   - (ii) providing tools for correcting errors in legislation; and
   - (iii) providing for revision programmes to revise New Zealand’s legislation:
-- (d) [Part 4](#DLM7298399) sets disclosure requirements for Government-initiated legislation:
+- (d) *\[Repealed\]*
 - (e) [Part 5](#DLM7298426) supports parliamentary oversight and control over secondary legislation through—
   - (i) providing for the House of Representatives to disallow all secondary legislation (with limited exceptions); and
   - (ii) setting the deadlines for confirmation of secondary legislation (if confirmation by Parliament is required) and the consequences of not confirming:
@@ -115,6 +115,12 @@ This Act is the Legislation Act 2019.
 
 - (a) the [Imperial Laws Application Act 1988](../1988/112-imperial-laws-application-act-1988.md#DLM135073), which provides for this Act to apply to Imperial legislation; and
 - (b) the [Legislation (Repeals and Amendments) Act 2019](59-legislation-repeals-and-amendments-act-2019.md#LMS265598), which contains repeals, revocations, and amendments to other legislation, as well as later amendments to this Act to require centralised publication of secondary legislation.
+
+<details><summary>Amendment history</summary>
+
+- Section 4(1)(d): repealed, on 17 March 2026, by [section 5(1)](../2026/7-legislation-amendment-act-2026.md#LMS1012293) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
 
 <a id="DLM7298133"></a>
 
@@ -146,8 +152,6 @@ This Act is the Legislation Act 2019.
 - (a) the provision of the empowering legislation that empowers the making of the secondary legislation or instrument; or
 - (b) the Royal prerogative (for anything done under the Royal prerogative)
 
-**Government amendment** has the meaning set out in the rules and practice of the House of Representatives
-
 **instrument** includes secondary legislation and any instrument that is not legislation (for example, an administrative document)
 
 **introduction**, in relation to a Bill, means the introduction of the Bill in accordance with the rules and practice of the House of Representatives
@@ -155,10 +159,6 @@ This Act is the Legislation Act 2019.
 **legislation** means the whole or a part of an Act or any secondary legislation
 
 **legislation website** means any Internet site maintained by, or on behalf of, the PCO for the publication of legislation or supporting material (or both)
-
-**legislative guidelines or standards**, in [Part 4](#DLM7298399), has the meaning set out in [section 102](#DLM7298401)
-
-**legislative quality procedures**, in [Part 4](#DLM7298399), has the meaning set out in [section 102](#DLM7298401)
 
 **maker**, in relation to any secondary legislation or instrument, means the person empowered to make the secondary legislation or instrument (but *see also* subsection (2))
 
@@ -178,10 +178,6 @@ This Act is the Legislation Act 2019.
 **referential words**, in [subpart 2](#DLM7298371) of Part 3, has the meaning set out in [section 85](#DLM7298373)
 
 **release**, in relation to an amendment to a Bill, means the circulation or release of the amendment to the House of Representatives in accordance with the rules and practice of the House of Representatives
-
-**relevant policy agency**, in [Part 4](#DLM7298399), has the meaning set out in [section 102](#DLM7298401)
-
-**responsible Minister**, in [Part 4](#DLM7298399), has the meaning set out in [section 102](#DLM7298401)
 
 **secondary legislation** means an instrument (whatever it is called) that—
 
@@ -204,6 +200,11 @@ The ABC Act 2018 enables the Governor-General, by Order in Council, either to ma
 
 - Section 5(1) **central government entity**: repealed, on 13 November 2025, by [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 - Section 5(1) **disallowance exemption**: inserted, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 5(1) **Government amendment**: repealed, on 17 March 2026, by [section 6(3)](../2026/7-legislation-amendment-act-2026.md#LMS1009418) of the Legislation Amendment Act 2026 (2026 No 7).
+- Section 5(1) **legislative guidelines or standards**: repealed, on 17 March 2026, by [section 6(3)](../2026/7-legislation-amendment-act-2026.md#LMS1009418) of the Legislation Amendment Act 2026 (2026 No 7).
+- Section 5(1) **legislative quality procedures**: repealed, on 17 March 2026, by [section 6(3)](../2026/7-legislation-amendment-act-2026.md#LMS1009418) of the Legislation Amendment Act 2026 (2026 No 7).
+- Section 5(1) **relevant policy agency**: repealed, on 17 March 2026, by [section 6(3)](../2026/7-legislation-amendment-act-2026.md#LMS1009418) of the Legislation Amendment Act 2026 (2026 No 7).
+- Section 5(1) **responsible Minister**: repealed, on 17 March 2026, by [section 6(3)](../2026/7-legislation-amendment-act-2026.md#LMS1009418) of the Legislation Amendment Act 2026 (2026 No 7).
 - Section 5(1) **secondary legislation** paragraph (b): amended, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -1932,202 +1933,155 @@ The PCO’s annual report under [section 43](../1989/44-public-finance-act-1989.
 
 ## Part 4 Disclosure requirements for Government-initiated legislation
 
+<details><summary>Amendment history</summary>
+
+- Part 4: repealed, on 17 March 2026, by [section 43](../2026/7-legislation-amendment-act-2026.md#LMS1023210) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
+
 <a id="DLM7298400"></a>
 
 #### 101 Purpose of this Part
 
-The purpose of this Part is to—
+<details><summary>Amendment history</summary>
 
-- (a) better inform parliamentary and public scrutiny of Government-initiated legislation; and
-- (b) promote good administrative practices for the development of such legislation.
+- Section 101: repealed, on 17 March 2026, by [section 43](../2026/7-legislation-amendment-act-2026.md#LMS1023210) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM7298401"></a>
 
 #### 102 Interpretation in this Part
 
-In this Part, unless the context otherwise requires,—
-
-**legislative guidelines or standards** means guidelines or standards relating to the process or content of legislation that are identified in a notice under [section 107(2)(a)(ii)](#DLM7298419)
-
-**legislative quality procedures** means processes, practices, or procedures that have the purpose or effect of promoting, or facilitating the preparation of, quality legislation
-
-**relevant policy agency** means,—
-
-- (a) in relation to any Government Bill, Government amendment, or secondary legislation made by the Governor-General or a Minister, whichever of the following that is primarily involved in developing the legislation (excluding the PCO, unless the PCO is also the administering agency):
-  - (i) a department (within the meaning of [section 2(1)](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989):
-  - (ii) a parliamentary agency (within the meaning of [section 5](../2025/62-parliament-act-2025.md#LMS803880) of the Parliament Act 2025):
-  - (iii) the Reserve Bank of New Zealand:
-  - (iv) a Crown entity that is a statutory entity (as those terms are defined in [section 7(1)](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004); and
-- (b) in relation to any other secondary legislation, the maker
-
-**responsible Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is responsible for the administration of this Part.
-
 <details><summary>Amendment history</summary>
 
-- Section 102 **central government entity**: repealed, on 13 November 2025, by [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
-- Section 102 **relevant policy agency**: replaced, on 13 November 2025, by [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
+- Section 102: repealed, on 17 March 2026, by [section 43](../2026/7-legislation-amendment-act-2026.md#LMS1023210) of the Legislation Amendment Act 2026 (2026 No 7).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM7298414"></a>
 
 #### 103 Chief executives must prepare and publish disclosure statements for Government-initiated legislation
 
-(1) The chief executive of the relevant policy agency must ensure that—
+<details><summary>Amendment history</summary>
 
-- (a) a disclosure statement is prepared for each of the following:
-  - (i) a Government Bill:
-  - (ii) a Government amendment:
-  - (iii) secondary legislation of a class that is specified under [section 107(3)(a)](#DLM7298419); and
-- (b) each disclosure statement complies with—
-  - (i) [section 104](#DLM7298415); and
-  - (ii) each notice issued under [section 107](#DLM7298419); and
-  - (iii) each direction given under [section 110](#DLM7298422); and
-- (c) each disclosure statement is electronically published, in accordance with a notice issued under [section 107](#DLM7298419),—
-  - (i) as soon as practicable after the introduction of the Government Bill or release of the Government amendment; or
-  - (ii) in the case of secondary legislation, as soon as practicable after it is published under this Act (or otherwise first made available as required by law).
+- Section 103: repealed, on 17 March 2026, by [section 43](../2026/7-legislation-amendment-act-2026.md#LMS1023210) of the Legislation Amendment Act 2026 (2026 No 7).
 
-(2) If there is more than 1 relevant policy agency, subsection (1) applies to each chief executive for the part of the legislation or proposed legislation for which the agency is the relevant policy agency (but, in this case, a direction under [section 110](#DLM7298422) may require the statements to be combined).
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM7298415"></a>
 
 #### 104 What must be contained, or linked to, in disclosure statements
 
-(1) A disclosure statement for a Government Bill, Government amendment, or secondary legislation must contain (or link to) the following:
+<details><summary>Amendment history</summary>
 
-- (a) information about—
-  - (i) the policy background of the Bill, amendment, or secondary legislation; and
-  - (ii) the main legislative quality procedures that have been carried out by or on behalf of the relevant policy agency in relation to the Bill, amendment, or secondary legislation; and
-  - (iii) any provisions of the Bill, amendment, or secondary legislation that, in the chief executive’s opinion, are unusual or involve matters that call for particular attention; and
-- (b) the information about departures from the legislative guidelines or standards that is required by each notice under [section 107](#DLM7298419).
+- Section 104: repealed, on 17 March 2026, by [section 43](../2026/7-legislation-amendment-act-2026.md#LMS1023210) of the Legislation Amendment Act 2026 (2026 No 7).
 
-(2) However, the disclosure statement does not need to include the chief executive’s (or the policy agency’s) reasons or justifications for the decisions taken by the Government on the Government Bill, Government amendment, or secondary legislation.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM7298416"></a>
 
 #### 105 Disclosure statement requirements do not apply to certain Bills and amendments
 
-(1) [Section 103](#DLM7298414) does not apply to any of the following Bills:
+<details><summary>Amendment history</summary>
 
-- (a) Imprest Supply Bills or Appropriation Bills:
-- (b) Bills that are Statutes Amendment Bills under the rules and practice of the House of Representatives:
-- (c) Bills that primarily relate to the repeal or revocation of legislation identified as spent:
-- (d) revision Bills prepared under [subpart 3](#DLM7298384) of Part 3 or Bills prepared for the purposes of confirmation under [subpart 3](#DLM7298438) of Part 5.
+- Section 105: repealed, on 17 March 2026, by [section 43](../2026/7-legislation-amendment-act-2026.md#LMS1023210) of the Legislation Amendment Act 2026 (2026 No 7).
 
-(2) [Section 103](#DLM7298414) does not apply to a Government amendment if—
+</details>
 
-- (a) the Bill to which it relates is of a kind referred to in subsection (1); or
-- (b) it is not reasonably practicable to comply with that section before the parliamentary scrutiny of the Government amendment occurs; or
-- (c) in the chief executive’s opinion, the Government amendment would not materially change the Bill.
-
-(3) In relation to subsection (2)(c),—
-
-- (a) the amendment would **materially change the Bill** if the information required to be contained (or linked to) in a disclosure statement on the Bill would be materially different as a result of the amendment; and
-- (b) the chief executive must ensure that a statement of the chief executive’s opinion is, as soon as practicable after the release of the Government amendment,—
-  - (i) provided to the Minister; and
-  - (ii) electronically published (in accordance with each notice under [section 107](#DLM7298419)).
+*\[Repealed\]*
 
 <a id="DLM7298418"></a>
 
 #### 106 Chief executives must act independently and include statement of responsibility
 
-(1) The chief executive of the relevant policy agency is responsible for acting independently (and is not responsible to a Minister) when performing the duties under [section 103](#DLM7298414) and when acting under [section 105(2)(c) and (3)](#DLM7298416).
-
-(2) Subsection (1) applies despite [section 52](../2020/40-public-service-act-2020.md#LMS179758) of the Public Service Act 2020 or any other legislation to the contrary.
-
-(3) The chief executive must ensure that the disclosure statement includes a statement of responsibility in the form required by the notice under [section 107](#DLM7298419).
-
 <details><summary>Amendment history</summary>
 
-- Section 106(2): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 106: repealed, on 17 March 2026, by [section 43](../2026/7-legislation-amendment-act-2026.md#LMS1023210) of the Legislation Amendment Act 2026 (2026 No 7).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM7298419"></a>
 
 #### 107 Government notice must be issued to support consistent approach across agencies
 
-(1) The responsible Minister and the Attorney-General must, in order to support a consistent approach to disclosure under this Part,—
+<details><summary>Amendment history</summary>
 
-- (a) jointly issue 1 or more notices under this section; and
-- (b) take all reasonable steps to ensure that at least 1 notice is in force, and remains in force, on and after the date that is 12 months after the date on which this Part comes into force.
+- Section 107: repealed, on 17 March 2026, by [section 43](../2026/7-legislation-amendment-act-2026.md#LMS1023210) of the Legislation Amendment Act 2026 (2026 No 7).
 
-(2) The notice or notices must—
+</details>
 
-- (a) provide for the information that must be contained (or linked to) in disclosure statements under [section 104](#DLM7298415), including—
-  - (i) specifying the information about departures from the legislative guidelines or standards that must be contained (or linked) in disclosure statements; and
-  - (ii) identifying legislative guidelines or standards (in whole or in part) for that purpose; and
-- (b) state how disclosure statements must be electronically published; and
-- (c) provide for any other matters required, under this subpart, to be done in accordance with the notice.
-
-(3) A notice may also—
-
-- (a) specify 1 or more classes of secondary legislation to which [section 103](#DLM7298414) applies:
-- (b) in addition to the information referred to in subsection (2)(a), require a disclosure statement to contain, or have a link to, other information about specified matters (for example, information about the drafting of the legislation or about plans for the implementation, monitoring, or review of the legislation).
-
-(4) A notice under this section is secondary legislation (*see* [Part 3](#DLM7298343) for publication requirements).
-
-**Example**
-
-|  |  |  |
-| --- | --- | --- |
-| **Requirements under this Act for secondary legislation made under this section** |  |  |
-| **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228) | [s 74(1)(aa)](#LMS260122) |
-| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](#DLM7298525) | Sch 1 [cl 32(1)(a)](#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | [ss 115](#DLM7298431), [116](#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+*\[Repealed\]*
 
 <a id="DLM7298420"></a>
 
 #### 108 Government notice may be issued only with approval of House of Representatives
 
-A notice may be issued under [section 107](#DLM7298419) only after it has been approved by a resolution of the House of Representatives.
+<details><summary>Amendment history</summary>
+
+- Section 108: repealed, on 17 March 2026, by [section 43](../2026/7-legislation-amendment-act-2026.md#LMS1023210) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM7298421"></a>
 
 #### 109 Factors to be considered in determining classes of legislation requiring disclosure statements
 
-The responsible Minister and the Attorney-General must, in considering whether a class of secondary legislation should be specified under [section 107(3)(a)](#DLM7298419), have regard to the costs and benefits of requiring disclosure under this Part and, in particular, the extent to which disclosure would—
+<details><summary>Amendment history</summary>
 
-- (a) better inform parliamentary and public scrutiny of legislation in that class; and
-- (b) promote good administrative practices for the development of legislation in that class.
+- Section 109: repealed, on 17 March 2026, by [section 43](../2026/7-legislation-amendment-act-2026.md#LMS1023210) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM7298422"></a>
 
 #### 110 Ministerial direction may be given to support consistent approach across agencies
 
-(1) The responsible Minister may give 1 or more directions that set requirements for disclosure statements to—
+<details><summary>Amendment history</summary>
 
-- (a) contain, or link to, additional or more specific information in connection with the matters specified in [section 104(1)](#DLM7298415) (in addition to that required by a notice under [section 107](#DLM7298419)):
-- (b) contain, or link to, other information about specified matters (in addition to any disclosures required under a notice under [section 107(3)(b)](#DLM7298419)):
-- (c) be in a specified layout or format (which may include requiring a statement, or joint agency statements, to be in a single document or a series of related documents or to be included as part of 1 or more other documents).
+- Section 110: repealed, on 17 March 2026, by [section 43](../2026/7-legislation-amendment-act-2026.md#LMS1023210) of the Legislation Amendment Act 2026 (2026 No 7).
 
-(2) The responsible Minister must ensure that, as soon as practicable after a direction is given, the direction is—
+</details>
 
-- (a) published on an Internet site maintained by, or on behalf of, the New Zealand Government; and
-- (b) presented to the House of Representatives.
-
-(3) A direction—
-
-- (a) may apply to the chief executives of 1 or more relevant policy agencies; and
-- (b) may be given only if—
-  - (i) a notice under [section 107](#DLM7298419) is in force; and
-  - (ii) the direction is not inconsistent with any notice under [section 107](#DLM7298419) or with this Act.
+*\[Repealed\]*
 
 <a id="LMS39232"></a>
 
 #### 111 Disclosure relates only to information available to public under Official Information Act 1982
 
-Nothing in this Part requires the disclosure of information if a request for that information could be refused under [section 18](../1982/156-official-information-act-1982.md#DLM65600) of the Official Information Act 1982 (other than for the reason set out in section 18(d) of that Act).
+<details><summary>Amendment history</summary>
+
+- Section 111: repealed, on 17 March 2026, by [section 43](../2026/7-legislation-amendment-act-2026.md#LMS1023210) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM7298425"></a>
 
 #### 112 Validity of legislation not affected by failure to comply with this Part
 
-Failure to comply with this Part does not affect—
+<details><summary>Amendment history</summary>
 
-- (a) any power to make any legislation; or
-- (b) the validity of any legislation.
+- Section 112: repealed, on 17 March 2026, by [section 43](../2026/7-legislation-amendment-act-2026.md#LMS1023210) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM7298426"></a>
 
@@ -2811,28 +2765,29 @@ The Chief Parliamentary Counsel must put in place a procedure that provides for�
 
 ### Review of revision programme provisions
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 17 March 2026, by [section 56](../2026/7-legislation-amendment-act-2026.md#LMS1431823) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
+
 <a id="DLM7298484"></a>
 
 #### 148 Review of revision programme provisions after 30 June 2020
-
-(1) The Attorney-General must, as soon as practicable after 30 June 2020, require the Chief Parliamentary Counsel to prepare a report on—
-
-- (a) the need for, and operation and effectiveness of, [sections 59 to 62](#DLM7298325) and [subpart 3](#DLM7298384) of Part 3 (and the corresponding provisions under the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)); and
-- (b) whether any amendments to any of those provisions are necessary or desirable.
-
-(2) The Attorney-General must ensure that the persons and organisations that the Attorney-General thinks appropriate are consulted during the preparation of the report about the matters to be considered in the report.
-
-(3) The Attorney-General must present a copy of the report to the House of Representatives as soon as practicable after the Attorney-General receives the report.
-
-(4) This section is repealed on 1 July 2021.
-
-2012 No 119 [s 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
 2021-07-01
 
 [Legislation Act 2019](#DLM7298104)
 
 Section 148 repealed.
+
+<details><summary>Amendment history</summary>
+
+- Section 148: repealed, on 17 March 2026, by [section 56](../2026/7-legislation-amendment-act-2026.md#LMS1431823) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM7298525"></a>
 
@@ -2854,9 +2809,15 @@ This Part contains transitional and savings provisions as follows:
 - (b) [subpart 1](#DLM7298543) relates to the interpretation principles and rules in [Part 2](#DLM7298188) of this Act:
 - (c) [subpart 2](#DLM7298563) relates to new and existing secondary legislation and when it and its minimum legislative information must be published under [Part 3](#DLM7298343) of this Act:
 - (d) [subpart 3](#DLM7298578) relates to general drafting and publication matters in [Part 3](#DLM7298343) of this Act:
-- (e) [subpart 4](#DLM7298591) relates to disclosure statement matters in [Part 4](#DLM7298399) of this Act:
+- (e) *\[Repealed\]*
 - (f) [subpart 5](#DLM7298594) relates to Parliament’s oversight of secondary legislation under [Part 5](#DLM7298426) of this Act:
 - (g) [subpart 6](#DLM7298596) relates to the PCO under [Part 6](#DLM7298449) of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 1(e): repealed, on 17 March 2026, by [section 58(2)](../2026/7-legislation-amendment-act-2026.md#LMS1009429) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
 
 <a id="DLM7298528"></a>
 
@@ -3206,13 +3167,13 @@ The following sections do not apply to minimum legislative information lodged, o
 
 (4) Regulations made under this clause are secondary legislation (*see* [Part 3](#DLM7298343) for publication requirements).
 
-(5) This clause is repealed on the publication commencement date.
+(5) This clause is repealed on the fifth anniversary of the publication commencement date.
 
-2027-10-28
+2031-03-24
 
 [Legislation Act 2019](#DLM7298104)
 
-Or earlier by OIC otherwise 28 October 2024 plus 3 years. See section 2(1)(b) of Legislation (Repeals and Amendments) Act 2019 (2019 No 59) and subs (5) above and definition of ‘main commencement date’ in clause 2 of this schedule.
+Or earlier by OIC. See section 2(1)(b) of Legislation (Repeals and Amendments) Act 2019 (2019 No 59) and subs (5) above and definition of ‘publication commencement date’ in clause 2 of this schedule.
 
 **Example**
 
@@ -3230,6 +3191,7 @@ Or earlier by OIC otherwise 28 October 2024 plus 3 years. See section 2(1)(b) of
 - Schedule 1 clause 19(1)(ab): inserted, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
 - Schedule 1 clause 19(2): replaced, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
 - Schedule 1 clause 19(4): amended, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
+- Schedule 1 clause 19(5): amended, on 17 March 2026, by [section 58(14)](../2026/7-legislation-amendment-act-2026.md#LMS1009429) of the Legislation Amendment Act 2026 (2026 No 7).
 - Schedule 1 clause 19(5): amended, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -3352,6 +3314,18 @@ The first annual report required under [section 83A](#LMS475824) must—
 
 </details>
 
+<a id="LMS1581605"></a>
+
+#### 27B Publication statement taken not to have been required
+
+Copies or reprints of legislation published under the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) must be taken never to have been required to include a statement that they are published under the authority of the New Zealand Government (despite [section 6(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 27B: inserted, on 17 March 2026, by [section 58(22)](../2026/7-legislation-amendment-act-2026.md#LMS1009429) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
+
 ### Correcting errors and making other editorial changes
 
 <a id="DLM7298588"></a>
@@ -3374,22 +3348,35 @@ The first annual report required under [section 83A](#LMS475824) must—
 
 ### Subpart 4 Disclosure requirements for Government-initiated legislation
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 subpart 4: repealed, on 17 March 2026, by [section 58(25)](../2026/7-legislation-amendment-act-2026.md#LMS1009429) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
+
 <a id="DLM7298592"></a>
 
 #### 30 Disclosure requirements apply only to Bills introduced after Part 4 commencement date
 
-[Part 4](#DLM7298399) of this Act does not apply to—
+<details><summary>Amendment history</summary>
 
-- (a) a Government Bill introduced before the date on which [Part 4](#DLM7298399) comes into force:
-- (b) a Government amendment for a Bill referred to in paragraph (a) (regardless of whether the Government amendment is released before or after the date on which [Part 4](#DLM7298399) comes into force).
+- Schedule 1 clause 30: repealed, on 17 March 2026, by [section 58(25)](../2026/7-legislation-amendment-act-2026.md#LMS1009429) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM7298593"></a>
 
 #### 31 Ministers may perform duties before Part 4 commencement date
 
-(1) The responsible Minister or the Attorney-General may perform a duty under [section 107](#DLM7298419) or [110](#DLM7298422) before the date on which [Part 4](#DLM7298399) comes into force.
+<details><summary>Amendment history</summary>
 
-(2) This clause does not limit [section 43](#DLM7298301).
+- Schedule 1 clause 31: repealed, on 17 March 2026, by [section 58(25)](../2026/7-legislation-amendment-act-2026.md#LMS1009429) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM7298594"></a>
 
@@ -3805,6 +3792,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Legislation Amendment Act 2026](../2026/7-legislation-amendment-act-2026.md#LMS1009407) (2026 No 7)
 
 Parliament (Repeals and Amendments) Act 2025 (2025 No 63): [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868)
 
