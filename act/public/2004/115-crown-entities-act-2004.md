@@ -9,9 +9,9 @@ assent: "2004-12-21"
 
 # Crown Entities Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/115-crown-entities-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/115-crown-entities-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/115-crown-entities-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/115/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/115-crown-entities-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/115-crown-entities-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/115-crown-entities-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/115/en/2026-03-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 November 2025
+**Version as at:** 20 March 2026
 
 **Assent:** 21 December 2004
 
@@ -4502,12 +4502,14 @@ Note: A tick alongside the name of a Crown entity company means that the Crown e
 | Crown Irrigation Investments Limited | ✓ |  |  |  |  |
 | Crown Research Institutes | ✓ | ✓ | ✓ | ✓ | ✓ |
 | New Zealand Growth Capital Partners Limited | ✓ | ✓ | ✓ |  |  |
+| New Zealand Institute for Advanced Technology Limited | ✓ | ✓ | ✓ | ✓ | ✓ |
 | Radio New Zealand Limited |  |  |  |  | ✓ |
 | Television New Zealand Limited | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 <details><summary>Amendment history</summary>
 
 - Schedule 2 table heading: amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Schedule 2: amended, on 20 March 2026, by [clause 4](../../../secondary-legislation/pco-drafted/2026/13-crown-entities-new-zealand-institute-for-advanced-technology-limited-order-2026.md#LMS1571015) of the Crown Entities (New Zealand Institute for Advanced Technology Limited) Order 2026 (SL 2026/13).
 - Schedule 2: amended, on 27 November 2025, by [section 46](../2025/74-statutes-amendment-act-2025.md#LMS990653) of the Statutes Amendment Act 2025 (2025 No 74).
 - Schedule 2: amended, on 6 October 2022, by [clause 4](../../../secondary-legislation/pco-drafted/2022/271-crown-entities-auckland-light-rail-limited-order-2022.md#LMS758033) of the Crown Entities (Auckland Light Rail Limited) Order 2022 (SL 2022/271).
 - Schedule 2: amended, on 14 December 2019, by [section 17](../2019/77-new-zealand-superannuation-and-retirement-income-amendment-act-2019.md#LMS294704) of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
@@ -5312,6 +5314,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Crown Entities (New Zealand Institute for Advanced Technology Limited) Order 2026](../../../secondary-legislation/pco-drafted/2026/13-crown-entities-new-zealand-institute-for-advanced-technology-limited-order-2026.md#LMS1571009) (SL 2026/13)
 
 Statutes Amendment Act 2025 (2025 No 74): [Part 13](../2025/74-statutes-amendment-act-2025.md#LMS990657)
 
