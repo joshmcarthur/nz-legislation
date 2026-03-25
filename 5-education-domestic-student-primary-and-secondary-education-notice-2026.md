@@ -10,7 +10,15 @@ gazetted: "2026-02-13"
 
 # Education (Domestic Student: Primary and Secondary Education) Notice 2026
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2026/5-education-domestic-student-primary-and-secondary-education-notice-2026.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2026/5-education-domestic-student-primary-and-secondary-education-notice-2026.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2026/5-education-domestic-student-primary-and-secondary-education-notice-2026.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2026/5/en/2026-02-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2026/5-education-domestic-student-primary-and-secondary-education-notice-2026.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2026/5-education-domestic-student-primary-and-secondary-education-notice-2026.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2026/5-education-domestic-student-primary-and-secondary-education-notice-2026.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2026/5/en/2026-03-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 25 March 2026
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This notice is administered by the Ministry of Education.
 
 This notice is made by the Minister of Education, by and through Ellen MacGregor-Reid, Secretary for Education, under [section 10(1)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171311) of the [Education and Training Act 2020](../../../act/public/2020/38-education-and-training-act-2020.md#LMS170674).
 
@@ -82,31 +90,47 @@ The Education (Domestic Students) Notice 2023 (published in the *Gazette* on 29 
 | 8 | A person who holds a student visa and who is the dependent child of the holder of a valid military visa. |
 | 9 | A person who has, or who is the dependent child of any person who has, made a claim to be recognised as a refugee or a protected person in accordance with [Part 5](../../../act/public/2009/51-immigration-act-2009.md#DLM1440774) of the Immigration Act 2009 and who holds a valid temporary visa. |
 | 10 | A person who has, or who is the dependent child of any person who has, been recognised as a refugee or a protected person in accordance with [Part 5](../../../act/public/2009/51-immigration-act-2009.md#DLM1440774) of the Immigration Act 2009 and whose application for residence is being processed. |
-| 11 | Until the end of the year in which the applicable visa expires, a person who holds a student visa and who is the dependent child of any person who is a New Zealand citizen or the holder of a residence permit under the Immigration Act 1987 or of a residence class visa under the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300) and—<br>- (a) whose own application for a residence class visa under the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300) is being considered for approval by Immigration New Zealand at the time the student enrols; or<br>- (b) whose own application for citizenship is being considered for approval by the Department for Internal Affairs. |
-| 12 | A person who is the dependent child of a person who holds a work visa, but only until the end of the year in which the work visa expires. |
-| 13 | A child who holds a student visa and who has been certified by the New Zealand Police as a victim of people trafficking and holds an unexpired temporary visa granted under the Immigration New Zealand “Child Victims of People Trafficking” policy. |
+| 11 | Until the end of the year in which the applicable student visa expires, a person who holds a student visa and who is the dependent child of any person who is a New Zealand citizen or the holder of a residence permit under the Immigration Act 1987 or of a residence class visa under the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300) and—<br>- (a) whose own application for a residence class visa under the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300) is being considered for approval by Immigration New Zealand at the time the student enrols; or<br>- (b) whose own application for citizenship is being considered for approval by the Department for Internal Affairs. |
+| 12 | A person who holds a student visa and who is the dependent child of a person who holds a work visa, but only until the end of the year in which the work visa expires. |
+| 13 | A child  who has been certified by the New Zealand Police as a victim of people trafficking and holds an unexpired temporary visa granted under the Immigration New Zealand “Child Victims of People Trafficking” policy. |
 | 14 | A child who is unlawfully in New Zealand and who holds an unexpired approval from the Ministry confirming that the child meets the following criteria:<br>- (a) at the date of application for the approval, the child and the parent or the child and an extended family member have been ordinarily resident and living together in New Zealand continuously for over 6 months; and<br>- (b) either—<br>- (i) the child has not been previously enrolled at a registered school or other provider within the meaning of paragraph (c) of the definition of provider in [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/32-judicature-amendment-act-1977.md) of the Act; or<br>- (ii) the child’s most recent enrolment was as a domestic student. |
 | 15 | A person who holds a 2022 Special Ukraine Visa. |
 | 16 | A person who holds a Critical Purpose Visitor Visa and who is residing in New Zealand at the time of enrolment and who is—<br>- (a) the dependent child of a person who holds a Critical Purpose Visitor Visa; or<br>- (b) the dependent child of a New Zealand citizen or the dependent child of a person who holds a residence permit under the Immigration Act 1987 or a residence class visa under the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300); or<br>- (c) the dependent child of a person who holds a work visa, but only until the end of the year in which the work visa expires. |
 | 17 | A person who resides in Tokelau and who is the dependent child of any person who is a Tokelauan or a New Zealand citizen. |
 | 18 | Until 30 June 2029, a person who resides in Tokelau and who is the dependent child of a person in Tokelau who holds a valid special permit approved by an authorised Administrator of the [Tokelau Immigration Regulations 1991](../1991/117-tokelau-immigration-regulations-1991.md#DLM147282). |
 
+<details><summary>Amendment history</summary>
+
+- Schedule item 11: amended, on 25 March 2026, by [clause 4(1)](50-education-domestic-student-primary-and-secondary-education-amendment-notice-2026.md#LMS1579863) of the Education (Domestic Student: Primary and Secondary Education) Amendment Notice 2026 (SL 2026/50).
+- Schedule item 12: amended, on 25 March 2026, by [clause 4(2)](50-education-domestic-student-primary-and-secondary-education-amendment-notice-2026.md#LMS1579863) of the Education (Domestic Student: Primary and Secondary Education) Amendment Notice 2026 (SL 2026/50).
+- Schedule item 13: amended, on 25 March 2026, by [clause 4(3)](50-education-domestic-student-primary-and-secondary-education-amendment-notice-2026.md#LMS1579863) of the Education (Domestic Student: Primary and Secondary Education) Amendment Notice 2026 (SL 2026/50).
+
+</details>
+
 Dated at Wellington this 4th day of February 2026.
 
 Ellen MacGregor-Reid,<br>Secretary for Education.
-
-<a id="LMS1548720"></a>
-
-## Explanatory note
-
-**This note is not part of the notice but is intended to indicate its general effect.**
-
-This notice, which comes into force on 15 February 2026, is made under [section 10(1)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020 (the **Act**) and specifies persons who, for the purposes of paragraph (c) of the definition of domestic student in section 10(1), are required to be treated as if they are not international students in respect of [Part 3](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171878) and related provisions of the Act.
-
-The effect of treating a person specified in the *Schedule* as if they are not an international student is that the person becomes entitled to primary and secondary education in New Zealand as if they were a domestic student.
 
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 13 February 2026.
 
-This notice is administered by the Ministry of Education.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Education (Domestic Student: Primary and Secondary Education) Notice 2026 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+[Education (Domestic Student: Primary and Secondary Education) Amendment Notice 2026](50-education-domestic-student-primary-and-secondary-education-amendment-notice-2026.md#LMS1579857) (SL 2026/50)
