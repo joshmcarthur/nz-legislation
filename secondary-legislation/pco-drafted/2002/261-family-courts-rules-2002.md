@@ -10,9 +10,9 @@ gazetted: "2002-09-19"
 
 # Family Court Rules 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/261/en/2026-02-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/261/en/2026-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 February 2026
+**Version as at:** 26 March 2026
 
 **Former title:** Family Courts Rules 2002
 
@@ -447,9 +447,11 @@ SR 1981/261 [r 3(2)](../1981/261-family-proceedings-rules-1981.md#DLM76003)
   - (iii) the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087):
   - (iv) the [Substance Addiction (Compulsory Assessment and Treatment) Act 2017](../../../act/public/2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md#DLM6609041):
 - (b) to take any step in a proceeding under the [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317232) that is classified as a complex case (*see* [rule 416UA](#DLM6024580)):
-- (c) to hear and determine an interlocutory application that—
-  - (i) is made without notice in reliance on [rule 220(2)(a)](#DLM146788):
-  - (ii) is an application for a rehearing:
+- (c) to hear and determine an interlocutory application that is—
+  - (i) for an order under [section 12B(2)](../../../act/public/1980/161-family-courts-act-1980.md#LMS1573911) of the Family Court Act 1980:
+  - (ii) made without notice in reliance on [rule 220(2)(a)](#DLM146788):
+  - (iii) made without notice under [rule 220A](#LMS1584152):
+  - (iv) an application for a rehearing:
 - (d) to hear and determine a substantive application (whether made on notice or without notice) unless authorised by the Act under which the application is made:
 - (e) to commit a person to a prison or to enforce an order by committal:
 - (f) to review any decision of a Judge.
@@ -457,6 +459,7 @@ SR 1981/261 [r 3(2)](../1981/261-family-proceedings-rules-1981.md#DLM76003)
 <details><summary>Amendment history</summary>
 
 - Rule 10A: inserted, on 2 May 2024, by [rule 5](../2024/35-family-court-amendment-rules-2024.md#LMS946709) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 10A(2)(c): replaced, on 26 March 2026, by [rule 4](../2026/19-family-court-amendment-rules-2026.md#LMS1575372) of the Family Court Amendment Rules 2026 (SL 2026/19).
 
 </details>
 
@@ -1329,7 +1332,7 @@ SR 1992/109 [r 141](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 **Witness’s entitlement to give family violence evidence in alternative way**
 
-(4) Sections 106BB and 106BC of the Evidence Act 2006 apply to a witness who is to give or is giving family violence evidence in a Family Court proceeding (as those terms are defined in [section 4(1)](../../../act/public/2006/69-evidence-act-2006.md#DLM393471) of that Act).
+(4) [Sections 106BB](../../../act/public/2006/69-evidence-act-2006.md#LMS1576566) and [106BC](../../../act/public/2006/69-evidence-act-2006.md#LMS1576603) of the Evidence Act 2006 apply to a witness who is to give or is giving family violence evidence in a Family Court proceeding (as those terms are defined in [section 4(1)](../../../act/public/2006/69-evidence-act-2006.md#DLM393471) of that Act).
 
 <details><summary>Amendment history</summary>
 
@@ -5424,6 +5427,8 @@ SR 1992/109 [r 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (6) In proceedings under the [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722), this rule is subject to [rule 360](#DLM149126) (sealing and service of order dissolving marriage or civil union: order made by Judge in defended proceedings).
 
+(7) In interlocutory proceedings made under [rule 220A](#LMS1584152), subclause (1) is subject to a direction made by a Judge under [rule 228A(4)](#LMS1584170).
+
 SR 1981/261 [r 45](../1981/261-family-proceedings-rules-1981.md#DLM76362); SR 1988/213 r 36; SR 1989/295 [r 45](../1989/295-children-young-persons-and-their-families-rules-1989.md#DLM132461); SR 1992/58 [r 35(1)–(3)](../1992/58-child-support-rules-1992.md#DLM153262); SR 1996/148 [r 53(1), (4), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md)
 
 <details><summary>Amendment history</summary>
@@ -5438,6 +5443,7 @@ SR 1981/261 [r 45](../1981/261-family-proceedings-rules-1981.md#DLM76362); SR 19
 - Rule 206(5)(a): amended, on 1 July 2019, by [rule 34(2)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194005) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 206(5)(b): amended, on 1 July 2019, by [rule 34(3)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194005) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 206(6): amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Rule 206(7): inserted, on 26 March 2026, by [rule 5](../2026/19-family-court-amendment-rules-2026.md#LMS1575373) of the Family Court Amendment Rules 2026 (SL 2026/19).
 
 </details>
 
@@ -5839,7 +5845,17 @@ SR 1992/109 [r 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 218 Applications generally to be made on notice
 
-An application must be made on notice unless [rule 220(1) or (2)](#DLM146788) applies.
+An application must be made on notice unless any of the following apply:
+
+- (a) [rule 220(1)](#DLM146788):
+- (b) [rule 220(2)](#DLM146788):
+- (c) [rule 220A](#LMS1584152).
+
+<details><summary>Amendment history</summary>
+
+- Rule 218: replaced, on 26 March 2026, by [rule 6](../2026/19-family-court-amendment-rules-2026.md#LMS1575375) of the Family Court Amendment Rules 2026 (SL 2026/19).
+
+</details>
 
 <a id="DLM146787"></a>
 
@@ -5886,6 +5902,40 @@ An application must be made on notice unless [rule 220(1) or (2)](#DLM146788) ap
 
 </details>
 
+<a id="LMS1584152"></a>
+
+#### 220A Applications for leave made under section 12B of Family Court Act 1980
+
+(1) This rule applies to an application that—
+
+- (a) is made by an applicant in respect of whom an order has been made under [section 12B(2)](../../../act/public/1980/161-family-courts-act-1980.md#LMS1573911) of the Family Court Act 1980; and
+- (b) seeks the leave of the court for the applicant to take any step described in paragraph (a), (b), or (c) of that subsection.
+
+(2) The application must—
+
+- (a) be made without notice; and
+- (b) identify the particular step that the applicant proposes to take; and
+- (c) identify the proceeding in which the applicant proposes to take that step (if the proceeding is an existing proceeding).
+
+(3) The application must be accompanied by written submissions not exceeding 10 pages setting out why leave should be granted.
+
+(4) If the particular step that the applicant proposes to take requires documents to be filed by the applicant, the application must be accompanied by—
+
+- (a) all of those required documents completed by or on behalf of the applicant; and
+- (b) any other documents that the applicant proposes to file.
+
+**Example**
+
+**Guidance note**
+
+*See* [rule 223(2)](#DLM146794), which provides that an interlocutory application without notice must be in [form G 21](#DLM2512099).
+
+<details><summary>Amendment history</summary>
+
+- Rule 220A: inserted, on 26 March 2026, by [rule 7](../2026/19-family-court-amendment-rules-2026.md#LMS1575377) of the Family Court Amendment Rules 2026 (SL 2026/19).
+
+</details>
+
 ### Who interlocutory applications to be heard and determined by
 
 <a id="DLM146791"></a>
@@ -5894,10 +5944,12 @@ An application must be made on notice unless [rule 220(1) or (2)](#DLM146788) ap
 
 (1) Except as provided otherwise in an Act or in any other provision of these rules, the jurisdiction of a Judge to hear and determine any application may be exercised by a Registrar.
 
-(1A) However, a Registrar does not have the jurisdiction of a Judge to hear and determine an interlocutory application that—
+(1A) However, a Registrar does not have the jurisdiction of a Judge to hear and determine an interlocutory application that is—
 
-- (a) is made without notice in reliance on [rule 220(2)(a)](#DLM146788); or
-- (b) is an application for a rehearing.
+- (a) for an order under [section 12B(2)](../../../act/public/1980/161-family-courts-act-1980.md#LMS1573911) of the Family Court Act 1980; or
+- (b) made without notice in reliance on [rule 220(2)(a)](#DLM146788); or
+- (c) made without notice under [rule 220A](#LMS1584152); or
+- (d) an application for a rehearing.
 
 (2) If a Registrar has power to hear and determine an application, the application must be made to a Registrar in the first instance.
 
@@ -5905,7 +5957,7 @@ An application must be made on notice unless [rule 220(1) or (2)](#DLM146788) ap
 
 <details><summary>Amendment history</summary>
 
-- Rule 221(1A): inserted, on 2 May 2024, by [rule 65](../2024/35-family-court-amendment-rules-2024.md#LMS946780) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 221(1A): replaced, on 26 March 2026, by [rule 8](../2026/19-family-court-amendment-rules-2026.md#LMS1575378) of the Family Court Amendment Rules 2026 (SL 2026/19).
 - Rule 221(2): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
@@ -5990,7 +6042,7 @@ An application must be filed in accordance with [rules 75](#DLM144765) and [76](
 
 <a id="DLM147502"></a>
 
-#### 228 Procedure if applications without notice accepted for filing
+#### 228 Procedure if applications without notice made in reliance on rule 220 accepted for filing
 
 (1) If an application that is made without notice in reliance on [rule 220(1) or (2)(b) or (c)](#DLM146788) is presented and accepted for filing in the court, a Judge or Family Court Associate or, as the case requires, a Registrar must,—
 
@@ -6006,10 +6058,37 @@ An application must be filed in accordance with [rules 75](#DLM144765) and [76](
 
 <details><summary>Amendment history</summary>
 
+- Rule 228 heading: replaced, on 26 March 2026, by [rule 9](../2026/19-family-court-amendment-rules-2026.md#LMS1575379) of the Family Court Amendment Rules 2026 (SL 2026/19).
 - Rule 228(1): replaced, on 2 May 2024, by [rule 69(1)](../2024/35-family-court-amendment-rules-2024.md#LMS946785) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Rule 228(1A): inserted, on 2 May 2024, by [rule 69(1)](../2024/35-family-court-amendment-rules-2024.md#LMS946785) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Rule 228(2): amended, on 2 May 2024, by [rule 69(2)](../2024/35-family-court-amendment-rules-2024.md#LMS946785) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Rule 228(2): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
+
+<a id="LMS1584170"></a>
+
+#### 228A Procedure if applications without notice made under rule 220A accepted for filing
+
+(1) After an application made without notice under [rule 220A](#LMS1584152) is presented and accepted for filing in the court, it must be referred to a Judge for consideration on the papers in Chambers.
+
+(2) To assist with the consideration of the application, the Judge may make any directions that the Judge considers appropriate (for example, the Judge may direct that the applicant appear in person or that the applicant provide further written information).
+
+(3) Following the consideration of the application, the Judge must—
+
+- (a) make any order on the application the Judge thinks fit; or
+- (b) direct that the application—
+  - (i) proceed as if the application had been presented and accepted for filing as an application made on notice; and
+  - (ii) be served on such persons as the Judge directs; or
+- (c) dismiss the application.
+
+(4) If an order is made under subclause (3)(c) dismissing an application, a Judge may direct that, despite [rule 206(1)](#DLM146755), the order not be served on 1 or more other parties to the proceedings specified in the direction.
+
+(5) An order or direction made by a Judge under subclause (3) or (4) is final.
+
+<details><summary>Amendment history</summary>
+
+- Rule 228A: inserted, on 26 March 2026, by [rule 10](../2026/19-family-court-amendment-rules-2026.md#LMS1575381) of the Family Court Amendment Rules 2026 (SL 2026/19).
 
 </details>
 
@@ -6046,7 +6125,7 @@ An application must be filed in accordance with [rules 75](#DLM144765) and [76](
 
 #### 230 Notice of opposition to application on notice
 
-(1) A party served with an application who intends to oppose the application must file and serve a notice of opposition.
+(1) A party served with an application who intends to oppose the application must file and serve a notice of opposition in [form G 20A](#LMS1584174).
 
 (2) A notice of opposition must—
 
@@ -6061,6 +6140,7 @@ An application must be filed in accordance with [rules 75](#DLM144765) and [76](
 <details><summary>Amendment history</summary>
 
 - Rule 230: replaced, on 17 November 2011, by [rule 8](../2011/349-family-courts-amendment-rules-2011.md#DLM4046843) of the Family Courts Amendment Rules 2011 (SR 2011/349).
+- Rule 230(1): amended, on 26 March 2026, by [rule 11](../2026/19-family-court-amendment-rules-2026.md#LMS1575382) of the Family Court Amendment Rules 2026 (SL 2026/19).
 
 </details>
 
@@ -7402,7 +7482,7 @@ SR 1989/295 [r 43(1), (4)](../1989/295-children-young-persons-and-their-families
 
 **Witness’s entitlement to give family violence evidence in alternative way**
 
-(4) Sections 106BB and 106BC of the Evidence Act 2006 apply to a witness who is to give or is giving family violence evidence in a Family Court proceeding (as those terms are defined in [section 4(1)](../../../act/public/2006/69-evidence-act-2006.md#DLM393471) of that Act).
+(4) [Sections 106BB](../../../act/public/2006/69-evidence-act-2006.md#LMS1576566) and [106BC](../../../act/public/2006/69-evidence-act-2006.md#LMS1576603) of the Evidence Act 2006 apply to a witness who is to give or is giving family violence evidence in a Family Court proceeding (as those terms are defined in [section 4(1)](../../../act/public/2006/69-evidence-act-2006.md#DLM393471) of that Act).
 
 SR 1989/295 [r 58](../1989/295-children-young-persons-and-their-families-rules-1989.md#DLM132495)
 
@@ -12582,6 +12662,41 @@ If you need help, consult a lawyer or contact a Family Court office immediately.
 *Office hours*
 
 The office of the Family Court is open from 8.30 am to 5 pm Mondays to Fridays inclusive.
+
+<a id="LMS1584174"></a>
+
+### G 20A Notice of opposition
+
+[r 230(1)](#DLM147505)
+
+###### (Front page—Form G 1)
+
+- (1) I, \[*full name*\], give notice that I intend to oppose the interlocutory application by the applicant dated \[*date*\].
+- (2) I oppose the making of the order/the orders\* numbered \[*specify number(s)*\] in the application.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+- (3) The grounds on which I oppose the making of the order(s) are as follows: \[*specify grounds concisely*\].
+
+###### To the Registrar
+
+Family Court
+
+at \[*place*\]
+
+**and**
+
+**To** the applicant
+
+This notice is filed by \[*full name*\], whose address for service is at \[*address*\].
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form G 20A: inserted, on 26 March 2026, by [rule 12](../2026/19-family-court-amendment-rules-2026.md#LMS1575383) of the Family Court Amendment Rules 2026 (SL 2026/19).
+
+</details>
 
 <a id="DLM2512099"></a>
 
@@ -24004,6 +24119,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Family Court Amendment Rules 2026](../2026/19-family-court-amendment-rules-2026.md#LMS1575366) (SL 2026/19)
 
 [Family Court Amendment Rules 2025](../2025/205-family-court-amendment-rules-2025.md#LMS1508856) (SL 2025/205)
 
