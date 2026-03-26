@@ -10,9 +10,9 @@ gazetted: "1989-08-10"
 
 # Horticultural Prescribed Products (Avocados) Order 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/237-horticultural-prescribed-products-avocados-order-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1989/237-horticultural-prescribed-products-avocados-order-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1989/237-horticultural-prescribed-products-avocados-order-1989.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1989/237/en/2019-01-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/237-horticultural-prescribed-products-avocados-order-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1989/237-horticultural-prescribed-products-avocados-order-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1989/237-horticultural-prescribed-products-avocados-order-1989.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1989/237/en/2026-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 January 2019
+**Version as at:** 26 March 2026
 
 Paul Reeves, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 7th day of August 1989
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This order is administered by the Ministry for Primary Industries.
 
@@ -48,7 +48,7 @@ In this order,—
 
 **Act** means the [New Zealand Horticulture Export Authority Act 1987](../../../act/public/1987/93-new-zealand-horticulture-export-authority-act-1987.md#DLM117371)
 
-**avocados** means the product specified in clause 3.
+**avocados** means the product specified in [clause 3](#DLM131064).
 
 <a id="DLM131064"></a>
 
@@ -74,39 +74,38 @@ Avocados are hereby declared to be subject to export licensing in accordance wit
 
 #### 5 Recognised product group
 
-The body that, immediately before the commencement of the [Horticultural Prescribed Products (Avocados) Amendment Order 2018](../2018/263-horticultural-prescribed-products-avocados-amendment-order-2018.md#LMS119916), was known as NZ Avocado Industry Limited is hereby declared to be the product group recognised under [section 25](../../../act/public/1987/93-new-zealand-horticulture-export-authority-act-1987.md#DLM117770) of the Act as suitable to carry out the functions of a recognised product group in relation to avocados.
+N.Z. Avocado Growers Association Incorporated is the product group recognised under [section 25](../../../act/public/1987/93-new-zealand-horticulture-export-authority-act-1987.md#DLM117770) of the Act as suitable to carry out the functions of a recognised product group in relation to avocados.
 
 <details><summary>Amendment history</summary>
 
-- Clause 5: amended, on 18 January 2019, by [clause 4](../2018/263-horticultural-prescribed-products-avocados-amendment-order-2018.md#LMS119923) of the Horticultural Prescribed Products (Avocados) Amendment Order 2018 (LI 2018/263).
-- Clause 5: amended, on 30 October 1997, by [clause 2](../1997/271-horticultural-prescribed-products-avocados-amendment-order-1997.md#DLM239966) of the Horticultural Prescribed Products (Avocados) Amendment Order 1997 (SR 1997/271).
+- Clause 5: replaced, on 26 March 2026, by [clause 4](../2026/26-horticultural-prescribed-products-avocados-amendment-order-2026.md#LMS1572198) of the Horticultural Prescribed Products (Avocados) Amendment Order 2026 (SL 2026/26).
 
 </details>
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 10 August 1989.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Horticultural Prescribed Products (Avocados) Order 1989 that incorporates all the amendments to that order as at the date of the last amendment to it.
+This is a consolidation of the Horticultural Prescribed Products (Avocados) Order 1989 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
 
-[Horticultural Prescribed Products (Avocados) Amendment Order 2018](../2018/263-horticultural-prescribed-products-avocados-amendment-order-2018.md#LMS119916) (LI 2018/263)
+[Horticultural Prescribed Products (Avocados) Amendment Order 2026](../2026/26-horticultural-prescribed-products-avocados-amendment-order-2026.md#LMS1572191) (SL 2026/26)
 
 [Horticultural Prescribed Products (Avocados) Amendment Order 2000](../2000/229-horticultural-prescribed-products-avocados-amendment-order-2000.md#DLM12483) (SR 2000/229)
-
-[Horticultural Prescribed Products (Avocados) Amendment Order 1997](../1997/271-horticultural-prescribed-products-avocados-amendment-order-1997.md#DLM239961) (SR 1997/271)
