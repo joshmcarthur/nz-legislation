@@ -10,9 +10,9 @@ gazetted: "1977-03-10"
 
 # Misuse of Drugs Regulations 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1977/37/en/2024-07-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1977/37/en/2026-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 July 2024
+**Version as at:** 26 March 2026
 
 Denis Blundell, Governor-General
 
@@ -1313,7 +1313,7 @@ provided that, if the proprietor of the business from which the controlled drug 
 
 - Regulation 33 heading: amended, on 22 December 2022, by [regulation 14(1)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784036) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
 - Regulation 33(1): amended, on 22 December 2022, by [regulation 14(2)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784036) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
-- Section 33(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Regulation 33(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
@@ -1768,31 +1768,39 @@ The requirement in [regulation 25(1)](#DLM55378) for a label to display the appr
 
 Alprazolam
 
-Buprenorphine, transdermal only
+Buprenorphine
 
-Buprenorphine with naloxone, sublingual only
+Clobazam
 
-Clonazepam, for anxiety and panic disorder only
+Clonazepam
 
 Codeine
 
-Diazepam, oral only
+Diazepam
 
 Dihydrocodeine
 
-Fentanyl, transdermal only
+Fentanyl
+
+Ketamine
 
 Lorazepam
 
 Lormetazepam
 
-Methadone, oral only
+Methadone
+
+Midazolam
 
 Morphine
 
 Nitrazepam
 
 Oxazepam
+
+Oxycodone
+
+Phentermine
 
 Temazepam
 
@@ -1804,6 +1812,17 @@ Zopiclone
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1A Buprenorphine: amended, on 26 March 2026, by [regulation 4(2)](../2026/18-misuse-of-drugs-controlled-drugsdesignated-prescriber-nurses-and-designated.md#LMS1575289) of the Misuse of Drugs (Controlled Drugs—Designated Prescriber Nurses and Designated Prescriber Pharmacists) Amendment Regulations 2026 (SL 2026/18).
+- Schedule 1A Buprenorphine with naloxone: revoked, on 26 March 2026, by [regulation 4(3)](../2026/18-misuse-of-drugs-controlled-drugsdesignated-prescriber-nurses-and-designated.md#LMS1575289) of the Misuse of Drugs (Controlled Drugs—Designated Prescriber Nurses and Designated Prescriber Pharmacists) Amendment Regulations 2026 (SL 2026/18).
+- Schedule 1A Clobazam: inserted, on 26 March 2026, by [regulation 4(1)](../2026/18-misuse-of-drugs-controlled-drugsdesignated-prescriber-nurses-and-designated.md#LMS1575289) of the Misuse of Drugs (Controlled Drugs—Designated Prescriber Nurses and Designated Prescriber Pharmacists) Amendment Regulations 2026 (SL 2026/18).
+- Schedule 1A Clonazepam: amended, on 26 March 2026, by [regulation 4(4)](../2026/18-misuse-of-drugs-controlled-drugsdesignated-prescriber-nurses-and-designated.md#LMS1575289) of the Misuse of Drugs (Controlled Drugs—Designated Prescriber Nurses and Designated Prescriber Pharmacists) Amendment Regulations 2026 (SL 2026/18).
+- Schedule 1A Diazepam: amended, on 26 March 2026, by [regulation 4(5)](../2026/18-misuse-of-drugs-controlled-drugsdesignated-prescriber-nurses-and-designated.md#LMS1575289) of the Misuse of Drugs (Controlled Drugs—Designated Prescriber Nurses and Designated Prescriber Pharmacists) Amendment Regulations 2026 (SL 2026/18).
+- Schedule 1A Fentanyl: amended, on 26 March 2026, by [regulation 4(6)](../2026/18-misuse-of-drugs-controlled-drugsdesignated-prescriber-nurses-and-designated.md#LMS1575289) of the Misuse of Drugs (Controlled Drugs—Designated Prescriber Nurses and Designated Prescriber Pharmacists) Amendment Regulations 2026 (SL 2026/18).
+- Schedule 1A Ketamine: inserted, on 26 March 2026, by [regulation 4(1)](../2026/18-misuse-of-drugs-controlled-drugsdesignated-prescriber-nurses-and-designated.md#LMS1575289) of the Misuse of Drugs (Controlled Drugs—Designated Prescriber Nurses and Designated Prescriber Pharmacists) Amendment Regulations 2026 (SL 2026/18).
+- Schedule 1A Methadone: amended, on 26 March 2026, by [regulation 4(7)](../2026/18-misuse-of-drugs-controlled-drugsdesignated-prescriber-nurses-and-designated.md#LMS1575289) of the Misuse of Drugs (Controlled Drugs—Designated Prescriber Nurses and Designated Prescriber Pharmacists) Amendment Regulations 2026 (SL 2026/18).
+- Schedule 1A Midazolam: inserted, on 26 March 2026, by [regulation 4(1)](../2026/18-misuse-of-drugs-controlled-drugsdesignated-prescriber-nurses-and-designated.md#LMS1575289) of the Misuse of Drugs (Controlled Drugs—Designated Prescriber Nurses and Designated Prescriber Pharmacists) Amendment Regulations 2026 (SL 2026/18).
+- Schedule 1A Oxycodone: inserted, on 26 March 2026, by [regulation 4(1)](../2026/18-misuse-of-drugs-controlled-drugsdesignated-prescriber-nurses-and-designated.md#LMS1575289) of the Misuse of Drugs (Controlled Drugs—Designated Prescriber Nurses and Designated Prescriber Pharmacists) Amendment Regulations 2026 (SL 2026/18).
+- Schedule 1A Phentermine: inserted, on 26 March 2026, by [regulation 4(1)](../2026/18-misuse-of-drugs-controlled-drugsdesignated-prescriber-nurses-and-designated.md#LMS1575289) of the Misuse of Drugs (Controlled Drugs—Designated Prescriber Nurses and Designated Prescriber Pharmacists) Amendment Regulations 2026 (SL 2026/18).
 - Schedule 1A Tramadol: inserted, on 1 October 2023, by [regulation 18(2)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784040) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
 - Schedule 1A Zopiclone: inserted, on 1 July 2023, by [regulation 18(1)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784040) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
 
@@ -1835,6 +1854,7 @@ A reference in this schedule to a substance is a reference to the substance in e
 - (8) Diphenoxylate
 - (9) Fentanyl
 - (10) Hydromorphone
+- (10A) Ketamine
 - (11) Lorazepam
 - (12) Lormetazepam
 - (13) Methadone
@@ -1856,6 +1876,7 @@ A reference in this schedule to a substance is a reference to the substance in e
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1B item 10A: inserted, on 26 March 2026, by [regulation 5](../2026/18-misuse-of-drugs-controlled-drugsdesignated-prescriber-nurses-and-designated.md#LMS1575290) of the Misuse of Drugs (Controlled Drugs—Designated Prescriber Nurses and Designated Prescriber Pharmacists) Amendment Regulations 2026 (SL 2026/18).
 - Schedule 1B item 24A: inserted, on 1 October 2023, by [regulation 19(3)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784041) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
 - Schedule 1B item 26: inserted, on 1 July 2023, by [regulation 19(2)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784041) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
 - Schedule 1B item 27: inserted, on 1 July 2023, by [regulation 19(2)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784041) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
@@ -1987,6 +2008,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Misuse of Drugs (Controlled Drugs—Designated Prescriber Nurses and Designated Prescriber Pharmacists) Amendment Regulations 2026](../2026/18-misuse-of-drugs-controlled-drugsdesignated-prescriber-nurses-and-designated.md#LMS1575283) (SL 2026/18)
 
 Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129): [regulations 45–47](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969796)
 
