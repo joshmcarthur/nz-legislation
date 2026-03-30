@@ -9,9 +9,9 @@ assent: "2006-09-06"
 
 # KiwiSaver Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2026-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2026-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 February 2026
+**Version as at:** 30 March 2026
 
 **Assent:** 6 September 2006
 
@@ -303,7 +303,7 @@ This Act is the KiwiSaver Act 2006.
 
 **retirement scheme** has the same meaning as in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013
 
-**salary or wages**, in relation to any person, means salary or wages as defined in [section RD 5(1)(a) to (c)](../2007/97-income-tax-act-2007.md#DLM1519947) of the Income Tax Act 2007 (whether the salary or wages are primary or secondary employment earnings) except that, in this Act,—
+**salary or wages**, in relation to any person, means salary or wages as defined in [section RD 5(1) and (1B)](../2007/97-income-tax-act-2007.md#DLM1519947) of the Income Tax Act 2007 (whether the salary or wages are primary or secondary employment earnings) except that, in this Act,—
 
 - (a) it excludes—
   - (i) salary or wages described in [section RD 5(4), (6)(b) to (bc), (6)(bh), and (8)](../2007/97-income-tax-act-2007.md#DLM1519947) and [RD 68](../2007/97-income-tax-act-2007.md#DLM1520170) of the Income Tax Act 2007; and
@@ -424,6 +424,7 @@ This Act is the KiwiSaver Act 2006.
 - Section 4(1) **restricted KiwiSaver scheme** or **restricted scheme**: repealed, on 1 December 2014, by [section 75(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) **restricted scheme**: inserted, on 1 December 2014, by [section 75(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) **retirement scheme**: inserted, on 1 December 2014, by [section 75(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) **salary or wages**: amended (with effect on 21 February 2026), on 30 March 2026, by [section 218(2)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1443301) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 4(1) **salary or wages**: amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 4(1) **salary or wages** paragraph (a): substituted, on 1 April 2008, by [section 27(13)(b)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) **salary or wages** paragraph (a)(i): amended, on 1 April 2019, by [section 308(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55654) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
@@ -7854,6 +7855,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8): [sections 218–220](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1443301)
 
 Taxation (Budget Measures) Act 2025 (2025 No 26): [sections 18–26](../2025/26-taxation-budget-measures-act-2025.md#LMS1441535)
 
