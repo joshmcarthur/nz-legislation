@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2025-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2026-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 December 2025
+**Version as at:** 30 March 2026
 
 **Assent:** 20 December 1994
 
@@ -7916,7 +7916,7 @@ For the purposes of [sections 32E(2)(f), (i), and (j)](#DLM1258114) and [32I](#D
 - (a) the NRWT rules:
 - (b) an exemption under a double tax agreement.
 
-(2) For the purposes of subsection (1), the person elects to pay approved issuer levy in relation to a security by—
+(2) For the purposes of subsections (1) and (1B), the person elects to pay approved issuer levy in relation to a security by—
 
 - (a) either being an approved issuer or becoming an approved issuer under subsection (2B); and
 - (b) applying under [section 86G](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM400868) of the Stamp and Cheque Duties Act 1971 to register the security; and
@@ -7949,7 +7949,10 @@ For the purposes of [sections 32E(2)(f), (i), and (j)](#DLM1258114) and [32I](#D
 - Section 32M: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 32M(1): replaced (with effect on 1 August 2010), on 21 December 2010, by [section 145(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123566) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 32M(1B): inserted (with effect on 1 April 2008), on 29 March 2025, by [section 164(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979570) (and see [section 164(4)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979570) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section 32M(1B): amended (with effect on 1 August 2010), on 30 March 2026, by [section 192(2)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1443291) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section 32M(1B): amended (with effect on 1 April 2008), on 30 March 2026, by [section 192(1)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1443291) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 32M(2): replaced (with effect on 1 August 2010), on 21 December 2010, by [section 145(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123566) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 32M(2): amended (with effect on 1 August 2010), on 30 March 2026, by [section 192(3)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1443291) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 32M(2): amended (with effect on 1 April 2008, until the replacement of section 32M(2) with effect on 1 August 2010), on 29 March 2025, by [section 164(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979570) (and see [section 164(4)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979570) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 32M(2B): replaced, on 30 March 2017, by [section 311(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832868) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 32M(2C): inserted, on 1 April 2025, by [section 164(3)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979570) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
@@ -8728,7 +8731,12 @@ unadjusted business net × year days ÷ income year days.
 
 (12) A refund under subsection (1) must be paid as if it were tax paid in excess.
 
-(13) A refund under subsection (1), to the extent to which it is more than the correct amount of refund, is recoverable as an excess tax credit under [section 142D](#DLM356673).
+(13) A refund under subsection (1) is recoverable as an excess tax credit under [section 142D](#DLM356673) to the extent to which—
+
+- (a) it is more than the correct amount of refund; or
+- (b) the charitable or other public benefit gift to which the refund relates has subsequently been returned to the person who made the gift or an associated person.
+
+(13B) Despite subsection (6B), the time bar in [section 108](#DLM354691) does not apply to a refund to which subsection (13)(b) applies.
 
 (14) The Commissioner must publish, from time to time, in a publication chosen by the Commissioner, a list of the names of entities that—
 
@@ -8758,6 +8766,8 @@ unadjusted business net × year days ÷ income year days.
 - Section 41A(6B): inserted, on 1 April 2019, by [section 39(4)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55362) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 41A(10): replaced (with effect on 1 April 2009), on 6 October 2009, by [section 623(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401624) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 41A(10): amended, on 29 May 2012 (applying for the 2012–13 and later tax years), by [section 12(6)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482537) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
+- Section 41A(13): replaced (with effect on 26 August 2025), on 30 March 2026, by [section 193(3)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1464546) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section 41A(13B): inserted (with effect on 26 August 2025), on 30 March 2026, by [section 193(3)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1464546) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 41A(14): replaced, on 1 April 2020, by [section 39(6)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55362) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 41A(15): replaced, on 1 April 2020, by [section 39(6)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55362) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 41A(16): inserted, on 1 April 2020, by [section 39(6)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55362) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
@@ -18674,6 +18684,25 @@ If a taxpayer sets off a tax credit for a supplementary dividend against its inc
 
 </details>
 
+<a id="LMS1585865"></a>
+
+#### 120PB Suspended recognition of income on deemed disposal of RAM interest
+
+(1) This section applies if—
+
+- (a) a person has an amount of FIF income or loss under section EX 56B(3) of the Income Tax Act 2007 for an income year (the **departure year**) that arises because—
+  - (i) the person is treated as having disposed of an attributing interest in a FIF under section EX 56B(12) of that Act; and
+  - (ii) the person actually disposes of the interest within the period set out in section EX 56B(14) of that Act; and
+- (b) the disposal referred to in paragraph (a)(ii) takes place in an income year (the **disposal year**) that is later than the departure year.
+
+(2) To the extent the actual disposal of the attributing interest alters the person’s liability to tax for the departure year (the extent of that altered liability being called the **affected tax**), no interest is payable to the Commissioner under this Part on the affected tax to the extent to which it is unpaid tax before the person’s terminal tax date for the disposal year.
+
+<details><summary>Amendment history</summary>
+
+- Section 120PB: inserted (with effect on 1 April 2025), on 30 March 2026, by [section 207](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1568187) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+
+</details>
+
 <a id="DLM355377"></a>
 
 #### 120Q Due date for underestimation penalty tax
@@ -21271,6 +21300,25 @@ The purposes of this Part are—
 - Section 139BA(2): amended (with effect on 5 February 2017), on 21 February 2017, by [section 121(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912663) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 139BA(2): amended, on 2 June 2016, by [section 168(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516222) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 139BA(3)(b): replaced (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by [section 673(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401677) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="LMS1585868"></a>
+
+#### 139BB Imposition of late payment penalty when suspended recognition of income for RAM interest
+
+(1) This section applies if—
+
+- (a) a person has an amount of FIF income or loss under section EX 56B(3) of the Income Tax Act 2007 for an income year (the **departure year**) that arises because—
+  - (i) the person is treated as having disposed of an attributing interest in a FIF under section EX 56B(12) of that Act; and
+  - (ii) the person actually disposes of the interest within the period set out in section EX 56B(14) of that Act; and
+- (b) the disposal referred to in paragraph (a)(ii) takes place in an income year (the **disposal year**) that is later than the departure year.
+
+(2) For the purposes of [section 139B](#DLM356138), to the extent the actual disposal of the attributing interest alters the person’s liability to tax for the departure year (the extent of that altered liability being called the **affected tax**), the default date for the affected tax is the person’s terminal tax date for the disposal year.
+
+<details><summary>Amendment history</summary>
+
+- Section 139BB: inserted (with effect on 1 April 2025), on 30 March 2026, by [section 209](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1568269) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 
 </details>
 
@@ -29421,6 +29469,10 @@ Despite [section 18](#DLM350412), the Commissioner may supply information to an 
 - (c) the Commissioner has formally notified the taxpayer under subclause (3)(b) twice in the year before the notice in paragraph (b) of this subclause, but did not communicate information relating to the taxpayer under subclause (5) or (6) in the year, because the taxpayer partially paid the total relevant amount of reportable unpaid tax; and
 - (d) the Commissioner has made reasonable efforts to recover an amount of reportable unpaid tax from the taxpayer before the day on which the taxpayer is formally notified under paragraph (b) of this subclause.
 
+(4B) When the Commissioner has communicated information under subclause (5) about a taxpayer and an amount of reportable unpaid tax to which subclause (3) or (4) applied (the **original RUT**) and the taxpayer subsequently has 1 or more additional amounts of reportable unpaid tax, subclause (5) also applies to those additional amounts of reportable unpaid tax.
+
+(4C) Subclause (4B) does not apply to an additional amount of reportable unpaid tax if the taxpayer has repaid in full the original RUT and any amounts of reportable unpaid tax to which subclause (4B) has previously been applied.
+
 (5) The Commissioner may communicate to an approved credit reporting agency information relating to the taxpayer and any amount of reportable unpaid tax for the purposes of—
 
 - (a) enabling the approved credit reporting agency to include information in the taxpayer’s credit report; and
@@ -29453,8 +29505,10 @@ Despite [section 18](#DLM350412), the Commissioner may supply information to an 
 (12) For the purposes of this clause, **reportable unpaid tax**—
 
 - (a) means, for a taxpayer, unpaid tax—
-  - (i) that results from liability for or excess refunds of income tax, excluding refunds under [section MF 5](../2007/97-income-tax-act-2007.md#DLM1518593) or [MF 6](../2007/97-income-tax-act-2007.md#DLM1518595) of the Income Tax Act 2007, or is otherwise the overpayment or over-crediting of WFF tax credits; and
-  - (ii) that results from liability for or refunds of GST, amounts required to be deducted under the PAYE rules, amounts required to be deducted under the [Student Loan Scheme Act 2011](../2011/62-student-loan-scheme-act-2011.md#DLM3179903), amounts required to be deducted under the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150), ESCT, RSCT, or any tax credits under [Part L](../2007/97-income-tax-act-2007.md#DLM1517891) of the Income Tax Act 2007 excluding tax credits under [section LB 4](../2007/97-income-tax-act-2007.md#DLM1517921) of that Act; and
+  - (i) that results from—
+    - (A) liability for or excess refunds of income tax, excluding refunds under [section MF 5](../2007/97-income-tax-act-2007.md#DLM1518593) or [MF 6](../2007/97-income-tax-act-2007.md#DLM1518595) of the Income Tax Act 2007, or is otherwise the overpayment or over-crediting of WFF tax credits; or
+    - (B) liability for or refunds of GST, amounts required to be deducted under the PAYE rules, amounts required to be deducted under the [Student Loan Scheme Act 2011](../2011/62-student-loan-scheme-act-2011.md#DLM3179903), amounts required to be deducted under the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150), ESCT, RSCT, or any tax credits under [Part L](../2007/97-income-tax-act-2007.md#DLM1517891) of the Income Tax Act 2007 excluding tax credits under [section LB 4](../2007/97-income-tax-act-2007.md#DLM1517921) of that Act; and
+  - (ii) *\[Repealed\]*
   - (iii) that is not subject to a dispute or challenge under [Part 4A](#DLM353135) or [8A](#DLM355922) of this Act; and
   - (iv) that is not subject to an instalment arrangement requested by the taxpayer and entered into by the Commissioner; and
 - (b) includes, for a taxpayer, unpaid interest under [Part 7](#DLM354985) and unpaid civil penalties, to the extent to which they relate to an amount of reportable unpaid tax described in paragraph (a).
@@ -29473,6 +29527,10 @@ Despite [section 18](#DLM350412), the Commissioner may supply information to an 
 
 - Schedule 7 clause 33: inserted, on 18 March 2019, by [section 111(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55455) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Schedule 7 clause 33(3B): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Schedule 7 clause 33(4B): inserted (with effect on 1 October 2025), on 30 March 2026, by [section 213(3)(c)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1449112) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Schedule 7 clause 33(4C): inserted (with effect on 1 October 2025), on 30 March 2026, by [section 213(3)(c)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1449112) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Schedule 7 clause 33(12)(a)(i): replaced (with effect on 18 March 2019), on 30 March 2026, by [section 213(3)(d)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1449112) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Schedule 7 clause 33(12)(a)(ii): repealed (with effect on 18 March 2019), on 30 March 2026, by [section 213(3)(e)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1449112) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 
 </details>
 
@@ -30200,7 +30258,7 @@ Subject to [clause 2](#LMS198022), the Commissioner must write off the following
   - (i) a schedular payment:
   - (ii) income from employment that is an extra pay:
   - (iii) income from employment that is secondary employment earnings:
-- (d) an amount derived by an individual whose annual gross income is more than $48,000 when the amount of income is—
+- (d) an amount derived by an individual whose annual gross income is more than $53,500 when the amount of income is—
   - (i) a taxable Maori authority distribution:
   - (ii) an amount of salary or wages from employment as an election day worker, when the individual has used the EDW code:
   - (iii) an amount of salary or wages from employment as a casual agricultural employee, when the individual has used the CAE code:
@@ -30211,19 +30269,22 @@ Subject to [clause 2](#LMS198022), the Commissioner must write off the following
 - (a) 0.105, if the individual’s annual gross income is $15,600 or less; or
 - (b) 0.175, if the individual’s annual gross income is more than $15,600 and not more than $53,500; or
 - (c) 0.300, if the individual’s annual gross income is more than $53,500 and not more than $78,100; or
-- (d) 0.330, if the individual’s annual gross income is more than $78,100.
+- (d) 0.330, if the individual’s annual gross income is more than $78,100 and not more than $180,000; or
+- (e) 0.390, if the individual’s annual gross income is more than $180,000.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 8 clause 2: replaced, on 1 April 2020, by [section 112](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145084) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Schedule 8 clause 2(2)(a): amended (with effect on 1 April 2020), on 30 March 2022, by [section 232(1)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544257) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Schedule 8 clause 2(3)(c)(i): replaced (with effect on 1 April 2020), on 30 March 2022, by [section 231(2)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544256) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Schedule 8 clause 2(3)(d): amended (with effect on 31 July 2024), on 30 March 2026, by [section 214(1)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1551552) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Schedule 8 clause 2(4)(a): amended, on 31 July 2024, by [section 32(1)](../2024/19-taxation-budget-measures-act-2024.md#LMS964800) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
 - Schedule 8 clause 2(4)(b): amended, on 31 July 2024, by [section 32(2)](../2024/19-taxation-budget-measures-act-2024.md#LMS964800) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
 - Schedule 8 clause 2(4)(b): amended, on 31 July 2024, by [section 32(3)](../2024/19-taxation-budget-measures-act-2024.md#LMS964800) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
 - Schedule 8 clause 2(4)(c): amended, on 31 July 2024, by [section 32(4)](../2024/19-taxation-budget-measures-act-2024.md#LMS964800) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
 - Schedule 8 clause 2(4)(c): amended, on 31 July 2024, by [section 32(5)](../2024/19-taxation-budget-measures-act-2024.md#LMS964800) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
-- Schedule 8 clause 2(4)(d): amended, on 31 July 2024, by [section 32(6)](../2024/19-taxation-budget-measures-act-2024.md#LMS964800) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
+- Schedule 8 clause 2(4)(d): replaced (with effect on 1 April 2021), on 30 March 2026, by [section 214(2)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1551552) (and see [section 214(3)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1551552) for application) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Schedule 8 clause 2(4)(e): inserted (with effect on 1 April 2021), on 30 March 2026, by [section 214(2)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1551552) (and see [section 214(3)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1551552) for application) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 
 </details>
 
@@ -31199,6 +31260,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8): [Part 4](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1443296)
 
 [Tax Administration (Extension of Application Deadline for Research and Development Tax Credits) Order 2025](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/259-tax-administration-extension-of-application-deadline-for-research-and.md) (SL 2025/259)
 
