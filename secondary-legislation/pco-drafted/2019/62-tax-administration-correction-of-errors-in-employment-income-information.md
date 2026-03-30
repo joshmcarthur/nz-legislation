@@ -10,7 +10,9 @@ gazetted: "2019-03-28"
 
 # Tax Administration (Correction of Errors in Employment Income Information) Regulations 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/62-tax-administration-correction-of-errors-in-employment-income-information.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/62-tax-administration-correction-of-errors-in-employment-income-information.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/62-tax-administration-correction-of-errors-in-employment-income-information.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/62/en/2019-03-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/62-tax-administration-correction-of-errors-in-employment-income-information.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/62-tax-administration-correction-of-errors-in-employment-income-information.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/62-tax-administration-correction-of-errors-in-employment-income-information.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/62/en/2026-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 30 March 2026
 
 Patsy Reddy, Governor-General
 
@@ -20,10 +22,16 @@ At Wellington this 25th day of March 2019
 
 Present:<br>Her Excellency the Governor-General in Council
 
-These regulations are made under section 23N of the [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md#DLM348342)—
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Inland Revenue Department.
+
+These regulations are made under [section 23N](../../../act/public/1994/166-tax-administration-act-1994.md#LMS191848) of the [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md#DLM348342)—
 
 - (a) on the advice and with the consent of the Executive Council; and
-- (b) on the recommendation of the Minister of Revenue made after consultation undertaken in accordance with section 23N(3).
+- (b) on the recommendation of the Minister of Revenue made after consultation undertaken in accordance with [section 23N(3)](../../../act/public/1994/166-tax-administration-act-1994.md#LMS191848).
 
 **Regulations**
 
@@ -181,7 +189,13 @@ Jai and the employer agree to reduce the gross amount paid to Jai on a subsequen
 - (a) an overpayment of a benefit or grant referred to in [section RD 5(6)(a) to (c)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1519947) of the Income Tax Act 2007:
 - (b) an overpayment that is recoverable under [section 248](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103114) of the Accident Compensation Act 2001.
 
-(10) The employer must correct the error in the employment income information for the payday in accordance with subclause (2)(a) or (b) unless the employer, with the agreement of the employee and in accordance with any applicable law, reduces a PAYE income payment made to the employee on a later payday by the amount of the overpayment.
+(10) The employer must correct the error in the employment income information for the payday in accordance with a method referred to in subclause (2)(a) or (b) unless the employer, with the agreement of the employee and in accordance with any applicable law, reduces a PAYE income payment made to the employee on a later payday by the amount of the overpayment.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4(10): amended (with effect on 1 April 2019), on 30 March 2026, by [section 252(2)](../../../act/public/2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1544997) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+
+</details>
 
 <a id="LMS170556"></a>
 
@@ -313,62 +327,26 @@ These regulations do not apply to an error in any employment income information 
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="LMS170568"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations, but is intended to indicate their general effect.**
-
-These regulations, which come into force on 1 April 2019, are made under section 23N of the Tax Administration Act 1994 (the **Act**).
-
-Section 23N is in subpart 3C of [Part 3](../../../act/public/1994/166-tax-administration-act-1994.md#DLM350180) of the Act. Subpart 3C will be inserted into the Act on 1 April 2019 by [section 275](../../../act/public/2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175666) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018. Subpart 3C sets out a new regime for how employers will provide information to the Inland Revenue Department (the **IRD**) about their employees’ income and the PAYE deductions that are made from that income. This information is called employment income information and will be provided for each payday of the employee.
-
-Section 23N allows regulations to be made about how errors in an employer’s employment income information for a payday may be corrected. In summary, these regulations provide for 2 main things as follows:
-
-- the nature and types of errors that are able to be corrected by an employer:
-- the manner in which errors in employment income information may be corrected.
-
-### Nature and types of errors that are able to be corrected by an employer
-
-These regulations apply to the following types of errors:
-
-- payroll overpayment errors that arise when an employee is overpaid and correcting the overpayment requires consequential change to the amounts withheld for PAYE and related deductions such as KiwiSaver (*regulation 4*):
-- interpretation errors that arise when the employee receives the correct pay but an incorrect tax treatment is applied (*[regulations 5](#LMS170556), [6](#LMS170557), and [7](#LMS170558)*):
-- reporting errors that arise when the employee was paid and taxed correctly but reporting to Inland Revenue does not accurately reflect what was paid or withheld (*[regulation 8](#LMS170559)*).
-
-![Final PAYE errors](62-tax-administration-correction-of-errors-in-employment-income-information/finalpayeerrors.jpg)
-
-However, the regulations do not generally apply—
-
-- to payroll corrections for underpayments:
-- where an error is the result of an incorrect tax code being provided by an employee (*[regulation 11](#LMS170563)*).
-
-### Manner in which errors in employment income information may be corrected
-
-Broadly speaking, once the type of error has been established, the relevant regulation provides for options for correction. The 2 main options are as follows:
-
-- same payday correction, ie, correction by amending the employer’s employment income information for the payday in which the error is made (these are the options that refer to *regulation 10*):
-- later payday correction, ie, correction in the employer’s employment income information for a later payday.
-
-An employer must correct an error as soon as is reasonably practicable after the employer becomes aware of it (*regulation 9*).
-
-*Regulation 10* provides for the manner in which a person may notify IRD of the correction of certain errors in the employer’s employment income information for the same payday on which the error is made. The options are as follows:
-
-- by electronic means, if the person complies with [Part 4](../../../act/public/2017/5-contract-and-commercial-law-act-2017.md#DLM6844429) of the Contract and Commercial Law Act 2017:
-- in print and delivered in a way referred to in [section 14F](../../../act/public/1994/166-tax-administration-act-1994.md#DLM6866174) of the Tax Administration Act 1994:
-- in another manner permitted by the Commissioner.
-
-**Regulatory impact assessment**
-
-The Inland Revenue Department produced a regulatory impact assessment on 7 February 2018 to help inform the decisions taken by the Government relating to the contents of this instrument. This was updated on 28 February 2019.
-
-A copy of this regulatory impact assessment can be found at—
-
-- https://taxpolicy.ird.govt.nz/publications/type/regulatory-impact-assessment
-- http://www.treasury.govt.nz/publications/informationreleases/ria
-
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 28 March 2019.
 
-These regulations are administered by the Inland Revenue Department.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Tax Administration (Correction of Errors in Employment Income Information) Regulations 2019 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8): [section 252(2)](../../../act/public/2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1544997)
