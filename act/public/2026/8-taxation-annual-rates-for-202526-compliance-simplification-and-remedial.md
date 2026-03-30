@@ -9,7 +9,7 @@ assent: "2026-03-30"
 
 # Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md) · [Official version](https://www.legislation.govt.nz/act/public/2026/8/en/2026-03-30B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md) · [Official version](https://www.legislation.govt.nz/act/public/2026/8/en/2026-03-30C/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 30 March 2026
 
@@ -27,7 +27,7 @@ This Act is the Taxation (Annual Rates for 2025–26, Compliance Simplification,
 
 #### 2 Commencement
 
-(1) This Act comes into force on the day after the date on which it receives the Royal assent, except as provided in this section.
+(1) This Act comes into force on 31 March 2026, except as provided in this section.
 
 (2) [Section 170](#LMS1581701) comes into force on 10 October 2000.
 
@@ -126,6 +126,12 @@ This Act is the Taxation (Annual Rates for 2025–26, Compliance Simplification,
 | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1): editorial change made by the PCO, on 22 April 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(m)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS1443261"></a>
 
@@ -1216,7 +1222,7 @@ After [section EX 46](../2007/97-income-tax-act-2007.md#DLM1515559), insert:
 
 (1) In [section EX 53(16C)](../2007/97-income-tax-act-2007.md#DLM1515604), replace “fair dividend rate annual method” with “fair dividend rate periodic method”.
 
-(2) In [section EX 5](../2007/97-income-tax-act-2007.md#DLM1515418)3, list of defined terms, delete “fair dividend rate annual method”.
+(2) In [section EX 53](../2007/97-income-tax-act-2007.md#DLM1515604), list of defined terms, delete “fair dividend rate annual method”.
 
 (3) Subsections (1) and (2) apply for income years beginning on or after 1 July 2018.
 
@@ -2815,7 +2821,7 @@ In [section YD 3(4)](../2007/97-income-tax-act-2007.md#DLM1523139), replace “T
 
 (3) Replace “The New Zealand Society for the Intellectually Handicapped (Incorporated)” with “IHC New Zealand Incorporated”.
 
-(4) Replace “Hope Foundation Development” with “Building for Education”.
+(4) Replace “Hope Foundation Development Trust” with “Building for Education”.
 
 (5) Replace “Hope International Charitable Trust” with “HOPENZ Charitable Trust”.
 
@@ -2857,6 +2863,12 @@ In [section YD 3(4)](../2007/97-income-tax-act-2007.md#DLM1523139), replace “T
 
 - (a) “Engineers Without Borders New Zealand Incorporated”; and
 - (b) “UN Women Aotearoa New Zealand Incorporated”.
+
+<details><summary>Amendment history</summary>
+
+- Section 144(4): editorial change made by the PCO, on 16 June 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(i)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS1443281"></a>
 
@@ -2956,7 +2968,7 @@ See section 2(40)
 > - (b) includes a partnership, the trustees of a trust, and an ordinary joint venture; and
 > - (c) does not include a flow-through joint venture
 
-(11) Subsection (5)  applies to supplies made on or after 1 April 2011. However, subsection (5) does not apply to supplies for which an assessment has been made before 30 August 2022.
+(11) Subsection (5) applies to supplies made on or after 1 April 2011. However, subsection (5) does not apply to supplies for which an assessment has been made before 30 August 2022.
 
 <a id="LMS1464807"></a>
 
@@ -3028,7 +3040,7 @@ In [section 3(2)](../1985/141-goods-and-services-tax-act-1985.md#DLM81823), in t
 > - (a) a specified contractor, as defined in section 6 of the Employment Relations Act 2000; or
 > - (b) not an employee under that section because their employment status is determined as other than an employee under another Act.
 
-(4) Subsection (1)  applies to supplies made on or after 1 April 2011. However, subsection (1) does not apply to supplies for which an assessment has been made before 30 August 2022.
+(4) Subsection (1) applies to supplies made on or after 1 April 2011. However, subsection (1) does not apply to supplies for which an assessment has been made before 30 August 2022.
 
 <a id="LMS1464817"></a>
 
@@ -3122,7 +3134,7 @@ After [section 19N(7)(c)](../1985/141-goods-and-services-tax-act-1985.md#LMS8492
 
 (3) Replace [section 20(4B)](../1985/141-goods-and-services-tax-act-1985.md#DLM83479) with:
 
-> (4B) A person who is treated under section 5(23B), (23D), or (23F) as a supplier of goods or services under section 11(1)(mb), (mc), or (md)  is denied a deduction under subsection (3) in relation to the supply. However, this subsection does not apply to a person who is required to account for tax under section 5(23B), (23D), or (23F) who is either a registered person or later becomes a registered person and uses the relevant goods or services for making taxable supplies.
+> (4B) A person who is treated under section 5(23B), (23D), or (23F) as a supplier of goods or services under section 11(1)(mb), (mc), or (md) is denied a deduction under subsection (3) in relation to the supply. However, this subsection does not apply to a person who is required to account for tax under section 5(23B), (23D), or (23F) who is either a registered person or later becomes a registered person and uses the relevant goods or services for making taxable supplies.
 
 <a id="LMS1446558"></a>
 
@@ -3336,7 +3348,7 @@ After [section 91](../1985/141-goods-and-services-tax-act-1985.md#LMS853193), in
 > - (b) the joint venture is not registered; and
 > - (c) each member of the joint venture is registered if the joint venture would have been liable to have been registered under section 51(1).
 >
-> (2) In addition to the criteria set out in subsection (1),  subsection (4)  applies only if the joint venture chooses to become a flow-through joint venture under section 57B(2) before 1 April 2027. Such an election takes effect on 1 April 2026 and cannot be revoked.
+> (2) In addition to the criteria set out in subsection (1), subsection (4) applies only if the joint venture chooses to become a flow-through joint venture under section 57B(2) before 1 April 2027. Such an election takes effect on 1 April 2026 and cannot be revoked.
 >
 > (3) If the joint venture does not notify the Commissioner as required by subsection (2) but otherwise fulfils the criteria in subsection (1), the Commissioner may treat the joint venture as a flow-through joint venture with effect on a date the Commissioner determines.
 >
