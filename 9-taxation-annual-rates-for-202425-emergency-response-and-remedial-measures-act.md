@@ -9,11 +9,19 @@ assent: "2025-03-29"
 
 # Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/9/en/2025-03-29B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/9/en/2026-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 30 March 2026
 
 **Assent:** 29 March 2025
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Inland Revenue Department.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -97,7 +105,7 @@ This Act is the Taxation (Annual Rates for 2024–25, Emergency Response, and Re
 
 (35) [Section 243](#LMS974460) comes into force on 1 July 2025.
 
-(36) [Sections 16](#LMS979576), [103](#LMS1022904), [104](#LMS979577), [119](#LMS979580), [120](#LMS982336), [121(1), (3), and (4)](#LMS982342), [131](#LMS979585), [132](#LMS1022905), [134(12), (42), (46), (56), (58), (62), and (63)](#LMS963810), [146(4)](#LMS979653), [150(7), (8), (10), and (19)](#LMS965530), [154](#LMS982190), [155](#LMS979655), [156](#LMS979656), [157](#LMS979657), [158](#LMS979658), [159](#LMS981468), [171](#LMS982191), [176(2)](#LMS967559), [178](#LMS980195), [179](#LMS975524), [180](#LMS981482), [181(1)](#LMS982193), [188](#LMS975329), [189](#LMS975638), [190](#LMS1022884), [193](#LMS971336), [194](#LMS983517), [196](#LMS969300), [198](#LMS977895), [200](#LMS980742), and [201(3) and (5)](#LMS967463) come into force on 1 April 2026.
+(36) [Sections 16](#LMS979576), [103](#LMS1022904), [104](#LMS979577), [119](#LMS979580), [120](#LMS982336), [121(1), (3), and (4)](#LMS982342), [131](#LMS979585), [132](#LMS1022905), [134(12), (42), (46), (56), (62), and (63)](#LMS963810), [146(4)](#LMS979653), [150(7), (8), (10), and (19)](#LMS965530), [154](#LMS982190), [155](#LMS979655), [156](#LMS979656), [157](#LMS979657), [158](#LMS979658), [159](#LMS981468), [171](#LMS982191), [176(2)](#LMS967559), [178](#LMS980195), [179](#LMS975524), [180](#LMS981482), [181(1)](#LMS982193), [188](#LMS975329), [189](#LMS975638), [190](#LMS1022884), [193](#LMS971336), [194](#LMS983517), [196](#LMS969300), [198](#LMS977895), [200](#LMS980742), and [201(3) and (5)](#LMS967463) come into force on 1 April 2026.
 
 (37) [Section 148(5)](#LMS969103) comes into force on 1 April 2029.
 
@@ -106,6 +114,7 @@ This Act is the Taxation (Annual Rates for 2024–25, Emergency Response, and Re
 <details><summary>Amendment history</summary>
 
 - Section 2(1): editorial change made by the PCO, on 10 April 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(m)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 2(36): amended (with effect on 30 March 2025), on 30 March 2026, by [section 243](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1446455) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 
 </details>
 
@@ -147,11 +156,17 @@ sections 7, 15, 18(2), 30, 43(2), 46, 50, 54, 59, 67, 68, 71, 77(2) &(3), 78(1),
 
 sections 9, 13, 14, 22, 23, 24, 25, 26, 27, 32, 36(1), 37, 40, 45, 57, 58, 63, 65, 69, 72, 85, 86(1), 87(1), (2), & (4)(a), 88, 107, 114, 115, 117, 118, 122, 133, 134(2), (4), (5), (6), (7), (8), (9), (10), (18), (22), (23), (24), (25), (26), (28), (29), (30), (32), (34), (35), (48), (49), (50), (51), (59), (61), & (66), 145, 148(3) (see s 2(34)).
 
+2026-03-30
+
+[Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300)
+
+Due to the amendment of section 2(36) by 2026 No 8, section 134(58) now comes into force on 30 March 2026 (the date of the amendment) with effect on 30 March 2025 (from section 2(1) of this Act).
+
 2026-04-01
 
 [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300)
 
-sections 16, 103, 104, 119, 120, 121(1), (3), and (4), 131, 132, 134(12), (42), (46), (56), (58), (62), & (63), 146(4) (see section 2(36))
+sections 16, 103, 104, 119, 120, 121(1), (3), and (4), 131, 132, 134(12), (42), (46), (56), (62), & (63), 146(4) (see section 2(36))
 
 2029-04-01
 
@@ -4823,7 +4838,13 @@ After [section 3(4)(b)](../1985/141-goods-and-services-tax-act-1985.md#DLM81823)
 > - (a) to the extent to which paragraph (b) does not apply, the tax fraction of the purchase price of the goods when they were last supplied by a person who is not associated with the supplier; or
 > - (b) if, after the supply referred to in paragraph (a) but before the supply referred to in subsection (2), the goods were supplied by a registered person (**person A**) associated with the supplier and all or part of the supply made by person A was a taxable supply, the amount of output tax accounted for by person A that relates to the taxable supply.
 
-(3) Subsections (1) and (2) apply to goods acquired by a person on and after 30 March 2022. However, subsections (1) and (2) do not apply to a person if the person has taken a tax position in respect of the goods before 26 August 2024 and that tax position relied on section 3A(3)(a)(i) of the Goods and Services Tax Act 1985 as it was before the amendments made by subsections (1) and (2).
+(3) Subsections (1) and (2) apply to taxable periods starting on or after 30 March 2022. However, subsections (1) and (2) do not apply to a person if the person has taken a tax position in respect of the goods before 26 August 2024 and that tax position relied on section 3A(3)(a)(i) of the Goods and Services Tax Act 1985 as it was before the amendments made by subsections (1) and (2).
+
+<details><summary>Amendment history</summary>
+
+- Section 205(3): amended (with effect on 30 March 2022), on 30 March 2026, by [section 245](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1446456) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+
+</details>
 
 <a id="LMS972908"></a>
 
@@ -5807,18 +5828,22 @@ see s 2(1).
 > - (a) wages or other income as a consequence of COVID-19; or
 > - (b) leave taken as a consequence of COVID-19.
 
-**Legislative history**
+**Notes**
 
-2024-08-26 Introduction (Bill 73–1)
+### 1 General
 
-2024-08-29 First reading and referral to Finance and Expenditure Committee
+This is a consolidation of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2025-02-27 Reported from Finance and Expenditure Committee (Bill 73–2)
+### 2 Legal status
 
-2025-03-04 Second reading
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-2025-03-25 Committee of the whole House, third reading
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-2025-03-29 Royal assent
+### 3 Editorial and format changes
 
-This Act is administered by the Inland Revenue Department.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8): [sections 243–245](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1446455)
