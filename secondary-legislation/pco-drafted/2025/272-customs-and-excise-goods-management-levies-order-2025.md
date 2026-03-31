@@ -10,7 +10,9 @@ gazetted: "2025-11-27"
 
 # Customs and Excise (Goods Management Levies) Order 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/272-customs-and-excise-goods-management-levies-order-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2025/272-customs-and-excise-goods-management-levies-order-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2025/272-customs-and-excise-goods-management-levies-order-2025.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/272/en/2025-11-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/272-customs-and-excise-goods-management-levies-order-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2025/272-customs-and-excise-goods-management-levies-order-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2025/272-customs-and-excise-goods-management-levies-order-2025.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/272/en/2026-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 31 March 2026
 
 Cindy Kiro, Governor-General
 
@@ -19,6 +21,12 @@ Cindy Kiro, Governor-General
 At Wellington this 24th day of November 2025
 
 Present:<br>Her Excellency the Governor-General in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This order is administered by the New Zealand Customs Service.
 
 This order is made under [section 414A(3)](../../../act/public/2018/4-customs-and-excise-act-2018.md#LMS1519992) of the [Customs and Excise Act 2018](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7038920)—
 
@@ -61,12 +69,15 @@ In this order, unless the context otherwise requires,—
 
 **export entry** means an export entry that is made under [section 89(1)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039301) of the Act or as if it was required by that section
 
-**export entry exemption document** means a document lodged in compliance with [regulation 29(1AAA)(a)](../1996/232-customs-and-excise-regulations-1996.md#DLM220514) of the regulations
-
 **export levy** means either of the following levies:
 
 - (a) the high-value goods export levy:
 - (b) the low-value goods export levy
+
+**export write-off request** means a request that is—
+
+- (a) for an exemption from the requirements of [section 89(1)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039301) of the Act; and
+- (b) included in a document lodged in compliance with [regulation 29(1AAA)(a)](../1996/232-customs-and-excise-regulations-1996.md#DLM220514) of the regulations
 
 **GST** means goods and services tax payable under the [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md#DLM81034)
 
@@ -122,6 +133,13 @@ In this order, unless the context otherwise requires,—
 
 **UPU mail levy** means the levy imposed by [clause 11](#LMS1545458).
 
+<details><summary>Amendment history</summary>
+
+- Clause 3 **export entry exemption document**: revoked, on 31 March 2026, by [clause 4(1)](../2026/33-customs-and-excise-goods-management-levies-amendment-order-2026.md#LMS1570371) of the Customs and Excise (Goods Management Levies) Amendment Order 2026 (SL 2026/33).
+- Clause 3 **export write-off request**: inserted, on 31 March 2026, by [clause 4(2)](../2026/33-customs-and-excise-goods-management-levies-amendment-order-2026.md#LMS1570371) of the Customs and Excise (Goods Management Levies) Amendment Order 2026 (SL 2026/33).
+
+</details>
+
 <a id="LMS1545445"></a>
 
 #### 4 Meaning of excluded goods
@@ -161,16 +179,23 @@ In this order, **excluded goods** means,—
 
 <a id="LMS1545447"></a>
 
-#### 5 Meaning of trigger document
+#### 5 Meaning and treatment of trigger document
 
-(1) In this order, **trigger document**, in relation to an import levy or export levy,—
+(1) In this order, **trigger document**, in relation to an import levy or export levy, means the import entry, postal article import entry exemption document, deemed-entry document, international transhipment request, carrier inward cargo report, export entry, or export write-off request that establishes liability to pay the levy.
 
-- (a) means the import entry, postal article import entry exemption document, deemed-entry document, international transhipment request, carrier inward cargo report, export entry, or export entry exemption document that establishes liability to pay the levy; but
-- (b) excludes a document referred to in paragraph (a) that is cancelled or declined from the time when it is cancelled or declined.
+(1A) If a trigger document is cancelled or declined, it must no longer be treated as a trigger document (and no levy is payable).
 
 (2) If a trigger document is amended, the amendment must be treated as part of the original trigger document (with the amount of levy payable being adjusted accordingly) and not as a separate trigger document requiring the levy to be paid again.
 
 (3) Despite subclause (2), if an amendment of a trigger document increases the amount of levy payable, the due date under [Schedule 2](#LMS1545493) or [3](#LMS1545495) for payment of the difference must be calculated by reference to the date of the amendment and not by reference to the date of the original trigger document (and references in that schedule to the trigger document must be read as references to the amendment).
+
+<details><summary>Amendment history</summary>
+
+- Clause 5 heading: amended, on 31 March 2026, by [clause 5(1)](../2026/33-customs-and-excise-goods-management-levies-amendment-order-2026.md#LMS1570373) of the Customs and Excise (Goods Management Levies) Amendment Order 2026 (SL 2026/33).
+- Clause 5(1): replaced, on 31 March 2026, by [clause 5(2)](../2026/33-customs-and-excise-goods-management-levies-amendment-order-2026.md#LMS1570373) of the Customs and Excise (Goods Management Levies) Amendment Order 2026 (SL 2026/33).
+- Clause 5(1A): inserted, on 31 March 2026, by [clause 5(2)](../2026/33-customs-and-excise-goods-management-levies-amendment-order-2026.md#LMS1570373) of the Customs and Excise (Goods Management Levies) Amendment Order 2026 (SL 2026/33).
+
+</details>
 
 <a id="LMS1545448"></a>
 
@@ -310,17 +335,24 @@ The transitional, savings, and related provisions set out in [Schedule 1](#LMS15
 
 (2) In this order, **leviable exportation of low-value goods** means goods that—
 
-- (a) are included in a single export entry or export entry exemption document; and
+- (a) are included in a single export entry or export write-off request; and
 - (b) have a combined Customs value of $1,000 or less; and
 - (c) are not subject to the internationally transhipped goods levy; and
 - (d) are not excluded goods.
 
-(3) The exporter by or for whom the export entry for a leviable exportation of low-value goods is made, or the person by or for whom the export entry exemption document for a leviable exportation of low-value goods is lodged, is responsible for paying the low-value goods export levy on that exportation.
+(3) The exporter by or for whom the export entry for a leviable exportation of low-value goods is made, or the person by or for whom the export write-off request for a leviable exportation of low-value goods is lodged, is responsible for paying the low-value goods export levy on that exportation.
 
 (4) The low-value goods export levy must be paid in a manner acceptable to the chief executive—
 
 - (a) at the rate listed in the row in column 2 of [Schedule 3](#LMS1545495) that corresponds to the levy; and
 - (b) by the due date listed in the corresponding row in column 3 of [Schedule 3](#LMS1545495).
+
+<details><summary>Amendment history</summary>
+
+- Clause 13(2)(a): amended, on 31 March 2026, by [clause 6](../2026/33-customs-and-excise-goods-management-levies-amendment-order-2026.md#LMS1570374) of the Customs and Excise (Goods Management Levies) Amendment Order 2026 (SL 2026/33).
+- Clause 13(3): amended, on 31 March 2026, by [clause 6](../2026/33-customs-and-excise-goods-management-levies-amendment-order-2026.md#LMS1570374) of the Customs and Excise (Goods Management Levies) Amendment Order 2026 (SL 2026/33).
+
+</details>
 
 <a id="LMS1545468"></a>
 
@@ -495,16 +527,23 @@ In this Part, **relevant regulation** means [regulation 13A](../1996/232-customs
 
 #### 2 Transitional arrangements for transaction fees under revoked regulations
 
-(1) This clause applies if a document—
+(1) This clause applies if an entry or other document—
 
-- (a) was made, lodged, given, or delivered to Customs before 1 April 2026; and
+- (a) was made, lodged, or given or delivered to Customs before 1 April 2026; and
 - (b) established liability to pay a transaction fee under a relevant regulation; and
 - (c) is amended on or after 1 April 2026.
 
 (2) Despite [clauses 22 to 25](#LMS1545479),—
 
 - (a) the regulations apply to the document and goods included in the document as if this order had not been made and the relevant regulation was still in force; and
-- (b) no levy is payable under this order in relation to goods included the document.
+- (b) no levy is payable under this order in relation to goods included in the document.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 2(1): replaced, on 31 March 2026, by [clause 7(1)](../2026/33-customs-and-excise-goods-management-levies-amendment-order-2026.md#LMS1570375) of the Customs and Excise (Goods Management Levies) Amendment Order 2026 (SL 2026/33).
+- Schedule 1 clause 2(2)(b): amended, on 31 March 2026, by [clause 7(2)](../2026/33-customs-and-excise-goods-management-levies-amendment-order-2026.md#LMS1570375) of the Customs and Excise (Goods Management Levies) Amendment Order 2026 (SL 2026/33).
+
+</details>
 
 <a id="LMS1545493"></a>
 
@@ -529,49 +568,36 @@ In this Part, **relevant regulation** means [regulation 13A](../1996/232-customs
 | **Column 1**<br>**Levy** | **Column 2**<br>**Levy rate ($)** | **Column 3**<br>**Due date for payment** |
 | --- | --- | --- |
 | High-value goods export levy | 3.35 (plus GST, if any) per leviable exportation of high-value goods carried by air<br>8.13 (plus GST, if any) per leviable exportation of high-value goods carried by sea and not subject to a Customs-approved secure exports scheme<br>3.76 (plus GST, if any) per leviable exportation of high-value goods carried by sea and subject to a Customs-approved secure exports scheme | The 20th day in the month following the month in which the export entry is made |
-| Low-value goods export levy | 2.48 (plus GST, if any) per leviable exportation of low-value goods carried by air<br>3.22 (plus GST, if any) per leviable exportation of low-value goods carried by sea | The 20th day in the month following the month in which the export entry is made or the export entry exemption document is provided |
+| Low-value goods export levy | 2.48 (plus GST, if any) per leviable exportation of low-value goods carried by air<br>3.22 (plus GST, if any) per leviable exportation of low-value goods carried by sea | The 20th day in the month following the month in which the export entry is made or the export write-off request is lodged |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3: amended, on 31 March 2026, by [clause 8](../2026/33-customs-and-excise-goods-management-levies-amendment-order-2026.md#LMS1570376) of the Customs and Excise (Goods Management Levies) Amendment Order 2026 (SL 2026/33).
+
+</details>
 
 Rachel Hayward,<br>Clerk of the Executive Council.
-
-<a id="LMS1545497"></a>
-
-## Explanatory note
-
-**This note is not part of the order but is intended to indicate its general effect.**
-
-This order is a levy order made under [section 414A(3)](../../../act/public/2018/4-customs-and-excise-act-2018.md#LMS1519992) of the Customs and Excise Act 2018 in relation to costs incurred by the New Zealand Customs Service in, or for the purpose of, performing functions relating to goods management.
-
-The order comes into force on 1 April 2026, except for *[clause 16](#LMS1545469)* (notification of levy rates), which comes into force on 1 January 2026.
-
-The order prescribes levies in relation to the following categories, along with levy rates, payment due dates, and persons responsible for paying the levies:
-
-- importations of high-value goods (*see [clause 7](#LMS1545450)*):
-- importations of low-value goods (*see [clause 8](#LMS1545452)*):
-- the international transhipment of goods (*see [clause 9](#LMS1545454)*):
-- importations of empty containers (*see [clause 10](#LMS1545456)*):
-- importations of postal articles conveyed under the terms of the Universal Postal Convention (*see [clause 11](#LMS1545458)*):
-- exportations of high-value goods (*see [clause 12](#LMS1545461)*):
-- exportations of low-value goods (*see [clause 13](#LMS1545463)*):
-- the arrival of commercial vessels (*see [clause 14](#LMS1545466)*).
-
-The order also does the following:
-
-- provides for exemptions from the levy payable on the arrival of commercial vessels (*see [clause 15](#LMS1545467)*):
-- provides for notification of levy rates, returns, records, auditor remuneration, and refunds (*see [clauses 16 to 20](#LMS1545469)*):
-- makes consequential amendments to the [Customs and Excise Regulations 1996](../1996/232-customs-and-excise-regulations-1996.md#DLM220030) (the **regulations**) (*see [clauses 21 to 26](#LMS1545478)*):
-- provides for transitional arrangements in relation to transaction fees payable under revoked provisions of the regulations (*see [clause 6](#LMS1545448) and [Schedule 1](#LMS1545491)*).
-
-**Regulatory impact statement**
-
-The New Zealand Customs Service produced a cost recovery impact statement on 26 February 2025 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of the cost recovery impact statement can be found at—
-
-- https://www.customs.govt.nz/customs-information-and-legislation/information-releases/regulatory-impact-statements
-- https://www.regulation.govt.nz/our-work/regulatory-impact-statements/
 
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 27 November 2025.
 
-This order is administered by the New Zealand Customs Service.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Customs and Excise (Goods Management Levies) Order 2025 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+[Customs and Excise (Goods Management Levies) Amendment Order 2026](../2026/33-customs-and-excise-goods-management-levies-amendment-order-2026.md#LMS1570362) (SL 2026/33)
