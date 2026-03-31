@@ -9,9 +9,9 @@ assent: "1991-12-18"
 
 # Child Support Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2026-02-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2026-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 February 2026
+**Version as at:** 31 March 2026
 
 **Assent:** 18 December 1991
 
@@ -146,7 +146,7 @@ Title
 
 **last relevant tax year** means,—
 
-- (a) in a case where a parent's income for the most recent tax year was derived solely from withholding income,  the calendar year ending in that tax year:
+- (a) in a case where a parent's income for the most recent tax year was derived solely from withholding income, the calendar year ending in that tax year:
 - (b) in any other case, the tax year immediately preceding the most recent tax year
 
 **liable parent** means,—
@@ -6650,7 +6650,7 @@ The Commissioner may grant relief to a liable person in the manner prescribed by
 
 (2) Before making a decision under subsection (1), the Commissioner must have regard to the matters referred to in [sections 6](../1994/166-tax-administration-act-1994.md#DLM350134) and [6A](../1994/166-tax-administration-act-1994.md#DLM350137) of the Tax Administration Act 1994.
 
-(3) In this section and  [section 180A(1)(b)(i)](#DLM6803475),—
+(3) In this section and [section 180A(1)(b)(i)](#DLM6803475),—
 
 **serious hardship**, in relation to a liable person,—
 
@@ -7774,20 +7774,20 @@ Subject to [section 180](#DLM257024), no legal action may be taken by a payee in
 
 #### 180 Payee may uplift financial support debt
 
-(1) A person who is the payee in respect of an amount of child support or domestic maintenance may elect, by written notice to the Commissioner signed by the payee, that—
+(1) A person who is the payee in respect of an amount of child support or domestic maintenance may elect, by notice to the Commissioner, that—
 
 - (a) the Commissioner cease to pursue payment of the whole or any part of an amount payable by the liable person that is unpaid and in arrear; or
 - (b) the Commissioner not pursue payment of an amount that is to become payable in the future by a liable person.
 
 (2) This section does not entitle an election to be made in relation to an amount of child support payable to a payee, other than pursuant to a lump sum order made under [section 109](#DLM255362),—
 
-- (a) under subsection (1)(a), if the amount of child support was payable in respect of a period during which the payee was a UCB beneficiary); or
+- (a) under subsection (1)(a), if the amount of child support was payable in respect of a period during which the payee was a UCB beneficiary; or
 - (b) under subsection (1)(b), if the payee is a UCB beneficiary at the time of the making of the election; or
 - (c) under subsection (1)(b), if the payee is not a UCB beneficiary at the time of the making of the election, unless, at that time,—
   - (i) the Commissioner has accepted an election under [section 27](#DLM253566) that covers the liability of the liable parent to pay child support; or
   - (ii) the payee elects that the liability of the liable parent to pay child support is to end under [section 64](#DLM254311) or [70](#DLM254328).
 
-(3) Where the Commissioner receives an election under subsection (1) that complies with the requirements of this section, the amount of money that is or becomes unpaid and in arrear, to the extent that the payee has elected that the Commissioner not pursue payment,—
+(3) Where the Commissioner receives an election that complies with the requirements of this section, the amount of money that is or becomes unpaid and in arrear, to the extent that the payee has elected that the Commissioner not pursue payment,—
 
 - (a) ceases to be a debt payable by the liable person to the Crown under this Act; and
 - (b) becomes a debt payable by the liable person to the payee; and
@@ -7795,16 +7795,22 @@ Subject to [section 180](#DLM257024), no legal action may be taken by a payee in
 
 (4) An election made under this section is irrevocable from the time that the amount of child support or domestic maintenance is unpaid and in arrear.
 
+(5) A notice of election under subsection (1) must be given using an approved form or in another way approved by the Commissioner.
+
 <details><summary>Amendment history</summary>
 
 - Section 180: substituted, on 24 July 1999, by [section 31](../1999/81-child-support-amendment-act-1999.md#DLM31261) of the Child Support Amendment Act 1999 (1999 No 81).
+- Section 180(1): amended, on 31 March 2026, by [section 236(2)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1456936) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 180(1): amended, on 26 April 2005, by [section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
 - Section 180(2): replaced, on 1 April 2016, by [section 59](../2013/12-child-support-amendment-act-2013.md#DLM5047413) of the Child Support Amendment Act 2013 (2013 No 12) (as amended by section 65 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1)).
+- Section 180(2)(a): amended, on 31 March 2026, by [section 236(3)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1456936) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 180(2)(a): amended, on 1 July 2023, by [section 17(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825287) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Section 180(2)(b): amended, on 1 July 2023, by [section 17(2)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825287) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Section 180(2)(c): amended, on 1 July 2023, by [section 17(2)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825287) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Section 180(3): amended, on 31 March 2026, by [section 236(4)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1456936) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 180(3)(c): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 180(4): amended, on 26 April 2005, by [section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
+- Section 180(5): inserted, on 31 March 2026, by [section 236(5)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1456936) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 
 </details>
 
@@ -7819,7 +7825,7 @@ Subject to [section 180](#DLM257024), no legal action may be taken by a payee in
   - (i) place the liable person in serious hardship (as defined in [section 135G(3)](#DLM256049)):
   - (ii) involve an inefficient use of the Commissioner's resources.
 
-(2) The **benefit component** of an amount of child support, in subsection (1), means the proportion of that amount that is deductible under [section 142](#DLM256508) or [143](#DLM256521) in respect of  unsupported child’s benefit (or any lesser amount that would be deductible in lieu of that proportion under those sections).
+(2) The **benefit component** of an amount of child support, in subsection (1), means the proportion of that amount that is deductible under [section 142](#DLM256508) or [143](#DLM256521) in respect of unsupported child’s benefit (or any lesser amount that would be deductible in lieu of that proportion under those sections).
 
 <details><summary>Amendment history</summary>
 
@@ -11263,6 +11269,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8): [section 236](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1456936)
 
 Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9): [section 264](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS978265)
 
