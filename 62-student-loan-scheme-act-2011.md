@@ -9,9 +9,9 @@ assent: "2011-08-29"
 
 # Student Loan Scheme Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/62-student-loan-scheme-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/62/en/2025-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/62-student-loan-scheme-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/62/en/2026-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2025
+**Version as at:** 31 March 2026
 
 **Assent:** 29 August 2011
 
@@ -3456,6 +3456,29 @@ where—
 
 1992 No 141 [s 38AM](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
 
+<a id="LMS1586257"></a>
+
+#### 138A Loan interest cancelled if instalment arrangement complied with
+
+(1) This section applies if—
+
+- (a) a borrower is liable to pay loan interest under [section 134](#DLM3818801); and
+- (b) the borrower has entered into an instalment arrangement in accordance with [section 154(1A)](#DLM3180327) to repay an agreed amount; and
+- (c) the borrower has met all their obligations under the instalment arrangement.
+
+(2) The Commissioner must cancel any loan interest that is calculated and accrued from the date the instalment arrangement is entered into until the date the agreed amount is repaid in full.
+
+(3) If loan interest is cancelled under subsection (2),—
+
+- (a) the borrower’s loan balance is decreased by the amount of the cancelled loan interest if the loan interest has been added to the borrower’s loan balance under [section 135(2)](#DLM3818804); and
+- (b) the borrower’s consolidated loan balance is decreased by the amount of the cancelled loan interest if the loan interest has been calculated and accrued under [section 135(1)](#DLM3818804) but not yet charged and added to the borrower’s loan balance.
+
+<details><summary>Amendment history</summary>
+
+- Section 138A: inserted, on 31 March 2026, by [section 226](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1581707) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+
+</details>
+
 ### Late payment interest
 
 <a id="DLM3885565"></a>
@@ -3496,7 +3519,9 @@ The Commissioner must, as soon as practicable after charging late payment intere
 (1) This section applies if—
 
 - (a) a borrower is liable to pay late payment interest on an unpaid amount under [section 139](#DLM3885565); and
-- (b) the borrower has entered into an instalment arrangement in relation to the unpaid amount in accordance with [section 154](#DLM3180327).
+- (b) the borrower has entered into an instalment arrangement in relation to either—
+  - (i) the unpaid amount in accordance with [section 154(1)](#DLM3180327); or
+  - (ii) an agreed amount in accordance with [section 154(1A)](#DLM3180327) and [section 141B](#LMS1586260) does not apply because the borrower does not meet all their obligations under the instalment arrangement.
 
 (2) For each month that the borrower meets his or her obligations under the instalment arrangement, any late payment interest that the borrower is liable to pay on the unpaid amount for that month must be calculated as if, in the definition of late payment interest rate in [section 139(3)](#DLM3885565), the reference to base interest rate plus 4% were a reference to base interest rate plus 2%.
 
@@ -3505,6 +3530,7 @@ The Commissioner must, as soon as practicable after charging late payment intere
 <details><summary>Amendment history</summary>
 
 - Section 141: replaced, on 1 April 2013 (applying for 2013–14 and later tax years), by [section 59](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683047) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 141(1)(b): replaced, on 31 March 2026, by [section 227](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1582102) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 
 </details>
 
@@ -3524,6 +3550,29 @@ The Commissioner must, as soon as practicable after charging late payment intere
 <details><summary>Amendment history</summary>
 
 - Section 141A: inserted (with effect on 1 April 2013), on 8 March 2014, by [section 7](../2014/6-student-loan-scheme-amendment-act-2014.md#DLM5534932) of the Student Loan Scheme Amendment Act 2014 (2014 No 6).
+
+</details>
+
+<a id="LMS1586260"></a>
+
+#### 141B Late payment interest cancelled if instalment arrangement complied with
+
+(1) This section applies if—
+
+- (a) a borrower is liable to pay late payment interest on an unpaid amount under [section 139](#DLM3885565); and
+- (b) the borrower has entered into an instalment arrangement in accordance with [section 154(1A)](#DLM3180327) to repay an agreed amount; and
+- (c) the borrower has met all their obligations under the instalment arrangement.
+
+(2) The Commissioner must cancel any late payment interest that is charged from the date the instalment arrangement is entered into until the date the agreed amount is paid in full.
+
+(3) If late payment interest is cancelled,—
+
+- (a) the borrower’s consolidated loan balance is decreased by the amount of the cancelled late payment interest; and
+- (b) if the late payment interest has been added to the borrower’s unpaid amount under [section 139](#DLM3885565), the borrower’s unpaid amount is decreased by the amount of the cancelled late payment interest.
+
+<details><summary>Amendment history</summary>
+
+- Section 141B: inserted, on 31 March 2026, by [section 228](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1582104) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 
 </details>
 
@@ -3605,12 +3654,13 @@ No interest is payable on—
 
 (1) A borrower, or a person on a borrower's behalf, may apply for 1 or more of the following:
 
+- (aa) relief from loan interest (see [section 145A](#LMS1586281)):
 - (a) relief from late payment interest (*see* [section 146](#DLM3830400)):
 - (ab) relief from a penalty (*see* [section 146A](#DLM5138877)):
 - (b) hardship relief for the current tax year, any prior tax year, or the next tax year (*see* [section 147](#DLM2543900)):
 - (c) financial relief by entry into an instalment arrangement (*see* [section 154](#DLM3180327)).
 
-(2) An application under subsection (1)(a) must be made by notifying the Commissioner in a manner acceptable to the Commissioner.
+(2) An application under subsection (1)(aa), (a), or (ab) must be made by notifying the Commissioner in a manner acceptable to the Commissioner.
 
 (3) An application under subsection (1)(b)—
 
@@ -3623,7 +3673,42 @@ No interest is payable on—
 
 <details><summary>Amendment history</summary>
 
+- Section 145(1)(aa): inserted, on 31 March 2026, by [section 229(1)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1582105) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 145(1)(ab): inserted, on 1 April 2013 (applying for 2013–14 and later tax years), by [section 60](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM5004231) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 145(2): amended, on 31 March 2026, by [section 229(2)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1582105) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+
+</details>
+
+### Relief from loan interest
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 31 March 2026, by [section 230](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1582108) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+
+</details>
+
+<a id="LMS1586281"></a>
+
+#### 145A Commissioner may grant relief from loan interest
+
+(1) This section applies if a borrower—
+
+- (a) has been charged with loan interest; and
+- (b) has agreed with the Commissioner an amount required to repay their consolidated loan balance in full; and
+- (c) applies under [section 145(1)(aa)](#DLM3180316) for relief from loan interest.
+
+(2) The Commissioner may, having regard to the circumstances of the case and if the Commissioner considers it equitable to do so, write off as much of the loan interest as the Commissioner considers equitable.
+
+(3) If loan interest is written off,—
+
+- (a) the borrower’s loan balance is decreased by the amount of the written-off loan interest that is loan interest that has been added to the borrower’s loan balance under [section 135(2)](#DLM3818804); and
+- (b) the borrower’s consolidated loan balance is decreased by the amount of the written-off loan interest that is loan interest that has been calculated and accrued under [section 135(1)](#DLM3818804) but not yet charged and added to the borrower’s loan balance.
+
+(4) The Commissioner may reverse a write-off if the amount was written off due to false or misleading information provided by the borrower.
+
+<details><summary>Amendment history</summary>
+
+- Section 145A: inserted, on 31 March 2026, by [section 230](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1582108) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 
 </details>
 
@@ -3820,6 +3905,8 @@ A borrower who applies for hardship relief under [section 145(1)(b)](#DLM3180316
 - (a) may be made at any time in relation to an unpaid amount or an amount that is not yet due; and
 - (b) must be made in accordance with [section 177(1)(b)](../1994/166-tax-administration-act-1994.md#DLM358340) of the Tax Administration Act 1994.
 
+(1A) If a borrower agrees with the Commissioner an amount required to repay their consolidated loan balance in full and applies for relief under [section 145(1)(aa) or (a)](#DLM3180316), the borrower may apply for entry into an instalment arrangement for that agreed amount. The application must be made in accordance with [section 177(1)(b)](../1994/166-tax-administration-act-1994.md#DLM358340) of the Tax Administration Act 1994.
+
 (2) [Sections 177(1)(b)](../1994/166-tax-administration-act-1994.md#DLM358340) and (3) to (5), [177A](../1994/166-tax-administration-act-1994.md#DLM358350), [177B](../1994/166-tax-administration-act-1994.md#DLM358355), and [177CA](../1994/166-tax-administration-act-1994.md#DLM358361) of the Tax Administration Act 1994 apply to an application under subsection (1) and to an instalment arrangement granted as a result of that application, as far as applicable and with all necessary modifications, as if—
 
 - (a) every reference to a taxpayer included a borrower; and
@@ -3828,6 +3915,7 @@ A borrower who applies for hardship relief under [section 145(1)(b)](#DLM3180316
 <details><summary>Amendment history</summary>
 
 - Section 154(1)(a): amended, on 30 March 2013, by [section 25](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682991) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 154(1A): inserted, on 31 March 2026, by [section 231](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1582109) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 
 </details>
 
@@ -4433,13 +4521,21 @@ A borrower may challenge a decision by the Commissioner under [section 107B](#DL
 
 (1) A borrower may challenge a decision by the Commissioner, on the ground that the decision is not fair and reasonable, not to grant the borrower—
 
+- (aa) relief from loan interest under [section 145A](#LMS1586281):
 - (a) relief from late payment interest under [section 146](#DLM3830400):
 - (b) hardship relief under [section 147](#DLM2543900):
 - (c) entry into an instalment arrangement under [section 154](#DLM3180327).
 
-(2) A borrower may challenge the relief provided to the borrower under [section 146](#DLM3830400), [147](#DLM2543900), or [154](#DLM3180327) on the ground that the relief is not fair and reasonable.
+(2) A borrower may challenge the relief provided to the borrower under [section 145A](#LMS1586281), [146](#DLM3830400), [147](#DLM2543900), or [154](#DLM3180327) on the ground that the relief is not fair and reasonable.
 
 1992 No 141 [s 66B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 184(1)(aa): inserted, on 31 March 2026, by [section 232(1)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1582110) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section 184(2): amended, on 31 March 2026, by [section 232(2)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1582110) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+
+</details>
 
 <a id="DLM3180375"></a>
 
@@ -4731,8 +4827,8 @@ An entitlement under the final-year fees-free scheme is treated as being credite
 
 (1) Subsection (2) applies if—
 
-- (a) the Commissioner informs or notifies a borrower of the borrower's consolidated loan balance (the **notification**); and
-- (b) the borrower pays the consolidated loan balance stated in the notification in full within 30 days after the date of the notification.
+- (a) the Commissioner informs or notifies a borrower of the amount required to repay the borrower's consolidated loan balance (the **notification**); and
+- (b) the borrower pays the amount stated in the notification in full within 30 days after the date of the notification.
 
 (2) The Commissioner must cancel any loan interest that is calculated and accrued between the date of the notification and the date on which the payment is received.
 
@@ -4750,7 +4846,9 @@ see 196(4) above
 
 <details><summary>Amendment history</summary>
 
+- Section 196(1)(a): amended, on 31 March 2026, by [section 233(1)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1582111) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 196(1)(a): amended, on 1 April 2013 (applying for 2013–14 and later tax years), by [section 67(1)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM5004240) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 196(1)(b): amended, on 31 March 2026, by [section 233(2)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1582111) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 196(2): replaced (with effect on 1 April 2012), on 12 April 2012, by [section 50](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM4337326) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
 - Section 196(4): repealed, on 1 April 2013 (applying for 2013–14 and later tax years), by [section 67(2)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM5004240) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 
@@ -5486,12 +5584,13 @@ A borrower who makes an application under [section 25(1)(e)](#DLM3180088) must�
   - (i) evidence from the NZQA verifying that the borrower's course is study at postgraduate or undergraduate level; and
   - (ii) evidence from the borrower's overseas education provider verifying that the borrower is enrolled full-time in the course verified by the NZQA.
 
-(2) In this clause, **study at postgraduate or undergraduate level** means study that is assessed by the NZQA as being equivalent to level 7, 8, 9, or 10 on the New Zealand Register of Quality Assured Qualifications developed by the NZQA under [section 452(1)(c)](../2020/38-education-and-training-act-2020.md#LMS172300) of the Education and Training Act 2020.
+(2) In this clause, **study at postgraduate or undergraduate level** means study that is assessed by the NZQA as being equivalent to level 7, 8, 9, or 10 on the New Zealand Qualifications and Credentials Framework developed by the NZQA under [section 452(1)(c)](../2020/38-education-and-training-act-2020.md#LMS172300) of the Education and Training Act 2020.
 
 1992 No 141 [s 38AJ(2), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 clause 7(2): amended, on 31 March 2026, by [section 234](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1443306) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Schedule 1 clause 7(2): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 
 </details>
@@ -5505,7 +5604,7 @@ A borrower who makes an application under [section 25(1)(e)](#DLM3180088) must�
 - (a) be undertaking study that—
   - (i) the borrower is enrolled in with a New Zealand tertiary education provider; and
   - (ii) if it is completed successfully, will count towards a qualification offered by a New Zealand tertiary education provider; and
-  - (iii) is assessed by the NZQA as being equivalent to level 7 or above on the New Zealand Register of Quality Assured Qualifications developed by the NZQA under [section 452(1)(c)](../2020/38-education-and-training-act-2020.md#LMS172300) of the Education and Training Act 2020; and
+  - (iii) is assessed by the NZQA as being equivalent to level 7 or above on the New Zealand Qualifications and Credentials Framework developed by the NZQA under [section 452(1)(c)](../2020/38-education-and-training-act-2020.md#LMS172300) of the Education and Training Act 2020; and
   - (iv) is full-time and undertaken overseas as part of either—
     - (A) a formal exchange programme approved by the New Zealand Government; or
     - (B) a formal agreement between a New Zealand tertiary education provider and an overseas tertiary provider; and
@@ -5521,6 +5620,7 @@ A borrower who makes an application under [section 25(1)(e)](#DLM3180088) must�
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 clause 8(1)(a)(iii): amended, on 31 March 2026, by [section 234](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1443306) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Schedule 1 clause 8(1)(a)(iii): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 
 </details>
@@ -5534,7 +5634,7 @@ A borrower who makes an application under [section 25(1)(i)](#DLM3180088) must�
 - (a) be undertaking study that—
   - (i) the borrower is enrolled in with a New Zealand tertiary education provider; and
   - (ii) if it is completed successfully, will count towards a qualification offered by a New Zealand tertiary education provider; and
-  - (iii) is assessed by the NZQA as being equivalent to level 8 or above on the New Zealand Register of Quality Assured Qualifications developed by the NZQA under [section 452(1)(c)](../2020/38-education-and-training-act-2020.md#LMS172300) of the Education and Training Act 2020; and
+  - (iii) is assessed by the NZQA as being equivalent to level 8 or above on the New Zealand Qualifications and Credentials Framework developed by the NZQA under [section 452(1)(c)](../2020/38-education-and-training-act-2020.md#LMS172300) of the Education and Training Act 2020; and
   - (iv) is full-time and undertaken overseas; and
   - (v) cannot be completed in New Zealand; and
 - (b) provide the Commissioner with evidence from the borrower's New Zealand tertiary education provider verifying that the borrower's study meets the requirements of paragraph (a).
@@ -5543,6 +5643,7 @@ A borrower who makes an application under [section 25(1)(i)](#DLM3180088) must�
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 clause 9(a)(iii): amended, on 31 March 2026, by [section 234](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1443306) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Schedule 1 clause 9(a)(iii): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 
 </details>
@@ -7129,6 +7230,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8): [sections 226–234](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1581707)
 
 Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9): [sections 258–261](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1030150)
 
