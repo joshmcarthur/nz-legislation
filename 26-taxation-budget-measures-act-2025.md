@@ -9,11 +9,19 @@ assent: "2025-05-29"
 
 # Taxation (Budget Measures) Act 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/26-taxation-budget-measures-act-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/26-taxation-budget-measures-act-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/26-taxation-budget-measures-act-2025.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/26/en/2025-05-29B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/26-taxation-budget-measures-act-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/26-taxation-budget-measures-act-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/26-taxation-budget-measures-act-2025.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/26/en/2026-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 31 March 2026
 
 **Assent:** 29 May 2025
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Inland Revenue Department.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -520,10 +528,16 @@ In [section 101C(b)](../2006/40-kiwisaver-act-2006.md#DLM1233473), replace “18
 
 > (4) **CEC rate** is—
 >
-> - (a) 3% if the employee has been granted a rate reduction under subpart 3B and the employer chooses to apply this rate; or
+> - (a) 3% if the employee has been granted a rate reduction under subpart 3B or, if the employee is a member of a complying superannuation fund, the employee has a contribution rate of 3% in accordance with clause 7 of schedule 28 of the Income Tax Act 2007 and, in either case, the employer chooses to apply this rate; or
 > - (b) 3.5%.
 
 (2) In [section 101D(4)(b)](../2006/40-kiwisaver-act-2006.md#DLM1233474), replace “3.5%” with “4%”.
+
+<details><summary>Amendment history</summary>
+
+- Section 22(1): amended, on 31 March 2026, by [section 246(2)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1452900) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+
+</details>
 
 <a id="LMS1441554"></a>
 
@@ -691,10 +705,22 @@ sections 29 and 30
 
 In [section 80KV(1)](../1994/166-tax-administration-act-1994.md#DLM1264737), replace “on the last day of the tax year” with “on the last day of the tax year and that tax year is before the 2026–27 tax year”.
 
-**Legislative history**
+**Notes**
 
-2025-05-22 Introduction (Bill 157–1), first reading, second reading, committee of the whole House, third reading
+### 1 General
 
-2025-05-29 Royal assent
+This is a consolidation of the Taxation (Budget Measures) Act 2025 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-This Act is administered by the Inland Revenue Department.
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8): [section 246(2)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1452900)
