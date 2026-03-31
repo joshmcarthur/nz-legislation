@@ -9,9 +9,9 @@ assent: "2024-12-23"
 
 # Fast-track Approvals Act 2024
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/56-fast-track-approvals-act-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2024/56-fast-track-approvals-act-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2024/56-fast-track-approvals-act-2024.md) · [Official version](https://www.legislation.govt.nz/act/public/2024/56/en/2026-03-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/56-fast-track-approvals-act-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2024/56-fast-track-approvals-act-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2024/56-fast-track-approvals-act-2024.md) · [Official version](https://www.legislation.govt.nz/act/public/2024/56/en/2026-03-31B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 March 2026
+**Version as at:** 31 March 2026
 
 **Assent:** 23 December 2024
 
@@ -536,20 +536,33 @@ This Act binds the Crown.
 
 <a id="LMS1001830"></a>
 
-#### 11 Consultation requirements for referral application
+#### 11 Consultation and notification requirements for referral application
 
-(1) Before lodging a referral application, the applicant must consult—
+(1) Before lodging a referral application, the applicant must—
 
-- (a) the relevant local authorities; and
-- (b) any relevant iwi authorities, hapū, and Treaty settlement entities, including—
-  - (i) iwi authorities and groups that represent hapū that are parties to relevant Mana Whakahono ā Rohe or joint management agreements; and
-  - (ii) the tangata whenua of any area within the project area that is a taiāpure-local fishery, a mātaitai reserve, or an area that is subject to bylaws or regulations made under [Part 9](../1996/88-fisheries-act-1996.md#DLM397957) of the Fisheries Act 1996; and
-- (c) any relevant applicant groups with applications for customary marine title under the [Marine and Coastal Area (Takutai Moana) Act 2011](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213102); and
-- (d) ngā hapū o Ngāti Porou, if the project area is within or adjacent to, or the project would directly affect, ngā rohe moana o ngā hapū o Ngāti Porou; and
-- (e) the relevant administering agencies; and
-- (f) if the proposed approvals for the project are to include an approval described in [section 42(4)(f)](#LMS981887) (land exchange), the holder of an interest in the land that is to be exchanged by the Crown.
+- (a) consult—
+  - (i) any relevant applicant groups with applications for customary marine title under the [Marine and Coastal Area (Takutai Moana) Act 2011](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213102); and
+  - (ii) ngā hapū o Ngāti Porou, if the project area is within or adjacent to, or the project would directly affect, ngā rohe moana o ngā hapū o Ngāti Porou; and
+- (b) notify in writing—
+  - (i) the relevant local authorities; and
+  - (ii) any relevant iwi authorities, hapū, and Treaty settlement entities, including—
+    - (A) iwi authorities and groups that represent hapū that are parties to relevant Mana Whakahono ā Rohe or joint management agreements; and
+    - (B) the tangata whenua of any area within the project area that is a taiāpure-local fishery, a mātaitai reserve, or an area that is subject to bylaws or regulations made under [Part 9](../1996/88-fisheries-act-1996.md#DLM397957) of the Fisheries Act 1996; and
+  - (iii) the relevant administering agencies; and
+  - (iv) if the proposed approvals for the project are to include an approval described in [section 42(4)(f)](#LMS981887) (land exchange), the holder of an interest in the land that is to be exchanged by the Crown; and
+- (c) give the persons and groups referred to in paragraph (b) 20 working days to respond to the notice.
+
+(1A) The applicant must not lodge the referral application until each 20-working-day period given under subsection (1)(c) has expired.
 
 (2) If a referral application is to be lodged by more than 1 person, any 1 of those persons may comply with this section on behalf of all of them.
+
+<details><summary>Amendment history</summary>
+
+- Section 11 heading: amended, on 31 March 2026, by [section 6(1)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535989) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 11(1): replaced, on 31 March 2026, by [section 6(2)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535989) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 11(1A): inserted, on 31 March 2026, by [section 6(2)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535989) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
 
 <a id="LMS1001831"></a>
 
@@ -602,7 +615,7 @@ This Act binds the Crown.
 - (g) a statement of whether a part of the project is proposed as an alternative project in itself and, if so,—
   - (i) a description of that part of the project; and
   - (ii) an explanation of how that part of the project meets the criteria in [section 22](#LMS979047):
-- (h) a description of the anticipated and known adverse effects of the project on the environment:
+- (h) a description of the anticipated and known adverse effects of the project on the environment and the significance of those adverse effects:
 - (i) a statement of any activities involved in the project that are prohibited activities under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):
 
 **Persons affected**
@@ -617,8 +630,9 @@ This Act binds the Crown.
   - (vii) relevant applicant groups under the [Marine and Coastal Area (Takutai Moana) Act 2011](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213102):
   - (viii) persons with a registered interest in land that may need to be acquired under the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426):
 - (k) a summary of—
-  - (i) the consultation undertaken for the purposes of [section 11](#LMS1001830) and any other consultation undertaken on the project with the persons and groups referred to in paragraph (j); and
+  - (i) the consultation undertaken for the purposes of [section 11(1)(a)](#LMS1001830) and any other consultation undertaken on the project with the persons and groups referred to in paragraph (j); and
   - (ii) how the consultation has informed the project:
+- (ka) a summary of how any responses to a notice given under [section 11(1)(b)](#LMS1001830) have informed the project:
 - (l) a list of any Treaty settlements that apply to the project area, and a summary of the relevant principles and provisions in those settlements:
 - (m) a description of any processes already undertaken under the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426) in relation to the project:
 - (n) a statement of any relevant principles or provisions in the [Ngā Rohe Moana o Ngā Hapū o Ngāti Porou Act 2019](../2019/19-nga-rohe-moana-o-nga-hapu-o-ngati-porou-act-2019.md#LMS16646):
@@ -661,7 +675,8 @@ This Act binds the Crown.
   - (iii) an approval described in [section 42(4)(c)](#LMS981887) (certificate of compliance), the information specified in [clause 4](#LMS990207) of Schedule 5:
   - (iv) an approval described in [section 42(4)(e)](#LMS981887) (concession), the information specified in [clause 2](#LMS1003208) of Schedule 6:
   - (v) an approval described in [section 42(4)(f)](#LMS981887) (land exchange), the information specified in [clause 23](#LMS984831) of Schedule 6:
-  - (vi) an approval described in [section 42(4)(a) or (d)](#LMS981887) where the project includes a standard freshwater fisheries activity, or an approval described in [section 42(4)(j)](#LMS981887) (complex freshwater fisheries activity approval), the information specified in [clause 2](#LMS1003371) of Schedule 9:
+  - (vi) an approval described in [section 42(4)(a) or (d)](#LMS981887) in relation to a project that includes a standard freshwater fisheries activity, the information specified in [clause 4A](#LMS1584908) of Schedule 5:
+  - (via) an approval described in [section 42(4)(j)](#LMS981887) (complex freshwater fisheries activity approval), the information specified in [clause 2](#LMS1003371) of Schedule 9:
   - (vii) an approval described in [section 42(4)(k)](#LMS981887) (marine consent), the information specified in [clause 2](#LMS943490) of Schedule 10:
   - (viii) an approval described in [section 42(4)(l) or (m)](#LMS981887) (access arrangement), the information specified in [clause 2](#LMS1003335) of Schedule 11:
   - (ix) an approval described in [section 42(4)(n)](#LMS981887) (mining permit), the information specified in [clause 15](#LMS1015680) of Schedule 11.
@@ -673,6 +688,16 @@ This Act binds the Crown.
 (6) In subsection (4)(u), **application** includes a notice of requirement and any other means by which a decision may be sought under a specified Act.
 
 2020 No 35 [s 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md); 2023 No 46 Schedule 10 [cl 17(1)–(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 13(4)(h): amended, on 31 March 2026, by [section 7(1)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535255) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 13(4)(k)(i): amended, on 31 March 2026, by [section 7(2)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535255) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 13(4)(ka): inserted, on 31 March 2026, by [section 7(3)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535255) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 13(4)(y)(vi): replaced, on 31 March 2026, by [section 7(4)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535255) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 13(4)(y)(via): inserted, on 31 March 2026, by [section 7(4)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535255) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
 
 <a id="LMS943282"></a>
 
@@ -690,9 +715,19 @@ This Act binds the Crown.
 
 (3) For the purposes of subsection (2)(b)(ii), an activity that could be the subject of a determination under [section 23](#LMS988760) or [24](#LMS1001159) is not considered to be an ineligible activity.
 
+**Further information**
+
+(3A) The responsible agency may request further information from the applicant for the purposes of subsection (1).
+
+(3B) If the responsible agency requests further information from the applicant, the time period specified in subsection (1) ceases to run until the applicant provides the information or until the end of the fifth working day after the date of the request (whichever occurs first).
+
+**If referral application complies with subsection (2)**
+
 (4) If the responsible agency decides that the referral application complies with subsection (2), the responsible agency must provide the application to the Minister.
 
-(5) If the responsible agency decides that the referral application does not comply with that subsection, the responsible agency must immediately return the application to the applicant, with written reasons for returning it.
+**If referral application does not comply with subsection (2)**
+
+(5) If the responsible agency decides that the referral application does not comply with subsection (2), the responsible agency must immediately return the application to the applicant, with written reasons for returning it.
 
 (6) If a referral application is lodged again with the responsible agency after it has returned the application,—
 
@@ -700,6 +735,19 @@ This Act binds the Crown.
 - (b) the time period specified in subsection (1) begins again for the responsible agency.
 
 2023 No 46 Schedule 10 [cl 17(7)–(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 14(3A) heading: inserted, on 31 March 2026, by [section 8(1)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535256) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 14(3A): inserted, on 31 March 2026, by [section 8(1)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535256) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 14(3B): inserted, on 31 March 2026, by [section 8(1)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535256) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 14(4) heading: inserted, on 31 March 2026, by [section 8(1)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535256) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 14(4) heading: editorial change made by the PCO, on 24 April 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(i)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 14(5) heading: inserted, on 31 March 2026, by [section 8(2)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535256) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 14(5) heading: editorial change made by the PCO, on 24 April 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(i)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 14(5): amended, on 31 March 2026, by [section 8(3)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535256) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
 
 ### Process after Minister receives referral application
 
@@ -741,23 +789,31 @@ If the Minister receives a referral application from the responsible agency unde
 (1) The Minister must copy the application to, and invite written comments from,—
 
 - (a) the relevant local authorities; and
-- (b) the Minister for the Environment and other relevant portfolio Ministers; and
+- (b) the following Ministers:
+  - (i) the Minister for the Environment:
+  - (ii) the Minister for Māori Crown Relations: Te Arawhiti:
+  - (iii) the Minister for Māori Development:
+  - (iv) other relevant portfolio Ministers; and
 - (c) the relevant administering agencies; and
 - (d) the Māori groups identified in the list provided to the Minister under subsection (2); and
 - (e) the owners of Māori land in the project area.
 
 (2) Before the Minister invites comments under subsection (1), the responsible agency must provide the Minister with a list of the Māori groups referred to in [section 18(2)](#LMS965767).
 
-(3) Without limiting subsection (1), a local authority must provide comments advising of—
+(3) A local authority—
 
-- (a) any applications that have been lodged with the local authority that would be competing applications if a substantive application for the project were lodged; and
-- (b) in relation to any proposed approval of the kind described in [section 42(4)(a)](#LMS981887) (resource consent), any existing resource consents of the kind referred to in [section 30(3)(a)](#LMS1015662).
+- (a) must provide comments advising of—
+  - (i) any applications that have been lodged with the local authority that would be competing applications if a substantive application for the project were lodged; and
+  - (ii) in relation to any proposed approval of the kind described in [section 42(4)(a)](#LMS981887) (resource consent), any existing resource consents of the kind referred to in [section 30(3)(a)](#LMS1015662); and
+- (b) may provide other comments, but only if those comments are relevant to the application and the decision on the application that the Minister is required to make under [section 21](#LMS983062).
 
-(4) Without limiting subsection (1)(b), if the project area includes land within a World Heritage Area, the Minister of Conservation is a relevant portfolio Minister under that subsection.
+(3A) Any comments made by an administering agency must be relevant to the application and the decision on the application that the Minister is required to make under [section 21](#LMS983062).
+
+(4) Without limiting subsection (1)(b)(iv), if the project area includes land within a World Heritage Area, the Minister of Conservation is a relevant portfolio Minister under that subsection.
 
 (5) The Minister may also copy the application to, and invite written comments from, any other person.
 
-(6) Anyone who is invited to provide written comments under this section has 20 working days from the receipt of the copy of the application to do so.
+(6) Anyone who is invited to provide written comments under this section has 15 working days from the receipt of the copy of the application to do so.
 
 (7) The Minister—
 
@@ -772,11 +828,21 @@ If the Minister receives a referral application from the responsible agency unde
 
 2020 No 35 [s 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md); 2023 No 46 Schedule 10 [cl 18(1)–(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 17(1)(b): replaced, on 31 March 2026, by [section 9(1)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535257) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 17(3): replaced, on 31 March 2026, by [section 9(2)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535257) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 17(3A): inserted, on 31 March 2026, by [section 9(2)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535257) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 17(4): amended, on 31 March 2026, by [section 9(3)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535257) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 17(6): amended, on 31 March 2026, by [section 9(4)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535257) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
+
 <a id="LMS965767"></a>
 
 #### 18 Report on Treaty settlements and other obligations
 
-(1) The Minister must, for a referral application, obtain and consider a report that is prepared by the responsible agency in accordance with this section.
+(1) The Minister must, for a referral application, consider a report that is prepared and provided by the responsible agency in accordance with this section.
 
 (2) The report must include the following matters:
 
@@ -798,14 +864,22 @@ If the Minister receives a referral application from the responsible agency unde
   - (ii) any further information received by the Minister from those groups:
 - (m) the responsible agency's advice on whether, due to any of the matters identified in this section, it may be more appropriate to deal with the matters that would be authorised by the proposed approvals under another Act or Acts.
 
-(3) In preparing the report required by this section, the responsible agency must—
+(3) In preparing the report required by this section, the responsible agency must consult relevant departments.
 
-- (a) consult relevant departments; and
-- (b) provide a draft of the report to the Minister for Māori Development and the Minister for Māori Crown Relations: Te Arawhiti.
+(4) The responsible agency must provide the report to the Minister not later than 20 working days after the date for providing comments under [section 17(6)](#LMS943292).
 
-(4) Those Ministers must respond to the responsible agency within 10 working days after receiving the draft report.
+(5) However, if the Minister requests further information about a referral application under [section 20](#LMS943293), the time period specified in subsection (4) ceases to run for the period of time specified in the request.
 
 2020 No 35 [s 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md); 2023 No 46 Schedule 10 [cl 18(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 18(1): replaced, on 31 March 2026, by [section 10(1)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535258) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 18(3): replaced, on 31 March 2026, by [section 10(2)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535258) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 18(4): replaced, on 31 March 2026, by [section 10(2)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535258) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 18(5): inserted, on 31 March 2026, by [section 10(2)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535258) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
 
 <a id="LMS978270"></a>
 
@@ -1148,13 +1222,25 @@ If the Minister receives a referral application from the responsible agency unde
 
 (1) Before lodging a substantive application for a listed project, the authorised person for the project must—
 
-- (a) consult the persons and groups referred to in [section 11](#LMS1001830); and
+- (a) consult the groups referred to in [section 11(1)(a)](#LMS1001830); and
+- (aa) notify in writing the persons and groups referred to in [section 11(1)(b)](#LMS1001830) and give them 20 working days to respond to the notice; and
 - (b) if the substantive application seeks an approval described in [section 42(4)(l) or (m)](#LMS981887) (access arrangement), comply with [section 59(1) and (2)](../1991/70-crown-minerals-act-1991.md#DLM246712) of the Crown Minerals Act 1991 (which applies as if a reference to an access arrangement under that Act were a reference to an access arrangement under this Act).
+
+(1A) The authorised person must not lodge the substantive application until each 20-working-day period given under subsection (1)(aa) has expired.
 
 (2) If there is more than 1 authorised person for a listed project,—
 
-- (a) any 1 of the authorised persons may comply with paragraph (a) of subsection (1) on behalf of all of them:
+- (a) any 1 of the authorised persons may comply with paragraph (a) or (aa) of subsection (1) on behalf of all of them:
 - (b) the authorised person who is the proposed holder of the approval referred to in paragraph (b) of subsection (1) must comply with that paragraph.
+
+<details><summary>Amendment history</summary>
+
+- Section 29(1)(a): replaced, on 31 March 2026, by [section 14(1)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1536036) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 29(1)(aa): inserted, on 31 March 2026, by [section 14(1)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1536036) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 29(1A): inserted, on 31 March 2026, by [section 14(2)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1536036) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 29(2)(a): amended, on 31 March 2026, by [section 14(3)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1536036) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
 
 ### Preliminary steps for application for resource consent
 
@@ -1391,21 +1477,61 @@ At any time before the Director-General of Conservation provides a report under 
 
 ### Ministerial powers
 
+<a id="LMS1584548"></a>
+
+#### 37A Listed projects proceeding in stages
+
+(1) The authorised person for a listed project that is planned to proceed in stages may apply to the Minister for a determination that the authorised person may lodge a separate substantive application for a specified stage of the project.
+
+(2) An application under subsection (1) must contain—
+
+- (a) an outline of the nature and timing of the specified stage to which the application relates and any other stages of the project; and
+- (b) an explanation of how the specified stage meets the criteria in [section 22](#LMS979047).
+
+(3) An application must not be made unless any fee, charge, or levy payable under regulations in respect of the application is paid.
+
+(4) After receiving an application, the Minister may ask the authorised person and any other person or body to provide further information about the specified stage of the project within the time frame specified in the request.
+
+(5) The Minister—
+
+- (a) must consider any information received in response to a request under subsection (4) within the time frame specified in the request; and
+- (b) is not required to consider any information received after that time frame but may do so, in the Minister’s absolute discretion, as long as the Minister has not already decided whether to make the determination applied for.
+
+(6) If the Minister is satisfied that the specified stage of the project would meet the criteria in [section 22](#LMS979047) if considered as a stand-alone project, the Minister—
+
+- (a) may determine that the authorised person may lodge a separate substantive application for that stage; and
+- (b) must notify the following of that determination:
+  - (i) the authorised person for the project:
+  - (ii) the EPA.
+
+(7) If the Minister declines to make the determination applied for, the Minister must notify the authorised person for the project of the Minister’s decision and the reasons for that decision.
+
+(8) If there is more than 1 authorised person for the project,—
+
+- (a) any 1 of the authorised persons may make an application under subsection (1) on behalf of all of them; and
+- (b) references to an authorised person in this section must be read as references to every authorised person who would be required by [section 42(2)(b)](#LMS981887) to jointly lodge the substantive application for the specified stage of the project.
+
+<details><summary>Amendment history</summary>
+
+- Section 37A: inserted, on 31 March 2026, by [section 19](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535272) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
+
 <a id="LMS1015667"></a>
 
 #### 38 Minister may determine that project is priority
 
-(1) Before a substantive application is lodged for a listed project or a referred project, the Minister may determine that the project is a priority project—
+(1) At any time before a panel is set up for a substantive application (including before a substantive application is lodged), the Minister may determine that the listed project or the referred project to which the application relates is a priority project—
 
 - (a) on application of the authorised person for the project; or
-- (b) on the Minister's own initiative but with the written agreement of that authorised person.
+- (b) on the Minister’s own initiative but with the written agreement of that authorised person.
 
 (2) The application must not be made unless any fee, charge, or levy payable under regulations in respect of the application is paid.
 
 (3) The Minister may make the determination if the Minister is satisfied that—
 
 - (a) the project needs to be progressed urgently; and
-- (b) there is a risk that, if a substantive application for the project is lodged, a panel may not be set up within a period that reflects the urgency of the project; and
+- (b) there is a risk that a panel may not be set up within a period that reflects the urgency of the project; and
 - (c) there is no information before the Minister to indicate that the substantive application would have a competing application.
 
 (4) The Minister must give written notice of a decision under this section, and the reasons for it, to—
@@ -1424,6 +1550,8 @@ At any time before the Director-General of Conservation provides a report under 
 
 <details><summary>Amendment history</summary>
 
+- Section 38(1): replaced, on 31 March 2026, by [section 20(1)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1556988) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 38(3)(b): replaced, on 31 March 2026, by [section 20(2)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1556988) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
 - Section 38(3)(c): editorial change made by the PCO, on 12 May 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(i)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 
 </details>
@@ -1490,6 +1618,7 @@ If a substantive application seeks an approval under this Act,—
 (1) The authorised person for a listed project or a referred project may lodge with the EPA—
 
 - (a) 1 substantive application for the project; or
+- (aa) 1 substantive application for a stage of a listed project that the Minister has determined, under [section 37A(6)(a)](#LMS1584548), may be lodged as a separate substantive application; or
 - (b) in the case of a referred project whose referral application was accepted under [section 21(1)(a)](#LMS983062), 1 substantive application for each stage of the project.
 
 (2) A substantive application must—
@@ -1506,14 +1635,18 @@ If a substantive application seeks an approval under this Act,—
 
 - (a) a resource consent that would otherwise be applied for under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) (but *see* subsection (5)):
 - (b) a change or cancellation of a resource consent condition that would otherwise be applied for under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) (but *see* subsection (6)):
-- (c) a certificate of compliance that would otherwise be applied for under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) (but *see* subsection (7)):
+- (c) a certificate of compliance that would otherwise be applied for under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) (but *see* subsections (7) and (7A)):
 - (d) a designation or an alteration to an existing designation for which a notice of requirement would otherwise be lodged under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):
 - (e) a concession as defined in [clause 1](#LMS982233) of Schedule 6:
 - (f) a land exchange (but *see* subsection (8)):
 - (g) an amendment to or revocation of a conservation covenant as defined in [clause 41](#LMS985160) of Schedule 6:
 - (h) a wildlife approval as defined in [clause 1](#LMS1001176) of Schedule 7:
 - (i) an archaeological authority described in [section 44(a) or (b)](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005562) of the Heritage New Zealand Pouhere Taonga Act 2014 that would otherwise be applied for under that Act (but *see* subsection (9)):
-- (j) an approval or a dispensation that would otherwise be applied for under [regulation 42](../../../secondary-legislation/pco-drafted/1983/277-freshwater-fisheries-regulations-1983.md#DLM93261) or [43](../../../secondary-legislation/pco-drafted/1983/277-freshwater-fisheries-regulations-1983.md#DLM93262) of the Freshwater Fisheries Regulations 1983 in respect of a complex freshwater fisheries activity:
+- (j) an approval, a dispensation, or an authorisation that would otherwise be applied for under any of the following in respect of a complex freshwater fisheries activity:
+  - (i) [regulation 42](../../../secondary-legislation/pco-drafted/1983/277-freshwater-fisheries-regulations-1983.md#DLM93261) of the Freshwater Fisheries Regulations 1983 (culvert or ford):
+  - (ii) [regulation 43](../../../secondary-legislation/pco-drafted/1983/277-freshwater-fisheries-regulations-1983.md#DLM93262) of the Freshwater Fisheries Regulations 1983 (dam or diversion structure):
+  - (iii) [regulation 65(2)](../../../secondary-legislation/pco-drafted/1983/277-freshwater-fisheries-regulations-1983.md#DLM93714) of the Freshwater Fisheries Regulations 1983 (noxious fish):
+  - (iv) [section 26ZM(2)(a) or (3)(b)](../1987/65-conservation-act-1987.md#DLM106010) of the Conservation Act 1987 (fish salvage activities):
 - (k) a marine consent that would otherwise be applied for under the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410):
 - (l) an initial access arrangement or a variation to an existing access arrangement that would otherwise be applied for under [section 61](../1991/70-crown-minerals-act-1991.md#DLM246714) of the Crown Minerals Act 1991 (but *see* subsection (10)):
 - (m) an access arrangement that would otherwise be applied for under [section 61B](../1991/70-crown-minerals-act-1991.md#DLM246723) of the Crown Minerals Act 1991 or a variation to an access arrangement granted under that section:
@@ -1530,6 +1663,8 @@ If a substantive application seeks an approval under this Act,—
 - (b) the change or cancellation is material to the implementation or delivery of the project.
 
 (7) A substantive application may seek an approval described in subsection (4)(c) only if the substantive application also seeks an approval described in subsection (4)(a) or (d).
+
+(7A) A substantive application that, under subsection (7), seeks an approval described in subsection (4)(a) or (d) may also seek an approval of that kind in relation to an activity that would not require a resource consent under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
 
 (8) A substantive application that seeks an approval described in subsection (4)(f) must comply with [section 35(9)](#LMS969695).
 
@@ -1558,6 +1693,15 @@ If a substantive application seeks an approval under this Act,—
 
 (13) If the authorised person has applied under [section 39](#LMS1005726) for a determination under [section 23](#LMS988760) or [24](#LMS1001159), the substantive application must comply with [section 39(5)](#LMS1005726).
 
+<details><summary>Amendment history</summary>
+
+- Section 42(1)(aa): inserted, on 31 March 2026, by [section 21(1)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535276) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 42(4)(c): amended, on 31 March 2026, by [section 21(2)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535276) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 42(4)(j): replaced, on 31 March 2026, by [section 21(3)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535276) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 42(7A): inserted, on 31 March 2026, by [section 21(4)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535276) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
+
 <a id="LMS965483"></a>
 
 #### 43 Requirements for substantive application
@@ -1581,18 +1725,25 @@ If a substantive application seeks an approval under this Act,—
 - (i) must be made by the deadline specified in the notice under [section 28(3)(d)](#LMS943297); and
 - (j) must not lodge a substantive application unless any fee, charge, or levy payable under regulations in respect of the application is paid.
 
-(2) If a substantive application is for a listed project, it must also contain the information required by [section 13(4)](#LMS943280) (other than [section 13(4)(b), (f)(ii) and (iii), and (g)](#LMS943280)), which applies—
+(2) If a substantive application is for a listed project, it must also contain the following:
 
-- (a) as if the reference in [section 13(4)(k)](#LMS943280) to [section 11](#LMS1001830) were a reference to [section 29](#LMS1015660); and
-- (b) as if the reference in [clause 2](#LMS1003335) of Schedule 11 to [section 12(2)](#LMS1001831) were a reference to [section 29](#LMS1015660); and
-- (c) with any other necessary modifications.
+- (a) the information required by [section 13(4)](#LMS943280) (other than [section 13(4)(b), (f)(ii) and (iii), and (g)](#LMS943280)), which applies—
+  - (i) as if the reference in [section 13(4)(k)](#LMS943280) to [section 11(1)(a)](#LMS1001830) were a reference to [section 29](#LMS1015660); and
+  - (ii) as if the reference in [section 13(4)(ka)](#LMS943280) to [section 11(1)(b)](#LMS1001830) were a reference to [section 29](#LMS1015660); and
+  - (iii) as if the reference in [clause 2](#LMS1003335) of Schedule 11 to [section 12(2)](#LMS1001831) were a reference to [section 29](#LMS1015660); and
+  - (iv) with any other necessary modifications:
+- (b) if the project is planned to proceed in stages,—
+  - (i) an outline of the nature and timing of the stages; and
+  - (ii) a statement of whether a separate substantive application is to be lodged for each of the stages; and
+  - (iii) an explanation of how each stage meets the criteria in [section 22](#LMS979047):
+- (c) the information that the applicant provided to the Minister when applying to have the project listed as a listed project and an explanation of how the substantive application is within the scope of the listed project.
 
 (3) The requirements referred to in subsection (1)(e)(ii) are those set out in,—
 
 - (a) for an approval described in [section 42(4)(a)](#LMS981887) (resource consent), [clauses 5 to 9](#LMS985251) of Schedule 5:
 - (b) for an approval described in [section 42(4)(b)](#LMS981887) (change or cancellation of resource consent condition), [clause 10](#LMS1002375) of Schedule 5:
 - (c) for an approval described in [section 42(4)(c)](#LMS981887) (certificate of compliance), [clause 11](#LMS990208) of Schedule 5:
-- (d) for an approval described in [section 42(4)(d)](#LMS981887) (designation), [clause 12](#LMS985255) of Schedule 5:
+- (d) for an approval described in [section 42(4)(d)](#LMS981887) (designation), [clauses 9](#LMS1015240) and [12](#LMS985255) of Schedule 5:
 - (e) for an approval described in [section 42(4)(e)](#LMS981887) (concession), [clause 3](#LMS982234) of Schedule 6:
 - (f) for an approval described in [section 42(4)(f)](#LMS981887) (land exchange), [clause 27](#LMS1010518) of Schedule 6:
 - (g) for an approval described in [section 42(4)(g)](#LMS981887) (conservation covenant), [clause 42](#LMS985163) of Schedule 6:
@@ -1609,7 +1760,9 @@ If a substantive application seeks an approval under this Act,—
 
 <details><summary>Amendment history</summary>
 
+- Section 43(2): replaced, on 31 March 2026, by [section 22(1)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535277) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
 - Section 43(3)(a): editorial change made by the PCO, on 12 May 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(i) and (iii)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 43(3)(d): amended, on 31 March 2026, by [section 22(2)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535277) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
 
 </details>
 
@@ -1637,6 +1790,18 @@ Information required by [section 43](#LMS965483) must be specified in sufficient
 
 ### Steps by EPA after substantive application lodged
 
+<a id="LMS1584709"></a>
+
+#### 45A EPA must provide substantive application to panel convener
+
+The EPA must, within 5 working days after a substantive application is lodged, provide the application to the panel convener.
+
+<details><summary>Amendment history</summary>
+
+- Section 45A: inserted, on 31 March 2026, by [section 23](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535279) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
+
 <a id="LMS969148"></a>
 
 #### 46 EPA decides whether substantive application is complete and within scope
@@ -1652,10 +1817,23 @@ Information required by [section 43](#LMS965483) must be specified in sufficient
 - (c) the EPA considers that, on the face of the application, the project does not appear to involve an ineligible activity; and
 - (d) any fee, charge, or levy payable under regulations in respect of the application is paid.
 
-(3) If the EPA decides that the substantive application complies with subsection (2), the EPA must—
+**Further information**
 
-- (a) give written notice of the decision to the applicant; and
-- (b) provide the application to the panel convener.
+(2A) The EPA may request further information from the applicant for the purposes of subsection (1).
+
+(2B) If the EPA requests further information from the applicant, the time period specified in subsection (1) ceases to run until the applicant provides the information or until the end of the twentieth working day after the date of the request (whichever occurs first).
+
+(2C) If, in relation to a request for further information, an applicant requests information from the EPA, the EPA must, within any time frame specified by the applicant,—
+
+- (a) provide that information; or
+- (b) advise the applicant that the EPA does hold the information but cannot provide it in the specified time frame (if any); or
+- (c) advise the applicant that the EPA does not hold the information and, if the EPA knows where the information is held, advise the applicant accordingly.
+
+**If substantive application complies with subsection (2)**
+
+(3) If the EPA decides that the substantive application complies with subsection (2), it must give written notice of the decision to the applicant.
+
+**If substantive application does not comply with subsection (2)**
 
 (4) If the EPA decides that the substantive application does not comply with subsection (2), it must return the application immediately to the applicant, with written reasons for returning the application.
 
@@ -1665,6 +1843,18 @@ Information required by [section 43](#LMS965483) must be specified in sufficient
 - (b) the time period specified in subsection (1) begins again for the EPA.
 
 2020 No 35 Schedule 6 [cls 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md), [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md); 2023 No 46 Schedule 10 [cl 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 46(2A) heading: inserted, on 31 March 2026, by [section 24(1)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535280) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 46(2A): inserted, on 31 March 2026, by [section 24(1)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535280) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 46(2B): inserted, on 31 March 2026, by [section 24(1)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535280) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 46(2C): inserted, on 31 March 2026, by [section 24(1)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535280) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 46(3) heading: inserted, on 31 March 2026, by [section 24(2)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535280) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 46(3): replaced, on 31 March 2026, by [section 24(2)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535280) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 46(4) heading: inserted, on 31 March 2026, by [section 24(2)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535280) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
 
 <a id="LMS1001170"></a>
 
@@ -1677,43 +1867,94 @@ Information required by [section 43](#LMS965483) must be specified in sufficient
 
 (2) The EPA must make a recommendation under subsection (1) within 10 working days after the EPA decides that the substantive application complies with [section 46(2)](#LMS969148).
 
+(3) Subsection (2) does not prevent the EPA, before the EPA decides whether the substantive application complies with [section 46(2)](#LMS969148), from undertaking work for the purpose of—
+
+- (a) making a recommendation under subsection (1); or
+- (b) if the Minister delegates to the EPA the power to make any or all decisions under [section 47A(1) or (4)](#LMS1584757), making that decision or those decisions (*see* [section 47C](#LMS1584779)).
+
+<details><summary>Amendment history</summary>
+
+- Section 47: replaced, on 31 March 2026, by [section 25](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535285) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
+
+<a id="LMS1584757"></a>
+
+#### 47A Minister decides whether there are competing applications or existing resource consents for same activity
+
 **Competing applications**
 
-(3) After receiving a recommendation under subsection (1)(a), the Minister must decide whether the substantive application has a competing application.
+(1) After receiving a recommendation under [section 47(1)(a)](#LMS1001170), the Minister must decide whether the substantive application has a competing application.
 
-(4) If the Minister decides that the substantive application has a competing application, the Minister must give written notice of that decision to—
+(2) If the Minister decides that the substantive application has a competing application, the Minister must give written notice of that decision to—
 
 - (a) the consent authority or administering agency with which the competing application had been lodged; and
 - (b) the applicant.
 
-(5) The Minister must be notified in writing by the following when a competing application has been determined and any rights of appeal that relate to that application have been exhausted or have expired:
+(3) The Minister must be notified in writing by the following when a competing application has been determined and any rights of appeal that relate to that application have been exhausted or have expired:
 
 - (a) the EPA, if the competing application was made under this Act:
-- (b) the consent authority or administering agency referred to in subsection (4)(a), if the competing application was made under a specified Act.
-
-(6) The Minister may give notice under subsection (7) if the Minister—
-
-- (a) considers that the substantive application has 1 or more competing applications and the Minister has received notice under subsection (5) for each of those competing applications; or
-- (b) does not consider that the substantive application has any competing applications.
-
-(7) The EPA must not provide the substantive application to the panel convener before the Minister notifies the EPA in writing that a panel may be set up for the substantive application.
+- (b) the consent authority or administering agency referred to in subsection (2)(a), if the competing application was made under a specified Act.
 
 **Existing resource consents for same activity**
 
-(8) After receiving a recommendation under subsection (1)(b), the Minister must decide whether there are any existing resource consents of the kind referred to in [section 30(3)(a)](#LMS1015662) that are not identified in the substantive application.
+(4) After receiving a recommendation under [section 47(1)(b)](#LMS1001170), the Minister must decide whether there are any existing resource consents of the kind referred to in [section 30(3)(a)](#LMS1015662) that are not identified in the substantive application.
 
-(9) If the Minister decides that there are any existing resource consents of that kind, the EPA must return the application under [section 46(4)](#LMS969148) (and [section 46(5)](#LMS969148) applies accordingly).
+(5) If the Minister decides that there are existing resource consents of that kind, the EPA must return the application under [section 46(4)](#LMS969148) (and section 46(5) applies accordingly).
 
-**Delegation by Minister to EPA**
+<details><summary>Amendment history</summary>
 
-(10) The Minister may, in writing, delegate to the EPA the Minister's functions, powers, and duties under this section.
+- Section 47A: inserted, on 31 March 2026, by [section 25](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535285) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
 
-(11) A delegation under subsection (10)—
+</details>
+
+<a id="LMS1584759"></a>
+
+#### 47B Minister gives notice that panel may be set up
+
+(1) The Minister may notify the EPA in writing that a panel may be set up for a substantive application if the Minister—
+
+- (a) either—
+  - (i) considers that the application has 1 or more competing applications and the Minister has received notice under [section 47A(3)](#LMS1584757) for each of those competing applications; or
+  - (ii) does not consider that the application has any competing applications; and
+- (b) if applicable, decides that there are no existing resource consents of the kind referred to in [section 30(3)(a)](#LMS1015662) that are not identified in the application.
+
+(2) On receiving a notice under this section, the EPA must—
+
+- (a) notify the panel convener in writing that a panel may be set up for the substantive application; and
+- (b) notify the applicant in writing that the panel convener has been notified under paragraph (a).
+
+<details><summary>Amendment history</summary>
+
+- Section 47B: inserted, on 31 March 2026, by [section 25](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535285) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
+
+<a id="LMS1584779"></a>
+
+#### 47C Delegation of decision by Minister
+
+(1) The Minister may, in writing, delegate to the EPA the Minister’s functions, powers, and duties under [section 47A](#LMS1584757) or [47B](#LMS1584759).
+
+(2) A delegation under this section—
 
 - (a) is revocable at will, but the revocation does not take effect until it is communicated in writing to the EPA; and
 - (b) does not prevent the Minister from performing or exercising the functions, duties, or powers concerned.
 
-(12) If the Minister delegates to the EPA the power to make any or all decisions under subsection (3) or (8), the EPA must make those decisions within the 10-working-day time frame that applies under subsection (2) rather than making recommendations under subsection (1).
+(3) If the Minister delegates to the EPA the power to make any or all decisions under [section 47A(1) or (4)](#LMS1584757), the EPA must make those decisions within the 10-working-day time frame that applies under [section 47(2)](#LMS1001170) rather than making recommendations under section 47(1).
+
+(4) Subsection (5) applies if the Minister delegates to the EPA—
+
+- (a) the power to make any or all decisions under [section 47A(1) or (4)](#LMS1584757); and
+- (b) the power to notify under [section 47B(1)](#LMS1584759).
+
+(5) The EPA may comply with [section 47B(2)](#LMS1584759) without notifying itself of its decision or decisions under section 47B(1).
+
+<details><summary>Amendment history</summary>
+
+- Section 47C: inserted, on 31 March 2026, by [section 25](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535285) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
 
 <a id="LMS985131"></a>
 
@@ -1727,11 +1968,17 @@ Information required by [section 43](#LMS965483) must be specified in sufficient
   - (ii) that authorised person does hold a coastal permit of that kind but it has conditions specified under [section 186H(3)](../1996/88-fisheries-act-1996.md#DLM398301) of the Fisheries Act 1996; and
 - (c) for an approval described in [section 42(4)(b)](#LMS981887) in relation to a coastal permit to occupy the relevant area of the coastal marine area for aquaculture activities, the coastal permit has conditions specified under [section 186H(3)](../1996/88-fisheries-act-1996.md#DLM398301) of the Fisheries Act 1996.
 
-(2) When the EPA provides the substantive application to the panel convener, the EPA must request that the relevant chief executive make a recommendation, in accordance with [clauses 14 to 16](#LMS1000563) of Schedule 5, on the aquaculture decision to be made under [section 80](#LMS985132).
+(2) When the EPA notifies the panel convener under [section 47B(2)(a)](#LMS1584759), the EPA must request that the relevant chief executive make a recommendation, in accordance with [clauses 14 to 16](#LMS1000563) of Schedule 5, on the aquaculture decision to be made under [section 80](#LMS985132).
 
 (3) If the EPA sends 2 or more requests to the relevant chief executive at the same time, the EPA must indicate to the relevant chief executive the time at which the respective applications were received.
 
 (4) The EPA, at the direction of the panel that considers the substantive application, must notify the relevant chief executive of the date on which the panel intends to invite comments under [section 53](#LMS969156) at least 1 day before that date to allow the processes under [clause 14](#LMS1000563) of Schedule 5 to occur at the same time.
+
+<details><summary>Amendment history</summary>
+
+- Section 48(2): amended, on 31 March 2026, by [section 26](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535286) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
 
 <a id="LMS965769"></a>
 
@@ -1739,9 +1986,16 @@ Information required by [section 43](#LMS965483) must be specified in sufficient
 
 (1) This section applies to a substantive application that relates to a listed project.
 
-(2) When the EPA provides the substantive application to the panel convener, the EPA must request a report from the responsible agency that is prepared in accordance with [section 18(2) and (3)(a)](#LMS965767) (but does not contain the matters in [section 18(2)(l) and (m)](#LMS965767)).
+(2) When the EPA receives the substantive application, the EPA must request a report from the responsible agency that is prepared in accordance with [section 18(2) and (3)](#LMS965767) (but does not contain the matters in [section 18(2)(l) and (m)](#LMS965767)).
 
 (3) The responsible agency must provide the report within 10 working days after receiving the request.
+
+<details><summary>Amendment history</summary>
+
+- Section 49(2): editorial change made by the PCO, on 24 April 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(iii) and (iv)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 49(2): amended, on 31 March 2026, by [section 27](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535287) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
 
 ### Steps by panel convener after receiving substantive application from EPA
 
@@ -1749,9 +2003,18 @@ Information required by [section 43](#LMS965483) must be specified in sufficient
 
 #### 50 Panel convener sets up panel
 
-(1) The panel convener must set up a panel in accordance with [Schedule 3](#LMS943348) for each substantive application that the panel convener receives from the EPA.
+(1) The panel convener must set up a panel in accordance with [Schedule 3](#LMS943348) for each substantive application in respect of which the panel convener receives a notice under [section 47B(2)(a)](#LMS1584759).
 
-(2) If a substantive application relates to a priority project, the panel convener must set up a panel for that application before setting up a panel for any substantive application that does not relate to a priority project.
+(2) If a substantive application relates to a priority project, the panel convener—
+
+- (a) must set up a panel for that application before setting up a panel for any other substantive application that does not relate to a priority project; but
+- (b) is not required to pause or delay work that is already underway in setting up a panel for another substantive application, unless the other substantive application is a competing application in relation to the priority application.
+
+<details><summary>Amendment history</summary>
+
+- Section 50: replaced, on 31 March 2026, by [section 28](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535288) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
 
 <a id="LMS982578"></a>
 
@@ -1804,13 +2067,35 @@ After setting up a panel for a substantive application, the panel convener must 
 - (d) any other information received by the panel convener under [section 28(4)](#LMS943297) that the panel convener considers will be necessary for the panel to consider, and make decisions on, the approvals sought in the application; and
 - (e) the notice given under [section 28](#LMS943297) in relation to the project.
 
+### Step by panel after being set up
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 31 March 2026, by [section 29](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1557188) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
+
+<a id="LMS1584802"></a>
+
+#### 52A Panel commences work and notifies EPA
+
+(1) A panel must, not later than 5 working days after the appointment of all panel members, commence work on a substantive application.
+
+(2) The panel must notify the EPA of the date on which it commences work.
+
+<details><summary>Amendment history</summary>
+
+- Section 52A: inserted, on 31 March 2026, by [section 29](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1557188) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
+
 ### Opportunity for comment on substantive application
 
 <a id="LMS969156"></a>
 
 #### 53 Panel invites comments on substantive application
 
-(1) A panel must direct the EPA to, in accordance with this section, invite written comments on a substantive application not later than 10 working days after the panel is set up.
+(1) A panel must, not later than 10 working days after the date on which the panel commences work under [section 52A(1)](#LMS1584802), direct the EPA to invite written comments on a substantive application in accordance with this section.
 
 (2) Comments must be invited from—
 
@@ -1838,9 +2123,18 @@ After setting up a panel for a substantive application, the panel convener must 
   - (vii) an approval described in [section 42(4)(n)](#LMS981887) (mining permit), the person listed in [clause 18](#LMS1008509) of Schedule 11; and
 - (n) any persons or groups specified by the Minister under [section 27(3)(b)(iii)](#LMS943296).
 
+(2A) Any comments made by a relevant local authority or a relevant administering agency must be relevant to the substantive application and the decision that the panel is required to make under [section 81](#LMS978159) on the approvals sought in the application.
+
 (3) Comments may be invited from any other person the panel considers appropriate.
 
 2020 No 35 Schedule 6 [cl 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md); 2023 No 46 Schedule 10 [cl 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 53(1): replaced, on 31 March 2026, by [section 30(1)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535294) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 53(2A): inserted, on 31 March 2026, by [section 30(2)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535294) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
 
 <a id="LMS969158"></a>
 
@@ -2111,7 +2405,7 @@ There is no requirement for a panel to hold a hearing in respect of a substantiv
 
 (2) If a request is made under subsection (1), the panel convener or the panel must resume processing the substantive application.
 
-(3) The panel may decide under [section 66(2)(b)](#LMS969316) to resume processing the substantive application in the absence of a request under subsection (1).
+(3) The panel convener or the panel may decide under [section 66(2)(b)](#LMS969316) to resume processing the substantive application in the absence of a request under subsection (1).
 
 (4) If the panel convener or a panel resumes processing a substantive application under subsection (2) or (3), the EPA must give written notice of that fact, specifying the date on which the panel convener or the panel resumed processing, to the persons or groups notified of the suspension under [section 64(4)](#LMS969246).
 
@@ -2122,6 +2416,7 @@ There is no requirement for a panel to hold a hearing in respect of a substantiv
 <details><summary>Amendment history</summary>
 
 - Section 65(2): amended, on 17 December 2025, by [section 35(1)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535300) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 65(3): editorial change made by the PCO, on 24 April 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(i)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 65(4): amended, on 17 December 2025, by [section 35(1)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535300) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
 - Section 65(4): amended, on 17 December 2025, by [section 35(2)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535300) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
 
@@ -2133,7 +2428,7 @@ There is no requirement for a panel to hold a hearing in respect of a substantiv
 
 (1) This section applies if 50 working days have elapsed since the processing of a substantive application was suspended under [section 64(3)](#LMS969246).
 
-(2) A panel must decide whether to—
+(2) The panel convener or a panel must decide whether to—
 
 - (a) return the substantive application to the applicant; or
 - (b) resume processing the application.
@@ -2153,6 +2448,7 @@ There is no requirement for a panel to hold a hearing in respect of a substantiv
 
 <details><summary>Amendment history</summary>
 
+- Section 66(2): editorial change made by the PCO, on 24 April 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(i)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 66(3): amended, on 17 December 2025, by [section 36(1)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535301) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
 - Section 66(4): amended, on 17 December 2025, by [section 36(1)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535301) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
 - Section 66(6): amended, on 17 December 2025, by [section 36(2)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535301) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
@@ -2234,6 +2530,69 @@ There is no requirement for a panel to hold a hearing in respect of a substantiv
 
 (6) This section does not limit [section 67](#LMS969326).
 
+### Reducing scope of substantive application
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 31 March 2026, by [section 37](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535305) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
+
+<a id="LMS1584831"></a>
+
+#### 68A Panel may seek Minister’s determination on proposed reduction of scope
+
+(1) This section and [section 68B](#LMS1584832) apply if a substantive application has been lodged and the applicant wishes to reduce the scope of the application by withdrawing or modifying 1 or more approvals sought in it at any time before the panel makes its decisions on those approvals under [section 81](#LMS978159).
+
+(2) The applicant must give written notice of the proposed reduction of scope to the panel.
+
+(3) After receiving a notice, the panel may, but need not, submit the proposal to the Minister to determine whether, in its proposed reduced form, the project to which the application relates still has significant regional or national benefits.
+
+(4) If the panel does not submit the proposal to the Minister, the application proceeds in its proposed reduced form.
+
+<details><summary>Amendment history</summary>
+
+- Section 68A: inserted, on 31 March 2026, by [section 37](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535305) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
+
+<a id="LMS1584832"></a>
+
+#### 68B Minister’s determination
+
+(1) The Minister, on receiving a proposal under [section 68A(3)](#LMS1584831), may determine that the project to which the substantive application relates may proceed in its proposed reduced form if satisfied that the project still has significant regional or national benefits.
+
+(2) Before making a determination, the Minister—
+
+- (a) may request further information about the application from the applicant or any other person to be provided within the time frame specified in the request; and
+- (b) must consider any information received within that time frame; and
+- (c) is not required to consider any information received after that time frame, but may do so, in the Minister’s absolute discretion, as long as the Minister has not already made the determination.
+
+(3) If the Minister determines that the application may proceed in its proposed reduced form,—
+
+- (a) the Minister must notify the panel and the EPA of the determination; and
+- (b) the panel must notify—
+  - (i) the applicant; and
+  - (ii) any persons and groups invited under [section 53](#LMS969156) to make written comments on the application; and
+  - (iii) any persons and groups invited under [section 35](#LMS969695) to make written comments on any proposed land exchange relating to the application; and
+- (c) the application resumes.
+
+(4) If the Minister determines that the application may not proceed in its proposed reduced form, the Minister must—
+
+- (a) notify the panel, the EPA, and the persons and groups referred to in subsection (3)(b) of the determination and the reasons for it; and
+- (b) direct the applicant to—
+  - (i) proceed with the application in its original form; or
+  - (ii) consider giving notice to the panel under [section 68A](#LMS1584831) in relation to a different reduction of scope; or
+  - (iii) withdraw the application.
+
+(5) Any time frame under this Act that relates to the processing of an application excludes the period between the day on which the panel receives a notice under [section 68A](#LMS1584831) and the day on which the Minister gives notifications under subsection (3) or (4).
+
+<details><summary>Amendment history</summary>
+
+- Section 68B: inserted, on 31 March 2026, by [section 37](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535305) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
+
 ### Draft decisions on approvals
 
 <a id="LMS1012706"></a>
@@ -2299,9 +2658,17 @@ There is no requirement for a panel to hold a hearing in respect of a substantiv
 
 (1) Before a panel decides to grant or decline an approval under [section 81](#LMS978159), the panel must direct the EPA to invite comments from the Minister for Māori Crown Relations: Te Arawhiti and the Minister for Māori Development on the draft decision, including any draft conditions.
 
+(1A) The panel may comply with subsection (1) at the same time as it complies with [section 70(1)](#LMS985134).
+
 (2) Those Ministers must be allowed 10 working days to comment on the draft decision, including any assessment made by the panel in relation to a relevant Treaty settlement and any draft conditions related to that assessment.
 
 (3) The EPA must provide any comments received under subsection (1) to the panel.
+
+<details><summary>Amendment history</summary>
+
+- Section 72(1A): inserted, on 31 March 2026, by [section 38](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535307) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
 
 ### Role of appropriate Minister in relation to concessions, land exchanges, and access arrangements
 
@@ -2403,11 +2770,20 @@ Before a panel makes a decision under [section 81](#LMS978159) on an approval re
 (2) A time frame set by the panel convener for the purposes of subsection (1)(a) must—
 
 - (a) be set at or before the time the panel convener complies with [section 52](#LMS1001297); and
-- (b) be a time frame that the panel convener considers is appropriate, having regard to the scale, nature, and complexity of the approvals sought in, and any other matters raised by, the substantive application; and
-- (c) be set after consulting the relevant administering agencies; and
+- (b) be a time frame that—
+  - (i) the panel convener considers is appropriate, having regard to the scale, nature, and complexity of the approvals sought in, and any other matters raised by, the substantive application; but
+  - (ii) does not exceed 90 working days after the date specified under [section 54](#LMS969158) for receiving comments under [section 53](#LMS969156), unless the applicant agrees in writing to the time frame; and
+- (c) be set after consulting the relevant administering agencies and relevant local authorities; and
 - (d) be notified to the applicant.
 
 2020 No 35 Schedule 6 [cl 37(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 79(2)(b): replaced, on 31 March 2026, by [section 39(1)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535308) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 79(2)(c): amended, on 31 March 2026, by [section 39(2)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535308) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
 
 <a id="LMS985132"></a>
 
@@ -2602,7 +2978,7 @@ When exercising a discretion to set a condition under this Act, the panel must n
 
 #### 88 Issue, service, and publication of decision documents
 
-(1) Each decision document that relates to a substantive application must be issued at the same time by being served on—
+(1) Each decision document that relates to a substantive application must be issued by being served on—
 
 - (a) the applicant; and
 - (b) if the relevant chief executive has made a recommendation on an aquaculture decision following a request under [section 48](#LMS985131) in respect of the substantive application, the relevant chief executive; and
@@ -2611,6 +2987,8 @@ When exercising a discretion to set a condition under this Act, the panel must n
 - (e) the relevant local authorities; and
 - (f) the relevant administering agencies; and
 - (g) other persons and authorities that the panel considers appropriate.
+
+(1A) Decision documents for 2 or more approvals sought in a substantive application may be issued at the same time or at different times at the discretion of the panel issuing them.
 
 (2) A decision document must be served together with advice as to the time within which an appeal may be lodged under [section 99](#LMS943301).
 
@@ -2624,6 +3002,13 @@ When exercising a discretion to set a condition under this Act, the panel must n
 - (b) need not include the information referred to in subsection (2).
 
 2020 No 35 Schedule 6 [cl 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md); 2023 No 46 Schedule 10 [cl 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 88(1): amended, on 31 March 2026, by [section 42(1)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535312) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 88(1A): inserted, on 31 March 2026, by [section 42(2)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535312) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
 
 <a id="LMS969628"></a>
 
@@ -2748,11 +3133,17 @@ Despite [section 90](#LMS1015671), if information sensitive to an iwi or a hapū
 (2) However, a person must withdraw an application for an approval under a specified Act if they—
 
 - (a) lodge a substantive application that seeks a corresponding approval under this Act for the same, or substantially the same, activity; and
-- (b) are notified by the EPA that the substantive application complies with [section 46(2)](#LMS969148).
+- (b) are notified by the EPA that the panel convener has been notified under [section 47B(2)(a)](#LMS1584759).
 
 (3) The person must withdraw the application within 5 working days after receiving the notice referred to in subsection (2).
 
 2020 No 35 Schedule 6 [cl 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 94(2)(b): replaced, on 31 March 2026, by [section 44](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535315) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
 
 <a id="LMS969142"></a>
 
@@ -3552,7 +3943,7 @@ In this Part,—
   - (iv) new [section 84A](#LMS1562871):
   - (v) new [clause 20](#LMS1013984) of Schedule 11:
 - (c) if the application is a substantive application and the approvals sought in the application have not been decided under [section 81](#LMS978159) before the second commencement date, the following provisions apply in respect of that application on and after the second commencement date:
-  - (i) new sections 68A and 68B:
+  - (i) new [sections 68A](#LMS1584831) and [68B](#LMS1584832):
   - (ii) new [section 88](#LMS969626).
 
 <details><summary>Amendment history</summary>
@@ -4016,7 +4407,7 @@ Any consultation undertaken before the first commencement date that is of the ki
 
 #### 4 Chairperson of panel
 
-(1) The panel convener must appoint, as one of the members appointed under [clause 3](#LMS943331), a suitably qualified lawyer or planner with experience in relevant law to be the chairperson of a panel.
+(1) The panel convener must appoint, as one of the members appointed under [clause 3](#LMS943331), a suitably qualified lawyer or resource management planner to be the chairperson of a panel.
 
 (2) However, the panel convener may act as the chairperson of a panel instead of appointing another person as chairperson of the panel.
 
@@ -4031,9 +4422,16 @@ Any consultation undertaken before the first commencement date that is of the ki
 - (a) different requirements under relevant iwi participation legislation:
 - (b) any increase in the number of panel members.
 
-(7) The panel convener may, but need not, consult the Minister before performing a duty or exercising a power referred to in subclause (1), (2), (3), or (6).
+(7) The panel convener may, but need not, consult the Minister before performing a duty or exercising a power referred to in subclause (1), (2), or (3).
 
 2020 No 35 Schedule 5 [cl 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md); 2023 No 46 Schedule 10 [cl 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 4(1): amended, on 31 March 2026, by [section 53(1)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535326) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Schedule 3 clause 4(7): amended, on 31 March 2026, by [section 53(2)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535326) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
 
 <a id="LMS943333"></a>
 
@@ -4081,13 +4479,19 @@ The panel convener may, at any time and in consultation with the Minister, appoi
 (1) The members of a panel—
 
 - (a) must, collectively, have—
-  - (i) knowledge, skills, and expertise relevant to the approvals sought in the substantive application; and
+  - (i) knowledge, skills, and expertise relevant to the approvals sought in the substantive application, including, if practicable, knowledge, skills, and expertise in the sector to which the application relates (for example, mining or quarrying, housing and land development, or aquaculture); and
   - (ii) expertise in environmental matters; and
 - (b) must include at least 1 member who has an understanding of te ao Māori and Māori development.
 
 (2) A person is not ineligible for appointment as a panel member by reason only that the person is a member of a particular iwi or hapū (including an iwi or a hapū that is represented by an iwi authority that must be invited by the panel to comment on the application).
 
 2020 No 35 Schedule 5 [cl 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md); 2023 No 46 Schedule 10 [cl 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 7(1)(a)(i): amended, on 31 March 2026, by [section 53(3)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535326) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
 
 <a id="LMS943337"></a>
 
@@ -4258,6 +4662,21 @@ The information to be provided under [section 13(4)(y)(ii)](#LMS943280) is infor
 
 The information required to be provided under [section 13(4)(y)(iii)](#LMS943280) is information that shows the activity that the certificate of compliance is intended to cover can be done lawfully in the particular location without a resource consent.
 
+<a id="LMS1584908"></a>
+
+#### 4A Information about standard freshwater fisheries activity
+
+The information required to be provided under [section 13(4)(y)(vi)](#LMS943280) is the following:
+
+- (a) whether an in-stream structure is proposed (including formal notification of any dam or diversion structure) and the extent to which the proposed structure may impede fish passage; and
+- (b) whether any fish salvage activities are proposed.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 4A: inserted, on 31 March 2026, by [section 54(1)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535329) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
+
 ### Application requirements, etc, for substantive application
 
 <a id="LMS985251"></a>
@@ -4283,7 +4702,7 @@ The information required to be provided under [section 13(4)(y)(iii)](#LMS943280
   - (i) identification of the relevant provisions in those Treaty settlements; and
   - (ii) a summary of any redress provided by those settlements that affects natural and physical resources relevant to the project or project area; and
 - (j) a list of any relevant customary marine title groups, protected customary rights groups, ngā hapū o Ngāti Porou (where an application is within, adjacent to or directly affecting ngā rohe moana o ngā hapū o Ngāti Porou), or applicants under the [Marine and Coastal Area (Takutai Moana) Act 2011](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213102); and
-- (k) the conditions that the applicant proposes for the resource consent; and
+- (k) any conditions that the applicant proposes for the resource consent; and
 - (l) if a notice under [section 30(3)(b) or (5)](#LMS1015662) has been received,—
   - (i) a copy of that notice showing that it was received within the time frame specified in [section 30(6)(b)](#LMS1015662); and
   - (ii) if a notice has been received under [section 30(5)](#LMS1015662), any more up-to-date information that the applicant is aware of about the existing resource consent referred to in the notice.
@@ -4324,6 +4743,7 @@ The information required to be provided under [section 13(4)(y)(iii)](#LMS943280
 <details><summary>Amendment history</summary>
 
 - Schedule 5 clause 5(1)(d)(ii): editorial change made by the PCO, on 17 July 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(i)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Schedule 5 clause 5(1)(k): amended, on 31 March 2026, by [section 54(2)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535329) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
 
 </details>
 
@@ -4394,7 +4814,24 @@ The assessment of an activity’s effects on the environment under [clause 5(4)]
 
 #### 9 Information required in application including standard freshwater fisheries activity
 
-For the purposes of [section 43(3)(a)](#LMS965483), a consent application for a project that includes a standard freshwater fisheries activity must include the information set out in [clause 3](#LMS1003372) of Schedule 9.
+For the purposes of [section 43(3)(a) and (d)](#LMS965483), an application for a resource consent or a notice of requirement for a project that includes a standard freshwater fisheries activity must include the following information:
+
+- (a) in relation to the structure and any fish facility,—
+  - (i) a description of the type of structure or fish facility:
+  - (ii) the dimensions of the structure or fish facility:
+  - (iii) the design of the structure or fish facility:
+  - (iv) the placement of the structure or fish facility:
+  - (v) the water flows:
+  - (vi) the operating regime:
+- (b) the freshwater species and values present (with particular focus on threatened, data-deficient, and at-risk species as defined in the New Zealand Threat Classification System):
+- (c) the water quality and quantity in the surrounding habitat (at the proposed structure location, upstream and downstream):
+- (d) how the passage of fish will be provided for or impeded.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 9: replaced, on 31 March 2026, by [section 54(3)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535329) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
 
 <a id="LMS1002375"></a>
 
@@ -4424,7 +4861,7 @@ For the purposes of [section 43(3)(b)](#LMS965483) an application for the change
 
 (1) For the purposes of [section 43(3)(d)](#LMS965483), a notice of requirement must include the following information:
 
-- (a) a description of the site to which the notice of requirement applies, including whether the site is within or adjacent to a statutory area (as defined in a relevant Treaty settlement Act); and
+- (a) a description and map of the site to which the notice of requirement applies, including whether the site is within or adjacent to a statutory area (as defined in a relevant Treaty settlement Act); and
 - (b) information on the effects of the proposed project or work on the environment, together with a description of how any adverse effects will be mitigated; and
 - (c) confirmation that the notice of requirement complies with [section 46(2)(a), (b), and (d)](#LMS969148); and
 - (d) an assessment of the project or work against—
@@ -4435,7 +4872,7 @@ For the purposes of [section 43(3)(b)](#LMS965483) an application for the change
   - (ii) a summary of any redress provided by those settlements that affects natural and physical resources relevant to the area to which the substantive application relates; and
 - (f) the full name and address of—
   - (i) each owner of the land to which the notice of requirement relates and of the land adjacent to that land; and
-  - (ii) each person who, after reasonable inquiry, is known by the requiring authority to be an occupier of the land to which the notice relates and of the land adjacent to that land; and
+  - (ii) each occupier of the land to which the notice of requirement relates and of land adjacent to that land whom the requiring authority is able to identify after reasonable inquiry; and
 - (g) an assessment of whether the project or work and the designation sought are reasonably necessary for achieving the objectives of the requiring authority; and
 - (h) any consideration of alternative sites, routes, or methods of undertaking the project or work; and
 - (i) a list of the resource consents needed for the project or work and whether they have been applied for; and
@@ -4455,6 +4892,13 @@ For the purposes of [section 43(3)(b)](#LMS965483) an application for the change
 (4) If the substantive application is to be lodged by more than 1 authorised person, the reference to the applicant in subclause (3) must be read as a reference to the authorised person who is to be identified in the application as the proposed holder of the notice of requirement.
 
 2020 No 35 Schedule 6 [cl 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 12(1)(a): amended, on 31 March 2026, by [section 54(4)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535329) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Schedule 5 clause 12(1)(f)(ii): replaced, on 31 March 2026, by [section 54(5)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535329) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
 
 <a id="LMS985256"></a>
 
@@ -4584,10 +5028,10 @@ When setting conditions on a consent, the provisions of [Parts 6](../1991/69-res
 
 (1) A panel may set conditions on a consent in respect of a standard freshwater fisheries activity for which approval, dispensation, or authorisation is required, or for which a requirement may be imposed, under the following provisions:
 
-- (a) [regulation 42](../../../secondary-legislation/pco-drafted/1983/277-freshwater-fisheries-regulations-1983.md#DLM93261) of the Freshwater Fisheries Regulations 1983:
-- (b) [regulation 43](../../../secondary-legislation/pco-drafted/1983/277-freshwater-fisheries-regulations-1983.md#DLM93262) of the Freshwater Fisheries Regulations 1983:
-- (c) [regulation 65(2)](../../../secondary-legislation/pco-drafted/1983/277-freshwater-fisheries-regulations-1983.md#DLM93714) of the Freshwater Fisheries Regulations 1983:
-- (d) [section 26ZM(2)(a) or (3)(b)](../1987/65-conservation-act-1987.md#DLM106010) of the Conservation Act 1987.
+- (a) [regulation 42](../../../secondary-legislation/pco-drafted/1983/277-freshwater-fisheries-regulations-1983.md#DLM93261) of the Freshwater Fisheries Regulations 1983 (culvert or ford):
+- (b) [regulation 43](../../../secondary-legislation/pco-drafted/1983/277-freshwater-fisheries-regulations-1983.md#DLM93262) of the Freshwater Fisheries Regulations 1983 (dam or diversion structure):
+- (c) [regulation 65(2)](../../../secondary-legislation/pco-drafted/1983/277-freshwater-fisheries-regulations-1983.md#DLM93714) of the Freshwater Fisheries Regulations 1983 (noxious fish):
+- (d) [section 26ZM(2)(a) or (3)(b)](../1987/65-conservation-act-1987.md#DLM106010) of the Conservation Act 1987 (transfer or release of live aquatic life).
 
 (2) If the panel sets conditions under subclause (1), they must be the conditions the panel considers necessary to manage the effects of the activity on freshwater fish species, taking into account—
 
@@ -4601,6 +5045,15 @@ When setting conditions on a consent, the provisions of [Parts 6](../1991/69-res
 **Guidance note**
 
 The New Zealand Fish Passage Guidelines are available at https://niwa.co.nz/freshwater/new-zealand-fish-passage-guidelines
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 19(1)(a): amended, on 31 March 2026, by [section 54(6)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535329) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Schedule 5 clause 19(1)(b): amended, on 31 March 2026, by [section 54(7)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535329) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Schedule 5 clause 19(1)(c): amended, on 31 March 2026, by [section 54(8)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535329) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Schedule 5 clause 19(1)(d): amended, on 31 March 2026, by [section 54(9)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535329) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
 
 <a id="LMS985270"></a>
 
@@ -4704,7 +5157,13 @@ When setting conditions on a designation, the provisions of [Part 8](../1991/69-
 
 (2) A date specified under subclause (1) must be no less than 2 years after the approval commences.
 
-(3) If no date is specified under subclause (1), the approval lapses after it commences.
+(3) If no date is specified under subclause (1), the approval lapses 2 years after it commences.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 26(3): amended, on 31 March 2026, by [section 54(10)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535329) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
 
 <a id="LMS990209"></a>
 
@@ -5206,15 +5665,28 @@ If a panel has, in accordance with [clause 8](#LMS978160), imposed any condition
 
 (1) The information required to be provided under [section 13(4)(y)(v)](#LMS943280) is—
 
-- (a) a description of both land areas proposed for exchange (for example, maps showing areas and location, addresses, and legal descriptions where possible:
+- (a) a description of both land areas proposed for exchange (for example, maps showing areas and location, addresses, and legal descriptions where possible):
 - (b) the financial value of the land proposed to be acquired by the Crown:
-- (c) a brief description of the conservation values of both pieces of land, including an explanation of why the exchange would benefit the conservation estate:
+- (c) a brief description of the conservation values of both pieces of land:
 - (d) if the land exchange would trigger a right of first refusal or a right of offer or return, confirmation that the applicant has written agreement from the holder of the right of first refusal or right of offer or return to waive that right for the purpose of the land exchange:
 - (e) confirmation by the applicant that no part of any land to be exchanged by the Crown is—
   - (i) land listed in [Schedule 4](#LMS978218); or
   - (ii) a reserve declared to be a national reserve under [section 13](../1977/66-reserves-act-1977.md#DLM444479) of the Reserves Act 1977.
 
+(1A) The description of conservation values under subclause (1)(c) must include—
+
+- (a) an explanation of why the exchange would benefit the conservation estate; and
+- (b) details of anything registered or noted for conservation purposes on the record of title for the land to be acquired by the Crown.
+
 (2) If the substantive application is to be lodged by more than 1 person, the reference to the applicant in subclause (1)(d) must be read as a reference to the person who is to be identified in the application as the person proposed to exchange land.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 23(1)(a): editorial change made by the PCO, on 24 April 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(ii)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Schedule 6 clause 23(1)(c): amended, on 31 March 2026, by [section 55(7)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535331) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Schedule 6 clause 23(1A): inserted, on 31 March 2026, by [section 55(8)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535331) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
 
 <a id="LMS1003389"></a>
 
@@ -5256,7 +5728,11 @@ For the purposes of [section 35](#LMS969695), the persons are—
 
 (1) The report referred to in [section 35(3)](#LMS969695) must include information to address the matters in [clause 29(1)(a)(ii) to (vi) and (b)](#LMS984910), including—
 
-- (a) the conservation values of the land concerned, including how threatened or abundant they are, and a comparative assessment of the values that relate to each area of land concerned; and
+- (a) the conservation values of the land concerned, including—
+  - (i) how threatened or abundant they are; and
+  - (ii) a comparative assessment of the values that relate to each area of land concerned; and
+  - (iii) an explanation of why the exchange would benefit the conservation estate; and
+  - (iv) the impact of anything registered or noted for conservation purposes on the record of title for the land; and
 - (b) the financial implications for the Crown of the land exchange; and
 - (c) whether the consequences of the land exchange would be practical to manage on an ongoing basis, including consideration of whether the land exchange would result in an enclave of private land within a conservation area or a Crown-owned reserve; and
 - (d) the legal and financial liabilities, and health and safety risks, for the Crown associated with the land exchange; and
@@ -5267,6 +5743,12 @@ For the purposes of [section 35](#LMS969695), the persons are—
 (2) The report must specify any conditions of those specified under [section 78](#LMS1003408) that the panel must impose in accordance with [clause 33](#LMS1014260).
 
 (3) If the land proposed to be exchanged by the Crown is a Crown-owned reserve managed by someone other than the Department of Conservation, in preparing the report, the Director-General of Conservation must consult the manager of the reserve.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 26(1)(a): replaced, on 31 March 2026, by [section 55(10)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535331) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
 
 <a id="LMS1010518"></a>
 
@@ -5306,6 +5788,8 @@ For the purposes of [section 74](#LMS1015670), the appropriate Minister may call
 
 (2) The panel must not grant the approval unless the panel is satisfied that the land exchange (including any money that may be received under [clause 30](#LMS1012961) and any conditions that the panel may impose in accordance with [clause 32](#LMS1003527)) will enhance the conservation values of conservation areas and Crown-owned reserves considered as a whole.
 
+(2A) When considering the conservation values of the land to be acquired by the Crown, for the purpose of forming its view under subclause (2), the panel must discount the extent to which the conservation values of that land are affected by anything registered or noted for conservation purposes on the record of title for that land.
+
 (3) The panel must not grant the approval if—
 
 - (a) the land to be exchanged by the Crown is—
@@ -5326,6 +5810,7 @@ For the purposes of [section 74](#LMS1015670), the appropriate Minister may call
 <details><summary>Amendment history</summary>
 
 - Schedule 6 clause 29(2): amended, on 17 December 2025, by [section 55(11)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535331) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Schedule 6 clause 29(2A): inserted, on 31 March 2026, by [section 55(12)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535331) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
 
 </details>
 
@@ -5804,12 +6289,20 @@ In this schedule, **complex freshwater fisheries activity approval** means an ap
 
 <a id="LMS1003371"></a>
 
-#### 2 Information required in referral application including standard or complex freshwater fisheries activity
+#### 2 Information required in referral application including complex freshwater fisheries activity
 
-The information required to be provided under [section 13(4)(y)(vi)](#LMS943280) is the following:
+The information required to be provided under [section 13(4)(y)(via)](#LMS943280) is the following:
 
 - (a) whether an in-stream structure is proposed (including formal notification of any dam or diversion structure) and the extent to which this may impede fish passage; and
-- (b) whether any fish salvage activities or other complex freshwater fisheries activities are proposed.
+- (b) whether any other complex freshwater fisheries activities are proposed.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 9 clause 2 heading: amended, on 31 March 2026, by [section 57(1)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535334) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Schedule 9 clause 2: amended, on 31 March 2026, by [section 57(2)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535334) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Schedule 9 clause 2(b): amended, on 31 March 2026, by [section 57(3)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535334) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+
+</details>
 
 <a id="LMS1003372"></a>
 
