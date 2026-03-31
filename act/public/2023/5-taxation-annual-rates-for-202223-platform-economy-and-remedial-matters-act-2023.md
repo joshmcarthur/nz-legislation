@@ -9,9 +9,9 @@ assent: "2023-03-31"
 
 # Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md) · [Official version](https://www.legislation.govt.nz/act/public/2023/5/en/2025-03-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md) · [Official version](https://www.legislation.govt.nz/act/public/2023/5/en/2026-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 March 2025
+**Version as at:** 31 March 2026
 
 **Assent:** 31 March 2023
 
@@ -113,7 +113,7 @@ This Act is the Taxation (Annual Rates for 2022–23, Platform Economy, and Reme
 
 (39) [Sections 18](#LMS749672), [24B](#LMS951223), [28](#LMS749684), [36](#LMS804802), [100](#LMS749763), [103](#LMS749768), [104](#LMS749769), [106](#LMS813605), [114(18)](#LMS749816), [121(2), (3), (4), (5), (6), and (7)](#LMS749830), [123(1A)](#LMS804766), [124(5)](#LMS749832), [126(1)](#LMS749833), [130](#LMS749837), [132(1), (4), and (5)](#LMS749839), [134](#LMS804800), [135](#LMS749844), [136B](#LMS951500), [137(4), (5), (14), (15), (16), (17), (23), and (28)](#LMS749846), [138](#LMS749847), [140](#LMS749849), [141](#LMS749850), [144(1), (3), and (5)](#LMS749859), [145B](#LMS951592), [146](#LMS749861), [147](#LMS749862), [151](#LMS749866), [152(1), (3), (4), (5), and (5B),](#LMS749867) [152B](#LMS951643), [153](#LMS749869), [154](#LMS749870), [155](#LMS749871), [157B](#LMS951651), [167](#LMS811269), [168](#LMS749903), [169](#LMS749905), [199](#LMS749939), [208(3)](#LMS749948), and [213(1)](#LMS749960) come into force on 1 April 2024.
 
-(40) [Section 119(3)](#LMS749820) comes into force on 1 April 2026.
+(40) *\[Repealed\]*
 
 (41) [Sections 124(1)](#LMS749832) and [158(2)](#LMS749877) come into force on 30 June 2026.
 
@@ -129,6 +129,7 @@ This Act is the Taxation (Annual Rates for 2022–23, Platform Economy, and Reme
 - Section 2(39): amended, on 31 March 2024, by [section 185(f)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS928645) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 2(39): amended, on 31 March 2024, by [section 185(g)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS928645) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 2(39): amended, on 31 March 2024, by [section 185(h)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS928645) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section 2(40): repealed, on 31 March 2026, by [section 240](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1548824) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 2(41): amended, on 1 July 2024, by [section 14](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS934111) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
 </details>
@@ -175,7 +176,7 @@ sections 18, 24, 28, 36, 100, 103, 104, 106, 114(18) (see s 2(39))
 
 [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300)
 
-s 119(3) (see s 2(40))
+31/3/26 this has been repealed and closed off in ED s 119(3) (see s 2(40))
 
 2027-04-01
 
@@ -432,7 +433,7 @@ After [section CE 1E](../2007/97-income-tax-act-2007.md#DLM6439717), insert:
 
 #### 18 Section CE 1F amended (Treatment of amounts derived by cross-border employees)
 
-(1) After section CE 1F(3), insert:
+(1) After [section CE 1F(3)](../2007/97-income-tax-act-2007.md#LMS849878), insert:
 
 > **Meeting or correcting employment-related tax obligations**
 >
@@ -2190,7 +2191,7 @@ In [schedule 21B](../2007/97-income-tax-act-2007.md#LMS199580), part B, item 21,
 
 (2) In [schedule 32](../2007/97-income-tax-act-2007.md#DLM1523393), insert, in appropriate alphabetical order, “Heilala Vanilla Foundation”.
 
-(3) In [schedule 32](../2007/97-income-tax-act-2007.md#DLM1523393), delete “Heilala Vanilla Foundation”.
+(3) *\[Repealed\]*
 
 (4) In [schedule 32](../2007/97-income-tax-act-2007.md#DLM1523393), insert, in appropriate alphabetical order, “New Zealand for UNHCR (United Nations High Commissioner for Refugees)”.
 
@@ -2201,6 +2202,12 @@ In [schedule 21B](../2007/97-income-tax-act-2007.md#LMS199580), part B, item 21,
 (7) In [schedule 32](../2007/97-income-tax-act-2007.md#DLM1523393), delete “Pacific Island Food Revolution Limited”.
 
 (8) In [schedule 32](../2007/97-income-tax-act-2007.md#DLM1523393), insert, in appropriate alphabetical order, “Anglican World Aid (Aotearoa) Limited”.
+
+<details><summary>Amendment history</summary>
+
+- Section 119(3): repealed, on 31 March 2026, by [section 241](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1548906) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+
+</details>
 
 <a id="LMS749881"></a>
 
@@ -3248,13 +3255,13 @@ After [section 85D](../1985/141-goods-and-services-tax-act-1985.md#LMS852864), i
 > | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 > | *This note is not part of the Act.* |  |  |
 
-(2) Repeal section 90.
+(2) Repeal [section 90](../1985/141-goods-and-services-tax-act-1985.md#LMS853132).
 
 <a id="LMS749879"></a>
 
 #### 159 New section 91 inserted (Certain private goods removed from tax base before 1 April 2025)
 
-After section 90, insert:
+After [section 90](../1985/141-goods-and-services-tax-act-1985.md#LMS853132), insert:
 
 > #### 91 Certain private goods removed from tax base before 1 April 2025
 >
@@ -3282,7 +3289,7 @@ After section 90, insert:
 
 #### 160 New schedule inserted (Non-taxable legislative charges)
 
-After section 91, insert the schedule set out in the [schedule](#LMS749982) of this Act.
+After [section 91](../1985/141-goods-and-services-tax-act-1985.md#LMS853193), insert the schedule set out in the [schedule](#LMS749982) of this Act.
 
 <a id="LMS749961"></a>
 
@@ -3298,7 +3305,7 @@ This Part amends the [Tax Administration Act 1994](../1994/166-tax-administratio
 
 [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342)
 
-sections 162(3) and (6), 164, 170, 171, 172, 173, 174, 175, 183 , 184, 185, 186, 187, 190, 197, 207, 208(1) and (5), 209, 213(2) and (3)(see s 2(7)—(32) for earlier application)
+sections 162(3) and (6), 164, 170, 171, 172, 173, 174, 175, 183, 184, 185, 186, 187, 190, 197, 207, 208(1) and (5), 209, 213(2) and (3)(see s 2(7)—(32) for earlier application)
 
 2023-04-01
 
@@ -4571,6 +4578,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8): [sections 240](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1548824), [241](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1548906)
 
 Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9): [section 263](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS975158)
 
