@@ -9,9 +9,9 @@ assent: "2006-09-06"
 
 # KiwiSaver Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2026-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2026-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 March 2026
+**Version as at:** 31 March 2026
 
 **Assent:** 6 September 2006
 
@@ -102,6 +102,8 @@ This Act is the KiwiSaver Act 2006.
 **Commissioner** means the Commissioner of Inland Revenue as defined in [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994
 
 **complying superannuation fund** has the same meaning as in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013
+
+**compulsory employer contribution** means, for an employee, the amount of employer contribution calculated under [section 101D](#DLM1233474)
 
 **contribution** means any contribution to a KiwiSaver scheme, including an employer contribution and a Crown contribution
 
@@ -348,6 +350,7 @@ This Act is the KiwiSaver Act 2006.
 - Section 4(1) **Australian complying superannuation scheme**: replaced, on 8 December 2021, by [section 192(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352737) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 4(1) **benefit**: inserted, on 1 May 2011, by [section 4(7)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638121) of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Section 4(1) **complying superannuation fund**: replaced, on 1 December 2014, by [section 75(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) **compulsory employer contribution**: inserted, on 31 March 2026, by [section 218(1)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1443301) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 4(1) **contributions holiday**: repealed, on 1 April 2019, by [section 321](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55668) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 4(1) **Crown contribution**: substituted, on 1 July 2007, by [section 58](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408512) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section 4(1) **Crown contribution** paragraph (b): amended (with effect on 1 April 2008), on 6 October 2009, by [section 715(2)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178967) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -2939,7 +2942,7 @@ For the purposes of the [Tax Administration Act 1994](../1994/166-tax-administra
 
 #### 101A General
 
-(1) An employer must pay, in accordance with [sections 101E](#DLM1233487) and [101F](#DLM1233488), an amount of employer contribution (a **compulsory employer contribution**) calculated under [section 101D](#DLM1233474) for an employee, to the extent to which the employee meets the requirements in [section 101C](#DLM1233473) for a period to which a payment of salary or wages relates.
+(1) An employer must pay, in accordance with [sections 101E](#DLM1233487) and [101F](#DLM1233488), a compulsory employer contribution for an employee, to the extent to which the employee meets the requirements in [section 101C](#DLM1233473) for a period to which a payment of salary or wages relates.
 
 (2) [Section 101B](#DLM1233471) provides rules relevant to parties to an employment relationship, and how they bargain in respect of compulsory employer contributions and associated matters.
 
@@ -2954,6 +2957,7 @@ For the purposes of the [Tax Administration Act 1994](../1994/166-tax-administra
 <details><summary>Amendment history</summary>
 
 - Section 101A: inserted, on 1 April 2008, by [section 65](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107266) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 101A(1): amended, on 31 March 2026, by [section 219](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1443302) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 101A(2B): inserted (with effect on 1 April 2008), on 6 October 2009, by [section 725](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401730) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
@@ -7060,45 +7064,26 @@ The KiwiSaver scheme rules apply to all KiwiSaver schemes.
 
 (1) Subject to other permitted withdrawals, a member is not permitted to withdraw amounts from their KiwiSaver scheme before the date on which the member reaches the New Zealand superannuation qualification age.
 
-(2) Subject to subclauses (4) to (6), a member is permitted to withdraw amounts, not totalling more than the member’s accumulation, from their KiwiSaver scheme on and after the date on which the member reaches the New Zealand superannuation qualification age.
+(2) A member is permitted to withdraw amounts, not totalling more than the member’s accumulation, from their KiwiSaver scheme on and after the date on which the member reaches the New Zealand superannuation qualification age.
 
 (3) A person ceases, at the option of the provider of the KiwiSaver scheme, to be a member of the KiwiSaver scheme if—
 
 - (a) the balance in all of the member’s accounts reaches zero; and
 - (b) the provider gives notice to the member that the person’s membership is terminated.
 
-(4) Despite subclause (2) and subject to other permitted withdrawals (other than under subclause (2)), a person is not permitted to make a withdrawal from their KiwiSaver scheme before the grandparented end payment date, if the person is a grandparented member.
+(4) *\[Repealed\]*
 
-(5) On and after the date on which a grandparented member reaches the grandparented end payment date, the member is permitted to withdraw amounts from their KiwiSaver scheme, not totalling more than the member’s accumulation.
+(5) *\[Repealed\]*
 
-(6) For the purposes of these rules,—
-
-**5-year grandparenting date** means the earliest of—
-
-- (a) the date that is 5 years after the day on which the member first became a member of a KiwiSaver scheme; or
-- (b) the date that is 5 years after the day, under [section 85](#DLM379064), on which the Commissioner first received a contribution for a KiwiSaver scheme in relation to the member; or
-- (c) the date that is 5 years after the day on which the member first became a member of a complying superannuation fund, if the member has become a member of the KiwiSaver scheme as a result of a transfer from a complying superannuation fund
-
-**grandparented end payment date** means the later of—
-
-- (a) the date on which the member reaches the New Zealand superannuation qualification age:
-- (b) the 5-year grandparenting date
-
-**grandparented member**—
-
-- (a) means a member for whom 1 of the following dates is before 1 July 2019:
-  - (i) the date on which the member first became a member of a KiwiSaver scheme:
-  - (ii) the date, under [section 85](#DLM379064), on which the Commissioner first received a contribution for a KiwiSaver scheme in relation to the member:
-  - (iii) the date on which the member first became a member of a complying superannuation fund, if the member has become a member of the KiwiSaver scheme as a result of a transfer from a complying superannuation fund; but
-- (b) does not include a person who has given their KiwiSaver scheme provider notice of the person’s election that this definition does not apply to them; and
-- (c) does not include a person who was of New Zealand superannuation qualification age before 1 July 2019.
+(6) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 4: replaced, on 1 July 2019, by [section 320(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55667) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
-- Schedule 1 clause 4(6) **grandparented member**: replaced, on 1 April 2020, by [section 320(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55667) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
-- Schedule 1 clause 4(6) **grandparented member** paragraph (b): amended (with effect on 1 September 2021), on 30 March 2022, by [section 263](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS623878) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
-- Schedule 1 clause 4(6) **grandparented member** paragraph (c): inserted (with effect on 1 September 2021), on 30 March 2022, by [section 263](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS623878) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Schedule 1 clause 4(2): amended, on 31 March 2026, by [section 220(1)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1443303) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Schedule 1 clause 4(4): repealed, on 31 March 2026, by [section 220(2)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1443303) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Schedule 1 clause 4(5): repealed, on 31 March 2026, by [section 220(2)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1443303) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Schedule 1 clause 4(6): repealed, on 31 March 2026, by [section 220(2)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1443303) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 
 </details>
 
