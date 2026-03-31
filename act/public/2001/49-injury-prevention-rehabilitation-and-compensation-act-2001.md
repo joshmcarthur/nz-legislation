@@ -9,9 +9,9 @@ assent: "2001-09-19"
 
 # Accident Compensation Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2026-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 November 2025
+**Version as at:** 31 March 2026
 
 **Former title:** Injury Prevention, Rehabilitation, and Compensation Act 2001
 
@@ -6388,9 +6388,14 @@ SR 1999/196 r 27
 
 (1) If the Corporation so requires, a person must pay levies (or any part of any levy) payable under this Act to the Commissioner as agent for the Corporation.
 
-(2) The Commissioner must, after deducting any agreed collection fee, pay the balance of levies to the Corporation not later than the end of the month following the month in which those levies are received.
+(2) The Commissioner must, for an agreed collection fee, pay to the Corporation—
 
-(3) The Commissioner must, after deducting any agreed collection fee, pay to the Corporation, at intervals agreed between the Commissioner and the Corporation, penalties payable in respect of combined tax and earner levy deductions as is estimated by the Commissioner to be attributable to earner levy deductions.
+- (a) the actual amount of the levies, and any penalties in respect of those levies, collected by the Commissioner; or
+- (b) if the actual amount cannot be accurately determined, an amount calculated in accordance with a formula agreed between the Commissioner and the Corporation.
+
+(3) The formula must provide for a close approximation of the amount of the levies and penalties collected based on previous years’ collection rates.
+
+(3A) The Commissioner must pay the amounts payable under this section to the Corporation on the dates agreed between the Commissioner and the Corporation. As far as reasonably practicable, these dates must align with the timing of payments received by the Commissioner from employers.
 
 (4) If the Commissioner is acting as agent for the Corporation under this section, the provisions of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342), so far as they are applicable, apply as if—
 
@@ -6400,6 +6405,14 @@ SR 1999/196 r 27
 (5) This section does not prevent the Corporation from using any other agent for the purposes of levy collection.
 
 1998 No 114 s 316
+
+<details><summary>Amendment history</summary>
+
+- Section 245(2): replaced, on 31 March 2026, by [section 237(2)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1582112) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section 245(3): replaced, on 31 March 2026, by [section 237(3)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1582112) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section 245(3A): inserted, on 31 March 2026, by [section 237(3)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1582112) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+
+</details>
 
 <a id="DLM103110"></a>
 
@@ -8741,10 +8754,7 @@ A person who commits an offence against this Act or any regulations made under i
 - (l) establishing a system for differential levies, for the purposes of the Motor Vehicle Account, for categories referred to in—
   - (i) [section 216(1)](#DLM102824); or
   - (ii) [section 216(2)](#DLM102824):
-- (m) setting, in relation to a prescribed period, a portion of the Work Account, the Motor Vehicle Account, or the Earners' Account that is necessary to achieve,—
-  - (i) *\[Repealed\]*
-  - (ii) *\[Repealed\]*
-  - (iii) *\[Repealed\]*
+- (m) *\[Repealed\]*
 - (ma) prescribing the manner of payment of the Motorcycle Safety levy for the purposes of [section 217(3)](#DLM102826):
 - (n) prescribing classes of levy payers for the purposes of the Treatment Injury Account:
 - (o) prescribing exempt amounts of levy for the purpose of [section 244](#DLM103106), which amounts may differ depending on whether the amount invoiced is for—
@@ -8788,10 +8798,7 @@ A person who commits an offence against this Act or any regulations made under i
 - Section 329(1)(j): amended, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
 - Section 329(1)(k): substituted, on 28 June 2003, by [section 12](../2003/29-injury-prevention-rehabilitation-and-compensation-amendment-act-2003.md#DLM198342) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2003 (2003 No 29).
 - Section 329(1)(l): substituted, on 3 March 2010, by [section 45(5)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417565) of the Accident Compensation Amendment Act 2010 (2010 No 1).
-- Section 329(1)(m): substituted, on 3 March 2010, by [section 45(6)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417565) of the Accident Compensation Amendment Act 2010 (2010 No 1).
-- Section 329(1)(m)(i): repealed, on 26 September 2015, by [section 336A(2)(d)](#DLM6605727).
-- Section 329(1)(m)(ii): repealed, on 26 September 2015, by [section 336B(2)(c)](#DLM6605729).
-- Section 329(1)(m)(iii): repealed, on 26 September 2015, by [section 336C(2)(c)](#DLM6605731).
+- Section 329(1)(m): editorial change made by the PCO, on 29 April 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(o)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 329(1)(ma): inserted, on 3 March 2010, by [section 45(6)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417565) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 329(1)(n): amended, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
 - Section 329(1)(o): added, on 1 April 2006, by [section 56(2)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347248) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
@@ -8806,13 +8813,14 @@ A person who commits an offence against this Act or any regulations made under i
 
 #### 330 Consultation requirements for regulations relating to classifications, risk rating, or treatment injury
 
-The Minister may not make any recommendation in respect of regulations made under [section 329(f) or (g) or (l)(i) or (ma)](#DLM103497), or in relation to the Treatment Injury Account, without first consulting such persons or organisations as the Minister considers appropriate having regard to the subject matter of the proposed regulations.
+The Minister may not make any recommendation in respect of regulations made under [section 329(1)(f) or (g) or (l)(i) or (ma)](#DLM103497), or in relation to the Treatment Injury Account, without first consulting such persons or organisations as the Minister considers appropriate having regard to the subject matter of the proposed regulations.
 
 1998 No 114 s 408
 
 <details><summary>Amendment history</summary>
 
 - Section 330 heading: amended, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
+- Section 330: editorial change made by the PCO, on 24 April 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(iii) and (iv)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 330: amended, on 3 March 2010, by [section 46](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773710) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 330: amended, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
 
@@ -14526,6 +14534,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8): [section 237](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1582112)
 
 Statutes Amendment Act 2025 (2025 No 74): [Part 1](../2025/74-statutes-amendment-act-2025.md#LMS990588)
 
