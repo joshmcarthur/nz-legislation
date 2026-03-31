@@ -10,9 +10,9 @@ gazetted: "2011-10-06"
 
 # Engine Fuel Specifications Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/352-engine-fuel-specifications-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/352-engine-fuel-specifications-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/352-engine-fuel-specifications-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/352/en/2022-08-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/352-engine-fuel-specifications-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/352-engine-fuel-specifications-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/352-engine-fuel-specifications-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/352/en/2026-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 August 2022
+**Version as at:** 31 March 2026
 
 Jerry Mateparae, Governor-General
 
@@ -192,6 +192,18 @@ These regulations apply to all petrol, diesel, biodiesel, and ethanol, and blend
 
 </details>
 
+<a id="LMS1585497"></a>
+
+#### 5A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS1586900) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5A: inserted, on 31 March 2026, by [regulation 4](../2026/57-engine-fuel-specifications-amendment-regulations-2026.md#LMS1584602) of the Engine Fuel Specifications Amendment Regulations 2026 (SL 2026/57).
+
+</details>
+
 <a id="DLM4044755"></a>
 
 ## Part 2 Retail sales
@@ -210,6 +222,31 @@ Petrol must—
 
 - (a) be fit for common purposes; and
 - (b) have properties that conform to the limits specified in [Schedule 1](#DLM4044783) when tested by the methods specified in that schedule.
+
+<a id="LMS1585531"></a>
+
+#### 7A Temporary alternative requirements relating to petrol sold by retail sale
+
+(1) Petrol must meet the requirements in [regulation 7](#DLM4044757) or the requirements in subclause (2).
+
+(2) Petrol must—
+
+- (a) be fit for common purposes; and
+- (b) have properties that conform to the limits specified in table 1 in [Schedule 1AAA](#LMS1586949) when tested by the methods specified in that schedule.
+
+(3) This regulation is revoked at the close of 30 March 2027.
+
+2027-03-31
+
+[Engine Fuel Specifications Regulations 2011](#DLM4044700)
+
+Regulation 7A revoked at the close of 30 March 2027. See Regulation 7A(3)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7A: inserted, on 31 March 2026, by [regulation 5](../2026/57-engine-fuel-specifications-amendment-regulations-2026.md#LMS1584604) of the Engine Fuel Specifications Amendment Regulations 2026 (SL 2026/57).
+
+</details>
 
 <a id="DLM4044758"></a>
 
@@ -234,6 +271,33 @@ Petrol must—
 
 </details>
 
+<a id="LMS1586720"></a>
+
+#### 8AA Temporary requirements relating to petrol/ethanol blends sold by retail sale
+
+(1) The ethanol component of petrol to which [regulation 8](#DLM4044758) applies must—
+
+- (a) meet the requirements in [regulation 8(3)](#DLM4044758); or
+- (b) meet the requirements in [regulation 8(3)](#DLM4044758) as if—
+  - (i) each reference in [regulation 8(3)](#DLM4044758) to [Schedule 1](#DLM4044783) were a reference to table 1 in [Schedule 1AAA](#LMS1586949); and
+  - (ii) each reference in [regulation 8(3)](#DLM4044758) to [Schedule 4](#DLM4044803) were a reference to table 2 in [Schedule 1AAA](#LMS1586949).
+
+(2) [Regulation 8(2)](#DLM4044758) does not apply if subclause (1)(b) applies.
+
+(3) This regulation is revoked at the close of 30 March 2027.
+
+2027-03-31
+
+[Engine Fuel Specifications Regulations 2011](#DLM4044700)
+
+Regulation 8AA revoked at the close of 30 March 2027. See Regulation 8AA(3)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8AA: inserted, on 31 March 2026, by [regulation 6](../2026/57-engine-fuel-specifications-amendment-regulations-2026.md#LMS1584606) of the Engine Fuel Specifications Amendment Regulations 2026 (SL 2026/57).
+
+</details>
+
 <a id="DLM7458523"></a>
 
 #### 8A Requirements relating to petrol/methanol blends sold by retail sale
@@ -247,6 +311,31 @@ Petrol must—
 <details><summary>Amendment history</summary>
 
 - Regulation 8A: inserted, on 2 October 2017, by [regulation 5](../2017/259-engine-fuel-specifications-amendment-regulations-2017.md#DLM7404161) of the Engine Fuel Specifications Amendment Regulations 2017 (LI 2017/259).
+
+</details>
+
+<a id="LMS1586721"></a>
+
+#### 8AB Temporary requirements relating to petrol/methanol blends sold by retail sale
+
+(1) The methanol component of petrol to which [regulation 8A](#DLM7458523) applies must—
+
+- (a) meet the requirement in [regulation 8A(3)](#DLM7458523); or
+- (b) be no greater than the maximum percentage by volume set out in table 2 in [Schedule 1AAA](#LMS1586949).
+
+(2) [Regulation 8A(2)](#DLM7458523) does not apply if subclause (1)(b) applies.
+
+(3) This regulation is revoked at the close of 30 March 2027.
+
+2027-03-31
+
+[Engine Fuel Specifications Regulations 2011](#DLM4044700)
+
+Regulation 8AB revoked at the close of 30 March 2027. See Regulation 8AB(3)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8AB: inserted, on 31 March 2026, by [regulation 7](../2026/57-engine-fuel-specifications-amendment-regulations-2026.md#LMS1584608) of the Engine Fuel Specifications Amendment Regulations 2026 (SL 2026/57).
 
 </details>
 
@@ -264,6 +353,34 @@ Petrol must—
 
 </details>
 
+<a id="LMS1586739"></a>
+
+#### 8C Temporary alternative requirements relating to fuel ethanol E85 sold by retail sale
+
+(1) The petrol component of fuel ethanol E85 must—
+
+- (a) meet the requirement in [regulation 8B(1)](#DLM7458524); or
+- (b) conform to the limits in table 1 in [Schedule 1AAA](#LMS1586949) when tested by the methods specified in that schedule.
+
+(2) Fuel ethanol E85 must—
+
+- (a) meet the requirement in [regulation 8B(2)](#DLM7458524); or
+- (b) have properties that conform to the limits specified in [Schedule 1AB](#LMS1586962) when tested by the methods specified in that schedule.
+
+(3) This regulation is revoked at the close of 30 March 2027.
+
+2027-03-31
+
+[Engine Fuel Specifications Regulations 2011](#DLM4044700)
+
+Regulation 8C revoked at the close of 30 March 2027. See Regulation 8C(3)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8C: inserted, on 31 March 2026, by [regulation 8](../2026/57-engine-fuel-specifications-amendment-regulations-2026.md#LMS1584610) of the Engine Fuel Specifications Amendment Regulations 2026 (SL 2026/57).
+
+</details>
+
 <a id="DLM4044759"></a>
 
 #### 9 Requirements relating to diesel sold by retail sale
@@ -272,6 +389,31 @@ Diesel must—
 
 - (a) be fit for common purposes; and
 - (b) have properties that conform to the limits specified in [Schedule 2](#DLM4044790) when tested by the methods specified in that schedule.
+
+<a id="LMS1586748"></a>
+
+#### 9A Temporary alternative requirements relating to diesel sold by retail sale
+
+(1) Diesel must meet the requirements in [regulation 9](#DLM4044759) or the requirements in subclause (2).
+
+(2) Diesel must—
+
+- (a) be fit for common purpose; and
+- (b) have properties that conform to the limits specified in [Schedule 2A](#LMS1587362) when tested by the methods specified in that schedule.
+
+(3) This regulation is revoked at the close of 30 March 2027.
+
+2027-03-31
+
+[Engine Fuel Specifications Regulations 2011](#DLM4044700)
+
+Regulation 9A revoked at the close of 30 March 2027. See Regulation 9A(3)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9A: inserted, on 31 March 2026, by [regulation 9](../2026/57-engine-fuel-specifications-amendment-regulations-2026.md#LMS1584612) of the Engine Fuel Specifications Amendment Regulations 2026 (SL 2026/57).
+
+</details>
 
 <a id="DLM4044760"></a>
 
@@ -282,6 +424,29 @@ The biodiesel component of any blend of diesel and biodiesel must have propertie
 - (a) the maximum viscosity at 40ºC is 6.0 mm<sup>2</sup> per second; and
 - (b) the minimum cetane number is 47; and
 - (c) the minimum oxidation stability is 10.0 hours.
+
+<a id="LMS1586792"></a>
+
+#### 10A Temporary alternative requirements relating to biodiesel component of diesel/biodiesel blends sold by retail sale
+
+(1) The biodiesel component of any blend of diesel and biodiesel must—
+
+- (a) meet the requirements in [regulation 10](#DLM4044760); or
+- (b) have properties that conform to the limits specified in [Schedule 3A](#LMS1587370) when tested by the methods specified in that schedule.
+
+(2) This regulation is revoked at the close of 30 March 2027.
+
+2027-03-31
+
+[Engine Fuel Specifications Regulations 2011](#DLM4044700)
+
+Regulation 10A revoked at the close of 30 March 2027. See Regulation 10A(2)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10A: inserted, on 31 March 2026, by [regulation 10](../2026/57-engine-fuel-specifications-amendment-regulations-2026.md#LMS1584614) of the Engine Fuel Specifications Amendment Regulations 2026 (SL 2026/57).
+
+</details>
 
 <a id="DLM4044761"></a>
 
@@ -304,6 +469,31 @@ Marine fuel oil must—
 
 </details>
 
+<a id="LMS1586809"></a>
+
+#### 11B Temporary alternative requirements relating to marine fuel oil sold by retail sale
+
+(1) Marine fuel oil must meet the requirements in [regulation 11A](#LMS742559) or the requirements in subclause (2).
+
+(2) Marine fuel oil must—
+
+- (a) be fit for common purposes; and
+- (b) have properties that conform to the limits specified in [Schedule 2A](#LMS1587362) when tested by the methods specified in that schedule.
+
+(3) This regulation is revoked at the close of 30 March 2027.
+
+2027-03-31
+
+[Engine Fuel Specifications Regulations 2011](#DLM4044700)
+
+Regulation 11B revoked at the close of 30 March 2027. See Regulation 11B(3)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11B: inserted, on 31 March 2026, by [regulation 11](../2026/57-engine-fuel-specifications-amendment-regulations-2026.md#LMS1584616) of the Engine Fuel Specifications Amendment Regulations 2026 (SL 2026/57).
+
+</details>
+
 <a id="DLM4044762"></a>
 
 ## Part 3 Non-retail sales
@@ -323,6 +513,29 @@ Petrol must have properties in respect of vapour pressure, sulphur, lead, benzen
 <details><summary>Amendment history</summary>
 
 - Regulation 13: amended, on 2 October 2017, by [regulation 6](../2017/259-engine-fuel-specifications-amendment-regulations-2017.md#DLM7404165) of the Engine Fuel Specifications Amendment Regulations 2017 (LI 2017/259).
+
+</details>
+
+<a id="LMS1586814"></a>
+
+#### 13A Temporary alternative requirements relating to petrol sold by non-retail sale
+
+(1) Petrol must—
+
+- (a) meet the requirements in [regulation 13](#DLM4044764); or
+- (b) have properties in respect of vapour pressure, sulphur, lead, benzene, total aromatic compounds, total oxygen, olefins, manganese, and phosphorus that conform to the limits specified in table 1 in [Schedule 1AAA](#LMS1586949) when tested by the methods specified in that schedule.
+
+(2) This regulation is revoked at the close of 30 March 2027.
+
+2027-03-31
+
+[Engine Fuel Specifications Regulations 2011](#DLM4044700)
+
+Regulation 13A revoked at the close of 30 March 2027. See Regulation 13A(2)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 13A: inserted, on 31 March 2026, by [regulation 12](../2026/57-engine-fuel-specifications-amendment-regulations-2026.md#LMS1584618) of the Engine Fuel Specifications Amendment Regulations 2026 (SL 2026/57).
 
 </details>
 
@@ -350,6 +563,40 @@ Petrol must have properties in respect of vapour pressure, sulphur, lead, benzen
 
 </details>
 
+<a id="LMS1586826"></a>
+
+#### 14AA Temporary alternative requirements relating to petrol/ethanol blends sold by non-retail sale
+
+(1) The petrol component of any blend of petrol and ethanol must—
+
+- (a) meet the requirement in [regulation 14(2)](#DLM4044765); or
+- (b) have properties in respect of vapour pressure, sulphur, lead, benzene, total aromatic compounds, total oxygen, olefins, manganese, and phosphorus that conform to the limits specified in table 1 in [Schedule 1AAA](#LMS1586949) when tested by the methods specified in that schedule.
+
+(2) The ethanol component of any blend of petrol and ethanol must—
+
+- (a) meet the requirements in [regulation 14(3)](#DLM4044765); or
+- (b) meet the requirements in [regulation 14(3)](#DLM4044765) as if—
+  - (i) each reference in [regulation 14(3)](#DLM4044765) to [Schedule 1](#DLM4044783) were a reference to table 1 in [Schedule 1AAA](#LMS1586949); and
+  - (ii) each reference in [regulation 14(3)](#DLM4044765) to [Schedule 4](#DLM4044803) were a reference to table 2 in [Schedule 1AAA](#LMS1586949).
+
+(3) [Regulation 14(1)](#DLM4044765) does not apply if subclause (1)(b) applies.
+
+(4) Nothing in this regulation imposes requirements in relation to fuel ethanol E85 that, in the absence of this regulation, would not apply due to [regulation 14(4)](#DLM4044765).
+
+(5) This regulation is revoked at the close of 30 March 2027.
+
+2027-03-31
+
+[Engine Fuel Specifications Regulations 2011](#DLM4044700)
+
+Regulation 14AA revoked at the close of 30 March 2027. See Regulation 14AA(5)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14AA: inserted, on 31 March 2026, by [regulation 13](../2026/57-engine-fuel-specifications-amendment-regulations-2026.md#LMS1584618) of the Engine Fuel Specifications Amendment Regulations 2026 (SL 2026/57).
+
+</details>
+
 <a id="DLM7458541"></a>
 
 #### 14A Requirements relating to petrol/methanol blends sold by non-retail sale
@@ -361,6 +608,31 @@ Petrol must have properties in respect of vapour pressure, sulphur, lead, benzen
 <details><summary>Amendment history</summary>
 
 - Regulation 14A: inserted, on 2 October 2017, by [regulation 7](../2017/259-engine-fuel-specifications-amendment-regulations-2017.md#DLM7404166) of the Engine Fuel Specifications Amendment Regulations 2017 (LI 2017/259).
+
+</details>
+
+<a id="LMS1586832"></a>
+
+#### 14AB Temporary alternative requirements relating to petrol/methanol blends sold by non-retail sale
+
+(1) The petrol component of any blend of petrol and methanol must—
+
+- (a) meet the requirement in [regulation 14A(1)](#DLM7458541); or
+- (b) have properties in respect of vapour pressure, sulphur, lead, benzene, total aromatic compounds, total oxygen, olefins, manganese, and phosphorus that conform to the limits specified in table 1 in [Schedule 1AAA](#LMS1586949) when tested by the methods specified in that schedule.
+
+(2) [Regulation 14A(2)](#DLM7458541) does not apply if subclause (1)(b) applies.
+
+(3) This regulation is revoked at the close of 30 March 2027.
+
+2027-03-31
+
+[Engine Fuel Specifications Regulations 2011](#DLM4044700)
+
+Regulation 14AB revoked at the close of 30 March 2027. See Regulation 14AB(3)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14AB: inserted, on 31 March 2026, by [regulation 14](../2026/57-engine-fuel-specifications-amendment-regulations-2026.md#LMS1584622) of the Engine Fuel Specifications Amendment Regulations 2026 (SL 2026/57).
 
 </details>
 
@@ -378,6 +650,34 @@ Petrol must have properties in respect of vapour pressure, sulphur, lead, benzen
 
 </details>
 
+<a id="LMS1586834"></a>
+
+#### 14C Temporary alternative requirements relating to fuel ethanol E85 sold by non-retail sale
+
+(1) The petrol component of fuel ethanol E85 must—
+
+- (a) meet the requirement in [regulation 14B(1)](#DLM7458542); or
+- (b) have properties in respect of sulphur, lead, benzene, total aromatic compounds, total oxygen, olefins, manganese, and phosphorus that conform to the limits specified in table 1 of [Schedule 1AAA](#LMS1586949) when tested by the methods specified in that schedule.
+
+(2) Fuel ethanol E85 must—
+
+- (a) meet the requirement in [regulation 14B(2)](#DLM7458542); or
+- (b) have properties that conform to the limits specified in [Schedule 1AB](#LMS1586962) when tested by the methods specified in that schedule.
+
+(3) This regulation is revoked at the close of 30 March 2027.
+
+2027-03-31
+
+[Engine Fuel Specifications Regulations 2011](#DLM4044700)
+
+Regulation 14C revoked at the close of 30 March 2027. See Regulation 14C(3)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14C: inserted, on 31 March 2026, by [regulation 15](../2026/57-engine-fuel-specifications-amendment-regulations-2026.md#LMS1584624) of the Engine Fuel Specifications Amendment Regulations 2026 (SL 2026/57).
+
+</details>
+
 <a id="DLM4044766"></a>
 
 #### 15 Requirements relating to diesel sold by non-retail sale
@@ -392,11 +692,59 @@ Petrol must have properties in respect of vapour pressure, sulphur, lead, benzen
   - (i) that the sulphur content of the diesel is higher than ordinarily required by these regulations; and
   - (ii) of the potential vehicle and engine compatibility risks associated with using the diesel.
 
+<a id="LMS1586836"></a>
+
+#### 15A Temporary alternative requirements relating to diesel sold by non-retail sale
+
+(1) Diesel must—
+
+- (a) meet the requirement in [regulation 15(1)](#DLM4044766); or
+- (b) have properties in respect of sulphur and polycyclic aromatic hydrocarbon compounds that conform to the limits specified in [Schedule 2A](#LMS1587362) when tested by the methods specified in that schedule.
+
+(2) [Regulation 15(2)](#DLM4044766) applies in relation to diesel for the purpose of subclause (1)(b) as if the reference in regulation 15(2) to [Schedule 2](#DLM4044790) were a reference to [Schedule 2A](#LMS1587362).
+
+(3) This regulation is revoked at the close of 30 March 2027.
+
+2027-03-31
+
+[Engine Fuel Specifications Regulations 2011](#DLM4044700)
+
+Regulation 15A revoked at the close of 30 March 2027. See Regulation 15A(3)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15A: inserted, on 31 March 2026, by [regulation 16](../2026/57-engine-fuel-specifications-amendment-regulations-2026.md#LMS1584626) of the Engine Fuel Specifications Amendment Regulations 2026 (SL 2026/57).
+
+</details>
+
 <a id="DLM4044767"></a>
 
 #### 16 Requirements relating to biodiesel sold by non-retail sale
 
 Biodiesel must have properties that conform to the limits specified in [Schedule 3](#DLM4044797) when tested by the methods specified in that schedule.
+
+<a id="LMS1586847"></a>
+
+#### 16A Temporary alternative requirements relating to biodiesel sold by non-retail sale
+
+(1) Biodiesel must—
+
+- (a) meet the requirement in [regulation 16](#DLM4044767); or
+- (b) have properties that conform to the limits specified in [Schedule 3A](#LMS1587370) when tested by the methods specified in that schedule.
+
+(2) This regulation is revoked at the close of 30 March 2027.
+
+2027-03-31
+
+[Engine Fuel Specifications Regulations 2011](#DLM4044700)
+
+Regulation 16A revoked at the close of 30 March 2027. See Regulation 16A(2)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 16A: inserted, on 31 March 2026, by [regulation 17](../2026/57-engine-fuel-specifications-amendment-regulations-2026.md#LMS1584628) of the Engine Fuel Specifications Amendment Regulations 2026 (SL 2026/57).
+
+</details>
 
 <a id="DLM4044768"></a>
 
@@ -414,6 +762,45 @@ Biodiesel must have properties that conform to the limits specified in [Schedule
 - (a) have properties in respect of cetane number, total contamination, colour, sulphur, lubricity, viscosity, and flash point that conform to the limits specified in [Schedule 2](#DLM4044790) when tested by the methods specified in that schedule; and
 - (b) have an acid value maximum of 0.1 + X%/250 mg KOH/g when measured by ASTM D664 (where **X** is the percentage by volume of biodiesel in the blend); and
 - (c) have a water content maximum of 200 + 3X% mg/kg when measured by IP 438 (where **X** is the percentage by volume of biodiesel in the blend).
+
+<a id="LMS1586854"></a>
+
+#### 17AA Temporary alternative requirements relating to diesel/biodiesel blends sold by non-retail sale
+
+(1) The diesel component of any blend of diesel and biodiesel must—
+
+- (a) meet the requirement in [regulation 17(1)](#DLM4044768); or
+- (b) have properties in respect of sulphur and polycyclic aromatic hydrocarbon compounds that conform to the limits specified in [Schedule 2A](#LMS1587362) when tested by the methods specified in that schedule.
+
+(2) [Regulation 15(2)](#DLM4044766) applies in relation to diesel that complies with subclause (1)(b) as if the reference in [regulation 15(2)](#DLM4044766) to [Schedule 2](#DLM4044790) were a reference to [Schedule 2A](#LMS1587362).
+
+(3) The biodiesel component of any blend of diesel and biodiesel must—
+
+- (a) meet the requirement in [regulation 17(2)](#DLM4044768); or
+- (b) meet the requirement in [regulation 17(2)](#DLM4044768)—
+  - (i) as if the reference in [regulation 17(2)](#DLM4044768) to [Schedule 3](#DLM4044797) were a reference to [Schedule 3A](#LMS1587370); and
+  - (ii) as if the exceptions referred to in [regulation 17(2)](#DLM4044768) did not apply.
+
+(4) Any blend of diesel and biodiesel must—
+
+- (a) meet the requirements in [regulation 17(3)](#DLM4044768); or
+- (b) meet the requirements in [regulation 17(3)](#DLM4044768)—
+  - (i) as if the reference in [regulation 17(3)(a)](#DLM4044768) to [Schedule 2](#DLM4044790) were a reference to [Schedule 2A](#LMS1587362); and
+  - (ii) as if the requirements referred to in [regulation 17(3)(b) and (c)](#DLM4044768) did not apply.
+
+(5) This regulation is revoked at the close of 30 March 2027.
+
+2027-03-31
+
+[Engine Fuel Specifications Regulations 2011](#DLM4044700)
+
+Regulation 17AA revoked at the close of 30 March 2027. See Regulation 17AA(5)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17AA: inserted, on 31 March 2026, by [regulation 18](../2026/57-engine-fuel-specifications-amendment-regulations-2026.md#LMS1584630) of the Engine Fuel Specifications Amendment Regulations 2026 (SL 2026/57).
+
+</details>
 
 <a id="LMS742590"></a>
 
@@ -659,6 +1046,29 @@ A person authorised by the Secretary to take samples or to conduct testing of en
 
 </details>
 
+<a id="LMS1586859"></a>
+
+#### 21A Temporary alternative requirements in relation to regulations 18, 19, and 20D
+
+(1) In [regulations 18](#DLM4044772), [19](#DLM4044773), and [20D](#LMS742613),—
+
+- (a) each reference to [Schedule 1](#DLM4044783) must be read as a reference to Schedule 1 or [Schedule 1AAA](#LMS1586949) (as the case requires); and
+- (b) each reference to [Schedule 2](#DLM4044790) must be read as a reference to Schedule 2 or [Schedule 2A](#LMS1587362) (as the case requires).
+
+(2) This regulation is revoked at the close of 30 March 2027.
+
+2027-03-31
+
+[Engine Fuel Specifications Regulations 2011](#DLM4044700)
+
+Regulation 21A revoked at the close of 30 March 2027. See Regulation 21A(2)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 21A: inserted, on 31 March 2026, by [regulation 19](../2026/57-engine-fuel-specifications-amendment-regulations-2026.md#LMS1584632) of the Engine Fuel Specifications Amendment Regulations 2026 (SL 2026/57).
+
+</details>
+
 <a id="DLM4044781"></a>
 
 #### 22 Offences
@@ -688,6 +1098,47 @@ The [Engine Fuel Specifications Regulations 2008](https://github.com/joshmcarthu
 2011-12-01
 
 [Engine Fuel Specifications Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/138-engine-fuel-specifications-regulations-2008.md)
+
+<a id="LMS1586900"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[r 5A](#LMS1585497)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 31 March 2026, by [regulation 20](../2026/57-engine-fuel-specifications-amendment-regulations-2026.md#LMS1584633) of the Engine Fuel Specifications Amendment Regulations 2026 (SL 2026/57).
+
+</details>
+
+<a id="LMS1586899"></a>
+
+## Part 1 Provision relating to Engine Fuel Specifications Amendment Regulations 2026
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 1: inserted, on 31 March 2026, by [regulation 20](../2026/57-engine-fuel-specifications-amendment-regulations-2026.md#LMS1584633) of the Engine Fuel Specifications Amendment Regulations 2026 (SL 2026/57).
+
+</details>
+
+<a id="LMS1586898"></a>
+
+#### 1 Engine fuel ordered before temporary requirements revoked may continue to be supplied
+
+(1) This clause applies in relation to engine fuel that—
+
+- (a) meets the temporary alternative requirements for the type of fuel and the intended method of supply (whether retail or non-retail sale, as the case requires) set out in any of the regulations inserted by the [Engine Fuel Specifications Amendment Regulations 2026](../2026/57-engine-fuel-specifications-amendment-regulations-2026.md#LMS1584595) (the **temporary requirements**); and
+- (b) was ordered before the date on which the temporary requirements were revoked.
+
+(2) The engine fuel may be supplied, or made available for supply, by way of retail or non-retail sale (as the case requires) after the date on which the temporary requirements were revoked, as if the temporary requirements had not been revoked.
+
+(3) However, subclause (2) applies only if the fuel is delivered to a bulk storage facility in New Zealand within 6 months after the date of the order.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 1: inserted, on 31 March 2026, by [regulation 20](../2026/57-engine-fuel-specifications-amendment-regulations-2026.md#LMS1584633) of the Engine Fuel Specifications Amendment Regulations 2026 (SL 2026/57).
+
+</details>
 
 <a id="DLM4044783"></a>
 
@@ -733,6 +1184,75 @@ The [Engine Fuel Specifications Regulations 2008](https://github.com/joshmcarthu
 | Methyl tertiary butyl ether (% volume) | 1 maximum | ASTM D4815 |
 | Methanol (% volume) | 3 maximum | ASTM D4815 |
 
+<a id="LMS1586949"></a>
+
+## Schedule 1AAA Temporary alternative requirements relating to petrol sold by retail sale
+
+[rr 7A](#LMS1585531), [8AA](#LMS1586720), [8AB](#LMS1586721), [8C](#LMS1586739), [13A](#LMS1586814), [14AA](#LMS1586826), [14AB](#LMS1586832), [14C](#LMS1586834), [21A](#LMS1586859)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AAA: inserted, on 31 March 2026, by [regulation 21](../2026/57-engine-fuel-specifications-amendment-regulations-2026.md#LMS1584634) of the Engine Fuel Specifications Amendment Regulations 2026 (SL 2026/57).
+
+</details>
+
+<a id="LMS1586941"></a>
+
+##### *Table 1: fuel standard for petrol*
+
+| **Property** | **Limits** | **Test method** |
+| --- | --- | --- |
+| Aromatics | Petrol with RON grade between 95.0 and 97.9: 35% v/v maximum | ASTM D1319 |
+| All other grades: 45% v/v maximum |  |  |
+| All grades: 35% v/v maximum pool average |  |  |
+| Benzene | 1.0% v/v maximum | ASTM D5580 |
+| Copper corrosion—3 h at 50°C | Class 1 | ASTM D130 |
+| Diisopropyl ether (DIPE, CAS no. 108‑20‑3) | 1% v/v maximum | ASTM D4815 |
+| Distillation—final boiling point | 210°C maximum | ASTM D86 |
+| Ethanol | 10% v/v maximum | ASTM D4815 |
+| Ethyl tertiary butyl ether (ETBE, CAS no. 637‑92‑3) | 1% v/v maximum | ASTM D4815 |
+| Existent gum—washed | 5 mg/100 mL maximum | ASTM D381 |
+| Induction period—oxidation stability | 360 minutes minimum | ASTM D525 |
+| Lead | 5 mg/L maximum | ASTM D3237 |
+| Methyl tertiary butyl ether (MTBE, CAS no. 1634-04-4) | 1% v/v maximum | ASTM D4815 |
+| Motor octane number (MON) | 91 RON grade: 81.0 minimum | ASTM D2700 |
+| 95 RON grade: 85.0 minimum |  |  |
+| Olefins | 18% v/v maximum | ASTM D1319 |
+| Oxygen | Petrol without ethanol: 2.7% m/m maximum | ASTM D4815 |
+| Petrol with ethanol: 3.9% m/m maximum |  |  |
+| Phosphorus | 1.3 mg/L maximum | ASTM D3231 |
+| Research octane number (RON) | 91 RON grade: 91.0 minimum | ASTM D2699 |
+| 95 RON grade: 95.0 minimum |  |  |
+| Sulfur | 10 mg/kg maximum | ASTM D5453 |
+| Tertiary butyl alcohol (TBA, CAS no. 75‑65‑0) | 0.5% v/v maximum | ASTM D4815 |
+
+<a id="LMS1586943"></a>
+
+##### *Table 2: fuel standard for ethanol*
+
+| **Property** | **Limits** | **Test method** |
+| --- | --- | --- |
+| Acidity—as acetic acid | 0.006% m/m maximum | ASTM D7795 |
+| Appearance | Clear and bright and visibly free of suspended or precipitated contaminants | ASTM D4806 |
+| Copper | 0.1 mg/kg maximum | EN 15837 (as modified in CEN/TS 15293 — see note) |
+| Denaturant | 1–1.5% v/v denaturant | ASTM D5501 |
+| Ethanol | 95.6% v/v minimum | ASTM D5501 |
+| Inorganic chloride | 10 mg/kg maximum | ASTM D7328 |
+| Methanol | 0.5% v/v maximum | ASTM D5501 |
+| pHe | 6.5–9.0 | ASTM D6423 |
+| Solvent washed gum | 5.0 mg/100 mL maximum | ASTM D381 |
+| Sulfate | 4.0 mg/kg maximum | ASTM D7328 |
+| Sulfur | 10 mg/kg maximum | ASTM D5453 |
+| Water | 1.25% m/m maximum | ASTM E1064 |
+
+**Note**
+
+In this schedule,—
+
+**CAS**, in relation to a property referred to in the first column, refers to the Chemical Abstracts Service Registry number for that property
+
+**CEN/TS**, followed by a numeric code, means the test method developed under that code by the European Committee for Standardization.
+
 <a id="DLM7458561"></a>
 
 ## Schedule 1A Requirements for fuel ethanol E85
@@ -762,6 +1282,46 @@ The [Engine Fuel Specifications Regulations 2008](https://github.com/joshmcarthu
 | Vapour pressure (DVPE) (kPa) | 38 minimum | ASTM D5191 |
 |  | Maxima: Auckland and Northland: 62 summer, 70 autumn and spring, 80 winter; rest of North Island: 68 summer, 75 autumn and spring, 80 winter; South Island: 70 summer, 80 autumn and spring, 85 winter |  |
 | Water (% mass) | 1.26 maximum | ASTM E203 or EN 15489 |
+
+<a id="LMS1586962"></a>
+
+## Schedule 1AB Temporary alternative requirements relating to fuel ethanol E85 sold by retail sale
+
+[rr 8C](#LMS1586739), [14C](#LMS1586834)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AB: inserted, on 31 March 2026, by [regulation 22](../2026/57-engine-fuel-specifications-amendment-regulations-2026.md#LMS1584635) of the Engine Fuel Specifications Amendment Regulations 2026 (SL 2026/57).
+
+</details>
+
+| **Property** | **Limits** | **Test method** |
+| --- | --- | --- |
+| Acidity—as acetic acid | 0.006% m/m maximum | ASTM D7795 |
+| Benzene | 0.35% v/v maximum | ASTM D5580 |
+| Copper | 0.10 mg/kg maximum | EN 15837 (as modified in CEN/TS 15293 — see note 2) |
+| Distillation—final boiling point | 210°C maximum | ASTM D86 |
+| Ethanol | 70–85% v/v | ASTM D6839 |
+| Ethers—5 or more C atoms | 1.0% v/v maximum | ASTM D6839 |
+| Inorganic chloride | 10 mg/kg maximum | ASTM D7328 |
+| Lead | 5 mg/L maximum | ASTM D3237 |
+| Methanol | 0.5% v/v maximum | ASTM D5501 |
+| Motor octane number (MON) | 87 minimum | (See note 1) |
+| Oxidation stability | 360 minutes minimum | ASTM D525 |
+| pHe | 6.5–9.0 | ASTM D6423 |
+| Phosphorus | 1.3 mg/L maximum | ASTM D3231 |
+| Research octane number (RON) | 100 minimum | (See note 1) |
+| Solvent washed gum | 5.0 mg/100 mL maximum | ASTM D381 |
+| Sulfate | 4.0 mg/kg maximum | ASTM D7328 |
+| Sulfur | 10 mg/kg maximum | ASTM D5453 |
+| Vapour pressure (DVPE) at 37.8°C | 38–63 kPa | ASTM D5191 |
+| Water | 1.0% m/m maximum | ASTM E1064 |
+
+**Note**
+
+1 Testing methods for determining the MON and RON of E85 are not yet available. The minimum targets specified in the table are interim targets until a testing method is available. These minimum targets allow for engine calibration.
+
+2 In this schedule, **CEN/TS**, followed by a numeric code, means the test method developed under that code by the European Committee for Standardization.
 
 <a id="DLM4044790"></a>
 
@@ -803,6 +1363,41 @@ The [Engine Fuel Specifications Regulations 2008](https://github.com/joshmcarthu
 
 </details>
 
+<a id="LMS1587362"></a>
+
+## Schedule 2A Temporary alternative requirements relating to diesel sold by retail sale
+
+[rr 9A](#LMS1586748), [11B](#LMS1586809), [15A](#LMS1586836), [17AA](#LMS1586854), [21A](#LMS1586859)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2A: inserted, on 31 March 2026, by [regulation 23](../2026/57-engine-fuel-specifications-amendment-regulations-2026.md#LMS1584636) of the Engine Fuel Specifications Amendment Regulations 2026 (SL 2026/57).
+
+</details>
+
+| **Property** | **Limits** | **Test method** |
+| --- | --- | --- |
+| Ash | 0.01% m/m maximum | ASTM D482 |
+| Biodiesel | 5.0% v/v maximum | EN 14078 |
+| Carbon residue—10% distillation residue | 0.2% m/m maximum | ASTM D4530 |
+| Cetane index | For conventional diesel not containing biodiesel: 46 minimum | ASTM D4737 Procedure A |
+| Conductivity at ambient temperature | For conventional diesel and conventional diesel/paraffinic diesel blends held by a terminal or refinery for sale or distribution: 50 pS/m minimum at ambient temperature | ASTM D2624 |
+| Copper corrosion—3 h at 50°C | Class 1 | ASTM D130 |
+| Density at 15°C | (a) for conventional diesel: 820–850 kg/m3 | ASTM D6890 |
+| (b) for conventional diesel/paraffinic diesel blends: between 765 and less than 820 kg/m3 |  |  |
+| Distillation—T95 | 360°C maximum | ASTM D86 |
+| Flash point | 60.5°C minimum | ASTM D93 |
+| Filter blocking tendency | 2.0 maximum | IP 387 |
+| Kinematic viscosity | 2.0–4.5 mm2/s at 40°C | ASTM D445 |
+| Lubricity | (a) for conventional diesel: 460 µm maximum | IP 450 |
+| (b) for conventional diesel/paraffinic diesel blends containing 50% or more conventional diesel: 460 µm maximum |  |  |
+| (c) for conventional diesel/paraffinic diesel blends containing less than 50% conventional diesel: 400 µm maximum |  |  |
+| Oxidation stability | 2.5 mg/100 mL maximum | ASTM D2274 |
+| Polycyclic aromatic hydrocarbons | 11% m/m maximum | IP 391 |
+| Sulfur | 10 mg/kg maximum | ASTM D5453 |
+| Water and sediment | 0.05% v/v maximum | ASTM D2709 |
+| Water | For conventional diesel and conventional diesel/paraffinic diesel blends containing biodiesel: 200 mg/kg maximum | ASTM D6304 |
+
 <a id="DLM4044797"></a>
 
 ## Schedule 3 Requirements for biodiesel
@@ -842,6 +1437,45 @@ The [Engine Fuel Specifications Regulations 2008](https://github.com/joshmcarthu
 | Group I metals (Na+K) (mg/kg) | 5.0 maximum | EN 14538 or EN 14108 and EN 14109 |
 | Group II metals (Ca+Mg) (mg/kg) | 5.0 maximum | EN 14538 |
 | Phosphorus (mg/kg) | 4.0 maximum | EN 14107 and EN 16294 |
+
+<a id="LMS1587370"></a>
+
+## Schedule 3A Temporary alternative requirements relating to biodiesel component of diesel/biodiesel blends sold by retail sale
+
+[rr 10A](#LMS1586792), [16A](#LMS1586847), [17AA](#LMS1586854)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3A: inserted, on 31 March 2026, by [regulation 24](../2026/57-engine-fuel-specifications-amendment-regulations-2026.md#LMS1584637) of the Engine Fuel Specifications Amendment Regulations 2026 (SL 2026/57).
+
+</details>
+
+| **Property** | **Limits** | **Test method** |
+| --- | --- | --- |
+| Acid value | 0.50 mg KOH/g maximum | ASTM D664 |
+| Carbon residue—10% distillation residue | 0.30% m/m maximum | ASTM D4530 |
+| Cold soak filterability | 360 seconds maximum | ASTM D7501 |
+| Copper corrosion—3 h at 50°C | Class 1 maximum | ASTM D130 |
+| Density at 15°C | 860–900 kg/m3 | ASTM D1298 |
+| Derived cetane number | 51.0 minimum | ASTM D6890 |
+| Distillation—T90 | 360°C maximum | ASTM D1160 |
+| Ester content | 96.5% m/m minimum | EN 14103 |
+| Flash point | 120.0°C minimum | ASTM D93 |
+| Glycerides—monoglycerides | 0.7% m/m maximum | ASTM D6584 |
+| Glycerides—diglycerides | 0.2% m/m maximum | ASTM D6584 |
+| Glycerides—triglycerides | 0.2% m/m maximum | ASTM D6584 |
+| Glycerol—free | 0.020% m/m maximum | ASTM D6584 |
+| Glycerol—total | 0.250% m/m maximum | ASTM D6584 |
+| Kinematic viscosity at 40°C | 3.5–5.0 mm2/s | ASTM D445 |
+| Metals—Group I—Na, K | 5 mg/kg maximum | EN 14538 |
+| Metals—Group II—Ca, Mg | 5 mg/kg maximum | EN 14538 |
+| Methanol | 0.20% m/m maximum | EN 14110 |
+| Oxidation stability at 110°C | 8.0 hours minimum | EN 14112 |
+| Phosphorus | 4.0 mg/kg maximum | EN 14107 |
+| Sulfated ash | 0.020% m/m maximum | ASTM D874 |
+| Sulfur | 10 mg/kg maximum | ASTM D5453 |
+| Total contamination | 24 mg/kg maximum | EN 12662 |
+| Water | 500 mg/kg maximum | ASTM D6304 |
 
 <a id="DLM4044803"></a>
 
@@ -982,6 +1616,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Engine Fuel Specifications Amendment Regulations 2026](../2026/57-engine-fuel-specifications-amendment-regulations-2026.md#LMS1584595) (SL 2026/57)
 
 [Engine Fuel Specifications Amendment Regulations 2022](../2022/209-engine-fuel-specifications-amendment-regulations-2022.md#LMS558865) (SL 2022/209)
 
