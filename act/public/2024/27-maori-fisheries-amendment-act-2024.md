@@ -9,11 +9,19 @@ assent: "2024-07-26"
 
 # Māori Fisheries Amendment Act 2024
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/27-maori-fisheries-amendment-act-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2024/27-maori-fisheries-amendment-act-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2024/27-maori-fisheries-amendment-act-2024.md) · [Official version](https://www.legislation.govt.nz/act/public/2024/27/en/2024-07-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/27-maori-fisheries-amendment-act-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2024/27-maori-fisheries-amendment-act-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2024/27-maori-fisheries-amendment-act-2024.md) · [Official version](https://www.legislation.govt.nz/act/public/2024/27/en/2026-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 31 March 2026
 
 **Assent:** 26 July 2024
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Ministry for Primary Industries.
 
 <a id="LMS801219"></a>
 
@@ -2048,13 +2056,30 @@ unless OIC brings in to force at earlier date — see section 2(1)(a) and (b).
 >
 > #### 7 Shareholder continuity
 >
-> (1) This clause applies to ordinary shares that—
+> **Ordinary shares transferred from Te Ohu Kai Moana Trustee Limited**
+>
+> (1) Subclause (2) applies to ordinary shares that—
 >
 > - (a) were income shares held by Te Ohu Kai Moana Trustee Limited; and
 > - (b) become ordinary shares under clause 2; and
 > - (c) a transferee receives under a transfer under clause 3(3)(a) or (b).
 >
-> (2) For the purposes of the continuity provisions (as defined in section YA 1 of the Income Tax Act 2007), the transferee must be taken, on and after the date of the transfer, to have held the ordinary shares without interruption since Te Ohu Kai Moana Trustee Limited acquired the income shares.
+> (2) For the purposes of the continuity provisions defined in section YA 1 of the Income Tax Act 2007 (the **continuity provisions**), the transferee must be taken, on and after the date of the transfer, to have held the ordinary shares without interruption since the date Te Ohu Kai Moana Trustee Limited acquired the income shares.
+>
+> **Ordinary shares that were income shares**
+>
+> (3) Subclause (4) applies to ordinary shares that—
+>
+> - (a) were income shares held by a holder other than Te Ohu Kai Moana Trustee Limited; and
+> - (b) become ordinary shares under clause 2.
+>
+> (4) For the purposes of the continuity provisions, the holder must be taken, on and after the date the income shares become ordinary shares, to have held the ordinary shares without interruption since the date the holder acquired the income shares.
+>
+> **Cancelled voting shares**
+>
+> (5) Subclause (6) applies to the voting shares held by Te Ohu Kai Moana Trustee Limited that are cancelled under clause 2(1).
+>
+> (6) For the purposes of the continuity provisions, the holders of the ordinary shares referred to in subclause (3) must be taken, on and after the date of cancellation of the voting shares, to have held the voting shares without interruption from the date Te Ohu Kai Moana Trustee Limited acquired the shares until the date of cancellation, with each being allocated a proportion of the voting shares the same as the proportion they hold of the total number of ordinary shares.
 >
 > #### 8 Available subscribed capital
 >
@@ -2240,6 +2265,12 @@ unless OIC brings in to force at earlier date — see section 2(1)(a) and (b).
 >
 > (2) The revocation of those rules does not affect their earlier operation.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2: amended, on 31 March 2026, by [section 247(2)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1555578) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+
+</details>
+
 <a id="LMS801467"></a>
 
 ## Schedule 3 Consequential amendments
@@ -2286,20 +2317,22 @@ In [section 133](../2012/31-ngati-porou-claims-settlement-act-2012.md#DLM3549150
 
 > (2) Subsection (1) does not affect or limit the application to the constitutional document of Te Runanganui of section 17(1A) of the Māori Fisheries Act 2004 (as inserted by the Māori Fisheries Amendment Act 2024).
 
-**Legislative history**
+**Notes**
 
-2022-12-20 Introduction (Bill 222–1)
+### 1 General
 
-2023-03-08 First reading and referral to Māori Affairs Committee
+This is a consolidation of the Māori Fisheries Amendment Act 2024 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2023-07-07 Reported from Māori Affairs Committee (Bill 222–2)
+### 2 Legal status
 
-2024-04-30 Second reading
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-2024-05-22 Committee of the whole House (Bill 222–3)
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-2024-07-23 Third reading
+### 3 Editorial and format changes
 
-2024-07-26 Royal assent
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-This Act is administered by the Ministry for Primary Industries.
+### 4 Amendments incorporated in this consolidation
+
+Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8): [section 247(2)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1555578)
