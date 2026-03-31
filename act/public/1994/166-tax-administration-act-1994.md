@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2026-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2026-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 March 2026
+**Version as at:** 31 March 2026
 
 **Assent:** 20 December 1994
 
@@ -784,6 +784,8 @@ for the purposes of 1 or more return periods; and, where the context permits, an
 
 **public services** is defined in [section 18E(5)](#LMS181144) for the purposes of that section and [sections 16B](#DLM350193) and [18F](#LMS181148)
 
+**publish**, as a requirement for the Commissioner, has the meaning set out in [section 14H](#LMS1589531)
+
 **qualifying individual** is defined in [section 22D(2)](#LMS191588) for the purposes of [Part 3](#DLM350180), [subpart 3B](#LMS191574), [sections 22](#DLM350462), [38](#DLM351171), [89C](#DLM353145), and [120C](#DLM354996), in the definition of **date interest starts**, paragraph (a), and [schedule 8](#LMS198013)
 
 **ratio instalment date** has the same meaning as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
@@ -925,7 +927,7 @@ for the purposes of 1 or more return periods; and, where the context permits, an
   - (ix) financial support (as defined in [section 2(1)](../1991/142-child-support-act-1991.md#DLM253157) of the Child Support Act 1991):
   - (x) an end-of-year repayment obligation or an overseas-based repayment obligation (as those terms are defined in [section 4(1)](../2011/62-student-loan-scheme-act-2011.md#DLM3179936) of the Student Loan Scheme Act 2011):
   - (xi) *\[Repealed\]*
-  - (xii) is a tax prescribed in [section 173D](#DLM357939):
+  - (xii) a tax prescribed in [section 173D](#DLM357939):
   - (xiii) *\[Repealed\]*
   - (xiv) a fee described in [section 226C](#DLM3997080):
   - (xv) a registration fee referred to in [section 59B](#DLM351802):
@@ -989,12 +991,15 @@ for the purposes of 1 or more return periods; and, where the context permits, an
 - (a) to complete; and
 - (b) to provide to a person other than the Commissioner
 
-**tax law** means—
+**tax law**—
 
-- (a) a provision of an Inland Revenue Act other than the [Unclaimed Money Act 1971](../1971/28-unclaimed-money-act-1971.md#DLM398422), or an Act that such an Inland Revenue Act replaces:
-- (b) an Order in Council or a regulation made under another tax law:
-- (c) a non-disputable decision:
-- (d) in relation to an obligation to provide a tax return or a tax form, also includes a provision of the Accident Rehabilitation and Compensation Insurance Act 1992 or a regulation made under that Act or the Accident Insurance Act 1998 or a regulation made under that Act or the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) or a regulation made under that Act
+- (a) means—
+  - (i) a provision of an Inland Revenue Act other than the [Unclaimed Money Act 1971](../1971/28-unclaimed-money-act-1971.md#DLM398422), or an Act that such an Inland Revenue Act replaces:
+  - (ii) an Order in Council or a regulation made under another tax law:
+  - (iii) a non-disputable decision; and
+- (b) includes,—
+  - (i) in relation to an obligation to provide a tax return or a tax form, a provision of the [Accident Rehabilitation and Compensation Insurance Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/13-accident-rehabilitation-and-compensation-insurance-act-1992.md), the [Accident Insurance Act 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/114-accident-insurance-act-1998.md), or the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493), or a regulation made under any of those Acts:
+  - (ii) when the Commissioner is acting as agent for the Accident Compensation Corporation, a provision of the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) that treats a levy as if it were a tax
 
 **tax paid** is defined in [section 120C](#DLM354996) for the purposes of [Part 7](#DLM354985)
 
@@ -1448,6 +1453,7 @@ under the tax law
 - Section 3(1) **provisional tax payable**: inserted, on 26 July 1996 (applying on or after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(47)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **provisional taxpayer**: replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **public services**: inserted, on 18 March 2019, by [section 5(49)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 3(1) **publish**: inserted, on 31 March 2026, by [section 179(5)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1443290) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 3(1) **qualifying individual**: inserted, on 1 April 2019, by [section 5(50)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) **qualifying individual**: amended (with effect on 1 April 2019), on 28 March 2024, by [section 129(8)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844385) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 3(1) **qualifying person**: repealed, on 31 August 2017, by [section 299(13)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030487) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
@@ -1531,6 +1537,7 @@ under the tax law
 - Section 3(1) **tax** paragraph (a)(x): amended (with effect on 1 April 2012), on 30 March 2013, by [section 52(2)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683029) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 3(1) **tax** paragraph (a)(xi): repealed, on 1 April 2019, by [section 5(62)(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) **tax** paragraph (a)(xii): inserted, on 8 September 1999 (applying on or after 20 May 1999), by [section 58(1)](../1999/98-taxation-remedial-matters-act-1999.md#DLM39075) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
+- Section 3(1) **tax** paragraph (a)(xii): amended, on 31 March 2026, by [section 179(6)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1443290) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 3(1) **tax** paragraph (a)(xiii): repealed, on 1 April 2020, by [section 261(24)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175611) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 3(1) **tax** paragraph (a)(xiv): inserted, on 29 August 2011, by [section 142(10)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388880) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 3(1) **tax** paragraph (a)(xv): inserted (with effect on 21 February 2017), on 30 March 2021, by [section 144(4)(d)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352703) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
@@ -1571,11 +1578,7 @@ under the tax law
 - Section 3(1) **tax deduction**: repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **tax file number**: inserted, on 1 October 2015, by [section 4(3)](../2015/83-tax-administration-amendment-act-2015.md#DLM6581608) of the Tax Administration Amendment Act 2015 (2015 No 83).
 - Section 3(1) **tax form**: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(61)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 3(1) **tax law**: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(61)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 3(1) **tax law** paragraph (a): replaced, on 30 March 2021, by [section 144(5)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352703) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
-- Section 3(1) **tax law** paragraph (d): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 3(1) **tax law** paragraph (d): amended, on 1 April 2002, by [section 338](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104118) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
-- Section 3(1) **tax law** paragraph (d): amended, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
+- Section 3(1) **tax law**: replaced, on 31 March 2026, by [section 179(7)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1443290) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 3(1) **tax or duty**: repealed, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(60)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **tax paid**: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(61)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **tax payable**: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(61)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
@@ -2357,11 +2360,12 @@ For the purposes of this subpart, **obvious error** means an error of a type tha
 
 (2) If a person who receives an entitlement under the scheme from the Commissioner does not qualify for the entitlement under the eligibility requirements of the scheme, the person must immediately repay to the Commissioner the total amount of the entitlement.
 
-(3) The Commissioner must publish, on an internet site administered by the Commissioner, the eligibility requirements referred to in subsection (2).
+(3) The Commissioner must publish the eligibility requirements referred to in subsection (2).
 
 <details><summary>Amendment history</summary>
 
 - Section 7AAAA: inserted (with effect on 1 January 2025), on 29 March 2025, by [section 152](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1030109) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section 7AAAA(3): amended, on 31 March 2026, by [section 216](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1461096) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 
 </details>
 
@@ -2373,11 +2377,12 @@ For the purposes of this subpart, **obvious error** means an error of a type tha
 
 (2) If a person who receives a grant under the scheme from the Commissioner does not qualify for the grant under the eligibility requirements of the scheme, the person must immediately repay to the Commissioner the total amount of the grant.
 
-(3) The Commissioner must publish, on an internet site administered by the Commissioner, the eligibility requirements referred to in subsection (2).
+(3) The Commissioner must publish the eligibility requirements referred to in subsection (2).
 
 <details><summary>Amendment history</summary>
 
 - Section 7AAA: inserted, on 25 May 2022, by [section 5](../2022/25-taxation-cost-of-living-payments-act-2022.md#LMS695014) of the Taxation (Cost of Living Payments) Act 2022 (2022 No 25).
+- Section 7AAA(3): amended, on 31 March 2026, by [section 216](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1461096) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 
 </details>
 
@@ -2461,7 +2466,7 @@ For the purposes of this subpart, **obvious error** means an error of a type tha
 - (b) must determine—
   - (i) the eligibility requirements that a person must meet to qualify for a grant:
   - (ii) the terms and conditions that apply to a grant:
-- (c) must publish, on an internet site administered by the Commissioner, the eligibility requirements referred to in paragraph (b)(i).
+- (c) must publish the eligibility requirements referred to in paragraph (b)(i).
 
 (4) If a person applies for a grant on behalf of another person, both the person and the person in whose name the application is made must provide information as required by the Commissioner.
 
@@ -2484,6 +2489,7 @@ For the purposes of this subpart, **obvious error** means an error of a type tha
 <details><summary>Amendment history</summary>
 
 - Section 7AAB: replaced, on 25 November 2021, by [section 5(1)](../2021/52-taxation-covid-19-support-payments-and-working-for-families-tax-credits-act-2021.md#LMS602688) of the Taxation (COVID-19 Support Payments and Working for Families Tax Credits) Act 2021 (2021 No 52).
+- Section 7AAB(3)(c): amended, on 31 March 2026, by [section 216](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1461096) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 7AAB(7): amended, on 30 March 2022, by [section 182](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS643671) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 
 </details>
@@ -2720,12 +2726,15 @@ For the purposes of this subpart, **obvious error** means an error of a type tha
 
 (4) Despite subsection (1) and the references to this Act, the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300), and the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034), [sections 14C to 14G](#DLM350165) apply when any other Act requires the Commissioner to give notice to a person, or a person to give notice to the Commissioner.
 
+(5) [Section 14H](#LMS1589531) sets out the requirements to be satisfied for the Commissioner to publish information.
+
 <details><summary>Amendment history</summary>
 
 - Section 14: replaced, on 2 June 2016, by [section 79](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516118) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 14(2): amended, on 30 March 2022, by [section 183](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544211) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 14(3): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
 - Section 14(4): amended (with effect on 2 June 2016), on 30 March 2017, by [section 300](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030606) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 14(5): inserted, on 31 March 2026, by [section 180](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1463070) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 
 </details>
 
@@ -2897,6 +2906,28 @@ For the purposes of this subpart, **obvious error** means an error of a type tha
 - Section 14G: inserted, on 2 June 2016, by [section 79](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516118) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 14G(1)(d): repealed, on 30 March 2022, by [section 185](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544213) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 14G(2): inserted, on 1 April 2019, by [section 262](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12368) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
+
+### Publishing
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 31 March 2026, by [section 181](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1463072) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+
+</details>
+
+<a id="LMS1589531"></a>
+
+#### 14H Publishing
+
+(1) This section applies for the purposes of this Act, the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300), and the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034), unless the context requires otherwise.
+
+(2) A requirement in these Acts for the Commissioner to publish means the Commissioner must make the information accessible and available to the public, including by providing the information on an internet site maintained by or on behalf of the Inland Revenue Department.
+
+<details><summary>Amendment history</summary>
+
+- Section 14H: inserted, on 31 March 2026, by [section 181](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1463072) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 
 </details>
 
@@ -3285,7 +3316,7 @@ The purposes of this subpart are—
 
 **Taking extracts, making copies, removing for inspection**
 
-(1) In relation to a document accessed under [section 17](#DLM350197), or produced under 1 or more of [sections 17B](#LMS181063), [17GB](#LMS437229), [17H(6)](#LMS181097), and [17I](#LMS181100), the Commissioner may—
+(1) In relation to a document accessed under [section 17](#DLM350197), or produced under 1 or more of [sections 17B](#LMS181063), [17H(6)](#LMS181097), and [17I](#LMS181100), the Commissioner may—
 
 - (a) take an extract from the document:
 - (b) make a copy of the document:
@@ -3321,6 +3352,7 @@ The purposes of this subpart are—
 <details><summary>Amendment history</summary>
 
 - Section 17C: inserted, on 18 March 2019, by [section 10](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55315) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 17C(1): amended, on 31 March 2026, by [section 182](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1461635) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 17C(1): amended, on 30 March 2021, by [section 147(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352705) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 17C(1): amended (with effect on 7 December 2020), on 30 March 2021, by [section 147(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352705) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 17C(5): amended, on 30 March 2021, by [section 147(3)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352705) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
@@ -3371,7 +3403,7 @@ The purposes of this subpart are—
 
 **Non-residents**
 
-(1) For the purposes of sections [17B(1)](#LMS181063), [17GB(1)](#LMS437229), [143(2)](#DLM356684), and [143A(2)](#DLM356691), information or a document that is in the knowledge, possession, or control of a non-resident is treated as being in the knowledge, possession, or control of a New Zealand resident if the New Zealand resident controls, directly or indirectly, the non-resident. For this purpose,—
+(1) For the purposes of sections [17B(1)](#LMS181063), [143(2)](#DLM356684), and [143A(2)](#DLM356691), information or a document that is in the knowledge, possession, or control of a non-resident is treated as being in the knowledge, possession, or control of a New Zealand resident if the New Zealand resident controls, directly or indirectly, the non-resident. For this purpose,—
 
 - (a) a New Zealand resident is treated as holding anything held by a person who—
   - (i) is resident in New Zealand and is associated with the New Zealand resident:
@@ -3380,12 +3412,14 @@ The purposes of this subpart are—
 
 **Large multinational groups**
 
-(2) For the purposes of sections [17B(1)](#LMS181063), [17GB(1)](#LMS437229), and [139AB](#LMS57676), information or a document is treated as being in the knowledge, possession, or control of a member of a large multinational group in an income year, disregarding any law of a foreign country relating to the secrecy of information, if the information or document is relevant to the taxation of the large multinational group and is in the knowledge, possession, or control of the member or another member of the large multinational group.
+(2) For the purposes of sections [17B(1)](#LMS181063) and [139AB](#LMS57676), information or a document is treated as being in the knowledge, possession, or control of a member of a large multinational group in an income year, disregarding any law of a foreign country relating to the secrecy of information, if the information or document is relevant to the taxation of the large multinational group and is in the knowledge, possession, or control of the member or another member of the large multinational group.
 
 <details><summary>Amendment history</summary>
 
 - Section 17E: inserted, on 18 March 2019, by [section 10](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55315) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 17E(1): amended, on 31 March 2026, by [section 183(1)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1461636) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 17E(1): amended (with effect on 7 December 2020), on 30 March 2021, by [section 148(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468345) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 17E(2): amended, on 31 March 2026, by [section 183(2)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1461636) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 17E(2): amended (with effect on 7 December 2020), on 30 March 2021, by [section 148(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468345) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 17E(2): amended (with effect on 18 March 2019), on 26 June 2019, by [section 91](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS175675) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 
@@ -3497,17 +3531,13 @@ The purposes of this subpart are—
 
 #### 17GB Commissioner may require information or production of documents for tax policy development
 
-(1) A person must, when notified by the Commissioner that the person is required to provide information under this section, provide any information that the Commissioner considers relevant for a purpose relating to the development of policy for the improvement or reform of the tax system.
-
-(2) The Commissioner must not use, as evidence in proceedings against a person, information provided by the person in response to a notice under subsection (1).
-
-(3) Subsection (2) does not apply to any information subsequently obtained by the Commissioner under another section of this Act.
-
 <details><summary>Amendment history</summary>
 
-- Section 17GB: inserted, on 7 December 2020, by [section 33](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430791) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
+- Section 17GB: repealed, on 31 March 2026, by [section 184](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1456512) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS181097"></a>
 
@@ -3515,7 +3545,7 @@ The purposes of this subpart are—
 
 **Applying to Court for orders**
 
-(1) When a person does not fully comply with a notice under [section 17B](#LMS181063) or [17GB](#LMS437229), or does not provide a tax return required under the Inland Revenue Acts, the Commissioner may apply to the District Court for an order requiring the person to provide the information or the tax return, as applicable.
+(1) When a person does not fully comply with a notice under [section 17B](#LMS181063), or does not provide a tax return required under the Inland Revenue Acts, the Commissioner may apply to the District Court for an order requiring the person to provide the information or the tax return, as applicable.
 
 **Application as alternative remedy**
 
@@ -3572,6 +3602,7 @@ The purposes of this subpart are—
 <details><summary>Amendment history</summary>
 
 - Section 17H: inserted, on 18 March 2019, by [section 10](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55315) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 17H(1): amended, on 31 March 2026, by [section 185](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1461638) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 17H(1): amended (with effect on 7 December 2020), on 30 March 2021, by [section 149](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468422) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 </details>
@@ -4181,7 +4212,7 @@ In any case where the Commissioner has reason to believe that the funds of any g
 
 #### 20 Privilege for confidential communications between legal practitioners and their clients
 
-(1) Despite anything in the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500), but subject to subsections (2) and (3), any information or document shall, for the purposes of [sections 16 to 17E](#DLM350182), [17GB to 17I](#LMS437229), [143(1)(b)](#DLM356684), [143A(1)(b)](#DLM356691), [143B(1)(b)](#DLM356698), and [143F](#DLM356907), be privileged from disclosure, if—
+(1) Despite anything in the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500), but subject to subsections (2) and (3), any information or document shall, for the purposes of [sections 16 to 17E](#DLM350182), [17H](#LMS181097), [17I](#LMS181100), [143(1)(b)](#DLM356684), [143A(1)(b)](#DLM356691), [143B(1)(b)](#DLM356698), and [143F](#DLM356907), be privileged from disclosure, if—
 
 - (a) it is a confidential communication passing between—
   - (i) a legal practitioner in the practitioner's professional capacity and another legal practitioner in such capacity; or
@@ -4196,7 +4227,7 @@ In any case where the Commissioner has reason to believe that the funds of any g
 
 (3) Where the information or document consists wholly or partly of, or relates wholly or partly to investment receipts (being receipts arising or accruing on or after 1 April 1975 from any money lodged at any time with a legal practitioner for investment) of any person or persons (whether the legal practitioner, the practitioner's client or clients, or any other person or persons), it shall not be privileged from disclosure if it is contained in, or comprises the whole or part of, any book, account, statement, or other record prepared or kept by the legal practitioner in connection with a trust account of the legal practitioner within the meaning of [section 6](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006.
 
-(4) Except as provided in subsection (1), no information or document shall for the purposes of [sections 16 to 17E](#DLM350182), [17GB to 17I](#LMS437229), [143(1)(b)](#DLM356684), [143A(1)(b)](#DLM356691), [143B(1)(b)](#DLM356698), and [143F](#DLM356907) be privileged from disclosure on the ground that it is a communication passing between one legal practitioner and another legal practitioner or between a legal practitioner and the practitioner's client.
+(4) Except as provided in subsection (1), no information or document shall for the purposes of [sections 16 to 17E](#DLM350182), [17H](#LMS181097), [17I](#LMS181100), [143(1)(b)](#DLM356684), [143A(1)(b)](#DLM356691), [143B(1)(b)](#DLM356698), and [143F](#DLM356907) be privileged from disclosure on the ground that it is a communication passing between one legal practitioner and another legal practitioner or between a legal practitioner and the practitioner's client.
 
 (5) Where any person refuses to disclose any information or document on the ground that it is privileged under this section, the Commissioner or that person may apply to a District Court Judge for an order determining whether or not the claim of privilege is valid; and, for the purposes of determining any such application, the District Court Judge may require the information or document to be produced to the District Court Judge. An application under this subsection may be made in the course of an inquiry under [section 17J](#LMS181103) to the District Court Judge who is holding the inquiry.
 
@@ -4209,7 +4240,7 @@ In any case where the Commissioner has reason to believe that the funds of any g
 <details><summary>Amendment history</summary>
 
 - Section 20 heading: replaced (with effect on 1 April 1995), on 12 December 1995, by section 3 of the Tax Administration Amendment Act (No 3) 1995 (1995 No 77).
-- Section 20(1): amended (with effect on 7 December 2020), on 30 March 2021, by [section 150(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468423) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 20(1): amended, on 31 March 2026, by [section 187(1)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1461639) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 20(1): amended, on 18 March 2019, by [section 113](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55456) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 20(1): amended, on 1 September 2013, by [section 302(10)](../2012/24-search-and-surveillance-act-2012.md#DLM2137078) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 20(1): amended, on 29 August 2011, by [section 149(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389001) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -4219,7 +4250,7 @@ In any case where the Commissioner has reason to believe that the funds of any g
 - Section 20(2): amended, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 - Section 20(3): amended, on 29 August 2011, by [section 149(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389001) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 20(3): amended, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
-- Section 20(4): amended (with effect on 7 December 2020), on 30 March 2021, by [section 150(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468423) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 20(4): amended, on 31 March 2026, by [section 187(2)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1461639) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 20(4): amended, on 18 March 2019, by [section 113](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55456) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 20(4): amended, on 29 August 2011, by [section 149(4)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389001) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 20(4): amended, on 26 July 1996, by [section 8](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392960) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
@@ -4234,7 +4265,7 @@ In any case where the Commissioner has reason to believe that the funds of any g
 
 #### 20B No requirement to disclose tax advice document
 
-(1) Despite anything in the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500), a person (called in this section and [sections 20C to 20G](#DLM350424) an **information holder**) who is required under 1 or more of [sections 16](#DLM350182) to [17E](#LMS181081) and [17GB to 17I](#LMS437229) or under a discovery obligation to disclose information in relation to the information holder or another person is not required to disclose a document that is a tax advice document for the person to whom the information relates.
+(1) Despite anything in the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500), a person (called in this section and [sections 20C to 20G](#DLM350424) an **information holder**) who is required under 1 or more of [sections 16](#DLM350182) to [17E](#LMS181081), [17H](#LMS181097), and [17I](#LMS181100) or under a discovery obligation to disclose information in relation to the information holder or another person is not required to disclose a document that is a tax advice document for the person to whom the information relates.
 
 (2) A document is eligible to be a tax advice document for a person if the document—
 
@@ -4264,7 +4295,7 @@ In any case where the Commissioner has reason to believe that the funds of any g
 <details><summary>Amendment history</summary>
 
 - Section 20B: inserted, on 21 June 2005 (applying to a requirement to disclose information for which notice of requirement is given after 21 June 2005), by [section 122(1)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356032) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
-- Section 20B(1): amended (with effect on 7 December 2020), on 30 March 2021, by [section 151](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468424) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 20B(1): amended, on 31 March 2026, by [section 188](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1461646) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 20B(1): amended, on 18 March 2019, by [section 113](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55456) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 20B(1): amended, on 1 September 2013, by [section 302(11)](../2012/24-search-and-surveillance-act-2012.md#DLM2137078) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 20B(1): amended, on 29 August 2011, by [section 150(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389002) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -4351,7 +4382,7 @@ In any case where the Commissioner has reason to believe that the funds of any g
 - (a) if the requirement to disclose information is under [section 17](#DLM350197) or under [section 17](#DLM350197) and [17C](#LMS181067)—
   - (i) on the day on which the Commissioner or an officer of the department exercises the right of inspection or removal that leads to the claim:
   - (ii) by a later date to which the Commissioner agrees:
-- (b) if the requirement to disclose information is under [section 17B](#LMS181063) or [17GB](#LMS437229), by the date that is the later of the following:
+- (b) if the requirement to disclose information is under [section 17B](#LMS181063), by the date that is the later of the following:
   - (i) the date that is given by the Commissioner in the request for disclosure of the information:
   - (ii) the date that is 28 days after the date of the request by the Commissioner for disclosure of the information:
 - (c) if the requirement to disclose information is under [section 17H](#LMS181097), [17J](#LMS181103), or [17K](#LMS181106), by the date on which the court requires the production of information:
@@ -4378,7 +4409,7 @@ In any case where the Commissioner has reason to believe that the funds of any g
 - Section 20D(4): amended, on 29 August 2011, by [section 152(5)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389004) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 20D(4)(a): amended (with effect on 7 December 2020), on 30 March 2021, by [section 152(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468425) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 20D(4)(a): amended, on 18 March 2019, by [section 113](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55456) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
-- Section 20D(4)(b): amended (with effect on 7 December 2020), on 30 March 2021, by [section 152(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468425) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 20D(4)(b): amended, on 31 March 2026, by [section 189](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1461647) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 20D(4)(b): amended, on 18 March 2019, by [section 113](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55456) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 20D(4)(c): amended, on 18 March 2019, by [section 113](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55456) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 20D(4)(d): amended, on 18 March 2019, by [section 113](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55456) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
@@ -4416,7 +4447,7 @@ An information holder who is required to disclose information in relation to a p
 (2) A disclosure under subsection (1) of a description of tax contextual information from a document must be made—
 
 - (a) if the requirement to disclose information is under [section 17](#DLM350197) or under [section 17](#DLM350197) and [17C](#LMS181067), by the date that is determined by the Commissioner:
-- (b) if the requirement to disclose information is under [section 17B](#LMS181063) or [17GB](#LMS437229) and the requirement is accompanied or followed by a requirement for disclosure of a description of tax contextual information, by the date that is the later of—
+- (b) if the requirement to disclose information is under [section 17B](#LMS181063) and the requirement is accompanied or followed by a requirement for disclosure of a description of tax contextual information, by the date that is the later of—
   - (i) the date that is given by the Commissioner in the requirement for disclosure of the description:
   - (ii) the date that is 28 days after the date of the requirement by the Commissioner for disclosure of the description:
 - (c) if the requirement to disclose information is under [section 17H](#LMS181097), [17J](#LMS181103), or [17K](#LMS181106), by the date on which the court requires the production of information:
@@ -4457,7 +4488,7 @@ An information holder who is required to disclose information in relation to a p
 - Section 20F(2): amended, on 29 August 2011, by [section 154(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389006) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 20F(2)(a): amended (with effect on 7 December 2020), on 30 March 2021, by [section 153(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468426) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 20F(2)(a): amended, on 18 March 2019, by [section 113](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55456) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
-- Section 20F(2)(b): amended (with effect on 7 December 2020), on 30 March 2021, by [section 153(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468426) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 20F(2)(b): amended, on 31 March 2026, by [section 190](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1461648) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 20F(2)(b): amended, on 18 March 2019, by [section 113](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55456) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 20F(2)(c): amended, on 18 March 2019, by [section 113](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55456) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 20F(2)(d): amended, on 18 March 2019, by [section 113](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55456) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
@@ -4714,7 +4745,7 @@ and shall retain all such records for a period of at least 7 years after the end
 - (a) impose reasonable conditions on the authorisation:
 - (b) reasonably vary the conditions on the authorisation:
 - (c) withdraw the authorisation, upon request by the person or after giving reasonable notice of the withdrawal:
-- (d) give public notice of an action under subsection (8)(b) or this subsection, in a publication chosen by the Commissioner.
+- (d) publish notice of an action under subsection (8)(b) or this subsection.
 
 1976 No 65 s 428; 1994 No 76 s 73
 
@@ -4828,6 +4859,7 @@ and shall retain all such records for a period of at least 7 years after the end
 - Section 22(8): amended, on 2 June 2016, by [section 87](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516133) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 22(8)(a)(i): amended, on 26 June 2019, by [section 92(2)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137014) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 22(9): inserted, on 2 November 2012, by [section 171(4)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985977) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 22(9)(d): amended, on 31 March 2026, by [section 216](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1461096) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 
 </details>
 
@@ -5016,7 +5048,7 @@ and shall retain all such records for a period of at least 7 years after the end
 (3) For the provisions related to—
 
 - (a) returns of income, *see* [sections 33](#DLM351027) and [37](#DLM351161):
-- (b) returns related to family assistance credits, *see* [section 41](#DLM351186):
+- (b) returns related to the family scheme, *see* [section 41](#DLM351186):
 - (c) donations tax credits, *see* [section 41A](#DLM351302):
 - (d) disputes, *see* [Part 4A](#DLM353135):
 - (e) assessments, *see* [sections 92](#DLM354189), [106](#DLM354673), and [113](#DLM354948):
@@ -5030,6 +5062,7 @@ and shall retain all such records for a period of at least 7 years after the end
 
 - Section 22C: inserted, on 1 April 2019, by [section 16(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55339) (and see [section 16(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55339) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 22C(1): amended, on 1 April 2020, by [section 196](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS321747) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 22C(3)(b): amended, on 31 March 2026, by [section 191](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1446865) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 22C(3)(d): amended, on 30 March 2025, by [section 153](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1014266) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 
 </details>
@@ -8441,7 +8474,7 @@ The Commissioner may prescribe 1 or more electronic formats in which details tha
 
 (1B) For the purposes of this section, an annual return of income for an individual to whom [Part 3](#DLM350180), [subpart 3B](#LMS191574) applies, means a final account described in [section 22D(6)](#LMS191588) containing the income information of the individual for the tax year.
 
-(2) The Commissioner shall give public notice of the days by which the returns are required to be furnished by publishing the notice in such manner as the Commissioner thinks fit; but the omission to give any such notice shall not affect the liability of any person to furnish any return within the time prescribed by this section in that behalf.
+(2) The Commissioner must publish the dates by which returns are required to be furnished. A failure to publish the dates does not affect a person’s obligation to furnish a return within the time prescribed by this section.
 
 (3) Subject to subsection (5), where any taxpayer satisfies the Commissioner that the taxpayer is unable to furnish the required return by the due date required under this section, the Commissioner, upon application by or on behalf of the taxpayer on or before that date, or within such further period as the Commissioner may allow in any case or class of cases, may extend the time for furnishing the required return to such date as the Commissioner thinks proper in the circumstances.
 
@@ -8479,6 +8512,7 @@ The Commissioner may prescribe 1 or more electronic formats in which details tha
 - Section 37(1)(a): repealed, on 7 October 1998 (applying to 1999–2000 and subsequent income years), by [section 14(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431943) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 37(1)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 37(1B): inserted, on 1 April 2019, by [section 36(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55359) (and see [section 36(3)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55359) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 37(2): replaced, on 31 March 2026, by [section 216](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1461096) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 37(3): amended, on 23 September 1997, by [section 70](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412689) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 37(3B): inserted, on 1 April 2019, by [section 36(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55359) (and see [section 36(3)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55359) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 37(4): replaced, on 27 March 1998 (applying to 1997–98 and subsequent income years), by [section 43(1)](../1998/7-taxation-remedial-provisions-act-1998.md#DLM424937) of the Taxation (Remedial Provisions) Act 1998 (1998 No 7).
@@ -8697,9 +8731,9 @@ unadjusted business net × year days ÷ income year days.
 
 (2) The total amount refunded, including a refund made on an application under subsection (7), must be no more than the annual amount of the tax credits.
 
-(3) The sum of the charitable or other public benefit gifts under [sections LD 1 to LD 3](../2007/97-income-tax-act-2007.md#DLM1518016) of that Act made by a person must be no more than their taxable income in the tax year in which the gift is made.
+(3) *\[Repealed\]*
 
-(4) If subsection (3) applies, the Commissioner must reduce the total amount of charitable or other public benefit gifts so that the total is no more than the person’s taxable income in the tax year in which the gift is made.
+(4) *\[Repealed\]*
 
 (5) An application under subsection (1) must be made in the manner required by the Commissioner, and be accompanied by any information the Commissioner requires, including—
 
@@ -8723,7 +8757,7 @@ unadjusted business net × year days ÷ income year days.
 - (a) the person leaving New Zealand, permanently or for a significant length of time:
 - (b) a trustee of a deceased person’s estate wishing to wind up the estate.
 
-(9) Despite subsection (1), the Commissioner must not refund the amount of a tax credit unless the requirements of subsections (2) and (3) are met.
+(9) Despite subsection (1), the Commissioner must not refund the amount of a tax credit unless the requirements of [section LD 1](../2007/97-income-tax-act-2007.md#DLM1518016) of that Act are met.
 
 (10) When the Commissioner has considered an application, the Commissioner must notify the person of the amount of the tax credit under [sections LD 1 to LD 3](../2007/97-income-tax-act-2007.md#DLM1518016) of that Act and of the amount of refund allowed.
 
@@ -8738,7 +8772,7 @@ unadjusted business net × year days ÷ income year days.
 
 (13B) Despite subsection (6B), the time bar in [section 108](#DLM354691) does not apply to a refund to which subsection (13)(b) applies.
 
-(14) The Commissioner must publish, from time to time, in a publication chosen by the Commissioner, a list of the names of entities that—
+(14) The Commissioner must publish, from time to time, a list of the names of entities that—
 
 - (a) have provided the information required under subsection (16):
 - (b) the Commissioner considers appropriate to include on the list (for example, an entity registered under the [Charities Act 2005](../2005/39-charities-act-2005.md#DLM344367)).
@@ -8753,22 +8787,20 @@ unadjusted business net × year days ÷ income year days.
 - Section 41A heading: amended, on 29 May 2012 (applying for the 2012–13 and later tax years), by [section 12(1)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482537) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 - Section 41A: replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 41A(1): replaced, on 1 April 2019, by [section 39(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55362) (and see [section 39(7)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55362) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
-- Section 41A(3): replaced (with effect on 1 April 2009), on 6 October 2009, by [section 623(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401624) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 41A(3): amended, on 29 May 2012 (applying for the 2012–13 and later tax years), by [section 12(3)(a)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482537) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
-- Section 41A(3): amended, on 29 May 2012 (applying for the 2012–13 and later tax years), by [section 12(3)(b)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482537) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
-- Section 41A(4): amended, on 29 May 2012 (applying for the 2012–13 and later tax years), by [section 12(4)(a)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482537) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
-- Section 41A(4): amended, on 29 May 2012 (applying for the 2012–13 and later tax years), by [section 12(4)(b)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482537) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
-- Section 41A(4): amended, on 29 May 2012 (applying for the 2012–13 and later tax years), by [section 12(4)(c)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482537) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
+- Section 41A(3): repealed, on 31 March 2026, by [section 193(1)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1464546) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section 41A(4): repealed, on 31 March 2026, by [section 193(1)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1464546) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 41A(5): amended, on 1 April 2019, by [section 39(3)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55362) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 41A(5)(a): repealed, on 29 May 2012 (applying for the 2012–13 and later tax years), by [section 12(5)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482537) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 - Section 41A(5)(b): replaced (with effect on 1 April 2009), on 6 October 2009, by [section 623(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401624) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 41A(6): replaced, on 1 April 2014 (applying to applications made in the 2014–15 and later tax years), by [section 112(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256416) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 41A(6B): inserted, on 1 April 2019, by [section 39(4)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55362) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 41A(9): amended, on 31 March 2026, by [section 193(2)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1464546) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 41A(10): replaced (with effect on 1 April 2009), on 6 October 2009, by [section 623(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401624) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 41A(10): amended, on 29 May 2012 (applying for the 2012–13 and later tax years), by [section 12(6)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482537) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
-- Section 41A(13): replaced (with effect on 26 August 2025), on 30 March 2026, by [section 193(3)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1464546) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
-- Section 41A(13B): inserted (with effect on 26 August 2025), on 30 March 2026, by [section 193(3)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1464546) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section 41A(13): replaced (with effect on 26 August 2025), on 30 March 2026, by [section 193(3)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1464546) (and see [section 193(4)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1464546) for application) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section 41A(13B): inserted (with effect on 26 August 2025), on 30 March 2026, by [section 193(3)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1464546) (and see [section 193(4)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1464546) for application) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 41A(14): replaced, on 1 April 2020, by [section 39(6)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55362) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 41A(14): amended, on 31 March 2026, by [section 216](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1461096) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 41A(15): replaced, on 1 April 2020, by [section 39(6)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55362) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 41A(16): inserted, on 1 April 2020, by [section 39(6)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55362) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
@@ -10694,13 +10726,14 @@ A company or person apportioning its interest expenditure under [section FE 6B](
 
 #### 68CE Research and development tax credits: publication of details
 
-(1) The Commissioner must publish, in a publication chosen by the Commissioner, the names of people who have received a research and development tax credit under [subpart LY](../2007/97-income-tax-act-2007.md#LMS199262) of the Income Tax Act 2007 and where the amount of their research and development tax credit falls for a tax year, using appropriate dollar bands.
+(1) The Commissioner must publish the names of people who have received a research and development tax credit under [subpart LY](../2007/97-income-tax-act-2007.md#LMS199262) of the Income Tax Act 2007 and where the amount of their research and development tax credit falls for a tax year, using appropriate dollar bands.
 
 (2) The names and bands must not be published before 2 years elapse after the end of the tax year to which the relevant tax credit relates.
 
 <details><summary>Amendment history</summary>
 
 - Section 68CE: inserted, on 1 April 2019, by [section 30](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110348) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+- Section 68CE(1): amended, on 31 March 2026, by [section 216](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1461096) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 
 </details>
 
@@ -11002,7 +11035,7 @@ Where an amalgamation occurs, the amalgamated company shall, within 63 working d
 
 - (a) documents evidencing the amalgamation are delivered to the Registrar of Companies for registration under [Part 13](../1993/105-companies-act-1993.md#DLM321142) or [Part 15](../1993/105-companies-act-1993.md#DLM321178) of the Companies Act 1993; or
 - (ab) in the case of an amalgamation of building societies, the notice of the transfer of all engagements is registered under [section 34(3)](../1965/22-building-societies-act-1965.md#DLM371649) of the Building Societies Act 1965 or the [Taxation (Tax Administration and Remedial Matters) Act 2011](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388802) receives the Royal assent (whichever is later); or
-- (b) in the case of any amalgamation under section 24A of the Co-operative Dairy Companies Act 1949, the extraordinary resolution referred to in subsection (3)(g) of that section is passed; or
+- (b) *\[Repealed\]*
 - (c) in the case of any amalgamation occurring under foreign law, the equivalent procedure occurs under foreign law,—
 
 give notice to the Commissioner, in such form as the Commissioner may approve, detailing—
@@ -11019,6 +11052,7 @@ give notice to the Commissioner, in such form as the Commissioner may approve, d
 - Section 75: amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 75(a): amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 75(ab): inserted (with effect on 30 September 2010), on 29 August 2011, by [section 160(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3945139) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 75(b): repealed, on 31 March 2026, by [section 197](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1446850) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 75(e): amended (with effect on 30 September 2010), on 29 August 2011, by [section 160(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3945139) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
 </details>
@@ -13603,7 +13637,7 @@ A person who enters into a financial arrangement before a determination or notic
 
 (6B) A person who enters into a financial arrangement before the date of notification or publication of a determination, or notice, that is authorised by subsection (6) is not required to apply the determination to the financial arrangement, or treat the notice as affecting the financial arrangement, until the first tax year that commences after that date of notification or publication.
 
-(7) All determinations made by the Commissioner under subsection (1) and notices issued by the Commissioner under subsection (6)(b) shall be published within 30 days of the making of the determination or notice, in a publication chosen by the Commissioner and in such form as may be specified by regulations made under this Act.
+(7) All determinations made by the Commissioner under subsection (1) and notices issued by the Commissioner under subsection (6)(b) shall be published within 30 days of the making of the determination or notice in such form as may be specified by regulations made under this Act.
 
 (8) For the purposes of this section, a determination or notice shall be deemed to be made when it is signed by the Commissioner.
 
@@ -13625,6 +13659,7 @@ A person who enters into a financial arrangement before a determination or notic
 - Section 90A(6): replaced, on 21 December 2004, by [section 108(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326290) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 90A(6B): inserted, on 21 December 2004, by [section 108(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326290) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 90A(6B): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 90A(7): amended, on 31 March 2026, by [section 216](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1461096) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 90A(7): amended, on 7 September 2010, by [section 141(a)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546394) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 90A(7): amended, on 7 September 2010, by [section 141(b)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546394) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 90A(7): amended, on 21 December 2004, by [section 108(2)(a)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326290) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
@@ -13632,6 +13667,34 @@ A person who enters into a financial arrangement before a determination or notic
 - Section 90A(8)(2)(b): amended, on 21 December 2004, by [section 108(2)(a)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326290) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 90A(9): replaced, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 207(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116794) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 90A(10): inserted, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 207(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116794) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+
+</details>
+
+<a id="LMS1589698"></a>
+
+#### 90B Determination on interest for employment-related loans
+
+(1) The Commissioner may, from time to time, determine the rate of interest applying to employment-related loans.
+
+(2) When a determination is made under subsection (1), the rate of interest is to be set at the Reserve Bank of New Zealand floating first mortgage new customer housing interest rate.
+
+(3) When a determination is made under subsection (1), it applies to quarters starting from a date at least 1 month after the date the determination is made. A determination that reduces the rate of interest from the rate that applies at the time may apply for a quarter if made at least 1 month before that quarter ends.
+
+(4) A determination under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228) | LA19 [s 74(1)(aa)](../2019/58-legislation-act-2019.md#LMS260122) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 90B: inserted, on 31 March 2026, by [section 200](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1454481) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 
 </details>
 
@@ -13726,7 +13789,7 @@ that question shall be determined, for the purposes of ascertaining the income o
 
 (5) If the Commissioner is satisfied that a determination that is made under this section should be varied or rescinded, or restricted or extended in scope, the Commissioner may make a fresh determination that varies, rescinds, restricts or extends that determination.
 
-(6) A determination that is made by the Commissioner under this section must be published within 30 days of the making of the determination, in a publication chosen by the Commissioner.
+(6) A determination that is made by the Commissioner under this section must be published within 30 days of the making of the determination.
 
 (7) A determination that is made by the Commissioner under this section may apply for tax years that are specified in the determination.
 
@@ -13741,6 +13804,7 @@ that question shall be determined, for the purposes of ascertaining the income o
 - Section 91AA(3): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 91AA(3): amended (with effect on 25 November 2003), on 21 December 2004 (applying for 2003–04 and subsequent income years), by [section 109(3)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326291) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 91AA(4): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 91AA(6): amended, on 31 March 2026, by [section 216](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1461096) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 91AA(6): amended, on 7 September 2010, by [section 142(a)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546395) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 91AA(6): amended, on 7 September 2010, by [section 142(b)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546395) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 91AA(7): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
@@ -13767,17 +13831,14 @@ that question shall be determined, for the purposes of ascertaining the income o
 
 (5) A person affected by a determination made under this section may dispute or challenge the determination under [Parts 4A](#DLM353135) and [8A](#DLM355922).
 
-(6) Within 30 days of issuing a determination under this section, the Commissioner must publish a notice in a publication chosen by the Commissioner that—
-
-- (a) gives notice that the determination has been issued; and
-- (b) states where copies of the determination can be obtained.
+(6) Within 30 days of issuing a determination under this section, the Commissioner must publish the determination.
 
 <details><summary>Amendment history</summary>
 
 - Section 91AAB: inserted, on 21 December 2004 (applying for 2003–04 and subsequent income years), by [section 110(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326292) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 91AAB(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 91AAB(1)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 91AAB(6): amended, on 7 September 2010, by [section 143](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546396) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 91AAB(6): replaced, on 31 March 2026, by [section 216](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1461096) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 
 </details>
 
@@ -13795,11 +13856,12 @@ that question shall be determined, for the purposes of ascertaining the income o
 
 (5) A person affected by a determination made under this section may dispute or challenge the determination under [Parts 4A](#DLM353135) and [8A](#DLM355922).
 
-(6) Within 30 days of having made a determination under this section, the Commissioner must publish a notice in a publication chosen by the Commissioner setting out the New Zealand dollar equivalent that is the subject of the determination, any necessary amendment caused by exchange rate fluctuations, and the periods for which the threshold is to apply.
+(6) Within 30 days of having made a determination under this section, the Commissioner must publish the determination.
 
 <details><summary>Amendment history</summary>
 
 - Section 91AABB: inserted, on 1 January 2024, by [section 189](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS812384) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 91AABB(6): amended, on 31 March 2026, by [section 216](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1461096) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 
 </details>
 
@@ -14017,7 +14079,7 @@ This subsection is overridden by subsection (4).
 
 (6) A determination setting a provisional rate ceases to apply to the item and the person, or any other person, at the time at which an economic rate set under [section 91AAF](#DLM353642) for that kind of item comes into force, unless the determination specifically provides that it does not cease to apply.
 
-(7) The Commissioner may revoke a provisional determination if it no longer applies to an item or if the item is no longer in use or available for use. The revocation takes effect on the day after the date of publication of the *Gazette* in which notification under [section 91AAM(4)](#DLM353666) is made.
+(7) The Commissioner may revoke a provisional determination if it no longer applies to an item or if the item is no longer in use or available for use. The revocation takes effect on the day after the date the Commissioner publishes the notice of revocation under [section 91AAM(4)](#DLM353666).
 
 1994 No 164 s EG 10(1)–(3), (5)
 
@@ -14039,6 +14101,7 @@ This subsection is overridden by subsection (4).
 - Section 91AAG(4)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 91AAG(5B): inserted, on 1 October 2005 (applying for 2005–06 and subsequent income years), by [section 138(3)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356070) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 91AAG(7): inserted (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by [section 647(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401650) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 91AAG(7): amended, on 31 March 2026, by [section 216](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1461096) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 
 </details>
 
@@ -14100,13 +14163,14 @@ This subsection is overridden by subsection (4).
 (4) A revocation takes effect—
 
 - (a) if notice of the revocation is given to the person under [section 91AAM(5)](#DLM353666), on the day after the date of the notice; or
-- (b) if the notice is published in the *Gazette*, on the day after the date of the publication.
+- (b) if the notice is published by the Commissioner, on the day after it is published.
 
 1994 No 164 s EG 10(6), (7)
 
 <details><summary>Amendment history</summary>
 
 - Section 91AAI: inserted, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 91AAI(4)(b): replaced, on 31 March 2026, by [section 216](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1461096) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 
 </details>
 
@@ -14189,10 +14253,7 @@ This subsection is overridden by subsection (4).
   - (i) a copy of the determination; or
   - (ii) the reasons for declining to issue the determination.
 
-(4) Within 30 days of issuing a determination under [section 91AAG(4)](#DLM353648) or revoking a determination under section 91AAG(7) that is expressed to apply to a class of persons, the Commissioner must publish a notice in a publication chosen by the Commissioner that—
-
-- (a) gives notice that the determination has been issued; and
-- (b) states where copies of it can be obtained.
+(4) Within 30 days of issuing a determination under [section 91AAG(4)](#DLM353648) or revoking a determination under section 91AAG(7) that is expressed to apply to a class of persons, the Commissioner must publish the determination or notice of revocation.
 
 (5) Within 30 days of revoking a determination under [section 91AAI(2)](#DLM353658), the Commissioner must give to the person who applied for the determination notice of—
 
@@ -14208,8 +14269,7 @@ This subsection is overridden by subsection (4).
 - Section 91AAM: inserted, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 91AAM(2): amended, on 1 October 2005 (applying for 2005–06 and subsequent income years), by [section 139(1)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356071) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 91AAM(2B): inserted, on 1 October 2005 (applying for 2005–06 and subsequent income years), by [section 139(2)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356071) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
-- Section 91AAM(4): amended, on 7 September 2010, by [section 147](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546399) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section 91AAM(4): amended (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by [section 650(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401653) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 91AAM(4): replaced, on 31 March 2026, by [section 216](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1461096) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 
 </details>
 
@@ -14253,10 +14313,7 @@ This subsection is overridden by subsection (4).
 
 (8) Within 30 days of issuing a determination under subsection (1), the Commissioner must give notice of the determination to the person or group who applied for the determination.
 
-(9) Within 30 days of issuing a determination under subsection (1) that is expressed to apply to a class of persons, the Commissioner must publish a notice in a publication chosen by the Commissioner that—
-
-- (a) gives notice that the determination has been issued; and
-- (b) states where copies of the determination can be obtained.
+(9) Within 30 days of issuing a determination under subsection (1) that is expressed to apply to a class of persons, the Commissioner must publish the determination.
 
 <details><summary>Amendment history</summary>
 
@@ -14268,15 +14325,16 @@ This subsection is overridden by subsection (4).
 - Section 91AAN(2)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 91AAN(3)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 91AAN(8): amended, on 2 June 2016, by [section 139(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516188) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
-- Section 91AAN(9): amended, on 7 September 2010, by [section 148](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546400) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 91AAN(9): replaced, on 31 March 2026, by [section 216](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1461096) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 
 </details>
 
-### Determinations relating to calculation of FIF income using fair dividend rate method
+### Determinations relating to calculation of FIF income
 
 <details><summary>Amendment history</summary>
 
 - Heading: inserted, on 1 April 2007, by [section 193](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401614) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Heading: amended, on 31 March 2026, by [section 201](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1454515) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 
 </details>
 
@@ -14309,10 +14367,7 @@ This subsection is overridden by subsection (4).
 
 (4) A determination may provide for the extension, limitation, variation, cancellation, or revocation of an earlier determination.
 
-(5) The Commissioner must:
-
-- (a) notify the making of a determination within 30 days of the date of the determination, in a publication chosen by the Commissioner; and
-- (b) publish the determination in a publication of the department as soon as possible.
+(5) The Commissioner must publish the determination within 30 days of making the determination.
 
 <details><summary>Amendment history</summary>
 
@@ -14325,9 +14380,35 @@ This subsection is overridden by subsection (4).
 - Section 91AAO(3B): inserted (with effect on 1 April 2007), on 19 December 2007, by [section 228(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172200) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 91AAO(3C): replaced, on 1 April 2010 (applying for 2010–11 and later income years), by [section 651(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401654) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 91AAO(3D): replaced, on 1 April 2010 (applying for 2010–11 and later income years), by [section 651(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401654) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 91AAO(5): replaced (with effect on 1 April 2007), on 19 December 2007, by [section 228(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172200) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 91AAO(5)(a): amended, on 7 September 2010, by [section 149(2)(a)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546401) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section 91AAO(5)(a): amended, on 7 September 2010, by [section 149(2)(b)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546401) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 91AAO(5): replaced, on 31 March 2026, by [section 216](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1461096) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+
+</details>
+
+<a id="LMS1589703"></a>
+
+#### 91AAP Determination on deemed rate of return
+
+(1) For the purposes of [section EX 55](../2007/97-income-tax-act-2007.md#DLM1515639) of the Income Tax Act 2007 and for an income year, the Commissioner must determine the deemed rate of return used to calculate FIF income or loss under the deemed rate of return method.
+
+(2) The rate is to be set at the 5-year government stock rate for the income year plus 400 basis points.
+
+(3) For the purposes of subsection (2), the 5-year government stock rate is calculated as the average of the rates on 30 June, 30 September, 31 December, and 31 March in the income year. If a rate is not available on one of those dates, the rate on the first day a rate is available after that date is to be used in the calculation for that date.
+
+(4) A determination under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228) | LA19 [s 74(1)(aa)](../2019/58-legislation-act-2019.md#LMS260122) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 91AAP: inserted, on 31 March 2026, by [section 202](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1454513) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 
 </details>
 
@@ -14392,7 +14473,7 @@ This subsection is overridden by subsection (4).
 
 (7) A determination may provide for the extension, limitation, variation, cancellation, or revocation of an earlier determination.
 
-(8) A determination must be published in a publication chosen by the Commissioner within 30 days of the making of the determination.
+(8) A determination must be published by the Commissioner within 30 days of the making of the determination.
 
 <details><summary>Amendment history</summary>
 
@@ -14405,6 +14486,7 @@ This subsection is overridden by subsection (4).
 - Section 91AAQ(3)(b)(i): amended (with effect on 7 March 2012), on 2 November 2012, by [section 194(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691379) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 91AAQ(4)(b): replaced (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by [section 147(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324223) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section 91AAQ(5B): inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by [section 147(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324223) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section 91AAQ(8): amended, on 31 March 2026, by [section 216](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1461096) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 91AAQ(8): amended, on 7 September 2010, by [section 150](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955220) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
@@ -14474,7 +14556,7 @@ This subsection is overridden by subsection (4).
 
 (3) The determination may provide for the extension, limitation, variation, cancellation, or repeal of an earlier determination.
 
-(4) As soon as possible after issuing or changing a determination under this section, the Commissioner must publish the new or changed determination in a publication chosen by the Commissioner.
+(4) As soon as possible after issuing or changing a determination under this section, the Commissioner must publish the new or changed determination.
 
 <details><summary>Amendment history</summary>
 
@@ -14482,6 +14564,7 @@ This subsection is overridden by subsection (4).
 - Section 91AAS(1): amended (with effect on 1 September 2023), on 28 March 2024, by [section 144(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS926788) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 91AAS(2): amended (with effect on 1 September 2023), on 28 March 2024, by [section 144(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS926788) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 91AAS(3): amended (with effect on 1 September 2023), on 28 March 2024, by [section 144(3)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS926788) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section 91AAS(4): amended, on 31 March 2026, by [section 216](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1461096) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 
 </details>
 
@@ -14509,14 +14592,12 @@ This subsection is overridden by subsection (4).
 
 (6) The determination may provide for the extension, limitation, variation, cancellation, or revocation of an earlier determination. The Commissioner must give at least 30 days notice of the implementation date of any change to the determination.
 
-(7) Within 30 days of issuing or changing a determination under this section, the Commissioner must publish a notice in a publication chosen by the Commissioner that—
-
-- (a) gives notice that the determination has been issued or changed, as applicable; and
-- (b) states where copies of the determination can be obtained.
+(7) Within 30 days of issuing or changing a determination under this section, the Commissioner must publish the new or changed determination.
 
 <details><summary>Amendment history</summary>
 
 - Section 91AAT: inserted, on 1 April 2015, by [section 158](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736243) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 91AAT(7): replaced, on 31 March 2026, by [section 216](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1461096) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 
 </details>
 
@@ -14645,7 +14726,7 @@ This subsection is overridden by subsection (4).
 
 (3) A determination may set out the tax year or years for which it is to apply, or a date from which it is to apply (the **implementation date**).
 
-(4) A determination (a **later determination**) may provide for the extension, limitation, variation, cancellation, or revocation of an earlier determination. The Commissioner must give at least 120 days notice of the implementation date of that later determination, in a publication chosen by the Commissioner.
+(4) A determination (a **later determination**) may provide for the extension, limitation, variation, cancellation, or revocation of an earlier determination. The Commissioner must publish the implementation date of that later determination at least 120 days before that date.
 
 (5) A determination under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -14662,6 +14743,7 @@ This subsection is overridden by subsection (4).
 <details><summary>Amendment history</summary>
 
 - Section 91AAX: inserted, on 1 April 2018 (applying for the 2018–19 and later income years), by [section 52(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912534) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 91AAX(4): amended, on 31 March 2026, by [section 216](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1461096) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 91AAX(5): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -14676,7 +14758,7 @@ This subsection is overridden by subsection (4).
 
 (3) A determination may set out the tax year or years for which it is to apply, or a date from which it is to apply (the **implementation date**).
 
-(4) A determination (a **later determination**) may provide for the extension, limitation, variation, cancellation, or revocation of an earlier determination. The Commissioner must give at least 120 days notice of the implementation date of that later determination, in a publication chosen by the Commissioner.
+(4) A determination (a **later determination**) may provide for the extension, limitation, variation, cancellation, or revocation of an earlier determination. The Commissioner must publish the implementation date of that later determination at least 120 days before that date.
 
 (5) A determination under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -14693,6 +14775,7 @@ This subsection is overridden by subsection (4).
 <details><summary>Amendment history</summary>
 
 - Section 91AAY: inserted, on 1 April 2018 (applying for the 2018–19 and later income years), by [section 52(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912534) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 91AAY(4): amended, on 31 March 2026, by [section 216](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1461096) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 91AAY(5): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -14711,7 +14794,7 @@ This subsection is overridden by subsection (4).
 
 (3) A determination may set out the tax year or years for which it is to apply, or a date from which it is to apply (the **implementation date**).
 
-(4) A determination (a **later determination**) may provide for the extension, limitation, variation, cancellation, or revocation of an earlier determination. The Commissioner must give at least 120 days notice of the implementation date of that later determination, in a publication chosen by the Commissioner.
+(4) A determination (a **later determination**) may provide for the extension, limitation, variation, cancellation, or revocation of an earlier determination. The Commissioner must publish the implementation date of that later determination at least 120 days before that date.
 
 (5) A determination under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -14728,6 +14811,7 @@ This subsection is overridden by subsection (4).
 <details><summary>Amendment history</summary>
 
 - Section 91AAZ: inserted, on 1 April 2018 (applying for the 2018–19 and later income years), by [section 52(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912534) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 91AAZ(4): amended, on 31 March 2026, by [section 216](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1461096) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 91AAZ(5): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -14949,7 +15033,7 @@ The Commissioner may at any time make a public ruling on how a taxation law appl
 
 <a id="DLM353802"></a>
 
-#### 91DA Content and notification of a public ruling
+#### 91DA Content and publication of a public ruling
 
 (1) A public ruling must state—
 
@@ -14963,21 +15047,24 @@ The Commissioner may at any time make a public ruling on how a taxation law appl
 
 Anything that does not contain these statements is not a public ruling.
 
-(2) The Commissioner shall notify the making of a public ruling by notice in a publication chosen by the Commissioner.
+(2) *\[Repealed\]*
 
-(3) The notice shall indicate the subject of the public ruling and state where a copy of the ruling may be obtained.
+(3) *\[Repealed\]*
 
-(4) The Commissioner must publish each public ruling, in full, in a publication of the department.
+(4) The Commissioner must publish each public ruling.
 
 <details><summary>Amendment history</summary>
 
 - Section 91DA: inserted (with effect on 1 April 1995), on 10 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
+- Section 91DA heading: amended, on 31 March 2026, by [section 216](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1461096) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 91DA(1): replaced, on 20 May 1999 (applying on and after 20 May 1999), by [section 77(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28958) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91DA(1)(e): replaced, on 17 October 2002 (applying on and after 17 October 2002), by [section 82(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149703) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 91DA(1)(e)(i): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 91DA(1)(e)(ii): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 91DA(2): amended, on 7 September 2010, by [section 152](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546402) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 91DA(2): repealed, on 31 March 2026, by [section 216](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1461096) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section 91DA(3): repealed, on 31 March 2026, by [section 216](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1461096) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 91DA(4): inserted, on 20 May 1999 (applying on and after 20 May 1999), by [section 77(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28958) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91DA(4): amended, on 31 March 2026, by [section 216](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1461096) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 
 </details>
 
@@ -15034,7 +15121,7 @@ the Commissioner must apply the taxation law in relation to the person and the a
 
 #### 91DD Extension of a public ruling
 
-(1) The Commissioner may extend the period for which a public ruling applies by publishing a notice of extension in a publication chosen by the Commissioner.
+(1) The Commissioner may extend the period for which a public ruling applies by publishing a notice of extension.
 
 (2) A notice of extension must state—
 
@@ -15045,7 +15132,7 @@ the Commissioner must apply the taxation law in relation to the person and the a
 <details><summary>Amendment history</summary>
 
 - Section 91DD: inserted (with effect on 1 April 1995), on 10 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
-- Section 91DD(1): amended, on 2 June 2016, by [section 141](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516190) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 91DD(1): amended, on 31 March 2026, by [section 216](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1461096) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 91DD(2)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 91DD(2)(c): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 
@@ -15057,9 +15144,9 @@ the Commissioner must apply the taxation law in relation to the person and the a
 
 (1) The Commissioner may at any time withdraw a public ruling.
 
-(2) The Commissioner must notify the withdrawal by giving adequate notice in a publication chosen by the Commissioner.
+(2) The Commissioner must publish a notice of the withdrawal with adequate notice.
 
-(3) A public ruling is withdrawn on the date stated in the notice of withdrawal. The date cannot be before the date on which notice is given under subsection (2).
+(3) A public ruling is withdrawn on the date stated in the notice of withdrawal. The date cannot be before the date on which notice is published under subsection (2).
 
 (4) If the Commissioner withdraws a public ruling, the ruling does not apply to an arrangement entered into after the date of withdrawal.
 
@@ -15084,9 +15171,9 @@ Anything that does not contain these statements is not a notice of withdrawal of
 <details><summary>Amendment history</summary>
 
 - Section 91DE: inserted (with effect on 1 April 1995), on 10 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
-- Section 91DE(2): replaced, on 20 May 1999 (applying on and after 20 May 1999), by [section 81(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28962) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 91DE(2): amended, on 7 September 2010, by [section 153](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546403) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 91DE(2): replaced, on 31 March 2026, by [section 216](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1461096) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 91DE(3): replaced, on 20 May 1999 (applying on and after 20 May 1999), by [section 81(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28962) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91DE(3): amended, on 31 March 2026, by [section 216](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1461096) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 91DE(4): replaced, on 17 October 2002 (applying on and after 17 October 2002), by [section 84(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149705) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 91DE(4A): inserted, on 17 October 2002 (applying on and after 17 October 2002), by [section 84(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149705) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 91DE(4A)(b)(i): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
@@ -15500,7 +15587,10 @@ Anything that does not contain these statements is not a private ruling.
 - (a) if the person applying is part of a group of companies, the group must meet the threshold requirement:
 - (b) if persons apply jointly for a short-process ruling, each person must meet the threshold requirement:
 - (c) if a person applies for a short-process ruling on behalf of another person, the other person must meet the threshold requirement:
-- (d) if the person applying is not yet in legal existence, the person must have a reasonable expectation of meeting the threshold requirement for the tax year to which the ruling relates.
+- (d) if the person applying is not yet in legal existence, the person must have a reasonable expectation of meeting the threshold requirement for the tax year to which the ruling relates:
+- (e) if the person applying is a non-resident,—
+  - (i) the reference to annual gross income is treated as a reference to the person’s income, including any non-residents’ foreign-sourced income, and excluding any exempt or excluded income:
+  - (ii) the reference to the tax year is treated as a reference to the person’s most recently completed financial year.
 
 (5) For the purposes of subsection (3)(b), if the expected amount is unknown, the person must state this fact in the application, and the Commissioner may then consider under [section 91EK(2)](#LMS262521) whether a short-process ruling is appropriate in the circumstances.
 
@@ -15525,6 +15615,7 @@ Anything that does not contain these statements is not a private ruling.
 <details><summary>Amendment history</summary>
 
 - Section 91EL: inserted, on 1 October 2019, by [section 63](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55397) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 91EL(4)(e): inserted, on 31 March 2026, by [section 203](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1444270) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 91EL(9): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -15917,7 +16008,7 @@ Before the Commissioner makes a product ruling, the Commissioner must give the a
 
 <a id="DLM354134"></a>
 
-#### 91FH Content and notification of a product ruling
+#### 91FH Content and publication of a product ruling
 
 (1) A product ruling must state—
 
@@ -15937,28 +16028,22 @@ Anything that does not contain these statements is not a product ruling.
 
 (3) Unless the applicant applies for earlier publication, the Commissioner cannot publish a product ruling until 2 months have passed after the date the ruling is made.
 
-(4) If the applicant applies for earlier publication, the Commissioner must—
+(4) If the applicant applies for earlier publication, the Commissioner must publish the product ruling as soon as possible.
 
-- (a) notify the making of the product ruling by notice in a publication chosen by the Commissioner; and
-- (b) publish the product ruling in a publication of the department as soon as possible.
-
-(5) After the 2-month period has ended, the Commissioner must—
-
-- (a) notify the making of a product ruling by notice in a publication chosen by the Commissioner; and
-- (b) publish each product ruling, in full, in a publication of the department.
+(5) After the 2-month period has ended, the Commissioner must publish each product ruling.
 
 (6) A taxpayer, other than the applicant, cannot obtain a copy of a product ruling before it is published by the Commissioner.
 
 <details><summary>Amendment history</summary>
 
 - Section 91FH: replaced, on 20 May 1999 (applying on and after 20 May 1999), by [section 93(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28975) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91FH heading: amended, on 31 March 2026, by [section 216](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1461096) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 91FH(1)(e): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 91FH(1)(f): repealed, on 18 March 2019, by [section 68(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55402) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 91FH(1B): repealed, on 18 March 2019, by [section 68(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55402) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 91FH(3): amended, on 2 June 2016, by [section 152(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516204) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
-- Section 91FH(4): amended, on 2 June 2016, by [section 152(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516204) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
-- Section 91FH(4)(a): amended, on 7 September 2010, by [section 166(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546417) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section 91FH(5)(a): amended, on 7 September 2010, by [section 166(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546417) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 91FH(4): replaced, on 31 March 2026, by [section 216](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1461096) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section 91FH(5): replaced, on 31 March 2026, by [section 216](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1461096) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 
 </details>
 
@@ -15980,9 +16065,9 @@ Anything that does not contain these statements is not a product ruling.
 
 (1) The Commissioner may at any time withdraw a product ruling.
 
-(2) The Commissioner must notify the withdrawal by giving adequate notice in a publication chosen by the Commissioner.
+(2) The Commissioner must publish a notice of the withdrawal with adequate notice.
 
-(3) A product ruling is withdrawn on the date stated in the notice of withdrawal. The date cannot be before the date on which notice is given under subsection (2).
+(3) A product ruling is withdrawn on the date stated in the notice of withdrawal. The date cannot be before the date on which notice is published under subsection (2).
 
 (3A) A status ruling on a withdrawn product ruling does not apply on and after the date specified in the notice of withdrawal.
 
@@ -16013,9 +16098,9 @@ Anything that does not contain these statements is not a notice of withdrawal of
 <details><summary>Amendment history</summary>
 
 - Section 91FJ: inserted (with effect on 1 April 1995), on 10 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
-- Section 91FJ(2): replaced, on 20 May 1999 (applying on and after 20 May 1999), by [section 95(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28978) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 91FJ(2): amended, on 7 September 2010, by [section 167](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546418) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 91FJ(2): replaced, on 31 March 2026, by [section 216](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1461096) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 91FJ(3): replaced, on 20 May 1999 (applying on and after 20 May 1999), by [section 95(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28978) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91FJ(3): amended, on 31 March 2026, by [section 216](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1461096) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 91FJ(3A): inserted, on 20 May 1999 (applying on and after 20 May 1999), by [section 95(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28978) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91FJ(4): amended (with effect on 18 March 2019), on 23 March 2020, by [section 214(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217888) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 91FJ(4)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
@@ -16176,21 +16261,20 @@ Anything that does not contain these statements is not a status ruling.
 
 <a id="DLM354173"></a>
 
-#### 91GG Notification of status ruling
+#### 91GG Publication of status ruling
 
 (1) The Commissioner must send a copy of a status ruling to the applicant as soon as practicable after the date on which the ruling is made.
 
-(2) In the case of a status ruling on a product ruling, the Commissioner must also—
+(2) In the case of a status ruling on a product ruling, the Commissioner must also publish the status ruling.
 
-- (a) notify the making of a status ruling by notice in a publication chosen by the Commissioner; and
-- (b) publish the status ruling in a publication of the department.
-
-(3) The Commissioner must notify the making of and publish a status ruling as soon as possible but not before the 2-month period specified in [section 91FH(3)](#DLM354134) has passed, unless the applicant has applied for earlier publication of their product ruling under that section.
+(3) The Commissioner must publish a status ruling as soon as possible but not before the 2-month period specified in [section 91FH(3)](#DLM354134) has passed, unless the applicant has applied for earlier publication of their product ruling under that section.
 
 <details><summary>Amendment history</summary>
 
 - Section 91GG: inserted, on 20 May 1999 (applying on and after 20 May 1999), by [section 97(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28981) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 91GG(2)(a): amended, on 2 June 2016, by [section 156(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516209) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 91GG heading: amended, on 31 March 2026, by [section 216](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1461096) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section 91GG(2): replaced, on 31 March 2026, by [section 216](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1461096) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section 91GG(3): amended, on 31 March 2026, by [section 216](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1461096) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 91GG(3): amended, on 2 June 2016, by [section 156(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516209) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
@@ -17822,7 +17906,7 @@ Nothing in this Part applies to—
 
 (1) In this Part, unless the context otherwise requires,—
 
-**Commissioner's paying rate** means the rate of interest established and notified as the Commissioner's paying rate by an Order in Council made under [section 120H](#DLM355158)
+**Commissioner's paying rate** means the rate of interest set as the Commissioner's paying rate by a determination made under [section 120H](#DLM355158)
 
 **date interest starts**, subject to [sections 120N](#DLM355325) and [120O](#DLM355328),—
 
@@ -17877,7 +17961,7 @@ Nothing in this Part applies to—
 
 **tax payable**, at any time, means the amount of tax payable in respect of a tax liability by that time, determined in accordance with the tax laws; and includes an amount of tax that must be withheld or deducted under a tax law and paid to the Commissioner
 
-**taxpayer's paying rate** means the rate of interest established and notified as the taxpayer's paying rate by an Order in Council made under [section 120H](#DLM355158).
+**taxpayer's paying rate** means the rate of interest set as the taxpayer's paying rate by a determination made under [section 120H](#DLM355158).
 
 (2) For the purposes of this Part, when, at any time,—
 
@@ -17890,6 +17974,7 @@ Nothing in this Part applies to—
 <details><summary>Amendment history</summary>
 
 - Section 120C: inserted, on 26 July 1996, by [section 36(1)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392989) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 120C(1) **Commissioner’s paying rate**: amended, on 31 March 2026, by [section 204](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1454259) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 120C(1) **date interest starts** paragraph (a)(ii): replaced, on 1 April 2019, by [section 77(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55412) (and see [section 77(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55412) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 120C(1) **date interest starts** paragraph (a)(iib): inserted, on 1 April 2019, by [section 77(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55412) (and see [section 77(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55412) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 120C(1) **date interest starts** paragraph (a)(iib): amended (with effect on 1 April 2019), on 23 March 2020, by [section 220(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS264825) (and see [section 220(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS264825) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
@@ -17922,6 +18007,7 @@ Nothing in this Part applies to—
 - Section 120C(1) **interest period** paragraph (b)(iii): repealed, on 21 June 2005 (applying for 2004–05 and later tax years), by [section 145(2)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356080) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 120C(1) **tax paid**: replaced, on 6 October 2009, by [section 662](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401667) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 120C(1) **tax payable**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 120C(1) **taxpayer’s paying rate**: amended, on 31 March 2026, by [section 204](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1454259) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 120C(2): amended (with effect on 1 January 2025), on 29 March 2025, by [section 182(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1030120) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 120C(2)(c): inserted (with effect on 1 January 2025), on 29 March 2025, by [section 182(3)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1030120) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 120C(3): inserted, on 24 October 2001 (applying to income years from 1997–98 to 2001–02 (both income years inclusive)), by [section 220(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116809) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
@@ -18062,27 +18148,32 @@ Except where a tax law provides otherwise, interest payable by a taxpayer to the
 
 #### 120H Setting and varying interest rates
 
-(1) The Governor-General may from time to time, by Order in Council,—
+(1) The Commissioner may, from time to time, determine the Commissioner’s paying rate and taxpayer’s paying rate.
 
-- (a) specify the criteria and other requirements by and against which interest rates will be set or reset and notified for the purposes of this Part:
-- (b) set the Commissioner's paying rate and taxpayer's paying rate.
+(2) When a determination is made under subsection (1), the Commissioner’s paying rate is to be set at the higher of—
 
-(2) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+- (a) the Reserve Bank of New Zealand 90-day bank bill rate less 100 basis points; and
+- (b) 0%.
+
+(3) When a determination is made under subsection (1), the taxpayer’s paying rate is to be set at the Reserve Bank of New Zealand floating first mortgage new customer housing rate plus 250 basis points.
+
+(4) When a determination is made under subsection (1), it applies from the next applicable instalment date for a person with a standard balance date set out in [schedule 3](../2007/97-income-tax-act-2007.md#DLM1523249), part A, column B, D, or F of the Income Tax Act 2007 that is at least 1 month after the date the determination is made.
+
+(5) A determination under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 **Example**
 
 |  |  |  |
 | --- | --- | --- |
 | **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228) | LA19 [s 74(1)(aa)](../2019/58-legislation-act-2019.md#LMS260122) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
-- Section 120H: inserted, on 26 July 1996, by [section 36(1)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392989) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 120H(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 120H: replaced, on 31 March 2026, by [section 205](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1454266) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 
 </details>
 
@@ -18543,7 +18634,7 @@ The definition of **date interest starts** is to be construed as if the words �
 
 (2) In this Part—
 
-**Commissioner's paying rate** means the rate of interest established and notified as the Commissioner's paying rate by an Order in Council made under [section 120H](#DLM355158)
+**Commissioner's paying rate** means the rate of interest set as the Commissioner's paying rate by a determination made under [section 120H](#DLM355158)
 
 **date interest starts**—
 
@@ -18570,7 +18661,7 @@ The definition of **date interest starts** is to be construed as if the words �
 
 **tax payable**, at any time, means an amount of tax that at the time is due to be withheld or deducted under a tax law and paid to the Commissioner
 
-**taxpayer's paying rate** means the rate of interest established and notified as the taxpayer's paying rate by an Order in Council made under [section 120H](#DLM355158).
+**taxpayer's paying rate** means the rate of interest set as the taxpayer's paying rate by a determination made under [section 120H](#DLM355158).
 
 (3) For the purposes of this Part, where, at any time—
 
@@ -18582,8 +18673,10 @@ The definition of **date interest starts** is to be construed as if the words �
 - Section 120OB: inserted, on 26 March 2003 (applying for pay periods beginning on and after 1 April 2004), by [section 110(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186731) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 120OB(1)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 120OB(1)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 120OB(2) **Commissioner’s paying rate**: amended, on 31 March 2026, by [section 206](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1454474) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 120OB(2) **tax paid** paragraph (a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 120OB(2) **tax payable**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 120OB(2) **taxpayer’s paying rate**: amended, on 31 March 2026, by [section 206](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1454474) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 
 </details>
 
@@ -19647,13 +19740,14 @@ The Commissioner may approve a person as an approved AIM provider in relation to
 
 #### 124ZC Publication of approval or revocation
 
-The Commissioner may publish a notice in a publication chosen by the Commissioner in relation to any matter in [sections 124Y](#LMS38106), [124Z](#LMS38107), and [124ZB](#LMS38108).
+The Commissioner may publish a notice in relation to any matter in [sections 124Y](#LMS38106), [124Z](#LMS38107), and [124ZB](#LMS38108).
 
 <details><summary>Amendment history</summary>
 
 - Section 124ZC: inserted, as section 15X, on 1 April 2018 (applying for the 2018–19 and later income years), by [section 50(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912523) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 124ZC: renumbered, on 18 March 2019, by [section 9(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55267) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 124ZC heading: replaced, on 18 March 2019, by [section 9(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55267) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 124ZC: amended, on 31 March 2026, by [section 216](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1461096) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 124ZC: amended, on 18 March 2019, by [section 113](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55456) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
@@ -19784,7 +19878,7 @@ For the purposes of [section RC 5(5B)(c)(ii)](../2007/97-income-tax-act-2007.md#
 
 (5) A person may apply for approval as an approved research provider by providing information to the Commissioner in the prescribed form. They may also apply for a revocation of approval.
 
-(6) If the Commissioner approves a person, the Commissioner must notify the person and publish the approval, in a publication chosen by the Commissioner.
+(6) If the Commissioner approves a person, the Commissioner must notify the person and publish the approval.
 
 (7) The Commissioner may, at the Commissioner’s discretion, revoke approval as an approved research provider. The Commissioner must give the person reasons for the exercise of the Commissioner’s discretion, and specify the date from which the revocation takes effect.
 
@@ -19795,6 +19889,7 @@ For the purposes of [section RC 5(5B)(c)(ii)](../2007/97-income-tax-act-2007.md#
 - Section 124ZH(4)(b): amended (with effect on 1 April 2019), on 23 March 2020, by [section 227(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS251973) (and see [section 227(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS251973) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 124ZH(4)(c): amended (with effect on 1 April 2019), on 23 March 2020, by [section 227(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS251973) (and see [section 227(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS251973) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 124ZH(4)(d): amended (with effect on 1 April 2019), on 23 March 2020, by [section 227(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS251973) (and see [section 227(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS251973) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 124ZH(6): amended, on 31 March 2026, by [section 216](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1461096) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 
 </details>
 
@@ -19817,9 +19912,9 @@ For the purposes of [section RC 5(5B)(c)(ii)](../2007/97-income-tax-act-2007.md#
 - (b) the Commissioner has revoked under subsection (7) in the last 2 years:
 - (c) was surrendered by the person in the last 2 years in anticipation of a revocation.
 
-(5) If the Commissioner approves a person, the Commissioner must notify the person, and publish the approval in a publication chosen by the Commissioner. The approval starts from the date that the person requests approval.
+(5) If the Commissioner approves a person, the Commissioner must notify the person, and publish the approval. The approval starts from the date that the person requests approval.
 
-(6) The Commissioner may, at the Commissioner’s discretion, revoke approval as an accepted research and development certifier. If the Commissioner revokes a person’s approval, the Commissioner must notify the person, and publish the revocation in a publication chosen by the Commissioner. The revocation starts from the date that the revocation is published.
+(6) The Commissioner may, at the Commissioner’s discretion, revoke approval as an accepted research and development certifier. If the Commissioner revokes a person’s approval, the Commissioner must notify the person, and publish the revocation. The revocation starts from the date that the revocation is published.
 
 (7) The Commissioner must revoke a person’s approval if—
 
@@ -19833,6 +19928,8 @@ For the purposes of [section RC 5(5B)(c)(ii)](../2007/97-income-tax-act-2007.md#
 
 - Section 124ZI: inserted, on 1 April 2020, by [section 44](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110366) (and see [section 38](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153152) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
 - Section 124ZI(4): replaced, on 1 April 2020, by [section 228(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217894) (and see [section 228(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217894) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 124ZI(5): amended, on 31 March 2026, by [section 216](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1461096) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section 124ZI(6): amended, on 31 March 2026, by [section 216](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1461096) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 124ZI(7)(b): replaced, on 1 April 2020, by [section 228(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217894) (and see [section 228(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217894) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 124ZI(7)(c): inserted, on 1 April 2020, by [section 228(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217894) (and see [section 228(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217894) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
@@ -26127,11 +26224,12 @@ A taxpayer seeking the remission of an amount or of a liability to pay an amount
 
 #### 184 Refund of tax paid on income subsequently exempted by Order in Council
 
-If a double tax agreement exempts from tax any income derived before the date on which the Order in Council that gives effect to the double tax agreement comes into force, and the Commissioner is satisfied tax has been paid in relation to that income, and application is made by or on behalf of the taxpayer at any time within 4 years after the date on which the Order in Council came into force, then notwithstanding anything in [sections LA 6 to LA 8](../2007/97-income-tax-act-2007.md#DLM1517903), [RM 2](../2007/97-income-tax-act-2007.md#DLM1520416), [RM 4](../2007/97-income-tax-act-2007.md#DLM1520420), [RM 5](../2007/97-income-tax-act-2007.md#DLM1520422), [RM 8](../2007/97-income-tax-act-2007.md#DLM1520428), and [RM 10](../2007/97-income-tax-act-2007.md#DLM1520433) of the Income Tax Act 2007 the Commissioner may refund the tax paid.
+If a double tax agreement exempts from tax any income derived before the date on which the Order in Council that gives effect to the double tax agreement comes into force, and the Commissioner is satisfied tax has been paid in relation to that income, and application is made by or on behalf of the taxpayer at any time within 4 years after the date on which the Order in Council came into force, then notwithstanding anything in [sections LA 6 to LA 8](../2007/97-income-tax-act-2007.md#DLM1517903), [RM 2](../2007/97-income-tax-act-2007.md#DLM1520416), [RM 4](../2007/97-income-tax-act-2007.md#DLM1520420), [RM 8](../2007/97-income-tax-act-2007.md#DLM1520428), and [RM 10](../2007/97-income-tax-act-2007.md#DLM1520433) of the Income Tax Act 2007 the Commissioner may refund the tax paid.
 
 <details><summary>Amendment history</summary>
 
 - Section 184: replaced, on 23 September 1997, by [section 107](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412948) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 184: amended, on 31 March 2026, by [section 215](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1443295) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 184: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 184: amended, on 2 June 2016, by [section 179](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516232) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 184: amended (with effect on 1 April 2013), on 17 July 2013, by [section 118](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166112) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
@@ -26149,13 +26247,14 @@ If a double tax agreement exempts from tax any income derived before the date on
 
 (3) The provisions are, as applicable,—
 
-- (a) [sections RM 2 to RM 6](../2007/97-income-tax-act-2007.md#DLM1520416) of the Income Tax Act 2007:
+- (a) sections [RM 2](../2007/97-income-tax-act-2007.md#DLM1520416) and [RM 4](../2007/97-income-tax-act-2007.md#DLM1520420) of the Income Tax Act 2007:
 - (b) sections MD 1 and MD 2 of the Income Tax Act 2004:
 - (c) sections MD 1 and MD 2 of the Income Tax Act 1994.
 
 <details><summary>Amendment history</summary>
 
 - Section 184AA: inserted, on 29 August 2011, by [section 189(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819764) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 184AA(3)(a): amended, on 31 March 2026, by [section 215](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1443295) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 
 </details>
 
@@ -26374,7 +26473,7 @@ shall be paid out of a Crown Bank Account without further appropriation than thi
 
 (3) The obligations in this Part are modified to the extent necessary to give effect to anything authorised by subsection (2) (*for example:* a permitted choice, authorised by subsection (2), as to using 1 of 2 due diligence procedures contemplated by the agreement means that the chosen procedure would be part of the required due diligence procedures for the purposes of [section 185H](#DLM6191604)).
 
-(4) The Commissioner must publish an appropriate notice of a choice made or revoked by the New Zealand government under the agreement in a publication chosen by the Commissioner.
+(4) The Commissioner must publish an appropriate notice of a choice made or revoked by the New Zealand government under the agreement.
 
 (5) A person's permitted choice and a choice made by the New Zealand government under the agreement are treated as part of the agreement for the purposes of this Part and [section BH 1](../2007/97-income-tax-act-2007.md#DLM1512385) of the Income Tax Act 2007.
 
@@ -26392,6 +26491,7 @@ shall be paid out of a Crown Bank Account without further appropriation than thi
 - Section 185F: inserted, on 1 July 2014, by [section 182](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736272) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 185F heading: amended, on 1 July 2017, by [section 22(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912469) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 185F(1): amended, on 1 July 2017, by [section 22(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912469) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 185F(4): amended, on 31 March 2026, by [section 216](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1461096) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 
 </details>
 
@@ -27723,7 +27823,7 @@ The information in [section 185I(1)(a) and (b)](#DLM6191605) must be provided to
 
 (2) A regulation may set out the period for which it is to apply, which must not begin before the latest reporting period that finishes before the regulation is made.
 
-(3) A regulation may provide for the change, extension, limitation, suspension, or cancellation of an earlier regulation.
+(3) *\[Repealed\]*
 
 (4) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -27740,6 +27840,7 @@ The information in [section 185I(1)(a) and (b)](#DLM6191605) must be provided to
 <details><summary>Amendment history</summary>
 
 - Section 226E: inserted, on 21 February 2017, by [section 29](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912483) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 226E(3): repealed, on 31 March 2026, by [section 210](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1443294) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 226E(4): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -28063,6 +28164,30 @@ A variation under [section 59BA(5)](#LMS437234) is a disallowable instrument if 
 <details><summary>Amendment history</summary>
 
 - Section 227H: inserted, on 30 March 2021, by [section 177](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468430) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
+</details>
+
+<a id="LMS1590354"></a>
+
+#### 227I Transitional provision relating to interest rates
+
+(1) This section applies for the period commencing on the date the [Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1443254) comes into force and ending on the day before the date the rates set by the Commissioner by a determination made under [section 120H](#DLM355158) first apply.
+
+(2) For the purposes of [sections 120C(1)](#DLM354996) and [120OB(2)](#DLM355333) and [section RC 38(4)](../2007/97-income-tax-act-2007.md#DLM1519922) of the Income Tax Act 2007, the Commissioner’s paying rate and the taxpayer’s paying rate are the rates applying under the [Taxation (Use of Money Interest Rates) Regulations 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/105-taxation-use-of-money-interest-rates-regulations-1998.md) immediately before their revocation by the [Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1443254).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228) | LA19 [s 74(1)(aa)](../2019/58-legislation-act-2019.md#LMS260122) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 227I: inserted, on 31 March 2026, by [section 212](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1454470) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 
 </details>
 
@@ -29121,11 +29246,12 @@ Despite [section 18](#DLM350412), the Commissioner may supply information to an 
 
 #### 18 Digital services providers
 
-[Section 18](#DLM350412) does not prevent the Commissioner communicating information about a person (**person A**) to another person who is listed by the Commissioner in a publication chosen by the Commissioner as an accepted provider of digital services when person A uses the digital services to communicate with the Commissioner and the disclosure is a consequence of that communication.
+[Section 18](#DLM350412) does not prevent the Commissioner communicating information about a person (**person A**) to another person who is published in a list by the Commissioner as an accepted provider of digital services when person A uses the digital services to communicate with the Commissioner and the disclosure is a consequence of that communication.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 7 clause 18: inserted, on 18 March 2019, by [section 111(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55455) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Schedule 7 clause 18: amended, on 31 March 2026, by [section 216](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1461096) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 
 </details>
 
@@ -29485,7 +29611,7 @@ Despite [section 18](#DLM350412), the Commissioner may supply information to an 
 
 (7) The Commissioner may not communicate to an approved credit reporting agency until the Commissioner has finished considering an application under [section 177](#DLM358340) or [183H](#DLM358776), if the application was made in the 30 days after the day on which the taxpayer is formally notified under subclause (3)(b) or (4)(b).
 
-(8) The Commissioner must publish annually, in a publication chosen by the Commissioner, the following:
+(8) The Commissioner must publish annually the following:
 
 - (a) the number of taxpayers that the Commissioner has formally notified under this clause in the previous tax year; and
 - (b) the number of taxpayers that the Commissioner has communicated information in relation to, under subclause (5) or (6), in the previous tax year; and
@@ -29498,7 +29624,7 @@ Despite [section 18](#DLM350412), the Commissioner may supply information to an 
 
 - (a) carries on a business of reporting to other organisations, for payment, information relevant to the assessment of a person’s creditworthiness; and
 - (b) is approved by the Commissioner under subclause (9); and
-- (c) the Commissioner has published the name of, in a publication chosen by the Commissioner.
+- (c) has had its name published by the Commissioner.
 
 (11) For the purposes of this clause, **credit report** means credit information about a person that is disclosed by an approved credit reporting agency.
 
@@ -29529,6 +29655,8 @@ Despite [section 18](#DLM350412), the Commissioner may supply information to an 
 - Schedule 7 clause 33(3B): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Schedule 7 clause 33(4B): inserted (with effect on 1 October 2025), on 30 March 2026, by [section 213(3)(c)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1449112) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Schedule 7 clause 33(4C): inserted (with effect on 1 October 2025), on 30 March 2026, by [section 213(3)(c)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1449112) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Schedule 7 clause 33(8): amended, on 31 March 2026, by [section 216](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1461096) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Schedule 7 clause 33(10)(c): replaced, on 31 March 2026, by [section 216](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1461096) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Schedule 7 clause 33(12)(a)(i): replaced (with effect on 18 March 2019), on 30 March 2026, by [section 213(3)(d)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1449112) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Schedule 7 clause 33(12)(a)(ii): repealed (with effect on 18 March 2019), on 30 March 2026, by [section 213(3)(e)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1449112) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 
