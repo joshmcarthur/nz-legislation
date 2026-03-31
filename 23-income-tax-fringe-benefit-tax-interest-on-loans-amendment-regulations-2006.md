@@ -10,9 +10,19 @@ gazetted: "2006-02-23"
 
 # Income Tax (Fringe Benefit Tax, Interest on Loans) Amendment Regulations 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/23-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/23-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/23-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/23/en/2006-02-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/23-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/23-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/23-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/23/en/2026-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-These regulations are administered in the Inland Revenue Department.
+**Version as at:** 31 March 2026
+
+Changes authorised by [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
+
+These regulations are administered by the Inland Revenue Department.
+
+<details><summary>Amendment history</summary>
+
+- Income Tax (Fringe Benefit Tax, Interest on Loans) Amendment Regulations 2006: revoked, on 31 March 2026, pursuant to [section 253(a)](../../../act/public/2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1454479) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+
+</details>
 
 <a id="DLM368430"></a>
 
@@ -58,6 +68,20 @@ Clerk of the Executive Council.
 
 These regulations, which come into force on the day after their notification in the *Gazette*, amend the [Income Tax (Fringe Benefit Tax, Interest on Loans) Regulations 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/41-income-tax-fringe-benefit-tax-interest-on-loans-regulations-1995.md). They increase the rate of interest that applies for fringe benefit tax purposes to employment-related loans from 9.01% to 9.55% for the quarter commencing on 1 April 2006 and for subsequent quarters.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 23 February 2006.
+
+**Consolidation notes**
+
+### 1 General
+
+This is a consolidation of the Income Tax (Fringe Benefit Tax, Interest on Loans) Amendment Regulations 2006 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 About this consolidation
+
+This consolidation is not an official version of the legislation under [section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
+
+### 3 Amendments incorporated in this consolidation
+
+Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8): [section 253(a)](../../../act/public/2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1454479)
