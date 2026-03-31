@@ -9,9 +9,9 @@ assent: "2025-03-29"
 
 # Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/9/en/2026-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/9/en/2026-03-31B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 March 2026
+**Version as at:** 31 March 2026
 
 **Assent:** 29 March 2025
 
@@ -4546,7 +4546,14 @@ After [section 185T](../1994/166-tax-administration-act-1994.md#LMS935445), inse
 > - (d) despite Section II, paragraph G, the information pursuant to Section II, paragraph A must be reported within 3 months of the end of the tax year to which the information relates:
 > - (e) despite Section III, paragraph D, subparagraph 3, a reporting crypto-asset service provider must maintain all documentation and data for a period of not less than 7 years after the end of the period within which the reporting crypto-asset service provider must report the information required to be reported pursuant to Section II:
 > - (f) the relevant date for the definition of “Preexisting Individual Crypto-Asset User” is 31 March 2026 (*refer*: Section IV, paragraph D, subparagraph 4):
-> - (g) the relevant date for the definition of “Preexisting Entity Crypto-Asset User” is 31 March 2026 (*refer*: Section IV, paragraph D, subparagraph 6).
+> - (g) the relevant date for the definition of “Preexisting Entity Crypto-Asset User” is 31 March 2026 (*refer*: Section IV, paragraph D, subparagraph 6):
+> - (h) despite Section IV, paragraph F, subparagraph 1, the term “Partner Jurisdiction” means any jurisdiction, other than New Zealand, that has put in place equivalent legal requirements and that is included in a list published by New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Section 196: amended, on 31 March 2026, by [section 244](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1451383) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+
+</details>
 
 <a id="LMS1030121"></a>
 
