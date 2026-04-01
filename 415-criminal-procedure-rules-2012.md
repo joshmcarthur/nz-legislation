@@ -10,9 +10,9 @@ gazetted: "2012-12-20"
 
 # Criminal Procedure Rules 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/415/en/2025-08-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/415/en/2026-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 August 2025
+**Version as at:** 1 April 2026
 
 Jerry Mateparae, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this version provides a list of the amendments included in 
 
 These rules are administered by the Ministry of Justice.
 
-Pursuant to [section 386](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360605) of the [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3359902), [section 122(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), and [section 51C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and with the concurrence of the Right Honourable the Chief Justice, the Chief District Court Judge, and at least 2 other members of the Rules Committee established under [section 51B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 (of whom at least 1 was a Judge of the High Court and at least 1 was a District Court Judge), makes the following rules.
+Pursuant to [section 386](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360605) of the [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3359902), [section 122(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), and [section 51C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and with the concurrence of the Right Honourable the Chief Justice, the Chief District Court Judge, and at least 2 other members of the Rules Committee established under [section 51B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) (of whom at least 1 was a Judge of the High Court and at least 1 was a District Court Judge), makes the following rules.
 
 **Rules**
 
@@ -809,6 +809,90 @@ The trial callover must be not later than 40 working days after the proceedings 
 (4) If a not guilty plea is entered by notice to a charge for a category 3 offence and the defendant wishes to elect jury trial in relation to that charge, the notice must record that election and the charge to which it relates (by reference to the CRN).
 
 (5) When a special plea is entered by filing a notice, a Judge may issue directions for the purpose of determining, under [section 49](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360098) of the Act, whether the plea is available, including directions about whether further evidence, submissions, or an oral hearing is required.
+
+<a id="LMS1587858"></a>
+
+### Subpart 2A Publication of identity of defendant or complainant in specified sexual cases
+
+<details><summary>Amendment history</summary>
+
+- Subpart 2A: inserted, on 1 April 2026, by [rule 4](../2026/22-criminal-procedure-amendment-rules-2026.md#LMS1570817) of the Criminal Procedure Amendment Rules 2026 (SL 2026/22).
+
+</details>
+
+<a id="LMS1587854"></a>
+
+#### 4.4A Application by complainant in specified sexual cases to permit publication of defendant’s identity
+
+(1) This rule applies in respect of a complainant who may apply to the court under [section 201(4)(a)](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360347) of the Act for an order permitting the publication of the identity of a person accused or convicted of an offence against [section 130](../../../act/public/1961/43-crimes-act-1961.md#DLM329081) or [131](../../../act/public/1961/43-crimes-act-1961.md#DLM329085) of the Crimes Act 1961 (the **defendant**).
+
+(2) As soon as is reasonably practicable after a plea has been entered by the defendant, the prosecutor must inform the complainant that—
+
+- (a) the name, address, and occupation of the defendant may not be published without a court order (a **defendant identity publication order**); and
+- (b) the complainant may, if they wish, apply to the court for a defendant identity publication order.
+
+(3) If the complainant wishes to apply for a defendant identity publication order, the complainant may,—
+
+- (a) during any hearing of the proceeding, make an oral application to the presiding Judge; or
+- (b) at any time, file in the court—
+  - (i) a notice of application in the form approved by the chief executive; and
+  - (ii) a supporting affidavit.
+
+(4) On receiving an application made under subclause (3)(a), the presiding Judge may direct that the application be made in writing and filed in accordance with subclause (3)(b).
+
+(5) An application and supporting affidavit filed in accordance with subclause (3)(b) must be served by a Registrar on the prosecutor who prosecuted the offence referred to in subclause (1).
+
+(6) Notice that an application has been made under subclause (3) must be served by a Registrar on the defendant, together with any other information that a Judge considers appropriate for service on the defendant.
+
+(7) The prosecutor and defendant may make written submissions in relation to the application and may be heard orally if a Judge directs.
+
+(8) After considering the application and any submissions received from the prosecutor or defendant, a Judge must—
+
+- (a) determine the application on the papers; or
+- (b) direct that the application be set down for hearing.
+
+<details><summary>Amendment history</summary>
+
+- Rule 4.4A: inserted, on 1 April 2026, by [rule 4](../2026/22-criminal-procedure-amendment-rules-2026.md#LMS1570817) of the Criminal Procedure Amendment Rules 2026 (SL 2026/22).
+
+</details>
+
+<a id="LMS1587857"></a>
+
+#### 4.4B Application by complainant in specified sexual cases to permit publication of their identity
+
+(1) This rule applies in respect of a complainant who may apply to the court under [section 203(4)(a)](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360350) of the Act for an order permitting the publication of their identity.
+
+(2) As soon as is reasonably practicable after a plea has been entered by the person accused of the offence that is referred to in [section 203(1)](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360350) of the Act, the prosecutor must inform the complainant that—
+
+- (a) their name, address, and occupation may not be published without a court order (a **complainant identity publication order**); and
+- (b) they may, if they wish, apply to the court for a complainant identity publication order.
+
+(3) If the complainant wishes to apply for a complainant identity publication order, the complainant may,—
+
+- (a) during any hearing of the proceeding, make an oral application to the presiding Judge; or
+- (b) at any time, file in the court—
+  - (i) a notice of application in the form approved by the chief executive; and
+  - (ii) a supporting affidavit.
+
+(4) On receiving an application made under subclause (3)(a), the presiding Judge may direct that the application be made in writing and filed in accordance with subclause (3)(b).
+
+(5) An application and supporting affidavit filed in accordance with subclause (3)(b) must be served by a Registrar on the prosecutor who prosecuted the offence referred to in subclause (2).
+
+(6) Notice that an application has been made under subclause (3) must be served by a Registrar on the person who is charged with, or convicted of, the offence (the **defendant**) together with any other information that a Judge considers appropriate for service on the defendant.
+
+(7) The prosecutor and the defendant may make written submissions in relation to the application and may be heard orally if a Judge directs.
+
+(8) After considering the application and any submissions received from the prosecutor and defendant, a Judge must—
+
+- (a) determine the application on the papers; or
+- (b) direct that the application be set down for hearing.
+
+<details><summary>Amendment history</summary>
+
+- Rule 4.4B: inserted, on 1 April 2026, by [rule 4](../2026/22-criminal-procedure-amendment-rules-2026.md#LMS1570817) of the Criminal Procedure Amendment Rules 2026 (SL 2026/22).
+
+</details>
 
 <a id="DLM4914771"></a>
 
@@ -2023,6 +2107,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Criminal Procedure Amendment Rules 2026](../2026/22-criminal-procedure-amendment-rules-2026.md#LMS1570805) (SL 2026/22)
 
 [Criminal Procedure Amendment Rules 2025](../2025/78-criminal-procedure-amendment-rules-2025.md#LMS1433351) (SL 2025/78)
 
