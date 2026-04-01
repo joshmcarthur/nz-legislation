@@ -10,7 +10,9 @@ gazetted: "2022-03-10"
 
 # Tax Administration (Financial Statements—Domestic Trusts) Order 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/56-tax-administration-financial-statementsdomestic-trusts-order-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/56-tax-administration-financial-statementsdomestic-trusts-order-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/56-tax-administration-financial-statementsdomestic-trusts-order-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/56/en/2022-03-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/56-tax-administration-financial-statementsdomestic-trusts-order-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/56-tax-administration-financial-statementsdomestic-trusts-order-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/56-tax-administration-financial-statementsdomestic-trusts-order-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/56/en/2026-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 April 2026
 
 Cindy Kiro, Governor-General
 
@@ -19,6 +21,12 @@ Cindy Kiro, Governor-General
 At Wellington this 7th day of March 2022
 
 Present:<br>Her Excellency the Governor-General in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This order is administered by the Inland Revenue Department.
 
 This order is made under [section 21C](../../../act/public/1994/166-tax-administration-act-1994.md#DLM5966515) of the [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md#DLM348342) on the advice and with the consent of the Executive Council and on the recommendation of the Minister of Revenue after consultation in accordance with [section 21C(2)](../../../act/public/1994/166-tax-administration-act-1994.md#DLM5966515) of that Act.
 
@@ -46,9 +54,19 @@ This order comes into force on 31 March 2022.
 
 **cost of timber** has the meaning given to it by [section YA 1](../../../act/public/2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
+**debt funding special purpose vehicle** has the meaning given to it by [section YA 1](../../../act/public/2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
+
+**exempt ESS** has the meaning given to it by [section YA 1](../../../act/public/2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
+
 **financial statements** includes any notes giving information relating to those statements
 
+**foreign trust** has the meaning given to it by [section YA 1](../../../act/public/2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
+
 **income year** has the meaning given to it by [section YA 1](../../../act/public/2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
+
+**lines trust** has the meaning given to it by [section YA 1](../../../act/public/2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
+
+**Maori authority** has the meaning given to it by [section YA 1](../../../act/public/2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
 **minimum requirements** means the minimum requirements for the preparation of financial statements prescribed in this order
 
@@ -57,6 +75,10 @@ This order comes into force on 31 March 2022.
 **share** has the meaning given to it by [section YA 1](../../../act/public/2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
 **simplified reporting trust** has the meaning set out in [clause 6(2)](#LMS648276).
+
+**tax charity** has the meaning given to it by [section YA 1](../../../act/public/2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
+
+**widely-held superannuation fund** has the meaning given to it by [section YA 1](../../../act/public/2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007.
 
 (2) The following terms or expressions have the meaning given to them by accounting principles:
 
@@ -69,11 +91,40 @@ This order comes into force on 31 March 2022.
 - (g) liabilities:
 - (h) net assets.
 
+<details><summary>Amendment history</summary>
+
+- Clause 3(1) **debt funding special purpose-vehicle**: inserted, on 1 April 2026, by [section 249(1)](../../../act/public/2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1464555) (and see [section 249(2)](../../../act/public/2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1464555) for application) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Clause 3(1) **exempt ESS**: inserted, on 1 April 2026, by [section 249(1)](../../../act/public/2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1464555) (and see [section 249(2)](../../../act/public/2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1464555) for application) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Clause 3(1) **foreign trust**: inserted, on 1 April 2026, by [section 249(1)](../../../act/public/2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1464555) (and see [section 249(2)](../../../act/public/2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1464555) for application) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Clause 3(1) **lines trust**: inserted, on 1 April 2026, by [section 249(1)](../../../act/public/2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1464555) (and see [section 249(2)](../../../act/public/2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1464555) for application) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Clause 3(1) **Maori authority**: inserted, on 1 April 2026, by [section 249(1)](../../../act/public/2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1464555) (and see [section 249(2)](../../../act/public/2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1464555) for application) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Clause 3(1) **tax charity**: inserted, on 1 April 2026, by [section 249(1)](../../../act/public/2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1464555) (and see [section 249(2)](../../../act/public/2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1464555) for application) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Clause 3(1) **widely-held superannuation fund**: inserted, on 1 April 2026, by [section 249(1)](../../../act/public/2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1464555) (and see [section 249(2)](../../../act/public/2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1464555) for application) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+
+</details>
+
 <a id="LMS648269"></a>
 
 #### 4 Application
 
-This order applies to a trustee of a trust who is required to file a return that complies with [section 59BA(2)](../../../act/public/1994/166-tax-administration-act-1994.md#LMS437234) of the Act in respect of income years that end on or after 31 March 2022.
+This order applies to a trustee of a trust who is required to file a return, unless—
+
+- (a) the trustee is excluded from the requirement to make a return by [section 43B](../../../act/public/1994/166-tax-administration-act-1994.md#DLM6661704) of the Act:
+- (b) the trust is a foreign trust:
+- (c) the trust is a foreign exemption trust:
+- (d) the trustees of the trust are incorporated as a board under the [Charitable Trusts Act 1957](../../../act/public/1957/18-charitable-trusts-act-1957.md#DLM308795):
+- (e) the trust is a tax charity registered under the [Charities Act 2005](../../../act/public/2005/39-charities-act-2005.md#DLM344367):
+- (f) the trustee is eligible under [section HF 2](../../../act/public/2007/97-income-tax-act-2007.md#DLM1517475) of the Income Tax Act 2007 to choose under [section HF 11](../../../act/public/2007/97-income-tax-act-2007.md#DLM1517497) of that Act to become a Maori authority:
+- (g) the trust is a widely-held superannuation fund:
+- (h) the trust is an exempt ESS:
+- (i) the trustee is a debt funding special purpose vehicle:
+- (j) the trustee is a lines trust established under the [Energy Companies Act 1992](../../../act/public/1992/56-energy-companies-act-1992.md#DLM267121).
+
+<details><summary>Amendment history</summary>
+
+- Clause 4: replaced, on 1 April 2026, by [section 250(1)](../../../act/public/2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1464574) (and see [section 250(2)](../../../act/public/2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1464574) for application) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+
+</details>
 
 <a id="LMS648270"></a>
 
@@ -122,10 +173,16 @@ This order applies to a trustee of a trust who is required to file a return that
 
 (2) Instead of preparing the financial statements on the basis of an income year, the trustee may elect to prepare the financial statements based on an accounting period that the trustee uses for accounting purposes if—
 
-- (a) the accounting period ends in the period starting on 1 October in the tax year in respect of which the trustee of the trust is required to file a return under [section 59BA](../../../act/public/1994/166-tax-administration-act-1994.md#LMS437234) of the Act and ending on 30 September immediately after that tax year; and
+- (a) the accounting period ends in the period starting on 1 October in the tax year in respect of which the trustee of the trust is required to file a return and ending on 30 September immediately after that tax year; and
 - (b) the trustee of the trust does not, during the tax year referred to in paragraph (a), derive income associated with a business activity.
 
 (3) *See also* [section 45](../../../act/public/2019/38-trusts-act-2019.md#DLM7382927) of the Trusts Act 2019, which requires the trustee to keep certain core documents (including records that identify assets, liabilities, income, and expenses of the trust).
+
+<details><summary>Amendment history</summary>
+
+- Clause 5(2)(a): amended, on 1 April 2026, by [section 251(1)](../../../act/public/2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1464575) (and see [section 251(2)](../../../act/public/2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1464575) for application) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+
+</details>
 
 <a id="LMS648276"></a>
 
@@ -221,32 +278,26 @@ The matters that a trustee must show in the financial statements are as follows:
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="LMS648281"></a>
-
-## Explanatory note
-
-**This note is not part of the order, but is intended to indicate its general effect.**
-
-This order, which comes into force on 31 March 2022, applies to trustees of trusts that are required to file annual returns that comply with [section 59BA(2)](../../../act/public/1994/166-tax-administration-act-1994.md#LMS437234) of the Tax Administration Act 1994. The order applies to income years that end on or after 31 March 2022.
-
-[Section 59BA(2)](../../../act/public/1994/166-tax-administration-act-1994.md#LMS437234) requires the return to contain a statement of profit or loss and a statement of financial position. This order sets out the minimum requirements for preparing the financial statements. The requirements include matters relating to—
-
-- the form of the financial statements; and
-- the principles with which the financial statements must comply; and
-- the valuation of assets and liabilities; and
-- a statement of accounting policies; and
-- matters that the financial statements must show.
-
-The order provides that certain requirements do not apply to simplified reporting trusts (for example, the requirement to apply the principles of accrual accounting). A trust is a simplified reporting trust if—
-
-- the assessable income derived during the income year is less than $100,000; and
-- the deductible expenditure or loss incurred during the income year is less than $100,000; and
-- the amount of total assets of the trust as at the end of the income year (or as at the end of a period permitted under *[clause 5(2)](#LMS648270)*) is less than $5 million.
-
-The order does not apply in the circumstances set out in [section 59BA(3)](../../../act/public/1994/166-tax-administration-act-1994.md#LMS437234) of the Tax Administration Act 1994. For example, it does not apply to non-active trusts that are excluded from the requirement to make a return, foreign trusts, and charitable trusts registered under the [Charities Act 2005](../../../act/public/2005/39-charities-act-2005.md#DLM344367).
-
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 10 March 2022.
 
-This order is administered by the Inland Revenue Department.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Tax Administration (Financial Statements—Domestic Trusts) Order 2022 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8): [sections 249–251](../../../act/public/2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1464555)
