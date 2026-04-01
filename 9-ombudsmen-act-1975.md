@@ -9,9 +9,9 @@ assent: "1975-06-26"
 
 # Ombudsmen Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2026-03-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2026-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 March 2026
+**Version as at:** 1 April 2026
 
 **Assent:** 26 June 1975
 
@@ -1119,6 +1119,8 @@ Inland Revenue Department
 
 Land Information New Zealand
 
+Ministry for Cities, Environment, Regions, and Transport
+
 Ministry for Culture and Heritage
 
 Ministry for the Environment
@@ -1211,6 +1213,7 @@ Treasury
 - Schedule 1 Part 1 The Maori Trust Office: repealed, on 1 July 2009, pursuant to [section 30(2)(b)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Schedule 1 Part 1 Māori Trustee: repealed, on 24 October 2019, by [section 102(1)(a)](../2019/56-statutes-amendment-act-2019.md#LMS59036) of the Statutes Amendment Act 2019 (2019 No 56).
 - Schedule 1 Part 1 Mines Department: repealed, on 1 April 1978, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/33-ministry-of-energy-act-1977.md) of the Ministry of Energy Act 1977 (1977 No 33).
+- Schedule 1 Part 1 Ministry for Cities, Environment, Regions, and Transport: inserted, on 1 April 2026, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2026/10-ombudsmen-ministry-for-cities-environment-regions-and-transport-order-2026.md#LMS1571496) of the Ombudsmen (Ministry for Cities, Environment, Regions, and Transport) Order 2026 (SL 2026/10).
 - Schedule 1 Part 1 Ministry for Culture and Heritage: inserted, on 1 October 2000, by [section 12](../2000/32-archives-culture-and-heritage-reform-act-2000.md#DLM67196) of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
 - Schedule 1 Part 1 Ministry for the Environment: inserted, on 17 December 1985, by section 7(3) of the State Services Amendment Act (No 2) 1985 (1985 No 197).
 - Schedule 1 Part 1 Ministry for Pacific Peoples: inserted, on 1 December 2015, by [clause 3(2)](../../../secondary-legislation/pco-drafted/2015/246-ombudsmen-act-schedule-1ministry-for-pacific-peoples-order-2015.md#DLM6627335) of the Ombudsmen Act (Schedule 1—Ministry for Pacific Peoples) Order 2015 (LI 2015/246).
@@ -2331,6 +2334,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 [Ombudsmen (New Zealand Institute for Advanced Technology Limited) Order 2026](../../../secondary-legislation/pco-drafted/2026/14-ombudsmen-new-zealand-institute-for-advanced-technology-limited-order-2026.md#LMS1570990) (SL 2026/14)
+
+[Ombudsmen (Ministry for Cities, Environment, Regions, and Transport) Order 2026](../../../secondary-legislation/pco-drafted/2026/10-ombudsmen-ministry-for-cities-environment-regions-and-transport-order-2026.md#LMS1571490) (SL 2026/10)
 
 Statutes Amendment Act 2025 (2025 No 74): [section 49](../2025/74-statutes-amendment-act-2025.md#LMS990656)
 
