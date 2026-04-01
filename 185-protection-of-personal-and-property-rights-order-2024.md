@@ -10,9 +10,9 @@ gazetted: "2024-09-05"
 
 # Protection of Personal and Property Rights Order 2024
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/185-protection-of-personal-and-property-rights-order-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2024/185-protection-of-personal-and-property-rights-order-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2024/185-protection-of-personal-and-property-rights-order-2024.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2024/185/en/2025-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/185-protection-of-personal-and-property-rights-order-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2024/185-protection-of-personal-and-property-rights-order-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2024/185-protection-of-personal-and-property-rights-order-2024.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2024/185/en/2026-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2025
+**Version as at:** 1 April 2026
 
 Cindy Kiro, Governor-General
 
@@ -92,10 +92,6 @@ Clause 5 revoked
 
 #### 6 Prescribed amount for purposes of section 11(2)(b) of Act: 1 April 2025 to 31 March 2026
 
-(1) For the purposes of [section 11(2)(b)](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126585) of the Act, the prescribed amount is $40,000.
-
-(2) This clause is revoked at the close of 31 March 2026.
-
 2025-04-01
 
 [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527)
@@ -105,6 +101,14 @@ Clause 5 revoked
 [Protection of Personal and Property Rights Order 2024](#LMS984839)
 
 Clause 6 revoked
+
+<details><summary>Amendment history</summary>
+
+- Clause 6: revoked, at the close of 31 March 2026, by clause 6(2).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="LMS984849"></a>
 
@@ -204,4 +208,4 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Protection of Personal and Property Rights Order 2024 (SL 2024/185): [clause 5(2)](#LMS984847)
+Protection of Personal and Property Rights Order 2024 (SL 2024/185): [clauses 5(2)](#LMS984847), [6(2)](#LMS984848)
