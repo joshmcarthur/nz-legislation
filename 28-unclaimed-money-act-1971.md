@@ -9,9 +9,9 @@ assent: "1971-10-16"
 
 # Unclaimed Money Act 1971
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/28-unclaimed-money-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/28-unclaimed-money-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1971/28-unclaimed-money-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/28/en/2022-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/28-unclaimed-money-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/28-unclaimed-money-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1971/28-unclaimed-money-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/28/en/2026-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 March 2022
+**Version as at:** 1 April 2026
 
 **Assent:** 16 October 1971
 
@@ -70,6 +70,8 @@ In this Act, unless the context otherwise requires,—
 - (c) a savings bank company's successor in respect of any money vested in it by virtue of the [Private Savings Banks (Transfer of Undertakings) Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/21-private-savings-banks-transfer-of-undertakings-act-1992.md):
 - (d) a building society within the meaning of the [Building Societies Act 1965](../1965/22-building-societies-act-1965.md#DLM367767) in respect of any money that was a savings bank deposit within the meaning of [section 57](../1965/22-building-societies-act-1965.md#DLM371732) of the Building Societies Act 1965 as in force before the commencement of the [Building Societies Amendment Act 1987](../1987/175-building-societies-amendment-act-1987.md#DLM123660)
 
+**tax file number** has the same meaning as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
+
 **unclaimed money** means unclaimed money within the meaning of [section 4](#DLM398446), being unclaimed money situated in New Zealand.
 
 1908 No 201 s 2
@@ -81,6 +83,7 @@ In this Act, unless the context otherwise requires,—
 - Section 2 **mutual association**: inserted, on 30 March 2021, by [section 205(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS459174) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 2 **quarter**: inserted, on 30 March 2021, by [section 205(3)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS459174) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 2 **savings bank**: replaced, on 22 May 1998, by [section 22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/21-private-savings-banks-transfer-of-undertakings-act-1992.md) of the Private Savings Banks (Transfer of Undertakings) Act 1992 (1992 No 21).
+- Section 2 **tax file number**: inserted, on 1 April 2026, by [section 222](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1451737) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 
 </details>
 
@@ -203,12 +206,19 @@ provided that where any holder referred to in paragraph (e) or paragraph (g) or 
 (2) A holder of money that pays the money to the Commissioner as unclaimed money must provide to the Commissioner, with or before the payment and in a form acceptable to the Commissioner, the information relating to the owner and the money that is in the possession or control of the holder and is readily available to the holder, including—
 
 - (a) the source, and history of the accrual, of the amount:
-- (b) the identity and whereabouts of the owner:
-- (c) the source of the owner’s entitlement to payment of the money.
+- (aa) the full name, date of birth, and tax file number of the owner:
+- (ab) the address and contact details of the owner:
+- (b) the whereabouts of the owner:
+- (c) the source of the owner’s entitlement to payment of the money:
+- (d) where applicable, the number of the account where the money is held, the date the account was opened, and the date of the owner’s last interaction with the account.
 
 <details><summary>Amendment history</summary>
 
 - Section 5B: inserted, on 30 March 2021, by [section 208](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS438152) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 5B(2)(aa): inserted, on 1 April 2026, by [section 223(1)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1451740) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section 5B(2)(ab): inserted, on 1 April 2026, by [section 223(1)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1451740) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section 5B(2)(b): amended, on 1 April 2026, by [section 223(2)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1451740) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section 5B(2)(d): inserted, on 1 April 2026, by [section 223(3)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1451740) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 
 </details>
 
@@ -329,7 +339,7 @@ the Commissioner, on being satisfied that the claimant is the owner of the money
 
 (6) The Commissioner may remove an amount of unclaimed money from the list of amounts that are available for the owner to claim from the Commissioner, and the amount then ceases to be unclaimed money, if the money—
 
-- (a) has been unclaimed money for 25 years or more:
+- (a) has been unclaimed money for 20 years or more:
 - (b) is money for which the Commissioner holds no information relating to the owner:
 - (c) is an amount of $100 or less.
 
@@ -356,6 +366,7 @@ the Commissioner, on being satisfied that the claimant is the owner of the money
 - Section 11(5): amended, on 30 March 2021, by [section 213(2)(b)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS459181) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 11(5): amended, on 1 April 1987, by section 16(4) of the State Services Conditions of Employment Amendment Act 1987 (1987 No 17).
 - Section 11(6): inserted, on 30 March 2021, by [section 213(3)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS459181) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 11(6)(a): amended, on 1 April 2026, by [section 224](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1451741) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 11(7): inserted, on 30 March 2021, by [section 213(3)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS459181) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 11(8): inserted, on 30 March 2021, by [section 213(3)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS459181) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
@@ -472,6 +483,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8): [sections 222–224](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1451737)
 
 Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10): [section 267](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS644915)
 
