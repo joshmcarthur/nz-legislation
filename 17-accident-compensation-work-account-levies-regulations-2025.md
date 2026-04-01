@@ -10,7 +10,9 @@ gazetted: "2025-02-27"
 
 # Accident Compensation (Work Account Levies) Regulations 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/17-accident-compensation-work-account-levies-regulations-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2025/17-accident-compensation-work-account-levies-regulations-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2025/17-accident-compensation-work-account-levies-regulations-2025.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/17/en/2025-02-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/17-accident-compensation-work-account-levies-regulations-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2025/17-accident-compensation-work-account-levies-regulations-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2025/17-accident-compensation-work-account-levies-regulations-2025.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/17/en/2026-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 April 2026
 
 Cindy Kiro, Governor-General
 
@@ -19,6 +21,12 @@ Cindy Kiro, Governor-General
 At Wellington this 24th day of February 2025
 
 Present:<br>Her Excellency the Governor-General in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
 These regulations are made under [sections 329](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103497) and [333](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104112) of the [Accident Compensation Act 2001](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493)—
 
@@ -334,7 +342,20 @@ The Work Account levy for a tax year is payable in advance and may be collected 
 
 #### 23 Interest rate on Work Account levy overpaid
 
-The interest rate payable on amounts that are refundable to employers under [section 173(2)(a)](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102413) of the Act is 2.21% per year.
+The interest rate payable on amounts that are refundable to employers under [section 173(2)(a)](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102413) of the Act is the greater of the following amounts:
+
+- (a) 0%:
+- (b) the amount calculated in accordance with the following formula:
+
+  NZ 90-day bank bill yield rate − 1
+
+  Where the **NZ 90-day bank bill yield rate** means the rate reported by the Reserve Bank of New Zealand on a bill of exchange issued or accepted by a bank with a maturity of 90 days, as at 1 April of the tax year in respect of which the provisional levy was payable (or, if no rate was reported on that date, the rate most recently reported prior to that date).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 23: replaced, on 1 April 2026, by [regulation 4](../2026/30-accident-compensation-work-account-levies-amendment-regulations-2026.md#LMS1572363) of the Accident Compensation (Work Account Levies) Amendment Regulations 2026 (SL 2026/30).
+
+</details>
 
 <a id="LMS1019717"></a>
 
@@ -3651,64 +3672,26 @@ For the purposes of [section 244](../../../act/public/2001/49-injury-prevention-
 
 Rachel Hayward,<br>Clerk of the Executive Council.
 
-<a id="LMS1019593"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations but is intended to indicate their general effect.**
-
-These regulations, which come into force on 1 April 2025, are made under [sections 329](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103497) and [333](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104112) of the Accident Compensation Act 2001 (the **Act**).
-
-These regulations specify the rate of Work Account levy and compensation levy payable by the following people to fund the Work Account:
-
-- employers:
-- private domestic workers:
-- self-employed persons, including those who purchase weekly compensation from the Accident Compensation Corporation (**ACC**):
-- shareholder-employees who purchase weekly compensation from ACC.
-
-These regulations specify the rate of levy for the following tax years:
-
-- the tax year that starts on 1 April 2025 and ends on 31 March 2026 (the **2025/26 tax year**) (*see [Schedules 1](#LMS1019729) and [4](#LMS1020763)*):
-- the tax year that starts on 1 April 2026 and ends on 31 March 2027 (the **2026/27 tax year**) (*see [Schedules 2](#LMS1020759) and [5](#LMS1020765)*):
-- the tax year that starts on 1 April 2027 and ends on 31 March 2028 (the **2027/28 tax year**) and each subsequent tax year (*see [Schedules 3](#LMS1020761) and [6](#LMS1020767)*).
-
-The average rate of levy,—
-
-- for the 2025/26 tax year, is $0.66 per $100 of earnings or agreed level of weekly compensation:
-- for the 2026/27 tax year, is $0.69 per $100 of earnings or agreed level of weekly compensation:
-- for the 2027/28 tax year and each subsequent tax year, is $0.72 per $100 of earnings or agreed level of weekly compensation.
-
-The maximum amount of earnings on which a Work Account levy or compensation levy is payable by an employer in respect of each employee, a private domestic worker, or a self-employed person—
-
-- is $152,790 for the 2025/26 tax year:
-- is $156,641 for the 2026/27 tax year:
-- is $160,244 for the 2027/28 tax year and each subsequent tax year (*see [regulation 6](#LMS1019584)*).
-
-An amount of levy payable under these regulations is exclusive of goods and services tax (*see [regulation 24](#LMS1019717)*).
-
-These regulations also—
-
-- classify industries and risk classes for the purpose of setting the levy (some industries are classified differently from the way they were classified under the [Accident Compensation (Work Account Levies) Regulations 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/31-accident-compensation-work-account-levies-regulations-2022.md) (the **2022 regulations**)) (*see [Schedules 1 to 6](#LMS1019729)*):
-- provide for upward adjustments of the Work Account levy payable by an employer (*see [regulations 16 to 21](#LMS1019647)*):
-- provide that the Work Account levy for a tax year is payable in advance and may be collected by ACC at any time during that year (*see [regulation 22](#LMS1019715)*):
-- specify the interest rate payable by ACC on amounts of Work Account levy that are overpaid (*see [regulation 23](#LMS1019716)*):
-- specify the amount of Work Account levy that is exempt from payment for the purposes of section 244 of the Act (*see [regulation 25](#LMS1019718)*):
-- provide that if ACC made an upward adjustment under the 2022 regulations or any corresponding regulations that have been revoked and the adjustment is still in force, the employer or self-employed person who is subject to the adjustment is to be treated as though the adjustment had been made under these regulations (*see [regulation 26](#LMS1023050)*):
-- revoke and replace the 2022 regulations (*see [regulation 27(1)](#LMS1019722)*):
-- provide that, even though the 2022 regulations are revoked, they continue to apply in respect of the period that starts on 1 April 2022 and ends on 31 March 2025 (*see [regulation 27(2)](#LMS1019722)*).
-
-**Regulatory impact statement**
-
-The Ministry of Business, Innovation, and Employment produced a regulatory impact statement and cost recovery impact statement on 20 November 2024 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-Copies of these statements can be found at—
-
-- https://www.mbie.govt.nz/dmsdocument/29962-appendix-6-ris-new-classification-unit-for-home-improvement-stores-and-sports-and-physical-recreation-pdf
-- https://www.mbie.govt.nz/dmsdocument/29961-appendix-5-cost-recoveryimpact-statement-2025-26-2026-27-2027-28-acc-levies-pdf
-- https://www.regulation.govt.nz/our-work/regulatory-impact-statements/
-
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 27 February 2025.
 
-These regulations are administered by the Ministry of Business, Innovation, and Employment.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Accident Compensation (Work Account Levies) Regulations 2025 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+[Accident Compensation (Work Account Levies) Amendment Regulations 2026](../2026/30-accident-compensation-work-account-levies-amendment-regulations-2026.md#LMS1572354) (SL 2026/30)
