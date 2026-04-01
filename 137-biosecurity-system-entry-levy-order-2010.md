@@ -10,9 +10,9 @@ gazetted: "2010-06-03"
 
 # Biosecurity (System Entry Levy) Order 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/137-biosecurity-system-entry-levy-order-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/137-biosecurity-system-entry-levy-order-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/137-biosecurity-system-entry-levy-order-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/137/en/2023-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/137-biosecurity-system-entry-levy-order-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/137-biosecurity-system-entry-levy-order-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/137-biosecurity-system-entry-levy-order-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/137/en/2026-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2023
+**Version as at:** 1 April 2026
 
 Anand Satyanand, Governor-General
 
@@ -27,6 +27,12 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 Note 4 at the end of this version provides a list of the amendments included in it.
 
 This order is administered by the Ministry for Primary Industries.
+
+<details><summary>Amendment history</summary>
+
+- Biosecurity (System Entry Levy) Order 2010: revoked, on 1 April 2026, by [clause 60](../2026/32-biosecurity-import-levies-and-commercial-vessel-levy-order-2026.md#LMS1549109) of the Biosecurity (Import Levies and Commercial Vessel Levy) Order 2026 (SL 2026/32).
+
+</details>
 
 Pursuant to [section 137](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316373) of the [Biosecurity Act 1993](../../../act/public/1993/95-biosecurity-act-1993.md#DLM314622), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister for Biosecurity, makes the following order.
 
@@ -506,6 +512,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Biosecurity (Import Levies and Commercial Vessel Levy) Order 2026 (SL 2026/32): [clause 60](../2026/32-biosecurity-import-levies-and-commercial-vessel-levy-order-2026.md#LMS1549109)
 
 [Biosecurity (System Entry Levy) Amendment Order 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/98-biosecurity-system-entry-levy-amendment-order-2023.md) (SL 2023/98)
 
