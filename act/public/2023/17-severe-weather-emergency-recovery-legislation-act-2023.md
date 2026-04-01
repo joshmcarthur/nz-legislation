@@ -9,9 +9,9 @@ assent: "2023-04-12"
 
 # Severe Weather Emergency Recovery Legislation Act 2023
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/17-severe-weather-emergency-recovery-legislation-act-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2023/17-severe-weather-emergency-recovery-legislation-act-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2023/17-severe-weather-emergency-recovery-legislation-act-2023.md) · [Official version](https://www.legislation.govt.nz/act/public/2023/17/en/2025-11-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/17-severe-weather-emergency-recovery-legislation-act-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2023/17-severe-weather-emergency-recovery-legislation-act-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2023/17-severe-weather-emergency-recovery-legislation-act-2023.md) · [Official version](https://www.legislation.govt.nz/act/public/2023/17/en/2026-04-01B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 November 2025
+**Version as at:** 1 April 2026
 
 **Assent:** 12 April 2023
 
@@ -186,327 +186,233 @@ This Act binds the Crown.
 
 ## Part 2 Orders in Council
 
+<details><summary>Amendment history</summary>
+
+- Part 2: repealed, on the close of 31 March 2026, pursuant to [section 34(4)](#LMS825702).
+
+</details>
+
 <a id="LMS825642"></a>
 
 #### 7 Governor-General may make Orders in Council
 
-(1) The Governor-General may, by Order in Council made on the recommendation of the relevant Minister, grant exemptions from, modify, or extend any legislation, or any provisions of any legislation referred to in [Schedule 2](#LMS825709), in connection with the whole or a part of a severe weather events affected area.
+<details><summary>Amendment history</summary>
 
-(2) An exemption from, modification of, or extension of any legislation or a provision—
+- Section 7: repealed, on the close of 31 March 2026, by [section 34(4)](#LMS825702).
 
-- (a) may be absolute, or subject to terms or conditions; and
-- (b) may be made by—
-  - (i) stating alternative means of complying with the legislation or provision:
-  - (ii) creating or substituting a discretionary power for the provision.
+</details>
 
-(3) An exemption from, modification of, or extension of any legislation or a provision may be for the purposes of enabling the relaxation or suspension of legislation, or provisions in legislation, referred to in [Schedule 2](#LMS825709) that—
-
-- (a) may divert resources away from the effort to—
-  - (i) efficiently respond to the damage caused by a severe weather event:
-  - (ii) minimise further damage; or
-- (b) may not be reasonably capable of being complied with, or complied with fully, owing to—
-  - (i) the circumstances resulting from 1 or more severe weather events:
-  - (ii) the effect of those events:
-  - (iii) work that is undertaken or needs to be undertaken to respond to or recover from those events.
-
-(4) Subsections (2) and (3) do not limit subsection (1).
-
-(5) In this Act, **modify**,—
-
-- (a) in relation to legislation, includes adding provisions (including provisions that are additional):
-- (b) in relation to a provision, includes replacing, disapplying, or suspending the provision:
-- (c) includes dealing with a new subject matter if that is reasonably necessary in order to achieve the purposes of an order.
-
-(6) Orders in Council made under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
-
-2011 No 12 [s 71](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md)
-
-**Example**
-
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+*\[Repealed\]*
 
 ### Key restrictions on orders
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on the close of 31 March 2026, pursuant to [section 34(4)](#LMS825702).
+
+</details>
 
 <a id="LMS825644"></a>
 
 #### 8 Relevant Minister may recommend order only for 1 or more purposes of Act, etc
 
-(1) The relevant Minister must not recommend the making of an order unless—
+<details><summary>Amendment history</summary>
 
-- (a) the relevant Minister is satisfied that—
-  - (i) the order is necessary or desirable for 1 or more purposes of this Act (other than the matter described in [section 3(3)](#LMS825614)); and
-  - (ii) the extent of the order is not broader (including geographically broader in application) than is reasonably necessary to address the matters that gave rise to the order; and
-  - (iii) the order does not breach [section 11](#LMS825647); and
-  - (iv) the order does not limit or is a justified limit on the rights and freedoms in the [New Zealand Bill of Rights Act 1990](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224791); and
-- (b) a draft of the order has been reviewed by the Panel; and
-- (c) a draft of the order has been provided to—
-  - (i) the Committee of the House of Representatives that is responsible for the review of secondary legislation; or
-  - (ii) if Parliament has been dissolved or has expired, each leader of a political party represented in the most recent Parliament (unless a leader cannot be contacted after reasonable efforts have been made); and
-- (d) the relevant Minister has had regard to—
-  - (i) the Panel’s recommendations on the draft order; and
-  - (ii) the comments on the draft order (if any) that are provided by the Committee or a leader referred to in paragraph (c) and that are provided within 3 working days after the date on which the draft order is first provided under paragraph (c) (or within any longer time allowed by the relevant Minister); and
-- (e) if the order relates to the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), the relevant Minister has considered—
-  - (i) the effects on the environment that could occur as a result of the order; and
-  - (ii) whether any adverse effects can be avoided, remedied, or mitigated; and
-- (f) the engagement process under [section 9](#LMS825645) has been complied with.
+- Section 8: repealed, on the close of 31 March 2026, by [section 34(4)](#LMS825702).
 
-(2) The draft order provided to the Panel and under subsection (1)(c) must be accompanied by a draft of the relevant Minister’s reasons for a recommendation under subsection (1) (including why the draft order is appropriate).
+</details>
 
-(3) Where a draft of the order has been subject to the process under subsection (1)(b), (c), (d), (e), or (f), that paragraph applies to a subsequent draft of the order only if the relevant Minister considers that, given the differences between the drafts, it would be appropriate to repeat the process.
-
-2011 No 12 [s 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md)
+*\[Repealed\]*
 
 <a id="LMS825645"></a>
 
 #### 9 Engagement about proposal
 
-(1) For the purposes of [section 8(1)(f)](#LMS825644), the relevant Minister must—
+<details><summary>Amendment history</summary>
 
-- (a) make available the document referred to in subsection (2) to—
-  - (i) the persons or representatives of persons that the relevant Minister considers appropriate (including local Māori and local community groups), given the proposed effect of the order; or
-  - (ii) the public generally; and
-- (b) invite those persons to make written comments on the document; and
-- (c) give those persons 3 working days from the giving of the invitation within which to make their comments to the relevant Minister (or any longer time allowed by the relevant Minister); and
-- (d) have regard to those comments that are received within the 3-working-day period (or within the longer time allowed by the relevant Minister).
+- Section 9: repealed, on the close of 31 March 2026, by [section 34(4)](#LMS825702).
 
-(2) The document must include—
+</details>
 
-- (a) an explanation of what the proposed order is intended to achieve; and
-- (b) a description of the effect of the proposed order; and
-- (c) an explanation of why the relevant Minister considers that the order is necessary or desirable for 1 or more purposes of this Act.
-
-(3) Subsections (1) and (5) and [section 8(1)(f)](#LMS825644) do not apply, or do not apply to a person or class of persons, if the relevant Minister is satisfied that—
-
-- (a) engagement is impracticable in the circumstances; or
-- (b) the urgency of the situation requires that the order be made as soon as practicable without that engagement.
-
-(4) If subsection (3) is relied on, the relevant Minister’s reasons for relying on that subsection must be published together with the order.
-
-(5) The relevant Minister may extend the period allowed for the provision of comments under subsection (1)(c) or (d) for a period specified by the relevant Minister, if the relevant Minister considers this desirable, in light of local Māori interests and local community group interests likely to be affected by the order.
+*\[Repealed\]*
 
 <a id="LMS825646"></a>
 
 #### 10 Reasons for order
 
-If the relevant Minister makes a recommendation under [section 7](#LMS825642), the relevant Minister’s reasons for making the recommendation (including why the order is appropriate) must be published together with the order.
+<details><summary>Amendment history</summary>
+
+- Section 10: repealed, on the close of 31 March 2026, by [section 34(4)](#LMS825702).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS825647"></a>
 
 #### 11 Further restrictions on orders
 
-(1) Despite anything else in this Act, an order must not—
-
-- (a) grant an exemption from or modify a requirement to—
-  - (i) release a person from custody or detention; or
-  - (ii) have any person’s detention reviewed by a court, Judge, or Registrar; or
-- (b) grant an exemption from or modify a restriction on keeping a person in custody or detention; or
-- (c) grant an exemption from or modify a requirement or restriction imposed by the [Bill of Rights 1688](../../imperial/1688/2-bill-of-rights-1688.md#DLM10992), the [Constitution Act 1986](../1986/114-constitution-act-1986.md#DLM94203), the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518), the [Judicial Review Procedure Act 2016](../2016/50-judicial-review-procedure-act-2016.md#DLM6942104), the [New Zealand Bill of Rights Act 1990](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224791), or [Part 2](../2025/62-parliament-act-2025.md#LMS804184) of the Parliament Act 2025; or
-- (d) contain any provision that has the effect of amending a provision of this Act.
-
-(2) Subsection (1)(d) does not limit [section 19](#LMS825660).
-
-2011 No 12 [s 71(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md)
-
 <details><summary>Amendment history</summary>
 
-- Section 11(1)(c): amended, on 13 November 2025, by [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
+- Section 11: repealed, on the close of 31 March 2026, by [section 34(4)](#LMS825702).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS825648"></a>
 
 #### 12 Orders must be kept under review
 
-(1) The relevant Minister must keep under review all orders for which they are responsible under [section 7](#LMS825642).
+<details><summary>Amendment history</summary>
 
-(2) For the purposes of subsection (1), the relevant Minister, in carrying out the review, must decide whether they continue to be satisfied in relation to the matters specified in [section 8(1)(a)](#LMS825644).
+- Section 12: repealed, on the close of 31 March 2026, by [section 34(4)](#LMS825702).
 
-2020 No 12 [s 14(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md)
+</details>
+
+*\[Repealed\]*
 
 ### Severe Weather Events Recovery Review Panel
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on the close of 31 March 2026, pursuant to [section 34(4)](#LMS825702).
+
+</details>
 
 <a id="LMS825651"></a>
 
 #### 13 Severe Weather Events Recovery Review Panel
 
-(1) The Minister must appoint a Severe Weather Events Recovery Review Panel of up to 12 persons who have appropriate knowledge, skills, and experience to assist the Panel to perform its functions.
+<details><summary>Amendment history</summary>
 
-(2) One of the members must be a former or retired Judge of the High Court (and that member will be the convener).
+- Section 13: repealed, on the close of 31 March 2026, by [section 34(4)](#LMS825702).
 
-(3) In appointing members of the Panel, the Minister must consider appointing members with—
+</details>
 
-- (a) knowledge, experience, or expertise in relation to 1 or more of the following matters:
-  - (i) law (including if possible, the Māori land tenure system under [Te Ture Whenua Maori Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881)), public administration, or local government:
-  - (ii) environmental protection, health protection, primary industries, biodiversity, or climate change:
-  - (iii) the following interests in the severe weather events affected areas (whether that knowledge, experience, or expertise is local, regional, or applies more widely in the severe weather events affected areas):
-    - (A) local Māori interests:
-    - (B) community interests (including rural interests):
-  - (iv) emergency management (including recovery and resilience):
-- (b) local perspectives in the severe weather events affected areas of Māori, Māori communities, and their interests and values, including mātauranga Māori (Māori traditional knowledge) and tikanga Māori (Māori protocol and culture), iwi, and hapū.
-
-(4) The Minister may seek nominations for appointments to the Panel from—
-
-- (a) Local Government New Zealand; and
-- (b) those Māori entities that the Minister considers have relevant knowledge of the severe weather events affected areas.
-
-(5) In this section, **Māori entity**—
-
-- (a) has the same meaning as in [section 9](../2020/42-urban-development-act-2020.md#LMS291011) of the Urban Development Act 2020; and
-- (b) includes any entity or other body, incorporated or unincorporated, comprising or representing a collective group whose members are 1 or more of the Māori entities.
+*\[Repealed\]*
 
 <a id="LMS825653"></a>
 
 #### 14 Matters relating to appointment
 
-(1) A member of the Panel must be appointed by notice of appointment in writing that—
+<details><summary>Amendment history</summary>
 
-- (a) states the date on which the appointment takes effect; and
-- (b) states the term of the appointment.
+- Section 14: repealed, on the close of 31 March 2026, by [section 34(4)](#LMS825702).
 
-(2) If, for any reason, the convener is unable or unwilling to act in relation to a matter or class of matters,—
+</details>
 
-- (a) the convener may designate any other member of the Panel to act in the convener’s place; or
-- (b) if the convener is unable or unwilling to act under paragraph (a), the Minister may designate any other member of the Panel to act in the convener’s place.
-
-(3) If a person (**A**) is designated to act in the convener’s place under subsection (2) in relation to a matter or class of matters, references in this section and [section 15](#LMS825654) to the convener must, in relation to the matter or matters, be treated as references to A.
-
-(4) An appointed member vacates office if they—
-
-- (a) are removed by written notice given by the Minister; or
-- (b) resign by written notice given to the Minister.
-
-(5) The department must provide administrative support for the Panel.
-
-2011 No 12 [s 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md)
+*\[Repealed\]*
 
 <a id="LMS825654"></a>
 
 #### 15 Panel may act by division
 
-(1) The convener may determine that the Panel may act in separate divisions of the Panel in relation to any matter or class of matters.
+<details><summary>Amendment history</summary>
 
-(2) A division must, subject to [section 14(2) and (3)](#LMS825653), consist of—
+- Section 15: repealed, on the close of 31 March 2026, by [section 34(4)](#LMS825702).
 
-- (a) the convener; and
-- (b) at least 3 other members of the Panel selected by the convener.
+</details>
 
-(3) For the purposes of acting in relation to any matter or class of matters referred to a division of the Panel, the Panel consists of the division and [section 16](#LMS825655) applies with any necessary modifications.
+*\[Repealed\]*
 
 <a id="LMS825655"></a>
 
 #### 16 Functions of Panel
 
-(1) The functions of the Panel are—
+<details><summary>Amendment history</summary>
 
-- (a) to review draft orders; and
-- (b) to provide advice on request to both the Minister and the relevant Minister in relation to orders that may be required for 1 or more purposes of this Act.
+- Section 16: repealed, on the close of 31 March 2026, by [section 34(4)](#LMS825702).
 
-(2) Within 3 working days after the date on which a draft order is received for review, or within any longer time allowed by the relevant Minister, the Panel must—
+</details>
 
-- (a) review the draft; and
-- (b) give the Panel’s recommendations to both the Minister and the relevant Minister.
-
-(3) A review by the Panel may be conducted in any manner that the convener thinks appropriate, including by telephone or video conference.
-
-(4) The convener has a casting vote if there are more than 2 members voting and there is an equality of votes.
-
-(5) The relevant Minister must ensure that the Panel’s recommendations on a draft order are publicly available on an Internet site.
-
-(6) The Panel’s recommendations must include the Panel’s reasons for making the recommendations.
-
-(7) The relevant Minister must, as soon as practicable after receiving the Panel’s recommendations on a draft order, present a copy of the recommendations to the House of Representatives.
-
-2011 No 12 [s 73](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md)
+*\[Repealed\]*
 
 ### Further provisions about orders
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on the close of 31 March 2026, pursuant to [section 34(4)](#LMS825702).
+
+</details>
 
 <a id="LMS825657"></a>
 
 #### 17 Orders revoked on close of 31 March 2028
 
-Every order is revoked on the close of 31 March 2028 (unless sooner revoked).
-
 2028-04-01
 
 [Severe Weather Emergency Recovery (Local Government) Amendment Order 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/260-severe-weather-emergency-recovery-local-government-amendment-order-2023.md)
+
+2028-04-01
+
+[Severe Weather Emergency Recovery (Resource Management—Extension of Water Permits) Order 2023](../../../secondary-legislation/pco-drafted/2023/252-severe-weather-emergency-recovery-resource-managementextension-of-water-permits.md#LMS905815)
+
+To be revoked pursuant to section 17. (Sch 1 cl 2(3) allows for the amendment or revocation of orders made under this Act after the repeal of sections 7–21 and Sch 2).
+
+<details><summary>Amendment history</summary>
+
+- Section 17: repealed, on the close of 31 March 2026, by [section 34(4)](#LMS825702).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS825658"></a>
 
 #### 18 Validity of orders
 
-(1) An order may not be held invalid just because—
+<details><summary>Amendment history</summary>
 
-- (a) it is, or authorises any act or omission that is, inconsistent with any legislation referred to in [Schedule 2](#LMS825709); or
-- (b) it confers any discretion on, or allows any matter to be determined or approved by, any person.
+- Section 18: repealed, on the close of 31 March 2026, by [section 34(4)](#LMS825702).
 
-(2) An order may be expressed to come into force on a day that is before, on, or after the date on which it is made, but not earlier than the first day of the earliest relevant severe weather event, and the order comes into force or, as the case may be, is deemed to have come into force accordingly.
+</details>
 
-(3) An order may be retrospective only to the extent provided for in subsection (2).
-
-(4) So far as it is authorised by this Act, an order has the force of law as if it were enacted as a provision of this Act.
-
-(5) This section is subject to [section 11](#LMS825647).
-
-2011 No 12 [s 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md)
+*\[Repealed\]*
 
 ### Other orders
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on the close of 31 March 2026, pursuant to [section 34(4)](#LMS825702).
+
+</details>
 
 <a id="LMS825660"></a>
 
 #### 19 Order in Council may specify additional Acts
 
-(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, specify 1 or more Acts for the purposes of [Schedule 2](#LMS825709).
+<details><summary>Amendment history</summary>
 
-(2) The Minister may make a recommendation for an Order in Council under subsection (1) only if—
+- Section 19: repealed, on the close of 31 March 2026, by [section 34(4)](#LMS825702).
 
-- (a) the Minister is satisfied that—
-  - (i) the Order in Council is necessary or desirable for 1 or more purposes of this Act; and
-  - (ii) the Order in Council does not breach [section 11(1)(a) to (d)](#LMS825647); and
-- (b) a draft of the Order in Council has been provided to each leader of a political party represented in the current Parliament or, if Parliament has been dissolved or has expired, the most recent Parliament (unless a leader cannot be contacted after reasonable efforts have been made); and
-- (c) the Minister is satisfied that there is unanimous or near-unanimous support for the Order in Council from those leaders.
+</details>
 
-(3) The draft order provided under subsection (2)(b) must be accompanied by a draft of the Minister’s reasons for a recommendation under subsection (2) (including why the draft order is appropriate).
-
-(4) An Order in Council under [section 7](#LMS825642) that relates to an Act specified by an Order in Council under subsection (1) may, in accordance with [section 18(2) and (3)](#LMS825658), come into force before, on, or after the date on which the order under [section 7](#LMS825642) is made, but not earlier than the date on which the earliest relevant severe weather event occurred.
-
-(5) Where a draft of the Order in Council has been subject to the process under subsection (2)(b) or (c), that paragraph applies to a subsequent draft of the order only if the Minister considers that, given the differences between the drafts, it would be appropriate to repeat the process.
-
-(6) Orders in Council made under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
-
-**Example**
-
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+*\[Repealed\]*
 
 <a id="LMS825662"></a>
 
 #### 20 Order in Council to add Acts revoked if not approved by House
 
-(1) An Order in Council under [section 19](#LMS825660) is revoked (unless it is earlier revoked) on the expiry of the relevant period if no motion to approve the Order in Council is agreed to by the House of Representatives within that period.
+<details><summary>Amendment history</summary>
 
-(2) The **relevant period** is the longer of the following:
+- Section 20: repealed, on the close of 31 March 2026, by [section 34(4)](#LMS825702).
 
-- (a) the period of 10 sitting days of the House of Representatives after the date on which the Order in Council is made:
-- (b) the period of 28 days after the date on which notice that the Order in Council has been made is given in the *Gazette*.
+</details>
 
-(3) An order under [section 7](#LMS825642) that relates to an Act specified by an Order in Council under [section 19](#LMS825660) that is revoked under subsection (1) is also revoked at the same time.
+*\[Repealed\]*
 
 <a id="LMS825663"></a>
 
 #### 21 Reasons for order
 
-If the Minister makes a recommendation under [section 19](#LMS825660), the Minister’s reasons for making the recommendation (including why the Order in Council is appropriate) must be published together with the Order in Council.
+<details><summary>Amendment history</summary>
+
+- Section 21: repealed, on the close of 31 March 2026, by [section 34(4)](#LMS825702).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS825698"></a>
 
@@ -801,40 +707,11 @@ An order is not invalid because any requirements under this Act relating to enga
 
 [s 7](#LMS825642)
 
-The legislation referred to in [section 7](#LMS825642) is—
+<details><summary>Amendment history</summary>
 
-- (1) the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035):
-- (2) the [Climate Change Response Act 2002](../2002/40-climate-change-response-act-2002.md#DLM158583):
-- (3) the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609):
-- (4) the [Freedom Camping Act 2011](../2011/61-freedom-camping-act-2011.md#DLM3742803):
-- (5) the [Government Roading Powers Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368):
-- (6) the [Heritage New Zealand Pouhere Taonga Act 2014](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005402):
-- (7) the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300):
-- (8) the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002):
-- (9) the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612):
-- (10) the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229):
-- (11) the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872):
-- (12) the [Local Government (Auckland Council) Act 2009](../2009/32-local-government-auckland-council-act-2009.md#DLM2044900):
-- (13) the [Local Government (Rating) Act 2002](../2002/6-local-government-rating-act-2002.md#DLM131393):
-- (14) the [Maori Community Development Act 1962](../1962/133-maori-welfare-act-1962.md#DLM341044):
-- (15) the [Maori Trust Boards Act 1955](../1955/37-maori-trust-boards-act-1955.md#DLM289314):
-- (16) the [New Zealand Railways Corporation Act 1981](../1981/119-new-zealand-railways-corporation-act-1981.md#DLM57005):
-- (17) the [Oaths and Declarations Act 1957](../1957/88-oaths-and-declarations-act-1957.md#DLM314552):
-- (18) the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426):
-- (19) the [Railways Act 2005](../2005/37-railways-act-2005.md#DLM341567):
-- (20) the [Rating Valuations Act 1998](../1998/69-rating-valuations-act-1998.md#DLM427296):
-- (21) the [Real Estate Agents Act 2008](../2008/66-real-estate-agents-act-2008.md#DLM1151900):
-- (22) the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304):
-- (23) the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):
-- (24) the [Sale and Supply of Alcohol Act 2012](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339302):
-- (25) [Te Ture Whenua Maori Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881):
-- (26) the [Waste Minimisation Act 2008](../2008/89-waste-minimisation-act-2008.md#DLM999800):
-- (27) the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813):
-- (28) any Act (other than the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808)) to the extent that it relates to accounting records, the preparation, audit, approval, lodgement, or distribution of financial statements, or any other financial reporting obligations of any group, entity, or other person:
-- (29) an Act that replaces (in whole or in part) an Act referred to in any of paragraphs (1) to (28):
-- (30) an Act specified for the purposes of this schedule in an Order in Council made under [section 19](#LMS825660):
-- (31) secondary legislation made under an Act referred to in any of paragraphs (1) to (29) or specified under paragraph (30):
-- (32) any plan, programme, bylaw, or rule made under an enactment referred to in any of paragraphs (1) to (31).
+- Schedule 2: repealed, on the close of 31 March 2026, by [section 34(4)](#LMS825702).
+
+</details>
 
 **Notes**
 
@@ -853,7 +730,5 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
-
-Parliament (Repeals and Amendments) Act 2025 (2025 No 63): [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868)
 
 Severe Weather Emergency Recovery Legislation Act 2023 (2023 No 17): [section 34](#LMS825702)
