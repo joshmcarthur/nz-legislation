@@ -9,9 +9,9 @@ assent: "2011-08-29"
 
 # Student Loan Scheme Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/62-student-loan-scheme-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/62/en/2026-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/62-student-loan-scheme-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/62/en/2026-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 March 2026
+**Version as at:** 1 April 2026
 
 **Assent:** 29 August 2011
 
@@ -5805,10 +5805,19 @@ The adjusted net income of a borrower who is non-resident includes the net incom
 
 An amount derived by the borrower is not treated as exempt income if it is—
 
+- (aa) an amount of income derived by a non-resident visitor from performing personal or professional services in New Zealand that is exempt income under section CW 22B of the Act:
+- (aab) an amount of income derived by a non-resident that has a source in New Zealand under [section YD 4(2) or (3)](../2007/97-income-tax-act-2007.md#DLM1523142) of the Act that is exempt income under section CW 22C of the Act:
 - (a) an overseas pension within the meaning of [section CW 28(2)(a)](../2007/97-income-tax-act-2007.md#DLM1513229) of the Act:
 - (b) an amount of salary or wages that is exempt from income tax under an Act, or under a regulation or Order in Council made under an Act, that is listed in [Schedule 38](../2007/97-income-tax-act-2007.md#DLM3683727) of the Act (Acts exempting income from tax: income included in family scheme income).
 
 2007 No 97 [s MB 1(2)](../2007/97-income-tax-act-2007.md#DLM1518454)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 5(aa): inserted, on 1 April 2026, by [section 235](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1567898) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Schedule 3 clause 5(aab): inserted, on 1 April 2026, by [section 235](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1567898) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+
+</details>
 
 <a id="LMS333705"></a>
 
@@ -7231,7 +7240,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8): [sections 226–234](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1581707)
+Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8): [sections 226–235](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1581707)
 
 Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9): [sections 258–261](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1030150)
 
