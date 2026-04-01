@@ -9,9 +9,9 @@ assent: "2020-08-06"
 
 # Public Service Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/40-public-service-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/40-public-service-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/40-public-service-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/40/en/2026-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/40-public-service-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/40-public-service-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/40-public-service-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/40/en/2026-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2026
+**Version as at:** 1 April 2026
 
 **Assent:** 6 August 2020
 
@@ -2731,6 +2731,8 @@ Inland Revenue Department
 
 Land Information New Zealand
 
+Ministry for Cities, Environment, Regions, and Transport
+
 Ministry for Culture and Heritage
 
 Ministry for Pacific Peoples
@@ -2783,6 +2785,7 @@ The Treasury
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 Part 1 Ministry for Cities, Environment, Regions, and Transport: inserted, on 1 April 2026, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2026/6-public-service-ministry-for-cities-environment-regions-and-transport-order-2026.md#LMS1571180) of the Public Service (Ministry for Cities, Environment, Regions, and Transport) Order 2026 (SL 2026/6).
 - Schedule 2 Part 1 Ministry for Regulation: inserted, on 1 March 2024, by [clause 4](../../../secondary-legislation/pco-drafted/2024/5-public-service-ministry-for-regulation-order-2024.md#LMS936799) of the Public Service (Ministry for Regulation) Order 2024 (SL 2024/5).
 - Schedule 2 Part 1 Ministry of Disabled People: inserted, on 1 December 2024, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2024/209-public-service-ministry-of-disabled-people-order-2024.md#LMS990909) of the Public Service (Ministry of Disabled People) Order 2024 (SL 2024/209).
 - Schedule 2 Part 1 Social Investment Agency: inserted, on 1 July 2024, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2024/73-public-service-social-investment-agency-order-2024.md#LMS958932) of the Public Service (Social Investment Agency) Order 2024 (SL 2024/73).
@@ -4165,6 +4168,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Public Service (Ministry for Cities, Environment, Regions, and Transport) Order 2026](../../../secondary-legislation/pco-drafted/2026/6-public-service-ministry-for-cities-environment-regions-and-transport-order-2026.md#LMS1571174) (SL 2026/6)
 
 Statutes Amendment Act 2025 (2025 No 74): [Part 32](../2025/74-statutes-amendment-act-2025.md#LMS990796)
 
