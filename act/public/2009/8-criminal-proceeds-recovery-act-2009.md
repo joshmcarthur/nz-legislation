@@ -9,9 +9,9 @@ assent: "2009-04-21"
 
 # Criminal Proceeds (Recovery) Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/8-criminal-proceeds-recovery-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/8-criminal-proceeds-recovery-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/8-criminal-proceeds-recovery-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/8/en/2023-07-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/8-criminal-proceeds-recovery-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/8-criminal-proceeds-recovery-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/8-criminal-proceeds-recovery-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/8/en/2026-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 July 2023
+**Version as at:** 1 April 2026
 
 **Assent:** 21 April 2009
 
@@ -2250,7 +2250,9 @@ The provisions of the [Policing Act 2008](../2008/72-policing-act-2008.md#DLM110
 (2) No obligation as to secrecy or other restrictions imposed by any enactment or otherwise on the disclosure of information prevents—
 
 - (a) an authorised person referred to in paragraph (b) of the definition of **authorised person** in subsection (1) from disclosing the name of any person to an authorised person referred to in paragraph (a) of that definition:
-- (b) an authorised person referred to in paragraph (a) of the definition of **authorised person** in subsection (1) from disclosing any information held by the Department of Inland Revenue about a person whose name is supplied under paragraph (a) of this subsection to an authorised person referred to in paragraph (b) of that definition who requires the information for the purpose of establishing whether a prima facie case exists for taking civil recovery action under this Act.
+- (b) an authorised person referred to in paragraph (a) of the definition of authorised person in subsection (1) from disclosing information permitted to be disclosed by Schedule 7, Part A, [clause 6](../1994/166-tax-administration-act-1994.md#LMS185610) of the Tax Administration Act 1994 about a person whose name is supplied under paragraph (a) of this subsection to an authorised person referred to in paragraph (b) of that definition who requires the information for the purposes of—
+  - (i) establishing whether a prima facie case exists for taking civil recovery action under this Act; or
+  - (ii) ensuring the information disclosed under subparagraph (i) remains accurate and up to date.
 
 (3) Information obtained under subsection (2)(b) must not be disclosed, except—
 
@@ -2265,6 +2267,12 @@ The provisions of the [Policing Act 2008](../2008/72-policing-act-2008.md#DLM110
 - (c) subject to [section 99](#DLM1451281), which provides for the destruction of information supplied under this section.
 
 (5) This section and [section 99](#DLM1451281) do not apply to any matters associated with a foreign restraining order or a foreign forfeiture order.
+
+<details><summary>Amendment history</summary>
+
+- Section 98(2)(b): replaced, on 1 April 2026, by [section 238(2)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1459827) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+
+</details>
 
 <a id="DLM1451281"></a>
 
@@ -4694,6 +4702,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8): [section 238(2)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1459827)
 
 Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6): [Part 1](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS789614)
 
