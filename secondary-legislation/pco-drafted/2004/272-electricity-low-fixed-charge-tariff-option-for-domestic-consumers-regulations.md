@@ -10,9 +10,9 @@ gazetted: "2004-09-02"
 
 # Electricity (Low Fixed Charge Tariff Option for Domestic Consumers) Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/272-electricity-low-fixed-charge-tariff-option-for-domestic-consumers-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/272-electricity-low-fixed-charge-tariff-option-for-domestic-consumers-regulations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/272-electricity-low-fixed-charge-tariff-option-for-domestic-consumers-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/272/en/2025-10-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/272-electricity-low-fixed-charge-tariff-option-for-domestic-consumers-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/272-electricity-low-fixed-charge-tariff-option-for-domestic-consumers-regulations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/272-electricity-low-fixed-charge-tariff-option-for-domestic-consumers-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/272/en/2026-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 October 2025
+**Version as at:** 1 April 2026
 
 Silvia Cartwright, Governor-General
 
@@ -267,8 +267,8 @@ Each low fixed charge tariff option that an electricity retailer makes available
 The electricity retailer must ensure that any low fixed charge tariff option that it makes available in respect of a home complies with the following minimum requirements:
 
 - (a) the electricity retailer must not charge the consumer more than 1 fixed charge for the delivered electricity supplied to the home; and
-- (b) in the case of a bundled low fixed charge tariff option, that 1 fixed charge must be not more than 150 cents per day, excluding goods and services tax; and
-- (c) in the case of a split-charging low fixed charge tariff option, the fixed charge must be not more than 150 cents per day (excluding goods and services tax), less the amount charged directly to the consumer by the electricity distributor under a regulated distributor tariff option; and
+- (b) in the case of a bundled low fixed charge tariff option, that 1 fixed charge must be not more than 180 cents per day, excluding goods and services tax; and
+- (c) in the case of a split-charging low fixed charge tariff option, the fixed charge must be not more than 180 cents per day (excluding goods and services tax), less the amount charged directly to the consumer by the electricity distributor under a regulated distributor tariff option; and
 - (d) the electricity retailer may not recover any charges associated with the delivered electricity other than by all or any of the following:
   - (i) that fixed charge; and
   - (ii) a variable charge or charges; and
@@ -276,9 +276,9 @@ The electricity retailer must ensure that any low fixed charge tariff option tha
 
 <details><summary>Amendment history</summary>
 
-- Regulation 8(b): amended, on 1 April 2025, by Schedule [clause 19(1)](#LMS635177).
+- Regulation 8(b): amended, on 1 April 2026, by Schedule [clause 24(1)](#LMS635183).
 - Regulation 8(c): substituted, on 1 April 2009, by [regulation 8](../2008/315-electricity-low-fixed-charge-tariff-option-for-domestic-consumers-amendment.md#DLM1608324) of the Electricity (Low Fixed Charge Tariff Option for Domestic Consumers) Amendment Regulations 2008 (SR 2008/315).
-- Regulation 8(c): amended, on 1 April 2025, by Schedule [clause 19(2)](#LMS635177).
+- Regulation 8(c): amended, on 1 April 2026, by Schedule [clause 24(2)](#LMS635183).
 
 </details>
 
@@ -327,25 +327,13 @@ The electricity retailer must advertise a low fixed charge tariff option at the 
 
 #### 12 Promotion of low fixed charge tariff options
 
-(1) Every electricity retailer must promote low fixed charge tariff options by giving, at least once in every 12 months, a notice of a kind described in subclause (2) to each domestic consumer to whom it currently supplies delivered electricity to domestic premises.
-
-(2) The notice given under subclause (1) must—
-
-- (a) identify the amount of electricity the electricity retailer has sold to the domestic consumer in respect of the domestic premises during the previous 12 months; and
-- (b) explain that, if the domestic premises are the consumer’s home, a low fixed charge tariff option is available; and
-- (c) explain that, with respect to the home, there may be benefits for the consumer in being on a low fixed charge tariff option if the consumer uses less electricity per year than the average consumer uses; and
-- (d) set out the main features of each of the current low fixed charge tariff options that the electricity retailer makes available to homes in the supply area in which the domestic premises are located.
-
-(3) However, an electricity retailer need not give a consumer a notice of a kind described in subclause (2) if—
-
-- (a) every tariff option offered by the retailer that is available to the consumer is a low fixed charge tariff option; or
-- (b) obtaining the information referred to in subclause (2)(a) is, in respect of that particular consumer, technically difficult or otherwise impractical; but in that case, the retailer must give the consumer a different notice that explains why it is not providing a notice of a kind described in subclause (2).
-
 <details><summary>Amendment history</summary>
 
-- Regulation 12: substituted, on 1 April 2009, by [regulation 9](../2008/315-electricity-low-fixed-charge-tariff-option-for-domestic-consumers-amendment.md#DLM1608325) of the Electricity (Low Fixed Charge Tariff Option for Domestic Consumers) Amendment Regulations 2008 (SR 2008/315).
+- Regulation 12: revoked, on 1 April 2026, by Schedule [clause 25](#LMS635184).
 
 </details>
+
+*\[Revoked\]*
 
 ### Regulated distributor tariff option
 
@@ -368,7 +356,7 @@ The purpose of [regulations 14 to 17](#DLM283677) is to regulate the way in whic
 (1) An electricity distributor must ensure that any arrangement it has with an electricity retailer in respect of a home that is on a bundled low fixed charge tariff option, and that any arrangement it has with a domestic consumer in respect of a home that is on a split-charging low fixed charge tariff option, complies with the following minimum requirements:
 
 - (a) the electricity distributor must not charge more than 1 fixed charge for the line function services supplied to the home; and
-- (b) that fixed charge must be not more than 75 cents per day, excluding goods and services tax; and
+- (b) that fixed charge must be not more than 90 cents per day, excluding goods and services tax; and
 - (c) the electricity distributor may not recover any charges associated with the delivered electricity supplied to the home other than by all or any of the following:
   - (i) the fixed charge referred to in paragraph (b); and
   - (ii) a variable charge or charges; and
@@ -380,7 +368,7 @@ The purpose of [regulations 14 to 17](#DLM283677) is to regulate the way in whic
 
 <details><summary>Amendment history</summary>
 
-- Regulation 14(1)(b): amended, on 1 April 2025, by Schedule [clause 20](#LMS635178).
+- Regulation 14(1)(b): amended, on 1 April 2026, by Schedule [clause 26](#LMS635185).
 - Regulation 14(2): added, on 1 April 2009, by [regulation 11](../2008/315-electricity-low-fixed-charge-tariff-option-for-domestic-consumers-amendment.md#DLM1608328) of the Electricity (Low Fixed Charge Tariff Option for Domestic Consumers) Amendment Regulations 2008 (SR 2008/315).
 
 </details>
@@ -417,11 +405,11 @@ The purpose of [regulations 14 to 17](#DLM283677) is to regulate the way in whic
 
 #### 17 Distributors providing wholesale pricing
 
-If an electricity distributor charges an electricity retailer on the basis of the quantity of electricity metered in bulk at a grid exit point (**wholesale pricing**), the distributor is treated as complying with [regulations 14 to 16](#DLM283677) if there is a wholesale tariff option available to the electricity retailer, referable to homes, that includes a fixed charge at not more than 75 cents per day per home (exclusive of goods and service tax) and the distributor's wholesale tariff option is in all other respects consistent with the purpose referred to in [regulation 13](#DLM283676).
+If an electricity distributor charges an electricity retailer on the basis of the quantity of electricity metered in bulk at a grid exit point (**wholesale pricing**), the distributor is treated as complying with [regulations 14 to 16](#DLM283677) if there is a wholesale tariff option available to the electricity retailer, referable to homes, that includes a fixed charge at not more than 90 cents per day per home (exclusive of goods and service tax) and the distributor's wholesale tariff option is in all other respects consistent with the purpose referred to in [regulation 13](#DLM283676).
 
 <details><summary>Amendment history</summary>
 
-- Regulation 17: amended, on 1 April 2025, by Schedule [clause 21](#LMS635179).
+- Regulation 17: amended, on 1 April 2026, by Schedule [clause 27](#LMS635186).
 
 </details>
 
@@ -431,12 +419,12 @@ If an electricity distributor charges an electricity retailer on the basis of th
 
 #### 18 Prompt payment discounts
 
-The 150 cents per day amounts in [regulation 8(b) and (c)](#DLM283670) and the 75 cents per day amounts in [regulation 14(b)](#DLM283677) and [regulation 17](#DLM283680) are the charges after the deduction of any prompt payment discounts.
+The 180 cents per day amounts in [regulation 8(b) and (c)](#DLM283670) and the 90 cents per day amounts in [regulation 14(b)](#DLM283677) and [regulation 17](#DLM283680) are the charges after the deduction of any prompt payment discounts.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 18: amended, on 1 April 2025, by Schedule [clause 22(a)](#LMS635180).
-- Regulation 18: amended, on 1 April 2025, by Schedule [clause 22(b)](#LMS635180).
+- Regulation 18: amended, on 1 April 2026, by Schedule [clause 28(a)](#LMS635187).
+- Regulation 18: amended, on 1 April 2026, by Schedule [clause 28(b)](#LMS635187).
 
 </details>
 
