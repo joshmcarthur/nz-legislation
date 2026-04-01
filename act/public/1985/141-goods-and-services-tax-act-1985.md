@@ -9,9 +9,9 @@ assent: "1985-12-03"
 
 # Goods and Services Tax Act 1985
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2026-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2026-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 March 2026
+**Version as at:** 1 April 2026
 
 **Assent:** 3 December 1985
 
@@ -162,6 +162,8 @@ as the context requires; and any variant of the word **challenge** is to have a 
 
 **flat-rate credit** means an amount equal to the amount of input tax that an operator of an electronic marketplace passes on to an underlying supplier for a supply of listed services made through the electronic marketplace as a credit that is intended for an underlying supplier who is not a registered person
 
+**flow-through joint venture** means a joint venture for which an election has been made under [section 57B(2)](#LMS1589042) and does not include a partnership
+
 **going concern**, in relation to a supplier and a recipient, means the situation where—
 
 - (a) there is a supply of a taxable activity, or of a part of a taxable activity where that part is capable of separate operation; and
@@ -195,7 +197,9 @@ provided that nothing in this definition shall apply to any insurance specified 
 
 **issuing member** means the member responsible under [section 55](#DLM84853) or [55B](#LMS676048) for issuing the taxable supply information or supply correction information for each supply made by a member of a GST group or supplier group
 
-**land**, in the zero-rating of land rules,—
+**joint venture property** means assets jointly owned and rights jointly held by members of a joint venture for the purposes of the joint venture
+
+**land**, in the zero-rating of land rules and in [section 11(1)(md)](#DLM82734),—
 
 - (a) includes—
   - (i) an estate or interest in land:
@@ -280,6 +284,8 @@ whether of New Zealand or any other country, but does not include a collector's 
 
 **non-resident** means a person to the extent that the person is not resident in New Zealand
 
+**non-resident visitor** has the same meaning as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
+
 **non-taxable use**, for goods or services, means use of the goods or services for making exempt supplies or other than for making taxable supplies
 
 **notice**, for an item of information, means the form or manner in which the item is notified or communicated, as described in [section 14C](../1994/166-tax-administration-act-1994.md#DLM350165) or [14D](../1994/166-tax-administration-act-1994.md#DLM6866172) of the Tax Administration Act 1994, as appropriate
@@ -298,6 +304,8 @@ whether of New Zealand or any other country, but does not include a collector's 
 
 **officer of the department** means an officer of the department as defined in the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342)
 
+**ordinary joint venture** means a joint venture that is not a partnership or a flow-through joint venture
+
 **original visual artwork** has the same meaning as in [section 4](../2023/59-resale-right-for-visual-artists-act-2023.md#LMS742074) of the Resale Right for Visual Artists Act 2023
 
 **output tax**, in relation to any registered person, means the tax charged pursuant to [section 8(1)](#DLM82299) in respect of the supply of goods and services made by that person
@@ -310,7 +318,10 @@ whether of New Zealand or any other country, but does not include a collector's 
 
 **percentage intended use** is defined in [section 21G(1)(b)](#DLM83947) for the purposes of [sections 8(4B)(b)](#DLM82299), [20(3H)](#DLM83479), [20(3JC)](#DLM83479), and [21 to 21H](#DLM83898)
 
-**person** includes a company, an unincorporated body of persons, a public authority, and a local authority
+**person**—
+
+- (a) includes a company, an unincorporated body of persons, a public authority, and a local authority; and
+- (b) does not include a flow-through joint venture
 
 **Pharmac** means the Pharmaceutical Management Agency established by [section 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000
 
@@ -336,7 +347,7 @@ whether of New Zealand or any other country, but does not include a collector's 
 
 **public purpose Crown-controlled company** has the same meaning as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
-**publish**, as a requirement for the Commissioner, has the meaning set out in section 14H of the Tax Administration Act 1994
+**publish**, as a requirement for the Commissioner, has the meaning set out in [section 14H](../1994/166-tax-administration-act-1994.md#LMS1589531) of the Tax Administration Act 1994
 
 **qualifying resale** has the same meaning as in [section 4](../2023/59-resale-right-for-visual-artists-act-2023.md#LMS742074) of the Resale Right for Visual Artists Act 2023
 
@@ -479,7 +490,11 @@ where—
 
 **underlying supplier**, for a supply of goods or services that is supplied by the operator of a marketplace under [section 60C](#DLM6977012) or [60D](#DLM6977016), means the person who would be the supplier of the goods and services in the absence of sections 60C and 60D
 
-**unincorporated body** means an unincorporated body of persons, including a partnership, a joint venture, and the trustees of a trust
+**unincorporated body**—
+
+- (a) means an unincorporated body of persons; and
+- (b) includes a partnership, the trustees of a trust, and an ordinary joint venture; and
+- (c) does not include a flow-through joint venture
 
 **unit title body corporate** means a body corporate under the [Unit Titles Act 2010](../2010/22-unit-titles-act-2010.md#DLM1160400), other than a body corporate of a retirement village registered under the [Retirement Villages Act 2003](../2003/112-retirement-villages-act-2003.md#DLM220364)
 
@@ -552,6 +567,7 @@ where—
 - Section 2(1) **fine metal**: inserted (with effect on 3 December 1985), on 8 August 1986, by section 2(9) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 2(1) **fine metal** paragraph (d): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) **flat-rate credit**: inserted, on 1 April 2024, by [section 121(3)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749830) (and see [section 121(9)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749830) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 2(1) **flow-through joint venture**: inserted, on 1 April 2026, by [section 148(2)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1463077) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 2(1) **going concern**: inserted, on 10 April 1995 (applying with respect to supplies made pursuant to a contract or agreement entered into on or after 10 April 1995), by section 2(1) of the Goods and Services Tax Amendment Act 1995 (1995 No 22).
 - Section 2(1) **goods**: amended (with effect on 1 January 2009), on 30 March 2022, by [section 5(3)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS543991) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 2(1) **goods**: amended, on 1 October 2016, by [section 52(4)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656267) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
@@ -566,7 +582,9 @@ where—
 - Section 2(1) **input tax**: repealed, on 10 October 2000 (applying on 10 October 2000), by [section 82(3)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70851) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 2(1) **issuing member**: inserted, on 30 March 2022, by [section 5(1)(b)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS543991) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 2(1) **issuing member**: amended, on 1 April 2023, by [section 5(4)(a)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS543991) (and see [section 5(5)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS543991) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 2(1) **joint venture property**: inserted, on 1 April 2026, by [section 148(3)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1463077) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 2(1) **land**: inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 4(5)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123418) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 2(1) **land**: amended, on 1 April 2026, by [section 148(4)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1463077) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 2(1) **land**: amended (with effect on 1 April 2011), on 2 November 2012, by [section 207(2)(a)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986013) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 2(1) **land** paragraph (a)(iv): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 2(1) **land** paragraph (b)(iii): repealed (with effect on 1 April 2011), on 2 November 2012, by [section 207(2)(b)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986013) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
@@ -595,12 +613,14 @@ where—
 - Section 2(1) **non-integral deductions**: inserted (with effect on 1 April 2011), on 30 March 2026, by [section 148(5)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1463077) (and see [section 148(11)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1463077) for application) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 2(1) **non-profit body** paragraph (b): amended (with effect on 1 July 1994), on 14 September 1994, by [section 2(b)](../1994/77-goods-and-services-tax-amendment-act-1994.md#DLM333514) of the Goods and Services Tax Amendment Act 1994 (1994 No 77).
 - Section 2(1) **non-resident**: inserted, on 25 November 2003, by [section 140(3)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232924) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 2(1) **non-resident visitor**: inserted, on 1 April 2026, by [section 148(6)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1463077) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 2(1) **non-taxable use**: inserted, on 30 March 2017, by [section 345(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832898) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 2(1) **notice**: inserted, on 2 June 2016, by [section 182](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786824) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 2(1) **notify**: inserted, on 2 June 2016, by [section 182](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786824) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 2(1) **Office of Parliament**: inserted, on 1 July 1991, by section 2(2) of the Goods and Services Tax Amendment Act 1991 (1991 No 11).
 - Section 2(1) **Office of Parliament** paragraph (b): repealed, on 1 July 1993, by [section 129(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 (1993 No 28).
 - Section 2(1) **officer of the department**: inserted (with effect on 1 April 1995), on 2 September 1996, by [section 51(2)](../1996/159-taxation-remedial-provisions-act-1996.md#DLM407439) of the Taxation (Remedial Provisions) Act 1996 (1996 No 159).
+- Section 2(1) **ordinary joint venture**: inserted, on 1 April 2026, by [section 148(7)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1463077) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 2(1) **original visual artwork**: inserted (with effect on 1 December 2024), on 29 March 2025, by [section 203(9)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979222) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 2(1) **partnership** and **partner**: inserted, on 10 October 2000 (applying on and after 10 October 2000), by [section 82(6)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70851) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 2(1) **partnership** and **partner**: amended, on 21 April 2020, by [section 86](../2019/53-partnership-law-act-2019.md#LMS206107) of the Partnership Law Act 2019 (2019 No 53).
@@ -614,6 +634,7 @@ where—
 - Section 2(1) **percentage intended use**: inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 4(6)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123418) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 2(1) **percentage intended use**: amended, on 1 April 2024, by [section 121(7)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749830) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 2(1) **percentage intended use**: amended, on 1 October 2016, by [section 52(8)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656267) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 2(1) **person**: replaced, on 1 April 2026, by [section 148(8)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1463077) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 2(1) **Pharmac**: replaced, on 30 March 2022, by [section 5(1)(d)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS543991) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 2(1) **Pharmac agreement**: replaced, on 30 March 2022, by [section 5(1)(e)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS543991) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 2(1) **pharmaceutical**: replaced, on 30 March 2022, by [section 5(1)(f)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS543991) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
@@ -686,7 +707,7 @@ where—
 - Section 2(1) **unconditional gift**: inserted (with effect on 3 December 1985), on 8 August 1986, by section 2(9) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 2(1) **unconditional gift**: amended (with effect on 3 December 1985), on 22 June 1987 (applying to supplies made on or after 3 December 1985), by section 2(1) of the Goods and Services Tax Amendment Act 1987 (1987 No 103).
 - Section 2(1) **underlying supplier**: inserted, on 1 December 2019, by [section 5(6)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136880) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
-- Section 2(1) **unincorporated body**: inserted, on 10 October 2000 (applying on and after 10 October 2000), by [section 82(9)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70851) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 2(1) **unincorporated body**: replaced, on 1 April 2026, by [section 148(10)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1463077) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 2(1) **unit title body corporate**: inserted (with effect on 1 October 1986), on 24 February 2016, by [section 273(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6392004) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 2(1) **unit title body corporate**: replaced (with effect on 20 June 2011), on 24 February 2016, by [section 273(3)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6392004) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 2(1) **warranty**: inserted, on 17 October 2002 (applying on and after 1 August 2002), by [section 96(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149764) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
@@ -722,7 +743,8 @@ where—
   - (i) person A is associated with another person (the **relative**) under paragraph (c); and
   - (ii) the relative is associated with the trustee under paragraph (f):
 - (d) a partnership and a partner in the partnership:
-- (db) a joint venture and a member of the joint venture:
+- (db) an ordinary joint venture and a member of the ordinary joint venture:
+- (dc) 2 members of an ordinary joint venture or of a flow-through joint venture when they transact in their capacity as members of the joint venture:
 - (e) *\[Repealed\]*
 - (f) a trustee of a trust and a person who has benefited or is eligible to benefit under the trust, except if, in relation to a supply of goods and services,—
   - (i) the trustee is a charitable or non-profit body with wholly or principally charitable, benevolent, philanthropic, or cultural purposes and the supply is made in carrying out these purposes; or
@@ -760,7 +782,7 @@ where—
 
 (7) For the purpose of subsection (1)(g) and (1)(h), **settlor** has the meaning set out in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007.
 
-(8) Subsection (1)(i) does not apply if 2 persons (persons A and B) are both associated with a third person (person C) under subsection (1)(c).
+(8) Subsection (1)(i) does not apply if 2 persons (persons A and B) are both associated with a third person (person C) under subsection (1)(c) or (db).
 
 <details><summary>Amendment history</summary>
 
@@ -769,7 +791,8 @@ where—
 - Section 2A(1)(c): substituted, on 26 April 2005, by [section 3(1)](../2005/9-goods-and-services-tax-amendment-act-2005.md#DLM335510) of the Goods and Services Tax Amendment Act 2005 (2005 No 9).
 - Section 2A(1)(c)(iv): repealed, on 18 December 2006, by [section 211(a)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401648) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 2A(1)(cb): inserted, on 18 December 2006, by [section 211(b)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401648) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section 2A(1)(db): inserted (with effect on 30 August 2022), on 31 March 2023, by [section 122(1)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749831) (and see [section 122(2)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749831) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 2A(1)(db): replaced, on 1 April 2026, by [section 149(1)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1464807) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section 2A(1)(dc): inserted, on 1 April 2026, by [section 149(2)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1464807) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 2A(1)(e): repealed, on 26 June 2019, by [section 6(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS175648) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 2A(1)(f): substituted, on 8 December 2009, by [section 145(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226670) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section 2A(1)(g): substituted, on 27 March 2001 (applying on and after 10 October 2000), by [section 61(1)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86462) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
@@ -787,6 +810,7 @@ where—
 - Section 2A(6): amended, on 26 April 2005, by [section 3(1)](../2005/9-goods-and-services-tax-amendment-act-2005.md#DLM335510) of the Goods and Services Tax Amendment Act 2005 (2005 No 9).
 - Section 2A(6)(b): substituted, on 1 April 2007, by [section 3(2)](../2005/9-goods-and-services-tax-amendment-act-2005.md#DLM335510) of the Goods and Services Tax Amendment Act 2005 (2005 No 9).
 - Section 2A(7): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 2A(8): amended, on 1 April 2026, by [section 149(3)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1464807) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 
 </details>
 
@@ -850,7 +874,7 @@ but does not include the services referred to in paragraphs (a) to (d) where tho
 
 **life insurance contract** means a contract lawfully entered into to the extent that it places a sum or sums at risk upon the contingency of the termination or continuance of human life, marriage, civil union or de facto relationship, or the birth of a child, but not to the extent that it provides for entitlements under Schedule 1, [Part 4](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM2508269) of the Accident Compensation Act 2001 (which relates to entitlements arising from fatal injuries)
 
-**participatory security** means any interest or right to participate in any capital, assets, earnings, or other property of any person where that interest or right forms part of a contributory scheme; and includes an interest in a unit trust (within the meaning of [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007); but does not include an equity security, a debt security, money, or a cheque
+**participatory security** means any interest or right to participate in any capital, assets, earnings, or other property of any person where that interest or right forms part of a contributory scheme; and includes an interest in a unit trust (within the meaning of [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007); but does not include an equity security, a debt security, money, a cheque, or an interest in a flow-through joint venture
 
 **retirement scheme** has the meaning given in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013.
 
@@ -893,6 +917,7 @@ but does not include the services referred to in paragraphs (a) to (d) where tho
 - Section 3(2) **life insurance contract**: substituted, on 8 September 1999 (applying on and after 1 April 1999), by [section 78(1)](../1999/98-taxation-remedial-matters-act-1999.md#DLM39099) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
 - Section 3(2) **life insurance contract**: amended (with effect on 1 April 2002), on 30 June 2014, by [section 186](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736293) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 3(2) **life insurance contract**: amended, on 1 April 2007, by [section 3(2)](../2005/9-goods-and-services-tax-amendment-act-2005.md#DLM335510) of the Goods and Services Tax Amendment Act 2005 (2005 No 9).
+- Section 3(2) **participatory security**: amended, on 1 April 2026, by [section 150](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1464812) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 3(2) **participatory security**: amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 3(2) **retirement scheme**: inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 3(2) **superannuation scheme**: repealed, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
@@ -1276,8 +1301,8 @@ the amount recovered is deemed to be consideration received for a supply of serv
 
 - (a) has either—
   - (i) claimed a deduction under [section 20(3)](#DLM83479) for the goods or services, excluding non-integral deductions; or
-  - (ii) acquired goods or services that were zero-rated under [section 11(1)(mb)](#DLM82734); or
-  - (iii) acquired goods or services that were zero-rated under [section 11(1)(m)](#DLM82734); and
+  - (ii) acquired goods or services that were zero-rated under [section 11(1)(m), (mb), (mc), or (md)](#DLM82734); and
+  - (iii) *\[Repealed\]*
 - (b) disposed of the goods or services or ceased to be a registered person; and
 - (c) is not using the goods or services in the course or furtherance of a taxable activity at the time the goods or services are disposed of or deemed to be supplied; and
 - (d) has not previously returned output tax for the goods or services that is equal to or greater than—
@@ -1316,6 +1341,21 @@ the amount recovered is deemed to be consideration received for a supply of serv
 
 (23B) The recipient of the supply of the goods referred to in subsection (23) is treated as if they were a supplier making, on the date on which the error referred to in subsection (23)(b) is found, a taxable supply of the goods.
 
+(23C) Subsection (23D) applies if—
+
+- (a) [section 11(1)(mc)](#DLM82734) is treated as applying to a taxable supply of goods and services in a return provided by the supplier; and
+- (b) after the date on which the supply is made, the recipient or the Commissioner finds that [section 11(1)(mc)](#DLM82734) does not apply.
+
+(23D) The recipient of the supply of the goods and services referred to in subsection (23C) is treated as if they were a supplier making a taxable supply of the goods and services on the date on which the error referred to in subsection (23C)(b) is found.
+
+(23E) Subsection (23F) applies if—
+
+- (a) [section 11(1)(md)](#DLM82734) is treated as applying to a taxable supply of goods and services in a return provided by the supplier; and
+- (b) after the date on which the supply is made, the supplier or the Commissioner finds that [section 11(1)(md)](#DLM82734) does not apply; and
+- (c) the recipient of the goods and services did not provide the supplier with correct or sufficient information under [section 78FB](#LMS1589068) to enable the supplier to determine whether the supply should be zero-rated.
+
+(23F) The recipient of the supply of the goods and services referred to in subsection (23E) is treated as if they were a supplier making a taxable supply of the goods and services on the date on which the error referred to in subsection (23E)(b) is found.
+
 (24) If a supply that wholly or partly consists of land is made, and the supply includes the provision of services, the supply of the services is treated as a supply of goods for the purposes of [section 11(1)(mb)](#DLM82734).
 
 (24B) If a registered person claims a deduction in accordance with [section 20(3) and (3K)](#DLM83479) for supplies of goods and services used in the course or furtherance of an activity that is not a taxable activity, and does not make an election under section 20(3KB) in relation to the activity before making a supply of goods and services used in the course or furtherance of the activity, the supply is a taxable supply.
@@ -1348,6 +1388,8 @@ the amount recovered is deemed to be consideration received for a supply of serv
 - (c) the person’s behaviour described in paragraph (a) is a repeated occurrence or the amount of tax on the supply that was not collected by the marketplace operator is substantial.
 
 (29) The amount of a resale royalty retained by the collection agency under [section 20](../2023/59-resale-right-for-visual-artists-act-2023.md#LMS817093) of the Resale Right for Visual Artists Act 2023 is treated as a fee paid by the right holder for the collection agency’s services.
+
+(30) Any supply of goods and services made jointly by members of a flow-through joint venture is treated as being divided into separate supplies made by each of the members.
 
 **Example**
 
@@ -1474,6 +1516,8 @@ the amount recovered is deemed to be consideration received for a supply of serv
 - Section 5(15)(d): inserted, on 1 April 2023, by [section 124(8)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749832) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 5(16): replaced, on 1 April 2023, by [section 124(9)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749832) (and see [section 124(16)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749832) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 5(16)(a)(i): replaced (with effect on 1 April 2023), on 30 March 2026, by [section 151(1)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1446493) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section 5(16)(a)(ii): replaced, on 1 April 2026, by [section 151(2)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1446493) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section 5(16)(a)(iii): repealed, on 1 April 2026, by [section 151(2)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1446493) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 5(16B): inserted, on 1 April 2023, by [section 124(9)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749832) (and see [section 124(16)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749832) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 5(16C): inserted, on 1 April 2023, by [section 124(9)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749832) (and see [section 124(16)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749832) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 5(17): repealed, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 6(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123438) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
@@ -1484,6 +1528,10 @@ the amount recovered is deemed to be consideration received for a supply of serv
 - Section 5(22): added, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 6(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123438) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 5(23): replaced, on 1 April 2023, by [section 124(11)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749832) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 5(23B): inserted, on 1 April 2023, by [section 124(11)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749832) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 5(23C): inserted, on 1 April 2026, by [section 151(3)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1446493) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section 5(23D): inserted, on 1 April 2026, by [section 151(3)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1446493) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section 5(23E): inserted, on 1 April 2026, by [section 151(3)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1446493) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section 5(23F): inserted, on 1 April 2026, by [section 151(3)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1446493) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 5(24): added, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 6(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123438) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 5(24B): inserted (with effect on 15 May 2018), on 18 March 2019, by [section 297(3)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145199) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 5(25): inserted (with effect on 1 April 2003), on 2 November 2012, by [section 209(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986016) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
@@ -1498,6 +1546,7 @@ the amount recovered is deemed to be consideration received for a supply of serv
 - Section 5(27)(b)(iii): inserted, on 1 December 2019, by [section 8(7)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136884) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 5(28): inserted, on 1 December 2019, by [section 8(8)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136884) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 5(29): inserted (with effect on 1 December 2024), on 29 March 2025, by [section 206(8)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS972908) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section 5(30): inserted, on 1 April 2026, by [section 151(4)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1446493) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 
 </details>
 
@@ -1546,7 +1595,7 @@ For the purpose of the definition of output tax and [sections 8(1)](#DLM82299), 
   - (i) the person has not previously claimed a deduction under [section 20(3)](#DLM83479) for the goods before the goods are sold, excluding non-integral deductions; and
   - (ii) the goods were not acquired for the principal purpose of making taxable supplies; and
   - (iii) the goods were not used for the principal purpose of making taxable supplies; and
-  - (iv) the goods were not acquired as zero-rated supplies under [section 11(1)(m) or (mb)](#DLM82734), unless the person has chosen to return the nominal GST component as output tax under [section 20(3J)(a)(iv)](#DLM83479).
+  - (iv) the goods were not acquired as zero-rated supplies under [section 11(1)(m), (mb), (mc), or (md)](#DLM82734), unless the person has chosen to return the nominal GST component as output tax under [section 20(3J)(a)(iv)](#DLM83479).
 
 (4) Despite subsection (3)(b), (c)(iia), and (c)(iii), if a director, member, or other person referred to in those paragraphs is paid a fee or another amount in relation to their engagement, occupation, or employment in circumstances in which they are required to account for the payment to their employer, the payment is treated as consideration for a supply of services by the employer to the person who made the payment to the director, member, or other person.
 
@@ -1574,6 +1623,7 @@ For the purpose of the definition of output tax and [sections 8(1)](#DLM82299), 
 - Section 6(3)(e): inserted (with effect on 1 April 2011), on 31 March 2023, by [section 125(1)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS796909) (and see [section 125(3)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS796909) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 6(3)(e): amended (with effect on 1 April 2011), on 29 March 2025, by [section 207(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS968095) (and see [section 207(4)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS968095) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 6(3)(e)(i): replaced (with effect on 1 April 2011), on 30 March 2026, by [section 152(1)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1446502) (and see [section 152(4)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1446502) for application) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section 6(3)(e)(iv): amended, on 1 April 2026, by [section 152(2)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1446502) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 6(3)(e)(iv): amended, on 1 April 2023, by [section 125(2)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS796909) (and see [section 125(4)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS796909) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 6(4): inserted, on 30 June 2014, by [section 187(3)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736296) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 6(4): amended, on 30 March 2025, by [section 207(3)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS968095) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
@@ -2102,7 +2152,7 @@ provided that to the extent that any supply is a supply of domestic goods and se
 
 (7A) If goods and services are deemed to be supplied by a person under [section 5(3) or (3B)](#DLM81877), or if [section 5(16C)(b)](#DLM81877) or [57(2)(db)](#DLM84893) apply, the consideration in money for the supply is treated as being the open market value of the supply. A supply of common property by a unit title body corporate has a zero value.
 
-(7B) If goods and services are treated as supplied by a person under [section 5(23B)](#DLM81877), the value of the supply is an amount equal to the consideration for the supply first made to the recipient.
+(7B) If goods and services are treated as supplied by a person under [section 5(23B), (23D), or (23F)](#DLM81877),, the value of the supply is an amount equal to the consideration for the supply first made to the recipient.
 
 (7C) Where a redeliverer makes a supply of distantly taxable goods to a recipient under [section 60E](#LMS290233), the value of the supply is an amount equal to the consideration paid for the goods by the recipient.
 
@@ -2241,6 +2291,7 @@ amounts received from residents − prizes paid to residents.
 - Section 10(7A): amended (with effect on 26 February 2015), on 24 February 2016, by [section 275(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6392012) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 10(7A): amended, on 1 April 2014, by [section 124](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256424) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 10(7B): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 9(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123441) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 10(7B): amended, on 1 April 2026, by [section 153(2)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1464817) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 10(7B): amended, on 1 April 2023, by [section 132(3)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749839) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 10(7C): inserted, on 1 December 2019, by [section 13(2)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136890) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 10(7D): inserted, on 1 December 2019, by [section 13(2)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136890) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
@@ -2402,6 +2453,13 @@ amounts received from residents − prizes paid to residents.
 - (mb) the supply wholly or partly consists of land, being a supply—
   - (i) made by a registered person to another registered person who acquires the goods with the intention of using them for making taxable supplies; and
   - (ii) that is not a supply of land intended to be used as a principal place of residence of the recipient of the supply or a person associated with them under [section 2A(1)(c)](#DLM81798); or
+- (mc) the supply of goods and services by an unincorporated body, if the supply is—
+  - (i) to a registered person who acquires the goods and services with the intention of using them for making taxable supplies; and
+  - (ii) made under [section 57(2)(db)](#DLM84893); or
+- (md) the supply of an interest in joint venture property by a member of a flow-through joint venture to a new or existing member if, at the time of supply,—
+  - (i) both the supplier and the recipient are registered persons; and
+  - (ii) the recipient acquires the interest with the intention of using it for making taxable supplies; and
+  - (iii) the supply does not consist wholly or partly of land; or
 - (n) the supply of new fine metal, being the first supply of the new fine metal after its refining, by the refiner to a dealer in fine metal, for the purpose of supplying the fine metal for use as an investment item; or
 - (o) the goods are supplied to or by the Crown as consideration for a supply—
   - (i) for which there is no payment of a price; and
@@ -2523,6 +2581,8 @@ amounts received from residents − prizes paid to residents.
 - Section 11(1)(l)(iv): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 11(1)(m)(i): replaced, on 2 June 2016, by [section 185(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516239) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 11(1)(mb): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 10(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123442) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 11(1)(mc): inserted, on 1 April 2026 (and see [section 154(3)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1464818) for application), by [section 154(2)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1464818) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section 11(1)(md): inserted, on 1 April 2026 (and see [section 154(3)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1464818) for application), by [section 154(2)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1464818) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 11(1)(n): amended, on 1 January 2009 (applying to supplies made on or after 1 January 2009), by [section 79(1)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1585529) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 11(1)(o): substituted (with effect on 1 July 2010), on 21 December 2010, by [section 10(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123442) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 11(1)(o)(ii): amended, on 1 April 2014, by [section 125](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166124) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
@@ -2875,7 +2935,7 @@ by reference to the value of the goods as determined under subsection (2).
 - (d) [section 147](../2018/4-customs-and-excise-act-2018.md#DLM7039420) of the Customs and Excise Act 2018, where a person imports goods and the person is either not a registered person or the person is a registered person but not entitled to make an input tax deduction under [section 20(3)](#DLM83479) in respect of the imported goods, if—
   - (i) the imported goods or substantially the same goods are exported by the person within 12 months of the goods’ importation:
   - (ii) the imported goods or substantially the same goods are exported by the person as a return under a written warranty or a written returns policy in effect at the time of the export; and
-- (e) reference numbers 40, 45, 70, 75, 80, 81, and 82 of Part 2 of the Tariff (as defined in [section 2(1)](../1988/155-tariff-act-1988.md#DLM136773) of the Tariff Act 1988) if—
+- (e) reference numbers 40, 45, 70, 71, 80, 81, and 82 of Part 2 of the Tariff (as defined in [section 2(1)](../1988/155-tariff-act-1988.md#DLM136773) of the Tariff Act 1988) if—
   - (i) the goods are entitled to be entered under any of these reference numbers; or
   - (ii) the goods are entitled to be entered duty free under Part 1 of the Tariff (as so defined), but would have been entitled to be entered under any of these reference numbers if the goods had been dutiable under Part 1 of the Tariff (as so defined).
 - (f) *\[Repealed\]*
@@ -2911,6 +2971,7 @@ by reference to the value of the goods as determined under subsection (2).
 - Section 12(4)(c) proviso: amended, on 10 October 2000 (applying on and after 10 October 2000), by [section 91(2)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71209) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 12(4)(d): replaced, on 24 September 2025, by [section 17(2)](../2025/51-customs-levies-and-other-matters-amendment-act-2025.md#LMS1016162) of the Customs (Levies and Other Matters) Amendment Act 2025 (2025 No 51).
 - Section 12(4)(e): substituted, on 1 January 2010, by [section 9(6)](../2009/62-tariff-amendment-act-2009.md#DLM2584133) of the Tariff Amendment Act 2009 (2009 No 62).
+- Section 12(4)(e): amended, on 1 April 2026, by [section 156](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1448399) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 12(4)(f): repealed, on 10 October 2000 (applying on and after 10 October 2000), by [section 91(3)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71209) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 12(5): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
@@ -4005,7 +4066,8 @@ Where taxable supply information or supply correction information has been issue
 
 - (a) if the supply is not described in paragraph (b) or (c), the date that is 4 years from the end of the taxable period in which the registered person provides the return for the taxable period in which the supply was made:
 - (b) if the supply gives rise to an overpayment of tax that is described in [section 45(1), (2), or (3)](#DLM84560) and the Commissioner is satisfied that the overpayment is a result of a clear mistake or simple oversight of the registered person, the date that is 4 years from the end of the 4-year period referred to in the subsection that describes the overpayment:
-- (c) if the supply was not zero-rated, because [section 11(1)(mb)](#DLM82734) was incorrectly applied to the supply, the date that is 7 years from the date of settlement of the transaction relating to the supply.
+- (c) if the supply was not zero-rated, because [section 11(1)(mb)](#DLM82734) was incorrectly applied to the supply, the date that is 7 years from the date of settlement of the transaction relating to the supply:
+- (d) if the supply was not zero-rated, because [section 11(1)(md)](#DLM82734) was incorrectly applied to the supply, the date that is 7 years from the date the supply was made.
 
 (8) If a person claims to have lost supply correction information, the registered person who issued the information may provide a copy to the person.
 
@@ -4019,6 +4081,7 @@ Where taxable supply information or supply correction information has been issue
 - Section 19N: inserted, on 1 April 2023, by [section 19(1)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544022) (and see [section 19(2)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544022) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 19N(7)(a): amended (with effect on 1 April 2023), on 28 March 2024, by [section 165](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844409) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 19N(7)(b): replaced (with effect on 1 April 2023), on 29 March 2025, by [section 219](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS980120) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section 19N(7)(d): inserted, on 1 April 2026, by [section 160](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1464825) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 
 </details>
 
@@ -4231,6 +4294,12 @@ provided that a registered person who is entitled to deduct an amount from the o
 - (a) $90,000:
 - (b) 5% of the total consideration for all their taxable and exempt supplies for the adjustment period.
 
+(3DB) If a flow-through joint venture makes both taxable and exempt supplies, the method of apportionment applied by each member when claiming an input tax deduction on an acquisition of goods or services must be—
+
+- (a) the same method for all members; and
+- (b) agreed in writing between the members; and
+- (c) fair and reasonable.
+
 (3E) A registered person who principally makes supplies of financial services may choose to use a fair and reasonable method of apportionment, as agreed with the Commissioner, in relation to the supply for an apportionment on acquisition. For this purpose, the person may include a group of companies.
 
 (3EB) A registered person may choose to use, for apportioning input tax in relation to a supply of goods and services made to the registered person, a fair and reasonable method of apportionment that is—
@@ -4252,7 +4321,7 @@ full input tax deduction × percentage intended use.
 - (a) **full input tax deduction** is the total amount of input tax on the supply:
 - (b) **percentage intended use** has the meaning set out in [section 21G(1)(b)](#DLM83947).
 
-(3J) For a supply to which [section 11(1)(m) or (mb)](#DLM82734) applies, the recipient must,—
+(3J) For a supply to which [section 11(1)(m), (mb), (mc), or (md)](#DLM82734) applies, the recipient must,—
 
 - (a) on acquisition,—
   - (i) identify the nominal amount of tax (the **nominal GST component**) that would be chargeable on the value of the supply, as if the value were equal to the consideration charged for the supply, at the rate set out in [section 8(1)](#DLM82299); and
@@ -4323,7 +4392,7 @@ full input tax deduction × percentage intended use.
 - (d) in the case of a registered person who elected to return output tax under [section 91(3)](#LMS853193), the taxable period in which the election was made.
 - (e) in the case of a registered person who has chosen under [section 19DB(3)](#LMS1366545) to account for output tax on a supply of listed services made through an electronic marketplace, the taxable period in which the person chooses to account for the tax which may be no later than the taxable period that includes the date that is 7 days after the performance of the services is completed.
 
-(4B) A person who is treated under [section 5(23B)](#DLM81877) as a supplier of goods under [section 11(1)(mb)](#DLM82734) is denied a deduction under subsection (3) in relation to the supply. However, this subsection does not apply to a person required to account for tax under section 5(23B) who is either a registered person or later becomes a registered person and uses the relevant goods for making taxable supplies.
+(4B) A person who is treated under [section 5(23B), (23D), or (23F)](#DLM81877) as a supplier of goods or services under [section 11(1)(mb), (mc), or (md)](#DLM82734) is denied a deduction under subsection (3) in relation to the supply. However, this subsection does not apply to a person who is required to account for tax under section 5(23B), (23D), or (23F) who is either a registered person or later becomes a registered person and uses the relevant goods or services for making taxable supplies.
 
 (4C) For a supply of distantly taxable goods by a non-resident to which [section 8(3)(ab)](#DLM82299) applies or a supply of remote services to which section 8(3)(c) applies, a recipient of the supply is denied a deduction of input tax in relation to the supply unless the recipient has obtained taxable supply information under [section 19K(8) or (9)](#LMS849294).
 
@@ -4425,6 +4494,7 @@ full input tax deduction × percentage intended use.
 - Section 20(3CH): inserted, on 1 April 2023, by [section 137(10)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749846) (and see [section 137(30)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749846) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 20(3D): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 14(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123445) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 20(3D): amended, on 30 March 2017, by [section 356(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832914) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 20(3DB): inserted, on 1 April 2026, by [section 161(1)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1464829) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 20(3E): replaced, on 1 April 2023, by [section 137(11)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749846) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 20(3EB): replaced, on 1 April 2023, by [section 137(12)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749846) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 20(3F): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 14(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123445) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
@@ -4433,6 +4503,7 @@ full input tax deduction × percentage intended use.
 - Section 20(3H): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 14(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123445) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 20(3I): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 14(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123445) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 20(3J): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 14(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123445) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 20(3J): amended, on 1 April 2026, by [section 161(2)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1464829) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 20(3J): amended, on 30 March 2022, by [section 21(6)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544025) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 20(3J)(a)(iii): replaced, on 30 March 2022, by [section 21(7)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544025) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 20(3J)(a)(iv): replaced, on 1 April 2023, by [section 137(13)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749846) (and see [section 137(30)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749846) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
@@ -4468,9 +4539,7 @@ full input tax deduction × percentage intended use.
 - Section 20(4)(c): amended, on 30 March 2017, by [section 356(9)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832914) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 20(4)(d): inserted, on 1 April 2023, by [section 137(25)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749846) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 20(4)(e): inserted (with effect on 1 April 2024), on 29 March 2025, by [section 221(7)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS975097) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
-- Section 20(4B): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 14(5)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123445) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 20(4B): amended, on 1 April 2023, by [section 137(26)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749846) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
-- Section 20(4B): amended (with effect on 1 April 2011 and applying to supplies made on or after 1 April 2011), on 30 June 2014, by [section 190(3)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736300) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 20(4B): replaced, on 1 April 2026, by [section 161(3)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1464829) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 20(4C): inserted, on 1 October 2016, by [section 60(5)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656285) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 20(4C): amended (with effect on 1 April 2023), on 29 March 2025, by [section 221(8)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS975097) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 20(4C): amended, on 1 April 2023, by [section 21(9)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544025) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
@@ -4921,7 +4990,7 @@ tax fraction × consideration × (1 − previous use).
 
 (6) If either of the requirements in subsection (6B) are met, the final adjustment given by subsection (4) must not exceed—
 
-- (a) for a disposal that the person acquired as a zero-rated supply under [section 11(1)(m) or (mb)](#DLM82734), the amount of output tax that is accounted for by the person under [section 20(3J)(a)(iii)](#DLM83479), taking into account any later adjustments made under the apportionment rules in [sections 21 to 21H](#DLM83898); or
+- (a) for a disposal that the person acquired as a zero-rated supply under [section 11(1)(m), (mb), (mc), or (md)](#DLM82734), the amount of output tax that is accounted for by the person under [section 20(3J)(a)(iii)](#DLM83479), taking into account any later adjustments made under the apportionment rules in [sections 21 to 21H](#DLM83898); or
 - (b) for a disposal to which paragraph (a) does not apply, the amount that, when added to any deduction already claimed, produces a total amount equal to the amount of the full input tax deduction on acquisition referred to in [section 21D(2)](#DLM83936).
 
 (6B) For the purposes of subsection (6), the requirements are either—
@@ -4942,6 +5011,7 @@ tax fraction × consideration × (1 − previous use).
 - Section 21F(4): amended (with effect on 24 February 2020), on 30 March 2022, by [section 25(2)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544029) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 21F(5): added (with effect on 1 April 2011), on 29 August 2011 (applying to supplies made on or after 1 April 2011), by [section 240(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819792) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 21F(6): replaced (with effect on 24 February 2020), on 29 March 2025, by [section 225(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS975280) (and see [section 225(3)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS975280) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section 21F(6)(a): amended, on 1 April 2026, by [section 164](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1464832) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 21F(6)(a): amended, on 1 April 2023, by [section 142(2)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749851) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 21F(6B): inserted (with effect on 24 February 2020), on 29 March 2025, by [section 225(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS975280) (and see [section 225(3)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS975280) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 21F(7): added (with effect on 1 April 2011), on 29 August 2011 (applying to supplies made on or after 1 April 2011), by [section 240(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819792) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -6196,6 +6266,8 @@ provided that any such person shall not become liable where the Commissioner is 
 
 (1C) For the purposes of subsection (1), if the person is a non-resident supplier making a supply of distantly taxable goods to which section [8(3)(ab)](#DLM82299) applies, or of remote services to which section 8(3)(c) applies, or of listed services referred to in [section 8C](#LMS952241), then in determining whether the person is liable to be registered, the person may use a fair and reasonable method of converting foreign currency amounts into New Zealand currency amounts.
 
+(1D) For the purposes of determining the liability of a person who is a non-resident visitor to be registered under subsection (1), the value of a supply of services to which [section 11A(1)(k)](#DLM83012) applies is not included in the total value of supplies made in New Zealand by the person.
+
 (2) Every person who, by virtue of subsection (1) or [section 51B(4)](#DLM84834), becomes liable to be registered shall apply to the Commissioner in the prescribed form for registration under this Act, within 21 days of becoming so liable, and provide the Commissioner with such further particulars as the Commissioner may require for the purpose of registering that person.
 
 (3) Notwithstanding subsections (1) and (2), every person who satisfies the Commissioner that, on or after 1 October 1986,—
@@ -6215,6 +6287,8 @@ may apply to the Commissioner in the prescribed form for registration under this
 (5) Notwithstanding anything in this Act, where any taxable activity is carried on by any non-profit body in branches or divisions, that non-profit body may apply to the Commissioner for any such branch or division to be a separate person for the purposes of this section, and if each such branch or division maintains an independent system of accounting and can be separately identified by reference to the nature of the activities carried on or the location of that branch or division, each such branch or division shall be deemed to be a separate person, and not a part of the non-profit body, and, where any such branch or division is a separate person pursuant to this subsection, any taxable activity carried on by that branch or division shall, to that extent, be deemed not to be carried on by the non-profit body first mentioned in this subsection.
 
 (5B) A unit title body corporate that is registered under this Act as a result of an application under subsection (3) made on a date (the **application date**) on or after the date of introduction of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Bill must be registered with effect from a date after the application date.
+
+(5C) If members of a flow-through joint venture are jointly carrying on a taxable activity, each member of the joint venture is liable to be registered with effect on the date that the joint venture would have been liable to be registered under subsection (1) if it had been an ordinary joint venture.
 
 (6) The provisions of this Act relating to the determination of the value of any supply of goods and services shall apply for the purposes of this section, with the modification that no regard shall be had to any tax charged in respect of any such supply.
 
@@ -6245,11 +6319,13 @@ may apply to the Commissioner in the prescribed form for registration under this
 - Section 51(1C): inserted, on 1 October 2016, by [section 66](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6786611) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 51(1C): amended, on 1 April 2024, by [section 147(1)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749862) (and see [section 147(2)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749862) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 51(1C): amended, on 1 December 2019, by [section 33](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136915) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 51(1D): inserted, on 1 April 2026, by [section 165(1)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1464225) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 51(2): amended, on 30 March 2025, by [section 231](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS974898) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 51(4)(a): amended, on 1 April 2014, by [section 137](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256425) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 51(4)(b): amended, on 24 March 1988 (applying to every person who becomes liable to be registered under this Act on or after 24 March 1988), by section 15(1) of the Goods and Services Tax Amendment Act 1988 (1988 No 7).
 - Section 51(5): amended, on 2 June 2016, by [section 191](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516245) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 51(5B): inserted (with effect on 26 February 2015), on 24 February 2016, by [section 281(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6392014) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 51(5C): inserted, on 1 April 2026, by [section 165(2)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1464225) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 51(7): added, on 19 December 1989, by section 14 of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
 - Section 51(8): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
@@ -6272,16 +6348,16 @@ may apply to the Commissioner in the prescribed form for registration under this
 
 (3) If a person is treated by subsection (1)(c) as being a registered person, the person is treated as being registered from the original date of registration to the date when the Commissioner cancels the registration.
 
-(4) A person to whom either [section 5(16C) or (23B)](#DLM81877) applies—
+(4) A person to whom  [section 5(16C), (23B), (23D), or (23F)](#DLM81877) applies—
 
-- (a) becomes liable to be registered from the date of the supply under [section 5(16C) or (23B)](#DLM81877), as applicable; and
+- (a) becomes liable to be registered from the date of the supply under [section 5(16C), (23B), (23D), or (23F)](#DLM81877), as applicable; and
 - (b) must provide the Commissioner with the particulars the Commissioner may require to register the person as if the person were applying for registration under [section 51(2)](#DLM84824).
 
-(5) A person who becomes liable to be registered under subsection (4)(b) may ask the Commissioner to cancel their registration under [section 52(2)](#DLM84836) once they have accounted for output tax as required under [section 5(16C) or (23B)](#DLM81877), as applicable.
+(5) A person who becomes liable to be registered under subsection (4)(b) may ask the Commissioner to cancel their registration under [section 52(2)](#DLM84836) once they have accounted for output tax as required under [section 5(16C), (23B), (23D), or (23F)](#DLM81877), as applicable.
 
 (6) For the purposes of subsection (5), section 5(3) does not apply if—
 
-- (a) the person seeks cancellation of their registration by the end of the taxable period in which they have accounted for the output tax under [section 5(16C) or (23B)](#DLM81877), as applicable; or
+- (a) the person seeks cancellation of their registration by the end of the taxable period in which they have accounted for the output tax under [section 5(16C), (23B), (23D), or (23F)](#DLM81877), as applicable; or
 - (b) the Commissioner so determines, on application by the person.
 
 (7) For the purposes of this Act, if a recipient is treated as a supplier under [section 5(27)](#DLM81877) of—
@@ -6298,10 +6374,15 @@ may apply to the Commissioner in the prescribed form for registration under this
 - Section 51B(1)(b): replaced, on 30 March 2017, by [section 366](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832924) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 51B(1)(d): inserted, on 1 April 2014, by [section 138](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256426) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 51B(4): replaced, on 30 March 2025, by [section 232(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS974870) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section 51B(4): amended, on 1 April 2026, by [section 166(1)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1464835) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section 51B(4): amended, on 1 April 2026, by [section 166(2)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1464835) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section 51B(4)(a): amended, on 1 April 2026, by [section 166(2)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1464835) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 51B(5): added, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 19(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123474) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 51B(5): amended, on 1 April 2026, by [section 166(2)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1464835) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 51B(5): amended, on 30 March 2025, by [section 232(2)(a)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS974870) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 51B(5): amended, on 30 March 2025, by [section 232(2)(b)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS974870) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 51B(6): added, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 19(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123474) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 51B(6)(a): amended, on 1 April 2026, by [section 166(2)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1464835) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 51B(6)(a): amended, on 30 March 2025, by [section 232(3)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS974870) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 51B(7): replaced, on 1 December 2019, by [section 34(2)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136916) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 51B(8): inserted, on 1 December 2019, by [section 34(3)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136916) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
@@ -6820,6 +6901,54 @@ provided that if it is done by any official or committee member, referred to in 
 
 </details>
 
+<a id="LMS1589042"></a>
+
+#### 57B Flow-through joint ventures
+
+(1) This section applies to ordinary joint ventures that become flow-through joint ventures.
+
+(2) An ordinary joint venture that has not previously been registered may choose to become a flow-through joint venture if—
+
+- (a) each member agrees in writing to become a flow-through joint venture; and
+- (b) a nominated member of the joint venture notifies the Commissioner in the prescribed form within 21 days of the date of the agreement.
+
+(3) An election under subsection (2) takes effect on the date of the agreement and cannot be revoked.
+
+(4) Despite subsection (3), if the criteria in subsection (2) other than that specified in paragraph (b) are satisfied, the Commissioner may treat the joint venture as a flow-through joint venture with effect on a date the Commissioner decides.
+
+(5) Goods or services that the ordinary joint venture acquired and that are being used by a member of the flow-through joint venture for making taxable supplies are treated as if the member acquired the goods or services for the purposes of [sections 21 to 21H](#DLM83898).
+
+(6) A member of a flow-through joint venture must either—
+
+- (a) keep records that are sufficient for the Commissioner to ascertain the proportions in which each member makes and receives joint venture supplies and acquisitions; or
+- (b) agree in writing with the other members the proportions in which each member makes and receives joint venture supplies and acquisitions.
+
+(7) Within 21 days of any change in membership, a nominated member of a flow-through joint venture must notify the Commissioner of—
+
+- (a) the name of any person who is no longer a member:
+- (b) the name and tax file number of any person who is a new member:
+- (c) the date that the change occurred.
+
+(8) Special rules apply to a flow-through joint venture. These are set out as follows:
+
+- (a) [section 5(30)](#DLM81877), for the flow-through treatment of supplies made by the joint venture:
+- (b) [sections 5(23F)](#DLM81877), [11(1)(md)](#DLM82734), [19N(7)(d)](#LMS849297), [75(3BB)](#DLM85281), and [78FB](#LMS1589068), which apply to zero-rated supplies between flow-through joint venture members:
+- (c) [section 20(3DB)](#DLM83479), if the joint venture makes both taxable and exempt supplies:
+- (d) [section 51(5C)](#DLM84824), for the registration requirements for members of the flow-through joint venture:
+- (e) [section 60(2BA)](#DLM85221), which treats a member of a flow-through joint venture as an agent when supplies are made to the joint venture.
+
+(9) [Sections 92 to 94](#LMS1589079) set out transitional provisions as follows:
+
+- (a) [section 92](#LMS1589079) (Unincorporated bodies electing to become flow-through joint ventures):
+- (b) [section 93](#LMS1589080) (Joint ventures applying flow-through treatment before 1 April 2026):
+- (c) [section 94](#LMS1589081) (Transitional rule to become flow-through joint venture before 1 April 2027).
+
+<details><summary>Amendment history</summary>
+
+- Section 57B: inserted, on 1 April 2026, by [section 169](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1464849) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+
+</details>
+
 <a id="DLM85203"></a>
 
 #### 58 Personal representative, liquidator, receiver, etc
@@ -6916,6 +7045,8 @@ provided that, where that supply is a taxable supply, that agent, being a regist
 
 provided that that agent may nevertheless request that that agent be issued with taxable supply information and that registered person may issue taxable supply information or supply correction information as if the supply were made to that agent.
 
+(2BA) When a registered person makes a taxable supply of goods and services to a member of a flow-through joint venture, if the member acquires the supply for the benefit of all members of the joint venture then, for the purposes of subsection (2), the member is treated as agent for the other members.
+
 (2B) Despite subsection (2), when a principal and their agent agree, and record their agreement in a document, either in relation to a particular supply or for a type of supply, that this subsection applies to a supply of goods or services, the supply by a person is treated for the purposes of the Act as 2 separate supplies, being—
 
 - (a) a supply of goods and services from the person to the agent, treating the agent as if they were the principal for the purpose of the supply; and
@@ -6968,6 +7099,7 @@ this Act shall, where that agent and that principal agree, have effect as if tha
 - Section 60(1D): amended (with effect on 1 April 2024), on 29 March 2025, by [section 234(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979242) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 60(2) proviso: amended, on 1 April 2023, by [section 39(2)(a)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544044) (and see [section 39(4)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544044) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 60(2) proviso: amended, on 1 April 2023, by [section 39(2)(b)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544044) (and see [section 39(4)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544044) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 60(2BA): inserted, on 1 April 2026, by [section 171](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1568746) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 60(2B): inserted, on 30 March 2017, by [section 370](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832927) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 60(3): amended, on 1 April 2023, by [section 39(3)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544044) (and see [section 39(4)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544044) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 60(6): added (with effect on 3 December 1985), on 8 August 1986, by section 31(3) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
@@ -7622,6 +7754,13 @@ the deduction shall be available to, or tax will be charged to, the amalgamated 
 - (c) a description of the land; and
 - (d) the consideration for the supply.
 
+(3BB) For the purposes of [section 11(1)(md)](#DLM82734), the supplier must maintain sufficient records to enable the following particulars in relation to the supply to be ascertained at the time of supply:
+
+- (a) the name and contact details of the recipient; and
+- (b) the registration number of the recipient; and
+- (c) a description of the goods and services; and
+- (d) the consideration for the supply.
+
 (3C) Subsections (3D) and (3E) apply when a supply that wholly or partly consists of land is made to a person who is, for the purposes of the supply, an agent acting on behalf of an undisclosed principal.
 
 (3D) The requirements of subsection (3B)(a) and (b) are met if the supplier maintains sufficient records to enable the particulars of the name, and address, and registration number or tax file number, as applicable of the agent to be ascertained.
@@ -7674,6 +7813,7 @@ the deduction shall be available to, or tax will be charged to, the amalgamated 
 - Section 75(3BA): inserted (with effect on 2 November 2012), on 17 July 2013, by [section 144(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166145) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 75(3BA)(a): amended, on 26 June 2019, by [section 40(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136925) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 75(3B): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 21(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123477) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 75(3BB): inserted, on 1 April 2026, by [section 172](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1464853) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Section 75(3B)(c): amended (with effect on 1 April 2011), on 29 August 2011 (applying to supplies made on or after 1 April 2011), by [section 243(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819802) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 75(3C): inserted (with effect on 1 April 2011), on 29 August 2011 (applying to supplies made on or after 1 April 2011), by [section 243(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819802) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 75(3D): inserted (with effect on 1 April 2011), on 29 August 2011 (applying to supplies made on or after 1 April 2011), by [section 243(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819802) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -8314,6 +8454,29 @@ the supplier may increase the consideration for the supply by an amount equal to
 
 </details>
 
+<a id="LMS1589068"></a>
+
+#### 78FB Liability for supplies between members of flow-through joint ventures
+
+(1) This section applies to a supply to which [section 11(1)(md)](#DLM82734) applies.
+
+(2) At or before the time of supply, the recipient is required to notify the supplier whether, at the time of supply,—
+
+- (a) they are, or expect to be, a registered person; and
+- (b) they are acquiring the supply of the interest in joint venture property with the intention of using it for making taxable supplies.
+
+(3) For the purposes of subsection (2)(a), a recipient who is a registered person, or who expects to be a registered person, must provide their registration number to the supplier at or before the time of supply.
+
+(4) The supplier may rely on the information provided as required by subsection (2) in determining the tax treatment of the supply.
+
+(5) For the purposes of section 5(2), the notice referred to in subsection (2) must be provided to the second person referred to in section 5(2).
+
+<details><summary>Amendment history</summary>
+
+- Section 78FB: inserted, on 1 April 2026, by [section 173](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1464856) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+
+</details>
+
 <a id="DLM5499559"></a>
 
 #### 78G Railways vesting: zero-rating and timing of tax calculations and documents
@@ -8818,6 +8981,73 @@ provided that the time when that supply is made shall be determined solely by re
 
 - Section 91: inserted, on 1 April 2023, by [section 159](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749879) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 91(4): replaced, on 31 March 2026, by [section 175(2)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1446508) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+
+</details>
+
+<a id="LMS1589079"></a>
+
+#### 92 Unincorporated bodies electing to become flow-through joint ventures
+
+(1) This section applies to an unincorporated body that is—
+
+- (a) a joint venture and not a partnership; and
+- (b) registered before 1 April 2026.
+
+(2) Despite [section 57B(2)](#LMS1589042) applying to an ordinary joint venture, the unincorporated body may, before 1 April 2027, request the Commissioner to cancel its registration and make an election to become a flow-through joint venture under [section 57B(2)](#LMS1589042) if—
+
+- (a) each member agrees in writing to become a flow-through joint venture; and
+- (b) the joint venture notifies the Commissioner in the prescribed form.
+
+(3) If subsection (2) applies, each member is liable to be registered in accordance with [section 51(5C)](#DLM84824). This subsection overrides the specific requirements of [section 52(1)](#DLM84836) about the value of the person’s taxable supplies.
+
+(4) Despite [section 57B(3)](#LMS1589042), an election under [section 57B(2)](#LMS1589042) in accordance with subsection (2) takes effect on the date of cancellation and cannot be revoked.
+
+<details><summary>Amendment history</summary>
+
+- Section 92: inserted, on 1 April 2026, by [section 176](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1464862) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+
+</details>
+
+<a id="LMS1589080"></a>
+
+#### 93 Joint ventures applying flow-through treatment before 1 April 2026
+
+(1) Subsection (4) applies to a joint venture that is not a partnership if, before 1 April 2026, the following criteria are met:
+
+- (a) the members of the joint venture have consistently adopted a tax position treating the supply and acquisition of goods and services by the joint venture as separate supplies and acquisitions made by the members; and
+- (b) the joint venture is not registered; and
+- (c) each member of the joint venture is registered if the joint venture would have been liable to have been registered under [section 51(1)](#DLM84824).
+
+(2) In addition to the criteria set out in subsection (1),  subsection (4)  applies only if the joint venture chooses to become a flow-through joint venture under [section 57B(2)](#LMS1589042) before 1 April 2027. Such an election takes effect on 1 April 2026 and cannot be revoked.
+
+(3) If the joint venture does not notify the Commissioner as required by subsection (2) but otherwise fulfils the criteria in subsection (1), the Commissioner may treat the joint venture as a flow-through joint venture with effect on a date the Commissioner determines.
+
+(4) For taxable periods starting before 1 April 2026, the joint venture is not treated as a person under [section 2(1)](#DLM81045), and [section 57](#DLM84893) does not apply to the joint venture.
+
+<details><summary>Amendment history</summary>
+
+- Section 93: inserted, on 1 April 2026, by [section 176](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1464862) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+
+</details>
+
+<a id="LMS1589081"></a>
+
+#### 94 Transitional rule to become flow-through joint venture before 1 April 2027
+
+(1) An ordinary joint venture that has not previously been registered may choose to become a flow-through joint venture under [section 57B(2)](#LMS1589042)  if—
+
+- (a) each member agrees in writing to become a flow-through joint venture; and
+- (b) a nominated member of the joint venture notifies the Commissioner in the prescribed form before 1 April 2027.
+
+(2) An election made under [section 57B(2)](#LMS1589042) takes effect on 1 April 2026, or a later date notified by the joint venture, and cannot be revoked.
+
+(3) If the joint venture does not notify the Commissioner as required by subsection (1)(b), but otherwise fulfils the criteria in subsection (1), the Commissioner may treat the joint venture as a flow-through joint venture with effect on a date the Commissioner determines.
+
+(4) The time frames set out in [section 57B(2)(b) and (3)](#LMS1589042) do not apply for the purposes of this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 94: inserted, on 1 April 2026, by [section 176](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1464862) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 
 </details>
 
