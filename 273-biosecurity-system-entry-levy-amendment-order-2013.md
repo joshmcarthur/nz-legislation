@@ -10,9 +10,9 @@ gazetted: "2013-06-20"
 
 # Biosecurity (System Entry Levy) Amendment Order 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/273-biosecurity-system-entry-levy-amendment-order-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/273-biosecurity-system-entry-levy-amendment-order-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/273-biosecurity-system-entry-levy-amendment-order-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/273/en/2013-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/273-biosecurity-system-entry-levy-amendment-order-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/273-biosecurity-system-entry-levy-amendment-order-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/273-biosecurity-system-entry-levy-amendment-order-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/273/en/2026-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 December 2013
+**Version as at:** 1 April 2026
 
 Jerry Mateparae, Governor-General
 
@@ -22,13 +22,19 @@ At Wellington this 17th day of June 2013
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
-This order is administered by the Ministry for Primary Industries.
+This Order is administered by the Ministry for Primary Industries.
 
-Pursuant to [section 137](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316373) of the Biosecurity Act 1993, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister for Primary Industries in accordance with [section 139](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316376) of that Act, makes the following order.
+<details><summary>Amendment history</summary>
+
+- Biosecurity (System Entry Levy) Amendment Order 2013: revoked, on 1 April 2026, pursuant to [clause 60](../2026/32-biosecurity-import-levies-and-commercial-vessel-levy-order-2026.md#LMS1549109) of the Biosecurity (Import Levies and Commercial Vessel Levy) Order 2026 (SL 2026/32).
+
+</details>
+
+Pursuant to [section 137](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316373) of the [Biosecurity Act 1993](../../../act/public/1993/95-biosecurity-act-1993.md#DLM314622), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister for Primary Industries in accordance with [section 139](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316376) of that Act, makes the following order.
 
 **Order**
 
@@ -84,8 +90,6 @@ After [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 >
 > ### Provisions relating to levy for levy year beginning with 1 July 2014 and subsequent years
 
-.
-
 <a id="DLM5287812"></a>
 
 #### 5 Clause 8 amended (Maximum rate of levy)
@@ -112,8 +116,6 @@ After [clause 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 > ### General provisions
 
-.
-
 <a id="DLM5287817"></a>
 
 #### 8 Clause 12 amended (When and how levy payable)
@@ -128,7 +130,7 @@ Replace [clause 12(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-<a id="DLM5287819"></a>
+<a id="LMS1589397"></a>
 
 ## Explanatory note
 
@@ -144,24 +146,28 @@ All rates are inclusive of goods and services tax.
 
 This order is subject to confirmation under [section 138](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316375) of the Biosecurity Act 1993. This means that the order will be deemed to have been revoked with the close of 30 June 2014 unless it has been confirmed by an Act of Parliament passed on or before that day.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 20 June 2013.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Biosecurity (System Entry Levy) Amendment Order 2013 that incorporates all the amendments to that order as at the date of the last amendment to it.
+This is a consolidation of the Biosecurity (System Entry Levy) Amendment Order 2013 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Biosecurity (Import Levies and Commercial Vessel Levy) Order 2026 (SL 2026/32): [clause 60](../2026/32-biosecurity-import-levies-and-commercial-vessel-levy-order-2026.md#LMS1549109)
 
 Subordinate Legislation (Confirmation and Validation) Act 2013 (2013 No 142): [section 7(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/142-subordinate-legislation-confirmation-and-validation-act-2013.md)
