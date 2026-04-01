@@ -9,9 +9,9 @@ assent: "2006-09-06"
 
 # KiwiSaver Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2026-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2026-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 March 2026
+**Version as at:** 1 April 2026
 
 **Assent:** 6 September 2006
 
@@ -2003,7 +2003,7 @@ An employer who makes a deduction under this subpart must specify the amount of 
 
 (1) The **contribution rate**, in relation to an employee and to an employer and to each payment of salary or wages, is—
 
-- (a) 3% of the employee's gross salary or wages, if—
+- (a) 3.5% of the employee's gross salary or wages, if—
   - (i) [section 60(1)(a)](#DLM379032), (b) or (c) first applied in respect of the employee on or after 1 April 2009 and the employee has not given his or her employer a notice under subsection (2); or
   - (ii) [section 66A](#DLM1233453) applied in respect of the employee immediately before 1 April 2009; or
   - (iii) the employee is on a 2% contribution rate immediately before the first pay period that starts on or after 1 April 2013 because they chose 2% under subsection (2); or
@@ -2011,7 +2011,7 @@ An employer who makes a deduction under this subpart must specify the amount of 
 - (b) 8% of the employee’s gross salary or wages if the employee gives his or her employer a notice requiring contributions to be deducted at that rate; or
 - (c) 3% of the employee’s gross salary or wages if the payment of salary or wages is calculated on or after 1 April 2026 and the employee has a rate reduction under [subpart 3B](#LMS1569998).
 
-(2) Despite subsection (1), the employee may choose a contribution rate of 3%, 4%, 6%, 8%, or 10% of their gross salary or wages by giving notice of the rate they choose to—
+(2) Despite subsection (1), the employee may choose a contribution rate of 3.5%, 4%, 6%, 8%, or 10% of their gross salary or wages by giving notice of the rate they choose to—
 
 - (a) their employer; or
 - (b) their KiwiSaver scheme provider; or
@@ -2041,11 +2041,12 @@ An employer who makes a deduction under this subpart must specify the amount of 
 <details><summary>Amendment history</summary>
 
 - Section 64(1)(a): substituted, on 1 April 2009, by [section 43(1)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764994) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
-- Section 64(1)(a): amended, on 1 April 2013 (applying for payments of salary or wages for pay periods that start on or after that date), by [section 231(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986035) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 64(1)(a): amended, on 1 April 2026, by [section 20(1)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441537) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
 - Section 64(1)(a)(iii): inserted, on 1 April 2013 (applying for payments of salary or wages for pay periods that start on or after that date), by [section 231(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986035) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 64(1)(ab): inserted, on 1 April 2009, by [section 43(1)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764994) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 64(1)(c): inserted, on 1 February 2026, by [section 20(3)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441537) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
 - Section 64(2): replaced, on 1 April 2022, by [section 20(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217733) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 64(2): amended, on 1 April 2026, by [section 20(1)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441537) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
 - Section 64(2B): inserted, on 1 April 2022, by [section 20(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217733) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 64(2C): inserted, on 1 April 2022, by [section 20(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217733) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 64(2D): inserted, on 1 April 2022, by [section 20(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217733) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
@@ -3006,7 +3007,7 @@ For the purposes of the [Tax Administration Act 1994](../1994/166-tax-administra
 For the purposes of [section 101A(1)](#DLM1233469), the requirements are that the employee—
 
 - (a) is paid salary or wages from which the employer deducts or is required to deduct an amount for the employee’s KiwiSaver scheme or complying superannuation fund; and
-- (b) is aged 18 or over; and
+- (b) is aged 16 or over; and
 - (c) is not entitled to withdraw an amount from a fund or scheme under [clause 4](#DLM379491) of the KiwiSaver scheme rules (which relates to lock-in of funds) or a rule the same as that clause; and
 - (cb) must not have made a withdrawal under [clause 12B](#LMS333528) of the KiwiSaver scheme rules (which relates to life-shortening congenital condition withdrawals); and
 - (d) is not a defined benefit scheme member.
@@ -3014,6 +3015,7 @@ For the purposes of [section 101A(1)](#DLM1233469), the requirements are that th
 <details><summary>Amendment history</summary>
 
 - Section 101C: inserted, on 1 April 2008, by [section 65](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107266) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 101C(b): amended, on 1 April 2026, by [section 21](../2025/26-taxation-budget-measures-act-2025.md#LMS1441538) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
 - Section 101C(c): amended, on 1 July 2019, by [section 315](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145208) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 101C(cb): inserted, on 1 April 2020, by [section 39](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS259299) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
@@ -3031,7 +3033,10 @@ For the purposes of [section 101A(1)](#DLM1233469), the requirements are that th
 
 (3) **Payment of gross salary or wages** is the amount of a payment of gross salary or wages from which the employer deducts or is required to deduct an amount for the employee’s KiwiSaver scheme or complying superannuation fund.
 
-(4) **CEC rate** is 3%.
+(4) **CEC rate** is—
+
+- (a) 3% if the employee has been granted a rate reduction under [subpart 3B](#LMS1569998) or, if the employee is a member of a complying superannuation fund, the employee has a contribution rate of 3% in accordance with clause 7 of [schedule 28](../2007/97-income-tax-act-2007.md#DLM1695106) of the Income Tax Act 2007 and, in either case, the employer chooses to apply this rate; or
+- (b) 3.5%.
 
 (4B) When a change occurs to the CEC rate affecting the amount of a compulsory employer contribution, the calculation of the amount of the contribution must be made at the rate applying on the day on which the salary or wages are paid.
 
@@ -3067,7 +3072,7 @@ member’s contribution × vesting percentage.
 <details><summary>Amendment history</summary>
 
 - Section 101D: inserted, on 1 April 2008, by [section 65](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107266) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 101D(4): replaced, on 1 April 2018, by [section 389(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175846) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 101D(4): replaced, on 1 April 2026, by [section 22(1)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441539) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
 - Section 101D(4B): inserted, on 1 April 2018, by [section 389(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175846) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 101D(5)(b): amended, on 1 December 2014, by [section 88(1)(a)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561385) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 101D(5)(b)(i): amended, on 1 December 2014, by [section 88(1)(b)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561385) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
@@ -7843,7 +7848,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8): [sections 218–220](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1443301)
 
-Taxation (Budget Measures) Act 2025 (2025 No 26): [sections 18–26](../2025/26-taxation-budget-measures-act-2025.md#LMS1441535)
+Taxation (Budget Measures) Act 2025 (2025 No 26): [sections 18–26](../2025/26-taxation-budget-measures-act-2025.md#LMS1441535) (as amended by [Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1443254) (2026 No 8))
 
 Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9): [sections 242–245](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS980706)
 
