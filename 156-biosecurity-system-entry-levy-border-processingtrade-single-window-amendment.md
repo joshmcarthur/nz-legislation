@@ -10,9 +10,9 @@ gazetted: "2014-05-22"
 
 # Biosecurity (System Entry Levy) (Border Processing—Trade Single Window) Amendment Order 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/156-biosecurity-system-entry-levy-border-processingtrade-single-window-amendment.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/156-biosecurity-system-entry-levy-border-processingtrade-single-window-amendment.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/156-biosecurity-system-entry-levy-border-processingtrade-single-window-amendment.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/156/en/2014-12-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/156-biosecurity-system-entry-levy-border-processingtrade-single-window-amendment.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/156-biosecurity-system-entry-levy-border-processingtrade-single-window-amendment.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/156-biosecurity-system-entry-levy-border-processingtrade-single-window-amendment.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/156/en/2026-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 December 2014
+**Version as at:** 1 April 2026
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -22,13 +22,19 @@ At Wellington this 19th day of May 2014
 
 Present:<br>Her Excellency the Administrator of the Government in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
-This order is administered by the Ministry for Primary Industries.
+This Order is administered by the Ministry for Primary Industries.
 
-Pursuant to [section 137](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316373) of the Biosecurity Act 1993, Her Excellency the Administrator of the Government makes the following order, acting—
+<details><summary>Amendment history</summary>
+
+- Biosecurity (System Entry Levy) (Border Processing—Trade Single Window) Amendment Order 2014: revoked, on 1 April 2026, pursuant to [clause 60](../2026/32-biosecurity-import-levies-and-commercial-vessel-levy-order-2026.md#LMS1549109) of the Biosecurity (Import Levies and Commercial Vessel Levy) Order 2026 (SL 2026/32).
+
+</details>
+
+Pursuant to [section 137](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316373) of the [Biosecurity Act 1993](../../../act/public/1993/95-biosecurity-act-1993.md#DLM314622), Her Excellency the Administrator of the Government makes the following order, acting—
 
 - (a) on the advice and with the consent of the Executive Council; and
 - (b) on the recommendation of the Minister for Primary Industries made in accordance with [section 139](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316376) of that Act.
@@ -73,8 +79,6 @@ This order amends the [Biosecurity (System Entry Levy) Order 2010](https://githu
 
 > **Joint Border Management System** has the meaning given in section 131A of the Customs and Excise Act 1996
 
-.
-
 <a id="DLM6088221"></a>
 
 #### 5 Clause 4 amended (Levy imposed)
@@ -83,7 +87,7 @@ In [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="DLM6088223"></a>
+<a id="LMS1589385"></a>
 
 ## Explanatory note
 
@@ -95,24 +99,28 @@ This order replaces references in the principal order to the Customs computerise
 
 This order is subject to confirmation under [section 138](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316375) of the Biosecurity Act 1993. This means that the order will be deemed to have been revoked with the close of 30 June 2015 unless it has been confirmed by an Act of Parliament passed on or before that day.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 22 May 2014.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Biosecurity (System Entry Levy) (Border Processing—Trade Single Window) Amendment Order 2014 that incorporates all the amendments to that order as at the date of the last amendment to it.
+This is a consolidation of the Biosecurity (System Entry Levy) (Border Processing—Trade Single Window) Amendment Order 2014 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Biosecurity (Import Levies and Commercial Vessel Levy) Order 2026 (SL 2026/32): [clause 60](../2026/32-biosecurity-import-levies-and-commercial-vessel-levy-order-2026.md#LMS1549109)
 
 Subordinate Legislation (Confirmation and Validation) Act 2014 (2014 No 70): [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/70-subordinate-legislation-confirmation-and-validation-act-2014.md)
