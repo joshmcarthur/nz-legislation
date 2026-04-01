@@ -10,9 +10,9 @@ gazetted: "2018-10-18"
 
 # Residential Care and Disability Support Services Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/203/en/2025-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/203/en/2026-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2025
+**Version as at:** 1 April 2026
 
 Patsy Reddy, Governor-General
 
@@ -147,13 +147,13 @@ SR 2005/183 [r 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (1) A clothing allowance is payable on, or as soon as is practicable after, 1 April of each year to both classes of persons specified in [section 71(a) and (b)](../../../act/public/2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41676) of the Act.
 
-(2) The clothing allowance is $354.89.
+(2) The clothing allowance is $365.92.
 
 SR 2005/183 [r 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md)
 
 <details><summary>Amendment history</summary>
 
-- Regulation 8(2): amended, on 1 April 2025, by [regulation 4](../2025/12-residential-care-and-disability-support-services-amendment-regulations-2025.md#LMS1025989) of the Residential Care and Disability Support Services Amendment Regulations 2025 (SL 2025/12).
+- Regulation 8(2): amended, on 1 April 2026, by [regulation 4](../2025/12-residential-care-and-disability-support-services-amendment-regulations-2025.md#LMS1025989) of the Residential Care and Disability Support Services Amendment Regulations 2026 (SL 2026/39).
 
 </details>
 
@@ -399,13 +399,13 @@ SR 2005/183 [r 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 19 Personal allowance
 
-The personal allowance defined in [section 24(2)](../../../act/public/2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41579) of the Act is $56.58 per week.
+The personal allowance defined in [section 24(2)](../../../act/public/2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41579) of the Act is $58.34 per week.
 
 SR 2005/183 [r 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md)
 
 <details><summary>Amendment history</summary>
 
-- Regulation 19: amended, on 1 April 2025, by [regulation 5](../2025/12-residential-care-and-disability-support-services-amendment-regulations-2025.md#LMS1025990) of the Residential Care and Disability Support Services Amendment Regulations 2025 (SL 2025/12).
+- Regulation 19: amended, on 1 April 2026, by [regulation 5](../2025/12-residential-care-and-disability-support-services-amendment-regulations-2025.md#LMS1025990) of the Residential Care and Disability Support Services Amendment Regulations 2026 (SL 2026/39).
 
 </details>
 
@@ -1495,9 +1495,9 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-[Residential Care and Disability Support Services (Exempt Assets—Lake Alice Compensation or Ex Gratia Payments) Amendment Regulations 2025](../2025/156-residential-care-and-disability-support-services-exempt-assetslake-alice.md#LMS1455360) (SL 2025/156)
+[Residential Care and Disability Support Services Amendment Regulations 2026](../2026/39-residential-care-and-disability-support-services-amendment-regulations-2026.md#LMS1572928) (SL 2026/39)
 
-[Residential Care and Disability Support Services Amendment Regulations 2025](../2025/12-residential-care-and-disability-support-services-amendment-regulations-2025.md#LMS1025983) (SL 2025/12)
+[Residential Care and Disability Support Services (Exempt Assets—Lake Alice Compensation or Ex Gratia Payments) Amendment Regulations 2025](../2025/156-residential-care-and-disability-support-services-exempt-assetslake-alice.md#LMS1455360) (SL 2025/156)
 
 [Residential Care and Disability Support Services (Exempt Assets—FamilyBoost) Amendment Regulations 2024](../2024/164-residential-care-and-disability-support-services-exempt-assetsfamilyboost.md#LMS981066) (SL 2024/164)
 
