@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2026-02-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2026-04-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 February 2026
+**Version as at:** 2 April 2026
 
 **Assent:** 22 July 1991
 
@@ -4568,7 +4568,7 @@ A national environmental standard for an activity that is a discharge may descri
 |  |  |  |
 | --- | --- | --- |
 | **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | The maker must:<br>- give public notice of it (see [section 2AB](#DLM7471351))<br>- publish it in whatever form the maker thinks appropriate<br>- publish the Order in Council made under [section 52(2)](#DLM233367) in the Gazette<br>- comply with [sections 52(3)](#DLM233367) and [54(1)](#DLM233371) | LA19 [s 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), [Schedule 1 cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Publication** | The maker must:<br>- give public notice of it (see [section 2AB](#DLM7471351))<br>- publish it in whatever form the maker thinks appropriate<br>- publish the Order in Council made under [section 52(2)](#DLM233367) in the Gazette<br>- comply with [sections 52(3)](#DLM233367) and [54(1)](#DLM233371) | LA19 [s 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Schedule 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
 | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), [Sch 1 cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
@@ -37179,10 +37179,10 @@ The amendments to [section 70](#DLM233654) made by [section 16](../2025/41-resou
 
 #### 51 Application of section 92AA (consequences of applicant’s failure to respond to requests, etc)
 
-Section 92AA applies to an application for a resource consent that is lodged with a consent authority before commencement—
+[Section 92AA](#LMS1532925) applies to an application for a resource consent that is lodged with a consent authority before commencement—
 
 - (a) if the consent authority has not, before commencement, served notice of its decision on the application; and
-- (b) as if the reference to 3 months in section 92AA(1)(b) were a reference to 1 year.
+- (b) as if the reference to 3 months in [section 92AA(1)(b)](#LMS1532925) were a reference to 1 year.
 
 <details><summary>Amendment history</summary>
 
@@ -37383,6 +37383,52 @@ A wastewater or stormwater environmental performance standard does not apply to 
 <details><summary>Amendment history</summary>
 
 - Schedule 12 clause 61: inserted, on 27 August 2025, by [section 100(b)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463553) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+</details>
+
+<a id="LMS1592467"></a>
+
+## Part 10 Provisions relating to Resource Management (Auckland Housing) Amendment Act 2026
+
+<details><summary>Amendment history</summary>
+
+- Schedule 12 Part 10 heading: inserted (with effect on 9 October 2025), on 2 April 2026, pursuant to [section 4(a)](../2026/10-resource-management-auckland-housing-amendment-act-2026.md#LMS1585396) of the Resource Management (Auckland Housing) Amendment Act 2026 (2026 No 10).
+
+</details>
+
+<a id="LMS1592465"></a>
+
+#### 65 Provision for projects relying on MDRS permitted activity rules affected by withdrawal of part of Plan Change 78
+
+(1) This clause applies on and from the applicable date.
+
+(2) Subclauses (3) and (4) relate to MDRS permitted activity rules in Plan Change 78 that were withdrawn by Auckland Council in accordance with [clause 2(1)](#LMS1497009) of Schedule 3C.
+
+(3) If a building consent was applied for on or before the applicable date for a residential unit that was a permitted activity, the residential unit continues to be a permitted activity as if the relevant part of Plan Change 78 had not been withdrawn, unless the building consent lapses, if—
+
+- (a) the residential unit was a permitted activity because of a rule in Plan Change 78 that had immediate legal effect in accordance with [section 86BA(1)](#LMS634183); and
+- (b) the building consent was—
+  - (i) applied for but not yet granted on or before the applicable date; or
+  - (ii) granted under [section 49](../2004/72-building-act-2004.md#DLM306385) of the Building Act 2004 on or before the applicable date.
+
+(4) Subclause (5) applies if a resource consent was granted on or before the applicable date for an activity related to the construction and use of a residential unit that was a permitted activity.
+
+(5) The residential unit continues to be a permitted activity unless the associated resource consent lapses—
+
+- (a) as if the relevant part of Plan Change 78 had not been withdrawn; and
+- (b) if the residential unit was a permitted activity because of a rule in Plan Change 78 that had immediate legal effect in accordance with [section 86BA(1)](#LMS634183).
+
+(6) In this clause,—
+
+**applicable date** means 9 October 2025
+
+**building consent** has the same meaning as set out in [section 7(1)](../2004/72-building-act-2004.md#DLM306054) of the Building Act 2004
+
+**Plan Change 78** has the same meaning as set out in [clause 1](#LMS1497007) of Schedule 3C.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 12 clause 65: inserted (with effect on 9 October 2025), on 2 April 2026, by [section 4(a)](../2026/10-resource-management-auckland-housing-amendment-act-2026.md#LMS1585396) of the Resource Management (Auckland Housing) Amendment Act 2026 (2026 No 10).
 
 </details>
 
@@ -37912,6 +37958,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Resource Management (Auckland Housing) Amendment Act 2026](../2026/10-resource-management-auckland-housing-amendment-act-2026.md#LMS1585376) (2026 No 10)
 
 Ngāti Hāua Claims Settlement Act 2026 (2026 No 2): [section 46](../2026/2-ngati-haua-claims-settlement-act-2026.md#LMS987906)
 
