@@ -9,9 +9,9 @@ assent: "2012-12-18"
 
 # Sale and Supply of Alcohol Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/120/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/120/en/2026-04-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 April 2025
+**Version as at:** 3 April 2026
 
 **Assent:** 18 December 2012
 
@@ -1013,7 +1013,13 @@ A special licence must not be issued in circumstances where (in the opinion of t
 - (a) are the hours between 8 am on any day and 4 am on the next day for the sale and supply of alcohol for consumption on premises for which an on-licence or a club licence is held:
 - (b) are the hours between 7 am and 11 pm on any day for the sale of alcohol on premises for which an off-licence is held.
 
-(2) Subsection (1) is subject to [sections 47](#DLM3339519) and [48](#DLM3339520) (which impose restrictions on the sale and supply of alcohol on Anzac Day morning, Good Friday, Easter Sunday, and Christmas Day).
+(2) Subsection (1) is subject to [section 48](#DLM3339520) (which imposes restrictions on the sale and supply of alcohol on Anzac Day morning, Good Friday, Easter Sunday, and Christmas Day).
+
+<details><summary>Amendment history</summary>
+
+- Section 43(2): replaced, on 3 April 2026, by [section 4](../2026/11-sale-and-supply-of-alcohol-sales-on-anzac-day-morning-good-friday-easter-sunday.md#LMS1027314) of the Sale and Supply of Alcohol (Sales on Anzac Day Morning, Good Friday, Easter Sunday, and Christmas Day) Amendment Act 2026 (2026 No 11).
+
+</details>
 
 <a id="DLM3339515"></a>
 
@@ -1068,6 +1074,20 @@ A special licence must not be issued in circumstances where (in the opinion of t
 - Section 45(3): repealed, on 31 October 2023, by [section 6](../2023/39-sale-and-supply-of-alcohol-rugby-world-cup-2023-extended-trading-hours.md#LMS853495) of the Sale and Supply of Alcohol (Rugby World Cup 2023 Extended Trading Hours) Amendment Act 2023 (2023 No 39).
 - Section 45(3): repealed, on 4 November 2019, by [section 6](../2019/47-sale-and-supply-of-alcohol-rugby-world-cup-2019-extended-trading-hours.md#LMS245678) of the Sale and Supply of Alcohol (Rugby World Cup 2019 Extended Trading Hours) Amendment Act 2019 (2019 No 47).
 - Section 45(3): repealed, on 2 November 2016, by [section 6](../2015/69-sale-and-supply-of-alcohol-rugby-world-cup-2015-extended-trading-hours.md#DLM6569220) of the Sale and Supply of Alcohol (Rugby World Cup 2015 Extended Trading Hours) Amendment Act 2015 (2015 No 69).
+
+</details>
+
+<a id="LMS1588032"></a>
+
+#### 45A Trading hours on Anzac Day morning, Good Friday, Easter Sunday, and Christmas day: on-licences
+
+(1) The premises for which an on-licence is held may remain open during the permitted trading hours that apply to the premises.
+
+(2) This section overrides anything to the contrary in the [Shop Trading Hours Act 1990](../1990/57-shop-trading-hours-act-repeal-act-1990.md#DLM212350).
+
+<details><summary>Amendment history</summary>
+
+- Section 45A: inserted, on 3 April 2026, by [section 5](../2026/11-sale-and-supply-of-alcohol-sales-on-anzac-day-morning-good-friday-easter-sunday.md#LMS1579831) of the Sale and Supply of Alcohol (Sales on Anzac Day Morning, Good Friday, Easter Sunday, and Christmas Day) Amendment Act 2026 (2026 No 11).
 
 </details>
 
@@ -1384,24 +1404,13 @@ A special licence must not be issued in circumstances where (in the opinion of t
 
 #### 47 Sale and supply on Anzac Day morning, Good Friday, Easter Sunday, and Christmas Day restricted: on-licences
 
-(1) The holder of an on-licence must ensure that no alcohol is sold or supplied on the premises on Good Friday, Easter Sunday, or Christmas Day, or before 1 pm on Anzac Day, unless—
+<details><summary>Amendment history</summary>
 
-- (a) it is sold or supplied while the holder also holds a special licence for the premises; or
-- (b) the buyer is a person of a kind described in subsection (2).
+- Section 47: repealed, on 3 April 2026, by [section 6](../2026/11-sale-and-supply-of-alcohol-sales-on-anzac-day-morning-good-friday-easter-sunday.md#LMS1027315) of the Sale and Supply of Alcohol (Sales on Anzac Day Morning, Good Friday, Easter Sunday, and Christmas Day) Amendment Act 2026 (2026 No 11).
 
-(2) The kinds of person referred to in subsection (1) are—
+</details>
 
-- (a) people residing or lodging on the premises:
-- (b) people who are present on the premises to dine.
-
-(3) For the purposes of subsection (2),—
-
-- (a) a person resides or lodges on licensed premises if he or she resides or lodges in the building in which the premises are situated as the guest, lodger, tenant, or employee of the licensee:
-- (b) a person is not present on licensed premises to dine if he or she is there at a time—
-  - (i) more than an hour before he or she starts (or is due to start) eating a meal; or
-  - (ii) more than an hour after he or she finishes eating a meal.
-
-(4) Subsection (1) is subject to [section 173](../2003/51-gambling-act-2003.md#DLM209352) of the Gambling Act 2003.
+*\[Repealed\]*
 
 <a id="DLM6819518"></a>
 
@@ -1416,6 +1425,8 @@ A special licence must not be issued in circumstances where (in the opinion of t
 
 (3) Any one-way door restriction applicable to the premises does not operate during the hours specified in subsection (2).
 
+(3A) Despite anything in [section 21](#DLM3339483) or [60](#DLM3339535), the licensee of a licensed premises to which this section applies may sell and supply alcohol to persons other than authorised customers for consumption on the premises during the hours specified in subsection (2).
+
 (4) An RNZRSA club’s use of land at its licensed premises during the hours specified in subsection (2) must be treated as not contravening [section 9](../1991/69-resource-management-act-1991.md#DLM231918) of the Resource Management Act 1991 if—
 
 - (a) this section applies to the premises; and
@@ -1424,6 +1435,7 @@ A special licence must not be issued in circumstances where (in the opinion of t
 <details><summary>Amendment history</summary>
 
 - Section 47A: inserted, on 14 April 2016, by [section 7](../2016/15-sale-and-supply-of-alcohol-anzac-day-trading-hours-for-licensed-rnzrsa-clubs.md#DLM6808910) of the Sale and Supply of Alcohol (Anzac Day Trading Hours for Licensed RNZRSA Clubs) Amendment Act 2016 (2016 No 15).
+- Section 47A(3A): inserted, on 3 April 2026, by [section 7](../2026/11-sale-and-supply-of-alcohol-sales-on-anzac-day-morning-good-friday-easter-sunday.md#LMS1494610) of the Sale and Supply of Alcohol (Sales on Anzac Day Morning, Good Friday, Easter Sunday, and Christmas Day) Amendment Act 2026 (2026 No 11).
 - Section 47A(4): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 47A(4)(b): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
@@ -1433,14 +1445,16 @@ A special licence must not be issued in circumstances where (in the opinion of t
 
 #### 48 Sale on Anzac Day morning, Good Friday, Easter Sunday, and Christmas Day restricted: off-licences
 
-The holder of an off-licence must ensure that—
+The holder of an off-licence must ensure that no alcohol is sold on or delivered from the premises on Good Friday, Easter Sunday, or Christmas Day, or before 1 pm on Anzac Day, unless it is wine made—
 
-- (a) no alcohol is sold on or delivered from the premises on Good Friday, or Christmas Day, or before 1 pm on Anzac Day; and
-- (b) no alcohol is sold on or delivered from the premises at any time on Easter Sunday unless it is grape wine or fruit or vegetable wine made—
-  - (i) on the premises; or
-  - (ii) from produce harvested from land on which the premises are situated.
+- (a) on the premises; or
+- (b) from produce harvested from land on which the premises are situated.
 
-1989 No 63 [s 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md)
+<details><summary>Amendment history</summary>
+
+- Section 48: replaced, on 3 April 2026, by [section 8](../2026/11-sale-and-supply-of-alcohol-sales-on-anzac-day-morning-good-friday-easter-sunday.md#LMS1027316) of the Sale and Supply of Alcohol (Sales on Anzac Day Morning, Good Friday, Easter Sunday, and Christmas Day) Amendment Act 2026 (2026 No 11).
+
+</details>
 
 <a id="DLM3339521"></a>
 
@@ -4268,7 +4282,7 @@ Every holder of an on-licence (other than an on-licence endorsed under [section 
 
 (1) The requirement to have a manager on duty at all times when alcohol is being sold or supplied to the public on any licensed premises does not apply to—
 
-- (a) premises for which a club licence is held; or
+- (a) premises for which a club licence is held, except when alcohol is being sold or supplied to persons other than authorised customers for consumption on the premises under [section 47A(3A)](#DLM6819518); or
 - (b) premises for which an on-licence endorsed under [section 37](#DLM3339507) is held; or
 - (c) premises for which an off-licence endorsed under [section 40](#DLM3924800) is held; or
 - (d) premises for which an off-licence but no on-licence is held where fruit or vegetable wine or grape wine is made; or
@@ -4284,6 +4298,12 @@ Every holder of an on-licence (other than an on-licence endorsed under [section 
 (3) A manager in respect of those premises is only required to be on duty if it is a condition of the licence or a condition of the endorsement of the licence and only for the days and times that may be specified.
 
 (4) If it is a condition of the licence or the endorsement of the licence that a manager be on duty at any particular time, [section 214(2) to (4)](#DLM3339704) applies to a manager of the premises when he or she is on duty.
+
+<details><summary>Amendment history</summary>
+
+- Section 215(1)(a): amended, on 3 April 2026, by [section 9](../2026/11-sale-and-supply-of-alcohol-sales-on-anzac-day-morning-good-friday-easter-sunday.md#LMS1513976) of the Sale and Supply of Alcohol (Sales on Anzac Day Morning, Good Friday, Easter Sunday, and Christmas Day) Amendment Act 2026 (2026 No 11).
+
+</details>
 
 ### Manager's certificates
 
@@ -7936,6 +7956,79 @@ There are no transitional, savings, or related provisions in this Act as enacted
 
 </details>
 
+<a id="LMS1588052"></a>
+
+## Part 3 Provisions relating to Sale and Supply of Alcohol (Sales on Anzac Day Morning, Good Friday, Easter Sunday, and Christmas Day) Amendment Act 2026
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 3: inserted, on 3 April 2026, by [section 10(a)](../2026/11-sale-and-supply-of-alcohol-sales-on-anzac-day-morning-good-friday-easter-sunday.md#LMS1494772) of the Sale and Supply of Alcohol (Sales on Anzac Day Morning, Good Friday, Easter Sunday, and Christmas Day) Amendment Act 2026 (2026 No 11).
+
+</details>
+
+<a id="LMS1588048"></a>
+
+#### 3 Interpretation
+
+In this Part,—
+
+**amendment Act** means the [Sale and Supply of Alcohol (Sales on Anzac Day Morning, Good Friday, Easter Sunday, and Christmas Day) Amendment Act 2026](../2026/11-sale-and-supply-of-alcohol-sales-on-anzac-day-morning-good-friday-easter-sunday.md#LMS1027306)
+
+**commencement date** means the date on which the amendment Act comes into force under [section 2](../2026/11-sale-and-supply-of-alcohol-sales-on-anzac-day-morning-good-friday-easter-sunday.md#LMS1027312) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 3: inserted, on 3 April 2026, by [section 10(a)](../2026/11-sale-and-supply-of-alcohol-sales-on-anzac-day-morning-good-friday-easter-sunday.md#LMS1494772) of the Sale and Supply of Alcohol (Sales on Anzac Day Morning, Good Friday, Easter Sunday, and Christmas Day) Amendment Act 2026 (2026 No 11).
+
+</details>
+
+<a id="LMS1588049"></a>
+
+#### 4 Transitional arrangements for on-licences
+
+A condition imposed on an on-licence has no effect to the extent that it—
+
+- (a) is imposed before the commencement date; and
+- (b) provides that no alcohol is to be sold or supplied on the premises on Good Friday, Easter Sunday, or Christmas Day, or before 1 pm on Anzac Day.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 4: inserted, on 3 April 2026, by [section 10(a)](../2026/11-sale-and-supply-of-alcohol-sales-on-anzac-day-morning-good-friday-easter-sunday.md#LMS1494772) of the Sale and Supply of Alcohol (Sales on Anzac Day Morning, Good Friday, Easter Sunday, and Christmas Day) Amendment Act 2026 (2026 No 11).
+
+</details>
+
+<a id="LMS1588050"></a>
+
+#### 5 Transitional arrangements for off-licences
+
+A condition imposed on an off-licence has no effect to the extent that it—
+
+- (a) is imposed before the commencement date; and
+- (b) prohibits the sale on or delivery from the premises, on Good Friday, or Christmas Day, or before 1 pm on Anzac Day, of grape wine or fruit or vegetable wine made—
+  - (i) on the premises; or
+  - (ii) from produce harvested from land on which the premises are situated.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 5: inserted, on 3 April 2026, by [section 10(a)](../2026/11-sale-and-supply-of-alcohol-sales-on-anzac-day-morning-good-friday-easter-sunday.md#LMS1494772) of the Sale and Supply of Alcohol (Sales on Anzac Day Morning, Good Friday, Easter Sunday, and Christmas Day) Amendment Act 2026 (2026 No 11).
+
+</details>
+
+<a id="LMS1588051"></a>
+
+#### 6 Transitional arrangements for certain club licences
+
+A condition imposed on a club licence for premises to which [section 47A](#DLM6819518) applies has no effect to the extent that it—
+
+- (a) is imposed before the commencement date; and
+- (b) provides that no alcohol is to be sold or supplied to persons other than authorised persons for consumption on the premises during the hours from 4 am to 1 pm on Anzac Day.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 6: inserted, on 3 April 2026, by [section 10(a)](../2026/11-sale-and-supply-of-alcohol-sales-on-anzac-day-morning-good-friday-easter-sunday.md#LMS1494772) of the Sale and Supply of Alcohol (Sales on Anzac Day Morning, Good Friday, Easter Sunday, and Christmas Day) Amendment Act 2026 (2026 No 11).
+
+</details>
+
 <a id="DLM3340037"></a>
 
 ## Schedule 1 Existing licensing and community trusts
@@ -8468,6 +8561,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Sale and Supply of Alcohol (Sales on Anzac Day Morning, Good Friday, Easter Sunday, and Christmas Day) Amendment Act 2026 (2026 No 11): [Part 1](../2026/11-sale-and-supply-of-alcohol-sales-on-anzac-day-morning-good-friday-easter-sunday.md#LMS1511543)
 
 [Sale and Supply of Alcohol (Winery Cellar Door Tasting) Amendment Act 2024](../2024/29-sale-and-supply-of-alcohol-winery-cellar-door-tasting-amendment-act-2024.md#LMS758767) (2024 No 29)
 
