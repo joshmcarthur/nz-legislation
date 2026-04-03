@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2026-04-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2026-04-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 April 2026
+**Version as at:** 3 April 2026
 
 **Assent:** 22 July 1991
 
@@ -30226,7 +30226,7 @@ A local authority is not required to comply with [clause 3](#DLM240695) to the e
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 4B: inserted, on 21 August 2025, by [section 87(1)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015138) the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+- Schedule 1 clause 4B: inserted, on 21 August 2025, by [section 87(1)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015138) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
 
 </details>
 
@@ -30409,7 +30409,7 @@ and shall send a copy of the public notice to any other person who, in the terri
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 6B: inserted, on 21 August 2025, by [section 87(2)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015138) the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+- Schedule 1 clause 6B: inserted, on 21 August 2025, by [section 87(2)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015138) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
 
 </details>
 
@@ -32461,7 +32461,7 @@ An application to a Minister for a direction under [section 80C](#DLM7236574) to
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 75: inserted, on 19 April 2017, by [section 119](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669350) of the Resource Legislation Amendment Act 2017 (2017 No 15).
-- Schedule 1 clause 75(b)(iva): inserted, on 21 August 2025, by [section 87(3)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015138) the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+- Schedule 1 clause 75(b)(iva): inserted, on 21 August 2025, by [section 87(3)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015138) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
 
 </details>
 
@@ -32486,7 +32486,7 @@ An application to a Minister for a direction under [section 80C](#DLM7236574) to
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 75A: inserted, on 21 August 2025, by [section 87(4)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015138) the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+- Schedule 1 clause 75A: inserted, on 21 August 2025, by [section 87(4)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015138) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
 
 </details>
 
@@ -32527,13 +32527,13 @@ An application to a Minister for a direction under [section 80C](#DLM7236574) to
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 76: inserted, on 19 April 2017, by [section 119](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669350) of the Resource Legislation Amendment Act 2017 (2017 No 15).
-- Schedule 1 clause 76 heading: amended, on 21 August 2025, by [section 87(5)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015138) the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
-- Schedule 1 clause 76(1): replaced, on 21 August 2025, by [section 87(6)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015138) the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
-- Schedule 1 clause 76(2)(a): amended, on 21 August 2025, by [section 87(7)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015138) the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
-- Schedule 1 clause 76(2)(b): amended, on 21 August 2025, by [section 87(7)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015138) the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
-- Schedule 1 clause 76(2)(f): inserted, on 21 August 2025, by [section 87(8)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015138) the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
-- Schedule 1 clause 76(3): amended, on 21 August 2025, by [section 87(9)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015138) the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
-- Schedule 1 clause 76(4A): inserted, on 21 August 2025, by [section 87(10)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015138) the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+- Schedule 1 clause 76 heading: amended, on 21 August 2025, by [section 87(5)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015138) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+- Schedule 1 clause 76(1): replaced, on 21 August 2025, by [section 87(6)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015138) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+- Schedule 1 clause 76(2)(a): amended, on 21 August 2025, by [section 87(7)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015138) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+- Schedule 1 clause 76(2)(b): amended, on 21 August 2025, by [section 87(7)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015138) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+- Schedule 1 clause 76(2)(f): inserted, on 21 August 2025, by [section 87(8)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015138) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+- Schedule 1 clause 76(3): amended, on 21 August 2025, by [section 87(9)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015138) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+- Schedule 1 clause 76(4A): inserted, on 21 August 2025, by [section 87(10)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015138) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
 
 </details>
 
@@ -32562,9 +32562,9 @@ An application to a Minister for a direction under [section 80C](#DLM7236574) to
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 77: inserted, on 19 April 2017, by [section 119](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669350) of the Resource Legislation Amendment Act 2017 (2017 No 15).
-- Schedule 1 clause 77 heading: amended, on 21 August 2025, by [section 87(11)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015138) the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
-- Schedule 1 clause 77(1): amended, on 21 August 2025, by [section 87(12)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015138) the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
-- Schedule 1 clause 77(3): inserted, on 21 August 2025, by [section 87(13)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015138) the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+- Schedule 1 clause 77 heading: amended, on 21 August 2025, by [section 87(11)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015138) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+- Schedule 1 clause 77(1): amended, on 21 August 2025, by [section 87(12)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015138) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+- Schedule 1 clause 77(3): inserted, on 21 August 2025, by [section 87(13)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015138) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
 
 </details>
 
@@ -32581,7 +32581,7 @@ An application to a Minister for a direction under [section 80C](#DLM7236574) to
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 77A: inserted, on 21 August 2025, by [section 87(14)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015138) the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+- Schedule 1 clause 77A: inserted, on 21 August 2025, by [section 87(14)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015138) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
 
 </details>
 
@@ -32602,7 +32602,7 @@ An application to a Minister for a direction under [section 80C](#DLM7236574) to
 - (b) must include the Minister’s statement of expectations for the local authority; and
 - (c) may include any matters provided for in subclause (5).
 
-(3A) If the direction relates to an Auckland housing planning instrument, the Minister’s statement of expectations may include expectations about how the instrument will comply with [clause 4](#LMS634522) of Schedule 3C.
+(3A) If the direction relates to an Auckland housing planning instrument, the Minister’s statement of expectations may include expectations about how the instrument will comply with [clause 4](#LMS634522) of Schedule 3C (as amended by [section 6](../2026/10-resource-management-auckland-housing-amendment-act-2026.md#LMS1585414) of the Resource Management (Auckland Housing) Amendment Act 2026).
 
 (3B) If the direction relates to the removal, or enabling the removal, of heritage protection from buildings (within the meaning of [section 80C(5)](#DLM7236574)) or structures that are listed in a heritage list (within the meaning of section 80C(5)), the Minister’s statement of expectations must include the following criteria:
 
@@ -32663,14 +32663,15 @@ An application to a Minister for a direction under [section 80C](#DLM7236574) to
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 78: inserted, on 19 April 2017, by [section 119](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669350) of the Resource Legislation Amendment Act 2017 (2017 No 15).
-- Schedule 1 clause 78(1): amended, on 21 August 2025, by [section 87(15)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015138) the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
-- Schedule 1 clause 78(2)(a): amended, on 21 August 2025, by [section 87(16)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015138) the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
-- Schedule 1 clause 78(3A): inserted, on 21 August 2025, by [section 87(17)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015138) the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
-- Schedule 1 clause 78(3B): inserted, on 21 August 2025, by [section 87(17)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015138) the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
-- Schedule 1 clause 78(4A): inserted, on 21 August 2025, by [section 87(18)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015138) the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
-- Schedule 1 clause 78(4B): inserted, on 21 August 2025, by [section 87(18)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015138) the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
-- Schedule 1 clause 78(4C): inserted, on 21 August 2025, by [section 87(18)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015138) the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
-- Schedule 1 clause 78(6A): inserted, on 21 August 2025, by [section 87(19)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015138) the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+- Schedule 1 clause 78(1): amended, on 21 August 2025, by [section 87(15)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015138) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+- Schedule 1 clause 78(2)(a): amended, on 21 August 2025, by [section 87(16)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015138) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+- Schedule 1 clause 78(3A): inserted, on 21 August 2025, by [section 87(17)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015138) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+- Schedule 1 clause 78(3A): amended, on 3 April 2026, by [section 5(1)](../2026/10-resource-management-auckland-housing-amendment-act-2026.md#LMS1585399) of the Resource Management (Auckland Housing) Amendment Act 2026 (2026 No 10).
+- Schedule 1 clause 78(3B): inserted, on 21 August 2025, by [section 87(17)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015138) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+- Schedule 1 clause 78(4A): inserted, on 21 August 2025, by [section 87(18)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015138) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+- Schedule 1 clause 78(4B): inserted, on 21 August 2025, by [section 87(18)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015138) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+- Schedule 1 clause 78(4C): inserted, on 21 August 2025, by [section 87(18)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015138) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+- Schedule 1 clause 78(6A): inserted, on 21 August 2025, by [section 87(19)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015138) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
 - Schedule 1 clause 78(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -32695,9 +32696,11 @@ An application to a Minister for a direction under [section 80C](#DLM7236574) to
 
 (2) A local authority may request in writing that the responsible Minister amend a direction that applies to that local authority, setting out the reasons for the request.
 
-(2A) If the reason for the request is to enable or support a variation to an Auckland housing planning instrument, the request must also contain information on how that instrument, as it is proposed to be varied, would comply with [clause 4](#LMS1497012) of Schedule 3C.
+(2A) If the reason for the request is to enable or support a variation to an Auckland housing planning instrument, the request must also contain information on how that instrument, as it is proposed to be varied, would comply with [clause 4](#LMS1497012) of Schedule 3C (as amended by [section 6](../2026/10-resource-management-auckland-housing-amendment-act-2026.md#LMS1585414) of the Resource Management (Auckland Housing) Amendment Act 2026).
 
 (3) The responsible Minister may amend his or her direction as the Minister thinks appropriate.
+
+(3A) The Minister may amend the Resource Management (Direction to Auckland Council to use the Streamlined Planning Process to Prepare Proposed Plan Change 120: Housing Intensification and Resilience) Notice 2025 (*Gazette* 2025-sl6084) in accordance with this clause at any time, except that the requirements in [clause 76(4)(b) to (d)](#DLM7239711) of this schedule do not apply to an amendment made under this subclause.
 
 (4) Unless an amendment made under this clause has no more than a minor effect or is made to correct a technical error, the following clauses apply:
 
@@ -32708,8 +32711,10 @@ An application to a Minister for a direction under [section 80C](#DLM7236574) to
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 80: inserted, on 19 April 2017, by [section 119](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669350) of the Resource Legislation Amendment Act 2017 (2017 No 15).
-- Schedule 1 clause 80(2A): inserted, on 21 August 2025, by [section 87(20)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015138) the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
-- Schedule 1 clause 80(4): replaced, on 21 August 2025, by [section 87(21)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015138) the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+- Schedule 1 clause 80(2A): inserted, on 21 August 2025, by [section 87(20)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015138) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+- Schedule 1 clause 80(2A): amended, on 3 April 2026, by [section 5(2)](../2026/10-resource-management-auckland-housing-amendment-act-2026.md#LMS1585399) of the Resource Management (Auckland Housing) Amendment Act 2026 (2026 No 10).
+- Schedule 1 clause 80(3A): inserted, on 3 April 2026, by [section 5(3)](../2026/10-resource-management-auckland-housing-amendment-act-2026.md#LMS1585399) of the Resource Management (Auckland Housing) Amendment Act 2026 (2026 No 10).
+- Schedule 1 clause 80(4): replaced, on 21 August 2025, by [section 87(21)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015138) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
 
 </details>
 
@@ -32754,7 +32759,7 @@ An application to a Minister for a direction under [section 80C](#DLM7236574) to
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 82: inserted, on 19 April 2017, by [section 119](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669350) of the Resource Legislation Amendment Act 2017 (2017 No 15).
-- Schedule 1 clause 82(1)(b): replaced, on 21 August 2025, by [section 87(22)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015138) the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+- Schedule 1 clause 82(1)(b): replaced, on 21 August 2025, by [section 87(22)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015138) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
 
 </details>
 
@@ -34267,7 +34272,7 @@ Any residential unit facing the street must have a minimum of 20% of the street-
 
 #### 1 Interpretation
 
-In this schedule, unless the context otherwise requires,—
+(1) In this schedule, unless the context otherwise requires,—
 
 **Auckland housing planning instrument** means a change to the Auckland Unitary Plan—
 
@@ -34288,17 +34293,26 @@ In this schedule, unless the context otherwise requires,—
 
 **Maungawhau (Mount Eden) Station**, **Kingsland Station**, **Morningside Station**, **Baldwin Avenue Station**, and **Mount Albert Station** mean the railway stations at those places on the North Auckland Line
 
+**new clause 4** means [clause 4](#LMS1497012) of this schedule as amended by [section 6](../2026/10-resource-management-auckland-housing-amendment-act-2026.md#LMS1585414) of the Resource Management (Auckland Housing) Amendment Act 2026
+
 **Plan Change 14** means the intensification planning instrument for Christchurch City Council notified on 17 March 2023
 
 **Plan Change 78** means the intensification planning instrument for Auckland Council notified on 18 August 2022
+
+**Plan Change 120** means the Auckland housing planning instrument that was notified by Auckland Council on 3 November 2025
 
 **SPP panel** has the meaning given in [section 80B](#DLM7236567)
 
 **urban environment** has the meaning given in [section 77F](#LMS633600).
 
+(2) On and from the commencement of [section 6(2)](../2026/10-resource-management-auckland-housing-amendment-act-2026.md#LMS1585414) of the Resource Management (Auckland Housing) Amendment Act 2026, for the purposes of applying references in subclause (1) and in [clauses 3](#LMS1497011) and [5(6) to (9)](#LMS1497013) of this schedule to [clause 4](#LMS1497012) of this schedule, references to clause 4 must be read as references to new clause 4.
+
 <details><summary>Amendment history</summary>
 
-- Schedule 3C clause 1: inserted, on 21 August 2025, by [section 88](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1431279) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+- Schedule 3C clause 1(1): inserted, on 21 August 2025, by [section 88](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1431279) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+- Schedule 3C clause 1(1) **new clause 4**: inserted, on 3 April 2026, by [section 6(1)](../2026/10-resource-management-auckland-housing-amendment-act-2026.md#LMS1585414) of the Resource Management (Auckland Housing) Amendment Act 2026 (2026 No 10).
+- Schedule 3C clause 1(1) **Plan Change 120**: inserted, on 3 April 2026, by [section 6(1)](../2026/10-resource-management-auckland-housing-amendment-act-2026.md#LMS1585414) of the Resource Management (Auckland Housing) Amendment Act 2026 (2026 No 10).
+- Schedule 3C clause 1(2): inserted, on 3 April 2026, by [section 6(2)](../2026/10-resource-management-auckland-housing-amendment-act-2026.md#LMS1585414) of the Resource Management (Auckland Housing) Amendment Act 2026 (2026 No 10).
 
 </details>
 
@@ -34367,7 +34381,7 @@ If Auckland Council withdraws all or part of Plan Change 78 in accordance with [
 
 (1) Auckland Council must amend the Auckland Unitary Plan to—
 
-- (a) provide at least the same amount of housing capacity that would have been enabled if Plan Change 78 (as notified) were made operative; and
+- (a) provide a minimum housing capacity of 32.5% less than the housing capacity that would have been enabled if Plan Change 78 (as notified) were made operative; and
 - (b) enable, within at least a walkable catchment of the Maungawhau (Mount Eden), Kingsland, and Morningside Stations,—
   - (i) heights and densities commensurate with the greater of—
     - (A) demand for housing and business use in those locations; or
@@ -34380,11 +34394,13 @@ If Auckland Council withdraws all or part of Plan Change 78 in accordance with [
   - (ii) in all cases, building heights of at least 10 storeys in those locations; and
 - (d) give effect to policy 3.
 
-(2) However, Auckland Council may amend the Auckland Unitary Plan to enable less development than that required by subclause (1)(b) or policy 3 if authorised to do so by [clause 8](#LMS1497020).
+(2) However, Auckland Council may amend the Auckland Unitary Plan to enable less development than that required by subclause (1)(b) or (c) or policy 3 if authorised to do so by [clause 8](#LMS1497020).
 
 <details><summary>Amendment history</summary>
 
 - Schedule 3C clause 4: inserted, on 21 August 2025, by [section 88](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1431279) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+- Schedule 3C clause 4(1)(a): replaced, on 3 April 2026, by [section 6(3)](../2026/10-resource-management-auckland-housing-amendment-act-2026.md#LMS1585414) of the Resource Management (Auckland Housing) Amendment Act 2026 (2026 No 10).
+- Schedule 3C clause 4(2): amended, on 3 April 2026, by [section 6(4)](../2026/10-resource-management-auckland-housing-amendment-act-2026.md#LMS1585414) of the Resource Management (Auckland Housing) Amendment Act 2026 (2026 No 10).
 
 </details>
 
@@ -34402,16 +34418,25 @@ If Auckland Council withdraws all or part of Plan Change 78 in accordance with [
 
 (5) However, Auckland Council may withdraw part of the Auckland housing planning instrument if that part—
 
-- (a) relates solely to a matter referred to in subclause (2); and
+- (a) *\[Repealed\]*
 - (b) is not required to comply with [clause 4](#LMS1497012).
 
-(6) An SPP panel making recommendations on the Auckland housing planning instrument must ensure that its recommendations comply with [clause 4](#LMS1497012).
+(6) An SPP panel making recommendations on Plan Change 120 under [clauses 85](#DLM7239720), [99](#LMS634414), and [100](#LMS634416) of Schedule 1 must ensure that its recommendations comply with [clause 4](#LMS1497012).
 
-(7) Auckland Council must, when making decisions on the Auckland housing planning instrument, ensure that its decisions comply with [clause 4](#LMS1497012).
+(7) Auckland Council must, when making decisions on SPP panel recommendations on Plan Change 120 under [clause 86](#DLM7239721) of Schedule 1, ensure that its decisions comply with [clause 4](#LMS1497012).
+
+(8) For the purpose of calculating the housing capacity that Plan Change 120 enables and the housing capacity that [clause 4](#LMS1497012) requires, Auckland Council must use the same capacity modelling methodology it applied when calculating the housing capacity that Plan Change 78 (as notified) would have enabled if it were made operative.
+
+(9) For the purposes of [clause 4](#LMS1497012), **housing capacity** does not include the housing capacity in the city centre as at 6 June 2025 when the Plan Change 78 changes to the city centre became operative.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 3C clause 5: inserted, on 21 August 2025, by [section 88](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1431279) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+- Schedule 3C clause 5(5)(a): repealed, on 3 April 2026, by [section 6(5)](../2026/10-resource-management-auckland-housing-amendment-act-2026.md#LMS1585414) of the Resource Management (Auckland Housing) Amendment Act 2026 (2026 No 10).
+- Schedule 3C clause 5(6): replaced, on 3 April 2026, by [section 6(6)](../2026/10-resource-management-auckland-housing-amendment-act-2026.md#LMS1585414) of the Resource Management (Auckland Housing) Amendment Act 2026 (2026 No 10).
+- Schedule 3C clause 5(7): replaced, on 3 April 2026, by [section 6(6)](../2026/10-resource-management-auckland-housing-amendment-act-2026.md#LMS1585414) of the Resource Management (Auckland Housing) Amendment Act 2026 (2026 No 10).
+- Schedule 3C clause 5(8): inserted, on 3 April 2026, by [section 6(6)](../2026/10-resource-management-auckland-housing-amendment-act-2026.md#LMS1585414) of the Resource Management (Auckland Housing) Amendment Act 2026 (2026 No 10).
+- Schedule 3C clause 5(9): inserted, on 3 April 2026, by [section 6(6)](../2026/10-resource-management-auckland-housing-amendment-act-2026.md#LMS1585414) of the Resource Management (Auckland Housing) Amendment Act 2026 (2026 No 10).
 
 </details>
 
@@ -34554,6 +34579,129 @@ If Auckland Council withdraws all or part of Plan Change 78 in accordance with [
 <details><summary>Amendment history</summary>
 
 - Schedule 3C clause 10: inserted, on 21 August 2025, by [section 88](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1431279) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+
+</details>
+
+### Provisions relating to Plan Change 120
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 3 April 2026, by [section 6(7)](../2026/10-resource-management-auckland-housing-amendment-act-2026.md#LMS1585414) of the Resource Management (Auckland Housing) Amendment Act 2026 (2026 No 10).
+
+</details>
+
+<a id="LMS1592938"></a>
+
+#### 10A Minister’s statement of expectations
+
+(1) In paragraph b of the statement of expectations set out in the Minister’s direction, reference to [clause 4(1)(a)](#LMS1497012) of Schedule 3C must be read as a reference to the corresponding provision in new clause 4.
+
+(2) In paragraph d of the statement of expectations set out in the Minister’s direction, reference to [clause 4](#LMS1497012) of Schedule 3C must be read as a reference to new clause 4.
+
+(3) In this clause, **Minister’s direction** means the Resource Management (Direction to Auckland Council to use the Streamlined Planning Process to Prepare Proposed Plan Change 120: Housing Intensification and Resilience) Notice 2025 (*Gazette* 2025-sl6084).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3C clause 10A: inserted, on 3 April 2026, by [section 6(7)](../2026/10-resource-management-auckland-housing-amendment-act-2026.md#LMS1585414) of the Resource Management (Auckland Housing) Amendment Act 2026 (2026 No 10).
+
+</details>
+
+<a id="LMS1592939"></a>
+
+#### 10B Process requirements for Plan Change 120
+
+(1) On and after the commencement of this clause,—
+
+- (a) [clauses 10C to 10E](#LMS1592941) apply to Plan Change 120; and
+- (b) Auckland Council must follow the process set out in those clauses for Plan Change 120.
+
+(2) However, this clause does not prevent Auckland Council from preparing a variation under [clause 10](#LMS1497023) if the responsible Minister amends their direction in accordance with [clause 80](#DLM7239715) of Schedule 1.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3C clause 10B: inserted, on 3 April 2026, by [section 6(7)](../2026/10-resource-management-auckland-housing-amendment-act-2026.md#LMS1585414) of the Resource Management (Auckland Housing) Amendment Act 2026 (2026 No 10).
+
+</details>
+
+<a id="LMS1592941"></a>
+
+#### 10C Decisions relating to changed capacity requirement
+
+(1) Auckland Council must decide whether to propose any amendments (the **proposed amendments**) to Plan Change 120.
+
+(2) Subclause (1) does not limit the scope of amendments that Auckland Council may propose, and does not prevent Auckland Council from deciding not to propose any amendments.
+
+(3) For the purposes of this Act, the proposed amendments decided on by Auckland Council under this clause and publicly notified under [clause 10D](#LMS1592942) are not, and must not be treated as, a proposed plan, proposed policy statement, proposed change, or variation.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3C clause 10C: inserted, on 3 April 2026, by [section 6(7)](../2026/10-resource-management-auckland-housing-amendment-act-2026.md#LMS1585414) of the Resource Management (Auckland Housing) Amendment Act 2026 (2026 No 10).
+
+</details>
+
+<a id="LMS1592942"></a>
+
+#### 10D Public notice relating to any proposed amendments decided under clause 10C
+
+(1) Auckland Council must give public notice of its decision under [clause 10C](#LMS1592941) in accordance with this clause.
+
+(2) The public notice must state—
+
+- (a) whether Auckland Council proposes amendments to Plan Change 120 in accordance with [clause 10C](#LMS1592941); and
+- (b) whether Auckland Council has withdrawn any parts of Plan Change 120 (as notified) as of the date of the public notice and, if so, which parts it has withdrawn; and
+- (c) where the proposed amendments (if any) may be inspected; and
+- (d) that any person may make a submission on Plan Change 120, including the proposed amendments (if any), and that persons who have previously made a submission on Plan Change 120 may amend their submission; and
+- (e) the process for participating in the consideration of Plan Change 120, including on the proposed amendments (if any); and
+- (f) the closing date for submissions, which is 20 working days from the date of the public notice; and
+- (g) the address for service of Auckland Council; and
+- (h) any further information that Auckland Council sees fit.
+
+(3) Auckland Council must send the public notice, by post or email, to every person who has previously submitted on Plan Change 120.
+
+(4) Auckland Council must make the proposed amendments (if any) available in every public library in its area and every other place that it considers appropriate.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3C clause 10D: inserted, on 3 April 2026, by [section 6(7)](../2026/10-resource-management-auckland-housing-amendment-act-2026.md#LMS1585414) of the Resource Management (Auckland Housing) Amendment Act 2026 (2026 No 10).
+
+</details>
+
+<a id="LMS1592943"></a>
+
+#### 10E Submissions process for Plan Change 120 and any proposed amendments decided under clause 10C
+
+(1) Electronic and non-electronic forms approved by the chief executive of Auckland Council may be used for—
+
+- (a) making submissions on Plan Change 120 and the proposed amendments (if any); and
+- (b) amending submissions made on Plan Change 120 (as notified), whether any previous submission was made electronically or not.
+
+(2) An approved form must—
+
+- (a) allow submitters to attach supporting documents to electronic and non-electronic submissions; and
+- (b) at a minimum, require a submitter to—
+  - (i) state the submitter’s full name; and
+  - (ii) state that the submission is made on Plan Change 120; and
+  - (iii) declare whether the submitter could or could not gain an advantage in trade competition through the submission; and
+  - (iv) if relevant, declare whether the submitter is directly affected by an adverse effect on the environment that does not relate to trade competition; and
+  - (v) identify the specific provisions of Plan Change 120 and the proposed amendments (if any) to which the submission relates; and
+  - (vi) state whether the submitter supports, opposes, or seeks amendment of those provisions, and the reasons for that position; and
+  - (vii) state the decision sought from the local authority; and
+  - (viii) state whether the submitter wishes to be heard in support of the submission; and
+  - (ix) provide contact details, including an address for service, a phone number, and an electronic address (if available); and
+  - (x) if applicable, state the name of any contact person or authorised agent.
+
+(3) A person who made a submission on Plan Change 120 (as notified) under [clause 6](#DLM241221) of Schedule 1 before the commencement of this clause may amend their submission within 20 working days from the date of public notification of Auckland Council’s decision under [clause 10C](#LMS1592941) using an approved form.
+
+(4) Any other person (including Auckland Council) may make a submission on Plan Change 120, including on the proposed amendments (if any), within 20 working days from the date of public notification of Auckland Council’s decision under [clause 10C](#LMS1592941) using an approved form.
+
+(5) A person who could gain an advantage in trade competition through a submission may make a submission only if directly affected by an effect of Plan Change 120 or the proposed amendments (if any) that—
+
+- (a) adversely affects the environment; and
+- (b) does not relate to trade competition or the effects of trade competition.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3C clause 10E: inserted, on 3 April 2026, by [section 6(7)](../2026/10-resource-management-auckland-housing-amendment-act-2026.md#LMS1585414) of the Resource Management (Auckland Housing) Amendment Act 2026 (2026 No 10).
 
 </details>
 
@@ -37392,7 +37540,51 @@ A wastewater or stormwater environmental performance standard does not apply to 
 
 <details><summary>Amendment history</summary>
 
+- Schedule 12 Part 10: inserted, on 3 April 2026, by [section 4(a)](../2026/10-resource-management-auckland-housing-amendment-act-2026.md#LMS1585396) of the Resource Management (Auckland Housing) Amendment Act 2026 (2026 No 10).
 - Schedule 12 Part 10 heading: inserted (with effect on 9 October 2025), on 2 April 2026, pursuant to [section 4(a)](../2026/10-resource-management-auckland-housing-amendment-act-2026.md#LMS1585396) of the Resource Management (Auckland Housing) Amendment Act 2026 (2026 No 10).
+
+</details>
+
+<a id="LMS1592895"></a>
+
+#### 62 Interpretation
+
+In this Part,—
+
+**amendment Act** means the [Resource Management (Auckland Housing) Amendment Act 2026](../2026/10-resource-management-auckland-housing-amendment-act-2026.md#LMS1585376)
+
+**Plan Change 120** has the same meaning as in [clause 1](#LMS1497007) of Schedule 3C.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 12 clause 62: inserted, on 3 April 2026, by [section 4(a)](../2026/10-resource-management-auckland-housing-amendment-act-2026.md#LMS1585396) of the Resource Management (Auckland Housing) Amendment Act 2026 (2026 No 10).
+
+</details>
+
+<a id="LMS1592944"></a>
+
+#### 63 Submissions made on Plan Change 120
+
+Nothing in the amendment Act affects the validity or status of any submission made, or struck out under [section 41D](#DLM7471354), in relation to Plan Change 120 before the commencement of this clause.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 12 clause 63: inserted, on 3 April 2026, by [section 4(a)](../2026/10-resource-management-auckland-housing-amendment-act-2026.md#LMS1585396) of the Resource Management (Auckland Housing) Amendment Act 2026 (2026 No 10).
+
+</details>
+
+<a id="LMS1592945"></a>
+
+#### 64 Previous action taken on Plan Change 120
+
+Nothing in the amendment Act affects the validity of anything done or omitted under this Act before the commencement of the amendment Act in relation to Plan Change 120, including (but not limited to)—
+
+- (a) functions or duties performed, or powers exercised, under this Act relating to Plan Change 120:
+- (b) an evaluation report for Plan Change 120 prepared by Auckland Council under [section 32](#DLM232582).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 12 clause 64: inserted, on 3 April 2026, by [section 4(a)](../2026/10-resource-management-auckland-housing-amendment-act-2026.md#LMS1585396) of the Resource Management (Auckland Housing) Amendment Act 2026 (2026 No 10).
 
 </details>
 
@@ -37429,6 +37621,28 @@ A wastewater or stormwater environmental performance standard does not apply to 
 <details><summary>Amendment history</summary>
 
 - Schedule 12 clause 65: inserted (with effect on 9 October 2025), on 2 April 2026, by [section 4(a)](../2026/10-resource-management-auckland-housing-amendment-act-2026.md#LMS1585396) of the Resource Management (Auckland Housing) Amendment Act 2026 (2026 No 10).
+
+</details>
+
+<a id="LMS1592896"></a>
+
+#### 66 Temporary exemption from requirements of National Policy Statement on Urban Development 2020
+
+(1) Auckland Council is exempt from compliance with the requirements of the following provisions of the National Policy Statement on Urban Development 2020:
+
+- (a) clause 3.10(2) (assessing demand and development capacity under a Housing and Business Development Capacity Assessment):
+- (b) clause 3.12(1) (preparation of a Future Development Strategy):
+- (c) clause 3.16 (review of a Future Development Strategy):
+- (d) clause 3.19(1) (obligation to prepare a Housing and Business Development Capacity Assessment).
+
+(2) The exemption from compliance with those requirements granted by subclause (1) expires on the sooner of the following:
+
+- (a) the date on which a new or updated national policy statement directs those requirements to recommence:
+- (b) in time to inform Auckland Council’s 2030–2040 long-term plan, but no later than the close of the third consecutive year to which its next long-term plan (2027–2037) relates.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 12 clause 66: inserted, on 3 April 2026, by [section 4(a)](../2026/10-resource-management-auckland-housing-amendment-act-2026.md#LMS1585396) of the Resource Management (Auckland Housing) Amendment Act 2026 (2026 No 10).
 
 </details>
 
