@@ -10,9 +10,9 @@ gazetted: "2013-11-21"
 
 # Sale and Supply of Alcohol Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/459-sale-and-supply-of-alcohol-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/459-sale-and-supply-of-alcohol-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/459-sale-and-supply-of-alcohol-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/459/en/2023-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/459-sale-and-supply-of-alcohol-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/459-sale-and-supply-of-alcohol-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/459-sale-and-supply-of-alcohol-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/459/en/2026-04-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 August 2023
+**Version as at:** 3 April 2026
 
 Jerry Mateparae, Governor-General
 
@@ -88,7 +88,7 @@ These regulations come into force on 18 December 2013.
 Documents of the following kinds are approved for the purposes of the definition of approved evidence of age document in [section 5(1)](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339341) of the Act:
 
 - (a) any current passport:
-- (b) a current driver licence issued under the Land Transport Act 1998:
+- (b) a current driver licence issued under the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612):
 - (c) a current document to which [regulation 5](#DLM5736983) applies.
 
 <a id="DLM5736983"></a>
@@ -217,7 +217,7 @@ This regulation applies to a document if it—
 
 #### 10 Certain food declared to be snack food
 
-(1) Food is **snack food**  if—
+(1) Food is **snack food** if—
 
 - (a) it is so cooked or prepared that it can be eaten immediately; and
 - (b) (whether or not it can form, or sometimes forms, part of a meal) it is food of a kind usually consumed between meals; and
@@ -394,7 +394,7 @@ Where 2 or more territorial authorities jointly produce an LAP or jointly adopt 
 - (a) must be published once in a newspaper that is—
   - (i) a daily newspaper circulating in the districts of all the authorities; or
   - (ii) another newspaper in those districts with a circulation not less than that of a daily newspaper circulating in those districts; and
-- (b) for as long as the  LAP is current, must also be published by being prominently displayed on the internet sites of each of the authorities.
+- (b) for as long as the LAP is current, must also be published by being prominently displayed on the internet sites of each of the authorities.
 
 <details><summary>Amendment history</summary>
 
@@ -1172,7 +1172,7 @@ Application for \[*state whether application is for off-licence or renewal of of
 - For applicant that is not a natural person or persons, details of contact person \[*state name, telephone number or numbers, any fax number, any internet site, preferred mode of contact*\]
 - Postal address for service
 - Business details \[*describe principal business, any other businesses*\]
-- Criminal convictions \[*state all criminal convictions (other than convictions for offences against provisions of the Land Transport Act 1998 not contained in Part 6, and offences to which the Criminal Records (Clean Slate) Act 2004 applies*)\]
+- Criminal convictions \[*state all criminal convictions (other than convictions for offences against provisions of the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612) not contained in [Part 6](../../../act/public/1998/110-land-transport-act-1998.md#DLM434690), and offences to which the [Criminal Records (Clean Slate) Act 2004](../../../act/public/2004/36-criminal-records-clean-slate-act-2004.md#DLM280839) applies*)\]
 - For a company (whether incorporated under the [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md#DLM319569) or equivalent foreign legislation), full legal names of directors \[*state*\]
 - For a private company incorporated under the [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md#DLM319569) \[*state authorised capital, paid-up capital, and the following*\]:
 
@@ -1544,9 +1544,7 @@ No objection to the issue of a licence may be made in relation to a matter other
 
 This licence is subject to the following conditions:
 
-- (a) (*except in the case of a licence endorsed under [section 38](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339508) of the Act (or when the licensee also holds a special licence for the premises)*) no alcohol is to be sold on the premises on Good Friday, Christmas Day, or before 1 pm on Anzac Day to any person who is not—
-  - (i) residing or lodging on the premises; or
-  - (ii) present on the premises to dine.
+- (a) *\[Revoked\]*
 - (b) alcohol may be sold only on the following days and during the following hours: \[*state*\]
 - (\*(c) the following steps must be taken to promote the responsible consumption of alcohol: \[*state*\]
 - (\*(d) the following steps must be taken to ensure that the provisions of the Act relating to the sale of alcohol to prohibited persons are observed: \[*state*\]
@@ -1573,6 +1571,12 @@ Dated at: \[*place*, *date*\]
 \[*Signature*\]
 
 (Secretary, District Licensing Committee) (*or*) Alcohol Regulatory and Licensing Authority)
+
+<details><summary>Amendment history</summary>
+
+- Schedule form 9: amended, on 3 April 2026, by [section 12](../../../act/public/2026/11-sale-and-supply-of-alcohol-sales-on-anzac-day-morning-good-friday-easter-sunday.md#LMS1511072) of the Sale and Supply of Alcohol (Sales on Anzac Day Morning, Good Friday, Easter Sunday, and Christmas Day) Amendment Act 2026 (2026 No 11).
+
+</details>
 
 <a id="DLM5737148"></a>
 
@@ -1604,10 +1608,10 @@ The authority conferred by this licence must be exercised through a manager or m
 
 This licence is subject to the following conditions:
 
-- (a) no alcohol is to be sold or delivered on Good Friday, Christmas Day, or before 1 pm on Anzac Day:
-- (b) no alcohol is to be sold or delivered on Easter Sunday unless the alcohol is grape wine or fruit or vegetable wine made—
+- (a) no alcohol is to be sold or delivered on Good Friday, Easter Sunday, or Christmas Day, or before 1 pm on Anzac Day, unless it is wine made—
   - (i) on the premises; or
-  - (ii) from grapes or fruit harvested from land on which the premises are situated:
+  - (ii) from produce harvested from land on which the premises are situated:
+- (b) *\[Revoked\]*
 - (c) (*in the case only where the licensee is the holder of a club licence*) alcohol may be sold or supplied only to a person who—
   - (i) is a member of the club: or
   - (ii) is on the premises at the invitation of, and is accompanied by, a member of the club; or
@@ -1645,6 +1649,13 @@ Dated at: \[*place*, *date*\]
 
 (Secretary, District Licensing Committee) (*or*) Alcohol Regulatory and Licensing Authority)
 
+<details><summary>Amendment history</summary>
+
+- Schedule form 10: amended, on 3 April 2026, by [section 13(1)](../../../act/public/2026/11-sale-and-supply-of-alcohol-sales-on-anzac-day-morning-good-friday-easter-sunday.md#LMS1516676) of the Sale and Supply of Alcohol (Sales on Anzac Day Morning, Good Friday, Easter Sunday, and Christmas Day) Amendment Act 2026 (2026 No 11).
+- Schedule form 10: amended, on 3 April 2026, by [section 13(2)](../../../act/public/2026/11-sale-and-supply-of-alcohol-sales-on-anzac-day-morning-good-friday-easter-sunday.md#LMS1516676) of the Sale and Supply of Alcohol (Sales on Anzac Day Morning, Good Friday, Easter Sunday, and Christmas Day) Amendment Act 2026 (2026 No 11).
+
+</details>
+
 <a id="DLM5737149"></a>
 
 ### 11 Club licence
@@ -1657,7 +1668,12 @@ Dated at: \[*place*, *date*\]
 
 - is member of the club; or
 - is on the premises at the invitation of, and is accompanied by, a member of the club; or
-- is a member of some other club with which the club has an arrangement for reciprocal visiting rights for members.
+- is a member of some other club with which the club has an arrangement for reciprocal visiting rights for members; or
+- \*(*if [section 47A](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM6819518) applies to the premises*) is on the premises at any time during the hours from 4 am to 1 pm on Anzac Day.
+
+|  |
+| --- |
+| \*Delete where not applicable. |
 
 The authority conferred by this licence must be exercised through a manager or managers appointed by the club in accordance with [subpart 7](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3951571) of Part 2 of the Act.
 
@@ -1694,6 +1710,7 @@ Dated at: \[*place*, *date*\]
 
 <details><summary>Amendment history</summary>
 
+- Schedule form 11: amended, on 3 April 2026, by [section 14](../../../act/public/2026/11-sale-and-supply-of-alcohol-sales-on-anzac-day-morning-good-friday-easter-sunday.md#LMS1513196) of the Sale and Supply of Alcohol (Sales on Anzac Day Morning, Good Friday, Easter Sunday, and Christmas Day) Amendment Act 2026 (2026 No 11).
 - Schedule form 11: amended, on 11 December 2015, by [regulation 6](../2015/303-sale-and-supply-of-alcohol-amendment-regulations-2015.md#DLM6671210) of the Sale and Supply of Alcohol Amendment Regulations 2015 (LI 2015/303).
 
 </details>
@@ -2418,6 +2435,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Sale and Supply of Alcohol (Sales on Anzac Day Morning, Good Friday, Easter Sunday, and Christmas Day) Amendment Act 2026 (2026 No 11): [Part 2](../../../act/public/2026/11-sale-and-supply-of-alcohol-sales-on-anzac-day-morning-good-friday-easter-sunday.md#LMS1511544)
 
 Sale and Supply of Alcohol (Community Participation) Amendment Act 2023 (2023 No 60): [Part 2](../../../act/public/2023/60-sale-and-supply-of-alcohol-community-participation-amendment-act-2023.md#LMS791405)
 
