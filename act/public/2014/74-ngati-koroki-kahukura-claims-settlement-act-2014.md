@@ -9,9 +9,9 @@ assent: "2014-12-15"
 
 # Ngāti Koroki Kahukura Claims Settlement Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/74-ngati-koroki-kahukura-claims-settlement-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/74-ngati-koroki-kahukura-claims-settlement-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/74-ngati-koroki-kahukura-claims-settlement-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/74/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/74-ngati-koroki-kahukura-claims-settlement-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/74-ngati-koroki-kahukura-claims-settlement-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/74-ngati-koroki-kahukura-claims-settlement-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/74/en/2026-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 April 2022
+**Version as at:** 5 April 2026
 
 **Assent:** 15 December 2014
 
@@ -150,11 +150,11 @@ This Act binds the Crown.
 
 #### 9 Acknowledgements
 
-(1) In the Waikato-Tainui deed of settlement signed in 1995 and the [Waikato Raupatu Claims Settlement Act 1995](../1995/58-waikato-raupatu-claims-settlement-act-1995.md#DLM369892), the Crown acknowledged the grave injustice of its actions during the Waikato War of 1863–1864 upon 33 groups descending from the Tainui waka, including Ngāti Koroki. In particular, the Crown acknowledged that its representatives and advisers acted unjustly and in breach of the Treaty of Waitangi in its dealings with the Kīngitanga and Waikato, sending its forces across the Mangatawhiri River in July 1863, occupying and subsequently confiscating Waikato land, and unfairly labelling Waikato as rebels.
+(1) In the Waikato-Tainui deed of settlement signed in 1995 and the [Waikato Raupatu Claims Settlement Act 1995](../1995/58-waikato-raupatu-claims-settlement-act-1995.md#DLM369892), the Crown acknowledged the grave injustice of its actions during the Waikato War of 1863–1864 upon 33 groups descending from the Tainui waka, including Ngāti Koroki. In particular, the Crown acknowledged that its representatives and advisers acted unjustly and in breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) in its dealings with the Kīngitanga and Waikato, sending its forces across the Mangatawhiri River in July 1863, occupying and subsequently confiscating Waikato land, and unfairly labelling Waikato as rebels.
 
-(2) In the Waikato-Tainui deed of settlement signed in 2009 and the Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010, the Crown acknowledged that—
+(2) In the Waikato-Tainui deed of settlement signed in 2009 and the [Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010](../2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md#DLM1630000), the Crown acknowledged that—
 
-- (a) in occupying and subsequently confiscating Waikato land it unjustly, and in breach of the Treaty of Waitangi, denied the hapū of Waikato-Tainui (including Ngāti Koroki) their rights and interests in, and mana whakahaere over, the Waikato River; and
+- (a) in occupying and subsequently confiscating Waikato land it unjustly, and in breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009), denied the hapū of Waikato-Tainui (including Ngāti Koroki) their rights and interests in, and mana whakahaere over, the Waikato River; and
 - (b) for Waikato-Tainui, their relationship with, and respect for, the Waikato River gives rise to their responsibilities to protect the mana and mauri of the river and to exercise their mana whakahaere in accordance with their long-established tikanga; and
 - (c) the deterioration of the health of the Waikato River, while under the authority of the Crown, has been a source of distress for the people of Waikato-Tainui; and
 - (d) the Crown respects the deeply felt obligation of Waikato-Tainui to protect te mana o te awa.
@@ -171,15 +171,15 @@ This Act binds the Crown.
 (6) The Crown acknowledges that—
 
 - (a) it did not consult Ngāti Koroki Kahukura before introducing native land legislation in 1862; and
-- (b) the operation and impact of the native land laws, in particular awarding blocks of land to individuals, and enabling individuals to deal with that land without reference to iwi or hapū, made the land more susceptible to partition, fragmentation, and alienation. This undermined traditional tribal structures of the iwi, which were based on collective tribal and hapū custodianship of the land. The Crown failed to protect those collective tribal structures, which had a prejudicial effect on Ngāti Koroki Kahukura and was a breach of the Treaty of Waitangi and its principles.
+- (b) the operation and impact of the native land laws, in particular awarding blocks of land to individuals, and enabling individuals to deal with that land without reference to iwi or hapū, made the land more susceptible to partition, fragmentation, and alienation. This undermined traditional tribal structures of the iwi, which were based on collective tribal and hapū custodianship of the land. The Crown failed to protect those collective tribal structures, which had a prejudicial effect on Ngāti Koroki Kahukura and was a breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 (7) The Crown acknowledges that—
 
 - (a) between 1866 and 1869, Ngāti Koroki Kahukura were awarded interests in several land blocks, including Maungatautari, in the names of only 10 owners, who were able to act as absolute owners rather than for or on behalf of Ngāti Koroki Kahukura; and
 - (b) in 1873, some owners of Maungatautari 1 and 2 land blocks sold their interests against the wishes of the other owners, and the subsequent alienation of these lands caused hardship and conflict within Ngāti Koroki Kahukura; and
-- (c) the Crown’s failure to actively protect the interests of Ngāti Koroki Kahukura in land they may otherwise have wished to retain in communal ownership was a breach of the Treaty of Waitangi and its principles.
+- (c) the Crown’s failure to actively protect the interests of Ngāti Koroki Kahukura in land they may otherwise have wished to retain in communal ownership was a breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
-(8) The Crown acknowledges that the cumulative effect of the operation and impact of native land laws and Crown purchasing left Ngāti Koroki Kahukura virtually landless and undermined their economic, social, and cultural development. The Crown’s failure to ensure Ngāti Koroki Kahukura retained sufficient land for their present and future needs was a breach of the Treaty of Waitangi and its principles.
+(8) The Crown acknowledges that the cumulative effect of the operation and impact of native land laws and Crown purchasing left Ngāti Koroki Kahukura virtually landless and undermined their economic, social, and cultural development. The Crown’s failure to ensure Ngāti Koroki Kahukura retained sufficient land for their present and future needs was a breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 (9) The Crown acknowledged in the [Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010](../2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md#DLM1630000) that Waikato hapū lost rights, interests, and mana whakahaere in relation to the Waikato River. The Crown hereby recognises those grievances and also acknowledges—
 
@@ -196,10 +196,10 @@ This Act binds the Crown.
 
 The Crown seeks to atone for its wrongs and accordingly offers the following apology to Ngāti Koroki Kahukura and to their ancestors and descendants:
 
-- (a) the Crown is deeply sorry for its breaches of Te Tiriti o Waitangi and its principles, which left Ngāti Koroki Kahukura virtually landless. The loss of land undermined the social and traditional tribal structures of Ngāti Koroki Kahukura, their autonomy, and the ability to exercise customary rights and responsibilities over customary resources and wāhi tapu, including the Waikato River; and
+- (a) the Crown is deeply sorry for its breaches of [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) and its principles, which left Ngāti Koroki Kahukura virtually landless. The loss of land undermined the social and traditional tribal structures of Ngāti Koroki Kahukura, their autonomy, and the ability to exercise customary rights and responsibilities over customary resources and wāhi tapu, including the Waikato River; and
 - (b) the Crown profoundly apologises for the hardship endured by Tioriori and Ngāti Koroki Kahukura when the Crown incarcerated Tioriori without trial; and
 - (c) the Crown also profoundly regrets and unreservedly apologises for the adverse effects that native land laws and other Crown actions have had on the relationship Ngāti Koroki Kahukura have with Maungatautari, their ancestral mountain; and
-- (d) Ngāti Koroki Kahukura have a long tradition of seeking a positive relationship with the Crown, and the Crown looks forward to renewing that tradition and building an enduring association of mutual trust and co-operation with Ngāti Koroki Kahukura that is based on respect for Te Tiriti o Waitangi and its principles.
+- (d) Ngāti Koroki Kahukura have a long tradition of seeking a positive relationship with the Crown, and the Crown looks forward to renewing that tradition and building an enduring association of mutual trust and co-operation with Ngāti Koroki Kahukura that is based on respect for [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) and its principles.
 
 ### Interpretation provisions
 
@@ -271,7 +271,7 @@ In this Act, unless the context otherwise requires,—
 
 **property redress schedule** means the property redress schedule of the deed of settlement
 
-**Registrar-General** means the Registrar-General of Land appointed under section 4 of the Land Transfer Act 1952
+**Registrar-General** means the Registrar-General of Land appointed under [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952
 
 **representative entity** means—
 
@@ -365,7 +365,7 @@ In this Act, unless the context otherwise requires,—
 (2) The historical claims are every claim that Ngāti Koroki Kahukura or a representative entity had on or before the settlement date, or may have after the settlement date, and that—
 
 - (a) is founded on a right arising—
-  - (i) from the Treaty of Waitangi or its principles; or
+  - (i) from the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) or its principles; or
   - (ii) under legislation; or
   - (iii) at common law (including aboriginal title or customary law); or
   - (iv) from a fiduciary duty; or
@@ -1048,7 +1048,7 @@ Each cultural redress property vested under this subpart is subject to, or has t
 - (i) Waitoa:
 - (j) Whanatangi and Ihaia.
 
-(3) If the reservation of a reserve property under this subpart is revoked for all or part of the property, the vesting of the property is no longer exempt from section 24 (except subsection (2A)) of the Conservation Act 1987 for all or that part of the property.
+(3) If the reservation of a reserve property under this subpart is revoked for all or part of the property, the vesting of the property is no longer exempt from [section 24](../1987/65-conservation-act-1987.md#DLM104699) (except subsection (2A)) of the Conservation Act 1987 for all or that part of the property.
 
 (4) If the operating easement is surrendered for all or part of a Māori reservation property, then the vesting of the property is no longer exempt from [section 24](../1987/65-conservation-act-1987.md#DLM104699) (except subsection (2A)) of the Conservation Act 1987 for all or that part of the property.
 
@@ -1180,15 +1180,15 @@ Each cultural redress property vested under this subpart is subject to, or has t
 
 #### 61 Application of other enactments to reserve properties
 
-(1) [Sections 48A](../1977/66-reserves-act-1977.md#DLM444702), [114](../1977/66-reserves-act-1977.md#DLM445052), and [115](../1977/66-reserves-act-1977.md#DLM445059) of the Reserves Act 1977 apply to a reserve property, despite [sections 48A(6)](../1977/66-reserves-act-1977.md#DLM444702), [114(5)](../1977/66-reserves-act-1977.md#DLM445052), and [115(6)](../1977/66-reserves-act-1977.md#DLM445059) of that Act.
+(1) [Sections 48A](../1977/66-reserves-act-1977.md#DLM444702), [114](../1977/66-reserves-act-1977.md#DLM445052), and [115](../1977/66-reserves-act-1977.md#DLM445059) of the Reserves Act 1977 apply to a reserve property, despite sections 48A(6), 114(5), and 115(6) of that Act.
 
 (2) [Sections 78(1)(a)](../1977/66-reserves-act-1977.md#DLM444920), [79 to 81](../1977/66-reserves-act-1977.md#DLM444929), and [88](../1977/66-reserves-act-1977.md#DLM444949) of the Reserves Act 1977 do not apply in relation to a reserve property.
 
-(3) If the reservation of a reserve property under this subpart is revoked under [section 24](../1977/66-reserves-act-1977.md#DLM444632) of the Reserves Act 1977 for all or part of the property, [section 25(2)](../1977/66-reserves-act-1977.md#DLM444648) of that Act applies to the revocation, but not the rest of [section 25](../1977/66-reserves-act-1977.md#DLM444648) of that Act.
+(3) If the reservation of a reserve property under this subpart is revoked under [section 24](../1977/66-reserves-act-1977.md#DLM444632) of the Reserves Act 1977 for all or part of the property, [section 25(2)](../1977/66-reserves-act-1977.md#DLM444648) of that Act applies to the revocation, but not the rest of section 25 of that Act.
 
 (4) A reserve property is not a Crown protected area under the [New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065400) despite anything in that Act.
 
-(5) A reserve property must not have a name assigned to it or have its name changed under [section 16(10)](../1977/66-reserves-act-1977.md#DLM444492) of the Reserves Act 1977 without the written consent of the owners of the property, and [section 16(10A)](../1977/66-reserves-act-1977.md#DLM444492) of that Act does not apply to the proposed name.
+(5) A reserve property must not have a name assigned to it or have its name changed under [section 16(10)](../1977/66-reserves-act-1977.md#DLM444492) of the Reserves Act 1977 without the written consent of the owners of the property, and section 16(10A) of that Act does not apply to the proposed name.
 
 <a id="DLM5541112"></a>
 
@@ -1408,7 +1408,7 @@ The Crown acknowledges—
 
 **Raukawa Settlement Trust** means the trust of that name established by a trust deed dated 17 October 2009
 
-**Te Arataura** means the executive board of Waikato-Tainui Te Kauhanganui Incorporated being a body corporate under the Incorporated Societies Act 1908
+**Te Arataura** means the executive board of Waikato-Tainui Te Kauhanganui Incorporated being a body corporate under the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) or the [Incorporated Societies Act 2022](../2022/12-incorporated-societies-act-2022.md#LMS100807)
 
 **Te Hapori o Maungatautari** means the Maungatautari community comprising iwi with customary interests in Maungatautari and members of the wider community connected with Maungatautari
 
@@ -1419,6 +1419,12 @@ The Crown acknowledges—
 **Waikato-Tainui** has the meaning given to Waikato in [section 7](../1995/58-waikato-raupatu-claims-settlement-act-1995.md#DLM370508) of the Waikato Raupatu Claims Settlement Act 1995.
 
 (2) For the purposes of [sections 72(3)](#DLM5579631), [78(6)](#DLM5579635), [79(3) and (5)](#DLM5579636), and [80(3)](#DLM5579666), the Registrar-General must, when creating or registering a computer freehold register in the name of Te Hapori o Maungatautari, create or register the computer freehold register in the name of Te Hapori o Maungatautari by citing the full definition of that term from subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 71(1) **Te Arataura**: amended, on 5 April 2026, by [section 270(1)](../2022/12-incorporated-societies-act-2022.md#LMS101190) of the Incorporated Societies Act 2022 (2022 No 12).
+
+</details>
 
 <a id="DLM5579631"></a>
 
@@ -1563,7 +1569,7 @@ The Crown acknowledges—
 
 - (a) ceases to be subject to this subpart and to the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304); and
 - (b) is subject to—
-  - (i) [Part 4A](../1987/65-conservation-act-1987.md#DLM104697) of the Conservation Act 1987 (and is no longer exempt from [section 24](../1987/65-conservation-act-1987.md#DLM104699) (except subsection (2A)) of that Act); and
+  - (i) [Part 4A](../1987/65-conservation-act-1987.md#DLM104697) of the Conservation Act 1987 (and is no longer exempt from section 24 (except subsection (2A)) of that Act); and
   - (ii) [section 11](../1991/70-crown-minerals-act-1991.md#DLM246311) of the Crown Minerals Act 1991.
 
 (6) The Registrar-General must—
@@ -1697,7 +1703,7 @@ The Crown acknowledges—
 (3) [Section 11](../1991/69-resource-management-act-1991.md#DLM231942) and [Part 10](../1991/69-resource-management-act-1991.md#DLM236786) of the Resource Management Act 1991 do not apply to—
 
 - (a) the registration of Te Hapori o Maungatautari as the proprietor of the fee simple estate in Maungatautari Mountain Scenic Reserve under [section 72](#DLM5579631); or
-- (b) the creation of a computer freehold register for the purposes of an exchange of land under section [78](#DLM5579635) or an addition of land to the reserve under [section 79](#DLM5579636) or [80](#DLM5579666); or
+- (b) the creation of a computer freehold register for the purposes of an exchange of land under [section 78](#DLM5579635) or an addition of land to the reserve under [section 79](#DLM5579636) or [80](#DLM5579666); or
 - (c) any matter incidental to, or required for the purpose of, the matters described in paragraphs (a) and (b).
 
 (4) The registration of Te Hapori o Maungatautari as the proprietor of Maungatautari Mountain Scenic Reserve under [section 72](#DLM5579631) (including the treatment of Te Hapori o Maungatautari as the registered proprietor under section 72(1))—
@@ -1715,7 +1721,7 @@ In this section and [sections 87 to 96](#DLM5580265), unless the context otherwi
 
 **2010 Act** means the [Ngati Tuwharetoa, Raukawa, and Te Arawa River Iwi Waikato River Act 2010](../2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md#DLM2921817)
 
-**integrated river management plan** has the same meaning as in section 35 of the Waikato-Tainui Act
+**integrated river management plan** has the same meaning as in [section 35](../2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md#DLM1630127) of the Waikato-Tainui Act
 
 **Raukawa co-management deed** means the deed between Raukawa, the Raukawa Settlement Trust, and the Crown in relation to the Waikato River dated 17 December 2009
 
@@ -2200,7 +2206,7 @@ The RFR landowner may, by notice to the trustees, withdraw an offer at any time 
 
 #### 114 Disposal of existing public works to local authorities
 
-(1) An RFR landowner may dispose of RFR land that is a public work, or part of a public work, in accordance with [section 50](../1981/35-public-works-act-1981.md#DLM46305)of the Public Works Act 1981 to a local authority, as defined in section 2 of that Act.
+(1) An RFR landowner may dispose of RFR land that is a public work, or part of a public work, in accordance with [section 50](../1981/35-public-works-act-1981.md#DLM46305)of the Public Works Act 1981 to a local authority, as defined in [section 2](../1981/35-public-works-act-1981.md#DLM45433) of that Act.
 
 (2) To avoid doubt, if RFR land is disposed of to a local authority under subsection (1), the local authority becomes—
 
@@ -2265,7 +2271,7 @@ An RFR landowner may dispose of RFR land in accordance with—
 - (d) [section 117(3)(b)](../1981/35-public-works-act-1981.md#DLM47324) of the Public Works Act 1981 if the land is disposed of to the owner of adjoining land; or
 - (e) [section 23(1) or (4)](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223118), [24(4)](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223119), or [26](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223131) of the New Zealand Railways Corporation Restructuring Act 1990.
 
-(2) To avoid doubt, RFR land may be disposed of by an order of the Maori Land Court under section 134 of Te Ture Whenua Maori Act 1993, after an application by an RFR landowner under [section 41(1)(e)](../1981/35-public-works-act-1981.md#DLM46068) of the Public Works Act 1981.
+(2) To avoid doubt, RFR land may be disposed of by an order of the Maori Land Court under [section 134](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291297) of Te Ture Whenua Maori Act 1993, after an application by an RFR landowner under [section 41(1)(e)](../1981/35-public-works-act-1981.md#DLM46068) of the Public Works Act 1981.
 
 <a id="DLM5541210"></a>
 
@@ -2632,6 +2638,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
+
+Incorporated Societies Act 2022 (2022 No 12): [section 270(1)](../2022/12-incorporated-societies-act-2022.md#LMS101190)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
