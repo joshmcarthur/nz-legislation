@@ -9,9 +9,9 @@ assent: "2016-04-15"
 
 # New Zealand Business Number Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/16-new-zealand-business-number-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/16-new-zealand-business-number-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/16-new-zealand-business-number-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/16/en/2025-06-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/16-new-zealand-business-number-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/16-new-zealand-business-number-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/16-new-zealand-business-number-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/16/en/2026-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 June 2025
+**Version as at:** 5 April 2026
 
 **Assent:** 15 April 2016
 
@@ -899,12 +899,13 @@ Overseas limited partnerships registered under the [Limited Partnerships Act 200
 
 Friendly societies, branches of friendly societies, and credit unions registered, deemed to be registered, or incorporated under the [Friendly Societies and Credit Unions Act 1982](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731)
 
-Incorporated societies registered under the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) and branches of registered incorporated societies registered under the [Incorporated Societies Amendment Act 1920](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1920/50-incorporated-societies-amendment-act-1920.md)
+Incorporated societies registered under the [Incorporated Societies Act 2022](../2022/12-incorporated-societies-act-2022.md#LMS100807)
 
 Industrial and provident societies registered in accordance with [section 4](../1908/81-industrial-and-provident-societies-act-1908.md#DLM144446) of the Industrial and Provident Societies Act 1908 and [section 33](../1939/39-statutes-amendment-act-1939.md#DLM228617) of the Statutes Amendment Act 1939
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2: amended, on 5 April 2026, by [section 270(1)](../2022/12-incorporated-societies-act-2022.md#LMS101190) of the Incorporated Societies Act 2022 (2022 No 12).
 - Schedule 2: amended, on 1 April 2019, by [section 59(3)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#LMS36778) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
 
 </details>
@@ -1200,6 +1201,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 [New Zealand Business Number Order 2025](../../../secondary-legislation/pco-drafted/2025/85-new-zealand-business-number-order-2025.md#LMS1433331) (SL 2025/85)
+
+Incorporated Societies Act 2022 (2022 No 12): [section 270(1)](../2022/12-incorporated-societies-act-2022.md#LMS101190)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
