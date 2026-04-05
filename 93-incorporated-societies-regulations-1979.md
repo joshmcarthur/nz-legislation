@@ -10,9 +10,9 @@ gazetted: "1979-04-06"
 
 # Incorporated Societies Regulations 1979
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1979/93-incorporated-societies-regulations-1979.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1979/93-incorporated-societies-regulations-1979.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1979/93-incorporated-societies-regulations-1979.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1979/93/en/2019-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1979/93-incorporated-societies-regulations-1979.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1979/93-incorporated-societies-regulations-1979.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1979/93-incorporated-societies-regulations-1979.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1979/93/en/2026-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 September 2019
+**Version as at:** 5 April 2026
 
 Keith Holyoake, Governor-General
 
@@ -22,11 +22,17 @@ At the Government Buildings at Wellington this 23rd day of April 1979
 
 Present:<br>The Hon D MacIntyre presiding in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Incorporated Societies Regulations 1979: revoked, on 5 April 2026, by [section 269](../../../act/public/2022/12-incorporated-societies-act-2022.md#LMS101189) of the Incorporated Societies Act 2022 (2022 No 12).
+
+</details>
 
 Pursuant to the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
@@ -286,25 +292,29 @@ Signature:
 
 P G Millen,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 26 April 1979.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Incorporated Societies Regulations 1979 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Incorporated Societies Regulations 1979 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Incorporated Societies Act 2022 (2022 No 12): [section 269](../../../act/public/2022/12-incorporated-societies-act-2022.md#LMS101189)
 
 [Incorporated Societies Amendment Regulations 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/167-incorporated-societies-amendment-regulations-2019.md) (LI 2019/167)
 
