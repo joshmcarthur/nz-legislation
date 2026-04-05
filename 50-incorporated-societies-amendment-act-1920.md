@@ -9,15 +9,21 @@ assent: "1920-11-05"
 
 # Incorporated Societies Amendment Act 1920
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1920/50-incorporated-societies-amendment-act-1920.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1920/50-incorporated-societies-amendment-act-1920.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1920/50-incorporated-societies-amendment-act-1920.md) · [Official version](https://www.legislation.govt.nz/act/public/1920/50/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1920/50-incorporated-societies-amendment-act-1920.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1920/50-incorporated-societies-amendment-act-1920.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1920/50-incorporated-societies-amendment-act-1920.md) · [Official version](https://www.legislation.govt.nz/act/public/1920/50/en/2026-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 5 April 2026
 
 **Assent:** 5 November 1920
 
 Changes authorised by [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
 
 This Act is administered in the Department of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Incorporated Societies Amendment Act 1920: repealed, on 5 April 2026, pursuant to [section 268](../2022/12-incorporated-societies-act-2022.md#LMS101188) of the Incorporated Societies Act 2022 (2022 No 12).
+
+</details>
 
 An Act to amend the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md)
 
@@ -149,5 +155,7 @@ This is a consolidation of the Incorporated Societies Amendment Act 1920 that in
 This consolidation is not an official version of the legislation under [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
 
 ### 3 Amendments incorporated in this consolidation
+
+Incorporated Societies Act 2022 (2022 No 12): [section 268](../2022/12-incorporated-societies-act-2022.md#LMS101188)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
