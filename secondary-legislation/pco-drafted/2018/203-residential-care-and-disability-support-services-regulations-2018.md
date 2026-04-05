@@ -10,9 +10,9 @@ gazetted: "2018-10-18"
 
 # Residential Care and Disability Support Services Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/203/en/2026-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/203/en/2026-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2026
+**Version as at:** 5 April 2026
 
 Patsy Reddy, Governor-General
 
@@ -153,7 +153,7 @@ SR 2005/183 [r 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 <details><summary>Amendment history</summary>
 
-- Regulation 8(2): amended, on 1 April 2026, by [regulation 4](../2025/12-residential-care-and-disability-support-services-amendment-regulations-2025.md#LMS1025989) of the Residential Care and Disability Support Services Amendment Regulations 2026 (SL 2026/39).
+- Regulation 8(2): amended, on 1 April 2026, by [regulation 4](../2026/39-residential-care-and-disability-support-services-amendment-regulations-2026.md#LMS1572934) of the Residential Care and Disability Support Services Amendment Regulations 2026 (SL 2026/39).
 
 </details>
 
@@ -405,7 +405,7 @@ SR 2005/183 [r 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 <details><summary>Amendment history</summary>
 
-- Regulation 19: amended, on 1 April 2026, by [regulation 5](../2025/12-residential-care-and-disability-support-services-amendment-regulations-2025.md#LMS1025990) of the Residential Care and Disability Support Services Amendment Regulations 2026 (SL 2026/39).
+- Regulation 19: amended, on 1 April 2026, by [regulation 5](../2026/39-residential-care-and-disability-support-services-amendment-regulations-2026.md#LMS1572935) of the Residential Care and Disability Support Services Amendment Regulations 2026 (SL 2026/39).
 
 </details>
 
@@ -852,7 +852,7 @@ In this Part, unless the context otherwise requires,—
 
 - (a) any entity (that is, any society, institution, or trustees of a trust) registered as a charitable entity under the [Charities Act 2005](../../../act/public/2005/39-charities-act-2005.md#DLM344367):
 - (b) any trustees or society incorporated as a board under the [Charitable Trusts Act 1957](../../../act/public/1957/18-charitable-trusts-act-1957.md#DLM308795):
-- (c) a society incorporated under the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md):
+- (c) a society incorporated under the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) or the [Incorporated Societies Act 2022](../../../act/public/2022/12-incorporated-societies-act-2022.md#LMS100807):
 - (d) a person who, when the harm or claimed harm referred to in [clause 15(b)](#LMS95987) occurred or is alleged to have occurred, was engaged, funded, licensed, or registered by the Crown (as so defined) to provide services that are related to that harm or claimed harm:
 - (e) a faith-based institution
 
@@ -861,6 +861,7 @@ In this Part, unless the context otherwise requires,—
 - Schedule 3 clause 14 **compensation** paragraph (a)(ii): amended, on 21 June 2019, by [regulation 4(3)](../2019/129-residential-care-and-disability-support-services-exempt-assetsex-gratia-and.md#LMS209263) of the Residential Care and Disability Support Services (Exempt Assets—Ex Gratia and Compensation Payments) Amendment Regulations 2019 (LI 2019/129).
 - Schedule 3 clause 14 **faith-based institution**: inserted, on 21 June 2019, by [regulation 4(4)](../2019/129-residential-care-and-disability-support-services-exempt-assetsex-gratia-and.md#LMS209263) of the Residential Care and Disability Support Services (Exempt Assets—Ex Gratia and Compensation Payments) Amendment Regulations 2019 (LI 2019/129).
 - Schedule 3 clause 14 **specified other entity**: inserted, on 21 June 2019, by [regulation 4(4)](../2019/129-residential-care-and-disability-support-services-exempt-assetsex-gratia-and.md#LMS209263) of the Residential Care and Disability Support Services (Exempt Assets—Ex Gratia and Compensation Payments) Amendment Regulations 2019 (LI 2019/129).
+- Schedule 3 clause 14 **specified other entity** paragraph (c): amended, on 5 April 2026, by [section 270(2)](../../../act/public/2022/12-incorporated-societies-act-2022.md#LMS101190) of the Incorporated Societies Act 2022 (2022 No 12).
 
 </details>
 
@@ -1506,6 +1507,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 [Residential Care and Disability Support Services (Exempt Assets—Severe Weather Events) Amendment Regulations 2023](../2023/275-residential-care-and-disability-support-services-exempt-assetssevere-weather.md#LMS913196) (SL 2023/275)
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
+
+Incorporated Societies Act 2022 (2022 No 12): [section 270(2)](../../../act/public/2022/12-incorporated-societies-act-2022.md#LMS101190)
 
 Rights for Victims of Insane Offenders Act 2021 (2021 No 55): [section 46](../../../act/public/2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS474845)
 
