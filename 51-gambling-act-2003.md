@@ -9,9 +9,9 @@ assent: "2003-09-18"
 
 # Gambling Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/51-gambling-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/51-gambling-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/51-gambling-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/51/en/2025-06-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/51-gambling-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/51-gambling-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/51-gambling-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/51/en/2026-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 June 2025
+**Version as at:** 5 April 2026
 
 **Assent:** 18 September 2003
 
@@ -207,7 +207,7 @@ The purpose of this Act is to—
 
 **corporate society** means 1 society that is—
 
-- (a) incorporated under the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md); or
+- (a) incorporated under the [Incorporated Societies Act 2022](../2022/12-incorporated-societies-act-2022.md#LMS100807); or
 - (b) incorporated as a board under the [Charitable Trusts Act 1957](../1957/18-charitable-trusts-act-1957.md#DLM308795); or
 - (c) a company incorporated under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) that—
   - (i) does not have the capacity or power to make a profit; and
@@ -573,6 +573,7 @@ The purpose of this Act is to—
 - Section 4(1) **authorised purpose** paragraph (a)(iii): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 - Section 4(1) **bookmaking** paragraph (b)(i): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 - Section 4(1) **class 4 venue**: amended, on 3 March 2015, by [section 5(3)](../2015/3-gambling-amendment-act-2015.md#DLM1170609) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 4(1) **corporate society** paragraph (a): amended, on 5 April 2026, by [section 270(1)](../2022/12-incorporated-societies-act-2022.md#LMS101190) of the Incorporated Societies Act 2022 (2022 No 12).
 - Section 4(1) **distribute**: inserted, on 3 March 2015, by [section 5(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170609) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 4(1) **EFTPOS device**: inserted, on 3 March 2015, by [section 5(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170609) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 4(1) **gambling assets**: inserted, on 3 March 2015, by [section 5(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170609) of the Gambling Amendment Act 2015 (2015 No 3).
@@ -10917,6 +10918,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 Racing Industry Amendment Act 2025 (2025 No 32): [sections 21](../2025/32-racing-industry-amendment-act-2025.md#LMS1013006), [22](../2025/32-racing-industry-amendment-act-2025.md#LMS1031823)
 
 [Gambling (Definition of Remote Interactive Gambling) Amendment Act 2024](../2024/44-gambling-definition-of-remote-interactive-gambling-amendment-act-2024.md#LMS986462) (2024 No 44)
+
+Incorporated Societies Act 2022 (2022 No 12): [section 270(1)](../2022/12-incorporated-societies-act-2022.md#LMS101190)
 
 Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
 
