@@ -9,9 +9,9 @@ assent: "1992-11-26"
 
 # Defamation Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/105-defamation-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/105-defamation-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/105-defamation-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/105/en/2025-11-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/105-defamation-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/105-defamation-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/105-defamation-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/105/en/2026-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 November 2025
+**Version as at:** 5 April 2026
 
 **Assent:** 26 November 1992
 
@@ -939,9 +939,9 @@ A fair and accurate report of the proceedings at a meeting held in New Zealand t
 
 <a id="DLM281296"></a>
 
-#### 9(1)
+#### 9
 
-A fair and accurate report of—
+(1) A fair and accurate report of—
 
 - (a) the proceedings at a general meeting of a body to which this clause applies (not being a meeting from which the public or members of the news media or both were excluded):
 - (b) a report or other document circulated to shareholders or members by the board of directors or other governing body of a body to which this clause applies (not being a report or document circulated on a confidential basis):
@@ -950,12 +950,13 @@ A fair and accurate report of—
 (2) This clause applies to—
 
 - (a) any company or association constituted or registered under any Act:
-- (b) any society registered under the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md):
+- (b) any society registered under the [Incorporated Societies Act 2022](../2022/12-incorporated-societies-act-2022.md#LMS100807):
 - (c) any other body corporate operating in New Zealand.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 Part 2 clause 9(2): amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
+- Schedule 1 Part 2 clause 9(2)(b): amended, on 5 April 2026, by [section 270(1)](../2022/12-incorporated-societies-act-2022.md#LMS101190) of the Incorporated Societies Act 2022 (2022 No 12).
 - Schedule 1 Part 2 clause 9(2)(c): amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 
 </details>
@@ -1169,6 +1170,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 Parliament (Repeals and Amendments) Act 2025 (2025 No 63): [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868)
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
+
+Incorporated Societies Act 2022 (2022 No 12): [Section 270(1)](../2022/12-incorporated-societies-act-2022.md#LMS101190)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
