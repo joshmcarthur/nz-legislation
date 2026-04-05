@@ -9,9 +9,9 @@ assent: "2007-08-28"
 
 # Major Events Management Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/35-major-events-management-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/35-major-events-management-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/35-major-events-management-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/35/en/2024-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/35-major-events-management-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/35-major-events-management-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/35-major-events-management-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/35/en/2026-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2024
+**Version as at:** 5 April 2026
 
 **Assent:** 28 August 2007
 
@@ -112,7 +112,7 @@ In this Act, unless the context otherwise requires,—
 **registering authority** includes the following Commission and officers, and also includes any officer acting on behalf of the following Commission and officers:
 
 - (a) the chief executive under the [Charities Act 2005](../2005/39-charities-act-2005.md#DLM344367):
-- (b) the Registrar of Incorporated Societies under the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md):
+- (b) the Registrar of Incorporated Societies under the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) or the [Incorporated Societies Act 2022](../2022/12-incorporated-societies-act-2022.md#LMS100807):
 - (c) the Registrar of Industrial and Provident Societies under the [Industrial and Provident Societies Act 1908](../1908/81-industrial-and-provident-societies-act-1908.md#DLM144405):
 - (d) the Registrar of Friendly Societies and Credit Unions under the [Friendly Societies and Credit Unions Act 1982](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731):
 - (e) the Commissioner of Trade Marks under the [Trade Marks Act 2002](../2002/49-trade-marks-act-2002.md#DLM164239):
@@ -132,6 +132,7 @@ In this Act, unless the context otherwise requires,—
 - Section 4 **Economic Development Minister**: repealed, on 3 June 2017, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
 - Section 4 **Minister**: inserted, on 3 June 2017, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
 - Section 4 **registering authority** paragraph (a): amended, on 1 July 2012, by [section 16(2)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 4 **registering authority** paragraph (b): amended, on 5 April 2026, by [section 270(1)](../2022/12-incorporated-societies-act-2022.md#LMS101190) of the Incorporated Societies Act 2022 (2022 No 12).
 
 </details>
 
@@ -277,7 +278,7 @@ This Act binds the Crown.
 
 **Example**
 
-The Football World Cup finals are to be held in New Zealand in 2007. The Football World Cup finals are declared to be a major event under section 7.
+The Football World Cup finals are to be held in New Zealand in 2007. The Football World Cup finals are declared to be a major event under [section 7](#DLM413043).
 
 Company A pays Company B to produce hats with writing on them that states “Company A—proud to bring you the 2007 Football World Cup”.
 
@@ -325,9 +326,9 @@ Both Company A and Company B are in breach of section 10.
 
 **Examples**
 
-The Football World Cup finals are to be held in New Zealand in 2007. The Football World Cup finals are declared to be a major event under section 7.
+The Football World Cup finals are to be held in New Zealand in 2007. The Football World Cup finals are declared to be a major event under [section 7](#DLM413043).
 
-All combinations of the words “Football”, “World”, and “Cup” are declared to be major event words under section 8.
+All combinations of the words “Football”, “World”, and “Cup” are declared to be major event words under [section 8](#DLM413045).
 
 **Example 1**
 
@@ -335,15 +336,15 @@ The World's Best Cup Makers Limited is a New Zealand business that was establish
 
 The World's Best Cup Makers Limited does not have the written authorisation of the major event organiser for the use of its company name, its advertising, its slogan, or its logo.
 
-This is not a breach of section 10 because of the exception in section 12(1)(d)(ii).
+This is not a breach of [section 10](#DLM413047) because of the exception in section 12(1)(d)(ii).
 
 **Example 2**
 
-Daily Newspaper A produces a 20-page Football World Cup supplement. It contains a schedule of the games to be played during the Football World Cup finals, an explanation of the rules of football, and details about each of the teams and the players and coaches in each of those teams. The supplement also contains a lot of advertising, none of which breaches section 10. However, Company B has paid Daily Newspaper A for the right to state on the cover of the supplement “Coverage of the Football World Cup finals is brought to you by Company B”.
+Daily Newspaper A produces a 20-page Football World Cup supplement. It contains a schedule of the games to be played during the Football World Cup finals, an explanation of the rules of football, and details about each of the teams and the players and coaches in each of those teams. The supplement also contains a lot of advertising, none of which breaches [section 10](#DLM413047). However, Company B has paid Daily Newspaper A for the right to state on the cover of the supplement “Coverage of the Football World Cup finals is brought to you by Company B”.
 
 Neither Daily Newspaper A nor Company B has the written authorisation of the major event organiser for Company B's statement on the cover of the supplement.
 
-The content of the supplement and the advertising within it does not breach section 10 because of the exception in section 12(1)(d)(iii). However, both Daily Newspaper A and Company B are in breach of section 10 because of Company B's statement on the cover of the supplement.
+The content of the supplement and the advertising within it does not breach [section 10](#DLM413047) because of the exception in section 12(1)(d)(iii). However, both Daily Newspaper A and Company B are in breach of section 10 because of Company B's statement on the cover of the supplement.
 
 1981 No 47 [s 20A(3)](../1981/47-flags-emblems-and-names-protection-act-1981.md#DLM52236); 2002 No 49 [s 95](../2002/49-trade-marks-act-2002.md#DLM164687); London Olympic Games and Paralympic Games Act 2006 Schedule 4 cl 1(2)(b) (UK)
 
@@ -446,7 +447,7 @@ The content of the supplement and the advertising within it does not breach sect
 
 **Examples**
 
-The Football World Cup finals are to be held in New Zealand in 2007. The Football World Cup finals are declared to be a major event under section 7.
+The Football World Cup finals are to be held in New Zealand in 2007. The Football World Cup finals are declared to be a major event under [section 7](#DLM413043).
 
 **Example 1: Clean zone and clean period**
 
@@ -511,7 +512,7 @@ The clean period for the clean transport routes is declared to start at 8 am on 
 
 **Examples**
 
-These examples refer to the clean zone and the clean period set out in the examples in section 16.
+These examples refer to the clean zone and the clean period set out in the examples in [section 16](#DLM413054).
 
 **Example 1**
 
@@ -547,7 +548,7 @@ No person may advertise in a clean zone during a clean period without the writte
 
 **Examples**
 
-These examples refer to the clean zone and the clean period set out in the examples in section 16.
+These examples refer to the clean zone and the clean period set out in the examples in [section 16](#DLM413054).
 
 **Example 1**
 
@@ -581,7 +582,7 @@ The people giving away the T-shirts are not in breach of section 18.
 
 **Examples**
 
-These examples refer to the clean zone and the clean period, as well as the clean transport routes and the associated clean periods, set out in the examples in section 16.
+These examples refer to the clean zone and the clean period, as well as the clean transport routes and the associated clean periods, set out in the examples in [section 16](#DLM413054).
 
 **Example 1**
 
@@ -611,7 +612,7 @@ No person may advertise in a clean transport route during a clean period without
 
 **Examples**
 
-These examples refer to the clean transport routes and the associated clean periods, as well as the clean zone and the clean period, set out in the examples in section 16.
+These examples refer to the clean transport routes and the associated clean periods, as well as the clean zone and the clean period, set out in the examples in [section 16](#DLM413054).
 
 **Example 1**
 
@@ -657,7 +658,7 @@ In [sections 18 to 20](#DLM413059), a person **advertises** if that person—
 
 **Examples**
 
-These examples refer to the clean zone and the clean period, as well as the clean transport routes and the associated clean periods, set out in the examples in section 16.
+These examples refer to the clean zone and the clean period, as well as the clean transport routes and the associated clean periods, set out in the examples in [section 16](#DLM413054).
 
 **Example 1**
 
@@ -665,7 +666,7 @@ Existing Business A carries on its business from a private building situated on 
 
 Existing Business A does not have the written authorisation of the major event organiser for this advertising.
 
-This is not a breach of section 19 because of the exception in section 22(a).
+This is not a breach of [section 19](#DLM413060) because of the exception in section 22(a).
 
 **Example 2**
 
@@ -673,7 +674,7 @@ Two years before the final game of the Football World Cup is held, Company A pay
 
 Neither Company A nor Company B has the written authorisation of the major event organiser for this advertising.
 
-This is not a breach of section 20 because of the exception in section 22(a).
+This is not a breach of [section 20](#DLM413062) because of the exception in section 22(a).
 
 **Example 3**
 
@@ -681,7 +682,7 @@ Amy attends the final game of the Football World Cup. She wears her favourite T-
 
 Amy does not have the written authorisation of the major event organiser for this advertising.
 
-This is not a breach of section 18, 19, or 20 because of the exceptions in section 22(b)(i) and (c).
+This is not a breach of [section 18](#DLM413059), [19](#DLM413060), or [20](#DLM413062) because of the exceptions in section 22(b)(i) and (c).
 
 1981 No 47 [s 20A(3)](../1981/47-flags-emblems-and-names-protection-act-1981.md#DLM52236); 1990 No 98 [s 13A(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md); 2002 No 49 [s 95](../2002/49-trade-marks-act-2002.md#DLM164687); London Olympic Games and Paralympic Games Act 2006 Schedule 4 cl 1(2)(b) (UK)
 
@@ -1901,6 +1902,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10): [section 87](../2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS922759)
+
+Incorporated Societies Act 2022 (2022 No 12): [section 270(1)](../2022/12-incorporated-societies-act-2022.md#LMS101190)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
