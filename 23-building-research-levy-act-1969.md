@@ -9,9 +9,9 @@ assent: "1969-09-11"
 
 # Building Research Levy Act 1969
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/23-building-research-levy-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/23-building-research-levy-act-1969.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1969/23-building-research-levy-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/23/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/23-building-research-levy-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/23-building-research-levy-act-1969.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1969/23-building-research-levy-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/23/en/2026-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 5 April 2026
 
 **Assent:** 11 September 1969
 
@@ -41,7 +41,7 @@ In this Act, unless the context otherwise requires,—
 
 **applicable auditing and assurance standard** has the same meaning as in [section 5](../2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013
 
-**association** means the Building Research Association of New Zealand (Incorporated), a society incorporated under the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md); and, where appropriate, includes the board of the association
+**association** means the Building Research Association of New Zealand (Incorporated), a society incorporated under the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) or the [Incorporated Societies Act 2022](../2022/12-incorporated-societies-act-2022.md#LMS100807); and, where appropriate, includes the board of the association
 
 **builder**, in relation to any construction work, means—
 
@@ -78,6 +78,7 @@ In this Act, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 2 **applicable auditing and assurance standard**: inserted, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 2 **association**: amended, on 5 April 2026, by [section 270(1)](../2022/12-incorporated-societies-act-2022.md#LMS101190) of the Incorporated Societies Act 2022 (2022 No 12).
 - Section 2 **builder**: substituted, on 9 October 1975, by section 2(1) of the Building Research Levy Amendment Act 1975 (1975 No 62).
 - Section 2 **building consent**: inserted, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
 - Section 2 **building consent**: amended, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
@@ -391,7 +392,7 @@ The association must ensure that, within 3 months after the end of the financial
 
 (3) Within 3 months after the expiration of its financial year, the association shall send to each of its members a copy of the report sent to the Minister under subsection (1), together with a copy of its financial statements for that year and a copy of the report of the auditor or auditors in respect thereof.
 
-(4) Nothing in this section shall be construed so as to limit the application of the provisions of the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) to the association.
+(4) Nothing in this section shall be construed so as to limit the application of the provisions of the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) or the [Incorporated Societies Act 2022](../2022/12-incorporated-societies-act-2022.md#LMS100807) to the association.
 
 <details><summary>Amendment history</summary>
 
@@ -400,6 +401,7 @@ The association must ensure that, within 3 months after the end of the financial
 - Section 13(1): amended, on 2 August 1990, by [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/72-foundation-for-research-science-and-technology-act-1990.md) of the Foundation for Research, Science, and Technology Act 1990 (1990 No 72).
 - Section 13(2): amended, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 13(3): amended, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 13(4): amended, on 5 April 2026, by [section 270(1)](../2022/12-incorporated-societies-act-2022.md#LMS101190) of the Incorporated Societies Act 2022 (2022 No 12).
 
 </details>
 
@@ -451,6 +453,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Incorporated Societies Act 2022 (2022 No 12): [section 270(1)](../2022/12-incorporated-societies-act-2022.md#LMS101190)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
