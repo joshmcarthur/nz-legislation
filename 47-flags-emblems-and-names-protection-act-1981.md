@@ -9,9 +9,9 @@ assent: "1981-10-14"
 
 # Flags, Emblems, and Names Protection Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/47-flags-emblems-and-names-protection-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/47-flags-emblems-and-names-protection-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/47-flags-emblems-and-names-protection-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/47/en/2024-08-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/47-flags-emblems-and-names-protection-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/47-flags-emblems-and-names-protection-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/47-flags-emblems-and-names-protection-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/47/en/2026-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 August 2024
+**Version as at:** 5 April 2026
 
 **Assent:** 15 October 1981
 
@@ -57,7 +57,7 @@ In this Act, unless the context otherwise requires,—
 
 **registering authority** includes—
 
-- (a) the Registrar of Incorporated Societies under the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md):
+- (a) the Registrar of Incorporated Societies under the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) or the [Incorporated Societies Act 2022](../2022/12-incorporated-societies-act-2022.md#LMS100807):
 - (b) the Registrar of Industrial and Provident Societies under the [Industrial and Provident Societies Act 1908](../1908/81-industrial-and-provident-societies-act-1908.md#DLM144405):
 - (c) the Registrar of Trade Unions under the [Trade Unions Act 1908](../1908/196-trade-unions-act-1908.md#DLM175701):
 - (d) the Registrar of Friendly Societies and Credit Unions under the [Friendly Societies and Credit Unions Act 1982](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731):
@@ -81,6 +81,7 @@ and also includes any other officer acting on behalf of any officer referred to 
 
 - Section 2 **Minister**: replaced, on 22 October 2003, by [section 3(1)](../2003/73-flags-emblems-and-names-protection-amendment-act-2003.md#DLM217036) of the Flags, Emblems, and Names Protection Amendment Act 2003 (2003 No 73).
 - Section 2 **Ministry**: inserted, on 22 October 2003, by [section 3(2)](../2003/73-flags-emblems-and-names-protection-amendment-act-2003.md#DLM217036) of the Flags, Emblems, and Names Protection Amendment Act 2003 (2003 No 73).
+- Section 2 **registering authority** paragraph (a): amended, on 5 April 2026, by [section 270(1)](../2022/12-incorporated-societies-act-2022.md#LMS101190) of the Incorporated Societies Act 2022 (2022 No 12).
 - Section 2 **registering authority** paragraph (d): replaced, on 22 October 2003, by [section 3(3)](../2003/73-flags-emblems-and-names-protection-amendment-act-2003.md#DLM217036) of the Flags, Emblems, and Names Protection Amendment Act 2003 (2003 No 73).
 - Section 2 **registering authority** paragraph (f): amended, on 13 September 2014, by [section 249](../2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
 - Section 2 **registering authority** paragraph (g): amended, on 20 August 2003, by [section 201](../2002/49-trade-marks-act-2002.md#DLM165256) of the Trade Marks Act 2002 (2002 No 49).
@@ -1002,6 +1003,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Regulatory Systems (Education) Amendment Act 2024 (2024 No 30): [section 7](../2024/30-regulatory-systems-education-amendment-act-2024.md#LMS824046)
+
+Incorporated Societies Act 2022 (2022 No 12): [section 270(1)](../2022/12-incorporated-societies-act-2022.md#LMS101190)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
