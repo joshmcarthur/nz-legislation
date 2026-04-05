@@ -10,9 +10,9 @@ gazetted: "2013-12-12"
 
 # Fisheries (Amateur Fishing) Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/482/en/2025-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/482/en/2026-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 September 2025
+**Version as at:** 5 April 2026
 
 Jerry Mateparae, Governor-General
 
@@ -1720,10 +1720,16 @@ SR 1986/221 [r 27A(3)–(7)](https://github.com/joshmcarthur/nz-legislation/blob
 (2) The chief executive may, in writing, delegate the power to approve a traditional non-commercial fishing use under subclause (1)(a) to 1 or more of the following:
 
 - (a) a Maori Committee constituted by or under the [Maori Community Development Act 1962](../../../act/public/1962/133-maori-welfare-act-1962.md#DLM341044):
-- (b) a marae committee that is an incorporated society under the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md):
+- (b) a marae committee that is an incorporated society under the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) or the [Incorporated Societies Act 2022](../../../act/public/2022/12-incorporated-societies-act-2022.md#LMS100807):
 - (c) any kaitiaki of the tangata whenua.
 
 SR 1986/221 [r 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 52(2)(b): amended, on 5 April 2026, by [section 270(2)](../../../act/public/2022/12-incorporated-societies-act-2022.md#LMS101190) of the Incorporated Societies Act 2022 (2022 No 12).
+
+</details>
 
 <a id="DLM5789962"></a>
 
@@ -7634,6 +7640,8 @@ Fisheries Amendment Regulations 2023 (SL 2023/243): [Part 1](../2023/243-fisheri
 Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2022 (SL 2022/314): [Part 1](../2022/314-fisheries-hectors-and-maui-dolphin-amendment-regulations-2022.md#LMS785805)
 
 Fisheries Amendment Act 2022 (2022 No 56): [sections 24](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS761993), [25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096)
+
+Incorporated Societies Act 2022 (2022 No 12): [section 270(2)](../../../act/public/2022/12-incorporated-societies-act-2022.md#LMS101190)
 
 [Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666338) (SL 2022/96)
 
