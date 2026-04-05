@@ -9,9 +9,9 @@ assent: "1957-10-24"
 
 # Summary Proceedings Act 1957
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2025-10-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2026-04-05B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 October 2025
+**Version as at:** 5 April 2026
 
 **Assent:** 24 October 1957
 
@@ -112,6 +112,7 @@ Title
 - (fa) [section 165B](../1992/122-electricity-act-1992.md#DLM2864910) of the Electricity Act 1992; or
 - (fb) [section 40D](../1986/121-fair-trading-act-1986.md#DLM6156683) of the Fair Trading Act 1986; or
 - (g) [section 139](../1998/110-land-transport-act-1998.md#DLM435155) of the Land Transport Act 1998; or
+- (gaa) [section 162](../2022/12-incorporated-societies-act-2022.md#LMS101055) of the Incorporated Societies Act 2022; or
 - (ga) [section 104D](../1991/70-crown-minerals-act-1991.md#LMS624884) of the Crown Minerals Act 1991; or
 - (h) [section 260A](../1996/88-fisheries-act-1996.md#DLM399320) of the Fisheries Act 1996; or
 - (ha) [section 105C](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6503532) of the Credit Contracts and Consumer Finance Act 2003; or
@@ -186,6 +187,8 @@ Title
 - Section 2(1) **infringement notice** paragraph (fa): replaced, on 1 April 2010, by [section 43](../2006/70-electricity-amendment-act-2006.md#DLM396293) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 2(1) **infringement notice** paragraph (fb): replaced, on 17 June 2014, by [section 30](../2013/143-fair-trading-amendment-act-2013.md#DLM4777839) of the Fair Trading Amendment Act 2013 (2013 No 143).
 - Section 2(1) **infringement notice** paragraph (g): replaced, on 9 October 2006, by [section 4](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372259) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 2(1) **infringement notice** paragraph (ga): inserted, on 5 April 2026, by [section 270(1)](../2022/12-incorporated-societies-act-2022.md#LMS101190) of the Incorporated Societies Act 2022 (2022 No 12).
+- Section 2(1) **infringement notice** paragraph (gaa): editorial change made by the PCO, on 29 April 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(iii)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 2(1) **infringement notice** paragraph (ga): inserted, on 2 December 2021, by [section 29](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508750) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
 - Section 2(1) **infringement notice** paragraph (h): inserted, on 9 October 2006, by [section 4](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372259) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 2(1) **infringement notice** paragraph (ha): inserted, on 6 June 2015, by [section 82](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM5146630) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
@@ -8025,6 +8028,8 @@ Organic Products and Production Act 2023 (2023 No 14): [section 166](../2023/14-
 Civil Aviation Act 2023 (2023 No 10): [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163)
 
 Data and Statistics Act 2022 (2022 No 39): [section 106](../2022/39-data-and-statistics-act-2022.md#LMS450254)
+
+Incorporated Societies Act 2022 (2022 No 12): [section 270(1)](../2022/12-incorporated-societies-act-2022.md#LMS101190)
 
 Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53): [section 29](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508750)
 
