@@ -10,9 +10,9 @@ gazetted: "2019-05-16"
 
 # Family Violence Regulations 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/96-family-violence-regulations-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/96-family-violence-regulations-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/96-family-violence-regulations-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/96/en/2023-06-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/96-family-violence-regulations-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/96-family-violence-regulations-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/96-family-violence-regulations-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/96/en/2026-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 June 2023
+**Version as at:** 5 April 2026
 
 Patsy Reddy, Governor-General
 
@@ -961,6 +961,7 @@ Ministry of Justice call centre: 0800 268 787
 | Electoral Act 1993 | [Sections 100](../../../act/public/1993/87-electoral-act-1993.md#DLM309131), [101](../../../act/public/1993/87-electoral-act-1993.md#DLM309133), [103](../../../act/public/1993/87-electoral-act-1993.md#DLM309138), [104](../../../act/public/1993/87-electoral-act-1993.md#DLM309140), [105](../../../act/public/1993/87-electoral-act-1993.md#DLM309141), [106](../../../act/public/1993/87-electoral-act-1993.md#DLM309142), [107](../../../act/public/1993/87-electoral-act-1993.md#DLM309143), [108](../../../act/public/1993/87-electoral-act-1993.md#DLM309144), and [109](../../../act/public/1993/87-electoral-act-1993.md#DLM309145) |
 | Friendly Societies and Credit Unions Act 1982 | [Sections 5](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59817), [40](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59863), and [130](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM60858) |
 | Incorporated Societies Act 1908 | [Section 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) |
+| Incorporated Societies Act 2022 | [Section 231](../../../act/public/2022/12-incorporated-societies-act-2022.md#LMS101123) |
 | Industrial and Provident Societies Act 1908 | [Section 3D](../../../act/public/1908/81-industrial-and-provident-societies-act-1908.md#DLM144444) |
 | Insolvency Act 2006 | [Section 62](../../../act/public/2006/55-insolvency-act-2006.md#DLM385948) |
 | Insolvency Practitioners Regulation Act 2019 | [Section 27](../../../act/public/2019/29-insolvency-practitioners-regulation-act-2019.md#LMS205607) |
@@ -978,6 +979,7 @@ Ministry of Justice call centre: 0800 268 787
 <details><summary>Amendment history</summary>
 
 - Schedule 3 Births, Deaths, Marriages, and Relationships Registration Act 2021: replaced, on 15 June 2023, by [section 147](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
+- Schedule 3 Incorporated Societies Act 2022: inserted, on 5 April 2026, by [section 270(2)](../../../act/public/2022/12-incorporated-societies-act-2022.md#LMS101190) of the Incorporated Societies Act 2022 (2022 No 12).
 - Schedule 3 Insolvency Practitioners Regulation Act 2019: inserted, on 1 September 2020, by [section 83](../../../act/public/2019/29-insolvency-practitioners-regulation-act-2019.md#LMS205689) of the Insolvency Practitioners Regulation Act 2019 (2019 No 29).
 
 </details>
@@ -1095,6 +1097,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Incorporated Societies Act 2022 (2022 No 12): [section 270(2)](../../../act/public/2022/12-incorporated-societies-act-2022.md#LMS101190)
 
 Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57): [section 147](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401)
 
