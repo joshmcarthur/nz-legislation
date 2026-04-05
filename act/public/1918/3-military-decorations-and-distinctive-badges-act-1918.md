@@ -2,22 +2,22 @@
 title: "Military Decorations and Distinctive Badges Act 1918"
 work: "act/public/1918/3"
 number: "1918 No 3"
-assent: "1918-12-10"
+assent: "1918-12-09"
 ---
 
 <a id="DLM190099"></a>
 
 # Military Decorations and Distinctive Badges Act 1918
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1918/3-military-decorations-and-distinctive-badges-act-1918.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1918/3-military-decorations-and-distinctive-badges-act-1918.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1918/3-military-decorations-and-distinctive-badges-act-1918.md) · [Official version](https://www.legislation.govt.nz/act/public/1918/3/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1918/3-military-decorations-and-distinctive-badges-act-1918.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1918/3-military-decorations-and-distinctive-badges-act-1918.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1918/3-military-decorations-and-distinctive-badges-act-1918.md) · [Official version](https://www.legislation.govt.nz/act/public/1918/3/en/2026-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 5 April 2026
 
 **Assent:** 10 December 1918
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+Changes authorised by [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
 
-This Act is administered in the Ministry of Defence.
+This Act is administered by the Ministry of Defence.
 
 An Act to prohibit the improper use or disposal of military decorations and other insignia
 
@@ -55,12 +55,13 @@ This Act may be cited as the Military Decorations and Distinctive Badges Act 191
 
 #### 4 Governor-General may define and assign distinctive badges
 
-(1) The Governor-General may, by Order in Council published in the *Gazette*, define a badge or badges and assign the same to be worn as a distinctive mark or marks only by the members of a society incorporated under the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) of which the membership (other than honorary membership) is limited to persons or classes of persons who have served in His Majesty's Forces during a period when His Majesty is or was at war, or who have rendered public service, whether civil or military, during such a period.
+(1) The Governor-General may, by Order in Council published in the *Gazette*, define a badge or badges and assign the same to be worn as a distinctive mark or marks only by the members of a society incorporated under the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) or the [Incorporated Societies Act 2022](../2022/12-incorporated-societies-act-2022.md#LMS100807) of which the membership (other than honorary membership) is limited to persons or classes of persons who have served in His Majesty's Forces during a period when His Majesty is or was at war, or who have rendered public service, whether civil or military, during such a period.
 
 (2) It shall not be lawful for any person other than a member of the incorporated society to which a badge is assigned under the foregoing provisions of this section to wear such badge or any colourable imitation thereof, or to pretend in any manner to be entitled to wear such badge.
 
 <details><summary>Amendment history</summary>
 
+- Section 4(1): amended, on 5 April 2026, by [section 270(1)](../2022/12-incorporated-societies-act-2022.md#LMS101190) of the Incorporated Societies Act 2022 (2022 No 12).
 - Section 4(1): amended, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 
 </details>
@@ -115,17 +116,19 @@ Every person who commits an offence against [section 4](#DLM190409) is liable on
 
 </details>
 
-**Eprint notes**
+**Consolidation notes**
 
 ### 1 General
 
-This is an eprint of the Military Decorations and Distinctive Badges Act 1918 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Military Decorations and Distinctive Badges Act 1918 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-### 2 About this eprint
+### 2 About this consolidation
 
-This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+This consolidation is not an official version of the legislation under [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
 
-### 3 Amendments incorporated in this eprint
+### 3 Amendments incorporated in this consolidation
+
+Incorporated Societies Act 2022 (2022 No 12): [section 270(1)](../2022/12-incorporated-societies-act-2022.md#LMS101190)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
