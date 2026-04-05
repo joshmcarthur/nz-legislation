@@ -9,9 +9,9 @@ assent: "1982-12-01"
 
 # Friendly Societies and Credit Unions Act 1982
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/118/en/2025-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/118/en/2026-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 March 2025
+**Version as at:** 5 April 2026
 
 **Assent:** 1 December 1982
 
@@ -87,6 +87,8 @@ In this Act, unless the context otherwise requires,—
 
 **generally accepted accounting practice** has the same meaning as in [section 8](../2013/101-financial-reporting-act-2013.md#DLM4632894) of the Financial Reporting Act 2013
 
+**incorporated society** means an incorporated society registered under the [Incorporated Societies Act 2022](../2022/12-incorporated-societies-act-2022.md#LMS100807) or the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md)
+
 **land** includes any interest in land
 
 **licensed insurer** has the same meaning as in [section 6(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478128) of the Insurance (Prudential Supervision) Act 2010
@@ -145,6 +147,7 @@ In this Act, unless the context otherwise requires,—
 - Section 2 **financial statements**: inserted, on 1 April 2014, by [section 64(1)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740399) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2 **generally accepted accounting practice**: inserted, on 1 April 2014, by [section 64(1)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740399) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2 **Government Actuary**: repealed, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 2 **incorporated society**: inserted, on 5 April 2026, by [section 270(1)](../2022/12-incorporated-societies-act-2022.md#LMS101190) of the Incorporated Societies Act 2022 (2022 No 12).
 - Section 2 **licensed auditor**: repealed, on 1 April 2014, by [section 64(3)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740399) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2 **licensed insurer**: inserted, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 - Section 2 **non-GAAP standard**: inserted, on 1 April 2014, by [section 64(1)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740399) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
@@ -2503,11 +2506,12 @@ Credit Union Act 1969 s 28(3) (NSW)
 
 - (a) an adult:
 - (b) a charitable entity as defined by the [Charities Act 2005](../2005/39-charities-act-2005.md#DLM344367):
-- (c) an incorporated society registered under the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md).
+- (c) an incorporated society.
 
 <details><summary>Amendment history</summary>
 
 - Section 100: replaced, on 1 April 2019, by [section 16](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223342) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+- Section 100(2)(c): amended, on 5 April 2026, by [section 270(1)](../2022/12-incorporated-societies-act-2022.md#LMS101190) of the Incorporated Societies Act 2022 (2022 No 12).
 
 </details>
 
@@ -2723,11 +2727,11 @@ Credit Unions Act 1979 s 3 (UK)
 
 #### 106 Membership of credit union, voting rights
 
-(1) An individual, a charitable entity as defined by the [Charities Act 2005](../2005/39-charities-act-2005.md#DLM344367), or an incorporated society registered under the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) can be a member of a credit union, except that—
+(1) An individual, a charitable entity as defined by the [Charities Act 2005](../2005/39-charities-act-2005.md#DLM344367), or an incorporated society can be a member of a credit union, except that—
 
 - (a) [section 39(1) and (2)](#DLM59862) (which relates to the membership of minors) applies to any credit union as if it were a society registered under [Part 2](#DLM59827); and
 - (aa) no person under the age of 18 years can be an officer of a credit union; and
-- (b) no charitable entity as defined by the [Charities Act 2005](../2005/39-charities-act-2005.md#DLM344367) or incorporated society registered under the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) can be an officer of a credit union.
+- (b) no charitable entity as defined by the [Charities Act 2005](../2005/39-charities-act-2005.md#DLM344367) or incorporated society can be an officer of a credit union.
 
 (2) Members need have no more than $10 in fully paid-up shares, although a credit union's rules may allow for a deposit of more or less than $10 in fully paid-up shares.
 
@@ -2752,8 +2756,10 @@ Credit Unions Act 1979 s 5 (UK)
 <details><summary>Amendment history</summary>
 
 - Section 106(1): substituted, on 22 November 2006, by [section 8](../2006/65-friendly-societies-and-credit-unions-amendment-act-2006.md#DLM392485) of the Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).
+- Section 106(1): amended, on 5 April 2026, by [section 270(1)](../2022/12-incorporated-societies-act-2022.md#LMS101190) of the Incorporated Societies Act 2022 (2022 No 12).
 - Section 106(1)(a): amended, on 1 April 2019, by [section 22(1)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223351) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
 - Section 106(1)(aa): inserted, on 1 April 2019, by [section 22(2)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223351) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+- Section 106(1)(b): amended, on 5 April 2026, by [section 270(1)](../2022/12-incorporated-societies-act-2022.md#LMS101190) of the Incorporated Societies Act 2022 (2022 No 12).
 - Section 106(2): substituted, on 22 November 2006, by [section 8](../2006/65-friendly-societies-and-credit-unions-amendment-act-2006.md#DLM392485) of the Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).
 - Section 106(3): repealed, on 31 August 2012, by [section 4(1)](../2012/64-friendly-societies-and-credit-unions-amendment-act-2012.md#DLM4444313) of the Friendly Societies and Credit Unions Amendment Act 2012 (2012 No 64).
 - Section 106(7): repealed, on 1 April 2019, by [section 22(3)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223351) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
@@ -5427,6 +5433,8 @@ Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11): [Part
 Coroners Amendment Act 2023 (2023 No 8): [section 36](../2023/8-coroners-amendment-act-2023.md#LMS737324)
 
 Companies Office Registers Funding Validation Act 2022 (2022 No 27): [section 15](../2022/27-companies-office-registers-funding-validation-act-2022.md#LMS694888)
+
+Incorporated Societies Act 2022 (2022 No 12) [section 270(1)](../2022/12-incorporated-societies-act-2022.md#LMS101190)
 
 Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57): [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401)
 
