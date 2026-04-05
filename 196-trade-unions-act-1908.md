@@ -9,9 +9,9 @@ assent: "1908-08-04"
 
 # Trade Unions Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/196-trade-unions-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/196-trade-unions-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/196-trade-unions-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/196/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/196-trade-unions-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/196-trade-unions-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/196-trade-unions-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/196/en/2026-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 5 April 2026
 
 **Assent:** 4 August 1908
 
@@ -237,7 +237,7 @@ A trustee of any trade union registered under this Act shall not be liable to ma
 
 #### 16 Registrar of trade unions
 
-(1) The person for the time being holding office as the Registrar of Incorporated Societies under the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) shall be the Registrar under this Act.
+(1) The person for the time being holding office as the Registrar of Incorporated Societies under the [Incorporated Societies Act 2022](../2022/12-incorporated-societies-act-2022.md#LMS100807) shall be the Registrar under this Act.
 
 (2) The Registrar shall make an annual report to the Governor with respect to the matters transacted by him or her in pursuance of this Act, and the Governor shall cause copies of such report to be laid forthwith before Parliament if in session, or if not, then within 1 month from the commencement of the next ensuing session.
 
@@ -246,6 +246,7 @@ A trustee of any trade union registered under this Act shall not be liable to ma
 <details><summary>Amendment history</summary>
 
 - Section 16(1): replaced, on 15 May 1991, by section 170 of the Employment Contracts Act 1991 (1991 No 22).
+- Section 16(1): amended, on 5 April 2026, by [section 270(1)](../2022/12-incorporated-societies-act-2022.md#LMS101190) of the Incorporated Societies Act 2022 (2022 No 12).
 
 </details>
 
@@ -540,6 +541,8 @@ This is a consolidation of the Trade Unions Act 1908 that incorporates all the a
 This consolidation is not an official version of the legislation under [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
 
 ### 3 Amendments incorporated in this consolidation
+
+Incorporated Societies Act 2022 (2022 No 12) [section 270(1)](../2022/12-incorporated-societies-act-2022.md#LMS101190)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
