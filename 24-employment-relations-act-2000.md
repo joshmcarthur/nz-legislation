@@ -9,9 +9,9 @@ assent: "2000-08-19"
 
 # Employment Relations Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2026-02-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2026-04-05B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 February 2026
+**Version as at:** 5 April 2026
 
 **Assent:** 19 August 2000
 
@@ -232,6 +232,8 @@ In this Act, unless the context otherwise requires,—
 
 **compliance order** means an order made by the Authority or the court under [section 137](#DLM60387) or [section 139](#DLM60396)
 
+**constitution**, in relation to a union or a society that wishes to register as a union, has the meaning given to it by [section 13(3)](#DLM58634)
+
 **controlling third party** means a person—
 
 - (a) who has a contract or other arrangement with an employer under which an employee of the employer performs work for the benefit of the person; and
@@ -355,6 +357,7 @@ In this Act, unless the context otherwise requires,—
 
 - Section 5 **agreed hours of work**: inserted, on 1 April 2016, by [section 6(1)](../2016/9-employment-relations-amendment-act-2016.md#DLM6774114) of the Employment Relations Amendment Act 2016 (2016 No 9).
 - Section 5 **annual remuneration**: inserted, on 21 February 2026, by [section 9](../2026/4-employment-relations-amendment-act-2026.md#LMS1426101) of the Employment Relations Amendment Act 2026 (2026 No 4).
+- Section 5 **constitution**: inserted, on 5 April 2026, by [section 270(1)](../2022/12-incorporated-societies-act-2022.md#LMS101190) of the Incorporated Societies Act 2022 (2022 No 12).
 - Section 5 **controlling third party**: inserted, on 27 June 2020, by [section 4](../2019/36-employment-relations-triangular-employment-amendment-act-2019.md#DLM4427108) of the Employment Relations (Triangular Employment) Amendment Act 2019 (2019 No 36).
 - Section 5 **coverage clause** paragraph (a): substituted, on 1 December 2004, by [section 7(1)](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM315920) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
 - Section 5 **dwellinghouse**: substituted, on 1 December 2004, by [section 7(2)](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM315920) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
@@ -582,9 +585,19 @@ The object of this Part is—
 
 (2) An application must be made in the prescribed manner and must be accompanied by—
 
-- (a) a copy of the society's certificate of incorporation under the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md); and
-- (b) a copy of the society's rules as registered under that Act; and
+- (a) a copy of the society’s certificate of incorporation under the [Incorporated Societies Act 2022](../2022/12-incorporated-societies-act-2022.md#LMS100807) or the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md); and
+- (b) a copy of the society’s constitution; and
 - (c) a statutory declaration made by an officer of the society setting out the reasons why the society is entitled to be registered as a union.
+
+(3) In this section, **constitution**, in relation to a union or a society that wishes to register as a union, means the society’s constitution registered under the [Incorporated Societies Act 2022](../2022/12-incorporated-societies-act-2022.md#LMS100807) or the society’s rules registered under the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md).
+
+<details><summary>Amendment history</summary>
+
+- Section 13(2)(a): replaced, on 5 April 2026, by [section 270(1)](../2022/12-incorporated-societies-act-2022.md#LMS101190) of the Incorporated Societies Act 2022 (2022 No 12).
+- Section 13(2)(b): replaced, on 5 April 2026, by [section 270(1)](../2022/12-incorporated-societies-act-2022.md#LMS101190) of the Incorporated Societies Act 2022 (2022 No 12).
+- Section 13(3): inserted, on 5 April 2026, by [section 270(1)](../2022/12-incorporated-societies-act-2022.md#LMS101190) of the Incorporated Societies Act 2022 (2022 No 12).
+
+</details>
 
 <a id="DLM58635"></a>
 
@@ -593,13 +606,13 @@ The object of this Part is—
 (1) A society is entitled to be registered as a union if—
 
 - (a) the object or, if the society has more than 1 object, an object of the society is to promote its members' collective employment interests; and
-- (b) the society is incorporated under the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md); and
-- (c) the society's rules are—
+- (b) the society is incorporated under the [Incorporated Societies Act 2022](../2022/12-incorporated-societies-act-2022.md#LMS100807) or the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md); and
+- (c) the society's constitution is—
   - (i) not unreasonable; and
   - (ii) democratic; and
   - (iii) not unfairly discriminatory or unfairly prejudicial; and
   - (iv) not contrary to law; and
-- (ca) the society's rules contain a provision relating to the process for holding a secret ballot for the purposes of this Act; and
+- (ca) the society's constitution contains a provision relating to the process for holding a secret ballot for the purposes of this Act; and
 - (d) the society is independent of, and is constituted and operates at arm's length from, any employer.
 
 (1A) *\[Repealed\]*
@@ -610,7 +623,10 @@ The object of this Part is—
 
 <details><summary>Amendment history</summary>
 
+- Section 14(1)(b): amended, on 5 April 2026, by [section 270(1)](../2022/12-incorporated-societies-act-2022.md#LMS101190) of the Incorporated Societies Act 2022 (2022 No 12).
+- Section 14(1)(c): amended, on 5 April 2026, by [section 270(1)](../2022/12-incorporated-societies-act-2022.md#LMS101190) of the Incorporated Societies Act 2022 (2022 No 12).
 - Section 14(1)(ca): inserted, on 15 May 2012, by [section 5](../2012/37-employment-relations-secret-ballot-for-strikes-amendment-act-2012.md#DLM4054000) of the Employment Relations (Secret Ballot for Strikes) Amendment Act 2012 (2012 No 37).
+- Section 14(1)(ca): amended, on 5 April 2026, by [section 270(1)](../2022/12-incorporated-societies-act-2022.md#LMS101190) of the Incorporated Societies Act 2022 (2022 No 12).
 - Section 14(1A): repealed, on 20 December 2023, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/65-fair-pay-agreements-act-repeal-act-2023.md) of the Fair Pay Agreements Act Repeal Act 2023 (2023 No 65).
 - Section 14(1B): repealed, on 20 December 2023, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/65-fair-pay-agreements-act-repeal-act-2023.md) of the Fair Pay Agreements Act Repeal Act 2023 (2023 No 65).
 
@@ -675,7 +691,7 @@ The object of this Part is—
 
 (1) An employee is entitled to spend reasonable paid time undertaking union activities during the employee’s normal hours of work if—
 
-- (a) the employee has been appointed or elected as a union delegate, in accordance with the rules or procedures of the union, to represent other employees of the employee’s employer who are members of the union on matters relating to their employment; and
+- (a) the employee has been appointed or elected as a union delegate, in accordance with the constitution or procedures of the union, to represent other employees of the employee’s employer who are members of the union on matters relating to their employment; and
 - (b) the activities relate to representation of employees of the employer; and
 - (c) the activities would not unreasonably disrupt the employer’s business or the union delegate’s performance of employment duties.
 
@@ -695,6 +711,7 @@ The object of this Part is—
 <details><summary>Amendment history</summary>
 
 - Section 18A: inserted, on 6 May 2019, by [section 6](../2018/53-employment-relations-amendment-act-2018.md#LMS8124) of the Employment Relations Amendment Act 2018 (2018 No 53).
+- Section 18A(1)(a): amended, on 5 April 2026, by [section 270(1)](../2022/12-incorporated-societies-act-2022.md#LMS101190) of the Incorporated Societies Act 2022 (2022 No 12).
 
 </details>
 
@@ -1330,7 +1347,7 @@ The Authority or court may, in determining whether or not a union and an employe
 - (a) 1 union proposing to initiate bargaining with 2 or more employers for a single collective agreement:
 - (b) 2 or more unions proposing to initiate bargaining with 1 or more employers for a single collective agreement.
 
-(2) Before bargaining for the single collective agreement is initiated under [section 42](#DLM58678), the union or each union (as the case may require) must hold, in accordance with its rules, separate secret ballots of its members employed by each employer intended to be a party to the bargaining.
+(2) Before bargaining for the single collective agreement is initiated under [section 42](#DLM58678), the union or each union (as the case may require) must hold, in accordance with its constitution, separate secret ballots of its members employed by each employer intended to be a party to the bargaining.
 
 (3) A secret ballot may be held only if the members of the union employed by the employer are—
 
@@ -1347,6 +1364,12 @@ The Authority or court may, in determining whether or not a union and an employe
 - (b) the number of the employer's employees who are members of the union; and
 - (c) the number of those members who voted; and
 - (d) the number of those members who voted in favour of bargaining for a single collective agreement.
+
+<details><summary>Amendment history</summary>
+
+- Section 45(2): amended, on 5 April 2026, by [section 270(1)](../2022/12-incorporated-societies-act-2022.md#LMS101190) of the Incorporated Societies Act 2022 (2022 No 12).
+
+</details>
 
 <a id="DLM58682"></a>
 
@@ -2657,7 +2680,7 @@ where—
 
 *ar* is the employee’s annual remuneration
 
-*r* is the total remuneration that the employer has paid to the employee in the period that consists of the pay periods that start and end within the 364 days immediately before the first day of the pay period within which the employer notifies the employee of the dismissal
+*r* is the total remuneration that the employer has paid to the employee in a position in the period that consists of the pay periods that start and end within the 364 days immediately before the first day of the pay period within which the employer notifies the employee of the dismissal
 
 *d* is the number of part or full days for which the employee has held the position with the employer in the 364 days immediately before the first day of the pay period within which the employer notifies the employee of the dismissal.
 
@@ -2669,6 +2692,7 @@ where—
 <details><summary>Amendment history</summary>
 
 - Section 67I: inserted, on 21 February 2026, by [section 10](../2026/4-employment-relations-amendment-act-2026.md#LMS1426098) of the Employment Relations Amendment Act 2026 (2026 No 4).
+- Section 67I(4): editorial change made by the PCO, on 8 May 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(i)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 
 </details>
 
@@ -5321,7 +5345,7 @@ In this Act,—
 
 (2) Before a strike may proceed under this Part,—
 
-- (a) the union must hold, in accordance with its rules, a secret ballot of its members who are employed by the same or different employers (as the case may be) and who would become a party to the strike; and
+- (a) the union must hold, in accordance with its constitution, a secret ballot of its members who are employed by the same or different employers (as the case may be) and who would become a party to the strike; and
 - (b) the result of the secret ballot must be in favour of the strike.
 
 (3) For the purposes of subsection (2)(b), the result of a secret ballot is determined by a simple majority of the members of the union who are entitled to vote and who do vote.
@@ -5331,6 +5355,7 @@ In this Act,—
 <details><summary>Amendment history</summary>
 
 - Section 82A: inserted, on 14 May 2013, by [section 7](../2012/37-employment-relations-secret-ballot-for-strikes-amendment-act-2012.md#DLM3257202) of the Employment Relations (Secret Ballot for Strikes) Amendment Act 2012 (2012 No 37).
+- Section 82A(2)(a): amended, on 5 April 2026, by [section 270(1)](../2022/12-incorporated-societies-act-2022.md#LMS101190) of the Incorporated Societies Act 2022 (2022 No 12).
 
 </details>
 
@@ -9107,10 +9132,10 @@ If a matter before the Authority relates principally to an alleged breach of emp
 - (f) matters about whether the good faith obligations imposed by this Act (including those that apply where a union and an employer bargain for a collective agreement) have been complied with in a particular case:
 - (g) matters about the recovery of wages or other money under [section 131](#DLM60376):
 - (ga) determining the apportionment of liability for the costs of service-related entitlements under [section 69LB(4)](#DLM6407604):
-- (h) matters about whether the rules of a union, or of an incorporated society that wishes to register as a union, comply with the provisions of this Act:
+- (h) matters about whether the constitution of a union, or of an incorporated society that wishes to register as a union, comply with the provisions of this Act:
 - (i) matters about whether an incorporated society is entitled to register under this Act as a union or is entitled to continue to be so registered:
 - (j) matters about whether a person is entitled to be a member of a union:
-- (k) matters related to a failure by a union to comply with its rules:
+- (k) matters related to a failure by a union to comply with its constitution:
 - (l) any proceedings related to a strike or lockout (other than those founded on tort or seeking an injunction):
 - (la) any proceedings related to a partial strike (other than those founded on tort or seeking an injunction):
 - (la) *\[Repealed\]*
@@ -9171,6 +9196,8 @@ If a matter before the Authority relates principally to an alleged breach of emp
 - Section 161(1)(da): amended, on 14 September 2006, by [section 10](../2006/41-employment-relations-amendment-act-2006.md#DLM380664) of the Employment Relations Amendment Act 2006 (2006 No 41).
 - Section 161(1)(ea): inserted, on 27 June 2020, by [section 10](../2019/36-employment-relations-triangular-employment-amendment-act-2019.md#LMS121832) of the Employment Relations (Triangular Employment) Amendment Act 2019 (2019 No 36).
 - Section 161(1)(ga): inserted, on 6 March 2015, by [section 66(2)](../2014/61-employment-relations-amendment-act-2014.md#DLM5160335) of the Employment Relations Amendment Act 2014 (2014 No 61).
+- Section 161(1)(h): amended, on 5 April 2026, by [section 270(1)](../2022/12-incorporated-societies-act-2022.md#LMS101190) of the Incorporated Societies Act 2022 (2022 No 12).
+- Section 161(1)(k): amended, on 5 April 2026, by [section 270(1)](../2022/12-incorporated-societies-act-2022.md#LMS101190) of the Incorporated Societies Act 2022 (2022 No 12).
 - Section 161(1)(la): inserted, on 1 July 2025, by [section 11](../2025/35-employment-relations-pay-deductions-for-partial-strikes-amendment-act-2025.md#LMS1447770) of the Employment Relations (Pay Deductions for Partial Strikes) Amendment Act 2025 (2025 No 35).
 - Section 161(1)(la): repealed, on 12 December 2018, by [section 35(1)](../2018/53-employment-relations-amendment-act-2018.md#LMS8163) of the Employment Relations Amendment Act 2018 (2018 No 53).
 - Section 161(1)(m)(iia): inserted, on 1 July 2017, by [section 20(3)](../2017/24-care-and-support-workers-pay-equity-settlement-act-2017.md#DLM7269172) of the Care and Support Workers (Pay Equity) Settlement Act 2017 (2017 No 24).
@@ -15213,6 +15240,8 @@ Screen Industry Workers Act 2022 (2022 No 52): [sections 101–105](../2022/52-s
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
 Protected Disclosures (Protection of Whistleblowers) Act 2022 (2022 No 20): [section 40](../2022/20-protected-disclosures-protection-of-whistleblowers-act-2022.md#LMS310207)
+
+Incorporated Societies Act 2022 (2022 No 12): [section 270(1)](../2022/12-incorporated-societies-act-2022.md#LMS101190)
 
 COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51): [Part 2](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603445)
 
