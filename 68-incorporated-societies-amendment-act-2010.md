@@ -9,11 +9,25 @@ assent: "2010-07-06"
 
 # Incorporated Societies Amendment Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/68-incorporated-societies-amendment-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/68-incorporated-societies-amendment-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/68-incorporated-societies-amendment-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/68/en/2010-07-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/68-incorporated-societies-amendment-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/68-incorporated-societies-amendment-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/68-incorporated-societies-amendment-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/68/en/2026-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 5 April 2026
 
 **Assent:** 6 July 2010
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Ministry of Business, Innovation, and Employment.
+
+<details><summary>Amendment history</summary>
+
+- Incorporated Societies Amendment Act 2010: repealed, on 5 April 2026, pursuant to [section 268](../2022/12-incorporated-societies-act-2022.md#LMS101188) of the Incorporated Societies Act 2022 (2022 No 12).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -91,10 +105,22 @@ This Act amends the [Incorporated Societies Act 1908](https://github.com/joshmca
 
 > (1A) To avoid doubt, in subsection (1) **registers, records, accounts, books, or papers** includes any of those things in an electronic form.
 
-**Legislative history**
+**Notes**
 
-2010-06-29 Divided from Statutes Amendment Bill by committee of the whole House, third reading
+### 1 General
 
-2010-07-06 Royal assent
+This is a consolidation of the Incorporated Societies Amendment Act 2010 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-This Act is administered by the Ministry of Economic Development.
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Incorporated Societies Act 2022 (2022 No 12): [section 268](../2022/12-incorporated-societies-act-2022.md#LMS101188)
