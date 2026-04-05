@@ -9,9 +9,21 @@ assent: "2005-12-14"
 
 # Incorporated Societies Amendment Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/106-incorporated-societies-amendment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/106-incorporated-societies-amendment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/106-incorporated-societies-amendment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/106/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/106-incorporated-societies-amendment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/106-incorporated-societies-amendment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/106-incorporated-societies-amendment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/106/en/2026-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 5 April 2026
 
 **Assent:** 14 December 2005
+
+Changes authorised by [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
+
+This Act is administered by the Ministry of Business, Innovation, and Employment.
+
+<details><summary>Amendment history</summary>
+
+- Incorporated Societies Amendment Act 2005: repealed, on 5 April 2026, pursuant to [section 268](../2022/12-incorporated-societies-act-2022.md#LMS101188) of the Incorporated Societies Act 2022 (2022 No 12).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -35,9 +47,9 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 <a id="DLM361789"></a>
 
-#### 3 New section [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) substituted
+#### 3 New section 7 substituted
 
-The principal Act is amended by repealing section [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md), and substituting the following section:
+The principal Act is amended by repealing [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md), and substituting the following section:
 
 > #### 7 How to apply for incorporation
 >
@@ -60,9 +72,9 @@ The principal Act is amended by repealing section [7](https://github.com/joshmca
 
 <a id="DLM361791"></a>
 
-#### 4 New section [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) substituted
+#### 4 New section 8 substituted
 
-The principal Act is amended by repealing section [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md), and substituting the following section:
+The principal Act is amended by repealing [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md), and substituting the following section:
 
 > #### 8 Steps that Registrar must take if satisfied that requirements met
 >
@@ -76,7 +88,7 @@ The principal Act is amended by repealing section [8](https://github.com/joshmca
 
 #### 5 Alteration of rules
 
-Section [21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) of the principal Act is amended by repealing subsection [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md), and substituting the following subsection:
+[Section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) of the principal Act is amended by repealing subsection (2), and substituting the following subsection:
 
 > (2) Every alteration of the rules must be—
 >
@@ -86,9 +98,9 @@ Section [21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/publi
 
 <a id="DLM361794"></a>
 
-#### 6 New section [22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) substituted
+#### 6 New section 22 substituted
 
-The principal Act is amended by repealing section [22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md), and substituting the following section:
+The principal Act is amended by repealing [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md), and substituting the following section:
 
 > #### 22 Register of members
 >
@@ -100,9 +112,9 @@ The principal Act is amended by repealing section [22](https://github.com/joshmc
 
 <a id="DLM361796"></a>
 
-#### 7 Schedule [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) amended
+#### 7 Schedule 1 amended
 
-The heading of Schedule [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) of the principal Act is amended by omitting the expression “Section 7(a)”, and substituting the reference “s 7(1)(a)”.
+The heading of [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) of the principal Act is amended by omitting the expression “Section 7(a)”, and substituting the reference “s 7(1)(a)”.
 
 <a id="DLM361797"></a>
 
@@ -110,9 +122,9 @@ The heading of Schedule [1](https://github.com/joshmcarthur/nz-legislation/blob/
 
 <a id="DLM361798"></a>
 
-#### 8 New section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1920/50-incorporated-societies-amendment-act-1920.md) substituted
+#### 8 New section 3 substituted
 
-The amendment Act is amended by repealing section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1920/50-incorporated-societies-amendment-act-1920.md), and substituting the following section:
+The amendment Act is amended by repealing [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1920/50-incorporated-societies-amendment-act-1920.md), and substituting the following section:
 
 > #### 3 How to apply for incorporation of branch
 >
@@ -135,9 +147,9 @@ The amendment Act is amended by repealing section [3](https://github.com/joshmca
 
 <a id="DLM362200"></a>
 
-#### 9 New section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1920/50-incorporated-societies-amendment-act-1920.md) substituted
+#### 9 New section 4 substituted
 
-The amendment Act is amended by repealing section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1920/50-incorporated-societies-amendment-act-1920.md), and substituting the following section:
+The amendment Act is amended by repealing [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1920/50-incorporated-societies-amendment-act-1920.md), and substituting the following section:
 
 > #### 4 Steps that Registrar must take if satisfied that requirements met
 >
@@ -152,6 +164,16 @@ The amendment Act is amended by repealing section [4](https://github.com/joshmca
 > - (b) issue a certificate, sealed by the Registrar, that the branch or group of branches is incorporated under this Act; and
 > - (c) register the rules of the branch or group of branches by sealing them with the Registrar's seal.
 
-**Legislative history**
+**Consolidation notes**
 
-8 December 2005 Divided from Statutes Amendment Bill (No 5) (Bill 249-2), third reading
+### 1 General
+
+This is a consolidation of the Incorporated Societies Amendment Act 2005 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this consolidation
+
+This consolidation is not an official version of the legislation under [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
+
+### 3 Amendments incorporated in this consolidation
+
+Incorporated Societies Act 2022 (2022 No 12): [section 268](../2022/12-incorporated-societies-act-2022.md#LMS101188)
