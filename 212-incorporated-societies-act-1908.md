@@ -9,9 +9,9 @@ assent: "1908-09-15"
 
 # Incorporated Societies Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/212-incorporated-societies-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/212-incorporated-societies-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/212/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/212-incorporated-societies-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/212-incorporated-societies-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/212/en/2026-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2022
+**Version as at:** 5 April 2026
 
 **Assent:** 15 September 1908
 
@@ -20,6 +20,12 @@ assent: "1908-09-15"
 Changes authorised by [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
 
 This Act is administered by the Ministry of Business, Innovation, and Employment.
+
+<details><summary>Amendment history</summary>
+
+- Incorporated Societies Act 1908: repealed, on 5 April 2026, by [section 268](../2022/12-incorporated-societies-act-2022.md#LMS101188) of the Incorporated Societies Act 2022 (2022 No 12).
+
+</details>
 
 An Act to make provision for the incorporation of societies which are not established for the purpose of pecuniary gain
 
@@ -1100,6 +1106,8 @@ This consolidation is not an official version of the legislation under [section 
 Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
 Companies Office Registers Funding Validation Act 2022 (2022 No 27): [section 17](../2022/27-companies-office-registers-funding-validation-act-2022.md#LMS694896)
+
+Incorporated Societies Act 2022 (2022 No 12): [section 268](../2022/12-incorporated-societies-act-2022.md#LMS101188)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
