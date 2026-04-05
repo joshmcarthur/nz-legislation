@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Receiverships Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/122-receiverships-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/122-receiverships-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/122-receiverships-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/122/en/2025-11-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/122-receiverships-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/122-receiverships-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/122-receiverships-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/122/en/2026-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 November 2025
+**Version as at:** 5 April 2026
 
 **Assent:** 28 September 1993
 
@@ -121,7 +121,7 @@ whether or not the person appointed is empowered to sell any of the property in 
 
 - (a) a company, has the same meaning as in [section 2(1)](105-companies-act-1993.md#DLM319576) of the Companies Act 1993:
 - (b) a society registered under the [Industrial and Provident Societies Act 1908](../1908/81-industrial-and-provident-societies-act-1908.md#DLM144405), means the Registrar of Industrial and Provident Societies:
-- (c) a society registered under the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md), means the Registrar of Incorporated Societies:
+- (c) a society registered under the [Incorporated Societies Act 2022](../2022/12-incorporated-societies-act-2022.md#LMS100807), means the Registrar of Incorporated Societies:
 - (d) a friendly society or a credit union registered or incorporated under the [Friendly Societies and Credit Unions Act 1982](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731), means the Registrar of Friendly Societies and Credit Unions:
 - (e) any other body corporate registered under any enactment, means any person discharging the powers, functions, and duties of a registrar under that enactment
 
@@ -153,6 +153,7 @@ whether or not the person appointed is empowered to sell any of the property in 
 - Section 2(1) **purchase money security interest**: inserted, on 1 May 2002, by [section 3](../2001/24-receiverships-amendment-act-2001.md#DLM91082) of the Receiverships Amendment Act 2001 (2001 No 24).
 - Section 2(1) **receiver** paragraph (c): substituted, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
 - Section 2(1) **Registrar** paragraph (a): amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
+- Section 2(1) **Registrar** paragraph (c): amended, on 5 April 2026, by [section 270(1)](../2022/12-incorporated-societies-act-2022.md#LMS101190) of the Incorporated Societies Act 2022 (2022 No 12).
 - Section 2(1) **Registrar** paragraph (d): amended, on 1 April 2019, by [section 61(2)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#LMS36789) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
 - Section 2(1) **related company**: inserted, on 1 September 2020, by [section 60(1)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708698) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 - Section 2(1) **security agreement**: added, on 1 May 2002, by [section 3](../2001/24-receiverships-amendment-act-2001.md#DLM91082) of the Receiverships Amendment Act 2001 (2001 No 24).
@@ -1760,6 +1761,8 @@ Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43)
 Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31): [section 117](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS975443)
 
 Civil Aviation Act 2023 (2023 No 10): [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163)
+
+Incorporated Societies Act 2022 (2022 No 12): [section 270(1)](../2022/12-incorporated-societies-act-2022.md#LMS101190)
 
 Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
 
