@@ -10,9 +10,9 @@ gazetted: "2018-10-18"
 
 # Social Security Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2026-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2026-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2026
+**Version as at:** 5 April 2026
 
 Patsy Reddy, Governor-General
 
@@ -8860,7 +8860,7 @@ In this Part, unless the context otherwise requires,—
 
 - (a) any entity (that is, any society, institution, or trustees of a trust) registered as a charitable entity under the [Charities Act 2005](../../../act/public/2005/39-charities-act-2005.md#DLM344367):
 - (b) any trustees or society incorporated as a board under the [Charitable Trusts Act 1957](../../../act/public/1957/18-charitable-trusts-act-1957.md#DLM308795):
-- (c) a society incorporated under the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md):
+- (c) a society incorporated under the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) or the [Incorporated Societies Act 2022](../../../act/public/2022/12-incorporated-societies-act-2022.md#LMS100807):
 - (d) a person who, when the harm or claimed harm referred to in [clause 14(a)(ii)](#LMS97049) occurred or is alleged to have occurred, was engaged, funded, licensed, or registered by the Crown (as so defined) to provide services that are related to that harm or claimed harm:
 - (e) a faith-based institution
 
@@ -8869,6 +8869,7 @@ In this Part, unless the context otherwise requires,—
 - Schedule 8 clause 13 **compensation** paragraph (a)(ii): amended, on 21 June 2019, by [regulation 4(5)](../2019/128-social-security-cash-assets-and-income-exemptionsex-gratia-and-compensation.md#LMS209294) of the Social Security (Cash Assets and Income Exemptions—Ex Gratia and Compensation Payments) Amendment Regulations 2019 (LI 2019/128).
 - Schedule 8 clause 13 **faith-based institution**: inserted, on 21 June 2019, by [regulation 4(6)](../2019/128-social-security-cash-assets-and-income-exemptionsex-gratia-and-compensation.md#LMS209294) of the Social Security (Cash Assets and Income Exemptions—Ex Gratia and Compensation Payments) Amendment Regulations 2019 (LI 2019/128).
 - Schedule 8 clause 13 **specified other entity**: inserted, on 21 June 2019, by [regulation 4(6)](../2019/128-social-security-cash-assets-and-income-exemptionsex-gratia-and-compensation.md#LMS209294) of the Social Security (Cash Assets and Income Exemptions—Ex Gratia and Compensation Payments) Amendment Regulations 2019 (LI 2019/128).
+- Schedule 8 clause 13 **specified other entity** paragraph (c): amended, on 5 April 2026, by [section 270(2)](../../../act/public/2022/12-incorporated-societies-act-2022.md#LMS101190) of the Incorporated Societies Act 2022 (2022 No 12).
 
 </details>
 
@@ -10042,6 +10043,8 @@ Education and Training Amendment Act 2022 (2022 No 38): [section 74](../../../ac
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
 [Social Security (Cash Assets and Income Exemptions—Cost of Living Payment) Amendment Regulations 2022](../2022/185-social-security-cash-assets-and-income-exemptionscost-of-living-payment.md#LMS699307) (SL 2022/185)
+
+Incorporated Societies Act 2022 (2022 No 12): [section 270(2)](../../../act/public/2022/12-incorporated-societies-act-2022.md#LMS101190)
 
 [Social Security Amendment Regulations 2022](../2022/27-social-security-amendment-regulations-2022.md#LMS645115) (SL 2022/27)
 
