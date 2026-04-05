@@ -9,9 +9,9 @@ assent: "2005-04-20"
 
 # Charities Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/39-charities-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/39-charities-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/39-charities-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/39/en/2024-07-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/39-charities-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/39-charities-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/39-charities-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/39/en/2026-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 July 2024
+**Version as at:** 5 April 2026
 
 **Assent:** 20 April 2005
 
@@ -528,7 +528,7 @@ The trustees of the trust qualify for registration as a charitable entity.
 
 The name of an entity complies with this section if—
 
-- (a) the entity is incorporated under that name under the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md); or
+- (a) the entity is incorporated under that name under the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) or the [Incorporated Societies Act 2022](../2022/12-incorporated-societies-act-2022.md#LMS100807); or
 - (b) the entity is incorporated under that name under the [Charitable Trusts Act 1957](../1957/18-charitable-trusts-act-1957.md#DLM308795); or
 - (c) the entity is incorporated under that name under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569); or
 - (d) the entity is established, or constituted, by an Act under that name; or
@@ -538,6 +538,7 @@ The name of an entity complies with this section if—
 
 <details><summary>Amendment history</summary>
 
+- Section 15(a): amended, on 5 April 2026, by [section 270(1)](../2022/12-incorporated-societies-act-2022.md#LMS101190) of the Incorporated Societies Act 2022 (2022 No 12).
 - Section 15(e): amended, on 6 July 2023, by [section 9](../2023/34-charities-amendment-act-2023.md#LMS757439) of the Charities Amendment Act 2023 (2023 No 34).
 
 </details>
@@ -918,6 +919,8 @@ The chief executive may supply a copy of the application for registration of the
 
 (4) The Board may, if it has removed an entity from the register, make an order that an application for the re-registration of the entity as a charitable entity must not be made before the expiry of a specified period.
 
+(5) The Board must give a copy of an order under subsection (4)(b) to the Registrar of Incorporated Societies.
+
 (5) If the Board directs a notice under subsection (2) to be registered, it must, as soon as practicable, publish the following on a publicly accessible Internet site maintained by or on behalf of the Board:
 
 - (a) the notice; and
@@ -929,6 +932,7 @@ The chief executive may supply a copy of the application for registration of the
 - Section 31(1A): inserted, on 5 October 2023, by [section 16(1)](../2023/34-charities-amendment-act-2023.md#LMS757445) of the Charities Amendment Act 2023 (2023 No 34).
 - Section 31(2): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
 - Section 31(4): replaced, on 5 October 2023, by [section 16(2)](../2023/34-charities-amendment-act-2023.md#LMS757445) of the Charities Amendment Act 2023 (2023 No 34).
+- Section 31(5): inserted, on 5 April 2026, by [section 270(1)](../2022/12-incorporated-societies-act-2022.md#LMS101190) of the Incorporated Societies Act 2022 (2022 No 12).
 - Section 31(5): inserted, on 5 October 2023, by [section 16(3)](../2023/34-charities-amendment-act-2023.md#LMS757445) of the Charities Amendment Act 2023 (2023 No 34).
 
 </details>
@@ -1257,6 +1261,12 @@ If a collector who acts on behalf of a charitable entity is requesting funds, ca
 
 (3) [Section 72A(2) and (5) to (7)](#DLM4320438) apply to a form or requirement to be prescribed under this section.
 
+(4) Despite [section 72A(2)](#DLM4320438), the particulars to be contained in an annual return of a charitable entity that is a society (as defined in the [Incorporated Societies Act 2022](../2022/12-incorporated-societies-act-2022.md#LMS100807)) may include information or documentation for the purposes of that Act.
+
+(5) The chief executive must, before exercising a power under this section, consult the Registrar of Incorporated Societies.
+
+(6) A failure to comply with subsection (5) does not affect the validity of the prescribed matters.
+
 <details><summary>Amendment history</summary>
 
 - Section 42 heading: amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
@@ -1266,6 +1276,9 @@ If a collector who acts on behalf of a charitable entity is requesting funds, ca
 - Section 42(2): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
 - Section 42(2): amended, on 25 February 2012, by [section 11(3)](../2012/4-charities-amendment-act-2012.md#DLM4013616) of the Charities Amendment Act 2012 (2012 No 4).
 - Section 42(3): inserted, on 25 February 2012, by [section 11(4)](../2012/4-charities-amendment-act-2012.md#DLM4013616) of the Charities Amendment Act 2012 (2012 No 4).
+- Section 42(4): inserted, on 5 April 2026, by [section 270(1)](../2022/12-incorporated-societies-act-2022.md#LMS101190) of the Incorporated Societies Act 2022 (2022 No 12).
+- Section 42(5): inserted, on 5 April 2026, by [section 270(1)](../2022/12-incorporated-societies-act-2022.md#LMS101190) of the Incorporated Societies Act 2022 (2022 No 12).
+- Section 42(6): inserted, on 5 April 2026, by [section 270(1)](../2022/12-incorporated-societies-act-2022.md#LMS101190) of the Incorporated Societies Act 2022 (2022 No 12).
 
 </details>
 
@@ -2820,6 +2833,31 @@ OIC Estate 2008-07-01
 
 </details>
 
+<a id="LMS1588411"></a>
+
+#### 74A Sharing of information relating to charitable entities
+
+(1) The chief executive may provide to the Registrar any information, or a copy of any document, that the chief executive—
+
+- (a) holds in relation to the exercise or performance of any functions, powers, or duties under this Act; and
+- (b) considers may assist the Registrar in the exercise or performance of the Registrar’s functions, powers, or duties under the [Incorporated Societies Act 2022](../2022/12-incorporated-societies-act-2022.md#LMS100807).
+
+(2) The chief executive may use any information, or a copy of any document, provided to them by the Registrar under the [Incorporated Societies Act 2022](../2022/12-incorporated-societies-act-2022.md#LMS100807) in the exercise or performance of any functions, powers, or duties under this Act.
+
+(3) In this section, **Registrar** means the Registrar of Incorporated Societies under the [Incorporated Societies Act 2022](../2022/12-incorporated-societies-act-2022.md#LMS100807).
+
+(4) This section applies despite anything to the contrary in any contract, deed, or document.
+
+(5) Nothing in this section limits the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193).
+
+1993 No 105 [s 371A](../1993/105-companies-act-1993.md#DLM3725382)
+
+<details><summary>Amendment history</summary>
+
+- Section 74A: inserted, on 5 April 2026, by [section 270(1)](../2022/12-incorporated-societies-act-2022.md#LMS101190) of the Incorporated Societies Act 2022 (2022 No 12).
+
+</details>
+
 <a id="DLM345520"></a>
 
 #### 75 No obligation on Board or chief executive or any other person to supervise
@@ -3543,6 +3581,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Charities Amendment Act 2023 (2023 No 34): [Part 1](../2023/34-charities-amendment-act-2023.md#LMS757513)
+
+Incorporated Societies Act 2022 (2022 No 12): [section 270(1)](../2022/12-incorporated-societies-act-2022.md#LMS101190)
 
 Counter-Terrorism Legislation Act 2021 (2021 No 37): [section 57](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479456)
 
