@@ -9,15 +9,21 @@ assent: "1993-09-28"
 
 # Incorporated Societies Amendment Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/114-incorporated-societies-amendment-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/114-incorporated-societies-amendment-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/114-incorporated-societies-amendment-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/114/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/114-incorporated-societies-amendment-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/114-incorporated-societies-amendment-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/114-incorporated-societies-amendment-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/114/en/2026-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2013
+**Version as at:** 5 April 2026
 
 **Assent:** 28 September 1993
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+Changes authorised by [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
 
-This Act is administered in the Department of Justice.
+This Act is administered by the Department of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Incorporated Societies Amendment Act 1993: repealed, on 5 April 2026, pursuant to [section 268](../2022/12-incorporated-societies-act-2022.md#LMS101188) of the Incorporated Societies Act 2022 (2022 No 12).
+
+</details>
 
 An Act to amend the Incorporated Societies Act 1908
 
@@ -33,19 +39,19 @@ An Act to amend the Incorporated Societies Act 1908
 
 #### 2 Power to compromise with creditors and members
 
-*This section amended section [23A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) of the principal Act*.
+*This section amended [section 23A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) of the principal Act*.
 
 <a id="DLM327455"></a>
 
 #### 3 New sections substituted
 
-*This section substituted sections [24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) of the principal Act*.
+*This section substituted [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) of the principal Act*.
 
 <a id="DLM327456"></a>
 
 #### 4 Division of surplus assets
 
-*This section amended section [27(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md), [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) and [(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) of the principal Act*.
+*This section amended [section 27(1), (2) and (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) of the principal Act*.
 
 <a id="DLM327457"></a>
 
@@ -59,16 +65,18 @@ An Act to amend the Incorporated Societies Act 1908
 
 *\[Repealed\]*
 
-**Eprint notes**
+**Consolidation notes**
 
 ### 1 General
 
-This is an eprint of the Incorporated Societies Amendment Act 1993 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Incorporated Societies Amendment Act 1993 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-### 2 About this eprint
+### 2 About this consolidation
 
-This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+This consolidation is not an official version of the legislation under [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
 
-### 3 Amendments incorporated in this eprint
+### 3 Amendments incorporated in this consolidation
+
+Incorporated Societies Act 2022 (2022 No 12): [section 268](../2022/12-incorporated-societies-act-2022.md#LMS101188)
 
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
