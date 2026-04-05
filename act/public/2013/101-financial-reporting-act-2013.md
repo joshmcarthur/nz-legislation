@@ -9,9 +9,9 @@ assent: "2013-12-03"
 
 # Financial Reporting Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/101-financial-reporting-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/101-financial-reporting-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/101-financial-reporting-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/101/en/2025-11-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/101-financial-reporting-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/101-financial-reporting-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/101-financial-reporting-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/101/en/2026-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 November 2025
+**Version as at:** 5 April 2026
 
 **Assent:** 3 December 2013
 
@@ -1697,7 +1697,7 @@ A financial reporting standard (or a part of a standard) that is expressed as ap
 
 (1) The Minister—
 
-- (a) must review the monetary amounts specified in [sections 45](#DLM5206501) and [46](#DLM4632962) of this Act, [section 42D](../2005/39-charities-act-2005.md#DLM6439444) of the Charities Act 2005, [section 204(3)](../1993/105-companies-act-1993.md#DLM320899) of the Companies Act 1993, [section 64(2)](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM60214) of the Friendly Societies and Credit Unions Act 1982, and [sections 461Q](69-financial-markets-conduct-act-2013.md#LMS775150) and [461S](69-financial-markets-conduct-act-2013.md#LMS775154) of the Financial Markets Conduct Act 2013 for the purpose of determining whether or not to recommend that an adjustment be made to those amounts in order to take into account any increase in the CPI during the period to which the review relates; and
+- (a) must review the monetary amounts specified in [sections 45](#DLM5206501) and [46](#DLM4632962) of this Act, [section 42D](../2005/39-charities-act-2005.md#DLM6439444) of the Charities Act 2005, [section 103(2)(b) and (4)](../2022/12-incorporated-societies-act-2022.md#LMS254710) of the Incorporated Societies Act 2022, [section 204(3)](../1993/105-companies-act-1993.md#DLM320899) of the Companies Act 1993, [section 64(2)](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM60214) of the Friendly Societies and Credit Unions Act 1982, and [sections 461Q](69-financial-markets-conduct-act-2013.md#LMS775150) and [461S](69-financial-markets-conduct-act-2013.md#LMS775154) of the Financial Markets Conduct Act 2013 for the purpose of determining whether or not to recommend that an adjustment be made to those amounts in order to take into account any increase in the CPI during the period to which the review relates; and
 - (b) may, after conducting a review, make a recommendation for the purposes of [section 49](#DLM4632967).
 
 (2) The first review under this section must be completed on or before the date that is 8 years after the date on which this section comes into force.
@@ -1710,6 +1710,7 @@ A financial reporting standard (or a part of a standard) that is expressed as ap
 
 <details><summary>Amendment history</summary>
 
+- Section 48(1)(a): amended, on 5 April 2026, by [section 270(1)](../2022/12-incorporated-societies-act-2022.md#LMS101190) of the Incorporated Societies Act 2022 (2022 No 12).
 - Section 48(1)(a): amended, on 27 October 2022, by [section 44(1)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479795) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 48(1)(a): amended, on 1 July 2015, by [section 11](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188326) of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Section 48(3): amended, on 28 October 2021, by [section 44(2)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479795) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
@@ -1727,6 +1728,7 @@ A financial reporting standard (or a part of a standard) that is expressed as ap
 - (b) amending the amount specified in [section 45(1)(b)](#DLM5206501):
 - (c) amending the amounts in the example in [section 45(1)](#DLM5206501):
 - (ca) amending the amounts specified in [section 42D](../2005/39-charities-act-2005.md#DLM6439444) of the Charities Act 2005:
+- (cb) amending the amounts specified in [section 103(2)(b) and (4)](../2022/12-incorporated-societies-act-2022.md#LMS254710) of the Incorporated Societies Act 2022:
 - (d) amending the amount specified in [section 45(2)(a)](#DLM5206501):
 - (e) amending the amount specified in [section 45(2)(b)](#DLM5206501):
 - (f) amending the amount specified in [section 46](#DLM4632962):
@@ -1750,6 +1752,7 @@ A financial reporting standard (or a part of a standard) that is expressed as ap
 <details><summary>Amendment history</summary>
 
 - Section 49(1)(ca): inserted, on 1 July 2015, by [section 12](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188327) of the Financial Reporting Amendment Act 2014 (2014 No 64).
+- Section 49(1)(cb): inserted, on 5 April 2026, by [section 270(1)](../2022/12-incorporated-societies-act-2022.md#LMS101190) of the Incorporated Societies Act 2022 (2022 No 12).
 - Section 49(1)(i): inserted, on 27 October 2022, by [section 45](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479796) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 49(1)(j): inserted, on 27 October 2022, by [section 45](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479796) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 49(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
@@ -2312,6 +2315,8 @@ Parliament (Repeals and Amendments) Act 2025 (2025 No 63): [section 51](../2025/
 Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11): [Part 10](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS563310)
 
 Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
+
+Incorporated Societies Act 2022 (2022 No 12): [section 270(1)](../2022/12-incorporated-societies-act-2022.md#LMS101190)
 
 Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39): [Part 3](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479800)
 
