@@ -9,9 +9,9 @@ assent: "2020-06-30"
 
 # Racing Industry Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/28-racing-industry-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/28-racing-industry-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/28-racing-industry-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/28/en/2025-06-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/28-racing-industry-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/28-racing-industry-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/28-racing-industry-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/28/en/2026-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 June 2025
+**Version as at:** 5 April 2026
 
 **Assent:** 30 June 2020
 
@@ -93,7 +93,7 @@ The purposes of this Act are to—
 - (b) state the functions of the 3 racing codes in relation to racing clubs, racing venues, and participants; and
 - (c) set out accountability requirements that apply to the racing codes; and
 - (d) support the transfer of surplus venues of racing clubs to the racing codes with which they are registered by agreement and enable the vesting of surplus venues in the codes by Order in Council if agreement cannot be reached; and
-- (e) provide for the dissolution of racing clubs that are no longer racing; and
+- (e) provide for racing clubs that are no longer racing to be removed from the register of incorporated societies or dissolved under the [Charitable Trusts Act 1957](../1957/18-charitable-trusts-act-1957.md#DLM308795); and
 - (f) require each racing code to have racing rules regulating the conduct of racing by the code and require racing clubs and participants registered with the codes to comply with those rules; and
 - (g) establish the Racing Integrity Board to oversee the racing integrity system in respect of the conduct of racing; and
 - (h) provide for the appointment of inspectors to inspect racecourses and premises of TAB NZ.
@@ -103,6 +103,12 @@ The purposes of this Act are to—
 (5) [Part 4](#LMS292172) deals with betting conducted by TAB NZ and racing clubs under this Act and gambling conducted by TAB NZ at its venues.
 
 (6) [Part 5](#LMS292233) provides for the payment of offshore betting charges by offshore betting operators and other matters, including the repeal of the [Racing Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md), consequential amendments to other enactments, and miscellaneous matters.
+
+<details><summary>Amendment history</summary>
+
+- Section 4(3)(e): replaced, on 5 April 2026, by [section 270(1)](../2022/12-incorporated-societies-act-2022.md#LMS101190) of the Incorporated Societies Act 2022 (2022 No 12).
+
+</details>
 
 <a id="LMS292041"></a>
 
@@ -259,7 +265,7 @@ The purposes of this Act are to—
   - (i) the New Zealand Greyhound Racing Association Incorporated; and
   - (ii) every racing club registered with the New Zealand Greyhound Racing Association Incorporated
 
-**Registrar** means the Registrar of Incorporated Societies appointed under [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) of the Incorporated Societies Act 1908
+**Registrar** means the Registrar of Incorporated Societies appointed under [section 240](../2022/12-incorporated-societies-act-2022.md#LMS101134) of the Incorporated Societies Act 2022
 
 **Registrar-General** means the Registrar-General of Land appointed under [section 231](../2017/30-land-transfer-act-2017.md#DLM6731451) of the Land Transfer Act 2017
 
@@ -328,6 +334,7 @@ The purposes of this Act are to—
 
 <details><summary>Amendment history</summary>
 
+- Section 5(1) **Registrar**: amended, on 5 April 2026, by [section 270(1)](../2022/12-incorporated-societies-act-2022.md#LMS101190) of the Incorporated Societies Act 2022 (2022 No 12).
 - Section 5(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -481,7 +488,7 @@ The objectives of each racing code are to develop and promote racing conducted b
 
 (2) The proposed statement of intent must set out, for each racing year to which it relates,—
 
-- (a) the code’s rules, as required by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) of the Incorporated Societies Act 1908; and
+- (a) the code’s rules, as required by [subpart 3](../2022/12-incorporated-societies-act-2022.md#LMS100910) of Part 3 of the Incorporated Societies Act 2022; and
 - (b) the objectives of the code; and
 - (c) the nature and scope of the activities to be undertaken by the code; and
 - (d) a statement of the code’s policy for distributing funds received from TAB NZ to racing clubs registered with the code in accordance with [section 19](#LMS292049); and
@@ -493,6 +500,12 @@ The objectives of each racing code are to develop and promote racing conducted b
 (4) Each racing code must publish a copy of its statement of intent on an Internet site maintained by or on behalf of the code.
 
 2003 No 3 [s 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 16(2)(a): amended, on 5 April 2026, by [section 270(1)](../2022/12-incorporated-societies-act-2022.md#LMS101190) of the Incorporated Societies Act 2022 (2022 No 12).
+
+</details>
 
 <a id="LMS292048"></a>
 
@@ -602,13 +615,26 @@ In this subpart, unless the context otherwise requires,—
 
 <a id="LMS292068"></a>
 
-#### 24 Transfer of assets on dissolution of club
+#### 24 Transfer of assets when club ceases to exist or is dissolved
 
-(1) This section applies if a racing club is dissolved by any means (including under [section 36(3)](#LMS350743)).
+(1) This section applies if a racing club ceases to exist as a legal entity or is dissolved by any means (including under [section 36(3)](#LMS350743)).
 
 (2) Subject to [section 25](#LMS292069), the assets of the racing club remaining after all creditors’ claims on the club have been satisfied vest in the racing code with which the club was registered.
 
 (3) The code must consider whether any action (for example, a payment) is warranted to recognise the community interest (if any) in any racing venue or venues of the racing club that are vested in the code.
+
+(4) This section applies despite anything to the contrary in—
+
+- (a) the [Incorporated Societies Act 2022](../2022/12-incorporated-societies-act-2022.md#LMS100807) (in particular, [sections 215 to 224](../2022/12-incorporated-societies-act-2022.md#LMS258507) of that Act do not apply to a racing club); or
+- (b) the [Charitable Trusts Act 1957](../1957/18-charitable-trusts-act-1957.md#DLM308795).
+
+<details><summary>Amendment history</summary>
+
+- Section 24 heading: amended, on 5 April 2026, by [section 270(1)](../2022/12-incorporated-societies-act-2022.md#LMS101190) of the Incorporated Societies Act 2022 (2022 No 12).
+- Section 24(1): amended, on 5 April 2026, by [section 270(1)](../2022/12-incorporated-societies-act-2022.md#LMS101190) of the Incorporated Societies Act 2022 (2022 No 12).
+- Section 24(4): inserted, on 5 April 2026, by [section 270(1)](../2022/12-incorporated-societies-act-2022.md#LMS101190) of the Incorporated Societies Act 2022 (2022 No 12).
+
+</details>
 
 <a id="LMS292069"></a>
 
@@ -616,9 +642,15 @@ In this subpart, unless the context otherwise requires,—
 
 (1) This section applies if 2 or more racing clubs propose to combine to form 1 club.
 
-(2) The assets of a club that proposes to dissolve as a result of that combination may, with the approval of the racing code with which it is registered, be transferred to the club with which it proposes to combine.
+(2) The assets of a club that proposes to cease to exist as a legal entity or dissolve as a result of that combination may, with the approval of the racing code with which it is registered, be transferred to the club with which it proposes to combine.
 
 1971 No 155 s 34(3); 2003 No 3 [s 27(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 25(2): amended, on 5 April 2026, by [section 270(1)](../2022/12-incorporated-societies-act-2022.md#LMS101190) of the Incorporated Societies Act 2022 (2022 No 12).
+
+</details>
 
 ### Transfer of surplus venues
 
@@ -867,7 +899,13 @@ If the Minister considers there is inadequate justification under [section 28(3)
 
 <a id="LMS350747"></a>
 
-### Subpart 3 Dissolution of racing clubs no longer racing
+### Subpart 3 Removal from register or dissolution of racing clubs no longer racing
+
+<details><summary>Amendment history</summary>
+
+- Subpart 3 heading: amended, on 5 April 2026, by [section 270(1)](../2022/12-incorporated-societies-act-2022.md#LMS101190) of the Incorporated Societies Act 2022 (2022 No 12).
+
+</details>
 
 <a id="LMS350735"></a>
 
@@ -911,18 +949,24 @@ If the Minister considers there is inadequate justification under [section 28(3)
 
 <a id="LMS350743"></a>
 
-#### 36 Racing club no longer racing may be dissolved
+#### 36 Racing club no longer racing may be removed from register or dissolved
 
 (1) This section applies if a racing code makes a final determination under [section 34(3)](#LMS350735) that a racing club is no longer racing.
 
-(2) The racing code may notify the Registrar that the club is no longer carrying out its operations and request that the Registrar exercise the Registrar’s powers to dissolve the racing club under [section 28(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) of the Incorporated Societies Act 1908 or to remove the club from the register under [section 26(1)(a)](../1957/18-charitable-trusts-act-1957.md#DLM309946) of the Charitable Trusts Act 1957 (as the case may be).
+(2) The racing code may notify the Registrar that the club is no longer carrying out its operations and request that the Registrar exercise the Registrar’s powers to remove the racing club from the register of incorporated societies under [section 175(1)(b)](../2022/12-incorporated-societies-act-2022.md#LMS101067) of the Incorporated Societies Act 2022 or dissolve the racing club under or to remove the club from the register under [section 26(1)(a)](../1957/18-charitable-trusts-act-1957.md#DLM309946) of the Charitable Trusts Act 1957 (as the case may be).
 
-(3) If the Registrar receives a notification under subsection (2), the Registrar must make a declaration of dissolution or record the removal of the club from the register of charitable trust boards (as the case may be).
+(3) If the Registrar receives a notification under subsection (2), the Registrar must remove the club from the register of incorporated societies or make a declaration of dissolution or record the removal of the club from the register of charitable trust boards (as the case may be).
+
+(4) [Sections 177 to 182](../2022/12-incorporated-societies-act-2022.md#LMS101069) and [184 to 190](../2022/12-incorporated-societies-act-2022.md#LMS101083) of the Incorporated Societies Act 2022 do not apply to a removal under subsection (3).
 
 <details><summary>Amendment history</summary>
 
+- Section 36 heading: amended, on 5 April 2026, by [section 270(1)](../2022/12-incorporated-societies-act-2022.md#LMS101190) of the Incorporated Societies Act 2022 (2022 No 12).
+- Section 36(2): amended, on 5 April 2026, by [section 270(1)](../2022/12-incorporated-societies-act-2022.md#LMS101190) of the Incorporated Societies Act 2022 (2022 No 12).
 - Section 36(2): amended, on 30 March 2025, by [section 40(1)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS682329) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 36(3): amended, on 5 April 2026, by [section 270(1)](../2022/12-incorporated-societies-act-2022.md#LMS101190) of the Incorporated Societies Act 2022 (2022 No 12).
 - Section 36(3): amended, on 30 March 2025, by [section 40(1)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS682329) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 36(4): inserted, on 5 April 2026, by [section 270(1)](../2022/12-incorporated-societies-act-2022.md#LMS101190) of the Incorporated Societies Act 2022 (2022 No 12).
 
 </details>
 
@@ -4222,6 +4266,8 @@ Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11): [sect
 [Racing Industry (Unlawful Destruction of Specified Greyhounds) Amendment Act 2024](../2024/51-racing-industry-unlawful-destruction-of-specified-greyhounds-amendment-act-2024.md#LMS1015592) (2024 No 51)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
+
+Incorporated Societies Act 2022 (2022 No 12): [section 270(1)](../2022/12-incorporated-societies-act-2022.md#LMS101190)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
