@@ -9,9 +9,9 @@ assent: "2012-12-18"
 
 # Sale and Supply of Alcohol Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/120/en/2026-04-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/120/en/2026-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 April 2026
+**Version as at:** 5 April 2026
 
 **Assent:** 18 December 2012
 
@@ -354,7 +354,7 @@ This Act is the Sale and Supply of Alcohol Act 2012.
 - (a) means an area that is designated (under [section 119](#DLM3339594) or a corresponding provision of a former licensing Act) as an area to which minors must not be admitted; and
 - (b) in relation to any licensed premises or the licensee or a manager of any licensed premises, means an area of those premises that is designated (under this Act or a former licensing Act) as an area to which minors must not be admitted
 
-**RNZRSA** means the Royal New Zealand Returned and Services’ Association that is incorporated under the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) and is registered as a charity under the [Charities Act 2005](../2005/39-charities-act-2005.md#DLM344367)
+**RNZRSA** means the Royal New Zealand Returned and Services’ Association that is incorporated under the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) or the [Incorporated Societies Act 2022](../2022/12-incorporated-societies-act-2022.md#LMS100807) and is registered as a charity under the [Charities Act 2005](../2005/39-charities-act-2005.md#DLM344367)
 
 **RNZRSA club** means a club that is a member or an affiliate of RNZRSA
 
@@ -420,6 +420,7 @@ This Act is the Sale and Supply of Alcohol Act 2012.
 - Section 5(1) **permitted trading hours** paragraph (b): amended, on 14 April 2016, by [section 4(2)](../2016/15-sale-and-supply-of-alcohol-anzac-day-trading-hours-for-licensed-rnzrsa-clubs.md#DLM6808906) of the Sale and Supply of Alcohol (Anzac Day Trading Hours for Licensed RNZRSA Clubs) Amendment Act 2016 (2016 No 15).
 - Section 5(1) **permitted trading hours** paragraph (c): inserted, on 14 April 2016, by [section 4(2)](../2016/15-sale-and-supply-of-alcohol-anzac-day-trading-hours-for-licensed-rnzrsa-clubs.md#DLM6808906) of the Sale and Supply of Alcohol (Anzac Day Trading Hours for Licensed RNZRSA Clubs) Amendment Act 2016 (2016 No 15).
 - Section 5(1) **RNZRSA**: inserted, on 14 April 2016, by [section 4(1)](../2016/15-sale-and-supply-of-alcohol-anzac-day-trading-hours-for-licensed-rnzrsa-clubs.md#DLM6808906) of the Sale and Supply of Alcohol (Anzac Day Trading Hours for Licensed RNZRSA Clubs) Amendment Act 2016 (2016 No 15).
+- Section 5(1) **RNZRSA**: amended, on 5 April 2026, by [section 270(1)](../2022/12-incorporated-societies-act-2022.md#LMS101190) of the Incorporated Societies Act 2022 (2022 No 12).
 - Section 5(1) **RNZRSA club**: inserted, on 14 April 2016, by [section 4(1)](../2016/15-sale-and-supply-of-alcohol-anzac-day-trading-hours-for-licensed-rnzrsa-clubs.md#DLM6808906) of the Sale and Supply of Alcohol (Anzac Day Trading Hours for Licensed RNZRSA Clubs) Amendment Act 2016 (2016 No 15).
 - Section 5(1) **trade competitor**: inserted, on 31 August 2023, by [section 4](../2023/60-sale-and-supply-of-alcohol-community-participation-amendment-act-2023.md#LMS791374) of the Sale and Supply of Alcohol (Community Participation) Amendment Act 2023 (2023 No 60).
 - Section 5(1) **winery cellar door**: inserted, on 2 August 2024, by [section 4](../2024/29-sale-and-supply-of-alcohol-winery-cellar-door-tasting-amendment-act-2024.md#LMS758784) of the Sale and Supply of Alcohol (Winery Cellar Door Tasting) Amendment Act 2024 (2024 No 29).
@@ -7625,14 +7626,14 @@ Before recommending the making of regulations under [section 397(1)(b) or (c)](#
 
 #### 406 Disposal of certain applications made within 6 months after day of assent
 
-(1) This section applies to an application made under the [1989 Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) for a licence, the cancellation, renewal, or suspension of a licence, or a variation of a licence, if it was filed before the day 6 months after the day of assent.
+(1) This section applies to an application made under the 1989 Act for a licence, the cancellation, renewal, or suspension of a licence, or a variation of a licence, if it was filed before the day 6 months after the day of assent.
 
 (2) An application to which this section applies must be dealt with by the licensing authority or District Licensing Agency—
 
-- (a) under the [1989 Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md); and
+- (a) under the 1989 Act; and
 - (b) as if this Act had not been enacted.
 
-(3) If the application for it was made after the day of assent, a licence granted (by virtue of subsection (2)) under the [1989 Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) has effect as a temporary licence only, and if not earlier renewed, expires 12 months after it is issued.
+(3) If the application for it was made after the day of assent, a licence granted (by virtue of subsection (2)) under the 1989 Act has effect as a temporary licence only, and if not earlier renewed, expires 12 months after it is issued.
 
 (4) The person who made an application to which this section applies may ask the licensing authority or District Licensing Agency (as the case requires) to consider it under [section 407](#DLM4925359) instead of this section, and in that case, it must be dealt with under that section as if it were an application to which that section applies, but not before the day that is 6 months after the day of assent.
 
@@ -7644,25 +7645,25 @@ Before recommending the making of regulations under [section 397(1)(b) or (c)](#
 
 **day of assent** means the day on which this Act received the Royal assent
 
-**District Licensing Agency** means the appropriate District Licensing Agency under the [1989 Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md).
+**District Licensing Agency** means the appropriate District Licensing Agency under the 1989 Act.
 
 <a id="DLM4925359"></a>
 
 #### 407 Disposal of applications made between 6 and 12 months after day of assent
 
-(1) This section applies to an application made under the [1989 Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) for a licence, the cancellation, renewal, or suspension of a licence, or a variation of a licence, if it was filed—
+(1) This section applies to an application made under the 1989 Act for a licence, the cancellation, renewal, or suspension of a licence, or a variation of a licence, if it was filed—
 
 - (a) after the day 6 months after the day of assent; but
 - (b) before the day 12 months after the day of assent.
 
-(2) An application to which this section applies must be dealt with by the licensing authority or District Licensing Agency under the [1989 Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md), but—
+(2) An application to which this section applies must be dealt with by the licensing authority or District Licensing Agency under the 1989 Act, but—
 
-- (a) as if such of the new provisions stated below as have corresponding provisions in the [1989 Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) had effect in place of those corresponding provisions; and
-- (b) as if such of the new provisions stated below (if any) as do not have corresponding provisions in the 1989 Act were provisions of the [1989 Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md); and
+- (a) as if such of the new provisions stated below as have corresponding provisions in the 1989 Act had effect in place of those corresponding provisions; and
+- (b) as if such of the new provisions stated below (if any) as do not have corresponding provisions in the 1989 Act were provisions of the 1989 Act; and
 - (c) as if references in the new provisions stated below to a licensing committee were references to the appropriate District Licensing Agency; and
 - (d) otherwise as if this Act (other than this section) had not been enacted.
 
-(3) This section, the [1989 Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md), and the new provisions stated below must be given such fair, large, and liberal interpretation as is necessary to enable applications to which this section applies to be dealt with fairly and disposed of efficiently.
+(3) This section, the 1989 Act, and the new provisions stated below must be given such fair, large, and liberal interpretation as is necessary to enable applications to which this section applies to be dealt with fairly and disposed of efficiently.
 
 (4) In this section, the **new provisions stated below**—
 
@@ -7675,14 +7676,14 @@ Before recommending the making of regulations under [section 397(1)(b) or (c)](#
 
 (1) This section applies to an application if—
 
-- (a) it is an application for an off-licence for premises for which an off-licence cannot be issued under this Act but could have been granted under the [1989 Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md); or
+- (a) it is an application for an off-licence for premises for which an off-licence cannot be issued under this Act but could have been granted under the 1989 Act; or
 - (b) it is an application for the renewal of an off-licence for premises for which an off-licence cannot be issued under this Act; or
 - (c) it is an application for a licence of a kind that (in the opinion of the licensing authority or District Licensing Agency, reached after considering all the particular circumstances),—
   - (i) by virtue of the criteria stated in this Act for the issue of licences of that kind, would not be, or would be unlikely to be, issued if the application had been made under this Act; but
-  - (ii) can appropriately be issued under the [1989 Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md); or
+  - (ii) can appropriately be issued under the 1989 Act; or
 - (d) it is an application for the renewal of a licence of a kind that (in the opinion of the licensing authority or District Licensing Agency, reached after considering all the particular circumstances),—
   - (i) by virtue of the criteria stated in this Act for the renewal of licences of that kind, would not be, or would be unlikely to be, renewed if the application had been made under this Act; but
-  - (ii) could appropriately be renewed under the [1989 Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) if the criteria for renewal included the manner in which the applicant has sold alcohol.
+  - (ii) could appropriately be renewed under the 1989 Act if the criteria for renewal included the manner in which the applicant has sold alcohol.
 
 (2) Where this section applies to an application,—
 
@@ -8579,6 +8580,8 @@ Civil Aviation Act 2023 (2023 No 10): [section 486](../2023/10-civil-aviation-ac
 Statutes Amendment Act 2022 (2022 No 75): [Part 38](../2022/75-statutes-amendment-act-2022.md#LMS600251)
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
+
+Incorporated Societies Act 2022 (2022 No 12): [section 270(1)](../2022/12-incorporated-societies-act-2022.md#LMS101190)
 
 Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57): [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401)
 
