@@ -9,9 +9,9 @@ assent: "2006-11-07"
 
 # Insolvency Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/55-insolvency-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/55-insolvency-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/55-insolvency-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/55/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/55-insolvency-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/55-insolvency-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/55-insolvency-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/55/en/2026-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 April 2025
+**Version as at:** 5 April 2026
 
 **Assent:** 7 November 2006
 
@@ -81,7 +81,7 @@ In this Part and [Parts 2 to 7](#DLM385864), unless the context otherwise requir
 **company** means any company within the meaning of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569); and includes—
 
 - (a) a building society within the meaning of the [Building Societies Act 1965](../1965/22-building-societies-act-1965.md#DLM367767):
-- (b) a society incorporated under the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md):
+- (b) a society incorporated under the [Incorporated Societies Act 2022](../2022/12-incorporated-societies-act-2022.md#LMS100807) or the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md):
 - (c) a registered society within the meaning of the [Industrial and Provident Societies Act 1908](../1908/81-industrial-and-provident-societies-act-1908.md#DLM144405):
 - (d) a society incorporated or registered overseas that is similar to any society in paragraphs (a) to (c)
 
@@ -152,6 +152,7 @@ In this Part and [Parts 2 to 7](#DLM385864), unless the context otherwise requir
 
 - Section 3 **audio link**: inserted, on 16 December 2017, by [section 70](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962225) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 3 **audiovisual link**: inserted, on 16 December 2017, by [section 70](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962225) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 3 **company** paragraph (b): amended, on 5 April 2026, by [section 270(1)](../2022/12-incorporated-societies-act-2022.md#LMS101190) of the Incorporated Societies Act 2022 (2022 No 12).
 - Section 3 **Consumers Price Index**: inserted, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 - Section 3 **current debt repayment order**: inserted, on 13 January 2020, by [section 50(2)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85626) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Section 3 **current summary instalment order**: repealed, on 13 January 2020, by [section 50(1)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85626) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
@@ -8806,6 +8807,8 @@ Civil Aviation Act 2023 (2023 No 10): [section 486](../2023/10-civil-aviation-ac
 Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5): [section 223](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749978)
 
 Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
+
+Incorporated Societies Act 2022 (2022 No 12): [section 270(1)](../2022/12-incorporated-societies-act-2022.md#LMS101190)
 
 Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
 
