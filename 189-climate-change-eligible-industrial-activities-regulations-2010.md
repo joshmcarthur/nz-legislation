@@ -10,9 +10,9 @@ gazetted: "2010-07-08"
 
 # Climate Change (Eligible Industrial Activities) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/189/en/2026-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/189/en/2026-04-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2026
+**Version as at:** 9 April 2026
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -26,7 +26,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-These regulations are administered by the Ministry for the Environment.
+These regulations are administered by the Ministry for Cities, Environment, Regions, and Transport.
 
 Pursuant to [section 161A(1)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM2643549) of the [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM158583), Her Excellency the Administrator of the Government, acting on the recommendation of the Minister for Climate Change Issues (being satisfied as to the matters specified in section 161A(3) of the Climate Change Response Act 2002) and on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -187,8 +187,9 @@ The allocation factor for electricity used to determine—
 - (m) 2.048, which is the allocative baseline for any 2022 final allocation:
 - (n) 2.042, which is the allocative baseline for any 2023 final allocation:
 - (o) 2.9353, which is the allocative baseline for any 2024 final allocation:
-- (p) 4.0818, which is the allocative baseline for any 2025 provisional allocation:
-- (q) 4.0818, which is the allocative baseline for any 2026 provisional allocation.
+- (p) 4.0714, which is the allocative baseline for any 2025 allocation:
+- (q) 4.0714, which is the allocative baseline for any 2026 allocation:
+- (r) 4.0714, which is the allocative baseline for any 2027 allocation.
 
 <details><summary>Amendment history</summary>
 
@@ -204,8 +205,9 @@ The allocation factor for electricity used to determine—
 - Regulation 7(4)(m): replaced, on 20 April 2023, by [regulation 4](../2023/44-climate-change-eligible-industrial-activities-amendment-regulations-2023.md#LMS821749) of the Climate Change (Eligible Industrial Activities) Amendment Regulations 2023 (SL 2023/44).
 - Regulation 7(4)(n): replaced, on 25 April 2024, by [regulation 4](../2024/28-climate-change-eligible-industrial-activities-amendment-regulations-2024.md#LMS944589) of the Climate Change (Eligible Industrial Activities) Amendment Regulations 2024 (SL 2024/28).
 - Regulation 7(4)(o): replaced, on 17 April 2025, by [regulation 4](../2025/49-climate-change-eligible-industrial-activities-amendment-regulations-2025.md#LMS1030368) of the Climate Change (Eligible Industrial Activities) Amendment Regulations 2025 (SL 2025/49).
-- Regulation 7(4)(p): replaced, on 17 April 2025, by [regulation 4](../2025/49-climate-change-eligible-industrial-activities-amendment-regulations-2025.md#LMS1030368) of the Climate Change (Eligible Industrial Activities) Amendment Regulations 2025 (SL 2025/49).
-- Regulation 7(4)(q): inserted, on 17 April 2025, by [regulation 4](../2025/49-climate-change-eligible-industrial-activities-amendment-regulations-2025.md#LMS1030368) of the Climate Change (Eligible Industrial Activities) Amendment Regulations 2025 (SL 2025/49).
+- Regulation 7(4)(p): replaced, on 9 April 2026, by [regulation 4](../2026/82-climate-change-eligible-industrial-activities-amendment-regulations-2026.md#LMS1581129) of the Climate Change (Eligible Industrial Activities) Amendment Regulations 2026 (SL 2026/82).
+- Regulation 7(4)(q): replaced, on 9 April 2026, by [regulation 4](../2026/82-climate-change-eligible-industrial-activities-amendment-regulations-2026.md#LMS1581129) of the Climate Change (Eligible Industrial Activities) Amendment Regulations 2026 (SL 2026/82).
+- Regulation 7(4)(r): inserted, on 9 April 2026, by [regulation 4](../2026/82-climate-change-eligible-industrial-activities-amendment-regulations-2026.md#LMS1581129) of the Climate Change (Eligible Industrial Activities) Amendment Regulations 2026 (SL 2026/82).
 
 </details>
 
@@ -719,24 +721,29 @@ The allocation factor for electricity used to determine—
 
 - (a) for Product A,—
   - (i) 2.8574, which is the allocative baseline for any 2024 final allocation:
-  - (ii) 2.8574, which is the allocative baseline for any 2025 provisional allocation:
-  - (iii) 2.8574, which is the allocative baseline for any 2026 provisional allocation:
+  - (ii) 2.8505, which is the allocative baseline for any 2025 allocation:
+  - (iii) 2.8505, which is the allocative baseline for any 2026 allocation:
+  - (iv) 2.8505, which is the allocative baseline for any 2027 allocation:
 - (b) for Product B,—
   - (i) 0.1113, which is the allocative baseline for any 2024 final allocation:
-  - (ii) 0.1113, which is the allocative baseline for any 2025 provisional allocation:
-  - (iii) 0.1113, which is the allocative baseline for any 2026 provisional allocation:
+  - (ii) 0.1107, which is the allocative baseline for any 2025 allocation:
+  - (iii) 0.1107, which is the allocative baseline for any 2026 allocation:
+  - (iv) 0.1107, which is the allocative baseline for any 2027 allocation:
 - (c) for Product C,—
   - (i) 0.0983, which is the allocative baseline for any 2024 final allocation:
-  - (ii) 0.0983, which is the allocative baseline for any 2025 provisional allocation:
-  - (iii) 0.0983, which is the allocative baseline for any 2026 provisional allocation:
+  - (ii) 0.0959, which is the allocative baseline for any 2025 allocation:
+  - (iii) 0.0959, which is the allocative baseline for any 2026 allocation:
+  - (iv) 0.0959, which is the allocative baseline for any 2027 allocation:
 - (d) for Product D,—
   - (i) 0.1409, which is the allocative baseline for any 2024 final allocation:
-  - (ii) 0.1409, which is the allocative baseline for any 2025 provisional allocation:
-  - (iii) 0.1409, which is the allocative baseline for any 2026 provisional allocation:
+  - (ii) 0.1400, which is the allocative baseline for any 2025 allocation:
+  - (iii) 0.1400, which is the allocative baseline for any 2026 allocation:
+  - (iv) 0.1400, which is the allocative baseline for any 2027 allocation:
 - (e) for Product E,—
   - (i) 0.1193, which is the allocative baseline for any 2024 final allocation:
-  - (ii) 0.1193, which is the allocative baseline for any 2025 provisional allocation:
-  - (iii) 0.1193, which is the allocative baseline for any 2026 provisional allocation.
+  - (ii) 0.1185, which is the allocative baseline for any 2025 allocation:
+  - (iii) 0.1185, which is the allocative baseline for any 2026 allocation:
+  - (iv) 0.1185, which is the allocative baseline for any 2027 allocation.
 
 <details><summary>Amendment history</summary>
 
@@ -747,6 +754,21 @@ The allocation factor for electricity used to determine—
 - Regulation 23(3): amended, on 27 October 2016, by [regulation 5](../2016/214-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2016.md#DLM6965734) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2016 (LI 2016/214).
 - Regulation 23(3) **long products of hot-rolled carbon steel**: inserted, on 27 October 2016, by [regulation 6(3)](../2016/214-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2016.md#DLM6965777) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2016 (LI 2016/214).
 - Regulation 23(4): inserted, on 17 April 2025, by [regulation 5](../2025/49-climate-change-eligible-industrial-activities-amendment-regulations-2025.md#LMS1030369) of the Climate Change (Eligible Industrial Activities) Amendment Regulations 2025 (SL 2025/49).
+- Regulation 23(4)(a)(ii): replaced, on 9 April 2026, by [regulation 5(1)](../2026/82-climate-change-eligible-industrial-activities-amendment-regulations-2026.md#LMS1581130) of the Climate Change (Eligible Industrial Activities) Amendment Regulations 2026 (SL 2026/82).
+- Regulation 23(4)(a)(iii): replaced, on 9 April 2026, by [regulation 5(1)](../2026/82-climate-change-eligible-industrial-activities-amendment-regulations-2026.md#LMS1581130) of the Climate Change (Eligible Industrial Activities) Amendment Regulations 2026 (SL 2026/82).
+- Regulation 23(4)(a)(iv): inserted, on 9 April 2026, by [regulation 5(1)](../2026/82-climate-change-eligible-industrial-activities-amendment-regulations-2026.md#LMS1581130) of the Climate Change (Eligible Industrial Activities) Amendment Regulations 2026 (SL 2026/82).
+- Regulation 23(4)(b)(ii): replaced, on 9 April 2026, by [regulation 5(2)](../2026/82-climate-change-eligible-industrial-activities-amendment-regulations-2026.md#LMS1581130) of the Climate Change (Eligible Industrial Activities) Amendment Regulations 2026 (SL 2026/82).
+- Regulation 23(4)(b)(iii): replaced, on 9 April 2026, by [regulation 5(2)](../2026/82-climate-change-eligible-industrial-activities-amendment-regulations-2026.md#LMS1581130) of the Climate Change (Eligible Industrial Activities) Amendment Regulations 2026 (SL 2026/82).
+- Regulation 23(4)(b)(iv): inserted, on 9 April 2026, by [regulation 5(2)](../2026/82-climate-change-eligible-industrial-activities-amendment-regulations-2026.md#LMS1581130) of the Climate Change (Eligible Industrial Activities) Amendment Regulations 2026 (SL 2026/82).
+- Regulation 23(4)(c)(ii): replaced, on 9 April 2026, by [regulation 5(3)](../2026/82-climate-change-eligible-industrial-activities-amendment-regulations-2026.md#LMS1581130) of the Climate Change (Eligible Industrial Activities) Amendment Regulations 2026 (SL 2026/82).
+- Regulation 23(4)(c)(iii): replaced, on 9 April 2026, by [regulation 5(3)](../2026/82-climate-change-eligible-industrial-activities-amendment-regulations-2026.md#LMS1581130) of the Climate Change (Eligible Industrial Activities) Amendment Regulations 2026 (SL 2026/82).
+- Regulation 23(4)(c)(iv): inserted, on 9 April 2026, by [regulation 5(3)](../2026/82-climate-change-eligible-industrial-activities-amendment-regulations-2026.md#LMS1581130) of the Climate Change (Eligible Industrial Activities) Amendment Regulations 2026 (SL 2026/82).
+- Regulation 23(4)(d)(ii): replaced, on 9 April 2026, by [regulation 5(4)](../2026/82-climate-change-eligible-industrial-activities-amendment-regulations-2026.md#LMS1581130) of the Climate Change (Eligible Industrial Activities) Amendment Regulations 2026 (SL 2026/82).
+- Regulation 23(4)(d)(iii): replaced, on 9 April 2026, by [regulation 5(4)](../2026/82-climate-change-eligible-industrial-activities-amendment-regulations-2026.md#LMS1581130) of the Climate Change (Eligible Industrial Activities) Amendment Regulations 2026 (SL 2026/82).
+- Regulation 23(4)(d)(iv): inserted, on 9 April 2026, by [regulation 5(4)](../2026/82-climate-change-eligible-industrial-activities-amendment-regulations-2026.md#LMS1581130) of the Climate Change (Eligible Industrial Activities) Amendment Regulations 2026 (SL 2026/82).
+- Regulation 23(4)(e)(ii): replaced, on 9 April 2026, by [regulation 5(5)](../2026/82-climate-change-eligible-industrial-activities-amendment-regulations-2026.md#LMS1581130) of the Climate Change (Eligible Industrial Activities) Amendment Regulations 2026 (SL 2026/82).
+- Regulation 23(4)(e)(iii): replaced, on 9 April 2026, by [regulation 5(5)](../2026/82-climate-change-eligible-industrial-activities-amendment-regulations-2026.md#LMS1581130) of the Climate Change (Eligible Industrial Activities) Amendment Regulations 2026 (SL 2026/82).
+- Regulation 23(4)(e)(iv): inserted, on 9 April 2026, by [regulation 5(5)](../2026/82-climate-change-eligible-industrial-activities-amendment-regulations-2026.md#LMS1581130) of the Climate Change (Eligible Industrial Activities) Amendment Regulations 2026 (SL 2026/82).
 
 </details>
 
@@ -1007,6 +1029,28 @@ These regulations, as amended by the [Climate Change (Eligible Industrial Activi
 
 </details>
 
+<a id="LMS1588760"></a>
+
+## Part 4 Provision relating to Climate Change (Eligible Industrial Activities) Amendment Regulations 2026
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 4: inserted, on 9 April 2026, by [regulation 6(a)](../2026/82-climate-change-eligible-industrial-activities-amendment-regulations-2026.md#LMS1581131) of the Climate Change (Eligible Industrial Activities) Amendment Regulations 2026 (SL 2026/82).
+
+</details>
+
+<a id="LMS1588759"></a>
+
+#### 4 Allocation for period beginning 1 January 2025
+
+These regulations, as amended by the [Climate Change (Eligible Industrial Activities) Amendment Regulations 2026](../2026/82-climate-change-eligible-industrial-activities-amendment-regulations-2026.md#LMS1581123), affect and are to be applied in determining the level of allocation that a person is entitled to receive for 2025, even if the person has received a provisional allocation for 2025.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 4: inserted, on 9 April 2026, by [regulation 6(a)](../2026/82-climate-change-eligible-industrial-activities-amendment-regulations-2026.md#LMS1581131) of the Climate Change (Eligible Industrial Activities) Amendment Regulations 2026 (SL 2026/82).
+
+</details>
+
 <a id="LMS1018693"></a>
 
 ## Schedule 2 Prescribed emissions intensity and allocative baselines
@@ -1133,6 +1177,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Climate Change (Eligible Industrial Activities) Amendment Regulations 2026](../2026/82-climate-change-eligible-industrial-activities-amendment-regulations-2026.md#LMS1581123) (SL 2026/82)
 
 [Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2025](../2025/309-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2025.md#LMS1553379) (SL 2025/309)
 
