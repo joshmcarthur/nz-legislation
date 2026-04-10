@@ -9,9 +9,9 @@ assent: "1975-06-26"
 
 # Ombudsmen Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2026-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2026-04-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2026
+**Version as at:** 10 April 2026
 
 **Assent:** 26 June 1975
 
@@ -1456,6 +1456,8 @@ Government Superannuation Appeals Board
 
 Government Superannuation Fund Authority and any subsidiary of that authority
 
+Greyhound Racing Transition Agency
+
 Guardians of New Zealand Superannuation and any Crown entity subsidiary of the Guardians of New Zealand Superannuation
 
 Health and Disability Commissioner
@@ -1783,6 +1785,7 @@ WorkSafe New Zealand
 - Schedule 1 Part 2 Government Superannuation Board: repealed, on 1 October 1995, by [section 31](../1995/28-government-superannuation-fund-amendment-act-1995.md#DLM366271) of the Government Superannuation Fund Amendment Act 1995 (1995 No 28).
 - Schedule 1 Part 2 Government Superannuation Fund Authority and any subsidiary of that authority: inserted, on 2 October 2001, by [section 36](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98897) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Schedule 1 Part 2 Government Supply Brokerage Corporation (NZ) Limited: repealed, on 17 March 1992, by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/93-finance-act-1991.md) of the Finance Act 1991 (1991 No 93).
+- Schedule 1 Part 2 Greyhound Racing Transition Agency: inserted, on 10 April 2026, by [section 16](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530046) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
 - Schedule 1 Part 2 Guardians of New Zealand Superannuation and any Crown entity subsidiary of the Guardians of New Zealand Superannuation: inserted, on 5 June 2024, by [section 11](../2024/16-new-zealand-superannuation-and-retirement-income-controlling-interests.md#LMS755350) of the New Zealand Superannuation and Retirement Income (Controlling Interests) Amendment Act 2024 (2024 No 16).
 - Schedule 1 Part 2 Guardians of New Zealand Superannuation and any subsidiary of the Guardians of New Zealand Superannuation: repealed, on 5 June 2024, by [section 11](../2024/16-new-zealand-superannuation-and-retirement-income-controlling-interests.md#LMS755350) of the New Zealand Superannuation and Retirement Income (Controlling Interests) Amendment Act 2024 (2024 No 16).
 - Schedule 1 Part 2 Hazards Control Commission: repealed, on 2 July 2001, by [section 149](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385160) of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
@@ -2332,6 +2335,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12): [section 16](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530046)
 
 [Ombudsmen (New Zealand Institute for Advanced Technology Limited) Order 2026](../../../secondary-legislation/pco-drafted/2026/14-ombudsmen-new-zealand-institute-for-advanced-technology-limited-order-2026.md#LMS1570990) (SL 2026/14)
 
