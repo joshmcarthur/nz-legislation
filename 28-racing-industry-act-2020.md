@@ -9,9 +9,9 @@ assent: "2020-06-30"
 
 # Racing Industry Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/28-racing-industry-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/28-racing-industry-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/28-racing-industry-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/28/en/2026-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/28-racing-industry-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/28-racing-industry-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/28-racing-industry-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/28/en/2026-04-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 April 2026
+**Version as at:** 10 April 2026
 
 **Assent:** 30 June 2020
 
@@ -77,7 +77,14 @@ The purposes of this Act are to—
   - (ii) promote the long-term viability of New Zealand racing; and
   - (iii) facilitate betting on galloping, harness, and greyhound races, and other sporting events; and
   - (iv) ensure that the value of racing property is retained in the industry and is used for maximum industry benefit; and
+- (aa) establish the Greyhound Racing Transition Agency to oversee the closure of the greyhound racing industry, including the dissolution of GRNZ and greyhound racing clubs; and
 - (b) prevent and minimise harm from gambling conducted under this Act, including harm associated with problem gambling.
+
+<details><summary>Amendment history</summary>
+
+- Section 3(aa): inserted, on 10 April 2026, by [section 4](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1529997) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+
+</details>
 
 <a id="LMS291929"></a>
 
@@ -96,7 +103,9 @@ The purposes of this Act are to—
 - (e) provide for racing clubs that are no longer racing to be removed from the register of incorporated societies or dissolved under the [Charitable Trusts Act 1957](../1957/18-charitable-trusts-act-1957.md#DLM308795); and
 - (f) require each racing code to have racing rules regulating the conduct of racing by the code and require racing clubs and participants registered with the codes to comply with those rules; and
 - (g) establish the Racing Integrity Board to oversee the racing integrity system in respect of the conduct of racing; and
-- (h) provide for the appointment of inspectors to inspect racecourses and premises of TAB NZ.
+- (h) provide for the appointment of inspectors to inspect racecourses and premises of TAB NZ; and
+- (i) create an offence relating to the unlawful destruction of specified greyhounds; and
+- (j) establish the Greyhound Racing Transition Agency to oversee the closure of the greyhound racing industry, including the dissolution of GRNZ and greyhound racing clubs.
 
 (4) [Part 3](#LMS292131) establishes TAB NZ and contains related provisions.
 
@@ -107,6 +116,8 @@ The purposes of this Act are to—
 <details><summary>Amendment history</summary>
 
 - Section 4(3)(e): replaced, on 5 April 2026, by [section 270(1)](../2022/12-incorporated-societies-act-2022.md#LMS101190) of the Incorporated Societies Act 2022 (2022 No 12).
+- Section 4(3)(i): inserted, on 10 April 2026, by [section 5](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1529998) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+- Section 4(3)(j): inserted, on 10 April 2026, by [section 5](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1529998) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
 
 </details>
 
@@ -115,6 +126,8 @@ The purposes of this Act are to—
 #### 5 Interpretation
 
 (1) In this Act, unless the context otherwise requires,—
+
+**Agency member** means a member of the governing body of the Agency
 
 **approved evidence of age document** has the same meaning as in [section 5(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339341) of the Sale and Supply of Alcohol Act 2012
 
@@ -168,9 +181,16 @@ The purposes of this Act are to—
 
 **Gambling Commission** means the Commission established by [section 220](../2003/51-gambling-act-2003.md#DLM209711) of the Gambling Act 2003
 
-**governing body**, in relation to TAB NZ, means the governing body appointed under [section 55](#LMS292104)
+**governing body**,—
+
+- (a) in relation to the Agency, means the governing body appointed under [section 53E](#LMS1593343):
+- (b) in relation to TAB NZ, means the governing body appointed under [section 55](#LMS292104)
 
 **greyhound race** means a competitive pursuit of a lure by 2 or more greyhounds
+
+**Greyhound Racing Transition Agency** or **Agency** means the Greyhound Racing Transition Agency established by [section 53B](#LMS1593340)
+
+**GRNZ** has the meaning given in [section 53A(4)](#LMS1016303)
 
 **harm** has the same meaning as in [section 4(1)](../2003/51-gambling-act-2003.md#DLM207804) of the Gambling Act 2003
 
@@ -275,6 +295,8 @@ The purposes of this Act are to—
 
 **small racing club** means a racing club that holds 3 or fewer betting licences in a racing year
 
+**specified greyhound** has the meaning given in [section 53A(4)](#LMS1016303)
+
 **sporting event** means any lawful organised game, competition, or other event involving human competitors, held in or outside New Zealand, to which one of the following applies:
 
 - (a) a New Zealand national sporting organisation administers the sport concerned in New Zealand:
@@ -308,7 +330,9 @@ The purposes of this Act are to—
 **totalisator racing betting** means a form of betting in which—
 
 - (a) bets are made by means of a totalisator on horses or greyhounds competing in 1 or more races; and
-- (b) the dividends payable are determined in the manner prescribed by the relevant racing betting rules.
+- (b) the dividends payable are determined in the manner prescribed by the relevant racing betting rules
+
+**transition plan** means the plan developed and issued under [section 53F](#LMS1593344).
 
 (2) A reference in this Act to a named body is a reference to the body in existence with that name immediately before the commencement of [section 2(1)](#LMS291927), whether or not the body subsequently changes its name, and nothing in this Act prevents the body from changing its name.
 
@@ -334,7 +358,13 @@ The purposes of this Act are to—
 
 <details><summary>Amendment history</summary>
 
+- Section 5(1) **Agency member**: inserted, on 10 April 2026, by [section 6(2)](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530013) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+- Section 5(1) **governing body**: replaced, on 10 April 2026, by [section 6(1)](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530013) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+- Section 5(1) **Greyhound Racing Transition Agency** or **Agency**: inserted, on 10 April 2026, by [section 6(2)](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530013) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+- Section 5(1) **GRNZ**: inserted, on 10 April 2026, by [section 6(2)](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530013) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
 - Section 5(1) **Registrar**: amended, on 5 April 2026, by [section 270(1)](../2022/12-incorporated-societies-act-2022.md#LMS101190) of the Incorporated Societies Act 2022 (2022 No 12).
+- Section 5(1) **specified greyhound**: inserted, on 10 April 2026, by [section 6(2)](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530013) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+- Section 5(1) **transition plan**: inserted, on 10 April 2026, by [section 6(2)](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530013) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
 - Section 5(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -623,6 +653,8 @@ In this subpart, unless the context otherwise requires,—
 
 (3) The code must consider whether any action (for example, a payment) is warranted to recognise the community interest (if any) in any racing venue or venues of the racing club that are vested in the code.
 
+(4) Nothing in this section applies to a greyhound racing club.
+
 (4) This section applies despite anything to the contrary in—
 
 - (a) the [Incorporated Societies Act 2022](../2022/12-incorporated-societies-act-2022.md#LMS100807) (in particular, [sections 215 to 224](../2022/12-incorporated-societies-act-2022.md#LMS258507) of that Act do not apply to a racing club); or
@@ -632,6 +664,7 @@ In this subpart, unless the context otherwise requires,—
 
 - Section 24 heading: amended, on 5 April 2026, by [section 270(1)](../2022/12-incorporated-societies-act-2022.md#LMS101190) of the Incorporated Societies Act 2022 (2022 No 12).
 - Section 24(1): amended, on 5 April 2026, by [section 270(1)](../2022/12-incorporated-societies-act-2022.md#LMS101190) of the Incorporated Societies Act 2022 (2022 No 12).
+- Section 24(4): inserted, on 10 April 2026, by [section 7](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530014) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
 - Section 24(4): inserted, on 5 April 2026, by [section 270(1)](../2022/12-incorporated-societies-act-2022.md#LMS101190) of the Incorporated Societies Act 2022 (2022 No 12).
 
 </details>
@@ -933,6 +966,14 @@ If the Minister considers there is inadequate justification under [section 28(3)
 
 - (a) negotiations under [section 26](#LMS292071) that have not been concluded; or
 - (b) a transfer proposal under [section 27](#LMS292074) that has not been determined.
+
+(5) Nothing in this section or [sections 35](#LMS350740) and [36](#LMS350743) applies to a greyhound racing club.
+
+<details><summary>Amendment history</summary>
+
+- Section 34(5): inserted, on 10 April 2026, by [section 8](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530015) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+
+</details>
 
 <a id="LMS350740"></a>
 
@@ -1286,13 +1327,429 @@ The objectives of the Board are to promote, and ensure compliance with, high sta
 **specified greyhound**—
 
 - (a) means a greyhound that is or was registered with GRNZ in accordance with racing rules made under [section 37](#LMS292080) before, on, or after the commencement of this section; and
-- (b) includes the offspring of a breeding female, whether born before, on, or after the commencement of this section
+- (b) includes the offspring of a breeding female, whether born before, on, or after the commencement of this section; but
+- (c) does not include a greyhound that the Agency considers on reasonable grounds to have been successfully rehomed.
 
 **veterinarian** has the meaning given by [section 4](../2005/126-veterinarians-act-2005.md#DLM363866) of the Veterinarians Act 2005.
 
 <details><summary>Amendment history</summary>
 
 - Section 53A: inserted, on 11 December 2024, by [section 4](../2024/51-racing-industry-unlawful-destruction-of-specified-greyhounds-amendment-act-2024.md#LMS1015611) of the Racing Industry (Unlawful Destruction of Specified Greyhounds) Amendment Act 2024 (2024 No 51).
+- Section 53A(4) **specified greyhound** paragraph (b): amended, on 10 April 2026, by [section 9(a)](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530017) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+- Section 53A(4) **specified greyhound** paragraph (c): inserted, on 10 April 2026, by [section 9(b)](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530017) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+
+</details>
+
+<a id="LMS1593333"></a>
+
+### Subpart 6 Closure of greyhound racing industry
+
+<details><summary>Amendment history</summary>
+
+- Subpart 6: inserted, on 10 April 2026, by [section 10](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530039) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+
+</details>
+
+### Greyhound Racing Transition Agency
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 10 April 2026, by [section 10](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530039) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+
+</details>
+
+<a id="LMS1593340"></a>
+
+#### 53B Greyhound Racing Transition Agency established
+
+(1) This section establishes the Greyhound Racing Transition Agency.
+
+(2) The Agency—
+
+- (a) is a body corporate; and
+- (b) is a legal entity separate from its members, office holders, employees, and the Crown.
+
+(3) The Agency has, both within and outside New Zealand,—
+
+- (a) full capacity to carry on or undertake any business or activity, do any act, or enter into any transaction; and
+- (b) for the purposes of paragraph (a), full rights, powers, and privileges.
+
+(4) Subsection (3) applies subject to this Act, any other enactment, and the general law of New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Section 53B: inserted, on 10 April 2026, by [section 10](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530039) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+
+</details>
+
+<a id="LMS1593341"></a>
+
+#### 53C Objectives of Agency
+
+The objectives of the Agency are—
+
+- (a) to facilitate the efficient closure of the greyhound racing industry in New Zealand; and
+- (b) to support the rehoming of specified greyhounds; and
+- (c) to provide advice and support to participants in the greyhound racing industry who are transitioning between racing codes or leaving the racing industry.
+
+<details><summary>Amendment history</summary>
+
+- Section 53C: inserted, on 10 April 2026, by [section 10](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530039) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+
+</details>
+
+<a id="LMS1593342"></a>
+
+#### 53D Functions, duties, and powers of Agency
+
+(1) The functions of the Agency are—
+
+**Dissolution of GRNZ and greyhound racing clubs**
+
+- (a) to ensure the development of a transition plan relating to GRNZ:
+- (b) to issue, maintain, and implement the transition plan relating to GRNZ:
+- (c) to carry out the relevant functions of GRNZ under this Act as provided for in the transition plan relating to GRNZ:
+- (d) to facilitate the closure of the greyhound racing industry, including the dissolution of GRNZ and greyhound racing clubs:
+- (e) to receive and manage the assets and property of GRNZ and greyhound racing clubs:
+
+**Rehoming of specified greyhounds**
+
+- (f) to facilitate the rehoming of specified greyhounds and oversee their welfare until they are successfully rehomed:
+- (g) to retain, maintain, and develop (as necessary) any existing systems to trace the ownership of specified greyhounds until they are successfully rehomed:
+- (h) to keep a record of specified greyhounds that have been successfully rehomed:
+
+**Advice, support, and funding**
+
+- (i) to provide advice to the Minister regarding the closure of the greyhound racing industry:
+- (j) to provide advice and support to participants in the greyhound racing industry who are transitioning between racing codes or leaving the racing industry:
+- (k) to receive and manage TAB NZ funding:
+
+**Other functions**
+
+- (l) to facilitate the monitoring, investigation, and enforcement of non-compliance with [subpart 5](#LMS1016292) and this subpart, or any other related legislation by appropriate agencies:
+- (m) to carry out any other functions that are necessary or desirable to assist the Agency in achieving its objectives.
+
+(2) The Agency must notify the new owner of a specified greyhound in writing when it determines that the greyhound has been successfully rehomed and has ceased to be a specified greyhound for the purposes of this Act.
+
+(3) The notice given under subsection (2) must include information about the minimum standards that persons responsible for the welfare of dogs must achieve in order to meet their obligations under the [Animal Welfare Act 1999](../1999/142-animal-welfare-act-1999.md#DLM49663), as set out in any applicable code of welfare for dogs issued under [section 75](../1999/142-animal-welfare-act-1999.md#DLM50491) of that Act.
+
+(4) The Agency and any persons employed or appointed by the Agency to carry out its functions have and may exercise all the powers that may be reasonably necessary for the purposes of carrying out those functions.
+
+<details><summary>Amendment history</summary>
+
+- Section 53D: inserted, on 10 April 2026, by [section 10](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530039) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+
+</details>
+
+<a id="LMS1593343"></a>
+
+#### 53E Governing body of Agency
+
+(1) The Agency consists of—
+
+- (a) a chairperson appointed by the Minister; and
+- (b) up to 3 members appointed by the Minister.
+
+(2) An appointment must be made by written notice to the person concerned.
+
+(3) The Minister must notify an appointment in the *Gazette* as soon as practicable after making the appointment.
+
+(4) An agency member holds office until the close of 31 July 2029 and may be reappointed for any further period determined by the Minister.
+
+(5) In appointing members, the Minister must have regard to the need for the governing body to have available to it, collectively, from its members knowledge of, and experience in, matters relating to the Agency’s functions.
+
+(6) An agency member continues in office despite the expiry of their term until the member is reappointed or the member’s successor is appointed.
+
+(7) [Schedule 1A](#LMS1593467) applies to the Agency and its governing body.
+
+<details><summary>Amendment history</summary>
+
+- Section 53E: inserted, on 10 April 2026, by [section 10](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530039) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+
+</details>
+
+<a id="LMS1593344"></a>
+
+#### 53F Transition plan for GRNZ
+
+(1) As soon as practicable after the commencement of this section, the Agency must ensure that a transition plan is developed for GRNZ that provides for—
+
+- (a) the transfer of GRNZ’s functions, assets, and employees to the Agency, including the tracing and rehoming of specified greyhounds; and
+- (b) the management of GRNZ’s assets, liabilities, or agreements, including the discharge of GRNZ’s obligations in respect of any contract or other liability; and
+- (c) the use of GRNZ’s powers under this Act; and
+- (d) the discharge of GRNZ’s obligations relating to its employees; and
+- (e) the provision of advice and support to former participants of the greyhound racing industry who are transitioning between racing codes or leaving the racing industry; and
+- (f) the management of GRNZ’s arrangements with overseas racing codes and other agencies (as appropriate); and
+- (g) the discharge of any other functions of GRNZ; and
+- (h) the dissolution of greyhound racing clubs declared to be no longer racing under [section 53O(2)](#LMS1593355).
+
+(2) The Agency must consult GRNZ and any other person that the Agency considers appropriate when developing the transition plan.
+
+(3) GRNZ must—
+
+- (a) co-operate with the Agency for the purpose of developing the transition plan; and
+- (b) for that purpose, disclose information (including documents or files held by GRNZ) to the Agency upon request as soon as practicable.
+
+<details><summary>Amendment history</summary>
+
+- Section 53F: inserted, on 10 April 2026, by [section 10](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530039) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+
+</details>
+
+<a id="LMS1593345"></a>
+
+#### 53G Ministerial directions
+
+(1) The Minister may—
+
+- (a) provide a letter of expectations to the Agency that sets out the Minister’s expectations regarding the Agency’s strategic direction and specific priorities relating to the closure of the greyhound racing industry; and
+- (b) give written directions to the Agency—
+  - (i) to use its resources (whether physical, financial, or human) in a manner that will enable or ensure the orderly winding down of the greyhound racing industry:
+  - (ii) to use its powers under this Act in a manner that will ensure the orderly winding down and closure of the greyhound racing industry in accordance with this Act:
+  - (iii) to develop expertise and capability:
+  - (iv) to manage risks to its financial position:
+  - (v) to provide the Minister with any relevant information (or class of information) required by the Minister; and
+- (c) require the Agency to report to the Minister, at the intervals and in the manner required by the Minister, in relation to the performance of its functions under this Act.
+
+(2) The Agency must comply with a direction.
+
+(3) To avoid doubt, nothing in this section limits the Minister’s other powers under this Act or any other legislation.
+
+<details><summary>Amendment history</summary>
+
+- Section 53G: inserted, on 10 April 2026, by [section 10](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530039) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+
+</details>
+
+<a id="LMS1593346"></a>
+
+#### 53H Funding of Agency
+
+(1) TAB NZ must provide an amount of funding approved by the Minister to enable the Agency to perform its functions under this Act efficiently and effectively.
+
+(2) The funding must be provided for—
+
+- (a) the period beginning on the commencement of this section and ending with the close of the 2025–26 racing year; and
+- (b) each subsequent racing year beginning on and after 1 August 2026.
+
+(3) For the purposes of subsection (1), the Agency must prepare a budget in accordance with its business plan for approval by the Minister.
+
+(4) Before providing the budget to the Minister, the Agency must consult TAB NZ on its proposed budget.
+
+<details><summary>Amendment history</summary>
+
+- Section 53H: inserted, on 10 April 2026, by [section 10](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530039) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+
+</details>
+
+<a id="LMS1593347"></a>
+
+#### 53I Annual report
+
+(1) The Agency must, as soon as practicable after the end of each racing year, provide the Minister with an annual report on the performance of its functions and its operations during that year.
+
+(2) The annual report must include—
+
+- (a) the financial statements of the Agency and the audit report on those statements; and
+- (b) a report on the welfare and rehoming outcomes for specified greyhounds, including (without limitation) information relating to—
+  - (i) the number of specified greyhounds successfully rehomed (whether privately or through a rehoming agency) and the number awaiting rehoming:
+  - (ii) the number of euthanasias or deaths of specified greyhounds while awaiting rehoming:
+  - (iii) the agencies that have been responsible for rehoming; and
+- (c) a report on any directions given to the Agency by the Minister in accordance with [section 53G](#LMS1593345) and the action or actions taken by the Agency in response to those directions.
+
+(3) The Minister must present a copy of the annual report and financial statements to the House of Representatives as soon as practicable after receiving the report and statements.
+
+<details><summary>Amendment history</summary>
+
+- Section 53I: inserted, on 10 April 2026, by [section 10](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530039) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+
+</details>
+
+### Provisions relating to GRNZ
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 10 April 2026, by [section 10](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530039) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+
+</details>
+
+<a id="LMS1593349"></a>
+
+#### 53J GRNZ must comply with transition plan
+
+GRNZ must comply with, and do all things necessary to give effect to, the transition plan and perform all its functions under this Act in a manner consistent with the plan.
+
+<details><summary>Amendment history</summary>
+
+- Section 53J: inserted, on 10 April 2026, by [section 10](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530039) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+
+</details>
+
+<a id="LMS1593350"></a>
+
+#### 53K Agency may determine that GRNZ has no further functions to perform
+
+(1) The Agency may make a determination that GRNZ has no further functions to perform under this Act.
+
+(2) Before making a determination under subsection (1), the Agency must—
+
+- (a) give GRNZ written notice of its preliminary determination that GRNZ has no further functions to perform under this Act; and
+- (b) give GRNZ at least 20 working days in which to respond to the preliminary determination; and
+- (c) consider any submissions made by GRNZ in relation to the preliminary determination.
+
+(3) After complying with subsection (2), the Agency must—
+
+- (a) make a final determination about whether GRNZ has any further functions to perform under this Act; and
+- (b) give written notice to GRNZ of its final determination, including the reasons for that determination.
+
+<details><summary>Amendment history</summary>
+
+- Section 53K: inserted, on 10 April 2026, by [section 10](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530039) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+
+</details>
+
+<a id="LMS1593351"></a>
+
+#### 53L Dissolution of GRNZ or removal from register
+
+(1) This section applies when the Agency makes a final determination under [section 53K(3)](#LMS1593350) that GRNZ has no further functions to perform under this Act.
+
+(2) The Agency must—
+
+- (a) notify the Registrar that GRNZ is no longer carrying out its operations and there is no proper reason for GRNZ to continue to exist; and
+- (b) request that the Registrar exercise their power (as applicable) under—
+  - (i) [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) of the Incorporated Societies Act 1908 to dissolve GRNZ; or
+  - (ii) [section 174](../2022/12-incorporated-societies-act-2022.md#LMS101066) of the Incorporated Societies Act 2022 to remove GRNZ from the register of incorporated societies.
+
+(3) When the Registrar receives a notification under subsection (2), the Registrar must make a declaration of dissolution in respect of GRNZ or remove GRNZ from the register of incorporated societies, as applicable.
+
+<details><summary>Amendment history</summary>
+
+- Section 53L: inserted, on 10 April 2026, by [section 10](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530039) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+
+</details>
+
+<a id="LMS1593352"></a>
+
+#### 53M Transfer of surplus assets to Agency
+
+(1) This section applies when the Registrar dissolves GRNZ or removes it from the register of incorporated societies in accordance with [section 53L(3)](#LMS1593351).
+
+(2) The assets of GRNZ remaining after all creditors’ claims have been satisfied vest in the Agency.
+
+(3) The Agency must consider whether any action (for example, a payment) is warranted to recognise the community interests (if any) in any racing venue or venues that are vested in the Agency.
+
+<details><summary>Amendment history</summary>
+
+- Section 53M: inserted, on 10 April 2026, by [section 10](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530039) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+
+</details>
+
+<a id="LMS1593353"></a>
+
+#### 53N Other consequences of dissolution of GRNZ or removal from register
+
+On the dissolution of GRNZ or its removal from the register of incorporated societies (as applicable),—
+
+- (a) all money payable to or by GRNZ becomes payable to or by the Agency; and
+- (b) all rights, liabilities, contracts, entitlements, and engagements of GRNZ become the rights, liabilities, contracts, entitlements, and engagements of the Agency; and
+- (c) all information and records held by GRNZ before the date on which it is dissolved are held by the Agency; and
+- (d) anything done, or omitted to be done, or that is to be done, by or in relation to GRNZ is to be treated as having been done, or having been omitted to be done, or to be done, by or in relation to the Agency; and
+- (e) a matter or thing that could, but for this section, have been completed by GRNZ may be completed by the Agency.
+
+<details><summary>Amendment history</summary>
+
+- Section 53N: inserted, on 10 April 2026, by [section 10](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530039) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+
+</details>
+
+### Provisions relating to greyhound racing clubs
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 10 April 2026, by [section 10](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530039) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+
+</details>
+
+<a id="LMS1593355"></a>
+
+#### 53O Greyhound racing clubs in existence on 1 August 2026 declared to be no longer racing
+
+(1) This section applies to a greyhound racing club in existence on 1 August 2026.
+
+(2) The greyhound racing club is declared to be no longer racing on 1 August 2026 because the form of racing undertaken by the club is no longer authorised by or under this Act on or after that date.
+
+<details><summary>Amendment history</summary>
+
+- Section 53O: inserted, on 10 April 2026, by [section 10](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530039) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+
+</details>
+
+<a id="LMS1593356"></a>
+
+#### 53P Dissolution of greyhound racing club or removal from register
+
+(1) This section applies to a greyhound racing club declared to be no longer racing under [section 53O(2)](#LMS1593355).
+
+(2) As soon as practicable after 1 August 2026 and in accordance with the transition plan (as relevant), GRNZ must notify the greyhound racing club in writing that it intends to—
+
+- (a) notify the Registrar that the club is no longer carrying out its operations and there is no proper reason for the club to continue to exist; and
+- (b) request that the Registrar exercise their power (as applicable) under—
+  - (i) [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) of the Incorporated Societies Act 1908 to dissolve the club; or
+  - (ii) [section 174](../2022/12-incorporated-societies-act-2022.md#LMS101066) of the Incorporated Societies Act 2022 to remove the club from the register of incorporated societies.
+
+(3) The notice under subsection (2) must specify the date on which GRNZ intends to notify the Registrar and make a request referred to in that subsection.
+
+(4) Before giving a notice under subsection (2), GRNZ must consult the greyhound racing club on the closure process relating to the club, including (without limitation) in relation to—
+
+- (a) the proposed date on which GRNZ will notify the Registrar that the club is no longer carrying out its operations; and
+- (b) the treatment of the club’s surplus assets under [section 53Q](#LMS1593357).
+
+(5) On the date specified in the notice given under subsection (2), GRNZ must—
+
+- (a) notify the Registrar that the club is no longer carrying out its operations and there is no proper reason for the club to continue to exist; and
+- (b) request that the Registrar exercise their power to dissolve the club or remove the club from the register (as applicable).
+
+(6) When the Registrar receives a notification under subsection (5), the Registrar must make a declaration of dissolution in respect of the greyhound racing club or remove the club from the register of incorporated societies, as applicable.
+
+(7) However,—
+
+- (a) nothing prevents GRNZ from issuing a notice to a greyhound racing club under subsection (2) or consulting the club (including at the club’s request) under subsection (4) before 1 August 2026; but
+- (b) if a notice is issued to the club or any consultation begins with the club before 1 August 2026, the date specified in the notice given under subsection (2) must not be before 1 August 2026.
+
+<details><summary>Amendment history</summary>
+
+- Section 53P: inserted, on 10 April 2026, by [section 10](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530039) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+
+</details>
+
+<a id="LMS1593357"></a>
+
+#### 53Q Transfer of surplus assets to GRNZ
+
+(1) This section applies when the Registrar dissolves a greyhound racing club or removes a greyhound racing club from the register of incorporated societies in accordance with [section 53P(6)](#LMS1593356).
+
+(2) The assets of the greyhound racing club remaining after all creditors’ claims have been satisfied vest in GRNZ.
+
+(3) GRNZ must consider, in accordance with the transition plan (as relevant), whether any action (for example, a payment) is warranted to recognise the community interests of the club in any racing venue or venues that are vested in GRNZ.
+
+<details><summary>Amendment history</summary>
+
+- Section 53Q: inserted, on 10 April 2026, by [section 10](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530039) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+
+</details>
+
+<a id="LMS1593358"></a>
+
+#### 53R Issue of betting licences to greyhound racing clubs
+
+(1) TAB NZ must not issue a betting licence under [section 68](#LMS292119) to a greyhound racing club on or after 1 August 2026.
+
+(2) On 1 August 2026, TAB NZ must revoke all betting licences previously issued to greyhound racing clubs in relation to any racing dates that fall due on or after that date.
+
+<details><summary>Amendment history</summary>
+
+- Section 53R: inserted, on 10 April 2026, by [section 10](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530039) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
 
 </details>
 
@@ -2941,7 +3398,8 @@ The amount payable as a penalty under either of [section 112](#LMS326488) or [se
 - (f) “Racing New Zealand”; or
 - (g) “Racing Conference” or “New Zealand Thoroughbred Racing”; or
 - (h) “Trotting Conference” or “Harness Racing New Zealand”; or
-- (i) “New Zealand Greyhound Racing Association”.
+- (i) “New Zealand Greyhound Racing Association”; or
+- (j) “Greyhound Racing Transition Agency”.
 
 (2) If an Act provides for the registration of any association of persons, the registering authority may refuse registration if, in its opinion, the use of the name by which the association wishes to be registered is prohibited by subsection (1).
 
@@ -2963,6 +3421,12 @@ The amount payable as a penalty under either of [section 112](#LMS326488) or [se
 
 1971 No 155 s 29; 2003 No 3 [s 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 125(1)(j): inserted, on 10 April 2026, by [section 11](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530040) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+
+</details>
+
 <a id="LMS292226"></a>
 
 #### 126 Application of Official Information Act 1982
@@ -2975,7 +3439,7 @@ TAB NZ is an organisation within the meaning of that term in [section 2(1)](../1
 
 #### 127 Crown not liable for debts
 
-(1) The Crown is not liable to contribute towards the payment of any debts or liabilities of TAB NZ, the Racing Integrity Board, or any adjudicative committee or appeals tribunal established by the Racing Integrity Board.
+(1) The Crown is not liable to contribute towards the payment of any debts or liabilities of TAB NZ, the Racing Integrity Board, the Greyhound Racing Transition Agency or any adjudicative committee or appeals tribunal established by the Racing Integrity Board.
 
 (2) Subsection (1) does not apply to—
 
@@ -2986,6 +3450,12 @@ TAB NZ is an organisation within the meaning of that term in [section 2(1)](../1
 - (e) any sum the Crown is liable to pay to any creditor of the Reserve Bank of New Zealand.
 
 1971 No 155 s 102B; 2003 No 3 [s 68](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 127(1): amended, on 10 April 2026, by [section 12](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530041) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+
+</details>
 
 <a id="LMS292228"></a>
 
@@ -3423,6 +3893,694 @@ TAB NZ must perform the duties of the Agency under [sections 13](https://github.
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 29: inserted, on 28 June 2025, by [section 18(a)](../2025/32-racing-industry-amendment-act-2025.md#LMS1032916) of the Racing Industry Amendment Act 2025 (2025 No 32).
+
+</details>
+
+<a id="LMS1593422"></a>
+
+## Part 3 Provisions relating to Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 3: inserted, on 10 April 2026, by [section 13(a)](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530042) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+
+</details>
+
+<a id="LMS1593409"></a>
+
+#### 30 Interpretation
+
+In this Part,—
+
+**Agency** means the Greyhound Racing Transition Agency established by [section 53B](#LMS1593340) (as inserted by [section 10](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530039) of the amendment Act)
+
+**amendment Act** means the [Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1529987).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 30: inserted, on 10 April 2026, by [section 13(a)](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530042) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+
+</details>
+
+<a id="LMS1593411"></a>
+
+#### 31 Annual report of Agency for 2025–26 racing year
+
+(1) This clause applies in relation to the annual report of the Agency under [section 53I](#LMS1593347) (as inserted by [section 10](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530039) of the amendment Act) for the period beginning on commencement and ending with the close of the 2025–26 racing year.
+
+(2) The Agency may combine its annual report for the 2025–26 racing year with its annual report for the 2026–27 racing year.
+
+(3) In this clause, **commencement** means the commencement of [Part 1](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530047) of the amendment Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 31: inserted, on 10 April 2026, by [section 13(a)](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530042) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+
+</details>
+
+<a id="LMS1593413"></a>
+
+#### 32 Disestablishment of Agency
+
+(1) The Agency is disestablished on close of 31 July 2029 or any later date specified by Order in Council made under subclause (2).
+
+(2) The Governor-General may, by Order in Council made on the recommendation of the Minister,—
+
+- (a) specify the date on which the Agency is disestablished; and
+- (b) provide for the distribution of any residual assets held by the Agency to former participants in the greyhound racing industry.
+
+(3) An order under subclause (2)—
+
+- (a) must be made before 31 July 2029:
+- (b) may not specify a date that is later than the close of 31 July 2031.
+
+(4) Before making a recommendation under subclause (2)(b), the Minister must consider advice from the Agency about—
+
+- (a) the former participants, or classes of former participants, who should be eligible for the distribution of any residual assets held by the Agency; and
+- (b) the shares in which the distribution should be made.
+
+(5) An order made under this clause is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+(6) In this clause, **former participant**, in relation to the greyhound racing industry, means a participant (within the meaning of that term in [section 5(1)](#LMS292041)) who was registered with GRNZ immediately before 1 August 2026.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this clause** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 32: inserted, on 10 April 2026, by [section 13(a)](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530042) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+
+</details>
+
+<a id="LMS1593420"></a>
+
+#### 33 Continuation of Board’s functions and powers in respect of former greyhound racing
+
+(1) During the transitional period, the Board and any persons employed or appointed by the Board,—
+
+- (a) may continue to perform the Board’s compliance and adjudication functions set out in [section 44(1)(a) to (f)](#LMS331623) in respect of greyhound racing conducted by GRNZ before 1 August 2026; and
+- (b) for that purpose, may continue to exercise all the powers conferred on the Board or the person under [section 44(3)](#LMS331623).
+
+(2) Despite anything in the amendment Act, GRNZ Rules of Racing continue in force until the end of the transitional period for the purposes of resolving any complaints or completing any investigations or adjudicative processes (including appeals) in accordance with those rules that were commenced by the Board or any adjudicative committee or appeals tribunal before 1 August 2026 but not completed by that date.
+
+(3) Any penalty imposed or costs awarded by an adjudicative committee or an appeals tribunal during the transitional period may be filed in the District Court and enforced as an order or judgment of that court.
+
+(4) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations specifying the end date of the transitional period.
+
+(5) The Minister may not make a recommendation under subclause (4) unless the Minister has received a report from the Board that the Board and any adjudicative committee or appeals tribunal have no further functions to perform under this clause.
+
+(6) An order made under this clause is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+(7) In this clause,—
+
+**Board** means the Racing Integrity Board established under [section 42](#LMS292087)
+
+**GRNZ Rules of Racing** means rules made by GRNZ under [section 37](#LMS292080) and in force immediately before 1 August 2026
+
+**transitional period** means the period that—
+
+- (a) starts on 1 August 2026; and
+- (b) ends with the commencement of [Part 3](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530084) of the amendment Act or any earlier date specified by Order in Council made under subclause (4).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this clause** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 33: inserted, on 10 April 2026, by [section 13(a)](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530042) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+
+</details>
+
+<a id="LMS1593421"></a>
+
+#### 34 Review of amendments relating to betting conducted by TAB NZ on overseas greyhound races
+
+(1) The Minister must, as soon as practicable after the commencement of [Part 3](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530084) of the amendment Act,—
+
+- (a) carry out a review of the operation of the amendments relating to betting conducted by TAB NZ on overseas greyhound races (the **relevant amendments**); and
+- (b) prepare a report on that review.
+
+(2) The review must consider—
+
+- (a) the purposes of this Act and the impact of the relevant amendments on the objectives of TAB NZ and on former participants in the New Zealand greyhound racing industry; and
+- (b) whether any amendments to this Act are necessary or desirable; and
+- (c) any other matters that the Minister considers appropriate.
+
+(3) The Minister must ensure that, during the review, the people and organisations that the Minister thinks appropriate are consulted.
+
+(4) The Minister must present the report to the House of Representatives as soon as practicable after it has been completed.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 34: inserted, on 10 April 2026, by [section 13(a)](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530042) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+
+</details>
+
+<a id="LMS1593467"></a>
+
+## Schedule 1A Provisions relating to Greyhound Racing Transition Agency
+
+[s 53E(7)](#LMS1593343)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A: inserted, on 10 April 2026, by [section 14](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530043) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+
+</details>
+
+<a id="LMS1593432"></a>
+
+#### 1 Duties of Agency members
+
+An Agency member, when exercising powers or performing duties as an Agency member, must act—
+
+- (a) in good faith; and
+- (b) with reasonable care, diligence, and skill; and
+- (c) with honesty and integrity.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A clause 1: inserted, on 10 April 2026, by [section 14](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530043) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+
+</details>
+
+<a id="LMS1593433"></a>
+
+#### 2 Appointment of deputy chairperson
+
+(1) The Minister may appoint an Agency member as the deputy chairperson.
+
+(2) A person appointed as deputy chairperson holds that office until the person—
+
+- (a) dies, or resigns from that office; or
+- (b) is removed from that office by the Minister; or
+- (c) ceases to be a member.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A clause 2: inserted, on 10 April 2026, by [section 14](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530043) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+
+</details>
+
+<a id="LMS1593434"></a>
+
+#### 3 Resignation and removal from office
+
+(1) An Agency member may resign from office by giving written notice to the Minister.
+
+(2) The Minister may, by giving written notice to the member, remove the member from office at any time, without compensation, for inability to perform the duties of office, bankruptcy, neglect of duty, or misconduct, proved to the satisfaction of the Minister.
+
+(3) The Minister may only remove a person under subclause (2) after the Minister has given the person an opportunity to be heard.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A clause 3: inserted, on 10 April 2026, by [section 14](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530043) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+
+</details>
+
+<a id="LMS1593435"></a>
+
+#### 4 Effect of vacancy in membership
+
+The functions and powers of the Agency are not affected by any vacancy in the membership of the Agency.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A clause 4: inserted, on 10 April 2026, by [section 14](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530043) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+
+</details>
+
+<a id="LMS1593436"></a>
+
+#### 5 Remuneration
+
+Agency members must be paid, out of the funds of the Agency, remuneration by way of fees, allowances, or expenses as determined by the Minister.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A clause 5: inserted, on 10 April 2026, by [section 14](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530043) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+
+</details>
+
+<a id="LMS1593437"></a>
+
+#### 6 Liability of members
+
+(1) An Agency member, or a person who is a member of any committee of the governing body, is not personally liable—
+
+- (a) for any liability of the Agency or the governing body; or
+- (b) for any act done or omitted to be done by the Agency or the governing body in good faith in the performance or intended performance of the functions or powers of the Agency or the governing body.
+
+(2) An Agency member, and every member of any committee of the governing body, is indemnified by the Agency—
+
+- (a) for costs and damages for any civil liability arising from any action brought by a third party, provided that the member was acting in good faith and in the performance or intended performance of the functions or powers of the Agency; and
+- (b) for costs arising from any successfully defended criminal action.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A clause 6: inserted, on 10 April 2026, by [section 14](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530043) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+
+</details>
+
+<a id="LMS1593438"></a>
+
+#### 7 Acts may not be called into question
+
+No person may question any of the following in any proceedings on the grounds that the occasion for the appointment of the person had not arisen or had ceased:
+
+- (a) an appointment of a chairperson:
+- (b) an act done by an Agency member while acting as a member:
+- (c) an act done by the Agency while an Agency member is acting as a member.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A clause 7: inserted, on 10 April 2026, by [section 14](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530043) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+
+</details>
+
+<a id="LMS1593439"></a>
+
+#### 8 Obligation to disclose interest
+
+(1) An Agency member who (except as a member) has a direct or an indirect interest in any of the matters listed in subclause (2) must, as soon as practicable after the Agency member knows about the relevant facts, disclose the nature of the interest in accordance with [clause 10](#LMS1593442).
+
+(2) The matters are—
+
+- (a) the Agency’s performance of its functions or exercise of its powers:
+- (b) an arrangement, agreement, or contract made or entered into, or proposed to be made or entered into, by the Agency.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A clause 8: inserted, on 10 April 2026, by [section 14](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530043) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+
+</details>
+
+<a id="LMS1593441"></a>
+
+#### 9 Meaning of interested
+
+An Agency member is **interested** in a transaction to which the governing body is a party if the member—
+
+- (a) is a party to, or will or may derive a material financial benefit from, the transaction; or
+- (b) has a material financial interest in another party to the transaction; or
+- (c) is a director, officer, or trustee of another party to, or a person who will or may derive a material financial benefit from, the transaction; or
+- (d) is the parent, child, spouse, civil union partner, or de facto partner of another party to, or a person who will or may derive a material financial benefit from, the transaction; or
+- (e) is otherwise directly or indirectly materially interested in the transaction.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A clause 9: inserted, on 10 April 2026, by [section 14](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530043) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+
+</details>
+
+<a id="LMS1593442"></a>
+
+#### 10 Disclosure of interest
+
+(1) An Agency member must, immediately after becoming aware of the fact that the member is interested in a transaction or proposed transaction with the Agency, cause to be entered in the interests register, and disclosed to the governing body,—
+
+- (a) the nature and monetary value of the Agency member’s interest if the monetary value is able to be quantified; or
+- (b) the nature and extent of the Agency member’s interest if the monetary value cannot be quantified.
+
+(2) A general notice entered in the interests register or disclosed to the Agency to the effect that an Agency member is a shareholder, director, officer, member, or trustee of another named company or other person and is to be regarded as interested in any transaction that may, after the date of the entry or disclosure, be entered into with that company or person is a sufficient disclosure of interest in relation to that transaction.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A clause 10: inserted, on 10 April 2026, by [section 14](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530043) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+
+</details>
+
+<a id="LMS1593443"></a>
+
+#### 11 Consequences of disclosure
+
+An Agency member who discloses an interest under [clause 10](#LMS1593442)—
+
+- (a) must not vote or take part in any deliberation or decision of the governing body relating to the matter; and
+- (b) must be disregarded for the purpose of forming a quorum for that part of a meeting of the governing body during which a deliberation or decision relating to the matter occurs or is made.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A clause 11: inserted, on 10 April 2026, by [section 14](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530043) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+
+</details>
+
+<a id="LMS1593444"></a>
+
+#### 12 Effect of non-compliance
+
+If an Agency member fails to comply with the disclosure requirements in [clauses 8 to 11](#LMS1593439), the validity of a transaction entered into by the Agency is not affected by that fact.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A clause 12: inserted, on 10 April 2026, by [section 14](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530043) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+
+</details>
+
+### Confidentiality of information
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 10 April 2026, by [section 14](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530043) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+
+</details>
+
+<a id="LMS1593446"></a>
+
+#### 13 Confidentiality of information
+
+(1) An Agency member must not disclose to any person, or make use of or act on, any information that is available to the Agency member only in that capacity.
+
+(2) Subclause (1) does not apply if an Agency member—
+
+- (a) is required or authorised by this Act or any other Act to disclose, use, or act on the information; or
+- (b) discloses, uses, or acts on the information for the purposes of the Agency or the requirements of the law.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A clause 13: inserted, on 10 April 2026, by [section 14](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530043) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+
+</details>
+
+<a id="LMS1593447"></a>
+
+#### 14 When member may rely on certain information and advice
+
+(1) An Agency member, when exercising powers or performing duties as an Agency member, may rely on reports, statements, financial data, and other information prepared or supplied, and on professional or expert advice given, by any of the following:
+
+- (a) a person whom that member believes on reasonable grounds to be reliable and competent in relation to the matters concerned:
+- (b) any other Agency member or committee on which that member did not serve in relation to matters within that member’s or committee’s designated authority.
+
+(2) Subclause (1) applies to an Agency member only if the Agency member—
+
+- (a) acts in good faith; and
+- (b) makes proper inquiry if the need for inquiry is indicated by the circumstances; and
+- (c) has no knowledge that the reliance is unwarranted.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A clause 14: inserted, on 10 April 2026, by [section 14](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530043) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+
+</details>
+
+### Procedure and meetings
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 10 April 2026, by [section 14](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530043) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+
+</details>
+
+<a id="LMS1593449"></a>
+
+#### 15 Procedure generally
+
+Except as otherwise provided in this Act, the Agency may regulate its own procedure.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A clause 15: inserted, on 10 April 2026, by [section 14](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530043) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+
+</details>
+
+<a id="LMS1593450"></a>
+
+#### 16 Dates, times, and places of meetings
+
+(1) The governing body or the chairperson must appoint the dates, times, and places for meetings of the governing body and give notice of those meetings to each Agency member who is not present when the appointment is made.
+
+(2) The chairperson, or any 2 Agency members, may at any time call a special meeting of the governing body by giving at least 7 days’ notice (or lesser notice if all Agency members agree) of the special meeting, and of the business to be transacted at the meeting, to each Agency member for the time being in New Zealand.
+
+(3) Notice of a meeting—
+
+- (a) must be written, and state the date, time, and place of the meeting; and
+- (b) may be given by post or electronically; and
+- (c) must be sent to the Agency member’s last known address in New Zealand.
+
+(4) No business other than that stated in a notice of special meeting may be transacted at that meeting.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A clause 16: inserted, on 10 April 2026, by [section 14](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530043) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+
+</details>
+
+<a id="LMS1593451"></a>
+
+#### 17 Methods of holding meetings
+
+A meeting of the governing body may be held—
+
+- (a) by a number of the Agency members who constitute a quorum being assembled together at the place, date, and time appointed for the meeting; or
+- (b) by means of audio, or audio and visual, or electronic communication by which all Agency members participating and constituting a quorum may simultaneously communicate with each other throughout the meeting.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A clause 17: inserted, on 10 April 2026, by [section 14](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530043) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+
+</details>
+
+<a id="LMS1593452"></a>
+
+#### 18 Quorum
+
+(1) A quorum for a meeting of the governing body is a majority of the Agency members holding office at the time that the meeting is held.
+
+(2) No business may be transacted at a meeting of the governing body if a quorum is not present.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A clause 18: inserted, on 10 April 2026, by [section 14](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530043) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+
+</details>
+
+<a id="LMS1593453"></a>
+
+#### 19 Who presides at meetings
+
+(1) The chairperson must preside at all meetings of the governing body at which the chairperson is present.
+
+(2) If the chairperson is not present, or if there is no chairperson, the deputy chairperson (if one has been appointed), if present, must preside.
+
+(3) The Agency members present must appoint one of their number to be the chairperson for the meeting if—
+
+- (a) the chairperson is not present or there is no chairperson; and
+- (b) no deputy chairperson has been appointed.
+
+(4) A person appointed under subclause (3) has and may exercise all the powers, duties, and functions of the chairperson for the purposes of the meeting.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A clause 19: inserted, on 10 April 2026, by [section 14](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530043) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+
+</details>
+
+<a id="LMS1593454"></a>
+
+#### 20 Voting at meetings
+
+All resolutions of the governing body must be decided by a majority of the votes cast.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A clause 20: inserted, on 10 April 2026, by [section 14](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530043) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+
+</details>
+
+<a id="LMS1593455"></a>
+
+#### 21 Resolutions
+
+(1) A resolution in writing signed or assented to by letter or email by all Agency members is as valid and effectual as if it had been passed at a meeting of the Agency duly called and constituted.
+
+(2) The resolution may consist of several documents in like form, each signed or appearing to have been sent by 1 or more Agency members.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A clause 21: inserted, on 10 April 2026, by [section 14](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530043) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+
+</details>
+
+### Method of contracting
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 10 April 2026, by [section 14](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530043) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+
+</details>
+
+<a id="LMS1593457"></a>
+
+#### 22 Method of contracting
+
+(1) A contract or other enforceable obligation may be entered into by the Agency as stated in subclauses (2) to (5).
+
+(2) An obligation that, if entered into by an individual, would be required to be by deed may be entered into on behalf of the Agency in writing, signed under the name of the Agency by—
+
+- (a) 2 or more Agency members; or
+- (b) 1 or more attorneys appointed by the Agency in accordance with [clause 23](#LMS1593458).
+
+(3) An obligation that, if entered into by an individual, is required to be in writing may be entered into on behalf of the Agency in writing by a person acting under the Agency’s express or implied authority.
+
+(4) An obligation that, if entered into by an individual, is not required to be in writing may be entered into on behalf of the Agency in writing or orally by a person acting under the Agency’s express or implied authority.
+
+(5) This clause applies to a contract or other obligation—
+
+- (a) whether or not that contract or obligation was entered into in New Zealand; and
+- (b) whether or not the law governing the contract or obligation is the law of New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A clause 22: inserted, on 10 April 2026, by [section 14](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530043) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+
+</details>
+
+<a id="LMS1593458"></a>
+
+#### 23 Attorneys
+
+(1) The Agency may, by an instrument in writing executed in accordance with [clause 24(1)](#LMS1593460), appoint a person as its attorney either generally or in relation to a specific matter.
+
+(2) An act of the attorney in accordance with the instrument binds the Agency.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A clause 23: inserted, on 10 April 2026, by [section 14](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530043) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+
+</details>
+
+### Delegations
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 10 April 2026, by [section 14](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530043) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+
+</details>
+
+<a id="LMS1593460"></a>
+
+#### 24 Ability to delegate
+
+**Power to delegate**
+
+(1) The Agency may, by writing either generally or specifically, delegate any of the functions or powers of the Agency to a committee of the governing body or to any person.
+
+(2) However, the Agency may not delegate any of the following powers:
+
+- (a) the power of delegation in subclause (1):
+- (b) the power to grant a power of attorney.
+
+**Effect of delegation**
+
+(3) A person to whom any functions or powers are delegated under subclause (1) may carry out those functions or exercise those powers in the same manner and with the same effect as if they had been conferred on the person directly by this Act and not by delegation.
+
+(4) Subclause (1) is subject to any direction given, or condition imposed, by the Agency.
+
+(5) A person who appears to act under a delegation under subclause (1) is, in the absence of proof to the contrary, presumed to be acting in accordance with the terms of the delegation.
+
+**Other matters relating to delegation**
+
+(6) A delegation under subclause (1)—
+
+- (a) is revocable at will, but the revocation does not take effect until it is communicated to the delegate; and
+- (b) does not prevent the Agency from performing the functions or exercising the power.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A clause 24: inserted, on 10 April 2026, by [section 14](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530043) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+
+</details>
+
+### Committees
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 10 April 2026, by [section 14](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530043) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+
+</details>
+
+<a id="LMS1593462"></a>
+
+#### 25 Committees
+
+(1) The governing body may, by writing, appoint a committee to—
+
+- (a) advise the governing body on any matters relating to the Agency’s functions or powers that are referred to the committee by the governing body; or
+- (b) perform or exercise any of the Agency’s functions or powers that are delegated to the committee under [clause 24(1)](#LMS1593460).
+
+(2) The governing body may, by resolution, alter, discharge, continue, or reconstitute a committee appointed under subclause (1).
+
+(3) Committee members may be Agency members or other persons.
+
+(4) A committee may regulate its own procedure, subject to any direction from the governing body.
+
+(5) [Clauses 7 to 22](#LMS1593438) apply to the committee.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A clause 25: inserted, on 10 April 2026, by [section 14](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530043) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+
+</details>
+
+### Employees
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 10 April 2026, by [section 14](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530043) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+
+</details>
+
+<a id="LMS1593464"></a>
+
+#### 26 Appointment of chief executive
+
+(1) The governing body may appoint a chief executive.
+
+(2) The chief executive must be appointed on the terms and conditions that are determined by the governing body.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A clause 26: inserted, on 10 April 2026, by [section 14](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530043) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+
+</details>
+
+<a id="LMS1593465"></a>
+
+#### 27 Appointment of other employees
+
+(1) The chief executive may appoint the employees, including employees on secondment from other organisations, that the chief executive thinks necessary for the efficient performance of the Agency’s functions, and may negotiate the terms and conditions of employment of those employees.
+
+(2) Subject to the terms and conditions of employment, the chief executive may at any time terminate or suspend the employment of any of the Agency’s employees.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A clause 27: inserted, on 10 April 2026, by [section 14](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530043) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+
+</details>
+
+<a id="LMS1593466"></a>
+
+#### 28 Superannuation or retiring allowances
+
+For the purpose of providing a superannuation fund or retiring allowances for its employees, the governing body may pay sums by way of a subsidy or a contribution into any retirement scheme (within the meaning of [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A clause 28: inserted, on 10 April 2026, by [section 14](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530043) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
 
 </details>
 
@@ -4258,6 +5416,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1529987) (2026 No 12)
 
 Racing Industry Amendment Act 2025 (2025 No 32): [Part 1](../2025/32-racing-industry-amendment-act-2025.md#LMS1013002)
 
