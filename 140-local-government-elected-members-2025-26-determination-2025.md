@@ -10,9 +10,9 @@ gazetted: "2025-06-26"
 
 # Local Government Elected Members (2025/26) Determination 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/140-local-government-elected-members-2025-26-determination-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2025/140-local-government-elected-members-2025-26-determination-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2025/140-local-government-elected-members-2025-26-determination-2025.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/140/en/2026-03-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/140-local-government-elected-members-2025-26-determination-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2025/140-local-government-elected-members-2025-26-determination-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2025/140-local-government-elected-members-2025-26-determination-2025.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/140/en/2026-04-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 March 2026
+**Version as at:** 11 April 2026
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -3472,7 +3472,7 @@ The governance remuneration pool for the Ashburton District Council is $490,425.
 | Chief Liaison Councillor | 128,319 | 12 November 2025 |
 | Portfolio Leader | 128,319 | 12 November 2025 |
 | Councillor with no additional responsibilities | 121,319 | 19 October 2025 |
-| Councillor (minimum allowance remuneration) | 121,319 | 19 October 2025 |
+| Councillor (minimum allowable remuneration) | 121,319 | 19 October 2025 |
 
 **Example**
 
@@ -3608,8 +3608,6 @@ The governance remuneration pool for the Auckland Council is $2,790,334. *See* t
 | --- | --- | --- |
 | Chairperson | 121,319 | 19 October 2025 |
 | Deputy Chairperson | 72,791 | 19 October 2025 |
-| Lead Member—Governance and Co-ordination | 84,900 | 21 January 2026 |
-| Enhanced Member Role—Additional Representative Responsibilities (2) | 75,800 | 21 January 2026 |
 | Member | 60,660 | 19 October 2025 |
 
 <a id="LMS1564939"></a>
@@ -3751,7 +3749,7 @@ The governance remuneration pool for the Carterton District Council is $244,092.
 | Councillors with 2 committee responsibilities | 37,555 | 12 December 2025 |
 | Councillor with a committee responsibility | 35,848 | 12 December 2025 |
 | Councillor with no additional responsibilities | 34,141 | 17 October 2025 |
-| Councillor (minimum allowance remuneration) | 33,800 | 17 October 2025 |
+| Councillor (minimum allowable remuneration) | 33,800 | 17 October 2025 |
 
 **Example**
 
@@ -3774,7 +3772,7 @@ The governance remuneration pool for the Central Hawke’s Bay District Council 
 | Councillor, Portfolio Lead | 37,990 | 27 November 2025 |
 | Councillor, Assessment Committee | 34,686 | 27 November 2025 |
 | Councillor with no additional responsibilities | 33,035 | 27 November 2025 |
-| Councillor (minimum allowance remuneration) | 32,399 | 17 October 2025 |
+| Councillor (minimum allowable remuneration) | 32,399 | 17 October 2025 |
 
 **Example**
 
@@ -3827,7 +3825,7 @@ The governance remuneration pool for the Central Otago District Council is $421,
 | Mayor | 65,876 | 30 October 2025 |
 | Deputy Mayor | 30,678 | 6 November 2025 |
 | Councillor with no additional responsibilities | 20,500 | 30 October 2025 |
-| Councillor (minimum allowance remuneration) | 19,261 | 30 October 2025 |
+| Councillor (minimum allowable remuneration) | 19,261 | 30 October 2025 |
 
 **Example**
 
@@ -3844,7 +3842,7 @@ The governance remuneration pool for the Chatham Islands Council is $174,178. *S
 | Mayor | 220,000 | 17 October 2025 |
 | Deputy Mayor | 145,631 | 31 October 2025 |
 | Councillor with no additional responsibilities | 126,636 | 17 October 2025 |
-| Councillor (minimum allowance remuneration) | 107,940 | 17 October 2025 |
+| Councillor (minimum allowable remuneration) | 107,940 | 17 October 2025 |
 
 **Example**
 
@@ -3916,7 +3914,7 @@ The governance remuneration pool for the Christchurch City Council is $2,045,171
 | Deputy Mayor | 54,574 | 30 October 2025 |
 | Additional Portfolio Holders (3) | 49,118 | 14 November 2025 |
 | Councillor with no additional responsibilities | 43,661 | 18 October 2025 |
-| Councillor (minimum allowance remuneration) | 35,019 | 18 October 2025 |
+| Councillor (minimum allowable remuneration) | 35,019 | 18 October 2025 |
 
 **Example**
 
@@ -3952,7 +3950,7 @@ The governance remuneration pool for the Clutha District Council is $420,233. *S
 | Deputy Mayor | 145,008 | 18 October 2025 |
 | Councillor with additional responsibiliies (12) | 100,577 | 12 November 2025 |
 | Councillor with no additional responsibilities | 84,496 | 17 October 2025 |
-| Councillor (minimum allowance remuneration) | 84,496 | 17 October 2025 |
+| Councillor (minimum allowable remuneration) | 84,496 | 17 October 2025 |
 
 **Example**
 
@@ -4024,7 +4022,7 @@ The governance remuneration pool for the Dunedin City Council is $1,436,428. *Se
 | Deputy Mayor | 160,007 | 30 October 2025 |
 | Commitee Chairperson (4) | 110,005 | 30 October 2025 |
 | Councillor with no additional responsibilities | 85,700 | 18 October 2025 |
-| Councillor (minimum allowance remuneration) | 79,117 | 18 October 2025 |
+| Councillor (minimum allowable remuneration) | 79,117 | 18 October 2025 |
 
 **Example**
 
@@ -4073,7 +4071,7 @@ The governance remuneration pool for the Far North District Council is $1,028,52
 | Chair Bylaw Submissions Hearing Panel | 60,126 | 13 November 2025 |
 | Chair Wastewater Management Committee | 60,126 | 13 November 2025 |
 | Councillor with no additional responsibilities | 54,660 | 18 October 2025 |
-| Councillor (minimum allowance remuneration) | 47,828 | 18 October 2025 |
+| Councillor (minimum allowable remuneration) | 47,828 | 18 October 2025 |
 
 **Example**
 
@@ -4092,7 +4090,7 @@ The governance remuneration pool for the Gisborne District Council is $765,246. 
 | Portfolio Leads (4) | 32,054 | 12 November 2025 |
 | Co Portfolio Leads (4) | 30,229 | 12 November 2025 |
 | Councillor with no additional responsibilities | 27,077 | 17 October 2025 |
-| Councillor (minimum allowance remuneration) | 24,076 | 17 October 2025 |
+| Councillor (minimum allowable remuneration) | 24,076 | 17 October 2025 |
 
 **Example**
 
@@ -4118,7 +4116,7 @@ The governance remuneration pool for the Gore District Council is $335,340. *See
 | Mayor | 132,591 | 17 October 2025 |
 | Deputy Mayor | 53,036 | 15 November 2025 |
 | Councillor with no additional responsibilities | 45,015 | 17 October 2025 |
-| Councillor (minimum allowance remuneration) | 33,467 | 17 October 2025 |
+| Councillor (minimum allowable remuneration) | 33,467 | 17 October 2025 |
 
 **Example**
 
@@ -4137,7 +4135,7 @@ The governance remuneration pool for the Grey District Council is $368,138. *See
 | Committee Chair (5) | 123,000 | 7 November 2025 |
 | Committee Deputy Chair (3) | 114,000 | 7 November 2025 |
 | Councillor with no additional responsibilities | 96,000 | 18 October 2025 |
-| Councillor (minimum allowance remuneration) | 92,479 | 18 October 2025 |
+| Councillor (minimum allowable remuneration) | 92,479 | 18 October 2025 |
 
 **Example**
 
@@ -4158,7 +4156,7 @@ The governance remuneration pool for the Hamilton City Council is $1,572,146. *S
 | Chair of Subcommittee (2) | 72,062 | 3 December 2025 |
 | Deputy Chair of Risk and Assurance | 65,228 | 3 December 2025 |
 | Councillor with no additional responsibilities | 62,122 | 17 October 2025 |
-| Councillor (minimum allowance remuneration) | 56,842 | 17 October 2025 |
+| Councillor (minimum allowable remuneration) | 56,842 | 17 October 2025 |
 
 **Example**
 
@@ -4186,7 +4184,7 @@ The governance remuneration pool for the Hastings District Council is $1,023,150
 | Chair and Portfolio Holder—Communications and Corporate Services | 57,000 | 13 November 2025 |
 | Chair and Portfolio Holder—Service Delivery | 45,363 | 13 November 2025 |
 | Councillor with no additional responsibilities | 32,500 | 18 October 2025 |
-| Councillor (minimum allowance remuneration) | 30,460 | 18 October 2025 |
+| Councillor (minimum allowable remuneration) | 30,460 | 18 October 2025 |
 
 **Example**
 
@@ -4208,7 +4206,7 @@ The governance remuneration pool for the Hauraki District Council is $487,363. *
 | Chair of Community Funding and Recognition Committee | 48,742 | 11 December 2025 |
 | Member—Chief Executive Employment and Performance Committee and Procurement Review Group (not otherwise Chair of Committee) | 46,792 | 11 December 2025 |
 | Councillor with no additional responsibilities | 38,993 | 17 October 2025 |
-| Councillor (minimum allowance remuneration) | 37,174 | 17 October 2025 |
+| Councillor (minimum allowable remuneration) | 37,174 | 17 October 2025 |
 
 **Example**
 
@@ -4235,7 +4233,7 @@ The governance remuneration pool for the Horowhenua District Council is $557,603
 | Deputy Mayor and Standing Committee Chair | 44,204 | 31 October 2025 |
 | Standing Committee Chair (2) | 37,888 | 5 November 2025 |
 | Councillor with no additional responsibilities | 31,573 | 17 October 2025 |
-| Councillor (minimum allowance remuneration) | 26,694 | 17 October 2025 |
+| Councillor (minimum allowable remuneration) | 26,694 | 17 October 2025 |
 
 **Example**
 
@@ -4274,7 +4272,7 @@ The governance remuneration pool for the Hurunui District Council is $340,991. *
 | Chair Hutt Valley Services Committee | 76,000 | 23 October 2025 |
 | Chair Age and Accessibility Subcommittee | 76,000 | 23 October 2025 |
 | Councillor with no additional responsibilities | 69,000 | 17 October 2025 |
-| Councillor (minimum allowance remuneration) | 64,353 | 17 October 2025 |
+| Councillor (minimum allowable remuneration) | 64,353 | 17 October 2025 |
 
 **Example**
 
@@ -4311,7 +4309,7 @@ The governance remuneration pool for the Hutt City Council is $1,029,654. *See* 
 | Chair of a Council Committee (3) | 70,651 | 21 October 2025 |
 | Deputy Chair of a Council Committee (2) | 59,782 | 5 November 2025 |
 | Councillor with no additional responsibilities | 54,347 | 17 October 2025 |
-| Councillor (minimum allowance remuneration) | 49,275 | 17 October 2025 |
+| Councillor (minimum allowable remuneration) | 49,275 | 17 October 2025 |
 
 **Example**
 
@@ -4337,7 +4335,7 @@ The governance remuneration pool for the Invercargill City Council is $739,120. 
 | Mayor | 98,093 | 17 October 2025 |
 | Deputy Mayor | 44,015 | 30 October 2025 |
 | Councillor with no additional responsibilities | 29,278 | 17 October 2025 |
-| Councillor (minimum allowance remuneration) | 24,076 | 17 October 2025 |
+| Councillor (minimum allowable remuneration) | 24,076 | 17 October 2025 |
 
 **Example**
 
@@ -4354,7 +4352,7 @@ The governance remuneration pool for the Kaikoura District Council is $219,683. 
 | Mayor | 149,686 | 18 October 2025 |
 | Deputy Mayor | 79,516 | 13 November 2025 |
 | Councillors (7) | 59,516 | 13 November 2025 |
-| Councillor (minimum allowance remuneration) | 45,102 | 18 October 2025 |
+| Councillor (minimum allowable remuneration) | 45,102 | 18 October 2025 |
 
 **Example**
 
@@ -4373,7 +4371,7 @@ The governance remuneration pool for the Kaipara District Council is $496,127. *
 | Strategy and Policy Committee Chair | 64,606 | 7 November 2025 |
 | Chairs of Committees and Deputy Chairs of Committees of the Whole Council (4) | 61,406 | 7 November 2025 |
 | Councillor with additional responsibilities (4) | 51,437 | 7 November 2025 |
-| Councillor (minimum allowance remuneration) | 45,206 | 18 October 2025 |
+| Councillor (minimum allowable remuneration) | 45,206 | 18 October 2025 |
 
 **Example**
 
@@ -4437,7 +4435,7 @@ The governance remuneration pool for the Kapiti Coast District Council is $587,6
 | Chair of Thriving Community Committee | 39,899 | 13 November 2025 |
 | Chair of Hearings Committee | 39,899 | 13 November 2025 |
 | Councillor with no additional responsibilities | 30,691 | 18 October 2025 |
-| Councillor (minimum allowance remuneration) | 26,227 | 18 October 2025 |
+| Councillor (minimum allowable remuneration) | 26,227 | 18 October 2025 |
 
 **Example**
 
@@ -4454,7 +4452,7 @@ The governance remuneration pool for the Kawerau District Council is $288,497. *
 | Mayor | 105,810 | 17 October 2025 |
 | Deputy Mayor | 42,816 | 26 November 2025 |
 | Councillors (6) | 30,000 | 26 November 2025 |
-| Councillor (minimum allowance remuneration) | 24,076 | 17 October 2025 |
+| Councillor (minimum allowable remuneration) | 24,076 | 17 October 2025 |
 
 **Example**
 
@@ -4500,7 +4498,7 @@ The governance remuneration pool for the Mackenzie District Council is $222,816.
 | Chairs (District Development Committee and Hearings Committee) (2) | 45,291 | 29 October 2025 |
 | Submissions Assessment Panel Members (3) | 43,233 | 13 November 2025 |
 | Councillor with no additional responsibilities | 41,174 | 17 October 2025 |
-| Councillor (minimum allowance remuneration) | 35,955 | 17 October 2025 |
+| Councillor (minimum allowable remuneration) | 35,955 | 17 October 2025 |
 
 **Example**
 
@@ -4520,7 +4518,7 @@ The governance remuneration pool for the Manawatu District Council is $483,793. 
 | Chairperson Statutory/Joint Committee | 49,000 | 31 October 2025 |
 | Deputy Chairperson Standing Committee (2) | 47,500 | 31 October 2025 |
 | Councillor with no additional responsibilities | 44,500 | 17 October 2025 |
-| Councillor (minimum allowance remuneration) | 41,232 | 17 October 2025 |
+| Councillor (minimum allowable remuneration) | 41,232 | 17 October 2025 |
 
 **Example**
 
@@ -4537,7 +4535,7 @@ The governance remuneration pool for the Marlborough District Council is $680,94
 | Mayor | 148,907 | 17 October 2025 |
 | Deputy Mayor | 86,704 | 30 October 2025 |
 | Councillor with no additional responsibilities | 57,801 | 17 October 2025 |
-| Councillor (minimum allowance remuneration) | 44,664 | 17 October 2025 |
+| Councillor (minimum allowable remuneration) | 44,664 | 17 October 2025 |
 
 **Example**
 
@@ -4558,7 +4556,7 @@ The governance remuneration pool for the Masterton District Council is $491,309.
 | Hauraki Gulf Forum Member | 43,239 | 6 November 2025 |
 | Member of 2 or more Committees (including Risk and Assurance, Te Manawhenua, Waharoa (Matamata) Aerodrome, Hauraki Gulf, Hauraki Scheme Subcommittee) (2) | 45,205 | 6 November 2025 |
 | Councillor with no additional responsibilities | 39,308 | 17 October 2025 |
-| Councillor (minimum allowance remuneration) | 34,915 | 17 October 2025 |
+| Councillor (minimum allowable remuneration) | 34,915 | 17 October 2025 |
 
 **Example**
 
@@ -4580,7 +4578,7 @@ The governance remuneration pool for the Matamata–Piako District Council is $5
 | Chair Subcommittee and Deputy Chair Specialist Committee | 84,451 | 7 November 2025 |
 | Chair Subcommittee | 83,502 | 7 November 2025 |
 | Portfolio Holder (5) | 74,130 | 7 November 2025 |
-| Councillor (minimum allowance remuneration) | 65,809 | 17 October 2025 |
+| Councillor (minimum allowable remuneration) | 65,809 | 17 October 2025 |
 
 **Example**
 
@@ -4597,7 +4595,7 @@ The governance remuneration pool for the Napier City Council is $921,322. *See* 
 | Mayor | 172,013 | 17 October 2025 |
 | Deputy Mayor | 70,951 | 31 October 2025 |
 | Councillor with additional responsibilities | 54,785 | 14 November 2025 |
-| Councillor (minimum allowance remuneration) | 44,905 | 17 October 2025 |
+| Councillor (minimum allowable remuneration) | 44,905 | 17 October 2025 |
 
 **Example**
 
@@ -4617,7 +4615,7 @@ The governance remuneration pool for the Nelson City Council is $673,582. *See* 
 | Standing Committee Deputy Chairperson (3) | 74,006 | 11 December 2025 |
 | Councillors appointed to community boards (5) | 64,756 | 11 December 2025 |
 | Councillor with no additional responsibilities | 61,672 | 18 October 2025 |
-| Councillor (minimum allowance remuneration) | 58,770 | 18 October 2025 |
+| Councillor (minimum allowable remuneration) | 58,770 | 18 October 2025 |
 
 **Example**
 
@@ -4682,7 +4680,7 @@ The governance remuneration pool for the New Plymouth District Council is $999,0
 | Chair, Performance and Delivery Committee | 50,500 | 19 November 2025 |
 | Chair, Coast Community Board | 50,500 | 19 November 2025 |
 | Councillor with no additional responsibilities | 44,500 | 18 October 2025 |
-| Councillor (minimum allowance remuneration) | 37,948 | 18 October 2025 |
+| Councillor (minimum allowable remuneration) | 37,948 | 18 October 2025 |
 
 **Example**
 
@@ -4713,7 +4711,7 @@ The governance remuneration pool for the Ōpōtiki District Council is $341,533.
 | Risk & Assurance Member (2) | 30,602 | 26 November 2025 |
 | Grants & Awards Member | 29,271 | 26 November 2025 |
 | Councillor with no additional responsibilities | 26,610 | 17 October 2025 |
-| Councillor (minimum allowance remuneration) | 26,580 | 17 October 2025 |
+| Councillor (minimum allowable remuneration) | 26,580 | 17 October 2025 |
 
 **Example**
 
@@ -4751,7 +4749,7 @@ The governance remuneration pool for the Ōtorohanga District Council is $296,30
 | Chair—Monthly | 68,100 | 13 November 2025 |
 | Chair—Quarterly | 65,100 | 13 November 2025 |
 | Councillor with no additional responsibilities | 63,100 | 18 October 2025 |
-| Councillor (minimum allowance remuneration) | 53,959 | 18 October 2025 |
+| Councillor (minimum allowable remuneration) | 53,959 | 18 October 2025 |
 
 **Example**
 
@@ -4770,7 +4768,7 @@ The governance remuneration pool for the Palmerston North City Council is $971,2
 | Chair, Te Puna Kōrero (2) | 85,759 | 12 December 2025 |
 | Chair, CE Employment | 77,963 | 12 December 2025 |
 | Councillor with no additional responsibilities | 72,765 | 17 October 2025 |
-| Councillor (minimum allowance remuneration) | 59,971 | 17 October 2025 |
+| Councillor (minimum allowable remuneration) | 59,971 | 17 October 2025 |
 
 **Example**
 
@@ -4788,7 +4786,7 @@ The governance remuneration pool for the Porirua City Council is $779,626. *See*
 | Deputy Mayor | 77,516 | 31 October 2025 |
 | Committee Chair (6) | 69,000 | 28 November 2025 |
 | Committee Deputy Chair (4) | 60,800 | 28 November 2025 |
-| Councillor (minimum allowance remuneration) | 52,480 | 17 October 2025 |
+| Councillor (minimum allowable remuneration) | 52,480 | 17 October 2025 |
 
 **Example**
 
@@ -4816,7 +4814,7 @@ The governance remuneration pool for the Queenstown–Lakes District Council is 
 | Chair of Finance/Performance Committee | 42,589 | 28 November 2025 |
 | Chair of Policy/Planning Committee | 42,589 | 28 November 2025 |
 | Councillor with no additional responsibilities | 34,585 | 17 October 2025 |
-| Councillor (minimum allowance remuneration) | 29,389 | 17 October 2025 |
+| Councillor (minimum allowable remuneration) | 29,389 | 17 October 2025 |
 
 **Example**
 
@@ -4857,7 +4855,7 @@ The governance remuneration pool for the Rangitikei District Council is $411,443
 | Cultural Ambassador | 90,000 | 27 November 2025 |
 | Community Ambassador | 90,000 | 27 November 2025 |
 | Councillor with no additional responsibilities | 84,000 | 17 October 2025 |
-| Councillor (minimum allowance remuneration) | 75,750 | 17 October 2025 |
+| Councillor (minimum allowable remuneration) | 75,750 | 17 October 2025 |
 
 **Example**
 
@@ -4892,7 +4890,7 @@ The governance remuneration pool for the Rotorua District Council is $984,754. *
 | Mayor | 137,377 | 17 October 2025 |
 | Deputy Mayor | 56,161 | 31 October 2025 |
 | Councillor with no additional responsibilities | 43,476 | 17 October 2025 |
-| Councillor (minimum allowance remuneration) | 33,664 | 17 October 2025 |
+| Councillor (minimum allowable remuneration) | 33,664 | 17 October 2025 |
 
 **Example**
 
@@ -4937,7 +4935,7 @@ The governance remuneration pool for the Ruapehu District Council is $403,969. *
 | Deputy Mayor | 86,515 | 30 October 2025 |
 | Chairperson of Finance and Performance Committee | 79,151 | 13 November 2025 |
 | Councillor with no additional responsibilities | 73,628 | 17 October 2025 |
-| Councillor (minimum allowance remuneration) | 58,053 | 17 October 2025 |
+| Councillor (minimum allowable remuneration) | 58,053 | 17 October 2025 |
 
 **Example**
 
@@ -4966,7 +4964,7 @@ The governance remuneration pool for the Selwyn District Council is $754,690. *S
 | Water Services Committee Chairperson | 42,553 | 30 October 2025 |
 | Water Services Committee Member (2) | 40,600 | 30 October 2025 |
 | Councillor with no additional responsibilities | 39,039 | 18 October 2025 |
-| Councillor (minimum allowance remuneration) | 34,189 | 18 October 2025 |
+| Councillor (minimum allowable remuneration) | 34,189 | 18 October 2025 |
 
 **Example**
 
@@ -5022,7 +5020,7 @@ The governance remuneration pool for the South Taranaki District Council is $547
 | Growth and Infrastructure Committee Chair | 58,000 | 30 October 2025 |
 | Community Engagement and Investment Committee Chair | 58,000 | 30 October 2025 |
 | Councillor with no additional responsibilities | 45,000 | 17 October 2025 |
-| Councillor (minimum allowance remuneration) | 39,229 | 17 October 2025 |
+| Councillor (minimum allowable remuneration) | 39,229 | 17 October 2025 |
 
 **Example**
 
@@ -5048,7 +5046,7 @@ The governance remuneration pool for the South Waikato District Council is $509,
 | Mayor | 121,472 | 17 October 2025 |
 | Deputy Mayor | 38,962 | 30 October 2025 |
 | Councillor with no additional responsibilities | 27,325 | 17 October 2025 |
-| Councillor (minimum allowance remuneration) | 24,076 | 17 October 2025 |
+| Councillor (minimum allowable remuneration) | 24,076 | 17 October 2025 |
 
 **Example**
 
@@ -5092,7 +5090,7 @@ The governance remuneration pool for the South Wairarapa District Council is $28
 | Mayor | 152,473 | 17 October 2025 |
 | Deputy Mayor | 62,040 | 30 October 2025 |
 | Councillor with no additional responsibilities | 41,360 | 17 October 2025 |
-| Councillor (minimum allowance remuneration) | 34,467 | 17 October 2025 |
+| Councillor (minimum allowable remuneration) | 34,467 | 17 October 2025 |
 
 **Example**
 
@@ -5191,7 +5189,7 @@ The governance remuneration pool for the Southland District Council is $517,000.
 | Deputy Mayor | 35,047 | 12 November 2025 |
 | Hearings Committee (2) | 27,537 | 12 November 2025 |
 | Councillor with no additional responsibilities | 25,034 | 18 October 2025 |
-| Councillor (minimum allowance remuneration) | 24,076 | 18 October 2025 |
+| Councillor (minimum allowable remuneration) | 24,076 | 18 October 2025 |
 
 **Example**
 
@@ -5209,7 +5207,7 @@ The governance remuneration pool for the Stratford District Council is $290,393.
 | Deputy Mayor | 63,675 | 31 October 2025 |
 | Committee Chairperson (3) | 52,697 | 13 November 2025 |
 | Deputy Chair/Portfolio Lead (5) | 48,305 | 13 November 2025 |
-| Councillor (minimum allowance remuneration) | 38,608 | 17 October 2025 |
+| Councillor (minimum allowable remuneration) | 38,608 | 17 October 2025 |
 
 **Example**
 
@@ -5246,7 +5244,7 @@ The governance remuneration pool for the Tararua District Council is $463,292. *
 | Standing Committee Chair (2) | 69,381 | 14 November 2025 |
 | Information Forum Chair | 61,375 | 14 November 2025 |
 | Councillor with no additional responsibilities | 53,370 | 18 October 2025 |
-| Councillor (minimum allowance remuneration) | 50,201 | 18 October 2025 |
+| Councillor (minimum allowable remuneration) | 50,201 | 18 October 2025 |
 
 **Example**
 
@@ -5284,7 +5282,7 @@ The governance remuneration pool for the Tasman District Council is $803,214. *S
 | Chairperson Chief Executive Review Committee | 51,991 | 26 November 2025 |
 | Deputy Chairperson Risk and Assurance Committee | 49,825 | 17 December 2025 |
 | Councillor with no additional responsibilities | 43,326 | 18 October 2025 |
-| Councillor (minimum allowance remuneration) | 41,979 | 18 October 2025 |
+| Councillor (minimum allowable remuneration) | 41,979 | 18 October 2025 |
 
 **Example**
 
@@ -5303,7 +5301,7 @@ The governance remuneration pool for the Taupo District Council is $569,734. *Se
 | Chairperson City Future Standing Committee | 163,000 | 12 October 2025 |
 | Deputy Chairperson Standing Committee (3) | 163,000 | 12 October 2025 |
 | Councillor with no additional responsibilities | 163,000 | 12 October 2025 |
-| Councillor (minimum allowance remuneration) | 123,516 | 12 October 2025 |
+| Councillor (minimum allowable remuneration) | 123,516 | 12 October 2025 |
 
 **Example**
 
@@ -5320,7 +5318,7 @@ The governance remuneration pool for the Tauranga City Council is $1,482,192. *S
 | Mayor | 158,514 | 18 October 2025 |
 | Deputy Mayor | 85,227 | 1 November 2025 |
 | Councillor with no additional responsibilities | 53,000 | 18 October 2025 |
-| Councillor (minimum allowance remuneration) | 45,561 | 18 October 2025 |
+| Councillor (minimum allowable remuneration) | 45,561 | 18 October 2025 |
 
 **Example**
 
@@ -5384,7 +5382,7 @@ The governance remuneration pool for the Thames–Coromandel District Council is
 | Committee Chair (2) | 73,235 | 5 November 2025 |
 | Committee Deputy Chair (3) | 61,968 | 5 November 2025 |
 | Councillor with no additional responsibilities | 56,334 | 17 October 2025 |
-| Councillor (minimum allowance remuneration) | 48,823 | 17 October 2025 |
+| Councillor (minimum allowable remuneration) | 48,823 | 17 October 2025 |
 
 **Example**
 
@@ -5432,7 +5430,7 @@ The governance remuneration pool for the Timaru District Council is $585,878. *S
 | Chair of Regulatory Processes | 52,789 | 11 December 2025 |
 | Chair of Hutt Valley Services (Joint) Committee | 52,789 | 11 December 2025 |
 | Councillor with no additional responsibilities | 45,902 | 17 October 2025 |
-| Councillor (minimum allowance remuneration) | 40,606 | 17 October 2025 |
+| Councillor (minimum allowable remuneration) | 40,606 | 17 October 2025 |
 
 **Example**
 
@@ -5453,7 +5451,7 @@ The governance remuneration pool for the Upper Hutt City Council is $527,877. *S
 | Maaori Ward Councillors (2) | 72,898 | 11 November 2025 |
 | Deputy Chairs of Committees (2) | 66,271 | 11 November 2025 |
 | Councillor with no additional responsibilities | 60,246 | 18 October 2025 |
-| Councillor (minimum allowance remuneration) | 60,246 | 18 October 2025 |
+| Councillor (minimum allowable remuneration) | 60,246 | 18 October 2025 |
 
 **Example**
 
@@ -5524,7 +5522,7 @@ The governance remuneration pool for the Waikato District Council is $963,939. *
 | Mayor | 164,728 | 17 October 2025 |
 | Deputy Mayor | 91,271 | 30 October 2025 |
 | Councillor with responsibilities (9) | 71,026 | 5 November 2025 |
-| Councillor (minimum allowance remuneration) | 56,193 | 17 October 2025 |
+| Councillor (minimum allowable remuneration) | 56,193 | 17 October 2025 |
 
 **Example**
 
@@ -5577,7 +5575,7 @@ The governance remuneration pool for the Waimakariri District Council is $730,50
 | Mayor | 117,280 | 16 October 2025 |
 | Deputy Mayor | 39,044 | 1 November 2025 |
 | Councillor with no additional responsibilities | 31,235 | 16 October 2025 |
-| Councillor (minimum allowance remuneration) | 24,076 | 16 October 2025 |
+| Councillor (minimum allowable remuneration) | 24,076 | 16 October 2025 |
 
 **Example**
 
@@ -5600,7 +5598,7 @@ The governance remuneration pool for the Waimate District Council is $257,692. *
 | Deputy Chair Risk and Assurance Committee | 60,821 | 15 November 2025 |
 | Deputy Chair Regulatory Committee and Iwi Portfolio | 66,613 | 15 November 2025 |
 | Councillor with no additional responsibilities | 57,925 | 17 October 2025 |
-| Councillor (minimum allowance remuneration) | 50,684 | 17 October 2025 |
+| Councillor (minimum allowable remuneration) | 50,684 | 17 October 2025 |
 
 **Example**
 
@@ -5635,7 +5633,7 @@ The governance remuneration pool for the Waipa District Council is $709,576. *Se
 | Mayor | 135,360 | 18 October 2025 |
 | Deputy Mayor | 90,243 | 30 October 2025 |
 | Councillor with no additional responsibilities | 59,140 | 18 October 2025 |
-| Councillor (minimum allowance remuneration) | 42,883 | 18 October 2025 |
+| Councillor (minimum allowable remuneration) | 42,883 | 18 October 2025 |
 
 **Example**
 
@@ -5653,7 +5651,7 @@ The governance remuneration pool for the Wairoa District Council is $385,943. *S
 | Deputy Mayor | 55,597 | 5 November 2025 |
 | Councillor and Committee Chair (5) | 47,655 | 10 December 2025 |
 | Councillor and Committee Member or Portfolio Holder (4) | 43,683 | 10 December 2025 |
-| Councillor (minimum allowance remuneration) | 36,046 | 17 October 2025 |
+| Councillor (minimum allowable remuneration) | 36,046 | 17 October 2025 |
 
 **Example**
 
@@ -5688,7 +5686,7 @@ The governance remuneration pool for the Waitaki District Council is $468,604. *
 | Mayor | 131,998 | 17 October 2025 |
 | Deputy Mayor | 83,930 | 29 October 2025 |
 | Councillor with no additional responsibilities | 55,953 | 17 October 2025 |
-| Councillor (minimum allowance remuneration) | 40,411 | 17 October 2025 |
+| Councillor (minimum allowable remuneration) | 40,411 | 17 October 2025 |
 
 **Example**
 
@@ -5707,7 +5705,7 @@ The governance remuneration pool for the Waitomo District Council is $363,697. *
 | Chair of Committees of the Whole (3) | 125,149 | 30 October 2025 |
 | Chair of Te Takere Regulatory Processes Committee | 125,149 | 30 October 2025 |
 | Councillor with no additional responsibilities | 113,772 | 17 October 2025 |
-| Councillor (minimum allowance remuneration) | 98,602 | 17 October 2025 |
+| Councillor (minimum allowable remuneration) | 98,602 | 17 October 2025 |
 
 **Example**
 
@@ -5743,7 +5741,7 @@ The governance remuneration pool for the Wellington City Council is $1,774,842. 
 | Deputy Mayor | 100,000 | 6 November 2025 |
 | Committee Chairperson (2) | 85,000 | 26 November 2025 |
 | Councillor with no additional responsibilities | 76,233 | 17 October 2025 |
-| Councillor (minimum allowance remuneration) | 51,957 | 17 October 2025 |
+| Councillor (minimum allowable remuneration) | 51,957 | 17 October 2025 |
 
 **Example**
 
@@ -5805,7 +5803,7 @@ The governance remuneration pool for the Western Bay of Plenty District Council 
 | Mayor | 121,261 | 17 October 2025 |
 | Deputy Mayor | 57,587 | 23 October 2025 |
 | Councillor with no additional responsibilities | 32,246 | 17 October 2025 |
-| Councillor (minimum allowance remuneration) | 25,755 | 17 October 2025 |
+| Councillor (minimum allowable remuneration) | 25,755 | 17 October 2025 |
 
 **Example**
 
@@ -5824,7 +5822,7 @@ The governance remuneration pool for the Westland District Council is $283,309. 
 | Committee Chair (4) | 62,525 | 20 November 2025 |
 | Deputy Chair (2) | 51,650 | 20 November 2025 |
 | Councillor with no additional responsibilities | 48,362 | 18 October 2025 |
-| Councillor (minimum allowance remuneration) | 44,521 | 18 October 2025 |
+| Councillor (minimum allowable remuneration) | 44,521 | 18 October 2025 |
 
 **Example**
 
@@ -5885,7 +5883,7 @@ The governance remuneration pool for the Whakatane District Council is $578,779.
 | Deputy Co-Chair—Operations and Performance | 61,941 | 26 November 2025 |
 | Deputy Chair—Risk and Assurance | 60,564 | 26 November 2025 |
 | Councillor with no additional responsibilities | 55,058 | 17 October 2025 |
-| Councillor (minimum allowance remuneration) | 49,644 | 17 October 2025 |
+| Councillor (minimum allowable remuneration) | 49,644 | 17 October 2025 |
 
 **Example**
 
@@ -5914,7 +5912,7 @@ The governance remuneration pool for the Whanganui District Council is $744,666.
 | Deputy Chairs of Committees of the Whole (3) | 78,255 | 12 November 2025 |
 | Chair, Civic Honours (including citizenship ceremonies) | 71,734 | 29 October 2025 |
 | Councillor with no additional responsibilities | 65,213 | 18 October 2025 |
-| Councillor (minimum allowance remuneration) | 64,398 | 18 October 2025 |
+| Councillor (minimum allowable remuneration) | 64,398 | 18 October 2025 |
 
 **Example**
 
@@ -5924,6 +5922,8 @@ The governance remuneration pool for the Whangarei District Council is $1,030,36
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3 Part 2: editorial changes made by the PCO, on 4 May 2026, under [sections 86(1)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(i)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Schedule 3 Part 2 Auckland Council: amended on 11 April 2026, by [clause 4(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2026/34-local-government-elected-members-2025-26-amendment-determination-2026.md) of the Local Government Elected Members (2025/26) Amendment Determination 2026 (SL 2026/34).
 - Schedule 3 Part 2 Auckland Council: amended (with effect on 12 October 2025), on 26 February 2026, by [clause 4(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2026/34-local-government-elected-members-2025-26-amendment-determination-2026.md) of the Local Government Elected Members (2025/26) Amendment Determination 2026 (SL 2026/34).
 - Schedule 3 Part 2 Buller District Council: amended (with effect on 12 October 2025), on 26 February 2026, by [clause 4(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2026/34-local-government-elected-members-2025-26-amendment-determination-2026.md) of the Local Government Elected Members (2025/26) Amendment Determination 2026 (SL 2026/34).
 - Schedule 3 Part 2 Central Hawke’s Bay District Council: amended (with effect on 12 October 2025), on 26 February 2026, by [clause 4(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2026/34-local-government-elected-members-2025-26-amendment-determination-2026.md) of the Local Government Elected Members (2025/26) Amendment Determination 2026 (SL 2026/34).
