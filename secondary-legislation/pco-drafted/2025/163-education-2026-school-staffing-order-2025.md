@@ -10,7 +10,9 @@ gazetted: "2025-08-07"
 
 # Education (2026 School Staffing) Order 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/163-education-2026-school-staffing-order-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2025/163-education-2026-school-staffing-order-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2025/163-education-2026-school-staffing-order-2025.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/163/en/2025-08-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/163-education-2026-school-staffing-order-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2025/163-education-2026-school-staffing-order-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2025/163-education-2026-school-staffing-order-2025.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/163/en/2026-04-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 23 April 2026
 
 Rt Hon Dame Helen Winkelmann, Administrator of the Government
 
@@ -19,6 +21,12 @@ Rt Hon Dame Helen Winkelmann, Administrator of the Government
 At Wellington this 4th day of August 2025
 
 Present:<br>Her Excellency the Administrator of the Government in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This order is administered by the Ministry of Education.
 
 This order is made under [section 582](../../../act/public/2020/38-education-and-training-act-2020.md#LMS172525) of the [Education and Training Act 2020](../../../act/public/2020/38-education-and-training-act-2020.md#LMS170674) on the advice and with the consent of the Executive Council.
 
@@ -320,7 +328,7 @@ where—
 
 *D* is the number of FTTEs of the ORS staffing allowance for the school
 
-*E* is the number of FTTEs of the ORS management allowance for the school calculated under clause 31
+*E* is the number of FTTEs of the ORS management allowance for the school calculated under [clause 31](#LMS1462033)
 
 *F* is the number of FTTEs, if any, of the ORS management allowance transferred to the school from another school in relation to ORS itinerant teachers.
 
@@ -460,7 +468,7 @@ where—
 
 *A* is the number of senior management allowances for the school
 
-*B* is the management time allowance for the school (as determined in accordance with clause 61).
+*B* is the management time allowance for the school (as determined in accordance with [clause 61](#LMS1462106)).
 
 <a id="LMS1462019"></a>
 
@@ -599,7 +607,7 @@ A school’s total regular staffing allowance (in FTTEs) is obtained by—
   - (xii) any classroom release time allowance:
   - (xiii) any classroom release time for permanent salary unit holders allowance:
   - (xiv) any large area school additional management staffing allowance:
-  - (iv) any specialist classroom teacher time allowance:
+  - (xv) any specialist classroom teacher time allowance:
   - (xvi) any specialist teacher time allowance:
   - (xvii) any part-time teacher allowance:
   - (xviii) any activity centre allowance:
@@ -609,8 +617,16 @@ A school’s total regular staffing allowance (in FTTEs) is obtained by—
   - (xxii) any itinerant music teacher allowance:
   - (xxiii) any attached unit allowance:
   - (xxiv) any pastoral care time allowance:
+  - (xxiva) any principal’s nominee allowance:
   - (xxv) the sum of any additional entitlements arising from an entitlement transfer agreement; and
 - (b) subtracting from the resulting sum any entitlements that must be deducted as a result of an entitlement transfer agreement.
+
+<details><summary>Amendment history</summary>
+
+- Clause 28(a)(xv) paragraph number: replaced, on 23 April 2026, by [clause 4(1)](../2026/59-education-2026-school-staffing-amendment-order-2026.md#LMS1581068) of the Education (2026 School Staffing) Amendment Order 2026 (SL 2026/59).
+- Clause 28(a)(xxiva): inserted, on 23 April 2026, by [clause 4(2)](../2026/59-education-2026-school-staffing-amendment-order-2026.md#LMS1581068) of the Education (2026 School Staffing) Amendment Order 2026 (SL 2026/59).
+
+</details>
 
 <a id="LMS1462031"></a>
 
@@ -1162,6 +1178,20 @@ where—
 
 (5) In this clause, **part-time teacher** includes an itinerant teacher of music.
 
+<a id="LMS1593258"></a>
+
+#### 55A Principal’s nominee allowance
+
+(1) A high school or a specialist school to which NZQA has granted consent to assess against standards has an allowance of 0.04 FTTE for the teacher nominated by the school’s principal to be responsible for the assessment process.
+
+(2) If the principal’s nominee role is shared, the allowance may not exceed 0.04 FTTE in total.
+
+<details><summary>Amendment history</summary>
+
+- Clause 55A: inserted, on 23 April 2026, by [clause 5](../2026/59-education-2026-school-staffing-amendment-order-2026.md#LMS1581070) of the Education (2026 School Staffing) Amendment Order 2026 (SL 2026/59).
+
+</details>
+
 ### Adjustments to schools’ total regular staffing entitlements through transfer of staffing entitlements between schools
 
 <a id="LMS1462099"></a>
@@ -1422,7 +1452,7 @@ where—
 
 #### 70 Provisions in Parts 3 and 4 that apply to schools in this Part
 
-(1) A specialist school listed in any of [Schedules 6](#LMS1462165) to [8](#LMS1462169) has 1 or more of the following allowances and entitlements that apply to the school:
+(1) A specialist school listed in any of [Schedules 6 to 8](#LMS1462165) has 1 or more of the following allowances and entitlements that apply to the school:
 
 - (a) any ORS staffing allowance calculated under [clause 30](#LMS1462032):
 - (b) any ORS management allowance calculated under [clause 31](#LMS1462033):
@@ -1433,7 +1463,7 @@ where—
 - (g) any attached unit allowance under [clause 51](#LMS1462074):
 - (h) any entitlements arising from an entitlement transfer agreement under [clause 56](#LMS1462099).
 
-(2) Except as provided in subclause (1) and in [clauses 56](#LMS1462099) and [57](#LMS1462100), Parts 3 and 4 do not apply to a specialist school that is listed in any of [Schedules 6](#LMS1462165) to [8](#LMS1462169).
+(2) Except as provided in subclause (1) and in [clauses 56](#LMS1462099) and [57](#LMS1462100), Parts 3 and 4 do not apply to a specialist school that is listed in any of [Schedules 6 to 8](#LMS1462165).
 
 ### Entitlement staffing, principal’s grade, and salary units of schools listed in Schedules 6 to 8
 
@@ -1647,7 +1677,8 @@ The [Education (2024 School Staffing) Order 2023](https://github.com/joshmcarthu
 
 | **Principal’s grade** | **Roll range** |
 | --- | --- |
-| U1 or U2 | 1–100 |
+| U1 | 1–50 |
+| U2 | 51–100 |
 | U3 | 101–150 |
 | U4 | 151–300 |
 | U5 | 301–500 |
@@ -1661,7 +1692,17 @@ The [Education (2024 School Staffing) Order 2023](https://github.com/joshmcarthu
 | U13 | 1,801–2,000 |
 | U14 | 2,001–2,200 |
 | U15 | 2,201–2,400 |
-| U16 | 2,401 and above |
+| U16 | 2,401–2,600 |
+| U17 | 2,601–2,800 |
+| U18 | 2,801–3,000 |
+| U19 | 3,001 and above |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: amended, on 23 April 2026, by [clause 6(1)](../2026/59-education-2026-school-staffing-amendment-order-2026.md#LMS1581073) of the Education (2026 School Staffing) Amendment Order 2026 (SL 2026/59).
+- Schedule 1: amended, on 23 April 2026, by [clause 6(2)](../2026/59-education-2026-school-staffing-amendment-order-2026.md#LMS1581073) of the Education (2026 School Staffing) Amendment Order 2026 (SL 2026/59).
+
+</details>
 
 <a id="LMS1462157"></a>
 
@@ -1776,29 +1817,26 @@ The [Education (2024 School Staffing) Order 2023](https://github.com/joshmcarthu
 
 Rachel Hayward, <br>Clerk of the Executive Council.
 
-<a id="LMS1462173"></a>
-
-## Explanatory note
-
-**This note is not part of the order but is intended to indicate its general effect.**
-
-This order, which comes into force on 5 September 2025, sets limits on the number of teachers who may be employed at payrolled schools during the 2026 school year.
-
-Aside from the renumbering owing to changes to several provisions to the Education (2025 School Staffing) Order 2024 (the **previous order**), the main changes to the previous order include—
-
-- adjusting the concepts and terminology used in this order, including—
-  - revoking the definitions of community liaison role, community of learning, and community of learning role, and revoking the provisions that used those definitions:
-  - adding the definition of rounded to the nearest whole number and using the defined term in various provisions:
-  - replacing the definitions of special education extension student, special education list, special education sensory student, special education student, special education student with high needs, special education student with very high needs (**old terms**) with the definitions of ORS, ORS list, ORS sensory student, ORS student, ORS student with high needs, and ORS student with very high needs (**new terms**) and replacing old terms with new terms in the relevant provisions:
-- removing the provision regarding resource teachers: literacy, resource teachers: literacy (Māori), and resource teachers: Māori:
-- modernising and updating the formulas for calculating salary units (*clauses 16, 17, and 18*), leadership payments (*clause 19*), management allowances (*clauses 21, 22, and 23*), various teacher allowances (*clause 33, 34, and 35*), classroom release time allowances (*clauses 41 and 42*), and music tuition allowances (*clause 49*):
-- increasing the maximum number of FTTEs in respect of which certain exemptions may be granted (*clause 86*):
-- adding a provision regarding structured mathematics/pāngarau in primary schools and area schools (*clause 87*):
-- adding Aorere College to the schools in *Schedule 2* (activity centre allowance):
-- adjusting the FTTEs, principal’s grade, and salary units in *Schedule 8* (entitlement staffing, etc, of regional health schools).
-
-Issued under the authority of the Legislation Act 2019.
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 7 August 2025.
 
-This order is administered by the Ministry of Education.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Education (2026 School Staffing) Order 2025 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+[Education (2026 School Staffing) Amendment Order 2026](../2026/59-education-2026-school-staffing-amendment-order-2026.md#LMS1581062) (SL 2026/59)
