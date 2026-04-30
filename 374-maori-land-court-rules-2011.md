@@ -10,9 +10,9 @@ gazetted: "2011-10-13"
 
 # Māori Land Court Rules 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/374-maori-land-court-rules-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/374-maori-land-court-rules-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/374-maori-land-court-rules-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/374/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/374-maori-land-court-rules-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/374-maori-land-court-rules-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/374-maori-land-court-rules-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/374/en/2026-04-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 30 April 2026
 
 Jerry Mateparae, Governor-General
 
@@ -130,13 +130,11 @@ SR 1994/35 [r 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 **application** includes a proceeding
 
-**chief executive** means the chief executive of Te Puni Kōkiri
-
 **Chief Judge** means the Chief Judge of the Court appointed under [section 8(1)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290527) of the Act
 
 **Chief Registrar** means the person appointed as Chief Registrar by the Ministry of Justice
 
-**contact address** means an address where service may be made or notices sent; and may include a fax number or an electronic address
+**contact address** means an address where service may be made or notices sent, and may include an email address
 
 **Court** means, as the case may require, the Māori Land Court or the Māori Appellate Court, or both
 
@@ -144,17 +142,33 @@ SR 1994/35 [r 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 **district** means a Māori Land Court district constituted under [section 15(1)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290544) of the Act
 
-**electronic communication** means a transmission by electronic means; and includes a fax or email but excludes a text message
+**electronic communication** means a transmission by electronic means; and includes an email but excludes a text message
 
-**form** means a form contained in the [Schedule](#DLM4073147)
+**electronic seal** means an electronic form of sealing a document in a way that—
 
-**information system** means a system for producing, sending, receiving, storing, or displaying data or processing electronic communications; and includes any electronic system supporting the operation of the Court and its registry
+- (a) adequately identifies the party attaching the seal; and
+- (b) is as reliable as is appropriate given the purpose for which, and the circumstances in which, the seal is required
+
+**electronic signature** means an electronic form of signing a document that—
+
+- (a) adequately identifies the person signing the document; and
+- (b) is as reliable as is appropriate given the purpose for which, and the circumstances in which, the signature is required
+
+**file**, in relation to any document or form, includes doing so by electronic means
+
+**form** means a form contained in [Schedule 1](#DLM4073147)
+
+**information system** means a system for producing, sending, receiving, storing, or displaying data or processing electronic communications, and includes any electronic system supporting the operation of the Court and its registry
 
 **Judge** means a Judge of the Māori Land Court; and includes the Chief Judge and the Deputy Chief Judge
 
-**Māori Land Court Panui** or **Panui** means the document described in [rule 3.9](#DLM4072796)
+**Māori Land Court Pānui** or **Pānui** means the document described in [rule 3.9](#DLM4072796)
 
 **Minister** means the Minister of Māori Affairs
+
+**notice**, in relation to giving notice, includes doing so by an electronic communication or on an Internet site maintained by the Court
+
+**notify** includes doing so by an electronic communication
 
 **party**—
 
@@ -170,11 +184,17 @@ SR 1994/35 [r 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 **proceeding** includes any step for obtaining a decision of the Court or a Registrar
 
-**Registrar** means a Registrar of the Māori Land Court; and, unless the context otherwise requires, includes the Chief Registrar and a Deputy Registrar
+**Registrar** means a Registrar of the Māori Land Court, and, unless the context otherwise requires, includes the Chief Registrar and a Deputy Registrar
 
 **roll valuation** means a current roll valuation evidenced by a copy of the current rating roll or by other evidence satisfactory to the Court
 
-**special Panui** means the document referred to in [rule 3.16](#DLM4072903) or [3.17](#DLM4072904)
+**seal** includes an electronic seal
+
+**sign**, in relation to any document or form, includes signing by use of an electronic signature
+
+**signature** includes an electronic signature
+
+**special Pānui** means the document referred to in [rule 3.16](#DLM4072903) or [3.17](#DLM4072904)
 
 **special sitting** means a sitting referred to in [rule 3.7](#DLM4072793)
 
@@ -190,11 +210,49 @@ SR 1994/35 [r 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (a) complies with [Part 5](../../../act/public/2002/12-cadastral-survey-act-2002.md#DLM142497) of the Cadastral Survey Act 2002; or
 - (b) has been approved under rules or regulations in force before the commencement of that Act
 
-**working day** has the same meaning as in [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of the Interpretation Act 1999.
+**writing** includes the text in an electronic communication or in a document or form transmitted or accessed by electronic means, and **written** has a corresponding meaning.
 
-(2) Any term or expression that is defined in the Act and used, but not defined, in these rules or the forms in the [Schedule](#DLM4073147) has the same meaning as in the Act.
+(2) Any term or expression that is defined in the Act and used, but not defined, in these rules or the forms in [Schedule 1](#DLM4073147) has the same meaning as in the Act.
 
-(3) A reference in these rules to a numbered form is a reference to the corresponding numbered form in the [Schedule](#DLM4073147).
+(3) A reference in these rules to a numbered form is a reference to the corresponding numbered form in [Schedule 1](#DLM4073147).
+
+<details><summary>Amendment history</summary>
+
+- Rule 2.5(1) **chief executive**: revoked, on 30 April 2026, by [rule 4(1)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581740) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 2.5(1) **contact address**: amended, on 30 April 2026, by [rule 4(2)(a)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581740) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 2.5(1) **contact address**: amended, on 30 April 2026, by [rule 4(2)(b)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581740) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 2.5(1) **electronic communication**: amended, on 30 April 2026, by [rule 4(3)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581740) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 2.5(1) **electronic seal**: inserted, on 30 April 2026, by [rule 4(6)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581740) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 2.5(1) **electronic signature**: inserted, on 30 April 2026, by [rule 4(6)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581740) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 2.5(1) **file**: inserted, on 30 April 2026, by [rule 4(6)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581740) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 2.5(1) **form**: amended, on 30 April 2026, pursuant to [rule 90](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581952) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 2.5(1) **information system**: amended, on 30 April 2026, by [rule 4(4)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581740) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 2.5(1) **Māori Land Court Pānui** or **Pānui**: replaced, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 2.5(1) **notice**: inserted, on 30 April 2026, by [rule 4(6)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581740) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 2.5(1) **notify**: inserted, on 30 April 2026, by [rule 4(6)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581740) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 2.5(1) **Registrar**: amended, on 30 April 2026, by [rule 4(5)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581740) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 2.5(1) **seal**: inserted, on 30 April 2026, by [rule 4(6)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581740) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 2.5(1) **sign**: inserted, on 30 April 2026, by [rule 4(6)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581740) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 2.5(1) **signature**: inserted, on 30 April 2026, by [rule 4(6)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581740) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 2.5(1) **special Pānui**: replaced, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 2.5(1) **working day**: revoked, on 30 April 2026, by [rule 4(1)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581740) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 2.5(1) **writing**: inserted, on 30 April 2026, by [rule 4(6)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581740) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 2.5(2): amended, on 30 April 2026, pursuant to [rule 90](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581952) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 2.5(3): amended, on 30 April 2026, pursuant to [rule 90](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581952) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+<a id="LMS1595397"></a>
+
+#### 2.6 Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS1597795) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Rule 2.6: inserted, on 30 April 2026, by [rule 5](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581742) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4072785"></a>
 
@@ -218,9 +276,115 @@ SR 1994/35 [r 7(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/gui
 
 #### 3.2 Office hours
 
-Each office of the Court must be open from 10 am to 4 pm on working days.
+Each office of the Court must be open from 10 am to 4 pm on every day that is not a Court holiday.
 
-SR 1994/35 [r 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/35-maori-land-court-rules-1994.md)
+<details><summary>Amendment history</summary>
+
+- Rule 3.2: replaced, on 30 April 2026, by [rule 6](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581744) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+<a id="LMS1595401"></a>
+
+#### 3.2A Court holidays
+
+(1) The following are **Court holidays** for the Court and the offices of the Court:
+
+- (a) the period beginning on Good Friday and ending on Easter Monday:
+- (b) the period beginning on 24 December and ending on 2 January:
+- (c) Saturdays and Sundays:
+- (d) the Sovereign’s birthday:
+- (e) Anzac Day:
+- (f) Labour Day:
+- (g) Waitangi Day:
+- (h) if New Year’s Day falls on a Saturday, the following Monday and Tuesday, being 3 and 4 January:
+- (i) if New Year’s Day falls on a Sunday, the following Tuesday, being 3 January:
+- (j) if Anzac Day or Waitangi Day falls on a Saturday or a Sunday, the following Monday:
+- (k) Te Rā Aro ki a Matariki/Matariki Observance Day:
+- (l) the anniversary day of the region in which the office of the Court is situated:
+- (m) in each place where the office of the Court is situated, any day which is in that place—
+  - (i) a public holiday; or
+  - (ii) a proclaimed holiday.
+
+(2) The [Holidays Act 2003](../../../act/public/2003/129-holidays-act-2003.md#DLM236386) overrides rule 3.2A(1).
+
+<details><summary>Amendment history</summary>
+
+- Rule 3.2A: inserted, on 30 April 2026, by [rule 7](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581752) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+<a id="LMS1595416"></a>
+
+#### 3.2B Sitting on Court holidays
+
+(1) The Court may sit on a Court holiday if a Judge considers it desirable to do so to dispose of business.
+
+(2) However, the Court may only sit on a Sunday, Christmas Day, New Year’s Day, or Good Friday if a Judge is of the view that the business to be disposed of is extremely urgent.
+
+(3) If the Court sits on a Court holiday, it may—
+
+- (a) authorise the receipt or issue of any document complying with these rules; and
+- (b) authorise the service of any document received or issued under rule 3.2B(3)(a).
+
+<details><summary>Amendment history</summary>
+
+- Rule 3.2B: inserted, on 30 April 2026, by [rule 7](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581752) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+<a id="LMS1595419"></a>
+
+#### 3.2C Emergencies
+
+(1) For the purposes of these rules, an **emergency** exists in relation to a place if,—
+
+- (a) in relation to that place,—
+  - (i) a state of emergency is declared, or a transition period is notified, under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md); or
+  - (ii) an emergency is declared under other legislation; or
+  - (iii) an epidemic notice is in force under [section 5](../../../act/public/2006/85-epidemic-preparedness-act-2006.md#DLM404483) of the Epidemic Preparedness Act 2006; or
+- (b) the Chief Judge, being satisfied of the following, gives notice that an emergency exists in relation to that place for the purposes of these rules:
+  - (i) that a situation exists that is the result of any happening, whether natural or otherwise, including, without limitation, any explosion, earthquake, eruption, tsunami, land movement, flood, storm, tornado, cyclone, serious fire, leakage or spillage of any dangerous gas or substance, technological failure, infestation, plague, epidemic, failure of or disruption to an emergency service or a lifeline utility, or actual or imminent attack or warlike act; and
+  - (ii) that the situation affects, or may affect, the operation of the Court or any office of the Court.
+
+(2) A notice is given for the purposes of rule 3.2C(1)(b) when it is advertised in the manner the Chief Judge directs.
+
+(3) The Chief Judge must—
+
+- (a) keep a notice given for the purposes of rule 3.2C(1)(b) under review; and
+- (b) revoke the notice when satisfied that the emergency has ended.
+
+(4) Rule 3.2C(3)(b) does not limit the Chief Judge’s powers to revoke a notice sooner.
+
+(5) For the purposes of rule 3.2C(1), **place** includes the whole of New Zealand.
+
+(6) *See also* [sections 24](../../../act/public/2006/85-epidemic-preparedness-act-2006.md#DLM404606) and [24A](../../../act/public/2006/85-epidemic-preparedness-act-2006.md#LMS595086) of the Epidemic Preparedness Act 2006 if an epidemic notice is in force.
+
+<details><summary>Amendment history</summary>
+
+- Rule 3.2C: inserted, on 30 April 2026, by [rule 7](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581752) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+<a id="LMS1595420"></a>
+
+#### 3.2D Closure of Court or offices in emergencies
+
+(1) Despite [rule 3.2](#DLM4072788), the Chief Judge may order that the Court or 1 or more of its offices be closed for a period not exceeding 1 week specified in the order if an emergency exists in the place where the Court or 1 or more of its offices is located.
+
+(2) The Chief Judge may make orders under rule 3.2D(1) for consecutive periods of time.
+
+(3) A Registrar must ensure that an order made under rule 3.2D(1) is immediately advertised in the manner the Chief Judge directs.
+
+(4) Nothing in this rule, or any other provision of these rules, relating to the powers of a Judge for a proceeding in circumstances in which an emergency exists is intended to limit the Court’s inherent powers.
+
+(5) The Court may sit despite an order under rule 3.2D(1) if the Chief Judge or Deputy Chief Judge is of the view that the business to be disposed of is urgent.
+
+<details><summary>Amendment history</summary>
+
+- Rule 3.2D: inserted, on 30 April 2026, by [rule 7](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581752) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4072789"></a>
 
@@ -230,16 +394,24 @@ SR 1994/35 [r 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 
 - (a) the times and dates when the Court will sit; and
 - (b) the place or places where the Court will sit; and
-- (c) the closing dates for each monthly Panui.
+- (c) the closing dates for each monthly Pānui.
 
 (2) The Registrar of each district must forward a copy of the schedule for that district to the Chief Judge and the Chief Registrar not later than 30 September.
 
 (3) Before 20 October in each year, the Chief Judge, after consulting the Chief Registrar, must finally decide the following:
 
 - (a) the schedule of sittings for each district; and
+- (aa) the sitting dates on which applications under [section 45](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290914) of the Act (applications for exercise of special powers) will be heard; and
 - (b) the sitting dates for the Māori Appellate Court.
 
 SR 1994/35 [r 9(1), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/35-maori-land-court-rules-1994.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 3.3(1)(c): amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 3.3(3)(aa): inserted, on 30 April 2026, by [rule 8](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581753) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4072790"></a>
 
@@ -248,12 +420,19 @@ SR 1994/35 [r 9(1), (4)](https://github.com/joshmcarthur/nz-legislation/blob/gui
 (1) The Chief Registrar must prepare a schedule that contains,—
 
 - (a) for all districts, the times, dates, and places of sitting as decided by the Chief Judge under [rule 3.3(3)](#DLM4072789); and
-- (b) the closing dates for each monthly Panui; and
+- (b) the closing dates for each monthly Pānui; and
 - (c) the sitting dates for the Māori Appellate Court.
 
-(2) The Chief Registrar must ensure that the schedule is published with or included in all Panui issued in the 12-month period beginning with December following the Chief Judge's decision under [rule 3.3(3)](#DLM4072789).
+(2) The Chief Registrar must ensure that the schedule is published with or included in all Pānui issued in the 12-month period beginning with December following the Chief Judge's decision under [rule 3.3(3)](#DLM4072789).
 
 SR 1994/35 [r 30(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/35-maori-land-court-rules-1994.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 3.4(1)(b): amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 3.4(2): amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4072791"></a>
 
@@ -261,7 +440,13 @@ SR 1994/35 [r 30(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 (1) Ordinary sittings of the Court must be held in accordance with the schedule prepared and published under [rule 3.4](#DLM4072790), except where a sitting is adjourned or otherwise rescheduled or cancelled under [rule 3.8](#DLM4072794).
 
-(2) The Chief Judge, after consulting the Chief Registrar, may direct that additional ordinary sittings be held, in which case the times, dates, and places of those sittings must be included in the monthly Panui.
+(2) The Chief Judge, after consulting the Chief Registrar, may direct that additional ordinary sittings be held, in which case the times, dates, and places of those sittings must be included in the monthly Pānui.
+
+<details><summary>Amendment history</summary>
+
+- Rule 3.5(2): amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4072792"></a>
 
@@ -275,13 +460,21 @@ The Deputy Chief Judge may exercise the powers and perform the functions of the 
 
 (1) A Judge may at any time fix a time, date, and place for a special sitting of the Court to hear and decide any 1 or more applications.
 
-(2) The time, date, and place of a special sitting of the Court must be notified in at least 1 Panui published before the date of the sitting unless,—
+(2) The time, date, and place of a special sitting of the Court must be notified in at least 1 Pānui published before the date of the sitting unless,—
 
 - (a) under [rule 4.14](#DLM4072921) or [4.19](#DLM4072925), notice of the sitting is not required; or
-- (b) a Judge has directed under [rule 6.10](#DLM4072952) that notice in a Panui is not required; or
-- (c) the sitting is notified in a special Panui published in accordance with [rule 3.16](#DLM4072903).
+- (b) a Judge has directed under [rule 6.10](#DLM4072952) that notice in a Pānui is not required; or
+- (c) the sitting is notified in a special Pānui published in accordance with [rule 3.16](#DLM4072903).
 
 SR 1994/35 [r 9(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/35-maori-land-court-rules-1994.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 3.7(2): amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 3.7(2)(b): amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 3.7(2)(c): amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4072794"></a>
 
@@ -302,53 +495,95 @@ SR 1994/35 [r 9(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (4) The Registrar must—
 
-- (a) ensure that the relevant parties and any other materially affected persons are notified of an adjournment, rescheduling, or cancellation under this rule by direct notice, publication in the next available Panui, or other appropriate means; and
+- (a) ensure that the relevant parties and any other materially affected persons are notified of an adjournment, rescheduling, or cancellation under this rule by direct notice, publication in the next available Pānui, or other appropriate means; and
 - (b) comply with any directions given by a Judge in that regard.
 
 SR 1994/35 [r 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/35-maori-land-court-rules-1994.md)
 
-### Panui
+<details><summary>Amendment history</summary>
+
+- Rule 3.8(4)(a): amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+### Pānui
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4072796"></a>
 
-#### 3.9 Māori Land Court Panui
+#### 3.9 Māori Land Court Pānui
 
-The Māori Land Court Panui (the **Panui**) is a monthly schedule of applications, appeals, and other matters to be heard at all Māori Land Court and Māori Appellate Court sittings in the month to which the Panui relates.
+The Māori Land Court Pānui (the **Pānui**) is a monthly schedule of applications, appeals, and other matters to be heard at all Māori Land Court and Māori Appellate Court sittings in the month to which the Pānui relates.
+
+<details><summary>Amendment history</summary>
+
+- Rule 3.9 heading: amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 3.9: amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4072797"></a>
 
-#### 3.10 Form of Panui
+#### 3.10 Form of Pānui
 
-(1) The Panui must contain the information set out in [rules 3.12 to 3.15](#DLM4072799).
+(1) The Pānui must contain the information set out in [rules 3.12 to 3.15](#DLM4072799).
 
-(2) The Panui must be in printed form and may also be published by electronic means.
+(2) The Pānui must be in printed form and may also be published by electronic means.
+
+<details><summary>Amendment history</summary>
+
+- Rule 3.10 heading: amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 3.10(1): amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 3.10(2): amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4072798"></a>
 
-#### 3.11 Compilation and publication of Panui
+#### 3.11 Compilation and publication of Pānui
 
-(1) The Chief Registrar must ensure that there is published a Panui for each month of the year.
+(1) The Chief Registrar must ensure that there is published a Pānui for each month of the year.
 
-(2) The Panui must be published and distributed not less than 15 days before the date of any sitting of the Court that is notified in it.
+(2) The Pānui must be published and distributed not less than 15 days before the date of any sitting of the Court that is notified in it.
 
-(3) The Panui may be published in conjunction with, or may be incorporated in, any other publication.
+(3) The Pānui may be published in conjunction with, or may be incorporated in, any other publication.
+
+<details><summary>Amendment history</summary>
+
+- Rule 3.11 heading: amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 3.11(1): amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 3.11(2): amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 3.11(3): amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4072799"></a>
 
 #### 3.12 General information
 
-The Panui must contain the following general information:
+The Pānui must contain the following general information:
 
 - (a) a list of each Court sitting separately under the name of the district responsible for the sitting:
 - (b) the location of each Court and the hours that it is open.
 
 SR 1994/35 [r 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/35-maori-land-court-rules-1994.md)
 
+<details><summary>Amendment history</summary>
+
+- Rule 3.12: amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
 <a id="DLM4072900"></a>
 
-#### 3.13 Information required for sittings in month to which Panui relates
+#### 3.13 Information required for sittings in month to which Pānui relates
 
-The Panui must include, for sittings in the month to which it relates, the following information about each application and appeal to be heard at those sittings:
+The Pānui must include, for sittings in the month to which it relates, the following information about each application and appeal to be heard at those sittings:
 
 - (a) the name of the applicant or appellant:
 - (b) the name of any other party named in the application or appeal:
@@ -363,75 +598,138 @@ The Panui must include, for sittings in the month to which it relates, the follo
 - (k) the location and hours of business of the Court office where the application or appeal and any supporting documents are available for inspection:
 - (l) any other information directed by the Court to be included in respect of the application or appeal.
 
+<details><summary>Amendment history</summary>
+
+- Rule 3.13 heading: amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 3.13: amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
 <a id="DLM4072901"></a>
 
 #### 3.14 Information relating to applications without notice
 
-The Panui must also include the following information in relation to applications made without notice:
+The Pānui must also include the following information in relation to applications made without notice:
 
-- (a) the information required to be notified in the Panui under [rules 6.6](#DLM4072947) and [6.7](#DLM4072948):
+- (a) the information required to be notified in the Pānui under [rules 6.6](#DLM4072947) and [6.7](#DLM4072948):
 - (b) where directed by the Court, the particulars of an application made without notice.
 
 SR 1994/35 [r 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/35-maori-land-court-rules-1994.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 3.14(1): amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 3.14(1)(a): amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4072902"></a>
 
 #### 3.15 Other information
 
-(1) The Panui must also include the following information:
+(1) The Pānui must also include the following information:
 
-- (a) in a separate list and under the heading “Applications not ready for hearing”, details of each application received by the Court before the closing date of the current Panui that has not been set down for hearing or otherwise notified in a Panui:
-- (b) a list of any applications for succession, whanau trust, or kai tiaki trust as provided for in [rule 5.2](#DLM4072931):
-- (c) in accordance with [rule 5.3](#DLM4072932), details of any application filed in the office of the Chief Registrar:
-- (d) details of any application since the closing date of the previous Panui that has been dismissed under [rule 6.28](#DLM4072972) for failure to prosecute:
-- (e) notice to owners of Māori land of the most recent schedule compiled under [rule 5.11](#DLM4072939) and advice on how to access it on the Court's Internet site:
-- (f) details of any special Panui in accordance with [rules 3.16(5)](#DLM4072903) and [3.17(3)](#DLM4072904):
-- (g) any other notices relating to the work of the Court that the Chief Judge directs must be published in the Panui.
+- (a) in a separate list and under the heading “Applications not ready for hearing”, details of each application received by the Court before the closing date of the current Pānui that has not been set down for hearing or otherwise notified in a Pānui:
+- (b) a list of any applications for succession, whānau trust, or kai tiaki trust as provided for in [rule 5.2](#DLM4072931):
+- (c) details of applications referred to in [rule 5.3](#DLM4072932) in accordance with that rule:
+- (ca) a list of disputes that have been referred to a mediator under [rule 4A.3(1) and (3)](#LMS1595515) and [section 98L(1)(a)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#LMS450333) of the Act:
+- (d) details of any application since the closing date of the previous Pānui that has been dismissed under [rule 6.28](#DLM4072972) for failure to prosecute:
+- (e) notice to owners of Māori land of the most recent schedule compiled under [rule 5.11](#DLM4072939) and advice on how to access it on an Internet site maintained by the Court:
+- (f) details of any special Pānui in accordance with [rules 3.16(5)](#DLM4072903) and [3.17(3)](#DLM4072904):
+- (g) any other notices relating to the work of the Court that the Chief Judge directs must be published in the Pānui.
 
-(2) An application referred to in rule 3.15(1)(a) (other than an application to the Chief Judge) that has been notified in a Panui is not required to be notified again in a Panui unless—
+(2) An application referred to in rule 3.15(1)(a) (other than an application to the Chief Judge) that has been notified in a Pānui is not required to be notified again in a Pānui unless—
 
 - (a) a hearing has been set; or
 - (b) a Judge so directs.
 
+(3) For a dispute referred to in rule 3.15(1)(ca),—
+
+- (a) the information that it has been referred to a mediator must be included in the Pānui as soon as reasonably practicable following the date of the referral; and
+- (b) in the case of a dispute arising from a proceeding, the information must identify that proceeding.
+
+<details><summary>Amendment history</summary>
+
+- Rule 3.15(1): amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 3.15(1)(a): amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 3.15(1)(b): amended, on 30 April 2026, by [rule 9(1)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581754) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 3.15(1)(c): replaced, on 30 April 2026, by [rule 9(2)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581754) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 3.15(1)(ca): inserted, on 30 April 2026, by [rule 9(2)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581754) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 3.15(1)(d): amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 3.15(1)(e): amended, on 30 April 2026, by [rule 9(3)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581754) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 3.15(1)(f): amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 3.15(1)(g): amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 3.15(2): amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 3.15(3): inserted, on 30 April 2026, by [rule 9(4)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581754) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
 <a id="DLM4072903"></a>
 
-#### 3.16 Special Panui for special sittings
+#### 3.16 Special Pānui for special sittings
 
 (1) This rule applies when a Judge has fixed a special sitting under [rule 3.7](#DLM4072793).
 
-(2) If the special sitting is required to be notified but cannot be notified in a monthly Panui, the Registrar must ensure that there is published a special Panui giving notice of the sitting.
+(2) If the special sitting is required to be notified but cannot be notified in a monthly Pānui, the Registrar must ensure that there is published a special Pānui giving notice of the sitting.
 
-(3) A special Panui must—
+(3) A special Pānui must—
 
 - (a) be in printed form and may be in electronic form; and
 - (b) state the Court in which the special sitting will be held; and
 - (c) state the time, date, and place of the special sitting; and
 - (d) contain as much of the information that is required by [rule 3.13](#DLM4072900) as relates to the matter or matters to be heard at the special sitting.
 
-(4) Subject to the directions of a Judge, the Registrar must distribute the special Panui to all persons interested in, or who may be materially affected by, the matter or matters to be heard at the special sitting.
+(4) Subject to the directions of a Judge, the Registrar must distribute the special Pānui to all persons interested in, or who may be materially affected by, the matter or matters to be heard at the special sitting.
 
-(5) Details of the special Panui, including the information specified in rule 3.16(3), must be included in the first available monthly Panui after the special Panui is issued.
+(5) Details of the special Pānui, including the information specified in rule 3.16(3), must be included in the first available monthly Pānui after the special Pānui is issued.
 
 SR 1994/35 [r 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/35-maori-land-court-rules-1994.md)
 
+<details><summary>Amendment history</summary>
+
+- Rule 3.16 heading: amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 3.16(2): amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 3.16(3): amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 3.16(4): amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 3.16(5): amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
 <a id="DLM4072904"></a>
 
-#### 3.17 Special Panui for scheduled sitting omitted from monthly Panui
+#### 3.17 Special Pānui for scheduled sitting omitted from monthly Pānui
 
-(1) This rule applies where for any reason a scheduled sitting is not included in the next monthly Panui.
+(1) This rule applies where for any reason a scheduled sitting is not included in the next monthly Pānui.
 
 (2) The Registrar of the Court in which the sitting is scheduled must—
 
-- (a) compile a special Panui that contains as much of the information specified in [rule 3.13](#DLM4072900) as relates to the sitting; and
-- (b) distribute the special Panui in accordance with [rule 3.16(4)](#DLM4072903).
+- (a) compile a special Pānui that contains as much of the information specified in [rule 3.13](#DLM4072900) as relates to the sitting; and
+- (b) distribute the special Pānui in accordance with [rule 3.16(4)](#DLM4072903).
 
-(3) Details of the special Panui must be included in the first available monthly Panui after the special Panui is issued in the same manner as provided in [rule 3.16(3)](#DLM4072903).
+(3) Details of the special Pānui must be included in the first available monthly Pānui after the special Pānui is issued in the same manner as provided in [rule 3.16(3)](#DLM4072903).
+
+<details><summary>Amendment history</summary>
+
+- Rule 3.17 heading: amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 3.17(1): amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 3.17(2)(a): amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 3.17(2)(b): amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 3.17(3): amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4072905"></a>
 
-#### 3.18 Chief Registrar must arrange for notification in Panui
+#### 3.18 Chief Registrar must arrange for notification in Pānui
 
-The Chief Registrar must arrange for all applications received in the office of the Chief Registrar to be notified in the Panui in accordance with [rule 5.3](#DLM4072932) and for each application to continue to be so notified until it is disposed of or notified for hearing or for inquiry and report.
+The Chief Registrar must arrange for all applications received in the office of the Chief Registrar to be notified in the Pānui in accordance with [rule 5.3](#DLM4072932) and for each application to continue to be so notified until it is disposed of or notified for hearing or for inquiry and report.
+
+<details><summary>Amendment history</summary>
+
+- Rule 3.18 heading: amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 3.18: amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4072906"></a>
 
@@ -442,32 +740,52 @@ The Chief Registrar must arrange for all applications received in the office of 
 - (a) lists all applications set down for that sitting under [rule 5.4](#DLM4072933), adjourned to that sitting, or otherwise set down for that sitting; and
 - (b) contains as much of the information specified in [rules 3.12 to 3.15](#DLM4072799) as relates to that sitting.
 
-(2) The Registrar must forward the schedule to the Chief Registrar within 5 working days after that closing date.
+(2) The Registrar must forward the schedule to the Chief Registrar within 10 working days after that closing date.
+
+<details><summary>Amendment history</summary>
+
+- Rule 3.19(2): amended, on 30 April 2026, by [rule 10](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581755) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4072907"></a>
 
-#### 3.20 Distribution of Panui
+#### 3.20 Distribution of Pānui
 
-(1) The Registrar of the Court in each district must compile, maintain, and regularly update a Panui mailing list for that district.
+(1) The Registrar of the Court in each district must compile, maintain, and regularly update a Pānui mailing list for that district.
 
-(2) The Chief Registrar must compile, maintain, and regularly update a Panui national mailing list that incorporates the Panui district mailing lists.
+(2) The Chief Registrar must compile, maintain, and regularly update a Pānui national mailing list that incorporates the Pānui district mailing lists.
 
-(3) The Chief Registrar must distribute the Panui to—
+(3) The Chief Registrar must distribute the Pānui to—
 
-- (a) all persons whose names appear in the Panui national mailing list; and
-- (b) any other person who requests the Panui under [rule 5.8(2)](#DLM4072937).
+- (a) all persons whose names appear in the Pānui national mailing list; and
+- (b) any other person who requests the Pānui under [rule 5.8(2)](#DLM4072937).
 
-(4) The Chief Registrar may distribute the Panui by electronic means at the option of the recipient.
+(4) The Chief Registrar may distribute the Pānui by electronic means at the option of the recipient.
 
-(5) The Chief Registrar must distribute by mail or electronically sufficient copies of the Panui to the following:
+(5) The Chief Registrar must distribute by mail or electronically sufficient copies of the Pānui to the following:
 
 - (a) each office of the Court:
 - (b) the Māori Trustee:
 - (c) Te Puni Kōkiri:
 - (d) Land Information New Zealand:
-- (e) other bodies representative of Māori including rūnanga, trust boards, urban Māori authorities, and the Māori Women's Welfare League.
+- (e) other bodies representative of Māori including rūnanga, trust boards, urban Māori authorities, the Māori Women’s Welfare League, and the New Zealand Māori Council.
 
 SR 1994/35 [r 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/35-maori-land-court-rules-1994.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 3.20 heading: amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 3.20(1): amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 3.20(2): amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 3.20(3): amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 3.20(3)(a): amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 3.20(3)(b): amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 3.20(4): amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 3.20(5): amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 3.20(5)(e): amended, on 30 April 2026, by [rule 11](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581756) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4072908"></a>
 
@@ -477,9 +795,9 @@ SR 1994/35 [r 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 #### 4.1 How proceedings begin
 
-(1) Except for the proceedings listed in rule 4.1(2) and unless some other procedure is prescribed, every proceeding in the Court must begin with the filing of an application in accordance with these rules at any office of the Court.
+(1) Every proceeding in the Court must begin with the filing of an application in any office of the Court and in accordance with [rule 4.7(1)](#DLM4072914).
 
-(2) The following proceedings must be filed in the office of the Chief Registrar:
+(2) The following proceedings must be forwarded upon receipt to the office of the Chief Registrar without delay:
 
 - (a) a request under [section 26B](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290587) of the Act for advice or a non-binding ruling in relation to a dispute under [section 182(2)](../../../act/public/2004/78-maori-fisheries-act-2004.md#DLM313069) of the Maori Fisheries Act 2004 (*see* [rule 15.6](#DLM4072708)):
 - (b) an application for the determination under [section 26C](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290589) of the Act of a dispute under [section 182](../../../act/public/2004/78-maori-fisheries-act-2004.md#DLM313069) or [187](../../../act/public/2004/78-maori-fisheries-act-2004.md#DLM313075) of the Maori Fisheries Act 2004 (*see* [rule 15.7](#DLM4072710)):
@@ -490,13 +808,27 @@ SR 1994/35 [r 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (g) an application under [section 30(1)(b)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290757) of the Act for determination of the representation of a class or group of Māori (*see* [rule 9.11](#DLM4072158)):
 - (h) an application under [section 45](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290914) of the Act to the Chief Judge for the correction of a mistake or an omission (*see* [rule 8.2](#DLM4072146)):
 - (i) notice of an appeal under [section 58](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290939) of the Act (*see* [rule 8.8](#DLM4072148)):
-- (j) an application for leave to appeal out of time (*see* [rule 8.14](#DLM4073019)).
+- (j) an application for leave to appeal out of time (*see* [rule 8.14](#DLM4073019)):
+- (k) notice of an appeal under [section 71](../../../act/public/2022/61-plant-variety-rights-act-2022.md#LMS582329) of the Plant Variety Rights Act 2022 (*see* [rule 15.26](#LMS1597522)):
+- (l) an application for leave to appeal against a decision of the Māori Plant Varieties Committee out of time (*see* [rule 15.30](#LMS1597588)).
+
+(3) *See* [rule 5.3](#DLM4072932) for requirements for notifying applications listed in rule 4.1(2)(a) to (h).
+
+<details><summary>Amendment history</summary>
+
+- Rule 4.1(1): replaced, on 30 April 2026, by [rule 12(1)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581757) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 4.1(2): amended, on 30 April 2026, by [rule 12(2)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581757) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 4.1(2)(k): inserted, on 30 April 2026, by [rule 12(3)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581757) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 4.1(2)(l): inserted, on 30 April 2026, by [rule 12(3)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581757) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 4.1(3): inserted, on 30 April 2026, by [rule 12(4)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581757) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4072122"></a>
 
 #### 4.2 Form of application or other proceeding
 
-(1) An application or other proceeding must be filed by using the appropriate form set out in the [Schedule](#DLM4073147).
+(1) An application or other proceeding must be filed by using the appropriate form set out in [Schedule 1](#DLM4073147).
 
 (2) The general form of application (*see* [form 1](#DLM4073148)) must be used if these rules do not require a specific form to be used.
 
@@ -505,20 +837,38 @@ SR 1994/35 [r 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (a) completed as indicated on the form; and
 - (b) signed by the applicant or party bringing the proceeding, or by that person's solicitor on his or her behalf.
 
-(4) The form and any documents or information accompanying it may be in Māori or English or a combination of Māori and English.
+(4) The Court must provide the form in English, and may also provide the form in Māori or a combination of Māori and English.
+
+(4A) The applicant or party bringing the proceeding may complete the form, and provide any documents or information accompanying it, in Māori or English or a combination of Māori and English.
 
 (5) The application or other proceeding must—
 
 - (a) comply with the specific requirements of the Act and these rules relating to the type of application or other proceeding in question; and
 - (b) be accompanied by the documents or information that are required by these rules.
 
+<details><summary>Amendment history</summary>
+
+- Rule 4.2(1): amended, on 30 April 2026, pursuant to [rule 90](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581952) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 4.2(4): replaced, on 30 April 2026, by [rule 13](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581758) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 4.2(4A): inserted, on 30 April 2026, by [rule 13](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581758) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
 <a id="DLM4072910"></a>
 
 #### 4.3 How forms may be used
 
-A form that must or may be used under these rules may be amended to fit the circumstances of a particular case.
+(1) A form that must or may be used under these rules may be amended to fit the circumstances of a particular case.
+
+(2) The Court may provide reformatted versions of the forms for general use and to be received for filing (for example, versions with different type sizes or fonts or that reposition information or notes).
 
 SR 1994/35 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/35-maori-land-court-rules-1994.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 4.3(2): inserted, on 30 April 2026, by [rule 14](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581759) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4072911"></a>
 
@@ -556,31 +906,38 @@ Unless the Court orders otherwise for reasons of confidentiality, the applicant 
 - (e) an application for an order laying out a roadway under [section 316](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292811) of the Act:
 - (f) an application for an order of reasonable access to landlocked Māori land under [section 326B](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292851) of the Act:
 - (g) an application for an occupation order under [section 328](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292863) of the Act:
-- (h) an application for a recommendation by the Court under [section 338](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292881) of the Act that a Māori reservation be set apart.
+- (h) an application for an order by the Court under [section 338](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292881) of the Act that a Māori reservation be set apart.
 
-(2) The plan—
-
-- (a) may be a sketch plan; and
-- (b) must, if the application relates to part of a block of land, show the location of that part within the block and its dimensions.
+(2) The plan must, if the application relates to part of a block of land, show the location of that part within the block and its dimensions.
 
 (3) In any proceeding where a plan of land has been filed, the Judge may direct that a better or more comprehensive plan be filed.
+
+<details><summary>Amendment history</summary>
+
+- Rule 4.6(1)(h): amended, on 30 April 2026, by [rule 15(1)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581760) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 4.6(2): replaced, on 30 April 2026, by [rule 15(2)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581760) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4072914"></a>
 
 #### 4.7 How proceeding must be filed
 
-(1) An application or other document must be filed in hard-copy form, by delivery, post, or fax to an office of the Court.
+(1) An application or other document must be filed—
 
-(2) The Court may, with the approval of the Chief Judge and the Chief Registrar, introduce as an alternative to filing under rule 4.7(1) filing by any of the following methods:
+- (a) in hard copy form by delivery or post to an office of the Court; or
+- (b) in electronic form, by means of an electronic communication, to the official electronic address of an office of the Court; or
+- (c) on an Internet site maintained by the Court.
 
-- (a) in electronic form, by means of an electronic communication or otherwise, to the official electronic or fax address of an office of the Court:
-- (b) online to the Court's official Internet site or to an Internet site specially established by the Court for online filing.
+(2) A Judge may direct that the original of any document filed under rule 4.7(1)(b) or (c) must be lodged in the office of the Court.
 
-(3) The Court may impose such terms and conditions as are appropriate for the proper management and administration of documents filed under rule 4.7(2).
+(3) The Court may, without notice, dismiss any proceeding where a direction under rule 4.7(2) has not been complied with.
 
-(4) A Judge may direct that the original of any document filed under rule 4.7(2) must be filed in or produced in Court.
+<details><summary>Amendment history</summary>
 
-(5) The Court may without notice dismiss any proceeding that is not filed in accordance with this rule.
+- Rule 4.7: replaced, on 30 April 2026, by [rule 16](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581762) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4072915"></a>
 
@@ -599,7 +956,16 @@ Unless the Court orders otherwise for reasons of confidentiality, the applicant 
 
 #### 4.9 Filing fees
 
-If an application fee is payable, the application must be accompanied by the fee.
+(1) If an application fee is payable, the application must be accompanied by the fee or an application must be made to reduce or remit the fee.
+
+(2) *See* [regulation 7](../2013/219-maori-land-court-fees-regulations-2013.md#DLM5188306), and the [Schedule](../2013/219-maori-land-court-fees-regulations-2013.md#DLM5188302), of the Māori Land Court Fees Regulations 2013.
+
+<details><summary>Amendment history</summary>
+
+- Rule 4.9(1): amended, on 30 April 2026, by [rule 17(1)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581763) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 4.9(2): inserted, on 30 April 2026, by [rule 17(2)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581763) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4072917"></a>
 
@@ -627,11 +993,11 @@ If an application fee is payable, the application must be accompanied by the fee
 (2) An application for the appointment of a next friend may be made—
 
 - (a) in writing in [form 1](#DLM4073148); or
-- (b) orally in open court.
+- (b) orally in court.
 
 (3) A Judge may decline to make an appointment if the Judge is not satisfied that the proposed next friend has the capacity and ability to properly represent the minor.
 
-(4) The provisions of these rules relating to notice and notification in the Panui do not apply to an application for the appointment of a next friend.
+(4) The provisions of these rules relating to notice and notification in the Pānui do not apply to an application for the appointment of a next friend.
 
 (5) A next friend who brings a proceeding on behalf of a minor must complete and file—
 
@@ -647,6 +1013,13 @@ If an application fee is payable, the application must be accompanied by the fee
 
 (8) If the minor does not make an election when entitled under rule 4.11(6), the next friend may seek the leave of the Court to discontinue the proceeding.
 
+<details><summary>Amendment history</summary>
+
+- Rule 4.11(2)(b): amended, on 30 April 2026, by [rule 18](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581764) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 4.11(4): amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
 ### Notice and service
 
 <a id="DLM4072919"></a>
@@ -657,9 +1030,15 @@ If an application fee is payable, the application must be accompanied by the fee
 
 - (a) have the purpose of informing owners of Māori land and other parties materially affected of a proceeding under these rules and all stages of it; and
 - (b) recognise the difficulty in some cases of informing all the owners of Māori land owned by multiple owners; and
-- (c) must be interpreted in the light of rule 4.12(a) and (b).
+- (c) must be interpreted in the light of rule 4.12(1)(a) and (b).
 
 (2) A proceeding, or an order made in a proceeding, under these rules is not invalid merely because an owner of Māori land or other party materially affected has not been given notice of the proceeding or any step in the proceeding.
+
+<details><summary>Amendment history</summary>
+
+- Rule 4.12(1)(c): amended, on 30 April 2026, by [rule 19](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581765) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4072920"></a>
 
@@ -710,6 +1089,14 @@ If an application fee is payable, the application must be accompanied by the fee
 
 (3) The applicant must without delay, on request by a person served with a notice of application in [form 4](#DLM4073151), supply that person with a copy of the application and any supporting documents.
 
+(4) If a Judge or Registrar considers it appropriate, the Court may serve the documents under rule 4.15(1) in place of the applicant.
+
+<details><summary>Amendment history</summary>
+
+- Rule 4.15(4): inserted, on 30 April 2026, by [rule 20](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581766) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
 <a id="DLM4072922"></a>
 
 #### 4.16 Directions as to notice or service
@@ -745,13 +1132,19 @@ If an application fee is payable, the application must be accompanied by the fee
 
 (1) This rule applies if an owner of Māori land, in the course of consultation, had objected to an application or voted against it at any meeting.
 
-(2) The applicant must serve, in accordance with [rule 4.13](#DLM4072920), notice on that owner of Māori land owner of the time, date, and place of the hearing of the application.
+(2) The applicant must serve, in accordance with [rule 4.13](#DLM4072920), notice on that Māori land owner of the time, date, and place of the hearing of the application.
+
+<details><summary>Amendment history</summary>
+
+- Rule 4.18(2): amended, on 30 April 2026, by [rule 21](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581767) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4072925"></a>
 
-#### 4.19 Specific applications that do not require notification to other parties, notification in Panui, nor appearance by applicant
+#### 4.19 Specific applications that do not require notification to other parties, notification in Pānui, nor appearance by applicant
 
-(1) Subject to a direction by the Court or the Registrar otherwise, the applications set out in rule 4.19(2) may be considered and determined without notice in the Panui (except to the extent that it must be notified under [rule 6.6](#DLM4072947)), without notice to any party, and without any appearance by the applicant.
+(1) Subject to a direction by the Court or the Registrar otherwise, the applications set out in rule 4.19(2) may be considered and determined without notice in the Pānui (except to the extent that it must be notified under [rule 6.6](#DLM4072947)), without notice to any party, and without any appearance by the applicant.
 
 (2) Rule 4.19(1) applies to the following applications:
 
@@ -777,7 +1170,15 @@ If an application fee is payable, the application must be accompanied by the fee
 - (t) an urgent application for an interim injunction where [rule 9.6(3)](#DLM4073040) applies:
 - (u) an application for cancellation of an injunction where [rule 9.9(2)](#DLM4073042) applies:
 - (v) an application under [rule 10.11](#DLM4072168) (application for transmission of joint tenancy by survivorship or for termination of a life interest):
-- (w) an application to replace to remove a trustee on death or resignation (*see* [rule 12.8(2)](#DLM4072191)).
+- (w) an application to replace or remove a trustee on death or resignation (*see* [rule 12.8(2)](#DLM4072191)).
+
+<details><summary>Amendment history</summary>
+
+- Rule 4.19 heading: amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 4.19(1): amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 4.19(2)(w): amended, on 30 April 2026, by [rule 22](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581768) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4072926"></a>
 
@@ -834,16 +1235,343 @@ The following rules exclude or modify the general rules as to notice and service
 (1) A proceeding, notice, or other document that must be served on a person under the Act or these rules may be served in any of the following ways:
 
 - (a) by personal service; or
-- (b) if the person to be served has provided or filed a contact address that indicates a means of communication (for example, fax, email, or post), by that means; or
-- (c) if the person to be served has not provided or filed a contact address, by post addressed to that person's usual or last known residence or place of business.
+- (b) if the person to be served or the applicant has provided or filed a contact address for themselves that indicates a means of communication (for example, email or post), by that means; or
+- (c) if the person to be served or the applicant has not provided or filed a contact address, by post or email addressed to their usual or last known residence, place of business, or email address.
 
 (2) However, rule 4.22(1) does not apply to the extent the Act, these rules, or a direction of the Court requires that service be made by way of personal service.
 
-(3) In the case of service under rule 4.22(1)(c), service is treated as being made on the date that the proceeding, notice, or other document would have been received by the person to be served in the normal course of the post, whether that person actually received it or not.
+(3) In the case of service by post under rule 4.22(1), service is treated as being made on the date that the proceeding, notice, or other document would have been received by the person to be served in the normal course of the post, whether that person actually received it or not.
 
-(4) A person who files or serves a document by fax or by electronic communication is taken to have provided or filed, for the purposes of rule 4.22(1)(b), the sender's fax or email address (as the case may be) as a contact address that may used by the Registrar or any other person involved in the proceedings.
+(3A) In the case of service by email under rule 4.22(1), service is to be treated as—
+
+- (a) dispatched at the time the electronic communication first enters an information system outside the control of its originator; and
+- (b) received,—
+  - (i) in the case of a party or person being served who has designated an information system for the purpose of receiving electronic communications, at the time the electronic communication enters that information system:
+  - (ii) in any other case, at the time the electronic communication comes to the attention of the party or person being served, or the solicitor or other agent of that party or person.
+
+(3B) When a proceeding, notice, or other document is sent by email on a day that is not a working day, or after 5 pm on a working day, it must be treated as served on the first subsequent working day.
+
+(3C) Rule 4.22(3A) and (3B) applies whether or not the person actually receives the email.
+
+(3D) When a proceeding, notice, or other document is served electronically under this rule, the party or person served must, as soon as is reasonably practicable after receiving it, give to the person who served it, or that person’s solicitor or agent, an acknowledgement in writing—
+
+- (a) that it has been received; and
+- (b) of the date and time of receipt.
+
+(4) A person who files or serves a document by electronic communication is taken to have provided or filed, for the purposes of rule 4.22(1)(b) or (c), the sender's email address as a contact address that may be used by the Registrar or any other person involved in the proceedings.
+
+(5) In this rule, **information system** means a system for producing, sending, receiving, storing, displaying, or otherwise processing electronic communications.
 
 SR 1994/35 [r 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/35-maori-land-court-rules-1994.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 4.22(1)(b): replaced, on 30 April 2026, by [rule 23(1)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581770) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 4.22(1)(c): replaced, on 30 April 2026, by [rule 23(1)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581770) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 4.22(3): amended, on 30 April 2026, by [rule 23(2)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581770) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 4.22(3A): inserted, on 30 April 2026, by [rule 23(3)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581770) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 4.22(3B): inserted, on 30 April 2026, by [rule 23(3)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581770) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 4.22(3C): inserted, on 30 April 2026, by [rule 23(3)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581770) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 4.22(3D): inserted, on 30 April 2026, by [rule 23(3)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581770) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 4.22(4): amended, on 30 April 2026, by [rule 23(4)(a)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581770) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 4.22(4): amended, on 30 April 2026, by [rule 23(4)(b)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581770) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 4.22(4): amended, on 30 April 2026, by [rule 23(4)(c)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581770) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 4.22(4): amended, on 30 April 2026, by [rule 23(4)(d)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581770) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 4.22(5): inserted, on 30 April 2026, by [rule 23(5)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581770) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+<a id="LMS1595526"></a>
+
+## Part 4A Mediation
+
+<details><summary>Amendment history</summary>
+
+- Part 4A: inserted, on 30 April 2026, by [rule 24](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581795) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+<a id="LMS1595503"></a>
+
+#### 4A.1 Application of Part
+
+(1) This Part applies to all matters over which the Māori Land Court has jurisdiction except for the following matters:
+
+- (a) a matter to which [section 26B](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290587) or [26C](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290589) of the Act applies (which relates to the [Maori Fisheries Act 2004](../../../act/public/2004/78-maori-fisheries-act-2004.md#DLM311463)):
+- (b) a matter to which [section 26P](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290724) or [26Q](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290726) of the Act applies (which relates to the [Maori Commercial Aquaculture Claims Settlement Act 2004](../../../act/public/2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md#DLM324348)):
+- (c) a matter to which [section 30(1)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290757) of the Act applies (which relates to the Court’s jurisdiction to advise on or determine the most appropriate representatives of a class or group of Māori).
+
+(2) Nothing in this Part affects or is affected by [rule 6.27A](#LMS1595728) or [6.27B](#LMS1595729) relating to judicial settlement conferences.
+
+(3) *See* [Part 3A](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#LMS450342) of the Act, which sets out the Court’s dispute resolution jurisdiction.
+
+<details><summary>Amendment history</summary>
+
+- Rule 4A.1: inserted, on 30 April 2026, by [rule 24](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581795) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+<a id="LMS1595514"></a>
+
+#### 4A.2 Interpretation
+
+In this Part, unless context otherwise requires,—
+
+**chief executive** means the chief executive of the Ministry of Justice
+
+**dispute** means any disagreement between 2 or more people regarding an issue in a matter to which this Part applies, whether or not proceedings have been filed or are contemplated
+
+**list of mediators** means the list of mediators recorded and maintained by the chief executive under [rule 4A.4](#LMS1595516)
+
+**mediator** means—
+
+- (a) 1 mediator; or
+- (b) if 2 mediators are—
+  - (i) nominated, both of them:
+  - (ii) appointed, both mediators acting together
+
+**people** means any person, group, or body of persons (incorporated or unincorporated).
+
+<details><summary>Amendment history</summary>
+
+- Rule 4A.2: inserted, on 30 April 2026, by [rule 24](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581795) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+<a id="LMS1595515"></a>
+
+#### 4A.3 Referral to mediation at request of party
+
+(1) A party to a proceeding may request a Judge to refer a dispute to a mediator under [section 98L(1)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#LMS450333) of the Act.
+
+(2) A request under rule 4A.3(1) may be made orally in court or using [form 4A](#LMS1598199).
+
+(3) A party to a dispute for which proceedings have not been commenced may apply to the Registrar to refer a dispute to a mediator under [section 98L(2)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#LMS450333) of the Act.
+
+(4) A request under rule 4A.3(3) must be in [form 4A](#LMS1598199).
+
+(5) *See* [section 98L](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#LMS450333) of the Act which also allows the referral of disputes to mediation at a Judge’s initiative.
+
+<details><summary>Amendment history</summary>
+
+- Rule 4A.3: inserted, on 30 April 2026, by [rule 24](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581795) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+<a id="LMS1595516"></a>
+
+#### 4A.4 List of mediators available for appointment
+
+(1) The chief executive must record and maintain a list of persons who are available to be appointed as mediators, being—
+
+- (a) Judges available to act as mediators under [rule 4A.5](#LMS1595517); and
+- (b) persons who are approved to be mediators under [rule 4A.6](#LMS1595518).
+
+(2) The list of meditators must be—
+
+- (a) held by the Chief Registrar; and
+- (b) available for inspection by the public.
+
+<details><summary>Amendment history</summary>
+
+- Rule 4A.4: inserted, on 30 April 2026, by [rule 24](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581795) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+<a id="LMS1595517"></a>
+
+#### 4A.5 Availability of Judge to act as mediator
+
+(1) The chief executive must consult with the Chief Judge at least annually as to which Judges are available to be appointed as mediators.
+
+(2) A Judge available to be appointed as a mediator must be included in the list of mediators.
+
+<details><summary>Amendment history</summary>
+
+- Rule 4A.5: inserted, on 30 April 2026, by [rule 24](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581795) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+<a id="LMS1595518"></a>
+
+#### 4A.6 Approval of person who is not Judge to be listed as mediator
+
+(1) The chief executive may approve a person to be included in the list of mediators if the person—
+
+- (a) has the skills and experience to mediate the issues they are likely to have referred to them; and
+- (b) is not a Judge.
+
+(2) When considering whether a person has the skills and experience to be included in the list of mediators, the chief executive may have regard to any relevant professional standards for mediators and the ability of the person to conduct a mediation in the Māori language or in accordance with tikanga Māori.
+
+<details><summary>Amendment history</summary>
+
+- Rule 4A.6: inserted, on 30 April 2026, by [rule 24](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581795) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+<a id="LMS1595519"></a>
+
+#### 4A.7 Appointment of mediator from list of mediators
+
+(1) On receipt of a referral to mediation from a Judge or Registrar, the office of the Court must—
+
+- (a) contact all parties to the mediation by email or letter; and
+- (b) provide the list of mediators to the parties, but not include any Judge hearing the proceeding in which the dispute has arisen; and
+- (c) seek the parties’ agreement to the appointment of a mediator.
+
+(2) The parties to a dispute may notify the Registrar that they—
+
+- (a) agree to appoint a mediator from the list of mediators; or
+- (b) agree to appoint a mediator under [rule 4A.8](#LMS1595520).
+
+(3) If the parties cannot agree on the appointment of a mediator, the Judge or Registrar who referred the issue to mediation must—
+
+- (a) consult with the parties; and
+- (b) appoint a mediator.
+
+(4) If the parties agree to appoint a mediator under rule 4A.7(2) from the list of mediators or a Judge or Registrar indicates an intention to appoint a mediator under rule 4A.7(3), the office of the Court must—
+
+- (a) contact that mediator and confirm their availability to mediate the dispute; and
+- (b) if the mediator is available, confirm their appointment as a mediator; and
+- (c) notify the parties that the appointment has been confirmed.
+
+<details><summary>Amendment history</summary>
+
+- Rule 4A.7: inserted, on 30 April 2026, by [rule 24](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581795) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+<a id="LMS1595520"></a>
+
+#### 4A.8 Approval of mediator not on list of mediators
+
+(1) Despite [rule 4A.7](#LMS1595519), the parties to a dispute or the Judge or Registrar who referred the issue to mediation may agree to appoint or indicate an intention to appoint (respectively) a person to act as mediator who is not on the list of mediators under [section 98M](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#LMS450335) of the Act if the requirements of that section are met.
+
+(2) The office of the Court must then contact that mediator and confirm their availability to mediate the dispute.
+
+(3) If the nominated mediator confirms their availability to mediate the dispute,—
+
+- (a) if the appointment of the mediator was agreed by the parties, the Judge or Registrar who referred the issue to mediation and the chief executive may approve the appointment; or
+- (b) if a Judge or Registrar indicated an intention to appoint the mediator, the Judge or Registrar may confirm that appointment if the chief executive also approves the appointment.
+
+(4) In approving the appointment of a mediator under rule 4A.8(3), the chief executive must consider whether the nominated mediator has the skills and experience to be approved as a mediator and, in doing so, may have regard to any relevant professional standards for mediators and the ability of the nominated mediator to conduct a mediation in the Māori language or in accordance with tikanga Māori.
+
+(5) If the nominated mediator is approved, the office of the Court must confirm that appointment with the mediator and the parties to the dispute.
+
+(6) If the nomination is not approved, a mediator may be appointed under [rule 4A.7](#LMS1595519).
+
+<details><summary>Amendment history</summary>
+
+- Rule 4A.8: inserted, on 30 April 2026, by [rule 24](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581795) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+<a id="LMS1595522"></a>
+
+#### 4A.9 Conduct of mediator
+
+(1) A mediator who is appointed under this Part, and who is not a Judge, must act in a professional and ethical manner in accordance with relevant professional standards.
+
+(2) For the purposes of this rule, **acting in a professional and ethical manner** includes—
+
+- (a) acting in an impartial and fair manner; and
+- (b) actively disclosing conflicts of interest or matters that may result in a perception that the mediator lacks independence; and
+- (c) preserving the integrity of the mediation process including maintaining confidentiality and parties’ privacy.
+
+<details><summary>Amendment history</summary>
+
+- Rule 4A.9: inserted, on 30 April 2026, by [rule 24](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581795) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+<a id="LMS1595523"></a>
+
+#### 4A.10 Withdrawal from mediation
+
+(1) A party to a mediation may withdraw from the process by following rule 4A.10(2) to (5).
+
+(2) A party who intends to withdraw from mediation must, before doing so, notify the mediator of their intention (and, in the event of 2 mediators acting together, notice need only be given to one of the mediators).
+
+(3) The mediator must, without delay, inform the Judge or Registrar who referred the dispute to mediation that the party has notified them they intend to withdraw from that mediation.
+
+(4) The mediator may, on notification of a party’s intention to withdraw from mediation, meet with the party or other parties to discuss that intention.
+
+(5) A party who is withdrawing from a mediation must advise the mediator (and, in the event of 2 mediators acting together, advice need only be given to one of the mediators) that they confirm they withdraw from the mediation, either—
+
+- (a) following any mediation hui held in accordance with rule 4A.10(4);or
+- (b) if no mediation hui is scheduled or held, at any time.
+
+(6) The mediator must notify the Judge or Registrar that referred the dispute to mediation that—
+
+- (a) a party has withdrawn from mediation; and
+- (b) the dispute remains unresolved.
+
+<details><summary>Amendment history</summary>
+
+- Rule 4A.10: inserted, on 30 April 2026, by [rule 24](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581795) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+<a id="LMS1595524"></a>
+
+#### 4A.11 Mediator reports
+
+(1) A mediator must provide to the Registrar—
+
+- (a) a written report following every mediation hui at which substantive matters are mediated; or
+- (b) if multiple hui are convened to discuss a particular issue, a written report at the conclusion of that series of hui.
+
+(2) A mediation report under rule 4A.11(1) must include the following information:
+
+- (a) the date or dates of each mediation hui:
+- (b) the venue or venues of each mediation hui:
+- (c) details of who attended each mediation hui:
+- (d) the duration of each mediation hui:
+- (e) whether each mediation hui was held in person, via teleconference, or via video conference.
+
+(3) If a dispute is resolved by agreement, the mediator’s final report—
+
+- (a) must include the terms of the resolution agreed by the parties; and
+- (b) must include a declaration from the mediator that they consider that the dispute was resolved in compliance with [section 98I(b) and (c)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#LMS450330) of the Act; and
+- (c) may include the mediator’s recommendations for any order, direction, or other action from the Court to give effect to the resolution.
+
+(4) If a dispute is not resolved, the mediator’s final report—
+
+- (a) must, in the case of a dispute for which proceedings have been commenced, include a statement of the issues that are unresolved; and
+- (b) may, in the case of a dispute for which proceedings have not been commenced, include a statement of issues that are unresolved if the parties agree to that inclusion; and
+- (c) may include, if the parties agree, any other relevant information that the mediator considers beneficial to record, including any areas of agreement reached by the parties.
+
+(5) The Registrar may provide a report under rule 4A.11(1) to a Judge presiding over any further step in the proceeding or a relevant proceeding that is subsequently filed, including for the purpose of a substantive hearing of the proceeding.
+
+(6) All reports provided under this rule relating to any dispute for which proceedings have been commenced or that form a part of a proceeding commenced in the future are part of the permanent record.
+
+(7) All other information produced or provided in writing or orally only for the purpose of mediation is not admissible and does not form a part of the permanent record unless agreed to by the parties participating in the mediation.
+
+<details><summary>Amendment history</summary>
+
+- Rule 4A.11: inserted, on 30 April 2026, by [rule 24](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581795) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+<a id="LMS1595525"></a>
+
+#### 4A.12 Post-mediation steps
+
+(1) If a dispute that was referred to a mediator is resolved by agreement, the mediator’s report filed under [rule 4A.11](#LMS1595524) and any recommendations for orders to be made by the Court must be referred to a Judge, and the Judge may make any orders necessary to implement the agreement if the Judge is satisfied that the granting of those orders is in accordance with the matters set out in [section 98I(b) and (c)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#LMS450330) of the Act.
+
+(2) If a dispute that was referred to a mediator following a request under [section 98L(2)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#LMS450333) of the Act is not resolved, any party may make an application under [section 98R(2)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#LMS450340).
+
+(3) The application must be filed within 90 working days of receipt of the mediators’s report.
+
+(4) If no application is filed within the period specified in rule 4A.12(3), the Registrar may treat the dispute as having been concluded.
+
+(5) Nothing in rule 4A.12(4) affects a party to a dispute’s ability to commence proceedings relating to that dispute at any time.
+
+<details><summary>Amendment history</summary>
+
+- Rule 4A.12: inserted, on 30 April 2026, by [rule 24](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581795) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4072929"></a>
 
@@ -863,11 +1591,18 @@ SR 1994/35 [r 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (a) in the Court in the district in which there is situated some or all of the land that is the subject of the application; or
 - (b) if the application does not relate to land, in the Court that a Judge directs as the most appropriate.
 
-(3) The Registrar of the Court in which the application is set down must notify the hearing in the appropriate Panui.
+(3) The Registrar of the Court in which the application is set down must notify the hearing in the appropriate Pānui.
 
-(4) Where hearings in a district are conducted at separate venues according to regions or rohe, an application must be first advertised in the Panui for the region or rohe where the land or the subject matter of the application is situated.
+(4) Where hearings in a district are conducted at separate venues according to regions or rohe, an application must be first advertised in the Pānui for the region or rohe where the land or the subject matter of the application is situated.
 
 SR 1994/35 [r 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/35-maori-land-court-rules-1994.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 5.1(3): amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 5.1(4): amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4072931"></a>
 
@@ -876,40 +1611,75 @@ SR 1994/35 [r 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 (1) This rule applies to the following applications and modifies [rule 5.1](#DLM4072930) in respect of those applications:
 
 - (a) an application under [Part 4](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291209) of the Act (which relates to the administration of estates):
-- (b) an application under [section 214](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291886) of the Act to constitute a whanau trust:
-- (c) an application under [section 217](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291891) of the Act to constitute a kai tiaki trust.
+- (b) an application under [section 214](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291886) of the Act to constitute a whānau trust:
+- (c) an application under [section 217](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291891) of the Act to constitute a kai tiaki trust:
+- (d) an application under [section 239](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292130) of the Act to add to or reduce the number of trustees, or to replace 1 or more of the trustees, for a whānau trust or kai tiaki trust (*see* [sections 214](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291886) and [217](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291891) of the Act, respectively).
 
 (2) An application to which this rule applies may be set down for hearing in the Court in which it is filed or the Court requested by the applicant for hearing if—
 
-- (a) sufficient details to inform interested persons of the application, the Court in which it is set down, and the time, date, and place of hearing are at the same time notified in the Panui under the Court in the district in which most of the land that is affected by the application is situated; and
+- (a) sufficient details to inform interested persons of the application, the Court in which it is set down, and the time, date, and place of hearing are at the same time notified in the Pānui under the Court in the district in which most of the land that is affected by the application is situated; and
 - (b) the notification is in accordance with rule 5.2(3).
 
 (3) For the purposes of rule 5.2(2)(b), the notification must—
 
-- (a) appear under the heading “Applications for succession, whanau trust or kai tiaki trust to be heard in other Court districts”; and
+- (a) appear under the heading “Applications for succession, whānau trust or kai tiaki trust to be heard in other Court districts”; and
 - (b) contain the following explanatory statement: “The following applications affecting land in this district will be heard under rule 5.2 of the Māori Land Court Rules 2011 in the Court districts notified below”.
 
-(4) A Judge must not make an order on an application that has been set down for hearing in accordance with this rule unless the Judge is satisfied, having regard to the nature and circumstances of the application, that there has been appropriate notice or consultation with members of the whanau affected by the application.
+(4) A Judge must not make an order on an application that has been set down for hearing in accordance with this rule unless the Judge is satisfied, having regard to the nature and circumstances of the application, that there has been appropriate notice or consultation with members of the whānau affected by the application.
+
+<details><summary>Amendment history</summary>
+
+- Rule 5.2(1)(b): amended, on 30 April 2026, by [rule 25(1)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581796) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 5.2(1)(d): inserted, on 30 April 2026, by [rule 25(2)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581796) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 5.2(2)(a): amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 5.2(3)(a): amended, on 30 April 2026, by [rule 25(3)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581796) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 5.2(4): amended, on 30 April 2026, by [rule 25(4)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581796) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4072932"></a>
 
-#### 5.3 Notification of application filed in office of Chief Registrar
+#### 5.3 Notification of applications that must be forwarded to Chief Registrar
 
-(1) An application filed in the office of the Chief Registrar must be notified in the next available Panui and in all Panui following until the application is disposed of or notified for hearing or for inquiry and report.
+(1) The applications and requests referred to in [rule 4.1(2)(a) to (h)](#DLM4072909), which must be forwarded to the office of the Chief Registrar, must each be notified in the next available Pānui and in all following Pānui until the application is disposed of or notified for hearing or for inquiry and report.
 
-(2) The application must be notified under the heading “Applications filed in the office of the Chief Registrar”.
+(2) Those applications must be notified—
+
+- (a) under the heading “Applications forwarded to the office of the Chief Registrar”; and
+- (b) in each case, under a subheading stating the section under which the application is filed.
+
+(3) The notification must specify, in each case, the date the application was filed.
+
+<details><summary>Amendment history</summary>
+
+- Rule 5.3: replaced, on 30 April 2026, by [rule 26](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581798) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4072933"></a>
 
 #### 5.4 Registrar must fix time, date, and place of hearing
 
-(1) The Registrar of the Court in which an application is filed must fix the time, date, and place for hearing the application, unless otherwise directed by a Judge or unless the Act or these rules provide otherwise, and must set the hearing down for that time, date, and place.
+(1) The Registrar of the Court in which an application is filed must—
+
+- (a) fix the time, date, and place for hearing the application and do so no later than 3 months after receipt of the application and all supporting documents required under these rules or as directed by a Judge; and
+- (b) set the hearing down for that time, date, and place.
+
+(1A) However, rule 5.4(1) does not apply if otherwise directed by a Judge, or the Act or these rules provide otherwise.
 
 (2) The place of initial hearing must be in accordance with [rule 5.1(2)](#DLM4072930) or [5.2](#DLM4072931).
 
-(3) The hearing must be set down for a date that falls in the first appropriate regular sitting of the Court after the closing date of the next available Panui.
+(3) The hearing must be set down for a date that falls in the first appropriate regular sitting of the Court after the closing date of the next available Pānui.
 
 (4) The Registrar must refer an interlocutory application made without notice to a Judge as soon as practicable, unless the application can be dealt with by the Registrar.
+
+<details><summary>Amendment history</summary>
+
+- Rule 5.4(1): replaced, on 30 April 2026, by [rule 27](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581799) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 5.4(1A): inserted, on 30 April 2026, by [rule 27](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581799) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 5.4(3): amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4072934"></a>
 
@@ -918,7 +1688,13 @@ SR 1994/35 [r 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 The following proceedings must be set down for hearing in accordance with a direction of the Chief Judge (or the Deputy Chief Judge acting with the authority of the Chief Judge):
 
 - (a) an appeal:
-- (b) an application filed in the office of the Chief Registrar.
+- (b) an application or request referred to in [rule 4.1(2)(a) to (h)](#DLM4072909).
+
+<details><summary>Amendment history</summary>
+
+- Rule 5.5(b): replaced, on 30 April 2026, by [rule 28](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581800) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4072935"></a>
 
@@ -961,7 +1737,7 @@ The Registrar, acting in accordance with these rules and any direction given by 
 - (e) any person who has notified the Court of his or her interest in the application:
 - (f) the solicitor on the record for any party.
 
-(2) Each notice must contain advice that the recipient is entitled to ask for a copy of the Panui in which the hearing is notified, and the Registrar must without delay send a copy of that Panui to any person who requests it.
+(2) Each notice must contain advice that the recipient is entitled to ask for a copy of the Pānui in which the hearing is notified, and the Registrar must without delay send a copy of that Pānui to any person who requests it.
 
 (3) Notice may be given by—
 
@@ -969,6 +1745,12 @@ The Registrar, acting in accordance with these rules and any direction given by 
 - (b) any of the means specified for service in [rule 4.22](#DLM4072928).
 
 SR 1994/35 [r 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/35-maori-land-court-rules-1994.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 5.8(2): amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4072131"></a>
 
@@ -993,9 +1775,15 @@ SR 1994/35 [r 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (1) Notice or service may be given to or effected on any person or party in accordance with [rule 4.22](#DLM4072928).
 
-(2) The Court may require that evidence of notice or service be produced to the Court, including, where notice or service is by fax or electronic communication, a copy of the fax or electronic record establishing the time and date of the notice or service and the address of the recipient.
+(2) The Court may require that evidence of notice or service be produced to the Court, including, where notice or service is by electronic communication, a copy of the electronic record establishing the time and date of the notice or service and the address of the recipient.
 
 (3) Where any time is fixed for notice to be given or service effected, a Judge may extend or shorten that time on such terms (if any) as the Judge thinks fit.
+
+<details><summary>Amendment history</summary>
+
+- Rule 5.10(2): amended, on 30 April 2026, by [rule 29](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581801) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4072939"></a>
 
@@ -1006,13 +1794,13 @@ SR 1994/35 [r 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (a) listing the applications that were filed in that Court 6 months or more before the date of the schedule and that have not been finally determined; and
 - (b) containing the following information for each of those applications:
   - (i) the date of filing; and
-  - (ii) the details of the application specified for inclusion in the Panui under [rule 3.13](#DLM4072900); and
+  - (ii) the details of the application specified for inclusion in the Pānui under [rule 3.13](#DLM4072900); and
   - (iii) a brief summary of the reason or reasons why the application has not been finally determined.
 
 (2) On completing the schedule, the Registrar must—
 
 - (a) send a copy of it to each of the Chief Judge, the Judge of the Court in the district in question, and the Chief Registrar; and
-- (b) arrange for a copy of it to be posted on the Court's official Internet site.
+- (b) arrange for a copy of it to be posted on an Internet site maintained by the Court.
 
 (3) The Registrar must also forward to the Judge of the Court in the district in question the files for applications that were filed more than 2 years before the date of the schedule and that have not been finally determined, except the files for those applications that have been set down for a fixed date of hearing or are subject to fixed time limits.
 
@@ -1021,6 +1809,13 @@ SR 1994/35 [r 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 (5) Nothing in this rule limits the power of the Registrar at any time to contact and arrange with the parties to an application for the application to be set down for hearing.
 
 SR 1994/35 [r 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/35-maori-land-court-rules-1994.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 5.11(1)(b)(ii): amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 5.11(2)(b): amended, on 30 April 2026, by [rule 30](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581802) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4072940"></a>
 
@@ -1042,6 +1837,22 @@ The Judge to whom a file has been forwarded under [rule 5.11(3)](#DLM4072939) ma
 At a hearing of the Māori Land Court with 2 or more Judges sitting, the presiding Judge is the senior Judge or the Judge nominated by the senior Judge to preside.
 
 SR 1994/35 [r 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/35-maori-land-court-rules-1994.md)
+
+<a id="LMS1595627"></a>
+
+#### 6.1A Court may appoint additional members with knowledge and experience of tikanga Māori or whakapapa to sit with Court
+
+(1) This rule applies to all proceedings in the Court that relate to Māori land, except proceedings in respect of which the Court has jurisdiction under [sections 26A to 32](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290567) and [33](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290787) of the Act.
+
+(2) A Judge or the Chief Judge, if a Judge has not been assigned to the proceedings, may appoint 1 or 2 additional members with knowledge and experience of tikanga Māori or whakapapa that is relevant to the proceedings to sit with the Court.
+
+(3) *See* [section 32A](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#LMS450228) of the Act for requirements relating to an appointment.
+
+<details><summary>Amendment history</summary>
+
+- Rule 6.1A: inserted, on 30 April 2026, by [rule 31](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581804) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4072943"></a>
 
@@ -1073,18 +1884,24 @@ The Registrar of the Court must ensure that the following persons attend every s
 
 #### 6.4 Court may sit without formal notice
 
-(1) Despite anything in these rules, the Court may sit at any time and place appointed by a Judge without notice being given in a Panui or without the Registrar giving formal notice of the hearing.
+(1) Despite anything in these rules, the Court may sit at any time and place appointed by a Judge without notice being given in a Pānui or without the Registrar giving formal notice of the hearing.
 
 (2) However, the Court must not hear or decide an application without formal notice, unless—
 
 - (a) the parties have, in the circumstances, been given adequate notice of the hearing; or
 - (b) the application is one which, in accordance with the Act or these rules, may heard and determined without notice.
 
+<details><summary>Amendment history</summary>
+
+- Rule 6.4(1): amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
 <a id="DLM4072946"></a>
 
 #### 6.5 When Court may determine application for which no appearance is required
 
-(1) If no appearance is required, the Court may determine an application at any time before the date of the hearing shown in the Panui.
+(1) If no appearance is required, the Court may determine an application at any time before the date of the hearing shown in the Pānui.
 
 (2) As soon as possible after the Court has determined the application, the Registrar must give notice of any order made by the Court to the following:
 
@@ -1092,37 +1909,60 @@ The Registrar of the Court must ensure that the following persons attend every s
 - (b) if a party consented to the application, that party or that party's solicitor:
 - (c) any other person as the Court directs.
 
+<details><summary>Amendment history</summary>
+
+- Rule 6.5(1): amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
 <a id="DLM4072947"></a>
 
-#### 6.6 Notification in Panui of application made without notice
+#### 6.6 Notification in Pānui of application made without notice
 
-(1) This rule applies to an application that under [rule 4.14](#DLM4072921), [4.19](#DLM4072925), or [6.4](#DLM4072945) may be made without notice.
+(1) This rule applies to an application that under [rule 4.14](#DLM4072921), [4.19](#DLM4072925), [6.4](#DLM4072945), or [12.8](#DLM4072191) may be made without notice.
 
-(2) The Registrar must, unless directed otherwise by a Judge, ensure that an application to which this rule applies is notified, in accordance with [rule 6.7](#DLM4072948), in the first available Panui.
+(2) The Registrar must, unless directed otherwise by a Judge, ensure that an application to which this rule applies is notified, in accordance with [rule 6.7](#DLM4072948), in the first available Pānui.
 
 (3) A Judge may, in considering a particular application, direct that it be heard on such notice as the Judge thinks fit.
 
 (4) [Rule 6.5](#DLM4072946) applies to any application that may be determined without notice under this rule.
 
+<details><summary>Amendment history</summary>
+
+- Rule 6.6 heading: amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 6.6(1): amended, on 30 April 2026, by [rule 32](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581805) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 6.6(2): amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
 <a id="DLM4072948"></a>
 
-#### 6.7 Form of notification in Panui
+#### 6.7 Form of notification in Pānui
 
 (1) This rule applies to any application that is to be determined without notice under [rule 6.6](#DLM4072947).
 
-(2) Notification in the Panui must—
+(2) Notification in the Pānui must—
 
 - (a) appear under the following heading and explanation:
 
   **Applications to be decided without notice**
 
-  Under [rule 6.6](#DLM4072947) of the Māori Land Court Rules 2011, the following applications may be decided without notice and without formal hearing. If you are interested in, or affected by, one of these applications and wish to make representations concerning the application, you must notify the Court in writing by 4 pm on the \[*specify the first working day of the month following the date of issue of the Panui*\] providing your name and address, telephone number, and email address (if any), and setting out your connection with the application and brief details of your concerns.
+  Under [rule 6.6](#DLM4072947) of the Māori Land Court Rules 2011, the following applications may be decided without notice and without formal hearing. If you are interested in, or affected by, one of these applications and wish to make representations concerning the application, you must notify the Court in writing by 4 pm on the \[*specify the first working day of the month following the date of issue of the Pānui*\] providing your name and address, telephone number, and email address (if any), and setting out your connection with the application and brief details of your concerns.
 
   The Court may, on considering your notification, arrange for the application to be set down for a formal hearing if the application has yet to be determined or for a rehearing if the application has already been determined.
 
   ; and
 
-- (b) provide the details of the application that would normally be included in the Panui.
+- (b) provide the details of the application that would normally be included in the Pānui.
+
+<details><summary>Amendment history</summary>
+
+- Rule 6.7 heading: amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 6.7(2): amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 6.7(2)(a): amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 6.7(2)(b): amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4072949"></a>
 
@@ -1154,9 +1994,16 @@ The Registrar of the Court must ensure that the following persons attend every s
 
 <a id="DLM4072952"></a>
 
-#### 6.10 Notification of adjournment in Panui and notice of hearing
+#### 6.10 Notification of adjournment in Pānui and notice of hearing
 
-The provisions of these rules relating to the notification of an application in a Panui and notice of a hearing apply with any necessary modifications to a hearing that has been adjourned under [rule 6.9](#DLM4072951) except to the extent that a Judge directs that further notification in a Panui is unnecessary.
+The provisions of these rules relating to the notification of an application in a Pānui and notice of a hearing apply with any necessary modifications to a hearing that has been adjourned under [rule 6.9](#DLM4072951) except to the extent that a Judge directs that further notification in a Pānui is unnecessary.
+
+<details><summary>Amendment history</summary>
+
+- Rule 6.10 heading: amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 6.10: amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4072953"></a>
 
@@ -1164,15 +2011,22 @@ The provisions of these rules relating to the notification of an application in 
 
 (1) The Court may, on the application of a party or on its own initiative, either before or during a hearing, adjourn an application to another district if the circumstances require and the application can conveniently be heard in that district.
 
-(2) The application may be considered and determined without notice in the Panui (except to the extent that it must be notified under [rule 6.6](#DLM4072947)), without notice to any party, and without any appearance by the applicant.
+(2) The application may be considered and determined without notice in the Pānui (except to the extent that it must be notified under [rule 6.6](#DLM4072947)), without notice to any party, and without any appearance by the applicant.
 
 (3) Where an application is adjourned to another district, the Registrar must forward the Court file and relevant documents to the Court of hearing.
 
 (4) The Registrar of the Court of hearing must—
 
 - (a) enter the application in the records of that Court; and
-- (b) notify the application in the next available Panui in accordance with [rule 5.4](#DLM4072933); and
+- (b) notify the application in the next available Pānui in accordance with [rule 5.4](#DLM4072933); and
 - (c) undertake the administrative steps necessary for the application to progress to a hearing.
+
+<details><summary>Amendment history</summary>
+
+- Rule 6.11(2): amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 6.11(4)(b): amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 ### Registrar's jurisdiction and powers
 
@@ -1222,13 +2076,141 @@ If the Court considers that a person or a class of persons, whether or not joine
 
 <a id="DLM4072960"></a>
 
-#### 6.16 Guardian ad litem
+#### 6.16 Litigation guardian
 
-(1) The Court may at any time appoint a suitable person to act as guardian ad litem for any minor or person under a disability whose interests are affected by an application.
+(1) The Court may at any time appoint a suitable person to act as a litigation guardian for any minor or an incapacitated person whose interests are affected by an application.
 
-(2) A guardian ad litem is not personally liable for costs unless those costs have been occasioned by his or her personal negligence or misconduct.
+(2) A litigation guardian is not personally liable for costs unless those costs have been occasioned by his or her personal negligence or misconduct.
+
+(2A) If a person becomes an incapacitated person during a proceeding, a party must not take any step in the proceeding without the permission of the Court until the Court has determined if a litigation guardian should be appointed.
 
 (3) Nothing in this rule limits the power of the Court under [section 217](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291891) of the Act to constitute a kai tiaki trust for any person.
+
+(4) In this rule and [rules 6.16A](#LMS1595642) and [6.16B](#LMS1595722),—
+
+**incapacitated person** means a person who by reason of physical, intellectual, or mental impairment, whether temporary or permanent, is not capable of understanding the issues on which their decision would be required as a litigant conducting proceedings, or is unable to give sufficient instructions to issue, defend, or compromise proceedings
+
+**litigation guardian** means—
+
+- (a) a person who is authorised by or under an enactment to conduct proceedings in the name of, or on behalf of, an incapacitated person or a minor (but only in a proceeding to which the authority extends); or
+- (b) a person who is appointed under this rule to conduct a proceeding
+
+**minor** means a person under the age of 18 years.
+
+<details><summary>Amendment history</summary>
+
+- Rule 6.16 heading: replaced, on 30 April 2026, by [rule 33(1)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581812) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 6.16(1): amended, on 30 April 2026, by [rule 33(2)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581812) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 6.16(1): amended, on 30 April 2026, by [rule 33(3)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581812) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 6.16(2): amended, on 30 April 2026, by [rule 33(4)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581812) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 6.16(2A): inserted, on 30 April 2026, by [rule 33(5)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581812) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 6.16(4): inserted, on 30 April 2026, by [rule 33(6)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581812) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+<a id="LMS1595642"></a>
+
+#### 6.16A Procedure when person ceases to be incapacitated person
+
+(1) The Court must make an order terminating the appointment of a litigation guardian if it is satisfied that the person the litigation guardian represents is no longer an incapacitated person.
+
+(2) The Court may make an order at any time—
+
+- (a) on its own initiative; or
+- (b) on the application of—
+  - (i) the incapacitated person; or
+  - (ii) their litigation guardian; or
+  - (iii) a party.
+
+(3) From the date of the order,—
+
+- (a) all subsequent steps in the proceeding must be carried out by the person who was formerly represented by the litigation guardian; and
+- (b) the person formerly represented by the litigation guardian is liable for all the costs of the proceeding (including solicitor and client costs) in the same manner as if they had commenced the proceeding, or had become a party to the proceeding, when they were not an incapacitated person.
+
+<details><summary>Amendment history</summary>
+
+- Rule 6.16A: inserted, on 30 April 2026, by [rule 34](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581820) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+<a id="LMS1595722"></a>
+
+#### 6.16B Procedure when minor attains full age
+
+Unless the Court otherwise orders, from the date the minor reaches the age of 18 years,—
+
+- (a) the appointment of their litigation guardian ends; and
+- (b) all subsequent steps in the proceeding must be carried out by the person who was formerly a minor; and
+- (c) the person who was formerly a minor is liable for all the costs of the proceeding (including solicitor and client costs) in the same manner as if they had commenced the proceeding, or had become a party to the proceeding, when they were not a minor.
+
+<details><summary>Amendment history</summary>
+
+- Rule 6.16B: inserted, on 30 April 2026, by [rule 34](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581820) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+### Change of parties by death, bankruptcy, or devolution
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 April 2026, by [rule 34](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581820) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+<a id="LMS1595724"></a>
+
+#### 6.16C Proceeding not to come to end
+
+(1) A proceeding does not come to an end on the death or bankruptcy of a party if a cause of action survives or continues.
+
+(2) A proceeding does not become defective because of the assignment, creation, or devolution of an estate or a title when the proceeding is pending.
+
+<details><summary>Amendment history</summary>
+
+- Rule 6.16C: inserted, on 30 April 2026, by [rule 34](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581820) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+<a id="LMS1595725"></a>
+
+#### 6.16D Procedure on death, bankruptcy, and devolution
+
+In the case of death, bankruptcy, or devolution of an estate of a party to a proceeding by operation of law in circumstances where the complete settlement of all the questions involved in the proceeding is necessary, the Court—
+
+- (a) must order that a personal representative, trustee, or other successor to the interest (if any) of that party be made a party to the proceeding, or be served with notice of the proceeding, in the prescribed manner and form on terms it thinks just; and
+- (b) may make orders it thinks just for the disposal of the proceeding.
+
+<details><summary>Amendment history</summary>
+
+- Rule 6.16D: inserted, on 30 April 2026, by [rule 34](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581820) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+<a id="LMS1595727"></a>
+
+#### 6.16E New parties order
+
+(1) Rule 6.16E(2) applies if, after a proceeding has commenced, there is an event causing a change or transmission of interest or liability (including death or bankruptcy), or an interested person comes into existence, making it necessary or desirable that—
+
+- (a) a person be made a new party; or
+- (b) an existing party be made a party in another capacity.
+
+(2) An application without notice may be made for an order that the proceeding be carried on between the continuing parties and a party described in rule 6.16E(1)(a) or (b) (a **new parties order**).
+
+(3) The new parties order must, unless the Court directs otherwise, be served on—
+
+- (a) the continuing parties to the proceeding; and
+- (b) each new party, unless the person making the application is the only new party.
+
+(4) The new parties order is binding on a person served from the time of service.
+
+(5) A person may apply to the Court to discharge or vary a new parties order within 10 working days after the service of the order.
+
+<details><summary>Amendment history</summary>
+
+- Rule 6.16E: inserted, on 30 April 2026, by [rule 34](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581820) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 ### Evidence
 
@@ -1243,10 +2225,16 @@ If the Court considers that a person or a class of persons, whether or not joine
 
 (2) Subject to these rules and any other enactment, the Court may in its discretion accept evidence by affidavit, declaration, or other documentary form and in that case may require the witness to attend the hearing for the purpose of cross-examination.
 
-(3) Where an affidavit, declaration, or other document is filed by fax or electronic communication,—
+(3) Where an affidavit, declaration, or other document is filed by electronic communication,—
 
 - (a) a Judge may direct that the original must be filed or produced to the Court; and
 - (b) the party filing the document must produce the original if directed unless the Court is satisfied that there is good reason why the document cannot be produced.
+
+<details><summary>Amendment history</summary>
+
+- Rule 6.17(3): amended, on 30 April 2026, by [rule 35](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581821) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4072963"></a>
 
@@ -1390,19 +2378,26 @@ SR 1994/35 [r 52](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (2) The application for taking evidence in another district may be made in writing or orally in court.
 
-(3) The Court may, after notification of the substantive application in the Panui, adjourn the substantive application to the other district for the purpose of taking the evidence in question.
+(3) The Court may, after notification of the substantive application in the Pānui, adjourn the substantive application to the other district for the purpose of taking the evidence in question.
 
 (4) The Registrar of the Court must ensure that the file of the substantive application and all documents relating to it are sent to the Court in the other district.
 
 (5) The Registrar of the Court in the other district must—
 
 - (a) refer the substantive application to a Judge for directions as to a hearing for taking the evidence; and
-- (b) give notice of the hearing in accordance with [rule 5.8](#DLM4072937) but need not notify the hearing in a Panui; and
+- (b) give notice of the hearing in accordance with [rule 5.8](#DLM4072937) but need not notify the hearing in a Pānui; and
 - (c) after the hearing, return the file of the substantive application and all documents relating to it to the Court of origin.
 
 (6) The evidence taken at the hearing in the other Court forms part of the record of the hearing of the substantive application.
 
 SR 1994/35 [r 58](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/35-maori-land-court-rules-1994.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 6.24(3): amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 6.24(5)(b): amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4072968"></a>
 
@@ -1445,6 +2440,122 @@ SR 1994/35 [r 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (2) The Registrar must make a report of the inquiry and file the report in the Court in hard-copy or electronic form.
 
+### Judicial settlement conference
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 April 2026, by [rule 36](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581827) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+<a id="LMS1595728"></a>
+
+#### 6.27A Judicial settlement conference before hearing of proceeding
+
+(1) A Judge may, at any time before the hearing of a proceeding, convene a judicial settlement conference of the parties in chambers for the purpose of negotiating a settlement of the proceeding or of an issue raised in a proceeding, and the Judge may assist in those negotiations.
+
+(2) All parties must file and serve on the other parties, at least 10 working days before the date set for a conference,—
+
+- (a) a statement of their position; and
+- (b) a memorandum identifying the issues in dispute and details of any previous settlement negotiations.
+
+(3) Any document filed under rule 6.27A(2), or information produced or provided in writing or orally only for the purpose of the conference, is not admissible in any proceeding without the permission of all parties.
+
+(4) A Judge who presides at a conference may not preside at the hearing of the proceeding unless—
+
+- (a) all parties taking part in the conference consent; or
+- (b) the only matter for resolution at the conference is a matter of law.
+
+(5) If the Judge assisting the parties at a conference is satisfied that the parties are unable to settle the proceeding or an issue raised in a proceeding, the Judge must, as soon as practicable,—
+
+- (a) indicate that they have formed that view; and
+- (b) refer the proceeding to the Registrar to be set down for hearing.
+
+(6) A proceeding is treated as having been discontinued 30 working days after the date on which the Judge endorses the proceeding as having been settled, unless—
+
+- (a) the parties, by notice to the Judge given before the close of that 30-day period, consent to an extension of that period, and in that case the Judge must direct that that period is extended and the discontinuance takes effect on the close of that extended period; or
+- (b) the Judge is satisfied that it is in the interests of justice to direct that the proceeding be discontinued with effect on and after some other date stated by the Judge.
+
+(7) The Court may order any proceeding treated as having been discontinued under rule 6.27A(6) to be reinstated on good cause shown by either party and on any terms it thinks just.
+
+(8) Nothing in this rule affects or is affected by [Part 4A](#LMS1595526) relating to the provision of mediation.
+
+<details><summary>Amendment history</summary>
+
+- Rule 6.27A: inserted, on 30 April 2026, by [rule 36](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581827) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+<a id="LMS1595729"></a>
+
+#### 6.27B Judicial settlement conference during hearing of proceeding
+
+(1) A Judge may, at any time during the hearing of a proceeding, with the consent of the parties, adjourn the proceeding and refer the proceeding to the Registrar to set down a conference of the parties in chambers for the purpose of negotiating a settlement of the proceeding or of an issue raised in a proceeding, and the Judge may assist in those negotiations.
+
+(2) All parties must file and serve on the other parties, at least 10 working days before the date set for any conference or as directed by a Judge,—
+
+- (a) a statement of their position; and
+- (b) a memorandum identifying the issues in dispute and details of any previous settlement negotiations.
+
+(3) Any document filed under rule 6.27B(2), or information produced or provided in writing or orally only for the purpose of the conference, is not admissible in any proceeding without the consent of all parties to the conference.
+
+(4) Any Judge who presides over the hearing of a proceeding may not assist at a conference unless—
+
+- (a) all parties taking part in the conference consent; or
+- (b) the only matter for resolution at the conference is a matter of law.
+
+(5) If the Judge assisting the parties at a conference is satisfied that the parties are unable to resolve the proceeding or an issue raised in a proceeding, the Judge must, as soon as practicable,—
+
+- (a) indicate that they have formed that view; and
+- (b) refer the proceeding to the Registrar to be set down for further hearing.
+
+(6) A proceeding is treated as having been discontinued 30 working days after the date on which the Judge endorses the proceeding as having been settled, unless—
+
+- (a) the parties, by notice to the Judge given before the close of that 30-day period, consent to an extension of that period, and in that case the Judge must direct that that period is extended and the discontinuance takes effect on the close of that extended period; or
+- (b) the Judge is satisfied that it is in the interests of justice to direct that the proceeding be discontinued with effect on and after some other date stated by the Judge.
+
+(7) The Court may order any proceeding treated as having been discontinued under rule 6.27B(6) to be reinstated on good cause shown by either party and on any terms it thinks just.
+
+(8) Nothing in this rule affects or is affected by [Part 4A](#LMS1595526) relating to the provision of mediation.
+
+<details><summary>Amendment history</summary>
+
+- Rule 6.27B: inserted, on 30 April 2026, by [rule 36](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581827) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+### Withdrawal of application
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 April 2026, by [rule 36](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581827) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+<a id="LMS1595731"></a>
+
+#### 6.27C Withdrawal of application
+
+(1) An applicant may seek the leave of the Court to withdraw any application they have filed—
+
+- (a) by serving on all other parties and filing in Court a notice of withdrawal at any time before the hearing of the application:
+- (b) at the hearing of the application.
+
+(2) However, if the Court makes an order dismissing the application,—
+
+- (a) the filing fee remains payable; and
+- (b) the Court may make an order as it thinks just for—
+  - (i) the payment of any costs relating to the application; and
+  - (ii) the disbursement of any sum that has been lodged as security for costs.
+
+(3) The application ends upon the making of the order dismissing the application.
+
+<details><summary>Amendment history</summary>
+
+- Rule 6.27C: inserted, on 30 April 2026, by [rule 36](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581827) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
 ### Dismissal
 
 <a id="DLM4072972"></a>
@@ -1457,7 +2568,7 @@ SR 1994/35 [r 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (b) properly advance the application; or
 - (c) comply with an order or direction of the Court.
 
-(2) Dismissal may be considered and determined without notification in the Panui, without notice to any party, and without any appearance by the applicant.
+(2) Dismissal may be considered and determined without notification in the Pānui, without notice to any party, and without any appearance by the applicant.
 
 (3) If the Court dismisses an application under this rule,—
 
@@ -1466,9 +2577,47 @@ SR 1994/35 [r 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (4) The Court must not reinstate an application under rule 6.28(3)(a) more than 1 year after the application is dismissed unless there are good grounds for reinstatement.
 
-(5) If an application has been dismissed without notification in the Panui, it must be notified in the Panui in accordance with [rule 6.6](#DLM4072947).
+(5) If an application has been dismissed without notification in the Pānui, it must be notified in the Pānui in accordance with [rule 6.6](#DLM4072947).
 
 SR 1994/35 [r 70](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/35-maori-land-court-rules-1994.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 6.28(2): amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 6.28(5): amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+### Strike out or stay of proceeding
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 April 2026, by [rule 37](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581830) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+<a id="LMS1595732"></a>
+
+#### 6.28A Striking out or staying all or part of proceeding
+
+(1) The Court may strike out all or part of a pleading if it—
+
+- (a) discloses no reasonably arguable cause of action, defence, or case appropriate to the nature of the pleading; or
+- (b) is likely to cause prejudice or delay; or
+- (c) is frivolous or vexatious; or
+- (d) is otherwise an abuse of the process of the Court.
+
+(2) If the Court strikes out a statement of claim or a counterclaim under rule 6.28A(1), it may dismiss the proceeding or the counterclaim in the same or a subsequent order.
+
+(3) Instead of striking out all or part of a pleading under rule 6.28A(1), the Court may stay all or part of the proceeding on such conditions it considers just.
+
+(4) This rule does not affect the Court’s inherent powers.
+
+<details><summary>Amendment history</summary>
+
+- Rule 6.28A: inserted, on 30 April 2026, by [rule 37](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581830) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 ### Costs
 
@@ -1569,7 +2718,7 @@ An order made by the Court, the Chief Judge, or a Registrar must be evidenced by
 - (b) clearly and concisely set out the nature and effect of the order; and
 - (c) be dated with the date of the minute recording the order; and
 - (d) be signed and sealed in accordance with [rule 7.6](#DLM4072985); and
-- (e) be produced in hard-copy form.
+- (e) be produced in hard-copy form for the permanent record but may be distributed electronically.
 
 (2) The Court or the Registrar may require a party to submit a draft of the order for the purpose of documenting it, but the final form of the order must be settled by the Court or the Registrar.
 
@@ -1577,13 +2726,27 @@ An order made by the Court, the Chief Judge, or a Registrar must be evidenced by
 
 SR 1994/35 [r 59(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/35-maori-land-court-rules-1994.md)
 
+<details><summary>Amendment history</summary>
+
+- Rule 7.2(1)(e): amended, on 30 April 2026, by [rule 38](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581831) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
 <a id="DLM4072982"></a>
 
 #### 7.3 Orders in electronic form
 
 (1) An order that has been created in hard-copy form in accordance with [rule 7.2](#DLM4072142) may be imaged or copied and stored in electronic form on an information system that complies with [rule 7.23(3)](#DLM4073002).
 
+(1A) However, an order may be provided in electronic form to the parties to the proceeding.
+
 (2) An order in electronic form is as valid, and has the same effect, as an order in hard-copy form and may be used as if it were an original order.
+
+<details><summary>Amendment history</summary>
+
+- Rule 7.3(1A): inserted, on 30 April 2026, by [rule 39](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581832) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4072983"></a>
 
@@ -1605,12 +2768,26 @@ SR 1994/35 [r 59(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/gu
 - (d) any requirements as to a plan under [rule 7.7](#DLM4072986) have been complied with; and
 - (e) all Court fees and other charges relating to the order have been paid.
 
-(2) However, the following orders may be completed without delay:
+(1A) A determination or an order by a Registrar must not be completed until the following have occurred or can no longer be done:
+
+- (a) the time to apply for a review of the order has passed (*see* [rule 8.1AAA](#LMS1595733)):
+- (b) a decision has been made on an application for review (*see* [rule 8.1AAB](#LMS1595734)):
+- (c) 20 working days after a decision on the application for a review have passed (*see* [section 43](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290907) of the Act, which relates to applications for rehearings):
+- (d) a decision has been made on a rehearing of a review decision.
+
+(2) Despite rule 7.5(1) and (1A), the following orders may be completed without delay:
 
 - (a) an order granting an injunction:
 - (b) with the leave of the Court, any other order.
 
 SR 1994/35 [r 66(3), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/35-maori-land-court-rules-1994.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 7.5(1A): inserted, on 30 April 2026, by [rule 40(1)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581833) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 7.5(2): amended, on 30 April 2026, by [rule 40(2)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581833) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4072985"></a>
 
@@ -1662,9 +2839,15 @@ SR 1994/35 [r 60](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (a) the Court specifies the requirements for the plan and the order is conditional upon the applicant satisfying those conditions; or
 - (b) the Court under [rule 7.8](#DLM4072987) modifies or dispenses with the requirement of a survey plan.
 
-(5) In the case of an occupation order, the plan must comply with [rule 13.15](#DLM4072195) and be of sufficient standard to allow registration in the provisional register under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
+(5) In the case of an occupation order, the plan must comply with [rule 13.15](#DLM4072195) and be of sufficient standard to allow registration in the provisional register under the [Land Transfer Act 2017](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731002).
 
 (6) An order to which this rule applies must not be signed and sealed unless the requisite plan duly approved by a Judge is annexed to it.
+
+<details><summary>Amendment history</summary>
+
+- Rule 7.7(5): amended, on 30 April 2026, by [rule 41](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581834) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4072987"></a>
 
@@ -1704,9 +2887,15 @@ In making an order creating an easement or a right of way or an order laying out
 
 (4) If any order proposed to be amended has been transmitted to the Registrar-General of Land or filed in the High Court or the District Court, the Registrar must transmit a sealed duplicate of the amending order to the Registrar General of Land or the Registrar of the High Court or the District Court, as the case may be.
 
-(5) The amendment may be considered and determined without notice in the Panui, without notice to any party, and without any appearance by the applicant.
+(5) The amendment may be considered and determined without notice in the Pānui, without notice to any party, and without any appearance by the applicant.
 
 SR 1994/35 [r 68](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/35-maori-land-court-rules-1994.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 7.10(5): amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4072990"></a>
 
@@ -1731,7 +2920,7 @@ SR 1994/35 [r 66(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 (2) A duplicate order—
 
 - (a) is evidence of the original order; and
-- (b) may be produced in compliance with any requirement in an enactment to produce the order, including a requirement to produce the order for registration under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md); and
+- (b) may be produced in compliance with any requirement in an enactment to produce the order, including a requirement to produce the order for registration under the [Land Transfer Act 2017](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731002); and
 - (c) regardless of the original form of the order, may be issued in hard-copy or electronic form; and
 - (d) may be electronically transmitted by the Registrar under [rule 7.15](#DLM4072993).
 
@@ -1743,9 +2932,16 @@ SR 1994/35 [r 66(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
   “This is a duplicate of an original order of the Māori Land Court and has been issued by me as a Registrar of the Māori Land Court at \[*place*\] on \[*date*\] under rule 7.12 of the Māori Land Court Rules 2011.”
 
-(4) Where a duplicate order creating title is registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), the Registrar must note the fact of that registration on the original order together with the date of registration and the description of title.
+(4) Where a duplicate order creating title is registered under the [Land Transfer Act 2017](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731002), the Registrar must note the fact of that registration on the original order together with the date of registration and the description of title.
 
 SR 1994/35 [rr 60(2), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/35-maori-land-court-rules-1994.md), [66(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/35-maori-land-court-rules-1994.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 7.12(2)(b): amended, on 30 April 2026, by [rule 42](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581835) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 7.12(4): amended, on 30 April 2026, by [rule 42](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581835) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4072992"></a>
 
@@ -1763,12 +2959,37 @@ SR 1994/35 [rr 60(2), (3)](https://github.com/joshmcarthur/nz-legislation/blob/g
 
 (2) The duplicate order must—
 
-- (a) have a cover sheet in accordance with the [District Courts Rules 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md); and
+- (a) have a cover sheet in accordance with the [District Court Rules 2014](../2014/179-district-courts-rules-2014.md#DLM6129566); and
 - (b) be transmitted by the Registrar to the appropriate District Court with a memorandum in [form 11](#DLM4073158) signed by a Judge.
 
 (3) A certificate given by a Judge under [section 81(3)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290974) of the Act must be addressed to the Registrar of the District Court.
 
 SR 1994/35 [r 95](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/35-maori-land-court-rules-1994.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 7.14(2)(a): amended, on 30 April 2026, by [rule 43](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581836) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+<a id="LMS1595674"></a>
+
+#### 7.14A Duplicate copy of order for recovery of land for transmission to High Court or District Court
+
+(1) Where a copy of an order of the Court for the recovery of land is to be transmitted to the High Court or District Court in accordance with [section 81A](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#LMS450319) of the Act, the Court must issue a duplicate copy under [rule 7.12](#DLM4072991).
+
+(2) The duplicate order must—
+
+- (a) have a cover sheet in accordance with the [High Court Rules 2016](../2016/225-high-court-rules-2016.md#DLM6959800) or [District Court Rules 2014](../2014/179-district-courts-rules-2014.md#DLM6129566); and
+- (b) be transmitted by the Registrar to the appropriate court registry with a memorandum in [form 11A](#LMS1598153) signed by a Judge.
+
+(3) A certificate given by a Judge under [section 81A(3)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#LMS450319) of the Act must be addressed to the Registrar of the High Court or District Court.
+
+<details><summary>Amendment history</summary>
+
+- Rule 7.14A: inserted, on 30 April 2026, by [rule 44](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581838) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4072993"></a>
 
@@ -1798,7 +3019,7 @@ The Registrar must ensure that—
 (2) The minutes must—
 
 - (a) comply with [rule 7.18](#DLM4072997); and
-- (b) be in hard-copy form.
+- (b) be in hard-copy form for the permanent record but may be distributed electronically.
 
 (3) The Registrar must ensure that, as soon as practicable after a sitting of the Court, the minutes are submitted to the Judge for approval.
 
@@ -1811,11 +3032,18 @@ The Registrar must ensure that—
 (5) Minutes, once completed in accordance with rule 7.17(4), must—
 
 - (a) be imaged or copied and stored in electronic form on an information system that complies with [rule 7.23(3)](#DLM4073002); and
-- (b) be available in that form for normal office use and for searching by the public.
+- (b) be available in that form for normal office use and for searching by the public (*see also* [rule 7.21(2A)](#DLM4073000)).
 
 (6) Minutes of a hearing by a Registrar must be approved and signed on each page by the Registrar.
 
 SR 1994/35 [r 164](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/35-maori-land-court-rules-1994.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 7.17(2)(b): amended, on 30 April 2026, by [rule 45(1)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581839) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 7.17(5)(b): amended, on 30 April 2026, by [rule 45(2)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581839) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4072997"></a>
 
@@ -1852,6 +3080,7 @@ The permanent record of the Court comprises—
 - (b) the files of the Court containing the hard-copy applications and other documents or materials compiled by the Court in respect of each proceeding; and
 - (c) original orders and recommendations issued by the Court or a Registrar; and
 - (d) instruments of alienation, statements of account, block order files, or other documents or plans, or copies of any of them relevant to the Court title record and deposited with or held by the Court; and
+- (da) any reports provided to the Court by a mediator under [Part 4A](#LMS1595526); and
 - (e) any other documents, plans, materials, or records that—
   - (i) a Judge or Registrar considers necessary to preserve the Court's historical record of title and ownership; or
   - (ii) a Judge or Registrar considers necessary for the Court to function as a court of record; or
@@ -1861,11 +3090,17 @@ The permanent record of the Court comprises—
 
 SR 1994/35 [r 165](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/35-maori-land-court-rules-1994.md)
 
+<details><summary>Amendment history</summary>
+
+- Rule 7.19(da): inserted, on 30 April 2026, by [rule 46](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581840) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
 <a id="DLM4072999"></a>
 
 #### 7.20 Custody of permanent record
 
-(1) Subject to rule 7.20(2), the permanent record must be kept in safe custody at the office of the Court in the district to which the information contained in the record relates.
+(1) Subject to rule 7.20(2), the permanent record must be kept in safe custody at the office of the Court in the district to which the information contained in the record relates or in an information system held by the Court (*see* [rule 7.23](#DLM4073002)).
 
 (2) The permanent record may be moved from the office of the Court in which it is kept if—
 
@@ -1875,6 +3110,12 @@ SR 1994/35 [r 165](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 SR 1994/35 [r 166](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/35-maori-land-court-rules-1994.md)
 
+<details><summary>Amendment history</summary>
+
+- Rule 7.20(1): amended, on 30 April 2026, by [rule 47](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581841) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
 <a id="DLM4073000"></a>
 
 #### 7.21 Access to permanent record
@@ -1882,6 +3123,8 @@ SR 1994/35 [r 166](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 (1) The Registrar must provide reasonable access without charge to the permanent record.
 
 (2) In the case of a part of the permanent record that is in electronic form, the Registrar provides reasonable access if access to the electronic form is available at an office of the Court during working hours.
+
+(2A) The minute books must also be available on an Internet site maintained by the Court.
 
 (3) The Registrar may on request and on payment of the prescribed fee (if any) supply to any person a copy of any order bearing the endorsement “Copy issued” and the date and the stamp of the Court.
 
@@ -1894,6 +3137,12 @@ SR 1994/35 [r 166](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (c) the condition of the hard copy and the need for its preservation.
 
 (6) A person who is dissatisfied with the decision of a Registrar in respect of access by that person to the permanent record may request that the Registrar's decision be reviewed by a Judge, who must then either uphold the Registrar's decision or direct that access be given.
+
+<details><summary>Amendment history</summary>
+
+- Rule 7.21(2A): inserted, on 30 April 2026, by [rule 48](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581842) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4073001"></a>
 
@@ -1928,9 +3177,15 @@ SR 1994/35 [r 166](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (b) allow ready access to the information for subsequent reference; and
 - (c) allow access to the information in a form and by a means that preserves the integrity of the information; and
 - (d) reproduce, in reasonable quality having regard to the originals, records of documents or other images stored in it; and
-- (e) allow access to the information in any office of the Court; and
+- (e) allow access to the information in any office of the Court and, if these rules require or allow, access to the information on an Internet site maintained by the Court; and
 - (f) provide for the comprehensive indexation of the information to facilitate searching the information; and
 - (g) include and be administered with such security and back-up systems as will absolutely preserve and protect the content of the permanent record.
+
+<details><summary>Amendment history</summary>
+
+- Rule 7.23(3)(e): amended, on 30 April 2026, by [rule 49](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581843) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4073003"></a>
 
@@ -1968,6 +3223,50 @@ SR 1994/35 [r 166](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 ## Part 8 Reconsideration of decision
 
+### Review of determination of Registrar under section 113A or 235A of Act
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 April 2026, by [rule 50](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581847) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+<a id="LMS1595733"></a>
+
+#### 8.1AAA Review of determination by Registrar
+
+(1) Any person affected by a determination of a Registrar under [section 113A](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#LMS450359) or [235A](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#LMS450383) of the Act may apply to the Court for a review of that determination within the time provided in section 113A(6) or 235A(7) of the Act.
+
+(2) A review application must be made in [form 11B](#LMS1598207).
+
+(3) The Registrar must refer the application to a Judge, who must consider whether a review of the determination will be decided by a Judge on the papers or set down for hearing under [Part 5](#DLM4072929) (*see* [section 113A(6)(b)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#LMS450359) or [235A(7)(b)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#LMS450383) of the Act).
+
+<details><summary>Amendment history</summary>
+
+- Rule 8.1AAA: inserted, on 30 April 2026, by [rule 50](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581847) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+<a id="LMS1595734"></a>
+
+#### 8.1AAB Decision on review by Judge on papers
+
+(1) If the review of a Registrar’s determination is dealt with on the papers by a Judge, the Judge may—
+
+- (a) affirm, vary, or annul the determination or otherwise exercise the Court’s jurisdiction in the matter; or
+- (b) direct that the application that was the subject of the determination be set down for hearing under [Part 5](#DLM4072929).
+
+(2) Following a Judge’s decision under rule 8.1AAB(1), a person affected by that decision may do either or both of the following:
+
+- (a) apply for leave to apply under [section 43](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290907) of the Act for a rehearing of the Judge’s review decision (*see* [section 113A(7)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#LMS450359) or [235A(8)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#LMS450383) of the Act):
+- (b) appeal against any final order to the Māori Appellate Court.
+
+<details><summary>Amendment history</summary>
+
+- Rule 8.1AAB: inserted, on 30 April 2026, by [rule 50](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581847) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
 ### Rehearing
 
 <a id="DLM4073007"></a>
@@ -1981,7 +3280,7 @@ SR 1994/35 [r 166](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (2) The application must set out the grounds relied upon.
 
-(3) The application may be considered and determined without notice in the Panui (except to the extent that it must be notified under [rule 6.6](#DLM4072947)), without notice to any party, and without any appearance by the applicant if the Court is satisfied that, on the face of the application, there has been a breach of procedure or natural justice so serious that an order of rehearing is clearly warranted.
+(3) The application may be considered and determined without notice in the Pānui (except to the extent that it must be notified under [rule 6.6](#DLM4072947)), without notice to any party, and without any appearance by the applicant if the Court is satisfied that, on the face of the application, there has been a breach of procedure or natural justice so serious that an order of rehearing is clearly warranted.
 
 (4) A matter may be reheard by the same Judge who first heard it or by any other Judge, and may be reheard at the same sitting or at any other sitting of the Court.
 
@@ -1989,13 +3288,21 @@ SR 1994/35 [r 166](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 SR 1994/35 [r 71](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/35-maori-land-court-rules-1994.md)
 
+<details><summary>Amendment history</summary>
+
+- Rule 8.1(3): amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
 ### Application to Chief Judge to correct mistake or omission
 
 <a id="DLM4072146"></a>
 
 #### 8.2 Application to Chief Judge under section 45 of Act
 
-(1) An application under [section 45](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290914) of the Act must be in [form 12](#DLM4073159) and filed at the office of the Chief Registrar.
+(1) An application under [section 45](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290914) of the Act must be in [form 12](#DLM4073159).
+
+(1A) The application may be filed in any office of the Court and [rule 4.1(2)](#DLM4072909) applies.
 
 (2) The following matters must be set out in the application:
 
@@ -2010,9 +3317,17 @@ SR 1994/35 [r 71](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (d) details as to how the applicant or the person on whose behalf the application is made has been adversely affected by the order or certificate in question:
 - (e) the names and, where obtainable, the addresses of those persons who might be affected if the application is granted.
 
-(3) The application must be notified in the Panui under [rule 5.3](#DLM4072932) and continue to be notified until either it is determined or set down for inquiry and report under [section 46](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290915) of the Act.
+(3) The application must be notified in the Pānui under [rule 5.3](#DLM4072932) and continue to be notified until either it is determined or set down for inquiry and report under [section 46](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290915) of the Act.
 
 SR 1994/35 [rr 85](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/35-maori-land-court-rules-1994.md), [86](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/35-maori-land-court-rules-1994.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 8.2(1): amended, on 30 April 2026, by [rule 51(1)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581848) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 8.2(1A): inserted, on 30 April 2026, by [rule 51(2)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581848) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 8.2(3): amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4073009"></a>
 
@@ -2111,7 +3426,7 @@ SR 1994/35 [r 170](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 8.9 Filing of notice of appeal
 
-(1) A notice of appeal must be filed in the office of the Chief Registrar.
+(1) A notice of appeal may be filed in any office of the Court and [rule 4.1(2)](#DLM4072909) applies.
 
 (2) With any necessary modifications, the following rules apply to filing a notice of appeal:
 
@@ -2121,7 +3436,14 @@ SR 1994/35 [r 170](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (3) On receipt of a notice of appeal, the Chief Registrar must without delay notify the Registrar of the Court whose order is appealed against and that Registrar must as soon as practicable forward to the Chief Registrar the files and other documents that are necessary for the preparation of the record on appeal.
 
-(4) The Chief Registrar must ensure that the appeal is notified in the Panui under [rule 5.3](#DLM4072932) and continues to be notified until it is determined or set down for hearing.
+(4) The Chief Registrar must ensure that the appeal is notified in the Pānui under [rule 5.3](#DLM4072932) and continues to be notified until it is determined or set down for hearing.
+
+<details><summary>Amendment history</summary>
+
+- Rule 8.9(1): replaced, on 30 April 2026, by [rule 52](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581849) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 8.9(4): amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4073016"></a>
 
@@ -2160,10 +3482,10 @@ SR 1994/35 [r 171](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (2) However, the Chief Judge may defer taking any of the steps in rule 8.11(1) in order to deal with interlocutory or preliminary matters under [rule 8.17](#DLM4073022).
 
-(3) The date of the hearing of the appeal must not be less than 2 months after the date of the order that is the subject of the appeal unless—
+(3) The date of the hearing of the appeal must be at least 2 months after the date of the order that is the subject of the appeal unless—
 
 - (a) the Court has given leave for the issue of a duplicate order under [rule 7.5(2)(b)](#DLM4072984); or
-- (b) the Chief Judge is satisfied that there is special reason to hear the appeal promptly and that it is not contrary to the interests of justice to do so.
+- (b) the Chief Judge is satisfied that there is special reason to hear the appeal promptly and that it is in the interests of justice to do so.
 
 (4) The sum of money fixed by the Chief Judge as security for costs must be deposited with the Chief Registrar within the time fixed for payment or any extension of that time.
 
@@ -2171,6 +3493,13 @@ SR 1994/35 [r 171](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 - (a) must be held by the Chief Registrar in an account established for that purpose by the Chief Registrar; and
 - (b) may not be disbursed except by order of the Court.
+
+<details><summary>Amendment history</summary>
+
+- Rule 8.11(3): amended, on 30 April 2026, by [rule 53(1)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581850) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 8.11(3)(b): amended, on 30 April 2026, by [rule 53(2)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581850) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4073018"></a>
 
@@ -2184,7 +3513,7 @@ The Deputy Chief Judge may, with the authority of the Chief Judge, exercise any 
 
 (1) An application for leave to appeal under [section 59](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290944) of the Act from a provisional or preliminary determination of the Court may be made—
 
-- (a) orally in open court during the sitting at which the provisional or preliminary determination was made; or
+- (a) orally in court during the sitting at which the provisional or preliminary determination was made; or
 - (b) in writing lodged with the clerk of the Court during that sitting; or
 - (c) in writing lodged with the Registrar.
 
@@ -2194,11 +3523,18 @@ The Deputy Chief Judge may, with the authority of the Chief Judge, exercise any 
 - (b) be lodged within 1 month after the date on which the determination was made or within any later time allowed by a Judge; and
 - (c) specify the grounds for making the application.
 
-(3) Unless the Court otherwise directs, the application may be considered and determined without notice in the Panui (except to the extent that it must be notified under [rule 6.6](#DLM4072947)), without notice to any party, and without any appearance by the applicant.
+(3) Unless the Court otherwise directs, the application may be considered and determined without notice in the Pānui (except to the extent that it must be notified under [rule 6.6](#DLM4072947)), without notice to any party, and without any appearance by the applicant.
 
 (4) Notice of the appeal must be filed within 2 months after the date on which the Court grants leave to appeal or within any shorter time prescribed by the Court.
 
 SR 1994/35 [r 169](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/35-maori-land-court-rules-1994.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 8.13(1)(a): amended, on 30 April 2026, by [rule 54](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581851) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 8.13(3): amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4073019"></a>
 
@@ -2206,14 +3542,16 @@ SR 1994/35 [r 169](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (1) An appellant who seeks leave to appeal out of time under [section 58(3)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290939) of the Act must—
 
-- (a) file an application that complies with rule 8.14(2) in the office of the Chief Registrar; and
+- (a) file an application that complies with rule 8.14(2); and
 - (b) file a notice of appeal in accordance with [rule 8.8](#DLM4072148).
 
 (2) The application must—
 
-- (a) be in [form 1](#DLM4073148) and seek an extension of time for filing a notice of appeal; and
+- (a) be in [form 12A](#LMS1598220) and seek an extension of time for filing a notice of appeal; and
 - (b) set out the reasons for the delay in filing a notice of appeal; and
 - (c) set out the grounds on which the extension is sought.
+
+(2A) The application may be filed in any office of the Court, and [rule 4.1(2)](#DLM4072909) applies.
 
 (3) The Chief Registrar must refer the application to the Chief Judge, who must constitute the Māori Appellate Court to deal with the application.
 
@@ -2221,13 +3559,29 @@ SR 1994/35 [r 169](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (5) If the application is heard in a formal hearing, the appeal may be set down to be heard in the same hearing.
 
+<details><summary>Amendment history</summary>
+
+- Rule 8.14(1)(a): amended, on 30 April 2026, by [rule 55(1)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581852) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 8.14(2)(a): amended, on 30 April 2026, by [rule 55(2)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581852) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 8.14(2A): inserted, on 30 April 2026, by [rule 55(3)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581852) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
 <a id="DLM4073020"></a>
 
-#### 8.15 Notification in Panui
+#### 8.15 Notification in Pānui
 
-(1) The Chief Registrar, on being advised by the Chief Judge as to the date, time, and place of the hearing of an appeal, must notify it in the next available Panui.
+(1) The Chief Registrar, on being advised by the Chief Judge as to the date, time, and place of the hearing of an appeal, must notify it in the next available Pānui.
 
-(2) If notification in the next available Panui is too late for a particular appeal, it must be notified in a special Panui under [rule 3.16](#DLM4072903).
+(2) If notification in the next available Pānui is too late for a particular appeal, it must be notified in a special Pānui under [rule 3.16](#DLM4072903).
+
+<details><summary>Amendment history</summary>
+
+- Rule 8.15 heading: amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 8.15(1): amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 8.15(2): amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4073021"></a>
 
@@ -2310,7 +3664,7 @@ SR 1994/35 [r 174](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 8.20 Māori Appellate Court may convene without formal hearing to determine certain matters
 
-(1) The Māori Appellate Court may convene without a formal hearing whether in person or by remote conference procedure for the purpose of dealing with any of the following matters:
+(1) The Māori Appellate Court may convene without a formal hearing for the purpose of dealing with any of the following matters:
 
 - (a) any interlocutory or preliminary matter referred to it by a presiding Judge, including a matter referred to in [rule 8.17](#DLM4073022):
 - (b) a settlement conference or the making of an order by agreement:
@@ -2321,6 +3675,12 @@ SR 1994/35 [r 174](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 (2) In a matter referred to in rule 8.20(1), the Māori Appellate Court may, after considering representations made to it, direct that the parties file written submissions and determine the matter on the basis of those submissions.
 
 (3) An order or a determination made by the Māori Appellate Court under this rule must be signed by the presiding Judge and endorsed with a note that it is made under this rule.
+
+<details><summary>Amendment history</summary>
+
+- Rule 8.20(1): amended, on 30 April 2026, by [rule 56](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581853) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4073026"></a>
 
@@ -2432,7 +3792,7 @@ A case stated must—
 - (c) an application for the recovery of Māori freehold land ([section 20](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290551) of the Act):
 - (d) an application for relief against the cancellation of a lease of Māori freehold land ([section 21](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290552) of the Act):
 - (e) an application for relief against the refusal of the lessor of Māori freehold land to extend or renew the lease, etc ([section 22](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290553) of the Act):
-- (f) an application for the specific performance of a lease of Māori freehold land or of General land owned by Māori that ceased to be Māori land under Part 1 of the Maori Affairs Amendment Act 1967 ([section 22A](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290554) of the Act):
+- (f) an application for the specific performance of a lease of Māori freehold land or of General land owned by Māori that ceased to be Māori land under [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/124-maori-affairs-amendment-act-1967.md) of the Maori Affairs Amendment Act 1967 ([section 22A](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290554) of the Act):
 - (g) an application for entry on to neighbouring Māori freehold land ([section 23](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290556) of the Act):
 - (h) an application for relief for a wrongly placed structure on Māori freehold land ([section 24](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290557) of the Act):
 - (i) an application to determine a claim, dispute, or question arising under the [Fencing Act 1978](../../../act/public/1978/50-fencing-act-1978.md#DLM21806) in respect of Māori freehold land or General land owned by Māori ([section 26](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290564) of the Act).
@@ -2504,7 +3864,7 @@ An application to which this rule applies must—
 
 #### 9.5 Application for injunction
 
-(1) An application for an injunction under [section 19](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290549) of the Act must be in [form 1](#DLM4073148) unless the Court gives leave for the application to be made in the course of a proceeding.
+(1) An application for an injunction under [section 19](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290549) of the Act must be in [form 16A](#LMS1598270) unless the Court gives leave for the application to be made in the course of a proceeding.
 
 (2) On receipt of an application for an injunction, the Registrar must without delay refer it to a Judge for directions.
 
@@ -2515,6 +3875,12 @@ An application to which this rule applies must—
 (5) Except where the application is urgent, the Court may hear the application after reasonable notice of the application has been given to the parties.
 
 SR 1994/35 [r 81(1)–(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/35-maori-land-court-rules-1994.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 9.5(1): amended, on 30 April 2026, by [rule 57](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581854) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4073040"></a>
 
@@ -2527,9 +3893,16 @@ SR 1994/35 [r 81(1)–(5)](https://github.com/joshmcarthur/nz-legislation/blob/g
 - (a) a copy of the application and the supporting documents; and
 - (b) notice stating that the application has on that day been filed, the Court in which it has been filed, and that it has been made as an urgent application.
 
-(3) An urgent application for an interim injunction may be considered and determined without notice in the Panui (except to the extent that it must be notified under [rule 6.6](#DLM4072947)), without notice to any party, and without any appearance by the applicant.
+(3) An urgent application for an interim injunction may be considered and determined without notice in the Pānui (except to the extent that it must be notified under [rule 6.6](#DLM4072947)), without notice to any party, and without any appearance by the applicant.
 
-(4) Where the Court grants an injunction on an urgent application made without notification under [rule 4.13](#DLM4072920) or in the Panui, the substantive application must, unless the Court otherwise directs, be set down and heard in the first available sitting in accordance with [rule 5.4](#DLM4072933).
+(4) Where the Court grants an injunction on an urgent application made without notification under [rule 4.13](#DLM4072920) or in the Pānui, the substantive application must, unless the Court otherwise directs, be set down and heard in the first available sitting in accordance with [rule 5.4](#DLM4072933).
+
+<details><summary>Amendment history</summary>
+
+- Rule 9.6(3): amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 9.6(4): amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4073041"></a>
 
@@ -2566,7 +3939,7 @@ SR 1994/35 [rr 81(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 - (b) a Registrar; or
 - (c) any interested person.
 
-(2) The application may be considered and determined without notice in the Panui (except to the extent that it must be notified under [rule 6.6](#DLM4072947)), without notice to any party, and without any appearance by the applicant if it is clear that the injunction is spent or has been overtaken by other events.
+(2) The application may be considered and determined without notice in the Pānui (except to the extent that it must be notified under [rule 6.6](#DLM4072947)), without notice to any party, and without any appearance by the applicant if it is clear that the injunction is spent or has been overtaken by other events.
 
 (3) In all other cases, the application must be—
 
@@ -2577,6 +3950,12 @@ SR 1994/35 [rr 81(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 (4) If a copy of the injunction has been sent to the High Court under [section 85](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290981) of the Act, the Registrar must send to the High Court a copy of the order cancelling the injunction.
 
 SR 1994/35 [r 83](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/35-maori-land-court-rules-1994.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 9.9(2): amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 ### Other applications
 
@@ -2597,9 +3976,15 @@ SR 1994/35 [r 83](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (3) The Registrar must not allocate a fixture until the reference for directions has been dealt with by a Judge.
 
-(4) The application may be considered and determined without notice in the Panui (except to the extent that it must be notified under [rule 6.6](#DLM4072947)), without notice to any party, and without any appearance by the applicant if the Court is satisfied that the alienation has been transacted in accordance with all legal requirements and has been given effect by the parties to it.
+(4) The application may be considered and determined without notice in the Pānui (except to the extent that it must be notified under [rule 6.6](#DLM4072947)), without notice to any party, and without any appearance by the applicant if the Court is satisfied that the alienation has been transacted in accordance with all legal requirements and has been given effect by the parties to it.
 
 SR 1994/35 [r 84](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/35-maori-land-court-rules-1994.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 9.10(4): amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4072158"></a>
 
@@ -2621,9 +4006,18 @@ SR 1994/35 [r 84](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (b) the purpose for which the advice is sought; and
 - (c) any other information that is necessary for the Chief Judge to exercise his or her powers under [section 30B](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290764) of the Act.
 
-(4) The application must be filed in the office of the Chief Registrar who must refer it without delay to the Chief Judge for directions.
+(4) The application may be filed in any office of the Court, and—
+
+- (a) [rule 4.1(2)](#DLM4072909) applies; and
+- (b) the Chief Registrar must refer the application without delay to the Chief Judge for directions.
 
 (5) The application must be notified in accordance with the directions of a Judge and is not required to be notified under [rule 4.13](#DLM4072920).
+
+<details><summary>Amendment history</summary>
+
+- Rule 9.11(4): replaced, on 30 April 2026, by [rule 58](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581855) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4073045"></a>
 
@@ -2644,6 +4038,146 @@ SR 1994/35 [r 84](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (c) pay into Court any surplus remaining after payment by the receiver of amounts authorised by the Court to be paid.
 
 SR 1994/35 [r 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/35-maori-land-court-rules-1994.md)
+
+<a id="LMS1595714"></a>
+
+## Part 9A Determination of succession and trust applications by Registrar without hearing
+
+<details><summary>Amendment history</summary>
+
+- Part 9A: inserted, on 30 April 2026, by [rule 59](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581868) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+<a id="LMS1595708"></a>
+
+#### 9A.1 Application of Part
+
+(1) This Part applies to applications that—
+
+- (a) may be determined by a Registrar under [section 113A](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#LMS450359) (succession to interests in Māori freehold land) or [235A](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#LMS450383) (trust matters) of the Act (an **application**); and
+- (b) are simple and uncontested.
+
+(2) In this Part,—
+
+**simple**—
+
+- (a) includes the examples given in [section 113A(8)(a)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#LMS450359) or [235A(9)(a)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#LMS450383) of the Act (as relevant):
+- (b) includes an application under [section 235A](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#LMS450383) of the Act to remove a trustee who is deceased:
+- (c) includes an application under [section 222](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292101) of the Act for the appointment of a trustee, and an application under [section 239](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292130) of the Act for the addition, reduction, or replacement of a trustee:
+- (d) includes the types of applications to be treated as simple identified in practice notes issued under [rule 9A.2(a)](#LMS1595709):
+- (e) does not include an application under [section 113A](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#LMS450359) of the Act if 1 or more successors are whāngai children:
+- (f) does not include an application under [section 235A](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#LMS450383) of the Act to constitute a trust under [section 212](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291884), [215](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291887), or [216](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291889) of the Act:
+- (g) does not include the types of applications to be treated as not simple identified in practice notes issued under [rule 9A.2(a)](#LMS1595709)
+
+**uncontested** has the meaning given in [section 113A(8)(b)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#LMS450359) or [235A(9)(b)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#LMS450383) of the Act (as relevant).
+
+<details><summary>Amendment history</summary>
+
+- Rule 9A.1: inserted, on 30 April 2026, by [rule 59](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581868) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+<a id="LMS1595709"></a>
+
+#### 9A.2 Practice notes
+
+The Court may issue practice notes for the purposes of this Part—
+
+- (a) identifying types of applications that are to be treated as simple or not simple:
+- (b) setting out factors to consider when assessing whether an application of a type not listed in [rule 9A.1(2)](#LMS1595708) is simple or not simple.
+
+<details><summary>Amendment history</summary>
+
+- Rule 9A.2: inserted, on 30 April 2026, by [rule 59](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581868) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+<a id="LMS1595710"></a>
+
+#### 9A.3 Who assesses and determines application
+
+The assessment and determination of an application under [rule 9A.4](#LMS1595711) must be made by the Registrar of the Court in the district in which there is situated some or all of the land that is the subject of the application, unless [rule 5.2](#DLM4072931) applies.
+
+<details><summary>Amendment history</summary>
+
+- Rule 9A.3: inserted, on 30 April 2026, by [rule 59](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581868) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+<a id="LMS1595711"></a>
+
+#### 9A.4 Assessment of whether application is simple and uncontested
+
+(1) If a Registrar considers that an application may be simple and it appears to be uncontested, they must make a formal assessment of both of these matters after—
+
+- (a) taking the relevant steps in rule 9A.4(2) and (3); and
+- (b) undertaking any notification or consultation requirements under any Act or these rules; and
+- (c) notifying the application in the Pānui (in accordance with any relevant requirements); and
+- (d) considering the information provided with the application; and
+- (e) considering any other information provided by the applicant or another person.
+
+(2) The Registrar may—
+
+- (a) seek comment from the applicant on any information provided by another person:
+- (b) accept the information given to them by the applicant or another person as being factually correct:
+- (c) take steps to check the information received from either the applicant or another person if they have any doubts about the accuracy of the information.
+
+(3) Before making the assessment under rule 9A.4(1), the Registrar must advise the applicant that—
+
+- (a) they consider the application may be simple, and that it appears to be uncontested, and they intend to determine the application without a hearing; and
+- (b) (if relevant) before determining the application, they are required to undertake the steps in rule 9A.4(4) (and give details of any notification or consultation requirements that apply in the case); and
+- (c) (if relevant) when determining the application, they are also able to determine certain related applications (and give details of any that apply in the case) and make orders; and
+- (d) the applicant may request that the application not be determined by a Registrar without a hearing and instead be dealt with by the Court.
+
+(4) Applications notified in the Pānui under rule 9A.4(1) must—
+
+- (a) provide any person who objects to the application with the opportunity to advise the Registrar of that objection; and
+- (b) give a date by which objections must be received; and
+- (c) be listed under the heading “Succession and trust applications to be determined by Registrar”.
+
+<details><summary>Amendment history</summary>
+
+- Rule 9A.4: inserted, on 30 April 2026, by [rule 59](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581868) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+<a id="LMS1595712"></a>
+
+#### 9A.5 Determination of application by Registrar
+
+(1) A determination and any order made by the Registrar must be recorded in a minute that—
+
+- (a) clearly states it is a determination or an order by the Registrar and not a minute of a Court proceeding:
+- (b) contains a summary of the information considered by the Registrar and the reasons for the determination or order:
+- (c) complies with [rule 7.17(4) to (6)](#DLM4072996).
+
+(2) A determination or an order may be reviewed by a Judge or the Court under [rule 8.1AAA](#LMS1595733).
+
+(3) *See* [rule 7.5](#DLM4072984) for the time for completion of an order.
+
+<details><summary>Amendment history</summary>
+
+- Rule 9A.5: inserted, on 30 April 2026, by [rule 59](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581868) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+<a id="LMS1595713"></a>
+
+#### 9A.6 Referral of application to Judge if application no longer simple or uncontested
+
+(1) If, for any reason during the process of assessing or determining an application, the Registrar no longer considers it to be simple or uncontested, they must refer it to a Judge.
+
+(2) The Judge must consider whether the application is simple and uncontested and—
+
+- (a) if the Judge considers it is, the Registrar must determine the application:
+- (b) if the Judge considers it is not, the Registrar must set the application down for hearing under [Part 5](#DLM4072929).
+
+<details><summary>Amendment history</summary>
+
+- Rule 9A.6: inserted, on 30 April 2026, by [rule 59](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581868) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4073046"></a>
 
@@ -2760,9 +4294,15 @@ SR 1994/35 [r 103](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (a) the assets and liabilities of the deceased person and their value at the date of death; and
 - (b) particulars of any distributions that have been made from the estate.
 
-(4) Subject to any direction that a Judge may give as to notice, the application may be considered and determined without notice in the Panui (except to the extent that it must be notified under [rule 6.6](#DLM4072947)), without notice to any party, and without any appearance by the applicant.
+(4) Subject to any direction that a Judge may give as to notice, the application may be considered and determined without notice in the Pānui (except to the extent that it must be notified under [rule 6.6](#DLM4072947)), without notice to any party, and without any appearance by the applicant.
 
 SR 1994/35 [r 104](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/35-maori-land-court-rules-1994.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 10.6(4): amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4073052"></a>
 
@@ -2776,7 +4316,7 @@ SR 1994/35 [r 107](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 10.8 When succession order or determination as to entitlement may be made without notice
 
-(1) An application to which this rule applies may be considered and determined without notice in the Panui (except to the extent that it must be notified under [rule 6.6](#DLM4072947)), without notice to any party, and without any appearance by the applicant, if—
+(1) An application to which this rule applies may be considered and determined without notice in the Pānui (except to the extent that it must be notified under [rule 6.6](#DLM4072947)), without notice to any party, and without any appearance by the applicant, if—
 
 - (a) a grant of administration has been obtained; and
 - (b) the form of the application is fully and properly completed; and
@@ -2796,18 +4336,35 @@ SR 1994/35 [r 107](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (4) A Judge may in any case direct that notice be given or that further information or evidence be produced.
 
+<details><summary>Amendment history</summary>
+
+- Rule 10.8(1): amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
 ### Related applications
 
 <a id="DLM4073055"></a>
 
-#### 10.9 Order in respect of further land interests
+#### 10.9 Order in respect of additional land interests
 
-(1) This rule applies where a succession order has been made and subsequently further interests of the deceased person in Māori freehold land are located.
+(1) This rule applies where a succession order has been made and subsequently additional interests of the deceased person in Māori freehold land are located.
 
 (2) The Court file for the original application may be referred to a Judge without any further formal application and the Judge may—
 
-- (a) make a further succession order in respect of the further interests in Māori freehold land, if the Judge is satisfied from the evidence in support of the original order that the entitlement to succeed to those interests is clearly established; or
+- (a) make a further succession order in respect of the additional interests in Māori freehold land, if the Judge is satisfied from the evidence in support of the original order that the entitlement to succeed to those interests is clearly established; or
 - (b) direct that the matter be set down for a formal hearing and that notice of the hearing be given to interested parties.
+
+(3) If an application under this rule is made in writing, that application must be in [form 22A](#LMS1598393).
+
+<details><summary>Amendment history</summary>
+
+- Rule 10.9 heading: amended, on 30 April 2026, by [rule 60(1)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581869) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 10.9(1): amended, on 30 April 2026, by [rule 60(2)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581869) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 10.9(2)(a): amended, on 30 April 2026, by [rule 60(2)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581869) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 10.9(3): inserted, on 30 April 2026, by [rule 60(3)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581869) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4073056"></a>
 
@@ -2822,20 +4379,33 @@ SR 1994/35 [r 107](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (2) If a certified copy of a document is produced, a Judge may require that the original document be produced for inspection.
 
-(3) The application may be considered and determined without notice in the Panui (except to the extent that it must be notified under [rule 6.6](#DLM4072947)), without notice to any party, and without any appearance by the applicant.
+(3) The application may be considered and determined without notice in the Pānui (except to the extent that it must be notified under [rule 6.6](#DLM4072947)), without notice to any party, and without any appearance by the applicant.
 
 SR 1994/35 [r 101](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/35-maori-land-court-rules-1994.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 10.10(3): amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4072168"></a>
 
 #### 10.11 Application for transmission of joint tenancy by survivorship or for termination of life interest
 
-(1) An application under [section 18(1)(a)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290548) of the Act for the transmission of a joint tenancy in Māori freehold land by survivorship or for the termination of a life interest in Māori freehold land must—
+(1) An application under [section 18(1)(a)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290548) of the Act for the transmission of a joint tenancy in Māori freehold land by survivorship or under section 18(1)(a) or [127(2)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291283) of the Act for the termination of a life interest in Māori freehold land must—
 
 - (a) be in [form 24](#DLM4073171) with all necessary modifications; and
 - (b) if the application arises out of the death of a person, be accompanied by a copy of the death certificate for that person.
 
-(2) The application may be considered and determined without notice in the Panui (except to the extent that it must be notified under [rule 6.6](#DLM4072947)), without notice to any party, and without any appearance by the applicant.
+(2) The application may be considered and determined without notice in the Pānui (except to the extent that it must be notified under [rule 6.6](#DLM4072947)), without notice to any party, and without any appearance by the applicant.
+
+<details><summary>Amendment history</summary>
+
+- Rule 10.11(1): amended, on 30 April 2026, by [rule 61](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581870) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 10.11(2): amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4073057"></a>
 
@@ -2851,7 +4421,7 @@ SR 1994/35 [r 101](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 - (a) in [form 1](#DLM4073148); and
 - (b) include or be accompanied by—
-  - (i) an up-to-date search of the title to the land under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md); and
+  - (i) an up-to-date search of the title to the land under the [Land Transfer Act 2017](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731002); and
   - (ii) the names and addresses of the owners of the land; and
   - (iii) the names and addresses of the persons who hold a mortgage, charge, or other encumbrance over the land; and
   - (iv) a signed consent, witnessed in accordance with rule 11.1(2)(b), to the proposed order by each of the persons referred to in rule 11.1(1)(b)(ii) and (iii) where obtainable; and
@@ -2859,13 +4429,20 @@ SR 1994/35 [r 101](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
     - (A) that the applicant is not aware that any proceedings in respect of the land have been filed in any court or are pending; or
     - (B) if the applicant is aware of such a proceeding, giving details of the proceeding.
 
-(2) The application may be considered and determined without notice in the Panui (except to the extent that it must be notified under rule 6.6), without notice to any party, and without any appearance by the applicant if—
+(2) The application may be considered and determined without notice in the Pānui (except to the extent that it must be notified under [rule 6.6](#DLM4072947)), without notice to any party, and without any appearance by the applicant if—
 
 - (a) the applicant's statement required by rule 11.1(1)(b)(v) does not disclose a proceeding in respect of the land; and
 - (b) the applicant files signed consents to the proposed order by each of the persons referred to in rule 11.1(1)(b(ii) and (iii) that has been witnessed by an independent witness who has printed beneath his or her signature his or her full name, occupation, and residential address; and
 - (c) the applicant files a brief statement sufficient to satisfy the Court that it is desirable that the status of the land be changed having regard to the history of the land and the personal association of the owners with the land.
 
 SR 1994/35 [r 109](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/35-maori-land-court-rules-1994.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 11.1(1)(b)(i): amended, on 30 April 2026, by [rule 62](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581871) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 11.1(2): amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4073060"></a>
 
@@ -2879,6 +4456,112 @@ SR 1994/35 [r 109](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
   - (ii) stating that neither the land nor any interest in the land is subject to a trust.
 
 (2) On receipt of the application, the Registrar must refer it to a Judge for directions.
+
+(3) An applicant must—
+
+- (a) give public notice that complies with rule 11.2(5); and
+- (b) following publication, without delay, file a copy of the notice with the Registrar; and
+- (c) comply with any directions that the Court has made in relation to notice; and
+- (d) following publication, without delay send a copy of the notice to all current owners.
+
+(4) It is sufficient for the purposes of rule 11.2(3)(d) for a notice to be sent to the owners for whom the applicant has a physical or an electronic address after they have made reasonable efforts to determine the addresses of all of them.
+
+(5) The notice required under rule 11.2(3) must—
+
+- (a) be in [form 24A](#LMS1598400); and
+- (b) be published in a newspaper circulating in the district and on an Internet site that is regularly used to communicate with the owners and to which the owners have access free of charge, or as otherwise directed by a Judge; and
+- (c) state a date for filing and serving a notice of intention to oppose the application that is not less than 15 working days after the date of publication of the notice.
+
+(6) On receipt of a copy of the notice, the Registrar must—
+
+- (a) arrange for the application to be notified in the next available Pānui; and
+- (b) display a copy of the notice on an Internet site maintained by the Court for not less than 3 months or until the application is heard if that occurs within 3 months.
+
+(7) An owner who wishes to oppose the application must file in the Court and serve on the applicant, within the time fixed by the notice, a notice of intention to appear stating—
+
+- (a) that they intend to oppose the application; and
+- (b) their full name and contact details.
+
+<details><summary>Amendment history</summary>
+
+- Rule 11.2(3): inserted, on 30 April 2026, by [rule 63](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581872) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 11.2(4): inserted, on 30 April 2026, by [rule 63](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581872) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 11.2(5): inserted, on 30 April 2026, by [rule 63](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581872) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 11.2(6): inserted, on 30 April 2026, by [rule 63](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581872) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 11.2(7): inserted, on 30 April 2026, by [rule 63](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581872) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+<a id="LMS1597381"></a>
+
+#### 11.2A Application for change in status from Crown land to Māori customary land
+
+(1) An application under [section 131A](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#LMS450364) of the Act for an order changing the status of Crown land to Māori customary land must be—
+
+- (a) in [form 1](#DLM4073148); and
+- (b) accompanied by all of the following:
+  - (i) evidence that the land is Crown land:
+  - (ii) evidence that the land was Māori customary land immediately before it became Crown land:
+  - (iii) information identifying the owners who held the land in accordance with tikanga Māori immediately before it became Crown land (the **previous owners**) (*see* [section 131A(3)(a)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#LMS450364) of the Act):
+  - (iv) information identifying the class of persons comprising the previous owners and all of their descendants (the **new owners**) (*see* [section 131A(3)(b)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#LMS450364) of the Act):
+  - (v) information about—
+    - (A) the notice given to the new owners about the proposed change in status of the land; and
+    - (B) the opportunity those persons have had to discuss and consider the proposed change in status of the land:
+  - (vi) information about the degree of support among the new owners for the proposed change in status of the land.
+
+(2) An application may also include a brief statement setting out the reasons why the applicant believes that the notice, opportunity, and support referred to in rule 11.2A(1)(b)(v) and (vi) are sufficient for the Court to make the order.
+
+(3) It is sufficient for the purposes of rule 11.2A(1)(b)(v)(A) for a notice to be sent to the new owners for whom the applicant has a physical or electronic address after they have made reasonable efforts to determine the addresses of all of them unless the Court requires further efforts to be made to give the notice and opportunity referred to in rule 11.2A(1)(b)(v).
+
+(4) On receipt of the application, the Registrar must—
+
+- (a) refer it to a Judge for directions; and
+- (b) notify it in the Pānui.
+
+<details><summary>Amendment history</summary>
+
+- Rule 11.2A: inserted, on 30 April 2026, by [rule 64](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581878) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+<a id="LMS1597574"></a>
+
+#### 11.2B Application for change in status from Māori customary land to Māori freehold land
+
+(1) An application under [section 132](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291293) of the Act for a vesting order changing the status of Māori customary land to Māori freehold land must be—
+
+- (a) in [form 1](#DLM4073148); and
+- (b) accompanied by the following:
+  - (i) information identifying the class of persons who it is claimed are the current owners of the land (the **current owners**), which must include all descendants of the members of the class (*see* [section 132(5)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291293) of the Act):
+  - (ii) if the current owners are a hapū or an iwi, the name of that hapū or iwi:
+  - (iii) details of any trust, restrictions, or conditions to which it is proposed the land will be subject:
+  - (iv) information about whether the application seeks an order vesting the land in the trustees of—
+    - (A) an ahu whenua trust; or
+    - (B) a whenua topu trust:
+  - (v) information about—
+    - (A) the notice given to the current owners about the proposed change in status of the land; and
+    - (B) the opportunity those persons have had to discuss and consider the proposed change in status of the land:
+  - (vi) information about the degree of support among the current owners for the proposed change in status of the land.
+
+(2) An application may also include a brief statement setting out the reasons why the applicant believes that the notice, opportunity, and support referred to in rule 11.2B(1)(b)(v) and (vi) are sufficient for the Court to make the vesting order.
+
+(3) *See* the following if the application includes an application to constitute a trust:
+
+- (a) in the case of an ahu whenua trust, [section 132(6)(a)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291293) of the Act and [rule 12.4](#DLM4072189):
+- (b) in the case of a whenua topu trust, [section 132(6)(b)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291293) of the Act and [rule 12.5](#DLM4073090).
+
+(4) It is sufficient for the purposes of rule 11.2B(1)(b)(v)(A) for a notice to be sent to the current owners for whom the applicant has a physical or an electronic address after they have made reasonable efforts to determine the addresses of all of them unless the Court requires further efforts to be made to give the notice and opportunity referred to in rule 11.2B(1)(b)(v).
+
+(5) On receipt of the application, the Registrar must—
+
+- (a) refer it to a Judge for directions; and
+- (b) notify it in the Pānui.
+
+<details><summary>Amendment history</summary>
+
+- Rule 11.2B: inserted, on 30 April 2026, by [rule 64](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581878) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 ### Alienation of Māori land
 
@@ -2910,9 +4593,15 @@ SR 1994/35 [r 110](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (a) in [form 26](#DLM4073173); and
 - (b) accompanied by a current roll valuation in respect of the land or interest alienated or other evidence of the current value of the land or interest alienated that is acceptable to the Court.
 
-(2) The application may be considered and determined without notice in the Panui (except to the extent that it must be notified under [rule 6.6](#DLM4072947)), without notice to any party, and without any appearance by the applicant.
+(2) The application may be considered and determined without notice in the Pānui (except to the extent that it must be notified under [rule 6.6](#DLM4072947)), without notice to any party, and without any appearance by the applicant.
 
 SR 1994/35 [r 111](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/35-maori-land-court-rules-1994.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 11.4(2): amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4072174"></a>
 
@@ -2927,18 +4616,21 @@ SR 1994/35 [r 111](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 - (a) give public notice that complies with rule 11.5(3); and
 - (b) following publication, without delay file a copy of the notice with the Registrar; and
-- (c) comply with any directions that the Court has made in relation to notice.
+- (c) comply with any directions that the Court has made in relation to notice; and
+- (d) send a copy of the notice to every preferred alienee.
+
+(2A) It is sufficient for the purposes of rule 11.5(2)(d) for a notice to be sent to the preferred alienees for whom the seller or donor has a physical or an electronic address after they have made reasonable efforts to determine the addresses of all of them (*see* [section 147A(4)(a)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291520) of the Act).
 
 (3) The notice required under rule 11.5(2) must—
 
 - (a) be in [form 27](#DLM4073174); and
-- (b) be published at least twice at intervals of not less than 5 working days in a newspaper approved by the Registrar and circulating in the district in which the land is situated; and
-- (c) stipulate a date for filing and serving a notice of intention to exercise the right of first refusal that is not less than 15 working days after the date of publication of the second notice.
+- (b) be published in a newspaper and on an Internet site as required by [section 147A(4)(b)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291520) of the Act; and
+- (c) stipulate a date before which tenders or expressions of interest must be received that is reasonable and no less than 20 working days after the date on which the notice is first published.
 
 (4) On receipt of the notice, the Registrar must—
 
-- (a) arrange for the alienation to be notified in the next available Panui; and
-- (b) display a copy of the notice on a noticeboard in the public office of the Court for not less than 3 months, or until the application for confirmation is heard, if that occurs before 3 months.
+- (a) arrange for the alienation to be notified in the next available Pānui; and
+- (b) display a copy of the notice an Internet site maintained by the Court for not less than 3 months, or until the application for confirmation is heard, if that occurs before 3 months.
 
 (5) A preferred alienee who wishes to exercise a right of first refusal must file in the Court and serve on the applicant, within the time fixed by the notice given under this rule, a notice in writing stating—
 
@@ -2947,7 +4639,21 @@ SR 1994/35 [r 111](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (6) The Registrar must give notice of the time, date, and place of the hearing of the application for confirmation to each person who files a notice of intention to exercise the right of first refusal.
 
+(7) *See* [Part 3](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#LMS792679) of Schedule 1AA of the Act in relation to any notice published under [section 147A](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291520) on or before 28 November 2022.
+
 SR 1994/35 [r 112](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/35-maori-land-court-rules-1994.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 11.5(2)(d): inserted, on 30 April 2026, by [rule 65(1)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581879) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 11.5(2A): inserted, on 30 April 2026, by [rule 65(2)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581879) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 11.5(3)(b): replaced, on 30 April 2026, by [rule 65(3)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581879) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 11.5(3)(c): replaced, on 30 April 2026, by [rule 65(4)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581879) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 11.5(4)(a): amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 11.5(4)(b): amended, on 30 April 2026, by [rule 65(5)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581879) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 11.5(7): inserted, on 30 April 2026, by [rule 65(6)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581879) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4073062"></a>
 
@@ -3164,9 +4870,15 @@ The Registrar must ensure that all completed alienations of Māori freehold land
 
 (2) Details of the valuation required by rule 11.17(1)(b)(ii) must be included in the notice of meeting, unless a Judge directs otherwise.
 
-(3) The application may be considered and determined without notice in the Panui (except to the extent that it must be notified under [rule 6.6](#DLM4072947)), without notice to any party, and without any appearance by the applicant.
+(3) The application may be considered and determined without notice in the Pānui (except to the extent that it must be notified under [rule 6.6](#DLM4072947)), without notice to any party, and without any appearance by the applicant.
 
 SR 1994/35 [r 116](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/35-maori-land-court-rules-1994.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 11.17(3): amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4073077"></a>
 
@@ -3190,10 +4902,17 @@ SR 1994/35 [r 116](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (a) the Judge must make a direction as to notice; and
 - (b) the applicant must, after being advised by the Registrar of the time, date, and place of the meeting, give notice of the meeting in [form 27](#DLM4073174) in accordance with the Judge's directions; and
 - (c) the Registrar must without delay notify the right of first refusal—
-  - (i) in the next available Panui; and
-  - (ii) until the meeting is held, on a noticeboard in the Court office.
+  - (i) in the next available Pānui; and
+  - (ii) until the meeting is held, on an Internet site maintained by the Court.
 
 SR 1994/35 [r 117](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/35-maori-land-court-rules-1994.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 11.18(4)(c)(i): amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 11.18(4)(c)(ii): amended, on 30 April 2026, by [rule 67](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581881) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4073078"></a>
 
@@ -3282,7 +5001,7 @@ The Court may cancel an order confirming a resolution passed at a meeting of ass
 - (a) be in [form 35](#DLM4073182); and
 - (b) include or be accompanied by the following:
   - (i) details of the lands, and of any shares or interests in those lands, that are to be exchanged:
-  - (ii) a title search under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of any general land included in the application:
+  - (ii) a title search under the [Land Transfer Act 2017](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731002) of any general land included in the application:
   - (iii) any agreement between the parties confirming the exchange:
   - (iv) for each block of land to be exchanged, a special valuation or a current roll valuation:
   - (v) where land is to be exchanged that is part only of the land comprised in the title, a plan defining the land to be exchanged:
@@ -3297,6 +5016,12 @@ The Court may cancel an order confirming a resolution passed at a meeting of ass
 (4) A Judge may make any other direction as to notice.
 
 SR 1994/35 [r 149](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/35-maori-land-court-rules-1994.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 11.24(1)(b)(ii): amended, on 30 April 2026, by [rule 68](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581882) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 ### Representation of owners of Māori land
 
@@ -3324,9 +5049,15 @@ A notice served on the Registrar under [section 181(3)](../../../act/public/1993
 - (e) be addressed to either—
   - (i) the owners of the land to which the notice relates; or
   - (ii) the Registrar of the Court in the district in which that land is situated; and
-- (f) be served on the Registrar personally or by post.
+- (f) be served on the Registrar personally, by post, or by email.
 
 SR 1994/35 [r 122](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/35-maori-land-court-rules-1994.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 11.26(f): amended, on 30 April 2026, by [rule 69](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581883) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4073085"></a>
 
@@ -3335,7 +5066,7 @@ SR 1994/35 [r 122](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 (1) A notice served on the Registrar under [section 181(3)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291805) of the Act—
 
 - (a) must be dealt with as if it were an application to the Court; and
-- (b) is not required to be notified under [rule 4.13](#DLM4072920) or notified in the Panui unless the Court directs otherwise.
+- (b) is not required to be notified under [rule 4.13](#DLM4072920) or notified in the Pānui unless the Court directs otherwise.
 
 (2) In deciding whether to direct that the notice must be notified or advertised, the Court must have regard to—
 
@@ -3343,6 +5074,12 @@ SR 1994/35 [r 122](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (b) the importance of keeping owners informed of any dealing with their land.
 
 SR 1994/35 [r 124](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/35-maori-land-court-rules-1994.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 11.27(1)(b): amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4073086"></a>
 
@@ -3472,19 +5209,27 @@ SR 1994/35 [r 131](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 <a id="DLM4072191"></a>
 
-#### 12.8 Application to appoint, remove, or replace trustees
+#### 12.8 Application to appoint, remove, or replace trustees, or change number of trustees
 
-(1) An application to appoint, remove, or replace trustees of an existing trust must—
+(1) An application to appoint, remove, or replace trustees, or add to or reduce the number of trustees, must include,—
 
-- (a) be in [form 38](#DLM4073185); and
-- (b) include or be accompanied by,—
-  - (i) in the case of the appointment of trustees, the written consent of each proposed trustee to the appointment; and
-  - (ii) the minutes of any meeting confirming the appointment, removal, or replacement of trustees; and
-  - (iii) a statement setting out—
-    - (A) details of the persons who attended the meeting referred to in rule 12.8(1)(b)(ii) and of how notice of the meeting was given; and
-    - (B) details of any notice given to a trustee who is to be removed or replaced (except where the vacancy has occurred through death, resignation, or retirement).
+- (a) in the case of the appointment of trustees, the written consent of each proposed trustee to the appointment; and
+- (b) the minutes of any meeting confirming the appointment, removal, or replacement of trustees; and
+- (c) a statement setting out—
+  - (i) details of the persons who attended the meeting referred to in rule 12.8(1)(b) and of how notice of the meeting was given; and
+  - (ii) details of any notice given to a trustee who is to be removed or replaced (except where the vacancy has occurred through death, resignation, or retirement).
 
-(2) An application to replace a trustee may be considered and determined without notice in the Panui (except to the extent that it must be notified under [rule 6.6](#DLM4072947)), without notice to any party, and without any appearance by the applicant if the vacancy has occurred through death, resignation, or retirement.
+(2) An application to appoint or replace trustees, or add to or reduce the number of trustees, or to remove a trustee due to death, resignation, or retirement, must be in [form 38](#DLM4073185).
+
+(3) An application to remove a trustee for any reason other than death, resignation, or retirement must be in [form 38A](#LMS1598175).
+
+(4) An application to replace a trustee may be considered and determined without notice in the Pānui (except to the extent that it must be notified under [rule 6.6](#DLM4072947)), without notice to any party, and without any appearance by the applicant if the vacancy has occurred through death, resignation, or retirement.
+
+<details><summary>Amendment history</summary>
+
+- Rule 12.8: replaced, on 30 April 2026, by [rule 70](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581885) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4073093"></a>
 
@@ -3498,9 +5243,15 @@ SR 1994/35 [r 131](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
   - (ii) the nature of the trust; and
   - (iii) the names of the persons beneficially entitled to the trust assets and their respective shares.
 
-(2) The application may be considered and determined without notice in the Panui (except to the extent that it must be notified under [rule 6.6](#DLM4072947)), without notice to any party, and without any appearance by the applicant if the beneficiaries are clearly defined and there is no apparent dispute.
+(2) The application may be considered and determined without notice in the Pānui (except to the extent that it must be notified under [rule 6.6](#DLM4072947)), without notice to any party, and without any appearance by the applicant if the beneficiaries are clearly defined and there is no apparent dispute.
 
 SR 1994/35 [r 132](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/35-maori-land-court-rules-1994.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 12.9(2): amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 ### Incorporations
 
@@ -3596,7 +5347,7 @@ An application for an order under [section 282](../../../act/public/1993/4-te-tu
     - (A) the land before partition; and
     - (B) each separate area of land to be created by the partition; and
   - (iv) a description of any improvements effected by the applicant on the land that the applicant proposes the Court should take into account in making the order of partition; and
-  - (v) a sketch plan or diagram showing, in sufficient detail to satisfy the Court,—
+  - (v) a plan or diagram showing, in sufficient detail to satisfy the Court,—
     - (A) the area or size of the land to be partitioned out; and
     - (B) the position of any easement or roadway required for access to the land to be partitioned out; and
     - (C) the position or locality of the land to be partitioned out relative to the whole block; and
@@ -3612,6 +5363,12 @@ An application for an order under [section 282](../../../act/public/1993/4-te-tu
 
 SR 1994/35 [r 140](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/35-maori-land-court-rules-1994.md)
 
+<details><summary>Amendment history</summary>
+
+- Rule 13.1(1)(c)(v): amended, on 30 April 2026, by [rule 71](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581886) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
 <a id="DLM4073102"></a>
 
 #### 13.2 Application for partition order: directions and notice
@@ -3620,9 +5377,15 @@ SR 1994/35 [r 140](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (2) Subject to any directions by the Judge, the Registrar must notify the time, date, and place of the first hearing of the application to all owners of the land that is the subject of the application whose address is known.
 
-(3) The Court may at any time direct the Registrar to call a meeting of the owners and the notice of that meeting must, unless the Court directs otherwise, include brief details of the application and a copy of the sketch plan or diagram referred to in [rule 13.1(1)(c)(v)](#DLM4072193).
+(3) The Court may at any time direct the Registrar to call a meeting of the owners and the notice of that meeting must, unless the Court directs otherwise, include brief details of the application and a copy of the plan or diagram referred to in [rule 13.1(1)(c)(v)](#DLM4072193).
 
 SR 1994/35 [rr 141](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/35-maori-land-court-rules-1994.md), [142](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/35-maori-land-court-rules-1994.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 13.2(3): amended, on 30 April 2026, by [rule 72](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581887) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4073103"></a>
 
@@ -3701,9 +5464,15 @@ SR 1994/35 [r 144(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 (4) The Court—
 
 - (a) may at any time direct the Registrar to call a meeting of the owners under [rule 4.21](#DLM4072927); and
-- (b) may make the amalgamation order conditional on the production of a plan so that the order may be registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
+- (b) may make the amalgamation order conditional on the production of a plan so that the order may be registered under the [Land Transfer Act 2017](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731002).
 
 SR 1994/35 [r 147](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/35-maori-land-court-rules-1994.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 13.6(4)(b): amended, on 30 April 2026, by [rule 73](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581888) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4073108"></a>
 
@@ -3732,9 +5501,15 @@ SR 1994/35 [r 147](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 (4) The Court—
 
 - (a) may at any time direct the Registrar to call a meeting of the owners under [rule 4.21](#DLM4072927); and
-- (b) may make the aggregation order conditional on the production of a plan so that the order may be registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
+- (b) may make the aggregation order conditional on the production of a plan so that the order may be registered under the [Land Transfer Act 2017](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731002).
 
 SR 1994/35 [r 148](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/35-maori-land-court-rules-1994.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 13.7(4)(b): amended, on 30 April 2026, by [rule 74](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581889) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 ### Easements and roadways
 
@@ -3873,7 +5648,7 @@ An application under [section 326B](../../../act/public/1993/4-te-ture-whenua-ma
 - (a) be in [form 40](#DLM4073187); and
 - (b) comply with the requirements of the [Maori Occupation Orders Regulations 1994](../1994/201-maori-occupation-orders-regulations-1994.md#DLM195183); and
 - (c) include or be accompanied by the following:
-  - (i) a sketch plan indicating—
+  - (i) a plan indicating—
     - (A) the location of the proposed occupation site, its proposed area, the position and length of its boundaries, and its position within the block marked by reference to boundaries, fences, areas of other occupation, or other landmarks and the approximate distances from them; and
     - (B) the position of any access track or road to the occupation site marked by the same references as in rule 13.15(1)(c)(i)(A); and
   - (ii) a statement of the term for which the order is sought; and
@@ -3886,44 +5661,100 @@ An application under [section 326B](../../../act/public/1993/4-te-ture-whenua-ma
 - (a) to any person who voted against the proposal or dissented or objected to it during the course of consultation; and
 - (b) otherwise as directed by a Judge.
 
+(3) If an occupation order is made, the Registrar must forward a copy of it to the relevant local authority.
+
 SR 1994/35 [r 156](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/35-maori-land-court-rules-1994.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 13.15(1)(c)(i): amended, on 30 April 2026, by [rule 75(1)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581890) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 13.15(3): inserted, on 30 April 2026, by [rule 75(2)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581890) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+<a id="LMS1597441"></a>
+
+#### 13.15A Application to amend or cancel occupation order
+
+(1) An application under [section 330](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292869) of the Act to amend or cancel an occupation order must—
+
+- (a) be in [form 1](#DLM4073148); and
+- (b) be accompanied by the following:
+  - (i) if the land to which the application relates is land in respect of which a trust is constituted under [Part 12](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291869) of the Act or land vested in a Māori incorporation, the written consent of the trustees or the management committee of the Māori incorporation; and
+  - (ii) evidence to satisfy the Court that—
+    - (A) there is a sufficient degree of support for the application among the owners of the land; and
+    - (B) in the case of an application to amend an occupation order, the owners understand that the order may pass by succession or may be made for a specified term or until the occurrence of a specified event.
+
+(2) The application is not required to be notified under [rule 4.13](#DLM4072920) but the applicant must notify the time, date, and place of the hearing of the application—
+
+- (a) to any person who voted against the proposal or dissented or objected to it during the course of consultation; and
+- (b) otherwise as directed by a Judge.
+
+(3) If an occupation order is amended or cancelled, the Registrar must forward to the relevant local authority—
+
+- (a) a copy of the amended order or cancelled order; and
+- (b) in the case of a cancelled order, notice that it has been cancelled and the date on which that was done.
+
+<details><summary>Amendment history</summary>
+
+- Rule 13.15A: inserted, on 30 April 2026, by [rule 76](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581892) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 ### Survey of Māori land
 
 <a id="DLM4073120"></a>
 
-#### 13.16 Application for requisition of survey of Māori land
+#### 13.16 Application for survey of Māori land
 
-An application for the Court to requisition a survey of Māori land under [section 332(1)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292874) of the Act—
+(1) This rule applies to an application for the survey of Māori land under [section 332(2)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292874) of the Act.
 
-- (a) may be made by an owner of the land or by a surveyor on that owner's behalf; and
-- (b) must be in [form 1](#DLM4073148); and
-- (c) must contain a statement setting out the arrangements that have been made to pay for the survey so that the Court may satisfy the Surveyor-General that the cost of the survey has been paid or properly secured.
+(2) An application by an owner must—
+
+- (a) be in [form 1](#DLM4073148); and
+- (b) be accompanied by—
+  - (i) information about—
+    - (A) the notice given to the owners of the land about the proposed survey; and
+    - (B) the opportunity those owners have had to discuss and consider the proposed survey; and
+  - (ii) information about the degree of support among the owners for the proposed survey; and
+- (c) contain a statement setting out the arrangements that have been made to pay for the survey or secure payment of that cost (*see* [section 332(3)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292874) of the Act).
+
+(3) An application may also include a brief statement setting out the reasons why the applicant believes that the notice, opportunity, and support referred to in rule 13.16(2)(b)(i) and (ii) are sufficient for the Court to make the order.
+
+(4) In this rule, **owner** includes a surveyor who makes an application on behalf of an owner.
+
+<details><summary>Amendment history</summary>
+
+- Rule 13.16: replaced, on 30 April 2026, by [rule 77](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581895) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4072197"></a>
 
-#### 13.17 Requisition for survey of Māori land
+#### 13.17 Order for survey of Māori land
 
-A requisition for the survey of Māori land transmitted by the Court or the Registrar under [section 332(1)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292874) of the Act must be—
+An order requiring the survey of Māori land under [section 332](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292874) of the Act that is transmitted by the Court or a Registrar must be—
 
-- (a) in [form 41](#DLM4073188); and
-- (b) accompanied by a certificate in [form 42](#DLM4073189) for completion by the Surveyor-General.
+- (a) in [form 41](#DLM4073188):
+- (b) accompanied by a certificate in [form 42](#DLM4073189) for completion by the surveyor.
 
-SR 1994/35 [r 157(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/35-maori-land-court-rules-1994.md)
+<details><summary>Amendment history</summary>
+
+- Rule 13.17: replaced, on 30 April 2026, by [rule 78](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581897) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4072199"></a>
 
 #### 13.18 Charging order for costs of survey
 
-(1) An application for a charging order under [section 333](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292875) or [336](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292878) of the Act must be in [form 43](#DLM4073190).
+<details><summary>Amendment history</summary>
 
-(2) A charging order under [section 333](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292875) or [336](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292878) of the Act must be in [form 44](#DLM4073191).
+- Rule 13.18: revoked, on 30 April 2026, by [rule 79](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581898) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
 
-(3) An order under [section 333(3)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292875) of the Act varying a former charging order must be in [form 45](#DLM4073192).
+</details>
 
-(4) A certificate under [section 334(2)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292876) of the Act as to the date of completion of the survey signed by the Surveyor-General must be in [form 42](#DLM4073189).
-
-SR 1994/35 [r 157(2)–(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/35-maori-land-court-rules-1994.md)
+*\[Revoked\]*
 
 <a id="DLM4073121"></a>
 
@@ -3950,9 +5781,15 @@ SR 1994/35 [r 157(2)–(5)](https://github.com/joshmcarthur/nz-legislation/blob/
 
 (1) The Registrar may, for the purpose of identifying any land as Māori land, apply for an order under [section 131](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291292) of the Act determining the status of the land.
 
-(2) The application may be considered and determined without notice in the Panui (except to the extent that it must be notified under [rule 6.6](#DLM4072947)), without notice to any party, and without any appearance by the applicant if the status of the land appears to be clear on the face of the record.
+(2) The application may be considered and determined without notice in the Pānui (except to the extent that it must be notified under [rule 6.6](#DLM4072947)), without notice to any party, and without any appearance by the applicant if the status of the land appears to be clear on the face of the record.
 
 (3) If it becomes apparent in the course of an application made without notice that the status of the land is not clear, the Court must require the application to be notified under [rule 4.13](#DLM4072920) and set down for a hearing.
+
+<details><summary>Amendment history</summary>
+
+- Rule 14.2(2): amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4073124"></a>
 
@@ -3960,12 +5797,19 @@ SR 1994/35 [r 157(2)–(5)](https://github.com/joshmcarthur/nz-legislation/blob/
 
 (1) An application for a declaratory consolidated order under [section 128](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291285) of the Act must be in [form 1](#DLM4073148).
 
-(2) The application may be considered and determined without notice in the Panui (except to the extent that it must be notified under [rule 6.6](#DLM4072947)), without notice to any party, and without any appearance by the applicant if—
+(2) The application may be considered and determined without notice in the Pānui (except to the extent that it must be notified under [rule 6.6](#DLM4072947)), without notice to any party, and without any appearance by the applicant if—
 
 - (a) the only changes in the ownership of the land in question have occurred through succession orders or vesting orders made by the Court; or
 - (b) the ownership of the land is clear and no questions of fact or law arise.
 
-(3) An application to which rule 14.3(2)(a) or (b) does not apply must be notified in the Panui and set down for hearing.
+(3) An application to which rule 14.3(2)(a) or (b) does not apply must be notified in the Pānui and set down for hearing.
+
+<details><summary>Amendment history</summary>
+
+- Rule 14.3(2): amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 14.3(3): amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4073125"></a>
 
@@ -4019,10 +5863,33 @@ SR 1994/35 [r 162](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (a) obtain the following information and place it on the application file for the land in question:
   - (i) a schedule of ownership information; and
   - (ii) a schedule of title information; and
-  - (iii) an up-to-date search of the title issued under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md); and
+  - (iii) an up-to-date search of the title issued under the [Land Transfer Act 2017](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731002); and
 - (b) refer the application and the information obtained to a Judge for directions.
 
 SR 1994/35 [r 158](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/35-maori-land-court-rules-1994.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.3(2)(a)(iii): amended, on 30 April 2026, by [rule 80](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581899) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+<a id="LMS1597453"></a>
+
+#### 15.3A Application for determination by Registrar that rating units derive from same original block of Māori freehold land
+
+(1) This rule applies to an application made by a local authority under [section 20A(4)](../../../act/public/2002/6-local-government-rating-act-2002.md#LMS515228) of the Local Government (Rating) Act 2002 to the Registrar for a determination under [section 128A](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#LMS486038) of Te Ture Whenua Maori Act 1993.
+
+(2) An application must—
+
+- (a) be in [form 1](#DLM4073148):
+- (b) give information about the title and ownership of the rating units.
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.3A: inserted, on 30 April 2026, by [rule 81](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581901) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 ### Maori Commercial Aquaculture Claims Settlement Act 2004
 
@@ -4035,12 +5902,24 @@ SR 1994/35 [r 158](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (a) be in [form 46](#DLM4073193); and
 - (b) contain the names and addresses of the parties to the dispute; and
 - (c) give details as to the nature of the dispute and specify under which of the matters listed in [section 52](../../../act/public/2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md#DLM324564) of the Maori Commercial Aquaculture Claims Settlement Act 2004 the dispute falls; and
-- (d) be accompanied by a statement of the steps taken to resolve the dispute and to agree to a process for resolution; and
-- (e) be filed in the office of the Chief Registrar.
+- (d) be accompanied by a statement of the steps taken to resolve the dispute and to agree to a process for resolution.
+- (e) *\[Revoked\]*
+
+(1A) The application may be filed in any office of the Court, and [rule 4.1(2)](#DLM4072909) applies.
+
+(1B) On receiving the application, the Chief Registrar must, without delay, forward a copy of the application to the Chief Judge.
 
 (2) The request is not required to be notified under [rule 4.13](#DLM4072920) but the party making the request must serve a copy of the application on all the other parties to the dispute.
 
 (3) A Judge may at any time give directions as to notice.
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.4(1)(e): revoked, on 30 April 2026, by [rule 82(1)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581902) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 15.4(1A): inserted, on 30 April 2026, by [rule 82(2)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581902) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 15.4(1B): inserted, on 30 April 2026, by [rule 82(2)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581902) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4072706"></a>
 
@@ -4049,12 +5928,24 @@ SR 1994/35 [r 158](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 (1) An application for the determination under [section 26Q](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290726) of the Act of a dispute under the [Maori Commercial Aquaculture Claims Settlement Act 2004](../../../act/public/2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md#DLM324348) must be—
 
 - (a) in [form 47](#DLM4073194); and
-- (b) accompanied by a statement of the steps taken to resolve the dispute and to agree to a process for resolution; and
-- (c) filed in the office of the Chief Registrar.
+- (b) accompanied by a statement of the steps taken to resolve the dispute and to agree to a process for resolution.
+- (c) *\[Revoked\]*
+
+(1A) The application may be filed in any office of the Court, and [rule 4.1(2)](#DLM4072909) applies.
+
+(1B) On receiving the application, the Chief Registrar must, without delay, forward a copy of the application to the Chief Judge.
 
 (2) The application is not required to be notified under [rule 4.13](#DLM4072920) but the applicant must serve a copy of the application on all the other parties to the dispute.
 
 (3) A Judge may at any time give directions as to notice.
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.5(1)(c): revoked, on 30 April 2026, by [rule 83(1)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581903) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 15.5(1A): inserted, on 30 April 2026, by [rule 83(2)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581903) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 15.5(1B): inserted, on 30 April 2026, by [rule 83(2)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581903) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 ### Maori Fisheries Act 2004
 
@@ -4067,12 +5958,24 @@ SR 1994/35 [r 158](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (a) be in [form 48](#DLM4073195); and
 - (b) contain the names and addresses of the parties to the dispute; and
 - (c) give details as to the nature of the dispute and specify under which of the matters listed in [section 52](../../../act/public/2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md#DLM324564) of the Maori Commercial Aquaculture Claims Settlement Act 2004 the dispute falls; and
-- (d) be accompanied by a statement of the steps taken to resolve the dispute and to agree to a process for resolution; and
-- (e) be filed in the office of the Chief Registrar.
+- (d) be accompanied by a statement of the steps taken to resolve the dispute and to agree to a process for resolution.
+- (e) *\[Revoked\]*
+
+(1A) The application may be filed in any office of the Court, and [rule 4.1(2)](#DLM4072909) applies.
+
+(1B) On receiving the application, the Chief Registrar must, without delay, forward a copy of the application to the Chief Judge.
 
 (2) The request is not required to be notified under [rule 4.13](#DLM4072920) but the party making the request must serve a copy of the request on all the other parties to the dispute.
 
 (3) A Judge may at any time give directions as to notice.
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.6(1)(e): revoked, on 30 April 2026, by [rule 84(1)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581904) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 15.6(1A): inserted, on 30 April 2026, by [rule 84(2)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581904) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 15.6(1B): inserted, on 30 April 2026, by [rule 84(2)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581904) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4072710"></a>
 
@@ -4081,12 +5984,24 @@ SR 1994/35 [r 158](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 (1) An application for the determination under [section 26C](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290589) of the Act of a dispute under the [Maori Fisheries Act 2004](../../../act/public/2004/78-maori-fisheries-act-2004.md#DLM311463) must—
 
 - (a) be in [form 49](#DLM4073196) or, if Te Ohu Kai Moana Trustee Limited is the applicant under [section 182(4)](../../../act/public/2004/78-maori-fisheries-act-2004.md#DLM313069) of the Maori Fisheries Act 2004, in [form 50](#DLM4073197); and
-- (b) include or be accompanied by a statement of the steps taken to resolve the dispute and to agree to a process for resolution; and
-- (c) be filed in the office of the Chief Registrar.
+- (b) include or be accompanied by a statement of the steps taken to resolve the dispute and to agree to a process for resolution.
+- (c) *\[Revoked\]*
+
+(1A) The application may be filed in any office of the Court, and [rule 4.1(2)](#DLM4072909) applies.
+
+(1B) On receiving the application, the Chief Registrar must, without delay, forward a copy of the application to the Chief Judge.
 
 (2) The application is not required to be notified under [rule 4.13](#DLM4072920) but the applicant must serve a copy of the application on all the other parties to the dispute.
 
 (3) A Judge may at any time give directions as to notice.
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.7(1)(c): revoked, on 30 April 2026, by [rule 85(1)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581905) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 15.7(1A): inserted, on 30 April 2026, by [rule 85(2)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581905) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 15.7(1B): inserted, on 30 April 2026, by [rule 85(2)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581905) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4072713"></a>
 
@@ -4095,13 +6010,25 @@ SR 1994/35 [r 158](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 (1) An application by Te Ohu Kai Moana Trustee Limited under [section 185(1)](../../../act/public/2004/78-maori-fisheries-act-2004.md#DLM313073) of the Maori Fisheries Act 2004 to deny or suspend recognition of a mandated iwi organisation must—
 
 - (a) be in [form 51](#DLM4073198); and
-- (b) be filed in the office of the Chief Registrar; and
+- (b) *\[Revoked\]*
 - (c) set out fully, with reference to [section 14](../../../act/public/2004/78-maori-fisheries-act-2004.md#DLM312054) or [130](../../../act/public/2004/78-maori-fisheries-act-2004.md#DLM312761) of the Maori Fisheries Act 2004, the grounds on which the application is brought; and
 - (d) explain fully why the mandated iwi organisation has failed to meet any of the criteria or requirements under [section 14](../../../act/public/2004/78-maori-fisheries-act-2004.md#DLM312054) or [130](../../../act/public/2004/78-maori-fisheries-act-2004.md#DLM312761) of the Maori Fisheries Act 2004.
+
+(1A) The application may be filed in any office of the Court, and [rule 4.1(2)](#DLM4072909) applies.
+
+(1B) On receiving the application, the Chief Registrar must, without delay, forward a copy of the application to the Chief Judge.
 
 (2) The application is not required to be notified under [rule 4.13](#DLM4072920) but the applicant must serve a copy of the application on all the other parties to the dispute.
 
 (3) A Judge may at any time give directions as to notice.
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.8(1)(b): revoked, on 30 April 2026, by [rule 86(1)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581906) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 15.8(1A): inserted, on 30 April 2026, by [rule 86(2)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581906) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 15.8(1B): inserted, on 30 April 2026, by [rule 86(2)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581906) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 ### Maori Vested Lands Administration Act 1954 and Maori Reserved Land Act 1955
 
@@ -4114,6 +6041,684 @@ SR 1994/35 [r 158](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 (2) The Registrar must, on receipt of a memorial of assignment and the appropriate fee (if any), enter details of the assignment in the memorial schedule of the title to any land that is subject to the assignment.
 
 SR 1994/35 [r 161(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/35-maori-land-court-rules-1994.md)
+
+### Property Law Act 2007
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 April 2026, by [rule 87](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581949) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+<a id="LMS1597492"></a>
+
+#### 15.10 Applications relating to Māori freehold land
+
+(1) This rule applies to the following applications under the [Property Law Act 2007](../../../act/public/2007/91-property-law-act-2007.md#DLM968961):
+
+- (a) an application made under [Part 3](../../../act/public/2007/91-property-law-act-2007.md#DLM969231) of that Act that relates to a mortgage over Māori freehold land only (as defined in [section 4](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM289897) of Te Ture Whenua Maori Act 1993) (*see* [section 20A(1)(a)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#LMS450189) of Te Ture Whenua Maori Act 1993):
+- (b) an application that relates to easements or covenants over Māori freehold land (even if it also relates to other land) made under the sections specified in [section 22B(1)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#LMS450225) of Te Ture Whenua Maori Act 1993.
+
+(2) An application must be in [form 1](#DLM4073148).
+
+(3) The Registrar must, on receipt of an application, refer it to a Judge for directions.
+
+(4) The applicant must notify the application under [rule 4.13](#DLM4072920).
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.10: inserted, on 30 April 2026, by [rule 87](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581949) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+<a id="LMS1597575"></a>
+
+#### 15.11 Referral of proceedings or question to High Court or District Court by Court
+
+(1) For an application referred to in [rule 15.10(1)(a)](#LMS1597492), the Court may refer any proceedings resulting from the application, or a question relating to the proceedings, to the High Court or the District Court.
+
+(2) For an application referred to in [rule 15.10(1)(b)](#LMS1597492), the Court may refer any proceedings resulting from the application, or a question relating to the proceedings, to the District Court.
+
+(3) *See* [section 20A](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#LMS450189) or [22B](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#LMS450225) of the Act (as relevant) for requirements for making a referral.
+
+(4) An application or a question may be referred on application by a party or on the Court’s own initiative.
+
+(5) An application referred to the High Court or the District Court must be treated as having been filed in that court.
+
+(6) If the Court has a further question related to the response it receives from the relevant court to its first question, it may refer that further question to that court and rule 15.11(3) and (4) applies.
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.11: inserted, on 30 April 2026, by [rule 87](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581949) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+<a id="LMS1597576"></a>
+
+#### 15.12 Referral of proceedings or question to Court by High Court or District Court
+
+(1) For an application referred to in [rule 15.10(1)(a) or (b)](#LMS1597492), the High Court or the District Court may refer any proceedings resulting from the application, or a question relating to the proceedings, to the Court.
+
+(2) *See* [section 20A](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#LMS450189) or [22B](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#LMS450225) of the Act (as relevant) for requirements for making a referral.
+
+(3) An application or a question may be referred on application by a party or on the referring court’s own initiative.
+
+(4) An application referred to the Court must be treated as having been filed in the Court.
+
+(5) If a question is referred to the Court, it must transmit a certificate of its opinion on the question to the referring court.
+
+(6) If the referring court has a further question related to that opinion, it may refer that further question to the Court and rule 15.12(2), (3), and (5) applies.
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.12: inserted, on 30 April 2026, by [rule 87](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581949) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+### Family Protection Act 1955
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 April 2026, by [rule 87](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581949) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+<a id="LMS1597495"></a>
+
+#### 15.13 Application relating to Māori freehold land
+
+(1) This rule applies to an application under the [Family Protection Act 1955](../../../act/public/1955/88-family-protection-act-1955.md#DLM291745) that relates to Māori freehold land only (as defined in [section 4](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM289897) of Te Ture Whenua Maori Act 1993).
+
+(2) An application must be in [form 1](#DLM4073148).
+
+(3) The Registrar must, on receipt of an application, refer it to a Judge for directions.
+
+(4) The applicant must notify the application under [rule 4.13](#DLM4072920).
+
+(5) An application under this rule must be accompanied by [form 52A](#LMS1598404).
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.13: inserted, on 30 April 2026, by [rule 87](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581949) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+<a id="LMS1597577"></a>
+
+#### 15.14 Referral of proceedings or question to High Court or Family Court by Court
+
+(1) For an application referred to in [rule 15.13](#LMS1597495), the Court may refer any proceedings resulting from the application, or a question relating to the proceedings, to the High Court or the Family Court.
+
+(2) *See* [section 3A](../../../act/public/1955/88-family-protection-act-1955.md#DLM291787) of the Family Protection Act 1955 for requirements for making a referral.
+
+(3) An application or a question may be referred on application by a party or on the Court’s own initiative.
+
+(4) An application referred to the High Court or the Family Court must be treated as having been filed in that court.
+
+(5) If the Court has a further question related to the response it receives from the relevant court to its first question, it may refer that further question to that court and rule 15.14(2) and (3) applies.
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.14: inserted, on 30 April 2026, by [rule 87](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581949) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+<a id="LMS1597578"></a>
+
+#### 15.15 Referral of proceedings or question to Court by High Court or Family Court
+
+(1) For an application referred to in [rule 15.13](#LMS1597495), the High Court or Family Court may refer any proceedings resulting from the application, or a question relating to the proceedings, to the Court.
+
+(2) *See* [section 3A](../../../act/public/1955/88-family-protection-act-1955.md#DLM291787) of the Family Protection Act 1955 for requirements for making a referral.
+
+(3) An application or a question may be referred on application by a party or on the referring court’s own initiative.
+
+(4) An application referred to the Court must be treated as having been filed in the Court.
+
+(5) If a question is referred to the Court, it must transmit a certificate of its opinion on the question to the referring court.
+
+(6) If the referring court has a further question related to that opinion, it may refer that further question to the Court and rule 15.15(2), (3), and (5) applies.
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.15: inserted, on 30 April 2026, by [rule 87](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581949) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+### Government Roading Powers Act 1989
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 April 2026, by [rule 87](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581949) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+<a id="LMS1597498"></a>
+
+#### 15.16 Applications relating to Māori land
+
+(1) This rule applies to an application, appeal, or matter (an **application**) under [section 48](../../../act/public/1989/75-transit-new-zealand-act-1989.md#DLM175274), [50](../../../act/public/1989/75-transit-new-zealand-act-1989.md#DLM175280), [55](../../../act/public/1989/75-transit-new-zealand-act-1989.md#DLM175402), [61](../../../act/public/1989/75-transit-new-zealand-act-1989.md#DLM175419), [74](../../../act/public/1989/75-transit-new-zealand-act-1989.md#DLM175446), or [76](../../../act/public/1989/75-transit-new-zealand-act-1989.md#DLM175448) of the Government Roading Powers Act 1989 that relates to Māori land only (as defined in [section 4](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM289897) of Te Ture Whenua Maori Act 1993).
+
+(2) An application must be in [form 1](#DLM4073148).
+
+(3) On receipt of an application, the Registrar must—
+
+- (a) refer it to a Judge for directions; and
+- (b) display a notice on an Internet site maintained by the Court for not less than 3 months or until the application is heard (if that occurs within 3 months).
+
+(4) The notice required under rule 15.16(3)(b) must include the following information:
+
+- (a) a description of the land the application relates to:
+- (b) the nature of the matter for which the application has been brought:
+- (c) the date for filing and serving a notice of intention to oppose the application that is at least 15 working days after the date of publication of the notice.
+
+(5) The applicant must notify the application under [rule 4.13](#DLM4072920).
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.16: inserted, on 30 April 2026, by [rule 87](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581949) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+<a id="LMS1597579"></a>
+
+#### 15.17 Referral of proceedings or question to District Court by Court
+
+(1) For an application referred to in [rule 15.16](#LMS1597498), the Court may refer any proceedings resulting from the application, or a question relating to the proceedings, to the District Court.
+
+(2) *See* the sections listed in [rule 15.16(1)](#LMS1597498) for requirements for making a referral.
+
+(3) An application or a question may be referred on application by a party or on the Court’s own initiative.
+
+(4) An application referred to the District Court must be treated as having been filed in that court.
+
+(5) If the Court has a further question related to the response it receives from the District Court to its first question, it may refer that further question to that court and rule 15.17(2) and (3) applies.
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.17: inserted, on 30 April 2026, by [rule 87](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581949) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+<a id="LMS1597580"></a>
+
+#### 15.18 Referral of proceedings or question to Court by District Court
+
+(1) For an application referred to in [rule 15.16](#LMS1597498), the District Court may refer any proceedings resulting from the application, or a question relating to the proceedings, to the Court.
+
+(2) An application or a question may be referred on application by a party or on the District Court’s own initiative.
+
+(3) An application referred to the Court must be treated as if it had been filed in the Court.
+
+(4) If a question is referred to the Court, it must transmit a certificate of its opinion on the question to the District Court.
+
+(5) If the District Court has a further question related to that opinion, it may refer that further question to the Court and rule 15.18(2) and (4) applies.
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.18: inserted, on 30 April 2026, by [rule 87](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581949) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+### Law Reform (Testamentary Promises) Act 1949
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 April 2026, by [rule 87](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581949) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+<a id="LMS1597500"></a>
+
+#### 15.19 Application relating to Māori freehold land
+
+(1) This rule applies to an application under the [Law Reform (Testamentary Promises) Act 1949](../../../act/public/1949/33-law-reform-testamentary-promises-act-1949.md#DLM258703) that relates to Māori freehold land only (as defined in [section 4](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM289897) of Te Ture Whenua Maori Act 1993).
+
+(2) An application must be in [form 1](#DLM4073148).
+
+(3) The Registrar must, on receipt of an application, refer it to a Judge for directions.
+
+(4) The applicant must notify the application under [rule 4.13](#DLM4072920).
+
+(5) An application under this rule must be accompanied by [form 52A](#LMS1598404).
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.19: inserted, on 30 April 2026, by [rule 87](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581949) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+<a id="LMS1597581"></a>
+
+#### 15.20 Referral of proceedings or question to High Court or Family Court by Court
+
+(1) For an application referred to in [rule 15.19](#LMS1597500), the Court may refer any proceedings resulting from the application, or a question relating to the proceedings, to the High Court or the Family Court.
+
+(2) *See* [section 5](../../../act/public/1949/33-law-reform-testamentary-promises-act-1949.md#DLM258727) of the Law Reform (Testamentary Promises) Act 1949 for requirements for making a referral.
+
+(3) An application or a question may be referred on application by a party or on the Court’s own initiative.
+
+(4) An application referred to the High Court or the Family Court must be treated as having been filed in that court.
+
+(5) If the Court has a further question related to the response it receives from the relevant court to its first question, it may refer that further question to that court and rule 15.20(2) and (3) applies.
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.20: inserted, on 30 April 2026, by [rule 87](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581949) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+<a id="LMS1597582"></a>
+
+#### 15.21 Referral of proceedings or question to Court by High Court or Family Court
+
+(1) For an application referred to in [rule 15.19](#LMS1597500), the High Court or the Family Court may refer any proceedings resulting from the application, or a question relating to the proceedings, to the Court.
+
+(2) *See* [section 5](../../../act/public/1949/33-law-reform-testamentary-promises-act-1949.md#DLM258727) of the Law Reform (Testamentary Promises) Act 1949 for requirements for making a referral.
+
+(3) An application or a question may be referred on application by a party or on the referring court’s own initiative.
+
+(4) An application referred to the Court must be treated as having been filed in the Court.
+
+(5) If a question is referred to the Court, it must transmit a certificate of its opinion on the question to the referring court.
+
+(6) If the referring court has a further question related to that opinion, it may refer that further question to the Court and rule 15.21(2), (3), and (5) applies.
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.21: inserted, on 30 April 2026, by [rule 87](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581949) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+### Local Government Act 1974
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 April 2026, by [rule 87](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581949) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+<a id="LMS1597504"></a>
+
+#### 15.22 Application relating to Māori land
+
+(1) This rule applies to an application under [section 446](../../../act/public/1974/66-local-government-act-1974.md#DLM421180) of the Local Government Act 1974 that relates to Māori land only (as defined in [section 4](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM289897) of Te Ture Whenua Maori Act 1993).
+
+(2) An application must be in [form 1](#DLM4073148).
+
+(3) The Registrar must, on receipt of an application, refer it to a Judge for directions.
+
+(4) The applicant must notify the application under [rule 4.13](#DLM4072920).
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.22: inserted, on 30 April 2026, by [rule 87](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581949) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+<a id="LMS1597583"></a>
+
+#### 15.23 Referral of proceedings or question to District Court by Court
+
+(1) For an application referred to in [rule 15.22](#LMS1597504), the Court may refer any proceedings resulting from the application, or a question relating to the proceedings, to the District Court.
+
+(2) *See* [section 446(8A) and (8B)](../../../act/public/1974/66-local-government-act-1974.md#DLM421180) of the Local Government Act 1974 for requirements for making a referral.
+
+(3) An application or a question may be referred on application by a party or on the Court’s own initiative.
+
+(4) An application referred to the District Court must be treated as having been filed in that court.
+
+(5) If the Court has a further question related to the response it receives from the District Court to its first question, it may refer that further question to that court and rule 15.23(2) and (3) applies.
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.23: inserted, on 30 April 2026, by [rule 87](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581949) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+<a id="LMS1597584"></a>
+
+#### 15.24 Referral of proceedings or question to Court by District Court
+
+(1) For an application referred to in [rule 15.22](#LMS1597504), the District Court may refer any proceedings resulting from the application, or a question relating to the proceedings, to the Court.
+
+(2) *See* [section 446(8A) and (8B)](../../../act/public/1974/66-local-government-act-1974.md#DLM421180) of the Local Government Act 1974 for requirements for making a referral.
+
+(3) An application or a question may be referred on application by a party or on the District Court’s own initiative.
+
+(4) An application referred to the Court must be treated as if it had been filed in the Court.
+
+(5) If a question is referred to the Court, it must transmit a certificate of its opinion on the question to the District Court.
+
+(6) If the District Court has a further question related to that opinion, it may refer that further question to the Court and rule 15.24(2), (3), and (5) applies.
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.24: inserted, on 30 April 2026, by [rule 87](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581949) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+### Plant Variety Rights Act 2022
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 April 2026, by [rule 87](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581949) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+<a id="LMS1597509"></a>
+
+#### 15.25 Interpretation
+
+In [rules 15.26 to 15.38](#LMS1597522), unless the context otherwise requires,—
+
+**appeal** means an appeal against an MPV Committee decision
+
+**MPV Committee** means the Māori Plant Varieties Committee established under [section 57](../../../act/public/2022/61-plant-variety-rights-act-2022.md#LMS417024) of the Plant Variety Rights Act 2022
+
+**notice of appeal** means a notice of an appeal against an MPV Committee decision.
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.25: inserted, on 30 April 2026, by [rule 87](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581949) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+<a id="LMS1597522"></a>
+
+#### 15.26 Notice of appeal
+
+A notice of appeal must—
+
+- (a) be in [form 52B](#LMS1599972); and
+- (b) set out, in sufficient detail to inform the Court and any other party, the basis of the appeal by stating the grounds of appeal and the relief sought; and
+- (c) be signed by the appellant or the appellant’s solicitor; and
+- (d) be filed—
+  - (i) within 28 days after the MPV Committee gives notice of its decision; or
+  - (ii) if the Māori Appellate Court has granted leave to appeal out of time under [rule 15.30](#LMS1597588), within the extended time allowed.
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.26: inserted, on 30 April 2026, by [rule 87](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581949) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+<a id="LMS1597585"></a>
+
+#### 15.27 Filing of notice of appeal
+
+(1) A notice of appeal may be filed in any office of the Court, and [rule 4.1(2)](#DLM4072909) applies.
+
+(2) With any necessary modifications, the following rules apply to filing a notice of appeal:
+
+- (a) [rules 4.7 to 4.9](#DLM4072914):
+- (b) [rule 4.10](#DLM4072917), except that the reference in rule 4.10(3) to a Judge must be read as a reference to the Chief Judge:
+- (c) [rule 4.22](#DLM4072928).
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.27: inserted, on 30 April 2026, by [rule 87](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581949) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+<a id="LMS1597586"></a>
+
+#### 15.28 Duties of Chief Registrar on receipt of notice of appeal
+
+(1) Within 15 working days of receiving a notice of appeal, the Chief Registrar must—
+
+- (a) serve a copy of the notice of appeal and any application for leave to appeal out of time on the following persons:
+  - (i) every person who was an applicant or who opposed the application before the MPV Committee:
+  - (ii) every iwi, hapū, individual of Māori descent, or Māori entity that asserted before the MPV Committee that they have a kaitiaki relationship with the plant species that is the subject of the MPV Committee decision:
+  - (iii) every barrister, solicitor, or agent of any of the persons identified in rule 15.28(1)(a)(i) or (ii); and
+- (b) notify any person who may have an interest in the subject of the appeal, or who appears from the MPV Committee decision to be a person who should be notified, of the following:
+  - (i) that a notice of appeal has been filed:
+  - (ii) the grounds of appeal:
+  - (iii) that any person who wishes to be notified of further details of the appeal (including the time, date, and place of hearing) should advise the Court within 10 working days after the date of receipt of the notice:
+  - (iv) that any person who wishes to appear in support of the appeal or in opposition to it must file a notice of intention to appear within 10 working days after the date of receipt of the notice.
+
+(2) The Chief Registrar must then, without delay, forward the file containing the notice of appeal and the MPV Committee decision that is the subject of the appeal to the Chief Judge and include with the file a summary of the notification given under this rule.
+
+(3) The Chief Registrar must provide to the parties, any person who has filed a notice of intention to appear, and any person who has advised the Court under rule 15.28(1)(b)(iii)—
+
+- (a) copies of all directions, rulings, and decisions of the Māori Appellate Court in respect of the appeal; and
+- (b) notice of at least 15 working days of the time, date, and place of hearing of the appeal.
+
+(4) On receipt of a notice of appeal, the Chief Registrar must, without delay, notify the MPV Committee of the appeal.
+
+(5) After receiving that notification, the MPV Committee must, as soon as practicable, forward to the Chief Registrar the files and other documents that are necessary for the preparation of the record on appeal.
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.28: inserted, on 30 April 2026, by [rule 87](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581949) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+<a id="LMS1597587"></a>
+
+#### 15.29 Chief Judge must take steps for hearing of appeal
+
+(1) The Chief Judge, on receiving a notice of appeal, must—
+
+- (a) fix the date, time, and place of hearing of the appeal; and
+- (b) fix security for costs (if any) and the date for payment of the security; and
+- (c) appoint an appeal panel comprising a presiding Judge and at least 2 other Judges to act as the Māori Appellate Court to hear the appeal.
+
+(2) However, the Chief Judge may defer taking any of the steps in rule 15.29(1) in order to deal with interlocutory or preliminary matters under [rule 15.32](#LMS1597590).
+
+(3) The date of the hearing of the appeal must be at least 2 months after the date the MPV Committee gives notice of its decision.
+
+(4) However, the date of the hearing of the appeal may be less than 2 months after the date on which the MPV Committee gives notice of its decision if the Chief Judge is satisfied that—
+
+- (a) special reason exists to hear the appeal earlier; and
+- (b) it is in the interests of justice to hear the appeal earlier.
+
+(5) A person directed to pay security for costs under rule 15.29(1)(b) must deposit the sum with the Chief Registrar within the time fixed for payment or any extension of that time (*see* [rule 15.32(3)(a)](#LMS1597590)).
+
+(6) The Chief Registrar must hold any security for costs in an account established for that purpose and must not disburse the security except by order of the Court.
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.29: inserted, on 30 April 2026, by [rule 87](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581949) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+<a id="LMS1597588"></a>
+
+#### 15.30 Leave to appeal against Māori Plant Varieties Committee decision out of time
+
+(1) An appellant who seeks leave to appeal out of time under [section 71(2)](../../../act/public/2022/61-plant-variety-rights-act-2022.md#LMS582329) of the Plant Variety Rights Act 2022 must—
+
+- (a) file an application that complies with rule 15.30(2) in any office of the Court, and [rule 4.1(2)](#DLM4072909) applies; and
+- (b) file a notice of appeal in accordance with [rule 15.27](#LMS1597585).
+
+(2) The application must—
+
+- (a) be in [form 52C](#LMS1599973) and seek an extension of time for filing a notice of appeal; and
+- (b) set out the reasons for the delay in filing a notice of appeal; and
+- (c) set out the grounds on which the extension is sought.
+
+(3) The Chief Registrar must refer the application to the Chief Judge, who must constitute the Māori Appellate Court to deal with the application.
+
+(4) The Māori Appellate Court may—
+
+- (a) hear the application in a formal hearing, in which case the application must be set down for a fixture and notified; or
+- (b) deal with the application in accordance with the procedure set out in [rule 15.33](#LMS1597591).
+
+(5) If the application is heard in a formal hearing, the appeal may be set down to be heard in the same hearing.
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.30: inserted, on 30 April 2026, by [rule 87](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581949) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+<a id="LMS1597589"></a>
+
+#### 15.31 Record on appeal
+
+(1) The Chief Registrar must, on being directed to do so by the Chief Judge and without delay, compile a record on appeal and—
+
+- (a) provide a copy to each member of the Māori Appellate Court that is to hear the appeal; and
+- (b) not later than 15 working days before the hearing of the appeal, provide a copy to each party to the appeal.
+
+(2) The record on appeal must contain—
+
+- (a) the MPV Committee file provided to the Court under [rule 15.28(5)](#LMS1597586), the application, and any other documents received by the Court or compiled by the MPV Committee in respect of the application; and
+- (b) the MPV Committee decision appealed against; and
+- (c) any other material directed by the Māori Appellate Court to be included.
+
+(3) The record on appeal must be numbered consecutively and indexed.
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.31: inserted, on 30 April 2026, by [rule 87](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581949) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+<a id="LMS1597590"></a>
+
+#### 15.32 Preliminary and interlocutory matters
+
+(1) Preliminary and interlocutory matters to be determined before the hearing of the appeal may be determined by—
+
+- (a) the Chief Judge, before the appointment of the appeal panel; or
+- (b) the presiding Judge of the Māori Appellate Court, after the appointment of the appeal panel.
+
+(2) The Chief Judge, or the presiding Judge following consultation with other members of the Māori Appellate Court, may do any of the following:
+
+- (a) canvass with the parties alternative procedures for the disposal of the appeal, including a reference to mediation or a hearing by remote conference procedures:
+- (b) hold, or request another Judge hold, a judicial conference under [section 67](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290955) of the Act:
+- (c) determine an application filed before the hearing for leave to amend the grounds of appeal:
+- (d) determine any issue of costs or security for costs arising under [rule 15.29(1)(b)](#LMS1597587) if the appeal is withdrawn before the hearing.
+
+(3) The presiding Judge may, on an application by the appellant,—
+
+- (a) extend the time for lodging security for costs in the appeal:
+- (b) with the approval of the Chief Judge, reduce or waive the amount ordered to be paid as security for costs in the appeal.
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.32: inserted, on 30 April 2026, by [rule 87](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581949) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+<a id="LMS1597591"></a>
+
+#### 15.33 When Māori Appellate Court may dismiss or allow appeal without hearing
+
+(1) The Māori Appellate Court may dismiss or otherwise dispose of an appeal without a formal hearing if—
+
+- (a) the appeal is withdrawn before the hearing:
+- (b) the appellant has failed to comply with an interlocutory order or direction:
+- (c) the appellant has failed to pay security for costs by the date fixed for payment or, if an extension has been granted, the extended date:
+- (d) the Māori Appellate Court does not have jurisdiction to hear the appeal.
+
+(2) The Māori Appellate Court may, without a formal hearing, allow the appeal and make any order under [section 73](../../../act/public/2022/61-plant-variety-rights-act-2022.md#LMS598289) of the Plant Variety Rights Act 2022 if—
+
+- (a) it is clear on the face of the appeal that an order under that section should be made; and
+- (b) the parties consent.
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.33: inserted, on 30 April 2026, by [rule 87](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581949) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+<a id="LMS1597592"></a>
+
+#### 15.34 Māori Appellate Court may convene without formal hearing to determine certain matters
+
+(1) The Māori Appellate Court may convene, without a formal hearing, for the purpose of dealing with any of the following matters:
+
+- (a) any interlocutory or preliminary matter referred to it by a presiding Judge, including a matter referred to in [rule 15.32](#LMS1597590):
+- (b) the making of an order by agreement:
+- (c) dismissal of an appeal for non-compliance with an interlocutory order or other direction, or for non-payment of security for costs:
+- (d) with the consent of the parties, the determination of the appeal or any issue or argument arising out of the appeal:
+- (e) the withdrawal of the appeal.
+
+(2) The Māori Appellate Court may, without a formal hearing,—
+
+- (a) convene a settlement conference; or
+- (b) refer the appeal to any other Judge for the purpose of that Judge convening a settlement conference.
+
+(3) In a matter referred to in rule 15.34(1) or (2), the Māori Appellate Court may, after considering representations made to it, direct the parties to file written submissions and determine the matter on the basis of those submissions.
+
+(4) The presiding judge must sign an order or a determination made by the Māori Appellate Court under this rule, and endorse that order or determination with a note that it is made under this rule.
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.34: inserted, on 30 April 2026, by [rule 87](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581949) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+<a id="LMS1597593"></a>
+
+#### 15.35 Conduct of appeal hearing
+
+(1) The following persons may be heard in support of the appeal or may put forward a claim contrary to the MPV Committee decision appealed against:
+
+- (a) the appellant:
+- (b) any other party to the appeal:
+- (c) a person who has filed a notice of intention to appear:
+- (d) any other person with the leave of the Māori Appellate Court.
+
+(2) The appellant may rely on a ground of appeal only—
+
+- (a) if the ground of appeal has been notified to the other parties in a notice of appeal or an amended notice of appeal; or
+- (b) with the leave of the Māori Appellate Court.
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.35: inserted, on 30 April 2026, by [rule 87](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581949) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+<a id="LMS1597594"></a>
+
+#### 15.36 Reinstatement of appeal
+
+(1) The Chief Judge may make an order reinstating an appeal that has been dismissed under [rule 15.33](#LMS1597591) upon the terms that the Chief Judge thinks fit.
+
+(2) The Chief Registrar must give notice of an order made under this rule to the parties to the appeal and to any person who has filed a notice of intention to appear.
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.36: inserted, on 30 April 2026, by [rule 87](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581949) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+<a id="LMS1597595"></a>
+
+#### 15.37 Withdrawal of appeal
+
+(1) The appellant may withdraw the appeal—
+
+- (a) by notice in writing to the Chief Registrar, at any time before the hearing of the appeal:
+- (b) at the hearing.
+
+(2) If the appellant withdraws the appeal, the Māori Appellate Court, or the Chief Judge if the appeal panel has not been appointed, may make an order as it or they think just for—
+
+- (a) the payment of any costs relating to the appeal; and
+- (b) the disbursement of any sum that has been lodged as security for costs.
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.37: inserted, on 30 April 2026, by [rule 87](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581949) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+<a id="LMS1597486"></a>
+
+#### 15.38 Powers and duties of Deputy Chief Judge in relation to appeals
+
+The Deputy Chief Judge may, with the authority of the Chief Judge, exercise any of the powers or perform any of the duties of the Chief Judge under [rules 15.29](#LMS1597587), [15.30](#LMS1597588), and [15.32](#LMS1597590).
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.38: inserted, on 30 April 2026, by [rule 87](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581949) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4073135"></a>
 
@@ -4138,7 +6743,13 @@ SR 1994/35 [r 161(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 
 (4) If an application for appointment is made after any work has been undertaken by the appointee, a Judge may, in fixing the terms of appointment, decline to include that work as part of the appointment.
 
-(5) The provisions in these rules relating to notice and notice in the Panui do not apply to any order or appointment made under this Part.
+(5) The provisions in these rules relating to notice and notice in the Pānui do not apply to any order or appointment made under this Part.
+
+<details><summary>Amendment history</summary>
+
+- Rule 16.1(5): amended, on 30 April 2026, by [rule 91](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581953) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4073136"></a>
 
@@ -4178,12 +6789,12 @@ The Court, in making an appointment referred to in [rule 16.1](#DLM4072124), may
 
 #### 16.6 Application for order for payment from Special Aid Fund
 
-(1) An application for an order under [section 98(3)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291203) of the Act for a payment from the Special Aid Fund may be made—
+(1) An application for an order under [section 98](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291203) of the Act for a payment from the Special Aid Fund may be made—
 
-- (a) by formal application using [form 53](#DLM4073200) or orally in open court:
+- (a) by formal application using [form 53](#DLM4073200) or orally in court:
 - (b) before the proceeding begins, during the course of the proceeding, or after the proceeding has concluded.
 
-(2) The Court may make an order under [section 98(3)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291203) of the Act on its own initiative.
+(2) The Court may make an order under [section 98](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291203) of the Act on its own initiative.
 
 (3) The Court may request the applicant to provide details as to—
 
@@ -4195,18 +6806,30 @@ The Court, in making an appointment referred to in [rule 16.1](#DLM4072124), may
 
 (4) If an application is made after any work has been undertaken, the Court may decline to include that work in assessing the amount of payment (if any).
 
-(5) An order under [section 98(3)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291203) of the Act must—
+(5) An order under [section 98](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291203) of the Act must—
 
 - (a) specify the amount of the payment; or
 - (b) identify an invoice or account for the amount to be paid.
 
 (6) In any case where an application is made in advance of a hearing or completion of the work to which the application relates, the Court may give a provisional indication that it will make an order and set out the basis on which the order will be made.
 
+(7) An order under [section 98](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291203) of the Act must be recorded in a minute that complies with [rule 7.17](#DLM4072996), and need only be documented in a form that complies with [rules 7.2](#DLM4072142) and [7.6](#DLM4072985) if directed by a Judge.
+
+<details><summary>Amendment history</summary>
+
+- Rule 16.6(1): amended, on 30 April 2026, by [rule 88(2)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581950) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 16.6(1)(a): amended, on 30 April 2026, by [rule 88(1)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581950) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 16.6(2): amended, on 30 April 2026, by [rule 88(2)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581950) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 16.6(5): amended, on 30 April 2026, by [rule 88(2)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581950) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 16.6(7): inserted, on 30 April 2026, by [rule 88(3)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581950) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
 <a id="DLM4073141"></a>
 
-#### 16.7 Request by person specified in section 98(9) for payment from Special Aid Fund
+#### 16.7 Request under section 98 for payment from Special Aid Fund
 
-(1) A request by a person specified in [section 98(9)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291203) of the Act for payment from the Special Aid Fund must—
+(1) A request under [section 98](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291203) of the Act for payment from the Special Aid Fund must—
 
 - (a) be made in writing to the Registrar; and
 - (b) certify that the work required to be done or the services required to be performed have been completed; and
@@ -4219,6 +6842,13 @@ The Court, in making an appointment referred to in [rule 16.1](#DLM4072124), may
 
 - (a) take up the matter with the appointee and attempt to settle it:
 - (b) refer the matter to a Judge for a ruling or directions.
+
+<details><summary>Amendment history</summary>
+
+- Rule 16.7 heading: amended, on 30 April 2026, by [rule 89(1)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581951) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Rule 16.7(1): amended, on 30 April 2026, by [rule 89(2)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581951) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4073142"></a>
 
@@ -4273,9 +6903,53 @@ See section 17.2 Transitional provisions below when compiling
 
 (3) If, in any proceeding to which rule 17.2(2) applies, any question arises as to the application of any provision of these rules or of the 1994 Rules, the Court or the Registrar may, either on the application of any party to the proceedings or of the Court's or Registrar's own motion, determine the question and make the order or orders that the Court or the Registrar thinks fit.
 
+<a id="LMS1597795"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[r 2.6](#LMS1595397)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 30 April 2026, by [rule 90](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581952) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+<a id="LMS1597794"></a>
+
+## Part 1 Provisions relating to these Māori Land Court Amendment Rules 2026
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 1: inserted, on 30 April 2026, by [rule 90](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581952) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+<a id="LMS1597793"></a>
+
+#### 1 Application of rules amended by Māori Land Court Amendment Rules 2026 to proceedings filed before commencement date
+
+(1) For any proceeding filed before the commencement date, these rules apply as if the amendment rules had not come into force, except as provided in subclause (2).
+
+(2) The Court may direct that 1 or more, or all, of the amendment rules apply in a particular proceeding commenced before the commencement date.
+
+(3) Before making a direction under subclause (2), the Court must consider what will best achieve the objectives in [rule 2.2](#DLM4072727).
+
+(4) In this clause,—
+
+**amendment rules** means the [Māori Land Court Amendment Rules 2026](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581709)
+
+**commencement date** means the date on which the amendment rules come into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 1: inserted, on 30 April 2026, by [rule 90](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581952) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
 <a id="DLM4073147"></a>
 
-## Schedule Forms
+## Schedule 1 Forms
 
 [r 2.5(1)](#DLM4072120)
 
@@ -4286,6 +6960,10 @@ See section 17.2 Transitional provisions below when compiling
 [rr 4.2](#DLM4072122), [16.1](#DLM4072124)
 
 [Section 95(3)(a)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290996), Te Ture Whenua Maori Act 1993
+
+I Te Kooti Whenua Māori o Aotearoa
+
+I Te Rohe o \[*Rohe*\]
 
 The Māori Land Court of New Zealand
 
@@ -4323,27 +7001,51 @@ Date:
 
 Signature(s) of applicant(s):
 
+<a id="LMS1598771"></a>
+
+###### Consent to provide contact details to trustee or other administrator
+
+I/We\* agree to contact details in this application being provided to any trustee or other administrator of any land to which this application relates†.
+
+|  |
+| --- |
+| \*Select one. |
+
+|  |
+| --- |
+| †You may strike out the above. However, if a trustee or other administrator does not hold up-to-date contact details, all or some of their services may not be able to be received. |
+
 ###### \*Contact details
 
 Contact address: \[*address to which documents or correspondence in connection with the application may be posted or delivered*\]
 
 Telephone: \[*home, work, mobile*\]
 
-Fax:
-
 Email:
 
 |  |
 | --- |
-| \*If given, a fax or email address may be used as a means of notice and service. |
+| \*If given, an email address may be used as a means of notice and service. |
 
 ###### Fee
 
 $\[*amount*\]
 
-###### Note
+<a id="LMS1598775"></a>
 
-If any paragraph in this form does not provide sufficient room for your response or you wish to provide further particulars, continue on a separate sheet of paper.
+###### Notes
+
+- (1) If any paragraph in this form does not provide sufficient room for your response or you wish to provide further particulars, continue on a separate sheet of paper (unless this application is made by email or online).
+- (2) Information provided in all applications forms part of the Court’s permanent record under [rule 7.19](#DLM4072998) of the Māori Land Court Rules 2011. Where required, information provided in this application will be included in resulting orders of the Court.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 1: amended, on 30 April 2026, by [rule 93(1)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Schedule 1 form 1: amended, on 30 April 2026, by [rule 93(2)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Schedule 1 form 1: amended, on 30 April 2026, by [rule 93(3)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Schedule 1 form 1: amended, on 30 April 2026, by [rule 93(4)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4073149"></a>
 
@@ -4352,6 +7054,10 @@ If any paragraph in this form does not provide sufficient room for your response
 [r 4.11(5)](#DLM4072126)
 
 [Section 95(3)(a)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290996), Te Ture Whenua Maori Act 1993
+
+I Te Kooti Whenua Māori o Aotearoa
+
+I Te Rohe o \[*Rohe*\]
 
 The Māori Land Court of New Zealand
 
@@ -4379,17 +7085,34 @@ Contact address: \[*address to which documents or correspondence in connection w
 
 Telephone: \[*home, work, mobile*\]
 
-Fax:
-
 Email:
 
 |  |
 | --- |
-| \*If given, a fax or email address may be used as a means of notice and service. |
+| \*If given, an email address may be used as a means of notice and service. |
 
 ###### Fee
 
 $\[*amount*\]
+
+<a id="LMS1598777"></a>
+
+###### Note
+
+Information provided in all applications forms part of the Court’s permanent record under [rule 7.19](#DLM4072998) of the Māori Land Court Rules 2011. Where required, information provided in this application will be included in resulting orders of the Court.
+
+###### Checklist of documents required
+
+- Proof of identification of next friend of applicant
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 2: amended, on 30 April 2026, by [rule 93(1)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Schedule 1 form 2: amended, on 30 April 2026, by [rule 93(2)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Schedule 1 form 2: amended, on 30 April 2026, by [rule 93(3)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Schedule 1 form 2: amended, on 30 April 2026, by [rule 93(4)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4073150"></a>
 
@@ -4398,6 +7121,10 @@ $\[*amount*\]
 [r 4.15(1)](#DLM4072128)
 
 [Section 95(3)(a)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290996), Te Ture Whenua Maori Act 1993
+
+I Te Kooti Whenua Māori o Aotearoa
+
+I Te Rohe o \[*Rohe*\]
 
 The Māori Land Court of New Zealand
 
@@ -4445,13 +7172,19 @@ Contact address: \[*address to which documents or correspondence in connection w
 
 Telephone: \[*home, work, mobile*\]
 
-Fax:
-
 Email:
 
 |  |
 | --- |
-| \*If given, a fax or email address may be used as a means of notice and service. |
+| \*If given, an email address may be used as a means of notice and service. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 3: amended, on 30 April 2026, by [rule 93(1)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Schedule 1 form 3: amended, on 30 April 2026, by [rule 93(2)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Schedule 1 form 3: amended, on 30 April 2026, by [rule 93(3)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4073151"></a>
 
@@ -4460,6 +7193,10 @@ Email:
 [r 4.15(2)](#DLM4072128)
 
 [Section 95(3)(a)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290996), Te Ture Whenua Maori Act 1993
+
+I Te Kooti Whenua Māori o Aotearoa
+
+I Te Rohe o \[*Rohe*\]
 
 The Māori Land Court of New Zealand
 
@@ -4509,13 +7246,126 @@ Contact address: \[*address to which documents or correspondence in connection w
 
 Telephone: \[*home, work, mobile*\]
 
-Fax:
+Email:
+
+|  |
+| --- |
+| \*If given, an email address may be used as a means of notice and service. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 4: amended, on 30 April 2026, by [rule 93(1)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Schedule 1 form 4: amended, on 30 April 2026, by [rule 93(2)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Schedule 1 form 4: amended, on 30 April 2026, by [rule 93(3)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+<a id="LMS1598199"></a>
+
+### 4A Application for mediation
+
+[r 4A.3](#LMS1595515)
+
+[Section 98L(1)(b)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#LMS450333), Te Ture Whenua Maori Act 1993
+
+I Te Kooti Whenua Māori o Aotearoa
+
+I Te Rohe o \[*Rohe*\]
+
+The Māori Land Court of New Zealand
+
+\[*Name of district*\] District
+
+###### Subject of application
+
+\[*Name and block number of land, Māori incorporation, person, or other matter in respect of which the application is made*\]
+
+###### Details of proceedings
+
+\[*Details of Court proceedings (if any)*\]
+
+###### Application
+
+I/We\*, \[*full name(s)*\], apply for an order referring a dispute to mediation.
+
+|  |
+| --- |
+| \*Select one. |
+
+###### Details of dispute
+
+\[*Describe in detail the matter you wish to have mediated.*\]
+
+###### Affected parties
+
+Parties to dispute: \[*list all parties*\]
+
+Names and contact details of those I/we\* think will need to attend the mediation:
+
+|  |
+| --- |
+| \*Select one. |
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **Name** | **Postal address** | **Phone No** | **Email address** |
+
+###### Efforts made to resolve dispute
+
+\[*State the efforts made to resolve the dispute so far. Include dates and descriptions of activities, events, or hui that have taken place and attach any supporting documentation.*\]
+
+\[*State whether the other party or parties agree to attend mediation.*\]
+
+###### Preferred place of mediation hui
+
+Preferred place of mediation hui:
+
+*A mediation hui does not need to be convened in court. Please provide the address if this is not a Māori Land Court location.*
+
+Date:
+
+Signature(s) of applicant(s):
+
+###### Contact details\*
+
+Contact address: \[*address to which documents or correspondence in connection with the application may be posted or delivered*\]
+
+Phone: \[*home, work, mobile*\]
 
 Email:
 
 |  |
 | --- |
-| \*If given, a fax or email address may be used as a means of notice and service. |
+| \*This information only needs to be provided if the dispute does not relate to proceedings currently before the Court. If given, an email address may be used as a means to communicate with you. |
+
+###### Note
+
+Information provided in all applications forms part of the Court’s permanent record under [rule 7.19](#DLM4072998) of the Māori Land Court Rules 2011. Where required, information provided in this application will be included in resulting orders of the Court.
+
+###### Checklist of documents required
+
+- Evidence that the parties involved with the dispute agree to mediation (if available)
+- Any other supporting documentation
+
+###### Lawyer’s details (if any)\*
+
+Name:
+
+Contact address:
+
+Phone:
+
+Email:
+
+|  |
+| --- |
+| \*This information only needs to be provided if the dispute does not relate to proceedings currently before the Court. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 4A: inserted, on 30 April 2026, by [rule 92(5)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581954) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4073152"></a>
 
@@ -4524,6 +7374,10 @@ Email:
 [r 5.9](#DLM4072131)
 
 [Section 95(3)(a)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290996), Te Ture Whenua Maori Act 1993
+
+I Te Kooti Whenua Māori o Aotearoa
+
+I Te Rohe o \[*Rohe*\]
 
 The Māori Land Court of New Zealand
 
@@ -4565,17 +7419,23 @@ Contact address: \[*address to which documents or correspondence in connection w
 
 Telephone: \[*home, work, mobile*\]
 
-Fax:
-
 Email:
 
 |  |
 | --- |
-| \*If given, a fax or email address may be used as a means of notice and service. |
+| \*If given, an email address may be used as a means of notice and service. |
 
 ###### Note
 
 As well as filing this notice in the Court, you must also send a copy to the applicant.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 5: amended, on 30 April 2026, by [rule 93(1)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Schedule 1 form 5: amended, on 30 April 2026, by [rule 93(2)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Schedule 1 form 5: amended, on 30 April 2026, by [rule 93(3)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4073153"></a>
 
@@ -4584,6 +7444,10 @@ As well as filing this notice in the Court, you must also send a copy to the app
 [r 6.20(2)](#DLM4072133)
 
 [Section 95(3)(a)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290996), Te Ture Whenua Maori Act 1993
+
+I Te Kooti Whenua Māori o Aotearoa
+
+I Te Rohe o \[*Rohe*\]
 
 The Māori Land Court of New Zealand
 
@@ -4629,6 +7493,12 @@ Signature:
 
 Failure to comply with this order may result in the dismissal of the application or the setting aside of a defence to the application.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 6: amended, on 30 April 2026, by [rule 93(3)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
 <a id="DLM4073154"></a>
 
 ### 7 Affidavit of documents
@@ -4636,6 +7506,10 @@ Failure to comply with this order may result in the dismissal of the application
 [r 6.20(4)](#DLM4072133)
 
 [Section 95(3)(a)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290996), Te Ture Whenua Maori Act 1993
+
+I Te Kooti Whenua Māori o Aotearoa
+
+I Te Rohe o \[*Rohe*\]
 
 The Māori Land Court of New Zealand
 
@@ -4700,7 +7574,8 @@ Before me: \[*name, signature*\]
 
 <details><summary>Amendment history</summary>
 
-- Schedule form 7: amended, on 1 March 2017, by [section 183(b)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Schedule 1 form 7: amended, on 30 April 2026, by [rule 93(3)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Schedule 1 form 7: amended, on 1 March 2017, by [section 183(b)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
 </details>
 
@@ -4711,6 +7586,10 @@ Before me: \[*name, signature*\]
 [r 6.22](#DLM4072138)
 
 [Section 95(3)(h)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290996), Te Ture Whenua Maori Act 1993
+
+I Te Kooti Whenua Māori o Aotearoa
+
+I Te Rohe o \[*Rohe*\]
 
 The Māori Land Court of New Zealand
 
@@ -4800,8 +7679,9 @@ Before me: \[*name, signature*\]
 
 <details><summary>Amendment history</summary>
 
-- Schedule form 8: amended, on 1 May 2023, by [regulation 16(1)](../2023/18-witnesses-and-interpreters-fees-allowances-and-expenses-regulations-2023.md#LMS814378) of the Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023 (SL 2023/18).
-- Schedule form 8: amended, on 1 March 2017, by [section 183(b)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Schedule 1 form 8: amended, on 30 April 2026, by [rule 93(3)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Schedule 1 form 8: amended, on 1 May 2023, by [regulation 16(1)](../2023/18-witnesses-and-interpreters-fees-allowances-and-expenses-regulations-2023.md#LMS814378) of the Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023 (SL 2023/18).
+- Schedule 1 form 8: amended, on 1 March 2017, by [section 183(b)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
 </details>
 
@@ -4812,6 +7692,10 @@ Before me: \[*name, signature*\]
 [r 6.26](#DLM4072140)
 
 [Section 40](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290903), Te Ture Whenua Maori Act 1993
+
+I Te Kooti Whenua Māori o Aotearoa
+
+I Te Rohe o \[*Rohe*\]
 
 The Māori Land Court of New Zealand
 
@@ -4864,6 +7748,12 @@ Sealed:
 | --- |
 | \*Select one. |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 9: amended, on 30 April 2026, by [rule 93(3)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
 <a id="DLM4073157"></a>
 
 ### 10 General form of order Order \[*specify nature of the order*\]
@@ -4871,6 +7761,10 @@ Sealed:
 [r 7.2](#DLM4072142)
 
 Section \[number\], [Te Ture Whenua Maori Act 1993](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM289881) \[or other Act under which order made\]
+
+I Te Kooti Whenua Māori o Aotearoa
+
+I Te Rohe o \[*Rohe*\]
 
 The Māori Land Court of New Zealand
 
@@ -4910,6 +7804,12 @@ Name:
 
 Sealed:
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 10: amended, on 30 April 2026, by [rule 93(3)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
 <a id="DLM4073158"></a>
 
 ### 11 Memorandum transmitting order to District Court
@@ -4917,6 +7817,10 @@ Sealed:
 [r 7.14](#DLM4072144)
 
 [Section 81](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290974), Te Ture Whenua Maori Act 1993
+
+I Te Kooti Whenua Māori o Aotearoa
+
+I Te Rohe o \[*Rohe*\]
 
 The Māori Land Court of New Zealand
 
@@ -4928,7 +7832,7 @@ And
 
 In the matter of an order of the Māori Land Court for the payment of money
 
-###### To the Registrar of the High Court at \[*place*\]
+###### To the Registrar of the District Court at \[*place*\]
 
 Pursuant to [section 81](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290974) of Te Ture Whenua Maori Act 1993, I transmit to you, for filing as of record in the District Court, a copy of an order that was made by the Māori Land Court on \[*date*\] ordering \[*specify*\] to pay the sum of $\[*amount*\] to \[*specify*\].
 
@@ -4938,9 +7842,7 @@ Name(s):
 
 Address:
 
-Telephone:
-
-Fax:
+Phone:
 
 Email:
 
@@ -4956,7 +7858,143 @@ Name:
 | --- |
 | \*Select one. |
 
-Sealed:
+Sealed: \[*date*\]
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 11: replaced, on 30 April 2026, by [rule 92(1)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581954) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+<a id="LMS1598153"></a>
+
+### 11A Memorandum transmitting order to High Court or District Court
+
+[r 7.14A](#LMS1595674)
+
+[Section 81A](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#LMS450319), Te Ture Whenua Maori Act 1993
+
+I Te Kooti Whenua Māori o Aotearoa
+
+I Te Rohe o \[*Rohe*\]
+
+The Māori Land Court of New Zealand
+
+\[*Name of district*\] District
+
+In the matter of [section 81A](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#LMS450319) of Te Ture Whenua Maori Act 1993
+
+And
+
+In the matter of an order of the Māori Land Court for the recovery of land
+
+###### To the Registrar of the High Court/District Court\* at \[*place*\]
+
+Pursuant to [section 81A](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#LMS450319) of Te Ture Whenua Maori Act 1993, I transmit to you, for filing as of record in the High Court/District Court\*, a copy of an order that was made by the Māori Land Court on \[*date*\] ordering the recovery of land.
+
+|  |
+| --- |
+| \*Select one. |
+
+###### Solicitors acting
+
+Name(s):
+
+Address:
+
+Phone:
+
+Email:
+
+Date:
+
+Signature:
+
+Name:
+
+(Judge/Registrar/Deputy Registrar\*)
+
+|  |
+| --- |
+| \*Select one. |
+
+Sealed: \[*date*\]
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 11A: inserted, on 30 April 2026, by [rule 92(1)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581954) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+<a id="LMS1598207"></a>
+
+### 11B Application for review of Registrar’s determination or order
+
+[r 8.1AAA(2)](#LMS1595733)
+
+[Section 113A](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#LMS450359) or[235A](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#LMS450383), Te Ture Whenua Maori Act 1993
+
+I Te Kooti Whenua Māori o Aotearoa
+
+I Te Rohe o \[*Rohe*\]
+
+The Māori Land Court of New Zealand
+
+\[*Name of district*\] District
+
+###### Application for review
+
+I/We\*, \[*full name(s)*\], seek a review of the determination/order\* of the Court made at \[*place, date*\] by \[*Registrar’s name*\], Registrar.
+
+|  |
+| --- |
+| \*Select one. |
+
+###### Nature of determination/order\*
+
+\[*State the nature of the determination or order, including details of any land affected.*\]
+
+|  |
+| --- |
+| \*Select one. |
+
+###### Grounds for review
+
+\[*State the grounds for review or indicate that a statement of grounds is attached to this form.*\]
+
+Date:
+
+Signature(s) of applicant(s):
+
+###### Contact details\*
+
+Contact address: \[*address to which documents or correspondence in connection with the review application may be posted or delivered*\]
+
+Phone: \[*home, work, mobile*\]
+
+Email:
+
+|  |
+| --- |
+| \*If given, an email address may be used as a means of notice and service. |
+
+###### Fee
+
+$\[*amount*\]
+
+###### Note
+
+Information provided in all applications forms part of the Court’s permanent record under [rule 7.19](#DLM4072998) of the Māori Land Court Rules 2011. Where required, information provided in this application will be included in resulting orders of the Court.
+
+###### Checklist of documents required
+
+- The determination or order you seek to be reviewed
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 11B: inserted, on 30 April 2026, by [rule 92(5)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581954) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4073159"></a>
 
@@ -4965,6 +8003,10 @@ Sealed:
 [r 8.2](#DLM4072146)
 
 [Section 45](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290914), Te Ture Whenua Maori Act 1993
+
+I Te Kooti Whenua Māori o Aotearoa
+
+I Te Rohe o \[*Rohe*\]
 
 The Māori Land Court of New Zealand
 
@@ -5036,17 +8078,101 @@ Contact address: \[*address to which documents or correspondence in connection w
 
 Telephone: \[*home, work, mobile*\]
 
-Fax:
-
 Email:
 
 |  |
 | --- |
-| \*If given, a fax or email address may be used as a means of notice and service. |
+| \*If given, an email address may be used as a means of notice and service. |
 
 ###### Fee
 
 $\[*amount*\]
+
+<a id="LMS1598781"></a>
+
+###### Note
+
+Information provided in all applications forms part of the Court’s permanent record under [rule 7.19](#DLM4072998) of the Māori Land Court Rules 2011. Where required, information provided in this application will be included in resulting orders of the Court.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 12: amended, on 30 April 2026, by [rule 93(1)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Schedule 1 form 12: amended, on 30 April 2026, by [rule 93(2)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Schedule 1 form 12: amended, on 30 April 2026, by [rule 93(3)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Schedule 1 form 12: amended, on 30 April 2026, by [rule 93(4)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+<a id="LMS1598220"></a>
+
+### 12A Application for leave to appeal out of time
+
+[r 8.14(2)](#DLM4073019)
+
+[Section 58(3)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290939), Te Ture Whenua Maori Act 1993
+
+I Te Kooti Pīra Māori o Aotearoa
+
+I Te Rohe o \[*Rohe*\]
+
+Māori Appellate Court
+
+\[*Name of district*\] District
+
+###### Application for leave to appeal out of time
+
+I/We\*, \[*full name(s)*\], seek leave to file out of time the attached notice of appeal, which relates to \[*provide details of the proceedings*\].
+
+|  |
+| --- |
+| \*Select one. |
+
+I/We\* seek to appeal against \[*state whether the appellants wish to appeal against all or part of the decision; if just part, identify that part*\].
+
+|  |
+| --- |
+| \*Select one. |
+
+###### Reasons for delay in filing
+
+\[*State the reasons for the delay in filing notice of appeal.*\]
+
+###### Grounds for extension of time
+
+\[*State grounds for the application for leave to appeal out of time or indicate that a statement of grounds is attached to this document.*\]
+
+Date:
+
+Signature(s):
+
+(appellant(s)/counsel/solicitor for appellant(s)\*)
+
+|  |
+| --- |
+| \*Select one. |
+
+###### Contact details
+
+Contact address: \[*address to which documents or correspondence in connection with the application may be posted or delivered*\]
+
+Phone: \[*home, work, mobile*\]
+
+Email:
+
+###### Fee
+
+$\[*amount*\]
+
+###### Checklist of documents
+
+- Statement of grounds attached to this document (if not included in the application)
+- Notice of appeal
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 12A: inserted, on 30 April 2026, by [rule 92(5)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581954) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4073160"></a>
 
@@ -5056,9 +8182,13 @@ $\[*amount*\]
 
 [Section 58](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290939), Te Ture Whenua Maori Act 1993
 
+I Te Kooti Pīra Māori o Aotearoa
+
+I Te Rohe o \[*Rohe*\]
+
 Māori Appellate Court
 
-Wellington
+\[*Name of district*\] District
 
 ###### Notice
 
@@ -5092,17 +8222,29 @@ Contact address: \[*address to which documents or correspondence in connection w
 
 Telephone: \[*home, work, mobile*\]
 
-Fax:
-
 Email:
 
 |  |
 | --- |
-| \*If given, a fax or email address may be used as a means of notice and service. |
+| \*If given, an email address may be used as a means of notice and service. |
 
 ###### Fee
 
 $\[*amount*\]
+
+<a id="LMS1598782"></a>
+
+###### Note
+
+Information provided in all applications forms part of the Court’s permanent record under [rule 7.19](#DLM4072998) of the Māori Land Court Rules 2011. Where required, information provided in this application will be included in resulting orders of the Court.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 13: amended, on 30 April 2026, by [rule 93(1)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Schedule 1 form 13: amended, on 30 April 2026, by [rule 93(2)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Schedule 1 form 13: amended, on 30 April 2026, by [rule 93(4)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4073161"></a>
 
@@ -5111,6 +8253,10 @@ $\[*amount*\]
 [r 8.13](#DLM4072150)
 
 [Section 59](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290944), Te Ture Whenua Maori Act 1993
+
+I Te Kooti Whenua Māori o Aotearoa
+
+I Te Rohe o \[*Rohe*\]
 
 The Māori Land Court of New Zealand
 
@@ -5128,6 +8274,20 @@ I/We\*, \[*full name(s)*\], seek leave to appeal from the provisional/preliminar
 
 \[*State grounds of the appeal or indicate that a statement of grounds is attached to this document.*\]
 
+*Include the following heading and paragraphs only if also applying for leave to appeal out of time.*
+
+###### Application for leave to appeal out of time
+
+I/We\*, \[*full name(s)*\], seek leave to appeal out of time.
+
+|  |
+| --- |
+| \*Select one. |
+
+The reasons for the delay in filing this appeal are: \[*state reasons*\].
+
+The grounds on which an extension of time to file the appeal is sought are: \[*state grounds*\].
+
 Date:
 
 Signature(s) of applicant(s):
@@ -5138,17 +8298,30 @@ Contact address: \[*address to which documents or correspondence in connection w
 
 Telephone: \[*home, work, mobile*\]
 
-Fax:
-
 Email:
 
 |  |
 | --- |
-| \*If given, a fax or email address may be used as a means of notice and service. |
+| \*If given, an email address may be used as a means of notice and service. |
 
 ###### Fee
 
 $\[*amount*\]
+
+<a id="LMS1598784"></a>
+
+###### Note
+
+Information provided in all applications forms part of the Court’s permanent record under [rule 7.19](#DLM4072998) of the Māori Land Court Rules 2011. Where required, information provided in this application will be included in resulting orders of the Court.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 14: amended, on 30 April 2026, by [rule 93(1)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Schedule 1 form 14: amended, on 30 April 2026, by [rule 93(2)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Schedule 1 form 14: amended, on 30 April 2026, by [rule 93(3)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Schedule 1 form 14: amended, on 30 April 2026, by [rule 93(4)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4073162"></a>
 
@@ -5157,6 +8330,10 @@ $\[*amount*\]
 [r 8.26](#DLM4072152)
 
 [Section 72](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290961), Te Ture Whenua Maori Act 1993
+
+I Te Kooti Matua o Aotearoa
+
+I Te Rohe o \[*Rohe*\]
 
 In the High Court of New Zealand
 
@@ -5194,6 +8371,12 @@ Signature:
 
 Sealed:
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 15: amended, on 30 April 2026, by [rule 93(4)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
 <a id="DLM4073163"></a>
 
 ### 16 Notice of proceedings
@@ -5201,6 +8384,10 @@ Sealed:
 [r 9.3](#DLM4072154)
 
 [Section 95(3)(a)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290996), Te Ture Whenua Maori Act 1993
+
+I Te Kooti Whenua Māori o Aotearoa
+
+I Te Rohe o \[*Rohe*\]
 
 The Māori Land Court of New Zealand
 
@@ -5233,6 +8420,98 @@ The following documents are attached to this document:
 - a copy of the application
 - 2 forms of notice of intention to appear.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 16: amended, on 30 April 2026, by [rule 93(3)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+<a id="LMS1598270"></a>
+
+### 16A Application for injunction
+
+[r 9.5(1)](#DLM4073039)
+
+[Section 19](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290549), Te Ture Whenua Maori Act 1993
+
+I Te Kooti Whenua Māori o Aotearoa
+
+I Te Rohe o \[*Rohe*\]
+
+The Māori Land Court of New Zealand
+
+\[*Name of district*\] District
+
+###### Application for injunction
+
+I/We\*, \[*full name(s)*\], seek an injunction against \[*full name(s) of person(s) against whom the injunction is sought*\].
+
+|  |
+| --- |
+| \*Select one. |
+
+###### Nature of injunction sought
+
+\[*State:*
+
+- *the name and block number of the land, Māori incorporation, person, or other matter in respect of which an injunction is sought:*
+- *the type of injunction sought under [section 19(1)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290549):*
+- *the desired effect or outcome of the injunction:*
+- *whether the injunction is interim or final and, if interim, the time frame:*
+- *whether a without notice injunction is sought:*
+- *whether this application is made on an urgent basis.*\]
+
+###### Grounds for injunction
+
+\[*State:*
+
+- *the grounds for seeking the injunction (or indicate that a statement of grounds is attached to this form):*
+- *if applicable, any factors relevant to the urgency of the application (and a supporting affidavit relating to those factors):*
+- *if applicable, why a without notice injunction is sought (and a supporting affidavit relating to that reason).*\]
+
+###### Affected parties
+
+For each person who might be affected if the application is granted, specify the following details:
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **Name** | **Postal address** | **Phone No** | **Email address** |
+
+Date:
+
+Signature(s) of applicant(s):
+
+###### Contact details
+
+Contact address: \[*address to which documents or correspondence in connection with the application may be posted or delivered*\]
+
+Phone: \[*home, work, mobile*\]
+
+Email:
+
+|  |
+| --- |
+| \*If given, an email address may be used as a means of notice and service. |
+
+###### Fee
+
+$\[*amount*\]
+
+###### Note
+
+Information provided in all applications forms part of the Court’s permanent record under [rule 7.19](#DLM4072998) of the Māori Land Court Rules 2011. Where required, information provided in this application will be included in resulting orders of the Court.
+
+###### Checklist of documents
+
+- Statement of grounds attached to this document (if not included in the application)
+- Affidavit verifying the facts stated in this application and supporting any grounds for the application being made without notice or on an urgent basis
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 16A: inserted, on 30 April 2026, by [rule 92(5)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581954) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
 <a id="DLM4073164"></a>
 
 ### 17 Memorandum transmitting order by way of injunction to High Court for enforcement
@@ -5240,6 +8519,10 @@ The following documents are attached to this document:
 [r 9.8](#DLM4072156)
 
 [Section 85](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290981), Te Ture Whenua Maori Act 1993
+
+I Te Kooti Whenua Māori o Aotearoa
+
+I Te Rohe o \[*Rohe*\]
 
 The Māori Land Court of New Zealand
 
@@ -5265,8 +8548,6 @@ Address:
 
 Telephone:
 
-Fax:
-
 Email:
 
 Date:
@@ -5279,6 +8560,13 @@ Name:
 
 Sealed:
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 17: amended, on 30 April 2026, by [rule 93(1)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Schedule 1 form 17: amended, on 30 April 2026, by [rule 93(3)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
 <a id="DLM4073165"></a>
 
 ### 18 Application to hear and determine representation of class or group of Māori
@@ -5286,6 +8574,8 @@ Sealed:
 [r 9.11](#DLM4072158)
 
 [Section 30](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290757), Te Ture Whenua Maori Act 1993
+
+**Ki** te Kaiwhakawā Matua o te Kooti Whenua Māori o Aotearoa
 
 **To** the Chief Judge of the Māori Land Court of New Zealand
 
@@ -5347,17 +8637,11 @@ Date:
 
 Signature(s) of applicant(s):
 
-\*(signed on behalf of claimant group)
+\*(signed on behalf of group)
 
 |  |
 | --- |
-| \*Omit this line if the application is not made on behalf of a claimant group. |
-
-\*Sealed:
-
-|  |
-| --- |
-| \*If the applicant is a trust board, trust, or other legal entity, the application must be signed under common seal or other legal form appropriate to that body. Omit this line if it does not apply. |
+| \*Omit this line if the application is not made on behalf of a group. |
 
 ###### \*Contact details
 
@@ -5365,17 +8649,21 @@ Contact address: \[*address to which documents or correspondence in connection w
 
 Telephone: \[*home, work, mobile*\]
 
-Fax:
-
 Email:
 
 |  |
 | --- |
-| \*If given, a fax or email address may be used as a means of notice and service. |
+| \*If given, an email address may be used as a means of notice and service. |
 
 ###### Fee
 
 $\[*amount*\]
+
+<a id="LMS1599352"></a>
+
+###### Note
+
+Information provided in all applications forms part of the Court’s permanent record under [rule 7.19](#DLM4072998) of the Māori Land Court Rules 2011. Where required, information provided in this application will be included in resulting orders of the Court.
 
 ###### Checklist of documents required (if applicable)
 
@@ -5384,6 +8672,14 @@ $\[*amount*\]
 - Copies of letters sent to all affected parties notifying them of your application and copies of notices placed through the news media
 - Copies of any letters of opposition
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 18: amended, on 30 April 2026, by [rule 93(1)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Schedule 1 form 18: amended, on 30 April 2026, by [rule 93(2)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Schedule 1 form 18: amended, on 30 April 2026, by [rule 93(4)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
 <a id="DLM4073166"></a>
 
 ### 19 Application for search
@@ -5391,6 +8687,10 @@ $\[*amount*\]
 [r 10.1](#DLM4072160)
 
 [Section 95(3)(a)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290996), Te Ture Whenua Maori Act 1993
+
+I Te Kooti Whenua Māori o Aotearoa
+
+I Te Rohe o \[*Rohe*\]
 
 The Māori Land Court of New Zealand
 
@@ -5404,6 +8704,10 @@ Date of death (if known):
 
 Last known address:
 
+Possible land interests:
+
+Person(s) from whom land interests may have been acquired:
+
 ###### Deceased owner's parents, brothers, and sisters
 
 The deceased owner's parents, brothers, and sisters are—
@@ -5411,11 +8715,6 @@ The deceased owner's parents, brothers, and sisters are—
 - (a) mother: \[*full name*\]
 - (b) father: \[*full name*\]
 - (c) brothers and sisters: \[*full names of all*\].
-
-|  |
-| --- |
-| Possible land interests: |
-| Person(s) from whom land interests may have been acquired: |
 
 ###### Other information
 
@@ -5431,17 +8730,27 @@ Contact address: \[*address to which documents or correspondence in connection w
 
 Telephone: \[*home, work, mobile*\]
 
-Fax:
-
 Email:
 
 |  |
 | --- |
-| \*If given, a fax or email address may be used as a means of notice and service. |
+| \*If given, an email address may be used as a means of notice and service. |
 
-###### Note
+<a id="LMS1599356"></a>
 
-Please forward a copy of the deceased's death certificate, if available, and any other documents, such as searches and minutes, that might assist in locating land interests.
+###### Notes
+
+- (1) Please forward a copy of the deceased’s death certificate, if available, and any other documents, such as searches and minutes, that might assist in locating land interests.
+- (2) Information provided in all applications forms part of the Court’s permanent record under [rule 7.19](#DLM4072998) of the Māori Land Court Rules 2011. Where required, information provided in this application will be included in resulting orders of the Court.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 19: amended, on 30 April 2026, by [rule 93(1)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Schedule 1 form 19: amended, on 30 April 2026, by [rule 93(2)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Schedule 1 form 19: amended, on 30 April 2026, by [rule 93(3)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Schedule 1 form 19: amended, on 30 April 2026, by [rule 93(4)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4073167"></a>
 
@@ -5450,6 +8759,10 @@ Please forward a copy of the deceased's death certificate, if available, and any
 [r 10.2(3)](#DLM4072162)
 
 [Section 111](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291249) or [113](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291251), Te Ture Whenua Maori Act 1993
+
+I Te Kooti Whenua Māori o Aotearoa
+
+I Te Rohe o \[*Rohe*\]
 
 The Māori Land Court of New Zealand
 
@@ -5519,6 +8832,22 @@ Address of witness:
 | --- | --- | --- | --- | --- | --- |
 | **Land** | **Shares held to be vested** | **Full name of beneficiary** | **Address** | **Proportion of shares to be vested** | **Relationship to deceased** |
 
+<a id="LMS1599358"></a>
+
+###### Checklist of documents required (if applicable and available)
+
+- Whakapapa
+- Certified copy of death certificate
+- Certified copy of Letters of Administration or Probate
+- Certified copy of will
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 20: amended, on 30 April 2026, by [rule 93(3)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Schedule 1 form 20: amended, on 30 April 2026, by [rule 93(4)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
 <a id="DLM4073168"></a>
 
 ### 21 Application for succession when grant of administration held
@@ -5526,6 +8855,10 @@ Address of witness:
 [r 10.2(1), (2)](#DLM4072162)
 
 [Sections 112](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291250) and [117](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291256), Te Ture Whenua Maori Act 1993
+
+I Te Kooti Whenua Māori o Aotearoa
+
+I Te Rohe o \[*Rohe*\]
 
 The Māori Land Court of New Zealand
 
@@ -5543,7 +8876,7 @@ To complete this application,—
 - where alternative word choices are indicated, for example, spouse/partner\*, select the word or phrase that applies:
 - where alternative statements are indicated, select the statement that applies.
 
-If there is not enough room on the form to provide all the required information, the application may be continued on a separate sheet of paper.
+If there is not enough room on the form to provide all the required information, the application may be continued on a separate sheet of paper (unless this application is made by email or online).
 
 ###### Application
 
@@ -5553,7 +8886,10 @@ I/We\*, \[*full name(s)*\], make application to vest the Māori land interests o
 | --- |
 | \*Select one. |
 
+Your application may be determined by a Registrar if it is simple and uncontested, as described in [section 113A](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#LMS450359) of Te Ture Whenua Maori Act 1993. If your application is determined by a Registrar, you will not need to attend court. If you would prefer your application to be heard in court by a Judge, please indicate here.
+
 - (1) The deceased died at \[*place*\] on \[*date*\].
+- (1A) The deceased was born on \[*date*\].
 - (2) Details of administration are:
 
   Name(s) and address(es) of administrators not named above: \[*specify names and addresses of any administrators not named above*\]
@@ -5573,7 +8909,7 @@ I/We\*, \[*full name(s)*\], make application to vest the Māori land interests o
   If **yes**, go to question 4. If **no**, go to question 5.
 
 - (4) Date of order(s) and minute book reference: \[*specify*\]
-- (5) The full names of the deceased's immediate family members are (*see* note 1):
+- (5) The full legal names of the deceased's immediate family members are (*see* note 1):
 
   Father:
 
@@ -5581,7 +8917,7 @@ I/We\*, \[*full name(s)*\], make application to vest the Māori land interests o
 
   Brothers and sisters:
 
-- (6) Was the deceased at the time of death legally married or in a civil union? Yes/No\*
+- (6) Was the deceased at the time of death legally married or in a civil union or in a de facto relationship? Yes/No\*
 
   |  |
   | --- |
@@ -5589,10 +8925,13 @@ I/We\*, \[*full name(s)*\], make application to vest the Māori land interests o
 
   If **yes**, go to question 7. If **no**, go to question 9.
 
-- (7) Name and address of the spouse or civil union partner: \[*full name, address*\]
-- (8) *Select one of the following statements.*
-  - (•) The spouse/partner\* desires to take his/her\* entitlement to a life interest.
-  - (•) The spouse/partner\* wishes to surrender his/her\* entitlement to a life interest (surrender attached).
+- (7) Name and address of the spouse or civil union partner or de facto partner: \[*full legal name, address*\]
+- (8) *Select whichever statements apply.*
+  - (•) The spouse/partner\* desires to exercise their right to receive any income or discretionary grants from the interest.
+  - (•) The spouse/partner\* wishes to give up in writing their entitlement to a life interest (written consent to giving up of right attached).
+  - (•) The spouse/partner\* desires to give up in writing their right to receive any income or discretionary grants from the interest (written consent to giving up of right attached).
+  - (•) The spouse/partner\* desires to exercise their right to occupy the principal family home on \[*name of block(s) on which dwelling is located*\].
+  - (•) The spouse/partner\* desires to give up in writing their right to occupy the principal family home on the land (written consent to giving up of right attached).
   - (•) The spouse/partner\* has since died.
   - (•) The spouse/partner\* has since remarried or entered into a civil union or a de facto relationship.
   - (•) The spouse/partner\* was, at the date of death, separated from the deceased under a separation order or a written agreement.
@@ -5601,7 +8940,7 @@ I/We\*, \[*full name(s)*\], make application to vest the Māori land interests o
     | --- |
     | \*Select one. |
 
-- (9) The full names of any former spouses, civil union partners, or de facto partners of the deceased, other than as stated in question 7, who are a parent of any of the deceased's children, are:
+- (9) The full legal names of any former spouses, civil union partners, or de facto partners of the deceased, other than as stated in question 7, who are a parent of any of the deceased's children, are:
 
   |  |  |
   | --- | --- |
@@ -5619,13 +8958,13 @@ I/We\*, \[*full name(s)*\], make application to vest the Māori land interests o
     | --- |
     | \*Select one. |
 
-  |  |  |  |  |  |
-  | --- | --- | --- | --- | --- |
-  | **No** | **Full name(s)** | **Sex (M/F)** | **Age** | **Postal address (or date of death)** |
+  |  |  |  |  |  |  |  |  |
+  | --- | --- | --- | --- | --- | --- | --- | --- |
+  | **No** | **Full legal name(s)** | **Sex (M/F/GD)** | **Age and date of birth (if known)** | **Postal address (if living)** | **Deceased (Y/N)** | **Date of death (if known)** | **Children of deceased (Y/N)** |
 
   |  |
   | --- |
-  | **Notes**<br>- Under Sex indicate M for male or F for female.<br>- The age need only be stated if under 20.<br>- If a person is deceased, instead of address write the date of death, and, as the case may be, DI to indicate deceased with children, or DNI to indicate deceased without children.<br>- Include any persons who have been legally adopted into the family.<br>- Give details of all next of kin even though some may not be beneficiaries under a will. |
+  | **Notes**<br>- Under Sex indicate M for male, F for female, or GD for gender diverse.<br>- The age and date of birth (if known) need only be stated if under 20.<br>- Under Deceased, indicate Y if deceased, or N if living. If deceased, under Date of death (if known) write the date of death if you know it, and under Children of deceased indicate Y if the deceased had children and N if they had no children.<br>- Include any persons who have been legally adopted into the family.<br>- Give details of all next of kin even though some may not be beneficiaries under a will. |
 
 - (11) For each person who is a brother, sister, or child of the deceased, specify the following details:
 
@@ -5637,7 +8976,7 @@ I/We\*, \[*full name(s)*\], make application to vest the Māori land interests o
 
   |  |  |  |  |  |  |
   | --- | --- | --- | --- | --- | --- |
-  | **No** | **Full name(s) of deceased** | **Name(s) of children of deceased** | **Sex (M/F) of children of deceased** | **Age of children of deceased** | **Postal address of children of deceased** |
+  | **No** | **Full name(s) of deceased** | **Full legal name(s) of children of deceased** | **Sex (M/F/GD) of children of deceased** | **Age of children of deceased** | **Postal address of children of deceased** |
 
   If any of the above children is deceased, list his or her children on a separate sheet using the same table as above.
 
@@ -5662,11 +9001,20 @@ I/We\*, \[*full name(s)*\], make application to vest the Māori land interests o
   If **yes**, go to question 15. If **no**, go to question 16.
 
 - (15) **Whāngai**
-- (1) Names and addresses of whāngai: \[*full names, addresses*\]
-- (2) *Select the statement that applies.*
-  - (•) The family wish the whāngai to succeed as if they were natural children of the deceased.
-  - (•) The family wish the whāngai to succeed as follows: \[*specify provisions to be made for whāngai*\].
-  - (•) The family do not wish the whāngai to succeed because \[*specify reasons*\].
+- (1) Names and addresses of whāngai: \[*full legal names, addresses*\]
+- (2) Relationship of whāngai to the deceased:
+- (3) Full names and gender of birth parents of whāngai (if known):
+- (4) Birth parents’ relationship to the deceased:
+- (5) Has whāngai already received an interest in Māori land from either of their birth parents? Yes/No\*
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+- (6) *The decision about whāngai succession ultimately falls to the Judge’s assessment of what is necessary to avoid an injustice to the whāngai, but the preference of the whānau is that:*
+  - \[*Name of whāngai*\] succeed as if a natural child of \[*name of deceased*\].
+  - \[*Name of whāngai*\] be recognised as a child of \[*name of deceased*\] and entitled to income or discretionary grants from the interests and occupation of the principal family home on \[*block name*\].
+  - \[*Name of whāngai*\] be recognised as a child of \[*name of deceased*\] but not entitled to succeed.
 - (16) Did the deceased leave a will? Yes/No\*
 
   |  |
@@ -5688,6 +9036,7 @@ I/We\*, \[*full name(s)*\], make application to vest the Māori land interests o
   If those entitled to succeed do wish to vest the deceased's interests in a whānau trust, please complete and attach to this application [form 23](#DLM4073170) of the Māori Land Court Rules 2011.
 
 - (20) The deceased's land interests to which this application relates (including Māori incorporation interests) are: \[*specify*\].
+- (20A) The hapū associated with that land is: \[*specify*\].
 - (21) Has there been a previous succession to the deceased? Yes/No\*
 
   |  |
@@ -5767,17 +9116,21 @@ Contact address:
 
 Telephone: \[*home, work, mobile*\]
 
-Fax:
-
 Email:
 
 |  |
 | --- |
-| \*If given, a fax or email address may be used as a means of notice and service. |
+| \*If given, an email address may be used as a means of notice and service. |
 
 ###### Fee
 
 $\[*amount*\]
+
+<a id="LMS1599877"></a>
+
+###### Note to all participants
+
+Information provided in all applications forms part of the Court’s permanent record under [rule 7.19](#DLM4072998) of the Māori Land Court Rules 2011. Where required, information provided in this application will be included in resulting orders of the Court.
 
 ###### Notes to assist applicants
 
@@ -5809,17 +9162,26 @@ $\[*amount*\]
 
 - Where a testator died after 1 July 1994, the right to succeed under a will is limited by [section 108](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291238) of Te Ture Whenua Maori Act 1993 to certain classes of people. If the successors named in a will are not children or their issue or do not qualify as next of kin of the testator, an applicant needs to satisfy the Court that he or she qualifies to succeed. The Court office can assist applicants as to what the qualifications are to succeed.
 
-###### Checklist of documents required
+###### Checklist of documents required (if applicable)
 
 - Original or certified copy of the election to administer, or certified copy of probate or letters of administration, or other grant of administration
 - Copy or photocopy of death certificate (if available)
 - Certificate by administrator ([form 20](#DLM4073167)—optional)
-- Deed of arrangement (if applicable)
-- Declaration or affidavit (if application being dealt with ex parte pursuant to rule 118)
+- Deed of arrangement
+- Declaration or affidavit (if application being dealt with without notice pursuant to [rule 10.8](#DLM4073053) or [10.10](#DLM4073056))
+- Whakapapa
+- Original or certified copy of the will
+- If whāngai, any relevant documentation
+- Proof of legal adoption
+- Written confirmation giving up life interest
+- Consents to succession by whāngai
+- Completed whānau trust form and draft trust order
+- Minutes of meeting agreeing to constitute a whānau trust
+- Signed trustee consents
 
 ###### Request for application to be dealt with without formal hearing and without notice
 
-**Note:** The Court may, under rule 118, deal with an application without requiring attendance by the applicant or any other person if it is satisfied as to the persons entitled to succeed. The Court's power is discretionary and it will generally require a hearing if there are issues to be settled such as rulings on whāngai or other matters that may not be straightforward. If you wish this application to be handled without appearance and formal hearing, you should indicate yes in question 24 and complete the following declaration.
+**Note:** The Court may, under [rule 10.8](#DLM4073053) or [10.10](#DLM4073056), deal with an application without requiring attendance by the applicant or any other person if it is satisfied as to the persons entitled to succeed. The Court's power is discretionary and it will generally require a hearing if there are issues to be settled such as rulings on whāngai or other matters that may not be straightforward. If you wish this application to be handled without appearance and formal hearing, you should indicate yes in question 24 and complete the following declaration.
 
 ###### Declaration
 
@@ -5846,6 +9208,15 @@ Before me: \[*name, signature*\]
 | --- |
 | \*Select one. |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 21: amended, on 30 April 2026, by [rule 93(1)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Schedule 1 form 21: amended, on 30 April 2026, by [rule 93(2)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Schedule 1 form 21: amended, on 30 April 2026, by [rule 93(3)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Schedule 1 form 21: amended, on 30 April 2026, by [rule 93(4)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
 <a id="DLM4073169"></a>
 
 ### 22 Application for succession when no grant of administration held
@@ -5853,6 +9224,10 @@ Before me: \[*name, signature*\]
 [r 10.2(1), (2)](#DLM4072162)
 
 [Sections 113](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291251) and [118](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291257), Te Ture Whenua Maori Act 1993
+
+I Te Kooti Whenua Māori o Aotearoa
+
+I Te Rohe o \[*Rohe*\]
 
 The Māori Land Court of New Zealand
 
@@ -5870,7 +9245,7 @@ To complete this application,—
 - where alternative word choices are indicated, for example, male/female\*, select the word or phrase that applies:
 - where alternative statements are indicated, select the statement that applies.
 
-If there is not enough room on the form to provide all the required information, the application may be continued on a separate sheet of paper.
+If there is not enough room on the form to provide all the required information, the application may be continued on a separate sheet of paper (unless this application is made by email or online).
 
 ###### Application
 
@@ -5880,11 +9255,13 @@ I/We\*, \[*full name(s)*\], make application to vest the Māori land interests o
 | --- |
 | \*Select one. |
 
+Your application may be determined by a Registrar if it is simple and uncontested, as described in [section 113A](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#LMS450359) of Te Ture Whenua Maori Act 1993. If your application is determined by a Registrar, you will not need to attend Court. If you would prefer your application to be heard in Court by a Judge, please indicate here.
+
 - (1) Relationship to deceased: \[*specify relationship, ie, father, sister, etc, or not related*\]
 
-  Deceased's sex: \[*male/female*\*\]
+  Deceased's sex: \[*male/female/gender diverse*\*\]
 
-  Age:
+  Age and date of birth (if known):
 
   Date of death:
 
@@ -5916,7 +9293,7 @@ I/We\*, \[*full name(s)*\], make application to vest the Māori land interests o
   | --- |
   | \*Select one. |
 
-- (5) Was the deceased at the time of death legally married or in a civil union? Yes/No\*
+- (5) Was the deceased at the time of death legally married or in a civil union or de facto relationship? Yes/No\*
 
   |  |
   | --- |
@@ -5924,10 +9301,13 @@ I/We\*, \[*full name(s)*\], make application to vest the Māori land interests o
 
   If **yes**, go to question 6. If **no**, go to question 8.
 
-- (6) The full name and address of the spouse or civil union partner are: \[*full name, address*\]
+- (6) The full name and address of the spouse or civil union or de facto partner are: \[*full legal name, address*\]
 - (7) *Select one of the following statements:*
-  - (•) The spouse/partner\* desires to take his/her\* entitlement to a life interest.
+  - (•) The spouse/partner\* desires to exercise their right to receive any income or discretionary grants from the interest.
   - (•) The spouse/partner\* wishes to surrender his/her\* entitlement to a life interest (surrender attached).
+  - (•) The spouse/partner\* desires to give up in writing their right to receive any income or discretionary grants from the interest (written consent to giving up of right attached).
+  - (•) The spouse/partner\* desires to exercise their right to occupy the principal family home on \[*name of block(s) on which dwelling is located*\].
+  - (•) The spouse/partner\* desires to give up in writing their right to occupy the principal family home on the land (written consent to giving up of right attached).
   - (•) The spouse/partner\* has since died.
   - (•) The spouse/partner\* has since remarried or entered into a civil union or a de facto relationship.
   - (•) The spouse/partner\* was, at the date of death, separated from the deceased under a separation order or a written agreement.
@@ -5936,13 +9316,13 @@ I/We\*, \[*full name(s)*\], make application to vest the Māori land interests o
     | --- |
     | \*Select one. |
 
-- (8) The full names of any former spouses, civil union partners, or de facto partners of the deceased other than as stated in question 6 who are a parent of any of the deceased's children are:
+- (8) The full legal names of any former spouses, civil union partners, or de facto partners of the deceased other than as stated in question 6 who are a parent of any of the deceased's children are:
 
   |  |  |
   | --- | --- |
   | **Name(s)** | **Spouse/civil union partner/de facto partner** |
 
-- (9) The full names of the deceased's immediate family members are (*see* note 3)—
+- (9) The full legal names of the deceased's immediate family members are (*see* note 3)—
 
   Father:
 
@@ -5962,13 +9342,13 @@ I/We\*, \[*full name(s)*\], make application to vest the Māori land interests o
     | --- |
     | \*Select one. |
 
-  |  |  |  |  |  |
-  | --- | --- | --- | --- | --- |
-  | **No** | **Full name(s)** | **Sex (M/F)** | **Age** | **Postal address (or date of death)** |
+  |  |  |  |  |  |  |  |  |
+  | --- | --- | --- | --- | --- | --- | --- | --- |
+  | **No** | **Full legal name(s)** | **Sex (M/F/GD)** | **Age and date of birth (if known)** | **Postal address (if living)** | **Deceased (Y/N)** | **Date of death (if known)** | **Children of deceased (Y/N)** |
 
   |  |
   | --- |
-  | **Notes**<br>- Under Sex indicate M for male or F for female:<br>- The age need only be stated if under 20:<br>- If a person is deceased, instead of address write the date of death, and, as the case may be, DI to indicate deceased with children, or DNI to indicate deceased without children:<br>- Include any persons who have been legally adopted into the family:<br>- Give details of all next of kin even though some may not be beneficiaries under a will. |
+  | **Notes**<br>- Under Sex indicate M for male, F for female, or GD for gender diverse:<br>- The age need only be stated if under 20:<br>- Under Deceased, indicate Y if deceased, or N if living. If deceased, under Date of death (if known) write the date of death if you know it, and under Children of deceased indicate Y if the deceased had children and N if they had no children.<br>- Include any persons who have been legally adopted into the family:<br>- Give details of all next of kin even though some may not be beneficiaries under a will. |
 
 - (11) For each person who is a brother, sister, or child of the deceased, specify the following details:
 
@@ -5980,7 +9360,7 @@ I/We\*, \[*full name(s)*\], make application to vest the Māori land interests o
 
   |  |  |  |  |  |  |
   | --- | --- | --- | --- | --- | --- |
-  | **No** | **Full name(s) of deceased** | **Name(s) of children of deceased** | **Sex (M/F) of children of deceased** | **Age of children of deceased** | **Postal address of children of deceased** |
+  | **No** | **Full name(s) of deceased** | **Full legal name(s) of children of deceased** | **Sex (M/F/GD) of children of deceased** | **Age of children of deceased** | **Postal address of children of deceased** |
 
   If any of the above children is deceased, list his or her children on a separate sheet using the same table as above.
 
@@ -5992,9 +9372,9 @@ I/We\*, \[*full name(s)*\], make application to vest the Māori land interests o
 
   If **yes**, specify the details below.
 
-  Full names of children adopted in:
+  Full legal names of children adopted in:
 
-  Full names of children adopted out:
+  Full legal names of children adopted out:
 
 - (14) Did the deceased have whāngai? Yes/No\*
 
@@ -6005,11 +9385,20 @@ I/We\*, \[*full name(s)*\], make application to vest the Māori land interests o
   If **yes**, go to question 15. If **no**, go to question 16.
 
 - (15) **Whāngai**
-- (1) Names and addresses of whāngai: \[*full names, addresses*\]
-- (2) *Select the statement that applies.*
-  - (•) The family wish the whāngai to succeed as if they were natural children of the deceased.
-  - (•) The family wish the whāngai to succeed as follows: \[*specify provisions to be made for whāngai*\].
-  - (•) The family do not wish the whāngai to succeed because \[*specify reasons*\].
+- (1) Names and addresses of whāngai: \[*full legal names, addresses*\]
+- (2) Relationship of whāngai to the deceased:
+- (3) Full names and gender of birth parents of whāngai (if known):
+- (4) Birth parents’ relationship to the deceased:
+- (5) Has the whāngai already received an interest in Māori land from either of their birth parents? Yes/No\*
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+- (6) *The decision about whāngai succession ultimately falls to the Judge’s assessment of what is necessary to avoid an injustice to the whāngai, but the preference of the whānau is that:*
+  - \[*Name of whāngai*\] succeed as if a natural child of \[*name of deceased*\].
+  - \[*Name of whāngai*\] be recognised as a child of \[*name of deceased*\] and entitled to income/discretionary grants from the interests and occupation of the principal family home on \[*block name*\].
+  - \[*Name of whāngai*\] be recognised as a child of \[*name of deceased*\] but not entitled to succeed.
 - (16) Did the deceased leave a will? Yes/No\*
 
   |  |
@@ -6031,6 +9420,7 @@ I/We\*, \[*full name(s)*\], make application to vest the Māori land interests o
   If those entitled to succeed do wish to vest the deceased's interests in a whānau trust, please complete and attach to this application [form 23](#DLM4073170) of the Māori Land Court Rules 2011.
 
 - (20) The deceased's land interests to which this application relates (including Māori incorporation interests) are: \[*specify*\].
+- (20A) The hapū associated with that land is: \[*specify*\].
 - (21) Has there been a previous succession to the deceased? Yes/No\*
 
   |  |
@@ -6055,23 +9445,37 @@ Date:
 
 Signature of applicant:
 
+<a id="LMS1599899"></a>
+
+###### Consent to provide contact details to trustee or other administrator
+
+I agree to contact details in this application being provided to the trustee or other administrator of any land to which this application relates\*.
+
+|  |
+| --- |
+| \*You may strike out the above. However, if the trustee or other administrator does not hold up-to-date contact details, all or some of their services may not be able to be received. |
+
 ###### \*Contact details
 
 Contact address:
 
 Telephone: \[*home, work, mobile*\]
 
-Fax:
-
 Email:
 
 |  |
 | --- |
-| \*If given, a fax or email address may be used as a means of notice and service. |
+| \*If given, an email address may be used as a means of notice and service. |
 
 ###### Fee
 
 $\[*amount*\]
+
+<a id="LMS1599900"></a>
+
+###### Note to all participants
+
+Information provided in all applications forms part of the Court’s permanent record under [rule 7.19](#DLM4072998) of the Māori Land Court Rules 2011. Where required, information provided in this application will be included in resulting orders of the Court.
 
 ###### Notes to assist applicants
 
@@ -6112,6 +9516,110 @@ $\[*amount*\]
 - Completed whānau trust form and draft trust order (if applicable)
 - Minutes of meeting agreeing to constitute a whānau trust (if applicable)
 - Signed trustee consents (if applicable)
+- Whakapapa
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 22: amended, on 30 April 2026, by [rule 93(1)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Schedule 1 form 22: amended, on 30 April 2026, by [rule 93(2)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Schedule 1 form 22: amended, on 30 April 2026, by [rule 93(3)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Schedule 1 form 22: amended, on 30 April 2026, by [rule 93(4)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+<a id="LMS1598393"></a>
+
+### 22A Succession to additional land interests
+
+[r 10.9(3)](#DLM4073055)
+
+[Section 118(6)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291257), Te Ture Whenua Maori Act 1993
+
+I Te Kooti Whenua Māori o Aotearoa
+
+I Te Rohe o \[*Rohe*\]
+
+The Māori Land Court of New Zealand
+
+\[*Name of district*\] District
+
+###### Application for succession to additional land interests
+
+I/We\*, \[*full name(s)*\], seek an order vesting beneficial interests in additional interests in Māori freehold land belonging to the estate of \[*name of deceased*\].
+
+|  |
+| --- |
+| \*Select one. |
+
+*Select the statement that applies:*
+
+I/We\* claim to be entitled to an interest under the will or on the intestacy of the deceased person.
+
+|  |
+| --- |
+| \*Select one. |
+
+**or**
+
+I/We\* apply for the order on behalf of \[*full name(s)*\] who claim(s) to be entitled to an interest under the will or on the intestacy of the deceased person.
+
+|  |
+| --- |
+| \*Select one. |
+
+The Court has made a succession order and additional interests of the deceased person in Māori freehold land have been located.
+
+###### Details of deceased and interests
+
+Name and block number of the Māori freehold land in respect of which the order is sought:
+
+Name of deceased: \[*include all names that the deceased was known by if possible*\]
+
+The full names of the deceased’s immediate family members are:
+
+- father:
+- mother:
+- brothers and sisters:
+
+Details of previous succession order: \[*place, date, minute book reference*\]
+
+###### Affected parties
+
+For each person who might be affected if the application is granted, specify the following details:
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **Name** | **Postal address** | **Phone No** | **Email address** |
+
+Date:
+
+Signature(s) of applicant(s):
+
+###### Contact details\*
+
+Contact address: \[*address to which documents or correspondence in connection with the application may be posted or delivered*\]
+
+Phone: \[*home, work, mobile*\]
+
+Email:
+
+|  |
+| --- |
+| \*If given, an email address may be used as a means of notice and service. |
+
+###### Fee
+
+$\[*amount*\]
+
+###### Note
+
+Information provided in all applications forms part of the Court’s permanent record under [rule 7.19](#DLM4072998) of the Māori Land Court Rules 2011. Where required, information provided in this application will be included in resulting orders of the Court.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 22A: inserted, on 30 April 2026, by [rule 92(5)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581954) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4073170"></a>
 
@@ -6121,6 +9629,14 @@ $\[*amount*\]
 
 [Section 214(2)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291886), Te Ture Whenua Maori Act 1993
 
+I Te Kooti Whenua Māori o Aotearoa
+
+I Te Rohe o \[*Rohe*\]
+
+In the Māori Land Court of New Zealand
+
+\[*Name of district*\] District
+
 **(To be used only with an application for succession)**
 
 Name of deceased: \[*specify*\]
@@ -6129,7 +9645,7 @@ Common tupuna name: \[*specify*\]
 
 Name of whānau trust to be formed: \[*specify*\]
 
-Names of trustees to be appointed: \[*full names of trustees*\]
+Names of trustees to be appointed: \[*full legal names of trustees*\]
 
 We, the undersigned, consent to the formation of the whānau trust and, where named above as trustees, consent to our appointment.
 
@@ -6149,6 +9665,20 @@ Names of applicants:
 
 Signatures of applicants:
 
+<a id="LMS1599903"></a>
+
+###### Consent to provide contact details to trustee or other administrator
+
+I/We\* agree to contact details in this application being provided to the trustee or other administrator of any land to which this application relates†.
+
+|  |
+| --- |
+| \*Select one. |
+
+|  |
+| --- |
+| †You may strike out the above. However, if the trustee or other administrator does not hold up-to-date contact details, all or some of their services may not be able to be received. |
+
 ###### Notes
 
 - 1 Consents of all beneficiaries to an estate must be filed.
@@ -6157,6 +9687,21 @@ Signatures of applicants:
   - (a) completion of this form; or
   - (b) consent at a family meeting evidenced by minutes of that meeting; or
   - (c) completion and production of separate forms of consent.
+- 4 Information provided in all applications forms part of the Court’s permanent record under [rule 7.19](#DLM4072998) of the Māori Land Court Rules 2011. Where required, information provided in this application will be included in resulting orders of the Court.
+
+<a id="LMS1599905"></a>
+
+###### Checklist of documents required (if applicable and available)
+
+- Whakapapa
+- Minutes of meeting
+- Draft trust order
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 23: amended, on 30 April 2026, by [rule 93(4)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4073171"></a>
 
@@ -6164,7 +9709,11 @@ Signatures of applicants:
 
 [r 10.11](#DLM4072168)
 
-[Section 18(1)(a)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290548), Te Ture Whenua Maori Act 1993
+[Sections 18(1)(a)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290548) and [127(2)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291283), Te Ture Whenua Maori Act 1993
+
+I Te Kooti Whenua Māori o Aotearoa
+
+I Te Rohe o \[*Rohe*\]
 
 The Māori Land Court of New Zealand
 
@@ -6195,9 +9744,9 @@ The grounds on which I make this application are that—
 
 *Select the statement that applies.*
 
-- the life tenant/joint tenant\* died on \[*date*\].
-- I wish/the life tenant wishes\* to surrender the life interest.
-- on \[*date*\], the life tenant remarried/entered into a civil union/entered into a de facto relationship as defined by [section 2(d)](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM441012) of the Property (Relationships) Act 1976\*.
+- life tenant/joint tenant\*, \[*name*\], died on \[*date*\].
+- I wish/the life tenant wishes\* to give up the life interest on \[*date*\].
+- on \[*date*\], the life tenant remarried/entered into a civil union/entered into a de facto relationship as defined by [section 2D](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM441113) of the Property (Relationships) Act 1976\*.
 
   |  |
   | --- |
@@ -6219,17 +9768,21 @@ Contact address: \[*address to which documents or correspondence in connection w
 
 Telephone: \[*home, work, mobile*\]
 
-Fax:
-
 Email:
 
 |  |
 | --- |
-| \*If given, a fax or email address may be used as a means of notice and service. |
+| \*If given, an email address may be used as a means of notice and service. |
 
 ###### Fee
 
 $\[*amount*\]
+
+<a id="LMS1599907"></a>
+
+###### Note
+
+Information provided in all applications forms part of the Court’s permanent record under [rule 7.19](#DLM4072998) of the Māori Land Court Rules 2011. Where required, information provided in this application will be included in resulting orders of the Court.
 
 ###### Schedule of lands
 
@@ -6243,6 +9796,73 @@ $\[*amount*\]
 - Written confirmation of surrender of life interest (if the applicant is not the life tenant)
 - Copy or photocopy of marriage certificate (if the life tenant has remarried)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 24: amended, on 30 April 2026, by [rule 93(1)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Schedule 1 form 24: amended, on 30 April 2026, by [rule 93(2)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Schedule 1 form 24: amended, on 30 April 2026, by [rule 93(3)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Schedule 1 form 24: amended, on 30 April 2026, by [rule 93(4)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+<a id="LMS1598400"></a>
+
+### 24A Notice of application for change of status from Māori land to General land
+
+[r 11.2(5)(a)](#DLM4073060)
+
+[Section 135](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291299), Te Ture Whenua Maori Act 1993
+
+I Te Kooti Whenua Māori o Aotearoa
+
+I Te Rohe o \[*Rohe*\]
+
+The Māori Land Court of New Zealand
+
+\[*Name of district*\] District
+
+###### Subject of application
+
+\[*Name and block number of land*\]
+
+###### Notice
+
+I/We\*, \[*full name(s)*\], have applied to the Māori Land Court at \[*name of district*\] to change the status of the above Māori customary land/Māori freehold land\*.
+
+|  |
+| --- |
+| \*Select one. |
+
+That change of status cannot proceed unless the owner/owners\* give notice to the preferred classes of alienees.
+
+|  |
+| --- |
+| \*Select one. |
+
+That land or any interest in that land is/is not\* subject to a trust.
+
+|  |
+| --- |
+| \*Select one. |
+
+*Omit this paragraph if no trust exists.*
+
+The details of the trust over the land or any interest in the land are \[*include details as to trustees (including their legal names) and nature of the trust*\].
+
+Any member of the preferred classes of alienees who wishes to support or oppose the application must give written notice of their intention. That written notice must be filed in the Māori Land Court not later than \[*date*\] and should include the grounds on which the member supports or opposes the application.
+
+Further information about the application may be obtained from the Court at \[*business address*\].
+
+Date:
+
+Signature(s) of applicant(s):
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 24A: inserted, on 30 April 2026, by [rule 92(5)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581954) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
 <a id="DLM4073172"></a>
 
 ### 25 Application for confirmation of alienation
@@ -6250,6 +9870,10 @@ $\[*amount*\]
 [r 11.3](#DLM4072170)
 
 [Section 151](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291541), Te Ture Whenua Maori Act 1993
+
+I Te Kooti Whenua Māori o Aotearoa
+
+I Te Rohe o \[*Rohe*\]
 
 The Māori Land Court of New Zealand
 
@@ -6308,23 +9932,36 @@ Contact address: \[*address to which documents or correspondence in connection w
 
 Telephone: \[*home, work, mobile*\]
 
-Fax:
-
 Email:
 
 |  |
 | --- |
-| \*If given, a fax or email address may be used as a means of notice and service. |
+| \*If given, an email address may be used as a means of notice and service. |
 
 ###### Fee
 
 $\[*amount*\]
+
+<a id="LMS1599909"></a>
+
+###### Note
+
+Information provided in all applications forms part of the Court’s permanent record under [rule 7.19](#DLM4072998) of the Māori Land Court Rules 2011. Where required, information provided in this application will be included in resulting orders of the Court.
 
 ###### Checklist of documents required
 
 - Statement signed by alienee setting out how he or she is a member of the preferred class (if applicable), including any necessary whakapapa details
 - Original instrument of alienation, properly executed and attested, and 2 copies
 - Special valuation of the land and any improvements to it, or interests in the land, by a registered valuer (or application for exemption from filing a special valuation under [section 158](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291560) of Te Ture Whenua Maori Act 1993 and a current roll valuation (if applicable))
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 25: amended, on 30 April 2026, by [rule 93(1)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Schedule 1 form 25: amended, on 30 April 2026, by [rule 93(2)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Schedule 1 form 25: amended, on 30 April 2026, by [rule 93(3)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Schedule 1 form 25: amended, on 30 April 2026, by [rule 93(4)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4073173"></a>
 
@@ -6333,6 +9970,10 @@ $\[*amount*\]
 [r 11.4](#DLM4072172)
 
 [Section 158](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291560), Te Ture Whenua Maori Act 1993
+
+I Te Kooti Whenua Māori o Aotearoa
+
+I Te Rohe o \[*Rohe*\]
 
 The Māori Land Court of New Zealand
 
@@ -6372,21 +10013,38 @@ Contact address: \[*address to which documents or correspondence in connection w
 
 Telephone: \[*home, work, mobile*\]
 
-Fax:
-
 Email:
 
 |  |
 | --- |
-| \*If given, a fax or email address may be used as a means of notice and service. |
+| \*If given, an email address may be used as a means of notice and service. |
+
+<a id="LMS1599911"></a>
+
+###### Note
+
+Information provided in all applications forms part of the Court’s permanent record under [rule 7.19](#DLM4072998) of the Māori Land Court Rules 2011. Where required, information provided in this application will be included in resulting orders of the Court.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 26: amended, on 30 April 2026, by [rule 93(1)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Schedule 1 form 26: amended, on 30 April 2026, by [rule 93(2)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Schedule 1 form 26: amended, on 30 April 2026, by [rule 93(3)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Schedule 1 form 26: amended, on 30 April 2026, by [rule 93(4)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4073174"></a>
 
-### 27 Notice to preferred classes of alienees as to right of first refusal
+### 27 \[*Name of block of Māori freehold land*\] notice of right of first refusal
 
 [r 11.5](#DLM4072174)
 
 [Sections 147A](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291520) and [152](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291543), Te Ture Whenua Maori Act 1993
+
+I Te Kooti Whenua Māori o Aotearoa
+
+I Te Rohe o \[*Rohe*\]
 
 The Māori Land Court of New Zealand
 
@@ -6394,7 +10052,7 @@ The Māori Land Court of New Zealand
 
 ###### Subject of application
 
-\[*Name and block number of land*\]
+\[*Name of land, block number(s), land area, street address (if applicable), and Māori Land Court district that the land is within*\]
 
 ###### Notice
 
@@ -6404,29 +10062,63 @@ I/We\*, \[*full name(s)*\], have applied to the Māori Land Court at \[*place*\]
 | --- |
 | \*Select one. |
 
-That sale/gift\* cannot proceed unless the owner/owners\* give to the preferred classes of alienees a right of first refusal.
+That sale/gift\* cannot proceed unless the owner gives/owners give\* to the preferred classes of alienees a right of first refusal.
 
 |  |
 | --- |
 | \*Select one. |
 
-Any member of the preferred classes of alienees who wishes to be considered by the owner/owners\* as a prospective purchaser or donee of the land must give written notice of his/her\* intention to pursue a right of first refusal at the hearing of the application. That written notice must be filed in the Māori Land Court not later than \[*date*\].
+Any member of the preferred classes of alienees who wishes to be considered by the owner/owners\* as a prospective purchaser or donee of the land must submit a tender or an expression of interest in being gifted the land. That tender or expression of interest must be filed in the Māori Land Court and served on the owner/owners\* not later than \[*date*\].
 
 |  |
 | --- |
 | \*Select one. |
 
-If no notice is filed by the date set out above, the Court may confirm the alienation of the land by way of sale/gift\*.
+A tender or an expression of interest must be served on the owners at:
+
+Address for service:
+
+Email for service:
+
+If no tender or expression of interest in being gifted the land is submitted by the date set out above, the Court may confirm the alienation of the land by way of sale/gift\*.
 
 |  |
 | --- |
 | \*Select one. |
+
+###### Terms of sale
+
+*Omit this paragraph if application is for gift of land.*
+
+The terms of sale of the above Māori freehold land are—
+
+*Select the statement that applies.*
+
+- *\[specify the terms of sale\]*.
+- *or*
+- specified in a document located at \[*street address*\].
+- *or*
+- specified on \[*Internet site address*\].
+
+Date:
+
+Signature(s) of owner(s):
 
 Further information about the application may be obtained from the Court at \[*business address*\].
 
-###### \*Alternative notice where meeting of owners is called
+###### *Alternative notice where meeting of owners is called*
 
-\[*Insert heading and subject details as per above notice*\]
+I Te Kooti Whenua Māori o Aotearoa
+
+I Te Rohe o \[*Rohe*\]
+
+The Māori Land Court of New Zealand
+
+\[*Name of district*\] District
+
+###### Subject of application
+
+\[*Name of land, block number(s), land area, street address (if applicable), and Māori Land Court district that the land is within*\]
 
 ###### Notice
 
@@ -6447,7 +10139,31 @@ Any member of the preferred classes of alienees who wishes to exercise the right
 - (a) must give notice to the Court not later than 3 days before the date of the meeting; and
 - (b) may attend the meeting and pursue the right of first refusal.
 
-\[*Insert further information etc, date, signature, and contact details as per above notice.*\]
+###### Terms of sale
+
+*Omit this paragraph if application is for gift of land.*
+
+The terms of sale of the above Māori freehold land are—
+
+*Select the statement that applies.*
+
+- *\[specify the terms of sale\]*.
+- *or*
+- specified in a document located at \[*street address*\].
+- *or*
+- specified on \[*Internet site address*\].
+
+Date:
+
+Signature(s) of owner(s):
+
+Further information about the application may be obtained from the Court at \[*business address*\].
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 27: replaced, on 30 April 2026, by [rule 92(2)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581954) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4073175"></a>
 
@@ -6456,6 +10172,10 @@ Any member of the preferred classes of alienees who wishes to exercise the right
 [r 11.12(1)](#DLM4072176)
 
 [Section 155(1)(a)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291555), Te Ture Whenua Maori Act 1993
+
+I Te Kooti Whenua Māori o Aotearoa
+
+I Te Rohe o \[*Rohe*\]
 
 The Māori Land Court of New Zealand
 
@@ -6504,6 +10224,12 @@ Sealed:
 | --- |
 | \*Omit if there are no variations. |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 28: amended, on 30 April 2026, by [rule 93(3)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
 <a id="DLM4073176"></a>
 
 ### 29 Certificate of confirmation by Registrar of alienation of Māori freehold land
@@ -6511,6 +10237,10 @@ Sealed:
 [r 11.12(2)](#DLM4072176)
 
 [Section 160](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291565), Te Ture Whenua Maori Act 1993
+
+I Te Kooti Whenua Māori o Aotearoa
+
+I Te Rohe o \[*Rohe*\]
 
 The Māori Land Court of New Zealand
 
@@ -6561,6 +10291,12 @@ The Registrar confirms the instrument of alienation.
 
 \[*Insert execution clause as per above certificate.*\]
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 29: amended, on 30 April 2026, by [rule 93(3)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
 <a id="DLM4073177"></a>
 
 ### 30 Application for vesting order
@@ -6568,6 +10304,10 @@ The Registrar confirms the instrument of alienation.
 [r 11.13(1)](#DLM4072179)
 
 [Section 164](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291580), Te Ture Whenua Maori Act 1993
+
+I Te Kooti Whenua Māori o Aotearoa
+
+I Te Rohe o \[*Rohe*\]
 
 The Māori Land Court of New Zealand
 
@@ -6608,7 +10348,7 @@ The transferee(s) is/are\*:
 
 |  |
 | --- |
-| **Note:** If further blocks or transferees are involved, continue on a separate sheet of paper or on Schedule 1, adapted as necessary. |
+| **Note:** If further blocks or transferees are involved, continue on a separate sheet of paper (unless this application is made by email or online) or on Schedule 1, adapted as necessary. |
 
 - (1) **Type of transfer**
 
@@ -6686,13 +10426,11 @@ Contact address: \[*address to which documents or correspondence in connection w
 
 Telephone: \[*home, work, mobile*\]
 
-Fax:
-
 Email:
 
 |  |
 | --- |
-| \*If given, a fax or email address may be used as a means of notice and service. |
+| \*If given, an email address may be used as a means of notice and service. |
 
 ###### Name(s) and signature(s) of transferee(s)
 
@@ -6706,22 +10444,28 @@ Email:
 
 $\[*amount*\]
 
+<a id="LMS1599913"></a>
+
+###### Note
+
+Information provided in all applications forms part of the Court’s permanent record under [rule 7.19](#DLM4072998) of the Māori Land Court Rules 2011. Where required, information provided in this application will be included in resulting orders of the Court.
+
 ###### Schedule 1 Further particulars
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
-| **Block(s)** | **Full name of transferor** **(shown on list of owners)** | **Full name of transferee** | **Number of shares to be transferred** | **Gift/sale** **(state amount if sale)** | **Relationship between transferor and transferee** |
+| **Block(s)** | **Full legal name of transferor** **(shown on list of owners)** | **Full legal name of transferee** | **Number of shares to be transferred** | **Gift/sale** **(state amount if sale)** | **Relationship between transferor and transferee** |
 
 ###### Schedule 2 Whakapapa details
 
 - (1) Full name of donor or transferor:
-- (2) Full name of donor's or transferor's children:
+- (2) Full legal name of donor's or transferor's children:
 
 *Complete questions 3 to 10 only if the transfer is not to a child or children of the donor or transferor.*
 
 - (3) Full name of donor's or transferor's mother:
 - (4) Full name of donor's or transferor's father:
-- (5) Full names of donor's or transferor's brothers and sisters (if any): \[*specify whether full brother or sister, whether half brother or sister, whether any were adopted in or out of family, and whether legally or as a whāngai*\]
+- (5) Full legal names of donor's or transferor's brothers and sisters (if any): \[*specify whether full brother or sister, whether half brother or sister, whether any were adopted in or out of family, and whether legally or as a whāngai*\]
 - (6) Full name(s) of donee(s) or transferee(s):
 - (7) Full name(s) of donee's or transferee's mother(s):
 - (8) Full name(s) of donee's/transferee's father(s):
@@ -6735,6 +10479,15 @@ $\[*amount*\]
 - Completed application for exemption from requirement to provide a special valuation (if applicable)
 - Original contract or agreement relating to the transfer
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 30: amended, on 30 April 2026, by [rule 93(1)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Schedule 1 form 30: amended, on 30 April 2026, by [rule 93(2)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Schedule 1 form 30: amended, on 30 April 2026, by [rule 93(3)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Schedule 1 form 30: amended, on 30 April 2026, by [rule 93(4)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
 <a id="DLM4073178"></a>
 
 ### 31 Agreement to sell or gift interest in Māori freehold land
@@ -6743,13 +10496,17 @@ $\[*amount*\]
 
 [Section 164](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291580), Te Ture Whenua Maori Act 1993
 
+I Te Kooti Whenua Māori o Aotearoa
+
+I Te Rohe o \[*Rohe*\]
+
 The Māori Land Court of New Zealand
 
 \[*Name of district*\] District
 
-###### Agreement to sell of gift interest
+###### Agreement to sell or gift interest
 
-I, \[*full name of transferor*\], agree to transfer to \[*full name(s) of transferee(s)*\] the Māori freehold land interests listed below—
+I, \[*full legal name of transferor*\], agree to transfer to \[*full legal name(s) of transferee(s)*\] the Māori freehold land interests listed below—
 
 *Select the statement that applies.*
 
@@ -6808,6 +10565,13 @@ Address of witness:
   - (e) a Justice of the Peace of Australia; or
   - (f) a practising solicitor, lawyer, or attorney in the country where the agreement is signed.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 31: amended, on 30 April 2026, by [rule 93(3)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Schedule 1 form 31: amended, on 30 April 2026, by [rule 93(4)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
 <a id="DLM4073179"></a>
 
 ### 32 Application to call meeting of owners
@@ -6815,6 +10579,10 @@ Address of witness:
 [r 11.17](#DLM4073076)
 
 [Section 173](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291595), Te Ture Whenua Maori Act 1993
+
+I Te Kooti Whenua Māori o Aotearoa
+
+I Te Rohe o \[*Rohe*\]
 
 The Māori Land Court of New Zealand
 
@@ -6844,23 +10612,36 @@ Contact address: \[*address to which documents or correspondence in connection w
 
 Telephone: \[*home, work, mobile*\]
 
-Fax:
-
 Email:
 
 |  |
 | --- |
-| \*If given, a fax or email address may be used as a means of notice and service. |
+| \*If given, an email address may be used as a means of notice and service. |
 
 ###### Fee
 
 $\[*amount*\]
+
+<a id="LMS1599918"></a>
+
+###### Note
+
+Information provided in all applications forms part of the Court’s permanent record under [rule 7.19](#DLM4072998) of the Māori Land Court Rules 2011. Where required, information provided in this application will be included in resulting orders of the Court.
 
 ###### Checklist of documents required
 
 - List of owners and trustees and their addresses
 - Statement setting out how the alienee is a member of one of the preferred classes of alienees (if applicable), including any necessary whakapapa details
 - Roll valuation or special valuation of the land and any improvements to it by a registered valuer (as applicable)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 32: amended, on 30 April 2026, by [rule 93(1)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Schedule 1 form 32: amended, on 30 April 2026, by [rule 93(2)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Schedule 1 form 32: amended, on 30 April 2026, by [rule 93(3)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Schedule 1 form 32: amended, on 30 April 2026, by [rule 93(4)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4073180"></a>
 
@@ -6869,6 +10650,10 @@ $\[*amount*\]
 [r 11.20](#DLM4072182)
 
 [Sections 151](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291541) and [175](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291597), Te Ture Whenua Maori Act 1993
+
+I Te Kooti Whenua Māori o Aotearoa
+
+I Te Rohe o \[*Rohe*\]
 
 The Māori Land Court of New Zealand
 
@@ -6900,17 +10685,43 @@ Contact address: \[*address to which documents or correspondence in connection w
 
 Telephone: \[*home, work, mobile*\]
 
-Fax:
-
 Email:
 
 |  |
 | --- |
-| \*If given, a fax or email address may be used as a means of notice and service. |
+| \*If given, an email address may be used as a means of notice and service. |
 
 ###### Fee
 
 $\[*amount*\]
+
+<a id="LMS1599920"></a>
+
+###### Note
+
+Information provided in all applications forms part of the Court’s permanent record under [rule 7.19](#DLM4072998) of the Māori Land Court Rules 2011. Where required, information provided in this application will be included in resulting orders of the Court.
+
+###### Checklist of documents required (if applicable and available)
+
+- List of owners present at the gathering
+- Statement setting out how the alienee is a member of one of the preferred classes of alienees, including any necessary whakapapa details
+- Roll valuation or special valuation of the land and any improvements to it by a registered valuer
+- Minutes of the meeting or, if no minutes were kept, a statement of the pertinent issues discussed at the meeting, including—
+  - every proposal put to the meeting
+  - how voting was conducted
+  - the result of the vote on any resolution
+  - a list of all owners present who voted for and against any resolution
+
+**Note**: The minutes or statement must be signed as correct by a person present at the gathering and be countersigned by at least 1 other person who was present.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 33: amended, on 30 April 2026, by [rule 93(1)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Schedule 1 form 33: amended, on 30 April 2026, by [rule 93(2)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Schedule 1 form 33: amended, on 30 April 2026, by [rule 93(3)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Schedule 1 form 33: amended, on 30 April 2026, by [rule 93(4)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4073181"></a>
 
@@ -6919,6 +10730,10 @@ $\[*amount*\]
 [r 11.21](#DLM4072184)
 
 [Sections 151](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291541) and [176](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291598), Te Ture Whenua Maori Act 1993
+
+I Te Kooti Whenua Māori o Aotearoa
+
+I Te Rohe o \[*Rohe*\]
 
 The Māori Land Court of New Zealand
 
@@ -6930,7 +10745,7 @@ The Māori Land Court of New Zealand
 
 ###### Application
 
-I/We\*, \[*full name(s)*\], apply for confirmation of the resolution(s) passed by the owners at a family gathering at \[*place, date*\] as follows: \[*specify resolution(s) passed*\].
+I/We\*, \[*full name(s)*\], apply for confirmation of the resolution(s) passed by the owners at a family meeting at \[*place, date*\] as follows: \[*specify resolution(s) passed*\].
 
 |  |
 | --- |
@@ -6950,30 +10765,43 @@ Contact address: \[*address to which documents or correspondence in connection w
 
 Telephone: \[*home, work, mobile*\]
 
-Fax:
-
 Email:
 
 |  |
 | --- |
-| \*If given, a fax or email address may be used as a means of notice and service. |
+| \*If given, an email address may be used as a means of notice and service. |
 
 ###### Fee
 
 $\[*amount*\]
+
+<a id="LMS1599927"></a>
+
+###### Note
+
+Information provided in all applications forms part of the Court’s permanent record under [rule 7.19](#DLM4072998) of the Māori Land Court Rules 2011. Where required, information provided in this application will be included in resulting orders of the Court.
 
 ###### Checklist of documents required
 
 - List of owners present at the gathering
 - Statement setting out how the alienee is a member of one of the preferred classes of alienees (if applicable), including any necessary whakapapa details
 - Roll valuation or special valuation of the land and any improvements to it by a registered valuer (as applicable)
-- Minutes of the family gathering or, if no minutes were kept, a statement of the pertinent issues discussed at the gathering, including details of—
+- Minutes of the family meeting or, if no minutes were kept, a statement of the pertinent issues discussed at the meeting, including details of—
   - every proposal put to the meeting:
   - the manner in which voting was conducted:
   - the result of the vote on any resolution:
   - a list of all owners present who voted for and against any resolution
 
-**Note**: The minutes or statement must be signed as correct by a person present at the gathering and be countersigned by at least 1 other person who was present.
+**Note**: The minutes or statement must be signed as correct by a person present at the meeting and be countersigned by at least 1 other person who was present.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 34: amended, on 30 April 2026, by [rule 93(1)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Schedule 1 form 34: amended, on 30 April 2026, by [rule 93(2)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Schedule 1 form 34: amended, on 30 April 2026, by [rule 93(3)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Schedule 1 form 34: amended, on 30 April 2026, by [rule 93(4)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4073182"></a>
 
@@ -6982,6 +10810,10 @@ $\[*amount*\]
 [r 11.24](#DLM4072186)
 
 [Section 310](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292802), Te Ture Whenua Maori Act 1993
+
+I Te Kooti Whenua Māori o Aotearoa
+
+I Te Rohe o \[*Rohe*\]
 
 The Māori Land Court of New Zealand
 
@@ -7006,13 +10838,13 @@ I/We\*, \[*full name(s)*\], apply for an order of exchange—
 
 |  |  |  |  |
 | --- | --- | --- | --- |
-| **Name(s) of owner(s)** | **Shares to be exchanged** | **Name of block** | **Value of shares** |
+| **Full legal name(s) of owner(s)** | **Shares to be exchanged** | **Name of block** | **Value of shares** |
 
 - is to be exchanged with:
 
 |  |  |  |  |
 | --- | --- | --- | --- |
-| **Name(s) of owner(s)** | **Shares to be exchanged** | **Name of block** | **Value of shares** |
+| **Full legal name(s) of owner(s)** | **Shares to be exchanged** | **Name of block** | **Value of shares** |
 
 - (2) *Select the statement that applies.*
   - \[*name*\] is to pay $\[*amount*\] to \[*name*\] to cover the difference in value between the blocks of land.
@@ -7053,8 +10885,6 @@ Contact address: \[*address to which documents or correspondence in connection w
 
 Telephone: \[*home, work, mobile*\]
 
-Fax:
-
 Email:
 
 ###### Other party
@@ -7063,13 +10893,11 @@ Contact address: \[*address to which documents or correspondence in connection w
 
 Telephone: \[*home, work, mobile*\]
 
-Fax:
-
 Email:
 
 |  |
 | --- |
-| \*If given, a fax or email address may be used as a means of notice and service. |
+| \*If given, an email address may be used as a means of notice and service. |
 
 ###### Fee
 
@@ -7084,16 +10912,17 @@ $\[*amount*\]
   - (d) a trustee of any person who qualifies under any of the requirements in paragraphs (a) to (c); or
   - (e) a descendant of any former owner who is or was a member of the hapū associated with the land.
 - (2) In completing the Whakapapa Schedule to accompany the application, a party to the exchange should clearly indicate how he or she qualifies to receive shares under the above provisions.
+- (3) Information provided in all applications forms part of the Court’s permanent record under [rule 7.19](#DLM4072998) of the Māori Land Court Rules 2011. Where required, information provided in this application will be included in resulting orders of the Court.
 
 ###### Schedule Whakapapa
 
 **Note**: This schedule needs to be completed only if a party to an exchange is receiving shares in Māori land. If the full title to land is being transferred, the schedule is not required.
 
-- (1) Full name of party:
-- (2) Full names of party's brothers and sisters (if any): \[*specify whether full brother or sister, whether half brother or sister, whether any were adopted in or out of family, and whether legally or as a whāngai*\]
-- (3) Full name of mother:
-- (4) Full name of father:
-- (5) Full names of children:
+- (1) Full legal name of party:
+- (2) Full legal names of party's brothers and sisters (if any): \[*specify whether full brother or sister, whether half brother or sister, whether any were adopted in or out of family, and whether legally or as a whāngai*\]
+- (3) Full legal name of mother:
+- (4) Full legal name of father:
+- (5) Full legal names of children:
 - (6) Qualification: \[*set out clearly how you qualify to acquire interests in the land to be transferred to you*\] (*see* notes to the application form)
 
 ###### Checklist of documents required
@@ -7104,6 +10933,15 @@ $\[*amount*\]
 - If the consent to the exchange has been given by a resolution passed under [Part 9](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291587) of Te Ture Whenua Maori Act 1993 by the assembled owners, a copy of the resolution passed
 - Completed Whakapapa Schedule for each person receiving shares in Māori land
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 35: amended, on 30 April 2026, by [rule 93(1)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Schedule 1 form 35: amended, on 30 April 2026, by [rule 93(2)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Schedule 1 form 35: amended, on 30 April 2026, by [rule 93(3)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Schedule 1 form 35: amended, on 30 April 2026, by [rule 93(4)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
 <a id="DLM4073183"></a>
 
 ### 36 Application to constitute whānau trust
@@ -7111,6 +10949,10 @@ $\[*amount*\]
 [r 12.3](#DLM4072166)
 
 [Section 214](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291886), Te Ture Whenua Maori Act 1993
+
+I Te Kooti Whenua Māori o Aotearoa
+
+I Te Rohe o \[*Rohe*\]
 
 The Māori Land Court of New Zealand
 
@@ -7141,6 +10983,8 @@ I/We\*, \[*full name(s)*\], apply to the Court to constitute a whānau trust in 
   | --- |
   | \*Select one. |
 
+Your application may be determined by a Registrar if it is simple and uncontested, as described in [section 235A](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#LMS450383) of Te Ture Whenua Maori Act 1993. If your application is determined by a Registrar, you will not need to attend court. If you would prefer your application to be heard in court by a Judge, please indicate here.
+
 ###### Details of proposed whānau trust
 
 - (1) Proposed name of the whānau trust: \[*name*\]
@@ -7158,7 +11002,7 @@ I/We\*, \[*full name(s)*\], apply to the Court to constitute a whānau trust in 
 
 |  |  |
 | --- | --- |
-| **Name** | **Address** |
+| **Legal name** | **Address** |
 
 - (5) Signed consents of the proposed trustees are attached to this application.
 - (\*6) A copy of the draft trust order is attached to this application.
@@ -7189,17 +11033,21 @@ Contact address: \[*address to which documents or correspondence in connection w
 
 Telephone: \[*home, work, mobile*\]
 
-Fax:
-
 Email:
 
 |  |
 | --- |
-| \*If given, a fax or email address may be used as a means of notice and service. |
+| \*If given, an email address may be used as a means of notice and service. |
 
 ###### Fee
 
 $\[*amount*\]
+
+<a id="LMS1599931"></a>
+
+###### Note
+
+Information provided in all applications forms part of the Court’s permanent record under [rule 7.19](#DLM4072998) of the Māori Land Court Rules 2011. Where required, information provided in this application will be included in resulting orders of the Court.
 
 ###### Schedule of land interests
 
@@ -7207,13 +11055,24 @@ $\[*amount*\]
 | --- | --- | --- | --- |
 | **Name of current owner** | **Name of land** | **Number of shares owned** | **Number of shares to vest in trust** |
 
-###### Checklist of documents required
+###### Checklist of documents required (if applicable and available)
 
 - Signed consents of any owners who have not signed the application
 - Signed consents of proposed trustees
 - Draft trust order if the standard trust order is not to be used
+- Whakapapa
+- Minutes of meeting recording details of agreement to details of proposed whānau trust
 
 **Note**: A draft trust order that may be amended to suit your purposes may be obtained from the Court office.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 36: amended, on 30 April 2026, by [rule 93(1)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Schedule 1 form 36: amended, on 30 April 2026, by [rule 93(2)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Schedule 1 form 36: amended, on 30 April 2026, by [rule 93(3)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Schedule 1 form 36: amended, on 30 April 2026, by [rule 93(4)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4073184"></a>
 
@@ -7222,6 +11081,10 @@ $\[*amount*\]
 [r 12.4](#DLM4072189)
 
 [Section 215](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291887), Te Ture Whenua Maori Act 1993
+
+I Te Kooti Whenua Māori o Aotearoa
+
+I Te Rohe o \[*Rohe*\]
 
 The Māori Land Court of New Zealand
 
@@ -7295,13 +11158,11 @@ Contact address: \[*address to which documents or correspondence in connection w
 
 Telephone: \[*home, work, mobile*\]
 
-Fax:
-
 Email:
 
 |  |
 | --- |
-| \*If given, a fax or email address may be used as a means of notice and service. |
+| \*If given, an email address may be used as a means of notice and service. |
 
 ###### Fee
 
@@ -7311,15 +11172,16 @@ $\[*amount*\]
 
 |  |  |
 | --- | --- |
-| **Name** | **Address** |
+| **Legal name** | **Address** |
 
 ###### Notes
 
 - (1) The Act requires the owners to have had sufficient notice of the application and the opportunity to discuss and consider it. The applicant should be prepared to establish this at the hearing.
 - (2) The rules require that proper notice must be given of the time, date, and place of the hearing to persons who voted against the formation of a trust or objected to it (*see* paragraph 10 under **Details in support of application**). The applicant should produce evidence of that notice at the hearing.
 - (3) The CV for proposed trustees need not be comprehensive. A brief statement as to the candidate's strengths, qualifications, and experience showing his or her suitability for the position should be sufficient.
+- (4) Information provided in all applications forms part of the Court’s permanent record under [rule 7.19](#DLM4072998) of the Māori Land Court Rules 2011. Where required, information provided in this application will be included in resulting orders of the Court.
 
-###### Checklist of documents required
+###### Checklist of documents required (if applicable and available)
 
 - Notice of meeting given to owners (eg, written notification, public advertisement, etc)
 - Minutes of meeting agreeing to constitute the ahu whenua trust
@@ -7327,14 +11189,29 @@ $\[*amount*\]
 - Signed consents of owners
 - CV for each proposed trustee (*see* note 3)
 - Draft trust order (if standard order is not used)
+- Proposed registered trust address and email address
+- Minutes of any meeting of owners recording decisions on details of ahu whenua trust
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 37: amended, on 30 April 2026, by [rule 93(1)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Schedule 1 form 37: amended, on 30 April 2026, by [rule 93(2)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Schedule 1 form 37: amended, on 30 April 2026, by [rule 93(3)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Schedule 1 form 37: amended, on 30 April 2026, by [rule 93(4)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4073185"></a>
 
-### 38 Application to appoint, replace, or remove trustees
+### 38 Application to appoint, remove, or replace trustee or change the number of trustees
 
-[r 12.8](#DLM4072191)
+[r 12.8(2)](#DLM4072191)
 
-[Section 239](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292130), Te Ture Whenua Maori Act 1993
+[Sections 222](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292101) and [239](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292130), Te Ture Whenua Maori Act 1993
+
+I Te Kooti Whenua Māori o Aotearoa
+
+I Te Rohe o \[*Rohe*\]
 
 The Māori Land Court of New Zealand
 
@@ -7342,7 +11219,7 @@ The Māori Land Court of New Zealand
 
 ###### Subject of application
 
-\[*Name and block number(s) of land*\]
+\[*Name and block number(s) of land and name of trust*\]
 
 ###### Application
 
@@ -7355,41 +11232,30 @@ I/We\*, \[*full name(s)*\], apply to—
 *Select the statement(s) that apply.*
 
 - appoint 1 or more new trustees:
-- remove 1 or more trustees who have resigned, retired, or are deceased:
-- remove 1 or more trustees for other reasons.
+- remove or replace 1 or more trustees who have resigned, retired, or are deceased:
+- remove or replace a trustee who is sought to be removed for any other reason.
+
+**Note**: If the applicant seeks to remove or replace a current trustee for any reason other than that trustee’s resignation, retirement, or death, this form must be accompanied by an application in [form 38A](#LMS1598175).
+
+Your application may be determined by a Registrar if it is simple and uncontested, as described in [section 235A](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#LMS450383) of Te Ture Whenua Maori Act 1993. If your application is determined by a Registrar, you will not need to attend court. If you would prefer your application to be heard in court by a Judge, please indicate here.
 
 ###### Details of changes to trustees
 
-- (1) The trustees to be removed as a result of resignation, retirement, or death are:
+- (1) The trustees to be removed or replaced as a result of resignation, retirement, or death are:
 
   |  |  |
   | --- | --- |
   | **Name** | **Reason for removal** |
 
-  **Note**: If a trustee is to be removed because he or she is deceased, the Court will require reasonable evidence as to his or her death, for example, evidence of attendance at the tangi, a copy of the death certificate, or other reliable evidence.
+  **Note**: If a trustee is to be removed or replaced because they are deceased, the Court will require reasonable evidence as to their death, for example, evidence of attendance at the tangi, a copy of the death certificate, or other reliable evidence.
 
-- (2) The trustees to be removed for other reasons are \[*if none, write “n/a”*\]:
-
-  |  |  |
-  | --- | --- |
-  | **Name** | **Reason for removal** |
-
-  The trustees to be removed for those reasons—
-
-  *Select the statement that applies.*
-
-  - have been notified of this application and of the time, date, and place of hearing by \[*specify details of the notice given*\].
-  - have not been notified of this application because \[*specify reason*\].
-
-  **Note**: Where a trustee is to be removed for other reasons, the Court requires an applicant to notify the trustee of the application for removal and the time, date, and place of the hearing, unless good reason can be shown for not doing so.
-
-- (3) The trustees to be added are:
+- (2) The trustees to be added are:
 
   |  |  |
   | --- | --- |
-  | **Name** | **Address** |
+  | **Legal name** | **Address** |
 
-- (4) Signed consents are attached of—
+- (3) Signed consents are attached of—
 
   *Select the statement(s) that apply.*
 
@@ -7398,9 +11264,13 @@ I/We\*, \[*full name(s)*\], apply to—
 
   **Note**: Signed consents of those trustees who are retiring by rotation according to the terms of the trust order, or who were present and accepted the election process, are not required.
 
-###### \*Details of meeting to confirm proposed trustees
+- (4) The total number of trustees—
+  - at the time of the application is: \[*state number*\]:
+  - sought in the application is: \[*state number*\].
 
-*\*Omit the heading and paragraphs 5 to 7 if no meeting was held.*
+###### Details of meeting to confirm proposed trustees\*
+
+*\*Omit this heading and paragraphs 5 to 7 if no meeting was held.*
 
 - (5) The proposed trustees were elected at a meeting of beneficial owners held at \[*place*\] on \[*date*\].
 - (6) A copy of the notice of the meeting given to the beneficial owners is attached (including any newspaper advertisement).
@@ -7414,30 +11284,134 @@ Date:
 
 Signature(s) of applicant(s):
 
-###### \*Contact details
+###### Contact details\*
 
 Contact address: \[*address to which documents or correspondence in connection with the application may be posted or delivered*\]
 
-Telephone: \[*home, work, mobile*\]
-
-Fax:
+Phone: \[*home, work, mobile*\]
 
 Email:
 
 |  |
 | --- |
-| \*If given, a fax or email address may be used as a means of notice and service. |
+| \*If given, an email address may be used as a means of notice and service. |
 
 ###### Fee
 
 $\[*amount*\]
+
+###### Note
+
+Information provided in all applications forms part of the Court’s permanent record under [rule 7.19](#DLM4072998) of the Māori Land Court Rules 2011. Where required, information provided in this application will be included in resulting orders of the Court.
 
 ###### Checklist of documents required
 
 - Signed consents of trustees
 - CV for each proposed trustee
 - Notice of meeting given to beneficiaries or owners (eg, written notification, public advertisement, etc)
-- Minutes of meeting consenting to replacement or addition of trustees
+- Minutes of meeting consenting to replacement, removal, or addition of trustees or change in number of trustees
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 38: replaced, on 30 April 2026, by [rule 92(3)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581954) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+<a id="LMS1598175"></a>
+
+### 38A Application to remove trustee for reason other than resignation, retirement, or death of trustee
+
+[r 12.8(3)](#DLM4072191)
+
+[Section 240](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292133), Te Ture Whenua Maori Act 1993
+
+I Te Kooti Whenua Māori o Aotearoa
+
+I Te Rohe o \[*Rohe*\]
+
+The Māori Land Court of New Zealand
+
+\[*Name of district*\] District
+
+###### Subject of application
+
+\[*Name and block number(s) of land and name of trust*\]
+
+###### Application
+
+I/We\*, \[*full name(s)*\], apply to remove a trustee† for reasons other than their resignation, retirement, or death.
+
+|  |
+| --- |
+| \*Select one. |
+
+|  |
+| --- |
+| †If more than 1 trustee is sought to be removed in relation to the same trust, only 1 form is required to apply for all those trustees to be removed. |
+
+###### Details of change to trustees
+
+The trustee to be removed is:
+
+|  |  |
+| --- | --- |
+| **Name** | **Reason for removal** |
+
+*Select the statement that applies.*
+
+The trustee to be removed has been notified of this application by \[*specify details of the notice given*\].
+
+*or*
+
+The trustee to be removed has not been notified of this application because \[*state reason*\].
+
+**Note**: If a trustee is to be removed, the Court requires an applicant to notify the trustee of the application for removal unless good reason can be shown for not doing so.
+
+I/We\* attach evidence (if available) of the reasons for removing the trustee.
+
+|  |
+| --- |
+| \*Select one. |
+
+###### Preferred place of hearing
+
+Preferred place of hearing:
+
+Date:
+
+Signature(s) of applicant(s):
+
+###### Contact details\*
+
+Contact address: \[*address to which documents or correspondence in connection with the application may be posted or delivered*\]
+
+Phone: \[*home, work, mobile*\]
+
+Email:
+
+|  |
+| --- |
+| \*If given, an email address may be used as a means of notice and service. |
+
+###### Fee
+
+$\[*amount*\]
+
+###### Note
+
+Information provided in all applications forms part of the Court’s permanent record under [rule 7.19](#DLM4072998) of the Māori Land Court Rules 2011. Where required, information provided in this application will be included in resulting orders of the Court.
+
+###### Checklist of documents required
+
+- Notice of application to trustee of proposed removal
+- Minutes of meeting consenting to proposed removal of trustee
+- Key documents supporting reason for proposed removal (ie, evidence of a conviction or an example of reputational harm caused)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 38A: inserted, on 30 April 2026, by [rule 92(3)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581954) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4073186"></a>
 
@@ -7446,6 +11420,10 @@ $\[*amount*\]
 [r 13.1](#DLM4072193)
 
 [Section 289](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292551) or [298](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292565), Te Ture Whenua Maori Act 1993
+
+I Te Kooti Whenua Māori o Aotearoa
+
+I Te Rohe o \[*Rohe*\]
 
 The Māori Land Court of New Zealand
 
@@ -7514,17 +11492,21 @@ Contact address: \[*address to which documents or correspondence in connection w
 
 Telephone: \[*home, work, mobile*\]
 
-Fax:
-
 Email:
 
 |  |
 | --- |
-| \*If given, a fax or email address may be used as a means of notice and service. |
+| \*If given, an email address may be used as a means of notice and service. |
 
 ###### Fee
 
 $\[*amount*\]
+
+<a id="LMS1599935"></a>
+
+###### Note
+
+Information provided in all applications forms part of the Court’s permanent record under [rule 7.19](#DLM4072998) of the Māori Land Court Rules 2011. Where required, information provided in this application will be included in resulting orders of the Court.
 
 ###### Schedule 1 Information to accompany application for partition
 
@@ -7560,13 +11542,11 @@ Name(s) of applicant(s):
 
   If **yes**, specify the certificate of title:
 
-- (5) Is this partition intended to be a hapū partition in terms of the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264)? Yes/No\*
+- (5) Is this partition intended to be a hapū partition in terms of [sections 301 to 304](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292570) of Te Ture Whenua Maori Act 1993? Yes/No\*
 
   |  |
   | --- |
   | \*Select one. |
-
-  **Note**: If this is a hapū partition, consent from the local authority does not need to be obtained. The Court will impose a restriction as to any alienation over the partitioned land. If this restriction is not wanted on the partition, then local authority consent must be obtained.
 
 - (6) Is the land vested in a trust or body corporate, or subject to [Part 2](../../../act/public/1989/68-maori-affairs-restructuring-act-1989.md#DLM170445) of the Maori Affairs Restructuring Act 1989 (Māori land development)? Yes/No\*
 
@@ -7614,7 +11594,7 @@ Address:
 
 \[*Repeat signature block for each owner or trustee.*\]
 
-###### Checklist of documents required
+###### Checklist of documents required (if applicable and available)
 
 - Schedule 1 (Information to accompany application for partition) fully completed with the required attachments
 - A valuation of the land before partition and a valuation of each separate area created after partition
@@ -7627,16 +11607,23 @@ Address:
 - Details of how ownership of the land is to be apportioned after partition
 - Details of notice of the application or proposal to the owners, their opportunity to discuss it, the minutes of any meetings held for this purpose, and the amount of support for the proposal
 - Current certificate of title search of any general land included in the partition
-- Local authority approval (if applicable)
+- Local authority approval
 - Consent of owners
-- Consents of trustees (if applicable)
-- Consent of committee of management of Māori incorporation (if applicable)
-- Consent of lessees (where applicable)
+- Consents of trustees
+- Consent of committee of management of Māori incorporation
+- Consent of lessees
 - Copy of current roll valuation or valuation by a registered valuer
+- Draft survey plan with easement plan
+- Certificate of title
+- Mortgage consent transfer
+- New Zealand Transport Agency approval (for roading consent)
 
 <details><summary>Amendment history</summary>
 
-- Schedule form 39: amended, on 23 December 2023, by [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Schedule 1 form 39: amended, on 30 April 2026, by [rule 93(1)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Schedule 1 form 39: amended, on 30 April 2026, by [rule 93(2)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Schedule 1 form 39: amended, on 30 April 2026, by [rule 93(3)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Schedule 1 form 39: amended, on 30 April 2026, by [rule 93(4)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
 
 </details>
 
@@ -7647,6 +11634,10 @@ Address:
 [r 13.15](#DLM4072195)
 
 [Section 328](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292863), Te Ture Whenua Maori Act 1993
+
+I Te Kooti Whenua Māori o Aotearoa
+
+I Te Rohe o \[*Rohe*\]
 
 The Māori Land Court of New Zealand
 
@@ -7680,6 +11671,7 @@ I/We\* would like the term of the order to be for \[*specify term by reference t
     | --- |
     | \*Select one. |
 
+  - I am/We are\* the beneficiary/beneficiaries\* of a whānau trust, \[*name of whānau trust*\], which holds a beneficial interest in the block.
 - (2) My/Our\* shareholding or entitlement equates to \[*size*\] hectares/square metres\*.
 
   |  |
@@ -7745,26 +11737,40 @@ Contact address: \[*address to which documents or correspondence in connection w
 
 Telephone: \[*home, work, mobile*\]
 
-Fax:
-
 Email:
 
 |  |
 | --- |
-| \*If given, a fax or email address may be used as a means of notice and service. |
+| \*If given, an email address may be used as a means of notice and service. |
 
 ###### Fee
 
 $\[*amount*\]
 
-###### Checklist of documents required
+<a id="LMS1599941"></a>
 
-- Consents of trustees or committee of management where the land is administered by a trust or incorporation (if applicable)
+###### Note
+
+Information provided in all applications forms part of the Court’s permanent record under [rule 7.19](#DLM4072998) of the Māori Land Court Rules 2011. Where required, information provided in this application will be included in resulting orders of the Court.
+
+###### Checklist of documents required (if applicable and available)
+
+- Consents of trustees or committee of management where the land is administered by a trust or incorporation
 - Copy of the minutes of meetings of owners where consent to occupation granted
 - Copy of owner consents
 - Sketch plan(s) as required above
-- Consent of lessee (if applicable)
+- Consent of lessee
 - Written preliminary advice from the local authority that a dwelling will be permitted on the proposed site
+- Evidence that the applicant is a beneficiary of the whānau trust (if applicable)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 40: amended, on 30 April 2026, by [rule 93(1)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Schedule 1 form 40: amended, on 30 April 2026, by [rule 93(2)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Schedule 1 form 40: amended, on 30 April 2026, by [rule 93(3)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Schedule 1 form 40: amended, on 30 April 2026, by [rule 93(4)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4073188"></a>
 
@@ -7773,6 +11779,10 @@ $\[*amount*\]
 [r 13.17](#DLM4072197)
 
 [Section 332](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292874), Te Ture Whenua Maori Act 1993
+
+I Te Kooti Whenua Māori o Aotearoa
+
+I Te Rohe o \[*Rohe*\]
 
 The Māori Land Court of New Zealand
 
@@ -7799,13 +11809,17 @@ The Court, on the application of \[*full name*\]/on its own motion\*, is of the 
 
 ###### Requisition for survey
 
-The Court/Registrar\* transmits to the Surveyor-General this requisition for a survey of the land in terms of [Te Ture Whenua Maori Act 1993](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM289881) and the Surveyor-General's rules for cadastral survey. Descriptions of boundaries are attached.
+The Court/Registrar\* requires a survey of the land in terms of [Te Ture Whenua Maori Act 1993](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM289881) and the Surveyor-General’s rules for cadastral survey. Descriptions of boundaries are attached.
 
 |  |
 | --- |
 | \*Select one. |
 
-\[*Name*\], authorised surveyors, are nominated to make the survey.
+\*\[*Name*\], authorised surveyors, are nominated to make the survey.
+
+|  |
+| --- |
+| \*Omit if not applicable. |
 
 Date:
 
@@ -7819,13 +11833,24 @@ Name:
 | --- |
 | \*Select one. |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 41: amended, on 30 April 2026, by [rule 93(3)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Schedule 1 form 41: amended, on 30 April 2026, by [rule 93(4)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
 <a id="DLM4073189"></a>
 
 ### 42 Certificate of completion of survey
 
-[r 13.18(4)](#DLM4072199)
+[r 13.17(b)](#DLM4072197)
 
 [Sections 332(4)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292874) and [334(2)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292876), Te Ture Whenua Maori Act 1993
+
+I Te Kooti Whenua Māori o Aotearoa
+
+I Te Rohe o \[*Rohe*\]
 
 The Māori Land Court of New Zealand
 
@@ -7857,9 +11882,15 @@ Signature:
 
 Name:
 
-(for the Surveyor-General)
-
 District:
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 42 heading: amended, on 30 April 2026, by [rule 93(4)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Schedule 1 form 42: amended, on 30 April 2026, by [rule 93(3)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Schedule 1 form 42: amended, on 30 April 2026, by [rule 93(4)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4073190"></a>
 
@@ -7867,61 +11898,11 @@ District:
 
 [r 13.18(1)](#DLM4072199)
 
-[Section 333](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292875) or [336](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292878), Te Ture Whenua Maori Act 1993
+<details><summary>Amendment history</summary>
 
-The Māori Land Court of New Zealand
+- Schedule 1 form 43: revoked, on 30 April 2026, by [rule 92(6)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581954) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
 
-\[*Name of district*\] District
-
-###### Subject of application
-
-\[*Name and block number of land in respect of which the application is made*\] (the land)
-
-###### Application
-
-I/We\*, \[*full name(s)*\], apply for an order under [section 333](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292875)/[336](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292878)\* of Te Ture Whenua Maori Act 1993 charging the land/the interest of \[*full name*\] in the land\*.
-
-|  |
-| --- |
-| \*Select one. |
-
-That charge is to secure payment of the sum of $\[*amount*\] to \[*full name*\] of \[*place*\], being—
-
-*Select the statement that applies.*
-
-- the costs incurred by the Crown in respect of a survey of the land.
-- the costs incurred by me/us\* in respect of a survey of the land.
-- a contribution towards the costs of survey of \[*describe land*\], which involved a survey of the land.
-
-  |  |
-  | --- |
-  | \*Select one. |
-
-###### Preferred place of hearing
-
-Preferred place of hearing:
-
-Date:
-
-Signature(s) of applicant(s):
-
-###### \*Contact details
-
-Contact address: \[*address to which documents or correspondence in connection with the application may be posted or delivered*\]
-
-Telephone: \[*home, work, mobile*\]
-
-Fax:
-
-Email:
-
-|  |
-| --- |
-| \*If given, a fax or email address may be used as a means of notice and service. |
-
-###### Fee
-
-$\[*amount*\]
+</details>
 
 <a id="DLM4073191"></a>
 
@@ -7929,46 +11910,11 @@ $\[*amount*\]
 
 [r 13.18(2)](#DLM4072199)
 
-[Sections 333](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292875) and [336](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292878), Te Ture Whenua Maori Act 1993
+<details><summary>Amendment history</summary>
 
-The Māori Land Court of New Zealand
+- Schedule 1 form 44: revoked, on 30 April 2026, by [rule 92(6)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581954) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
 
-\[*Name of district*\] District
-
-###### Details of application
-
-An application by \[*name*\] relating to \[*specify name and block number of Māori land*\] under section \[*number*\] of [Te Ture Whenua Maori Act 1993](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM289881)
-
-Application No:
-
-###### Order
-
-This order is made at a sitting of the Māori Land Court held at \[*place, date*\] before \[*name*\], Judge.
-
-Having considered the above application and all evidence and submissions relating to it and being satisfied that a charging order should be made—
-
-*Select the statement that applies.*
-
-- the Court orders, pursuant to [section 333](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292875) of Te Ture Whenua Maori Act 1993, that the Māori freehold land described in the schedule be charged with payment to the Surveyor-General, on behalf of the Crown, of the sum of $\[*amount*\] together with interest in accordance with [section 334](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292876) of that Act as from \[*date*\].
-- the Court orders, pursuant to [section 336](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292878) of Te Ture Whenua Maori Act 1993, that the Māori freehold land described in the schedule be charged with payment of the sum of $\[*amount*\] to \[*name*\].
-
-Date:
-
-Signature:
-
-Name:
-
-(Judge/Registrar/Deputy Registrar\*)
-
-|  |
-| --- |
-| \*Select one. |
-
-Sealed:
-
-###### Schedule Land charged
-
-\[*Full description of land to be charged.*\]
+</details>
 
 <a id="DLM4073192"></a>
 
@@ -7976,47 +11922,11 @@ Sealed:
 
 [r 13.18(3)](#DLM4072199)
 
-[Section 333(3)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292875), Te Ture Whenua Maori Act 1993
+<details><summary>Amendment history</summary>
 
-The Māori Land Court of New Zealand
+- Schedule 1 form 45: revoked, on 30 April 2026, by [rule 92(6)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581954) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
 
-\[*Name of district*\] District
-
-###### Subject of application
-
-\[*Name and block number of land in respect of which the application is made*\] (the land)
-
-###### Background
-
-On \[*date*\], the Court made an order charging the land with payment of the sum of $\[*amount*\] to the chief executive of Land Information New Zealand, on behalf of the Crown, for the cost of survey of the land.
-
-Since the making of that order, there has been a partition or other disposition of the land.
-
-###### Order
-
-This order is made at a sitting of the Māori Land Court held at \[*place, date*\] before \[*name*\], Judge.
-
-Being satisfied that it is proper that the order should be varied and the charge apportioned, the Court orders that each of the several parcels of land described in the first column of the schedule be charged with payment to the Surveyor-General, on behalf of the Crown, of the sums of money set out in the second column of the schedule opposite the description of each of the parcels of land, together with interest on those sums of money in accordance with [section 334](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292876) of Te Ture Whenua Maori Act 1993 from \[*date*\].
-
-Date:
-
-Signature:
-
-Name:
-
-(Judge/Registrar/Deputy Registrar\*)
-
-|  |
-| --- |
-| \*Select one. |
-
-Sealed:
-
-###### Schedule
-
-|  |  |
-| --- | --- |
-| **Description of parcel** | **Amount charged** |
+</details>
 
 <a id="DLM4073193"></a>
 
@@ -8025,6 +11935,8 @@ Sealed:
 [r 15.4](#DLM4072704)
 
 [Section 26P](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290724), Te Ture Whenua Maori Act 1993; [Section 54](../../../act/public/2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md#DLM324566), Maori Commercial Aquaculture Claims Settlement Act 2004
+
+**Ki** te Kaiwhakawā Matua o te Kooti Whenua Māori o Aotearoa
 
 **To** the Chief Judge of the Māori Land Court of New Zealand
 
@@ -8082,14 +11994,11 @@ Date:
 
 Signature(s) of applicant(s):
 
-\*(signed on behalf of claimant group)
-
-<sup>†</sup>Sealed:
+\*(signed on behalf of group)
 
 |  |
 | --- |
-| \*Omit this line if the application is not made on behalf of a claimant group. |
-| †If the applicant is a trust board, trust, or other legal entity, the application must be signed under common seal or other legal form appropriate to that body. Omit this line if it does not apply. |
+| \*Omit this line if the application is not made on behalf of a group. |
 
 ###### \*Contact details
 
@@ -8097,17 +12006,21 @@ Contact address: \[*address to which documents or correspondence in connection w
 
 Telephone: \[*home, work, mobile*\]
 
-Fax:
-
 Email:
 
 |  |
 | --- |
-| \*If given, a fax or email address may be used as a means of notice and service. |
+| \*If given, an email address may be used as a means of notice and service. |
 
 ###### Fee
 
 $\[*amount*\]
+
+<a id="LMS1599952"></a>
+
+###### Note
+
+Information provided in all applications forms part of the Court’s permanent record under [rule 7.19](#DLM4072998) of the Māori Land Court Rules 2011. Where required, information provided in this application will be included in resulting orders of the Court.
 
 ###### Schedule Parties
 
@@ -8121,6 +12034,14 @@ $\[*amount*\]
 - Copies of any available reports, minutes, or other correspondence that support your attempts to resolve the dispute
 - The schedule listing the names and contact details of all affected parties to the dispute
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 46: amended, on 30 April 2026, by [rule 93(1)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Schedule 1 form 46: amended, on 30 April 2026, by [rule 93(2)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Schedule 1 form 46: amended, on 30 April 2026, by [rule 93(4)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
 <a id="DLM4073194"></a>
 
 ### 47 Application to hear and determine aquaculture dispute
@@ -8128,6 +12049,8 @@ $\[*amount*\]
 [r 15.5](#DLM4072706)
 
 [Section 26Q](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290726), Te Ture Whenua Maori Act 1993; [Section 54](../../../act/public/2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md#DLM324566), Maori Commercial Aquaculture Claims Settlement Act 2004
+
+**Ki** te Kaiwhakawā Matua o te Kooti Whenua Māori o Aotearoa
 
 **To** the Chief Judge of the Māori Land Court of New Zealand
 
@@ -8188,14 +12111,11 @@ Date:
 
 Signature(s) of applicant(s):
 
-\*(signed on behalf of claimant group)
-
-<sup>†</sup>Sealed:
+\*(signed on behalf of group)
 
 |  |
 | --- |
-| \*Omit this line if the application is not made on behalf of a claimant group. |
-| †If the applicant is a trust board, trust, or other legal entity, the application must be signed under common seal or other legal form appropriate to that body. Omit this line if it does not apply. |
+| \*Omit this line if the application is not made on behalf of a group. |
 
 ###### \*Contact details
 
@@ -8203,13 +12123,11 @@ Contact address: \[*address to which documents or correspondence in connection w
 
 Telephone: \[*home, work, mobile*\]
 
-Fax:
-
 Email:
 
 |  |
 | --- |
-| \*If given, a fax or email address may be used as a means of notice and service. |
+| \*If given, an email address may be used as a means of notice and service. |
 
 ###### Fee
 
@@ -8227,9 +12145,20 @@ $\[*amount*\]
 - Copies of any available reports, minutes, or other correspondence that support your attempts to resolve the dispute
 - A copy of the advice or ruling of the Māori Land Court
 
-###### Note
+<a id="LMS1599958"></a>
 
-The applicant must serve a copy of the application on all other parties to the dispute.
+###### Notes
+
+- (1) The applicant must serve a copy of the application on all other parties to the dispute.
+- (2) Information provided in all applications forms part of the Court’s permanent record under [rule 7.19](#DLM4072998) of the Māori Land Court Rules 2011. Where required, information provided in this application will be included in resulting orders of the Court.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 47: amended, on 30 April 2026, by [rule 93(1)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Schedule 1 form 47: amended, on 30 April 2026, by [rule 93(2)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Schedule 1 form 47: amended, on 30 April 2026, by [rule 93(4)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4073195"></a>
 
@@ -8238,6 +12167,8 @@ The applicant must serve a copy of the application on all other parties to the d
 [r 15.6](#DLM4072708)
 
 [Section 26B](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290587), Te Ture Whenua Maori Act 1993; [Section 181(1)](../../../act/public/2004/78-maori-fisheries-act-2004.md#DLM313068) or [182(2)](../../../act/public/2004/78-maori-fisheries-act-2004.md#DLM313069), Maori Fisheries Act 2004
+
+**Ki** te Kaiwhakawā Matua o te Kooti Whenua Māori o Aotearoa
 
 **To** the Chief Judge of the Māori Land Court of New Zealand
 
@@ -8302,14 +12233,11 @@ Date:
 
 Signature(s) of applicant(s):
 
-\*(signed on behalf of claimant group)
-
-<sup>†</sup>Sealed:
+\*(signed on behalf of group)
 
 |  |
 | --- |
-| \*Omit this line if the application is not made on behalf of a claimant group. |
-| †If the applicant is a trust board, trust, or other legal entity, the application must be signed under common seal or other legal form appropriate to that body. Omit this line if it does not apply. |
+| \*Omit this line if the application is not made on behalf of a group. |
 
 ###### \*Contact details
 
@@ -8317,13 +12245,11 @@ Contact address: \[*address to which documents or correspondence in connection w
 
 Telephone: \[*home, work, mobile*\]
 
-Fax:
-
 Email:
 
 |  |
 | --- |
-| \*If given, a fax or email address may be used as a means of notice and service. |
+| \*If given, an email address may be used as a means of notice and service. |
 
 ###### Fee
 
@@ -8342,9 +12268,20 @@ $\[*amount*\]
 - Copies of any available reports, minutes, or other correspondence that support your attempts to resolve the dispute
 - The schedule listing the names and contact details of all affected parties to the dispute
 
-###### Note
+<a id="LMS1599960"></a>
 
-The applicant must serve a copy of the application on all other parties to the dispute.
+###### Notes
+
+- (1) The applicant must serve a copy of the application on all other parties to the dispute.
+- (2) Information provided in all applications forms part of the Court’s permanent record under [rule 7.19](#DLM4072998) of the Māori Land Court Rules 2011. Where required, information provided in this application will be included in resulting orders of the Court.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 48: amended, on 30 April 2026, by [rule 93(1)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Schedule 1 form 48: amended, on 30 April 2026, by [rule 93(2)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Schedule 1 form 48: amended, on 30 April 2026, by [rule 93(4)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4073196"></a>
 
@@ -8353,6 +12290,8 @@ The applicant must serve a copy of the application on all other parties to the d
 [r 15.7](#DLM4072710)
 
 [Section 26C](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290589), Te Ture Whenua Maori Act 1993; [Maori Fisheries Act 2004](../../../act/public/2004/78-maori-fisheries-act-2004.md#DLM311463)
+
+**Ki** te Kaiwhakawā Matua o te Kooti Whenua Māori o Aotearoa
 
 **To** the Chief Judge of the Māori Land Court of New Zealand
 
@@ -8426,14 +12365,11 @@ Date:
 
 Signature(s) of applicant(s):
 
-\*(signed on behalf of claimant group)
-
-<sup>†</sup>Sealed:
+\*(signed on behalf of group)
 
 |  |
 | --- |
-| \*Omit this line if the application is not made on behalf of a claimant group. |
-| †If the applicant is a trust board, trust, or other legal entity, the application must be signed under common seal or other legal form appropriate to that body. Omit this line if it does not apply. |
+| \*Omit this line if the application is not made on behalf of a group. |
 
 ###### \*Contact details
 
@@ -8441,13 +12377,11 @@ Contact address: \[*address to which documents or correspondence in connection w
 
 Telephone: \[*home, work, mobile*\]
 
-Fax:
-
 Email:
 
 |  |
 | --- |
-| \*If given, a fax or email address may be used as a means of notice and service. |
+| \*If given, an email address may be used as a means of notice and service. |
 
 ###### Fee
 
@@ -8471,9 +12405,20 @@ $\[*amount*\]
 - A brief explanation as to why recognition of a mandated iwi organisation should be suspended or denied
 - Copies of the constitutional documents of the joint mandated iwi organisation
 
-###### Note
+<a id="LMS1599963"></a>
 
-The applicant must serve a copy of the application on all other parties to the dispute.
+###### Notes
+
+- (1) The applicant must serve a copy of the application on all other parties to the dispute.
+- (2) Information provided in all applications forms part of the Court’s permanent record under [rule 7.19](#DLM4072998) of the Māori Land Court Rules 2011. Where required, information provided in this application will be included in resulting orders of the Court.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 49: amended, on 30 April 2026, by [rule 93(1)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Schedule 1 form 49: amended, on 30 April 2026, by [rule 93(2)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Schedule 1 form 49: amended, on 30 April 2026, by [rule 93(4)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4073197"></a>
 
@@ -8482,6 +12427,8 @@ The applicant must serve a copy of the application on all other parties to the d
 [r 15.7](#DLM4072710)
 
 [Section 26C](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290589), Te Ture Whenua Maori Act 1993; [Section 182(4)](../../../act/public/2004/78-maori-fisheries-act-2004.md#DLM313069), Maori Fisheries Act 2004
+
+**Ki** te Kaiwhakawā Matua o te Kooti Whenua Māori o Aotearoa
 
 **To** the Chief Judge of the Māori Land Court of New Zealand
 
@@ -8505,8 +12452,6 @@ Signature:
 
 Name:
 
-Sealed:
-
 ###### Fee
 
 $\[*amount*\]
@@ -8521,6 +12466,13 @@ $\[*amount*\]
 
 - (1) The applicant must serve a copy of the application on all the other parties.
 - (2) This form is only for use if a dispute has been referred to Te Ohu Kai Moana Ltd and Te Ohu Kai Moana Ltd has declined to determine the dispute.
+- (3) Information provided in all applications forms part of the Court’s permanent record under [rule 7.19](#DLM4072998) of the Māori Land Court Rules 2011. Where required, information provided in this application will be included in resulting orders of the Court.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 50: amended, on 30 April 2026, by [rule 93(4)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4073198"></a>
 
@@ -8529,6 +12481,8 @@ $\[*amount*\]
 [r 15.8](#DLM4072713)
 
 [Section 26C(b)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290589), Te Ture Whenua Maori Act 1993; [Section 185(1)](../../../act/public/2004/78-maori-fisheries-act-2004.md#DLM313073), Maori Fisheries Act 2004
+
+**Ki** te Kaiwhakawā Matua o te Kooti Whenua Māori o Aotearoa
 
 **To** the Chief Judge of the Māori Land Court of New Zealand
 
@@ -8566,30 +12520,40 @@ Signature:
 
 Name:
 
-Sealed:
-
 ###### \*Contact details
 
 Contact address: \[*address to which documents or correspondence in connection with the application may be posted or delivered*\]
 
 Telephone: \[*home, work, mobile*\]
 
-Fax:
-
 Email:
 
 |  |
 | --- |
-| \*If given, a fax or email address may be used as a means of notice and service. |
+| \*If given, an email address may be used as a means of notice and service. |
 
 ###### Fee
 
 $\[*amount*\]
 
+<a id="LMS1599970"></a>
+
+###### Note
+
+Information provided in all applications forms part of the Court’s permanent record under [rule 7.19](#DLM4072998) of the Māori Land Court Rules 2011. Where required, information provided in this application will be included in resulting orders of the Court.
+
 ###### Checklist of documents required (if applicable)
 
 - A full explanation as to why recognition of a mandated iwi organisation should be denied or suspended
 - Copies of the constitutional documents of the joint mandated iwi organisation
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 51: amended, on 30 April 2026, by [rule 93(1)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Schedule 1 form 51: amended, on 30 April 2026, by [rule 93(2)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+- Schedule 1 form 51: amended, on 30 April 2026, by [rule 93(4)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 <a id="DLM4073199"></a>
 
@@ -8602,6 +12566,10 @@ $\[*amount*\]
 |  |
 | --- |
 | \*Select one. |
+
+I Te Kooti Whenua Māori o Aotearoa
+
+I Te Rohe o \[*Rohe*\]
 
 The Māori Land Court of New Zealand
 
@@ -8651,6 +12619,247 @@ Address of witness:
 
 \[*Full description of the land interest assigned*\]
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 52: amended, on 30 April 2026, by [rule 93(3)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581955) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+<a id="LMS1598404"></a>
+
+### 52A Notice of application to respondent (under Family Protection Act 1955 or Law Reform (Testamentary Promises) Act 1949)
+
+[r 15.13(5)](#LMS1597495), [15.19(5)](#LMS1597500)
+
+[Section 95(3)(a)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290996), Te Ture Whenua Maori Act 1993
+
+I Te Kooti Whenua Māori o Aotearoa
+
+I Te Rohe o \[*Rohe*\]
+
+The Māori Land Court of New Zealand
+
+\[*Name of district*\] District
+
+\***To** \[*name of respondent*\]
+
+|  |
+| --- |
+| \*Repeat if more than 1 respondent. |
+
+###### Notification of written application for order
+
+\[*Full name*\], the applicant, has filed an application in this Court that relates to Māori freehold land.
+
+A copy of the application is attached. The order or orders sought by the applicant are specified in the application.
+
+###### Notice of intention to appear
+
+If you wish to be heard on this application, you should notify the applicant and the Māori Land Court office in your district.
+
+You may attend the Court when the application is heard so that you can be heard on the application.
+
+###### Address for service
+
+If you do not wish to be heard on the application but you do wish to know what is happening, you must file in the office of the Court that the application was filed or made in a notice giving the address of a place in New Zealand at which documents may be left for you.
+
+###### Advice
+
+If you need help, consult a lawyer or contact a Māori Land Court office immediately.
+
+###### Office hours
+
+Offices of the Māori Land Court are open from 10 am to 4 pm on Mondays to Fridays inclusive, excluding statutory holidays and the period of 24 December to 2 January.
+
+Date:
+
+Signature:
+
+(Registrar)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 52A: inserted, on 30 April 2026, by [rule 92(5)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581954) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+<a id="LMS1599972"></a>
+
+### 52B Notice of appeal against decision of Māori Plant Varieties Committee under Plant Variety Rights Act 2022
+
+[r 15.26](#LMS1597522)
+
+[Section 71(1)](../../../act/public/2022/61-plant-variety-rights-act-2022.md#LMS582329), Plant Variety Rights Act 2022
+
+I Te Kooti Pīra Māori o Aotearoa
+
+I Te Rohe o \[*Rohe*\]
+
+Māori Appellate Court
+
+\[*Name of district*\] District
+
+###### Notice
+
+I/We\*, \[*full name(s)*\], appeal against a decision of the Māori Plant Varieties Committee made at \[*place, date*\], which is an appealable decision under [Schedule 2](../../../act/public/2022/61-plant-variety-rights-act-2022.md#LMS582358) of the Plant Variety Rights Act 2022.
+
+|  |
+| --- |
+| \*Select one. |
+
+###### \*Applicant
+
+I am the applicant/We are the applicants† for a plant variety right that the decision relates to.
+
+**or**
+
+###### \*Person aggrieved by decision
+
+I am/We are† aggrieved by the decision.
+
+|  |
+| --- |
+| \*Select the heading and statement that apply. |
+
+|  |
+| --- |
+| †Select one. |
+
+###### Nature of decision
+
+\[*Specify the nature of the committee decision.*\]
+
+###### Grounds of appeal
+
+\[*State the grounds of the appeal or indicate that a statement of grounds is attached to this document.*\]
+
+###### Checklist of documents
+
+- Statement of grounds attached to this document (if not included in the application)
+
+Date:
+
+Signature:
+
+(appellant(s)/counsel/solicitor for appellant(s)\*)
+
+|  |
+| --- |
+| \*Select one. |
+
+###### Contact details\*
+
+Contact address: \[*address to which documents or correspondence in connection with the application may be posted or delivered*\]
+
+Phone: \[*home, work, mobile*\]
+
+Email:
+
+|  |
+| --- |
+| \*If given, an email address may be used as a means of notice and service. |
+
+###### Fee
+
+$\[*amount*\]
+
+###### Note
+
+Information provided in all applications forms part of the Court’s permanent record under [rule 7.19](#DLM4072998) of the Māori Land Court Rules 2011. Where required, information provided in this application will be included in resulting orders of the Court.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 52B: inserted, on 30 April 2026, by [rule 92(5)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581954) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
+<a id="LMS1599973"></a>
+
+### 52C Notice of application for leave to appeal out of time against decision of Māori Plant Varieties Committee under Plant Variety Rights Act 2022
+
+[r 15.30(2)](#LMS1597588)
+
+[Section 71(2)(c)(ii)](../../../act/public/2022/61-plant-variety-rights-act-2022.md#LMS582329), Plant Variety Rights Act 2022
+
+I Te Kooti Pīra Māori o Aotearoa
+
+I Te Rohe o \[*Rohe*\]
+
+Māori Appellate Court
+
+\[*Name of district*\] District
+
+###### Notice
+
+I/We\*, \[*full name(s)*\], seek leave to appeal out of time against a decision of the Māori Plant Varieties Committee made at \[*place, date*\].
+
+|  |
+| --- |
+| \*Select one. |
+
+###### \*Applicant
+
+I am the applicant/We are the applicants† for a plant variety right that the appealed against decision relates to.
+
+**or**
+
+###### \*Person aggrieved by decision
+
+I am/We are† aggrieved by the appealed against decision.
+
+|  |
+| --- |
+| \*Select the heading and statement that apply. |
+
+|  |
+| --- |
+| †Select one. |
+
+###### Reasons for delay in filing
+
+\[*State the reasons for the delay in filing the appeal.*\]
+
+###### Grounds of application for leave to appeal out of time
+
+\[*State the grounds of the application for leave to appeal out of time or indicate that a statement of grounds is attached to this document.*\]
+
+###### Checklist of documents
+
+- Statement of grounds attached to this document (if not included in the application)
+- Notice of appeal against decision of Māori Plant Varieties Committee under [Plant Variety Rights Act 2022](../../../act/public/2022/61-plant-variety-rights-act-2022.md#LMS352237)
+
+Date:
+
+Signature:
+
+(appellant(s)/counsel/solicitor for appellant(s)\*)
+
+|  |
+| --- |
+| \*Select one. |
+
+###### Contact details\*
+
+Contact address: \[*address to which documents or correspondence in connection with the application may be posted or delivered*\]
+
+Phone: \[*home, work, mobile*\]
+
+Email:
+
+|  |
+| --- |
+| \*If given, an email address may be used as a means of notice and service. |
+
+###### Fee
+
+$\[*amount*\]
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 52C: inserted, on 30 April 2026, by [rule 92(5)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581954) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
+
 <a id="DLM4073200"></a>
 
 ### 53 Application seeking special aid
@@ -8672,12 +12881,23 @@ Address of witness:
   - proceedings under [Te Ture Whenua Maori Act 1993](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM289881):
   - proceedings under the [Maori Fisheries Act 2004](../../../act/public/2004/78-maori-fisheries-act-2004.md#DLM311463):
   - proceedings under the [Maori Commercial Aquaculture Claims Settlement Act 2004](../../../act/public/2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md#DLM324348).
-- (2) Special aid funding is sought to cover my/our\* reasonable out-of-pocket expenses <sup>†</sup>*and the reasonable fees of my/our\* lawyer*.
+- (2) Special aid funding is sought to cover—
+
+*Select the statement(s) that apply.*
+
+- my/our\* reasonable out-of-pocket expenses:
 
   |  |
   | --- |
   | \*Select one. |
-  | †Omit the words in italics if you do not seek funding to cover the fees of a lawyer. |
+
+- the reasonable fees and expenses of my/our\* lawyer:
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+- the reasonable fees and expenses of a person (other than a lawyer) who is eligible to be funded from special aid.
 
 ###### Lawyer's details
 
@@ -8689,7 +12909,7 @@ Address of witness:
 
 - (4) *Omit this paragraph if you do not have a lawyer.*
 
-  My/Our\* lawyer's contact details are:
+  My/Our\* lawyer’s contact details are as follows:
 
   Name:
 
@@ -8697,9 +12917,7 @@ Address of witness:
 
   Address:
 
-  Telephone:
-
-  Fax:
+  Phone:
 
   Email:
 
@@ -8729,38 +12947,61 @@ Address of witness:
   | --- |
   | \*Select one. |
 
+###### Other person’s details
+
+*Provide this information for each person eligible to be funded from special aid who is not a lawyer.*
+
+- (8) Another person who is eligible to be funded from special aid has/has not\* already completed work on this matter.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+- (9) *Omit this paragraph if it does not apply.*
+
+  Nature of their work on this matter:
+
+  Their contact details are as follows:
+
+  Name:
+
+  Firm:
+
+  Address:
+
+  Phone:
+
+  Email:
+
+- (10) *Omit this paragraph if it does not apply.*
+
+  Payment has/has not\* been made for the work that has already been completed.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
 Date:
 
 Signature(s) of applicant(s):
 
-\*(signed on behalf of claimant group)
-
-<sup>†</sup>Sealed:
-
-|  |
-| --- |
-| \*Omit this line if the application is not made on behalf of a claimant group. |
-| †If the applicant is a trust board, trust, or other legal entity, the application must be signed under common seal or other legal form appropriate to that body. Omit this line if it does not apply. |
-
-###### \*Contact details
+###### Contact details\*
 
 Contact address: \[*address to which documents or correspondence in connection with the application may be posted or delivered*\]
 
-Telephone: \[*home, work, mobile*\]
-
-Fax:
+Phone: \[*home, work, mobile*\]
 
 Email:
 
 |  |
 | --- |
-| \*If given, a fax or email address may be used as a means of notice and service. |
+| \*If given, an email address may be used as a means of notice and service. |
 
-###### Lawyer to complete
+###### Lawyer or other person eligible to be funded from special aid to complete
 
 Date instructions received:
 
-Estimated time frame to complete services:
+Estimated time frame to complete services (including services provided by any other person who is eligible to be funded by special aid):
 
 Total likely cost of services for which special aid is sought (including GST) using agency standard rates is: $\[*amount*\]
 
@@ -8772,7 +13013,7 @@ If no standard rate applies, complete the following estimate (including GST):
 | Attendances | $\[*amount*\] |
 | Reading research and reports | $\[*amount*\] |
 | Documentation preparation | $\[*amount*\] |
-| Telephone attendances | $\[*amount*\] |
+| Phone attendances | $\[*amount*\] |
 | Court attendances | $\[*amount*\] |
 | Correspondence | $\[*amount*\] |
 
@@ -8796,15 +13037,32 @@ Name:
 
 ###### Acknowledgement and confirmation by applicant
 
-I have received a completed copy of this application form from my lawyer.
+*Omit this paragraph if it does not apply.*
+
+I/We\* have received a completed copy of this application form from my/our\* lawyer.
+
+|  |
+| --- |
+| \*Select one. |
 
 Date:
 
-Signature of applicant:
+Signature(s) of applicant(s):
 
 ###### Note
 
-If you have already paid a lawyer for work on the matter, please provide a copy of the account.
+Information provided in all applications forms part of the Court’s permanent record under [rule 7.19](#DLM4072998) of the Māori Land Court Rules 2011. Where required, information provided in this application will be included in resulting orders of the Court.
+
+###### Checklist of documents required
+
+- If you have already paid a lawyer or other person for work on the matter, a copy of the account
+- Memorandum addressing any matters required to be addressed by a practice note
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 53: replaced, on 30 April 2026, by [rule 92(4)](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581954) of the Māori Land Court Amendment Rules 2026 (SL 2026/61).
+
+</details>
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
@@ -8830,7 +13088,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
+[Māori Land Court Amendment Rules 2026](../2026/61-maori-land-court-amendment-rules-2026.md#LMS1581709) (SL 2026/61)
 
 Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023 (SL 2023/18): [regulation 16(1)](../2023/18-witnesses-and-interpreters-fees-allowances-and-expenses-regulations-2023.md#LMS814378)
 
