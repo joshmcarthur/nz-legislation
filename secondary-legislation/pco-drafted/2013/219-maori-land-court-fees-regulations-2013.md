@@ -10,9 +10,9 @@ gazetted: "2013-05-23"
 
 # Māori Land Court Fees Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/219-maori-land-court-fees-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/219-maori-land-court-fees-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/219-maori-land-court-fees-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/219/en/2025-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/219-maori-land-court-fees-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/219-maori-land-court-fees-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/219-maori-land-court-fees-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/219/en/2026-04-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2025
+**Version as at:** 30 April 2026
 
 Jerry Mateparae, Governor-General
 
@@ -352,6 +352,16 @@ The [Maori Land Court Fees Regulations 1993](https://github.com/joshmcarthur/nz-
 |  | (d) | order for payment of unpaid rates by Māori Trustee or other person entitled to money from land | [111](../../../act/public/2002/6-local-government-rating-act-2002.md#DLM133102) | 68 |
 |  | (e) | recommendation that Māori freehold land be exempt from some or all liability for rates | [116](../../../act/public/2002/6-local-government-rating-act-2002.md#DLM133111) | 68 |
 
+<a id="LMS1595211"></a>
+
+## Part 11A Plant Variety Rights Act 2022
+
+|  |  |  | **Section of Plant Variety Rights Act 2022** | **Fee ($)** |
+| --- | --- | --- | --- | --- |
+| 21A | Filing an application in respect of the following: |  |  |  |
+|  | (a) | notice of appeal to Māori Appellate Court against a decision made under [Part 5](../../../act/public/2022/61-plant-variety-rights-act-2022.md#LMS458961) of the Plant Variety Rights Act 2022 by the Māori Plant Varieties Committee | [71(1)](../../../act/public/2022/61-plant-variety-rights-act-2022.md#LMS582329) | 228 |
+|  | (b) | leave to appeal out of time | [71(2)(c)(ii)](../../../act/public/2022/61-plant-variety-rights-act-2022.md#LMS582329) | 68 |
+
 <a id="DLM5189216"></a>
 
 ## Part 12 Miscellaneous
@@ -411,6 +421,7 @@ The [Maori Land Court Fees Regulations 1993](https://github.com/joshmcarthur/nz-
 
 <details><summary>Amendment history</summary>
 
+- Schedule: amended, on 30 April 2026, by [regulation 4](../2026/62-maori-land-court-fees-amendment-regulations-2026.md#LMS1582180) of the Māori Land Court Fees Amendment Regulations 2026 (SL 2026/62).
 - Schedule: amended, on 1 July 2025, by [regulation 4](../2025/116-maori-land-court-fees-amendment-regulations-2025.md#LMS1437134) of the Māori Land Court Fees Amendment Regulations 2025 (SL 2025/116).
 - Schedule: amended, on 23 December 2023, by [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Schedule: amended, on 13 April 2021, by [section 103](../../../act/public/2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS306232) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
@@ -444,6 +455,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Māori Land Court Fees Amendment Regulations 2026](../2026/62-maori-land-court-fees-amendment-regulations-2026.md#LMS1582174) (SL 2026/62)
 
 [Māori Land Court Fees Amendment Regulations 2025](../2025/116-maori-land-court-fees-amendment-regulations-2025.md#LMS1437128) (SL 2025/116)
 
