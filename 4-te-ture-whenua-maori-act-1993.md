@@ -9,9 +9,9 @@ assent: "1993-03-21"
 
 # Te Ture Whenua Maori Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/4/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/4/en/2026-04-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 30 April 2026
 
 **Other title:** Maori Land Act 1993
 
@@ -3512,17 +3512,29 @@ If there are any relevant rules of court, a Judge or Registrar may exercise a po
 
 (1) Either 1 or 2 persons must be appointed as the mediator, each with the skills and experience to mediate the issues referred to them.
 
-(2) *\[not in force\]*
+(2) The chief executive must record a list of persons whom the chief executive has approved as mediators under this Part.
 
-(3) *\[not in force\]*
+(3) The parties to a dispute may appoint the mediator by agreement—
 
-(4) *\[not in force\]*
+- (a) from the list of approved persons; or
+- (b) from beyond that list if—
+  - (i) the parties consider that it is justified in the circumstances; and
+  - (ii) the appointment is approved by the chief executive and the Judge or Registrar who referred the issues to a mediator.
 
-(5) *\[not in force\]*
+(4) If the parties do not agree on the mediator, the Judge or Registrar who referred the issues to a mediator must, after consulting the parties, appoint the mediator—
+
+- (a) from the list of approved persons; or
+- (b) from beyond that list if the appointment is approved by the chief executive.
+
+(5) In this section, **chief executive** means the chief executive of the Ministry of Justice.
 
 <details><summary>Amendment history</summary>
 
 - Section 98M: inserted (except for subsections (2)–(5)), on 6 February 2021, by [section 22](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155055) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 98M(2): inserted, on 30 April 2026, by [section 22](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155055) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 98M(3): inserted, on 30 April 2026, by [section 22](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155055) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 98M(4): inserted, on 30 April 2026, by [section 22](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155055) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 98M(5): inserted, on 30 April 2026, by [section 22](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155055) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 
 </details>
 
