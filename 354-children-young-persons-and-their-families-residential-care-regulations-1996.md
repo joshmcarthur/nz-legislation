@@ -10,9 +10,9 @@ gazetted: "1996-12-05"
 
 # Oranga Tamariki (Residential Care) Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/354-children-young-persons-and-their-families-residential-care-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/354-children-young-persons-and-their-families-residential-care-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/354-children-young-persons-and-their-families-residential-care-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/354/en/2025-10-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/354-children-young-persons-and-their-families-residential-care-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/354-children-young-persons-and-their-families-residential-care-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/354-children-young-persons-and-their-families-residential-care-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/354/en/2026-04-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 October 2025
+**Version as at:** 30 April 2026
 
 **Former title:** Children, Young Persons, and Their Families (Residential Care) Regulations 1996
 
@@ -57,6 +57,10 @@ In these regulations, unless the context otherwise requires,—
 
 **admission register** means the admission register maintained in each residence pursuant to [regulation 52](#DLM226479)
 
+**authorised person** means a person approved by the chief executive under [regulation 14C(1)](#LMS1594055)
+
+**authorised prescriber** has the meaning given in [section 2(1)](../../../act/public/1981/118-medicines-act-1981.md#DLM53795) of the Medicines Act 1981
+
 **behaviour management programme** means a programme—
 
 - (a) in which the behaviour of a child or young person in a residence is managed by a system of rewards and sanctions; and
@@ -76,11 +80,15 @@ In these regulations, unless the context otherwise requires,—
 
 **dentist** means a health practitioner who is, or is deemed to be, registered with the Dental Council established by [section 114(2)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of dentistry
 
+**Director-General of Health** means the chief executive of the Ministry of Health
+
 **emergency management plan** means a plan relating to the management of emergencies affecting the residence prepared in accordance with [regulation 33](#DLM226440)
 
 **grievance panel** means a grievance panel appointed under [regulation 29](#DLM226433)
 
 **grievance procedure**, in relation to a residence, means the grievance procedure operative in that residence pursuant to [regulation 15](#DLM226412)
+
+**injectable emergency medication** means any medication approved under [regulation 14C(2)](#LMS1594055)
 
 **lay advocate** does not include any person who is a barrister or a solicitor
 
@@ -97,7 +105,13 @@ In these regulations, unless the context otherwise requires,—
 
 **National Code of Practice** means the National Code of Practice for the time being in force pursuant to [regulation 26](#DLM226429)
 
-**nurse** means a health practitioner who is, or is deemed to be, registered with the Nursing Council of New Zealand continued by [section 114(1)(a)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of nursing whose scope of practice permits the performance of general nursing functions
+**nurse**—
+
+- (a) means a health practitioner who is, or is deemed to be, registered with the Nursing Council of New Zealand continued by [section 114(1)(a)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of nursing whose scope of practice permits the performance of general nursing functions; but
+- (b) does not include a nurse who is employed in the residence principally or exclusively in any capacity other than as a nurse; and
+- (c) does not include a nurse practitioner
+
+**nurse practitioner** has the meaning given in [section 2(1)](../../../act/public/1981/118-medicines-act-1981.md#DLM53795) of the Medicines Act 1981
 
 **optometrist** means a health practitioner who is, or is deemed to be, registered with the Optometrists and Dispensing Opticians Board continued by [section 114(1)(a)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of optometry
 
@@ -122,17 +136,22 @@ In these regulations, unless the context otherwise requires,—
 
 **security management plan** means a plan relating to security of a residence prepared in accordance with [regulation 32](#DLM226439)
 
-**social worker** means a person employed  by the responsible department as a social worker.
+**social worker** means a person employed by the responsible department as a social worker.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 2 **the Act**: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Regulation 2 **authorised person**: inserted, on 30 April 2026, by [regulation 4(1)](../2026/63-oranga-tamariki-residential-care-amendment-regulations-2026.md#LMS1582134) of the Oranga Tamariki (Residential Care) Amendment Regulations 2026 (SL 2026/63).
+- Regulation 2 **authorised prescriber**: inserted, on 30 April 2026, by [regulation 4(1)](../2026/63-oranga-tamariki-residential-care-amendment-regulations-2026.md#LMS1582134) of the Oranga Tamariki (Residential Care) Amendment Regulations 2026 (SL 2026/63).
 - Regulation 2 **chief executive**: inserted, on 1 October 1999, pursuant to [section 11(3)](../../../act/public/1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31413) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Regulation 2 **dentist**: inserted, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Regulation 2 **Director-General**: repealed, on 1 October 1999, pursuant to [section 11(3)](../../../act/public/1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31413) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Regulation 2 **Director-General of Health**: inserted, on 30 April 2026, by [regulation 4(1)](../2026/63-oranga-tamariki-residential-care-amendment-regulations-2026.md#LMS1582134) of the Oranga Tamariki (Residential Care) Amendment Regulations 2026 (SL 2026/63).
+- Regulation 2 **injectable emergency medication**: inserted, on 30 April 2026, by [regulation 4(1)](../2026/63-oranga-tamariki-residential-care-amendment-regulations-2026.md#LMS1582134) of the Oranga Tamariki (Residential Care) Amendment Regulations 2026 (SL 2026/63).
 - Regulation 2 **internal examination**: revoked, on 20 October 2000, by [regulation 3](../2000/205-children-young-persons-and-their-families-residential-care-amendment.md#DLM9529) of the Children, Young Persons, and their Families (Residential Care) Amendment Regulations 2000 (SR 2000/205).
 - Regulation 2 **medical practitioner**: inserted, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Regulation 2 **nurse**: inserted, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Regulation 2 **nurse**: replaced, on 30 April 2026, by [regulation 4(2)](../2026/63-oranga-tamariki-residential-care-amendment-regulations-2026.md#LMS1582134) of the Oranga Tamariki (Residential Care) Amendment Regulations 2026 (SL 2026/63).
+- Regulation 2 **nurse practitioner**: inserted, on 30 April 2026, by [regulation 4(1)](../2026/63-oranga-tamariki-residential-care-amendment-regulations-2026.md#LMS1582134) of the Oranga Tamariki (Residential Care) Amendment Regulations 2026 (SL 2026/63).
 - Regulation 2 **optometrist**: inserted, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Regulation 2 **pat down search**: revoked, on 18 July 2002, by [regulation 3](../2002/171-children-young-persons-and-their-families-residential-care-amendment.md#DLM131705) of the Children, Young Persons, and Their Families (Residential Care) Amendment Regulations 2002 (SR 2002/171).
 - Regulation 2 **psychologist**: inserted, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
@@ -320,7 +339,7 @@ In these regulations, unless the context otherwise requires,—
 
 (1) No child or young person in a residence shall be required to be naked in the presence of any member of staff of the residence or any other person for any purposes other than—
 
-- (a) to undergo an examination by a medical practitioner or a nurse; or
+- (a) to undergo an examination by a medical practitioner, nurse practitioner, or nurse; or
 - (b) to enable that member of staff or other person to assist the child or young person to wash, perform bodily functions, and generally attend to the daily needs of that child or young person, where that child or young person is unable to attend to those matters unaided.
 
 (2) Except where it is necessary to secure the safety of any child or young person, no child or young person in a residence shall be required to use a toilet in the presence of any other person.
@@ -338,6 +357,7 @@ In these regulations, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Regulation 7(1): amended, on 25 October 2025, by [section 31(2)](../../../act/public/2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005965) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
+- Regulation 7(1)(a): amended, on 30 April 2026, by [regulation 5](../2026/63-oranga-tamariki-residential-care-amendment-regulations-2026.md#LMS1582135) of the Oranga Tamariki (Residential Care) Amendment Regulations 2026 (SL 2026/63).
 - Regulation 7(1)(a): amended, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 
 </details>
@@ -377,7 +397,7 @@ In these regulations, unless the context otherwise requires,—
 - (b) the members of the whanau or other culturally recognised family group of that child or young person:
 - (c) any person with whom that child or young person has formed a significant psychological attachment:
 - (d) any person in whose favour an order has been made under [section 121](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150478) or [section 313](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154010) of the Act granting access to that child or young person:
-- (e) the minister of religion, medical practitioner, psychologist, barrister or solicitor, or social worker, or any teacher, of that child or young person:
+- (e) the minister of religion, medical practitioner, nurse practitioner, psychologist, barrister or solicitor, or social worker, or any teacher, of that child or young person:
 - (f) any barrister or solicitor appointed under [section 159](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151084) of the Act to represent the child or young person:
 - (g) any lay advocate appointed under [section 163](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151090) or [section 326](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154039) of the Act for the child or young person:
 - (h) any youth advocate appointed to represent the child or young person:
@@ -411,6 +431,7 @@ In these regulations, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Regulation 10(1)(e): amended, on 30 April 2026, by [regulation 6](../2026/63-oranga-tamariki-residential-care-amendment-regulations-2026.md#LMS1582136) of the Oranga Tamariki (Residential Care) Amendment Regulations 2026 (SL 2026/63).
 - Regulation 10(1)(l): amended, on 1 August 2025, by [section 25](../../../act/public/2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002891) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
 - Regulation 10(1)(l): amended, on 1 January 2002, by [section 71(2)](../../../act/public/2001/96-human-rights-amendment-act-2001.md#DLM122581) of the Human Rights Amendment Act 2001 (2001 No 96).
 
@@ -476,9 +497,12 @@ Every child or young person in a residence shall have access to adequate legal, 
 
 (1) Every child or young person in a residence is entitled to prompt, adequate, and appropriate health services and health care.
 
-(2) Every child or young person in a residence is entitled to be medically examined by a medical practitioner within 1 week after the child or young person is admitted to the residence.
+(2) Every child or young person in a residence is entitled to—
 
-(3) No child or young person in a residence shall be required to undergo any medical or dental examination or treatment without that child's or young person's consent, except—
+- (a) be medically examined by a medical practitioner or nurse practitioner within 1 week after being admitted to a residence; and
+- (b) choose to specify whether the examination will be performed by a medical practitioner or nurse practitioner.
+
+(3) No child or young person in a residence may be required to undergo any medical or dental examination or treatment without that child's or young person's consent, except—
 
 - (a) where, pursuant to any enactment or rule of law,—
   - (i) a parent or guardian of that child or young person; or
@@ -490,27 +514,112 @@ Every child or young person in a residence shall have access to adequate legal, 
 
 - (b) pursuant to any enactment or rule of law whereby in any circumstances the consent of that child or young person to such examination or treatment is not required.
 
-(4) No injection shall be administered to a child or young person in a residence unless it is administered by—
+(4) No injection may be administered to a child or young person in a residence unless it is administered by—
 
 - (a) a medical practitioner; or
-- (b) a nurse (not being a nurse who is employed in the residence principally or exclusively in any capacity other than as a nurse) on, and in accordance with, the prescription of a medical practitioner; or
-- (c) a dentist in connection with any dental treatment.
+- (b) a nurse practitioner; or
+- (c) a nurse—
+  - (i) on, and in accordance with, the prescription of an authorised prescriber; or
+  - (ii) in accordance with [regulation 14B](#LMS1594054); or
+- (d) a dentist in connection with any dental treatment; or
+- (e) an authorised person in accordance with [regulation 14A](#LMS1594051) or [14B](#LMS1594054).
 
-(5) No prescription medicine or restricted medicine shall be administered to a child or young person in a residence unless it is—
+(5) No prescription medicine or restricted medicine may be administered to a child or young person in a residence unless that medicine is—
 
-- (a) prescribed for the child or young person by a medical practitioner or a dentist; and
-- (b) administered in accordance with the directions of that medical practitioner or dentist.
+- (a) both—
+  - (i) prescribed for that child or young person by an authorised prescriber; and
+  - (ii) administered in accordance with the directions of that authorised prescriber; or
+- (b) adrenaline that is administered in accordance with [regulation 14B](#LMS1594054).
 
-(6) In this regulation, the terms **administer**, **prescription medicine**, **restricted medicine**, and **medicine** have the meanings given to them by [section 2](../../../act/public/1981/118-medicines-act-1981.md#DLM53795) of the Medicines Act 1981.
+(6) In this regulation and [regulations 14A to 14C](#LMS1594051),—
+
+**administer** has the meaning given in [section 2(1)](../../../act/public/1981/118-medicines-act-1981.md#DLM53795) of the Medicines Act 1981
+
+**prescription medicine** and **restricted medicine** have the meanings given in [section 3(3)](../../../act/public/1981/118-medicines-act-1981.md#DLM54687) of the Medicines Act 1981.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 14(2): amended, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Regulation 14(2): replaced, on 30 April 2026, by [regulation 7(1)](../2026/63-oranga-tamariki-residential-care-amendment-regulations-2026.md#LMS1582142) of the Oranga Tamariki (Residential Care) Amendment Regulations 2026 (SL 2026/63).
+- Regulation 14(3): amended, on 30 April 2026, by [regulation 7(2)](../2026/63-oranga-tamariki-residential-care-amendment-regulations-2026.md#LMS1582142) of the Oranga Tamariki (Residential Care) Amendment Regulations 2026 (SL 2026/63).
 - Regulation 14(3)(a)(iv): amended, on 1 October 1999, pursuant to [section 11(3)](../../../act/public/1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31413) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
-- Regulation 14(4)(a): amended, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Regulation 14(4)(b): amended, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Regulation 14(4)(c): amended, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Regulation 14(5)(a): amended, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Regulation 14(4): replaced, on 30 April 2026, by [regulation 7(3)](../2026/63-oranga-tamariki-residential-care-amendment-regulations-2026.md#LMS1582142) of the Oranga Tamariki (Residential Care) Amendment Regulations 2026 (SL 2026/63).
+- Regulation 14(5): replaced, on 30 April 2026, by [regulation 7(4)](../2026/63-oranga-tamariki-residential-care-amendment-regulations-2026.md#LMS1582142) of the Oranga Tamariki (Residential Care) Amendment Regulations 2026 (SL 2026/63).
+- Regulation 14(6): replaced, on 30 April 2026, by [regulation 7(5)](../2026/63-oranga-tamariki-residential-care-amendment-regulations-2026.md#LMS1582142) of the Oranga Tamariki (Residential Care) Amendment Regulations 2026 (SL 2026/63).
+
+</details>
+
+<a id="LMS1594051"></a>
+
+#### 14A Administration of adrenaline, glucagon, or injectable emergency medication with prescription
+
+An authorised person may administer an injection to a child or young person in a residence if—
+
+- (a) the injection is of—
+  - (i) adrenaline; or
+  - (ii) glucagon; or
+  - (iii) an injectable emergency medication; and
+- (b) the injection has been prescribed to the child or young person by an authorised prescriber; and
+- (c) the authorised person believes on reasonable grounds that the child or young person is experiencing a medical emergency that is a serious and immediate risk to their life; and
+- (d) the injection is intended to treat that emergency until medical advice can be sought.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14A: inserted, on 30 April 2026, by [regulation 8](../2026/63-oranga-tamariki-residential-care-amendment-regulations-2026.md#LMS1582146) of the Oranga Tamariki (Residential Care) Amendment Regulations 2026 (SL 2026/63).
+
+</details>
+
+<a id="LMS1594054"></a>
+
+#### 14B Administration of adrenaline without prescription
+
+(1) A person listed in subclause (2) may administer adrenaline by injection to a child or young person in a residence without a prescription if—
+
+- (a) the strength of the adrenaline means that it is a restricted medicine and not a prescription medicine; and
+- (b) the person administering the adrenaline believes on reasonable grounds that the child or young person is experiencing a medical emergency that is a serious and immediate risk to their life; and
+- (c) the injection of adrenaline is intended to treat that emergency until medical advice can be sought.
+
+(2) For the purpose of subclause (1), the persons are—
+
+- (a) an authorised person:
+- (b) a medical practitioner:
+- (c) a nurse practitioner:
+- (d) a nurse:
+- (e) a dentist in connection with any dental treatment.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14B: inserted, on 30 April 2026, by [regulation 8](../2026/63-oranga-tamariki-residential-care-amendment-regulations-2026.md#LMS1582146) of the Oranga Tamariki (Residential Care) Amendment Regulations 2026 (SL 2026/63).
+
+</details>
+
+<a id="LMS1594055"></a>
+
+#### 14C Approval of authorised person and injectable emergency medication
+
+(1) The chief executive may approve a person as an authorised person if—
+
+- (a) the person is a member of staff; and
+- (b) the person has received adequate training in the administration by injection of the relevant medication, including receiving refresher training at least once a year; and
+- (c) the approval is in relation to 1 or more of the following medications by injection:
+  - (i) adrenaline:
+  - (ii) glucagon:
+  - (iii) an injectable emergency medication.
+
+(2) The chief executive may approve an injection as an injectable emergency medication if—
+
+- (a) the injection is a prescription medicine or restricted medicine; and
+- (b) they have consulted—
+  - (i) the chief executive of Health New Zealand; and
+  - (ii) the Director-General of Health; and
+- (c) they have considered the advice of clinical experts on whether—
+  - (i) any health risk could be caused by a member of staff administering that medicine; and
+  - (ii) there would be a serious and immediate risk to the life of a child or young person if that medicine was not administered in a medical emergency.
+
+(3) The chief executive must, as soon as practicable after approving an injection as an injectable emergency medication, publish notice of that approval on an internet site maintained by or on behalf of the department.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14C: inserted, on 30 April 2026, by [regulation 8](../2026/63-oranga-tamariki-residential-care-amendment-regulations-2026.md#LMS1582146) of the Oranga Tamariki (Residential Care) Amendment Regulations 2026 (SL 2026/63).
 
 </details>
 
@@ -1314,7 +1423,7 @@ Subject to [regulation 48](#DLM226474), every child or young person placed in se
 - (f) the name, address, and contact telephone numbers of—
   - (i) any barrister or solicitor or youth advocate who represents the child or young person:
   - (ii) any lay advocate appointed under [section 163](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151090) or [section 326](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154039) of the Act for the child or young person:
-  - (iii) the medical practitioner, dentist, and optometrist attending the child or young person:
+  - (iii) the medical practitioner, nurse practitioner, dentist, and optometrist attending the child or young person:
   - (iv) any psychologist treating the child or young person:
 - (g) particulars of any illness or injury currently suffered by the child or young person and the prescribed treatment for it:
 - (h) particulars of any physical or other disability or handicap.
@@ -1323,6 +1432,7 @@ Subject to [regulation 48](#DLM226474), every child or young person placed in se
 
 <details><summary>Amendment history</summary>
 
+- Regulation 53(2)(f)(iii): amended, on 30 April 2026, by [regulation 9](../2026/63-oranga-tamariki-residential-care-amendment-regulations-2026.md#LMS1582147) of the Oranga Tamariki (Residential Care) Amendment Regulations 2026 (SL 2026/63).
 - Regulation 53(2)(f)(iii): amended, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 
 </details>
@@ -1389,7 +1499,7 @@ Subject to [regulation 48](#DLM226474), every child or young person placed in se
 - (d) the full name, address, and contact telephone number of any person who is nominated by the child or young person for the purposes of [section 369(1)(b)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154335) of the Act:
 - (e) the full name of each person who is notified under [section 369](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154335) of the Act that the child or young person has been placed in secure care:
 - (f) details of the plan proposed for the child or young person while he or she is in secure care:
-- (g) the name of any medical practitioner, psychiatrist, psychologist, or other person providing specialist medical, psychiatric, psychological, or other services to the child or young person:
+- (g) the name of any medical practitioner, nurse practitioner, psychiatrist, psychologist, or other person providing specialist medical, psychiatric, psychological, or other services to the child or young person:
 - (h) the apparent physical and mental health of the child or young person at the time of the placement:
 - (i) such details as are required by [regulation 47](#DLM226473) to be certified or recorded in the secure care register:
 - (j) brief details of the decision of any court or, as the case may be, any Registrar on any application made under [section 371](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154339) or [section 372](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154341) or [section 377](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154352) or [section 379](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154358) or [section 380](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154359) or [section 383](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154363) of the Act for the detention of that child or young person in secure care:
@@ -1399,6 +1509,7 @@ Subject to [regulation 48](#DLM226474), every child or young person placed in se
 
 <details><summary>Amendment history</summary>
 
+- Regulation 56(2)(g): amended, on 30 April 2026, by [regulation 10](../2026/63-oranga-tamariki-residential-care-amendment-regulations-2026.md#LMS1582148) of the Oranga Tamariki (Residential Care) Amendment Regulations 2026 (SL 2026/63).
 - Regulation 56(2)(k)(i): amended, on 1 October 1999, pursuant to [section 11(3)](../../../act/public/1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31413) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 
 </details>
@@ -1612,6 +1723,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Oranga Tamariki (Residential Care) Amendment Regulations 2026](../2026/63-oranga-tamariki-residential-care-amendment-regulations-2026.md#LMS1582115) (SL 2026/63)
 
 Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57): [section 31(2)](../../../act/public/2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005965)
 
