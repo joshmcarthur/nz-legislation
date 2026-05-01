@@ -9,9 +9,9 @@ assent: "2009-10-16"
 
 # Anti-Money Laundering and Countering Financing of Terrorism Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/35/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/35/en/2026-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 November 2025
+**Version as at:** 1 May 2026
 
 **Assent:** 16 October 2009
 
@@ -425,6 +425,10 @@ This Act is the Anti-Money Laundering and Countering Financing of Terrorism Act 
 - (a) an occasional transaction:
 - (b) an occasional activity
 
+**online casino gambling** has the same meaning as in [section 5](../2026/14-online-casino-gambling-act-2026.md#LMS1449226) of the Online Casino Gambling Act 2026
+
+**online casino operator** has the same meaning as operator in [section 5](../2026/14-online-casino-gambling-act-2026.md#LMS1449226) of the Online Casino Gambling Act 2026
+
 **ordering institution**—
 
 - (a) means any person who has been instructed by a person (the **payer**) to electronically transfer funds controlled by the payer to a person (the **payee**) who may or may not be the payer on the basis that the transferred funds will be made available to the payee by a beneficiary institution; and
@@ -483,6 +487,7 @@ This Act is the Anti-Money Laundering and Countering Financing of Terrorism Act 
 
 - (a) means—
   - (i) a casino:
+  - (ia) an online casino operator:
   - (ii) a designated non-financial business or profession:
   - (iii) a financial institution:
   - (iv) a high-value dealer:
@@ -523,8 +528,12 @@ This Act is the Anti-Money Laundering and Countering Financing of Terrorism Act 
   - (i) any payment made in satisfaction, in whole or in part, of any contractual or other legal obligation; and
   - (ii) a transaction or class of transactions declared by regulations to be a transaction for the purposes of this Act; but
 - (c) excludes the following:
-  - (i) the placing of any bet unless authorised under the [Racing Industry Act 2020](../2020/28-racing-industry-act-2020.md#LMS291909):
-  - (ii) participation in gambling (as defined in [section 4(1)](../2003/51-gambling-act-2003.md#DLM207804) of the Gambling Act 2003) unless authorised under the [Racing Industry Act 2020](../2020/28-racing-industry-act-2020.md#LMS291909):
+  - (i) the placing of any bet unless—
+    - (A) authorised under the [Racing Industry Act 2020](../2020/28-racing-industry-act-2020.md#LMS291909); or
+    - (B) the bet is placed in the course of online casino gambling:
+  - (ii) participation in gambling (as defined in [section 4(1)](../2003/51-gambling-act-2003.md#DLM207804) of the Gambling Act 2003) unless—
+    - (A) authorised under the [Racing Industry Act 2020](../2020/28-racing-industry-act-2020.md#LMS291909); or
+    - (B) the gambling is online casino gambling:
   - (iii) a transaction or class of transactions declared by regulations not to be a transaction for the purposes of this Act
 
 **trust and company service provider** means a person (other than a law firm, a conveyancing practitioner, an incorporated conveyancing firm, an accounting practice, or a real estate agent) who carries out any of the activities described in paragraphs (a)(i) to (vi) of the definition of designated non-financial business or profession
@@ -600,6 +609,8 @@ This Act is the Anti-Money Laundering and Countering Financing of Terrorism Act 
 - Section 5(1) **occasional transaction** paragraph (a): amended, on 11 August 2017, by [section 5(6)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161216) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) **occasional transaction** paragraph (c)(i): amended, on 27 November 2025, by [section 9](../2025/74-statutes-amendment-act-2025.md#LMS990591) of the Statutes Amendment Act 2025 (2025 No 74).
 - Section 5(1) **occasional transaction or activity**: inserted, on 11 August 2017, by [section 5(1)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161216) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 5(1) **online casino gambling**: inserted, on 1 May 2026, by [section 88](../2026/14-online-casino-gambling-act-2026.md#LMS1449338) of the Online Casino Gambling Act 2026 (2026 No 14).
+- Section 5(1) **online casino operator**: inserted, on 1 May 2026, by [section 88](../2026/14-online-casino-gambling-act-2026.md#LMS1449338) of the Online Casino Gambling Act 2026 (2026 No 14).
 - Section 5(1) **prescribed transaction**: inserted, on 1 July 2017, by [section 5(1)](../2015/96-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2015.md#DLM6602209) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2015 (2015 No 96).
 - Section 5(1) **prescribed transaction** paragraph (a): amended, on 11 August 2017, by [section 5(7)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161216) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) **prescribed transaction** paragraph (b): amended, on 11 August 2017, by [section 5(7)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161216) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
@@ -610,6 +621,7 @@ This Act is the Anti-Money Laundering and Countering Financing of Terrorism Act 
 - Section 5(1) **registered bank**: amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 5(1) **regulator**: inserted, on 11 August 2017, by [section 5(1)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161216) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) **reporting entity** paragraph (a): replaced, on 11 August 2017, by [section 5(8)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161216) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 5(1) **reporting entity** paragraph (a)(ia): inserted, on 1 May 2026, by [section 88](../2026/14-online-casino-gambling-act-2026.md#LMS1449338) of the Online Casino Gambling Act 2026 (2026 No 14).
 - Section 5(1) **reporting entity** paragraph (a)(v): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 - Section 5(1) **search warrant**: inserted, on 11 August 2017, by [section 5(1)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161216) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) **security**: repealed, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
@@ -617,8 +629,8 @@ This Act is the Anti-Money Laundering and Countering Financing of Terrorism Act 
 - Section 5(1) **suspicious activity report**: inserted, on 11 August 2017, by [section 5(1)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161216) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) **suspicious transaction report**: repealed, on 11 August 2017, by [section 5(9)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161216) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) **transaction** paragraph (c): replaced, on 11 August 2017, by [section 5(10)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161216) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
-- Section 5(1) **transaction** paragraph (c)(i): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
-- Section 5(1) **transaction** paragraph (c)(ii): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
+- Section 5(1) **transaction** paragraph (c)(i): replaced, on 1 May 2026, by [section 88](../2026/14-online-casino-gambling-act-2026.md#LMS1449338) of the Online Casino Gambling Act 2026 (2026 No 14).
+- Section 5(1) **transaction** paragraph (c)(ii): replaced, on 1 May 2026, by [section 88](../2026/14-online-casino-gambling-act-2026.md#LMS1449338) of the Online Casino Gambling Act 2026 (2026 No 14).
 - Section 5(1) **trust and company service provider**: inserted, on 11 August 2017, by [section 5(1)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161216) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) **trustee**: amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
 - Section 5(1) **wire transfer**: replaced, on 11 August 2017, by [section 5(11)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161216) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
@@ -665,9 +677,10 @@ This Act is the Anti-Money Laundering and Countering Financing of Terrorism Act 
     - (G) must keep identity and verification records under [section 50](#DLM2140905) when standard customer due diligence is conducted:
     - (H) must keep records of any audits under [section 51(1)(b), (2), and (3)](#DLM2140906):
     - (I) must audit its AML/CFT compliance obligations under [section 59A](#DLM7407684) if requested by an AML/CFT supervisor:
+- (da) in the case of an online casino operator, the operator carries out activities that may give rise to a risk of money laundering or financing of terrorism:
 - (e) in the case of a casino, the casino carries out activities that may give rise to a risk of money laundering or financing of terrorism.
 
-(5) An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+(5) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 **Example**
 
@@ -685,6 +698,7 @@ This Act is the Anti-Money Laundering and Countering Financing of Terrorism Act 
 - Section 6(3)(d): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 - Section 6(4)(b): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 - Section 6(4)(b)(i): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
+- Section 6(4)(da): inserted, on 1 May 2026, by [section 88](../2026/14-online-casino-gambling-act-2026.md#LMS1449338) of the Online Casino Gambling Act 2026 (2026 No 14).
 - Section 6(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -1720,13 +1734,15 @@ An AML/CFT supervisor that has, in the performance and exercise of its functions
   - (iii) the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400):
   - (iv) the [Gambling Act 2003](../2003/51-gambling-act-2003.md#DLM207496):
   - (v) the [Reserve Bank of New Zealand Act 2021](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS286976) and the Acts that are prudential legislation (within the meaning of [section 5](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS287012) of that Act):
-  - (vi) the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503).
+  - (vi) the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503):
+  - (vii) the [Online Casino Gambling Act 2026](../2026/14-online-casino-gambling-act-2026.md#LMS1449116).
 
 <details><summary>Amendment history</summary>
 
 - Section 48: replaced, on 11 August 2017, by [section 25](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161289) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 48(b)(ii): repealed, on 15 March 2021, by [section 98](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386624) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 48(b)(v): replaced, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Section 48(b)(vii): inserted, on 1 May 2026, by [section 88](../2026/14-online-casino-gambling-act-2026.md#LMS1449338) of the Online Casino Gambling Act 2026 (2026 No 14).
 
 </details>
 
@@ -3371,7 +3387,7 @@ In this subpart, unless the context otherwise requires,—
 - (a) for registered banks, life insurers, and non-bank deposit takers, the Reserve Bank of New Zealand (**Reserve Bank**) is the relevant AML/CFT supervisor:
 - (b) for persons referred to in subsection (1A) (other than banks, life insurers, and non-bank deposit takers), the Financial Markets Authority is the relevant AML/CFT supervisor:
 - (c) for designated non-financial businesses or professions and high-value dealers, the Department of Internal Affairs, or another AML/CFT supervisor prescribed for the purpose, is the relevant AML/CFT supervisor:
-- (d) for TAB NZ, casinos, non-deposit-taking lenders, money changers, and other reporting entities that are not covered by paragraphs (a) to (c), the Department of Internal Affairs is the relevant AML/CFT supervisor.
+- (d) for TAB NZ, casinos, online casino operators, non-deposit-taking lenders, money changers, and other reporting entities that are not covered by paragraphs (a) to (c), the Department of Internal Affairs is the relevant AML/CFT supervisor.
 
 (1A) For the purposes of subsection (1)(b), the persons are any of the following:
 
@@ -3400,6 +3416,7 @@ In this subpart, unless the context otherwise requires,—
 - Section 130(1)(b): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 130(1)(c): replaced, on 11 August 2017, by [section 46](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161327) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 130(1)(d): inserted, on 11 August 2017, by [section 46](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161327) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 130(1)(d): amended, on 1 May 2026, by [section 88](../2026/14-online-casino-gambling-act-2026.md#LMS1449338) of the Online Casino Gambling Act 2026 (2026 No 14).
 - Section 130(1)(d): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 - Section 130(1A): inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 130(1A)(a)(i): replaced, on 15 March 2021, by [section 98](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386624) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
@@ -3541,9 +3558,9 @@ The functions of an AML/CFT supervisor are to—
 
 (5) The Financial Markets Authority may use any information obtained or held by it in the exercise of its powers or the performance of its functions and duties under this Act as an AML/CFT supervisor for the purpose of exercising its powers or performing its functions and duties under the [Financial Markets Authority Act 2011](../2011/5-financial-markets-authority-act-2011.md#DLM3231004), the [Financial Market Infrastructures Act 2021](../2021/13-financial-market-infrastructures-act-2021.md#LMS102904), and the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503).
 
-(6) The Department of Internal Affairs may use any information obtained or held by it in the exercise of its powers or the performance of its functions and duties under the [Gambling Act 2003](../2003/51-gambling-act-2003.md#DLM207496), the [Racing Industry Act 2020](../2020/28-racing-industry-act-2020.md#LMS291909), and the [Charities Act 2005](../2005/39-charities-act-2005.md#DLM344367) for the purpose of exercising its powers or performing its functions and duties under this Act as an AML/CFT supervisor.
+(6) The Department of Internal Affairs may use any information obtained or held by it in the exercise of its powers or the performance of its functions and duties under the [Gambling Act 2003](../2003/51-gambling-act-2003.md#DLM207496), the [Online Casino Gambling Act 2026](../2026/14-online-casino-gambling-act-2026.md#LMS1449116), the [Racing Industry Act 2020](../2020/28-racing-industry-act-2020.md#LMS291909), and the [Charities Act 2005](../2005/39-charities-act-2005.md#DLM344367) for the purpose of exercising its powers or performing its functions and duties under this Act as an AML/CFT supervisor.
 
-(7) The Department of Internal Affairs may use any information obtained or held by it in the exercise of its powers or the performance of its functions and duties under this Act as an AML/CFT supervisor for the purpose of exercising its powers or performing its functions and duties under the [Gambling Act 2003](../2003/51-gambling-act-2003.md#DLM207496), the [Racing Industry Act 2020](../2020/28-racing-industry-act-2020.md#LMS291909), and the [Charities Act 2005](../2005/39-charities-act-2005.md#DLM344367).
+(7) The Department of Internal Affairs may use any information obtained or held by it in the exercise of its powers or the performance of its functions and duties under this Act as an AML/CFT supervisor for the purpose of exercising its powers or performing its functions and duties under the [Gambling Act 2003](../2003/51-gambling-act-2003.md#DLM207496), the [Online Casino Gambling Act 2026](../2026/14-online-casino-gambling-act-2026.md#LMS1449116), the [Racing Industry Act 2020](../2020/28-racing-industry-act-2020.md#LMS291909), and the [Charities Act 2005](../2005/39-charities-act-2005.md#DLM344367).
 
 <details><summary>Amendment history</summary>
 
@@ -3561,8 +3578,10 @@ The functions of an AML/CFT supervisor are to—
 - Section 137(5): amended, on 11 May 2021, by [section 162](../2021/13-financial-market-infrastructures-act-2021.md#LMS464809) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 - Section 137(5): amended, on 15 March 2021, by [section 98](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386624) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 137(5): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 137(6): amended, on 1 May 2026, by [section 88](../2026/14-online-casino-gambling-act-2026.md#LMS1449338) of the Online Casino Gambling Act 2026 (2026 No 14).
 - Section 137(6): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 - Section 137(6): amended, on 11 August 2017, by [section 49(3)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161328) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 137(7): amended, on 1 May 2026, by [section 88](../2026/14-online-casino-gambling-act-2026.md#LMS1449338) of the Online Casino Gambling Act 2026 (2026 No 14).
 - Section 137(7): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 - Section 137(7): amended, on 11 August 2017, by [section 49(4)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161328) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 
@@ -3654,6 +3673,7 @@ An AML/CFT supervisor may only use information obtained under [section 137](#DLM
 - (n) the [Lawyers and Conveyancers Act 2006](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938):
 - (o) the [New Zealand Institute of Chartered Accountants Act 1996](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391363):
 - (p) the [Non-bank Deposit Takers Act 2013](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3918902):
+- (paaa) the [Online Casino Gambling Act 2026](../2026/14-online-casino-gambling-act-2026.md#LMS1449116):
 - (pa) the [Overseas Investment Act 2005](../2005/82-overseas-investment-act-2005.md#DLM356880):
 - (q) the [Proceeds of Crime Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md):
 - (r) the [Racing Industry Act 2020](../2020/28-racing-industry-act-2020.md#LMS291909):
@@ -3675,6 +3695,7 @@ An AML/CFT supervisor may only use information obtained under [section 137](#DLM
 - Section 140(2)(e): repealed, on 15 March 2021, by [section 98](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386624) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 140(2)(h): replaced, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 140(2)(ha): inserted, on 24 October 2019, by [section 5](../2019/56-statutes-amendment-act-2019.md#LMS58873) of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 140(2)(paaa): inserted, on 1 May 2026, by [section 88](../2026/14-online-casino-gambling-act-2026.md#LMS1449338) of the Online Casino Gambling Act 2026 (2026 No 14).
 - Section 140(2)(pa): inserted, on 16 June 2020, by [section 58](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342576) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 140(2)(r): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 - Section 140(2)(t): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
@@ -4123,7 +4144,7 @@ Anti-Money Laundering and Counter-Terrorism Financing Act 2006 s 102 (Aust)
 
 The Minister is not required to comply with [section 154(3)](#DLM2141062) in respect of the making of any regulations to the extent that regulations—
 
-- (a) revoke any regulations made under section 154 and, at the same time, consolidate the revoked regulations, so that they have the same effect as those revoked regulations; or
+- (a) revoke any regulations made under [section 154](#DLM2141062) and, at the same time, consolidate the revoked regulations, so that they have the same effect as those revoked regulations; or
 - (b) make minor amendments to regulations.
 
 1996 No 9 [s 56A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md)
@@ -4639,6 +4660,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Online Casino Gambling Act 2026 (2026 No 14) [section 88](../2026/14-online-casino-gambling-act-2026.md#LMS1449338)
 
 Statutes Amendment Act 2025 (2025 No 74): [Part 2](../2025/74-statutes-amendment-act-2025.md#LMS990596)
 
