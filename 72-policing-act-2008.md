@@ -9,9 +9,9 @@ assent: "2008-09-16"
 
 # Policing Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/72-policing-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/72-policing-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/72-policing-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/72/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/72-policing-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/72-policing-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/72-policing-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/72/en/2026-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 1 May 2026
 
 **Assent:** 16 September 2008
 
@@ -35,7 +35,7 @@ This Act is the Policing Act 2008.
 
 #### 2 Commencement
 
-(1) [Section 130(2)](#DLM1102383) comes into force on the commencement of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008.
+(1) [Section 130(2)](#DLM1102383) comes into force on the commencement of the [Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md).
 
 (2) The rest of this Act comes into force on 1 October 2008.
 
@@ -885,7 +885,7 @@ The outcomes mentioned in [section 34(2)(b)](#DLM1351207) are as follows:
 - (a) advertising and conducting the sale; and
 - (b) storing, transporting, testing, or otherwise preparing the goods for sale.
 
-1958 No 109[s 59(2), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md)
+1958 No 109 [s 59(2), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md)
 
 ### Operational provisions
 
@@ -972,7 +972,7 @@ Despite any other enactment or rule of law,—
 
 (2) A person who commits an offence against this section is liable on conviction to imprisonment for a term not exceeding 6 months, to a fine not exceeding $5,000, or to both.
 
-1958 No 109[s 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md)
+1958 No 109 [s 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md)
 
 <details><summary>Amendment history</summary>
 
@@ -1069,7 +1069,7 @@ Despite any other enactment or rule of law,—
 
 (2) A person who commits an offence against this section is liable on conviction to imprisonment for a term not exceeding 3 months, to a fine not exceeding $2,000 or to both.
 
-(3) In this section, **restricted communication**  means—
+(3) In this section, **restricted communication** means—
 
 - (a) any communication that may prejudice the maintenance of the law, the safe custody of the prisoner, the safety of any other person, or the security of any prison:
 - (b) any communication whatsoever that takes place after the Police employee, in whose custody or charge the prisoner is, has forbidden that communication or directed that it cease.
@@ -1142,11 +1142,12 @@ Except as expressly provided in this Act, the [Employment Relations Act 2000](..
 
 #### 57 Application of Privacy Act 2020 to assessment for suitability for employment
 
-Nothing in information privacy principles 2, 3, and 10 set out in [section 22](../2020/31-privacy-act-2020.md#LMS23342) of the Privacy Act 2020 applies in relation to information collected, obtained, held, used, disclosed by, or disclosed to the Police for the purpose of any assessment by the Commissioner of the suitability of any particular person for employment with the Police.
+Nothing in information privacy principles 2, 3, 3A, and 10 set out in [section 22](../2020/31-privacy-act-2020.md#LMS23342) of the Privacy Act 2020 applies in relation to information collected, obtained, held, used, disclosed by, or disclosed to the Police for the purpose of any assessment by the Commissioner of the suitability of any particular person for employment with the Police.
 
 <details><summary>Amendment history</summary>
 
 - Section 57 heading: amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Section 57: amended, on 1 May 2026, by [section 11](../2025/53-privacy-amendment-act-2025.md#LMS989923) of the Privacy Amendment Act 2025 (2025 No 53).
 - Section 57: amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
@@ -1456,7 +1457,7 @@ If a Police employee is convicted of an offence against [section 47](#DLM1102250
 
 (3) The Commissioner may nominate under [section 74(2)(b)](#DLM1102291) or [76(2)(a)](#DLM1102293) only health practitioners approved under subsection (1).
 
-1958 No 109 [ss 28(5A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md),[28C(1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md), [28D(1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md)
+1958 No 109 [ss 28(5A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md), [28C(1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md), [28D(1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md)
 
 <a id="DLM1102295"></a>
 
@@ -2707,7 +2708,7 @@ A Police employee warranted as a Police specialist crime investigator has the fo
 
 #### 5
 
-The power in clause 4(b) does not include the power to stop a vehicle under [section 121](../2012/24-search-and-surveillance-act-2012.md#DLM2136818) of the Search and Surveillance Act 2012.
+The power in [clause 4(b)](#DLM1102391) does not include the power to stop a vehicle under [section 121](../2012/24-search-and-surveillance-act-2012.md#DLM2136818) of the Search and Surveillance Act 2012.
 
 <details><summary>Amendment history</summary>
 
@@ -2719,13 +2720,13 @@ The power in clause 4(b) does not include the power to stop a vehicle under [sec
 
 #### 6
 
-For the purpose of clause 4(d), whatever state of mind is necessary in order for the arrest to be lawfully made, it is sufficient if the constable who authorises the arrest to be made has that state of mind.
+For the purpose of [clause 4(d)](#DLM1102391), whatever state of mind is necessary in order for the arrest to be lawfully made, it is sufficient if the constable who authorises the arrest to be made has that state of mind.
 
 <a id="DLM1102394"></a>
 
 #### 7
 
-The power in clause 4(g) includes the custody, control, and supervision of the detainee during the transport and any custody, control, and supervision while the detainee is at any place to or from which the detainee is transported (other than a prison or police station) that is incidental to the transport.
+The power in [clause 4(g)](#DLM1102391) includes the custody, control, and supervision of the detainee during the transport and any custody, control, and supervision while the detainee is at any place to or from which the detainee is transported (other than a prison or police station) that is incidental to the transport.
 
 **Example**
 
@@ -2746,8 +2747,8 @@ A Police employee working as an electronic-crime investigator.
 A Police employee warranted as a Police transport enforcement officer has the following powers:
 
 - (a) *\[Repealed\]*
-- (b) the powers of a constable under [sections 113(2)(a)](../1998/110-land-transport-act-1998.md#DLM435099), (c), and (d), 113(3), and [114(1), (2), and (3)](../1998/110-land-transport-act-1998.md#DLM435105) of the Land Transport Act 1998:
-- (c) the powers of a constable under [section 32](#DLM1351201), [33](#DLM1351206), [35](#DLM1102226), and 36 of this Act:
+- (b) the powers of a constable under [sections 113(2)(a), (c), and (d), 113(3)](../1998/110-land-transport-act-1998.md#DLM435099), and [114(1), (2), and (3)](../1998/110-land-transport-act-1998.md#DLM435105) of the Land Transport Act 1998:
+- (c) the powers of a constable under [section 32](#DLM1351201), [33](#DLM1351206), [35](#DLM1102226), and [36](#DLM1102233) of this Act:
 - (d) the powers of a constable to execute any unexecuted process for the arrest of any person without having the process in his or her possession:
 - (e) the powers of a constable under [sections 12](../1972/137-aviation-crimes-act-1972.md#DLM409204), [13](../1972/137-aviation-crimes-act-1972.md#DLM409207), and [15](../1972/137-aviation-crimes-act-1972.md#DLM409213) of the Aviation Crimes Act 1972:
 - (f) the powers of a constable under [sections 178](../2018/4-customs-and-excise-act-2018.md#DLM7039433), [210(2), 210(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039472), [211(2)](../2018/4-customs-and-excise-act-2018.md#DLM7039474), [213](../2018/4-customs-and-excise-act-2018.md#DLM7039476), [214](../2018/4-customs-and-excise-act-2018.md#DLM7039477), [267(1)](../2018/4-customs-and-excise-act-2018.md#DLM7039588), and [310](../2018/4-customs-and-excise-act-2018.md#DLM7039718) of the Customs and Excise Act 2018:
@@ -3655,6 +3656,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Privacy Amendment Act 2025 (2025 No 53): [section 11](../2025/53-privacy-amendment-act-2025.md#LMS989923)
 
 Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): [regulation 101](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS506223)
 
