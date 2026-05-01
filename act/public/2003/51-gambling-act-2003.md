@@ -9,9 +9,9 @@ assent: "2003-09-18"
 
 # Gambling Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/51-gambling-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/51-gambling-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/51-gambling-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/51/en/2026-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/51-gambling-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/51-gambling-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/51-gambling-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/51/en/2026-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 April 2026
+**Version as at:** 1 May 2026
 
 **Assent:** 18 September 2003
 
@@ -410,6 +410,10 @@ The purpose of this Act is to—
   - (ii) a person who acts as if the person were the occupier of the place; and
   - (iii) a person who is involved in the care, management, or control of the place, whether or not the person is the physical occupier
 
+**online casino gambling** has the same meaning as in [section 5](../2026/14-online-casino-gambling-act-2026.md#LMS1449226) of the Online Casino Gambling Act 2026
+
+**online casino operator** has the same meaning as operator in [section 5](../2026/14-online-casino-gambling-act-2026.md#LMS1449226) of the Online Casino Gambling Act 2026
+
 **operator’s licence** means a class 3 operator’s licence, a class 4 operator’s licence, or a casino operator’s licence
 
 **organiser**, in relation to a class 2 or class 3 gambling activity, means the natural person who conducts the activity
@@ -500,7 +504,8 @@ The purpose of this Act is to—
 - (b) does not include—
   - (i) gambling conducted by the Lotteries Commission; or
   - (ii) gambling authorised under the [Racing Industry Act 2020](../2020/28-racing-industry-act-2020.md#LMS291909); or
-  - (iii) subject to [section 74AAA](../2020/28-racing-industry-act-2020.md#LMS1453331) of the Racing Industry Act 2020, gambling by a person in New Zealand conducted by a gambling operator located outside New Zealand; or
+  - (iia) online casino gambling; or
+  - (iii) subject to [section 74AAA](../2020/28-racing-industry-act-2020.md#LMS1453331) of the Racing Industry Act 2020, gambling by a person in New Zealand conducted by a gambling operator located outside New Zealand that is not online casino gambling; or
   - (iv) a sales promotion scheme that is in the form of a lottery and is conducted in New Zealand; or
   - (v) class 3 gambling in the form of a lottery conducted by any gambling operator that holds a class 3 operator’s licence that allows the gambling operator to conduct a lottery
 
@@ -596,6 +601,8 @@ The purpose of this Act is to—
 - Section 4(1) **management services provider**: inserted, on 21 October 2015, by [section 4(3)](../2015/90-gambling-amendment-act-no-2-2015.md#DLM6117621) of the Gambling Amendment Act (No 2) 2015 (2015 No 90).
 - Section 4(1) **net proceeds**: replaced, on 21 October 2015, by [section 4(4)](../2015/90-gambling-amendment-act-no-2-2015.md#DLM6117621) of the Gambling Amendment Act (No 2) 2015 (2015 No 90).
 - Section 4(1) **New Zealand lottery** paragraph (a): amended, on 3 March 2015, by [section 5(11)](../2015/3-gambling-amendment-act-2015.md#DLM1170609) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 4(1) **online casino gambling**: inserted, on 1 May 2026, by [section 88](../2026/14-online-casino-gambling-act-2026.md#LMS1449338) of the Online Casino Gambling Act 2026 (2026 No 14).
+- Section 4(1) **online casino operator**: inserted, on 1 May 2026, by [section 88](../2026/14-online-casino-gambling-act-2026.md#LMS1449338) of the Online Casino Gambling Act 2026 (2026 No 14).
 - Section 4(1) **previous racing Acts**: inserted, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 - Section 4(1) **racing club**: amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 - Section 4(1) **racing code**: amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
@@ -606,6 +613,8 @@ The purpose of this Act is to—
 - Section 4(1) **remote interactive gambling** paragraph (a): replaced, on 3 March 2015, by [section 5(13)](../2015/3-gambling-amendment-act-2015.md#DLM1170609) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 4(1) **remote interactive gambling** paragraph (b)(i): amended, on 3 March 2015, by [section 5(14)](../2015/3-gambling-amendment-act-2015.md#DLM1170609) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 4(1) **remote interactive gambling** paragraph (b)(ii): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
+- Section 4(1) **remote interactive gambling** paragraph (b)(iia): inserted, on 1 May 2026, by [section 88](../2026/14-online-casino-gambling-act-2026.md#LMS1449338) of the Online Casino Gambling Act 2026 (2026 No 14).
+- Section 4(1) **remote interactive gambling** paragraph (b)(iii): amended, on 1 May 2026, by [section 88](../2026/14-online-casino-gambling-act-2026.md#LMS1449338) of the Online Casino Gambling Act 2026 (2026 No 14).
 - Section 4(1) **remote interactive gambling** paragraph (b)(iii): amended, on 28 June 2025, by [section 21](../2025/32-racing-industry-amendment-act-2025.md#LMS1013006) of the Racing Industry Amendment Act 2025 (2025 No 32).
 - Section 4(1) **remote interactive gambling** paragraph (b)(v): inserted, on 1 November 2024, by [section 4](../2024/44-gambling-definition-of-remote-interactive-gambling-amendment-act-2024.md#LMS986470) of the Gambling (Definition of Remote Interactive Gambling) Amendment Act 2024 (2024 No 44).
 - Section 4(1) **responsible gambling**: replaced, on 3 March 2015, by [section 5(15)](../2015/3-gambling-amendment-act-2015.md#DLM1170609) of the Gambling Amendment Act 2015 (2015 No 3).
@@ -778,6 +787,7 @@ This Act binds the Crown.
 
 - (a) authorised by or under this Act and complies with this Act and any relevant licence, game rules, and minimum standards; or
 - (b) authorised by or under the [Racing Industry Act 2020](../2020/28-racing-industry-act-2020.md#LMS291909) and complies with that Act and any regulations made under it; or
+- (ba) online casino gambling; or
 - (c) private gambling.
 
 (2) The following types of gambling are prohibited and illegal and are not authorised by and may not be authorised under this Act:
@@ -788,6 +798,7 @@ This Act binds the Crown.
 <details><summary>Amendment history</summary>
 
 - Section 9(1)(b): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
+- Section 9(1)(ba): inserted, on 1 May 2026, by [section 88](../2026/14-online-casino-gambling-act-2026.md#LMS1449338) of the Online Casino Gambling Act 2026 (2026 No 14).
 
 </details>
 
@@ -867,9 +878,12 @@ No compensation is payable by the Crown to any person for any loss or damage ari
 
 (4) The Gambling Commission may approve circumstances in which an offer or provision of credit may be made by the holder of a casino operator’s licence to a person.
 
+(5) This section does not apply to a person conducting online casino gambling (*see* [section 42](../2026/14-online-casino-gambling-act-2026.md#LMS1449281) of the Online Casino Gambling Act 2026).
+
 <details><summary>Amendment history</summary>
 
 - Section 15(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 15(5): inserted, on 1 May 2026, by [section 88](../2026/14-online-casino-gambling-act-2026.md#LMS1449338) of the Online Casino Gambling Act 2026 (2026 No 14).
 
 </details>
 
@@ -885,6 +899,7 @@ No compensation is payable by the Crown to any person for any loss or damage ari
 - (b) an advertisement for services to prevent, minimise, or treat harm; or
 - (c) a message about preventing, minimising, or treating harm; or
 - (d) an advertisement for gambling equipment intended for distribution only to buyers of gambling equipment; or
+- (da) an advertisement relating to online casino gambling (*see* [section 10](../2026/14-online-casino-gambling-act-2026.md#LMS1449232) of the Online Casino Gambling Act 2026); or
 - (e) an advertisement in which the publicising or promotion of gambling or a gambling operator is incidental to the purpose of the advertisement.
 
 (3) A person who contravenes subsection (1) commits an offence and is liable on conviction to a fine not exceeding $10,000.
@@ -905,6 +920,7 @@ No compensation is payable by the Crown to any person for any loss or damage ari
 
 <details><summary>Amendment history</summary>
 
+- Section 16(2)(da): inserted, on 1 May 2026, by [section 88](../2026/14-online-casino-gambling-act-2026.md#LMS1449338) of the Online Casino Gambling Act 2026 (2026 No 14).
 - Section 16(2)(e): amended, on 3 March 2015, by [section 9](../2015/3-gambling-amendment-act-2015.md#DLM1170648) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 16(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 16(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
@@ -1028,11 +1044,13 @@ A sales promotion scheme is authorised by this Act.
 
 - (a) authorises private gambling; and
 - (b) authorises sales promotion schemes; and
-- (c) recognises gambling authorised by or under the [Racing Industry Act 2020](../2020/28-racing-industry-act-2020.md#LMS291909).
+- (c) recognises gambling authorised by or under the [Racing Industry Act 2020](../2020/28-racing-industry-act-2020.md#LMS291909); and
+- (d) recognises gambling authorised by or under the [Online Casino Gambling Act 2026](../2026/14-online-casino-gambling-act-2026.md#LMS1449116).
 
 <details><summary>Amendment history</summary>
 
 - Section 20(2)(c): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
+- Section 20(2)(d): inserted, on 1 May 2026, by [section 88](../2026/14-online-casino-gambling-act-2026.md#LMS1449338) of the Online Casino Gambling Act 2026 (2026 No 14).
 
 </details>
 
@@ -1821,6 +1839,7 @@ A class 3 operator’s licence is not transferable.
 - (c) the profile of past compliance by the applicant and each key person with—
   - (i) this Act, minimum standards, game rules, *Gazette* notices, and licence conditions; and
   - (ii) the [Racing Industry Act 2020](../2020/28-racing-industry-act-2020.md#LMS291909) or the previous racing Acts (and any rules of racing made under any of those Acts); and
+  - (iia) the [Online Casino Gambling Act 2026](../2026/14-online-casino-gambling-act-2026.md#LMS1449116) (including secondary legislation made, and licences granted, under that Act); and
   - (iii) previous gaming Acts, and regulations made under previous gaming Acts; and
   - (iv) a licence or a site approval issued under a previous gaming Act; and
 - (d) any other matter that the Secretary considers relevant.
@@ -1844,6 +1863,7 @@ A class 3 operator’s licence is not transferable.
 - Section 52(4)(a)(vi): inserted, on 3 March 2015, by [section 28(4)](../2015/3-gambling-amendment-act-2015.md#DLM1170666) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 52(4)(b): replaced, on 3 March 2015, by [section 28(5)](../2015/3-gambling-amendment-act-2015.md#DLM1170666) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 52(4)(c)(ii): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
+- Section 52(4)(c)(iia): inserted, on 1 May 2026, by [section 88](../2026/14-online-casino-gambling-act-2026.md#LMS1449338) of the Online Casino Gambling Act 2026 (2026 No 14).
 - Section 52(4)(c)(iv): amended, on 21 October 2015, by [section 11(1)](../2015/90-gambling-amendment-act-no-2-2015.md#DLM6468305) of the Gambling Amendment Act (No 2) 2015 (2015 No 90).
 - Section 52(4)(d): inserted, on 21 October 2015, by [section 11(2)](../2015/90-gambling-amendment-act-no-2-2015.md#DLM6468305) of the Gambling Amendment Act (No 2) 2015 (2015 No 90).
 
@@ -2364,6 +2384,7 @@ A class 4 operator’s licence is not transferable.
 - (c) the profile of past compliance by the key person with—
   - (i) this Act, minimum standards, game rules, *Gazette* notices, and licence conditions; and
   - (ii) the [Racing Industry Act 2020](../2020/28-racing-industry-act-2020.md#LMS291909) or the previous racing Acts (and any rules of racing made under any of those Acts); and
+  - (iia) the [Online Casino Gambling Act 2026](../2026/14-online-casino-gambling-act-2026.md#LMS1449116) (including secondary legislation made, and licences granted, under that Act); and
   - (iii) previous gaming Acts, and regulations made under previous gaming Acts; and
   - (iv) a licence or a site approval issued under a previous gaming Act; and
 - (d) any other matter that the Secretary considers relevant.
@@ -2377,6 +2398,7 @@ A class 4 operator’s licence is not transferable.
 - Section 68(1)(a)(v): inserted, on 3 March 2015, by [section 39(b)](../2015/3-gambling-amendment-act-2015.md#DLM1170674) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 68(1)(a)(vi): inserted, on 3 March 2015, by [section 39(b)](../2015/3-gambling-amendment-act-2015.md#DLM1170674) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 68(1)(c)(ii): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
+- Section 68(1)(c)(iia): inserted, on 1 May 2026, by [section 88](../2026/14-online-casino-gambling-act-2026.md#LMS1449338) of the Online Casino Gambling Act 2026 (2026 No 14).
 - Section 68(1)(c)(iv): amended, on 21 October 2015, by [section 15(1)](../2015/90-gambling-amendment-act-no-2-2015.md#DLM6468308) of the Gambling Amendment Act (No 2) 2015 (2015 No 90).
 - Section 68(1)(d): inserted, on 21 October 2015, by [section 15(2)](../2015/90-gambling-amendment-act-no-2-2015.md#DLM6468308) of the Gambling Amendment Act (No 2) 2015 (2015 No 90).
 
@@ -8077,6 +8099,7 @@ Every holder of a class 4 venue licence or casino operator’s licence must,—
   - (i) at least 1 representative of corporate societies licensed to operate gaming machines in commercial venues; and
   - (ii) at least 1 representative of corporate societies licensed to operate gaming machines in non-commercial venues; and
   - (iii) at least 1 representative of casino licence holders; and
+  - (iiia) at least 1 representative of online casino operators; and
   - (iv) TAB NZ; and
   - (v) the New Zealand Lotteries Commission; and
   - (vi) representatives of the providers of problem gambling services; and
@@ -8101,6 +8124,7 @@ Every holder of a class 4 venue licence or casino operator’s licence must,—
 <details><summary>Amendment history</summary>
 
 - Section 318(1)(e): replaced, on 3 March 2015, by [section 106](../2015/3-gambling-amendment-act-2015.md#DLM1170747) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 318(1)(h)(iiia): inserted, on 1 May 2026, by [section 88](../2026/14-online-casino-gambling-act-2026.md#LMS1449338) of the Online Casino Gambling Act 2026 (2026 No 14).
 - Section 318(1)(h)(iv): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 
 </details>
@@ -8123,6 +8147,8 @@ Every holder of a class 4 venue licence or casino operator’s licence must,—
 - (f) the value of items W1 and W2 in the formula in [section 320](#DLM210258):
 - (g) any other matters necessary or desirable to calculate, administer, collect, and enforce the levy.
 
+(3A) The regulations may impose the levy on an online casino operator regardless of whether the operator is in or outside New Zealand.
+
 (4) Regulations under this section—
 
 - (a) are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
@@ -8144,6 +8170,7 @@ Every holder of a class 4 venue licence or casino operator’s licence must,—
 
 <details><summary>Amendment history</summary>
 
+- Section 319(3A): inserted, on 1 May 2026, by [section 88](../2026/14-online-casino-gambling-act-2026.md#LMS1449338) of the Online Casino Gambling Act 2026 (2026 No 14).
 - Section 319(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 319(4): repealed, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
 - Section 319(5): repealed, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
@@ -8192,6 +8219,7 @@ where—
   - (i) for TAB NZ, has the same meaning as betting profits in [section 73(3)](../2020/28-racing-industry-act-2020.md#LMS292127) of the Racing Industry Act 2020; and
   - (ii) for a gaming machine operator (including TAB NZ), has the same meaning as gaming machine profits in [section 104(5)](#DLM208664); and
   - (iii) for a casino operator, has the same meaning as casino win in [section 12M](../1971/34-gaming-duties-act-1971.md#DLM399201) of the Gaming Duties Act 1971; and
+  - (iiia) for an online casino operator, means turnover less prizes paid and payable; and
   - (iv) for the Lotteries Commission, means turnover less prizes paid and payable:
 - (b) the proposed amounts of A and B, and the periods to which they apply, must take into account the latest, most reliable, and most appropriate sources of information from—
   - (i) the Inland Revenue Department, TAB NZ or the department responsible for the administration of this Act on expenditure; and
@@ -8219,6 +8247,7 @@ where—
 - Section 320(3)(a)(i): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 - Section 320(3)(a)(ii): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 - Section 320(3)(a)(ii): amended, on 3 March 2015, by [section 107(5)](../2015/3-gambling-amendment-act-2015.md#DLM1170748) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 320(3)(a)(iiia): inserted, on 1 May 2026, by [section 88](../2026/14-online-casino-gambling-act-2026.md#LMS1449338) of the Online Casino Gambling Act 2026 (2026 No 14).
 - Section 320(3)(b)(i): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 - Section 320(3)(b)(i): amended, on 3 March 2015, by [section 107(6)](../2015/3-gambling-amendment-act-2015.md#DLM1170748) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 320(3)(c): replaced, on 3 March 2015, by [section 107(7)](../2015/3-gambling-amendment-act-2015.md#DLM1170748) of the Gambling Amendment Act 2015 (2015 No 3).
@@ -10914,6 +10943,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Online Casino Gambling Act 2026 (2026 No 14): [section 88](../2026/14-online-casino-gambling-act-2026.md#LMS1449338)
 
 Racing Industry Amendment Act 2025 (2025 No 32): [sections 21](../2025/32-racing-industry-amendment-act-2025.md#LMS1013006), [22](../2025/32-racing-industry-amendment-act-2025.md#LMS1031823)
 
