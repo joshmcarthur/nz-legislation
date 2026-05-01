@@ -10,9 +10,9 @@ gazetted: "2002-02-07"
 
 # Energy Efficiency (Energy Using Products) Regulations 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/9-energy-efficiency-energy-using-products-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/9-energy-efficiency-energy-using-products-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/9-energy-efficiency-energy-using-products-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/9/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/9-energy-efficiency-energy-using-products-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/9-energy-efficiency-energy-using-products-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/9-energy-efficiency-energy-using-products-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/9/en/2026-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 April 2022
+**Version as at:** 1 May 2026
 
 Silvia Cartwright, Governor-General
 
@@ -68,6 +68,8 @@ In these regulations, unless the context otherwise requires,—
 
 **display front** means a representation of the front of an item presented for public viewing in a retail outlet
 
+**IEMP** means the International Efficiency Marking Protocol for External Power Supplies, version 3.0, September 2013, maintained by the United States Department of Energy
+
 **item** means an individual product
 
 **manufacture** includes any modification to an item that affects the item's energy performance characteristics
@@ -102,6 +104,7 @@ In these regulations, unless the context otherwise requires,—
 - Regulation 3 **accredited laboratory** paragraph (a): amended, on 21 October 2015, by [section 45(2)](../../../act/public/2015/91-standards-and-accreditation-act-2015.md#DLM5947001) of the Standards and Accreditation Act 2015 (2015 No 91).
 - Regulation 3 **AS**: inserted, on 16 June 2006, by [regulation 4](../2006/149-energy-efficiency-energy-using-products-amendment-regulations-2006.md#DLM385372) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2006 (SR 2006/149).
 - Regulation 3 **AS/NZS**: inserted, on 16 June 2006, by [regulation 4](../2006/149-energy-efficiency-energy-using-products-amendment-regulations-2006.md#DLM385372) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2006 (SR 2006/149).
+- Regulation 3 **IEMP**: inserted, on 1 May 2026, by [regulation 4](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645435) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 - Regulation 3 **NZS**: inserted, on 16 June 2006, by [regulation 4](../2006/149-energy-efficiency-energy-using-products-amendment-regulations-2006.md#DLM385372) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2006 (SR 2006/149).
 - Regulation 3 **standards**: replaced, on 1 July 2021, by [regulation 4(1)](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354597) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
 - Regulation 3 **VRF system testing standard**: revoked, on 1 July 2021, by [regulation 4(2)](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354597) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
@@ -353,31 +356,36 @@ If asked by the Authority in writing, a person who manufactures in New Zealand o
 
 Despite anything in [regulation 15](#DLM108790), [regulations 4](#DLM108774) and [5](#DLM108775) do not apply to an electric storage water heater or a ballast for a fluorescent lamp if the heater or ballast was manufactured in, or imported into, New Zealand before 1 February 2003.
 
-### Application of regulations to air conditioners up to 65kW and refrigerated cabinets
+### Application of regulations to products covered by Schedules 2A to 2G
 
 <details><summary>Amendment history</summary>
 
 - Heading: inserted, on 1 July 2021, by [regulation 12](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354607) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Heading: amended, on 1 May 2026, by [regulation 5](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645810) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
 <a id="LMS516364"></a>
 
-#### 16A Application of regulations to air conditioners up to 65kW and refrigerated cabinets
+#### 16A Application of regulations to products covered by Schedules 2A to 2G
 
-[Schedules 2A](#LMS515747) and [2B](#LMS516569) have effect in relation to the products covered by them (*see* clauses 2 and 3 of each of [Schedules 2A](#LMS515747) and [2B](#LMS516569) and the references to those schedules in [Schedules 1](#DLM108798) and [2](#DLM109302)).
+[Schedules 2A to 2G](#LMS515747) have effect in relation to the products covered by them (*see* clause 2 of each of those schedules and the references to those schedules in [Schedules 1](#DLM108798) and [2](#DLM109302)).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 16A: inserted, on 1 July 2021, by [regulation 12](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354607) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Regulation 16A heading: amended, on 1 May 2026, by [regulation 6(1)](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645438) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+- Regulation 16A: amended, on 1 May 2026, by [regulation 6(2)(a)](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645438) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+- Regulation 16A: amended, on 1 May 2026, by [regulation 6(2)(b)](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645438) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
-### Application of regulations to certain items if standard in Schedule 1 or Schedule 2 replaced or new standard added
+### Application of regulations to certain items in Schedule 1 or Schedule 2
 
 <details><summary>Amendment history</summary>
 
 - Heading: added, on 16 June 2006, by [regulation 5](../2006/149-energy-efficiency-energy-using-products-amendment-regulations-2006.md#DLM385379) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2006 (SR 2006/149).
+- Heading: amended, on 1 May 2026, by [regulation 7](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS970065) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -443,32 +451,38 @@ Despite anything in [regulation 15](#DLM108790), [regulations 4](#DLM108774) and
 
 </details>
 
-| **Product class** | **Minimum energy performance standards (MEPS)** |  | **Testing standards** |
-| --- | --- | --- | --- |
-| Air conditioner product classes specified in [clause 2](#LMS515302) of Schedule 2A (and not excluded by [clause 3](#LMS515315) of that schedule) | The requirements specified in [Part 2](#LMS515338) of Schedule 2A |  | The requirements specified in [Part 4](#LMS515484) of Schedule 2A |
-| Ballasts for fluorescent lamps | AS/NZS 4783.2:2002: Performance of electrical lighting equipment—Ballasts for fluorescent lamps—Energy labelling and minimum energy performance standards requirements |  | AS/NZS 4783.1:2001: Performance of electrical lighting equipment—Ballasts for fluorescent lamps—Method of measurement to determine energy consumption and performance of ballasts lamp circuits |
-| Chillers | AS/NZS 4776.2:2008: Liquid-chilling packages using the vapour compression cycle—Minimum energy performance standard (MEPS) and compliance requirements |  | AS/NZS 4776.1.1:2008: Liquid-chilling packages using the vapour compression cycle—Method of rating and testing for performance—Rating; and |
-|  |  | AS/NZS 4776.1.2:2008: Liquid-chilling packages using the vapour compression cycle—Method of rating and testing for performance—Testing |  |
-| Close control air conditioners | AS/NZS 4965.2:2008: Performance of close control airconditioners—Minimum energy performance standard (MEPS) requirements |  | AS/NZS 4965.1:2008: Performance of close control airconditioners—Testing for rating |
-| Compact fluorescent lamps | AS/NZS 4847.2:2010: Self-ballasted lamps for general lighting services—Minimum Energy Performance standards (MEPS) requirements, except that, despite clauses 4.2 and 5.3, the standard applies, with all necessary modifications, as if the provisions concerning the option for alternative certification by the Efficient Lighting Initiative or UK Energy Saving Trust programmes that is available in Australia is also available in New Zealand |  | AS/NZS 4847.1:2010: Self-ballasted lamps for general lighting services—Test methods—Energy performance |
-| Computer monitors | AS/NZS 5815.2:2013: Information technology equipment—Energy performance of computer monitors—Part 2: Minimum energy performance standards (MEPS) and energy rating labels |  | AS/NZS 5815.1:2012: Information technology equipment—Energy performance of computer monitors—Part 1: Methods of measurement of energy performance |
-| Computers | AS/NZS 5813.2:2012: Information technology equipment—Energy performance of computers—Part 2: Minimum energy performance standards (MEPS) for computers |  | AS/NZS 5813.1:2012: Information technology equipment—Energy performance of computers—Part 1: Methods of measurement of energy performance<br>In the case of “deemed to comply” computers (refer clause 4.4 of 5813.2:2012), AS/NZS 5814.1:2012: Information technology equipment—Energy performance of internal power supplies—Part 1: Methods of measurement of energy performance |
-| Distribution transformers | AS 2374.1.2–2003: Power transformers—Minimum Energy Performance Standard (MEPS) requirements for distribution transformers |  | AS 60076.1–2005: Power transformers—Part 1: General |
-| Dry-type distribution transformers | AS 2374.1.2–2003: Power transformers—Minimum Energy Performance Standard (MEPS) requirements for distribution transformers |  | AS 60076.11–2006: Power transformers—Part 11: Dry-type transformers |
-| External power supplies | AS/NZS 4665.2:2005: Performance of external power supplies—Minimum energy performance standard (MEPS) requirements |  | AS/NZS 4665.1:2005: Performance of external power supplies—Test method and energy performance mark |
-| Gas water heaters | AS/NZS 4552.2:2010: Gas fired water heaters for hot water supply and/or central heating—Minimum energy performance standards for gas water heaters |  | AS 4552–2005: Gas fired water heaters for hot water supply and/or central heating |
-| Household refrigerating appliances | AS/NZS 4474.2:2009: Performance of household electrical appliances—Refrigerating appliances—Energy labelling and minimum energy performance standard requirements |  | AS/NZS 4474.1:2007: Performance of household electrical appliances—Refrigerating appliances—Energy consumption and performance |
-| Low-pressure copper thermal storage electric water heaters | AS/NZS 4692.2:2005: Electric water heaters—Minimum Energy Performance Standard (MEPS) requirements and energy labelling |  | AS/NZS 4692.1:2005: Electric water heaters—Energy consumption, performance and general requirements; or |
-|  | NZS 4602:1988: Low pressure copper thermal storage electric water heaters |  |  |
-| Refrigerated cabinet product classes specified in [clause 2](#LMS516370) of Schedule 2B (and not excluded by [clause 3](#LMS516375) of that schedule) | The requirement specified in [clause 4](#LMS516379) of Schedule 2B |  | The requirements specified in [clauses 6](#LMS516385) and [7](#LMS516386) of Schedule 2B |
-| Set-top boxes | AS/NZS 62087.2.1:2008: Power consumption of audio, video and related equipment—Minimum energy performance standards (MEPS) requirements for digital television set-top boxes |  | AS/NZS 62087.1:2010: Power consumption of audio, video and related equipment—Methods of measurement |
-| Storage water heaters (electrically heated) | AS/NZS 4692.2:2005: Electric water heaters—Minimum Energy Performance Standard (MEPS) requirements and energy labelling |  | AS/NZS 4692.1:2005: Electric water heaters—Energy consumption, performance and general requirements; or<br>NZS 4606.1:1989: Storage water heaters—General requirements |
-| Television sets | AS/NZS 62087.2.2:2011: Power consumption of audio, video and related equipment—Part 2.2: Minimum energy level performance standards (MEPS) and energy rating label requirements for television sets |  | AS/NZS 62087.1:2010: Power consumption of audio, video and related equipment—Methods of measurement |
-| Three-phase cage induction motors | AS/NZS 1359.5:2004: Rotating electrical machines—General requirements—Three-phase cage induction motors—High efficiency and minimum energy performance standards requirements |  | Test method A or test method B in AS/NZS 1359.5:2004: Rotating electrical machines—General requirements—Part 5: Three-phase cage induction motors—High efficiency and minimum energy performance standards requirements |
-| Tubular fluorescent lamps | AS/NZS 4782.2:2004: Double-capped fluorescent lamps—Performance specifications—Minimum Energy Performance Standard (MEPS) |  | AS/NZS 4782.1:2004: Double-capped fluorescent lamps—Performance specifications—General |
+| **Product class** | **Minimum energy performance standards (MEPS)** | **Testing standards** |
+| --- | --- | --- |
+| Air conditioner product classes specified in [clause 2](#LMS515302) of Schedule 2A (and not excluded by [clause 3](#LMS515315) of that schedule) | The requirements specified in [Part 2](#LMS515338) of Schedule 2A | The requirements specified in [Part 4](#LMS515484) of Schedule 2A |
+| Ballasts for fluorescent lamps | AS/NZS 4783.2:2002: Performance of electrical lighting equipment—Ballasts for fluorescent lamps—Energy labelling and minimum energy performance standards requirements | AS/NZS 4783.1:2001: Performance of electrical lighting equipment—Ballasts for fluorescent lamps—Method of measurement to determine energy consumption and performance of ballasts lamp circuits |
+| Chillers, except the following:<br>- liquid-chilling packages not driven by an electric motor:<br>- air-cooled liquid-chilling packages with centrifugal fans:<br>- liquid-chilling packages with remote condensers:<br>- liquid-chilling packages for fluids other than water:<br>- free cooling liquid-chilling packages (air cooled) with an additional integral free cooling circuit with a self-contained control system:<br>- free cooling liquid-chilling packages (water cooled) with controls and valves to utilise condenser water:<br>- heat pump (reverse cycle) liquid-chilling packages with components and controls that enable reversing the flow of refrigerant:<br>- heat recovery liquid-chilling packages with components and controls that allow heat to be reclaimed from the refrigeration | AS/NZS 4776.2:2008: Liquid-chilling packages using the vapour compression cycle—Minimum energy performance standard (MEPS) and compliance requirements | AS/NZS 4776.1.1:2008: Liquid-chilling packages using the vapour compression cycle—Method of rating and testing for performance—Rating; and<br>AS/NZS 4776.1.2:2008: Liquid-chilling packages using the vapour compression cycle—Method of rating and testing for performance—Testing |
+| Close control air conditioners, except those—<br>- (a) that are designed to be mounted in the row containing the rack enclosures to enable hot air to be cooled and discharged to a cold aisle (such as close-coupled row-based cooling units); and<br>- (b) in respect of which the manufacturer has published operating data up to a minimum of 35°C dry-bulb entering air temperature | AS/NZS 4965.2:2008: Performance of close control airconditioners—Minimum energy performance standard (MEPS) requirements | AS/NZS 4965.1:2008: Performance of close control airconditioners—Testing for rating |
+| Compact fluorescent lamps | AS/NZS 4847.2:2010: Self-ballasted lamps for general lighting services—Minimum Energy Performance standards (MEPS) requirements, except that, despite clauses 4.2 and 5.3, the standard applies, with all necessary modifications, as if the provisions concerning the option for alternative certification by the Efficient Lighting Initiative or UK Energy Saving Trust programmes that is available in Australia is also available in New Zealand | AS/NZS 4847.1:2010: Self-ballasted lamps for general lighting services—Test methods—Energy performance |
+| Computer monitors | AS/NZS 5815.2:2013: Information technology equipment—Energy performance of computer monitors—Part 2: Minimum energy performance standards (MEPS) and energy rating labels | AS/NZS 5815.1:2012: Information technology equipment—Energy performance of computer monitors—Part 1: Methods of measurement of energy performance |
+| Computers | AS/NZS 5813.2:2012: Information technology equipment—Energy performance of computers—Part 2: Minimum energy performance standards (MEPS) for computers | AS/NZS 5813.1:2012: Information technology equipment—Energy performance of computers—Part 1: Methods of measurement of energy performance<br>In the case of “deemed to comply” computers (refer clause 4.4 of 5813.2:2012), AS/NZS 5814.1:2012: Information technology equipment—Energy performance of internal power supplies—Part 1: Methods of measurement of energy performance |
+| Distribution transformers | AS 2374.1.2–2003: Power transformers—Minimum Energy Performance Standard (MEPS) requirements for distribution transformers | AS 60076.1–2005: Power transformers—Part 1: General |
+| Dry-type distribution transformers | AS 2374.1.2–2003: Power transformers—Minimum Energy Performance Standard (MEPS) requirements for distribution transformers | AS 60076.11–2006: Power transformers—Part 11: Dry-type transformers |
+| External power supplies | AS/NZS 4665.2:2005: Performance of external power supplies—Minimum energy performance standard (MEPS) requirements | AS/NZS 4665.1:2005: Performance of external power supplies—Test method and energy performance mark |
+| Gas water heaters | AS/NZS 4552.2:2010: Gas fired water heaters for hot water supply and/or central heating—Minimum energy performance standards for gas water heaters | AS 4552–2005: Gas fired water heaters for hot water supply and/or central heating |
+| Household refrigerating appliance product classes specified in [clause 2](#LMS1599384) of Schedule 2E (and not excluded by [clause 3](#LMS1599393) of that schedule) | The requirements specified in [clause 4](#LMS1599395) of Schedule 2E | The requirements specified in [clause 7](#LMS1599401) of Schedule 2E |
+| Low-pressure copper thermal storage electric water heaters | AS/NZS 4692.2:2005: Electric water heaters—Minimum Energy Performance Standard (MEPS) requirements and energy labelling | AS/NZS 4692.1:2005: Electric water heaters—Energy consumption, performance and general requirements; or |
+|  | NZS 4602:1988: Low pressure copper thermal storage electric water heaters |  |
+| Refrigerated cabinet product classes specified in [clause 2](#LMS516370) of Schedule 2B (and not excluded by [clause 3](#LMS516375) of that schedule) | The requirement specified in [clause 4](#LMS516379) of Schedule 2B | The requirements specified in [clauses 6](#LMS516385) and [7](#LMS516386) of Schedule 2B |
+| Rotary clothes dryers specified in [clause 2](#LMS1599507) of Schedule 2F | The requirements specified in [clause 3](#LMS1599509) of Schedule 2F | The requirements specified in [clauses 7 to 10](#LMS1599516) of Schedule 2F |
+| Set-top boxes | AS/NZS 62087.2.1:2008: Power consumption of audio, video and related equipment—Minimum energy performance standards (MEPS) requirements for digital television set-top boxes | AS/NZS 62087.1:2010: Power consumption of audio, video and related equipment—Methods of measurement |
+| Storage water heaters (electrically heated) | AS/NZS 4692.2:2005: Electric water heaters—Minimum Energy Performance Standard (MEPS) requirements and energy labelling | AS/NZS 4692.1:2005: Electric water heaters—Energy consumption, performance and general requirements; or<br>NZS 4606.1:1989: Storage water heaters—General requirements |
+| Television sets | AS/NZS 62087.2.2:2011: Power consumption of audio, video and related equipment—Part 2.2: Minimum energy level performance standards (MEPS) and energy rating label requirements for television sets | AS/NZS 62087.1:2010: Power consumption of audio, video and related equipment—Methods of measurement |
+| Three-phase cage induction motors specified in [clause 2](#LMS1599629) of Schedule 2G (and not excluded by [clause 3](#LMS1599630) of that schedule) | The requirements specified in [clauses 4](#LMS1599633) and [5](#LMS1599635) of Schedule 2G | The requirements specified in [clauses 7](#LMS1599639) and [8](#LMS1599641) of Schedule 2G |
+| Tubular fluorescent lamps, except linear fluorescent lamps that are designed for use in flame-proof luminaires | AS/NZS 4782.2:2004: Double-capped fluorescent lamps—Performance specifications—Minimum Energy Performance Standard (MEPS) | AS/NZS 4782.1:2004: Double-capped fluorescent lamps—Performance specifications—General |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 1 May 2026, by [regulation 8(1)](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645443) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+- Schedule 1: amended, on 1 May 2026, by [regulation 8(2)](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645443) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+- Schedule 1: amended, on 1 May 2026, by [regulation 8(3)](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645443) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+- Schedule 1: amended, on 1 May 2026, by [regulation 8(4)](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645443) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+- Schedule 1: amended, on 1 May 2026, by [regulation 8(5)](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645443) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+- Schedule 1: amended, on 1 May 2026, by [regulation 8(6)](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645443) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 - Schedule 1: amended, on 1 July 2021, by [regulation 15(1)](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354612) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
 - Schedule 1: amended, on 1 July 2021, by [regulation 15(2)](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354612) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
 - Schedule 1: amended, on 1 July 2021, by [regulation 15(3)](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354612) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
@@ -500,16 +514,23 @@ Despite anything in [regulation 15](#DLM108790), [regulations 4](#DLM108774) and
 | **Product class** | **Mandatory energy performance labelling** | **Testing standards** |
 | --- | --- | --- |
 | Air conditioner product classes specified in [clause 2](#LMS515302) of Schedule 2A (and not excluded by [clause 3](#LMS515315) of that schedule) | The requirements specified in [Part 3](#LMS515452) of Schedule 2A | The requirements specified in [Part 4](#LMS515484) of Schedule 2A |
-| Clothes washing machines | AS/NZS 2040.2:2005: Performance of household electrical appliances—Clothes washing machines—Part 2: Energy efficiency labelling requirements | AS/NZS 2040.1:2005: Performance of household electrical appliances—Clothes washing machines—Part 1: Methods for measuring performance, energy and water consumption |
+| Clothes washing machines specified in [clause 2](#LMS1598229) of Schedule 2C (and not excluded by [clause 3](#LMS1598231) of that schedule) | The requirements specified in [clauses 4 to 7](#LMS1598233) of Schedule 2C | The requirements specified in [clauses 8](#LMS1598239) and [9](#LMS1598242) of Schedule 2C |
 | Computer monitors | AS/NZS 5815.2:2013: Information technology equipment—Energy performance of computer monitors—Part 2: Minimum energy performance standards (MEPS) and energy rating labels | AS/NZS 5815.1:2012: Information technology equipment—Energy performance of computer monitors—Part 1: Methods of measurement of energy performance |
-| Dishwashers | AS/NZS 2007.2:2005: Performance of household electrical appliances—Dishwashers—Part 2: Energy efficiency labelling requirements | AS/NZS 2007.1:2005: Performance of household electrical appliances—Dishwashers—Part 1: Methods for measuring performance, energy and water consumption |
-| Household refrigerating appliances | AS/NZS 4474.2:2009: Performance of household electrical appliances—Refrigerating appliances—Energy labelling and minimum energy performance standard requirements | AS/NZS 4474.1:2007: Performance of household electrical appliances—Refrigerating appliances—Energy consumption and performance |
+| Dishwashers specified in [clause 2](#LMS1598462) of Schedule 2D | The requirements specified in [clauses 3 to 5](#LMS1598464) of Schedule 2D | The requirements specified in [clauses 6 to 9](#LMS1598469) of Schedule 2D |
+| External power supplies | In the case of an external power supply that exceeds the Mark V energy performance requirements in Appendix A of AS/NZS 4665.1:2005 and meets the Mark VI performance requirements in the IEMP, the requirements for—<br>- (a) Mark V, as set out in Appendix A of AS/NZS 4665.1:2005 and clauses 4.2 and 5 of AS/NZS 4665.2:2005; or<br>- (b) Mark VI, as set out in the IEMP<br>In any other case,—<br>- (a) AS/NZS 4665.1:2005: Performance of external power supplies—Test method and energy performance mark; and<br>- (b) AS/NZS 4665.2:2005: Performance of external power supplies—Minimum energy performance standard (MEPS) requirements | AS/NZS 4665.1:2005: Performance of external power supplies—Test method and energy performance mark, and AS/NZS 4665.2:2005: Performance of external power supplies—Minimum energy performance standard (MEPS) requirements |
+| Household refrigerating appliance product classes specified in [clause 2](#LMS1599384) of Schedule 2E (and not excluded by [clause 3](#LMS1599393) of that schedule) | The requirements specified in [clauses 5](#LMS1599397) and [6](#LMS1599399) of Schedule 2E | The requirements specified in [clause 7](#LMS1599401) of Schedule 2E |
 | Refrigerated cabinet product classes specified in [clause 2](#LMS516370) of Schedule 2B (and not excluded by [clause 3](#LMS516375) of that schedule) | The requirement specified in [clause 5](#LMS516382) of Schedule 2B | The requirements specified in [clauses 6](#LMS516385) and [7](#LMS516386) of Schedule 2B |
-| Rotary clothes dryers | AS/NZS 2442.2:2000: Performance of household electrical appliances—Rotary clothes dryers—Energy labelling requirements | AS/NZS 2442.1:1996: Performance of household electrical appliances—Rotary clothes dryers—Energy consumption and performance |
+| Rotary clothes dryers specified in [clause 2](#LMS1599507) of Schedule 2F | The requirements specified in [clauses 4 to 6](#LMS1599511) of Schedule 2F | The requirements specified in [clauses 7 to 10](#LMS1599516) of Schedule 2F |
 | Television sets | AS/NZS 62087.2.2:2011: Power consumption of audio, video and related equipment—Part 2.2: Minimum energy performance standards (MEPS) and energy rating label requirements for television sets | AS/NZS 62087.1:2010: Power consumption of audio, video, and related equipment—Methods of measurement |
+| Three-phase cage induction motors specified in [clause 2](#LMS1599629) of Schedule 2G (and not excluded by [clause 3](#LMS1599630) of that schedule) | The requirements specified in [clause 6](#LMS1599637) of Schedule 2G | The requirements specified in [clauses 7](#LMS1599639) and [8](#LMS1599641) of Schedule 2G |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2: amended, on 1 May 2026, by [regulation 9(1)](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645450) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+- Schedule 2: amended, on 1 May 2026, by [regulation 9(2)](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645450) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+- Schedule 2: amended, on 1 May 2026, by [regulation 9(3)](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645450) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+- Schedule 2: amended, on 1 May 2026, by [regulation 9(4)](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645450) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+- Schedule 2: amended, on 1 May 2026, by [regulation 9(5)](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645450) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 - Schedule 2: amended, on 1 July 2021, by [regulation 16(1)](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354615) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
 - Schedule 2: amended, on 1 July 2021, by [regulation 16(2)](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354615) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
 - Schedule 2: amended, on 1 July 2021, by [regulation 16(3)](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354615) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
@@ -523,13 +544,14 @@ Despite anything in [regulation 15](#DLM108790), [regulations 4](#DLM108774) and
 
 <a id="LMS515747"></a>
 
-## Schedule 2A Air conditioners up to 65kW
+## Schedule 2A Air conditioners
 
 [Schedules 1](#DLM108798), [2](#DLM109302)
 
 <details><summary>Amendment history</summary>
 
 - Schedule 2A: inserted, on 1 July 2021, by [regulation 17](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354616) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Schedule 2A heading: replaced, on 1 May 2026, by [regulation 10(1)](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645455) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -549,7 +571,7 @@ Despite anything in [regulation 15](#DLM108790), [regulations 4](#DLM108774) and
 
 (1) This schedule specifies—
 
-- (a) 23 product classes of heat pumps and other air conditioners ([clause 2](#LMS515302)):
+- (a) 27 product classes of heat pumps and other air conditioners ([clause 2](#LMS515302)):
 - (b) minimum energy performance standards (**MEPS**) for each product class ([Part 2](#LMS515338)):
 - (c) mandatory energy performance labelling standards for each product class ([Part 3](#LMS515452)):
 - (d) testing standards for the MEPS and labelling standards ([Part 4](#LMS515484)).
@@ -561,6 +583,7 @@ Despite anything in [regulation 15](#DLM108790), [regulations 4](#DLM108774) and
 <details><summary>Amendment history</summary>
 
 - Schedule 2A clause 1: inserted, on 1 July 2021, by [regulation 17](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354616) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Schedule 2A clause 1(1)(a): amended, on 1 May 2026, by [regulation 10(2)](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645455) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -580,6 +603,7 @@ Despite anything in [regulation 15](#DLM108790), [regulations 4](#DLM108774) and
 
 | **Kind of product** |  | **Product class** |  | **Characteristics** |  | **Value of R** |  |  |  |  |  | **MEPS level** |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| *Air conditioners up to 65 kW* |  |  |  |  |  |  |  |  |  |  |  |  |
 | Air‑to‑air unitary air conditioners |  | 1 |  | Wall-mounted unitary double-duct air conditioners |  |  |  | R |  | ≤ 65 kW |  | 3.1 |
 |  | 2 |  | Portable unitary double-duct air conditioners |  |  |  | R |  | ≤ 65 kW |  | 2.5 |  |
 |  | 3 |  | Wall-mounted unitary single-duct air conditioners |  |  |  | R |  | ≤ 65 kW |  | 3.1 |  |
@@ -603,6 +627,11 @@ Despite anything in [regulation 15](#DLM108790), [regulations 4](#DLM108774) and
 |  | 21 |  |  |  | 39 kW ≤ |  | R |  | ≤ 65 kW |  | 2.9 |  |
 | Water-to-air air conditioners |  | 22 |  |  |  |  |  | R |  | \< 39 kW |  | 3.5 |
 |  | 23 |  |  |  | 39 kW ≤ |  | R |  | ≤ 65 kW |  | 3.2 |  |
+| *Air conditioners above 65 kW* |  |  |  |  |  |  |  |  |  |  |  |  |
+| Air-to-air unitary air conditioners |  | 24 |  | Ducted or non-ducted |  | 65 kW \< |  | R |  |  |  | 2.9 |
+| Air-to-air single-split systems |  | 25 |  | Ducted or non-ducted |  | 65 kW \< |  | R |  |  |  | 2.9 |
+| Air-to-air single-split outdoor units (not supplied or offered for supply as part of a single-split system) |  | 26 |  | Whether supplied or offered for supply to create a ducted or non-ducted system |  | 65 kW \< |  | R |  |  |  | 2.9 |
+| Air-to-air multi-split outdoor units (whether or not supplied or offered as part of a multi-split system) |  | 27 |  |  |  | 65 kW \< |  | R |  |  |  | 2.9 |
 
 (2) Each numbered product class consists of products that—
 
@@ -618,11 +647,12 @@ Despite anything in [regulation 15](#DLM108790), [regulations 4](#DLM108774) and
 
 (4) For the purposes of determining the relevant product class, R must be rounded to the nearest 0.1 kW.
 
-Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determination 2019 (Aus), s 16, Schedule 1
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2A clause 2: inserted, on 1 July 2021, by [regulation 17](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354616) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Schedule 2A clause 2(1) table: amended, on 1 May 2026, by [regulation 10(3)](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645455) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+- Schedule 2A clause 2(1) table: amended, on 1 May 2026, by [regulation 10(4)](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645455) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+- Schedule 2A clause 2 compare note: revoked, on 1 May 2026, by [regulation 10(11)](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645455) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -636,7 +666,9 @@ Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determinat
 - (b) liquid-chilling packages:
 - (c) evaporative coolers or any other cooling systems that are not of the vapour compression type:
 - (d) ground-water air conditioners or ground-loop air conditioners:
-- (e) spot coolers:
+- (e) spot coolers that have a rated standard cooling full capacity of 65 kW or less:
+- (ea) water-to-air air conditioners that have a rated standard cooling full capacity of greater than 65 kW:
+- (eb) water-to-air air conditioners that are a heating-only product and have a rated standard heating full capacity of greater than 65 kW:
 - (f) dehumidifiers:
 - (g) air conditioners powered by mains electricity that are specifically designed and sold only for installation in end-use mobile applications, such as caravans, mobile homes, camper vans, boats, and railway carriages:
 - (h) air conditioners powered by mains electricity that are specifically designed and sold only for installation in specialised high-temperature industrial applications, such as crane cabins used over blast furnaces:
@@ -670,11 +702,13 @@ Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determinat
   - (i) a portable unitary double-duct air conditioner; or
   - (ii) a portable unitary single-duct air conditioner.
 
-Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determination 2019 (Aus) s 17
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2A clause 3: inserted, on 1 July 2021, by [regulation 17](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354616) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Schedule 2A clause 3(1)(e): amended, on 1 May 2026, by [regulation 10(5)](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645455) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+- Schedule 2A clause 3(1)(ea): inserted, on 1 May 2026, by [regulation 10(6)](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645455) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+- Schedule 2A clause 3(1)(eb): inserted, on 1 May 2026, by [regulation 10(6)](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645455) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+- Schedule 2A clause 3 compare note: revoked, on 1 May 2026, by [regulation 10(11)](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645455) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -702,11 +736,10 @@ Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determinat
 
 In this Part, **relevant MEPS level**, in relation to a product in a particular product class, means the MEPS level specified for that product class in the table in [clause 2(1)](#LMS515302).
 
-Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determination 2019 (Aus) s 19
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2A clause 4: inserted, on 1 July 2021, by [regulation 17](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354616) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Schedule 2A clause 4 compare note: revoked, on 1 May 2026, by [regulation 10(11)](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645455) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -738,11 +771,10 @@ where—
 
 *P<sub>ia</sub>* is the Weighted Average Inactive Power Consumption, in watts, as defined in Annex B of AS/NZS 3823.4.1:2014 and AS/NZS 3823.4.2:2014.
 
-Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determination 2019 (Aus) s 20
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2A clause 5: inserted, on 1 July 2021, by [regulation 17](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354616) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Schedule 2A clause 5 compare note: revoked, on 1 May 2026, by [regulation 10(11)](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645455) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -762,11 +794,10 @@ Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determinat
 
 (3) If the product is capable of heating, the product’s rated and tested COP must be greater than or equal to the relevant MEPS level.
 
-Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determination 2019 (Aus) s 21
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2A clause 6: inserted, on 1 July 2021, by [regulation 17](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354616) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Schedule 2A clause 6 compare note: revoked, on 1 May 2026, by [regulation 10(11)](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645455) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -778,7 +809,7 @@ Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determinat
 
 (1) This clause applies to a product that—
 
-- (a) is in product class 1 or 5 to 23; and
+- (a) is in product class 1 or 5 to 27; and
 - (b) is not of variable capacity.
 
 **Cooling requirement**
@@ -789,11 +820,11 @@ Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determinat
 
 (3) If the product is capable of heating, the product’s rated and tested ACOP at full load must be greater than or equal to the relevant MEPS level.
 
-Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determination 2019 (Aus) s 22
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2A clause 7: inserted, on 1 July 2021, by [regulation 17](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354616) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Schedule 2A clause 7(1)(a): amended, on 1 May 2026, by [regulation 10(7)](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645455) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+- Schedule 2A clause 7 compare note: revoked, on 1 May 2026, by [regulation 10(11)](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645455) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -805,7 +836,7 @@ Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determinat
 
 (1) This clause applies to a product that—
 
-- (a) is in product class 1 or 5 to 23; and
+- (a) is in product class 1 or 5 to 27; and
 - (b) is of variable capacity.
 
 **Cooling requirement**
@@ -842,11 +873,11 @@ where—
 
 *MEPS* is the relevant MEPS level.
 
-Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determination 2019 (Aus) s 23
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2A clause 8: inserted, on 1 July 2021, by [regulation 17](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354616) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Schedule 2A clause 8(1)(a): amended, on 1 May 2026, by [regulation 10(8)](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645455) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+- Schedule 2A clause 8 compare note: revoked, on 1 May 2026, by [regulation 10(11)](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645455) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -884,11 +915,10 @@ In this schedule,—
 - (b) that are used for, or in connection with, the supply of 1 or more products; and
 - (c) at which products that are covered by this schedule are displayed for the purposes of retail supply or offers of retail supply.
 
-Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determination 2019 (Aus) s 26
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2A clause 9: inserted, on 1 July 2021, by [regulation 17](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354616) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Schedule 2A clause 9 compare note: revoked, on 1 May 2026, by [regulation 10(11)](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645455) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -918,11 +948,10 @@ Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determinat
 
 (2) This clause is subject to [clauses 11](#LMS515352) and [16](#LMS515371).
 
-Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determination 2019 (Aus) s 27
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2A clause 10: inserted, on 1 July 2021, by [regulation 17](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354616) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Schedule 2A clause 10 compare note: revoked, on 1 May 2026, by [regulation 10(11)](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645455) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -956,11 +985,10 @@ Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determinat
 
 (5) An energy rating icon may, but need not, be used in an online or a print advertisement for a product covered by this clause.
 
-Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determination 2019 (Aus) s 28
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2A clause 11: inserted, on 1 July 2021, by [regulation 17](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354616) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Schedule 2A clause 11 compare note: revoked, on 1 May 2026, by [regulation 10(11)](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645455) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -982,11 +1010,10 @@ Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determinat
 
 (3) For the purposes of subclause (2), if a display relating to the product includes a model of the product, a non-functioning display unit, or another item that represents a unit of the product, subclause (2)(c) applies as if it were an unpackaged unit.
 
-Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determination 2019 (Aus) s 29
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2A clause 12: inserted, on 1 July 2021, by [regulation 17](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354616) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Schedule 2A clause 12 compare note: revoked, on 1 May 2026, by [regulation 10(11)](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645455) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -1045,11 +1072,10 @@ where—
 - (a) if the duration of the supplementary water tank is 4 hours or longer, the standard cooling full capacity test using the supplementary water tank in accordance with the additional requirements of Appendix B of AS/NZS 3823.1.5:2015; and
 - (b) otherwise, the standard cooling capacity test at full load.
 
-Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determination 2019 (Aus) s 30
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2A clause 13: inserted, on 1 July 2021, by [regulation 17](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354616) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Schedule 2A clause 13 compare note: revoked, on 1 May 2026, by [regulation 10(11)](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645455) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -1096,11 +1122,10 @@ Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determinat
 
 (4) For the purposes of [clauses 25](#LMS515420) and [36](#LMS515450), unitary single-duct air conditioners within product class 3 or 4 must always display a star rating of zero for cooling and heating (if applicable) in all climate zones on the energy rating label or the energy rating icon, as appropriate.
 
-Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determination 2019 (Aus) s 31, Schedule 5 s 1
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2A clause 14: inserted, on 1 July 2021, by [regulation 17](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354616) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Schedule 2A clause 14 compare note: revoked, on 1 May 2026, by [regulation 10(11)](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645455) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -1132,11 +1157,10 @@ In this schedule,—
 - (c) the cooling season total energy consumption:
 - (d) the heating season total energy consumption.
 
-Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determination 2019 (Aus) ss 32, 33
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2A clause 15: inserted, on 1 July 2021, by [regulation 17](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354616) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Schedule 2A clause 15 compare note: revoked, on 1 May 2026, by [regulation 10(11)](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645455) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -1161,11 +1185,10 @@ Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determinat
 - (a) unitary single-duct air conditioners (product classes 3 and 4); or
 - (b) water-to-air air conditioners (product classes 22 and 23).
 
-Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determination 2019 (Aus) ss 32 and 34
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2A clause 16: inserted, on 1 July 2021, by [regulation 17](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354616) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Schedule 2A clause 16 compare note: revoked, on 1 May 2026, by [regulation 10(11)](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645455) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -1235,11 +1258,10 @@ For the purposes of paragraph (a) of the definition of commercial SEER rating in
 | 17 | 0 | 0 | 0 |
 | Totals | 261 | 1150 | 1473 |
 
-Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determination 2019 (Aus) Schedule 6 s 1
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2A clause 17: inserted, on 1 July 2021, by [regulation 17](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354616) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Schedule 2A clause 17 compare note: revoked, on 1 May 2026, by [regulation 10(11)](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645455) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -1258,11 +1280,10 @@ For the purposes of paragraph (b) of the definition of commercial SEER rating in
 | Cold | AS/NZS 3823.4.1:2014 | 14 | 35 |
 | Cold | AS/NZS 3823.4.2:2014 | 14 | 0 |
 
-Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determination 2019 (Aus) Schedule 6 s 1
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2A clause 18: inserted, on 1 July 2021, by [regulation 17](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354616) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Schedule 2A clause 18 compare note: revoked, on 1 May 2026, by [regulation 10(11)](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645455) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -1318,11 +1339,10 @@ In this subpart,—
 
 **elements** has the meaning given in [clause 21(2)](#LMS515408).
 
-Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determination 2019 (Aus) Schedule 3 s 1
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2A clause 19: inserted, on 1 July 2021, by [regulation 17](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354616) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Schedule 2A clause 19 compare note: revoked, on 1 May 2026, by [regulation 10(11)](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645455) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -1332,11 +1352,10 @@ Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determinat
 
 In a diagram in this subpart, numbers, model details, and star ratings are illustrative only. The actual numbers, model details, and star ratings for the energy rating label for a particular product must be those specified in this subpart.
 
-Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determination 2019 (Aus) Schedule 3 s 2
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2A clause 20: inserted, on 1 July 2021, by [regulation 17](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354616) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Schedule 2A clause 20 compare note: revoked, on 1 May 2026, by [regulation 10(11)](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645455) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -1365,11 +1384,10 @@ Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determinat
 
 ![Diagram 1](9-energy-efficiency-energy-using-products-regulations-2002/eeecl21%283%29diagram1g1v1.jpg)
 
-Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determination 2019 (Aus) Schedule 3 s 3
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2A clause 21: inserted, on 1 July 2021, by [regulation 17](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354616) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Schedule 2A clause 21 compare note: revoked, on 1 May 2026, by [regulation 10(11)](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645455) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -1435,11 +1453,10 @@ Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determinat
 
 ![Diagram 5](9-energy-efficiency-energy-using-products-regulations-2002/eeecl22%2810%29diagram4g1v1.jpg)
 
-Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determination 2019 (Aus) Schedule 3 s 4
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2A clause 22: inserted, on 1 July 2021, by [regulation 17](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354616) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Schedule 2A clause 22 compare note: revoked, on 1 May 2026, by [regulation 10(11)](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645455) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -1449,11 +1466,10 @@ Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determinat
 
 The text of the star rating statement must be set out as shown in element d of diagram 1.
 
-Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determination 2019 (Aus) Schedule 3 s 5
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2A clause 23: inserted, on 1 July 2021, by [regulation 17](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354616) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Schedule 2A clause 23 compare note: revoked, on 1 May 2026, by [regulation 10(11)](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645455) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -1466,11 +1482,10 @@ Elements e, f, and g must set out the product’s—
 - (a) cooling season total energy consumption for each temperature zone, calculated on the basis of the residential temperature bins; and
 - (b) heating season total energy consumption for each temperature zone, calculated on the basis of the residential temperature bins.
 
-Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determination 2019 (Aus) Schedule 3 s 6
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2A clause 24: inserted, on 1 July 2021, by [regulation 17](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354616) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Schedule 2A clause 24 compare note: revoked, on 1 May 2026, by [regulation 10(11)](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645455) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -1508,11 +1523,10 @@ The following diagrams (diagrams 6, 7, and 8) show the appropriate star bands fo
 
   ![diagram 8](9-energy-efficiency-energy-using-products-regulations-2002/eeecl25%286%29%28c%29diagram8g1v1.jpg)
 
-Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determination 2019 (Aus) Schedule 3 s 7
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2A clause 25: inserted, on 1 July 2021, by [regulation 17](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354616) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Schedule 2A clause 25 compare note: revoked, on 1 May 2026, by [regulation 10(11)](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645455) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -1534,11 +1548,10 @@ Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determinat
 
 (3) A family name may be used in place of an individual model name or number for a family of models. Wildcard characters may be used in the family name, but may not represent more than 1 character.
 
-Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determination 2019 (Aus) Schedule 3 s 9
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2A clause 26: inserted, on 1 July 2021, by [regulation 17](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354616) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Schedule 2A clause 26 compare note: revoked, on 1 May 2026, by [regulation 10(11)](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645455) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -1563,7 +1576,7 @@ Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determinat
 - (b) Humanist 521:
 - (c) Hammersmith.
 
-(3) The text in an energy rating label must be of the font size and colour shown in diagrams 14 to 17. All type weights must be regular.
+(3) The text in an energy rating label must be of the font size and colour shown in diagrams 9 to 12. All type weights must be regular unless otherwise indicated in the diagrams.
 
 (4) *Diagram 9* (default requirements)
 
@@ -1581,11 +1594,11 @@ Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determinat
 
 ![Diagram 12](9-energy-efficiency-energy-using-products-regulations-2002/eeecl27%286%29diagram11g1v1.jpg)
 
-Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determination 2019 (Aus) Schedule 3 s 10
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2A clause 27: inserted, on 1 July 2021, by [regulation 17](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354616) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Schedule 2A clause 27(3): amended, on 1 May 2026, by [regulation 10(9)](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645455) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+- Schedule 2A clause 27 compare note: revoked, on 1 May 2026, by [regulation 10(11)](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645455) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -1599,11 +1612,10 @@ Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determinat
 
 ![Diagram 13](9-energy-efficiency-energy-using-products-regulations-2002/eeecl28%282%29diagram13g1v1.jpg)
 
-Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determination 2019 (Aus) Schedule 3 s 11
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2A clause 28: inserted, on 1 July 2021, by [regulation 17](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354616) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Schedule 2A clause 28 compare note: revoked, on 1 May 2026, by [regulation 10(11)](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645455) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -1629,11 +1641,10 @@ Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determinat
 
 ![Diagram 17](9-energy-efficiency-energy-using-products-regulations-2002/eeecl29%284%29diagram16g1v1.jpg)
 
-Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determination 2019 (Aus) Schedule 3 s 12
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2A clause 29: inserted, on 1 July 2021, by [regulation 17](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354616) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Schedule 2A clause 29 compare note: revoked, on 1 May 2026, by [regulation 10(11)](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645455) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -1659,11 +1670,10 @@ In this subpart,—
 
 **diagram 3** means the diagram shown in [clause 36(6)](#LMS515450).
 
-Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determination 2019 (Aus) Schedule 4 s 1
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2A clause 30: inserted, on 1 July 2021, by [regulation 17](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354616) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Schedule 2A clause 30 compare note: revoked, on 1 May 2026, by [regulation 10(11)](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645455) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -1673,11 +1683,10 @@ Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determinat
 
 In a diagram in this subpart, numbers are illustrative only. The actual numbers for the energy rating icon for a particular product must be those specified in this subpart.
 
-Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determination 2019 (Aus) Schedule 4 s 2
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2A clause 31: inserted, on 1 July 2021, by [regulation 17](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354616) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Schedule 2A clause 31 compare note: revoked, on 1 May 2026, by [regulation 10(11)](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645455) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -1693,11 +1702,10 @@ Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determinat
 
 ![Diagram 1](9-energy-efficiency-energy-using-products-regulations-2002/eeecl32diagram1g1v1.jpg)
 
-Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determination 2019 (Aus) Schedule 4 s 3
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2A clause 32: inserted, on 1 July 2021, by [regulation 17](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354616) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Schedule 2A clause 32 compare note: revoked, on 1 May 2026, by [regulation 10(11)](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645455) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -1716,11 +1724,10 @@ The energy rating icon must use the colours in the elements in accordance with t
 | Dark grey | Pantone Black 40% | 177–179–179 |
 | Black | Pantone Black | 0–0–0 |
 
-Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determination 2019 (Aus) Schedule 4 s 4
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2A clause 33: inserted, on 1 July 2021, by [regulation 17](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354616) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Schedule 2A clause 33 compare note: revoked, on 1 May 2026, by [regulation 10(11)](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645455) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -1743,11 +1750,10 @@ Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determinat
 | “HOT”, “AVERAGE”, and “COLD” | semibold | capital |
 | “climate” | regular | lower case |
 
-Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determination 2019 (Aus) Schedule 4 s 5
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2A clause 34: inserted, on 1 July 2021, by [regulation 17](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354616) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Schedule 2A clause 34 compare note: revoked, on 1 May 2026, by [regulation 10(11)](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645455) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -1757,11 +1763,10 @@ Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determinat
 
 The relative proportions of the icon’s dimensions and text must be as illustrated in [clause 32](#LMS515442).
 
-Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determination 2019 (Aus) Schedule 4 s 6
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2A clause 35: inserted, on 1 July 2021, by [regulation 17](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354616) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Schedule 2A clause 35 compare note: revoked, on 1 May 2026, by [regulation 10(11)](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645455) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -1785,11 +1790,10 @@ Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determinat
 
 ![Diagram 3](9-energy-efficiency-energy-using-products-regulations-2002/eeecl36diagram3g1v1.jpg)
 
-Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determination 2019 (Aus) Schedule 4 s 7
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2A clause 36: inserted, on 1 July 2021, by [regulation 17](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354616) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Schedule 2A clause 36 compare note: revoked, on 1 May 2026, by [regulation 10(11)](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645455) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -1809,11 +1813,10 @@ Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determinat
 
 This Part sets out requirements for conducting tests in relation to [Parts 2](#LMS515338) and [3](#LMS515452) of this schedule.
 
-Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determination 2019 (Aus) Schedule 2 s 1
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2A clause 37: inserted, on 1 July 2021, by [regulation 17](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354616) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Schedule 2A clause 37 compare note: revoked, on 1 May 2026, by [regulation 10(11)](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645455) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -1841,11 +1844,10 @@ Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determinat
 
 **solar-boosted air conditioner** means an air conditioner that has provision for the input of energy from a solar source and can be configured to operate with little or no solar input.
 
-Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determination 2019 (Aus) Schedule 2 s 2
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2A clause 38: inserted, on 1 July 2021, by [regulation 17](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354616) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Schedule 2A clause 38 compare note: revoked, on 1 May 2026, by [regulation 10(11)](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645455) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -1907,11 +1909,10 @@ Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determinat
 - (d) ducted unitary systems:
 - (e) non-ducted unitary systems.
 
-Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determination 2019 (Aus) Schedule 2 s 3
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2A clause 39: inserted, on 1 July 2021, by [regulation 17](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354616) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Schedule 2A clause 39 compare note: revoked, on 1 May 2026, by [regulation 10(11)](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645455) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -1937,11 +1938,10 @@ Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determinat
 |  |  |  |  | (ii) | for which the prescribed form is submitted under [regulation 4](#DLM108774) or [6](#DLM108777) (or, if regulation 4(3) or 6(3) applies, the model is registered in Australia) on the basis that a label will not be displayed at the time of supply or offer of supply: |  |  |  |
 |  |  |  | (d) | any product not covered by paragraph (a), (b), or (c) |  | ✓ | ✓ |  |
 
-Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determination 2019 (Aus) Schedule 2 s 4
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2A clause 40: inserted, on 1 July 2021, by [regulation 17](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354616) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Schedule 2A clause 40 compare note: revoked, on 1 May 2026, by [regulation 10(11)](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645455) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -1954,11 +1954,10 @@ For the purposes of the application of [Part 3](#LMS515452) of this schedule to 
 - (a) the default values of Table 1 of AS/NZS 3823.4.1:2014 may be used for the low-temperature cooling capacity test; or
 - (b) a physical test may be performed at those conditions.
 
-Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determination 2019 (Aus) Schedule 2 s 5
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2A clause 41: inserted, on 1 July 2021, by [regulation 17](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354616) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Schedule 2A clause 41 compare note: revoked, on 1 May 2026, by [regulation 10(11)](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645455) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -1968,11 +1967,10 @@ Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determinat
 
 For the purposes of [Part 3](#LMS515452) of this schedule, a variable-capacity, two-stage-capacity, or multi-stage-capacity unit may be tested and rated as a fixed-capacity product in relation to Table 1 of AS/NZS 3823.4.1:2014 or AS/NZS 3823.4.2:2014.
 
-Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determination 2019 (Aus) Schedule 2 s 6
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2A clause 42: inserted, on 1 July 2021, by [regulation 17](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354616) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Schedule 2A clause 42 compare note: revoked, on 1 May 2026, by [regulation 10(11)](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645455) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -1982,11 +1980,10 @@ Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determinat
 
 For the purposes of [Part 3](#LMS515452) of this schedule, the value for the degradation coefficient (C<sub>D</sub>) of Table 1 in both AS/NZS 3823.4.1:2014 and AS/NZS 3823.4.2:2014 may not be changed from the default value of 0.25.
 
-Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determination 2019 (Aus) Schedule 2 s 7
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2A clause 43: inserted, on 1 July 2021, by [regulation 17](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354616) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Schedule 2A clause 43 compare note: revoked, on 1 May 2026, by [regulation 10(11)](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645455) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -2028,11 +2025,10 @@ Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determinat
 
 (10) In this clause, **product type** means fixed-capacity, two-stage-capacity, variable, or variable-capacity.
 
-Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determination 2019 (Aus) Schedule 2 s 8
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2A clause 44: inserted, on 1 July 2021, by [regulation 17](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354616) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Schedule 2A clause 44 compare note: revoked, on 1 May 2026, by [regulation 10(11)](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645455) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -2061,11 +2057,10 @@ Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determinat
 - (b) the rated capacity for each indoor unit when used in the representative combination; and
 - (c) the configuration and test setup. Complete setup instructions including, but not limited to, piping lengths and layouts, capacity-fixing methods, refrigerant charge, and system specifications must be included. This may take the form of a printout from the manufacturer’s sales selection software.
 
-Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determination 2019 (Aus) Schedule 2 s 10
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2A clause 45: inserted, on 1 July 2021, by [regulation 17](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354616) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Schedule 2A clause 45 compare note: revoked, on 1 May 2026, by [regulation 10(11)](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645455) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -2105,11 +2100,10 @@ Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determinat
 - (b) a frequency of 50 Hz; and
 - (c) the H1, H2, H3, or T1 temperature conditions.
 
-Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determination 2019 (Aus) Schedule 2 s 11
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2A clause 46: inserted, on 1 July 2021, by [regulation 17](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354616) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Schedule 2A clause 46 compare note: revoked, on 1 May 2026, by [regulation 10(11)](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645455) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -2141,11 +2135,10 @@ Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determinat
   - (iii) if the product can operate both with and without the tank, the standard cooling full capacity must be determined both with and without the tank being used; and
 - (d) if the duration of the tank is \< 4 hours, the tank must not be used when determining whether the product meets the MEPS level requirement of [clause 6](#LMS515334).
 
-Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determination 2019 (Aus) Schedule 2 s 12
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2A clause 47: inserted, on 1 July 2021, by [regulation 17](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354616) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Schedule 2A clause 47 compare note: revoked, on 1 May 2026, by [regulation 10(11)](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645455) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -2162,11 +2155,10 @@ Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determinat
   - (ii) if the product can operate both with and without the tank, the standard cooling full capacity must be determined both with and without the tank being used; and
 - (b) if the duration of the tank is \< 4 hours, the tank must not be used when determining whether the product meets the MEPS level requirement of [clause 6](#LMS515334).
 
-Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determination 2019 (Aus) Schedule 2 s 13
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2A clause 48: inserted, on 1 July 2021, by [regulation 17](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354616) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Schedule 2A clause 48 compare note: revoked, on 1 May 2026, by [regulation 10(11)](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645455) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -2178,11 +2170,10 @@ Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determinat
 
 (2) Water-to-air air conditioners (product classes 22 and 23) must be tested to the cooling and (if applicable) heating capacity tests of AS/NZS 3823.1.3:2005.
 
-Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determination 2019 (Aus) Schedule 2 s 14
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2A clause 49: inserted, on 1 July 2021, by [regulation 17](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354616) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Schedule 2A clause 49 compare note: revoked, on 1 May 2026, by [regulation 10(11)](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645455) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -2199,11 +2190,16 @@ Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determinat
 - (c) be the same for all cooling and heating tests; and
 - (d) be configured with a remote control, unless the controls are integral to the indoor unit.
 
-Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determination 2019 (Aus) Schedule 2 s 15
+(3) However, subclause (2)(a) does not apply to air conditioners that—
+
+- (a) have a rated standard cooling full capacity of greater than 65 kW; or
+- (b) are a heating-only product and have a rated standard heating full capacity of greater than 65 kW.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 2A clause 50: inserted, on 1 July 2021, by [regulation 17](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354616) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Schedule 2A clause 50(3): inserted, on 1 May 2026, by [regulation 10(10)](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645455) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+- Schedule 2A clause 50 compare note: revoked, on 1 May 2026, by [regulation 10(11)](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645455) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -2235,11 +2231,10 @@ Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determinat
 - (a) rated standard cooling full capacity; or
 - (b) for a heating-only product, rated standard heating full capacity.
 
-Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determination 2019 (Aus) s 40, Schedule 2 s 16
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2A clause 51: inserted, on 1 July 2021, by [regulation 17](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354616) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Schedule 2A clause 51 compare note: revoked, on 1 May 2026, by [regulation 10(11)](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645455) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -2513,11 +2508,10 @@ Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determinat
 - (a) as the heat sink when in cooling mode; and
 - (b) as the heat source when in heating mode.
 
-Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determination 2019 (Aus) s 5
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2A clause 52: inserted, on 1 July 2021, by [regulation 17](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354616) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Schedule 2A clause 52 compare note: revoked, on 1 May 2026, by [regulation 10(11)](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645455) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -2553,11 +2547,10 @@ In this schedule,—
 
 **ISO 15042:2017** means International Organization for Standardization Standard 15042:2017 Multiple split-system air-conditioners and air-to-air heat pumps—Testing and rating for performance.
 
-Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determination 2019 (Aus) s 4
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2A clause 53: inserted, on 1 July 2021, by [regulation 17](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354616) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Schedule 2A clause 53 compare note: revoked, on 1 May 2026, by [regulation 10(11)](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645455) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -2572,11 +2565,10 @@ In this schedule,—
 - (c) a product is of **multi-stage capacity** if it can vary its capacity by 3 or 4 steps:
 - (d) a product is of **variable capacity** if it can vary its capacity by 5 or more steps.
 
-Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determination 2019 (Aus) s 6
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2A clause 54: inserted, on 1 July 2021, by [regulation 17](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354616) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Schedule 2A clause 54 compare note: revoked, on 1 May 2026, by [regulation 10(11)](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645455) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -2606,11 +2598,10 @@ In this schedule,—
 - (a) 27°C dry-bulb and 19°C wet-bulb inside:
 - (b) 35°C dry-bulb and 24°C wet-bulb outside.
 
-Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determination 2019 (Aus) s 7
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2A clause 55: inserted, on 1 July 2021, by [regulation 17](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354616) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Schedule 2A clause 55 compare note: revoked, on 1 May 2026, by [regulation 10(11)](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645455) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -2651,11 +2642,10 @@ Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determinat
 - (e) for a multi-split system, clause 6.1 of AS/NZS 3823.1.4:2012:
 - (f) if applicable, a standard referred to in [clause 46](#LMS515473).
 
-Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determination 2019 (Aus) s 8
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2A clause 56: inserted, on 1 July 2021, by [regulation 17](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354616) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Schedule 2A clause 56 compare note: revoked, on 1 May 2026, by [regulation 10(11)](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645455) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -2711,11 +2701,10 @@ Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determinat
 - (e) for a multi-split system, clause 7.1 of AS/NZS 3823.1.4:2012:
 - (f) if applicable, a standard referred to in [clause 46](#LMS515473).
 
-Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determination 2019 (Aus) s 9
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2A clause 57: inserted, on 1 July 2021, by [regulation 17](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354616) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Schedule 2A clause 57 compare note: revoked, on 1 May 2026, by [regulation 10(11)](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645455) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -2740,11 +2729,10 @@ In this schedule,—
   - (i) determined in accordance with a physical or simulation test conducted in accordance with this schedule; or
   - (ii) calculated on the basis of values or amounts that have been determined in accordance with subparagraph (i).
 
-Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determination 2019 (Aus) s 10
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2A clause 58: inserted, on 1 July 2021, by [regulation 17](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354616) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Schedule 2A clause 58 compare note: revoked, on 1 May 2026, by [regulation 10(11)](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645455) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -2770,11 +2758,10 @@ Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determinat
 
 (3) For the purposes of subclause (1), a family must not contain more than 10 models.
 
-Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determination 2019 (Aus) s 12
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2A clause 59: inserted, on 1 July 2021, by [regulation 17](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354616) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Schedule 2A clause 59 compare note: revoked, on 1 May 2026, by [regulation 10(11)](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645455) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -2861,11 +2848,10 @@ Greenhouse and Energy Minimum Standards (Air Conditioners up to 65kW) Determinat
 - (c) ice cream freezer cabinets:
 - (d) scooping cabinets.
 
-Greenhouse and Energy Minimum Standards (Refrigerated Cabinets) Determination 2019 (Aust) s 19
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2B clause 2: inserted, on 1 July 2021, by [regulation 17](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354616) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Schedule 2B clause 2 compare note: revoked, on 1 May 2026, by [regulation 11](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS998063) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -2894,11 +2880,10 @@ Greenhouse and Energy Minimum Standards (Refrigerated Cabinets) Determination 20
 
 **water-cooled condenser** means a condenser that uses water as the cooling medium to condense hot refrigeration gas to liquid.
 
-Greenhouse and Energy Minimum Standards (Refrigerated Cabinets) Determination 2019 (Aust) s 20
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2B clause 3: inserted, on 1 July 2021, by [regulation 17](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354616) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Schedule 2B clause 3 compare note: revoked, on 1 May 2026, by [regulation 11](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS998063) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -2922,11 +2907,10 @@ A cabinet that belongs to a product class specified in the table below must have
 | A heavy-duty RSC | 115 |
 | A light-duty or normal-duty RSC | 95 |
 
-Greenhouse and Energy Minimum Standards (Refrigerated Cabinets) Determination 2019 (Aust) s 23
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2B clause 4: inserted, on 1 July 2021, by [regulation 17](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354616) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Schedule 2B clause 4 compare note: revoked, on 1 May 2026, by [regulation 11](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS998063) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -2957,11 +2941,10 @@ If, at the time of supply, or offer of supply, of a product covered by this sche
 | 12 ≤ \_\_\_\_ EEI \_\_\_\_ \< 16 | 9 |
 | 0 ≤ \_\_\_\_ EEI \_\_\_\_ \< 12 | 10 |
 
-Greenhouse and Energy Minimum Standards (Refrigerated Cabinets) Determination 2019 (Aust) s 29
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2B clause 5: inserted, on 1 July 2021, by [regulation 17](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354616) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Schedule 2B clause 5 compare note: revoked, on 1 May 2026, by [regulation 11](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS998063) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -2988,11 +2971,10 @@ Greenhouse and Energy Minimum Standards (Refrigerated Cabinets) Determination 20
 - (c) for an ice cream freezer cabinet, EN 16901:
 - (d) for a scooping cabinet, EN 16838.
 
-Greenhouse and Energy Minimum Standards (Refrigerated Cabinets) Determination 2019 (Aust) s 26
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2B clause 6: inserted, on 1 July 2021, by [regulation 17](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354616) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Schedule 2B clause 6 compare note: revoked, on 1 May 2026, by [regulation 11](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS998063) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -3007,11 +2989,10 @@ Greenhouse and Energy Minimum Standards (Refrigerated Cabinets) Determination 20
 
 (2) In addition to the testing that is required to determine the value of TEC<sub>actual</sub> in accordance with [clause 20(4)](#LMS516545), the total electrical energy consumption of the cabinet as a whole must be measured directly by testing in accordance with ISO 23953-2.
 
-Greenhouse and Energy Minimum Standards (Refrigerated Cabinets) Determination 2019 (Aust) s 27
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2B clause 7: inserted, on 1 July 2021, by [regulation 17](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354616) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Schedule 2B clause 7 compare note: revoked, on 1 May 2026, by [regulation 11](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS998063) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -3097,11 +3078,10 @@ In this schedule,—
 
 **water-cooled condenser** has the meaning set out in [clause 3(2)](#LMS516375).
 
-Greenhouse and Energy Minimum Standards (Refrigerated Cabinets) Determination 2019 (Aust) s 5
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2B clause 8: inserted, on 1 July 2021, by [regulation 17](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354616) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Schedule 2B clause 8 compare note: revoked, on 1 May 2026, by [regulation 11](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS998063) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -3124,11 +3104,10 @@ In this schedule,—
 - (a) as varied in accordance with [clause 22(1)](#LMS516554); and
 - (b) in relation to determining the energy consumption or energy efficiency index of a low-sales-volume RSC, as further varied in accordance with [clause 22(2)](#LMS516554).
 
-Greenhouse and Energy Minimum Standards (Refrigerated Cabinets) Determination 2019 (Aust) s 4
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2B clause 9: inserted, on 1 July 2021, by [regulation 17](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354616) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Schedule 2B clause 9 compare note: revoked, on 1 May 2026, by [regulation 11](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS998063) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -3142,11 +3121,10 @@ In this schedule, **refrigerated cabinet** means a device that—
 - (b) is capable of attaining and maintaining a specified temperature within the insulated cabinet within a range that overlaps the range −18°C to +10°C; and
 - (c) is designed primarily for the storage, display, or storage and display, of chilled or frozen food.
 
-Greenhouse and Energy Minimum Standards (Refrigerated Cabinets) Determination 2019 (Aust) s 6
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2B clause 10: inserted, on 1 July 2021, by [regulation 17](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354616) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Schedule 2B clause 10 compare note: revoked, on 1 May 2026, by [regulation 11](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS998063) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -3159,11 +3137,10 @@ In this schedule,—
 - (a) a refrigerated cabinet is **integral** if it is designed to have its condensing unit within, or directly attached to, the cabinet:
 - (b) a refrigerated cabinet is **remote** if it is not integral.
 
-Greenhouse and Energy Minimum Standards (Refrigerated Cabinets) Determination 2019 (Aust) s 7
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2B clause 11: inserted, on 1 July 2021, by [regulation 17](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354616) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Schedule 2B clause 11 compare note: revoked, on 1 May 2026, by [regulation 11](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS998063) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -3207,11 +3184,10 @@ In this schedule,—
 - (a) is designed for the storage, display, and scooping of frozen gelato or ice cream in containers; and
 - (b) is integral.
 
-Greenhouse and Energy Minimum Standards (Refrigerated Cabinets) Determination 2019 (Aust) s 8
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2B clause 12: inserted, on 1 July 2021, by [regulation 17](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354616) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Schedule 2B clause 12 compare note: revoked, on 1 May 2026, by [regulation 11](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS998063) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -3230,11 +3206,10 @@ Greenhouse and Energy Minimum Standards (Refrigerated Cabinets) Determination 20
 
 (2) The definitions in subclause (1) do not apply for the purposes of [clause 21(2)](#LMS516550).
 
-Greenhouse and Energy Minimum Standards (Refrigerated Cabinets) Determination 2019 (Aust) s 9
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2B clause 13: inserted, on 1 July 2021, by [regulation 17](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354616) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Schedule 2B clause 13 compare note: revoked, on 1 May 2026, by [regulation 11](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS998063) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -3249,11 +3224,10 @@ Greenhouse and Energy Minimum Standards (Refrigerated Cabinets) Determination 20
 
 (2) In this schedule, a particular refrigerated cabinet **meets the requirements** of a particular M-package temperature class if, when the cabinet is tested in accordance with the relevant test standard and at a particular test room climate class, the requirements that are specified in [clause 26](#LMS516565) for that M-package temperature class and for that type of cabinet are satisfied.
 
-Greenhouse and Energy Minimum Standards (Refrigerated Cabinets) Determination 2019 (Aust) s 10
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2B clause 14: inserted, on 1 July 2021, by [regulation 17](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354616) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Schedule 2B clause 14 compare note: revoked, on 1 May 2026, by [regulation 11](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS998063) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -3276,11 +3250,10 @@ Greenhouse and Energy Minimum Standards (Refrigerated Cabinets) Determination 20
 - (a) for an RSC that is designed for storage of chilled food, M1 (*see* item 11 in [clause 26(1)](#LMS516565)); and
 - (b) for an RSC that is designed for storage of frozen food, L1 (*see* item 6 in [clause 26(1)](#LMS516565)).
 
-Greenhouse and Energy Minimum Standards (Refrigerated Cabinets) Determination 2019 (Aust) s 11
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2B clause 15: inserted, on 1 July 2021, by [regulation 17](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354616) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Schedule 2B clause 15 compare note: revoked, on 1 May 2026, by [regulation 11](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS998063) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -3306,11 +3279,10 @@ Greenhouse and Energy Minimum Standards (Refrigerated Cabinets) Determination 20
 
 (2) *See* [clauses 25 to 27](#LMS516562) for requirements relating to M-package temperature class that a product must meet when the product’s energy consumption is determined in accordance with this clause.
 
-Greenhouse and Energy Minimum Standards (Refrigerated Cabinets) Determination 2019 (Aust) s 12
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2B clause 16: inserted, on 1 July 2021, by [regulation 17](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354616) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Schedule 2B clause 16 compare note: revoked, on 1 May 2026, by [regulation 11](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS998063) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -3327,11 +3299,10 @@ In this schedule,—
   - (i) in which the RDC is able to be tested in accordance with ISO 23953-2; and
   - (ii) that has been approved by the National Association of Testing Authorities, Australia or by International Accreditation New Zealand.
 
-Greenhouse and Energy Minimum Standards (Refrigerated Cabinets) Determination 2019 (Aust) s 13
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2B clause 17: inserted, on 1 July 2021, by [regulation 17](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354616) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Schedule 2B clause 17 compare note: revoked, on 1 May 2026, by [regulation 11](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS998063) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -3358,11 +3329,10 @@ Greenhouse and Energy Minimum Standards (Refrigerated Cabinets) Determination 20
 | Pan heaters | An uncontrolled pan heater |
 | Defrost heaters | A defrost heater that is controlled by a timer |
 
-Greenhouse and Energy Minimum Standards (Refrigerated Cabinets) Determination 2019 (Aust) s 22
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2B clause 18: inserted, on 1 July 2021, by [regulation 17](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354616) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Schedule 2B clause 18 compare note: revoked, on 1 May 2026, by [regulation 11](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS998063) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -3388,11 +3358,10 @@ where—
 
 *RAEC* is the refrigerated cabinet’s reference annual energy consumption, in kWh per year, and is calculated in accordance with [clause 20](#LMS516545).
 
-Greenhouse and Energy Minimum Standards (Refrigerated Cabinets) Determination 2019 (Aust) s 24
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2B clause 19: inserted, on 1 July 2021, by [regulation 17](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354616) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Schedule 2B clause 19 compare note: revoked, on 1 May 2026, by [regulation 11](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS998063) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -3475,11 +3444,10 @@ Greenhouse and Energy Minimum Standards (Refrigerated Cabinets) Determination 20
 - (a) in relation to the condensing unit, the value of CEC, as used in Formula D.14, that was used for the calculation of the amount TEC<sub>actual</sub>; and
 - (b) for other elements of the calculation, amounts, for the components in the low-efficiency reference set, that are calculated in accordance with clause D.4.2 of Annex D of ISO 23953-2.
 
-Greenhouse and Energy Minimum Standards (Refrigerated Cabinets) Determination 2019 (Aust) s 25
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2B clause 20: inserted, on 1 July 2021, by [regulation 17](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354616) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Schedule 2B clause 20 compare note: revoked, on 1 May 2026, by [regulation 11](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS998063) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -3570,11 +3538,10 @@ where—
 
 *net volume* is the cabinet’s net volume in cubic metres (*see* [clause 8](#LMS516456)).
 
-Greenhouse and Energy Minimum Standards (Refrigerated Cabinets) Determination 2019 (Aust) s 15
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2B clause 21: inserted, on 1 July 2021, by [regulation 17](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354616) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Schedule 2B clause 21 compare note: revoked, on 1 May 2026, by [regulation 11](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS998063) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -3617,11 +3584,10 @@ Greenhouse and Energy Minimum Standards (Refrigerated Cabinets) Determination 20
 - (a) references in that standard to Commercial Refrigerated Display Cabinets were references to low-sales-volume RSCs:
 - (b) for normal-duty or heavy-duty RSCs, tests were required to be undertaken at test room climate class 4.
 
-Greenhouse and Energy Minimum Standards (Refrigerated Cabinets) Determination 2019 (Aust) Schedule 3 s 1
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2B clause 22: inserted, on 1 July 2021, by [regulation 17](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354616) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Schedule 2B clause 22 compare note: revoked, on 1 May 2026, by [regulation 11](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS998063) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -3638,11 +3604,10 @@ The following table sets out the variations that relate to EN 16825 for the purp
 | 3 | clause 5.3.5 | deleting the clause |
 | 4 | clause 6.4.4 | deleting the clause |
 
-Greenhouse and Energy Minimum Standards (Refrigerated Cabinets) Determination 2019 (Aust) Schedule 3 s 2
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2B clause 23: inserted, on 1 July 2021, by [regulation 17](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354616) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Schedule 2B clause 23 compare note: revoked, on 1 May 2026, by [regulation 11](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS998063) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -3656,11 +3621,10 @@ The following table sets out the variations that relate to EN 16901 for the purp
 | --- | --- | --- |
 | 1 | Figure | replacing cross-section C-C with the following:<br>![graphic](9-energy-efficiency-energy-using-products-regulations-2002/energyregsched2ag1v1.jpg) |
 
-Greenhouse and Energy Minimum Standards (Refrigerated Cabinets) Determination 2019 (Aust) Schedule 3 s 3
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2B clause 24: inserted, on 1 July 2021, by [regulation 17](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354616) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Schedule 2B clause 24 compare note: revoked, on 1 May 2026, by [regulation 11](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS998063) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -3696,11 +3660,10 @@ Greenhouse and Energy Minimum Standards (Refrigerated Cabinets) Determination 20
 | 5 | An ice cream freezer cabinet | C1, C2 | Annex F of EN 16901 | 4 |
 | 6 | A scooping cabinet | G1, G2, G3, L1, L2, L3 | clause 6.3.4 of EN 16838 | 3 or 4 |
 
-Greenhouse and Energy Minimum Standards (Refrigerated Cabinets) Determination 2019 (Aust) s 32
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2B clause 25: inserted, on 1 July 2021, by [regulation 17](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354616) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Schedule 2B clause 25 compare note: revoked, on 1 May 2026, by [regulation 11](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS998063) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -3736,11 +3699,10 @@ Greenhouse and Energy Minimum Standards (Refrigerated Cabinets) Determination 20
 | 1 | C1 | −18.0 | 2.0 |
 | 2 | C2 | −7.0 | 2.0 |
 
-Greenhouse and Energy Minimum Standards (Refrigerated Cabinets) Determination 2019 (Aust) Schedule 4
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2B clause 26: inserted, on 1 July 2021, by [regulation 17](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354616) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Schedule 2B clause 26 compare note: revoked, on 1 May 2026, by [regulation 11](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS998063) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -3756,11 +3718,2038 @@ For the purposes of [clause 25](#LMS516562), the test room climate classes are s
 | 4 | 30 | 55 | 20.0 | 14.8 |
 | 5 | 40 | 40 | 23.9 | 18.8 |
 
-Greenhouse and Energy Minimum Standards (Refrigerated Cabinets) Determination 2019 (Aust) Schedule 5
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2B clause 27: inserted, on 1 July 2021, by [regulation 17](../2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md#LMS354616) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2020 (LI 2020/305).
+- Schedule 2B clause 27 compare note: revoked, on 1 May 2026, by [regulation 11](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS998063) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+<a id="LMS1598269"></a>
+
+## Schedule 2C Clothes washing machines
+
+[Schedule 2](#DLM109302)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2C: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+<a id="LMS1598257"></a>
+
+## Part 1 Product classes, labelling standards, testing standards, and other requirements
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2C Part 1: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+<a id="LMS1598227"></a>
+
+#### 1 Overview of schedule
+
+(1) This schedule specifies—
+
+- (a) the products that are covered by this schedule ([clause 2](#LMS1598229)) and that are not covered by this schedule ([clause 3](#LMS1598231)):
+- (b) labelling standards for those products ([clauses 4 to 7](#LMS1598233)):
+- (c) testing standards for the purposes of the labelling standards ([clauses 8](#LMS1598239) and [9](#LMS1598242)):
+- (d) the meaning of terms used in this schedule ([clauses 10](#LMS1598252) and [11](#LMS1598256)):
+- (e) the format requirements for super-efficiency labels ([Part 2](#LMS1598268)).
+
+(2) This schedule specifies products, standards, and other matters by reference to various standards (for example, AS/NZS) and, in some cases, specifies modifications that apply to those standards for the purposes of this schedule.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2C clause 1: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+### Products covered by schedule
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+<a id="LMS1598229"></a>
+
+#### 2 Products covered by schedule
+
+(1) This schedule covers clothes washing machines that are ordinarily supplied and used for personal, domestic, or household purposes.
+
+(2) This clause is subject to [clause 3](#LMS1598231).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2C clause 2: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+<a id="LMS1598231"></a>
+
+#### 3 Products not covered by schedule
+
+(1) This schedule does not cover clothes washing machines that have—
+
+- (a) a rated load capacity of less than or equal to 2 kilograms; and
+- (b) no connections to a mains water supply; and
+- (c) no pump or other means for extracting water; and
+- (d) in the case of a fitted machine,—
+  - (i) no provision for internal heating; and
+  - (ii) no provision for hot water supply.
+
+(2) This schedule does not cover clothes washing machines that are only capable of being used for cold-wash operations and have—
+
+- (a) no provision for internal water heating; and
+- (b) a single water connection marked only for cold water; and
+- (c) automatic fill control; and
+- (d) no program that indicates (directly or indirectly) that a program other than a cold-wash program is possible; and
+- (e) a user manual that explicitly states that the machine is only suitable for cold-wash operations; and
+- (f) no associated product literature that states the machine is suitable for anything other than cold-wash operations.
+
+(3) In this clause, **automatic fill control** means a mechanism that automatically controls the amount of water delivered into a clothes washing machine for each fill operation undertaken during the program.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2C clause 3: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+### Labelling standards
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+<a id="LMS1598233"></a>
+
+#### 4 Labelling requirements
+
+(1) A clothes washing machine that is covered by this schedule must be labelled as required by clauses 2 and 5, and Appendix B, of AS/NZS 2040.2:2005, as varied in accordance with [clauses 5](#LMS1598235) and [6](#LMS1598236) of this schedule.
+
+(2) However, if under subclause (1) a star rating of 7 or more stars is derived from the star rating index, the machine must—
+
+- (a) be labelled as required by clauses 2 and 5, and Appendix B, of AS/NZS 2040.2:2005 as if the star rating were 6 stars; or
+- (b) be labelled with a label that meets the requirements specified in [Part 2](#LMS1598268) (format for super-efficiency label) of this schedule.
+
+(3) For the purposes of this clause, references to AS/NZS 2040.1:2005 in AS/NZS 2040.2:2005 are varied in accordance with [clause 7](#LMS1598237) of this schedule.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2C clause 4: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+<a id="LMS1598235"></a>
+
+#### 5 Variations to clauses 1.5.7 and 2.8 of AS/NZS 2040.2:2005
+
+(1) This clause sets out variations to AS/NZS 2040.2:2005 for the purposes of [clause 4](#LMS1598233).
+
+(2) The requirements in subclauses (3) and (4) replace the requirements in clauses 1.5.7 and 2.8 of AS/NZS 2040.2:2005.
+
+(3) In relation to the number of stars displayed on an energy efficiency label or super-efficiency label,—
+
+- (a) the star rating must be calculated using the star rating index; and
+- (b) the minimum number of stars to be displayed on the label is 1 and the maximum is 10; and
+- (c) for an energy efficiency label, the rating must be displayed in half-star intervals; and
+- (d) for a super-efficiency label, the rating must be displayed in 1-star intervals.
+
+(4) The following table replaces Table 2.1 in clause 2.8 of AS/NZS 2040.2:2005:
+
+| **Star rating index (SRI)** | **Star rating** |
+| --- | --- |
+| SRI \< 1.5 | 1.0 |
+| 1.5 ≤ SRI ˂ 2.0 | 1.5 |
+| 2.0 ≤ SRI ˂ 2.5 | 2.0 |
+| 2.5 ≤ SRI ˂ 3.0 | 2.5 |
+| 3.0 ≤ SRI ˂ 3.5 | 3.0 |
+| 3.5 ≤ SRI ˂ 4.0 | 3.5 |
+| 4.0 ≤ SRI ˂ 4.5 | 4.0 |
+| 4.5 ≤ SRI ˂ 5.0 | 4.5 |
+| 5.0 ≤ SRI ˂ 5.5 | 5.0 |
+| 5.5 ≤ SRI ˂ 6.0 | 5.5 |
+| 6.0 ≤ SRI \< 7.0 | 6.0 |
+| 7.0 ≤ SRI \< 8.0 | 7.0 |
+| 8.0 ≤ SRI \< 9.0 | 8.0 |
+| 9.0 ≤ SRI \< 10.0 | 9.0 |
+| 10.0 ≤ SRI | 10.0 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2C clause 5: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+<a id="LMS1598236"></a>
+
+#### 6 Variations to clause 5.1 of AS/NZS 2040.2:2005
+
+(1) This clause sets out variations to AS/NZS 2040.2:2005 for the purposes of [clause 4](#LMS1598233).
+
+(2) The requirements in subclauses (3) to (5) replace the requirements in clause 5.1 of AS/NZS 2040.2:2005.
+
+(3) An energy efficiency label or super-efficiency label must be adhered to the upper front part of—
+
+- (a) the clothes washing machine; or
+- (b) any display front for the clothes washing machine.
+
+(4) However, if it is not feasible or practicable to meet the requirement in subclause (3), the label must be—
+
+- (a) adhered to the top of the clothes washing machine or the display front so that the label is not obscured when the machine is on display; or
+- (b) attached to the upper front part of the clothes washing machine in the form of a swing tag.
+
+(5) If the swing tag specified in subclause (4)(b) is—
+
+- (a) a single-sided swing tag, it must be non-rotating; or
+- (b) a rotating swing tag, it must be double-sided.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2C clause 6: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+<a id="LMS1598237"></a>
+
+#### 7 Variations to paragraph M5.1 of Appendix M and paragraph N3.2(g) of Appendix N of AS/NZS 2040.1:2005
+
+(1) This clause sets out variations to references to AS/NZS 2040.1:2005 in AS/NZS 2040.2:2005 for the purposes of [clause 4](#LMS1598233).
+
+(2) The PBIS limit of 0.05 milligrams per litre in paragraph M5.1 of Appendix M of AS/NZS 2040.1:2005 is replaced with a PBIS limit of 0.2 milligrams per litre.
+
+(3) The absorbance requirement for the quartz cell in paragraph N3.2(g) of Appendix N of AS/NZS 2040.1:2005 is replaced with a transmittance requirement of between 80% and 100%.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2C clause 7: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+### Testing standards
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+<a id="LMS1598239"></a>
+
+#### 8 Testing requirements
+
+For the purposes of this schedule, all testing must be conducted in accordance with the requirements in clause 2 of AS/NZS 2040.2:2005, as varied in accordance with [clause 9](#LMS1598242) of this schedule.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2C clause 8: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+<a id="LMS1598242"></a>
+
+#### 9 Variations relating to make-up of test loads and numbers of swatches in AS/NZS 2040.2:2005
+
+(1) This clause sets out variations to AS/NZS 2040.2:2005 for the purposes of [clause 8](#LMS1598239).
+
+(2) For any test, the standard mixed cotton test load must be,—
+
+- (a) for test loads of 10 kilograms or less, as shown in Table C2 of AS/NZS 2040.1:2005, made up from the components specified in Table C1 of AS/NZS 2040.1:2005; or
+- (b) for test loads greater than 10 kilograms but not greater than 20 kilograms, as shown in table 1 of this schedule, made up from the components specified in Table C1 of AS/NZS 2040.1:2005.
+
+(3) If a manufacturer claims a rated load capacity greater than 20 kilograms, the product must be rated and tested at 20 kilograms.
+
+(4) References to the number of swatches to be attached to each relevant test load component in paragraph C3.2 of Appendix C of AS/NZS 2040.1:2005 are replaced with,—
+
+- (a) for test loads of 10 kilograms or less, references to the number of swatches set out in Table C3 of AS/NZS 2040.1:2005; or
+- (b) for test loads greater than 10 kilograms, references to the number of swatches set out in table 2 of this schedule.
+
+(5) For the purposes of subclauses (2)(b) and (4)(b), tables 1 and 2 are as follows:
+
+**Example**
+
+**Guidance note**
+
+In table 1, for any particular test load mass, a load consisting of items of mass as set out in Table C1 of AS/NZS 2040.1:2005 and assembled in accordance with this clause might not have a total bone-dry mass equal to the nominal bone-dry mass. Adjustment of the load in accordance with paragraph C2.2 of AS/NZS 2040.1:2005 will frequently be required.
+
+In table 2, for items marked with an asterisk (\*), the extra soil swatches are attached to the same article, as indicated in Figure C1 of AS/NZS 2040.1:2005.
+
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| *Table 1* |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **Load item** |  | **Test load mass, kg** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | **10.5** |  | **11** |  | **11.5** |  | **12** |  | **12.5** |  | **13** |  | **13.5** |  | **14** |  | **14.5** |  | **15** |  | **15.5** |  | **16** |  | **16.5** |  | **17** |  | **17.5** |  | **18** |  | **18.5** |  | **19** |  | **19.5** |  | **20** |  |
+|  |  | **Bone-dry mass required, kg** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | **9.72** |  | **10.19** |  | **10.65** |  | **11.11** |  | **11.57** |  | **12.04** |  | **12.50** |  | **12.96** |  | **13.43** |  | **13.89** |  | **14.35** |  | **14.81** |  | **15.28** |  | **15.74** |  | **16.20** |  | **16.67** |  | **17.13** |  | **17.59** |  | **18.06** |  | **18.52** |  |
+| Sheets |  | 4 |  | 4 |  | 4 |  | 4 |  | 5 |  | 5 |  | 5 |  | 5 |  | 5 |  | 5 |  | 6 |  | 6 |  | 6 |  | 6 |  | 6 |  | 7 |  | 7 |  | 7 |  | 7 |  | 7 |
+| Bath towels |  | 7 |  | 8 |  | 8 |  | 8 |  | 8 |  | 9 |  | 9 |  | 10 |  | 10 |  | 11 |  | 11 |  | 11 |  | 11 |  | 12 |  | 12 |  | 12 |  | 13 |  | 13 |  | 13 |  | 14 |
+| Tablecloths |  | 3 |  | 4 |  | 4 |  | 5 |  | 4 |  | 4 |  | 4 |  | 4 |  | 5 |  | 5 |  | 5 |  | 5 |  | 5 |  | 5 |  | 6 |  | 6 |  | 6 |  | 6 |  | 6 |  | 6 |
+| Shirts |  | 5 |  | 5 |  | 5 |  | 6 |  | 5 |  | 5 |  | 7 |  | 6 |  | 7 |  | 7 |  | 6 |  | 7 |  | 8 |  | 8 |  | 8 |  | 8 |  | 9 |  | 9 |  | 10 |  | 10 |
+| T-shirts |  | 6 |  | 5 |  | 7 |  | 7 |  | 7 |  | 8 |  | 8 |  | 8 |  | 8 |  | 9 |  | 8 |  | 9 |  | 10 |  | 11 |  | 10 |  | 10 |  | 10 |  | 11 |  | 12 |  | 12 |
+| Pillow cases |  | 6 |  | 7 |  | 7 |  | 7 |  | 8 |  | 8 |  | 8 |  | 9 |  | 10 |  | 9 |  | 10 |  | 10 |  | 10 |  | 10 |  | 11 |  | 11 |  | 10 |  | 12 |  | 12 |  | 12 |
+| Undershorts |  | 7 |  | 7 |  | 8 |  | 8 |  | 9 |  | 9 |  | 9 |  | 11 |  | 10 |  | 10 |  | 10 |  | 11 |  | 12 |  | 12 |  | 13 |  | 12 |  | 12 |  | 12 |  | 13 |  | 14 |
+| Wash cloths |  | 9 |  | 8 |  | 9 |  | 9 |  | 9 |  | 9 |  | 10 |  | 10 |  | 10 |  | 12 |  | 11 |  | 12 |  | 12 |  | 12 |  | 14 |  | 12 |  | 13 |  | 14 |  | 14 |  | 15 |
+| Handkerchiefs |  | 8 |  | 7 |  | 8 |  | 11 |  | 8 |  | 8 |  | 8 |  | 10 |  | 10 |  | 10 |  | 11 |  | 10 |  | 12 |  | 11 |  | 14 |  | 11 |  | 12 |  | 12 |  | 14 |  | 14 |
+| \_\_\_\_ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| *Table 2* |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **Load item** |  | **Test load mass, kg** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | **10.5** |  | **11** |  | **11.5** |  | **12** |  | **12.5** |  | **13** |  | **13.5** |  | **14** |  | **14.5** |  | **15** |  | **15.5** |  | **16** |  | **16.5** |  | **17** |  | **17.5** |  | **18** |  | **18.5** |  | **19** |  | **19.5** |  | **20** |  |
+|  |  | **Number of swatches required** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | **30** |  | **35** |  | **35** |  | **35** |  | **35** |  | **40** |  | **40** |  | **40** |  | **45** |  | **45** |  | **45** |  | **50** |  | **50** |  | **50** |  | **50** |  | **55** |  | **55** |  | **55** |  | **60** |  | **60** |  |
+| Sheets |  | 3 |  | 4 |  | 4 |  | 4 |  | 4 |  | 4 |  | 4 |  | 4 |  | 5 |  | 5 |  | 5 |  | 5 |  | 5 |  | 5 |  | 5 |  | 6 |  | 6 |  | 6 |  | 6 |  | 6 |
+| Bath towels |  | 4 |  | 6 |  | 6 |  | 6 |  | 6 |  | 6 |  | 6 |  | 6 |  | 7 |  | 7 |  | 7 |  | 8 |  | 8 |  | 8 |  | 8 |  | 9 |  | 9 |  | 9 |  | 10 |  | 10 |
+| Tablecloths |  | 3 |  | 4 |  | 4 |  | 4 |  | 4 |  | 4 |  | 4 |  | 4 |  | 5 |  | 5 |  | 5 |  | 5 |  | 5 |  | 5 |  | 5 |  | 5 |  | 5 |  | 5 |  | 6 |  | 6 |
+| Shirts |  | 5 |  | 6\* |  | 6\* |  | 6 |  | 6\* |  | 7\* |  | 7 |  | 7\* |  | 7 |  | 7 |  | 7\* |  | 8\* |  | 8 |  | 8 |  | 8 |  | 9\* |  | 9 |  | 9 |  | 10 |  | 10 |
+| T-shirts |  | 5 |  | 5 |  | 5 |  | 5 |  | 5 |  | 6 |  | 6 |  | 6 |  | 7 |  | 7 |  | 7 |  | 8 |  | 8 |  | 8 |  | 8 |  | 8 |  | 8 |  | 8 |  | 9 |  | 9 |
+| Pillow cases |  | 5 |  | 5 |  | 5 |  | 5 |  | 5 |  | 7 |  | 7 |  | 7 |  | 7 |  | 7 |  | 7 |  | 8 |  | 8 |  | 8 |  | 8 |  | 9 |  | 9 |  | 9 |  | 10 |  | 10 |
+| Undershorts |  | 5 |  | 5 |  | 5 |  | 5 |  | 5 |  | 6 |  | 6 |  | 6 |  | 7 |  | 7 |  | 7 |  | 8 |  | 8 |  | 8 |  | 8 |  | 9 |  | 9 |  | 9 |  | 9 |  | 9 |
+| Wash cloths |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |
+| Handkerchiefs |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2C clause 9: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+### Interpretation
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+<a id="LMS1598252"></a>
+
+#### 10 Interpretation: general
+
+In this schedule,—
+
+**clothes washing machine** means an appliance designed to—
+
+- (a) wash textile materials in water by mechanical action; and
+- (b) extract water from the textile materials, usually by centrifugal action
+
+**energy efficiency label** means the label described in clause 5 of AS/NZS 2040.2:2005
+
+**rated load capacity** means the maximum mass of a textile material (measured in multiples of 0.5 kilograms for each kind of textile material) that the manufacturer claims can be treated in all operations by the clothes washing machine
+
+**super-efficiency label** means a label described in [clause 4(2)(b)](#LMS1598233).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2C clause 10: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+<a id="LMS1598256"></a>
+
+#### 11 Interpretation: standards
+
+In this schedule,—
+
+**AS/NZS 2040.1:2005** means Australian/New Zealand Standard 2040.1:2005 Performance of household electrical appliances—Clothes washing machines—Part 1: Methods for measuring performance, energy and water consumption
+
+**AS/NZS 2040.2:2005** means Australian/New Zealand Standard 2040.2:2005 Performance of household electrical appliances—Clothes washing machines—Part 2: Energy efficiency labelling requirements.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2C clause 11: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+<a id="LMS1598268"></a>
+
+## Part 2 Format for super-efficiency label
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2C Part 2: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+<a id="LMS1598258"></a>
+
+#### 12 Meaning of certain details in diagrams
+
+In a diagram in this Part, numbers, model details, and star ratings are illustrative only. The actual numbers, model details, and star ratings for the energy rating label for a particular product must be those specified in this Part.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2C clause 12: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+<a id="LMS1598260"></a>
+
+#### 13 Elements of super-efficiency label
+
+(1) A super-efficiency label must be in substantially the format shown in diagram 1, unless subclause (3) applies.
+
+(2) *Diagram 1* (super-efficiency label)
+
+![super-efficiency label](9-energy-efficiency-energy-using-products-regulations-2002/eneeffg2v1.jpg)
+
+(3) If a super-efficiency label contains information about the energy consumption of a cold wash,—
+
+- (a) the black arch and the elements of the label above the black arch must be in substantially the format shown in diagram 1; and
+- (b) the elements of the label below the black arch must be in substantially the format required by clauses 2 and 5, and figure B1, of AS/NZS 2040.2:2005.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2C clause 13: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+<a id="LMS1598263"></a>
+
+#### 14 Colours for super-efficiency label
+
+(1) A super-efficiency label must be printed on a white background using the following colours in the elements as shown in diagram 1 and, if applicable, figure B1 of AS/NZS 2040.2:2005:
+
+| **Colour** | **For a printed label** |
+| --- | --- |
+| Blue | Pantone 299 |
+| Black | Pantone Black |
+| Green | Pantone 340 |
+| Red | Pantone Warm Red |
+| Yellow | Pantone 116 |
+
+(2) In this clause, **diagram 1** means the diagram in [clause 13(2)](#LMS1598260).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2C clause 14: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+<a id="LMS1598266"></a>
+
+#### 15 Size of super-efficiency label
+
+(1) The relative proportions of a super-efficiency label’s dimensions and text must be as illustrated in diagrams 2 and 3.
+
+(2) *Diagram 2* (super-efficiency label dimensions)
+
+![super-efficiency label dimensions](9-energy-efficiency-energy-using-products-regulations-2002/eneeffg5v1.jpg)
+
+(3) *Diagram 3* (star dimensions and geometry)
+
+![star dimensions and geometry](9-energy-efficiency-energy-using-products-regulations-2002/eneeffg1v1.jpg)
+
+(4) The other proportions of the label’s dimensions and text must be as specified in figures B1 and B2 (as the case may be) of AS/NZS 2040.2:2005.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2C clause 15: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+<a id="LMS1598267"></a>
+
+#### 16 Other specifications for super-efficiency label
+
+(1) A super-efficiency label must be self-adhesive.
+
+(2) There may be a trim or die-cut margin of up to 2 mm around a super-efficiency label.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2C clause 16: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+<a id="LMS1598502"></a>
+
+## Schedule 2D Dishwashers
+
+[Schedule 2](#DLM109302)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2D: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+<a id="LMS1598490"></a>
+
+## Part 1 Product classes, labelling standards, testing standards, and other requirements
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2D Part 1: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+<a id="LMS1598460"></a>
+
+#### 1 Overview of schedule
+
+(1) This schedule specifies—
+
+- (a) the products that are covered by the schedule ([clause 2](#LMS1598462)):
+- (b) labelling standards for those products ([clauses 3 to 5](#LMS1598464)):
+- (c) testing standards for the purposes of the labelling standards ([clauses 6 to 9](#LMS1598469)):
+- (d) the meaning of terms used in this schedule ([clauses 10](#LMS1598484) and [11](#LMS1598489)):
+- (e) the format requirements for super-efficiency labels ([Part 2](#LMS1598501)).
+
+(2) This schedule specifies product classes, standards, and other matters by reference to various standards (for example, AS/NZS) and, in some cases, specifies modifications that apply to those standards for the purposes of this schedule.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2D clause 1: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+### Products covered by schedule
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+<a id="LMS1598462"></a>
+
+#### 2 Products covered by schedule
+
+This schedule covers dishwashers ordinarily supplied and used for personal, domestic, or household purposes.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2D clause 2: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+### Labelling standards
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+<a id="LMS1598464"></a>
+
+#### 3 Labelling requirements
+
+(1) A dishwasher that is covered by this schedule must be labelled as required by clauses 2 and 5, and Appendix B, of AS/NZS 2007.2:2005, as varied in accordance with [clauses 4](#LMS1598466) and [5](#LMS1598467) of this schedule.
+
+(2) However, if under subclause (1) a star rating of 7 or more stars is derived from the star rating index, the dishwasher must—
+
+- (a) be labelled as required by clauses 2 and 5, and Appendix B, of AS/NZS 2007.2:2005 as if the star rating were 6 stars; or
+- (b) be labelled with a label that meets the requirements specified in [Part 2](#LMS1598501) (format for super-efficiency label) of this schedule.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2D clause 3: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+<a id="LMS1598466"></a>
+
+#### 4 Variations to clauses 1.5.8 and 2.7 of AS/NZS 2007.2:2005
+
+(1) This clause sets out variations to AS/NZS 2007.2:2005 for the purposes of [clause 3](#LMS1598464).
+
+(2) The requirements in subclauses (3) and (4) replace the requirements in clauses 1.5.8 and 2.7 of AS/NZS 2007.2:2005.
+
+(3) In relation to the number of stars displayed on an energy efficiency label or a super-efficiency label,—
+
+- (a) the star rating must be calculated using the star rating index; and
+- (b) the minimum number of stars to be displayed on the label is 1 and the maximum is 10; and
+- (c) for an energy efficiency label, the rating must be displayed in half-star intervals; and
+- (d) for a super-efficiency label, the rating must be displayed in 1-star intervals.
+
+(4) The following table replaces Table 2.1 in clause 2.7 of AS/NZS 2007.2:2005:
+
+| **Star rating index (SRI)** | **Star rating** |
+| --- | --- |
+| SRI \< 1.5 | 1.0 |
+| 1.5 ≤ SRI ˂ 2.0 | 1.5 |
+| 2.0 ≤ SRI ˂ 2.5 | 2.0 |
+| 2.5 ≤ SRI ˂ 3.0 | 2.5 |
+| 3.0 ≤ SRI ˂ 3.5 | 3.0 |
+| 3.5 ≤ SRI ˂ 4.0 | 3.5 |
+| 4.0 ≤ SRI ˂ 4.5 | 4.0 |
+| 4.5 ≤ SRI ˂ 5.0 | 4.5 |
+| 5.0 ≤ SRI ˂ 5.5 | 5.0 |
+| 5.5 ≤ SRI ˂ 6.0 | 5.5 |
+| 6.0 ≤ SRI \< 7.0 | 6.0 |
+| 7.0 ≤ SRI \< 8.0 | 7.0 |
+| 8.0 ≤ SRI \< 9.0 | 8.0 |
+| 9.0 ≤ SRI \< 10.0 | 9.0 |
+| 10.0 ≤ SRI | 10.0 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2D clause 4: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+<a id="LMS1598467"></a>
+
+#### 5 Variations to clause 5.1 of AS/NZS 2007.2:2005
+
+(1) This clause sets out variations to AS/NZS 2007.2:2005 for the purposes of [clause 3](#LMS1598464).
+
+(2) The requirements in this clause replace the requirements in 5.1 of AS/NZS 2007.2:2005.
+
+(3) An energy efficiency label or a super-efficiency label must be adhered to the upper front part of—
+
+- (a) the dishwasher; or
+- (b) any display front for the dishwasher.
+
+(4) However, if it is not feasible or practicable to meet the requirements in subclause (3), the label must be—
+
+- (a) adhered to the top of the dishwasher or the display front so that the label is not obscured when the dishwasher is on display; or
+- (b) attached to the upper front part of the dishwasher in the form of a swing tag.
+
+(5) If the swing tag specified in subclause (4)(b) is—
+
+- (a) a single-sided swing tag, it must be non-rotating; or
+- (b) a rotating swing tag, it must be double-sided.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2D clause 5: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+### Testing standards
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+<a id="LMS1598469"></a>
+
+#### 6 Testing requirements
+
+(1) For the purposes of this schedule, all testing must be conducted in accordance with the requirements in clause 2 of AS/NZS 2007.2:2005, as varied in accordance with subclause (2).
+
+(2) For the purposes of subclause (1), references to AS/NZS 2007.1:2005 in AS/NZS 2007.2:2005 are varied in accordance with [clauses 7 to 9](#LMS1598471) of this schedule.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2D clause 6: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+<a id="LMS1598471"></a>
+
+#### 7 Variations to paragraph A10(e) of Appendix A of AS/NZS 2007.1:2005
+
+(1) This clause sets out variations to references to AS/NZS 2007.1:2005 in AS/NZS 2007.2:2005 for the purposes of [clause 6](#LMS1598469).
+
+(2) The infant cereal composition requirements in the following table replace the requirements in paragraph A10(e) of Appendix A of AS/NZS 2007.1:2005:
+
+| **Infant cereal composition** | **Percentage by mass** |
+| --- | --- |
+| Fat | Between 1.6% and 4.8% |
+| Protein | Between 12% and 14% |
+| Carbohydrate (total) | Between 72% and 80% |
+| Carbohydrate (sugars) | Between 0.8% and 2.2% |
+| Dietary fibre | Between 2% and 4% |
+| Vitamins and minerals | Between 0% and 2% |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2D clause 7: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+<a id="LMS1598474"></a>
+
+#### 8 Variations to paragraph A10(f) of Appendix A and paragraph C2.6.1 of Appendix C of AS/NZS 2007.1:2005
+
+(1) This clause sets out variations to references to AS/NZS 2007.1:2005 in AS/NZS 2007.2:2005 for the purposes of [clause 6](#LMS1598469).
+
+(2) Instead of the spinach soiling agent specified in paragraph A10(f) of Appendix A of AS/NZS 2007.1:2005, frozen young spinach may be used if—
+
+- (a) it does not contain additives or other ingredients; and
+- (b) it is prepared in accordance with subclause (3).
+
+(3) The preparation method is as follows:
+
+| **Step** | **Method** |
+| --- | --- |
+| 1 | Defrost the frozen young spinach at ambient temperature. |
+| 2 | Place the defrosted spinach in a sieve with a mesh size of 2 mm and allow to drip for about 5 minutes. |
+| 3 | Pass the spinach completely through a grinder that has a perforated grinding disc that meets the requirements in subclause (4), using a setting where the amount of minced spinach production is approximately 170 grams per minute and the no-load speed for the grinder is approximately 160 revolutions per minute. |
+| 4 | Stir the spinach. |
+| 5 | If the spinach is not required for immediate use, divide it into convenient portions and store it in lidded containers in the refrigerator. |
+| 6 | Stir the spinach before use. |
+| 7 | Discard any spinach that has been in the refrigerator for more than 3 days. |
+
+(4) The requirements for the perforated grinding disc are that it must—
+
+- (a) be a flat steel disc approximately 62 mm in diameter and 5 mm thick; and
+- (b) have a central hole approximately 6.5 mm in diameter; and
+- (c) have a slot on the perimeter approximately 3 mm wide for holding the disc stationary; and
+- (d) be drilled through with 180 holes, 2 mm in diameter, in the pattern shown in subclause (5).
+
+(5) The pattern is as follows:
+
+![perforated grinding disc](9-energy-efficiency-energy-using-products-regulations-2002/energysch3cl11diagram4v2.jpg)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2D clause 8: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+<a id="LMS1598476"></a>
+
+#### 9 Variations to Table A3 of Appendix A of AS/NZS 2007.1:2005
+
+(1) This clause sets out variations to references to AS/NZS 2007.1:2005 in AS/NZS 2007.2:2005 for the purposes of [clause 6](#LMS1598469).
+
+(2) A test may be conducted using—
+
+- (a) the cutlery set made up of items 7 to 11 in Table A3 of Appendix A of AS/NZS 2007.1:2005; or
+- (b) the alternative cutlery set made up of items 7 to 11 in the table in subclause (3).
+
+(3) The items that make up the alternative cutlery set are as follows:
+
+| **No** | **Item description** | **Diameter/volume/length** | **Shape/style** | **Name** |
+| --- | --- | --- | --- | --- |
+| 7 | Fork | 188 mm | WMF “Signum” | Dessert Fork “1900” |
+| 8 | Soup spoon | 190 mm | WMF “Signum” | Dessert Spoon “1900” |
+| 9 | Knife | 209 mm | WMF “Gastro” | Table Knife 18/10 “0800” |
+| 10 | Teaspoon | 136 mm | WMF “Signum” | Tea/Coffee Spoon “1900” |
+| 11 | Dessert spoon | 156 mm | WMF “Signum” | Coffee/Tea Spoon “1900” |
+
+(4) The same type of cutlery set must be used in both the test machine and the reference machine.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2D clause 9: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+### Interpretation
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+<a id="LMS1598484"></a>
+
+#### 10 Interpretation: general
+
+In this schedule,—
+
+**dishwasher** means a machine powered by electricity that cleans, rinses, and dries 1 or more of the following by chemical, mechanical, or thermal means:
+
+- (a) dishware, glassware, and cutlery:
+- (b) in some cases, cooking utensils
+
+**energy efficiency label** means the label described in clause 5 of AS/NZS 2007.2:2005
+
+**super-efficiency label** means a label described in [clause 3(2)(b)](#LMS1598464).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2D clause 10: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+<a id="LMS1598489"></a>
+
+#### 11 Interpretation: standards
+
+In this schedule,—
+
+**AS/NZS 2007.1:2005** means Australian/New Zealand Standard 2007.1:2005 Performance of household electrical appliances—Dishwashers—Part 1: Methods for measuring performance, energy and water consumption
+
+**AS/NZS 2007.2:2005** means Australian/New Zealand Standard 2007.2:2005 Performance of household electrical appliances—Dishwashers—Part 2: Energy efficiency labelling requirements.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2D clause 11: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+<a id="LMS1598501"></a>
+
+## Part 2 Format for super-efficiency label
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2D Part 2: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+<a id="LMS1598491"></a>
+
+#### 12 Meaning of certain details in diagrams
+
+In a diagram in this Part, numbers, model details, and star ratings are illustrative only. The actual numbers, model details, and star ratings for the energy rating label for a particular product must be those specified in this Part.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2D clause 12: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+<a id="LMS1598493"></a>
+
+#### 13 Elements of super-efficiency label
+
+(1) A super-efficiency label must be in substantially the format shown in diagram 1.
+
+(2) *Diagram 1* (super-efficiency label)
+
+![super-efficiency label](9-energy-efficiency-energy-using-products-regulations-2002/energysch2cl22diagram1v2.jpg)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2D clause 13: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+<a id="LMS1598496"></a>
+
+#### 14 Colours for super-efficiency label
+
+(1) A super-efficiency label must be printed on a white background using the following colours in the elements as shown in diagram 1:
+
+| **Colour** | **For a printed label** |
+| --- | --- |
+| Black | Pantone Black |
+| Green | Pantone 340 |
+| Red | Pantone Warm Red |
+| Yellow | Pantone 116 |
+
+(2) In this clause, **diagram 1** means the diagram in [clause 13(2)](#LMS1598493).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2D clause 14: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+<a id="LMS1598499"></a>
+
+#### 15 Size of super-efficiency label
+
+(1) The relative proportions of the label’s dimensions and text must be as illustrated in diagrams 2 and 3.
+
+(2) *Diagram 2* (super-efficiency label dimensions)
+
+![super-efficiency label dimensions](9-energy-efficiency-energy-using-products-regulations-2002/eneeffg6v1.jpg)
+
+(3) *Diagram 3* (star dimensions and geometry)
+
+![star dimensions and geometry](9-energy-efficiency-energy-using-products-regulations-2002/eneeffg1v1.jpg)
+
+(4) The other proportions of the label’s dimensions and text must be as specified in figure 5.1 of AS/NZS 2007.2:2005.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2D clause 15: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+<a id="LMS1598500"></a>
+
+#### 16 Other specifications for super-efficiency label
+
+(1) A super-efficiency label must be self-adhesive.
+
+(2) There may be a trim or die-cut margin of up to 2 mm around a super-efficiency label.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2D clause 16: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+<a id="LMS1599438"></a>
+
+## Schedule 2E Household refrigerating appliances
+
+[Schedules 1](#DLM108798), [2](#DLM109302)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2E: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+<a id="LMS1599381"></a>
+
+#### 1 Overview of schedule
+
+(1) The schedule specifies—
+
+- (a) the product classes that are covered by this schedule ([clause 2](#LMS1599384)) and not covered by this schedule ([clause 3](#LMS1599393)):
+- (b) minimum energy performance standards (**MEPS**) for each product class ([clause 4](#LMS1599395)):
+- (c) labelling standards for those product classes ([clauses 5](#LMS1599397) and [6](#LMS1599399)):
+- (d) testing standards for the purposes of the MEPS and the labelling standards ([clause 7](#LMS1599401)):
+- (e) the meaning of terms used in this schedule ([clauses 8 to 10](#LMS1599417)).
+
+(2) This schedule specifies product classes, standards, and other matters by reference to various standards (for example, AS/NZS).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2E clause 1: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+### Product classes covered by schedule
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+<a id="LMS1599384"></a>
+
+#### 2 Product classes covered by schedule
+
+(1) A numbered product class indicated in the first column of the following table is a class of products covered by this schedule:
+
+|  |  |
+| --- | --- |
+| **Product class** | **Products in product class** |
+| 1 | Products classified as Group 1 in Table 2.1 of AS/NZS 4474:2018 |
+| 2 | Products classified as Group 2 in Table 2.1 of AS/NZS 4474:2018 |
+| 3 | Products classified as Group 3 in Table 2.1 of AS/NZS 4474:2018 |
+| 4 | Products classified as Group 4 in Table 2.1 of AS/NZS 4474:2018 |
+| 5 | Products classified as Group 5T in Table 2.1 of AS/NZS 4474:2018 |
+| 6 | Products classified as Group 5B in Table 2.1 of AS/NZS 4474:2018 |
+| 7 | Products classified as Group 5S in Table 2.1 of AS/NZS 4474:2018 |
+| 8 | Products classified as Group 6C in Table 2.1 of AS/NZS 4474:2018 |
+| 9 | Products classified as Group 6U in Table 2.1 of AS/NZS 4474:2018 |
+| 10 | Products classified as Group 7 in Table 2.1 of AS/NZS 4474:2018 |
+
+(2) Each numbered product class consists of the products that are described in the second column.
+
+(3) This clause is subject to [clause 3](#LMS1599393).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2E clause 2: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+<a id="LMS1599393"></a>
+
+#### 3 Product classes not covered by schedule
+
+(1) The following products are not covered by this schedule:
+
+- (a) products that—
+  - (i) have a total volume of less than 80 litres; and
+  - (ii) are designed exclusively for use in caravans and other vehicles, including mobile homes, camper vans, boats, and railway carriages:
+- (b) portable products that—
+  - (i) have a chest configuration; or
+  - (ii) have an upright configuration and a total volume of less than 80 litres:
+- (c) products that have a total volume of less than 30 litres and where the refrigeration function is secondary (such as boiled and cooled water dispensers):
+- (d) products that have no options for connection to a 230 volt or 400 volt mains electricity supply at 50 Hz:
+- (e) products that are cooled by technologies other than vapour compression cycle technology:
+- (f) stand-alone wine storage appliances:
+- (g) stand-alone ice makers.
+
+(2) In this clause,—
+
+**chest configuration** means a configuration where access to 1 or more refrigerated storage compartments is from the top
+
+**portable product** means a product that is—
+
+- (a) specifically designed to be moved from place to place as part of its normal use, as stated in the product literature that accompanies the product (including the operating manual and the user instructions); and
+- (b) designed to operate on an electrical supply of 12 or 24 volts direct current
+
+**upright configuration** means a configuration where access to 1 or more refrigerated storage compartments is from the front
+
+**wine storage appliance** means an appliance that is specifically designed for the storage or maturation of wine (or both), and that—
+
+- (a) has the capability to maintain continuously a nominated temperature between 5°C and 20°C (inclusive); and
+- (b) has shelving specifically designed to store wine bottles.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2E clause 3: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+### Minimum energy performance standards
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+<a id="LMS1599395"></a>
+
+#### 4 Minimum energy performance standards for household refrigerating appliances
+
+A household refrigerating appliance that belongs to a product class covered by this schedule must meet the requirements in—
+
+- (a) clause 4.2 of AS/NZS 4474:2018 (projected MEPS energy consumption); and
+- (b) clause 4.4 of AS/NZS 4474:2018 (pull-down); and
+- (c) clause 4.5 of AS/NZS 4474:2018 (storage test); and
+- (d) clause 4.6 of AS/NZS 4474:2018 (temperature excursions during defrost and recovery).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2E clause 4: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+### Labelling standards
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+<a id="LMS1599397"></a>
+
+#### 5 Labelling requirements
+
+A household refrigerating appliance that is covered by this schedule must be labelled as required by—
+
+- (a) clause 2 of AS/NZS 4474:2018 (determination of energy consumption); and
+- (b) clause 3 of AS/NZS 4474:2018 (calculations for energy rating label), as varied in accordance with [clause 6](#LMS1599399); and
+- (c) clause 6 of AS/NZS 4474:2018 (content, format and affixing energy rating labels).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2E clause 5: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+<a id="LMS1599399"></a>
+
+#### 6 Variations to AS/NZS 4474:2018 relating to household refrigerating appliance with variable temperature compartments
+
+(1) This clause—
+
+- (a) sets out variations to AS/NZS 4474:2018 for the purposes of [clause 5](#LMS1599397); and
+- (b) applies only in relation to a household refrigerating appliance that contains 1 or more variable temperature compartments (such as an appliance that can be used as a fridge or a freezer).
+
+(2) The requirements in subclause (3) replace the requirements in clause 3.9 of AS/NZS 4474:2018, but only to the extent that the requirements in clause 3.9 of AS/NZS 4474:2018 relate to calculating the values displayed on the energy rating label referred to in [clause 5(b)](#LMS1599397).
+
+(3) The following values must be calculated with each compartment of the household refrigerating appliance set at the mode that produces the highest possible energy consumption for that compartment:
+
+- (a) the comparative energy consumption:
+- (b) the star rating.
+
+(4) To avoid doubt, the requirements in clause 3.9 of AS/NZS 4474:2018 that relate to registering additional groups continue to apply.
+
+(5) In this clause, **group** has the meaning given by clause 1.6.14 of AS/NZS 4474:2018.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2E clause 6: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+### Testing standards
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+<a id="LMS1599401"></a>
+
+#### 7 Testing requirements
+
+For the purposes of this schedule, all testing must be conducted in accordance with the requirements in—
+
+- (a) clause 2 of AS/NZS 4474:2018 (determination of energy consumption); and
+- (b) clause 4.4 of AS/NZS 4474:2018 (pull-down); and
+- (c) clause 4.5 of AS/NZS 4474:2018 (storage test); and
+- (d) clause 4.6 of AS/NZS 4474:2018 (temperature excursions during defrost and recovery); and
+- (e) clause 4.8 of AS/NZS 4474:2018 (declared automatic controls); and
+- (f) clause 4.9.1 of AS/NZS 4474:2018 (circumvention devices–general).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2E clause 7: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+### Interpretation
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+<a id="LMS1599417"></a>
+
+#### 8 Interpretation: general
+
+In this schedule,—
+
+**compartment** means an enclosed space within a household refrigerating appliance—
+
+- (a) that is directly accessible through 1 or more external doors; and
+- (b) that may itself be divided into sub-compartments
+
+**foodstuffs** means food and beverages intended for consumption
+
+**household refrigerating appliance** means an insulated cabinet that—
+
+- (a) has 1 or more compartments that are controlled at specific temperatures; and
+- (b) is intended for the storage and preservation of foodstuffs that require refrigeration at specified temperature conditions; and
+- (c) is cooled by—
+  - (i) natural convection; or
+  - (ii) a forced convection system that uses vapour compression cycle technology; and
+- (d) can be connected to mains electricity; and
+- (e) is ordinarily supplied and used for household use
+
+**IEC** means the International Electrotechnical Commission
+
+**product class** means a product class set out in [clause 2](#LMS1599384)
+
+**total volume** means the sum of the volumes of all compartments in a household refrigerating appliance
+
+**volume** means the volume of a compartment determined in accordance with—
+
+- (a) Annex H of AS/NZS IEC 62552.3:2018; or
+- (b) Annex H of IEC 62552-3:2015.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2E clause 8: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+<a id="LMS1599432"></a>
+
+#### 9 Interpretation: standards
+
+In this schedule,—
+
+**AS/NZS 4474:2018** means Australian/New Zealand Standard 4474:2018 Household refrigerating appliances—Energy labelling and minimum energy performance standards requirements
+
+**AS/NZS IEC 62552.1:2018** means Australian/New Zealand Standard IEC 62552.1:2018 Household refrigerating appliances—Characteristics and test methods—Part 1: General requirements
+
+**AS/NZS IEC 62552.2:2018** means Australian/New Zealand Standard IEC 62552.2:2018 Household refrigerating appliances—Characteristics and test methods—Part 2: Performance requirements
+
+**AS/NZS IEC 62552.3:2018** means Australian/New Zealand Standard IEC 62552.3:2018 Household refrigerating appliances—Characteristics and test methods—Part 3: Energy consumption and volume
+
+**IEC 62552-1:2015** means IEC Standard 62552-1:2015 Ed. 1 Household refrigerating appliances—Characteristics and test methods—Part 1: General requirements
+
+**IEC 62552-2:2015** means IEC Standard 62552-2:2015 Ed. 1 Household refrigerating appliances—Characteristics and test methods—Part 2: Performance requirements
+
+**IEC 62552-3:2015** means IEC Standard 62552-3:2015 Ed. 1 Household refrigerating appliances—Characteristics and test methods—Part 3: Energy consumption and volume.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2E clause 9: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+<a id="LMS1599433"></a>
+
+#### 10 Interpretation of terms in AS/NZS 4474:2018
+
+A reference in AS/NZS 4474:2018 to—
+
+- (a) test standard Part 1 is taken to mean a reference to AS/NZS IEC 62552.1:2018 or IEC 62552-1:2015; and
+- (b) test standard Part 2 is taken to mean a reference to AS/NZS IEC 62552.2:2018 or IEC 62552-2:2015; and
+- (c) test standard Part 3 is taken to mean a reference to AS/NZS IEC 62552.3:2018 or IEC 62552-3:2015.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2E clause 10: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+### Incorporation of further material by reference
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+<a id="LMS1599437"></a>
+
+#### 11 Incorporation of further material by reference
+
+To the extent that material that this schedule incorporates by reference (**primary material**) itself incorporates any of the following material (**further material**) by reference, the further material also applies for the purposes of this schedule (subject to any modification of it by the primary material):
+
+- (a) IEC 62552-1:2015:
+- (b) IEC 62552-2:2015:
+- (c) IEC 62552-3:2015.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2E clause 11: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+<a id="LMS1599555"></a>
+
+## Schedule 2F Rotary clothes dryers
+
+[Schedules 1](#DLM108798), [2](#DLM109302)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2F: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+<a id="LMS1599543"></a>
+
+## Part 1 Product classes, minimum energy performance standards, labelling standards, testing standards, and other requirements
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2F Part 1: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+<a id="LMS1599505"></a>
+
+#### 1 Overview of schedule
+
+(1) This schedule specifies—
+
+- (a) the products that are covered by the schedule ([clause 2](#LMS1599507)):
+- (b) minimum energy performance standards (**MEPS**) for each product ([clause 3](#LMS1599509)):
+- (c) labelling standards for those products ([clauses 4 to 6](#LMS1599511)):
+- (d) testing standards for the purposes of the MEPS and the labelling standards ([clauses 7 to 10](#LMS1599516)):
+- (e) the meaning of terms used in this schedule ([clauses 11](#LMS1599537) and [12](#LMS1599542)):
+- (f) the format requirements for super-efficiency labels ([Part 2](#LMS1599554)).
+
+(2) This schedule specifies product classes, standards, and other matters by reference to various standards (for example, AS/NZS) and, in some cases, specifies modifications that apply to those standards for the purposes of this schedule.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2F clause 1: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+### Products covered by schedule
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+<a id="LMS1599507"></a>
+
+#### 2 Products covered by schedule
+
+This schedule covers rotary clothes dryers—
+
+- (a) that are ordinarily supplied and used for personal, domestic, or household purposes; and
+- (b) that use a control mechanism.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2F clause 2: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+### Minimum energy performance standards
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+<a id="LMS1599509"></a>
+
+#### 3 Minimum energy performance standards for rotary clothes dryers
+
+A rotary clothes dryer that is covered by this schedule must meet the requirements in—
+
+- (a) clause 4.4 of AS/NZS 2442.1:1996 (maximum tested energy performance); and
+- (b) clause 3.2 of AS/NZS 2442.2:2000 (drying clothes in a single operation); and
+- (c) clause 3.3 of AS/NZS 2442.2:2000 (maximum fabric temperature).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2F clause 3: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+### Labelling standards
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+<a id="LMS1599511"></a>
+
+#### 4 Labelling requirements
+
+(1) A rotary clothes dryer that is covered by this schedule must meet the requirements in clauses 2 and 5, and Appendix B, of AS/NZS 2442.2:2000, as varied in accordance with [clauses 5](#LMS1599513) and [6](#LMS1599514) of this schedule.
+
+(2) However, if under subclause (1) a star rating of 7 or more stars is derived from the star rating index, the rotary clothes dryer must—
+
+- (a) be labelled as required by [clauses 2](#LMS1599507) and [5](#LMS1599513), and Appendix B, of AS/NZS 2442.2:2000 as if the star rating were 6 stars; or
+- (b) be labelled with a label that meets the requirements specified in [Part 2](#LMS1599554) (format for super-efficiency label) of this schedule.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2F clause 4: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+<a id="LMS1599513"></a>
+
+#### 5 Variations to clause 1.5.10 and clause 2.8 of AS/NZS 2442.2:2000
+
+(1) This clause sets out variations to AS/NZS 2442.2:2000 for the purposes of [clause 4](#LMS1599511).
+
+(2) The requirements in subclauses (3) and (4) replace the requirements in clauses 1.5.10 and 2.8 of AS/NZS 2442.2:2000.
+
+(3) In relation to the number of stars displayed on an energy efficiency label or super-efficiency label,—
+
+- (a) the star rating must be calculated using the star rating index (dimensionless); and
+- (b) the minimum number of stars to be displayed on the label is 1 and the maximum is 10; and
+- (c) for an energy efficiency label, the rating must be displayed in half-star intervals; and
+- (d) for a super-efficiency label, the rating must be displayed in 1-star intervals.
+
+(4) The following table replaces Table 2.1 in clause 2.8 of AS/NZS 2442.2:2000:
+
+| **Star rating index (SRI)** | **Star rating** |
+| --- | --- |
+| SRI \< 1.5 | 1.0 |
+| 1.5 ≤ SRI ˂ 2.0 | 1.5 |
+| 2.0 ≤ SRI ˂ 2.5 | 2.0 |
+| 2.5 ≤ SRI ˂ 3.0 | 2.5 |
+| 3.0 ≤ SRI ˂ 3.5 | 3.0 |
+| 3.5 ≤ SRI ˂ 4.0 | 3.5 |
+| 4.0 ≤ SRI ˂ 4.5 | 4.0 |
+| 4.5 ≤ SRI ˂ 5.0 | 4.5 |
+| 5.0 ≤ SRI ˂ 5.5 | 5.0 |
+| 5.5 ≤ SRI ˂ 6.0 | 5.5 |
+| 6.0 ≤ SRI \< 7.0 | 6.0 |
+| 7.0 ≤ SRI \< 8.0 | 7.0 |
+| 8.0 ≤ SRI \< 9.0 | 8.0 |
+| 9.0 ≤ SRI \< 10.0 | 9.0 |
+| 10.0 ≤ SRI | 10.0 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2F clause 5: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+<a id="LMS1599514"></a>
+
+#### 6 Variations to clause 5.1 of AS/NZS 2442.2:2000
+
+(1) This clause sets out variations to AS/NZS 2442.2:2000 for the purposes of [clause 4](#LMS1599511).
+
+(2) The requirements in subclauses (3) to (5) replace the requirements in clause 5.1 of AS/NZS 2442.2:2000.
+
+(3) An energy efficiency label or super-efficiency label must be adhered to the upper front part of—
+
+- (a) the rotary clothes dryer; or
+- (b) any display front for the rotary clothes dryer.
+
+(4) However, if it is not feasible or practicable to meet the requirement in subclause (3), the label must be—
+
+- (a) adhered to the top of the rotary clothes dryer, or on any display front of the rotary clothes dryer, so that the label is not obscured when the dryer is on display; or
+- (b) attached to the upper front part of the rotary clothes dryer in the form of a swing tag.
+
+(5) If the swing tag specified in subclause (4)(b) is—
+
+- (a) a single-sided swing tag, it must be non-rotating; or
+- (b) a rotating swing tag, it must be double-sided.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2F clause 6: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+### Testing standards
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+<a id="LMS1599516"></a>
+
+#### 7 Testing requirements
+
+(1) For the purposes of this schedule, all testing must be conducted in accordance with clause 2 of AS/NZS 2442.2:2000.
+
+(2) For the purposes of subclause (1), references to AS/NZS 2442.1:1996 in AS/NZS 2442.2:2000 are varied in accordance with [clauses 8 to 10](#LMS1599518) of this schedule.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2F clause 7: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+<a id="LMS1599518"></a>
+
+#### 8 Variations to Appendix E of AS/NZS 2442.1:1996
+
+(1) This clause—
+
+- (a) sets out variations to references to AS/NZS 2442.1:1996 in AS/NZS 2442.2:2000 for the purposes of [clause 7](#LMS1599516); and
+- (b) applies only if the test load make-up is prepared in accordance with Table E2 of Appendix E of AS/NZS 2442.1:1996.
+
+(2) The test load component items may be—
+
+- (a) the items specified in Table E1 of Appendix E of AS/NZS 2442.1:1996; or
+- (b) the alternative test load component items specified in subclause (3).
+
+(3) The alternative test load component items are as follows:
+
+| **Load item** | **Target bone-dry mass (kg)** | **Approx nominal mass (kg)** | **Material** | **Colour** | **Approx size (cm)** | **Remarks** |
+| --- | --- | --- | --- | --- | --- | --- |
+| Sheets | 0.73 | 0.77 | Cotton sheeting | White | 180 × 240 | Flat, 170 gsm material |
+| Bath towels | 0.33 | 0.35 | Cotton terry | White | 60 × 120 | Rectangular |
+| Tablecloths | 0.24 | 0.25 | Cotton sheeting | White | 117 × 117 | Flat, 170 gsm material |
+| Shirts | 0.20 | 0.21 | Polyester/cotton | White | 41 | Long sleeve, men’s |
+| T-shirts | 0.15 | 0.16 | Cotton interlock | White | 115 (3XL) | Raglan sleeve |
+| Pillow cases | 0.13 | 0.14 | Cotton sheeting | White | 50 × 75 | Flat, 170 gsm material |
+| Undershorts | 0.090 | 0.095 | Cotton interlock | White | Waist 95–100 |  |
+| Wash cloths | 0.060 | 0.065 | Cotton terry | White | 33 × 33 |  |
+| Handerchiefs | 0.014 | 0.015 | Cotton | White | 40 × 43 |  |
+
+**Example**
+
+**Guidance note**
+
+The total mass of the load when using the alternative test load component items is on average 3.2% higher than the approximate bone-dry mass listed in column 2 of Table E2 of Appendix E of AS/NZS 2442.1:1996. This is slightly higher than the original load specified in AS/NZS 2442.1:1996 but is considered to be within acceptable limits considering that the mass of the load items is measured when they are new and some loss of mass is expected over the life of the load items.
+
+(4) For the purposes of subclause (3), the material of a shirt must be a cross-linked polyester/cotton made up of 65% polyester and 35% cotton.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2F clause 8: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+<a id="LMS1599519"></a>
+
+#### 9 Variations to AS/NZS 2442.1:1996 relating to dryer with both timer and autosensing control mechanism
+
+(1) This clause—
+
+- (a) sets out variations to references to AS/NZS 2442.1:1996 in AS/NZS 2442.2:2000 for the purposes of [clause 7](#LMS1599516); and
+- (b) applies only in relation to a rotary clothes dryer that has both a timer control mechanism and an autosensing control mechanism.
+
+(2) The determination of moisture removal and energy consumption must be tested on the supplier’s nominated autosensing program, not in accordance with clause 2.2 of AS/NZS 2442.1:1996.
+
+(3) The requirements of clause 2.3 of AS/NZS 2442.1:1996 and the test conditions in paragraph D2.4 of Appendix D of AS/NZS 2442.1:1996 must be met both—
+
+- (a) when using the timer control mechanism; and
+- (b) when using the autosensing control mechanism.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2F clause 9: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+<a id="LMS1599521"></a>
+
+#### 10 Variations to AS/NZS 2442.1:1996 relating to dryer with interlock mechanism
+
+(1) This clause—
+
+- (a) sets out variations to references to AS/NZS 2442.1:1996 in AS/NZS 2442.2:2000 for the purposes of [clause 7](#LMS1599516); and
+- (b) applies only in relation to a rotary clothes dryer that has an interlock mechanism.
+
+(2) Paragraph B3.2 of Appendix B of AS/NZS 2442.1:1996 does not apply.
+
+(3) Any energy and water used up to the point when the load becomes accessible again must be included when conducting tests in accordance with [clause 7](#LMS1599516).
+
+(4) In this clause, **interlock mechanism**, in relation to a rotary clothes dryer, means a mechanism that prevents access to the dryer’s load for the purpose of weighing the load immediately before the commencement of the cool-down period.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2F clause 10: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+### Interpretation
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+<a id="LMS1599537"></a>
+
+#### 11 Interpretation: general
+
+In this schedule,—
+
+**condenser rotary clothes dryer** means an electric clothes dryer by which moisture from the air within the clothes dryer is converted to a liquid and the liquid is drained or stored for later removal
+
+**control mechanism** means one of the following mechanisms by which the operation of a dryer is terminated:
+
+- (a) autosensing (the clothes drying is stopped by a system within the dryer that can determine, directly or indirectly, the moisture content of the load):
+- (b) manual (the clothes drying is stopped by hand):
+- (c) timer (the clothes drying is stopped by a timer)
+
+**energy efficiency label** means the label described in clause 5 of AS/NZS 2442.2:2000
+
+**rotary clothes dryer** means one of the following appliances that is designed for the tumble-drying of clothing:
+
+- (a) a condenser rotary clothes dryer:
+- (b) a vented rotary clothes dryer:
+- (c) the drying function of an appliance—
+  - (i) that has both clothes washing and clothes drying functions; and
+  - (ii) in which the drying function operates by the same method as a condenser rotary clothes dryer or vented rotary clothes dryer
+
+**super-efficiency label** means a label described in [clause 4(2)(b)](#LMS1599511)
+
+**tumble-drying of clothing** means drying a clothing item by passing air through the item while it is being tumbled
+
+**vented rotary clothes dryer** means an electric clothes dryer in which the air and accumulated moisture are discharged into the atmosphere.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2F clause 11: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+<a id="LMS1599542"></a>
+
+#### 12 Interpretation: standards
+
+In this schedule,—
+
+**AS/NZS 2442.1:1996** means Australian/New Zealand Standard 2442.1:1996 Performance of household electrical appliances—Rotary clothes dryers—Part 1: Energy consumption and performance
+
+**AS/NZS 2442.2:2000** means Australian/New Zealand Standard 2442.2:2000 Performance of household electrical appliances—Rotary clothes dryers—Part 2: Energy labelling requirements.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2F clause 12: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+<a id="LMS1599554"></a>
+
+## Part 2 Format for super-efficiency label
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2F Part 2: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+<a id="LMS1599544"></a>
+
+#### 13 Meaning of certain details in diagrams
+
+In a diagram in this Part, numbers, model details, and star ratings are illustrative only. The actual numbers, model details, and star ratings for the energy rating label for a particular product must be those specified in this Part.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2F clause 13: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+<a id="LMS1599546"></a>
+
+#### 14 Elements of super-efficiency label
+
+(1) A super-efficiency label must be in substantially the format shown in diagram 1.
+
+(2) *Diagram 1* (super-efficiency label)
+
+![super-efficiency label](9-energy-efficiency-energy-using-products-regulations-2002/eneeffg3v1.jpg)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2F clause 14: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+<a id="LMS1599549"></a>
+
+#### 15 Colours for super-efficiency label
+
+(1) A super-efficiency label must be printed on a white background using the following colours in the elements as shown in diagram 1:
+
+| **Colour** | **For a printed label** |
+| --- | --- |
+| Black | Pantone Black |
+| Green | Pantone 340 |
+| Red | Pantone Warm Red |
+| Yellow | Pantone 116 |
+
+(2) In this clause, **diagram 1** means the diagram in [clause 14(2)](#LMS1599546).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2F clause 15: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+<a id="LMS1599552"></a>
+
+#### 16 Size of super-efficiency label
+
+(1) The relative proportions of the label’s dimensions and text must be as illustrated in diagrams 2 and 3.
+
+(2) *Diagram 2* (super-efficiency label dimensions)
+
+![super-efficiency label dimensions](9-energy-efficiency-energy-using-products-regulations-2002/eneeffg4v1.jpg)
+
+(3) *Diagram 3* (star dimensions and geometry)
+
+![star dimensions and geometry](9-energy-efficiency-energy-using-products-regulations-2002/eneeffg1v1.jpg)
+
+(4) The other proportions of the label’s dimensions and text must be as specified in figure 5.1 of AS/NZS 2442.2:2000.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2F clause 16: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+<a id="LMS1599553"></a>
+
+#### 17 Other specifications for super-efficiency label
+
+(1) A super-efficiency label must be self-adhesive.
+
+(2) There may be a trim or die-cut margin of up to 2 mm around the super-efficiency label.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2F clause 17: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+<a id="LMS1599702"></a>
+
+## Schedule 2G Three-phase cage induction motors
+
+[Schedules 1](#DLM108798), [2](#DLM109302)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2G: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+<a id="LMS1599627"></a>
+
+#### 1 Overview of schedule
+
+(1) This schedule specifies—
+
+- (a) the products that are covered by this schedule ([clause 2](#LMS1599629)) and not covered by this schedule ([clause 3](#LMS1599630)):
+- (b) minimum energy performance standards (**MEPS**) for each product ([clause 4](#LMS1599633)):
+- (c) high efficiency requirements for each product ([clause 5](#LMS1599635)):
+- (d) labelling standards for those products ([clause 6](#LMS1599637)):
+- (e) testing standards for the purposes of the MEPS and the labelling standards ([clauses 7](#LMS1599639) and [8](#LMS1599641)):
+- (f) the meaning of terms used in this schedule ([clauses 9](#LMS1599656) and [10](#LMS1599697)).
+
+(2) This schedule specifies products, standards, and other matters by reference to various standards (for example, IEC Standards) and, in some cases, specifies modifications that apply to those standards for the purposes of this schedule.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2G clause 1: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+### Products covered by schedule
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+<a id="LMS1599629"></a>
+
+#### 2 Products covered by schedule
+
+(1) This schedule covers three-phase cage induction motors with—
+
+- (a) a rated output power equal to or greater than 0.73 kilowatts but less than 185 kilowatts; and
+- (b) a rated voltage of up to 1,100 volts alternating current; and
+- (c) 2, 4, 6, or 8 poles.
+
+(2) This clause is subject to [clause 3](#LMS1599630).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2G clause 2: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+<a id="LMS1599630"></a>
+
+#### 3 Products not covered by schedule
+
+The following products are not covered by this schedule:
+
+- (a) a submersible (sealed) motor specifically designed to operate wholly immersed in a liquid:
+- (b) a motor that—
+  - (i) shares common components (excluding connectors, such as bolts) with the driven unit; and
+  - (ii) cannot operate as a motor if separated from the driven unit, even if a temporary end shield or a drive-end bearing is fitted:
+- (c) a motor that can run at 2 or more discrete speeds by using switchgear to reconfigure the connection of the motor’s winding or windings to the supply:
+- (d) a motor that is to be used only for short-time duty cycle applications and has a duty type rating of S2 (short-time duty):
+- (e) a motor—
+  - (i) that has had its insulated winding or windings replaced; and
+  - (ii) in respect of which the supplier has not made any claim that the motor meets the MEPS:
+- (f) a motor that is supplied exclusively to third parties who will incorporate the motor into equipment that will be exported to a country other than Australia or New Zealand:
+- (g) a high-slip motor designed primarily to provide torque, often at or near 100% slip.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2G clause 3: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+### Minimum energy performance standards
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+<a id="LMS1599633"></a>
+
+#### 4 Minimum energy performance standards for certain three-phase cage induction motors
+
+(1) This clause applies to a 50 Hz or 60 Hz three-phase cage induction motor that has 2, 4, 6, or 8 poles.
+
+(2) The efficiency of the motor at 75% or 100% of rated load must not be less than,—
+
+- (a) for a motor with a rated output power specified in the first column of table 1, the minimum efficiency specified in the table for the type of motor; or
+- (b) for a motor with a rated output power that is between the values specified in the first column of table 1, the value determined in accordance with the method specified in—
+  - (i) clause 5.4.5 or 5.4.6, as appropriate, of IEC 60034-30-1 Ed. 1.0; or
+  - (ii) IEEE 112-2004; or
+  - (iii) IEEE 112-2017.
+
+*Table 1*
+
+| **Rated output power (kW)** | **2-pole** | \_\_\_\_ <br>**50 Hz motors**<br>**Minimum efficiency (%)** | **4-pole** |  | **6-pole** |  | **8-pole** |  | **2-pole** | **60 Hz motors**<br>**Minimum efficiency (%)** | **4-pole** |  | **6-pole** |  | **8-pole** |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0.73 |  | 77.4 |  | 79.6 |  | 75.9 |  | 66.2 |  | 75.5 |  | 78.0 |  | 73.0 |  | 66.0 |
+| 0.75 |  | 77.4 |  | 79.6 |  | 75.9 |  | 66.2 |  | 75.5 |  | 78.0 |  | 73.0 |  | 66.0 |
+| 1.1 |  | 79.6 |  | 81.4 |  | 78.1 |  | 70.8 |  | 82.5 |  | 84.0 |  | 85.5 |  | 75.5 |
+| 1.5 |  | 81.3 |  | 82.8 |  | 79.8 |  | 74.1 |  | 84.0 |  | 84.0 |  | 86.5 |  | 82.5 |
+| 2.2 |  | 83.2 |  | 84.3 |  | 81.8 |  | 77.6 |  | 85.5 |  | 87.5 |  | 87.5 |  | 84.0 |
+| 3 |  | 84.6 |  | 85.5 |  | 83.3 |  | 80.0 |  | 87.5 |  | 87.5 |  | 87.5 |  | 85.5 |
+| 4 |  | 85.8 |  | 86.6 |  | 84.6 |  | 81.9 |  | 87.5 |  | 87.5 |  | 87.5 |  | 85.5 |
+| 5.5 |  | 87.0 |  | 87.7 |  | 86.0 |  | 83.8 |  | 88.5 |  | 89.5 |  | 89.5 |  | 85.5 |
+| 7.5 |  | 88.1 |  | 88.7 |  | 87.2 |  | 85.3 |  | 89.5 |  | 89.5 |  | 89.5 |  | 88.5 |
+| 11 |  | 89.4 |  | 89.8 |  | 88.7 |  | 86.9 |  | 90.2 |  | 91.0 |  | 90.2 |  | 88.5 |
+| 15 |  | 90.3 |  | 90.6 |  | 89.7 |  | 88.0 |  | 90.2 |  | 91.0 |  | 90.2 |  | 89.5 |
+| 18.5 |  | 90.9 |  | 91.2 |  | 90.4 |  | 88.6 |  | 91.0 |  | 92.4 |  | 91.7 |  | 89.5 |
+| 22 |  | 91.3 |  | 91.6 |  | 90.9 |  | 89.1 |  | 91.0 |  | 92.4 |  | 91.7 |  | 91.0 |
+| 30 |  | 92.0 |  | 92.3 |  | 91.7 |  | 89.8 |  | 91.7 |  | 93.0 |  | 93.0 |  | 91.0 |
+| 37 |  | 92.5 |  | 92.7 |  | 92.2 |  | 90.3 |  | 92.4 |  | 93.0 |  | 93.0 |  | 91.7 |
+| 45 |  | 92.9 |  | 93.1 |  | 92.7 |  | 90.7 |  | 93.0 |  | 93.6 |  | 93.6 |  | 91.7 |
+| 55 |  | 93.2 |  | 93.5 |  | 93.1 |  | 91.0 |  | 93.0 |  | 94.1 |  | 93.6 |  | 93.0 |
+| 75 |  | 93.8 |  | 94.0 |  | 93.7 |  | 91.6 |  | 93.6 |  | 94.5 |  | 94.1 |  | 93.0 |
+| 90 |  | 94.1 |  | 94.2 |  | 94.0 |  | 91.9 |  | 94.5 |  | 94.5 |  | 94.1 |  | 93.6 |
+| 110 |  | 94.3 |  | 94.5 |  | 94.3 |  | 92.3 |  | 94.5 |  | 95.0 |  | 95.0 |  | 93.6 |
+| 132 |  | 94.6 |  | 94.7 |  | 94.6 |  | 92.6 |  | 95.0 |  | 95.0 |  | 95.0 |  | 93.6 |
+| 160 |  | 94.8 |  | 94.9 |  | 94.8 |  | 93.0 |  | 95.0 |  | 95.0 |  | 95.0 |  | 93.6 |
+| 185 |  | 95.0 |  | 95.1 |  | 94.9 |  | 93.3 |  | 95.4 |  | 95.0 |  | 95.0 |  | 93.6 |
+
+**Example**
+
+**Guidance note**
+
+The last row of this table is not relevant in relation to subclause (2)(a) because a motor covered by this schedule cannot have a rated output of 185 kW.
+
+The values in this table are equivalent to the efficiency requirements for IE2 (High Efficiency) levels in the IEC framework.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2G clause 4: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+<a id="LMS1599635"></a>
+
+#### 5 High efficiency requirements
+
+(1) This clause applies to a 50 Hz or 60 Hz three-phase cage induction motor that has 2, 4, 6, or 8 poles.
+
+(2) A motor may be designated as high efficiency only if it meets the high efficiency level.
+
+(3) The motor meets the high efficiency level if it meets the requirements in subclause (4).
+
+(4) The efficiency of the motor at 75% or 100% of rated load must not be less than,—
+
+- (a) for a motor with a rated output power specified in the first column of table 2, the minimum efficiency specified in the table for the type of motor; or
+- (b) for a motor with a rated output power that is between the values specified in the first column of table 2, the value determined in accordance with the method specified in—
+  - (i) clause 5.4.5 or 5.4.6, as appropriate, of IEC 60034-30-1 Ed. 1.0; or
+  - (ii) IEEE 112-2004; or
+  - (iii) IEEE 112-2017.
+
+*Table 2*
+
+| **Rated output power (kW)** | **2-pole** | \_\_\_\_ <br>**50 Hz motors**<br>**Minimum efficiency (%)** | **4-pole** |  | **6-pole** |  | **8-pole** |  | **2-pole** | \_\_\_\_ <br>**60 Hz motors**<br>**Minimum efficiency (%)** | **4-pole** |  | **6-pole** |  | **8-pole** |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0.73 |  | 80.7 |  | 82.5 |  | 78.9 |  | 75.0 |  | 77.0 |  | 83.5 |  | 82.5 |  | 75.5 |
+| 0.75 |  | 80.7 |  | 82.5 |  | 78.9 |  | 75.0 |  | 77.0 |  | 83.5 |  | 82.5 |  | 75.5 |
+| 1.1 |  | 82.7 |  | 84.1 |  | 81.0 |  | 77.7 |  | 84.0 |  | 86.5 |  | 87.5 |  | 78.5 |
+| 1.5 |  | 84.2 |  | 85.3 |  | 82.5 |  | 79.7 |  | 85.5 |  | 86.5 |  | 88.5 |  | 84.0 |
+| 2.2 |  | 85.9 |  | 86.7 |  | 84.3 |  | 81.9 |  | 86.5 |  | 89.5 |  | 89.5 |  | 85.5 |
+| 3 |  | 87.1 |  | 87.7 |  | 85.6 |  | 83.5 |  | 88.5 |  | 89.5 |  | 89.5 |  | 86.5 |
+| 4 |  | 88.1 |  | 88.6 |  | 86.8 |  | 84.8 |  | 88.5 |  | 89.5 |  | 89.5 |  | 86.5 |
+| 5.5 |  | 89.2 |  | 89.6 |  | 88.0 |  | 86.2 |  | 89.5 |  | 91.7 |  | 91.0 |  | 86.5 |
+| 7.5 |  | 90.1 |  | 90.4 |  | 89.1 |  | 87.3 |  | 90.2 |  | 91.7 |  | 91.0 |  | 89.5 |
+| 11 |  | 91.2 |  | 91.4 |  | 90.3 |  | 88.6 |  | 91.0 |  | 92.4 |  | 91.7 |  | 89.5 |
+| 15 |  | 91.9 |  | 92.1 |  | 91.2 |  | 89.6 |  | 91.0 |  | 93.0 |  | 91.7 |  | 90.2 |
+| 18.5 |  | 92.4 |  | 92.6 |  | 91.7 |  | 90.1 |  | 91.7 |  | 93.6 |  | 93.0 |  | 90.2 |
+| 22 |  | 92.7 |  | 93.0 |  | 92.2 |  | 90.6 |  | 91.7 |  | 93.6 |  | 93.0 |  | 91.7 |
+| 30 |  | 93.3 |  | 93.6 |  | 92.9 |  | 91.3 |  | 92.4 |  | 94.1 |  | 94.1 |  | 91.7 |
+| 37 |  | 93.7 |  | 93.9 |  | 93.3 |  | 91.8 |  | 93.0 |  | 94.5 |  | 94.1 |  | 92.4 |
+| 45 |  | 94.0 |  | 94.2 |  | 93.7 |  | 92.2 |  | 93.6 |  | 95.0 |  | 94.5 |  | 92.4 |
+| 55 |  | 94.3 |  | 94.6 |  | 94.1 |  | 92.5 |  | 93.6 |  | 95.4 |  | 94.5 |  | 93.6 |
+| 75 |  | 94.7 |  | 95.0 |  | 94.6 |  | 93.1 |  | 94.1 |  | 95.4 |  | 95.0 |  | 93.6 |
+| 90 |  | 95.0 |  | 95.2 |  | 94.9 |  | 93.4 |  | 95.0 |  | 95.4 |  | 95.0 |  | 94.1 |
+| 110 |  | 95.2 |  | 95.4 |  | 95.1 |  | 93.7 |  | 95.0 |  | 95.8 |  | 95.8 |  | 94.1 |
+| 132 |  | 95.4 |  | 95.6 |  | 95.4 |  | 94.0 |  | 95.4 |  | 96.2 |  | 95.8 |  | 94.5 |
+| 160 |  | 95.6 |  | 95.8 |  | 95.6 |  | 94.3 |  | 95.4 |  | 96.2 |  | 95.8 |  | 94.5 |
+| 185 |  | 95.7 |  | 95.9 |  | 95.7 |  | 94.5 |  | 95.8 |  | 96.2 |  | 95.8 |  | 95.0 |
+
+**Example**
+
+**Guidance note**
+
+The last row of this table is not relevant in relation to subclause (4)(a) because a motor covered by this schedule cannot have a rated output of 185 kW.
+
+The values in this table are equivalent to the efficiency requirements for IE3 (Premium Efficiency) levels in the IEC framework.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2G clause 5: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+### Labelling standards
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+<a id="LMS1599637"></a>
+
+#### 6 Labelling requirements
+
+A three-phase cage induction motor that is covered by this schedule must be labelled as required by clause 10 of IEC 60034-1 (rating plates).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2G clause 6: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+### Testing standards
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+<a id="LMS1599639"></a>
+
+#### 7 Testing requirements
+
+(1) For the purposes of this schedule, all testing must be conducted in accordance with—
+
+- (a) IEC 60034-1; and
+- (b) clause 6.1.3 of IEC 60034-2-1 Ed. 2.0; and
+- (c) IEC 60034-30-1 Ed. 1.0; and
+- (d) IEC 60050-411.
+
+(2) However, the testing requirements specified in subclause (1)(b) can be met by using either of the following alternative test methods:
+
+- (a) Method B (test procedure for polyphase induction motors and generators) in IEEE 112-2004:
+- (b) Method B (test procedure for polyphase induction motors and generators) in IEEE 112-2017.
+
+(3) This clause is subject to [clause 8](#LMS1599641).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2G clause 7: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+<a id="LMS1599641"></a>
+
+#### 8 Special testing requirements for totally enclosed air over motors
+
+(1) If the product being tested under [clause 7](#LMS1599639) is a totally enclosed air over motor, the testing requirements specified in clause 7 must be met while using an externally and independently generated air stream—
+
+- (a) that is at laboratory ambient air temperature; and
+- (b) that is directed over the motor’s stator from the non-drive end; and
+- (c) with air flowing—
+  - (i) parallel to the motor’s shaft; and
+  - (ii) at the minimum declared air velocity specified by the manufacturer for normal operation of the product, as measured using a hot-wire anemometer or similar instrument.
+
+(2) For the purposes of subclause (1), the power required to generate the externally and independently generated air stream does not count towards the result for the motor under the test.
+
+(3) In this clause, **totally enclosed air over motor** means a frame surface cooled machine, the exterior of which is cooled by a ventilating means external to the motor (for example, by a fan).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2G clause 8: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+### Interpretation
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+<a id="LMS1599656"></a>
+
+#### 9 Interpretation: general
+
+In this schedule,—
+
+**cage induction motor** means an induction motor with secondary cage (squirrel cage) winding or windings that consist of a number of conducting bars that have their extremities connected by conducting rings or plates at each end
+
+**IEC Standard** means a standard that is published by the International Electrotechnical Commission
+
+**IEEE Standard** means a standard that is published by the Institute of Electrical and Electronics Engineers
+
+**MEPS** means minimum energy performance standard
+
+**rated**, in relation to a motor, means having a quantity or value assigned, generally by a manufacturer, for a specified operating condition of the motor (for example, rated output power)
+
+**S2** or **short-time duty** means operation at constant load for a given time, less than the time required to reach thermal equilibrium, followed by a time de-energised and at rest of sufficient duration to re-establish machine temperatures within 2 kelvin of the coolant temperature.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2G clause 9: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+<a id="LMS1599697"></a>
+
+#### 10 Interpretation: standards
+
+In this schedule,—
+
+**ANSI/NEMA MG 1-2016** means ANSI/NEMA MG 1-2016 Motors and Generators, published by the American National Standards Institute and the National Electrical Manufacturers Association
+
+**IEC 60027-1** means IEC Standard 60027-1:1992 Ed. 6.0 Letter symbols to be used in electrical technology—Part 1: General
+
+**IEC 60027-4** means IEC Standard 60027-4:2006 Ed. 2.0 Letter symbols to be used in electrical technology—Part 4: Rotating electric machines
+
+**IEC 60034-1** means IEC Standard 60034-1:2017 Ed. 13.0 Rotating electrical machines—Part 1: Rating and performance
+
+**IEC 60034-2-1 Ed. 2.0** means IEC Standard 60034-2-1:2014 Ed. 2.0 Rotating electrical machines—Part 2-1: Standard methods for determining losses and efficiency from tests (excluding machines for traction vehicles)
+
+**IEC 60034-5** means IEC Standard 60034-5:2006 Ed. 4.1 Rotating electrical machines—Part 5: Degrees of protection provided by the integral design of rotating electrical machines (IP code)—Classification
+
+**IEC 60034-6** means IEC Standard 60034-6:1991 Ed. 2.0 Rotating electrical machines—Part 6: Methods of cooling (IC Code)
+
+**IEC 60034-8** means IEC Standard 60034-8:2007 Ed. 3.0 Rotating electrical machines—Part 8: Terminal markings and direction of rotation
+
+**IEC 60034-12** means IEC Standard 60034-12:2016 Ed. 3.0 Rotating electrical machines—Part 12: Starting performance of single-speed three-phase cage induction motors
+
+**IEC 60034-30-1 Ed. 1.0** means IEC Standard 60034-30-1:2014 Ed. 1.0 Rotating electrical machines—Part 30-1: Efficiency classes of line operated AC motors (IE code)
+
+**IEC 60050-411** means IEC Standard 60050-411:1996 Ed. 2.0 International Electrotechnical Vocabulary (IEV)—Part 411: Rotating machinery
+
+**IEC 60072-1** means IEC Standard 60072-1:1991 Ed. 6.0 Dimensions and output series for rotating electrical machines—Part 1: Frame numbers 56 to 400 and flange numbers 55 to 1080
+
+**IEC 60072-2** means IEC Standard 60072-2:1990 Ed. 1.0 Dimensions and output series for rotating electrical machines—Part 2: Frame numbers 355 to 1000 and flange numbers 1180 to 2360
+
+**IEC 60072-3** means IEC Standard 60072-3:1994 Ed. 1.0 Dimensions and output series for rotating electrical machines—Part 3: Small built-in motors—Flange numbers BF10 to BF50
+
+**IEC 61293** means IEC Standard 61293:1994 Ed. 1.0 Marking of electrical equipment with ratings related to electrical supply—Safety requirements
+
+**IEEE 112-2004** means IEEE Standard 112-2004 IEEE Standard Test Procedure for Polyphase Induction Motors and Generators
+
+**IEEE 112-2017** means IEEE Standard 112-2017 IEEE Standard Test Procedure for Polyphase Induction Motors and Generators
+
+**IEEE 118-1978** means IEEE Standard 118-1978 IEEE Standard Test Code for Resistance Measurements
+
+**IEEE 119-1974** means IEEE Standard 119-1974 IEEE Recommended Practice for General Principles of Temperature Measurement as Applied to Electrical Apparatus
+
+**IEEE 120-1989** means IEEE Standard 120-1989 IEEE Master Test Guide for Electrical Measurements in Power Circuits.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2G clause 10: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+### Incorporation of further material by reference
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
+
+</details>
+
+<a id="LMS1599701"></a>
+
+#### 11 Incorporation of further material by reference
+
+To the extent that material that this schedule incorporates by reference (**primary material**) itself incorporates any of the following material (**further material**) by reference, the further material also applies for the purposes of this schedule (subject to any modification of it by the primary material):
+
+- (a) ANSI/NEMA MG 1-2016:
+- (b) IEC 60027-1:
+- (c) IEC 60027-4:
+- (d) IEC 60034-5:
+- (e) IEC 60034-6:
+- (f) IEC 60034-8:
+- (g) IEC 60034-12:
+- (h) IEC 60072-1:
+- (i) IEC 60072-2:
+- (j) IEC 60072-3:
+- (k) IEC 61293:
+- (l) IEEE 118-1978:
+- (m) IEEE 119-1974:
+- (n) IEEE 120-1989.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2G clause 11: inserted, on 1 May 2026, by [regulation 12](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645456) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2025 (SL 2025/227).
 
 </details>
 
@@ -3835,6 +5824,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Energy Efficiency (Energy Using Products) Amendment Regulations 2025](../2025/227-energy-efficiency-energy-using-products-amendment-regulations-2025.md#LMS645426) (SL 2025/227)
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../../../act/public/2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../../../act/public/2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
