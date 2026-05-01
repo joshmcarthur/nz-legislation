@@ -10,9 +10,9 @@ gazetted: "2014-05-29"
 
 # District Court Rules 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/179/en/2025-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/179/en/2026-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2025
+**Version as at:** 1 May 2026
 
 **Former title:** District Courts Rules 2014
 
@@ -3634,7 +3634,7 @@ If a defendant is to be served out of New Zealand, the memorandum required by [r
 
 Except when the court otherwise orders, a defendant (as defined in [section 4(1)](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576234) of the Trans-Tasman Proceedings Act 2010) who has been served out of New Zealand must file a statement of defence or appearance within 30 working days from the date of service.
 
-HCR 6.35
+[HCR 6.35](../2016/225-high-court-rules-2016.md#DLM6951563)
 
 <a id="DLM6129579"></a>
 
@@ -19756,9 +19756,17 @@ A joint memorandum or separate memoranda must be filed and served in accordance 
 |  |  |
 | --- | --- |
 | **Category of proceedings (rule 14.3)** | **Appropriate daily recovery rate ($)** |
-| 1 | 1,270 |
-| 2 | 1,910 |
-| 3 | 2,820 |
+| 1 | 1,750 |
+| 2 | 2,650 |
+| 3 | 3,900 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 Part 1 category 1: amended, on 1 May 2026, by [rule 4(1)](../2026/20-district-court-amendment-rules-2026.md#LMS1570976) of the District Court Amendment Rules 2026 (SL 2026/20).
+- Schedule 5 Part 1 category 2: amended, on 1 May 2026, by [rule 4(2)](../2026/20-district-court-amendment-rules-2026.md#LMS1570976) of the District Court Amendment Rules 2026 (SL 2026/20).
+- Schedule 5 Part 1 category 3: amended, on 1 May 2026, by [rule 4(3)](../2026/20-district-court-amendment-rules-2026.md#LMS1570976) of the District Court Amendment Rules 2026 (SL 2026/20).
+
+</details>
 
 <a id="LMS987224"></a>
 
@@ -19796,6 +19804,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[District Court Amendment Rules 2026](../2026/20-district-court-amendment-rules-2026.md#LMS1570970) (SL 2026/20)
 
 [District Court Amendment Rules 2025](../2025/147-district-court-amendment-rules-2025.md#LMS1457521) (SL 2025/147)
 
