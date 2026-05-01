@@ -10,7 +10,9 @@ gazetted: "2024-09-19"
 
 # Severe Weather Emergency Recovery (Resource Management—Hawke's Bay Rural Recovery Works) Order 2024
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/192-severe-weather-emergency-recovery-resource-managementhawkes-bay-rural-recovery.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2024/192-severe-weather-emergency-recovery-resource-managementhawkes-bay-rural-recovery.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2024/192-severe-weather-emergency-recovery-resource-managementhawkes-bay-rural-recovery.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2024/192/en/2024-09-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/192-severe-weather-emergency-recovery-resource-managementhawkes-bay-rural-recovery.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2024/192-severe-weather-emergency-recovery-resource-managementhawkes-bay-rural-recovery.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2024/192-severe-weather-emergency-recovery-resource-managementhawkes-bay-rural-recovery.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2024/192/en/2026-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 May 2026
 
 Cindy Kiro, Governor-General
 
@@ -19,6 +21,18 @@ Cindy Kiro, Governor-General
 At Wellington this 16th day of September 2024
 
 Present:<br>Her Excellency the Governor-General in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This order is administered by the Ministry for the Environment.
+
+<details><summary>Amendment history</summary>
+
+- Severe Weather Emergency Recovery (Resource Management—Hawke's Bay Rural Recovery Works) Order 2024: revoked, on the close of 30 April 2026, by [clause 3](#LMS986478).
+
+</details>
 
 This order is made under [section 7](../../../act/public/2023/17-severe-weather-emergency-recovery-legislation-act-2023.md#LMS825642) of the [Severe Weather Emergency Recovery Legislation Act 2023](../../../act/public/2023/17-severe-weather-emergency-recovery-legislation-act-2023.md#LMS825598)—
 
@@ -224,7 +238,7 @@ The Hawke’s Bay Regional Council must provide a copy of a notice received unde
 
 #### 11 When rural recovery works may commence
 
-(1) If no Hawke’s Bay local authority has requested further information from an applicant within 20 working days of a notice being given under clause 8, the applicant may commence the rural recovery works.
+(1) If no Hawke’s Bay local authority has requested further information from an applicant within 20 working days of a notice being given under [clause 8](#LMS986535), the applicant may commence the rural recovery works.
 
 (2) In any other case, the applicant may commence the rural recovery works 15 working days after providing the further information requested under [clause 10](#LMS986537), unless they have received notification under [clause 12](#LMS986539) that the rural recovery works may not commence.
 
@@ -311,37 +325,37 @@ Rachel Hayward,<br>Clerk of the Executive Council.
 
 The order is made under [section 7](../../../act/public/2023/17-severe-weather-emergency-recovery-legislation-act-2023.md#LMS825642) of the Severe Weather Emergency Recovery Legislation Act 2023 (the **SWERLA**) and its effect is temporary. It comes into force on 20 September 2024 and is revoked on the close of 30 April 2026.
 
-*Clause 4* is an interpretation provision. It sets out definitions for some key terms used in the order.
+*[Clause 4](#LMS986530)* is an interpretation provision. It sets out definitions for some key terms used in the order.
 
-*Clause 5* is an application provision that provides that the order applies to rural land in the districts of a Hawke’s Bay local authority and to rural recovery works that are deemed to be permitted activities under *[clause 7](#LMS986534)* for the purposes of the Resource Management Act 1991 (the **RMA**).
+*[Clause 5](#LMS986531)* is an application provision that provides that the order applies to rural land in the districts of a Hawke’s Bay local authority and to rural recovery works that are deemed to be permitted activities under *[clause 7](#LMS986534)* for the purposes of the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) (the **RMA**).
 
-*Clause 6* defines rural recovery works for the purpose of the order. These are certain works that would ordinarily require a resource consent under the RMA and are occurring on rural land for the purpose of rebuilding after a severe weather event.
+*[Clause 6](#LMS986533)* defines rural recovery works for the purpose of the order. These are certain works that would ordinarily require a resource consent under the RMA and are occurring on rural land for the purpose of rebuilding after a severe weather event.
 
-*Clause 7* modifies [section 87A(1)](../../../act/public/1991/69-resource-management-act-1991.md#DLM2414711) of the RMA by providing that rural recovery works are deemed to be a permitted activity for the purposes of the RMA if—
+*[Clause 7](#LMS986534)* modifies [section 87A(1)](../../../act/public/1991/69-resource-management-act-1991.md#DLM2414711) of the RMA by providing that rural recovery works are deemed to be a permitted activity for the purposes of the RMA if—
 
 - the notice requirements set out in *[clauses 8](#LMS986535) and [10](#LMS986537)* are met; and
 - the record-keeping requirements set out in *[clause 13](#LMS986540)* are met; and
 - the works are carried out in accordance with the requirements set out in the *[Schedule](#LMS986547)*.
 
-*Clause 8* requires an applicant who intends to undertake rural recovery works in reliance on the order to give written notice to the Hawke’s Bay Regional Council at least 20 working days before the rural recovery works commence, and sets out the information that must be included in the notice.
+*[Clause 8](#LMS986535)* requires an applicant who intends to undertake rural recovery works in reliance on the order to give written notice to the Hawke’s Bay Regional Council at least 20 working days before the rural recovery works commence, and sets out the information that must be included in the notice.
 
-*Clause 9* requires the Hawke’s Bay Regional Council to provide a copy of any notice received under *[clause 8](#LMS986535)* to the relevant territorial authority or authorities and any relevant post-settlement governance entity within 2 working days of receiving the notice.
+*[Clause 9](#LMS986536)* requires the Hawke’s Bay Regional Council to provide a copy of any notice received under *[clause 8](#LMS986535)* to the relevant territorial authority or authorities and any relevant post-settlement governance entity within 2 working days of receiving the notice.
 
-*Clause 10* provides that a Hawke’s Bay local authority may request further information about the proposed rural recovery works and sets out when that information must be provided. It also allows for the information to be shared with other Hawke’s Bay local authorities and post-settlement governance entities, and for those other authorities and post-settlement governance entities to give feedback.
+*[Clause 10](#LMS986537)* provides that a Hawke’s Bay local authority may request further information about the proposed rural recovery works and sets out when that information must be provided. It also allows for the information to be shared with other Hawke’s Bay local authorities and post-settlement governance entities, and for those other authorities and post-settlement governance entities to give feedback.
 
-*Clause 11* sets out when rural recovery works may commence.
+*[Clause 11](#LMS986538)* sets out when rural recovery works may commence.
 
-*Clause 12* provides that rural recovery works must not commence in reliance on this order if the applicant has received a notice that a Hawke’s Bay local authority is not satisfied that the requirements of the *[Schedule](#LMS986547)* will be met.
+*[Clause 12](#LMS986539)* provides that rural recovery works must not commence in reliance on this order if the applicant has received a notice that a Hawke’s Bay local authority is not satisfied that the requirements of the *[Schedule](#LMS986547)* will be met.
 
-*Clause 13* requires a person carrying out rural recovery works to keep certain records.
+*[Clause 13](#LMS986540)* requires a person carrying out rural recovery works to keep certain records.
 
-*Clause 14* provides that the Hawke’s Bay Regional Council or a relevant territorial authority may request records kept under *[clause 13](#LMS986540)*.
+*[Clause 14](#LMS986541)* provides that the Hawke’s Bay Regional Council or a relevant territorial authority may request records kept under *[clause 13](#LMS986540)*.
 
-The *Schedule* sets out certain requirements that must be met for a rural recovery work to be deemed a permitted activity for the purposes of the RMA.
+The *[Schedule](#LMS986547)* sets out certain requirements that must be met for a rural recovery work to be deemed a permitted activity for the purposes of the RMA.
 
 **Statement of reasons**
 
-*This statement of the Minister’s reasons for recommending the making of this order is published in accordance with section 10 of the Severe Weather Emergency Recovery Legislation Act 2023 (the SWERLA).*
+*This statement of the Minister’s reasons for recommending the making of this order is published in accordance with [section 10](../../../act/public/2023/17-severe-weather-emergency-recovery-legislation-act-2023.md#LMS825646) of the Severe Weather Emergency Recovery Legislation Act 2023 (the SWERLA).*
 
 The Minister for the Environment is the Minister responsible for the administration of this order and is the Minister responsible for the legislation the provisions of which it modifies. The Minister is satisfied that the order—
 
@@ -419,7 +433,7 @@ The order is temporary in nature. *[Clause 3](#LMS986478)* of the order provides
 
 - this order sets out the requirements that must be met by a person carrying out rural recovery works. These requirements ensure that the environmental adverse effects of the rural recovery works are appropriately managed, including—
   - a list of permitted activity standards outlined in the *[Schedule](#LMS986547)* of the order; and
-  - a requirements for the applicant to give notice before works commence and t to provide a description of the works and any methods proposed to ensure that the rural recovery works comply with the requirements of the *Schedule*:
+  - a requirements for the applicant to give notice before works commence and t to provide a description of the works and any methods proposed to ensure that the rural recovery works comply with the requirements of the *[Schedule](#LMS986547)*:
 - in relation to *[clause 10](#LMS986537)*, a Hawke’s Bay local authority may request further information by providing written notice within 15 working days of the notice being lodged. This is to ensure that the permitted activity requirements in the *[Schedule](#LMS986547)* will be met:
 - in relation to *[clause 13](#LMS986540)*, the person undertaking the rural recovery works must keep records of the information outlined in that clause, which includes basic plans and records of the works undertaken, and photos of the location before and after completion that are sufficient to show the location, scale, and nature of the works. This requirement is to ensure that any environmental effects are avoided, remedied, or mitigated.
 
@@ -439,4 +453,22 @@ Issued under the authority of the [Legislation Act 2019](../../../act/public/201
 
 Date of notification in *Gazette*: 19 September 2024.
 
-This order is administered by the Ministry for the Environment.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Severe Weather Emergency Recovery (Resource Management—Hawke's Bay Rural Recovery Works) Order 2024 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Severe Weather Emergency Recovery (Resource Management—Hawke's Bay Rural Recovery Works) Order 2024 (SL 2024/192): [clause 3](#LMS986478)
