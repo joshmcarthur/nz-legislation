@@ -10,7 +10,9 @@ gazetted: "2023-06-08"
 
 # Severe Weather Emergency Recovery (Rating Valuations—Hastings District Council) Order 2023
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/112-severe-weather-emergency-recovery-rating-valuationshastings-district-council.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/112-severe-weather-emergency-recovery-rating-valuationshastings-district-council.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2023/112-severe-weather-emergency-recovery-rating-valuationshastings-district-council.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/112/en/2023-06-06B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/112-severe-weather-emergency-recovery-rating-valuationshastings-district-council.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/112-severe-weather-emergency-recovery-rating-valuationshastings-district-council.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2023/112-severe-weather-emergency-recovery-rating-valuationshastings-district-council.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/112/en/2026-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 May 2026
 
 Cindy Kiro, Governor-General
 
@@ -19,6 +21,18 @@ Cindy Kiro, Governor-General
 At Wellington this 6th day of June 2023
 
 Present:<br>Her Excellency the Governor-General in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This order is administered by Land Information New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Severe Weather Emergency Recovery (Rating Valuations—Hastings District Council) Order 2023: revoked, on 1 May 2026, by [clause 3(a)](#LMS851559).
+
+</details>
 
 This order is made under [section 7](../../../act/public/2023/17-severe-weather-emergency-recovery-legislation-act-2023.md#LMS825642) of the [Severe Weather Emergency Recovery Legislation Act 2023](../../../act/public/2023/17-severe-weather-emergency-recovery-legislation-act-2023.md#LMS825598)—
 
@@ -48,7 +62,7 @@ This order is revoked on the earlier of the following:
 - (a) the date on which the Council's next general revaluation is implemented (*see* [section 11](../../../act/public/1998/69-rating-valuations-act-1998.md#DLM427616) of the Act), meaning the next general revaluation after the modified revaluation:
 - (b) the close of 30 June 2026.
 
-2026-07-01
+2026-05-01
 
 [Severe Weather Emergency Recovery (Rating Valuations—Hastings District Council) Order 2023](#LMS851554)
 
@@ -277,4 +291,22 @@ Issued under the authority of the [Legislation Act 2019](../../../act/public/201
 
 Date of notification in *Gazette*: 8 June 2023.
 
-This order is administered by Land Information New Zealand.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Severe Weather Emergency Recovery (Rating Valuations—Hastings District Council) Order 2023 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Severe Weather Emergency Recovery (Rating Valuations—Hastings District Council) Order 2023 (SL 2023/112): [clause 3(a)](#LMS851559)
