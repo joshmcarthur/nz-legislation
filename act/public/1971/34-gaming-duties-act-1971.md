@@ -9,9 +9,9 @@ assent: "1971-10-28"
 
 # Gaming Duties Act 1971
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/34-gaming-duties-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/34-gaming-duties-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1971/34-gaming-duties-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/34/en/2025-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/34-gaming-duties-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/34-gaming-duties-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1971/34-gaming-duties-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/34/en/2026-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 March 2025
+**Version as at:** 1 May 2026
 
 **Assent:** 29 October 1971
 
@@ -719,11 +719,12 @@ Every casino operator shall, not later than the last day allowed under [section 
 
 <a id="LMS972656"></a>
 
-## Part 2C Offshore gambling duty
+## Part 2C Online gambling duty
 
 <details><summary>Amendment history</summary>
 
 - Part 2C: inserted, on 1 July 2024, by [section 180](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945348) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Part 2C heading: amended, on 1 May 2026, by [section 88](../2026/14-online-casino-gambling-act-2026.md#LMS1449338) of the Online Casino Gambling Act 2026 (2026 No 14).
 
 </details>
 
@@ -733,16 +734,31 @@ Every casino operator shall, not later than the last day allowed under [section 
 
 (1) In this Part, unless the context otherwise requires,—
 
+**class 3 gambling** has the meaning set out in [section 4(1)](../2003/51-gambling-act-2003.md#DLM207804) of the Gambling Act 2003
+
+**class 3 operator’s licence** has the meaning set out in [section 4(1)](../2003/51-gambling-act-2003.md#DLM207804) of the Gambling Act 2003
+
 **consumption charges** has the meaning set out in [section 105](../2020/28-racing-industry-act-2020.md#LMS292199) of the Racing Industry Act 2020
 
 **gambling** has the meaning set out in [section 4(1)](../2003/51-gambling-act-2003.md#DLM207804) of the Gambling Act 2003
 
-**offshore gambling** means any gambling or prize competition that a person who is resident in New Zealand pays an amount of money to participate in through the supply of remote services that are physically performed outside New Zealand
+**gambling operator** has the meaning set out in [section 4(1)](../2003/51-gambling-act-2003.md#DLM207804) of the Gambling Act 2003
 
-**offshore gambling operator** means—
+**Lotteries Commission** has the meaning set out in [section 4(1)](../2003/51-gambling-act-2003.md#DLM207804) of the Gambling Act 2003
 
-- (a) a registered person located outside New Zealand who conducts any offshore gambling; and
-- (b) for any return period and the obligations and liabilities under [sections 12U to 12W](#LMS972652) of a person who was at any time during that period an offshore gambling operator, includes that person notwithstanding that the person may have ceased, during or after the return period, to be an offshore gambling operator within the meaning of paragraph (a)
+**lottery** has the meaning set out in [section 4(1)](../2003/51-gambling-act-2003.md#DLM207804) of the Gambling Act 2003
+
+**online gambling** means any gambling or prize competition that a person who is resident in New Zealand pays an amount of money to participate in through the supply of remote services but does not include—
+
+- (a) gambling conducted by the Lotteries Commission; or
+- (b) gambling authorised under the [Racing Industry Act 2020](../2020/28-racing-industry-act-2020.md#LMS291909); or
+- (c) a sales promotion scheme that is in the form of a lottery and is conducted in New Zealand; or
+- (d) class 3 gambling in the form of a lottery conducted by any gambling operator that holds a class 3 operator’s licence that allows the gambling operator to conduct a lottery
+
+**online gambling operator**—
+
+- (a) means a registered person who conducts any online gambling; and
+- (b) for any return period and the obligations and liabilities under [sections 12U to 12W](#LMS972652) of a person who was at any time during that period an online gambling operator, includes that person notwithstanding that the person may have ceased, during or after the return period, to be an online gambling operator within the meaning of paragraph (a)
 
 **prize competition** means a scheme or competition—
 
@@ -759,28 +775,42 @@ Every casino operator shall, not later than the last day allowed under [section 
 - (a) the place where the service is physically performed; and
 - (b) the location of the recipient of the service
 
-**return period** means any period of 3 consecutive calendar months that ends with the last day of March, June, September, or December for which a statement of offshore gambling profits and offshore gambling duty payable is required to be delivered under [section 12V](#LMS972653).
+**return period** means any period of 3 consecutive calendar months that ends with the last day of March, June, September, or December for which a statement of online gambling profits and online gambling duty payable is required to be delivered under [section 12V](#LMS972653)
 
-(2) For the purposes of this Part, [section 8B](../1985/141-goods-and-services-tax-act-1985.md#DLM6977053) of the Goods and Services Tax Act 1985 applies to determine whether a person is resident in New Zealand as if the offshore gambling operator were a supplier of remote services under that Act.
+**sales promotion scheme** has the meaning set out in [section 4(1)](../2003/51-gambling-act-2003.md#DLM207804) of the Gambling Act 2003.
+
+(2) For the purposes of this Part, [section 8B](../1985/141-goods-and-services-tax-act-1985.md#DLM6977053) of the Goods and Services Tax Act 1985 applies to determine whether a person is resident in New Zealand as if the online gambling operator were a supplier of remote services under that Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 12S: inserted, on 1 July 2024, by [section 180](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945348) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section 12S(1) **class 3 gambling**: inserted, on 1 May 2026, by [section 88](../2026/14-online-casino-gambling-act-2026.md#LMS1449338) of the Online Casino Gambling Act 2026 (2026 No 14).
+- Section 12S(1) **class 3 operator’s licence**: inserted, on 1 May 2026, by [section 88](../2026/14-online-casino-gambling-act-2026.md#LMS1449338) of the Online Casino Gambling Act 2026 (2026 No 14).
+- Section 12S(1) **gambling operator**: inserted, on 1 May 2026, by [section 88](../2026/14-online-casino-gambling-act-2026.md#LMS1449338) of the Online Casino Gambling Act 2026 (2026 No 14).
+- Section 12S(1) **Lotteries Commission**: inserted, on 1 May 2026, by [section 88](../2026/14-online-casino-gambling-act-2026.md#LMS1449338) of the Online Casino Gambling Act 2026 (2026 No 14).
+- Section 12S(1) **lottery**: inserted, on 1 May 2026, by [section 88](../2026/14-online-casino-gambling-act-2026.md#LMS1449338) of the Online Casino Gambling Act 2026 (2026 No 14).
+- Section 12S(1) **offshore gambling**: repealed, on 1 May 2026, by [section 88](../2026/14-online-casino-gambling-act-2026.md#LMS1449338) of the Online Casino Gambling Act 2026 (2026 No 14).
+- Section 12S(1) **offshore gambling operator**: repealed, on 1 May 2026, by [section 88](../2026/14-online-casino-gambling-act-2026.md#LMS1449338) of the Online Casino Gambling Act 2026 (2026 No 14).
+- Section 12S(1) **online gambling**: inserted, on 1 May 2026, by [section 88](../2026/14-online-casino-gambling-act-2026.md#LMS1449338) of the Online Casino Gambling Act 2026 (2026 No 14).
+- Section 12S(1) **online gambling operator**: inserted, on 1 May 2026, by [section 88](../2026/14-online-casino-gambling-act-2026.md#LMS1449338) of the Online Casino Gambling Act 2026 (2026 No 14).
+- Section 12S(1) **return period**: amended, on 1 May 2026, by [section 88](../2026/14-online-casino-gambling-act-2026.md#LMS1449338) of the Online Casino Gambling Act 2026 (2026 No 14).
+- Section 12S(1) **sales promotion scheme**: inserted, on 1 May 2026, by [section 88](../2026/14-online-casino-gambling-act-2026.md#LMS1449338) of the Online Casino Gambling Act 2026 (2026 No 14).
+- Section 12S(2): amended, on 1 May 2026, by [section 88](../2026/14-online-casino-gambling-act-2026.md#LMS1449338) of the Online Casino Gambling Act 2026 (2026 No 14).
 
 </details>
 
 <a id="LMS972651"></a>
 
-#### 12T Offshore gambling profits
+#### 12T Online gambling profits
 
-(1) **Offshore gambling profits**, in relation to any offshore gambling operator and any return period, means an amount calculated using the following formula for supplies of offshore gambling for which the time of supply under [section 9](../1985/141-goods-and-services-tax-act-1985.md#DLM82419) of the Goods and Services Tax Act 1985 has occurred in that return period:
+(1) **Online gambling profits**, in relation to any online gambling operator and any return period, means an amount calculated using the following formula for supplies of online gambling for which the time of supply under [section 9](../1985/141-goods-and-services-tax-act-1985.md#DLM82419) of the Goods and Services Tax Act 1985 has occurred in that return period:
 
 amounts received from residents − prizes paid to residents − offshore betting amounts.
 
 (2) In the formula in subsection (1),—
 
-- (a) **amounts received from residents** is the total amount in money received by the offshore gambling operator from persons resident in New Zealand:
-- (b) **prizes paid to residents** is the total amount in money paid and payable by the offshore gambling operator to persons resident in New Zealand as winnings for offshore gambling:
+- (a) **amounts received from residents** is the total amount in money received by the online gambling operator from persons resident in New Zealand:
+- (b) **prizes paid to residents** is the total amount in money paid and payable by the online gambling operator to persons resident in New Zealand as winnings for online gambling:
 - (c) **offshore betting amounts** is the total amount in money on which consumption charges are payable under [section 113](../2020/28-racing-industry-act-2020.md#LMS292208) of the Racing Industry Act 2020.
 
 (3) If the amount calculated under the formula in subsection (1) for any return period is a negative amount, then that negative amount may be used to reduce a positive amount under the formula for the next return period.
@@ -789,23 +819,30 @@ amounts received from residents − prizes paid to residents − offshore bettin
 
 (5) Subsection (4) continues to apply until the excess negative amount is extinguished.
 
-(6) For the purposes of determining the amount of offshore gambling profits under this section, an offshore gambling operator is treated as if they were a non-resident supplier of remote services under [section 8(3)(c)](../1985/141-goods-and-services-tax-act-1985.md#DLM82299) of the Goods and Services Tax Act 1985 to which [section 77](../1985/141-goods-and-services-tax-act-1985.md#DLM85296) of that Act applies.
+(6) For the purposes of determining the amount of online gambling profits under this section, an online gambling operator is treated as if they were a non-resident supplier of remote services under [section 8(3)(c)](../1985/141-goods-and-services-tax-act-1985.md#DLM82299) of the Goods and Services Tax Act 1985 to which [section 77](../1985/141-goods-and-services-tax-act-1985.md#DLM85296) of that Act applies.
 
 <details><summary>Amendment history</summary>
 
 - Section 12T: inserted, on 1 July 2024, by [section 180](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945348) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section 12T heading: amended, on 1 May 2026, by [section 88](../2026/14-online-casino-gambling-act-2026.md#LMS1449338) of the Online Casino Gambling Act 2026 (2026 No 14).
+- Section 12T(1): amended, on 1 May 2026, by [section 88](../2026/14-online-casino-gambling-act-2026.md#LMS1449338) of the Online Casino Gambling Act 2026 (2026 No 14).
+- Section 12T(2)(a): amended, on 1 May 2026, by [section 88](../2026/14-online-casino-gambling-act-2026.md#LMS1449338) of the Online Casino Gambling Act 2026 (2026 No 14).
+- Section 12T(2)(b): amended, on 1 May 2026, by [section 88](../2026/14-online-casino-gambling-act-2026.md#LMS1449338) of the Online Casino Gambling Act 2026 (2026 No 14).
+- Section 12T(6): amended, on 1 May 2026, by [section 88](../2026/14-online-casino-gambling-act-2026.md#LMS1449338) of the Online Casino Gambling Act 2026 (2026 No 14).
 
 </details>
 
 <a id="LMS972652"></a>
 
-#### 12U Offshore gambling duty
+#### 12U Online gambling duty
 
-There shall be paid to the Crown a duty (in this Act referred to as **offshore gambling duty**) at the rate of 12% of the offshore gambling profits of an offshore gambling operator for offshore gambling profits arising on or after 1 July 2024.
+There shall be paid to the Crown a duty (in this Act referred to as **online gambling duty**) at the rate of 12% of the online gambling profits of an online gambling operator for online gambling profits arising on or after 1 July 2024.
 
 <details><summary>Amendment history</summary>
 
 - Section 12U: inserted, on 1 July 2024, by [section 180](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945348) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section 12U heading: amended, on 1 May 2026, by [section 88](../2026/14-online-casino-gambling-act-2026.md#LMS1449338) of the Online Casino Gambling Act 2026 (2026 No 14).
+- Section 12U: amended, on 1 May 2026, by [section 88](../2026/14-online-casino-gambling-act-2026.md#LMS1449338) of the Online Casino Gambling Act 2026 (2026 No 14).
 
 </details>
 
@@ -813,35 +850,42 @@ There shall be paid to the Crown a duty (in this Act referred to as **offshore g
 
 #### 12V Quarterly returns to be furnished to Commissioner
 
-(1) Every offshore gambling operator shall deliver to the Commissioner a statement in the prescribed form of—
+(1) Every online gambling operator shall deliver to the Commissioner a statement in the prescribed form of—
 
-- (a) the offshore gambling profits of the offshore gambling operator for the previous return period; and
-- (b) the offshore gambling duty payable by the offshore gambling operator for those offshore gambling profits for that previous return period.
+- (a) the online gambling profits of the online gambling operator for the previous return period; and
+- (b) the online gambling duty payable by the online gambling operator for those online gambling profits for that previous return period.
 
-(2) A person who ceases to be an offshore gambling operator shall deliver to the Commissioner a final statement as set out in subsection (1) for the part of the last return period for which they were an offshore gambling operator.
+(2) A person who ceases to be an online gambling operator shall deliver to the Commissioner a final statement as set out in subsection (1) for the part of the last return period for which they were an online gambling operator.
 
 (3) A statement required by subsection (1) or (2) must be delivered on or before—
 
 - (a) 7 May if the return period ends on 31 March; or
 - (b) in any other case, the 28th of the month following the end of the return period.
 
-(4) A statement of offshore gambling profits and offshore gambling duty payable for any return period that purports to be made by or on behalf of any offshore gambling operator shall for all purposes be deemed to have been made by that offshore gambling operator, or by that offshore gambling operator’s authority, unless the contrary is proved.
+(4) A statement of online gambling profits and online gambling duty payable for any return period that purports to be made by or on behalf of any online gambling operator shall for all purposes be deemed to have been made by that online gambling operator, or by that online gambling operator’s authority, unless the contrary is proved.
 
 <details><summary>Amendment history</summary>
 
 - Section 12V: inserted, on 1 July 2024, by [section 180](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945348) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section 12V(1): amended, on 1 May 2026, by [section 88](../2026/14-online-casino-gambling-act-2026.md#LMS1449338) of the Online Casino Gambling Act 2026 (2026 No 14).
+- Section 12V(1)(a): amended, on 1 May 2026, by [section 88](../2026/14-online-casino-gambling-act-2026.md#LMS1449338) of the Online Casino Gambling Act 2026 (2026 No 14).
+- Section 12V(1)(b): amended, on 1 May 2026, by [section 88](../2026/14-online-casino-gambling-act-2026.md#LMS1449338) of the Online Casino Gambling Act 2026 (2026 No 14).
+- Section 12V(2): amended, on 1 May 2026, by [section 88](../2026/14-online-casino-gambling-act-2026.md#LMS1449338) of the Online Casino Gambling Act 2026 (2026 No 14).
+- Section 12V(4): amended, on 1 May 2026, by [section 88](../2026/14-online-casino-gambling-act-2026.md#LMS1449338) of the Online Casino Gambling Act 2026 (2026 No 14).
 
 </details>
 
 <a id="LMS972654"></a>
 
-#### 12W Payment of offshore gambling duty
+#### 12W Payment of online gambling duty
 
-Every offshore gambling operator shall, not later than the last day allowed under [section 12V](#LMS972653) for the delivery of the statement of offshore gambling profits and offshore gambling duty payable for any return period, pay to the Commissioner the offshore gambling duty payable for that return period.
+Every online gambling operator shall, not later than the last day allowed under [section 12V](#LMS972653) for the delivery of the statement of online gambling profits and online gambling duty payable for any return period, pay to the Commissioner the online gambling duty payable for that return period.
 
 <details><summary>Amendment history</summary>
 
 - Section 12W: inserted, on 1 July 2024, by [section 180](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945348) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section 12W heading: amended, on 1 May 2026, by [section 88](../2026/14-online-casino-gambling-act-2026.md#LMS1449338) of the Online Casino Gambling Act 2026 (2026 No 14).
+- Section 12W: amended, on 1 May 2026, by [section 88](../2026/14-online-casino-gambling-act-2026.md#LMS1449338) of the Online Casino Gambling Act 2026 (2026 No 14).
 
 </details>
 
@@ -851,15 +895,18 @@ Every offshore gambling operator shall, not later than the last day allowed unde
 
 [Sections 12G](#DLM399070), [12H](#DLM399073), [12HA](#DLM399077), [12K](#DLM399090), and [12L](#DLM399095) (except section 12K(2)), as far as they are applicable and with any necessary modifications, shall apply for the purposes of this Part as if—
 
-- (a) every reference in those provisions to gaming machine duty were a reference to offshore gambling duty; and
-- (b) every reference in those provisions to a gaming machine operator were a reference to an offshore gambling operator; and
-- (c) every reference in those provisions to gaming machine profits were a reference to offshore gambling profits; and
+- (a) every reference in those provisions to gaming machine duty were a reference to online gambling duty; and
+- (b) every reference in those provisions to a gaming machine operator were a reference to an online gambling operator; and
+- (c) every reference in those provisions to gaming machine profits were a reference to online gambling profits; and
 - (d) every reference in those provisions to [section 12D](#DLM399059) were a reference to [section 12V](#LMS972653); and
 - (e) every reference in those provisions to [section 12E](#DLM399062) were a reference to [section 12W](#LMS972654).
 
 <details><summary>Amendment history</summary>
 
 - Section 12X: inserted, on 1 July 2024, by [section 180](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945348) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section 12X(a): amended, on 1 May 2026, by [section 88](../2026/14-online-casino-gambling-act-2026.md#LMS1449338) of the Online Casino Gambling Act 2026 (2026 No 14).
+- Section 12X(b): amended, on 1 May 2026, by [section 88](../2026/14-online-casino-gambling-act-2026.md#LMS1449338) of the Online Casino Gambling Act 2026 (2026 No 14).
+- Section 12X(c): amended, on 1 May 2026, by [section 88](../2026/14-online-casino-gambling-act-2026.md#LMS1449338) of the Online Casino Gambling Act 2026 (2026 No 14).
 
 </details>
 
@@ -1136,6 +1183,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Online Casino Gambling Act 2026 (2026 No 14): [section 88](../2026/14-online-casino-gambling-act-2026.md#LMS1449338)
 
 Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9): [sections 247–250](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979106)
 
