@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2026-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2026-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2026
+**Version as at:** 1 May 2026
 
 **Assent:** 20 December 1994
 
@@ -28541,7 +28541,7 @@ shall, unless the context otherwise requires, be deemed to be references to an o
 </details>
 
 - 1 The terms **reporting period**, **calendar year or other appropriate reporting period**, **calendar year**, and **year** mean a 12-month period ending with 31 March, unless the context requires a different interpretation.
-- 2 The CRS standard is treated as modified by the  *Wider Approach to the Common Reporting Standard* in Annex 5 of the CRS publication, subject to the amendments to the CRS in the CARF document. However, despite the *Wider Approach to the Common Reporting Standard*, Section I, paragraph C of the CRS standard only applies to a Reportable Account that is a Preexisting Account.
+- 2 The CRS standard is treated as modified by the *Wider Approach to the Common Reporting Standard* in Annex 5 of the CRS publication, subject to the amendments to the CRS in the CARF document. However, despite the *Wider Approach to the Common Reporting Standard*, Section I, paragraph C of the CRS standard only applies to a Reportable Account that is a Preexisting Account.
 - 3 Section I, paragraph F is disregarded.
 - 4 Section III, subparagraph C(6) is replaced by:
   - (6.) The Reporting Financial Institution must complete the enhanced review procedures described in paragraph C with respect to an account of the type described in subsubparagraphs a) or b) within the 12-month period ending with 31 March following the year in which the account becomes a High Value Account. If based on this review the account is identified as a Reportable Account, the Reporting Financial Institution must report the required information about the account with respect to the year in which it is identified as a Reportable Account and subsequent years on an annual basis, unless the Account Holder ceases to be a Reportable Person. The types of accounts are—
@@ -29990,6 +29990,21 @@ Despite [section 18](#DLM350412), the Commissioner may supply information to an 
 <details><summary>Amendment history</summary>
 
 - Schedule 7 clause 34A: inserted, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
+
+</details>
+
+<a id="LMS1595893"></a>
+
+#### 34B Department of Internal Affairs: online gambling duty
+
+[Section 18](#DLM350412) does not prevent the Commissioner from communicating information to a person who is an employee of the Department of Internal Affairs that—
+
+- (a) the person is authorised by the department to receive; and
+- (b) the Commissioner considers is not undesirable to disclose and is essential to enable the person to carry out any duty lawfully conferred on the person under the [Online Casino Gambling Act 2026](../2026/14-online-casino-gambling-act-2026.md#LMS1449116).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 34B: inserted, on 1 May 2026, by [section 88](../2026/14-online-casino-gambling-act-2026.md#LMS1449338) of the Online Casino Gambling Act 2026 (2026 No 14).
 
 </details>
 
@@ -31691,6 +31706,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Online Casino Gambling Act 2026 (2026 No 14): [section 88](../2026/14-online-casino-gambling-act-2026.md#LMS1449338)
 
 Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8): [Part 4](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1443296)
 
