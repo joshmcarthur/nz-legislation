@@ -10,9 +10,9 @@ gazetted: "2025-05-29"
 
 # Gambling (Problem Gambling Levy) Regulations 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/123-gambling-problem-gambling-levy-regulations-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2025/123-gambling-problem-gambling-levy-regulations-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2025/123-gambling-problem-gambling-levy-regulations-2025.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/123/en/2025-12-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/123-gambling-problem-gambling-levy-regulations-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2025/123-gambling-problem-gambling-levy-regulations-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2025/123-gambling-problem-gambling-levy-regulations-2025.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/123/en/2026-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 December 2025
+**Version as at:** 1 May 2026
 
 Cindy Kiro, Governor-General
 
@@ -67,6 +67,8 @@ In these regulations, unless the context otherwise requires,—
 
 **gaming machine** operator has the same meaning as in [section 12B](../../../act/public/1971/34-gaming-duties-act-1971.md#DLM399031) of the Gaming Duties Act 1971
 
+**online casino operator** has the same meaning as operator in [section 5](../../../act/public/2026/14-online-casino-gambling-act-2026.md#LMS1449226) of the Online Casino Gambling Act 2026
+
 **prescribed**, in relation to any form, has the same meaning as in [section 3](../../../act/public/1971/34-gaming-duties-act-1971.md#DLM398486) of the Gaming Duties Act 1971
 
 **racing betting** has the same meaning as in [section 5(1)](../../../act/public/2020/28-racing-industry-act-2020.md#LMS292041) of the Racing Industry Act 2020
@@ -74,6 +76,12 @@ In these regulations, unless the context otherwise requires,—
 **sports betting** has the same meaning as in [section 5(1)](../../../act/public/2020/28-racing-industry-act-2020.md#LMS292041) of the Racing Industry Act 2020
 
 **TAB NZ** has the same meaning as in [section 5(1)](../../../act/public/2020/28-racing-industry-act-2020.md#LMS292041) of the Racing Industry Act 2020.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3 **online casino operator**: inserted, on 1 May 2026, by [section 88](../../../act/public/2026/14-online-casino-gambling-act-2026.md#LMS1449338) of the Online Casino Gambling Act 2026 (2026 No 14).
+
+</details>
 
 <a id="LMS1435582"></a>
 
@@ -88,7 +96,13 @@ For the purpose of the formula in [section 320(2)](../../../act/public/2003/51-g
 
 #### 5 Problem gambling levy
 
-The levy rates set out in the [Schedule](#LMS1435593) must be paid to the Commissioner by casino operators, gaming machine operators, the Lotteries Commission, and TAB NZ.
+The levy rates set out in the [Schedule](#LMS1435593) must be paid to the Commissioner by casino operators, online casino operators (whether in or outside New Zealand), gaming machine operators, the Lotteries Commission, and TAB NZ.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5: amended, on 1 May 2026, by [section 88](../../../act/public/2026/14-online-casino-gambling-act-2026.md#LMS1449338) of the Online Casino Gambling Act 2026 (2026 No 14).
+
+</details>
 
 <a id="LMS1435584"></a>
 
@@ -104,6 +118,30 @@ A casino operator must, no later than the 20th day of each month,—
 
 - (a) provide to the Commissioner a return, in the prescribed form, of the levy payable for the previous month; and
 - (b) pay the levy to the Commissioner.
+
+<a id="LMS1596247"></a>
+
+#### 7A Online casino operator must provide return and pay levy
+
+(1) An online casino operator must, no later than the due date for each return period,—
+
+- (a) provide to the Commissioner a return, in the prescribed form, of the levy payable for the return period; and
+- (b) pay the levy to the Commissioner.
+
+(2) In this section,—
+
+**due date**, in relation to a return period, means—
+
+- (a) 7 May if the return period ends on 31 March; or
+- (b) in any other case, the 28th of the month following the end of the return period
+
+**return period** means any period of 3 consecutive calendar months that ends with the last day of March, June, September, or December.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7: inserted, on 1 May 2026, by [section 88](../../../act/public/2026/14-online-casino-gambling-act-2026.md#LMS1449338) of the Online Casino Gambling Act 2026 (2026 No 14).
+
+</details>
 
 <a id="LMS1435586"></a>
 
@@ -162,37 +200,18 @@ The [Gambling (Problem Gambling Levy) Regulations 2022](https://github.com/joshm
 | --- | --- |
 | **Gambling sector** | **Levy rate (% (excluding GST))** |
 | Casino operator | 0.89 |
+| Online casino operator | 1.24 |
 | Gaming machine operator | 1.24 |
 | Lotteries Commission | 0.69 |
 | TAB NZ | 0.74 |
 
+<details><summary>Amendment history</summary>
+
+- Schedule: amended, on 1 May 2026, by [section 88](../../../act/public/2026/14-online-casino-gambling-act-2026.md#LMS1449338) of the Online Casino Gambling Act 2026 (2026 No 14).
+
+</details>
+
 Nicola Purvis,<br>Acting Clerk of the Executive Council.
-
-<a id="LMS1435595"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations but is intended to indicate their general effect.**
-
-These regulations, which come into force on 1 July 2025,—
-
-- specify the problem gambling levy rates payable by a casino operator, a gaming machine operator, the Lotteries Commission, and TAB NZ to the Commissioner of Inland Revenue (the **Commissioner**):
-- specify that the levy rates are payable for the period from 1 July 2025 to 30 June 2028 (both dates inclusive):
-- require casino operators, gaming machine operators, the Lotteries Commission, and TAB NZ to provide the Commissioner with a return of the levy payable and to pay the levy:
-- provide that the prescribed levy rates are exclusive of goods and services tax:
-- provide that the levy payable is subject to goods and services tax:
-- revoke the [Gambling (Problem Gambling Levy) Regulations 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/155-gambling-problem-gambling-levy-regulations-2022.md).
-
-These regulations must be confirmed by an Act before the close of 30 June 2026. If they are not confirmed, they will be revoked on the close of that date. *See* [subpart 3](../../../act/public/2019/58-legislation-act-2019.md#DLM7298438) of Part 5 of the Legislation Act 2019.
-
-**Regulatory impact statement**
-
-The Ministry of Health produced a regulatory impact statement on 26 March 2025 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of this regulatory impact statement can be found at—
-
-- https://www.health.govt.nz/information-releases
-- https://www.regulation.govt.nz/our-work/regulatory-impact-statements/
 
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
@@ -215,5 +234,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Online Casino Gambling Act 2026 (2026 No 14): [section 88](../../../act/public/2026/14-online-casino-gambling-act-2026.md#LMS1449338)
 
 Secondary Legislation Confirmation Act 2025 (2025 No 84): [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/84-secondary-legislation-confirmation-act-2025.md)
