@@ -9,9 +9,9 @@ made: "2016-10-18"
 
 # High Court Rules 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/225/en/2026-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/225/en/2026-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 February 2026
+**Version as at:** 1 May 2026
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -16834,7 +16834,7 @@ This Part applies to—
 
 - (a) an appeal under [clause 5(1)(a) or (b)](../../../act/public/1996/99-arbitration-act-1996.md#DLM405767) of Schedule 2:
 - (b) an application for leave to appeal under [clause 5(1)(c)](../../../act/public/1996/99-arbitration-act-1996.md#DLM405767) of Schedule 2:
-- (c) an application for entry of an award as a judgment under [article 35](../../../act/public/1996/99-arbitration-act-1996.md#DLM405711) of Schedule 1.
+- (c) an application for entry of an award as a judgment under [article 35](../../../act/public/1996/99-arbitration-act-1996.md#DLM405760) of Schedule 1.
 
 1908 No 89 Schedule 2 r 878
 
@@ -17121,7 +17121,7 @@ An application to the court under [clause 5(5)](../../../act/public/1996/99-arbi
 (2) The Registrar must enter the award as a judgment as soon as practicable—
 
 - (a) if he or she is satisfied that all parties have agreed; and
-- (b) if he or she is satisfied with respect to the matters set out in article 35(2) of [Schedule 1](../../../act/public/1996/99-arbitration-act-1996.md#DLM405711).
+- (b) if he or she is satisfied with respect to the matters set out in [article 35(2)](../../../act/public/1996/99-arbitration-act-1996.md#DLM405760) of Schedule 1.
 
 1908 No 89 Schedule 2 r 895
 
@@ -17161,7 +17161,7 @@ An application to the court under [clause 5(5)](../../../act/public/1996/99-arbi
 
 #### 26.23 Affidavit to be filed in support
 
-At the same time as the originating application is filed, the plaintiff must file an affidavit proving the matters set out in article 35(2) of [Schedule 1](../../../act/public/1996/99-arbitration-act-1996.md#DLM405711).
+At the same time as the originating application is filed, the plaintiff must file an affidavit proving the matters set out in [article 35(2)](../../../act/public/1996/99-arbitration-act-1996.md#DLM405760) of Schedule 1.
 
 1908 No 89 Schedule 2 r 898
 
@@ -25613,7 +25613,7 @@ and
 ###### **This document notifies you that**—
 
 - (1) The plaintiff seeks to enforce the award dated \[*date*\] made by \[*arbitral tribunal name(s)*\] by entry as a judgment.
-- (2) This application is made in reliance on article 35 of [Schedule 1](../../../act/public/1996/99-arbitration-act-1996.md#DLM405711) of the Arbitration Act 1996.
+- (2) This application is made in reliance on [article 35](../../../act/public/1996/99-arbitration-act-1996.md#DLM405760) of Schedule 1 of the Arbitration Act 1996.
 
 Date:
 
@@ -27056,9 +27056,17 @@ Deputy Registrar
 |  |  |
 | --- | --- |
 | **Category of proceedings (rule 14.3)** | **Appropriate daily recovery rate ($)** |
-| 1 | 1,590 |
-| 2 | 2,390 |
-| 3 | 3,530 |
+| 1 | 2,200 |
+| 2 | 3,300 |
+| 3 | 4,850 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 1 category 1: amended, on 1 May 2026, by [rule 4(1)](../2026/21-high-court-amendment-rules-2026.md#LMS1570957) of the High Court Amendment Rules 2026 (SL 2026/21).
+- Schedule 2 Part 1 category 2: amended, on 1 May 2026, by [rule 4(2)](../2026/21-high-court-amendment-rules-2026.md#LMS1570957) of the High Court Amendment Rules 2026 (SL 2026/21).
+- Schedule 2 Part 1 category 3: amended, on 1 May 2026, by [rule 4(3)](../2026/21-high-court-amendment-rules-2026.md#LMS1570957) of the High Court Amendment Rules 2026 (SL 2026/21).
+
+</details>
 
 <a id="LMS986243"></a>
 
@@ -27761,6 +27769,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[High Court Amendment Rules 2026](../2026/21-high-court-amendment-rules-2026.md#LMS1570951) (SL 2026/21)
 
 Judicature (Timeliness) Legislation Amendment Act 2025 (2025 No 85): Part 2 [subpart 3](../../../act/public/2025/85-judicature-timeliness-legislation-amendment-act-2025.md#LMS1441755)
 
