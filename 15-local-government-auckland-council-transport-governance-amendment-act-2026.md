@@ -9,7 +9,7 @@ assent: "2026-05-06"
 
 # Local Government (Auckland Council) (Transport Governance) Amendment Act 2026
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2026/15-local-government-auckland-council-transport-governance-amendment-act-2026.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2026/15-local-government-auckland-council-transport-governance-amendment-act-2026.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2026/15-local-government-auckland-council-transport-governance-amendment-act-2026.md) · [Official version](https://www.legislation.govt.nz/act/public/2026/15/en/2026-05-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2026/15-local-government-auckland-council-transport-governance-amendment-act-2026.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2026/15-local-government-auckland-council-transport-governance-amendment-act-2026.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2026/15-local-government-auckland-council-transport-governance-amendment-act-2026.md) · [Official version](https://www.legislation.govt.nz/act/public/2026/15/en/2026-05-06B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 6 May 2026
 
@@ -27,7 +27,13 @@ This Act is the Local Government (Auckland Council) (Transport Governance) Amend
 
 #### 2 Commencement
 
-This Act comes into force on the day after Royal assent.
+This Act comes into force on 7 May 2026.
+
+<details><summary>Amendment history</summary>
+
+- Section 2: editorial change made by the PCO, on 14 May 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(m)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS1444641"></a>
 
