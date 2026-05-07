@@ -9,9 +9,9 @@ assent: "2002-12-24"
 
 # Local Government Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2026-01-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2026-05-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 January 2026
+**Version as at:** 7 May 2026
 
 **Assent:** 24 December 2002
 
@@ -4399,7 +4399,7 @@ Section 98A is repealed on 1 February 2021.
 (1) In addition to the information required by [Part 3 of Schedule 10](#DLM3419233), the annual report must contain the Auditor-General's report on—
 
 - (a) the financial statements referred to in [clause 29](#DLM3419240) of Schedule 10; and
-- (b) the statement about budgeted and actual capital expenditure referred to in [clause 24](#DLM3419235)of Schedule 10; and
+- (b) the statement about budgeted and actual capital expenditure referred to in [clause 24](#DLM3419235) of Schedule 10; and
 - (c) the funding impact statement referred to in [clause 30](#DLM3419241) of Schedule 10; and
 - (d) the local authority's compliance with the requirements of [Schedule 10](#DLM3418900) that are applicable to the annual report.
 
@@ -18167,11 +18167,13 @@ In the case of a unitary authority for a district that includes 1 or more local 
 - (a) identify the non-regulatory activities of the unitary authority for which decision-making responsibility is allocated to 1 or more local boards under [section 48L](#DLM6236195) or under [section 17](../2009/32-local-government-auckland-council-act-2009.md#DLM2322323) of the Local Government (Auckland Council) Act 2009:
 - (b) group the activities to which paragraph (a) relates separately from any other activity or group of activities of the unitary authority (there may be 1 or more groups, but each group of activities specified in [clause 2(2)](#DLM3419211) must be separately identified):
 - (c) include the estimated local board funding allocation for each local board for each year to which the long-term plan relates:
-- (d) include the local board agreement for each local board area for the first year to which the long-term plan relates.
+- (d) include the local board agreement for each local board area for the first year to which the long-term plan relates:
+- (e) in the case of the Auckland Council, specify the activities that the transport CCO must undertake in accordance with [section 46](../2009/32-local-government-auckland-council-act-2009.md#LMS1604547) of the Local Government (Auckland Council) Act 2009.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 10 clause 17A: inserted, on 8 August 2014, by [section 72](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707309) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Schedule 10 clause 17A(e): inserted, on 7 May 2026, by [section 23](../2026/15-local-government-auckland-council-transport-governance-amendment-act-2026.md#LMS1444726) of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
 
 </details>
 
@@ -18191,7 +18193,7 @@ In the case of a unitary authority for a district that includes 1 or more local 
 
 #### 19 Financial statements for previous year
 
-(1) An annual plan must include the numerical information from the forecast financial statements referred to in [clause 18(1)](#DLM3419228)that were prepared for the financial year that is the year before the year covered by the plan.
+(1) An annual plan must include the numerical information from the forecast financial statements referred to in [clause 18(1)](#DLM3419228) that were prepared for the financial year that is the year before the year covered by the plan.
 
 (2) The numerical information described in subclause (1) must be presented in a way that allows the public to compare the information with the numerical information contained in the forecast financial statements for the financial year covered by the plan.
 
@@ -18373,7 +18375,7 @@ An annual report must include an audited statement that—
 
 #### 27 Internal borrowing
 
-(1) This clause applies to borrowing of the type described in paragraph (b)(iii) of the definition of borrowing in [section 112](#DLM172378)(**internal borrowing**).
+(1) This clause applies to borrowing of the type described in paragraph (b)(iii) of the definition of borrowing in [section 112](#DLM172378) (**internal borrowing**).
 
 (2) In relation to each group of activities of the local authority, an annual report must include—
 
@@ -23891,6 +23893,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15): [section 23](../2026/15-local-government-auckland-council-transport-governance-amendment-act-2026.md#LMS1444726)
 
 Statutes Amendment Act 2025 (2025 No 74): [Part 24](../2025/74-statutes-amendment-act-2025.md#LMS990740)
 
