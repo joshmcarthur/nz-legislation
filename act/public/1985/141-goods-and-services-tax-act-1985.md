@@ -9,9 +9,9 @@ assent: "1985-12-03"
 
 # Goods and Services Tax Act 1985
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2026-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2026-05-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2026
+**Version as at:** 7 May 2026
 
 **Assent:** 3 December 1985
 
@@ -229,8 +229,8 @@ provided that nothing in this definition shall apply to any insurance specified 
   - (iv) the Canterbury Museum Trust Board continued in existence by [section 5(1)](../../local/1993/4-canterbury-museum-trust-board-act-1993.md#DLM81360) of the Canterbury Museum Trust Board Act 1993:
   - (v) the Council of the Auckland Institute and Museum constituted under the [Charitable Trusts Act 1957](../1957/18-charitable-trusts-act-1957.md#DLM308795):
   - (vi) the Otago Museum Trust Board continued in existence by [section 5(1)](../../local/1996/1-otago-museum-trust-board-act-1996.md#DLM83331) of the Otago Museum Trust Board Act 1996:
-  - (vii) Auckland Transport (as established by [section 38](../2009/32-local-government-auckland-council-act-2009.md#DLM2044961) of the Local Government (Auckland Council) Act 2009):
-  - (viii) Auckland Regional Holdings established by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/57-local-government-auckland-amendment-act-2004.md) of the Local Government (Auckland) Amendment Act 2004:
+  - (vii) the transport CCO (as continued by [section 43](../2009/32-local-government-auckland-council-act-2009.md#LMS1604531) of the Local Government (Auckland Council) Act 2009):
+  - (viii) *\[Repealed\]*
   - (ix) the Auckland Council Independent Maori Statutory Board established by [section 81](../2009/32-local-government-auckland-council-act-2009.md#DLM3338663) of the Local Government (Auckland Council) Act 2009:
   - (x) the trustee of the Auckland Future Fund
 
@@ -593,9 +593,8 @@ where—
 - Section 2(1) **listed services**: inserted, on 1 April 2024, by [section 121(4)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749830) (and see [section 121(9)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749830) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 2(1) **listing intermediary**: inserted (with effect on 1 April 2024), on 29 March 2025, by [section 203(6)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979222) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 2(1) **local authority**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
-- Section 2(1) **local authority** paragraph (b)(vii): substituted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
-- Section 2(1) **local authority** paragraph (b)(viii): added, on 1 July 2004, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/57-local-government-auckland-amendment-act-2004.md) of the Local Government (Auckland) Amendment Act 2004 (2004 No 57).
-- Section 2(1) **local authority** paragraph (b)(viii): amended (with effect on 1 November 2010), on 2 November 2012, by [section 207(3)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986013) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 2(1)**local authority** paragraph (b)(vii): replaced, on 7 May 2026, by [section 23](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
+- Section 2(1) **local authority** paragraph (b)(viii): repealed, on 7 May 2026, by [section 23](../2026/15-local-government-auckland-council-transport-governance-amendment-act-2026.md#LMS1444726) of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
 - Section 2(1) **local authority** paragraph (b)(ix): inserted (with effect on 1 November 2010), on 2 November 2012, by [section 207(3)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986013) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 2(1) **local authority** paragraph (b)(x): inserted (with effect on 1 April 2024), on 29 March 2025, by [section 203(7)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979222) (and see [section 203(14)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979222) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 2(1) **loyalty programme**: inserted, on 6 October 2009, by [section 704(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401698) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -6348,7 +6347,7 @@ may apply to the Commissioner in the prescribed form for registration under this
 
 (3) If a person is treated by subsection (1)(c) as being a registered person, the person is treated as being registered from the original date of registration to the date when the Commissioner cancels the registration.
 
-(4) A person to whom  [section 5(16C), (23B), (23D), or (23F)](#DLM81877) applies—
+(4) A person to whom [section 5(16C), (23B), (23D), or (23F)](#DLM81877) applies—
 
 - (a) becomes liable to be registered from the date of the supply under [section 5(16C), (23B), (23D), or (23F)](#DLM81877), as applicable; and
 - (b) must provide the Commissioner with the particulars the Commissioner may require to register the person as if the person were applying for registration under [section 51(2)](#DLM84824).
@@ -8683,7 +8682,7 @@ provided further that where any such supply is made to a registered person, excl
 - (a) the time the services are performed, for the purpose of [section 8](#DLM82299):
 - (b) the date on which [section 146(2)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232933) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 came into force, for the purpose of [section 20](#DLM83479).
 
-(4) A payment that is in respect of a supply that satisfies subsection (1)(b), and is made or received by a person before the date on which [section 146(2)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232933) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 came into force, is treated for the purpose of [section 20(3)(b)(i)](#DLM83479) and (4)(b)(i) as having been made or received by the person on that date.
+(4) A payment that is in respect of a supply that satisfies subsection (1)(b), and is made or received by a person before the date on which [section 146(2)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232933) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 came into force, is treated for the purpose of [section 20(3)(b)(i) and (4)(b)(i)](#DLM83479) as having been made or received by the person on that date.
 
 <details><summary>Amendment history</summary>
 
@@ -9018,7 +9017,7 @@ provided that the time when that supply is made shall be determined solely by re
 - (b) the joint venture is not registered; and
 - (c) each member of the joint venture is registered if the joint venture would have been liable to have been registered under [section 51(1)](#DLM84824).
 
-(2) In addition to the criteria set out in subsection (1),  subsection (4)  applies only if the joint venture chooses to become a flow-through joint venture under [section 57B(2)](#LMS1589042) before 1 April 2027. Such an election takes effect on 1 April 2026 and cannot be revoked.
+(2) In addition to the criteria set out in subsection (1), subsection (4) applies only if the joint venture chooses to become a flow-through joint venture under [section 57B(2)](#LMS1589042) before 1 April 2027. Such an election takes effect on 1 April 2026 and cannot be revoked.
 
 (3) If the joint venture does not notify the Commissioner as required by subsection (2) but otherwise fulfils the criteria in subsection (1), the Commissioner may treat the joint venture as a flow-through joint venture with effect on a date the Commissioner determines.
 
@@ -9034,7 +9033,7 @@ provided that the time when that supply is made shall be determined solely by re
 
 #### 94 Transitional rule to become flow-through joint venture before 1 April 2027
 
-(1) An ordinary joint venture that has not previously been registered may choose to become a flow-through joint venture under [section 57B(2)](#LMS1589042)  if—
+(1) An ordinary joint venture that has not previously been registered may choose to become a flow-through joint venture under [section 57B(2)](#LMS1589042) if—
 
 - (a) each member agrees in writing to become a flow-through joint venture; and
 - (b) a nominated member of the joint venture notifies the Commissioner in the prescribed form before 1 April 2027.
@@ -10018,6 +10017,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15): [section 23](../2026/15-local-government-auckland-council-transport-governance-amendment-act-2026.md#LMS1444726)
+
 Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8): [Part 3](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1443288)
 
 Parliament (Repeals and Amendments) Act 2025 (2025 No 63): [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868)
@@ -10116,8 +10117,6 @@ Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedia
 
 Affordable Housing: Enabling Territorial Authorities Act Repeal Act 2010 (2010 No 101): [section 5](../2010/101-affordable-housing-enabling-territorial-authorities-act-repeal-act-2010.md#DLM2925109)
 
-Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880)
-
 Taxation (Budget Measures) Act 2010 (2010 No 27): [sections 45–47](../2010/27-taxation-budget-measures-act-2010.md#DLM2981085), [50–53](../2010/27-taxation-budget-measures-act-2010.md#DLM2981092)
 
 Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63): [sections 145–147](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226670)
@@ -10151,8 +10150,6 @@ Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79): 
 [Goods and Services Tax Amendment Act 2005](../2005/9-goods-and-services-tax-amendment-act-2005.md#DLM335504) (2005 No 9)
 
 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111): [sections 144–162](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326441)
-
-Local Government (Auckland) Amendment Act 2004 (2004 No 57): [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/57-local-government-auckland-amendment-act-2004.md)
 
 Income Tax Act 2004 (2004 No 35): [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
