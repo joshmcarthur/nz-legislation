@@ -10,9 +10,9 @@ gazetted: "2015-06-04"
 
 # United Nations Sanctions (South Sudan) Regulations 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/139-united-nations-sanctions-south-sudan-regulations-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/139-united-nations-sanctions-south-sudan-regulations-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/139-united-nations-sanctions-south-sudan-regulations-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/139/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/139-united-nations-sanctions-south-sudan-regulations-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/139-united-nations-sanctions-south-sudan-regulations-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/139-united-nations-sanctions-south-sudan-regulations-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/139/en/2026-05-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 April 2025
+**Version as at:** 7 May 2026
 
 Jerry Mateparae, Governor-General
 
@@ -116,6 +116,8 @@ These regulations come into force on 2 July 2015.
 
 **resolution 2428** means resolution 2428 (2018) of the United Nations Security Council, adopted on 13 July 2018
 
+**resolution 2664** means resolution 2664 (2022) of the United Nations Security Council, adopted on 9 December 2022
+
 **ship** has the same meaning as in [section 2(1)](../../../act/public/1992/89-ship-registration-act-1992.md#DLM275032) of the Ship Registration Act 1992.
 
 (2) The Minister may publish, in any manner the Minister thinks fit (for example, by notice in the *Gazette* or publication on the Internet, or both),—
@@ -138,6 +140,7 @@ These regulations come into force on 2 July 2015.
 - Regulation 3(1) **owner**: inserted, on 11 April 2019, by [regulation 5(1)](../2019/48-united-nations-sanctions-south-sudan-amendment-regulations-2019.md#LMS163596) of the United Nations Sanctions (South Sudan) Amendment Regulations 2019 (LI 2019/48).
 - Regulation 3(1) **resolution 2206**: replaced, on 11 April 2019, by [regulation 5(2)](../2019/48-united-nations-sanctions-south-sudan-amendment-regulations-2019.md#LMS163596) of the United Nations Sanctions (South Sudan) Amendment Regulations 2019 (LI 2019/48).
 - Regulation 3(1) **resolution 2428**: inserted, on 11 April 2019, by [regulation 5(1)](../2019/48-united-nations-sanctions-south-sudan-amendment-regulations-2019.md#LMS163596) of the United Nations Sanctions (South Sudan) Amendment Regulations 2019 (LI 2019/48).
+- Regulation 3(1) **resolution 2664**: inserted, on 7 May 2026, by [section 4](../2026/74-united-nations-sanctions-south-sudan-amendment-regulations-2026.md#LMS1583385) of the United Nations Sanctions (South Sudan) Amendment Regulations 2026 (SL 2026/74).
 - Regulation 3(1) **ship**: inserted, on 11 April 2019, by [regulation 5(1)](../2019/48-united-nations-sanctions-south-sudan-amendment-regulations-2019.md#LMS163596) of the United Nations Sanctions (South Sudan) Amendment Regulations 2019 (LI 2019/48).
 
 </details>
@@ -173,12 +176,18 @@ These regulations come into force on 2 July 2015.
 - (a) by a designated person; or
 - (b) by an agent of a designated person.
 
-(2) Subclause (1) does not apply if the Minister has consented to the dealing in accordance with [regulation 7](#DLM6484504).
+(2) *\[Revoked\]*
 
 (3) It is a defence to a prosecution under this regulation if the defendant proves that he or she dealt with the property in good faith—
 
 - (a) at a time when he or she did not know that the property was property of the kind specified in subclause (1); or
 - (b) for the purpose of, or in connection with, the enforcement or intended enforcement of these regulations.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5(2): revoked, on 7 May 2026, by [regulation 5](../2026/74-united-nations-sanctions-south-sudan-amendment-regulations-2026.md#LMS1583386) of the United Nations Sanctions (South Sudan) Amendment Regulations 2026 (SL 2026/74).
+
+</details>
 
 <a id="DLM6484507"></a>
 
@@ -189,15 +198,26 @@ These regulations come into force on 2 July 2015.
 - (a) to a designated person; or
 - (b) for the benefit of a designated person.
 
-(2) Subclause (1) does not apply if the Minister has consented to the sending, transfer, or delivery of the property in accordance with [regulation 7](#DLM6484504).
+(2) *\[Revoked\]*
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6(2): revoked, on 7 May 2026, by [regulation 6](../2026/74-united-nations-sanctions-south-sudan-amendment-regulations-2026.md#LMS1583387) of the United Nations Sanctions (South Sudan) Amendment Regulations 2026 (SL 2026/74).
+
+</details>
 
 ### Minister’s consent in relation to property of designated persons
 
 <a id="DLM6484504"></a>
 
-#### 7 Minister may consent to activity prohibited by regulation 5(1) or 6(1)
+#### 7 Exceptions to regulations 5(1) and 6(1)
 
-(1) If the Minister consents to an activity under this regulation, the prohibitions in [regulations 5(1)](#DLM6484509) and [6(1)](#DLM6484507) do not apply to the activity.
+(1) The prohibitions in [regulations 5(1)](#DLM6484509) and [6(1)](#DLM6484507) do not apply to an activity that—
+
+- (a) the Minister has consented to in accordance with this regulation; or
+- (b) is—
+  - (i) necessary to ensure the timely delivery of humanitarian assistance or to support other activities that support basic human needs; and
+  - (ii) carried out by an entity set out in paragraph 1 of resolution 2664.
 
 (2) In deciding whether to consent to an activity under this regulation, the Minister must have regard to paragraphs 13, 14, and 15 of resolution 2206.
 
@@ -218,6 +238,13 @@ These regulations come into force on 2 July 2015.
 
 - (a) the Minister is satisfied that the payment will not, directly or indirectly, be received by a designated person; and
 - (b) at least 10 working days’ notice of the Minister’s intention to consent has been given to the Committee.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7 heading: replaced, on 7 May 2026, by [regulation 7(1)](../2026/74-united-nations-sanctions-south-sudan-amendment-regulations-2026.md#LMS1583388) of the United Nations Sanctions (South Sudan) Amendment Regulations 2026 (SL 2026/74).
+- Regulation 7(1): replaced, on 7 May 2026, by [regulation 7(2)](../2026/74-united-nations-sanctions-south-sudan-amendment-regulations-2026.md#LMS1583388) of the United Nations Sanctions (South Sudan) Amendment Regulations 2026 (SL 2026/74).
+
+</details>
 
 ### Arms
 
@@ -399,6 +426,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[United Nations Sanctions (South Sudan) Amendment Regulations 2026](../2026/74-united-nations-sanctions-south-sudan-amendment-regulations-2026.md#LMS1583377) (SL 2026/74)
 
 Civil Aviation Act 2023 (2023 No 10): [section 486](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS50163)
 
