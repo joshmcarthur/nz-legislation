@@ -9,11 +9,19 @@ assent: "2025-11-18"
 
 # Land Transport Management (Time of Use Charging) Amendment Act 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/64-land-transport-management-time-of-use-charging-amendment-act-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/64-land-transport-management-time-of-use-charging-amendment-act-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/64-land-transport-management-time-of-use-charging-amendment-act-2025.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/64/en/2025-11-18B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/64-land-transport-management-time-of-use-charging-amendment-act-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/64-land-transport-management-time-of-use-charging-amendment-act-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/64-land-transport-management-time-of-use-charging-amendment-act-2025.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/64/en/2026-05-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 7 May 2026
 
 **Assent:** 18 November 2025
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Ministry of Transport.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -69,7 +77,7 @@ After [section 65](../2003/118-land-transport-management-act-2003.md#DLM227576),
 >
 > - (a) the Agency:
 > - (b) the Police:
-> - (c) any local authority (and, if the scheme is in Auckland, Auckland Transport) that is specified in an Order in Council made under section 65H as being an enforcement authority
+> - (c) any local authority that is specified in an Order in Council made under section 65H as being an enforcement authority
 >
 > **registered person** means, in relation to a motor vehicle, the person registered under Part 17 of the Land Transport Act 1998 in respect of the motor vehicle
 >
@@ -147,8 +155,8 @@ After [section 65](../2003/118-land-transport-management-act-2003.md#DLM227576),
 > (1) Before submitting a scheme proposal to the responsible Minister, the scheme board—
 >
 > - (a) must carry out public consultation in the scheme region; and
-> - (b) must consult any local authority in the scheme region that is not a member of the scheme; and
-> - (c) if the scheme is in Auckland, must consult Auckland Transport.
+> - (b) must consult any local authority in the scheme region that is not a member of the scheme.
+> - (c) *\[Repealed\]*
 >
 > (2) When carrying out public consultation under subsection (1)(a), the scheme board must make the impact assessment produced under section 65ZD(1)(a) available to the public.
 >
@@ -190,8 +198,8 @@ After [section 65](../2003/118-land-transport-management-act-2003.md#DLM227576),
 > - (b) describe the time of use scheme area; and
 > - (c) set the maximum charge payable by each charging class of motor vehicle under the time of use charging scheme in accordance with regulations made under section 65ZO; and
 > - (d) set out a methodology by which the maximum charge payable in respect of each charging class of motor vehicle under the time of use charging scheme may be increased over time; and
-> - (e) specify any local authorities (and, if the scheme is in Auckland, Auckland Transport) that are an enforcement authority for the purposes of the time of use charging scheme; and
-> - (f) specify the local authorities (and, if the scheme is in Auckland, Auckland Transport) that may exercise the powers described in section 65ZJ; and
+> - (e) specify any local authorities that are an enforcement authority for the purposes of the time of use charging scheme; and
+> - (f) specify the local authorities that may exercise the powers described in section 65ZJ; and
 > - (g) identify the anticipated change in service level caused by the time of use charging scheme, including a representative sample of travel times and travel volumes for trips in the scheme region affected by the scheme; and
 > - (h) specify an investment approach prescribing the activity classes to be funded from net time of use charging scheme revenues and the investment principles to be applied in making funding allocations in accordance with the purpose of the Act.
 >
@@ -229,7 +237,7 @@ After [section 65](../2003/118-land-transport-management-act-2003.md#DLM227576),
 > - (a) specifying the area or areas within the time of use scheme area in which the time of use charging scheme will operate; and
 > - (b) describing the places within each time of use charging area at which a time of use charge must be paid.
 >
-> (2) The Agency may make a notice under subsection (1) only if satisfied that the scheme board has publicly consulted on the proposed time of use charging area (including consulting with local authorities that are not members of the scheme and, if the scheme is in Auckland, Auckland Transport).
+> (2) The Agency may make a notice under subsection (1) only if satisfied that the scheme board has publicly consulted on the proposed time of use charging area (including consulting with local authorities that are not members of the scheme ).
 >
 > (3) A notice made under subsection (1) must not come into force less than 28 days before a land transport record is created in respect of the information in that notice.
 >
@@ -279,7 +287,7 @@ After [section 65](../2003/118-land-transport-management-act-2003.md#DLM227576),
 > - (c) a date by which the scheme board wants the scheme to be terminated; and
 > - (d) any other information that the responsible Minister considers necessary.
 >
-> (3) The request must include a report by the scheme board on the views of any local authorities within the scheme region (and, if the scheme is in Auckland, Auckland Transport) that are not members of the scheme.
+> (3) The request must include a report by the scheme board on the views of any local authorities within the scheme region that are not members of the scheme.
 >
 > (4) The responsible Minister may, in their complete discretion after considering a request for a time of use charging scheme to be terminated,—
 >
@@ -550,8 +558,8 @@ After [section 65](../2003/118-land-transport-management-act-2003.md#DLM227576),
 > - (b) set out whether delivery is the responsibility of—
 >   - (i) the Agency; or
 >   - (ii) a local authority that is a member of the scheme; or
->   - (iii) a local authority that is not a member of the scheme; or
->   - (iv) if the scheme is in Auckland, Auckland Transport.
+>   - (iii) a local authority that is not a member of the scheme.
+>   - (iv) *\[Repealed\]*
 >
 > (5) Each local authority receiving funds under subsection (4) must—
 >
@@ -671,7 +679,7 @@ After [section 65](../2003/118-land-transport-management-act-2003.md#DLM227576),
 >
 > #### 65ZJ What works may be done in relation to a time of use charging scheme
 >
-> (1) This section applies to the Agency, and any local authority (or, if the scheme is in Auckland, Auckland Transport) specified in an order made under section 65H.
+> (1) This section applies to the Agency, and any local authority specified in an order made under section 65H.
 >
 > (2) The powers in this section do not apply to a private road (within the meaning of section 315 of the Local Government Act 1974).
 >
@@ -788,6 +796,12 @@ After [section 65](../2003/118-land-transport-management-act-2003.md#DLM227576),
 > | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 > | *This note is not part of the Act.* |  |  |
 
+<details><summary>Amendment history</summary>
+
+- Section 4: amended, on 7 May 2026, by [section 23](../2026/15-local-government-auckland-council-transport-governance-amendment-act-2026.md#LMS1444726) of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
+
+</details>
+
 <a id="LMS1016411"></a>
 
 ## Part 2 Amendments to other enactments
@@ -866,20 +880,22 @@ In [Schedule 4](../2019/58-legislation-act-2019.md#DLM7298608), Part 1, insert i
 > | --- | --- |
 > | Land Transport Management Act 2003 | 65H(1) |
 
-**Legislative history**
+**Notes**
 
-2024-12-16 Introduction (Bill 113–1)
+### 1 General
 
-2025-03-04 First reading and referral to Transport and Infrastructure Committee
+This is a consolidation of the Land Transport Management (Time of Use Charging) Amendment Act 2025 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2025-08-27 Reported from Transport and Infrastructure Committee (Bill 113–2)
+### 2 Legal status
 
-2025-10-21 Second reading
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-2025-11-05 Committee of the whole House
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-2025-11-11 Third reading
+### 3 Editorial and format changes
 
-2025-11-18 Royal assent
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-This Act is administered by the Ministry of Transport.
+### 4 Amendments incorporated in this consolidation
+
+Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15): [section 23](../2026/15-local-government-auckland-council-transport-governance-amendment-act-2026.md#LMS1444726)
