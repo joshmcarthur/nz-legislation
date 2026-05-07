@@ -10,9 +10,9 @@ gazetted: "2018-05-17"
 
 # United Nations Sanctions (Libya) Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/69-united-nations-sanctions-libya-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/69-united-nations-sanctions-libya-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/69-united-nations-sanctions-libya-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/69/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/69-united-nations-sanctions-libya-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/69-united-nations-sanctions-libya-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/69-united-nations-sanctions-libya-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/69/en/2026-05-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 April 2025
+**Version as at:** 7 May 2026
 
 Patsy Reddy, Governor-General
 
@@ -68,19 +68,17 @@ In these regulations, unless the context otherwise requires,—
 - (b) the provision of supplies to the ship; and
 - (c) any other servicing of the ship
 
-**certificate of clearance** means a certificate of clearance granted under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
+**certificate of clearance** means a certificate of clearance granted under [section 37](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039235) of the Customs and Excise Act 2018
 
 **charterer**, in relation to a craft, includes a person acting as the agent of the charterer of the craft
 
 **Committee** means the committee established under paragraph 24 of resolution 1970
 
-**craft** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
+**craft** has the same meaning as in [section 5(1)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018
 
-**Customs** has the same meaning as the Customs in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
+**Customs** has the same meaning as in [section 5(1)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018
 
-**Customs and Excise Act 1996** includes any regulations made under that Act with respect to prohibited imports or exports
-
-**Customs officer** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
+**Customs officer** has the same meaning as in [section 5(1)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018
 
 **designated person** means an individual or entity specified by resolution 1970, or designated or determined by the Security Council or the Committee in accordance with that resolution or resolution 1973, 2009, 2174, or 2213 as—
 
@@ -132,13 +130,27 @@ In these regulations, unless the context otherwise requires,—
 
 **resolution 2362** means resolution 2362 (2017) of the Security Council of the United Nations, adopted on 29 June 2017
 
+**resolution 2664** means resolution 2664 (2022) of the Security Council of the United Nations, adopted on 9 December 2022
+
+**resolution 2769** means resolution 2769 (2025) of the Security Council of the United Nations, adopted on 16 January 2025
+
 **ship** has the same meaning as in [section 2(1)](../../../act/public/1992/89-ship-registration-act-1992.md#DLM275032) of the Ship Registration Act 1992
 
-**specified financial body** means the Libyan Investment Authority or the Libyan Africa Investment Portfolio.
+**specified financial body** means the Libyan Investment Authority or the Libyan Africa Investment Portfolio
+
+**specified State** means a member State of the United Nations other than Libya.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 3 **certificate of clearance**: amended, on 7 May 2026, by [regulation 4(1)](../2026/66-united-nations-sanctions-libya-amendment-regulations-2026.md#LMS1583444) of the United Nations Sanctions (Libya) Amendment Regulations 2026 (SL 2026/66).
+- Regulation 3 **craft**: amended, on 7 May 2026, by [regulation 4(2)](../2026/66-united-nations-sanctions-libya-amendment-regulations-2026.md#LMS1583444) of the United Nations Sanctions (Libya) Amendment Regulations 2026 (SL 2026/66).
+- Regulation 3 **Customs**: amended, on 7 May 2026, by [regulation 4(3)](../2026/66-united-nations-sanctions-libya-amendment-regulations-2026.md#LMS1583444) of the United Nations Sanctions (Libya) Amendment Regulations 2026 (SL 2026/66).
+- Regulation 3 **Customs and Excise Act 1996**: revoked, on 7 May 2026, by [regulation 4(4)](../2026/66-united-nations-sanctions-libya-amendment-regulations-2026.md#LMS1583444) of the United Nations Sanctions (Libya) Amendment Regulations 2026 (SL 2026/66).
+- Regulation 3 **Customs officer**: amended, on 7 May 2026, by [regulation 4(5)](../2026/66-united-nations-sanctions-libya-amendment-regulations-2026.md#LMS1583444) of the United Nations Sanctions (Libya) Amendment Regulations 2026 (SL 2026/66).
 - Regulation 3 **New Zealand registered craft** paragraph (b)(i): amended, on 5 April 2025, by [section 486](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
+- Regulation 3 **resolution 2664**: inserted, on 7 May 2026, by [regulation 4(6)](../2026/66-united-nations-sanctions-libya-amendment-regulations-2026.md#LMS1583444) of the United Nations Sanctions (Libya) Amendment Regulations 2026 (SL 2026/66).
+- Regulation 3 **resolution 2769**: inserted, on 7 May 2026, by [regulation 4(6)](../2026/66-united-nations-sanctions-libya-amendment-regulations-2026.md#LMS1583444) of the United Nations Sanctions (Libya) Amendment Regulations 2026 (SL 2026/66).
+- Regulation 3 **specified State**: inserted, on 7 May 2026, by [regulation 4(6)](../2026/66-united-nations-sanctions-libya-amendment-regulations-2026.md#LMS1583444) of the United Nations Sanctions (Libya) Amendment Regulations 2026 (SL 2026/66).
 
 </details>
 
@@ -156,13 +168,13 @@ The transitional, savings, and related provisions (if any) set out in [Schedule 
 
 (1) A person must not directly or indirectly export arms to Libya knowing that the arms are intended to be exported to Libya, or are intended for use in, or for the benefit of, Libya.
 
-(2) Subclause (1) does not apply to the exportation of—
+(2) *\[Revoked\]*
 
-- (a) arms or related materiel intended solely for security or disarmament assistance to the Libyan authorities and approved in advance by the Committee; or
-- (b) non-lethal military equipment intended solely for humanitarian or protective use; or
-- (c) protective clothing (including flak jackets and military helmets) temporarily exported to Libya by United Nations personnel, representatives of the media, humanitarian and development workers, and associated personnel for their personal use only; or
-- (d) small arms, light weapons, and related materiel temporarily exported to Libya for the sole use of United Nations personnel, representatives of the media, humanitarian and development workers, and associated personnel (if the exportation has been notified to the Committee in advance and the Committee has not, within 5 working days after receiving the notification, made a negative decision in respect of the exportation); or
-- (e) arms that are approved in advance by the Committee.
+<details><summary>Amendment history</summary>
+
+- Regulation 5(2): revoked, on 7 May 2026, by [regulation 5](../2026/66-united-nations-sanctions-libya-amendment-regulations-2026.md#LMS1583445) of the United Nations Sanctions (Libya) Amendment Regulations 2026 (SL 2026/66).
+
+</details>
 
 <a id="LMS39108"></a>
 
@@ -186,12 +198,26 @@ Customs may refuse to grant a certificate of clearance in respect of a craft tha
 
 #### 9 Application of Customs and Excise Act 1996
 
-(1) The provisions of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) (except [section 209](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)) apply in relation to—
+(1) The provisions of the [Customs and Excise Act 2018](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7038920) apply in relation to—
 
-- (a) arms that are intended to be exported to Libya, or are intended for use in, or the for the benefit of, Libya, as if they were goods the exportation of which is prohibited under [section 56(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of that Act:
-- (b) arms that are imported from Libya as if they were goods the importation of which is prohibited under [section 54(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of that Act.
+- (a) arms whose exportation is prohibited under [regulation 5](#LMS39107) as if their exportation is prohibited under [section 96](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039309) or [97](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039316) of that Act:
+- (b) arms whose importation is prohibited under [regulation 6](#LMS39108) as if their importation is prohibited under [section 96](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039309) of that Act.
 
-(2) The Comptroller of Customs must give any of those arms to which the Crown has title as forfeited goods to a person authorised in writing by the Secretary of Foreign Affairs to receive the arms (instead of disposing of the arms under [section 237(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996).
+(2) However, the following provisions of the [Customs and Excise Act 2018](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7038920) do not apply to those arms:
+
+- (a) [section 186(b)(ii)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039443):
+- (b) [section 188(1)(b) and (2)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039444):
+- (c) [section 189(2)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039445):
+- (d) [sections 388](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039857) and [389](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039858):
+- (e) [clauses 1(3)(b)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7040140), [4(2)(b)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7040143), and [6](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7040145) of Schedule 5.
+
+(3) The Comptroller of Customs must give any of those arms to which the Crown has title as forfeited goods to a person authorised in writing by the Secretary of Foreign Affairs to receive the arms (instead of disposing of the arms under [section 189(2)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039445) of the Customs and Excise Act 2018).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9: replaced, on 7 May 2026, by [regulation 6](../2026/66-united-nations-sanctions-libya-amendment-regulations-2026.md#LMS1583447) of the United Nations Sanctions (Libya) Amendment Regulations 2026 (SL 2026/66).
+
+</details>
 
 <a id="LMS39112"></a>
 
@@ -227,20 +253,66 @@ Customs may refuse to grant a certificate of clearance in respect of a craft tha
   - (i) the charterer of the craft; and
   - (ii) the master or pilot-in-command of the craft, if the master or pilot is a New Zealand citizen.
 
+<a id="LMS1604474"></a>
+
+#### 11A Exceptions to regulations 5 to 11
+
+[Regulations 5 to 11](#LMS39107) do not apply to—
+
+- (a) arms or related materiel intended solely for security or disarmament assistance to the Libyan authorities and approved in advance by the Committee; or
+- (b) non-lethal military equipment intended solely for humanitarian or protective use; or
+- (c) protective clothing (including flak jackets and military helmets) temporarily exported to Libya by United Nations personnel, representatives of the media, humanitarian and development workers, and associated personnel for their personal use only; or
+- (d) small arms, light weapons, and related materiel temporarily exported to Libya for the sole use of United Nations personnel, representatives of the media, humanitarian and development workers, and associated personnel (if the exportation has been notified to the Committee in advance and the Committee has not, within 5 working days after receiving the notification, made a negative decision in respect of the exportation); or
+- (e) arms for defensive purposes if—
+  - (i) the arms are carried on a military craft of a specified State that enters Libya temporarily; and
+  - (ii) while the craft is in Libya, the arms remain on the craft or in the possession of a person from a specified State who is temporarily disembarking from the craft; or
+- (f) arms that are—
+  - (i) intended to be—
+    - (A) introduced temporarily into Libya; and
+    - (B) solely for use by a specified State providing technical assistance or training to Libyan security forces that is intended solely to promote the reunification of Libyan military and security institutions; and
+    - (C) used for the delivery of such assistance or training or for the protective use of those persons delivering the assistance or training; and
+  - (ii) notified to the Committee in advance; or
+- (g) arms that are approved in advance by the Committee.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11A: inserted, on 7 May 2026, by [regulation 7](../2026/66-united-nations-sanctions-libya-amendment-regulations-2026.md#LMS1583449) of the United Nations Sanctions (Libya) Amendment Regulations 2026 (SL 2026/66).
+
+</details>
+
 <a id="LMS39115"></a>
 
-#### 12 Providing assistance or training
+#### 12 Providing specified assistance or training
 
-(1) A person must not provide any assistance or training relating to military activities or to the provision, maintenance, or use of any arms knowing that the assistance or training is provided to a person in Libya.
+(1) A person must not provide any specified assistance or training knowing that the assistance or training is provided to a person in Libya.
 
 (2) Subclause (1) applies to—
 
 - (a) a person in New Zealand; and
 - (b) a New Zealand citizen in any place outside New Zealand.
 
-(3) Subclause (1) does not apply if the assistance or training is provided in circumstances that correspond with the exceptions described in regulation 5(2) to the prohibition on the exportation of arms described in [regulation 5(1)](#LMS39107).
+(3) Subclause (1) does not apply if—
 
-(4) In this regulation, **assistance** includes technical assistance, any kind of financial assistance, and advice and assistance relating to the repair, servicing, or refurbishment of arms.
+- (a) the assistance or training is provided in circumstances that correspond with the exceptions described in [regulation 11A](#LMS1604474) to the prohibitions set out in [regulations 5 to 11](#LMS39107); or
+- (b) without limiting paragraph (a), the assistance or training is—
+  - (i) provided by a specified State to Libyan security forces; and
+  - (ii) intended solely to promote the reunification of Libyan military and security institutions; and
+  - (iii) notified to the Committee in advance.
+
+(4) In this regulation, **specified assistance or training** means assistance or training relating to military activities or to the provision, maintenance, or use of any arms, including—
+
+- (a) technical assistance; and
+- (b) any kind of financial assistance; and
+- (c) advice and assistance relating to the repair, servicing, or refurbishment of arms.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12 heading: amended, on 7 May 2026, by [regulation 8(1)](../2026/66-united-nations-sanctions-libya-amendment-regulations-2026.md#LMS1583451) of the United Nations Sanctions (Libya) Amendment Regulations 2026 (SL 2026/66).
+- Regulation 12(1): amended, on 7 May 2026, by [regulation 8(2)](../2026/66-united-nations-sanctions-libya-amendment-regulations-2026.md#LMS1583451) of the United Nations Sanctions (Libya) Amendment Regulations 2026 (SL 2026/66).
+- Regulation 12(3): replaced, on 7 May 2026, by [regulation 8(3)](../2026/66-united-nations-sanctions-libya-amendment-regulations-2026.md#LMS1583451) of the United Nations Sanctions (Libya) Amendment Regulations 2026 (SL 2026/66).
+- Regulation 12(4): replaced, on 7 May 2026, by [regulation 8(3)](../2026/66-united-nations-sanctions-libya-amendment-regulations-2026.md#LMS1583451) of the United Nations Sanctions (Libya) Amendment Regulations 2026 (SL 2026/66).
+
+</details>
 
 ### Petroleum
 
@@ -274,11 +346,20 @@ Customs may refuse to grant a certificate of clearance in respect of a craft tha
 
 <a id="LMS39119"></a>
 
-#### 15 Application of Customs and Excise Act 1996
+#### 15 Application of Customs and Excise Act 2018
 
-(1) The provisions of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) (except [section 209](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)) apply in relation to petroleum on a designated ship that is intended for transport to any place from Libya as if the petroleum were goods the importation or exportation of which is prohibited under [section 54(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) or [56(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of that Act.
+(1) The provisions of the [Customs and Excise Act 2018](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7038920) (except [sections 388 to 391](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039857)) apply in relation to petroleum on a designated ship that is intended for transport to any place from Libya as if the petroleum were goods the importation or exportation of which is prohibited under [section 96](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039309) or [97](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039316) of that Act.
 
-(2) The Comptroller of Customs must give any prohibited petroleum to which the Crown has title as forfeited goods to a person authorised in writing by the Secretary of Foreign Affairs to receive the petroleum (instead of disposing of the petroleum under [section 237(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996).
+(2) The Comptroller of Customs must give any prohibited petroleum to which the Crown has title as forfeited goods to a person authorised in writing by the Secretary of Foreign Affairs to receive the petroleum (instead of disposing of the petroleum under [section 189(2)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039445) of the Customs and Excise Act 2018).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15 heading: amended, on 7 May 2026, by [regulation 9(1)](../2026/66-united-nations-sanctions-libya-amendment-regulations-2026.md#LMS1583452) of the United Nations Sanctions (Libya) Amendment Regulations 2026 (SL 2026/66).
+- Regulation 15(1): amended, on 7 May 2026, by [regulation 9(2)(a)](../2026/66-united-nations-sanctions-libya-amendment-regulations-2026.md#LMS1583452) of the United Nations Sanctions (Libya) Amendment Regulations 2026 (SL 2026/66).
+- Regulation 15(1): amended, on 7 May 2026, by [regulation 9(2)(b)](../2026/66-united-nations-sanctions-libya-amendment-regulations-2026.md#LMS1583452) of the United Nations Sanctions (Libya) Amendment Regulations 2026 (SL 2026/66).
+- Regulation 15(2): amended, on 7 May 2026, by [regulation 9(3)](../2026/66-united-nations-sanctions-libya-amendment-regulations-2026.md#LMS1583452) of the United Nations Sanctions (Libya) Amendment Regulations 2026 (SL 2026/66).
+
+</details>
 
 <a id="LMS39120"></a>
 
@@ -320,9 +401,15 @@ Customs may refuse to grant a certificate of clearance in respect of a craft tha
 - (b) land in New Zealand; or
 - (c) fly over New Zealand.
 
-(2) This regulation does not apply to the carrying of arms in an aircraft if those arms are of the kind described in [regulation 5(2)](#LMS39107).
+(2) This regulation does not apply to the carrying of arms in an aircraft if those arms are of the kind described in [regulation 11A](#LMS1604474).
 
 (3) Subclause (1)(b) does not apply to an emergency landing.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 18(2): amended, on 7 May 2026, by [regulation 10](../2026/66-united-nations-sanctions-libya-amendment-regulations-2026.md#LMS1583453) of the United Nations Sanctions (Libya) Amendment Regulations 2026 (SL 2026/66).
+
+</details>
 
 ### Property of designated persons
 
@@ -340,10 +427,16 @@ Customs may refuse to grant a certificate of clearance in respect of a craft tha
 - (a) a person in New Zealand; and
 - (b) a New Zealand citizen in any place outside New Zealand.
 
-(3) Subclause (1)—
+(3) Subclause (1) applies to the property of a specified financial body only in accordance with [regulation 21](#LMS39127).
 
-- (a) applies to the property of a specified financial body only in accordance with [regulation 21](#LMS39127); and
-- (b) does not apply if the Minister has consented to the dealing in accordance with [regulation 22](#LMS39128).
+(4) *See* [regulation 22](#LMS39128) for exceptions to this regulation.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 19(3): replaced, on 7 May 2026, by [regulation 11](../2026/66-united-nations-sanctions-libya-amendment-regulations-2026.md#LMS1583454) of the United Nations Sanctions (Libya) Amendment Regulations 2026 (SL 2026/66).
+- Regulation 19(4): inserted, on 7 May 2026, by [regulation 11](../2026/66-united-nations-sanctions-libya-amendment-regulations-2026.md#LMS1583454) of the United Nations Sanctions (Libya) Amendment Regulations 2026 (SL 2026/66).
+
+</details>
 
 <a id="LMS39126"></a>
 
@@ -359,10 +452,16 @@ Customs may refuse to grant a certificate of clearance in respect of a craft tha
 - (a) a person in New Zealand; and
 - (b) a New Zealand citizen in any place outside New Zealand.
 
-(3) Subclause (1)—
+(3) Subclause (1) applies to the property of a specified financial body only in accordance with [regulation 21](#LMS39127).
 
-- (a) applies to the property of a specified financial body only in accordance with [regulation 21](#LMS39127); and
-- (b) does not apply if the Minister has consented to the sending, transfer, or delivery of the property in accordance with [regulation 22](#LMS39128).
+(4) *See* [regulation 22](#LMS39128) for exceptions to this regulation.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 20(3): replaced, on 7 May 2026, by [regulation 12](../2026/66-united-nations-sanctions-libya-amendment-regulations-2026.md#LMS1583455) of the United Nations Sanctions (Libya) Amendment Regulations 2026 (SL 2026/66).
+- Regulation 20(4): inserted, on 7 May 2026, by [regulation 12](../2026/66-united-nations-sanctions-libya-amendment-regulations-2026.md#LMS1583455) of the United Nations Sanctions (Libya) Amendment Regulations 2026 (SL 2026/66).
+
+</details>
 
 <a id="LMS39127"></a>
 
@@ -386,18 +485,24 @@ Customs may refuse to grant a certificate of clearance in respect of a craft tha
 
 <a id="LMS39128"></a>
 
-#### 22 Minister may consent to prohibited activity
+#### 22 Exceptions to regulations 19 and 20
 
-(1) If the Minister consents to an activity under this regulation, [regulations 19(3)(b)](#LMS39125) and [20(3)(b)](#LMS39126) do not apply to the activity.
+(1) The prohibitions in [regulations 19(1)](#LMS39125) and [20(1)](#LMS39126) do not apply to—
 
-(2) In deciding whether to consent to an activity under subclause (1), the Minister must have regard to paragraphs 19, 20 and 21 of resolution 1970.
+- (a) an activity that the Minister consents to under this regulation; or
+- (b) an activity that is—
+  - (i) necessary to ensure the timely delivery of humanitarian assistance or to support other activities that support basic human needs; and
+  - (ii) carried out by an entity set out in paragraph 1 of resolution 2664.
 
-(3) The Minister may consent to an activity under subclause (1) if the Minister is satisfied that the activity is necessary for—
+(2) The Minister may consent to an activity prohibited by [regulation 19(1)](#LMS39125) or [20(1)](#LMS39126) if the Minister is satisfied that the activity is—
 
-- (a) the United Nations or related, or United Nations-approved, organisations to deliver urgently needed humanitarian assistance in Libya; or
-- (b) a designated person to meet basic expenses, and notice of the Minister’s intention to consent has been given to the Committee and the Committee has not, within 3 working days after receiving the Minister’s notification, made a negative decision in respect of the activity; or
-- (c) a designated person to meet extraordinary expenses, and notice of the Minister’s intention to consent has been given to the Committee and the Committee has approved the activity; or
-- (d) a designated person to satisfy a judicial, administrative, or arbitral lien or judgment that took effect before 20 November 2008, other than a lien or judgment for the benefit of a designated person, and notice of the Minister’s intention to consent has been given to the Committee.
+- (a) necessary for a designated person to—
+  - (i) meet basic expenses, and notice of the Minister’s intention to consent has been given to the Committee and the Committee has not, within 3 working days after receiving the Minister’s notification, made a negative decision in respect of the activity; or
+  - (ii) meet extraordinary expenses, and notice of the Minister’s intention to consent has been given to the Committee and the Committee has approved the activity; or
+  - (iii) satisfy a judicial, administrative, or arbitral lien or judgment that took effect before 20 November 2008, other than a lien or judgment for the benefit of a designated person, and notice of the Minister’s intention to consent has been given to the Committee; or
+- (b) related to the reinvestment of the Libyan Investment Authority’s frozen assets in accordance with paragraph 14 of resolution 2769.
+
+(3) *\[Revoked\]*
 
 (4) The Minister may consent to the following being added to an account to which the prohibitions in [regulations 19(1)](#LMS39125) and [20(1)](#LMS39126) apply:
 
@@ -405,6 +510,18 @@ Customs may refuse to grant a certificate of clearance in respect of a craft tha
 - (b) payments due under any contract, agreement, or obligation of a designated person that arose before the date of their designation.
 
 (5) The prohibitions in [regulations 19(1)](#LMS39125) and [20(1)](#LMS39126) apply to interest and other earnings and payments added to an account under subclause (4).
+
+(6) In deciding whether to consent to an activity under this regulation, the Minister must have regard to paragraphs 19, 20 and 21 of resolution 1970.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 22 heading: replaced, on 7 May 2026, by [regulation 13(1)](../2026/66-united-nations-sanctions-libya-amendment-regulations-2026.md#LMS1583456) of the United Nations Sanctions (Libya) Amendment Regulations 2026 (SL 2026/66).
+- Regulation 22(1): replaced, on 7 May 2026, by [regulation 13(2)](../2026/66-united-nations-sanctions-libya-amendment-regulations-2026.md#LMS1583456) of the United Nations Sanctions (Libya) Amendment Regulations 2026 (SL 2026/66).
+- Regulation 22(2): replaced, on 7 May 2026, by [regulation 13(2)](../2026/66-united-nations-sanctions-libya-amendment-regulations-2026.md#LMS1583456) of the United Nations Sanctions (Libya) Amendment Regulations 2026 (SL 2026/66).
+- Regulation 22(3): revoked, on 7 May 2026, by [regulation 13(2)](../2026/66-united-nations-sanctions-libya-amendment-regulations-2026.md#LMS1583456) of the United Nations Sanctions (Libya) Amendment Regulations 2026 (SL 2026/66).
+- Regulation 22(6): inserted, on 7 May 2026, by [regulation 13(3)](../2026/66-united-nations-sanctions-libya-amendment-regulations-2026.md#LMS1583456) of the United Nations Sanctions (Libya) Amendment Regulations 2026 (SL 2026/66).
+
+</details>
 
 ### Entry and transit of designated individuals
 
@@ -488,5 +605,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[United Nations Sanctions (Libya) Amendment Regulations 2026](../2026/66-united-nations-sanctions-libya-amendment-regulations-2026.md#LMS1583427) (SL 2026/66)
 
 Civil Aviation Act 2023 (2023 No 10): [section 486](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS50163)
