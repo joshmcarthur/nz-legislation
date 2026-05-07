@@ -10,7 +10,9 @@ gazetted: "2024-10-31"
 
 # Land Transport (Driver Licensing) Amendment Rule 2024
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/222-land-transport-driver-licensing-amendment-rule-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2024/222-land-transport-driver-licensing-amendment-rule-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2024/222-land-transport-driver-licensing-amendment-rule-2024.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2024/222/en/2024-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/222-land-transport-driver-licensing-amendment-rule-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2024/222-land-transport-driver-licensing-amendment-rule-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2024/222-land-transport-driver-licensing-amendment-rule-2024.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2024/222/en/2026-05-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 7 May 2026
 
 Cindy Kiro, Governor-General
 
@@ -19,6 +21,12 @@ Cindy Kiro, Governor-General
 At Wellington this 29th day of October 2024
 
 Present:<br>Her Excellency the Governor-General in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This rule is administered by the Ministry of Transport.
 
 This ordinary rule is made under [section 152A](../../../act/public/1998/110-land-transport-act-1998.md#DLM3820364) of the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612)—
 
@@ -39,7 +47,13 @@ This rule is the Land Transport (Driver Licensing) Amendment Rule 2024.
 
 (1) This rule comes into force on 1 November 2024.
 
-(2) However, [clauses 4](#LMS1000137), [5(2)](#LMS1000138), [7](#LMS1000141), [8](#LMS1000142), and [9](#LMS1000143) come into force on 1 November 2026.
+(2) However, [clauses 5(2)](#LMS1000138), [7](#LMS1000141), and [8](#LMS1000142) come into force on 1 November 2026.
+
+<details><summary>Amendment history</summary>
+
+- Clause 2(2): amended, on 7 May 2026, by [clause 38](../2026/79-land-transport-driver-licensing-amendment-rule-2026.md#LMS1584208) of the Land Transport (Driver Licensing) Amendment Rule 2026 (SL 2026/79).
+
+</details>
 
 <a id="LMS1000136"></a>
 
@@ -57,13 +71,19 @@ All amendments except cls 4, 5(2), 7, 8, & 9 (see cl 2(1)).
 
 [Land Transport (Driver Licensing) Rule 1999](../1999/100-land-transport-driver-licensing-rule-1999.md#DLM280561)
 
-cls 4, 5(2), 7, 8, & 9 (see cl 2(2)).
+cls 5(2), 7, & 8 (see cl 2(2)).
 
 <a id="LMS1000137"></a>
 
 #### 4 Clause 5A amended (Transitional, savings, and related provisions)
 
-In [clause 5A](../1999/100-land-transport-driver-licensing-rule-1999.md#DLM6358116), replace “Schedule 2A” with “Schedule 1AA”.
+<details><summary>Amendment history</summary>
+
+- Clause 4: revoked, on 7 May 2026, by [clause 39](../2026/79-land-transport-driver-licensing-amendment-rule-2026.md#LMS1584140) of the Land Transport (Driver Licensing) Amendment Rule 2026 (SL 2026/79).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="LMS1000138"></a>
 
@@ -98,19 +118,34 @@ After [clause 88](../1999/100-land-transport-driver-licensing-rule-1999.md#DLM28
 
 #### 7 Clause 88AA revoked (Recognition of overseas driver licence or permit (Class 1))
 
-Revoke clause 88AA.
+Revoke [clause 88AA](../1999/100-land-transport-driver-licensing-rule-1999.md#LMS1003368).
 
 <a id="LMS1000142"></a>
 
-#### 8 New Schedule 1AA inserted
+#### 8 Schedule 1AA amended
 
-Insert the Schedule 1AA set out in the [Schedule](#LMS1000155) of this rule as the first schedule to appear after the last clause of the principal rule.
+In Schedule 1AA,—
+
+- (a) insert the Part set out in the [Schedule](#LMS1000155) of this rule as the last Part; and
+- (b) make all necessary consequential amendments.
+
+<details><summary>Amendment history</summary>
+
+- Clause 8: replaced, on 7 May 2026, by [clause 40](../2026/79-land-transport-driver-licensing-amendment-rule-2026.md#LMS1584141) of the Land Transport (Driver Licensing) Amendment Rule 2026 (SL 2026/79).
+
+</details>
 
 <a id="LMS1000143"></a>
 
 #### 9 Schedule 2A revoked
 
-Revoke [Schedule 2A](../1999/100-land-transport-driver-licensing-rule-1999.md#DLM6357099).
+<details><summary>Amendment history</summary>
+
+- Clause 9: revoked, on 7 May 2026, by [clause 41](../2026/79-land-transport-driver-licensing-amendment-rule-2026.md#LMS1584207) of the Land Transport (Driver Licensing) Amendment Rule 2026 (SL 2026/79).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="LMS1000144"></a>
 
@@ -146,26 +181,43 @@ In [Schedule 8](../1999/100-land-transport-driver-licensing-rule-1999.md#DLM2826
 
 <a id="LMS1000155"></a>
 
-## Schedule New Schedule 1AA inserted
+## Schedule New Part 2 inserted into Schedule 1AA
 
 [r 8](#LMS1000142)
+
+<details><summary>Amendment history</summary>
+
+- Schedule heading: replaced, on 7 May 2026, by [clause 42(1)](../2026/79-land-transport-driver-licensing-amendment-rule-2026.md#LMS1584223) of the Land Transport (Driver Licensing) Amendment Rule 2026 (SL 2026/79).
+
+</details>
 
 > ## Schedule 1AA Transitional, savings, and related provisions
 >
 > r 5A
 >
+> <details><summary>Amendment history</summary>
+>
+> - Schedule 1AA heading: revoked, on 7 May 2026, by [clause 42(2)](../2026/79-land-transport-driver-licensing-amendment-rule-2026.md#LMS1584223) of the Land Transport (Driver Licensing) Amendment Rule 2026 (SL 2026/79).
+>
+> </details>
+>
 > ## Part 1 Provision relating to Land Transport (Driver Licensing) Amendment Rule 2014
+>
+> <details><summary>Amendment history</summary>
+>
+> - Schedule 1AA Part 1: revoked, on 7 May 2026, by [clause 42(2)](../2026/79-land-transport-driver-licensing-amendment-rule-2026.md#LMS1584223) of the Land Transport (Driver Licensing) Amendment Rule 2026 (SL 2026/79).
+>
+> </details>
 >
 > #### 1 Transitional provision in relation to existing licences of Class 1L, Class 1R, Class 6L, or Class 6R
 >
-> This rule, as amended by the Land Transport (Driver Licensing) Amendment Rule 2014, applies to a licence of Class 1L, Class 1R, Class 6L, or Class 6R that was issued before the date on which the Land Transport (Driver Licensing) Amendment Rule 2014 came into force, except that—
+> <details><summary>Amendment history</summary>
 >
-> - (a) nothing in clause 60 (as amended by the Land Transport (Driver Licensing) Amendment Rule 2014) has the effect of changing the expiry date as expressed on the licence; and
-> - (b) clause 67(1A)(a)(i) and (2B) does not apply in respect of the first renewal of the licence to occur after the date on which the Land Transport (Driver Licensing) Amendment Rule 2014 came into force; and
-> - (c) for the purpose of any reinstatement of any such licence under clause 67A, 67B, or 67C,—
->   - (i) clause 67A(8) must be read as if it requires that the person comply with clause 67 if the licence has expired or will expire within the following 12 months; and
->   - (ii) clause 67B(5) must be read as if it requires that the person comply with clause 67 if the licence has expired or will expire within the following 12 months; and
->   - (iii) clause 67C(5) must be read as if it requires that the person comply with clause 67 if the licence has expired or will expire within the following 12 months.
+> - Schedule 1AA clause 1: revoked, on 7 May 2026, by [clause 42(2)](../2026/79-land-transport-driver-licensing-amendment-rule-2026.md#LMS1584223) of the Land Transport (Driver Licensing) Amendment Rule 2026 (SL 2026/79).
+>
+> </details>
+>
+> *\[Revoked\]*
 >
 > ## Part 2 Provision relating to Land Transport (Driver Licensing) Amendment Rule 2024
 >
@@ -178,28 +230,36 @@ In [Schedule 8](../1999/100-land-transport-driver-licensing-rule-1999.md#DLM2826
 >
 > (2) Clause 88AA continues to apply to the person despite clauses 5(2) and 7 of the Land Transport (Driver Licensing) Amendment Rule 2024.
 
+<details><summary>Amendment history</summary>
+
+- Schedule: amended, on 7 May 2026, by [clause 42(2)](../2026/79-land-transport-driver-licensing-amendment-rule-2026.md#LMS1584223) of the Land Transport (Driver Licensing) Amendment Rule 2026 (SL 2026/79).
+
+</details>
+
 Rachel Hayward,<br>Clerk of the Executive Council.
-
-<a id="LMS1000157"></a>
-
-## Explanatory note
-
-**This note is not part of the rule but is intended to indicate its general effect.**
-
-This rule amends the [Land Transport (Driver Licensing) Rule 1999](../1999/100-land-transport-driver-licensing-rule-1999.md#DLM280561) (the **principal rule**).
-
-This rule amends the principal rule to temporarily extend the period during which the holder of an overseas driver licence or permit that is equivalent to a New Zealand Class 1 driver licence may drive in New Zealand before they need to convert their overseas driver licence or permit to a New Zealand Class 1 driver licence. The period is extended from up to 12 months to up to 18 months.
-
-This rule also amends the principal rule to add Croatia to the lists of countries in [Schedules 7A](../1999/100-land-transport-driver-licensing-rule-1999.md#DLM1573020) and [8](../1999/100-land-transport-driver-licensing-rule-1999.md#DLM282614). The effect of the amendments is that a person who has, for at least 2 years, held a valid driver licence or permit issued by Croatia may convert that licence or permit to a New Zealand Class 1 or Class 6 driver licence without having to undertake a theory or practical driving test.
-
-This rule updates the principal rule to replace outdated references to the Department of Labour and the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) with current references (to the Ministry of Business, Employment, and Innovation and the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300) respectively).
-
-This rule comes into force on 1 November 2024. However, the amendments in relation to conversion of overseas driver licences or permits to a New Zealand Class 1 driver licence are temporary and will be revoked on 1 November 2026. *[Clauses 5(2)](#LMS1000138) and [7](#LMS1000141)* work together to revoke the temporary amendments. *Clause 5(2)* comes into force on 1 November 2026 and has the effect of applying [clause 88(3)](../1999/100-land-transport-driver-licensing-rule-1999.md#DLM281967) of the principal rule to all driver licence holders, including Class 1 driver licence holders. *[Clause 7](#LMS1000141)* also comes into force on 1 November 2026 and revokes clause 88AA, which applies to Class 1 driver licence holders.
-
-This rule includes a transitional provision which clarifies that the extended period of up to 18 months for conversion of overseas driver licences or permits to a New Zealand Class 1 driver licence will continue to apply to a person who arrives in New Zealand between 1 November 2024 and 31 October 2026 after clause 88AA of the principal rule has been revoked *(see [clauses 4](#LMS1000137), [8](#LMS1000142), and [9](#LMS1000143))*.
 
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 31 October 2024.
 
 This rule is administered by the Ministry of Transport.
+
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Land Transport (Driver Licensing) Amendment Rule 2024 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Land Transport (Driver Licensing) Amendment Rule 2026 (SL 2026/79): [clauses 38–42](../2026/79-land-transport-driver-licensing-amendment-rule-2026.md#LMS1584208)
