@@ -10,9 +10,9 @@ gazetted: "2020-08-05"
 
 # Resource Management (Stock Exclusion) Regulations 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/175-resource-management-stock-exclusion-regulations-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/175-resource-management-stock-exclusion-regulations-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/175-resource-management-stock-exclusion-regulations-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/175/en/2024-10-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/175-resource-management-stock-exclusion-regulations-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/175-resource-management-stock-exclusion-regulations-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/175-resource-management-stock-exclusion-regulations-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/175/en/2026-05-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 October 2024
+**Version as at:** 7 May 2026
 
 Patsy Reddy, Governor-General
 
@@ -26,7 +26,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-These regulations are administered by the Ministry for the Environment.
+These regulations are administered by the Ministry for Cities, Environment, Regions, and Transport.
 
 These regulations are made under [section 360](../../../act/public/1991/69-resource-management-act-1991.md#DLM239372) of the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) on the advice and with the consent of the Executive Council.
 
@@ -70,7 +70,7 @@ These regulations come into force on 3 September 2020.
 - (a) the commencement date in relation to stock in a new pastoral system; and
 - (b) 1 July 2023 in any other case.
 
-(6) [Regulation 17](#LMS379923) (which requires the exclusion of stock from natural wetlands that support a population of threatened species) applies on and from—
+(6) [Regulation 17](#LMS379923) (which requires the exclusion of certain stock from natural wetlands that support a population of threatened species) applies on and from—
 
 - (a) the commencement date in relation to stock in a new pastoral system; and
 - (b) 1 July 2025 in any other case.
@@ -80,6 +80,7 @@ These regulations come into force on 3 September 2020.
 <details><summary>Amendment history</summary>
 
 - Regulation 3(4): revoked, on 25 October 2024, by [section 30](../../../act/public/2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962930) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
+- Regulation 3(6): amended, on 7 May 2026, by [regulation 4](../2026/78-resource-management-stock-exclusion-amendment-regulations-2026.md#LMS1583467) of the Resource Management (Stock Exclusion) Amendment Regulations 2026 (SL 2026/78).
 - Regulation 3(7): revoked, on 25 October 2024, by [section 30](../../../act/public/2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962930) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
 
 </details>
@@ -307,11 +308,18 @@ All stock must be excluded from any natural wetland that is identified in a regi
 
 <a id="LMS379923"></a>
 
-#### 17 Exclusion of stock from natural wetlands that support threatened species described in National Policy Statement for Freshwater Management 2020
+#### 17 Exclusion of certain stock from natural wetlands that support threatened species described in National Policy Statement for Freshwater Management 2020
 
-(1) All stock must be excluded from any natural wetland that supports a population of threatened species as described in the compulsory value for threatened species in the National Policy Statement for Freshwater Management 2020.
+(1) All stock (except for beef cattle and deer that are not intensively grazing) must be excluded from any natural wetland that supports a population of threatened species as described in the compulsory value for threatened species in the National Policy Statement for Freshwater Management 2020.
 
 (2) A natural wetland referred to in subclause (1) includes a natural wetland identified in a regional plan that becomes operative after the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17 heading: amended, on 7 May 2026, by [regulation 5(1)](../2026/78-resource-management-stock-exclusion-amendment-regulations-2026.md#LMS1583468) of the Resource Management (Stock Exclusion) Amendment Regulations 2026 (SL 2026/78).
+- Regulation 17(1): amended, on 7 May 2026, by [regulation 5(2)](../2026/78-resource-management-stock-exclusion-amendment-regulations-2026.md#LMS1583468) of the Resource Management (Stock Exclusion) Amendment Regulations 2026 (SL 2026/78).
+
+</details>
 
 <a id="LMS379924"></a>
 
@@ -458,6 +466,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Resource Management (Stock Exclusion) Amendment Regulations 2026](../2026/78-resource-management-stock-exclusion-amendment-regulations-2026.md#LMS1583461) (SL 2026/78)
 
 Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43): [section 30](../../../act/public/2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962930)
 
