@@ -10,9 +10,9 @@ gazetted: "2004-12-23"
 
 # United Nations Sanctions (Kimberley Process) Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/463-united-nations-sanctions-kimberley-process-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/463-united-nations-sanctions-kimberley-process-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/463-united-nations-sanctions-kimberley-process-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/463/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/463-united-nations-sanctions-kimberley-process-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/463-united-nations-sanctions-kimberley-process-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/463-united-nations-sanctions-kimberley-process-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/463/en/2026-05-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2018
+**Version as at:** 7 May 2026
 
 Silvia Cartwright, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 20th day of December 2004
 
 Present:<br>Her Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Foreign Affairs and Trade.
 
@@ -59,11 +59,7 @@ In these regulations, unless the context otherwise requires,—
 
 **authorised person** means an officer or employee of the Ministry of Foreign Affairs and Trade authorised in writing by the Minister for the purposes of [regulation 5(1) to (5)](#DLM308366)
 
-**conflict diamonds trade-ban measures** means any of the following measures that the Security Council of the United Nations has, under Article 41 of the Charter of the United Nations, called upon the Government of New Zealand and all other member States of the United Nations to apply:
-
-- (a) the measures (to prohibit the direct or indirect import of all rough diamonds from Côte d’Ivoire) set out in paragraph 6 of resolution 1643 (2005) of that Council, adopted pursuant to that Charter on 15 December 2005; and
-- (b) *\[Revoked\]*
-- (c) other similar measures (to prevent illicit trade in rough diamonds that fuels armed conflicts that affect international peace and security) also to give effect to decisions of that Council, being measures and decisions set out in 1 or more paragraphs of other resolutions of that Council adopted pursuant to that Charter either before or after the commencement of these regulations
+**conflict diamonds trade-ban measures** means measures that the Security Council of the United Nations has, under Article 41 of the Charter of the United Nations, called upon the Government of New Zealand and all other member States of the United Nations to apply to prevent illicit trade in rough diamonds that fuels armed conflicts that affect international peace and security
 
 **country** includes an international organisation or a State, territory, province, or other part of a country
 
@@ -97,8 +93,7 @@ In these regulations, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Regulation 3 **conflict diamonds trade-ban measures** paragraph (a): substituted, on 20 November 2008, by [regulation 4](../2008/393-united-nations-sanctions-kimberley-process-amendment-regulations-2008.md#DLM1688507) of the United Nations Sanctions (Kimberley Process) Amendment Regulations 2008 (SR 2008/393).
-- Regulation 3 **conflict diamonds trade-ban measures** paragraph (b): revoked, on 20 November 2008, by [regulation 4](../2008/393-united-nations-sanctions-kimberley-process-amendment-regulations-2008.md#DLM1688507) of the United Nations Sanctions (Kimberley Process) Amendment Regulations 2008 (SR 2008/393).
+- Regulation 3 **conflict diamonds trade-ban measures**: replaced, on 7 May 2026, by [clause 4](../2026/71-united-nations-sanctions-kimberley-process-amendment-regulations-2026.md#LMS1583199) of the United Nations Sanctions (Kimberley Process) Amendment Regulations 2026 (SL 2026/71).
 - Regulation 3 **Customs** or **the Customs**: inserted, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Regulation 3 **Customs** or **the Customs** and **Customs officer**: revoked, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Regulation 3 **Customs officer**: inserted, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
@@ -241,25 +236,29 @@ Each certificate must—
 
 Diane Morcom,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 23 December 2004.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the United Nations Sanctions (Kimberley Process) Regulations 2004 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the United Nations Sanctions (Kimberley Process) Regulations 2004 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+[United Nations Sanctions (Kimberley Process) Amendment Regulations 2026](../2026/71-united-nations-sanctions-kimberley-process-amendment-regulations-2026.md#LMS1583190) (SL 2026/71)
 
 Customs and Excise Act 2018 (2018 No 4): [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
