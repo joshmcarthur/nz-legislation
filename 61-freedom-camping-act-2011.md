@@ -9,9 +9,9 @@ assent: "2011-08-29"
 
 # Freedom Camping Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/61-freedom-camping-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/61-freedom-camping-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/61-freedom-camping-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/61/en/2023-07-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/61-freedom-camping-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/61-freedom-camping-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/61-freedom-camping-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/61/en/2026-05-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 July 2023
+**Version as at:** 7 May 2026
 
 **Assent:** 29 August 2011
 
@@ -284,17 +284,19 @@ In this Act, unless the context requires another meaning,—
 
 - (a) means an area of land within Auckland that is—
   - (i) controlled or managed by the Auckland Council under any enactment; or
-  - (ii) controlled or managed by Auckland Transport; or
+  - (ii) *\[Repealed\]*
   - (iii) an area of NZTA land declared to be a local authority area in accordance with a bylaw made under [section 10A](#LMS854408); and
 - (b) includes any part of an area of land referred to in paragraph (a); but
 - (c) does not include an area of land referred to in paragraph (a) or (b) that is permanently covered by water.
 
-(3) In subsection (2), **Auckland** and **Auckland Transport** have the meanings given in [section 4(1)](../2009/32-local-government-auckland-council-act-2009.md#DLM2044916) of the Local Government (Auckland Council) Act 2009.
+(3) In subsection (2), **Auckland** has the meaning given in [section 4(1)](../2009/32-local-government-auckland-council-act-2009.md#DLM2044916) of the Local Government (Auckland Council) Act 2009.
 
 <details><summary>Amendment history</summary>
 
 - Section 6(1)(a): replaced, on 7 June 2023, by [section 7(1)](../2023/24-self-contained-motor-vehicles-legislation-act-2023.md#LMS737497) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
 - Section 6(2)(a): replaced, on 7 June 2023, by [section 7(2)](../2023/24-self-contained-motor-vehicles-legislation-act-2023.md#LMS737497) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
+- Section 6(2)(a)(ii): repealed, on 7 May 2026, by [section 23](../2026/15-local-government-auckland-council-transport-governance-amendment-act-2026.md#LMS1444726) of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
+- Section 6(3): amended, on 7 May 2026, by [section 23](../2026/15-local-government-auckland-council-transport-governance-amendment-act-2026.md#LMS1444726) of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
 
 </details>
 
@@ -1568,12 +1570,13 @@ An enforcement officer may seize and impound a boat or motor vehicle under [sect
 
 (3) This Act does not limit or affect any rights a person may have under any enactment to occupy a local authority area, conservation land, or LINZ land (for example, rights of occupation under a nohoanga entitlement).
 
-(4) Nothing in [section 50](../2009/32-local-government-auckland-council-act-2009.md#DLM3338620) of the Local Government (Auckland Council) Act 2009 limits or prevents the Auckland Council from exercising its powers under this Act in respect of a local authority area that forms part of the Auckland transport system (as that term is defined in [section 37(1)](../2009/32-local-government-auckland-council-act-2009.md#DLM2044960) of that Act).
+(4) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 42(2): replaced, on 7 June 2023, by [section 36(1)](../2023/24-self-contained-motor-vehicles-legislation-act-2023.md#LMS737567) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
 - Section 42(3): amended, on 7 June 2023, by [section 36(2)](../2023/24-self-contained-motor-vehicles-legislation-act-2023.md#LMS737567) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
+- Section 42(4): repealed, on 7 May 2026, by [section 23](../2026/15-local-government-auckland-council-transport-governance-amendment-act-2026.md#LMS1444726) of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
 
 </details>
 
@@ -2452,6 +2455,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15): [section 23](../2026/15-local-government-auckland-council-transport-governance-amendment-act-2026.md#LMS1444726)
 
 Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24): [Part 1](../2023/24-self-contained-motor-vehicles-legislation-act-2023.md#LMS737574)
 
