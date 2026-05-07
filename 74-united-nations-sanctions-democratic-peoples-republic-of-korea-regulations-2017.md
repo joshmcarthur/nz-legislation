@@ -10,9 +10,9 @@ gazetted: "2017-04-20"
 
 # United Nations Sanctions (Democratic People's Republic of Korea) Regulations 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/74-united-nations-sanctions-democratic-peoples-republic-of-korea-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/74-united-nations-sanctions-democratic-peoples-republic-of-korea-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/74-united-nations-sanctions-democratic-peoples-republic-of-korea-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/74/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/74-united-nations-sanctions-democratic-peoples-republic-of-korea-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/74-united-nations-sanctions-democratic-peoples-republic-of-korea-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/74-united-nations-sanctions-democratic-peoples-republic-of-korea-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/74/en/2026-05-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 April 2025
+**Version as at:** 7 May 2026
 
 Patsy Reddy, Governor-General
 
@@ -221,6 +221,8 @@ These regulations come into force on 18 May 2017.
 
 **resolution 2397 (2017)** means resolution 2397 (2017) of the Security Council, adopted on 22 December 2017
 
+**resolution 2664 (2022)** means resolution 2664 (2022) of the Security Council, adopted on 9 December 2022
+
 **resolutions** means resolution 1718 (2006), resolution 1874 (2009), resolution 2087 (2013), resolution 2094 (2013), resolution 2270 (2016), resolution 2321 (2016), resolution 2356 (2017), resolution 2371 (2017), resolution 2375 (2017), and resolution 2397 (2017)
 
 **restricted export goods** means—
@@ -320,6 +322,7 @@ These regulations come into force on 18 May 2017.
 - Regulation 3(1) **resolution 2371 (2017)**: inserted, on 4 January 2018, by [regulation 5(4)](290-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#DLM7492531) of the United Nations Sanctions (Democratic People's Republic of Korea) Amendment Regulations 2017 (LI 2017/290).
 - Regulation 3(1) **resolution 2375 (2017)**: inserted, on 4 January 2018, by [regulation 5(4)](290-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#DLM7492531) of the United Nations Sanctions (Democratic People's Republic of Korea) Amendment Regulations 2017 (LI 2017/290).
 - Regulation 3(1) **resolution 2397 (2017)**: inserted, on 28 June 2018, by [regulation 5(3)](../2018/86-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS13828) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2018 (LI 2018/86).
+- Regulation 3(1) **resolution 2664 (2022)**: inserted, on 7 May 2026, by [regulation 4](../2026/75-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS1583310) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2026 (SL 2026/75).
 - Regulation 3(1) **resolutions**: replaced, on 28 June 2018, by [regulation 5(6)](../2018/86-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS13828) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2018 (LI 2018/86).
 - Regulation 3(1) **restricted export goods**: inserted, on 28 June 2018, by [regulation 5(3)](../2018/86-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS13828) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2018 (LI 2018/86).
 - Regulation 3(1) **restricted import goods**: inserted, on 28 June 2018, by [regulation 5(3)](../2018/86-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS13828) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2018 (LI 2018/86).
@@ -1302,7 +1305,13 @@ A person must not knowingly procure crewing services (whether for a ship or for 
   - (ii) other activities prohibited by these regulations; or
   - (iii) the evasion of a determination of the Security Council that applies to DPRK and that is made under Article 41 of the Charter of the United Nations.
 
-(2) Subclause (1) does not apply if the Minister has consented to the dealing in accordance with [regulation 46](#DLM7215437).
+(2) *\[Revoked\]*
+
+<details><summary>Amendment history</summary>
+
+- Regulation 44(2): revoked, on 7 May 2026, by [regulation 5](../2026/75-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS1583311) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2026 (SL 2026/75).
+
+</details>
 
 <a id="DLM7215436"></a>
 
@@ -1312,13 +1321,24 @@ A person must not knowingly procure crewing services (whether for a ship or for 
 
 (2) Subclause (1) applies to a person in New Zealand and to a New Zealand citizen in any place outside New Zealand.
 
-(3) Subclause (1) does not apply if the Minister has consented to the sending, transfer, or delivery of the property in accordance with regulation 46.
+(3) *\[Revoked\]*
+
+<details><summary>Amendment history</summary>
+
+- Regulation 45(3): revoked, on 7 May 2026, by [regulation 6](../2026/75-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS1583312) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2026 (SL 2026/75).
+
+</details>
 
 <a id="DLM7215437"></a>
 
-#### 46 Minister may consent to activity prohibited by regulation 44 or 45
+#### 46 Exceptions to regulations 44 and 45
 
-(1) If the Minister consents to an activity under this regulation, the prohibitions in [regulations 44(1)](#DLM7215435) and [45(1)](#DLM7215436) do not apply to the activity.
+(1) The prohibitions in [regulations 44(1)](#DLM7215435) and [45(1)](#DLM7215436) do not apply to an activity that—
+
+- (a) the Minister has consented to in accordance with this regulation; or
+- (b) is—
+  - (i) necessary to ensure the timely delivery of humanitarian assistance or to support other activities that support basic human needs; and
+  - (ii) carried out by an entity set out in paragraph 1 of resolution 2664 (2022).
 
 (2) In deciding whether to consent to an activity under this regulation, the Minister must have regard to paragraph 9 of resolution 1718 (2006).
 
@@ -1326,6 +1346,13 @@ A person must not knowingly procure crewing services (whether for a ship or for 
 
 - (a) the activity is necessary for a purpose described in paragraph 9 of resolution 1718 (2006) or paragraph 32 of resolution 2270 (2016); and
 - (b) any notifications and decisions required by the relevant paragraph for the purpose have been given and made in accordance with the relevant paragraph.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 46 heading: replaced, on 7 May 2026, by [regulation 7(1)](../2026/75-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS1583313) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2026 (SL 2026/75).
+- Regulation 46(1): replaced, on 7 May 2026, by [regulation 7(2)](../2026/75-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS1583313) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2026 (SL 2026/75).
+
+</details>
 
 ### Authorisations to work: DPRK nationals
 
@@ -1674,6 +1701,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2026](../2026/75-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS1583302) (SL 2026/75)
 
 Civil Aviation Act 2023 (2023 No 10): [section 486](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS50163)
 
