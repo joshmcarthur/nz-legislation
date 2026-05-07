@@ -10,9 +10,9 @@ gazetted: "2014-05-15"
 
 # United Nations Sanctions (Central African Republic) Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/147-united-nations-sanctions-central-african-republic-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/147-united-nations-sanctions-central-african-republic-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/147-united-nations-sanctions-central-african-republic-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/147/en/2025-04-05B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/147-united-nations-sanctions-central-african-republic-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/147-united-nations-sanctions-central-african-republic-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/147-united-nations-sanctions-central-african-republic-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/147/en/2026-05-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 April 2025
+**Version as at:** 7 May 2026
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -65,17 +65,13 @@ These regulations come into force on 16 May 2014.
 - (a) related materiel of all types (including weapons, ammunition, military vehicles and equipment, and paramilitary equipment); and
 - (b) spare parts for any arms, or for any goods specified in paragraph (a)
 
-**charterer**, in relation to a ship or aircraft, includes any person acting as the agent of the charterer
-
-**Committee** means the Committee established by paragraph 57 of resolution 2127
+**Committee** means the Committee established under paragraph 12 of resolution 2745
 
 **Customs officer** has the same meaning as in [section 5(1)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018
 
 **designated person**, in relation to measures set out in resolution 2134 and provided for in this regulation and [regulations 13 to 16](#DLM6090839), means an individual or entity designated by the Committee as one to whom or to which the measures apply
 
 **Minister** means the Minister of Foreign Affairs
-
-**MINUSCA** means the United Nations Multidimensional Integrated Stabilization Mission in the Central African Republic
 
 **New Zealand** includes Tokelau
 
@@ -85,6 +81,11 @@ These regulations come into force on 16 May 2014.
 
 **New Zealand chartered ship** means a ship that is not a New Zealand registered ship but is, for the time being, chartered to a New Zealand citizen, or to any entity incorporated or constituted under the law of New Zealand
 
+**New Zealand person** means a person who is—
+
+- (a) in New Zealand; or
+- (b) a New Zealand citizen, whether they are in New Zealand or elsewhere
+
 **New Zealand registered aircraft** means any aircraft registered or required to be registered in New Zealand under the [Civil Aviation Act 2023](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS49344)
 
 **New Zealand registered ship** means a ship registered in New Zealand, or recognised by the law of New Zealand as a ship belonging to New Zealand
@@ -93,33 +94,17 @@ These regulations come into force on 16 May 2014.
 
 **owner**, in relation to a ship or an aircraft, includes any person acting as the agent of the owner
 
-**resolution 2127** means resolution 2127 (2013) of the Security Council of the United Nations adopted on 5 December 2013
-
 **resolution 2134** means resolution 2134 (2014) of the Security Council of the United Nations adopted on 28 January 2014
 
-**resolution 2149** means resolution 2149 (2014) of the Security Council of the United Nations adopted on 10 April 2014
+**resolution 2664** means resolution 2664 (2022) of the Security Council of the United Nations adopted on 9 December 2022
 
-**resolution 2588** means resolution 2588 (2021) of the Security Council of the United Nations adopted on 29 July 2021
+**resolution 2745** means resolution 2745 (2024) of the Security Council of the United Nations adopted on 30 July 2024
 
 **security**—
 
 - (a) includes a share, stock, bond, debenture, debenture stock, mortgage, lien, treasury bill, coupon or warrant representing dividends or interest, and a life or endowment insurance policy, in whatever currency the security is expressed; and
 - (b) also includes any document or means by which the right to the ownership or provision of any money or security, or any interest in money or a security, may be exercised; but
-- (c) does not include a promissory note or bill of exchange
-
-**specified missions** means the following missions specified in resolutions 2149 and 2588:
-
-- (a) MINUSCA:
-- (b) *\[Revoked\]*
-- (c) *\[Revoked\]*
-- (d) *\[Revoked\]*
-- (e) the European Union training missions deployed in the Central African Republic:
-- (f) the French forces deployed in the Central African Republic:
-- (g) United Nations member State forces providing training or other assistance to the Central African Republic security forces (including to state civilian law enforcement institutions)—
-  - (i) that is intended solely for the support of, or use in, reform of the security sector; and
-  - (ii) the provision of which is in co-ordination with MINUSCA and has been notified in advance to the Committee.
-
-**the Customs** has the same meaning as Customs in [section 5(1)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018
+- (c) does not include a promissory note or bill of exchange.
 
 (2) A reference in these regulations to the transfer of a security includes a reference to a transfer of a security by way of loan, mortgage, pledge, or bailment, whether in respect of a legal or an equitable interest.
 
@@ -132,23 +117,23 @@ These regulations come into force on 16 May 2014.
 
 - Regulation 3(1) **AU-RTF**: revoked, on 1 September 2022, by [regulation 4(1)](../2022/220-united-nations-sanctions-central-african-republic-amendment-regulations-2022.md#LMS724822) of the United Nations Sanctions (Central African Republic) Amendment Regulations 2022 (SL 2022/220).
 - Regulation 3(1) **BINUCA**: revoked, on 1 September 2022, by [regulation 4(1)](../2022/220-united-nations-sanctions-central-african-republic-amendment-regulations-2022.md#LMS724822) of the United Nations Sanctions (Central African Republic) Amendment Regulations 2022 (SL 2022/220).
+- Regulation 3(1) **charterer**: revoked, on 7 May 2026, by [regulation 4(2)](../2026/67-united-nations-sanctions-central-african-republic-amendment-regulations-2026.md#LMS1583711) of the United Nations Sanctions (Central African Republic) Amendment Regulations 2026 (SL 2026/67).
+- Regulation 3(1) **Committee**: amended, on 7 May 2026, by [regulation 4(1)](../2026/67-united-nations-sanctions-central-african-republic-amendment-regulations-2026.md#LMS1583711) of the United Nations Sanctions (Central African Republic) Amendment Regulations 2026 (SL 2026/67).
 - Regulation 3(1) **Customs officer**: inserted, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Regulation 3(1) **Customs officer** and **the Customs**: revoked, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
-- Regulation 3(1) **the Customs**: inserted, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Regulation 3(1) **designated person**: amended, on 1 September 2022, by [regulation 4(3)](../2022/220-united-nations-sanctions-central-african-republic-amendment-regulations-2022.md#LMS724822) of the United Nations Sanctions (Central African Republic) Amendment Regulations 2022 (SL 2022/220).
 - Regulation 3(1) **MICOPAX**: revoked, on 1 September 2022, by [regulation 4(1)](../2022/220-united-nations-sanctions-central-african-republic-amendment-regulations-2022.md#LMS724822) of the United Nations Sanctions (Central African Republic) Amendment Regulations 2022 (SL 2022/220).
-- Regulation 3(1) **MINUSCA**: inserted, on 1 September 2022, by [regulation 4(2)](../2022/220-united-nations-sanctions-central-african-republic-amendment-regulations-2022.md#LMS724822) of the United Nations Sanctions (Central African Republic) Amendment Regulations 2022 (SL 2022/220).
+- Regulation 3(1) **MINUSCA**: revoked, on 7 May 2026, by [regulation 4(2)](../2026/67-united-nations-sanctions-central-african-republic-amendment-regulations-2026.md#LMS1583711) of the United Nations Sanctions (Central African Republic) Amendment Regulations 2026 (SL 2026/67).
 - Regulation 3(1) **MISCA**: revoked, on 1 September 2022, by [regulation 4(1)](../2022/220-united-nations-sanctions-central-african-republic-amendment-regulations-2022.md#LMS724822) of the United Nations Sanctions (Central African Republic) Amendment Regulations 2022 (SL 2022/220).
+- Regulation 3(1) **New Zealand person**: inserted, on 7 May 2026, by [regulation 4(3)](../2026/67-united-nations-sanctions-central-african-republic-amendment-regulations-2026.md#LMS1583711) of the United Nations Sanctions (Central African Republic) Amendment Regulations 2026 (SL 2026/67).
 - Regulation 3(1) **New Zealand registered aircraft**: amended, on 5 April 2025, by [section 486](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
-- Regulation 3(1) **resolution 2149**: inserted, on 1 September 2022, by [regulation 4(2)](../2022/220-united-nations-sanctions-central-african-republic-amendment-regulations-2022.md#LMS724822) of the United Nations Sanctions (Central African Republic) Amendment Regulations 2022 (SL 2022/220).
-- Regulation 3(1) **resolution 2588**: inserted, on 1 September 2022, by [regulation 4(2)](../2022/220-united-nations-sanctions-central-african-republic-amendment-regulations-2022.md#LMS724822) of the United Nations Sanctions (Central African Republic) Amendment Regulations 2022 (SL 2022/220).
-- Regulation 3(1) **specified missions**: amended, on 1 September 2022, by [regulation 4(4)](../2022/220-united-nations-sanctions-central-african-republic-amendment-regulations-2022.md#LMS724822) of the United Nations Sanctions (Central African Republic) Amendment Regulations 2022 (SL 2022/220).
-- Regulation 3(1) **specified missions** paragraph (a): replaced, on 1 September 2022, by [regulation 4(5)](../2022/220-united-nations-sanctions-central-african-republic-amendment-regulations-2022.md#LMS724822) of the United Nations Sanctions (Central African Republic) Amendment Regulations 2022 (SL 2022/220).
-- Regulation 3(1) **specified missions** paragraph (b): revoked, on 1 September 2022, by [regulation 4(5)](../2022/220-united-nations-sanctions-central-african-republic-amendment-regulations-2022.md#LMS724822) of the United Nations Sanctions (Central African Republic) Amendment Regulations 2022 (SL 2022/220).
-- Regulation 3(1) **specified missions** paragraph (c): revoked, on 1 September 2022, by [regulation 4(5)](../2022/220-united-nations-sanctions-central-african-republic-amendment-regulations-2022.md#LMS724822) of the United Nations Sanctions (Central African Republic) Amendment Regulations 2022 (SL 2022/220).
-- Regulation 3(1) **specified missions** paragraph (d): revoked, on 1 September 2022, by [regulation 4(5)](../2022/220-united-nations-sanctions-central-african-republic-amendment-regulations-2022.md#LMS724822) of the United Nations Sanctions (Central African Republic) Amendment Regulations 2022 (SL 2022/220).
-- Regulation 3(1) **specified missions** paragraph (e): amended, on 1 September 2022, by [regulation 4(6)](../2022/220-united-nations-sanctions-central-african-republic-amendment-regulations-2022.md#LMS724822) of the United Nations Sanctions (Central African Republic) Amendment Regulations 2022 (SL 2022/220).
-- Regulation 3(1) **specified missions** paragraph (g): inserted, on 1 September 2022, by [regulation 4(7)](../2022/220-united-nations-sanctions-central-african-republic-amendment-regulations-2022.md#LMS724822) of the United Nations Sanctions (Central African Republic) Amendment Regulations 2022 (SL 2022/220).
+- Regulation 3(1) **resolution 2127**: revoked, on 7 May 2026, by [regulation 4(2)](../2026/67-united-nations-sanctions-central-african-republic-amendment-regulations-2026.md#LMS1583711) of the United Nations Sanctions (Central African Republic) Amendment Regulations 2026 (SL 2026/67).
+- Regulation 3(1) **resolution 2149**: revoked, on 7 May 2026, by [regulation 4(2)](../2026/67-united-nations-sanctions-central-african-republic-amendment-regulations-2026.md#LMS1583711) of the United Nations Sanctions (Central African Republic) Amendment Regulations 2026 (SL 2026/67).
+- Regulation 3(1) **resolution 2588**: revoked, on 7 May 2026, by [regulation 4(2)](../2026/67-united-nations-sanctions-central-african-republic-amendment-regulations-2026.md#LMS1583711) of the United Nations Sanctions (Central African Republic) Amendment Regulations 2026 (SL 2026/67).
+- Regulation 3(1) **resolution 2664**: inserted, on 7 May 2026, by [regulation 4(3)](../2026/67-united-nations-sanctions-central-african-republic-amendment-regulations-2026.md#LMS1583711) of the United Nations Sanctions (Central African Republic) Amendment Regulations 2026 (SL 2026/67).
+- Regulation 3(1) **resolution 2745**: inserted, on 7 May 2026, by [regulation 4(3)](../2026/67-united-nations-sanctions-central-african-republic-amendment-regulations-2026.md#LMS1583711) of the United Nations Sanctions (Central African Republic) Amendment Regulations 2026 (SL 2026/67).
+- Regulation 3(1) **specified missions**: revoked, on 7 May 2026, by [regulation 4(2)](../2026/67-united-nations-sanctions-central-african-republic-amendment-regulations-2026.md#LMS1583711) of the United Nations Sanctions (Central African Republic) Amendment Regulations 2026 (SL 2026/67).
+- Regulation 3(1) **the Customs**: revoked, on 7 May 2026, by [regulation 4(2)](../2026/67-united-nations-sanctions-central-african-republic-amendment-regulations-2026.md#LMS1583711) of the United Nations Sanctions (Central African Republic) Amendment Regulations 2026 (SL 2026/67).
 
 </details>
 
@@ -156,51 +141,17 @@ These regulations come into force on 16 May 2014.
 
 <a id="DLM6090238"></a>
 
-#### 4 Exportation of arms to Central African Republic prohibited
+#### 4 Exportation of arms to armed groups in Central African Republic prohibited
 
-(1) No person may directly or indirectly export arms from New Zealand to the Central African Republic knowing that the arms are intended to be exported to the Central African Republic, or are intended for use in, or for the benefit of, the Central African Republic.
+(1) A person must not, directly or indirectly, export arms from New Zealand to an armed group, or an individual associated with an armed group, operating in the Central African Republic.
 
 (2) Subclause (1) does not apply to particular goods or to goods of a particular class if the Minister has consented to the exportation of those goods.
 
 (3) [Regulation 17](#DLM6090235) applies to the Minister’s consent under subclause (2).
 
-(4) Subclause (1) does not apply to—
-
-- (a) arms intended solely for the support of, or use by, specified missions; or
-- (aa) non-lethal equipment—
-  - (i) that is intended to be supplied to the Central African Republic security forces (including to state civilian law enforcement institutions) solely for the support of, or use in, reform of the security sector; and
-  - (ii) the supply of which is in co-ordination with MINUSCA and has been notified in advance to the Committee; or
-- (ab) arms—
-  - (i) that are brought into the Central African Republic by Chadian or Sudanese forces solely for their use, in international patrols of the tripartite force established on 23 May 2011 in Khartoum by the Central African Republic, Chad, and Sudan, to enhance security in the common border areas; and
-  - (ii) the supply of which is in co-operation with MINUSCA and has been approved in advance by the Committee; or
-- (b) non-lethal military equipment—
-  - (i) that is intended solely for self-protection or humanitarian aid; and
-  - (ii) the supply of which has been notified in advance to the Committee; or
-- (c) protective clothing (including flak jackets and military helmets) temporarily exported to the Central African Republic by the following persons for their own personal use in that country:
-  - (i) United Nations personnel:
-  - (ii) representatives of the media, humanitarian and development workers, and associated personnel; or
-- (d) small arms and related equipment that are intended solely for 1 (or both) of the following uses and the supply of which has been notified in advance to the Committee:
-  - (i) use by international patrols defending the Sangha River Tri-national Protected Area against poaching, smuggling of ivory and arms, or other activities contrary to the national laws or international obligations of the Central African Republic:
-  - (ii) use by armed wildlife rangers defending the Chinko Project or the Bamingui-Bangoran National Park against poaching, smuggling of ivory and arms, or other activities contrary to the national laws or international obligations of the Central African Republic; or
-- (da) any of the following items that are intended to be supplied to the Central African Republic security forces (including to state civilian law enforcement institutions) solely for the support of, or use in, reform of the security sector, and the supply of which has been notified in advance to the Committee:
-  - (i) weapons with a calibre of 14.5 millimetres or less:
-  - (ii) ammunition and components specially designed for weapons with a calibre of 14.5 millimetres or less:
-  - (iii) unarmed ground military vehicles and their spare parts:
-  - (iv) ground military vehicles mounted with weapons with a calibre of 14.5 millimetres or less and their spare parts:
-  - (v) rocket-propelled grenades:
-  - (vi) ammunition specially designed for rocket-propelled grenades:
-  - (vii) mortars with a calibre of 60 millimetres or 82 millimetres:
-  - (viii) ammunition specially designed for mortars with a calibre of 60 millimetres or 82 millimetres; or
-- (e) other sales or supply of arms, approved in advance by the Committee.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 4(1): amended, on 1 September 2022, by [regulation 5(1)](../2022/220-united-nations-sanctions-central-african-republic-amendment-regulations-2022.md#LMS724823) of the United Nations Sanctions (Central African Republic) Amendment Regulations 2022 (SL 2022/220).
-- Regulation 4(4)(aa): inserted, on 1 September 2022, by [regulation 5(2)](../2022/220-united-nations-sanctions-central-african-republic-amendment-regulations-2022.md#LMS724823) of the United Nations Sanctions (Central African Republic) Amendment Regulations 2022 (SL 2022/220).
-- Regulation 4(4)(ab): inserted, on 1 September 2022, by [regulation 5(2)](../2022/220-united-nations-sanctions-central-african-republic-amendment-regulations-2022.md#LMS724823) of the United Nations Sanctions (Central African Republic) Amendment Regulations 2022 (SL 2022/220).
-- Regulation 4(4)(b)(ii): amended, on 1 September 2022, by [regulation 5(3)](../2022/220-united-nations-sanctions-central-african-republic-amendment-regulations-2022.md#LMS724823) of the United Nations Sanctions (Central African Republic) Amendment Regulations 2022 (SL 2022/220).
-- Regulation 4(4)(d): replaced, on 1 September 2022, by [regulation 5(4)](../2022/220-united-nations-sanctions-central-african-republic-amendment-regulations-2022.md#LMS724823) of the United Nations Sanctions (Central African Republic) Amendment Regulations 2022 (SL 2022/220).
-- Regulation 4(4)(da): inserted, on 1 September 2022, by [regulation 5(4)](../2022/220-united-nations-sanctions-central-african-republic-amendment-regulations-2022.md#LMS724823) of the United Nations Sanctions (Central African Republic) Amendment Regulations 2022 (SL 2022/220).
+- Regulation 4: replaced, on 7 May 2026, by [regulation 5](../2026/67-united-nations-sanctions-central-african-republic-amendment-regulations-2026.md#LMS1583714) of the United Nations Sanctions (Central African Republic) Amendment Regulations 2026 (SL 2026/67).
 
 </details>
 
@@ -208,50 +159,33 @@ These regulations come into force on 16 May 2014.
 
 #### 4A Notification and approval in advance for exempt supplies
 
-(1) Any notification in advance under [regulation 4](#DLM6090238) in relation to a supply of arms must be given at least 20 days before the arms are delivered and must include all of the following information that applies in relation to the arms:
-
-- (a) a description of the arms, including the type, calibre, and quantity:
-- (b) details of the manufacturer and supplier:
-- (c) serial numbers:
-- (d) lot numbers:
-- (e) the mode of transport and shipping itinerary:
-- (f) the proposed date and place of delivery:
-- (g) the intended use and users of the arms, including any intended destination unit in the Central African Republic security forces:
-- (h) the intended place of storage of the arms following delivery.
-
-(2) Any request for approval in advance under regulation 4 in relation to a supply of arms must include all of the following information that applies in relation to the arms:
-
-- (a) a description of the arms, including the type, calibre, and quantity:
-- (b) details of the manufacturer and supplier:
-- (c) serial numbers or the date on which serial numbers are proposed to be provided:
-- (d) lot numbers or the date on which lot numbers are proposed to be provided:
-- (e) the mode of transport and shipping itinerary:
-- (f) the proposed date and place of delivery:
-- (g) the intended use and users of the arms, including any intended destination unit in the Central African Republic security forces:
-- (h) the intended place of storage of the arms following delivery.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 4A: inserted, on 1 September 2022, by [regulation 6](../2022/220-united-nations-sanctions-central-african-republic-amendment-regulations-2022.md#LMS724825) of the United Nations Sanctions (Central African Republic) Amendment Regulations 2022 (SL 2022/220).
+- Regulation 4A: revoked, on 7 May 2026, by [regulation 5](../2026/67-united-nations-sanctions-central-african-republic-amendment-regulations-2026.md#LMS1583714) of the United Nations Sanctions (Central African Republic) Amendment Regulations 2026 (SL 2026/67).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM6090829"></a>
 
 #### 5 Customs and Excise Act 2018 to apply to prohibited exports
 
-(1) All provisions of the [Customs and Excise Act 2018](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7038920) and of any regulations made under that Act with respect to prohibited exports (except [sections 388](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039857) and [389](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039858)) apply to arms that are intended to be exported to the Central African Republic, or are intended for use in, or for the benefit of, the Central African Republic, as if the exportation of the arms were prohibited under [section 96](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039309) of that Act.
+(1) All the provisions of the [Customs and Excise Act 2018](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7038920) with respect to prohibited exports apply to arms whose exportation is prohibited by [regulation 4](#DLM6090238) as if the exportation of the arms were prohibited under [section 96](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039309) of that Act.
 
-(2) Subclause (1) does not apply to particular goods or to goods of a particular class if—
+(2) However, the following provisions of the [Customs and Excise Act 2018](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7038920) do not apply to those arms:
 
-- (a) the Minister has consented to the exportation of those goods; or
-- (b) the goods are of the kind described in [regulation 4(4)(a) to (e)](#DLM6090238).
+- (a) [section 186(b)(ii)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039443):
+- (b) [section 188(1)(b) and (2)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039444):
+- (c) [section 189(2)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039445):
+- (d) [sections 388](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039857) and [389](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039858):
+- (e) [clauses 1(3)(b)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7040140), [4(2)(b)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7040143), and [6](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7040145) of Schedule 5.
+
+(3) The Comptroller of Customs must give any of those arms to which the Crown has title as forfeited goods to a person authorised in writing by the Secretary of Foreign Affairs and Trade to receive the arms (instead of disposing of the arms under [section 189(2)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039445) of the Customs and Excise Act 2018).
 
 <details><summary>Amendment history</summary>
 
-- Regulation 5(1): replaced, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
-- Regulation 5(1): amended, on 1 September 2022, by [regulation 7(1)](../2022/220-united-nations-sanctions-central-african-republic-amendment-regulations-2022.md#LMS724826) of the United Nations Sanctions (Central African Republic) Amendment Regulations 2022 (SL 2022/220).
-- Regulation 5(2): inserted, on 1 September 2022, by [regulation 7(2)](../2022/220-united-nations-sanctions-central-african-republic-amendment-regulations-2022.md#LMS724826) of the United Nations Sanctions (Central African Republic) Amendment Regulations 2022 (SL 2022/220).
+- Regulation 5: replaced, on 7 May 2026, by [regulation 5](../2026/67-united-nations-sanctions-central-african-republic-amendment-regulations-2026.md#LMS1583714) of the United Nations Sanctions (Central African Republic) Amendment Regulations 2026 (SL 2026/67).
 
 </details>
 
@@ -259,17 +193,15 @@ These regulations come into force on 16 May 2014.
 
 #### 6 Detention of prohibited exports
 
-(1) A Customs officer may detain any goods that the Customs officer has reasonable cause to suspect are prohibited goods.
+(1) A Customs officer may detain any goods that the Customs officer has reasonable cause to suspect are arms whose exportation is prohibited under [regulation 4](#DLM6090238).
 
-(2) In this regulation, **prohibited goods** means arms that are intended to be exported to the Central African Republic, or are intended for use in, or for the benefit of, the Central African Republic, other than—
-
-- (a) goods whose exportation the Minister has consented to; and
-- (b) goods of the kind described in [regulation 4(4)(a) to (e)](#DLM6090238).
+(2) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
+- Regulation 6(1): amended, on 7 May 2026, by [regulation 6(1)](../2026/67-united-nations-sanctions-central-african-republic-amendment-regulations-2026.md#LMS1583715) of the United Nations Sanctions (Central African Republic) Amendment Regulations 2026 (SL 2026/67).
 - Regulation 6(1): amended, on 1 September 2022, by [regulation 8(1)](../2022/220-united-nations-sanctions-central-african-republic-amendment-regulations-2022.md#LMS724828) of the United Nations Sanctions (Central African Republic) Amendment Regulations 2022 (SL 2022/220).
-- Regulation 6(2): inserted, on 1 September 2022, by [regulation 8(2)](../2022/220-united-nations-sanctions-central-african-republic-amendment-regulations-2022.md#LMS724828) of the United Nations Sanctions (Central African Republic) Amendment Regulations 2022 (SL 2022/220).
+- Regulation 6(2): revoked, on 7 May 2026, by [regulation 6(2)](../2026/67-united-nations-sanctions-central-african-republic-amendment-regulations-2026.md#LMS1583715) of the United Nations Sanctions (Central African Republic) Amendment Regulations 2026 (SL 2026/67).
 
 </details>
 
@@ -277,32 +209,23 @@ These regulations come into force on 16 May 2014.
 
 #### 7 Prohibited exports not to be loaded onto ship or aircraft
 
-(1) The master of a ship or the pilot in command of an aircraft must not permit to be laden in the ship or aircraft any arms, knowing that the arms are intended to be exported to the Central African Republic, or knowing that they are intended for use in, or for the benefit of, the Central African Republic.
-
-(2) Subclause (1) does not apply to particular goods or to goods of a particular class if—
-
-- (a) the Minister has consented to the exportation of those goods; or
-- (b) the goods are of the kind described in [regulation 4(4)(a) to (e)](#DLM6090238).
+The master of a ship or the pilot in command of an aircraft must not allow arms whose exportation is prohibited under [regulation 4](#DLM6090238) to be loaded onto the ship or aircraft.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 7(1): amended, on 1 September 2022, by [regulation 9(1)](../2022/220-united-nations-sanctions-central-african-republic-amendment-regulations-2022.md#LMS724829) of the United Nations Sanctions (Central African Republic) Amendment Regulations 2022 (SL 2022/220).
-- Regulation 7(2): inserted, on 1 September 2022, by [regulation 9(2)](../2022/220-united-nations-sanctions-central-african-republic-amendment-regulations-2022.md#LMS724829) of the United Nations Sanctions (Central African Republic) Amendment Regulations 2022 (SL 2022/220).
+- Regulation 7: replaced, on 7 May 2026, by [regulation 7](../2026/67-united-nations-sanctions-central-african-republic-amendment-regulations-2026.md#LMS1583718) of the United Nations Sanctions (Central African Republic) Amendment Regulations 2026 (SL 2026/67).
 
 </details>
 
 <a id="DLM6090832"></a>
 
-#### 8 Power to withhold clearance of ship or aircraft
+#### 8 Customs officer may withhold clearance of ship or aircraft in certain circumstances
 
-(1) The Customs may withhold the clearance of any ship or aircraft so long as there are on board the ship or aircraft any arms that any Customs officer has reasonable cause to suspect are prohibited goods.
-
-(2) In this regulation, **prohibited goods** has the same meaning as in [regulation 6](#DLM6090830).
+A Customs officer may withhold the grant of a certificate of clearance under [section 37](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039235) of the Customs and Excise Act 2018 in respect of a ship or aircraft if the Customs officer has reasonable cause to suspect that arms whose exportation is prohibited under [regulation 4](#DLM6090238) are on board the ship or aircraft.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 8(1): amended, on 1 September 2022, by [regulation 10(1)](../2022/220-united-nations-sanctions-central-african-republic-amendment-regulations-2022.md#LMS724831) of the United Nations Sanctions (Central African Republic) Amendment Regulations 2022 (SL 2022/220).
-- Regulation 8(2): inserted, on 1 September 2022, by [regulation 10(2)](../2022/220-united-nations-sanctions-central-african-republic-amendment-regulations-2022.md#LMS724831) of the United Nations Sanctions (Central African Republic) Amendment Regulations 2022 (SL 2022/220).
+- Regulation 8: replaced, on 7 May 2026, by [regulation 7](../2026/67-united-nations-sanctions-central-african-republic-amendment-regulations-2026.md#LMS1583718) of the United Nations Sanctions (Central African Republic) Amendment Regulations 2026 (SL 2026/67).
 
 </details>
 
@@ -312,21 +235,15 @@ These regulations come into force on 16 May 2014.
 
 #### 9 Transactions in relation to arms prohibited
 
-(1) No person in New Zealand, and no New Zealand citizen in any place outside New Zealand, may enter into, or be concerned in, any sale, transfer, carriage, or delivery of, or other dealing with, any arms, knowing that those arms—
+(1) A New Zealand person must not enter into, or be concerned in, any sale, transfer, carriage, or delivery of, or other dealing with, any arms knowing that those arms are intended to be imported to, for use by, or for the benefit of, an armed group, or an individual associated with an armed group, operating in the Central African Republic.
 
-- (a) are intended to be imported into the Central African Republic; or
-- (b) are intended for use in, or for the benefit of, the Central African Republic.
+(2) Subclause (1) does not apply to particular goods or to goods of a particular class if the Minister has consented to the sale, transfer, carriage, or delivery of, or other dealing with, those goods.
 
-(2) Subclause (1)(a) or (b) does not apply to particular goods or to goods of a particular class if—
-
-- (a) the Minister has consented to that sale, transfer, carriage, or delivery of, or other dealing with, those goods; or
-- (b) the goods are of the kind described in [regulation 4(4)(a) to (e)](#DLM6090238).
-
-(3) [Regulation 17](#DLM6090235) applies to the Minister’s consent under subclause (2)(a).
+(3) [Regulation 17](#DLM6090235) applies to the Minister’s consent under subclause (2).
 
 <details><summary>Amendment history</summary>
 
-- Regulation 9(1)(b): replaced, on 1 September 2022, by [regulation 11](../2022/220-united-nations-sanctions-central-african-republic-amendment-regulations-2022.md#LMS724832) of the United Nations Sanctions (Central African Republic) Amendment Regulations 2022 (SL 2022/220).
+- Regulation 9: replaced, on 7 May 2026, by [regulation 8](../2026/67-united-nations-sanctions-central-african-republic-amendment-regulations-2026.md#LMS1583720) of the United Nations Sanctions (Central African Republic) Amendment Regulations 2026 (SL 2026/67).
 
 </details>
 
@@ -334,16 +251,22 @@ These regulations come into force on 16 May 2014.
 
 <a id="DLM6090835"></a>
 
-#### 10 Carriage of arms to or from Central African Republic prohibited
+#### 10 Carriage of certain arms to Central African Republic prohibited
 
-(1) No New Zealand ship or New Zealand aircraft may be used for the carriage of arms if the carriage is, or forms part of, the carriage of those arms from any place to the Central African Republic.
+(1) A New Zealand ship or New Zealand aircraft must not be used for the carriage of arms if the carriage is, or forms part of, the carriage of those arms from any place to the Central African Republic for use by, or for the benefit of, an armed group, or an individual associated with an armed group, operating in the Central African Republic.
 
-(2) Subclause (1) does not apply if—
-
-- (a) the Minister has consented to the exportation of those arms under [regulation 4(2)](#DLM6090238) or [9(2)(a)](#DLM6090248); or
-- (b) the goods are of the kind described in [regulation 4(4)(a) to (e)](#DLM6090238).
+(2) Subclause (1) does not apply if the Minister has consented to the exportation of, or transaction in relation to, the arms under [regulation 4(2)](#DLM6090238) or [9(2)](#DLM6090248).
 
 (3) Subclause (1) does not limit any of [regulations 4 to 9](#DLM6090238).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10 heading: amended, on 7 May 2026, by [regulation 9(1)](../2026/67-united-nations-sanctions-central-african-republic-amendment-regulations-2026.md#LMS1583721) of the United Nations Sanctions (Central African Republic) Amendment Regulations 2026 (SL 2026/67).
+- Regulation 10(1): amended, on 7 May 2026, by [regulation 9(2)](../2026/67-united-nations-sanctions-central-african-republic-amendment-regulations-2026.md#LMS1583721) of the United Nations Sanctions (Central African Republic) Amendment Regulations 2026 (SL 2026/67).
+- Regulation 10(1): amended, on 7 May 2026, by [regulation 9(3)](../2026/67-united-nations-sanctions-central-african-republic-amendment-regulations-2026.md#LMS1583721) of the United Nations Sanctions (Central African Republic) Amendment Regulations 2026 (SL 2026/67).
+- Regulation 10(2): replaced, on 7 May 2026, by [regulation 9(4)](../2026/67-united-nations-sanctions-central-african-republic-amendment-regulations-2026.md#LMS1583721) of the United Nations Sanctions (Central African Republic) Amendment Regulations 2026 (SL 2026/67).
+
+</details>
 
 <a id="DLM6090836"></a>
 
@@ -357,11 +280,17 @@ These regulations come into force on 16 May 2014.
 (2) However, a person is not guilty of an offence under subclause (1) unless they knew—
 
 - (a) that the goods carried on the ship or aircraft were or included arms; or
-- (b) that the carriage of the arms was, or formed part of, the carriage of goods from any place to or from the Central African Republic.
+- (b) that—
+  - (i) the carriage of the arms was, or formed part of, the carriage of goods from any place to the Central African Republic; and
+  - (ii) the arms were for use by, or for the benefit of, an armed group, or an individual associated with an armed group, operating in the Central African Republic.
+
+(3) In this regulation, **charterer**, in relation to a ship or aircraft, includes any person acting as the agent of the charterer.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 11(2): replaced, on 1 September 2022, by [regulation 12](../2022/220-united-nations-sanctions-central-african-republic-amendment-regulations-2022.md#LMS724833) of the United Nations Sanctions (Central African Republic) Amendment Regulations 2022 (SL 2022/220).
+- Regulation 11(2)(b): replaced, on 7 May 2026, by [regulation 10(1)](../2026/67-united-nations-sanctions-central-african-republic-amendment-regulations-2026.md#LMS1583723) of the United Nations Sanctions (Central African Republic) Amendment Regulations 2026 (SL 2026/67).
+- Regulation 11(3): inserted, on 7 May 2026, by [regulation 10(2)](../2026/67-united-nations-sanctions-central-african-republic-amendment-regulations-2026.md#LMS1583723) of the United Nations Sanctions (Central African Republic) Amendment Regulations 2026 (SL 2026/67).
 
 </details>
 
@@ -369,30 +298,29 @@ These regulations come into force on 16 May 2014.
 
 <a id="DLM6090265"></a>
 
-#### 12 Provision to Central African Republic of technical training or assistance relating to arms prohibited
+#### 12 Provision to Central African Republic of certain technical training or assistance prohibited
 
-(1) No person in New Zealand, and no New Zealand citizen in any place outside New Zealand, may provide technical training or assistance related to the following matters, knowing that the training or assistance is provided to a person in the Central African Republic—
+(1) A New Zealand person must not provide technical training or assistance, including financial or other assistance, to an armed group, or an individual associated with an armed group, operating in the Central African Republic, if the training or assistance is related to—
 
 - (a) military activities; or
-- (b) the provision, manufacture, maintenance, or use of any arms.
+- (b) the provision, maintenance, or use of any arms.
 
 (2) Subclause (1) does not apply if the training or assistance—
 
 - (a) has been consented to by the Minister; or
-- (b) has been approved in advance by the Committee; or
-- (c) is related to arms of the kind described in [regulation 4(4)(a) to (e)](#DLM6090238).
+- (b) has been approved in advance by the Committee.
+- (c) *\[Revoked\]*
 
-(2A) Subclause (1) does not apply to training or assistance provided by United Nations member State forces to the Central African Republic security forces (including to state civilian law enforcement institutions)—
-
-- (a) that is intended solely for the support of, or use in, reform of the security sector; and
-- (b) the provision of which is in co-ordination with MINUSCA and has been notified in advance to the Committee.
+(2A) *\[Revoked\]*
 
 (3) [Regulation 17](#DLM6090235) applies to the Minister’s consent under subclause (2)(a).
 
 <details><summary>Amendment history</summary>
 
-- Regulation 12(1): amended, on 1 September 2022, by [regulation 13(1)](../2022/220-united-nations-sanctions-central-african-republic-amendment-regulations-2022.md#LMS724834) of the United Nations Sanctions (Central African Republic) Amendment Regulations 2022 (SL 2022/220).
-- Regulation 12(2A): inserted, on 1 September 2022, by [regulation 13(2)](../2022/220-united-nations-sanctions-central-african-republic-amendment-regulations-2022.md#LMS724834) of the United Nations Sanctions (Central African Republic) Amendment Regulations 2022 (SL 2022/220).
+- Regulation 12 heading: amended, on 7 May 2026, by [regulation 11(1)](../2026/67-united-nations-sanctions-central-african-republic-amendment-regulations-2026.md#LMS1583724) of the United Nations Sanctions (Central African Republic) Amendment Regulations 2026 (SL 2026/67).
+- Regulation 12(1): replaced, on 7 May 2026, by [regulation 11(2)](../2026/67-united-nations-sanctions-central-african-republic-amendment-regulations-2026.md#LMS1583724) of the United Nations Sanctions (Central African Republic) Amendment Regulations 2026 (SL 2026/67).
+- Regulation 12(2)(c): revoked, on 7 May 2026, by [regulation 11(3)](../2026/67-united-nations-sanctions-central-african-republic-amendment-regulations-2026.md#LMS1583724) of the United Nations Sanctions (Central African Republic) Amendment Regulations 2026 (SL 2026/67).
+- Regulation 12(2A): revoked, on 7 May 2026, by [regulation 11(4)](../2026/67-united-nations-sanctions-central-african-republic-amendment-regulations-2026.md#LMS1583724) of the United Nations Sanctions (Central African Republic) Amendment Regulations 2026 (SL 2026/67).
 
 </details>
 
@@ -450,7 +378,7 @@ These regulations come into force on 16 May 2014.
 
 #### 15 Prohibition on sending assets, money, or securities to designated persons
 
-(1) No person in New Zealand, and no New Zealand citizen in any place outside New Zealand, may send, transfer, or deliver, or cause to be sent, transferred, or delivered, whether directly or indirectly, any asset, money, or security, knowing that it is being sent, transferred, or delivered—
+(1) A New Zealand person must not send, transfer, or deliver, or cause to be sent, transferred, or delivered, whether directly or indirectly, any asset, money, or security, knowing that it is being sent, transferred, or delivered—
 
 - (a) to a designated person; or
 - (b) for the benefit of a designated person.
@@ -461,6 +389,7 @@ These regulations come into force on 16 May 2014.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 15(1): amended, on 7 May 2026, by [regulation 12](../2026/67-united-nations-sanctions-central-african-republic-amendment-regulations-2026.md#LMS1583725) of the United Nations Sanctions (Central African Republic) Amendment Regulations 2026 (SL 2026/67).
 - Regulation 15(1): amended, on 1 September 2022, by [regulation 16](../2022/220-united-nations-sanctions-central-african-republic-amendment-regulations-2022.md#LMS724837) of the United Nations Sanctions (Central African Republic) Amendment Regulations 2022 (SL 2022/220).
 
 </details>
@@ -487,9 +416,20 @@ These regulations come into force on 16 May 2014.
 - (a) the Minister is satisfied that the payment will not, directly or indirectly, be received by a designated person; and
 - (b) at least 10 working days’ notice of the Minister’s intention to consent has been given to the Committee.
 
-(5) [Regulations 14(1)](#DLM6090256) and [15(1)](#DLM6090258) do not apply to an act consented to under subclause (1), (2), or (4).
+(5) [Regulations 14(1)](#DLM6090256) and [15(1)](#DLM6090258) do not apply to a dealing—
+
+- (a) consented to under subclause (1), (2), or (4); or
+- (b) that is—
+  - (i) necessary to ensure the timely delivery of humanitarian assistance or to support other activities that support basic human needs; and
+  - (ii) carried out by an entity set out in paragraph 1 of resolution 2664.
 
 (6) [Regulation 17](#DLM6090235) does not apply to the giving of a consent under subclause (1), (2), or (4).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 16(5): replaced, on 7 May 2026, by [regulation 13](../2026/67-united-nations-sanctions-central-african-republic-amendment-regulations-2026.md#LMS1583726) of the United Nations Sanctions (Central African Republic) Amendment Regulations 2026 (SL 2026/67).
+
+</details>
 
 ### Minister’s consent
 
@@ -497,14 +437,15 @@ These regulations come into force on 16 May 2014.
 
 #### 17 Preconditions to consent
 
-The Minister may consent to an activity under [regulation 4(2)](#DLM6090238), [9(2)(a)](#DLM6090248), [12(2)(a)](#DLM6090265), [14(2)](#DLM6090256), or [15(2)](#DLM6090258) only if satisfied that the activity is not inconsistent with the measures set out in—
+The Minister may consent to an activity under [regulation 4(2)](#DLM6090238), [9(2)](#DLM6090248), [12(2)(a)](#DLM6090265), [14(2)](#DLM6090256), or [15(2)](#DLM6090258) only if satisfied that the activity is not inconsistent with the measures set out in—
 
-- (a) paragraph 1 of resolution 2588:
+- (a) paragraph 2 of resolution 2745:
 - (b) paragraph 32 of resolution 2134.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 17(a): replaced, on 1 September 2022, by [regulation 17](../2022/220-united-nations-sanctions-central-african-republic-amendment-regulations-2022.md#LMS724838) of the United Nations Sanctions (Central African Republic) Amendment Regulations 2022 (SL 2022/220).
+- Regulation 17: amended, on 7 May 2026, by [regulation 14(1)](../2026/67-united-nations-sanctions-central-african-republic-amendment-regulations-2026.md#LMS1583727) of the United Nations Sanctions (Central African Republic) Amendment Regulations 2026 (SL 2026/67).
+- Regulation 17(a): replaced, on 7 May 2026, by [regulation 14(2)](../2026/67-united-nations-sanctions-central-african-republic-amendment-regulations-2026.md#LMS1583727) of the United Nations Sanctions (Central African Republic) Amendment Regulations 2026 (SL 2026/67).
 
 </details>
 
@@ -560,6 +501,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[United Nations Sanctions (Central African Republic) Amendment Regulations 2026](../2026/67-united-nations-sanctions-central-african-republic-amendment-regulations-2026.md#LMS1583691) (SL 2026/67)
 
 Civil Aviation Act 2023 (2023 No 10): [section 486](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS50163)
 
