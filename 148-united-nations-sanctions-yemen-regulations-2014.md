@@ -10,9 +10,9 @@ gazetted: "2014-05-15"
 
 # United Nations Sanctions (Yemen) Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/148-united-nations-sanctions-yemen-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/148-united-nations-sanctions-yemen-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/148-united-nations-sanctions-yemen-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/148/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/148-united-nations-sanctions-yemen-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/148-united-nations-sanctions-yemen-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/148-united-nations-sanctions-yemen-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/148/en/2026-05-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 April 2025
+**Version as at:** 7 May 2026
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -114,6 +114,8 @@ These regulations come into force on 16 May 2014.
 
 **resolution 2216** means resolution 2216 (2015) of the Security Council of the United Nations adopted on 14 April 2015
 
+**resolution 2664** means resolution 2664 (2022) of the Security Council of the United Nations adopted on 9 December 2022
+
 **the Customs** has the same meaning as Customs in [section 5(1)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018.
 
 (2) The Minister may publish, in any manner the Minister thinks fit (for example, by notice in the *Gazette* or publication on the Internet, or both),—
@@ -130,6 +132,7 @@ These regulations come into force on 16 May 2014.
 - Regulation 3(1) **Customs and Excise Act 2018**: inserted, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Regulation 3(1) **Customs officer**: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Regulation 3(1) **New Zealand registered craft** paragraph (b)(i): amended, on 5 April 2025, by [section 486](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
+- Regulation 3(1) **resolution 2664**: inserted, on 7 May 2026, by [regulation 4](../2026/73-united-nations-sanctions-yemen-amendment-regulations-2026.md#LMS1583271) of the United Nations Sanctions (Yemen) Amendment Regulations 2026 (SL 2026/73).
 - Regulation 3(1) **the Customs**: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
@@ -365,12 +368,7 @@ These regulations come into force on 16 May 2014.
 - (a) by a designated person; or
 - (b) by an agent of a designated person.
 
-(2) Subclause (1) does not apply if—
-
-- (a) the dealing has been exempted by the Committee from the sanctions measures in resolution 2140—
-  - (i) in order to facilitate the work of the United Nations and other humanitarian organisations in Yemen; or
-  - (ii) for any other purpose consistent with the objectives of resolution 2140; or
-- (b) the Minister has consented to the dealing in accordance with [regulation 7](#DLM6094227).
+(2) *\[Revoked\]*
 
 (3) *\[Revoked\]*
 
@@ -378,7 +376,7 @@ These regulations come into force on 16 May 2014.
 
 - Regulation 5: replaced, on 6 August 2015, by [regulation 6](../2015/172-united-nations-sanctions-yemen-amendment-regulations-2015.md#DLM6513890) of the United Nations Sanctions (Yemen) Amendment Regulations 2015 (LI 2015/172).
 - Regulation 5(1): amended, on 1 September 2022, by [regulation 12(1)](../2022/224-united-nations-sanctions-yemen-amendment-regulations-2022.md#LMS726164) of the United Nations Sanctions (Yemen) Amendment Regulations 2022 (SL 2022/224).
-- Regulation 5(2): replaced, on 1 September 2022, by [regulation 12(2)](../2022/224-united-nations-sanctions-yemen-amendment-regulations-2022.md#LMS726164) of the United Nations Sanctions (Yemen) Amendment Regulations 2022 (SL 2022/224).
+- Regulation 5(2): revoked, on 7 May 2026, by [regulation 5](../2026/73-united-nations-sanctions-yemen-amendment-regulations-2026.md#LMS1583272) of the United Nations Sanctions (Yemen) Amendment Regulations 2026 (SL 2026/73).
 - Regulation 5(3): revoked, on 1 September 2022, by [regulation 12(3)](../2022/224-united-nations-sanctions-yemen-amendment-regulations-2022.md#LMS726164) of the United Nations Sanctions (Yemen) Amendment Regulations 2022 (SL 2022/224).
 
 </details>
@@ -394,18 +392,13 @@ These regulations come into force on 16 May 2014.
 
 (2) Subclause (1) applies both to a person in New Zealand and to a New Zealand citizen in any place outside New Zealand.
 
-(3) Subclause (1) does not apply if—
-
-- (a) the sending, transfer, or delivery of the property has been exempted by the Committee from the sanctions measures in resolution 2140—
-  - (i) in order to facilitate the work of the United Nations and other humanitarian organisations in Yemen; or
-  - (ii) for any other purpose consistent with the objectives of resolution 2140; or
-- (b) the Minister has consented to the sending, transfer, or delivery of the property in accordance with [regulation 7](#DLM6094227).
+(3) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
 - Regulation 6: replaced, on 6 August 2015, by [regulation 6](../2015/172-united-nations-sanctions-yemen-amendment-regulations-2015.md#DLM6513890) of the United Nations Sanctions (Yemen) Amendment Regulations 2015 (LI 2015/172).
 - Regulation 6(1): amended, on 1 September 2022, by [regulation 13(1)](../2022/224-united-nations-sanctions-yemen-amendment-regulations-2022.md#LMS726165) of the United Nations Sanctions (Yemen) Amendment Regulations 2022 (SL 2022/224).
-- Regulation 6(3): replaced, on 1 September 2022, by [regulation 13(2)](../2022/224-united-nations-sanctions-yemen-amendment-regulations-2022.md#LMS726165) of the United Nations Sanctions (Yemen) Amendment Regulations 2022 (SL 2022/224).
+- Regulation 6(3): revoked, on 7 May 2026, by [regulation 6](../2026/73-united-nations-sanctions-yemen-amendment-regulations-2026.md#LMS1583273) of the United Nations Sanctions (Yemen) Amendment Regulations 2026 (SL 2026/73).
 
 </details>
 
@@ -413,15 +406,21 @@ These regulations come into force on 16 May 2014.
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 6 August 2015, by [regulation 6](../2015/172-united-nations-sanctions-yemen-amendment-regulations-2015.md#DLM6513890) of the United Nations Sanctions (Yemen) Amendment Regulations 2015 (LI 2015/172).
+- Heading: revoked, on 7 May 2026, by [regulation 7](../2026/73-united-nations-sanctions-yemen-amendment-regulations-2026.md#LMS1583274) of the United Nations Sanctions (Yemen) Amendment Regulations 2026 (SL 2026/73).
 
 </details>
 
 <a id="DLM6094227"></a>
 
-#### 7 Minister may consent to activity prohibited by regulation 5(1) or 6(1)
+#### 7 Exceptions to regulations 5(1) and 6(1)
 
-(1) If the Minister consents to an activity under this regulation, the prohibitions in [regulations 5(1)](#DLM6094224) and [6(1)](#DLM6094226) do not apply to the activity.
+(1) The prohibitions in [regulations 5(1)](#DLM6094224) and [6(1)](#DLM6094226) do not apply to an activity that—
+
+- (a) the Minister has consented to in accordance with this regulation; or
+- (b) has been exempted by the Committee from the sanctions measures in resolution 2140—
+  - (i) in order to facilitate the work of the United Nations and other humanitarian organisations in Yemen; or
+  - (ii) for any other purposes consistent with resolution 2140; or
+- (c) is carried out by an entity set out in paragraph 1 of resolution 2664 and is necessary to ensure the timely delivery of humanitarian assistance, or to support other activities that support basic human needs.
 
 (2) In deciding whether to consent to an activity under this regulation, the Minister must have regard to paragraphs 12, 13, and 14 of resolution 2140.
 
@@ -446,6 +445,8 @@ These regulations come into force on 16 May 2014.
 <details><summary>Amendment history</summary>
 
 - Regulation 7: replaced, on 6 August 2015, by [regulation 6](../2015/172-united-nations-sanctions-yemen-amendment-regulations-2015.md#DLM6513890) of the United Nations Sanctions (Yemen) Amendment Regulations 2015 (LI 2015/172).
+- Regulation 7 heading: replaced, on 7 May 2026, by [regulation 8(1)](../2026/73-united-nations-sanctions-yemen-amendment-regulations-2026.md#LMS1583275) of the United Nations Sanctions (Yemen) Amendment Regulations 2026 (SL 2026/73).
+- Regulation 7(1): replaced, on 7 May 2026, by [regulation 8(2)](../2026/73-united-nations-sanctions-yemen-amendment-regulations-2026.md#LMS1583275) of the United Nations Sanctions (Yemen) Amendment Regulations 2026 (SL 2026/73).
 
 </details>
 
@@ -509,6 +510,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[United Nations Sanctions (Yemen) Amendment Regulations 2026](../2026/73-united-nations-sanctions-yemen-amendment-regulations-2026.md#LMS1583263) (SL 2026/73)
 
 Civil Aviation Act 2023 (2023 No 10): [section 486](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS50163)
 
