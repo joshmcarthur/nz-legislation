@@ -9,9 +9,9 @@ assent: "1975-06-26"
 
 # Ombudsmen Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2026-04-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2026-05-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 April 2026
+**Version as at:** 7 May 2026
 
 **Assent:** 26 June 1975
 
@@ -1378,6 +1378,8 @@ AsureQuality Limited
 
 Auckland Light Rail Limited
 
+Auckland Regional Transport Committee and its permanent advisors
+
 Aviation Security Service
 
 Board established by [section 8](../2005/39-charities-act-2005.md#DLM345011) of the Charities Act 2005
@@ -1690,6 +1692,7 @@ WorkSafe New Zealand
 - Schedule 1 Part 2 AsureQuality Limited: inserted, on 29 November 2007, by [clause 4](../../../secondary-legislation/pco-drafted/2007/330-state-owned-enterprises-asurequality-limited-order-2007.md#DLM981292) of the State-Owned Enterprises (AsureQuality Limited) Order 2007 (SR 2007/330).
 - Schedule 1 Part 2 At Work Insurance Limited: repealed, on 1 January 2003, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171048) of the Ombudsmen (Schedule 1) Order 2002 (SR 2002/385).
 - Schedule 1 Part 2 Auckland Light Rail Limited: inserted, on 6 October 2022, by [clause 4](../../../secondary-legislation/pco-drafted/2022/272-ombudsmen-auckland-light-rail-limited-order-2022.md#LMS758103) of the Ombudsmen (Auckland Light Rail Limited) Order 2022 (SL 2022/272).
+- Schedule 1 Part 2 Auckland Regional Transport Committee and its permanent advisors: inserted, on 7 May 2026, by [section 23](../2026/15-local-government-auckland-council-transport-governance-amendment-act-2026.md#LMS1444726) of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
 - Schedule 1 Part 2 Authority for Advanced Vocational Awards: repealed, on 23 July 1990, by [section 50(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 - Schedule 1 Part 2 Aviation Security Service: inserted, on 1 December 2006, by [clause 3(2)](../../../secondary-legislation/pco-drafted/2006/322-ombudsmen-act-schedule-1-order-no-3-2006.md#DLM413373) of the Ombudsmen Act (Schedule 1) Order (No 3) 2006 (SR 2006/322).
 - Schedule 1 Part 2 Blood transfusion trust established under section 92J of the Health Act 1956: repealed, on 4 July 1998, by [section 10](../1998/86-health-amendment-act-1998.md#DLM428199) of the Health Amendment Act 1998 (1998 No 86).
@@ -2335,6 +2338,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15): [section 23](../2026/15-local-government-auckland-council-transport-governance-amendment-act-2026.md#LMS1444726)
 
 Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12): [section 16](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530046)
 
