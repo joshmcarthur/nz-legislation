@@ -10,9 +10,9 @@ gazetted: "2008-08-21"
 
 # United Nations Sanctions (Lebanon) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/262-united-nations-sanctions-lebanon-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/262-united-nations-sanctions-lebanon-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/262-united-nations-sanctions-lebanon-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/262/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/262-united-nations-sanctions-lebanon-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/262-united-nations-sanctions-lebanon-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/262-united-nations-sanctions-lebanon-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/262/en/2026-05-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 April 2025
+**Version as at:** 7 May 2026
 
 Anand Satyanand, Governor-General
 
@@ -249,11 +249,17 @@ SR 2005/339 [r 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (a) that is owned or controlled, directly or indirectly, by a designated person or a person or entity acting on behalf, or at the direction, of a designated person; and
 - (b) that is located in New Zealand.
 
-(2) Subclause (1) does not apply if the Minister has consented under [regulation 16](#DLM1471810) to that transfer, sale, assignment, or disposal of, payment for, or other dealing with, the asset, money, or security.
+(2) *\[Revoked\]*
 
 (3) It is a defence to a prosecution under this regulation in respect of any asset, money, or security derived or generated from any asset, money, or security of the kind specified in subclause (1)(a) (a **restricted item**) if the defendant proves that he or she received the asset, money, or security in good faith, at a time when he or she did not know that it was a restricted item or derived or generated from a restricted item.
 
 SR 2005/339 [r 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/339-united-nations-sanctions-cote-divoire-regulations-2005.md)
+
+<details><summary>Amendment history</summary>
+
+- Clause 14(2): revoked, on 7 May 2026, by [clause 4](../2026/70-united-nations-sanctions-lebanon-amendment-regulations-2026.md#LMS1583360) of the United Nations Sanctions (Lebanon) Amendment Regulations 2026 (SL 2026/70).
+
+</details>
 
 <a id="DLM1471809"></a>
 
@@ -264,17 +270,36 @@ SR 2005/339 [r 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (a) to a designated person or a person or entity acting on behalf, or at the direction, of a designated person; or
 - (b) for the benefit of a designated person or a person or entity acting on behalf, or at the direction, of a designated person.
 
-(2) Subclause (1) does not apply if the Minister has consented under [regulation 16](#DLM1471810) to that sending, transfer, or delivery of the asset, money, or security.
+(2) *\[Revoked\]*
 
 SR 2005/339 [r 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/339-united-nations-sanctions-cote-divoire-regulations-2005.md)
+
+<details><summary>Amendment history</summary>
+
+- Clause 15(2): revoked, on 7 May 2026, by [clause 5](../2026/70-united-nations-sanctions-lebanon-amendment-regulations-2026.md#LMS1583361) of the United Nations Sanctions (Lebanon) Amendment Regulations 2026 (SL 2026/70).
+
+</details>
 
 <a id="DLM1471810"></a>
 
 #### 16 Exceptions to regulations 14 and 15
 
-(1) Nothing in [regulation 14(1)](#DLM1471807) or [15(1)](#DLM1471809) applies to any dealing authorised by a consent under subclause (2).
+(1) [Regulations 14(1)](#DLM1471807) and [15](#DLM1471809) do not apply to an act in relation to an asset, money, or security that—
 
-(2) The Minister may consent to any dealing with an asset, money, or security if the Minister is satisfied that the Committee has determined under paragraph 2(ii) of the Annex to resolution 1636 of the Security Council of the United Nations that the dealing is necessary for basic expenses.
+- (a) is authorised by a consent under subclause (2); or
+- (b) is—
+  - (i) necessary to ensure the timely delivery of humanitarian assistance or to support other activities that support basic human needs; and
+  - (ii) carried out by an entity set out in paragraph 1 of resolution 2664 of the Security Council of the United Nations.
+
+(2) The Minister may consent to an act in relation to any asset, money, or security if the Minister is satisfied that the Committee has determined under paragraph 2(ii) of the Annex to resolution 1636 of the Security Council of the United Nations that the act is necessary for basic expenses.
+
+<details><summary>Amendment history</summary>
+
+- Clause 16(1): replaced, on 7 May 2026, by [clause 6(1)](../2026/70-united-nations-sanctions-lebanon-amendment-regulations-2026.md#LMS1583362) of the United Nations Sanctions (Lebanon) Amendment Regulations 2026 (SL 2026/70).
+- Clause 16(2): amended, on 7 May 2026, by [clause 6(2)](../2026/70-united-nations-sanctions-lebanon-amendment-regulations-2026.md#LMS1583362) of the United Nations Sanctions (Lebanon) Amendment Regulations 2026 (SL 2026/70).
+- Clause 16(2): amended, on 7 May 2026, by [clause 6(3)](../2026/70-united-nations-sanctions-lebanon-amendment-regulations-2026.md#LMS1583362) of the United Nations Sanctions (Lebanon) Amendment Regulations 2026 (SL 2026/70).
+
+</details>
 
 ### Entry and transit of designated persons
 
@@ -360,6 +385,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[United Nations Sanctions (Lebanon) Amendment Regulations 2026](../2026/70-united-nations-sanctions-lebanon-amendment-regulations-2026.md#LMS1583354) (SL 2026/70)
 
 Civil Aviation Act 2023 (2023 No 10): [section 486](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS50163)
 
