@@ -2,24 +2,24 @@
 title: "Carter Trust Act 1961"
 work: "act/private/1961/4"
 number: "1961 No 4"
-assent: "1961-12-01"
+assent: "1961-11-30"
 ---
 
 <a id="DLM103568"></a>
 
 # Carter Trust Act 1961
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/1961/4-carter-trust-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1961/4-carter-trust-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1961/4-carter-trust-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/private/1961/4/en/2002-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/1961/4-carter-trust-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1961/4-carter-trust-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1961/4-carter-trust-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/private/1961/4/en/2026-05-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2002
+**Version as at:** 7 May 2026
 
 **Assent:** 1 December 1961
 
 **Commencement:** 1 December 1961
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 An Act to vary the trusts of the will of the late Charles Rooking Carter and to facilitate establishment of a home for aged persons in Carterton
 
@@ -57,21 +57,22 @@ This Act may be cited as the Carter Trust Act 1961.
 
 In this Act, unless the context otherwise requires,—
 
-**Carter Homes** means the institution so named in accordance with the provisions of [section 43](../../public/1916/14-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1916.md#DLM189111) of the Reserves and Other Lands Disposal and Public Bodies Empowering Act 1916, erected on a site containing 4 acres 3 roods 15 perches, more or less, being all the land comprised in certificate of title, Volume 816, folio 67, Wellington Registry
-
-**Carter Homes Committee** means the management committee of Carter Homes constituted in accordance with the provisions of the said will
-
-**Carter Reserve** means all that piece of land containing 78 acres and 8.8 perches, more or less, which has been set aside as a scenic reserve and recreation ground pursuant to subsection (3) of the said section
+**Carter Trust** means the charitable trust established by the will
 
 **new Carter Home** means the home proposed to be established on land situate in the Borough of Carterton containing 2 acres 3 roods, more or less, and being part of the land in certificate of title, Volume 586, folio 45, Wellington Registry
 
 **Society** means the Carter Society Incorporated
 
-**trust lands** means all those lands at present vested in Public Trust as trustee of the said will, excluding the Carter Reserve and excluding the site of the Carter Homes.
+**will** means the will dated 6 June 1896 of the late Charles Rooking Carter.
 
 <details><summary>Amendment history</summary>
 
-- Section 2 **trust lands**: amended, on 1 March 2002, by [section 170(3)](../../public/2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
+- Section 2 **Carter Homes**: repealed, on 7 May 2026, by [section 4(2)](../2026/1-carter-trust-amendment-act-2026.md#LMS981703) of the Carter Trust Amendment Act 2026 (2026 No 1 (P)).
+- Section 2 **Carter Homes Committee**: repealed, on 7 May 2026, by [section 4(2)](../2026/1-carter-trust-amendment-act-2026.md#LMS981703) of the Carter Trust Amendment Act 2026 (2026 No 1 (P)).
+- Section 2 **Carter Reserve**: repealed, on 7 May 2026, by [section 4(2)](../2026/1-carter-trust-amendment-act-2026.md#LMS981703) of the Carter Trust Amendment Act 2026 (2026 No 1 (P)).
+- Section 2 **Carter Trust**: inserted, on 7 May 2026, by [section 4(1)](../2026/1-carter-trust-amendment-act-2026.md#LMS981703) of the Carter Trust Amendment Act 2026 (2026 No 1 (P)).
+- Section 2 **trust lands**: repealed, on 7 May 2026, by [section 4(2)](../2026/1-carter-trust-amendment-act-2026.md#LMS981703) of the Carter Trust Amendment Act 2026 (2026 No 1 (P)).
+- Section 2 **will**: inserted, on 7 May 2026, by [section 4(1)](../2026/1-carter-trust-amendment-act-2026.md#LMS981703) of the Carter Trust Amendment Act 2026 (2026 No 1 (P)).
 
 </details>
 
@@ -79,93 +80,105 @@ In this Act, unless the context otherwise requires,—
 
 #### 3 Leasing powers
 
-(1) In respect of the trust lands Public Trust shall be deemed to be a leasing authority within the meaning of the [Public Bodies Leases Act 1969](../../public/1969/141-public-bodies-leases-act-1969.md#DLM394841) and may lease the trust lands or any part or parts thereof in accordance with the provisions of that Act:
-
-provided that—
-
-- (a) every such lease shall be subject to the conditions that no assignment, sublease, or encumbrance shall be valid without the prior consent in writing of Public Trust and that the lessee, his executor, administrator, sublessee, or assign, shall continuously reside on the land, except so far as he is for the time being exempted from the requirements of residence by the consent in writing of Public Trust; and
-- (b) any new lease or renewal of lease of the trust lands or any part thereof for a term exceeding 7 years hereafter granted by Public Trust may, unless it is granted by reason of the exercise by the lessee or anyone claiming through the lessee of a right of renewal and such a provision would be inconsistent with the terms of that right, contain a provision that the rent payable under the lease shall on the seventh and 14th anniversaries of the commencement of such lease if it so long continues be reviewed, and the rent adjusted if necessary to a figure to be agreed upon between the parties or, failing agreement, to be settled by arbitration in accordance with the [Arbitration Act 1996](../../public/1996/99-arbitration-act-1996.md#DLM403276).
-
-(2) For the purposes of leasing the trust lands Public Trust may subdivide the same, lay out, form, widen, and dedicate roads, and generally do all such things as it thinks proper for the subdivision and leasing thereof to the best advantage.
-
 <details><summary>Amendment history</summary>
 
-- Section 3(1): amended, on 1 March 2002, by [section 170(3)](../../public/2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
-- Section 3(1): amended, on 1 January 1970, pursuant to [section 28(1)(a)](../../public/1969/141-public-bodies-leases-act-1969.md#DLM395424) of the Public Bodies Leases Act 1969 (1969 No 141).
-- Section 3(1) proviso paragraph (a): amended, on 1 March 2002, by [section 170(3)](../../public/2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
-- Section 3(1) proviso paragraph (b): amended, on 1 March 2002, by [section 170(3)](../../public/2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
-- Section 3(1) proviso paragraph (b): amended, on 1 July 1997, pursuant to [section 20](../../public/1996/99-arbitration-act-1996.md#DLM405710) of the Arbitration Act 1996 (1996 No 99).
-- Section 3(2): amended, on 1 March 2002, by [section 170(3)](../../public/2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
+- Section 3: repealed, on 7 May 2026, by [section 5](../2026/1-carter-trust-amendment-act-2026.md#LMS981704) of the Carter Trust Amendment Act 2026 (2026 No 1 (P)).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM103594"></a>
 
 #### 4 Sale of Carter Homes
 
-Upon Public Trust being satisfied that the inmates of the Carter Homes have been transferred to the new Carter Home or that other suitable arrangements have been made for them to be provided with accommodation and care, Public Trust shall, as soon as reasonably practicable thereafter, sell the Carter Homes by public auction or private contract at such price and on such terms and conditions as Public Trust thinks fit.
-
 <details><summary>Amendment history</summary>
 
-- Section 4: amended, on 1 March 2002, by [section 170(3)](../../public/2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
+- Section 4: repealed, on 7 May 2026, by [section 5](../2026/1-carter-trust-amendment-act-2026.md#LMS981704) of the Carter Trust Amendment Act 2026 (2026 No 1 (P)).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM103596"></a>
 
 #### 5 Capital payments to the society
 
-(1) Public Trust shall pay to the society—
-
-- (a) the capital funds held by it as trustee of the said will (but not including funds in the account relating to the Carter Reserve) after reserving so much thereof as it thinks fit in order to provide for expenses expected to be payable therefrom:
-- (b) the net proceeds of the sale of the Carter Homes:
-- (c) the net proceeds of sale of any articles sold in accordance with [section 6](#DLM103599).
-
-(2) Moneys paid to the society in accordance with this Act shall be applied by the society in or towards meeting the cost of erection of the new Carter Home or enlarging or improving or furnishing it or discharging any liability incurred for any of those purposes or otherwise for capital purposes in connection with the new Carter Home.
-
 <details><summary>Amendment history</summary>
 
-- Section 5(1): amended, on 1 March 2002, by [section 170(3)](../../public/2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
-- Section 5(1)(a): amended, on 1 March 2002, by [section 170(3)](../../public/2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
+- Section 5: repealed, on 7 May 2026, by [section 5](../2026/1-carter-trust-amendment-act-2026.md#LMS981704) of the Carter Trust Amendment Act 2026 (2026 No 1 (P)).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM103599"></a>
 
 #### 6 Disposal of chattels
 
-(1) When any furniture and other chattels held by Public Trust as trustee of the said will are in its opinion no longer required for use in the Carter Homes Public Trust may transfer and deliver to the society such of the chattels as the society may require and shall sell the rest of the chattels.
-
-(2) Any chattels so transferred and delivered to the society shall become the property of the society.
-
 <details><summary>Amendment history</summary>
 
-- Section 6(1): amended, on 1 March 2002, by [section 170(3)](../../public/2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
+- Section 6: repealed, on 7 May 2026, by [section 5](../2026/1-carter-trust-amendment-act-2026.md#LMS981704) of the Carter Trust Amendment Act 2026 (2026 No 1 (P)).
 
 </details>
 
+*\[Repealed\]*
+
 <a id="DLM103802"></a>
 
-#### 7 Disposal of income
+#### 7 Will amended
 
-Public Trust shall apply the net income derived from the trust lands in the following manner:
+The will is to be treated as amended to provide for—
 
-- (a) in paying the costs of keeping in proper order the grave of the testator and the annuity of £25 payable under the said will to the Church of England Clergyman whose parish includes the Borough of Carterton:
-- (b) in paying any amount (not exceeding in any year 10% of the net income for that year) required in the opinion of Public Trust for the expenses of and incidental to the proper management and upkeep of the Carter Reserve in so far as the income in any such year from the reserve shall be insufficient to meet those expenses:
-
-  provided that Public Trust may in its discretion determine that any such expenses shall be paid from moneys held by it in the account relating to the Carter Reserve (whether received by Public Trust before or after the passing of this Act):
-
-- (c) the balance of the said net income (whether received by Public Trust before or after the passing of this Act) shall after the closing of the Carter Homes be paid to the society for application in such manner as the society thinks fit for the purposes of the new Carter Home:
-
-  provided that until the closing of the Carter Homes Public Trust may make such payments of income as it thinks fit to the Carter Homes Committee for the purpose of the Carter Homes.
+- (a) the termination of the Carter Trust as set out in [section 7A](#LMS1604924); and
+- (b) the limitation of liability of Public Trust as set out in [section 7B](#LMS1604927).
 
 <details><summary>Amendment history</summary>
 
-- Section 7: amended, on 1 March 2002, by [section 170(3)](../../public/2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
-- Section 7(b): amended, on 1 March 2002, by [section 170(3)](../../public/2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
-- Section 7(b) proviso: amended, on 1 March 2002, by [section 170(3)](../../public/2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
-- Section 7(c): amended, on 1 March 2002, by [section 170(3)](../../public/2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
-- Section 7(c) proviso: amended, on 1 March 2002, by [section 170(3)](../../public/2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
+- Section 7: replaced, on 7 May 2026, by [section 6](../2026/1-carter-trust-amendment-act-2026.md#LMS998945) of the Carter Trust Amendment Act 2026 (2026 No 1 (P)).
+
+</details>
+
+<a id="LMS1604924"></a>
+
+#### 7A Termination of Carter Trust
+
+(1) On the termination date, Public Trust must distribute the trust fund as follows:
+
+- (a) $50,000 to the Anglican Parish of Carterton; and
+- (b) the balance of the trust fund to the Society.
+
+(2) The termination date must be within 6 months of the commencement of this section.
+
+(3) Public Trust must inform the regulator of the termination of the Carter Trust within 2 weeks of the termination date.
+
+(4) In this section,—
+
+**regulator** means the chief executive as defined in [section 4(1)](../../public/2005/39-charities-act-2005.md#DLM344376) of the Charities Act 2005
+
+**termination date** means a day determined by Public Trust in accordance with subsection (2)
+
+**trust fund** means the balance of the trust fund of the Carter Trust after Public Trust has deducted its reasonable expenses.
+
+<details><summary>Amendment history</summary>
+
+- Section 7A: inserted, on 7 May 2026, by [section 6](../2026/1-carter-trust-amendment-act-2026.md#LMS998945) of the Carter Trust Amendment Act 2026 (2026 No 1 (P)).
+
+</details>
+
+<a id="LMS1604927"></a>
+
+#### 7B Liability of Public Trust
+
+Public Trust is not liable for the consequences of any acts or omissions in carrying out its duties as trustee under the will unless that act or omission is attributable to its—
+
+- (a) dishonesty:
+- (b) gross negligence:
+- (c) wilful commission of a breach of trust.
+
+<details><summary>Amendment history</summary>
+
+- Section 7B: inserted, on 7 May 2026, by [section 6](../2026/1-carter-trust-amendment-act-2026.md#LMS998945) of the Carter Trust Amendment Act 2026 (2026 No 1 (P)).
 
 </details>
 
@@ -229,9 +242,13 @@ The part of the trust lands containing 19 acres 2 roods 10.9 perches, more or le
 
 #### 12 Power to charge residents of new Carter Home
 
-The society shall have power to charge and recover from any person residing in the new Carter Home (including any flats erected in connection therewith) such amounts as may from time to time be fixed by the society:
+The society shall have power to charge and recover from any person residing in the new Carter Home (including any flats erected in connection therewith) such amounts as may from time to time be fixed by the society.
 
-provided, however, that the Minister of Health may from time to time fix the maximum charges which may be so made either generally or in respect of specified persons or classes of persons.
+<details><summary>Amendment history</summary>
+
+- Section 12 proviso: repealed, on 7 May 2026, by [section 8](../2026/1-carter-trust-amendment-act-2026.md#LMS1563467) of the Carter Trust Amendment Act 2026 (2026 No 1 (P)).
+
+</details>
 
 <a id="DLM103818"></a>
 
@@ -276,9 +293,13 @@ provided that “Carter” shall form part of the name.
 
 #### 17 Society's rules
 
-(1) The rules of the society relating to its name and objects, the constitution of its executive committee, and the disposal of its assets and funds on winding up may be altered, added to, or rescinded only with the consent of the Minister of Health.
+<details><summary>Amendment history</summary>
 
-(2) The Registrar of Incorporated Societies shall not register any alteration in the rules of the society unless satisfied that it does not infringe the provisions of this section.
+- Section 17: repealed, on 7 May 2026, by [section 10](../2026/1-carter-trust-amendment-act-2026.md#LMS981710) of the Carter Trust Amendment Act 2026 (2026 No 1 (P)).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM103825"></a>
 
@@ -296,49 +317,20 @@ This Act is hereby declared to be a private Act.
 
 ### 1 General
 
-This is a reprint of the Carter Trust Act 1961. The reprint incorporates all the amendments to the Act as at 1 March 2002, as specified in the list of amendments at the end of these notes.
+This is a consolidation of the Carter Trust Act 1961 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+[Section 78](../../public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+### 3 Editorial and format changes
 
-### 3 How reprints are prepared
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+### 4 Amendments incorporated in this consolidation
 
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[Carter Trust Amendment Act 2026](../2026/1-carter-trust-amendment-act-2026.md#LMS981685) (2026 No 1 (P))
 
 Public Trust Act 2001 (2001 No 100): [section 170(3)](../../public/2001/100-public-trust-act-2001.md#DLM124529)
-
-Arbitration Act 1996 (1996 No 99): [section 20](../../public/1996/99-arbitration-act-1996.md#DLM405710)
-
-Public Bodies Leases Act 1969 (1969 No 141): [section 28(1)(a)](../../public/1969/141-public-bodies-leases-act-1969.md#DLM395424)
