@@ -10,9 +10,9 @@ gazetted: "2004-12-23"
 
 # United Nations Sanctions (Democratic Republic of the Congo) Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/465-united-nations-sanctions-democratic-republic-of-the-congo-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/465-united-nations-sanctions-democratic-republic-of-the-congo-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/465-united-nations-sanctions-democratic-republic-of-the-congo-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/465/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/465-united-nations-sanctions-democratic-republic-of-the-congo-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/465-united-nations-sanctions-democratic-republic-of-the-congo-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/465-united-nations-sanctions-democratic-republic-of-the-congo-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/465/en/2026-05-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 April 2025
+**Version as at:** 7 May 2026
 
 Silvia Cartwright, Governor-General
 
@@ -113,20 +113,17 @@ In these regulations, unless the context otherwise requires,—
 
 (3) Subclause (1) does not apply to—
 
-- (a) arms intended solely for the support of, or use by, MONUSCO; or
+- (a) arms intended solely for the support of, or use by, any 1 or more of the following:
+  - (i) MONUSCO:
+  - (ii) the African Union Regional Task Force:
+  - (iii) the Government of the DRC; or
 - (b) protective clothing (including flak jackets and military helmets) temporarily exported to the DRC by the following persons for their personal use in that country:
   - (i) United Nations personnel:
   - (ii) representatives of the media, humanitarian and development workers, and associated personnel; or
-- (c) the following arms, if their exportation has been notified to the committee in advance by the Government of New Zealand:
-  - (i) arms intended solely for the support of, or use by, the African Union Regional Task Force or the Government of the DRC:
-  - (ii) non-lethal military equipment intended solely for self-protection or humanitarian aid:
-  - (iii) arms the supply of which has been approved in advance by the committee.
+- (c) non-lethal military equipment intended solely for self-protection or humanitarian aid; or
+- (d) arms the supply of which has been approved in advance by the committee.
 
-(4) In subclause (3)(c), an exportation of arms is **notified** to the committee if the committee is provided with all relevant information about the exportation, including (if applicable)—
-
-- (a) the intended end user of the arms; and
-- (b) the proposed date of delivery of the arms; and
-- (c) the shipment itinerary for the arms.
+(4) *\[Revoked\]*
 
 SR 2001/26 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/26-united-nations-sanctions-afghanistan-regulations-2001.md)
 
@@ -134,7 +131,10 @@ SR 2001/26 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 
 - Regulation 4(1): amended, on 1 September 2022, by [regulation 5(1)](../2022/221-united-nations-sanctions-democratic-republic-of-the-congo-amendment-regulations.md#LMS724924) of the United Nations Sanctions (Democratic Republic of the Congo) Amendment Regulations 2022 (SL 2022/221).
 - Regulation 4(3): replaced, on 1 September 2022, by [regulation 5(2)](../2022/221-united-nations-sanctions-democratic-republic-of-the-congo-amendment-regulations.md#LMS724924) of the United Nations Sanctions (Democratic Republic of the Congo) Amendment Regulations 2022 (SL 2022/221).
-- Regulation 4(4): inserted, on 1 September 2022, by [regulation 5(2)](../2022/221-united-nations-sanctions-democratic-republic-of-the-congo-amendment-regulations.md#LMS724924) of the United Nations Sanctions (Democratic Republic of the Congo) Amendment Regulations 2022 (SL 2022/221).
+- Regulation 4(3)(a): replaced, on 7 May 2026, by [regulation 4(1)](../2026/69-united-nations-sanctions-democratic-republic-of-the-congo-amendment-regulations.md#LMS1583251) of the United Nations Sanctions (Democratic Republic of the Congo) Amendment Regulations 2026 (SL 2026/69).
+- Regulation 4(3)(c): replaced, on 7 May 2026, by [regulation 4(2)](../2026/69-united-nations-sanctions-democratic-republic-of-the-congo-amendment-regulations.md#LMS1583251) of the United Nations Sanctions (Democratic Republic of the Congo) Amendment Regulations 2026 (SL 2026/69).
+- Regulation 4(3)(d): inserted, on 7 May 2026, by [regulation 4(2)](../2026/69-united-nations-sanctions-democratic-republic-of-the-congo-amendment-regulations.md#LMS1583251) of the United Nations Sanctions (Democratic Republic of the Congo) Amendment Regulations 2026 (SL 2026/69).
+- Regulation 4(4): revoked, on 7 May 2026, by [regulation 4(3)](../2026/69-united-nations-sanctions-democratic-republic-of-the-congo-amendment-regulations.md#LMS1583251) of the United Nations Sanctions (Democratic Republic of the Congo) Amendment Regulations 2026 (SL 2026/69).
 
 </details>
 
@@ -307,18 +307,14 @@ SR 2001/26 [r 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (4) Subclause (1) does not apply to the provision of—
 
-- (a) assistance, advice, or training intended solely for the support of, or use by, MONUSCO; or
-- (b) the following, if notified to the committee in advance by the Government of New Zealand:
-  - (i) assistance, advice, or training intended solely for the support of, or use by, the African Union Regional Task Force or the Government of the DRC:
-  - (ii) technical assistance and training that relates to the supply of non-lethal military equipment intended solely for self-protection or humanitarian aid:
-  - (iii) assistance or personnel the provision of which or whom has been approved in advance by the committee.
+- (a) assistance, advice, or training intended solely for the support of, or use by, any 1 or more of the following:
+  - (i) MONUSCO:
+  - (ii) the African Union Regional Task Force:
+  - (iii) the Government of the DRC:
+- (b) technical assistance and training that relates to the supply of non-lethal military equipment intended solely for self-protection or humanitarian aid:
+- (c) assistance or personnel the provision of which or whom has been approved in advance by the committee.
 
-(5) For the purposes of this regulation,—
-
-- (a) **financial services** includes investment, brokering, and related services; and
-- (b) the provision of assistance, advice, or training (including personnel) is **notified** to the committee if the committee is provided with all relevant information about the provision, including (if applicable)—
-  - (i) the intended end user of the assistance, advice, or training; and
-  - (ii) the proposed date of the provision.
+(5) For the purposes of this regulation, **financial services** includes investment, brokering, and related services.
 
 SR 2001/26 [r 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/26-united-nations-sanctions-afghanistan-regulations-2001.md)
 
@@ -327,8 +323,8 @@ SR 2001/26 [r 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - Regulation 12(1): replaced, on 1 September 2022, by [regulation 13(1)](../2022/221-united-nations-sanctions-democratic-republic-of-the-congo-amendment-regulations.md#LMS724936) of the United Nations Sanctions (Democratic Republic of the Congo) Amendment Regulations 2022 (SL 2022/221).
 - Regulation 12(2): substituted, on 20 November 2008, by [regulation 8(2)](../2008/391-united-nations-sanctions-democratic-republic-of-the-congo-amendment-regulations.md#DLM1688417) of the United Nations Sanctions (Democratic Republic of the Congo) Amendment Regulations 2008 (SR 2008/391).
 - Regulation 12(3): replaced, on 1 September 2022, by [regulation 13(2)](../2022/221-united-nations-sanctions-democratic-republic-of-the-congo-amendment-regulations.md#LMS724936) of the United Nations Sanctions (Democratic Republic of the Congo) Amendment Regulations 2022 (SL 2022/221).
-- Regulation 12(4): replaced, on 1 September 2022, by [regulation 13(2)](../2022/221-united-nations-sanctions-democratic-republic-of-the-congo-amendment-regulations.md#LMS724936) of the United Nations Sanctions (Democratic Republic of the Congo) Amendment Regulations 2022 (SL 2022/221).
-- Regulation 12(5): inserted, on 1 September 2022, by [regulation 13(2)](../2022/221-united-nations-sanctions-democratic-republic-of-the-congo-amendment-regulations.md#LMS724936) of the United Nations Sanctions (Democratic Republic of the Congo) Amendment Regulations 2022 (SL 2022/221).
+- Regulation 12(4): replaced, on 7 May 2026, by [regulation 5](../2026/69-united-nations-sanctions-democratic-republic-of-the-congo-amendment-regulations.md#LMS1583253) of the United Nations Sanctions (Democratic Republic of the Congo) Amendment Regulations 2026 (SL 2026/69).
+- Regulation 12(5): replaced, on 7 May 2026, by [regulation 5](../2026/69-united-nations-sanctions-democratic-republic-of-the-congo-amendment-regulations.md#LMS1583253) of the United Nations Sanctions (Democratic Republic of the Congo) Amendment Regulations 2026 (SL 2026/69).
 
 </details>
 
@@ -349,7 +345,7 @@ SR 2001/26 [r 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (a) owned or controlled, directly or indirectly, by a designated person or a person or entity acting on behalf, or at the direction, of a designated person; and
 - (b) located in New Zealand.
 
-(2) Subclause (1) does not apply if the Minister has consented to that transfer, sale, assignment, or disposal of, payment for, or other dealing with the asset, money, or security.
+(2) *\[Revoked\]*
 
 (3) *\[Revoked\]*
 
@@ -357,6 +353,7 @@ SR 2001/26 [r 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 - Regulation 12A: inserted, on 20 November 2008, by [regulation 9](../2008/391-united-nations-sanctions-democratic-republic-of-the-congo-amendment-regulations.md#DLM1688418) of the United Nations Sanctions (Democratic Republic of the Congo) Amendment Regulations 2008 (SR 2008/391).
 - Regulation 12A(1): replaced, on 1 September 2022, by [regulation 14(1)](../2022/221-united-nations-sanctions-democratic-republic-of-the-congo-amendment-regulations.md#LMS724937) of the United Nations Sanctions (Democratic Republic of the Congo) Amendment Regulations 2022 (SL 2022/221).
+- Regulation 12A(2): revoked, on 7 May 2026, by [regulation 6](../2026/69-united-nations-sanctions-democratic-republic-of-the-congo-amendment-regulations.md#LMS1583254) of the United Nations Sanctions (Democratic Republic of the Congo) Amendment Regulations 2026 (SL 2026/69).
 - Regulation 12A(3): revoked, on 1 September 2022, by [regulation 14(2)](../2022/221-united-nations-sanctions-democratic-republic-of-the-congo-amendment-regulations.md#LMS724937) of the United Nations Sanctions (Democratic Republic of the Congo) Amendment Regulations 2022 (SL 2022/221).
 
 </details>
@@ -370,12 +367,13 @@ SR 2001/26 [r 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (a) to a designated person or a person or entity acting on behalf, or at the direction, of a designated person; or
 - (b) for the benefit of a designated person or a person or entity acting on behalf, or at the direction, of a designated person.
 
-(2) Subclause (1) does not apply if the Minister has consented to that sending, transfer, or delivery of the asset, money, or security.
+(2) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
 - Regulation 12B: inserted, on 20 November 2008, by [regulation 9](../2008/391-united-nations-sanctions-democratic-republic-of-the-congo-amendment-regulations.md#DLM1688418) of the United Nations Sanctions (Democratic Republic of the Congo) Amendment Regulations 2008 (SR 2008/391).
 - Regulation 12B(1): amended, on 1 September 2022, by [regulation 15](../2022/221-united-nations-sanctions-democratic-republic-of-the-congo-amendment-regulations.md#LMS724938) of the United Nations Sanctions (Democratic Republic of the Congo) Amendment Regulations 2022 (SL 2022/221).
+- Regulation 12B(2): revoked, on 7 May 2026, by [regulation 7](../2026/69-united-nations-sanctions-democratic-republic-of-the-congo-amendment-regulations.md#LMS1583255) of the United Nations Sanctions (Democratic Republic of the Congo) Amendment Regulations 2026 (SL 2026/69).
 
 </details>
 
@@ -383,9 +381,14 @@ SR 2001/26 [r 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 #### 12C Exceptions to regulations 12A and 12B
 
-(1) Nothing in [regulation 12A(1)](#DLM1748404) or [12B(1)](#DLM1748405) applies to any dealing authorised by a consent under subclause (2).
+(1) [Regulations 12A](#DLM1748404) and [12B](#DLM1748405) do not apply to an act in relation to any asset, money, or security if the act—
 
-(2) The Minister may consent to any dealing with any asset, money, or security if the Minister is satisfied that the dealing—
+- (a) is authorised by a consent under subclause (2); or
+- (b) is—
+  - (i) necessary to ensure the timely delivery of humanitarian assistance or to support other activities that support basic human needs; and
+  - (ii) carried out by an entity set out in paragraph 1 of resolution 2664 (2022) of the Security Council of the United Nations.
+
+(2) The Minister may consent to an act in relation to any asset, money, or security if the Minister is satisfied that the act—
 
 - (a) is necessary for basic expenses within the meaning of paragraph 12(a) of resolution 1807 of the Security Council of the United Nations and is authorised under that paragraph; or
 - (b) is necessary for extraodinary expenses within the meaning of paragraph 12(b) of that resolution and is authorised under that paragraph; or
@@ -394,6 +397,8 @@ SR 2001/26 [r 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 <details><summary>Amendment history</summary>
 
 - Regulation 12C: inserted, on 20 November 2008, by [regulation 9](../2008/391-united-nations-sanctions-democratic-republic-of-the-congo-amendment-regulations.md#DLM1688418) of the United Nations Sanctions (Democratic Republic of the Congo) Amendment Regulations 2008 (SR 2008/391).
+- Regulation 12C(1): replaced, on 7 May 2026, by [regulation 8(1)](../2026/69-united-nations-sanctions-democratic-republic-of-the-congo-amendment-regulations.md#LMS1583256) of the United Nations Sanctions (Democratic Republic of the Congo) Amendment Regulations 2026 (SL 2026/69).
+- Regulation 12C(2): amended, on 7 May 2026, by [regulation 8(2)](../2026/69-united-nations-sanctions-democratic-republic-of-the-congo-amendment-regulations.md#LMS1583256) of the United Nations Sanctions (Democratic Republic of the Congo) Amendment Regulations 2026 (SL 2026/69).
 
 </details>
 
@@ -510,6 +515,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[United Nations Sanctions (Democratic Republic of the Congo) Amendment Regulations 2026](../2026/69-united-nations-sanctions-democratic-republic-of-the-congo-amendment-regulations.md#LMS1583245) (SL 2026/69)
 
 Civil Aviation Act 2023 (2023 No 10): [section 486](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS50163)
 
