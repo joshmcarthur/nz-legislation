@@ -9,9 +9,9 @@ assent: "2019-09-25"
 
 # New Zealand Infrastructure Commission/Te Waihanga Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/51-new-zealand-infrastructure-commission-te-waihanga-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/51-new-zealand-infrastructure-commission-te-waihanga-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/51-new-zealand-infrastructure-commission-te-waihanga-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/51/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/51-new-zealand-infrastructure-commission-te-waihanga-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/51-new-zealand-infrastructure-commission-te-waihanga-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/51-new-zealand-infrastructure-commission-te-waihanga-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/51/en/2026-05-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2022
+**Version as at:** 7 May 2026
 
 **Assent:** 25 September 2019
 
@@ -305,7 +305,7 @@ The Commission must publish every report that is provided to the Minister under 
 - (d) the New Zealand Defence Force:
 - (e) a local authority, as defined in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002:
 - (f) a council-controlled organisation, as defined in [section 6](../2002/84-local-government-act-2002.md#DLM171482) of the Local Government Act 2002 (but disregarding subsection (4) of that section):
-- (g) Auckland Transport, as defined in [section 4(1)](../2009/32-local-government-auckland-council-act-2009.md#DLM2044916) of the Local Government (Auckland Council) Act 2009.
+- (g) the transport CCO, as defined in [section 4(1)](../2009/32-local-government-auckland-council-act-2009.md#DLM2044916) of the Local Government (Auckland Council) Act 2009.
 
 (7) In subsection (1), **information** does not include—
 
@@ -319,6 +319,7 @@ The Commission must publish every report that is provided to the Minister under 
 
 - Section 23(6)(a): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 23(6)(b): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 23(6)(g): amended, on 7 May 2026, by [section 23](../2026/15-local-government-auckland-council-transport-governance-amendment-act-2026.md#LMS1444726) of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
 - Section 23(7)(a): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 23(7)(b): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 
@@ -501,6 +502,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15): [section 23](../2026/15-local-government-auckland-council-transport-governance-amendment-act-2026.md#LMS1444726)
 
 Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
