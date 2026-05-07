@@ -10,9 +10,9 @@ gazetted: "1999-04-01"
 
 # Land Transport (Driver Licensing) Rule 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/100/en/2025-04-05B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/100/en/2026-05-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 April 2025
+**Version as at:** 7 May 2026
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -424,11 +424,12 @@ The statement of the extent of the consultation that has been carried out in rel
 
 #### 5A Transitional, savings, and related provisions
 
-The transitional, savings, and related provisions set out in [Schedule 2A](#DLM6357099) have effect according to their terms.
+The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS1610719) have effect according to their terms.
 
 <details><summary>Amendment history</summary>
 
 - Clause 5A: inserted, on 1 December 2014, by [clause 6](../2014/265-land-transport-driver-licensing-amendment-rule-2014.md#DLM6216910) of the Land Transport (Driver Licensing) Amendment Rule 2014 (LI 2014/265).
+- Clause 5A: amended, on 7 May 2026, by [clause 5](../2026/79-land-transport-driver-licensing-amendment-rule-2026.md#LMS1584017) of the Land Transport (Driver Licensing) Amendment Rule 2026 (SL 2026/79).
 
 </details>
 
@@ -3943,6 +3944,81 @@ For the purposes of periods specified in [Parts 4](#DLM281340) and [5](#DLM28135
 
 </details>
 
+<a id="LMS1610719"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[cl 5A](#DLM6358116)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 7 May 2026, by [clause 35(1)](../2026/79-land-transport-driver-licensing-amendment-rule-2026.md#LMS1583895) of the Land Transport (Driver Licensing) Amendment Rule 2026 (SL 2026/79).
+
+</details>
+
+<a id="LMS1610703"></a>
+
+## Part 1 Provision relating to Land Transport (Driver Licensing) Amendment Rule 2014
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 1: inserted, on 7 May 2026, by [clause 35(1)](../2026/79-land-transport-driver-licensing-amendment-rule-2026.md#LMS1583895) of the Land Transport (Driver Licensing) Amendment Rule 2026 (SL 2026/79).
+
+</details>
+
+<a id="LMS1610702"></a>
+
+#### 1 Transitional provision in relation to existing licences of Class 1L, Class 1R, Class 6L, or Class 6R
+
+This rule, as amended by the [Land Transport (Driver Licensing) Amendment Rule 2014](../2014/265-land-transport-driver-licensing-amendment-rule-2014.md#DLM6216900), applies to a licence of Class 1L, Class 1R, Class 6L, or Class 6R that was issued before the date on which the Land Transport (Driver Licensing) Amendment Rule 2014 came into force, except that—
+
+- (a) nothing in [clause 60](#DLM281575) (as amended by the [Land Transport (Driver Licensing) Amendment Rule 2014](../2014/265-land-transport-driver-licensing-amendment-rule-2014.md#DLM6216900)) has the effect of changing the expiry date as expressed on the licence; and
+- (b) [clause 67(1A)(a)(i) and (2B)](#DLM281590) does not apply in respect of the first renewal of the licence to occur after the date on which the [Land Transport (Driver Licensing) Amendment Rule 2014](../2014/265-land-transport-driver-licensing-amendment-rule-2014.md#DLM6216900) came into force; and
+- (c) for the purpose of any reinstatement of any such licence under [clause 67A](#DLM281902), [67B](#DLM3787515), or [67C](#DLM4740205),—
+  - (i) [clause 67A(8)](#DLM281902) must be read as if it requires that the person comply with [clause 67](#DLM281590) if the licence has expired or will expire within the following 12 months; and
+  - (ii) [clause 67B(5)](#DLM3787515) must be read as if it requires that the person comply with [clause 67](#DLM281590) if the licence has expired or will expire within the following 12 months; and
+  - (iii) [clause 67C(5)](#DLM4740205) must be read as if it requires that the person comply with [clause 67](#DLM281590) if the licence has expired or will expire within the following 12 months.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 1: inserted, on 7 May 2026, by [clause 35(1)](../2026/79-land-transport-driver-licensing-amendment-rule-2026.md#LMS1583895) of the Land Transport (Driver Licensing) Amendment Rule 2026 (SL 2026/79).
+
+</details>
+
+<a id="LMS1610718"></a>
+
+## Part 2 Provisions relating to Land Transport (Driver Licensing) Amendment Rule 2026
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 2: inserted, on 7 May 2026, by [clause 35(1)](../2026/79-land-transport-driver-licensing-amendment-rule-2026.md#LMS1583895) of the Land Transport (Driver Licensing) Amendment Rule 2026 (SL 2026/79).
+
+</details>
+
+<a id="LMS1610708"></a>
+
+### Subpart 1 Provision commencing on 7 May 2026
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA subpart 1: inserted, on 7 May 2026, by [clause 35(1)](../2026/79-land-transport-driver-licensing-amendment-rule-2026.md#LMS1583895) of the Land Transport (Driver Licensing) Amendment Rule 2026 (SL 2026/79).
+
+</details>
+
+<a id="LMS1614546"></a>
+
+#### 2 Transitional provision in relation to Class 1R licence holders who have demerit points recorded
+
+(1) Subclause (2) applies to a holder of a Class 1R licence who has demerit points recorded against them for an offence described in [Schedule 2](99-land-transport-offences-and-penalties-regulations-1999.md#DLM280512) of the Land Transport (Offences and Penalties) Regulations 1999 on or after 7 May 2026 but before 25 January 2027.
+
+(2) On and from 25 January 2027, the person is not eligible to apply for the issue of a Class 1 full licence until after the expiry of any additional time period that would have been imposed on that person had clause 18B of this rule (inserted by [clause 12](../2026/79-land-transport-driver-licensing-amendment-rule-2026.md#LMS1583850) of the Land Transport (Driver Licensing) Amendment Rule 2026) been in force at the time the demerit points were recorded.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 2: inserted, on 7 May 2026, by [clause 35(1)](../2026/79-land-transport-driver-licensing-amendment-rule-2026.md#LMS1583895) of the Land Transport (Driver Licensing) Amendment Rule 2026 (SL 2026/79).
+
+</details>
+
 <a id="DLM282244"></a>
 
 ## Schedule 1 Objective of the rule
@@ -3987,24 +4063,9 @@ Overseas best practice and New Zealand's international obligations have been tak
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2A: inserted, on 1 December 2014, by [clause 36](../2014/265-land-transport-driver-licensing-amendment-rule-2014.md#DLM6216950) of the Land Transport (Driver Licensing) Amendment Rule 2014 (LI 2014/265).
+- Schedule 2A: revoked, on 7 May 2026, by [clause 36](../2026/79-land-transport-driver-licensing-amendment-rule-2026.md#LMS1584204) of the Land Transport (Driver Licensing) Amendment Rule 2026 (SL 2026/79).
 
 </details>
-
-### Provision relating to Land Transport (Driver Licensing) Amendment Rule 2014
-
-<a id="DLM6358101"></a>
-
-#### Transitional provision in relation to existing licences of Class 1L, Class 1R, Class 6L, or Class 6R
-
-This rule, as amended by the [Land Transport (Driver Licensing) Amendment Rule 2014](../2014/265-land-transport-driver-licensing-amendment-rule-2014.md#DLM6216900), applies to a licence of Class 1L, Class 1R, Class 6L, or Class 6R that was issued before the date on which the Land Transport (Driver Licensing) Amendment Rule 2014 came into force, except that—
-
-- (a) nothing in [clause 60](#DLM281575) (as amended by the [Land Transport (Driver Licensing) Amendment Rule 2014](../2014/265-land-transport-driver-licensing-amendment-rule-2014.md#DLM6216900)) has the effect of changing the expiry date as expressed on the licence; and
-- (b) [clause 67(1A)(a)(i) and (2B)](#DLM281590) does not apply in respect of the first renewal of the licence to occur after the date on which the [Land Transport (Driver Licensing) Amendment Rule 2014](../2014/265-land-transport-driver-licensing-amendment-rule-2014.md#DLM6216900) came into force; and
-- (c) for the purpose of any reinstatement of any such licence under [clauses 67A](#DLM281902), [67B](#DLM3787515), or [67C](#DLM4740205),—
-  - (i) [clause 67A(8)](#DLM281902) must be read as if it requires that the person comply with [clause 67](#DLM281590) if the licence has expired or will expire within the following 12 months; and
-  - (ii) [clause 67B(5)](#DLM3787515) must be read as if it requires that the person comply with [clause 67](#DLM281590) if the licence has expired or will expire within the following 12 months; and
-  - (iii) [clause 67C(5)](#DLM4740205) must be read as if it requires that the person comply with [clause 67](#DLM281590) if the licence has expired or will expire within the following 12 months.
 
 <a id="DLM4391100"></a>
 
@@ -4466,6 +4527,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Land Transport (Driver Licensing) Amendment Rule 2026 (SL 2026/79): [clauses 5](../2026/79-land-transport-driver-licensing-amendment-rule-2026.md#LMS1584017), [35(1)](../2026/79-land-transport-driver-licensing-amendment-rule-2026.md#LMS1583895), [36](../2026/79-land-transport-driver-licensing-amendment-rule-2026.md#LMS1584204)
 
 [Land Transport (Driver Licensing) Amendment Rule 2024](../2024/222-land-transport-driver-licensing-amendment-rule-2024.md#LMS1000131) (SL 2024/222)
 
