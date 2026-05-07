@@ -10,9 +10,9 @@ gazetted: "2004-12-23"
 
 # United Nations Sanctions (Sudan) Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/466-united-nations-sanctions-sudan-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/466-united-nations-sanctions-sudan-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/466-united-nations-sanctions-sudan-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/466/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/466-united-nations-sanctions-sudan-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/466-united-nations-sanctions-sudan-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/466-united-nations-sanctions-sudan-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/466/en/2026-05-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 April 2025
+**Version as at:** 7 May 2026
 
 Silvia Cartwright, Governor-General
 
@@ -62,8 +62,6 @@ In these regulations, unless the context otherwise requires,—
 
 **Committee** means the Committee established by paragraph 3 of resolution 1591 (2005) of the Security Council of the United Nations
 
-**Comprehensive Peace Agreement** means the Comprehensive Peace Agreement entered into between the Government of the Republic of the Sudan and the Sudan People’s Liberation Movement/Sudan People’s Liberation Army in Nairobi, Kenya on 9 January 2005
-
 **Customs** or **the Customs** has the same meaning as Customs in [section 5(1)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018
 
 **Customs officer** has the same meaning as in [section 5(1)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018
@@ -83,7 +81,7 @@ In these regulations, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Regulation 3 **Committee**: inserted, on 20 November 2008, by [regulation 4](../2008/398-united-nations-sanctions-sudan-amendment-regulations-2008.md#DLM1688245) of the United Nations Sanctions (Sudan) Amendment Regulations 2008 (SR 2008/398).
-- Regulation 3 **Comprehensive Peace Agreement**: inserted, on 1 September 2022, by [regulation 4(1)](../2022/223-united-nations-sanctions-sudan-amendment-regulations-2022.md#LMS723963) of the United Nations Sanctions (Sudan) Amendment Regulations 2022 (SL 2022/223).
+- Regulation 3 **Comprehensive Peace Agreement**: revoked, on 7 May 2026, by [regulation 4](../2026/72-united-nations-sanctions-sudan-amendment-regulations-2026.md#LMS1583179) of the United Nations Sanctions (Sudan) Amendment Regulations 2026 (SL 2026/72).
 - Regulation 3 **Customs** or **the Customs**: inserted, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Regulation 3 **Customs** or **the Customs** and **Customs officer**: revoked, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Regulation 3 **Customs officer**: inserted, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
@@ -108,7 +106,7 @@ In these regulations, unless the context otherwise requires,—
 - (a) supplies provided to monitoring, verification, or peace support operations, including such operations led by regional organisations, that are authorised by the United Nations or are operating with the consent of the relevant parties; or
 - (b) non-lethal military equipment intended solely for humanitarian, human rights monitoring, or protective use; or
 - (c) protective clothing (including flak jackets and military helmets) for the personal use of United Nations personnel, human rights monitors, representatives of the media, and humanitarian and development workers and associated personnel; or
-- (d) supplies that are provided to support the implementation of the Comprehensive Peace Agreement and the provision of which has, if that implementation is in the states of North Darfur, South Darfur, or West Darfur, been notified to the Committee in advance by the Government of New Zealand; or
+- (d) *\[Revoked\]*
 - (e) movements of military equipment and supplies into the Darfur region that are approved in advance by the Committee upon a request by the Government of Sudan.
 
 SR 2001/26 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/26-united-nations-sanctions-afghanistan-regulations-2001.md)
@@ -120,7 +118,7 @@ SR 2001/26 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 - Regulation 4(3): amended, on 1 September 2022, by [regulation 5(2)](../2022/223-united-nations-sanctions-sudan-amendment-regulations-2022.md#LMS723965) of the United Nations Sanctions (Sudan) Amendment Regulations 2022 (SL 2022/223).
 - Regulation 4(3)(a): amended, on 1 September 2022, by [regulation 5(3)](../2022/223-united-nations-sanctions-sudan-amendment-regulations-2022.md#LMS723965) of the United Nations Sanctions (Sudan) Amendment Regulations 2022 (SL 2022/223).
 - Regulation 4(3)(b): amended, on 1 September 2022, by [regulation 5(4)](../2022/223-united-nations-sanctions-sudan-amendment-regulations-2022.md#LMS723965) of the United Nations Sanctions (Sudan) Amendment Regulations 2022 (SL 2022/223).
-- Regulation 4(3)(d): inserted, on 1 September 2022, by [regulation 5(5)](../2022/223-united-nations-sanctions-sudan-amendment-regulations-2022.md#LMS723965) of the United Nations Sanctions (Sudan) Amendment Regulations 2022 (SL 2022/223).
+- Regulation 4(3)(d): revoked, on 7 May 2026, by [regulation 5](../2026/72-united-nations-sanctions-sudan-amendment-regulations-2026.md#LMS1583180) of the United Nations Sanctions (Sudan) Amendment Regulations 2026 (SL 2026/72).
 - Regulation 4(3)(e): inserted, on 1 September 2022, by [regulation 5(5)](../2022/223-united-nations-sanctions-sudan-amendment-regulations-2022.md#LMS723965) of the United Nations Sanctions (Sudan) Amendment Regulations 2022 (SL 2022/223).
 
 </details>
@@ -293,8 +291,8 @@ SR 2001/26 [r 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (a) the Minister has consented to that provision of the training or assistance; or
 - (b) the technical training or assistance—
   - (i) is related to supplies to which [regulation 4(3)(a)](#DLM308990) applies and is provided for the purpose described in that regulation; or
-  - (ii) is related to non-lethal military equipment to which [regulation 4(3)(b)](#DLM308990) applies and is intended solely for the purpose described in that regulation; or
-  - (iii) is assistance that is provided to support the implementation of the Comprehensive Peace Agreement and that, if that implementation is in the States of North Darfur, South Darfur, or West Darfur, has been notified to the Committee in advance by the Government of New Zealand.
+  - (ii) is related to non-lethal military equipment to which [regulation 4(3)(b)](#DLM308990) applies and is intended solely for the purpose described in that regulation.
+  - (iii) *\[Revoked\]*
 
 SR 2001/26 [r 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/26-united-nations-sanctions-afghanistan-regulations-2001.md)
 
@@ -303,6 +301,7 @@ SR 2001/26 [r 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - Regulation 12(1): replaced, on 1 September 2022, by [regulation 13(1)](../2022/223-united-nations-sanctions-sudan-amendment-regulations-2022.md#LMS723975) of the United Nations Sanctions (Sudan) Amendment Regulations 2022 (SL 2022/223).
 - Regulation 12(2): substituted, on 20 November 2008, by [regulation 8](../2008/398-united-nations-sanctions-sudan-amendment-regulations-2008.md#DLM1688253) of the United Nations Sanctions (Sudan) Amendment Regulations 2008 (SR 2008/398).
 - Regulation 12(2)(b): replaced, on 1 September 2022, by [regulation 13(2)](../2022/223-united-nations-sanctions-sudan-amendment-regulations-2022.md#LMS723975) of the United Nations Sanctions (Sudan) Amendment Regulations 2022 (SL 2022/223).
+- Regulation 12(2)(b)(iii): revoked, on 7 May 2026, by [regulation 6](../2026/72-united-nations-sanctions-sudan-amendment-regulations-2026.md#LMS1583181) of the United Nations Sanctions (Sudan) Amendment Regulations 2026 (SL 2026/72).
 
 </details>
 
@@ -314,13 +313,15 @@ SR 2001/26 [r 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 Before consenting to an activity under [regulation 4(2)](#DLM308990), [9(2)](#DLM308996), or [12(2)](#DLM309201), the Minister must be satisfied that the activity—
 
-- (a) is not inconsistent with the measures set out in paragraphs 7 and 8 of Resolution 1556 (2004) of the Security Council of the United Nations and paragraph 7 of Resolution 1591 (2005) of the Security Council of the United Nations; or
-- (b) is specified in paragraph 8(a), (b), or (c) of Resolution 1945 (2010) of the Security Council of the United Nations as an activity to which those measures do not apply, and will be carried out consistently with paragraphs 9 and 10 of that resolution.
+- (a) is not inconsistent with the measures set out in paragraphs 7 and 8 of Resolution 1556 (2004) of the Security Council of the United Nations; or
+- (b) is specified in paragraph 8(a) or (c) of Resolution 1945 (2010) of the Security Council of the United Nations as an activity to which those measures do not apply, and will be carried out consistently with paragraphs 9 and 10 of that resolution.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 13(a): amended, on 7 May 2026, by [regulation 7(1)](../2026/72-united-nations-sanctions-sudan-amendment-regulations-2026.md#LMS1583182) of the United Nations Sanctions (Sudan) Amendment Regulations 2026 (SL 2026/72).
 - Regulation 13(a): amended, on 1 September 2022, by [regulation 14(1)](../2022/223-united-nations-sanctions-sudan-amendment-regulations-2022.md#LMS723976) of the United Nations Sanctions (Sudan) Amendment Regulations 2022 (SL 2022/223).
 - Regulation 13(b): replaced, on 1 September 2022, by [regulation 14(2)](../2022/223-united-nations-sanctions-sudan-amendment-regulations-2022.md#LMS723976) of the United Nations Sanctions (Sudan) Amendment Regulations 2022 (SL 2022/223).
+- Regulation 13(b): amended, on 7 May 2026, by [regulation 7(2)](../2026/72-united-nations-sanctions-sudan-amendment-regulations-2026.md#LMS1583182) of the United Nations Sanctions (Sudan) Amendment Regulations 2026 (SL 2026/72).
 
 </details>
 
@@ -372,9 +373,14 @@ No person in New Zealand, and no New Zealand citizen in any place outside New Ze
 
 #### 13C Exceptions to regulations 13A and 13B
 
-(1) Nothing in [regulation 13A(1)](#DLM1751423) or [13B](#DLM1751424) applies to any dealing authorised by a consent under subclause (2).
+(1) [Regulations 13A](#DLM1751423) and [13B](#DLM1751424) do not apply to an act in relation to an asset, money, or security if the act—
 
-(2) The Minister may consent to any dealing with any asset, money, or security if the Minister is satisfied that the dealing—
+- (a) is authorised by a consent under subclause (2); or
+- (b) is—
+  - (i) necessary to ensure the timely delivery of humanitarian assistance or to support other activities that support basic human needs; and
+  - (ii) carried out by an entity set out in paragraph 1 of resolution 2664 (2022) of the Security Council of the United Nations.
+
+(2) The Minister may consent to an act in relation to any asset, money, or security if the Minister is satisfied that the act—
 
 - (a) is necessary for basic expenses within the meaning of paragraph 3(g)(i) of resolution 1591 (2005) of the Security Council of the United Nations and is authorised under that paragraph; or
 - (b) is necessary for extraordinary expenses within the meaning of paragraph 3(g)(ii) of resolution 1591 (2005) of the Security Council of the United Nations and is authorised under that paragraph; or
@@ -383,6 +389,8 @@ No person in New Zealand, and no New Zealand citizen in any place outside New Ze
 <details><summary>Amendment history</summary>
 
 - Regulation 13C: inserted, on 20 November 2008, by [regulation 9](../2008/398-united-nations-sanctions-sudan-amendment-regulations-2008.md#DLM1688254) of the United Nations Sanctions (Sudan) Amendment Regulations 2008 (SR 2008/398).
+- Regulation 13C(1): replaced, on 7 May 2026, by [regulation 8(1)](../2026/72-united-nations-sanctions-sudan-amendment-regulations-2026.md#LMS1583183) of the United Nations Sanctions (Sudan) Amendment Regulations 2026 (SL 2026/72).
+- Regulation 13C(2): amended, on 7 May 2026, by [regulation 8(2)](../2026/72-united-nations-sanctions-sudan-amendment-regulations-2026.md#LMS1583183) of the United Nations Sanctions (Sudan) Amendment Regulations 2026 (SL 2026/72).
 
 </details>
 
@@ -475,6 +483,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[United Nations Sanctions (Sudan) Amendment Regulations 2026](../2026/72-united-nations-sanctions-sudan-amendment-regulations-2026.md#LMS1583172) (SL 2026/72)
 
 Civil Aviation Act 2023 (2023 No 10): [section 486](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS50163)
 
