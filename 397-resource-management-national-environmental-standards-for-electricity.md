@@ -1,5 +1,5 @@
 ---
-title: "Resource Management (National Environmental Standards for Electricity Transmission Activities) Regulations 2009"
+title: "Resource Management (National Environmental Standards for Electricity Transmission and Electric Vehicle Charging Infrastructure Activities) Regulations 2009"
 work: "secondary-legislation/pco-drafted/2009/397"
 number: "SR 2009/397"
 made: "2009-12-14"
@@ -8,11 +8,13 @@ gazetted: "2009-12-17"
 
 <a id="DLM2626035"></a>
 
-# Resource Management (National Environmental Standards for Electricity Transmission Activities) Regulations 2009
+# Resource Management (National Environmental Standards for Electricity Transmission and Electric Vehicle Charging Infrastructure Activities) Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/397-resource-management-national-environmental-standards-for-electricity.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/397-resource-management-national-environmental-standards-for-electricity.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/397-resource-management-national-environmental-standards-for-electricity.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/397/en/2014-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/397-resource-management-national-environmental-standards-for-electricity.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/397-resource-management-national-environmental-standards-for-electricity.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/397-resource-management-national-environmental-standards-for-electricity.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/397/en/2026-05-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 May 2014
+**Version as at:** 7 May 2026
+
+**Former title:** Resource Management (National Environmental Standards for Electricity Transmission Activities) Regulations 2009
 
 Anand Satyanand, Governor-General
 
@@ -22,13 +24,19 @@ At Wellington this 14th day of December 2009
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry for the Environment.
 
-Pursuant to [section 43](../../../act/public/1991/69-resource-management-act-1991.md#DLM233303) of the Resource Management Act 1991, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and on the recommendation of the Minister for the Environment given in accordance with [section 44](../../../act/public/1991/69-resource-management-act-1991.md#DLM233335) of that Act, makes the following regulations.
+<details><summary>Amendment history</summary>
+
+- Regulations name: amended, on 7 May 2026, by [regulation 4](../2026/77-resource-management-national-environmental-standards-for-electricity.md#LMS1584086) of the Resource Management (National Environmental Standards for Electricity Transmission and Electric Vehicle Charging Infrastructure Activities) Amendment Regulations 2026 (SL 2026/77).
+
+</details>
+
+Pursuant to [section 43](../../../act/public/1991/69-resource-management-act-1991.md#DLM233303) of the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and on the recommendation of the Minister for the Environment given in accordance with [section 44](../../../act/public/1991/69-resource-management-act-1991.md#DLM233335) of that Act, makes the following regulations.
 
 **Regulations**
 
@@ -36,7 +44,13 @@ Pursuant to [section 43](../../../act/public/1991/69-resource-management-act-199
 
 #### 1 Title
 
-These regulations are the Resource Management (National Environmental Standards for Electricity Transmission Activities) Regulations 2009.
+These regulations are the Resource Management (National Environmental Standards for Electricity Transmission and Electric Vehicle Charging Infrastructure Activities) Regulations 2009.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 1: amended, on 7 May 2026, by [regulation 4](../2026/77-resource-management-national-environmental-standards-for-electricity.md#LMS1584086) of the Resource Management (National Environmental Standards for Electricity Transmission and Electric Vehicle Charging Infrastructure Activities) Amendment Regulations 2026 (SL 2026/77).
+
+</details>
 
 <a id="DLM2626040"></a>
 
@@ -81,9 +95,14 @@ These regulations come into force on 14 January 2010.
 
 **earthworks** means the disturbance of the surface of land by activities including blading, tracking, boring, contouring, ripping, moving, removing, stockpiling, placing, replacing, recompacting, excavating, cutting, and filling earth (or any other matter constituting the land, such as soil, clay, sand, or rock)
 
-**envelope for controlled activities** means the quadrangle formed by moving each side of a tower's base footprint outwards by 150% of the tower's base width and joining the sides (as shown in the second diagram in the [Schedule](#DLM2625663))
+**electric vehicle charging infrastructure** means all buildings, structures, equipment, and other facilities associated with the charging of electric vehicles,—
 
-**envelope for permitted activities** means the quadrangle formed by moving each side of a tower's base footprint outwards by 60% of the tower's base width and joining the sides (as shown in the first diagram in the [Schedule](#DLM2625663))
+- (a) including electric vehicle charging car parks and manoeuvring spaces, chargers, cabinets, batteries, bollards, and wheel stops; but
+- (b) not including lighting, signage, and retail sales of any other goods or services
+
+**envelope for controlled activities** means the quadrangle formed by moving each side of a tower's base footprint outwards by 150% of the tower's base width and joining the sides (as shown in the second diagram in the Schedule)
+
+**envelope for permitted activities** means the quadrangle formed by moving each side of a tower's base footprint outwards by 60% of the tower's base width and joining the sides (as shown in the first diagram in the Schedule)
 
 **existing transmission line**—
 
@@ -99,6 +118,10 @@ These regulations come into force on 14 January 2010.
 
 - (a) means an area that is protected by a rule because of its historic heritage; and
 - (b) to avoid doubt, includes an area that is protected by a rule because it is a site of significance to Māori
+
+**L<sub>Aeq</sub>** has the same meaning as “time-average A-weighted sound pressure level” in NZS 6801:2008 Acoustics—Measurement of environmental sound
+
+**L<sub>AFmax</sub>** has the same meaning as “maximum A-frequency weighted, F-time weighted sound pressure level” in NZS 6801:2008 Acoustics—Measurement of environmental sound
 
 **land** includes—
 
@@ -117,7 +140,7 @@ These regulations come into force on 14 January 2010.
 
 **occupied building** means a building that is, or is intended to be, regularly occupied by 1 or more people
 
-**operation** means the use of a transmission line to convey electricity
+**operation**, in relation to the use of a transmission line, means to convey electricity
 
 **overland flow path** means the path that water takes over land if there is flooding
 
@@ -165,6 +188,8 @@ These regulations come into force on 14 January 2010.
 
 **transmission line support structure** means a tower or pole
 
+**transport corridor** has the meaning set out in [section 4](../../../act/public/2010/98-utilities-access-act-2010.md#DLM2248933) of the Utilities Access Act 2010
+
 **undergrounding**—
 
 - (a) means replacing overhead transmission lines with underground transmission lines; and
@@ -180,11 +205,33 @@ These regulations come into force on 14 January 2010.
 
 (3) Unless the context requires another meaning, a term or expression that is defined in the Act and used, but not defined, in these regulations has the meaning given by the Act.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 3(1) **electric vehicle charging infrastructure**: inserted, on 7 May 2026, by [regulation 5(1)](../2026/77-resource-management-national-environmental-standards-for-electricity.md#LMS1584098) of the Resource Management (National Environmental Standards for Electricity Transmission and Electric Vehicle Charging Infrastructure Activities) Amendment Regulations 2026 (SL 2026/77).
+- Regulation 3(1) **L<sub>Aeq</sub>**: inserted, on 7 May 2026, by [regulation 5(1)](../2026/77-resource-management-national-environmental-standards-for-electricity.md#LMS1584098) of the Resource Management (National Environmental Standards for Electricity Transmission and Electric Vehicle Charging Infrastructure Activities) Amendment Regulations 2026 (SL 2026/77).
+- Regulation 3(1) **L<sub>AFmax</sub>**: inserted, on 7 May 2026, by [regulation 5(1)](../2026/77-resource-management-national-environmental-standards-for-electricity.md#LMS1584098) of the Resource Management (National Environmental Standards for Electricity Transmission and Electric Vehicle Charging Infrastructure Activities) Amendment Regulations 2026 (SL 2026/77).
+- Regulation 3(1) **operation**: replaced, on 7 May 2026, by [regulation 5(2)](../2026/77-resource-management-national-environmental-standards-for-electricity.md#LMS1584098) of the Resource Management (National Environmental Standards for Electricity Transmission and Electric Vehicle Charging Infrastructure Activities) Amendment Regulations 2026 (SL 2026/77).
+- Regulation 3(1) **transport corridor**: inserted, on 7 May 2026, by [regulation 5(1)](../2026/77-resource-management-national-environmental-standards-for-electricity.md#LMS1584098) of the Resource Management (National Environmental Standards for Electricity Transmission and Electric Vehicle Charging Infrastructure Activities) Amendment Regulations 2026 (SL 2026/77).
+
+</details>
+
+<a id="LMS1605340"></a>
+
+#### 3A Noise
+
+In these regulations, noise must be measured in accordance with NZS 6801:2008 Acoustics—Measurement of environmental sound and assessed in accordance with NZS 6802:2008 Acoustics—Environmental noise.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3A: inserted, on 7 May 2026, by [regulation 6](../2026/77-resource-management-national-environmental-standards-for-electricity.md#LMS1584100) of the Resource Management (National Environmental Standards for Electricity Transmission and Electric Vehicle Charging Infrastructure Activities) Amendment Regulations 2026 (SL 2026/77).
+
+</details>
+
 <a id="DLM2626030"></a>
 
 #### 4 Regulations apply only to certain activities relating to existing transmission lines
 
-(1) These regulations apply only to an activity that relates to the operation, maintenance, upgrading, relocation, or removal of an existing transmission line, including any of the following activities that relate to those things:
+(1) [Regulations 5 to 39](#DLM2626120) apply only to an activity that relates to the operation, maintenance, upgrading, relocation, or removal of an existing transmission line, including any of the following activities that relate to those things:
 
 - (a) a construction activity:
 - (b) a use of land or occupation of the coastal marine area (within the meanings of use and occupy given by [section 2(1)](../../../act/public/1991/69-resource-management-act-1991.md#DLM230272) of the Act):
@@ -199,6 +246,12 @@ These regulations come into force on 14 January 2010.
 - (d) the use of land as a landing area for helicopters; or
 - (e) an activity carried out in relation to an electricity substation; or
 - (f) earthworks to the extent that they are subject to a regional rule.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4(1): amended, on 7 May 2026, by [regulation 7](../2026/77-resource-management-national-environmental-standards-for-electricity.md#LMS1584101) of the Resource Management (National Environmental Standards for Electricity Transmission and Electric Vehicle Charging Infrastructure Activities) Amendment Regulations 2026 (SL 2026/77).
+
+</details>
 
 ### Operation of transmission line or use of access track
 
@@ -914,7 +967,158 @@ These regulations come into force on 14 January 2010.
 
 #### 39 Discretionary activities
 
-An activity to which these regulations apply (under [regulation 4](#DLM2626030)) is a discretionary activity if it is not described in these regulations as a permitted activity, controlled activity, restricted discretionary activity, or non-complying activity.
+An activity to which [regulations 4 to 39](#DLM2626030) apply is a discretionary activity if it is not described in these regulations as a permitted activity, controlled activity, restricted discretionary activity, or non-complying activity.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 39: amended, on 7 May 2026, by [regulation 8](../2026/77-resource-management-national-environmental-standards-for-electricity.md#LMS1584102) of the Resource Management (National Environmental Standards for Electricity Transmission and Electric Vehicle Charging Infrastructure Activities) Amendment Regulations 2026 (SL 2026/77).
+
+</details>
+
+### Electric vehicle charging infrastructure
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 7 May 2026, by [regulation 9](../2026/77-resource-management-national-environmental-standards-for-electricity.md#LMS1584110) of the Resource Management (National Environmental Standards for Electricity Transmission and Electric Vehicle Charging Infrastructure Activities) Amendment Regulations 2026 (SL 2026/77).
+
+</details>
+
+<a id="LMS1605552"></a>
+
+#### 40 Permitted activities: electric vehicle charging infrastructure not available for public use
+
+(1) The construction, maintenance, operation, upgrade, replacement, and removal of electric vehicle charging infrastructure that is not available for public use is a permitted activity if the condition in subclause (2) is complied with.
+
+**Condition**
+
+(2) Electric vehicle charging infrastructure that is not available for public use must comply with the zone rules relating to the construction of buildings and structures, and alterations and additions to existing buildings and structures, in a plan.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 40: inserted, on 7 May 2026, by [regulation 9](../2026/77-resource-management-national-environmental-standards-for-electricity.md#LMS1584110) of the Resource Management (National Environmental Standards for Electricity Transmission and Electric Vehicle Charging Infrastructure Activities) Amendment Regulations 2026 (SL 2026/77).
+
+</details>
+
+<a id="LMS1605553"></a>
+
+#### 41 Permitted activities: electric vehicle charging infrastructure on transport corridor
+
+(1) The construction, maintenance, operation, upgrade, replacement, and removal of electric vehicle charging infrastructure located on a transport corridor is a permitted activity if the condition in subclause (2) is complied with.
+
+**Condition**
+
+(2) The electric vehicle charging infrastructure must be associated with a permitted or consented vehicle parking space.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 41: inserted, on 7 May 2026, by [regulation 9](../2026/77-resource-management-national-environmental-standards-for-electricity.md#LMS1584110) of the Resource Management (National Environmental Standards for Electricity Transmission and Electric Vehicle Charging Infrastructure Activities) Amendment Regulations 2026 (SL 2026/77).
+
+</details>
+
+<a id="LMS1605554"></a>
+
+#### 42 Permitted activities: electric vehicle charging infrastructure ancillary to primary activity
+
+(1) The construction, maintenance, operation, upgrade, replacement, and removal of electric vehicle charging infrastructure that is ancillary to the primary activity (excluding residential uses) on the site is a permitted activity if the applicable conditions in subclauses (2) to (6) are complied with.
+
+**Conditions**
+
+(2) The electric vehicle charging infrastructure must not exceed 3 metres in height if located within—
+
+- (a) 1 metre of any front boundary; or
+- (b) 3 metres of any boundary adjoining a residential zone.
+
+(3) The electric vehicle charging infrastructure must be associated with a permitted or consented vehicle parking space.
+
+(4) In a residential zone, noise associated with an electric vehicle charging infrastructure activity must not exceed the following limits measured at the boundary of another site:
+
+- (a) 50 dB L<sub>Aeq(15min)</sub> between 7 am and 10 pm:
+- (b) 40 dB L<sub>Aeq(15min)</sub> between 10 pm and 7 am:
+- (c) 65 dB L<sub>AFmax</sub> between 10 pm and 7 am.
+
+(5) In a non-residential zone, noise associated with an electric vehicle charging infrastructure activity must not exceed the following limits measured—
+
+- (a) at the boundary of any site zoned residential:
+  - (i) 55 dB L<sub>Aeq(15min)</sub> between 7 am and 10 pm:
+  - (ii) 45 dB L<sub>Aeq(15min)</sub> between 10 pm and 7 am:
+  - (iii) 65 dB L<sub>AFmax</sub> between 10 pm and 7 am:
+- (b) at the boundary of any site that is not zoned residential:
+  - (i) 60 dB L<sub>Aeq(15min)</sub> at any time:
+  - (ii) 65 dB L<sub>AFmax</sub> between 10 pm and 7 am.
+
+(6) Earthworks associated with an electric vehicle charging infrastructure activity must—
+
+- (a) not result in a permanent cut height of more than 1.5 metres; and
+- (b) not result in a fill depth of more than 1.5 metres; and
+- (c) be carried out with controls to minimise the mobilisation of silt or sediment beyond the boundary of the site where the earthworks occur; and
+- (d) not result in any instability of land at or beyond the boundary of the site where the earthworks occur; and
+- (e) be reinstated to stabilise the site from further erosion within 1 month after the earthworks are complete.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 42: inserted, on 7 May 2026, by [regulation 9](../2026/77-resource-management-national-environmental-standards-for-electricity.md#LMS1584110) of the Resource Management (National Environmental Standards for Electricity Transmission and Electric Vehicle Charging Infrastructure Activities) Amendment Regulations 2026 (SL 2026/77).
+
+</details>
+
+<a id="LMS1605555"></a>
+
+#### 43 Permitted activities: stand-alone electric vehicle charging infrastructure
+
+(1) The construction, maintenance, operation, upgrade, replacement, and removal of stand-alone electric vehicle charging infrastructure that is the primary activity (excluding residential uses) on the site is a permitted activity if—
+
+- (a) the applicable conditions in subclauses (2) to (4) are complied with; and
+- (b) the applicable conditions in [regulation 42(4) to (6)](#LMS1605554) are complied with.
+
+**Conditions**
+
+(2) The site of the electric vehicle charging infrastructure must not be located in a residential zone, natural area, or historic heritage area.
+
+(3) The electric vehicle charging infrastructure must not exceed 3 metres in height if located within—
+
+- (a) 1 metre of any front boundary; or
+- (b) 3 metres of any boundary adjoining a residential zone.
+
+(4) No more than 10 vehicles per hour (averaged across 24 hours) can be charged at the site of the electric vehicle charging infrastructure.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 43: inserted, on 7 May 2026, by [regulation 9](../2026/77-resource-management-national-environmental-standards-for-electricity.md#LMS1584110) of the Resource Management (National Environmental Standards for Electricity Transmission and Electric Vehicle Charging Infrastructure Activities) Amendment Regulations 2026 (SL 2026/77).
+
+</details>
+
+<a id="LMS1605556"></a>
+
+#### 44 Restricted discretionary activities
+
+(1) The construction, maintenance, operation, upgrade, replacement, and removal of electric vehicle charging infrastructure is a restricted discretionary activity if the applicable conditions in [regulations 40](#LMS1605552), [42](#LMS1605554), and [43](#LMS1605555) are breached.
+
+**Matters to which discretion restricted**
+
+(2) In relation to a restricted discretionary activity under this regulation, discretion is restricted to—
+
+- (a) the following matters, to the extent that they relate to the breach of the relevant condition(s):
+  - (i) the effects on the safe and efficient operation of transport networks; and
+  - (ii) the effects of the operation of the activity, including noise; and
+- (b) the extent to which a non-compliance is due to evolving technology; and
+- (c) the proposed measures to avoid, mitigate, or remedy any adverse environmental effects.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 44: inserted, on 7 May 2026, by [regulation 9](../2026/77-resource-management-national-environmental-standards-for-electricity.md#LMS1584110) of the Resource Management (National Environmental Standards for Electricity Transmission and Electric Vehicle Charging Infrastructure Activities) Amendment Regulations 2026 (SL 2026/77).
+
+</details>
+
+<a id="LMS1605557"></a>
+
+#### 45 Rules may be more lenient
+
+A rule in a plan that applies to electric vehicle charging infrastructure may be more lenient than the rules in [regulations 40 to 44](#LMS1605552).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 45: inserted, on 7 May 2026, by [regulation 9](../2026/77-resource-management-national-environmental-standards-for-electricity.md#LMS1584110) of the Resource Management (National Environmental Standards for Electricity Transmission and Electric Vehicle Charging Infrastructure Activities) Amendment Regulations 2026 (SL 2026/77).
+
+</details>
 
 <a id="DLM2625663"></a>
 
@@ -926,7 +1130,7 @@ An activity to which these regulations apply (under [regulation 4](#DLM2626030))
 
 ###### Envelope for permitted activities
 
-![Image](397-resource-management-national-environmental-standards-for-electricity/resourceschg1v2.jpg)
+![Envelope for permitted activities](397-resource-management-national-environmental-standards-for-electricity/resourceschg1v2.jpg)
 
 |  |  |
 | --- | --- |
@@ -939,7 +1143,7 @@ An activity to which these regulations apply (under [regulation 4](#DLM2626030))
 
 ###### Envelope for controlled activities
 
-![Image](397-resource-management-national-environmental-standards-for-electricity/resourceschg2v3.jpg)
+![Envelope for controlled activities](397-resource-management-national-environmental-standards-for-electricity/resourceschg2v3.jpg)
 
 |  |  |
 | --- | --- |
@@ -950,24 +1154,28 @@ An activity to which these regulations apply (under [regulation 4](#DLM2626030))
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 17 December 2009.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Resource Management (National Environmental Standards for Electricity Transmission Activities) Regulations 2009 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Resource Management (National Environmental Standards for Electricity Transmission and Electric Vehicle Charging Infrastructure Activities) Regulations 2009 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+[Resource Management (National Environmental Standards for Electricity Transmission and Electric Vehicle Charging Infrastructure Activities) Amendment Regulations 2026](../2026/77-resource-management-national-environmental-standards-for-electricity.md#LMS1584080) (SL 2026/77)
 
 Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): [section 107](../../../act/public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646)
