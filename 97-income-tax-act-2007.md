@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2026-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2026-05-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 April 2026
+**Version as at:** 7 May 2026
 
 **Assent:** 1 November 2007
 
@@ -117033,7 +117033,7 @@ In this Act, unless the context requires otherwise,—
   - (vi) a company or organisation, as defined in [section 6(2)](../2002/84-local-government-act-2002.md#DLM171482) of the Local Government Act 2002, that is subject to the control, directly or indirectly, of the New Zealand Local Government Association Incorporated:
   - (vii) New Zealand Local Government Insurance Corporation and any subsidiaries it has; but
   - (viii) *\[Repealed\]*
-- (b) does not include Auckland Transport (as established by [section 38](../2009/32-local-government-auckland-council-act-2009.md#DLM2044961) of the Local Government (Auckland Council) Act 2009) or Auckland Regional Holdings (as established by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/57-local-government-auckland-amendment-act-2004.md) of the Local Government (Auckland) Amendment Act 2004 or the New Zealand Local Government Funding Agency Limited
+- (b) does not include the transport CCO (as continued by [section 43](../2009/32-local-government-auckland-council-act-2009.md#DLM2044962) of the Local Government (Auckland Council) Act 2009) or the New Zealand Local Government Funding Agency Limited
 
 **counted associate** is defined in [section CD 22(9)](#DLM1512596) (Returns of capital: off-market share cancellations) for the purposes of that section
 
@@ -119129,8 +119129,8 @@ In this Act, unless the context requires otherwise,—
   - (iv) the council of the Auckland Institute and Museum constituted under the [Charitable Trusts Act 1957](../1957/18-charitable-trusts-act-1957.md#DLM308795):
   - (v) the Canterbury Museum Trust Board continued in existence by [section 5(1)](../../local/1993/4-canterbury-museum-trust-board-act-1993.md#DLM81360) of the Canterbury Museum Trust Board Act 1993:
   - (vi) the Otago Museum Trust Board continued in existence by [section 5(1)](../../local/1996/1-otago-museum-trust-board-act-1996.md#DLM83331) of the Otago Museum Trust Board Act 1996:
-  - (vii) Auckland Transport (as established by [section 38](../2009/32-local-government-auckland-council-act-2009.md#DLM2044961) of the Local Government (Auckland Council) Act 2009):
-  - (viii) other than for the purposes of [section CW 39(4)](#DLM1513263) (Local authorities), Auckland Regional Holdings as established by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/57-local-government-auckland-amendment-act-2004.md) of the Local Government (Auckland) Amendment Act 2004:
+  - (vii) the transport CCO (as continued by [section 43](../2009/32-local-government-auckland-council-act-2009.md#DLM2044962) of the Local Government (Auckland Council) Act 2009):
+  - (viii) *\[Repealed\]*
   - (ix) the New Zealand Local Government Funding Agency Limited while it is a council-controlled organisation within the meaning of [section 6(1)](../2002/84-local-government-act-2002.md#DLM171482) of the Local Government Act 2002:
   - (ixa) *\[Repealed\]*
   - (x) the Auckland Council Independent Maori Statutory Board established by [section 81](../2009/32-local-government-auckland-council-act-2009.md#DLM3338663) of the Local Government (Auckland Council) Act 2009
@@ -122443,8 +122443,8 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **cost price** paragraph (a): amended (with effect on 1 April 2017), on 30 March 2021, by [section 135(17)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352689) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section YA 1 **council-controlled organisation** paragraph (a)(vii): replaced, on 29 March 2024, by [section 118(17)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844368) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section YA 1 **council-controlled organisation** paragraph (a)(viii): repealed, on 29 March 2024, by [section 118(17)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844368) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section YA 1 **council-controlled organisation** paragraph (b): amended, on 7 May 2026, by [section 23](../2026/15-local-government-auckland-council-transport-governance-amendment-act-2026.md#LMS1444726) of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
 - Section YA 1 **council-controlled organisation** paragraph (b): amended, on 2 December 2011, by [section 14(1)](../2011/77-local-government-borrowing-act-2011.md#DLM3620730) of the Local Government Borrowing Act 2011 (2011 No 77).
-- Section YA 1 **council-controlled organisation** paragraph (b): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section YA 1 **country-by-country report**: inserted, on 1 July 2018, by [section 49(6)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section YA 1 **cover review period**: inserted, on 1 July 2010, by [section 557(33)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **COVID-19 New Zealanders Stranded Overseas Support Programme**: inserted (with effect on 20 April 2020), on 30 April 2020, by [section 15(3)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340936) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
@@ -123001,7 +123001,8 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **Lloyd’s of London**: inserted, on 29 March 2018 (with effect on 1 April 2017 and applying for a life insurance premium that is derived on or after that date by Lloyd’s of London), by [section 243(44)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **loan** paragraph (b): amended (with effect on 30 June 2009), on 6 October 2009, by [section 557(117)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **loan** paragraph (c): repealed, on 1 April 2014, by [section 127(18)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section YA 1 **local authority** paragraph (b)(vii): substituted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section YA 1 **local authority** paragraph (b)(vii): replaced, on 7 May 2026, by [section 23](../2026/15-local-government-auckland-council-transport-governance-amendment-act-2026.md#LMS1444726) of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
+- Section YA 1 **local authority** paragraph (b)(viii): repealed, on 7 May 2026, by [section 23](../2026/15-local-government-auckland-council-transport-governance-amendment-act-2026.md#LMS1444726) of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
 - Section YA 1 **local authority** paragraph (b)(ix): added, on 2 December 2011, by [section 14(2)](../2011/77-local-government-borrowing-act-2011.md#DLM3620730) of the Local Government Borrowing Act 2011 (2011 No 77).
 - Section YA 1 **local authority** paragraph (b)(ixa): repealed, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 - Section YA 1 **local authority** paragraph (b)(x): inserted (with effect on 1 November 2010), on 2 November 2012, by [section 154(22)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
@@ -147119,6 +147120,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15): [section 23](../2026/15-local-government-auckland-council-transport-governance-amendment-act-2026.md#LMS1444726)
+
 Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8): [Part 2](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1443283)
 
 Statutes Amendment Act 2025 (2025 No 74): [section 49](../2025/74-statutes-amendment-act-2025.md#LMS990656)
@@ -147356,8 +147359,6 @@ Governor-General Act 2010 (2010 No 122): [sections 22–25](../2010/122-governor
 Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109): [Part 2](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546309)
 
 Taxation (Definitions of Dependent Child) Act 2010 (2010 No 104): [section 7](../2010/104-taxation-definitions-of-dependent-child-act-2010.md#DLM3170220)
-
-Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880)
 
 Taxation (Budget Measures) Act 2010 (2010 No 27): [sections 4–40](../2010/27-taxation-budget-measures-act-2010.md#DLM2981015), [59–61](../2010/27-taxation-budget-measures-act-2010.md#DLM2981106), [63–72](../2010/27-taxation-budget-measures-act-2010.md#DLM2981110), [75–94](../2010/27-taxation-budget-measures-act-2010.md#DLM2981139), [96(2)–(5), (7)–(9)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981182), [97–99](../2010/27-taxation-budget-measures-act-2010.md#DLM2981200)
 
