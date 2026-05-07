@@ -9,9 +9,9 @@ assent: "2020-08-06"
 
 # Urban Development Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/42-urban-development-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/42-urban-development-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/42-urban-development-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/42/en/2024-02-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/42-urban-development-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/42-urban-development-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/42-urban-development-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/42/en/2026-05-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 February 2024
+**Version as at:** 7 May 2026
 
 **Assent:** 6 August 2020
 
@@ -185,8 +185,6 @@ In this Act, unless the context otherwise requires,—
 **alter** is defined in [section 150(2)](#LMS291253) for the purposes of water-related infrastructure powers
 
 **amenity values** has the same meaning as in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
-
-**Auckland Transport** means the entity established by [section 38](../2009/32-local-government-auckland-council-act-2009.md#DLM2044961) of the Local Government (Auckland Council) Act 2009
 
 **authorised person** is defined in [section 279](#LMS291449) for the purposes of [subpart 1](#LMS291457) of Part 6
 
@@ -472,10 +470,7 @@ In this Act, unless the context otherwise requires,—
 - (a) every regional council whose region includes land in the project area (or proposed project area); and
 - (b) every relevant territorial authority for the project
 
-**relevant territorial authority**,—
-
-- (a) in relation to a specified development project (or a project being assessed as a potential specified development project), means every territorial authority whose district includes land in the project area (or proposed project area):
-- (b) for the purposes of [subpart 4](#LMS291288) of Part 3, is defined in [section 142(1)](#LMS291241) as including, in Auckland, Auckland Transport
+**relevant territorial authority**, in relation to a specified development project (or a project being assessed as a potential specified development project), means every territorial authority whose district includes land in the project area (or proposed project area)
 
 **requiring authority** has the same meaning as in [section 166](../1991/69-resource-management-act-1991.md#DLM236206) of the Resource Management Act 1991 and includes Kāinga Ora, subject to [section 131(2) and (3)](#LMS291213)
 
@@ -580,6 +575,7 @@ In this Act, unless the context otherwise requires,—
 
 - Section 9 **amenity values**: inserted, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 9 **amenity values**: repealed, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9 **Auckland Transport**: repealed, on 7 May 2026, by [section 23](../2026/15-local-government-auckland-council-transport-governance-amendment-act-2026.md#LMS1444726) of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
 - Section 9 **coastal marine area**: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 9 **combined planning instrument**: inserted, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 9 **combined planning instrument**: repealed, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
@@ -618,6 +614,7 @@ In this Act, unless the context otherwise requires,—
 - Section 9 **regional policy statement**: inserted, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 9 **regional policy statement**: repealed, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 9 **regional spatial strategy**: repealed, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 9 **relevant territorial authority**: replaced, on 7 May 2026, by [section 23](../2026/15-local-government-auckland-council-transport-governance-amendment-act-2026.md#LMS1444726) of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
 - Section 9 **requiring authority**: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 9 **resource consent**: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 9 **stormwater network**: inserted, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
@@ -3747,8 +3744,6 @@ Nothing in this Act limits or affects a right of appeal to the High Court on poi
 
 **owner**, in relation to land that is a road and the exercise of water-related infrastructure powers, means the person that has jurisdiction over the road (and, if Kāinga Ora has the roading powers in relation to the road, means Kāinga Ora)
 
-**relevant territorial authority**, in Auckland, includes Auckland Transport
-
 **water-related infrastructure** means infrastructure associated with, or necessary for, any of the following:
 
 - (a) three waters services:
@@ -3764,6 +3759,7 @@ Nothing in this Act limits or affects a right of appeal to the High Court on poi
 
 <details><summary>Amendment history</summary>
 
+- Section 142(1) **relevant territorial authority**: repealed, on 7 May 2026, by [section 23](../2026/15-local-government-auckland-council-transport-governance-amendment-act-2026.md#LMS1444726) of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
 - Section 142(1) **water-related infrastructure**: replaced, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 
 </details>
@@ -5170,7 +5166,7 @@ In this subpart, **development**—
 
 (3) In subsection (1), **effect** includes the cumulative effects that a development may have in combination with other developments.
 
-[2002 No 84 s 199](../2002/84-local-government-act-2002.md#DLM173834)
+2002 No 84 [s 199](../2002/84-local-government-act-2002.md#DLM173834)
 
 <a id="LMS291354"></a>
 
@@ -6565,12 +6561,15 @@ Kāinga Ora must have a policy that is designed to assist Kāinga Ora—
 
 #### 297 Certain delegations subject to relevant territorial authority approval
 
-(1) This section applies if, in relation to a specified development project, the board of Kāinga Ora delegates any of its functions and powers to—
-
-- (a) a local authority; or
-- (b) in Auckland, Auckland Transport.
+(1) This section applies if, in relation to a specified development project, the board of Kāinga Ora delegates any of its functions and powers to a local authority.
 
 (2) In addition to the approval required under [section 73(1)(d)](../2004/115-crown-entities-act-2004.md#DLM330308) of the Crown Entities Act 2004, the delegate must first be approved by the relevant territorial authority.
+
+<details><summary>Amendment history</summary>
+
+- Section 297(1): replaced, on 7 May 2026, by [section 23](../2026/15-local-government-auckland-council-transport-governance-amendment-act-2026.md#LMS1444726) of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
+
+</details>
 
 <a id="LMS376983"></a>
 
@@ -7670,6 +7669,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15): [section 23](../2026/15-local-government-auckland-council-transport-governance-amendment-act-2026.md#LMS1444726)
 
 Water Services Acts Repeal Act 2024 (2024 No 2): [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md)
 
