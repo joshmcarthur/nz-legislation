@@ -9,9 +9,9 @@ assent: "2024-12-23"
 
 # Fast-track Approvals Act 2024
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/56-fast-track-approvals-act-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2024/56-fast-track-approvals-act-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2024/56-fast-track-approvals-act-2024.md) · [Official version](https://www.legislation.govt.nz/act/public/2024/56/en/2026-03-31B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/56-fast-track-approvals-act-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2024/56-fast-track-approvals-act-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2024/56-fast-track-approvals-act-2024.md) · [Official version](https://www.legislation.govt.nz/act/public/2024/56/en/2026-05-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 March 2026
+**Version as at:** 7 May 2026
 
 **Assent:** 23 December 2024
 
@@ -891,7 +891,7 @@ If the Minister receives a referral application from the responsible agency unde
 
 - (a) the existing arrangements (whether formal or informal) for the administration, access to, or use of public conservation land within the project area; and
 - (b) advice on the risks to, and potential liabilities of, the Crown that relate to any proposed approvals of the kind described in [section 42(4)(e), (f), (l), or (m)](#LMS981887) (concession, land exchange, or access arrangement); and
-- (c) if the referral application was required to include information under [paragraph (q) or (r) of section 13(4)](#LMS943280), advice on the matters set out in the applicable paragraph.
+- (c) if the referral application was required to include information under paragraph (q) or (r) of [section 13(4)](#LMS943280), advice on the matters set out in the applicable paragraph.
 
 (3) The report content required by subsection (2)(a) and (b) must be prepared by the Director-General of Conservation in consultation with every owner, administrator, or manager of the land who is not the Crown.
 
@@ -4116,9 +4116,9 @@ Any consultation undertaken before the first commencement date that is of the ki
 | Amuri Irrigation Company Limited | Balmoral Water Storage Facility and Fish Screen | Construct and operate a ring dam providing approximately 10 million cubic metres of water storage for Amuri Irrigation Company Limited’s irrigation scheme<br>Install a fish screen structure<br>Divert approximately 1.5 cubic metres per second of water from Hurunui River | Amuri Basin of the Hurunui River, within Balmoral Forest adjacent to Tekoa Road, 20 kilometres west of Culverden, Canterbury |
 | Andrew William Simpson, Karen Frances Simpson | Balmoral Station Solar Array | Construct and operate a solar farm of approximately 135,000 solar panels and connect and supply electricity to the national grid | 100 hectares at 397 Braemar Road, Balmoral Station, Lake Tekapo |
 | Ashburton District Council | Ashburton Second Urban Bridge | Construct a second urban bridge over the Ashburton River/Hakatere connecting Ashburton and Tinwald, including—<br>- providing for vehicles, pedestrians, and cyclists<br>- a new roundabout at the South Street and Chalmers Avenue intersection, Ashburton<br>- a new intersection in Tinwald | Chalmers Avenue, Ashburton to Grahams Road, Tinwald, Canterbury |
-| Auckland Transport | Airport to Botany Bus Rapid Transit | Construct and operate a Bus Rapid Transit facility, and walking and cycling facilities, connecting the Auckland International Airport Precinct to Botany Town Centre through Manukau Central | Botany Town Centre to Auckland International Airport via Te Irirangi Drive, Great South Road, Ronwood Avenue, Osterley Way, Manukau Station Road, Lambie Drive, Puhinui Road, and State Highway 20B ending at Orrs Road |
-| Auckland Transport | Auckland Level Crossings Removals | In stages, remove and grade separate approximately 42 level crossings | Auckland |
-| Auckland Transport | Papakura to Pukekohe Route Protection—Fourtracking and Active Mode Corridor | In stages, remove 6 level crossings and associated crossing interventions, and establish an active mode corridor from Pukekohe to Drury Railway Station | North Island Main Trunk railway line between Papakura and Pukekohe, Auckland |
+| Auckland Council | Airport to Botany Bus Rapid Transit | Construct and operate a Bus Rapid Transit facility, and walking and cycling facilities, connecting the Auckland International Airport Precinct to Botany Town Centre through Manukau Central | Botany Town Centre to Auckland International Airport via Te Irirangi Drive, Great South Road, Ronwood Avenue, Osterley Way, Manukau Station Road, Lambie Drive, Puhinui Road, and State Highway 20B ending at Orrs Road |
+| Auckland Council | Auckland Level Crossings Removals | In stages, remove and grade separate approximately 42 level crossings | Auckland |
+| Auckland Council | Papakura to Pukekohe Route Protection—Fourtracking and Active Mode Corridor | In stages, remove 6 level crossings and associated crossing interventions, and establish an active mode corridor from Pukekohe to Drury Railway Station | North Island Main Trunk railway line between Papakura and Pukekohe, Auckland |
 | Bathurst Coal Limited, Bathurst Resources Limited, BT Mining Limited, Buller Coal Limited | Buller Plateaux Continuation | Expand existing coking coal mining activities, and extend the life of the mine, to enable the extraction of, approximately, an additional 20 million tonnes over 25 years, including—<br>- water diversion, and water control and treatment facilities<br>- historic acid mine drainage rehabilitation | Within the Buller Coal Plateaux:<br>- Stockton Plateau: Stockton Mine (including the aerial ropeway and Ngakawau Rail loadout area), and Upper Waimangaroa mine permit area (includes Mt Fred South)<br>- Denniston Plateau (near Westport): Escarpment Mine permit area and Whareatea West mine permit application area (Escarpment Extension), and Sullivan Coal Mining Licence area |
 | Beachlands South Limited Partnership | Beachlands South | Develop approximately 2,700 residential dwellings, including community and commercial spaces, approximately 88 hectares of protected ecological restoration area, walking and cycling networks, and community facilities, and enable the potential development of 2 schools | 110 Jack Lachlan Drive, Beachlands, Auckland |
 | Bell Road Limited Partnership | Wairakei South | Develop rural land for residential, commercial, and industrial use, including up to approximately 2,000 to 3,000 residential allotments, approximately 60 to 80 hectares of new industrial land, stormwater corridors and management areas, and a State Highway Buffer Reserve | 300 to 350 hectares (approximately) at Bell Road, Papamoa |
@@ -4265,8 +4265,10 @@ Any consultation undertaken before the first commencement date that is of the ki
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 Airport to Botany Bus Rapid Transit: amended, on 7 May 2026, by [section 23](../2026/15-local-government-auckland-council-transport-governance-amendment-act-2026.md#LMS1444726) of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
 - Schedule 2 Alternative to the Brynderwyn Hills: amended, on 17 December 2025, by [section 52(9)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535323) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
 - Schedule 2 Alternative to the Brynderwyn Hills: amended, on 17 December 2025, by [section 52(10)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535323) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Schedule 2 Auckland Level Crossings Removals: amended, on 7 May 2026, by [section 23](../2026/15-local-government-auckland-council-transport-governance-amendment-act-2026.md#LMS1444726) of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
 - Schedule 2 Barrytown Mineral Sands Project: repealed, on 17 December 2025, by [section 52(27)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535323) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
 - Schedule 2 Barrytown Minerals Project: inserted, on 17 December 2025, by [section 52(27)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535323) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
 - Schedule 2 Bunnythorpe Solar Farm: amended, on 17 December 2025, by [section 52(3)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535323) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
@@ -4292,6 +4294,7 @@ Any consultation undertaken before the first commencement date that is of the ki
 - Schedule 2 Mt Welcome, Pukerua Bay, Porirua: amended, on 13 March 2026, by [clause 4(3)(b)](../../../secondary-legislation/pco-drafted/2026/43-fast-track-approvals-wairakei-south-and-other-projects-amendment-order-2026.md#LMS1575814) of the Fast-track Approvals (Wairakei South and Other Projects) Amendment Order 2026 (SL 2026/43).
 - Schedule 2 Mt Welcome, Pukerua Bay, Porirua: amended, on 4 April 2025, by [clause 4](../../../secondary-legislation/pco-drafted/2025/56-fast-track-approvals-pukerua-property-group-limited-partnership-order-2025.md#LMS1033023) of the Fast-track Approvals (Pukerua Property Group Limited Partnership) Order 2025 (SL 2025/56).
 - Schedule 2 North West Rapid Transit: amended, on 17 December 2025, by [section 52(18)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535323) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Schedule 2 Papakura to Pukekohe Route Protection—Fourtracking and Active Mode Corridor: amended, on 7 May 2026, by [section 23](../2026/15-local-government-auckland-council-transport-governance-amendment-act-2026.md#LMS1444726) of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
 - Schedule 2 Southern Links 1: amended, on 30 May 2025, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2025/118-fast-track-approvals-southpark-agri-development-limited-and-others-order-2025.md#LMS1439992) of the Fast-track Approvals (Southpark Agri Development Limited and Others) Order 2025 (SL 2025/118).
 - Schedule 2 State Highway 1 North Canterbury—Woodend Bypass Project (Belfast to Pegasus): amended, on 17 December 2025, by [section 52(19)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535323) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
 - Schedule 2 State Highway 1 Wellington Improvements: amended, on 17 December 2025, by [section 52(20)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535323) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
@@ -6995,6 +6998,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15): [section 23](../2026/15-local-government-auckland-council-transport-governance-amendment-act-2026.md#LMS1444726)
 
 [Fast-track Approvals (Wairakei South and Other Projects) Amendment Order 2026](../../../secondary-legislation/pco-drafted/2026/43-fast-track-approvals-wairakei-south-and-other-projects-amendment-order-2026.md#LMS1575808) (SL 2026/43)
 
