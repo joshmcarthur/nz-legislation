@@ -9,9 +9,9 @@ assent: "1989-09-28"
 
 # Government Roading Powers Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/75-transit-new-zealand-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/75-transit-new-zealand-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/75-transit-new-zealand-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/75/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/75-transit-new-zealand-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/75-transit-new-zealand-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/75-transit-new-zealand-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/75/en/2026-05-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 7 May 2026
 
 **Former title:** Transit New Zealand Act 1989
 
@@ -1930,7 +1930,7 @@ as the case may require.
 
 (6) *\[Repealed\]*
 
-(7) In this section, **territorial authority** includes Auckland Transport (as established by [section 38](../2009/32-local-government-auckland-council-act-2009.md#DLM2044961) of the Local Government (Auckland Council) Act 2009).
+(7) *\[Repealed\]*
 
 1953 No 118 s 13
 
@@ -1942,7 +1942,7 @@ as the case may require.
 - Section 62(4): repealed, on 29 July 1995, by [section 9](../1995/42-transit-new-zealand-amendment-act-1995.md#DLM368091) of the Transit New Zealand Amendment Act 1995 (1995 No 42).
 - Section 62(5): repealed, on 29 July 1995, by [section 9](../1995/42-transit-new-zealand-amendment-act-1995.md#DLM368091) of the Transit New Zealand Amendment Act 1995 (1995 No 42).
 - Section 62(6): repealed, on 29 July 1995, by [section 9](../1995/42-transit-new-zealand-amendment-act-1995.md#DLM368091) of the Transit New Zealand Amendment Act 1995 (1995 No 42).
-- Section 62(7): inserted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 62(7): repealed, on 7 May 2026, by [section 23](../2026/15-local-government-auckland-council-transport-governance-amendment-act-2026.md#LMS1444726) of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
 
 </details>
 
@@ -3483,6 +3483,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15): [section 23](../2026/15-local-government-auckland-council-transport-governance-amendment-act-2026.md#LMS1444726)
+
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
 Statutes Amendment Act 2022 (2022 No 75): [Part 19](../2022/75-statutes-amendment-act-2022.md#LMS600147)
@@ -3518,8 +3520,6 @@ Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): 
 Limitation Act 2010 (2010 No 110): [section 58](../2010/110-limitation-act-2010.md#DLM2033287)
 
 Infrastructure (Amendments Relating to Utilities Access) Act 2010 (2010 No 99): [sections 22–25](../2010/99-infrastructure-amendments-relating-to-utilities-access-act-2010.md#DLM2924936)
-
-Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880)
 
 Land Transport Amendment Act 2009 (2009 No 17): [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063)
 
