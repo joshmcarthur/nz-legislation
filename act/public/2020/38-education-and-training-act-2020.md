@@ -9,9 +9,9 @@ assent: "2020-07-31"
 
 # Education and Training Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/38-education-and-training-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/38-education-and-training-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/38-education-and-training-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/38/en/2026-02-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/38-education-and-training-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/38-education-and-training-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/38-education-and-training-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/38/en/2026-05-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 February 2026
+**Version as at:** 8 May 2026
 
 **Assent:** 31 July 2020
 
@@ -25099,7 +25099,9 @@ Auckland Kindergarten Association
 
 Canterbury Westland Kindergarten Association Incorporated
 
-Central North Island Kindergarten Trust
+Canterbury Westland Kindergartens Charitable Trust
+
+Central Kids Trust
 
 Counties Manukau Kindergarten Association Incorporated
 
@@ -25148,6 +25150,13 @@ Waikato Kindergarten Association
 Waimate Free Kindergarten Association Incorporated
 
 Westport Kindergarten Association Incorporated
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2A: amended, on 8 May 2026, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2026/94-education-free-kindergarten-associations-order-2026.md#LMS1592365) of the Education (Free Kindergarten Associations) Order 2026 (SL 2026/94).
+- Schedule 2A: amended, on 8 May 2026, by [clause 4(2)](../../../secondary-legislation/pco-drafted/2026/94-education-free-kindergarten-associations-order-2026.md#LMS1592365) of the Education (Free Kindergarten Associations) Order 2026 (SL 2026/94).
+
+</details>
 
 <a id="LMS261224"></a>
 
@@ -25544,7 +25553,7 @@ Any person may apply to the Teaching Council for a limited authority to teach.
 
 (1) The Teaching Council must cancel a person's limited authority to teach if—
 
-- (a) the Teaching Council is satisfied on reasonable grounds that the person no longer satisfies the requirements for holding a limited authority to teach (as set out in [clause 16(1)](#LMS171867) or [(1A)](#LMS171867)); or
+- (a) the Teaching Council is satisfied on reasonable grounds that the person no longer satisfies the requirements for holding a limited authority to teach (as set out in [clause 16(1) or (1A)](#LMS171867)); or
 - (b) the Teaching Council is satisfied on reasonable grounds that the authorisation was granted by mistake or obtained by fraud; or
 - (c) the Disciplinary Tribunal has ordered, under [section 500(1)(g)](#LMS172239), that the limited authority to teach be cancelled; or
 - (d) the Competence Authority has ordered, under [section 508](#LMS172250), that the limited authority to teach be cancelled.
@@ -34608,7 +34617,7 @@ In the [Schedule](../../../secondary-legislation/pco-drafted/2003/39-education-s
 
 In [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/195-education-school-trustee-elections-regulations-2000.md), definition of **Act**, replace “Education Act 1989” with “Education and Training Act 2020”.
 
-Replace regulation 3(3) with:
+Replace [regulation 3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/195-education-school-trustee-elections-regulations-2000.md) with:
 
 > (3) In these regulations, unless the context otherwise requires, terms defined in the Act and used, but not defined, in these regulations have the same meaning as in the Act.
 
@@ -35181,6 +35190,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Education (Free Kindergarten Associations) Order 2026](../../../secondary-legislation/pco-drafted/2026/94-education-free-kindergarten-associations-order-2026.md#LMS1592359) (SL 2026/94)
 
 Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70): [Part 1](../2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461580)
 
