@@ -10,9 +10,9 @@ gazetted: "2018-03-29"
 
 # Animal Welfare (Care and Procedures) Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/50-animal-welfare-care-and-procedures-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/50-animal-welfare-care-and-procedures-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/50-animal-welfare-care-and-procedures-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/50/en/2025-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/50-animal-welfare-care-and-procedures-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/50-animal-welfare-care-and-procedures-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/50-animal-welfare-care-and-procedures-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/50/en/2026-05-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 December 2025
+**Version as at:** 9 May 2026
 
 Patsy Reddy, Governor-General
 
@@ -1869,32 +1869,6 @@ Regulation 27 was to be revoked on 18 December 2025 by r 27(4), but subsection (
 
 #### 55M Hot branding of horses, ponies, and donkeys
 
-(1) A person must not hot brand a horse, pony, or donkey unless the horse, pony, or donkey is given pain relief that is authorised by a veterinarian for the purpose of the procedure.
-
-(2) The owner of, and every person in charge of, a horse, pony, or donkey must not allow the horse, pony, or donkey to be hot branded in breach of subclause (1).
-
-(3) A person who hot brands a horse, pony, or donkey must—
-
-- (a) be experienced with, or have received training in, the correct use of the method being used; and
-- (b) be able to recognise early signs of significant distress, injury, or ill-health so that the person can take prompt remedial action or seek advice.
-
-(4) The owner of, and every person in charge of, a horse, pony, or donkey that is to be hot branded must ensure that the health and welfare needs of the animal are met during the procedure and recovery, by ensuring that at all times a person is available who—
-
-- (a) has suitable equipment; and
-- (b) has the relevant knowledge, has received relevant training, or is under appropriate supervision.
-
-(5) A person who fails to comply with subclause (1) or (2) commits an offence and is liable on conviction,—
-
-- (a) in the case of an individual, to a fine not exceeding $3,000; or
-- (b) in the case of a body corporate, to a fine not exceeding $15,000.
-
-(6) In this regulation, **horse, pony, or donkey**—
-
-- (a) includes any hybrid of a horse, pony, or donkey; but
-- (b) does not include any other equids.
-
-(7) This regulation is revoked on the date that is 5 years after the commencement date.
-
 2026-05-09
 
 [Animal Welfare (Care and Procedures) Regulations 2018](#LMS22788)
@@ -1903,9 +1877,11 @@ Regulation 55M is revoked on the date that is 5 years after the commencement dat
 
 <details><summary>Amendment history</summary>
 
-- Regulation 55M: inserted, on 9 May 2021, by [regulation 15](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329908) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+- Regulation 55M: revoked, on 9 May 2026, by regulation 55M(7).
 
 </details>
+
+*\[Revoked\]*
 
 ### Removing digits
 
@@ -3357,4 +3333,4 @@ Animal Welfare (Regulations for Management of Pigs) Amendment Act 2025 (2025 No 
 
 [Animal Welfare (Care and Procedures) Amendment Regulations 2018](181-animal-welfare-care-and-procedures-amendment-regulations-2018.md#LMS81959) (LI 2018/181)
 
-Animal Welfare (Care and Procedures) Regulations 2018 (LI 2018/50): [regulation 64(2)](#LMS22938)
+Animal Welfare (Care and Procedures) Regulations 2018 (LI 2018/50): [regulations 55M(7)](#LMS493172), [64(2)](#LMS22938)
