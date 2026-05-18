@@ -9,7 +9,7 @@ assent: "2026-05-18"
 
 # Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md) · [Official version](https://www.legislation.govt.nz/act/public/2026/16/en/2026-05-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md) · [Official version](https://www.legislation.govt.nz/act/public/2026/16/en/2026-05-18B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 18 May 2026
 
@@ -27,7 +27,13 @@ This Act is the Anti-Money Laundering and Countering Financing of Terrorism Amen
 
 #### 2 Commencement
 
-This Act comes into force on the day after Royal assent.
+This Act comes into force on 19 May 2026.
+
+<details><summary>Amendment history</summary>
+
+- Section 2: editorial change made by the PCO, on 29 May 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(m)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS1017364"></a>
 
@@ -38,6 +44,10 @@ This Act comes into force on the day after Royal assent.
 #### 3 Principal Act
 
 This Part amends the [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700).
+
+2026-05-19
+
+[Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700)
 
 <a id="LMS1017333"></a>
 
@@ -328,6 +338,10 @@ After [section 137(7)](../2009/35-anti-money-laundering-and-countering-financing
 
 [Sections 27](#LMS1017367) and [28](#LMS1017368) amend the [Anti-Money Laundering and Countering Financing of Terrorism (Cross-border Transportation of Cash) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/352-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md#DLM3160900).
 
+2026-05-19
+
+[Anti-Money Laundering and Countering Financing of Terrorism (Cross-border Transportation of Cash) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/352-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md#DLM3160900)
+
 <a id="LMS1017367"></a>
 
 #### 27 Regulation 7 revoked
@@ -360,6 +374,10 @@ Revoke [regulation 7](../../../secondary-legislation/pco-drafted/2010/352-anti-m
 
 [Sections 30](#LMS1017371) and [31](#LMS1017372) amend the [Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM3845895).
 
+2026-05-19
+
+[Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM3845895)
+
 <a id="LMS1017371"></a>
 
 #### 30 Regulation 5AA revoked (Inclusion: individual with ultimate ownership or control of customer or person)
@@ -379,6 +397,10 @@ Revoke [regulation 24A](../../../secondary-legislation/pco-drafted/2011/222-anti
 #### 32 Principal regulations
 
 [Section 33](#LMS1017376) amends the [Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/225-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#DLM3832236).
+
+2026-05-19
+
+[Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/225-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#DLM3832236)
 
 <a id="LMS1017376"></a>
 
