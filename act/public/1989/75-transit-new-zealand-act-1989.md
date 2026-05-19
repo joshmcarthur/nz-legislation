@@ -9,9 +9,9 @@ assent: "1989-09-28"
 
 # Government Roading Powers Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/75-transit-new-zealand-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/75-transit-new-zealand-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/75-transit-new-zealand-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/75/en/2026-05-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/75-transit-new-zealand-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/75-transit-new-zealand-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/75-transit-new-zealand-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/75/en/2026-05-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 May 2026
+**Version as at:** 19 May 2026
 
 **Former title:** Transit New Zealand Act 1989
 
@@ -1888,6 +1888,25 @@ The Minister may, by notice in the *Gazette*, declare that any access way or ser
 
 </details>
 
+<a id="LMS1610801"></a>
+
+#### 61AA Agency may close State highways
+
+(1) The Agency may—
+
+- (a) stop, divert, or otherwise control traffic on a State highway; or
+- (b) close a State highway (or any part of it) to traffic.
+
+(2) The Agency may only exercise the power under subsection (1) if the Agency considers it appropriate to do so for the protection and safety of the public.
+
+(3) The Agency must notify the New Zealand Police, Fire and Emergency New Zealand, and relevant ambulance services as soon as practicable of any action taken under subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 61AA: inserted, on 19 May 2026, by [section 4](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443470) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+</details>
+
 <a id="DLM175423"></a>
 
 #### 61A Controlling authority may grant lease, etc, of certain land
@@ -2432,7 +2451,10 @@ provided that if any question arises as to whether any contributory other than t
 - (a) in or on a vehicle that is entitled to be on the motorway; or
 - (b) on the motorway as a result of any crash, breakdown, or other emergency; or
 - (c) on the motorway in connection with any work that is authorised by the Agency or under any enactment to be carried out on the motorway or any work that is being carried out pursuant to a delegation granted by the Agency under [section 62](#DLM175425); or
-- (d) on the motorway for the purposes of enforcing any enactment.
+- (d) on the motorway for the purposes of enforcing any enactment; or
+- (e) a pedestrian on infrastructure that is—
+  - (i) designed for pedestrian use; and
+  - (ii) located on the motorway.
 
 (2) No person shall cause or permit any animal or thing that is or ought to be under that person's control to be on any motorway unless—
 
@@ -2450,6 +2472,7 @@ provided that if any question arises as to whether any contributory other than t
 <details><summary>Amendment history</summary>
 
 - Section 82(1)(c): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 82(1)(e): inserted, on 19 May 2026, by [section 5](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443471) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 82(2)(c)(i): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 82(2)(c)(ii): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
@@ -3482,6 +3505,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21): [Part 1](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443472)
 
 Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15): [section 23](../2026/15-local-government-auckland-council-transport-governance-amendment-act-2026.md#LMS1444726)
 
