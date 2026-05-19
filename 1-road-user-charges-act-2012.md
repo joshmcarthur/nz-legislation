@@ -9,9 +9,9 @@ assent: "2012-02-20"
 
 # Road User Charges Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/1-road-user-charges-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/1-road-user-charges-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/1-road-user-charges-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/1/en/2024-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/1-road-user-charges-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/1-road-user-charges-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/1-road-user-charges-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/1/en/2026-05-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2024
+**Version as at:** 19 May 2026
 
 **Assent:** 20 February 2012
 
@@ -21,7 +21,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Ministry of Transport.
+This Act is administered by the Ministry for Cities, Environment, Regions, and Transport.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -56,7 +56,7 @@ This Act is the Road User Charges Act 2012.
 <details><summary>Amendment history</summary>
 
 - Section 2(2): section 87 brought into force, on 15 June 2012, by [clause 2(1)](../../../secondary-legislation/pco-drafted/2012/137-road-user-charges-act-commencement-order-2012.md#DLM4503811) of the Road User Charges Act Commencement Order 2012 (SR 2012/137).
-- Section 2(2): the rest of this Act brought into force, on 1 August 2012, by[clause 2(2)](../../../secondary-legislation/pco-drafted/2012/137-road-user-charges-act-commencement-order-2012.md#DLM4503811) of the Road User Charges Act Commencement Order 2012 (SR 2012/137).
+- Section 2(2): the rest of this Act brought into force, on 1 August 2012, by [clause 2(2)](../../../secondary-legislation/pco-drafted/2012/137-road-user-charges-act-commencement-order-2012.md#DLM4503811) of the Road User Charges Act Commencement Order 2012 (SR 2012/137).
 - Section 2(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -327,7 +327,7 @@ An electric motorcycle or an electric moped.
 - Section 5(1) **petrol** paragraph (a): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 5(1) **plug-in hybrid electric RUC vehicle**: inserted, on 1 April 2024, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/12-road-user-charges-light-electric-ruc-vehicles-amendment-act-2024.md) of the Road User Charges (Light Electric RUC Vehicles) Amendment Act 2024 (2024 No 12).
 - Section 5(1) **State services**: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
-- Section 5(1) **very light electric RUC vehicle**: inserted, on 1 April 2024, by section 5(1) of the Road User Charges (Light Electric RUC Vehicles) Amendment Act 2024 (2024 No 12).
+- Section 5(1) **very light electric RUC vehicle**: inserted, on 1 April 2024, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/12-road-user-charges-light-electric-ruc-vehicles-amendment-act-2024.md) of the Road User Charges (Light Electric RUC Vehicles) Amendment Act 2024 (2024 No 12).
 
 </details>
 
@@ -1695,7 +1695,7 @@ For the purposes of issuing an assessment under [section 53(1)](#DLM3395014), th
 (2) An application for review must—
 
 - (a) be in writing; and
-- (b) include the full name, telephone number, and address of the applicant; and
+- (b) include the applicant’s full name, address, and any mobile phone number, other phone number, and electronic address that the applicant has; and
 - (c) if the applicant is not the owner or operator to whom the assessment was issued, include a written authorisation from the owner or operator for the applicant to act on the owner or operator's behalf; and
 - (d) specify the grounds for review; and
 - (e) provide any evidence that may be required to substantiate the grounds for review.
@@ -1710,6 +1710,12 @@ For the purposes of issuing an assessment under [section 53(1)](#DLM3395014), th
 - (b) increases the amount of the original assessment of unpaid road user charges, the RUC collector must issue a new assessment under [section 53(1)](#DLM3395014) to the owner or operator of the RUC vehicle.
 
 (6) For the purposes of subsection (5)(b), the new assessment must be calculated using the rate of road user charges in force on the date on which the original assessment was issued.
+
+<details><summary>Amendment history</summary>
+
+- Section 55(2)(b): replaced, on 19 May 2026, by [section 118](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443690) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+</details>
 
 ### Penalties
 
@@ -2804,17 +2810,37 @@ In this Part, unless the context otherwise requires,—
 
 - (a) by personal delivery to a person that is not a body corporate:
 - (b) by personal delivery to a person that is a body corporate, if the personal delivery is made to the person's office during working hours:
-- (c) by an electronic means of communication to the person, if the RUC collector complies with [Part 4](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844429) of the Contract and Commercial Law Act 2017:
+- (c) by sending the notice to the person’s electronic address:
+- (ca) by sending an electronic notification to the person that states where they can access the notice electronically (if the person has agreed to that method of electronic notification and access):
 - (d) by post—
   - (i) to the street address of the person's usual or last known place of residence; or
   - (ii) to the street address of any of the person's usual or last known places of business; or
   - (iii) to any other address, if the addressee has notified the RUC collector that the person accepts notices at that address.
 
-(4) For the purposes of subclause (3)(d), a notice given by post is treated as having been given at the time the notice would have been delivered in the ordinary course of the post.
+(4) For the purposes of subclause (3), a notice sent—
+
+- (a) by post is, unless the contrary is shown, treated as having been given at the time the notice would have been delivered in the ordinary course of the post:
+- (b) to an electronic address is, unless the contrary is shown, treated as having been delivered at the time the electronic communication containing the notice first enters an information system that is outside the control of the person giving the notice:
+- (c) in the way described in subclause (3)(ca) is, unless the contrary is shown, treated as having been delivered at the time the electronic communication containing the notification of the notice is listed as sent in the information system used to send the electronic communication.
+
+(5) For the purposes of subclause (4)(b) and (c), in proving the sending of an electronic communication, it is sufficient to prove that the electronic communication was properly addressed and sent.
+
+(6) In this clause,—
+
+**electronic address**, in relation to a person, means—
+
+- (a) an electronic address that the person has given to the RUC collector; or
+- (b) if no electronic address is given, the person’s last known electronic address
+
+**information system** means a system for producing, sending, receiving, storing, displaying, or otherwise processing electronic communications.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 clause 1(3)(c): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
+- Schedule 2 clause 1(3)(c): replaced, on 19 May 2026, by [section 119(1)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443691) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Schedule 2 clause 1(3)(ca): inserted, on 19 May 2026, by [section 119(1)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443691) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Schedule 2 clause 1(4): replaced, on 19 May 2026, by [section 119(2)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443691) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Schedule 2 clause 1(5): inserted, on 19 May 2026, by [section 119(2)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443691) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Schedule 2 clause 1(6): inserted, on 19 May 2026, by [section 119(2)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443691) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 
 </details>
 
@@ -2836,14 +2862,18 @@ In this Part, unless the context otherwise requires,—
 (3) The methods are—
 
 - (a) by personal delivery, if the delivery is made during working hours; or
-- (b) by electronic means of communication, if the person complies with [Part 4](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844429) of the Contract and Commercial Law Act 2017; or
+- (b) by sending the notice to a designated electronic address; or
 - (c) by post to the street address or post office box number for the office.
 
-(4) For the purposes of subclause (3)(c), a notice given by post is treated as having been given at the time the notice would have been delivered in the ordinary course of the post.
+(4) For the purposes of subclause (3), a notice given—
+
+- (a) by post is, unless the contrary is shown, treated as having been given at the time the notice would have been delivered in the ordinary course of the post:
+- (b) to an electronic address under subclause (3)(b) is, unless the contrary is shown, treated as having been delivered at the time the electronic communication containing the notice first enters an information system that is outside the control of the person giving the notice and, in proving the sending, it is sufficient to prove that the electronic communication was properly addressed and sent.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 clause 2(3)(b): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
+- Schedule 2 clause 2(3)(b): replaced, on 19 May 2026, by [section 119(3)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443691) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Schedule 2 clause 2(4): replaced, on 19 May 2026, by [section 119(4)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443691) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 
 </details>
 
@@ -3025,6 +3055,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21): [Part 6](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443692)
+
 Road User Charges (Light Electric RUC Vehicles) Amendment Act 2024 (2024 No 12): [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/12-road-user-charges-light-electric-ruc-vehicles-amendment-act-2024.md)
 
 [Road User Charges (Temporary RUC Reduction Scheme) Amendment Act 2023](../2023/2-road-user-charges-temporary-ruc-reduction-scheme-amendment-act-2023.md#LMS817580) (2023 No 2)
@@ -3042,8 +3074,6 @@ Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-
 Land Transport Amendment Act 2017 (2017 No 34): [sections 104](../2017/34-land-transport-amendment-act-2017.md#DLM6960912), [110(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960929)
 
 Energy Innovation (Electric Vehicles and Other Matters) Amendment Act 2017 (2017 No 27): [Part 4](../2017/27-energy-innovation-electric-vehicles-and-other-matters-amendment-act-2017.md#DLM7005047)
-
-Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
