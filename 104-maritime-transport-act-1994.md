@@ -9,9 +9,9 @@ assent: "1994-11-17"
 
 # Maritime Transport Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/104-maritime-transport-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/104-maritime-transport-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/104-maritime-transport-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/104/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/104-maritime-transport-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/104-maritime-transport-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/104-maritime-transport-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/104/en/2026-05-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 November 2025
+**Version as at:** 19 May 2026
 
 **Assent:** 17 November 1994
 
@@ -114,8 +114,6 @@ An Act—
 
 **aircraft** has the same meaning as in the [Civil Aviation Act 2023](../2023/10-civil-aviation-act-2023.md#LMS49344)
 
-**Articles of Agreement** means an agreement between an employer and 1 or more seafarers setting out the terms and conditions of the seafarers’ employment
-
 **Authority** means the authority continued by [section 429](#DLM338397)
 
 **ballast water** has the meaning given to it in [section 246A(1)](#DLM7443418)
@@ -128,13 +126,18 @@ An Act—
 
 **continental shelf** or **continental shelf of New Zealand** has the same meaning as in the [Continental Shelf Act 1964](../1964/28-continental-shelf-act-1964.md#DLM351638)
 
-**conventions**, in relation to this Part and [Parts 2 to 15](#DLM335625), means such conventions as may be declared for the purposes of any such Part by Order in Council pursuant to subsection (2); and includes the amendments to such conventions, being amendments to which New Zealand is a party that are declared in the same manner
+**convention**, in relation to this Part and [Parts 3 to 15](#DLM335654),—
+
+- (a) means a convention, protocol, or agreement declared for the purposes of any of those Parts by Order in Council under subsection (2); and
+- (b) includes every amendment to, or revision of, those instruments, being an amendment or a revision to which New Zealand is a party
 
 **crew** means the persons employed or engaged in any capacity on board a ship (except a master, a pilot, or a person temporarily employed on the ship while it is in port)
 
 **demise charter** has the same meaning as in [section 2(1)](../1992/89-ship-registration-act-1992.md#DLM275032) of the Ship Registration Act 1992
 
 **Director** means the person who is for the time being the Director of Maritime New Zealand under [section 439](#DLM338836)
+
+**electronic address** includes an email address
 
 **emergency rules** means emergency maritime rules or emergency marine protection rules
 
@@ -160,6 +163,8 @@ An Act—
 **hazard** means an activity, arrangement, circumstance, event, occurrence, phenomenon, process, situation, or substance (whether or not arising or caused on board a ship) that is an actual or potential cause or source of harm; and **hazardous** has a corresponding meaning
 
 **incident** means any occurrence, other than an accident, that is associated with the operation of a ship and affects or could affect the safety of operation
+
+**information system** means a system for producing, sending, receiving, storing, displaying, or otherwise processing electronic communications
 
 **internal waters of New Zealand** means the internal waters of New Zealand as defined by [section 4](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442667) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977
 
@@ -309,6 +314,11 @@ and includes a consular officer of New Zealand in any other country
   - (ii) works on any ship for gain or reward otherwise than under a contract of employment; but
 - (b) does not include a pilot or any person temporarily employed on a ship while it is in port
 
+**seafarer recruitment and placement service** means a person engaged in—
+
+- (a) recruiting a person as a seafarer on behalf of an owner of a ship; or
+- (b) placing a person as a seafarer with an owner of a ship
+
 **seaplane** includes a flying boat and any other aircraft designed to manoeuvre on the water
 
 **Secretary** means the chief executive of the Ministry
@@ -332,7 +342,7 @@ and includes a consular officer of New Zealand in any other country
 
 **transport instrument** means an instrument made under [section 452B](#LMS482571)
 
-**unit of account** means 1 special drawing right as defined by the International Monetary Fund, the calculation of which, in New Zealand currency, is in accordance with [section 88](#DLM336210)
+**unit of account** means 1 special drawing right as defined by the International Monetary Fund
 
 **voyage** means a journey by water from one port—
 
@@ -347,10 +357,10 @@ and includes a consular officer of New Zealand in any other country
 - (b) includes any ship requisitioned under [section 10](../1990/28-defence-act-1990.md#DLM205889) of the Defence Act 1990; but
 - (c) does not include any ship operated by the New Zealand Defence Force that operates, for the time being, for a commercial purpose.
 
-(2) The Governor-General may from time to time, by Order in Council, declare—
+(2) The Governor-General may from time to time, by Order in Council, declare a specified international convention, protocol, or agreement to be a convention, protocol, or agreement for the purposes of 1 or more specified provisions of this Part and [Parts 3 to 15](#DLM335654) only if—
 
-- (a) that any specified international convention relating to maritime transport, to which New Zealand is a party, shall be a convention for the purposes of this Part and [Parts 2 to 15](#DLM335625), or such of them (or their provisions) as may be specified in the order:
-- (b) that any specified amendment to any such convention shall form part of that convention for any such purposes.
+- (a) the convention, protocol, or agreement relates to maritime transport; and
+- (b) New Zealand is a party to the convention, protocol, or agreement.
 
 (3) An order under subsection (2) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -370,12 +380,17 @@ and includes a consular officer of New Zealand in any other country
 
 - Section 2(1) **aircraft**: amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 2(1) **all practicable steps**: repealed, on 5 May 2003, by [section 35(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 2(1) **Articles of Agreement**: repealed, on 19 May 2026, by [section 66(1)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443584) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 2(1) **Authority**: substituted, on 1 July 2005, by [section 11(2)](../2004/98-maritime-transport-amendment-act-2004.md#DLM322600) of the Maritime Transport Amendment Act 2004 (2004 No 98).
 - Section 2(1) **ballast water**: inserted, on 8 September 2017, by [section 86(2)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388532) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 2(1) **convention**: inserted, on 19 May 2026, by [section 66(2)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443584) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 2(1) **conventions**: repealed, on 19 May 2026, by [section 66(2)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443584) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 2(1) **demise charter**: inserted, on 15 December 2005, by [section 3](../2005/108-maritime-transport-amendment-act-no-2-2005.md#DLM362221) of the Maritime Transport Amendment Act (No 2) 2005 (2005 No 108).
 - Section 2(1) **Director**: amended, on 1 July 2005, by [section 11(2)](../2004/98-maritime-transport-amendment-act-2004.md#DLM322600) of the Maritime Transport Amendment Act 2004 (2004 No 98).
+- Section 2(1) **electronic address**: inserted, on 19 May 2026, by [section 66(4)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443584) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 2(1) **harbour**: inserted, on 23 October 2013, by [section 5(5)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698460) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 2(1) **harbourmaster**: inserted, on 23 October 2013, by [section 5(5)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698460) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 2(1) **information system**: inserted, on 19 May 2026, by [section 66(4)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443584) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 2(1) **internal waters of New Zealand**: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
 - Section 2(1) **maritime Act**: inserted, on 1 April 2021, by [section 31](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290363) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
 - Section 2(1) **Minister**: substituted, on 1 December 2004, by [section 3(2)](../2004/98-maritime-transport-amendment-act-2004.md#DLM322183) of the Maritime Transport Amendment Act 2004 (2004 No 98).
@@ -387,11 +402,14 @@ and includes a consular officer of New Zealand in any other country
 - Section 2(1) **pleasure craft**: replaced, on 23 October 2013, by [section 5(2)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698460) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 2(1) **port**: replaced, on 23 October 2013, by [section 5(3)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698460) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 2(1) **reward** paragraph (b): replaced, on 23 October 2013, by [section 5(4)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698460) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 2(1) **seafarer recruitment and placement service**: inserted, on 19 May 2026, by [section 66(4)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443584) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 2(1) **Secretary**: inserted, on 1 December 2004, by [section 3(2)](../2004/98-maritime-transport-amendment-act-2004.md#DLM322183) of the Maritime Transport Amendment Act 2004 (2004 No 98).
 - Section 2(1) **serious harm**: replaced, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 2(1) **significant hazard**: repealed, on 5 May 2003, by [section 35(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
 - Section 2(1) **territorial sea of New Zealand** or **territorial sea**: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
 - Section 2(1) **transport instrument**: inserted, on 1 April 2021, by [section 31](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290363) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+- Section 2(1) **unit of account**: amended, on 19 May 2026, by [section 66(3)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443584) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 2(2): replaced, on 19 May 2026, by [section 66(5)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443584) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 2(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -774,57 +792,101 @@ shall comply with the relevant provisions of this Act and any relevant rules.
 
 ### Duties in relation to crewing
 
+<a id="LMS1611940"></a>
+
+#### 21A Owner’s duty to enter into seafarer employment agreement
+
+(1) The owner of a New Zealand ship (other than a pleasure craft) must, before the ship departs on a voyage, enter into an employment agreement with every person on the voyage who is a seafarer within the meaning of paragraph (a)(i) of the definition of that term in [section 2(1)](#DLM334667) (a **seafarer employment agreement**).
+
+(2) The seafarer employment agreement must—
+
+- (a) be in a form approved by the Director as meeting the requirements of the relevant convention; and
+- (b) state how the agreement may be terminated, including the reasons set out in subsection (4)(a) to (c).
+
+(3) The seafarer employment agreement must be displayed in a place on the ship that is easily accessible from the seafarers’ quarters.
+
+(4) A seafarer employment agreement terminates—
+
+- (a) by the mutual consent of the owner and the seafarer:
+- (b) on the death of the seafarer:
+- (c) on the loss or unseaworthiness of the ship:
+- (d) in any other circumstance that is specified in the agreement as a circumstance in respect of which the agreement terminates.
+
+(5) The owner must ensure that any termination of a seafarer employment agreement under subsection (4)(d) is by notice in writing.
+
+<details><summary>Amendment history</summary>
+
+- Section 21A: inserted, on 19 May 2026, by [section 67](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443586) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+</details>
+
 <a id="DLM335663"></a>
 
-#### 22 Employer’s duties in relation to seafarers of New Zealand ships on overseas voyages
+#### 22 Owner’s duties in relation to returning seafarer of New Zealand ship on overseas voyage
 
-(1) Every employer of a seafarer on any New Zealand ship, other than a pleasure craft, going on an overseas voyage shall,—
+(1) This section applies in respect of an overseas voyage of a New Zealand ship (other than a pleasure craft) if—
 
-- (a) prior to the departure of the ship,—
-  - (i) enter into articles of agreement, in a form approved by the Director as meeting the requirements of the relevant convention and subsection (2), with every seafarer (except the master), in relation to the voyage; and
-  - (ii) post the articles of agreement up in a place on the ship easily accessible from the seafarer’s quarters; and
-- (b) ensure that any termination of a period of employment of a seafarer is by notice in writing; and
-- (c) make provision on termination of the voyage, or where the seafarer has been left behind by the ship by reason of—
-  - (i) injury sustained during his or her employment on the ship; or
-  - (ii) shipwreck; or
-  - (iii) illness, which is not due to the seafarer’s own wilful act or default; or
-  - (iv) discharge for any cause for which the seafarer cannot be held responsible,—
+- (a) the voyage is terminated; or
+- (b) a seafarer is left behind by the ship due to—
+  - (i) an injury sustained during the seafarer’s employment or work on the ship; or
+  - (ii) a shipwreck; or
+  - (iii) an illness that is not due to the seafarer’s own wilful act or default; or
+  - (iv) being discharged for any cause for which the seafarer cannot be held responsible.
 
-  to return each seafarer to his or her own country, or to the port where that seafarer was employed, or to the port where the voyage commenced, or to such other place (if any) as may be agreed between the employer and the seafarer; and an employer of a seafarer shall be deemed to have made adequate provision under this paragraph if the seafarer has been provided with suitable employment on board a vessel proceeding to one of the foregoing destinations; and
+(2) The owner of the ship must arrange for the seafarer to return to—
 
-- (d) provide to the seafarer, if requested by the seafarer, a certificate as to the quality of the seafarer’s work and whether the seafarer has fully discharged his or her obligations under any articles of agreement with the employer.
+- (a) the seafarer’s own country; or
+- (b) the port where the seafarer began employment or work; or
+- (c) the port where the voyage commenced; or
+- (d) any other place that is agreed between the owner and the seafarer.
 
-(2) The articles of agreement shall include a statement that the agreement shall be terminated by—
+(3) The owner of the ship may comply with subsection (2) by providing the seafarer with suitable employment or work on board a ship proceeding to any of the destinations specified in subsection (2)(a) to (d).
 
-- (a) mutual consent of the employer and the seafarer; or
-- (b) death of the seafarer; or
-- (c) loss or total unseaworthiness of the ship.
+(4) If the owner does not comply with subsection (2) and the seafarer makes their own arrangements to return to a destination specified in subsection (2)(a) to (c), the owner must reimburse the seafarer for reasonable expenses incurred by the seafarer in returning to that destination.
 
-(3) A seafarer on a New Zealand ship may recover from the seafarer’s employer, or any agent of the employer, the reasonable expenses incurred by the seafarer in returning to his or her own country, or to the port where the crew member was employed, if the employer of that seafarer does not comply with the employer’s obligations under subsection (1)(c).
-
-(4) For the purposes of this section,—
+(5) In this section,—
 
 **overseas voyage** means a voyage to a port outside New Zealand
 
-**reasonable expenses** means all reasonable transportation charges, accommodation, and food expenses, in respect of the period commencing when the seafarer was left behind and ending with the end of the return journey; and includes maintenance in respect of the period commencing when the seafarer was left behind and ending with the time fixed for the seafarer’s return journey departure.
+**reasonable expenses**—
+
+- (a) means all reasonable transportation, accommodation, and food expenses, in respect of the period commencing when the seafarer is left behind and ending with the end of the return journey; and
+- (b) includes maintenance in respect of the period commencing when the seafarer is left behind and ending with the departure time fixed for the seafarer’s return journey.
+
+<details><summary>Amendment history</summary>
+
+- Section 22: replaced, on 19 May 2026, by [section 68](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443592) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+</details>
 
 <a id="DLM335668"></a>
 
-#### 23 Employer’s duties in relation to seafarers on New Zealand ships
+#### 23 Owner’s duties in relation to seafarers on New Zealand ships
 
-(1) Every employer of seafarers on a New Zealand ship shall—
+(1) An owner of a New Zealand ship shall—
 
-- (a) provide food and water supplies which, having regard to the size of the crew and the duration and nature of the voyage, are suitable in respect of quantity, nutritive value, quality, and variety; and
-- (b) ensure that any seafarer requiring medical attention while overseas receives all necessary medical attention at the employer’s expense; and
+- (a) provide seafarers on board with food and water supplies which, having regard to the size of the crew and the duration and nature of the voyage, are suitable in respect of quantity, nutritive value, quality, and variety; and
+- (b) ensure that any seafarer requiring medical attention while overseas receives all necessary medical attention at the owner’s expense; and
 - (c) in the event of the loss or foundering of the ship, pay to every seafarer wages at the normal rate until—
   - (i) the seafarer is otherwise employed; or
   - (ii) the expiry of 2 months from the date of the loss or foundering,—
 
   whichever first occurs; and
 
-- (d) maintain a record (in a form prescribed or in a form approved by the Director) of the employment on board a New Zealand ship of every seafarer employed on that ship by that employer and provide to a seafarer, if requested by that seafarer, a copy of the record applying to that seafarer.
+- (d) maintain a record (in a form prescribed by maritime rules or in a form approved by the Director) of the employment on board a New Zealand ship of every seafarer employed on that ship by the owner and provide to a seafarer, if requested by that seafarer, a copy of the record applying to that seafarer.
 
 (2) Any wages payable under subsection (1) shall be recoverable in the same manner as wages earned by the seafarer during his or her normal employment.
+
+<details><summary>Amendment history</summary>
+
+- Section 23 heading: amended, on 19 May 2026, by [section 69(1)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443593) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 23(1): amended, on 19 May 2026, by [section 69(2)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443593) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 23(1)(a): amended, on 19 May 2026, by [section 69(3)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443593) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 23(1)(b): amended, on 19 May 2026, by [section 69(4)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443593) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 23(1)(d): amended, on 19 May 2026, by [section 69(5)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443593) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 23(1)(d): amended, on 19 May 2026, by [section 69(6)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443593) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+</details>
 
 <a id="DLM335669"></a>
 
@@ -858,29 +920,51 @@ Without limiting [section 54](#DLM335733), the Director shall, upon receipt of a
 
 (2) No person shall employ on any New Zealand ship—
 
-- (a) any person of an age that requires that person to be enrolled at a school; or
-- (b) any person under the age of 18 years as a trimmer or stoker.
+- (a) any person under the age of 16 years; or
+- (b) any person under the age of 18 years to undertake work that is likely to jeopardise the health or safety of the person.
 
-(3) Notwithstanding subsection (2), where an employer has not been able, after taking all reasonable steps, to obtain a person over 18 years of age as a trimmer or stoker in a port, the employer may employ on a New Zealand ship a person over the age of 16 years as a trimmer or stoker in that port, but in any such case 2 persons over the age of 16 years shall be employed to do the work which would otherwise have been performed by 1 person over the age of 18 years.
+(3) *\[Repealed\]*
 
-(4) Nothing in subsection (2) applies to the employment of a person to carry out work on a training ship if the carrying out of such work by a person of that age is approved by the Director.
+(4) *\[Repealed\]*
 
 1952 No 49 s 49(1), (2), (4)
 
+<details><summary>Amendment history</summary>
+
+- Section 26(2)(a): amended, on 19 May 2026, by [section 70(1)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443594) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 26(2)(b): amended, on 19 May 2026, by [section 70(2)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443594) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 26(3): repealed, on 19 May 2026, by [section 70(3)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443594) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 26(4): repealed, on 19 May 2026, by [section 70(3)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443594) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+</details>
+
 <a id="DLM335673"></a>
 
-#### 27 Prohibition on receiving remuneration for placing seafarers in employment
+#### 27 Restrictions on charging seafarers for recruitment and placement services
 
-(1) No person shall carry on for pecuniary gain, directly or indirectly, any undertaking in relation to the finding of employment for seafarers (other than persons to be employed or engaged in fishing within the meaning of the [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191) and masters) on any ship nor shall any person charge, directly or indirectly, any fees for finding employment for such seafarers on any ship.
+(1) A seafarer recruitment and placement service or an owner of a ship must not directly or indirectly charge a person a fee for—
 
-(2) Every person commits an offence and is liable on conviction to a fine not exceeding $200 who acts in contravention of subsection (1).
+- (a) recruiting or placing that person into employment or work as a seafarer (whether directly or on behalf of an owner); or
+- (b) providing that person with employment or work as a seafarer.
 
-1952 No 49 s 48
+(2) However, a seafarer recruitment and placement service or an owner of a ship may charge a person for the cost of obtaining, for the purposes of that person’s employment or work as a seafarer, 1 or more of the following:
+
+- (a) a medical certificate of fitness (as required by maritime rules):
+- (b) a book of records of the seafarer’s qualifications:
+- (c) a passport:
+- (d) any personal travel documents (other than a visa) that are necessary for the person to undertake their duties as a seafarer.
+
+(3) If a seafarer requires a visa in the course of their employment or work on a ship, the owner of that ship must pay the cost of the visa.
+
+(4) A seafarer recruitment and placement service or an owner of a ship who contravenes this section commits an offence and is liable on conviction,—
+
+- (a) in the case of an individual, to a fine not exceeding $5,000:
+- (b) in the case of a body corporate, to a fine not exceeding $30,000:
+- (c) in either case, to an additional penalty under [section 409](#DLM338367).
 
 <details><summary>Amendment history</summary>
 
-- Section 27(1): amended, on 1 October 1996, by [section 316(1)](../1996/88-fisheries-act-1996.md#DLM399975) of the Fisheries Act 1996 (1996 No 88).
-- Section 27(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 27: replaced, on 19 May 2026, by [section 71](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443596) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 
 </details>
 
@@ -1160,8 +1244,8 @@ A harbourmaster may exercise the powers and perform the duties conferred by this
   - (ii) moor, unmoor, anchor, secure, unsecure, place, or move the ship:
 - (e) cause a ship to be moored, unmoored, anchored, secured, unsecured, placed, or removed, or to weigh anchor:
 - (f) cause any floating, submerged, or stranded object that the harbourmaster considers to be a hazard to navigation to be moored, unmoored, anchored, secured, unsecured, placed, or removed:
-- (g) require any person appearing to be in charge of any ship or seaplane to stop, and to give his or her name and address:
-- (h) require any person found committing an offence against this Act (or any secondary legislation (including bylaws) made under this Act) to give his or her name and address:
+- (g) require any person appearing to be in charge of any ship or seaplane to stop, and to give their name, address, and electronic address:
+- (h) require any person found committing an offence against this Act (or any secondary legislation (including bylaws) made under this Act) to give their name, address, and electronic address:
 - (i) on informing the owner of a ship or seaplane of an alleged offence against this Act (or any secondary legislation (including bylaws) made under this Act) involving that ship or seaplane, require the owner to give all information in the owner's possession or obtainable by the owner that may lead to the identification of the person (not being the owner) who it is alleged committed the offence:
 - (j) regulate and control traffic and navigation on the occasion of unusual or extraordinary maritime traffic.
 
@@ -1201,6 +1285,8 @@ A harbourmaster may exercise the powers and perform the duties conferred by this
 
 - Section 33F: inserted, on 23 October 2013, by [section 7](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698470) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 33F(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 33F(1)(g): amended, on 19 May 2026, by [section 72](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443597) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 33F(1)(h): amended, on 19 May 2026, by [section 72](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443597) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 33F(1)(h): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 33F(1)(i): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 33F(7): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
@@ -1505,7 +1591,7 @@ For the purposes of carrying out his or her duties under this Part, a harbourmas
 (1) The Governor-General may, by Order in Council, make regulations—
 
 - (a) specifying which breaches of navigation bylaws are infringement offences:
-- (b) prescribing an infringement fee, not exceeding $1,000, for any infringement offence specified under paragraph (a):
+- (b) prescribing an infringement fee, not exceeding $3,000 for an individual or $12,000 in any other case, for any infringement offence specified under paragraph (a):
 - (c) prescribing the form of infringement notices for infringement offences.
 
 (2) A person who is alleged to have committed an infringement offence may be—
@@ -1530,6 +1616,7 @@ For the purposes of carrying out his or her duties under this Part, a harbourmas
 <details><summary>Amendment history</summary>
 
 - Section 33O: inserted, on 23 October 2013, by [section 7](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698470) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 33O(1)(b): amended, on 19 May 2026, by [section 73](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1556588) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 33O(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -1545,16 +1632,22 @@ For the purposes of carrying out his or her duties under this Part, a harbourmas
   - (i) is committing an infringement offence; or
   - (ii) has committed an infringement offence.
 
-(2) An infringement notice—
+(2) An infringement notice is served if it, or a copy of it, is—
 
-- (a) is served if the notice or a copy of it is delivered personally to the person alleged to have committed the offence:
-- (b) is to be treated as served for the purposes of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) if the notice or a copy of it has been posted to the last known place of residence or business of the person alleged to have committed the offence.
+- (a) delivered personally to the person alleged to have committed the offence; or
+- (b) posted to the last known place of residence or business of the person alleged to have committed the offence; or
+- (c) sent by electronic means to the electronic address of the person alleged to have committed the offence.
+
+(2A) An infringement notice, or a copy of it, is treated as served for the purposes of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742),—
+
+- (a) if subsection (2)(b) applies, when the notice (or copy) would have been delivered in the ordinary course of post; or
+- (b) if subsection (2)(c) applies, when the electronic communication containing the notice (or copy) first enters an information system that is outside the control of the person who served the notice under subsection (1).
 
 (3) Every infringement notice must be in the prescribed form and must contain the following:
 
 - (a) such details of the alleged infringement offence as are sufficient to fairly inform a person of the time, place, and nature of the alleged offence; and
 - (b) the amount of the infringement fee specified for that offence; and
-- (c) the address of the place at which the infringement fee may be paid; and
+- (c) how the infringement fee may be paid; and
 - (d) the time within which the infringement fee must be paid; and
 - (e) a summary of the provisions of [section 21(10)](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957; and
 - (f) a statement that the person served with the notice has a right to request a hearing; and
@@ -1563,11 +1656,23 @@ For the purposes of carrying out his or her duties under this Part, a harbourmas
 
 (4) If an infringement notice has been issued under this section, proceedings may be commenced in respect of the offence to which the notice relates in accordance with [section 21](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957, and the provisions of that section apply with all necessary modifications.
 
+(5) Despite [section 24(1)(e)](../1957/87-summary-proceedings-act-1957.md#DLM311378) of the Summary Proceedings Act 1957, a reminder notice may be served on a person for the purposes of [section 21(2)](../1957/87-summary-proceedings-act-1957.md#DLM311346) of that Act by serving the notice in accordance with subsection (2)(c) in addition to the other methods of service set out in section 24(1) of that Act and without otherwise limiting or affecting the operation of section 24 of that Act.
+
+(6) In this section, unless the context otherwise requires, **electronic address**, in relation to a person, means—
+
+- (a) an electronic address that the person has given to a harbourmaster, enforcement officer, or constable; or
+- (b) otherwise, the last known electronic address of the person.
+
 1974 No 66 [s 699C](../1974/66-local-government-act-1974.md#DLM424283)
 
 <details><summary>Amendment history</summary>
 
 - Section 33P: inserted, on 23 October 2013, by [section 7](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698470) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 33P(2): replaced, on 19 May 2026, by [section 74(1)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443598) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 33P(2A): inserted, on 19 May 2026, by [section 74(1)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443598) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 33P(3)(c): replaced, on 19 May 2026, by [section 74(2)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443598) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 33P(5): inserted, on 19 May 2026, by [section 74(3)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443598) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 33P(6): inserted, on 19 May 2026, by [section 74(3)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443598) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 
 </details>
 
@@ -1579,12 +1684,13 @@ A regional council is entitled to retain any infringement fee it receives in res
 
 - (a) under [section 33O](#DLM5689838) if the infringement notice was issued by a harbourmaster or an enforcement officer of the council:
 - (b) under [section 422](#DLM338383) if—
-  - (i) the infringement offence is a breach of a maritime rule or a navigation bylaw prescribed as an infringement offence by regulations made under [section 201(1)(b)](#DLM336915); and
+  - (i) the infringement offence is a breach of a maritime rule prescribed as an infringement offence by regulations made under [section 201(1)(b)](#DLM336915); and
   - (ii) the infringement notice was issued under [section 423](#DLM338386) by a harbourmaster or an enforcement officer of the council.
 
 <details><summary>Amendment history</summary>
 
 - Section 33Q: replaced, on 16 December 2017, by [section 31](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028315) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 33Q(b)(i): amended, on 19 May 2026, by [section 75](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1595034) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 
 </details>
 
@@ -1870,6 +1976,28 @@ Port operators must not operate, maintain, or service a port, or cause or permit
 
 </details>
 
+<a id="LMS1612206"></a>
+
+#### 33Y Minister of Conservation’s powers and responsibilities in relation to specified areas
+
+(1) In respect of the specified areas, the Minister of Conservation has the powers, duties, and responsibilities that a regional council would have under this Part.
+
+(2) The Minister of Conservation may exercise the powers, duties, and responsibilities under this Part—
+
+- (a) as if the Minister of Conservation were a regional council that had the specified areas within its region; and
+- (b) in the same manner, subject to the same restrictions, and with the same effect as if those powers, duties, and responsibilities had been conferred on them directly by those provisions.
+
+(3) In this section, **specified areas** means—
+
+- (a) the Kermadec Islands and Sub-Antarctic Islands (which include the Antipodes Island Group, the Auckland Islands, the Bounty Islands, Campbell Island/Motu Ihupuku and the islands adjacent to Campbell Island/Motu Ihupuku, and the Snares Islands/Tini Heke); and
+- (b) the New Zealand waters surrounding and within the islands specified in paragraph (a).
+
+<details><summary>Amendment history</summary>
+
+- Section 33Y: inserted, on 19 May 2026, by [section 76](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443601) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+</details>
+
 <a id="DLM335683"></a>
 
 ## Part 4 Further regulation of maritime activity
@@ -1891,6 +2019,7 @@ Port operators must not operate, maintain, or service a port, or cause or permit
   - (i) maritime training; or
   - (ii) the testing, inspecting, audit, or certification of ships or maritime products; or
   - (iii) the design, manufacture, or maintenance of ships or maritime products:
+- (fa) seafarer recruitment and placement services:
 - (g) shipping operations and management:
 - (h) shipping containers:
 - (i) navigational aid installations:
@@ -1907,6 +2036,7 @@ Port operators must not operate, maintain, or service a port, or cause or permit
 <details><summary>Amendment history</summary>
 
 - Section 34(1)(b): amended, on 9 June 1999, by [section 3(a)](../1999/68-maritime-transport-amendment-act-1999.md#DLM30547) of the Maritime Transport Amendment Act 1999 (1999 No 68).
+- Section 34(1)(fa): inserted, on 19 May 2026, by [section 77](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443602) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 34(1)(j): amended, on 23 October 2013, by [section 8](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698721) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 34(1)(j): amended, on 9 June 1999, by [section 3(b)](../1999/68-maritime-transport-amendment-act-1999.md#DLM30547) of the Maritime Transport Amendment Act 1999 (1999 No 68).
 - Section 34(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
@@ -1915,19 +2045,30 @@ Port operators must not operate, maintain, or service a port, or cause or permit
 
 <a id="DLM335688"></a>
 
-#### 35 Application for maritime document
+#### 35 Requirements related to holders of, and applications for, maritime documents
 
-(1) Every application for the grant or renewal of a maritime document or the recognition of a document as a maritime document shall be made to the Director in the prescribed form or, if there is no prescribed form, in such form as the Director may require.
+(1) The following applications must be made to the Director in the prescribed form or, if there is no prescribed form, in any form that the Director requires:
 
-(2) Every applicant for a maritime document shall include in his or her application his or her address for service in New Zealand including, where applicable, telephone and facsimile numbers.
+- (a) an application for the grant or renewal of a maritime document:
+- (b) an application for the recognition of a document as a maritime document.
 
-(3) It shall be the duty of every holder of a maritime document to maintain the currency of the information provided under subsection (2) by promptly notifying the Director of any changes to the address, telephone number, or facsimile number.
+(2) An application must include the applicant’s address for service in New Zealand and, if applicable,—
 
-(4) The Director shall ensure that a record of all information provided under this section is maintained at the Maritime Registry.
+- (a) a phone number; and
+- (b) a fax number; and
+- (c) an electronic address.
 
-(5) Service of any notification under this Act on a holder of, or an applicant for, a maritime document shall be effective service if served at the address last provided by that holder or applicant under this section.
+(3) The holder of a maritime document must, as soon as practicable, notify the Director of any change to the information provided under subsection (2).
 
-1990 No 98 [s 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md); 1992 No 75 [s 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md)
+(4) The Director must ensure that a record of all information provided under this section is maintained at the Maritime Registry.
+
+(5) Any notice, notification, or other document served under this Act on the holder of, or an applicant for, a maritime document is treated as served on that person if the notice, notification, or document is served at the address or electronic address last provided by that person.
+
+<details><summary>Amendment history</summary>
+
+- Section 35: replaced, on 19 May 2026, by [section 78](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443604) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+</details>
 
 <a id="DLM335689"></a>
 
@@ -1960,6 +2101,7 @@ Port operators must not operate, maintain, or service a port, or cause or permit
 - (n) the minimum number of seafarers to be employed on any commercial ship, their qualifications, and experience:
 - (o) standards, specifications, qualifications, restrictions, and licensing requirements for persons engaged in maritime activities, including any medical requirements and requirements relating to the keeping of records of qualifications, restrictions, and licences:
 - (p) technical standards or requirements relating to the health and safety of seafarers:
+- (pa) standards or requirements for seafarer recruitment and placement services:
 - (q) the format of maritime documents, forms, and applications:
 - (r) the requirements and criteria for determining the tonnage measurement, length, and size of any ship:
 - (s) the criteria and conditions under which foreign licences, permits, certificates, or other documents will be recognised by the Director under [section 41](#DLM335706):
@@ -1970,7 +2112,7 @@ Port operators must not operate, maintain, or service a port, or cause or permit
 - (td) ship traffic separation and management schemes:
 - (u) such matters as may be necessary—
   - (i) to enable New Zealand to become a party to any international convention, protocol, or agreement relating to maritime transport:
-  - (ii) to implement such international practices or standards relating to maritime transport as may, from time to time, be recommended by the International Maritime Organisation:
+  - (ii) to implement any international practices or standards relating to maritime transport or maritime labour that may, from time to time, be recommended by the International Maritime Organization or the International Labour Organization:
 - (v) assisting maritime safety and security, including (but not limited to) personal security:
 - (w) assisting economic development:
 - (x) improving access and mobility:
@@ -2030,6 +2172,7 @@ Port operators must not operate, maintain, or service a port, or cause or permit
 - Section 36(1)(n): amended, on 16 December 2017, by [section 33(2)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028318) of the Maritime Transport Amendment Act 2017 (2017 No 48).
 - Section 36(1)(o): amended, on 16 December 2017, by [section 33(2)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028318) of the Maritime Transport Amendment Act 2017 (2017 No 48).
 - Section 36(1)(p): amended, on 16 December 2017, by [section 33(2)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028318) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 36(1)(pa): inserted, on 19 May 2026, by [section 79(1)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443605) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 36(1)(q): amended, on 16 December 2017, by [section 33(2)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028318) of the Maritime Transport Amendment Act 2017 (2017 No 48).
 - Section 36(1)(r): amended, on 16 December 2017, by [section 33(2)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028318) of the Maritime Transport Amendment Act 2017 (2017 No 48).
 - Section 36(1)(s): amended, on 16 December 2017, by [section 33(2)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028318) of the Maritime Transport Amendment Act 2017 (2017 No 48).
@@ -2043,6 +2186,7 @@ Port operators must not operate, maintain, or service a port, or cause or permit
 - Section 36(1)(td): inserted, on 23 October 2013, by [section 9(1)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698722) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 36(1)(td): amended, on 16 December 2017, by [section 33(2)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028318) of the Maritime Transport Amendment Act 2017 (2017 No 48).
 - Section 36(1)(u): amended, on 16 December 2017, by [section 33(5)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028318) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 36(1)(u)(ii): replaced, on 19 May 2026, by [section 79(2)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443605) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 36(1)(v): substituted, on 1 December 2004, by [section 5](../2004/98-maritime-transport-amendment-act-2004.md#DLM322193) of the Maritime Transport Amendment Act 2004 (2004 No 98).
 - Section 36(1)(w): added, on 1 December 2004, by [section 5](../2004/98-maritime-transport-amendment-act-2004.md#DLM322193) of the Maritime Transport Amendment Act 2004 (2004 No 98).
 - Section 36(1)(x): added, on 1 December 2004, by [section 5](../2004/98-maritime-transport-amendment-act-2004.md#DLM322193) of the Maritime Transport Amendment Act 2004 (2004 No 98).
@@ -3685,6 +3829,26 @@ to undergo or carry out such inspections and such audits as the Director conside
 
 1990 No 98 [s 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md); 1992 No 75 [s 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md)
 
+<a id="LMS1612214"></a>
+
+#### 54AA Inspections and audits of seafarer recruitment and placement services
+
+(1) The Director may, in writing, require a seafarer recruitment and placement service to undergo an inspection or audit if the Director considers it necessary—
+
+- (a) in the interests of maritime safety; or
+- (b) in the interests of the health and safety of seafarers; or
+- (c) for the purposes of any of [Parts 1 to 15](#DLM334666).
+
+(2) The Director may carry out the inspection or audit as the Director considers necessary.
+
+(3) For the purpose of carrying out the inspection or audit, the Director may, in writing, require the seafarer recruitment and placement service to provide any information the Director considers relevant to the inspection or audit.
+
+<details><summary>Amendment history</summary>
+
+- Section 54AA: inserted, on 19 May 2026, by [section 80](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443607) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+</details>
+
 <a id="DLM5690343"></a>
 
 #### 54A Power of Director to investigate holder of maritime document
@@ -3693,7 +3857,7 @@ to undergo or carry out such inspections and such audits as the Director conside
 
 - (a) has reasonable grounds to believe that an investigation is necessary in the interests of maritime safety; and
 - (b) either—
-  - (i) believes that the maritime document holder has failed to comply with any conditions of a maritime document; or
+  - (i) has reasonable grounds to suspect that the maritime document holder has failed to comply with any of the requirements in [section 17](#DLM335656); or
   - (ii) considers that the privileges or duties for which the maritime document has been granted are being carried out by the maritime document holder in a careless or incompetent manner.
 
 (2) If the Director requires a maritime document holder to undergo an investigation under subsection (1), the Director must—
@@ -3710,6 +3874,7 @@ to undergo or carry out such inspections and such audits as the Director conside
 <details><summary>Amendment history</summary>
 
 - Section 54A: inserted, on 23 October 2013, by [section 19](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698816) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 54A(1)(b)(i): replaced, on 19 May 2026, by [section 81](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443608) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 
 </details>
 
@@ -3831,7 +3996,15 @@ the Director and the other persons investigating the accident, incident, or mish
 
 (2) A person who is required by the Director (or an authorised person) to do anything under subsection (1) has the same privileges and immunities as a person giving evidence before a commission of inquiry has under [section 6](../1908/25-commissions-of-inquiry-act-1908.md#DLM139161) of the Commissions of Inquiry Act 1908.
 
-(3) A summons under this section may be served in the same manner as a summons served under [section 5](../1908/25-commissions-of-inquiry-act-1908.md#DLM139159) of the Commissions of Inquiry Act 1908, and that section 5 applies accordingly with any necessary modifications.
+(3) A summons under this section may be served—
+
+- (a) in the same manner as a summons served under [section 5](../1908/25-commissions-of-inquiry-act-1908.md#DLM139159) of the Commissions of Inquiry Act 1908, and that section applies accordingly with any necessary modifications; or
+- (b) by electronic means at the last known electronic address of the person summoned.
+
+(3A) For the purposes of subsection (3)(b),—
+
+- (a) a summons is treated as served when the electronic communication containing the summons first enters an information system that is outside the control of the person who served the summons; and
+- (b) a summons must be served at least 5 days before the person’s attendance is required under subsection (1)(b).
 
 (4) For the purposes of this section, **document** means a document in any form; and includes—
 
@@ -3845,6 +4018,8 @@ the Director and the other persons investigating the accident, incident, or mish
 <details><summary>Amendment history</summary>
 
 - Section 58: substituted, on 9 June 1999, by [section 7](../1999/68-maritime-transport-amendment-act-1999.md#DLM30553) of the Maritime Transport Amendment Act 1999 (1999 No 68).
+- Section 58(3): replaced, on 19 May 2026, by [section 82](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443609) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 58(3A): inserted, on 19 May 2026, by [section 82](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443609) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 58(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -3979,8 +4154,8 @@ Without limiting the powers conferred by [section 58](#DLM335738), for the purpo
 
 (2) Every person who commits an offence against subsection (1) is liable on conviction,—
 
-- (a) in the case of an individual, to imprisonment for a term not exceeding 12 months or a fine not exceeding $10,000:
-- (b) in the case of a body corporate, to a fine not exceeding $100,000:
+- (a) in the case of an individual, to imprisonment for a term not exceeding 12 months or a fine not exceeding $150,000:
+- (b) in the case of a body corporate, to a fine not exceeding $1,500,000:
 - (c) in any case, to an additional penalty under [section 409](#DLM338367).
 
 1990 No 98 [s 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
@@ -3988,6 +4163,8 @@ Without limiting the powers conferred by [section 58](#DLM335738), for the purpo
 <details><summary>Amendment history</summary>
 
 - Section 64(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 64(2)(a): amended, on 19 May 2026, by [section 83(1)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443610) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 64(2)(b): amended, on 19 May 2026, by [section 83(2)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443610) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 
 </details>
 
@@ -4011,8 +4188,8 @@ in a manner which causes unnecessary danger or risk to any other person or to an
 
 (3) Every person who commits an offence against subsection (1) or subsection (2) is liable on conviction,—
 
-- (a) in the case of an individual, to imprisonment for a term not exceeding 12 months or a fine not exceeding $10,000:
-- (b) in the case of a body corporate, to a fine not exceeding $100,000:
+- (a) in the case of an individual, to imprisonment for a term not exceeding 12 months or a fine not exceeding $50,000:
+- (b) in the case of a body corporate, to a fine not exceeding $1,500,000:
 - (c) in any case, to an additional penalty under [section 409](#DLM338367).
 
 1990 No 98 [s 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
@@ -4020,6 +4197,8 @@ in a manner which causes unnecessary danger or risk to any other person or to an
 <details><summary>Amendment history</summary>
 
 - Section 65(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 65(3)(a): amended, on 19 May 2026, by [section 84(1)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443611) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 65(3)(b): amended, on 19 May 2026, by [section 84(2)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443611) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 
 </details>
 
@@ -4029,8 +4208,8 @@ in a manner which causes unnecessary danger or risk to any other person or to an
 
 (1) If a ship proceeds without a pilot in contravention of [section 60A](#DLM335744), the owner and master of the ship each commits an offence and is liable on conviction,—
 
-- (a) in the case of an individual, to imprisonment for a term not exceeding 12 months or a fine not exceeding $10,000:
-- (b) in the case of a body corporate, to a fine not exceeding $100,000:
+- (a) in the case of an individual, to imprisonment for a term not exceeding 12 months or a fine not exceeding $150,000:
+- (b) in the case of a body corporate, to a fine not exceeding $1,500,000:
 - (c) in any case, to an additional penalty under [section 409](#DLM338367).
 
 (2) Despite [section 451(5)](#DLM338870), a contravention of a maritime rule in circumstances to which [section 60A(1)](#DLM335744) applies is an offence against this section.
@@ -4039,6 +4218,8 @@ in a manner which causes unnecessary danger or risk to any other person or to an
 
 - Section 65A: inserted, on 9 June 1999, by [section 9](../1999/68-maritime-transport-amendment-act-1999.md#DLM30556) of the Maritime Transport Amendment Act 1999 (1999 No 68).
 - Section 65A(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 65A(1)(a): amended, on 19 May 2026, by [section 85(1)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443612) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 65A(1)(b): amended, on 19 May 2026, by [section 85(2)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443612) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 
 </details>
 
@@ -4058,8 +4239,8 @@ in a manner which causes unnecessary danger or risk to any other person or to an
 
 (2) Every person who commits an offence against subsection (1) is liable on conviction,—
 
-- (a) in the case of an individual, to imprisonment for a term not exceeding 12 months or a fine not exceeding $10,000:
-- (b) in the case of a body corporate, to a fine not exceeding $100,000.
+- (a) in the case of an individual, to imprisonment for a term not exceeding 12 months or a fine not exceeding $50,000:
+- (b) in the case of a body corporate, to a fine not exceeding $1,500,000.
 
 (3) Where the commission of an offence against subsection (1) causes financial loss to any person and the court imposes a fine under subsection (2) in respect of that offence, the court may order that such part of the fine as it thinks fit, but in any event not more than one-half of the fine, be awarded to that person.
 
@@ -4068,6 +4249,8 @@ in a manner which causes unnecessary danger or risk to any other person or to an
 <details><summary>Amendment history</summary>
 
 - Section 67(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 67(2)(a): amended, on 19 May 2026, by [section 86(1)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443613) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 67(2)(b): amended, on 19 May 2026, by [section 86(2)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443613) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 
 </details>
 
@@ -4088,13 +4271,15 @@ in a manner which causes unnecessary danger or risk to any other person or to an
 
 (3) Every person who commits an offence against subsection (1) is liable,—
 
-- (a) in the case of an individual, to imprisonment for a term not exceeding 12 months or a fine not exceeding $10,000:
-- (b) in the case of a body corporate, to a fine not exceeding $100,000:
+- (a) in the case of an individual, to imprisonment for a term not exceeding 12 months or a fine not exceeding $150,000:
+- (b) in the case of a body corporate, to a fine not exceeding $1,500,000:
 - (c) in either case, to an additional penalty under [section 409](#DLM338367).
 
 <details><summary>Amendment history</summary>
 
 - Section 67A: inserted, on 23 October 2013, by [section 20](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698818) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 67A(3)(a): amended, on 19 May 2026, by [section 87(1)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443614) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 67A(3)(b): amended, on 19 May 2026, by [section 87(2)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443614) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 
 </details>
 
@@ -4110,14 +4295,16 @@ in a manner which causes unnecessary danger or risk to any other person or to an
 
 (2) Every person who commits an offence against subsection (1)(a), (b), or (c) is liable,—
 
-- (a) in the case of an individual, to imprisonment for a term not exceeding 12 months or a fine not exceeding $10,000:
-- (b) in the case of a body corporate, to a fine not exceeding $100,000:
+- (a) in the case of an individual, to imprisonment for a term not exceeding 12 months or a fine not exceeding $50,000:
+- (b) in the case of a body corporate, to a fine not exceeding $1,500,000:
 - (c) in either case, to an additional penalty under [section 409](#DLM338367).
 
 <details><summary>Amendment history</summary>
 
 - Section 67B: inserted, on 23 October 2013, by [section 20](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698818) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 67B(1): amended, on 1 April 2021, by [section 35](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS456545) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+- Section 67B(2)(a): amended, on 19 May 2026, by [section 88(1)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443615) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 67B(2)(b): amended, on 19 May 2026, by [section 88(2)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443615) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 
 </details>
 
@@ -4619,24 +4806,18 @@ The provisions of the LLMC Convention as amended by the LLMC Protocol have the f
 
 <a id="DLM336210"></a>
 
-#### 88 Units of account
+#### 88 Certification of units of account for purposes of this Part
 
-(1) *\[Repealed\]*
+(1) For the purposes of paragraph 1 of Article 8 of the LLMC Convention (as amended by the LLMC Protocol), a certificate given by or on behalf of the Secretary to the Treasury must, in any proceedings, be received in evidence and, in the absence of proof to the contrary, be sufficient evidence of the value of the New Zealand currency.
 
-(2) For the purposes of paragraph 1 of Article 8 of the LLMC Convention (as amended by the LLMC Protocol), a certificate given by or on behalf of the Secretary to the Treasury stating—
+(2) A certificate given under subsection (1) must state—
 
-- (a) that a particular sum in New Zealand currency has been fixed as the equivalent of 1 special drawing right for a particular date; or
-- (b) that no sum has been fixed for that date, and that a particular sum has been so fixed for the date most recently preceding a particular date,—
-
-shall, in any proceedings, be received in evidence and, in the absence of proof to the contrary, be sufficient evidence of the value of the New Zealand currency for the purposes of paragraph 1 of Article 8 of the LLMC Convention (as amended by the LLMC Protocol).
-
-1952 No 49 s 463; 1987 No 184 s 22(1)
+- (a) that a particular sum in New Zealand currency has been fixed as the equivalent of 1 unit of account for a particular date; or
+- (b) that no sum has been fixed for that date, and that a particular sum has been fixed for the date most recently preceding the particular date.
 
 <details><summary>Amendment history</summary>
 
-- Section 88(1): repealed, on 23 October 2013, by [section 29(1)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698841) of the Maritime Transport Amendment Act 2013 (2013 No 84).
-- Section 88(2): amended, on 15 June 2018, by [section 9](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028270) of the Maritime Transport Amendment Act 2017 (2017 No 48).
-- Section 88(2): amended, on 23 October 2013, by [section 29(2)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698841) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 88: replaced, on 19 May 2026, by [section 89](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443617) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 
 </details>
 
@@ -6184,7 +6365,7 @@ the means required by the Authority, its employees, the Director, or their respe
 - (c) every item incorporated by reference into rules under [section 452](#DLM338874):
 - (d) every accident, incident, and mishap notification given under [section 31](#DLM335680):
 - (e) every delegation, authorisation, notification of recognition of a document as a maritime document or marine protection document, and exemption granted in writing under this Act:
-- (f) the address for service of—
+- (f) the address for service (including the electronic address for service) of—
   - (i) every current applicant for a maritime document or marine protection document; and
   - (ii) every current holder of a maritime document or marine protection document; and
   - (iii) every person who holds a document recognised under this Act as a maritime document or marine protection document:
@@ -6200,6 +6381,7 @@ the means required by the Authority, its employees, the Director, or their respe
 
 <details><summary>Amendment history</summary>
 
+- Section 189(2)(f): amended, on 19 May 2026, by [section 90](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443618) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 189(2)(h): repealed, on 1 July 2014, by [section 72](../2013/51-crown-entities-amendment-act-2013.md#DLM5327162) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 189(4): added, on 15 December 2005, by [section 7](../2005/108-maritime-transport-amendment-act-no-2-2005.md#DLM362232) of the Maritime Transport Amendment Act (No 2) 2005 (2005 No 108).
 - Section 189(4): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
@@ -6230,7 +6412,7 @@ the means required by the Authority, its employees, the Director, or their respe
 
 #### 191 Maritime levies
 
-(1) The Governor-General may from time to time, by Order in Council, on the recommendation of the Minister, make regulations providing for the payment of maritime levies in respect of ships entering any port in New Zealand or operating in New Zealand waters and prescribing the amounts of those levies.
+(1) The Governor-General may from time to time, by Order in Council, on the recommendation of the Minister, make regulations providing for the payment of maritime levies in respect of ships and floating production, storage, and offloading units entering any port in New Zealand or operating in New Zealand waters and prescribing the amounts of those levies.
 
 (2) Maritime levies may provide funding for any or all of the following purposes:
 
@@ -6244,12 +6426,12 @@ the means required by the Authority, its employees, the Director, or their respe
 
 (3) Any such regulations may—
 
-- (a) specify the persons by whom the levies are payable including (without limitation) all or any of the master, owner, charterer, person responsible for the management of the ship, or any agent of any of those persons who by law or by contract is liable to pay any other charge on account of the ship:
-- (b) prescribe different levies for different classes of ship based on length, tonnage, equipment available for use on board the ship, or such other criteria as may be specified in the regulations:
+- (a) specify the persons by whom the levies are payable including (without limitation) all or any of the master, owner, charterer, person responsible for the management of the ship or floating production, storage, and offloading unit, or any agent of any of those persons who by law or by contract is liable to pay any other charge on account of the ship or floating production, storage, and offloading unit:
+- (b) prescribe different levies for different classes of ship or floating production, storage, and offloading unit based on length, tonnage, equipment available for use on board the ship or floating production, storage, and offloading unit, or such other criteria as may be specified in the regulations:
 - (c) provide for the refund or waiver of any levy in whole or in part, in any specified case or class of cases:
 - (d) provide that the levies are payable on an annual or other equal basis in advance or otherwise, or on a per voyage basis at the option of either the Director or the person liable to pay the levies; and provide for the changing of those options, and for the making of adjustments where an option is changed—
 
-whether or not persons levied use, or the ship in respect of which the levy arises uses, any such services.
+whether or not persons levied use, or the ship or floating production, storage, and offloading unit in respect of which the levy arises uses, any such services.
 
 (3A) The Minister must not make a recommendation under subsection (1) unless he or she has consulted such persons, representative groups within the maritime industry or elsewhere, government departments, and Crown agencies as he or she considers appropriate.
 
@@ -6273,10 +6455,14 @@ whether or not persons levied use, or the ship in respect of which the levy aris
 
 - Section 191 heading: replaced, on 23 October 2013, by [section 35(1)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698848) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 191(1): replaced, on 23 October 2013, by [section 35(2)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698848) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 191(1): amended, on 19 May 2026, by [section 91(1)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443619) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 191(2): replaced, on 23 October 2013, by [section 35(2)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698848) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 191(2)(b): amended, on 14 November 2018, by [section 157](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374416) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 191(2)(c): inserted, on 1 April 2021, by [section 36](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS464121) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+- Section 191(3): amended, on 19 May 2026, by [section 91(2)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443619) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 191(3)(a): amended, on 19 May 2026, by [section 91(2)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443619) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 191(3)(a): amended, on 23 October 2013, by [section 35(3)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698848) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 191(3)(b): amended, on 19 May 2026, by [section 91(2)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443619) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 191(3)(b): amended, on 23 October 2013, by [section 35(3)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698848) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 191(3)(c): amended, on 23 October 2013, by [section 35(4)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698848) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 191(3)(d): amended, on 23 October 2013, by [section 35(3)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698848) of the Maritime Transport Amendment Act 2013 (2013 No 84).
@@ -6703,7 +6889,7 @@ the Minister may, by notice in the *Gazette*, declare a major maritime event or 
 - (b) remove any ship, craft, or seaplane or person from the designated area:
 - (c) prevent any ship, craft, or seaplane or person from entering the designated area:
 - (d) prohibit the use of a ship, craft, or seaplane in the designated area, if the enforcement officer considers its use in the designated area would pose an unreasonable risk to the safety of those on board or of other persons:
-- (e) board a ship, craft, or seaplane, give directions for the purposes of this section to the person appearing to be in charge, and require that person to give his or her name and address:
+- (e) board a ship, craft, or seaplane, give directions for the purposes of this section to the person appearing to be in charge, and require that person to give their name, address, and electronic address:
 - (f) exercise any power that a harbourmaster may exercise for the purposes of ensuring maritime safety under [Part 3A](#DLM5689750).
 
 (3) The exercise of any power conferred by subsection (2) does not prevent an enforcement officer or any other person from taking any further action against a person under some other provision of this Act or under any other enactment.
@@ -6726,6 +6912,7 @@ the Minister may, by notice in the *Gazette*, declare a major maritime event or 
 <details><summary>Amendment history</summary>
 
 - Section 200B: inserted, on 19 December 1998, by [section 2](../1998/116-maritime-transport-amendment-act-no-2-1998.md#DLM18077) of the Maritime Transport Amendment Act (No 2) 1998 (1998 No 116).
+- Section 200B(2)(e): amended, on 19 May 2026, by [section 92](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443620) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 200B(2)(f): amended, on 23 October 2013, by [section 39](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698859) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 200B(6)(a): amended, on 1 October 2008, pursuant to [section 116(a)(vii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 200B(6)(a): amended, on 1 October 2008, pursuant to [section 116(d)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
@@ -6778,12 +6965,12 @@ the Minister may, by notice in the *Gazette*, declare a major maritime event or 
 (1) The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
 
 - (a) prescribing those breaches of maritime rules, or breaches of navigation bylaws, that constitute offences against this Act:
-- (b) prescribing those breaches of maritime rules, or breaches of navigation bylaws, that constitute infringement offences against this Act:
+- (b) prescribing those breaches of maritime rules that constitute infringement offences against this Act:
 - (c) prescribing the penalty for each offence prescribed under paragraph (a) which,—
-  - (i) in the case of an individual, shall be a fine not exceeding $10,000:
+  - (i) in the case of an individual, shall be a fine not exceeding $15,000:
   - (ii) in the case of a body corporate, shall be a fine not exceeding $50,000:
 - (d) prescribing the infringement fee for each offence prescribed under paragraph (b) and for infringement offences against [section 200B](#DLM336908), which,—
-  - (i) in the case of an individual, must not exceed $2,000:
+  - (i) in the case of an individual, must not exceed $3,000:
   - (ii) in the case of a body corporate, must not exceed $12,000:
 - (e) such other matters as are contemplated by or necessary for giving full effect to the provisions of this Act (other than those referred to in [section 394(1)(i)](#DLM338346)) and for their due administration.
 
@@ -6806,10 +6993,11 @@ the Minister may, by notice in the *Gazette*, declare a major maritime event or 
 <details><summary>Amendment history</summary>
 
 - Section 201(1)(a): amended, on 23 October 2013, by [section 40](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698860) of the Maritime Transport Amendment Act 2013 (2013 No 84).
-- Section 201(1)(b): amended, on 23 October 2013, by [section 40](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698860) of the Maritime Transport Amendment Act 2013 (2013 No 84).
-- Section 201(1)(c)(i): amended, on 1 April 2021, by [section 37(1)](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290371) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+- Section 201(1)(b): amended, on 19 May 2026, by [section 93(1)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443621) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 201(1)(c)(i): amended, on 19 May 2026, by [section 93(2)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443621) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 201(1)(c)(ii): amended, on 1 April 2021, by [section 37(2)](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290371) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
 - Section 201(1)(d): amended, on 19 December 1998, by [section 3](../1998/116-maritime-transport-amendment-act-no-2-1998.md#DLM18078) of the Maritime Transport Amendment Act (No 2) 1998 (1998 No 116).
+- Section 201(1)(d)(i): amended, on 19 May 2026, by [section 93(3)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443621) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 201(1)(d)(i): amended, on 16 December 2017, by [section 35(1)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028327) of the Maritime Transport Amendment Act 2017 (2017 No 48).
 - Section 201(1)(d)(ii): amended, on 16 December 2017, by [section 35(2)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028327) of the Maritime Transport Amendment Act 2017 (2017 No 48).
 - Section 201(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
@@ -7178,7 +7366,10 @@ shall take action to enforce that indemnity within 2 years of the liability aris
 
 **marine operations** means any operations or operation for, or connected with, the exploration for, or the exploitation or associated processing of, any mineral in the sea or the seabed
 
-**marine protection convention**, in relation to this Part and [Parts 19 to 27](#DLM337264), means any international convention, protocol, or agreement relating to the protection of the marine environment from pollution that is declared for the purposes of any such Part by Order in Council pursuant to subsection (4); and includes every amendment to, or revision of, any such instrument, being an amendment or revision to which New Zealand is a party that is declared in the same manner
+**marine protection convention**, in relation to this Part and [Parts 19 to 27](#DLM337264),—
+
+- (a) means any international convention, protocol, or agreement declared for the purposes of any of those Parts by Order in Council under subsection (4); and
+- (b) includes every amendment to, or revision of, those instruments, being an amendment or a revision to which New Zealand is a party
 
 **marine protection document** means—
 
@@ -7294,10 +7485,10 @@ shall take action to enforce that indemnity within 2 years of the liability aris
 
 (3) Unless the context otherwise requires, any term defined in this section or any of [sections 225](#DLM337265), [247](#DLM337316), [257](#DLM337352), [281](#DLM337618), [329](#DLM337821), [342](#DLM337864), and [370](#DLM338172) shall have that meaning throughout [Parts 19 to 28](#DLM337264) and any regulations or rules made under any of those Parts.
 
-(4) The Governor-General may from time to time, by Order in Council, declare—
+(4) The Governor-General may from time to time, by Order in Council, declare a specified international convention, protocol, or agreement to be a marine protection convention for the purposes of 1 or more specified provisions of this Part and [Parts 19 to 27](#DLM337264) only if—
 
-- (a) that any specified international convention, protocol, or agreement relating to the protection of the marine environment from pollution, to which New Zealand is a party, shall be a marine protection convention for the purposes of this Part and [Parts 19 to 27](#DLM337264), or such of them (or their provisions) as may be specified in the order:
-- (b) that any specified amendment to, or revision of, any such instrument shall form part of that instrument for any such purposes.
+- (a) the convention, protocol, or agreement relates to protecting the marine environment from pollution; and
+- (b) New Zealand is a party to the convention, protocol, or agreement.
 
 (5) An order under subsection (4) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -7323,6 +7514,7 @@ shall take action to enforce that indemnity within 2 years of the liability aris
 - Section 222(1) **exclusive economic zone of New Zealand**: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
 - Section 222(1) **fuel oil**: inserted, on 16 November 2021, by [section 4(1)](../2021/45-maritime-transport-marpol-annex-vi-amendment-act-2021.md#LMS495970) of the Maritime Transport (MARPOL Annex VI) Amendment Act 2021 (2021 No 45).
 - Section 222(1) **harbourmaster**: repealed, on 23 October 2013, by [section 41(1)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698861) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 222(1) **marine protection convention**: replaced, on 19 May 2026, by [section 94(1)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443625) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 222(1) **marine protection document** paragraph (a): amended, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 222(1) **marine protection document** paragraph (b): amended, on 1 October 2014, by [section 91](../2013/84-maritime-transport-amendment-act-2013.md#DLM5644507) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 222(1) **marine protection product**: replaced, on 16 November 2021, by [section 4(3)](../2021/45-maritime-transport-marpol-annex-vi-amendment-act-2021.md#LMS495970) of the Maritime Transport (MARPOL Annex VI) Amendment Act 2021 (2021 No 45).
@@ -7336,6 +7528,7 @@ shall take action to enforce that indemnity within 2 years of the liability aris
 - Section 222(1) **regional council** or **council**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 222(1) **structure**: inserted, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 222(1A): inserted, on 16 November 2021, by [section 4(5)](../2021/45-maritime-transport-marpol-annex-vi-amendment-act-2021.md#LMS495970) of the Maritime Transport (MARPOL Annex VI) Amendment Act 2021 (2021 No 45).
+- Section 222(4): replaced, on 19 May 2026, by [section 94(2)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443625) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 222(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -7693,7 +7886,15 @@ unless notice has been given by the master or owner of the ship to the Director 
 
 (3) A person who is required by the Director (or an authorised person) to do anything under subsection (2) has the same privileges and immunities as a person giving evidence before a commission of inquiry has under [section 6](../1908/25-commissions-of-inquiry-act-1908.md#DLM139161) of the Commissions of Inquiry Act 1908.
 
-(4) A summons under this section may be served in the same manner as a summons served under [section 5](../1908/25-commissions-of-inquiry-act-1908.md#DLM139159) of the Commissions of Inquiry Act 1908, and that section 5 applies accordingly with any necessary modifications.
+(4) A summons under this section may be served—
+
+- (a) in the same manner as a summons served under [section 5](../1908/25-commissions-of-inquiry-act-1908.md#DLM139159) of the Commissions of Inquiry Act 1908, and that section applies accordingly with any necessary modifications; or
+- (b) by electronic means at the last known electronic address of the person summoned.
+
+(4A) For the purposes of subsection (4)(b),—
+
+- (a) a summons is treated as served when the electronic communication containing the summons first enters an information system that is outside the control of the person who served the summons; and
+- (b) a summons must be served at least 5 days before the person’s attendance is required under subsection (2)(b).
 
 (5) For the purposes of this section, **document** means a document in any form; and includes—
 
@@ -7709,6 +7910,8 @@ unless notice has been given by the master or owner of the ship to the Director 
 - Section 235: substituted, on 9 June 1999, by [section 25](../1999/68-maritime-transport-amendment-act-1999.md#DLM30578) of the Maritime Transport Amendment Act 1999 (1999 No 68).
 - Section 235(1): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 235(1): amended, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 235(4): replaced, on 19 May 2026, by [section 95](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443626) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 235(4A): inserted, on 19 May 2026, by [section 95](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443626) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 235(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -8057,7 +8260,15 @@ the Crown may recover as a debt from the agent of the ship such amount of that f
 
 (3) The Director may authorise a person to carry out an action described in subsection (2).
 
-(4) [Section 5](../1908/25-commissions-of-inquiry-act-1908.md#DLM139159) of the Commissions of Inquiry Act 1908 applies to a summons under this section.
+(4) A summons under this section may be served—
+
+- (a) in the same manner as a summons served under [section 5](../1908/25-commissions-of-inquiry-act-1908.md#DLM139159) of the Commissions of Inquiry Act 1908, and that section applies accordingly with any necessary modifications; or
+- (b) by electronic means at the last known electronic address of the person summoned.
+
+(4A) For the purposes of subsection (4)(b),—
+
+- (a) a summons is treated as served when the electronic communication containing the summons first enters an information system that is outside the control of the person who served the summons; and
+- (b) a summons must be served at least 5 days before the person’s attendance is required under subsection (2)(b)(i).
 
 **Definition for this section**
 
@@ -8066,6 +8277,8 @@ the Crown may recover as a debt from the agent of the ship such amount of that f
 <details><summary>Amendment history</summary>
 
 - Section 246E: inserted, on 8 September 2017, by [section 86(5)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388532) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 246E(4): replaced, on 19 May 2026, by [section 96](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443627) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 246E(4A): inserted, on 19 May 2026, by [section 96](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443627) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 
 </details>
 
@@ -8761,19 +8974,30 @@ United Nations Convention on the Law of the Sea art 230
 
 <a id="DLM337600"></a>
 
-#### 269 Application for marine protection document
+#### 269 Requirements related to holders of, and applications for, marine protection documents
 
-(1) Every application for the grant or renewal of a marine protection document, or for the recognition of a document as a marine protection document, shall be made to the Director in the prescribed form or, if there is no prescribed form, in such form as the Director may require.
+(1) The following applications must be made to the Director in the prescribed form or, if there is no prescribed form, in any form that the Director requires:
 
-(2) Every applicant under subsection (1) shall include in his or her application his or her address for service in New Zealand including, where applicable, telephone and facsimile numbers.
+- (a) an application for the grant or renewal of a marine protection document:
+- (b) an application for the recognition of a document as a marine protection document.
 
-(3) It shall be the duty of every holder of a marine protection document to maintain the currency of the information provided under subsection (2) by promptly notifying the Director of any change to the address, telephone number, or facsimile number.
+(2) An application must include the applicant’s address for service in New Zealand and, if applicable,—
 
-(4) The Director shall ensure that a record of all information provided under this section is maintained at the Maritime Registry.
+- (a) a phone number; and
+- (b) a fax number; and
+- (c) an electronic address.
 
-(5) Service of any notice, notification, or other document under this Act on a holder of a marine protection document, or on an applicant under subsection (1), shall be effective service if served at the address last provided by that holder or applicant.
+(3) The holder of a marine protection document must, as soon as practicable, notify the Director of any change to the information provided under subsection (2).
 
-1990 No 98 [s 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md); 1992 No 75 [s 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md)
+(4) The Director must ensure that a record of all information provided under this section is maintained at the Maritime Registry.
+
+(5) Any notice, notification, or other document served under this Act on the holder of, or an applicant for, a marine protection document is treated as served on that person if the notice, notification, or document is served at the address or electronic address last provided by that person.
+
+<details><summary>Amendment history</summary>
+
+- Section 269: replaced, on 19 May 2026, by [section 97](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443629) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+</details>
 
 <a id="DLM337601"></a>
 
@@ -10221,6 +10445,16 @@ the maximum amount for which the owner is liable under [section 345](#DLM338112)
 - (a) 3 million units of account for a ship not exceeding 5 000 units of tonnage; and
 - (b) for a ship with a tonnage exceeding 5 000 units, 3 million units of account plus 420 units of account for each additional unit of tonnage, up to a maximum aggregate amount of 59.7 million units of account.
 
+(2A) For the purposes of subsection (2) and any order made under that subsection, in any proceedings a certificate given by or on behalf of the Secretary to the Treasury—
+
+- (a) must be received in evidence; and
+- (b) in the absence of proof to the contrary, is sufficient evidence of the value of the New Zealand currency for the purposes of paragraph 9(a) of Article V of the Civil Liability Convention.
+
+(2B) A certificate given under subsection (2A) must state—
+
+- (a) that a particular sum in New Zealand currency has been fixed as the equivalent of 1 unit of account for a particular date; or
+- (b) that no sum has been fixed for that date, and that a particular sum has been fixed for the date most recently preceding the particular date.
+
 (3) The owner of a ship shall be liable for the costs of any proceedings that may be awarded against that owner in addition to any other liabilities which are subject to a maximum amount determined under this section.
 
 (4) The maximum amount of liability of an owner of a ship determined under this section shall relate to all pollution damage that arises on any one occasion and whether or not the pollution damage arising from that occasion is sustained by more than 1 person.
@@ -10251,6 +10485,8 @@ the maximum amount for which the owner is liable under [section 345](#DLM338112)
 - Section 347(1)(b): amended, on 23 October 2013, by [section 55(3)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698897) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 347(1)(b): amended, on 17 May 2005, by [section 6(2)](../2005/59-maritime-transport-amendment-act-2005.md#DLM348427) of the Maritime Transport Amendment Act 2005 (2005 No 59).
 - Section 347(2): substituted, on 25 June 1999, by [section 4(1)](../1998/53-maritime-transport-amendment-act-1998.md#DLM426682) of the Maritime Transport Amendment Act 1998 (1998 No 53).
+- Section 347(2A): inserted, on 19 May 2026, by [section 98](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443630) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 347(2B): inserted, on 19 May 2026, by [section 98](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443630) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 347(5): substituted, on 25 June 1999, by [section 4(2)](../1998/53-maritime-transport-amendment-act-1998.md#DLM426682) of the Maritime Transport Amendment Act 1998 (1998 No 53).
 - Section 347(5): amended, on 23 October 2013, by [section 55(4)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698897) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 347(6): replaced, on 23 October 2013, by [section 55(5)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698897) of the Maritime Transport Amendment Act 2013 (2013 No 84).
@@ -11748,10 +11984,10 @@ The provisions of [sections 446 to 452](#DLM338864) apply in relation to marine 
 - (d) prescribing those breaches of marine protection rules that constitute offences against this Act:
 - (e) prescribing those breaches of marine protection rules that constitute infringement offences against this Act:
 - (f) prescribing the penalty for each offence prescribed under paragraph (d) which,—
-  - (i) in the case of an individual, shall be a fine not exceeding $10,000; or
+  - (i) in the case of an individual, shall be a fine not exceeding $15,000; or
   - (ii) in the case of any other person, shall be a fine not exceeding $50,000:
 - (g) prescribing the infringement fee for each offence prescribed under paragraph (e) which,—
-  - (i) in the case of an individual, shall be a fine not exceeding $2,000; or
+  - (i) in the case of an individual, shall be a fine not exceeding $3,000; or
   - (ii) in the case of any other person, shall be a fine not exceeding $12,000:
 - (h) prescribing offences for breaches of any regulations made under this section and, except where some other penalty is prescribed by this Act, prescribing the penalty for each such offence which,—
   - (i) in the case of an individual, shall be a fine not exceeding $10,000; or
@@ -11776,8 +12012,9 @@ The provisions of [sections 446 to 452](#DLM338864) apply in relation to marine 
 
 <details><summary>Amendment history</summary>
 
-- Section 394(1)(f)(i): amended, on 1 April 2021, by [section 39(1)](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290372) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+- Section 394(1)(f)(i): amended, on 19 May 2026, by [section 99(1)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443631) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 394(1)(f)(ii): amended, on 1 April 2021, by [section 39(2)](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290372) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+- Section 394(1)(g)(i): amended, on 19 May 2026, by [section 99(2)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443631) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 394(1)(h)(i): amended, on 1 April 2021, by [section 39(3)](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290372) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
 - Section 394(1)(h)(ii): amended, on 1 April 2021, by [section 39(4)](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290372) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
 - Section 394(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
@@ -12171,7 +12408,7 @@ Every person commits an offence who,—
 
 #### 409 Additional penalty for offence involving commercial gain
 
-(1) In addition to any other penalty the court may impose under this Act, the court may, on convicting any person of an offence against [section 33F](#DLM5689793), [33T](#DLM5691738), [33V](#DLM5691742), [64](#DLM335757), [65](#DLM335758), [67A](#DLM5690346), [67B](#DLM5690348), [68](#DLM335764), [69A](#DLM5690354), [69B](#DLM5690355), [70](#DLM335768), [237](#DLM337302), [238](#DLM337303), [263](#DLM337388), [264](#DLM337389), [277](#DLM337610), [278](#DLM337612), or [400](#DLM338354), order that person to pay an amount not exceeding 3 times the value of any commercial gain resulting from the commission of that offence if the court is satisfied that the offence was committed in the course of producing a commercial gain.
+(1) In addition to any other penalty the court may impose under this Act, the court may, on convicting any person of an offence against section [27](#DLM335673), [33F](#DLM5689793), [33T](#DLM5691738), [33V](#DLM5691742), [64](#DLM335757), [65](#DLM335758), [67A](#DLM5690346), [67B](#DLM5690348), [68](#DLM335764), [69A](#DLM5690354), [69B](#DLM5690355), [70](#DLM335768), [237](#DLM337302), [238](#DLM337303), [263](#DLM337388), [264](#DLM337389), [277](#DLM337610), [278](#DLM337612), or [400](#DLM338354), order that person to pay an amount not exceeding 3 times the value of any commercial gain resulting from the commission of that offence if the court is satisfied that the offence was committed in the course of producing a commercial gain.
 
 (2) For the purpose of subsection (1), the value of any gain shall be assessed by the court, and any amount ordered to be paid shall be recoverable in the same manner as a fine.
 
@@ -12179,6 +12416,7 @@ Every person commits an offence who,—
 
 <details><summary>Amendment history</summary>
 
+- Section 409(1): amended, on 19 May 2026, by [section 100](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443632) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 409(1): amended, on 23 October 2013, by [section 70](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698947) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 
 </details>
@@ -12411,15 +12649,21 @@ Notwithstanding any other enactment, where a person is convicted of an offence a
 
 - (a) by delivering it personally to the person who appears to have committed the infringement offence; or
 - (b) by sending it by post addressed to him or her at his or her last known place of residence or business; or
-- (c) where the person is a holder of a maritime document or marine protection document, by serving it by post on that person at his or her last address for service provided under [section 35](#DLM335688) or [section 269](#DLM337600).
+- (c) by sending it by electronic means to that person at their electronic address; or
+- (d) if the person being served with the notice is a holder of a maritime document or marine protection document,—
+  - (i) by serving it by post on that person at their last address for service provided under [section 35](#DLM335688) or [269](#DLM337600); or
+  - (ii) by sending it by electronic means to that person at their last electronic address for service provided under [section 35](#DLM335688) or [269](#DLM337600).
 
-(3) An infringement notice sent to a person by post under paragraph (b) or paragraph (c) of subsection (2) shall be deemed to have been served on the person when it would have been delivered in the ordinary course of post.
+(3) An infringement notice is treated as served on a person under subsection (2),—
+
+- (a) if sent by post under subsection (2)(b) or (d)(i), when it would have been delivered in the ordinary course of post; or
+- (b) if sent by electronic means under subsection (2)(c) or (d)(ii), when the electronic communication containing the notice first enters an information system that is outside the control of the person who issued the notice under subsection (1).
 
 (4) Every infringement notice shall be in the prescribed form and shall contain the following particulars:
 
 - (a) such details of the alleged infringement offence as are sufficient fairly to inform a person of the time, place, and nature of the alleged offence:
 - (b) the amount of the infringement fee for that offence:
-- (c) the address at which the infringement fee may be paid:
+- (c) how the infringement fee may be paid:
 - (d) the time within which the infringement fee shall be paid:
 - (e) a summary of the provisions of [section 21(10)](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957:
 - (f) a statement of the right of the person served with the notice to request a hearing:
@@ -12430,6 +12674,13 @@ Notwithstanding any other enactment, where a person is convicted of an offence a
 
 (6) Where an infringement notice has been issued under this section, proceedings in respect of the offence to which the notice relates may be commenced in accordance with [section 21](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957, and in that case the provisions of that section shall, with the necessary modifications, apply.
 
+(7) Despite [section 24(1)(e)](../1957/87-summary-proceedings-act-1957.md#DLM311378) of the Summary Proceedings Act 1957, a reminder notice may be served on a person for the purposes of [section 21(2)](../1957/87-summary-proceedings-act-1957.md#DLM311346) of that Act by serving the notice in accordance with subsection (2)(c) or (d)(ii) in addition to the other methods of service set out in section 24(1) of that Act and without otherwise limiting or affecting the operation of section 24 of that Act.
+
+(8) In this section, unless the context otherwise requires, **electronic address**, in relation to a person, means—
+
+- (a) an electronic address that the person has given to the relevant issuer of the notice; or
+- (b) otherwise, the last known electronic address of the person.
+
 1990 No 98 [s 58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <details><summary>Amendment history</summary>
@@ -12438,7 +12689,12 @@ Notwithstanding any other enactment, where a person is convicted of an offence a
 - Section 423(1A): inserted, on 19 December 1998, by [section 6](../1998/116-maritime-transport-amendment-act-no-2-1998.md#DLM18081) of the Maritime Transport Amendment Act (No 2) 1998 (1998 No 116).
 - Section 423(1A): amended, on 23 October 2013, by [section 72(2)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698949) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 423(1A): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 423(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 423(2)(c): replaced, on 19 May 2026, by [section 101(1)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443633) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 423(2)(d): inserted, on 19 May 2026, by [section 101(1)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443633) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 423(3): replaced, on 19 May 2026, by [section 101(2)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443633) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 423(4)(c): replaced, on 19 May 2026, by [section 101(3)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443633) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 423(7): inserted, on 19 May 2026, by [section 101(4)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443633) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 423(8): inserted, on 19 May 2026, by [section 101(4)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443633) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 
 </details>
 
@@ -13112,20 +13368,22 @@ whether the direction has been given or the appointment has been made before the
 
 <a id="DLM338864"></a>
 
-#### 446 Procedure for making of rules by Minister
+#### 446 Procedure for Minister to make rules
 
-Before making any rule under this Act, the Minister shall—
+Before making any rule under this Act, the Minister must—
 
-- (a) publish a notice of his or her intention to make the rule in the *Gazette*, and any other media the Minister considers appropriate; and
-- (b) give interested persons a reasonable time, which shall be specified in the notice published under paragraph (a), to make submissions on the proposal; and
-- (c) consult with such persons, representative groups within the maritime industry or elsewhere, government departments, Crown entities, and in the case of rules made under [Part 4](#DLM335683) (to the extent that the rules relate to pilotage or harbourmasters) or [Part 27](#DLM338332) with such regional councils or other local authorities, as the Minister in each case considers appropriate.
-
-1990 No 98 [s 34(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
+- (a) publish a notice of their proposal to make the rule, which must specify a reasonable time for interested persons to make submissions on the proposal; and
+- (b) consult any persons the Minister considers appropriate, which may include—
+  - (i) representative groups within the maritime industry or elsewhere; and
+  - (ii) government departments; and
+  - (iii) Crown entities; and
+  - (iv) regional councils or other local authorities in respect of rules made under—
+    - (A) [Part 4](#DLM335683), to the extent that the rules relate to pilotage or harbourmasters; or
+    - (B) [Part 27](#DLM338332).
 
 <details><summary>Amendment history</summary>
 
-- Section 446(a): replaced, on 23 October 2013, by [section 78](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698957) of the Maritime Transport Amendment Act 2013 (2013 No 84).
-- Section 446(c): amended, on 9 June 1999, by [section 35](../1999/68-maritime-transport-amendment-act-1999.md#DLM30588) of the Maritime Transport Amendment Act 1999 (1999 No 68).
+- Section 446: replaced, on 19 May 2026, by [section 102](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443635) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 
 </details>
 
@@ -13534,14 +13792,29 @@ may at any reasonable time go on board any ship, or enter any building or place,
 
 #### 458 Service of documents
 
-Where for the purposes of this Act any document is to be served on, or any notice, notification, or instructions is or are to be given to, any person, that document may be served and any notice, notification, or instructions may be given,—
+(1) Where for the purposes of this Act any document is to be served on, or any notice, notification, or instructions is or are to be given to, any person, that document may be served and any notice, notification, or instructions may be given,—
 
-- (a) in any case, by delivering a copy personally to the person concerned or by leaving a copy at his or her last known place of abode; or
+- (a) in any case,—
+  - (i) by delivering a copy personally to the person concerned; or
+  - (ii) by leaving a copy at their last known place of residence; or
+  - (iii) by sending a copy by electronic means to their electronic address; or
 - (b) if the person concerned is a master of a ship, where there is a master, or a person belonging to a ship, by leaving a copy for him or her on board the ship with the person appearing to be in command or charge of the ship and explaining to that person the nature of the document, notice, notification, or instructions; or
 - (c) if the person concerned is a master of a ship, where there is no master and the ship is within the limits or territorial sea of New Zealand, on the owner of the ship resident in New Zealand, on the agent of the ship in New Zealand, or, where no such agent is known or can be found, by fixing a copy to the mast of the ship or (if there is no mast) to some other conspicuous part of the ship; or
 - (d) in any other manner provided for service of that document, notice, notification, or instruction by this Act or by rules or regulations made under this Act.
 
+(2) For the purposes of sending a document, notice, notification, or instructions (a **document**) by electronic means under this section, the electronic address must be—
+
+- (a) an electronic address that the person being sent the document has given to the relevant issuer of the document; or
+- (b) otherwise, the last known electronic address of the person being sent the document.
+
 1952 No 49 s 498
+
+<details><summary>Amendment history</summary>
+
+- Section 458(1)(a): replaced, on 19 May 2026, by [section 103(1)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443636) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 458(2): inserted, on 19 May 2026, by [section 103(2)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443636) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+</details>
 
 ### Detention of ship and distress on ship
 
@@ -14229,6 +14502,52 @@ If a responsible Minister makes bylaws under [section 33W](#DLM5691746), the byl
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA clause 11: inserted, on 1 April 2021, by [section 46(a)](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS458922) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+
+</details>
+
+<a id="LMS1614633"></a>
+
+## Part 4 Provisions relating to Regulatory Systems (Transport) Amendment Act 2026
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 4: inserted, on 19 May 2026, by [section 104(a)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1595035) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+</details>
+
+<a id="LMS1614630"></a>
+
+#### 12 Interpretation
+
+In this Part, **commencement date** means the date on which the [Regulatory Systems (Transport) Amendment Act 2026](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443440) comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 12: inserted, on 19 May 2026, by [section 104(a)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1595035) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+</details>
+
+<a id="LMS1614631"></a>
+
+#### 13 Savings provision relating to Local Government (Infringement Fees for Offences: Southland Regional Council Navigation Safety Bylaws 2009) Regulations 2009
+
+The [Local Government (Infringement Fees for Offences: Southland Regional Council Navigation Safety Bylaws 2009) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/411-local-government-infringement-fees-for-offences-southland-regional-council.md#DLM2631000) continue in force on and from the commencement date and are treated as if they were made under [section 33O](#DLM5689838) of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 13: inserted, on 19 May 2026, by [section 104(a)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1595035) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+</details>
+
+<a id="LMS1614632"></a>
+
+#### 14 Savings provision relating to Lake Taupō (Crown Facilities, Permits, and Fees) Regulations 2004
+
+The [Lake Taupō (Crown Facilities, Permits, and Fees) Regulations 2004](../../../secondary-legislation/pco-drafted/2004/140-lake-taupo-crown-facilities-permits-and-fees-regulations-2004.md#DLM259090) continue in force on and from the commencement date and are treated as if they were made under [section 33W(5)](#DLM5691746) of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 14: inserted, on 19 May 2026, by [section 104(a)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1595035) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 
 </details>
 
@@ -16811,6 +17130,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21): [Part 4](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443637)
+
 Statutes Amendment Act 2025 (2025 No 74): [Part 26](../2025/74-statutes-amendment-act-2025.md#LMS990746)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
@@ -16918,8 +17239,6 @@ District Courts Amendment Act 1998 (1998 No 76): [section 7](https://github.com/
 [Maritime Transport Act Commencement Order 1997](../../../secondary-legislation/pco-drafted/1997/300-maritime-transport-act-commencement-order-1997.md#DLM242257) (SR 1997/300)
 
 [Maritime Transport Act Commencement Order 1996](../../../secondary-legislation/pco-drafted/1996/336-maritime-transport-act-commencement-order-1996.md#DLM225057) (SR 1996/336)
-
-Fisheries Act 1996 (1996 No 88): [section 316(1)](../1996/88-fisheries-act-1996.md#DLM399975)
 
 Maritime Transport Amendment Act 1996 (1996 No 79)
 
