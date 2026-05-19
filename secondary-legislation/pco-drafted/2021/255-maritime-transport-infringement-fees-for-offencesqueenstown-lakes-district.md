@@ -10,7 +10,9 @@ gazetted: "2021-09-16"
 
 # Maritime Transport (Infringement Fees for Offences—Queenstown Lakes District Council Shotover River Bylaw 2021) Regulations 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/255-maritime-transport-infringement-fees-for-offencesqueenstown-lakes-district.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/255-maritime-transport-infringement-fees-for-offencesqueenstown-lakes-district.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/255-maritime-transport-infringement-fees-for-offencesqueenstown-lakes-district.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/255/en/2021-09-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/255-maritime-transport-infringement-fees-for-offencesqueenstown-lakes-district.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/255-maritime-transport-infringement-fees-for-offencesqueenstown-lakes-district.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/255-maritime-transport-infringement-fees-for-offencesqueenstown-lakes-district.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/255/en/2026-05-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 19 May 2026
 
 Patsy Reddy, Governor-General
 
@@ -19,6 +21,12 @@ Patsy Reddy, Governor-General
 At Wellington this 13th day of September 2021
 
 Present:<br>The Right Hon Jacinda Ardern presiding in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Ministry of Transport.
 
 These regulations are made under [section 33O](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM5689838) of the [Maritime Transport Act 1994](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM334659) on the advice and with the consent of the Executive Council.
 
@@ -119,6 +127,8 @@ Full address:
 
 Telephone number:
 
+Email address (if known):
+
 Occupation:
 
 Date of birth:
@@ -155,7 +165,7 @@ This infringement notice was served by \[*method of service*\] on \[*date*\].
 
 ###### Time for payment of infringement fee(s)
 
-The infringement fee is/fees are\* payable within 28 days after \[*date this notice is delivered personally, or served by post*\].
+The infringement fee is/fees are\* payable within 28 days after \[*date this notice is served*\].
 
 |  |
 | --- |
@@ -247,18 +257,35 @@ If there is anything in this statement you do not understand, you should consult
 
 - (14) Further details of your rights and obligations are set out in [section 21](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2: amended, on 19 May 2026, by [section 219(1)](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1452101) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Schedule 2: amended, on 19 May 2026, by [section 219(2)](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1452101) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+</details>
+
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="LMS543327"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations, but is intended to indicate their general effect.**
-
-These regulations, which come into force on 15 October 2021, specify which breaches of the Queenstown Lakes District Council Shotover River Bylaw 2021 are infringement offences for the purposes of [section 33O](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM5689838) of the Maritime Transport Act 1994. *[Schedule 1](#LMS543324)* prescribes the infringement offences and the infringement fees for those infringement offences. An infringement notice must be in the form set out in *[Schedule 2](#LMS543326)*.
-
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 16 September 2021.
 
-These regulations are administered by the Ministry of Transport.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Maritime Transport (Infringement Fees for Offences—Queenstown Lakes District Council Shotover River Bylaw 2021) Regulations 2021 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21): [section 219](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1452101)
