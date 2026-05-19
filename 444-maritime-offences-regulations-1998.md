@@ -10,9 +10,9 @@ gazetted: "1998-12-17"
 
 # Maritime (Offences) Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/444-maritime-offences-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/444-maritime-offences-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/444-maritime-offences-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/444/en/2014-12-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/444-maritime-offences-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/444-maritime-offences-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/444-maritime-offences-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/444/en/2026-05-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 December 2014
+**Version as at:** 19 May 2026
 
 Michael Hardie Boys, Governor-General
 
@@ -22,13 +22,13 @@ At Wellington this 14th day of December 1998
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Transport.
 
-Pursuant to [section 201](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM336915) of the Maritime Transport Act 1994, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, makes the following regulations.
+Pursuant to [section 201](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM336915) of the [Maritime Transport Act 1994](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM334659), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -117,7 +117,7 @@ Every infringement offence reminder notice must be in the form set out in [Sched
 
 [rr 3](#DLM269907), [4](#DLM269908)
 
-| **Provision** | **Brief description** | **Maximum penalty on  conviction for individual**<br>**($)** | **Maximum penalty on  conviction for body corporate**<br>**($)** | **Infringement fee for individual**<br>**($)** | **Infringement fee for body corporate**<br>**($)** |
+| **Provision** | **Brief description** | **Maximum penalty on conviction for individual**<br>**($)** | **Maximum penalty on conviction for body corporate**<br>**($)** | **Infringement fee for individual**<br>**($)** | **Infringement fee for body corporate**<br>**($)** |
 | --- | --- | --- | --- | --- | --- |
 | *Part 20* | *Operating limits* |  |  |  |  |
 | Rule 20.5(1) | Owner of ship must ensure ship has operating limits assigned | 5,000 | 30,000 | — | — |
@@ -292,6 +292,8 @@ Every infringement offence reminder notice must be in the form set out in [Sched
 
 </details>
 
+Notice No:
+
 <a id="DLM6368902"></a>
 
 ###### Enforcement authority
@@ -305,6 +307,8 @@ Every infringement offence reminder notice must be in the form set out in [Sched
 Full name: \[*forenames, surname*\]
 
 Full address:
+
+Email address (if known):
 
 Occupation:
 
@@ -337,7 +341,7 @@ Flag, port of registry, and official No:
 
 ###### Payment of infringement fee(s)
 
-The infringement fee(s) is/are payable within 28 days after the date this notice is delivered personally, or served by post.
+The infringement fee(s) is/are payable within 28 days after the date this notice is served.
 
 <a id="DLM6368907"></a>
 
@@ -349,7 +353,7 @@ The infringement fee(s) is/are payable within 28 days after the date this notice
 
 ###### Do not detach
 
-Please present both copies of this notice when making payment.
+Please present both copies of this notice, or cite the infringement notice number at the top of this notice, when making payment.
 
 Cheques or money orders should be made out to \[*name of enforcement authority*\] and should be crossed and marked “Not transferable” or “Account payee only”.
 
@@ -420,6 +424,15 @@ being the Director of Maritime New Zealand/a person duly authorised by the Direc
 - If it is not clear which alleged offence any payment relates to, your payment may be treated as relating to the alleged offences in the order in which they are set out on the front page of this notice.
 - **Note**: All queries and/or correspondence regarding the infringement offence(s) must be directed to the enforcement authority named in this notice at the address shown.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2: amended, on 19 May 2026, by [section 192(1)](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1451887) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Schedule 2: amended, on 19 May 2026, by [section 192(2)](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1451887) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Schedule 2: amended, on 19 May 2026, by [section 192(3)](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1451887) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Schedule 2: amended, on 19 May 2026, by [section 192(4)](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1451887) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+</details>
+
 <a id="DLM269930"></a>
 
 ## Schedule 3 Infringement offence reminder notice form
@@ -463,6 +476,8 @@ Full name:
 Full address:
 
 Telephone No:
+
+Email address (if known):
 
 Occupation (*if an individual*):
 
@@ -508,13 +523,13 @@ who is a person duly authorised by \[*specify*\]
 
 ###### Payment of infringement fee
 
-The infringement fee was payable within 28 days after \[*date infringement notice was delivered personally or posted*\].
+The infringement fee was payable within 28 days after \[*date infringement notice was served*\].
 
 The infringement fee remains payable to the informant at the informant's address shown on the front page.
 
-The last day for payment is 28 days after \[*date reminder notice is delivered personally or posted*\].
+The last day for payment is 28 days after \[*date reminder notice is served*\].
 
-Please show or return this notice when making your payment.
+Please show or return this notice, or cite the reminder notice number at the top of this notice, when making your payment.
 
 Cheques or money orders should be made out to \[*specify*\] and should be crossed and marked “Not transferable” or “Account payee only”.
 
@@ -578,27 +593,39 @@ You have not paid the infringement fee specified on the front page, or asked for
   - (c) your full name and full address for replies.
 - **Note:** You must address all correspondence about the alleged infringement offence to the informant at the informant's address shown on the front page.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 3 form: amended, on 19 May 2026, by [section 193(1)](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456866) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Schedule 3 form: amended, on 19 May 2026, by [section 193(2)(a)](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456866) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Schedule 3 form: amended, on 19 May 2026, by [section 193(2)(b)](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456866) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+</details>
+
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 17 December 1998.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Maritime (Offences) Regulations 1998 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Maritime (Offences) Regulations 1998 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21): [sections 192](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1451887), [193](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456866)
 
 [Maritime (Offences) Amendment Regulations 2014](../2014/380-maritime-offences-amendment-regulations-2014.md#DLM6320814) (LI 2014/380)
 
