@@ -10,9 +10,9 @@ gazetted: "2011-06-30"
 
 # Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/225-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/225-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/225-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/225/en/2025-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/225-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/225-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/225-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/225/en/2026-05-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 June 2025
+**Version as at:** 19 May 2026
 
 Anand Satyanand, Governor-General
 
@@ -614,15 +614,13 @@ For the purposes of [section 57](../../../act/public/2009/35-anti-money-launderi
 
 #### 15I Reporting entity that carries out activities of another kind of reporting entity
 
-(1) This regulation applies to a reporting entity specified in [section 6(4)(a) to (e)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2353123) of the Act that, in the ordinary course of business, carries out an activity (or activities) of another type of reporting entity specified in that subsection.
-
-(2) In addition to any other requirements under the Act and regulations, the reporting entity must comply with the provisions of the Act to the extent that it carries out activities of the other type of reporting entity.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 15I: inserted, on 1 June 2024, by [regulation 11](../2023/161-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#LMS861872) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2023 (SL 2023/161).
+- Regulation 15I: revoked, on 19 May 2026, by [section 33](../../../act/public/2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017376) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS965900"></a>
 
@@ -2349,6 +2347,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16): [section 33](../../../act/public/2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017376)
 
 [Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2023](../2023/161-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#LMS861812) (SL 2023/161)
 
