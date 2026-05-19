@@ -9,9 +9,9 @@ assent: "2023-04-05"
 
 # Civil Aviation Act 2023
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/10-civil-aviation-act-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2023/10-civil-aviation-act-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2023/10-civil-aviation-act-2023.md) · [Official version](https://www.legislation.govt.nz/act/public/2023/10/en/2024-12-28B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/10-civil-aviation-act-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2023/10-civil-aviation-act-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2023/10-civil-aviation-act-2023.md) · [Official version](https://www.legislation.govt.nz/act/public/2023/10/en/2026-05-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 December 2024
+**Version as at:** 19 May 2026
 
 **Assent:** 5 April 2023
 
@@ -5381,7 +5381,7 @@ If the Secretary makes a direction order under [section 247](#LMS438878), the Se
 
 (3) A person commits an offence if the person—
 
-- (a) sells alcohol at any international airport to any passenger on an aircraft departing from or arriving in New Zealand who is under the age referred to in subsection (1)(a) or (b) (as the case requires); or
+- (a) sells alcohol at any international airport to any passenger on an aircraft departing from or arriving in New Zealand who is under the age referred to in subsection (1); or
 - (b) fails to comply with subsection (2).
 
 (4) A person who commits an offence against subsection (3) is liable on conviction to a fine not exceeding $2,500.
@@ -5389,6 +5389,12 @@ If the Secretary makes a direction order under [section 247](#LMS438878), the Se
 (5) Nothing in the [Sale and Supply of Alcohol Act 2012](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339302) applies to the sale of alcohol under the authority of this section or of any regulations made under [section 426](#LMS50067).
 
 1990 No 98 [s 96(1), (2), (4)–(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 252(3)(a): amended, on 19 May 2026, by [section 129](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456850) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+</details>
 
 <a id="LMS143690"></a>
 
@@ -8453,6 +8459,8 @@ A person who commits an act or omission on an aircraft in flight outside New Zea
 
 (5) The Minister must not make any recommendation under subsection (1) in respect of a levy for the purpose in subsection (1)(b) or (c) unless the Minister is satisfied that those persons, representative groups within the aviation industry or elsewhere, government departments, and Crown agencies as the Minister considers appropriate have been consulted.
 
+(5A) Regulations made under this section must not impose a levy in respect of the costs that are otherwise recovered or otherwise to be recovered under the [Airports (Cost Recovery for Processing of International Travellers) Act 2014](../2014/3-airports-cost-recovery-for-processing-of-international-travellers-act-2014.md#DLM3186502).
+
 (6) Regulations made under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 1990 No 98 [s 42A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
@@ -8466,6 +8474,12 @@ A person who commits an act or omission on an aircraft in flight outside New Zea
 | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 418(5A): inserted, on 19 May 2026, by [section 130](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1451801) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+</details>
 
 <a id="LMS50060"></a>
 
@@ -15983,5 +15997,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21): [sections 129–130](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456850)
 
 Civil Aviation (Montreal Convention) Order 2024 (SL 2024/269): [clause 6](../../../secondary-legislation/pco-drafted/2024/269-civil-aviation-montreal-convention-order-2024.md#LMS1013737)
