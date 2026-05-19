@@ -10,7 +10,9 @@ gazetted: "2011-09-22"
 
 # Local Government (Infringement Fees for Offences—Marlborough District Council Navigation Bylaw 2009) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/330-local-government-infringement-fees-for-offencesmarlborough-district-council.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/330-local-government-infringement-fees-for-offencesmarlborough-district-council.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/330-local-government-infringement-fees-for-offencesmarlborough-district-council.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/330/en/2011-09-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/330-local-government-infringement-fees-for-offencesmarlborough-district-council.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/330-local-government-infringement-fees-for-offencesmarlborough-district-council.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/330-local-government-infringement-fees-for-offencesmarlborough-district-council.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/330/en/2026-05-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 19 May 2026
 
 Jerry Mateparae, Governor-General
 
@@ -20,7 +22,19 @@ At Wellington this 19th day of September 2011
 
 Present:<br>His Excellency the Governor-General in Council
 
-Pursuant to [section 699A](../../../act/public/1974/66-local-government-act-1974.md#DLM424275) of the Local Government Act 1974, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Department of Internal Affairs.
+
+<details><summary>Amendment history</summary>
+
+- Local Government (Infringement Fees for Offences—Marlborough District Council Navigation Bylaw 2009) Regulations 2011: revoked, on 19 May 2026, by [section 232(b)](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1451953) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+</details>
+
+Pursuant to [section 699A](../../../act/public/1974/66-local-government-act-1974.md#DLM424275) of the [Local Government Act 1974](../../../act/public/1974/66-local-government-act-1974.md#DLM415531), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -187,7 +201,7 @@ If, after reading this statement, you do not understand anything in it, you shou
 
 - (1) This notice sets out 1 or more alleged infringement offences. Each offence that is identified by a number is a separate infringement offence. You may decide what to do in respect of each alleged offence individually, and may act in the same way in respect of all alleged offences, or in different ways in respect of different alleged offences, as set out below.
 
-  **Note**: If, under [section 21(3A)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) or 21(3C)(a) of the Summary Proceedings Act 1957, you enter or have entered into a time-to-pay arrangement with the enforcement authority in respect of an infringement fee payable by you, paragraphs 4(b) and (c), 5, and 6 do not apply and you are not entitled either to request a hearing to deny liability or to ask the court to consider any submissions (as to penalty or otherwise) in respect of the infringement.
+  **Note**: If, under [section 21(3A) or 21(3C)(a)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957, you enter or have entered into a time-to-pay arrangement with the enforcement authority in respect of an infringement fee payable by you, paragraphs 4(b) and (c), 5, and 6 do not apply and you are not entitled either to request a hearing to deny liability or to ask the court to consider any submissions (as to penalty or otherwise) in respect of the infringement.
 
 ###### Payments
 
@@ -241,8 +255,26 @@ Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
 These regulations, which come into force on the 28th day after the date of their notification in the *Gazette*, specify which breaches of the Marlborough District Council Navigation Bylaw 2009 are infringement offences for the purposes of [section 699A](../../../act/public/1974/66-local-government-act-1974.md#DLM424275) of the Local Government Act 1974. They also prescribe the infringement fees for those infringement offences. An infringement notice must be in the form set out in *[Schedule 2](#DLM4008707)*.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 22 September 2011.
 
-These regulations are administered by the Department of Internal Affairs.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Local Government (Infringement Fees for Offences—Marlborough District Council Navigation Bylaw 2009) Regulations 2011 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21): [section 232(b)](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1451953)
