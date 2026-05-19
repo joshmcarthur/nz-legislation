@@ -9,9 +9,9 @@ assent: "2000-02-27"
 
 # Hauraki Gulf Marine Park Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/1-hauraki-gulf-marine-park-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/1-hauraki-gulf-marine-park-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/1-hauraki-gulf-marine-park-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/1/en/2025-11-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/1-hauraki-gulf-marine-park-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/1-hauraki-gulf-marine-park-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/1-hauraki-gulf-marine-park-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/1/en/2026-05-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 November 2025
+**Version as at:** 19 May 2026
 
 **Assent:** 27 February 2000
 
@@ -1052,6 +1052,10 @@ All that land comprising 5.0024 hectares, more or less, being Section 2 SO 44886
 
 </details>
 
+The land described as the Ahuahu / Great Mercury Island property in [Part 1](../2026/20-ngati-hei-claims-settlement-act-2026.md#LMS798590) of Schedule 1 of the Ngāti Hei Claims Settlement Act 2026, with effect on and from the date specified in [section 43(1)](../2026/20-ngati-hei-claims-settlement-act-2026.md#LMS798274) of that Act.
+
+The land described as Hereheretaura Pā in [Part 1](../2026/20-ngati-hei-claims-settlement-act-2026.md#LMS798590) of Schedule 1 of the Ngāti Hei Claims Settlement Act 2026, with effect on and from the settlement date, as defined in [section 12(1)](../2026/20-ngati-hei-claims-settlement-act-2026.md#LMS798197) of that Act.
+
 The land described as Hukunui in [Schedule 1](../2018/18-ngai-tai-ki-tamaki-claims-settlement-act-2018.md#DLM7396403) of the Ngāi Tai ki Tāmaki Claims Settlement Act 2018, with effect on and from the date on which the requirements of [section 28(9)](../2018/18-ngai-tai-ki-tamaki-claims-settlement-act-2018.md#DLM7396160) of that Act have been satisfied.
 
 The land described as the Islington Bay Bach 80 property in [Part 2](../2014/52-nga-mana-whenua-o-tamaki-makaurau-collective-redress-act-2014.md#DLM5322764) of Schedule 3 of the Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014.
@@ -1062,22 +1066,43 @@ The land described as Maungauika in [Schedule 1](../2014/52-nga-mana-whenua-o-ta
 
 The land described as Motukaraka in [Schedule 1](../2018/18-ngai-tai-ki-tamaki-claims-settlement-act-2018.md#DLM7396403) of the Ngāi Tai ki Tāmaki Claims Settlement Act 2018, with effect on and from the settlement date, as defined in [section 12(1)](../2018/18-ngai-tai-ki-tamaki-claims-settlement-act-2018.md#DLM7396031) of that Act.
 
+The land described as the Opera Point property in [Part 1](../2026/20-ngati-hei-claims-settlement-act-2026.md#LMS798590) of Schedule 1 of the Ngāti Hei Claims Settlement Act 2026, with effect on and from the date specified in [section 49(1)](../2026/20-ngati-hei-claims-settlement-act-2026.md#LMS798282) of that Act.
+
+The land described as Opua in [Part 1](../2026/20-ngati-hei-claims-settlement-act-2026.md#LMS798590) of Schedule 1 of the Ngāti Hei Claims Settlement Act 2026, with effect on and from the settlement date, as defined in [section 12(1)](../2026/20-ngati-hei-claims-settlement-act-2026.md#LMS798197) of that Act.
+
 The land described as Ororopupu in [Schedule 1](../2018/18-ngai-tai-ki-tamaki-claims-settlement-act-2018.md#DLM7396403) of the Ngāi Tai ki Tāmaki Claims Settlement Act 2018, with effect on and from the settlement date, as defined in [section 12(1)](../2018/18-ngai-tai-ki-tamaki-claims-settlement-act-2018.md#DLM7396031) of that Act.
 
 The land described as Pāoa Ururoa in [Part 1](../2025/61-ngati-paoa-claims-settlement-act-2025.md#LMS798039) of Schedule 1 of the Ngāti Pāoa Claims Settlement Act 2025, with effect on and from the settlement date, as defined in [section 12](../2025/61-ngati-paoa-claims-settlement-act-2025.md#LMS797635) of that Act.
 
 The land described as Pāoa Ururua in [Part 1](../2025/61-ngati-paoa-claims-settlement-act-2025.md#LMS798039) of Schedule 1 of the Ngāti Pāoa Claims Settlement Act 2025, with effect on and from the settlement date, as defined in [section 12](../2025/61-ngati-paoa-claims-settlement-act-2025.md#LMS797635) of that Act.
 
+The land described as Paparoa site A in [Part 1](../2026/20-ngati-hei-claims-settlement-act-2026.md#LMS798590) of Schedule 1 of the Ngāti Hei Claims Settlement Act 2026, with effect on and from the settlement date, as defined in [section 12(1)](../2026/20-ngati-hei-claims-settlement-act-2026.md#LMS798197) of that Act.
+
+The land described as Paparoa site B in [Part 1](../2026/20-ngati-hei-claims-settlement-act-2026.md#LMS798590) of Schedule 1 of the Ngāti Hei Claims Settlement Act 2026, with effect on and from the settlement date, as defined in [section 12(1)](../2026/20-ngati-hei-claims-settlement-act-2026.md#LMS798197) of that Act.
+
+The land described as Pauanui Tihi in [Part 1](../2026/20-ngati-hei-claims-settlement-act-2026.md#LMS798590) of Schedule 1 of the Ngāti Hei Claims Settlement Act 2026, with effect on and from the date specified in [section 50(1)](../2026/20-ngati-hei-claims-settlement-act-2026.md#LMS798283) of that Act.
+
 The land described as Pōkai Wāwāhi Ika in [Part 1](../2025/61-ngati-paoa-claims-settlement-act-2025.md#LMS798039) of Schedule 1 of the Ngāti Pāoa Claims Settlement Act 2025, with effect on and from the settlement date, as defined in [section 12](../2025/61-ngati-paoa-claims-settlement-act-2025.md#LMS797635) of that Act.
+
+The land described as Pukeumu in [Part 1](../2026/20-ngati-hei-claims-settlement-act-2026.md#LMS798590) of Schedule 1 of the Ngāti Hei Claims Settlement Act 2026, with effect on and from the settlement date, as defined in [section 12(1)](../2026/20-ngati-hei-claims-settlement-act-2026.md#LMS798197) of that Act.
 
 The land described as Te Matuku-Ngāi Tai in [Schedule 1](../2018/18-ngai-tai-ki-tamaki-claims-settlement-act-2018.md#DLM7396403) of the Ngāi Tai ki Tāmaki Claims Settlement Act 2018, with effect on and from the settlement date, as defined in [section 12(1)](../2018/18-ngai-tai-ki-tamaki-claims-settlement-act-2018.md#DLM7396031) of that Act.
 
+The land described as Te Pare Pā in [Part 1](../2026/20-ngati-hei-claims-settlement-act-2026.md#LMS798590) of Schedule 1 of the Ngāti Hei Claims Settlement Act 2026, with effect on and from the settlement date, as defined in [section 12(1)](../2026/20-ngati-hei-claims-settlement-act-2026.md#LMS798197) of that Act.
+
+The land described as Te Puia in [Part 1](../2026/20-ngati-hei-claims-settlement-act-2026.md#LMS798590) of Schedule 1 of the Ngāti Hei Claims Settlement Act 2026, with effect on and from the settlement date, as defined in [section 12(1)](../2026/20-ngati-hei-claims-settlement-act-2026.md#LMS798197) of that Act.
+
 The land described as Te Rae-o-Kahu Pā in [Schedule 1](../2018/18-ngai-tai-ki-tamaki-claims-settlement-act-2018.md#DLM7396403) of the Ngāi Tai ki Tāmaki Claims Settlement Act 2018, with effect on and from the settlement date, as defined in [section 12(1)](../2018/18-ngai-tai-ki-tamaki-claims-settlement-act-2018.md#DLM7396031) of that Act.
+
+The land described as Te Rerepiki in [Part 1](../2026/20-ngati-hei-claims-settlement-act-2026.md#LMS798590) of Schedule 1 of the Ngāti Hei Claims Settlement Act 2026, with effect on and from the settlement date, as defined in [section 12(1)](../2026/20-ngati-hei-claims-settlement-act-2026.md#LMS798197) of that Act.
 
 The land described as Te Tauroa in [Schedule 1](../2018/18-ngai-tai-ki-tamaki-claims-settlement-act-2018.md#DLM7396403) of the Ngāi Tai ki Tāmaki Claims Settlement Act 2018, with effect on and from the date on which the requirement of [section 47(6)](../2018/18-ngai-tai-ki-tamaki-claims-settlement-act-2018.md#DLM7396196) of that Act has been satisfied.
 
+The land described as Whitianga Pā in [Part 1](../2026/20-ngati-hei-claims-settlement-act-2026.md#LMS798590) of Schedule 1 of the Ngāti Hei Claims Settlement Act 2026, with effect on and from the settlement date, as defined in [section 12(1)](../2026/20-ngati-hei-claims-settlement-act-2026.md#LMS798197) of that Act.
+
 <details><summary>Amendment history</summary>
 
+- Schedule 5: amended, on 19 May 2026, by [section 72](../2026/20-ngati-hei-claims-settlement-act-2026.md#LMS798323) of the Ngāti Hei Claims Settlement Act 2026 (2026 No 20).
 - Schedule 5: amended, on 13 November 2025, by [section 68](../2025/61-ngati-paoa-claims-settlement-act-2025.md#LMS797764) of the Ngāti Pāoa Claims Settlement Act 2025 (2025 No 61).
 - Schedule 5: amended, on 17 January 2019, by [section 164(3)](../2014/52-nga-mana-whenua-o-tamaki-makaurau-collective-redress-act-2014.md#DLM5322753) of the Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014 (2014 No 52).
 - Schedule 5: amended, on 5 July 2018, by [section 72](../2018/18-ngai-tai-ki-tamaki-claims-settlement-act-2018.md#DLM7396239) of the Ngāi Tai ki Tāmaki Claims Settlement Act 2018 (2018 No 18).
@@ -1101,6 +1126,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Ngāti Hei Claims Settlement Act 2026 (2026 No 20): [section 72](../2026/20-ngati-hei-claims-settlement-act-2026.md#LMS798323)
 
 Ngāti Pāoa Claims Settlement Act 2025 (2025 No 61): [section 68](../2025/61-ngati-paoa-claims-settlement-act-2025.md#LMS797764)
 
