@@ -9,9 +9,9 @@ assent: "1990-08-08"
 
 # Transport Accident Investigation Commission Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/99-transport-accident-investigation-commission-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/99-transport-accident-investigation-commission-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/99-transport-accident-investigation-commission-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/99/en/2025-04-05B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/99-transport-accident-investigation-commission-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/99-transport-accident-investigation-commission-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/99-transport-accident-investigation-commission-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/99/en/2026-05-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 April 2025
+**Version as at:** 19 May 2026
 
 **Assent:** 8 August 1990
 
@@ -412,7 +412,7 @@ The Commission shall notify the Civil Aviation Authority, the New Zealand Transp
 
 <a id="DLM221830"></a>
 
-#### 13 Accidents to be investigated
+#### 13 Accidents and incidents to be investigated
 
 (1) As soon as practicable after an accident or incident has been notified to the Commission under [section 50](../2023/10-civil-aviation-act-2023.md#LMS446834) of the Civil Aviation Act 2023 or [section 13(4)](../2005/37-railways-act-2005.md#DLM342275) of the Railways Act 2005 or [section 60](../1994/104-maritime-transport-act-1994.md#DLM335742) of the Maritime Transport Act 1994, the Commission shall investigate the accident or incident if,—
 
@@ -437,7 +437,7 @@ unless the Minister directs the Commission to investigate that accident or incid
 (6) Where an accident or incident has not been notified to the Commission in accordance with [section 50](../2023/10-civil-aviation-act-2023.md#LMS446834) of the Civil Aviation Act 2023 or [section 13(4)](../2005/37-railways-act-2005.md#DLM342275) of the Railways Act 2005 or [section 60](../1994/104-maritime-transport-act-1994.md#DLM335742) of the Maritime Transport Act 1994, the Minister may,—
 
 - (a) where the Commission has decided not to investigate the accident or incident under subsection (5); or
-- (b) where the accident is one that the Minister would direct the Commission to investigate under subsection (2) if the accident had been notified to the Commission,—
+- (b) where the accident or incident is one that the Minister would direct the Commission to investigate under subsection (2) if the accident or incident had been notified to the Commission,—
 
 direct the Commission to investigate the accident or incident, and in any such case, the Commission shall do so.
 
@@ -448,6 +448,7 @@ direct the Commission to investigate the accident or incident, and in any such c
 <details><summary>Amendment history</summary>
 
 - Section 13: substituted, on 13 August 1996, by section 5 of the Transport Accident Investigation Commission Amendment Act 1996 (1996 No 92).
+- Section 13 heading: amended, on 19 May 2026, by [section 136(1)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1451802) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 13(1): amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 13(1): amended, on 20 July 2005, by [section 103(3)](../2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
 - Section 13(1)(a): repealed, on 10 September 1999, by [section 5](../1999/113-transport-accident-investigation-commission-amendment-act-1999.md#DLM43031) of the Transport Accident Investigation Commission Amendment Act 1999 (1999 No 113).
@@ -458,6 +459,7 @@ direct the Commission to investigate the accident or incident, and in any such c
 - Section 13(5): amended, on 20 July 2005, by [section 103(3)](../2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
 - Section 13(6): amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 13(6): amended, on 20 July 2005, by [section 103(3)](../2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
+- Section 13(6)(b): amended, on 19 May 2026, by [section 136(2)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1451802) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 13(7): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 13(7): amended, on 1 July 2005, by [section 11(3)](../2004/98-maritime-transport-amendment-act-2004.md#DLM322600) of the Maritime Transport Amendment Act 2004 (2004 No 98).
 
@@ -1444,7 +1446,7 @@ see section 1(2)
 
 #### 1 Short Title and commencement
 
-(1) This Act may be cited as the Transport Accident Investigation Commission Amendment Act 1999, and is part of the [Transport Accident Investigation Commission Act 1990](#DLM219710) (“the principal Act”).
+(1) This Act may be cited as the [Transport Accident Investigation Commission Amendment Act 1999](../1999/113-transport-accident-investigation-commission-amendment-act-1999.md#DLM43019), and is part of the Transport Accident Investigation Commission Act 1990 (“the principal Act”).
 
 (2) This Act comes into force on the day after the date on which this Act receives the Royal assent.
 
@@ -1478,6 +1480,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21): [section 136](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1451802)
 
 Civil Aviation Act 2023 (2023 No 10): [sections 481](../2023/10-civil-aviation-act-2023.md#LMS497662), [486](../2023/10-civil-aviation-act-2023.md#LMS50163)
 
