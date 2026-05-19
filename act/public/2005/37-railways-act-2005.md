@@ -9,9 +9,9 @@ assent: "2005-04-20"
 
 # Railways Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/37-railways-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/37-railways-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/37-railways-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/37/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/37-railways-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/37-railways-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/37-railways-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/37/en/2026-05-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 19 May 2026
 
 **Assent:** 20 April 2005
 
@@ -21,7 +21,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Ministry of Transport.
+This Act is administered by the Ministry for Cities, Environment, Regions, and Transport.
 
 <a id="DLM341571"></a>
 
@@ -105,7 +105,13 @@ The purpose of this Act is to—
 - (a) a person at risk of death or serious injury; or
 - (b) property at risk of significant damage
 
+**information system**, in relation to an electronic communication, means a system for producing, sending, receiving, storing, displaying, or otherwise processing electronic communications
+
 **infrastructure owner** means a person who owns, or leases for a period of 7 years or more, any railway infrastructure, whether or not that person engages rail personnel to exercise or assist in exercising the rights and duties of ownership on its behalf; but does not include those rail personnel
+
+**inspector** means a person appointed under [section 72Z](#LMS1611912)
+
+**issuing officer** has the same meaning as in [section 3(1)](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012
 
 **level crossing**—
 
@@ -249,6 +255,8 @@ The purpose of this Act is to—
   - (ii) significant damage to property; and
 - (b) there is a need for an early determination of the nature and extent of the action that the Director would require the rail participant to take to mitigate that risk
 
+**State services** has the same meaning as in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020
+
 **transmission machinery** means any shaft, wheel, drum, pulley, system of fast and loose pulleys, gearing, coupling, clutch, driving belt, chain, rope, band, or other device by which the motion of a prime mover is transmitted to or received by any machine or appliance.
 
 (2) In this Act, the **rail activities** of a rail participant, or for which a rail participant is responsible, are as follows:
@@ -274,6 +282,9 @@ The purpose of this Act is to—
 - Section 4(1) **enforcement officer** paragraph (a)(i): amended, on 1 October 2008, pursuant to [section 116(a)(vii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 4(1) **enforcement officer** paragraph (a)(ii): amended, on 1 October 2008, pursuant to [section 116(d)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 4(1) **health and safety regulator**: inserted, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Section 4(1) **information system**: inserted, on 19 May 2026, by [section 106](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456199) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 4(1) **inspector**: inserted, on 19 May 2026, by [section 106](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456199) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 4(1) **issuing officer**: inserted, on 19 May 2026, by [section 106](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456199) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 4(1) **ordinary safety assessment**: amended, on 1 April 2021, by [section 130(3)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286837) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 4(1) **prime mover**: inserted, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 4(1) **railway** paragraph (a): amended, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
@@ -282,6 +293,7 @@ The purpose of this Act is to—
 - Section 4(1) **road** paragraph (b)(ii): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 4(1) **special safety assessment**: amended, on 1 April 2021, by [section 130(4)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286837) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 4(1) **special safety assessment** paragraph (b): amended, on 1 April 2021, by [section 130(5)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286837) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 4(1) **State services**: inserted, on 19 May 2026, by [section 106](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456199) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 4(1) **transmission machinery**: inserted, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 4(1) **WorkSafe**: repealed, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 
@@ -619,6 +631,7 @@ A licence may not be transferred or assigned to any person without the prior wri
 
 - (a) the holder's name:
 - (b) the holder's address:
+- (ba) the holder’s electronic address (if the holder has an electronic address):
 - (c) the number of the licence:
 - (d) the date of issue of the licence:
 - (e) any conditions applying to the licence:
@@ -633,6 +646,7 @@ A licence may not be transferred or assigned to any person without the prior wri
 <details><summary>Amendment history</summary>
 
 - Section 20(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 20(2)(ba): inserted, on 19 May 2026, by [section 107](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443643) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 20(2)(h): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 20(3): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
@@ -660,14 +674,14 @@ A licence may not be transferred or assigned to any person without the prior wri
 - (a) every rail vehicle used by the rail operator must be maintained as provided for in the approved safety case:
 - (b) the rail operator must, whenever required to do so by the Director, present for inspection any rail vehicle that is used by the rail operator:
 - (c) a rail vehicle that has suffered serious damage may not be used until it has been approved in accordance with the rail operator's safety system and approved safety case:
-- (d) the rail operator must, on being requested to do so by the Director or an enforcement officer, immediately supply the full name and address of any rail personnel of the rail operator who has committed or allegedly committed an offence (being an offence of which the rail operator is aware and that may be relevant to the safe operation of a rail vehicle).
+- (d) the rail operator must, on being requested to do so by the Director or an enforcement officer, immediately supply the full name, address, and electronic address (if any) of any rail personnel of the rail operator who has committed or allegedly committed an offence (being an offence of which the rail operator is aware and that may be relevant to the safe operation of a rail vehicle).
 
 (4) Without limiting subsection (1), every licence held by an access provider has the following conditions:
 
 - (a) all railway infrastructure used by the access provider must be maintained as provided for in the approved safety case:
 - (b) the access provider must, whenever required to do so by the Director, present for inspection any railway infrastructure controlled by the access provider:
 - (c) any railway infrastructure that has suffered serious damage may not be used until it has been approved in accordance with the access provider's safety system and approved safety case:
-- (d) the access provider must, on being requested to do so by the Director or an enforcement officer, immediately supply the full name and address of any rail personnel of the access provider who has committed or allegedly committed an offence (being an offence of which the access provider is aware and that may be relevant to the safe operation of any railway infrastructure).
+- (d) the access provider must, on being requested to do so by the Director or an enforcement officer, immediately supply the full name, address, and electronic address (if any) of any rail personnel of the access provider who has committed or allegedly committed an offence (being an offence of which the access provider is aware and that may be relevant to the safe operation of any railway infrastructure).
 
 (5) Without limiting subsection (1), every licence has the condition that the licence holder must provide the Director with—
 
@@ -686,8 +700,10 @@ A licence may not be transferred or assigned to any person without the prior wri
 - Section 21(2)(b): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 21(2)(c): amended, on 1 April 2021, by [section 138(3)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286845) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 21(3)(b): amended, on 1 April 2021, by [section 138(4)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286845) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 21(3)(d): amended, on 19 May 2026, by [section 108](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443644) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 21(3)(d): amended, on 1 April 2021, by [section 138(4)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286845) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 21(4)(b): amended, on 1 April 2021, by [section 138(5)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286845) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 21(4)(d): amended, on 19 May 2026, by [section 108](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443644) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 21(4)(d): amended, on 1 April 2021, by [section 138(5)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286845) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 21(5): amended, on 1 April 2021, by [section 138(6)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286845) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
@@ -873,6 +889,8 @@ A licence may not be transferred or assigned to any person without the prior wri
   - (ii) if appropriate, the date on which the decision takes effect; and
   - (iii) if appropriate, the right of appeal under [section 68](#DLM342650).
 
+(5A) If the adverse decision in question is a decision to issue an improvement notice under [section 72M](#LMS1611895), references to the Director in this section are to be treated as references to the person who issues or proposes to issue an improvement notice under section 72M.
+
 (6) In this section, unless the context otherwise requires,—
 
 **adverse decision** means a decision of the Director—
@@ -882,7 +900,8 @@ A licence may not be transferred or assigned to any person without the prior wri
 - (c) to revoke a licence or to impose permanent conditions on a licence under [section 24](#DLM342289); or
 - (d) to amend a licence under [section 26(2)(a)](#DLM342291); or
 - (e) to revoke a licence under [section 26(2)(b)](#DLM342291); or
-- (f) to give notice of the requirement for remedial action under [section 42(1)](#DLM342618)
+- (f) to give notice of the requirement for remedial action under [section 42(1)](#DLM342618); or
+- (g) to issue an improvement notice under [section 72M](#LMS1611895)
 
 **affected licence holder**, in relation to a person directly affected by an adverse decision, means the holder of, or the applicant for, the licence
 
@@ -901,7 +920,9 @@ A licence may not be transferred or assigned to any person without the prior wri
 - Section 27(4)(b): amended, on 1 April 2021, by [section 144(3)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286852) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 27(4)(c): amended, on 1 April 2021, by [section 144(3)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286852) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 27(5): amended, on 1 April 2021, by [section 144(4)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286852) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 27(5A): inserted, on 19 May 2026, by [section 109(1)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1553369) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 27(6) **adverse decision**: amended, on 1 April 2021, by [section 144(5)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286852) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 27(6) **adverse decision** paragraph (g): inserted, on 19 May 2026, by [section 109(2)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1553369) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 
 </details>
 
@@ -1153,6 +1174,10 @@ A licence may not be transferred or assigned to any person without the prior wri
 - (a) decide whether or not to approve the application or confirm the requirement; and
 - (b) give written notice to the licence holder of the Director’s decision.
 
+(2A) The Director may require further information from the licence holder if the information is reasonably necessary in order to make a decision under subsection (2)(a).
+
+(2B) If the Director requires and receives further information from the licence holder, any working days that fall between the day on which the Director requires the information and the day on which the Director receives the information are excluded from the 20-working-day time frames specified in subsections (1) and (2).
+
 (3) The Director may approve an application, or confirm a requirement, in whole or in part and subject to any conditions that the Director considers appropriate.
 
 (4) If the Director has refused to approve an application, or has confirmed a requirement, the Director must, in the written notice given under subsection (2)(b), inform the licence holder of—
@@ -1169,6 +1194,8 @@ A licence may not be transferred or assigned to any person without the prior wri
 - Section 35(1): amended, on 1 April 2021, by [section 152(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286860) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 35(2): amended, on 1 April 2021, by [section 152(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286860) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 35(2)(b): amended, on 1 April 2021, by [section 152(3)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286860) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 35(2A): inserted, on 19 May 2026, by [section 110](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443645) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 35(2B): inserted, on 19 May 2026, by [section 110](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443645) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 35(3): amended, on 1 April 2021, by [section 152(4)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286860) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 35(4): amended, on 1 April 2021, by [section 152(5)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286860) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
@@ -1179,6 +1206,8 @@ A licence may not be transferred or assigned to any person without the prior wri
 #### 36 Safety improvement plans
 
 (1) The Director may, by written notice, require a rail participant to prepare a safety improvement plan in respect of the rail activities specified in the notice if the Director has reason to believe that the rail participant has failed to take appropriate remedial action under [sections 42 to 44](#DLM342618).
+
+(1A) The Director may require a rail participant to prepare a safety improvement plan under subsection (1) despite an improvement notice also being issued to the rail participant under [section 72M](#LMS1611895).
 
 (2) As soon as practicable but not later than 20 working days after receiving a plan under subsection (1), the Director must advise the rail participant by written notice—
 
@@ -1196,6 +1225,7 @@ A licence may not be transferred or assigned to any person without the prior wri
 <details><summary>Amendment history</summary>
 
 - Section 36(1): amended, on 1 April 2021, by [section 153(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286861) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 36(1A): inserted, on 19 May 2026, by [section 111](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456140) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 36(2): amended, on 1 April 2021, by [section 153(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286861) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 36(2)(a): amended, on 1 April 2021, by [section 153(3)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286861) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 36(2)(a): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
@@ -1239,6 +1269,7 @@ A licence may not be transferred or assigned to any person without the prior wri
   - (i) those safety improvement plans and notices; and
   - (ii) any other safety improvements:
 - (h) the nature and extent of any recent accidents or incidents that the licence holder has reported to the Director under [section 13(3)](#DLM342275):
+- (ha) the result of any investigation into an accident or incident under [Part 2A](#LMS1611918):
 - (i) any other recent reports or information that the Director has received on—
   - (i) the overall safety of the rail participant's rail activities; or
   - (ii) the safety of particular aspects of the rail participant's rail activities:
@@ -1253,6 +1284,7 @@ A licence may not be transferred or assigned to any person without the prior wri
 - Section 37(2)(b): amended, on 1 April 2021, by [section 154(3)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286862) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 37(2)(c): amended, on 1 April 2021, by [section 154(3)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286862) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 37(2)(h): amended, on 1 April 2021, by [section 154(3)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286862) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 37(2)(ha): inserted, on 19 May 2026, by [section 112](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456156) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 37(2)(i): amended, on 1 April 2021, by [section 154(3)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286862) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 37(2)(j): amended, on 1 April 2021, by [section 154(3)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286862) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
@@ -2146,19 +2178,20 @@ If a body corporate is convicted of an offence against this Act, every director 
 
 #### 68 Appeal to District Court
 
-(1) A person who is dissatisfied with a decision relating to that person made by the Agency or the Director may appeal to the District Court against that decision.
+(1) A person may appeal to the District Court against a decision relating to that person that is made by any of the following, if dissatisfied with that decision:
 
-(2) For the purposes of subsection (1), the exercise of a power conferred on the Agency or the Director by a provision of this Act, or a regulation or rule made under this Act, is a decision.
+- (a) the Agency:
+- (b) the Director:
+- (c) a person issuing a notice under [section 72M](#LMS1611895) or [72Q](#LMS1611901).
+
+(2) For the purposes of subsection (1), the exercise of a power conferred on the Agency, the Director, or an inspector by a provision of this Act, or a regulation or rule made under this Act, is a decision.
 
 (3) This section does not apply to any decision made in relation to a class exemption under [section 60A](#LMS475184), including a decision to grant (or not to grant), to amend, or to revoke a class exemption.
 
 <details><summary>Amendment history</summary>
 
-- Section 68(1): amended, on 1 April 2021, by [section 167(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286875) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
-- Section 68(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
-- Section 68(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 68(2): amended, on 1 April 2021, by [section 167(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286875) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
-- Section 68(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 68(1): replaced, on 19 May 2026, by [section 113(1)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456842) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 68(2): amended, on 19 May 2026, by [section 113(2)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456842) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 68(3): inserted, on 1 April 2021, by [section 53](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS448506) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
 
 </details>
@@ -2234,6 +2267,752 @@ A decision of the Agency or the Director appealed against under [section 68](#DL
 <details><summary>Amendment history</summary>
 
 - Section 72(4): amended, on 18 October 2016, by [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
+
+<a id="LMS1611918"></a>
+
+## Part 2A Investigating accidents and incidents
+
+<details><summary>Amendment history</summary>
+
+- Part 2A: inserted, on 19 May 2026, by [section 114](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443685) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+</details>
+
+<a id="LMS1611893"></a>
+
+### Subpart 1 Powers to enter, inspect, and obtain information
+
+<details><summary>Amendment history</summary>
+
+- Subpart 1: inserted, on 19 May 2026, by [section 114](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443685) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+</details>
+
+<a id="LMS1611878"></a>
+
+#### 72A Powers in this Part are subject to section 14(3) of Transport Accident Investigation Commission Act 1990
+
+The powers specified in this Part are subject to the limitations set out in [section 14(3)](../1990/99-transport-accident-investigation-commission-act-1990.md#DLM221842) of the Transport Accident Investigation Commission Act 1990.
+
+<details><summary>Amendment history</summary>
+
+- Section 72A: inserted, on 19 May 2026, by [section 114](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443685) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+</details>
+
+<a id="LMS1611880"></a>
+
+#### 72B Director and other persons investigating accident or incident must co-ordinate investigations
+
+(1) This section applies if an accident or incident is being investigated by an inspector and 1 or more of the following investigators (**specified investigators**):
+
+- (a) the Commission:
+- (b) the New Zealand Police:
+- (c) the regulator, an inspector, or any other person authorised under the [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602) (in accordance with the memorandum of understanding specified in [section 8(2)](#DLM342269) of this Act).
+
+(2) The Director and the specified investigator or specified investigators must take reasonable steps to co-ordinate their respective investigations.
+
+<details><summary>Amendment history</summary>
+
+- Section 72B: inserted, on 19 May 2026, by [section 114](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443685) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+</details>
+
+<a id="LMS1611881"></a>
+
+#### 72C Powers to obtain information
+
+(1) For the purpose of investigating an accident or incident, an inspector may, at any reasonable time, require a rail participant or rail personnel to do either or both of the following:
+
+- (a) answer questions that relate to the accident or incident or the investigation of it:
+- (b) provide all other information that the inspector may reasonably require for the purposes of the investigation.
+
+(2) Nothing in this section affects the application of [section 60](../2006/69-evidence-act-2006.md#DLM393672) of the Evidence Act 2006.
+
+<details><summary>Amendment history</summary>
+
+- Section 72C: inserted, on 19 May 2026, by [section 114](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443685) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+</details>
+
+<a id="LMS1611883"></a>
+
+#### 72D Powers of entry and inspection
+
+(1) For the purpose of investigating an accident or incident, an inspector may, at any reasonable time, enter a vehicle, building, or place that—
+
+- (a) belongs to a rail participant or rail personnel; or
+- (b) is used by a rail participant or rail personnel in that participant’s or personnel’s rail activities.
+
+(2) On entering the vehicle, building, or place, the inspector may, for the purposes of the investigation,—
+
+- (a) conduct examinations, tests, inquiries, and inspections:
+- (b) be accompanied and assisted by any other person, and bring into the vehicle, building, or place any equipment necessary to investigate the accident or incident:
+- (c) take photographs and measurements and make sketches and recordings:
+- (d) require the person who is or appears to be in charge of the vehicle, building, or place to ensure that the vehicle, building, or place, or anything inside it, is not disturbed for a reasonable period pending examination, testing, inquiry, or inspection:
+- (e) require the person who is or appears to be in charge of the vehicle, building, or place to—
+  - (i) produce information relating to the vehicle, building, or place, the activities carried out there, or any person who carries out any or all of those activities; and
+  - (ii) produce information relating to the rail participant’s or rail personnel’s compliance with this Act or with any rules or regulations; and
+  - (iii) permit the inspector to examine and make copies of, or take extracts from, the information.
+
+(3) An inspector may do any of the things referred to in subsection (2) whether or not—
+
+- (a) the inspector or the person the inspector is dealing with is in the vehicle, building, or place; or
+- (b) the information is—
+  - (i) in the vehicle, building, or place; or
+  - (ii) in the place where the inspector is; or
+  - (iii) in another place.
+
+(4) Nothing in this section affects the application of [section 60](../2006/69-evidence-act-2006.md#DLM393672) of the Evidence Act 2006.
+
+(5) For the purposes of this section, if the inspector considers it necessary to enter any other building or land in order to get to the vehicle, building, or place, the inspector may do so after taking any steps that the inspector considers reasonable in the circumstances to obtain the consent of the occupier of the building or land.
+
+(6) In this section, **information** includes any document.
+
+2015 No 70 [s 168](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977151); 2023 No 10 [s 284](../2023/10-civil-aviation-act-2023.md#LMS49606)
+
+<details><summary>Amendment history</summary>
+
+- Section 72D: inserted, on 19 May 2026, by [section 114](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443685) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+</details>
+
+<a id="LMS1611884"></a>
+
+#### 72E Power to enter homes or marae
+
+(1) Despite [section 72D](#LMS1611883), an inspector must not, except with the consent of an occupier or pursuant to a warrant issued under subsection (2), enter a vehicle, building, or place referred to in section 72D(1)—
+
+- (a) that is, or is within, a home, a marae, or a building associated with a marae; or
+- (b) by going through a home, a marae, or a building associated with a marae.
+
+(2) An issuing officer may, on an application made by an inspector in the manner provided in [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781) of Part 4 of the Search and Surveillance Act 2012, issue a warrant to enter a home (or part of a home), a marae (or part of a marae), or a building associated with a marae (or part of a building associated with a marae) if the issuing officer is satisfied that there are reasonable grounds to believe that the home, marae, or building associated with a marae—
+
+- (a) is, or has inside it, a vehicle, building, or place referred to in [section 72D(1)](#LMS1611883); or
+- (b) is the only practicable means through which the inspector may enter a vehicle, building, or place referred to in [section 72D(1)](#LMS1611883).
+
+(3) A warrant issued under subsection (2) authorises an inspector to enter the home, marae, or building associated with a marae only to exercise the powers specified in [section 72D](#LMS1611883).
+
+2015 No 70 [s 169](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977153); 2023 No 10 [s 285](../2023/10-civil-aviation-act-2023.md#LMS346099)
+
+<details><summary>Amendment history</summary>
+
+- Section 72E: inserted, on 19 May 2026, by [section 114](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443685) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+</details>
+
+<a id="LMS1611885"></a>
+
+#### 72F Notice of entry
+
+If an inspector enters a vehicle, building, or place under [section 72D](#LMS1611883) or [72E](#LMS1611884) and is unable, despite reasonable efforts, to find any person in charge, the inspector must, before leaving the vehicle, building, or place, leave a written notice stating—
+
+- (a) the inspector’s identity; and
+- (b) the inspector’s electronic address and any other contact information the inspector wishes to provide; and
+- (c) the date and time of entry; and
+- (d) the inspector’s reasons for entering.
+
+2015 No 70 [s 171](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977155); 2023 No 10 [s 286](../2023/10-civil-aviation-act-2023.md#LMS346106)
+
+<details><summary>Amendment history</summary>
+
+- Section 72F: inserted, on 19 May 2026, by [section 114](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443685) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+</details>
+
+<a id="LMS1611886"></a>
+
+#### 72G Power to take samples and other objects and things
+
+(1) An inspector exercising a power under [section 72D](#LMS1611883) or [72E](#LMS1611884) to enter a vehicle, building, or place referred to in section 72D(1) may, for the purpose of investigating the accident or incident, take or remove from that vehicle, building, or place a sample of any material, substance, or thing for analysis, or seize and retain any material, substance, or thing, in order to—
+
+- (a) monitor activities being carried out in that vehicle, building, or place; or
+- (b) determine the nature of any material or substance in that vehicle, building, or place; or
+- (c) determine whether this Act or any rules or regulations have been, or are being, contravened.
+
+(2) This section does not allow an inspector to take a sample from a person's body unless the inspector has the person's informed consent to take the sample.
+
+(3) If an inspector removes or retains any sample, material, substance, or thing under subsection (1), the inspector must,—
+
+- (a) when the inspector removes or retains the sample, material, substance, or thing or as soon as practicable after doing so, give the rail participant or rail personnel written notice of—
+  - (i) what has been (or is being) removed or retained; and
+  - (ii) why it has been (or is being) removed or retained; and
+  - (iii) where it will be kept in the meantime; and
+- (b) subject to subsections (4) and (5), within 5 working days of removing or retaining any sample, material, substance, or thing, give the rail participant or rail personnel written notice of whether the inspector intends to return it or destroy it.
+
+(4) If it is practicable to do so, the inspector must return the sample, material, substance, or thing to its owner—
+
+- (a) when it is no longer required for any purpose under this Act or any other legislation; or
+- (b) if a court orders its earlier return.
+
+(5) The inspector may destroy any removed or retained sample, material, substance, or thing if—
+
+- (a) it is perishable and has become rotten or has otherwise deteriorated; or
+- (b) it is perishable and is likely to become rotten or perish before it can be dealt with under subsection (4); or
+- (c) it is likely to pose a risk to public health.
+
+(6) In addition, [sections 154](../2012/24-search-and-surveillance-act-2012.md#DLM2136866), [155](../2012/24-search-and-surveillance-act-2012.md#DLM2136867), and [159](../2012/24-search-and-surveillance-act-2012.md#DLM2136872) of the Search and Surveillance Act 2012 apply in relation to any sample, material, substance, or thing removed or retained.
+
+(7) The provisions of the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500) referred to in subsection (6) apply as if—
+
+- (a) the reference in [section 159(1)](../2012/24-search-and-surveillance-act-2012.md#DLM2136872) of that Act to a person described in [section 156(2)](../2012/24-search-and-surveillance-act-2012.md#DLM2136869) were to—
+  - (i) any person from whom the sample, material, substance, or thing was seized:
+  - (ii) the owner:
+  - (iii) any other person who, in the opinion of the inspector, may be affected by the forfeiture of the sample, material, substance, or thing; and
+- (b) references to a thing were to any sample, material, substance, or thing; and
+- (c) references to seized or produced were to removed or retained; and
+- (d) references to the person in whose custody the thing is were to the inspector; and
+- (e) all other necessary modifications were made.
+
+(8) Any sample, material, substance, or thing forfeited to the Crown may be destroyed or otherwise disposed of as the inspector directs.
+
+2015 No 70 [s 172](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977157); 2023 No 10 [s 287](../2023/10-civil-aviation-act-2023.md#LMS347800)
+
+<details><summary>Amendment history</summary>
+
+- Section 72G: inserted, on 19 May 2026, by [section 114](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443685) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+</details>
+
+<a id="LMS1611888"></a>
+
+#### 72H Power of entry (by consent or under warrant) if Director suspects contravention
+
+(1) The Director may authorise a specified person to enter and search a vehicle, building, or place for the purpose of ascertaining whether an accident or incident was caused by a person engaging in conduct that contravenes or may contravene a provision of this Act or any rules or regulations.
+
+(2) Subsection (1) applies only if the Director is satisfied that there are reasonable grounds—
+
+- (a) to suspect that the person has engaged in or is engaging in conduct that constitutes or may constitute such a contravention; and
+- (b) to suspect that the contravention has caused the accident or incident; and
+- (c) to believe that the search will find evidential material in or on any part of the vehicle, building, or place.
+
+(3) A specified person authorised under subsection (1) may enter and search the vehicle, building, or place if—
+
+- (a) the occupier or person in charge of the vehicle, building, or place consents; or
+- (b) the specified person obtains a warrant under subsection (4).
+
+(4) An issuing officer may issue a search warrant in relation to a vehicle, building, or place on an application made in the manner provided by [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781) of Part 4 of the Search and Surveillance Act 2012 by a specified person authorised under subsection (1), if the issuing officer is satisfied that there are reasonable grounds—
+
+- (a) to suspect that a person has engaged in or is engaging in conduct that contravenes or may contravene a provision of this Act or any rules or regulations; and
+- (b) to suspect that the contravention has caused the accident or incident; and
+- (c) to believe that the search will find evidential material in or on any part of the vehicle, building, or place.
+
+(5) In this section, **specified person** means—
+
+- (a) an inspector; or
+- (b) a constable; or
+- (c) an employee of the Agency; or
+- (d) any other person who the Director is satisfied is suitably qualified and trained, or belongs to a class of persons who are suitably qualified and trained, to act under this section.
+
+(6) Despite subsection (5), a constable may apply for a warrant to be issued under subsection (4) without an authorisation from the Director under subsection (1).
+
+(7) [Subpart 2](../2012/24-search-and-surveillance-act-2012.md#DLM2136736) of Part 3 and [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 apply, with any necessary modifications, to any search under this section.
+
+(8) Despite subsection (7), [sections 118](../2012/24-search-and-surveillance-act-2012.md#DLM2136813) and [119](../2012/24-search-and-surveillance-act-2012.md#DLM2136815) of the Search and Surveillance Act 2012 apply only in respect of a constable.
+
+2015 No 70 [s 173](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977158); 2023 No 10 [s 288](../2023/10-civil-aviation-act-2023.md#LMS347802)
+
+<details><summary>Amendment history</summary>
+
+- Section 72H: inserted, on 19 May 2026, by [section 114](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443685) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+</details>
+
+<a id="LMS1611889"></a>
+
+#### 72I Continuation of powers of entry and inspection without search warrants
+
+An inspector who, in the course of exercising a power under [section 72D](#LMS1611883) or [72E](#LMS1611884), finds evidence of a contravention of this Act (or any rules or regulations) that caused an accident or incident is not required to obtain a search warrant under [section 72H](#LMS1611888) to continue exercising powers under section 72D or 72E.
+
+2015 No 70 [s 174](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977161); 2023 No 10 [s 289](../2023/10-civil-aviation-act-2023.md#LMS347803)
+
+<details><summary>Amendment history</summary>
+
+- Section 72I: inserted, on 19 May 2026, by [section 114](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443685) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+</details>
+
+<a id="LMS1611890"></a>
+
+#### 72J Power to require name, address, and date of birth
+
+(1) For the purpose of investigating an accident or incident, an inspector may require a rail participant or rail personnel to provide the rail participant’s or rail personnel’s name, residential address, and date of birth if the inspector finds the participant or personnel—
+
+- (a) committing an offence against this Act or any rules or regulations; or
+- (b) in circumstances that lead, or with information that leads, the inspector to reasonably suspect that the rail participant or rail personnel has committed an offence against this Act or against any rules or regulations.
+
+(2) When requiring a rail participant or rail personnel to provide their name, residential address, and date of birth, the inspector must—
+
+- (a) tell the rail participant or rail personnel the reason for the requirement; and
+- (b) warn the rail participant or rail personnel that it is an offence to fail to provide their name, residential address, and date of birth unless the rail participant or rail personnel has a reasonable excuse.
+
+(3) If the inspector reasonably believes that the name, residential address, or date of birth that a rail participant or rail personnel provides is false, the inspector may require the rail participant or rail personnel to give evidence of its correctness.
+
+(4) A rail participant or rail personnel must not, without reasonable excuse, refuse or fail to comply with a requirement under subsection (1) or (3).
+
+(5) A rail participant or rail personnel who breaches subsection (4) commits an offence and is liable on conviction to a fine not exceeding $10,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 72J: inserted, on 19 May 2026, by [section 114](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443685) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+</details>
+
+<a id="LMS1611891"></a>
+
+#### 72K Offence to fail to comply with or assist, or to intentionally obstruct, inspector
+
+(1) A rail participant or rail personnel must give all reasonable assistance to enable an inspector to enter, inspect, examine, inquire, or exercise any other power under this Act.
+
+(2) A person commits an offence if they—
+
+- (a) breach subsection (1); or
+- (b) refuse or fail to comply with a requirement of an inspector under this Act; or
+- (c) intentionally obstruct or intentionally impede an inspector exercising their powers under this Act.
+
+(3) A person who commits an offence against this section is liable on conviction,—
+
+- (a) in the case of an individual, to a fine not exceeding $10,000:
+- (b) in any other case, to a fine not exceeding $50,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 72K: inserted, on 19 May 2026, by [section 114](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443685) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+</details>
+
+<a id="LMS1611892"></a>
+
+#### 72L Immunity of inspectors and persons assisting inspectors or Director
+
+(1) An inspector is immune from civil and criminal liability for any act done in good faith in the exercise, or intended exercise, of any of the inspector’s powers under this Act if—
+
+- (a) the inspector exercises the power in a reasonable manner; and
+- (b) the inspector believes on reasonable grounds that the preconditions for the exercise of that power have been satisfied.
+
+(2) A person is immune from civil and criminal liability for any act done in good faith and in a reasonable manner when assisting an inspector or the Director to exercise the inspector’s or the Director’s powers under this Act.
+
+(3) In any civil proceeding in which a person asserts that the person has an immunity under this section, the onus is on that person to prove the facts necessary to establish the basis of that claim.
+
+2015 No 70 [s 177](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977164); 2023 No 10 [s 294](../2023/10-civil-aviation-act-2023.md#LMS347806)
+
+<details><summary>Amendment history</summary>
+
+- Section 72L: inserted, on 19 May 2026, by [section 114](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443685) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+</details>
+
+<a id="LMS1611911"></a>
+
+### Subpart 2 Improvement notices and non-disturbance notices
+
+<details><summary>Amendment history</summary>
+
+- Subpart 2: inserted, on 19 May 2026, by [section 114](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443685) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+</details>
+
+### Improvement notices
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 19 May 2026, by [section 114](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443685) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+</details>
+
+<a id="LMS1611895"></a>
+
+#### 72M Power to issue improvement notices
+
+(1) This section applies if, in the course of investigating an accident or incident, an inspector reasonably believes that a rail participant or rail personnel—
+
+- (a) has contravened a provision of this Act or any rules or regulations; and
+- (b) that contravention has—
+  - (i) caused the accident or incident; or
+  - (ii) made the accident or incident more likely to happen.
+
+(2) The inspector may issue an improvement notice requiring the rail participant or rail personnel to—
+
+- (a) remedy the contravention; or
+- (b) remedy the things or activities that caused, or are causing, the contravention; or
+- (c) protect against a future contravention.
+
+(3) A decision to issue an improvement notice may be appealed under [section 68](#DLM342650).
+
+2015 No 70 [s 101](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977051); 2023 No 10 [s 298](../2023/10-civil-aviation-act-2023.md#LMS402295)
+
+<details><summary>Amendment history</summary>
+
+- Section 72M: inserted, on 19 May 2026, by [section 114](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443685) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+</details>
+
+<a id="LMS1611896"></a>
+
+#### 72N Content of improvement notices
+
+(1) An improvement notice must state—
+
+- (a) that the inspector believes that—
+  - (i) the rail participant or rail personnel has contravened this Act (or a rule or regulation); and
+  - (ii) the contravention has, in relation to an accident or incident,—
+    - (A) caused the accident or incident; or
+    - (B) made the accident or incident more likely to happen; and
+- (b) the provision that the inspector believes has been contravened; and
+- (c) briefly, how that provision has been contravened; and
+- (d) a reasonable period within which the rail participant or rail personnel must—
+  - (i) remedy the contravention; or
+  - (ii) remedy the things or activities that caused, or are causing, the contravention; or
+  - (iii) prevent a future contravention.
+
+(2) An improvement notice may include recommendations concerning—
+
+- (a) the measures that the rail participant or rail personnel could take to remedy the contravention or prevent a future contravention to which the notice relates:
+- (b) the things or activities causing the contravention to which the notice relates.
+
+2015 No 70 [s 102](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977052); 2023 No 10 [s 299](../2023/10-civil-aviation-act-2023.md#LMS406878)
+
+<details><summary>Amendment history</summary>
+
+- Section 72N: inserted, on 19 May 2026, by [section 114](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443685) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+</details>
+
+<a id="LMS1611897"></a>
+
+#### 72O Compliance with improvement notice
+
+(1) A rail participant or rail personnel who has been issued with an improvement notice must comply with the notice within the period specified in the notice.
+
+(2) A rail participant or rail personnel who breaches subsection (1) commits an offence and is liable on conviction,—
+
+- (a) in the case of an individual, to a fine not exceeding $50,000:
+- (b) in any other case, to a fine not exceeding $250,000.
+
+(3) To avoid doubt, a failure to comply with a recommendation under [section 72N(2)](#LMS1611896) is not, in itself, an offence.
+
+2015 No 70 [s 103](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977053); 2023 No 10 [s 300](../2023/10-civil-aviation-act-2023.md#LMS406882)
+
+<details><summary>Amendment history</summary>
+
+- Section 72O: inserted, on 19 May 2026, by [section 114](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443685) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+</details>
+
+<a id="LMS1611899"></a>
+
+#### 72P Extension of time for compliance with improvement notices
+
+(1) This section applies if a rail participant or rail personnel has been issued with an improvement notice.
+
+(2) An inspector may, by written notice given to the rail participant or rail personnel, extend the compliance period for the improvement notice.
+
+(3) However, the inspector may extend the compliance period only if the period has not ended.
+
+(4) In this section, **compliance period**—
+
+- (a) means the period stated in the improvement notice; and
+- (b) includes any extension of that period under this section.
+
+2015 No 70 [s 104](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977054); 2023 No 10 [s 301](../2023/10-civil-aviation-act-2023.md#LMS407128)
+
+<details><summary>Amendment history</summary>
+
+- Section 72P: inserted, on 19 May 2026, by [section 114](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443685) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+</details>
+
+### Non-disturbance notices
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 19 May 2026, by [section 114](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443685) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+</details>
+
+<a id="LMS1611901"></a>
+
+#### 72Q Power to issue non-disturbance notice
+
+(1) An inspector may issue a non-disturbance notice to a rail participant or rail personnel in respect of a vehicle, building, or place that—
+
+- (a) belongs to the rail participant or rail personnel; or
+- (b) is used by the rail participant or rail personnel in that participant’s or personnel’s rail activities.
+
+(2) An inspector may only issue a non-disturbance notice under subsection (1) if the inspector reasonably believes that it is necessary to do so to facilitate the inspector’s investigation into an accident or incident under this Part.
+
+(3) A decision to issue a non-disturbance notice may be appealed under [section 68](#DLM342650).
+
+2015 No 70 [s 108](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977062); 2023 No 10 [s 302](../2023/10-civil-aviation-act-2023.md#LMS407147)
+
+<details><summary>Amendment history</summary>
+
+- Section 72Q: inserted, on 19 May 2026, by [section 114](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443685) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+</details>
+
+<a id="LMS1611902"></a>
+
+#### 72R Content of non-disturbance notice
+
+(1) A non-disturbance notice may require the person to whom the notice was issued to preserve, or prevent the disturbance of, a vehicle, building, or place specified in [section 72Q(1)](#LMS1611901) for a specified period.
+
+(2) A non-disturbance notice must specify the period (not exceeding 7 days) for which it applies and set out—
+
+- (a) the obligations of the person to whom the notice is issued; and
+- (b) the measures to be taken to preserve a vehicle, building, or place or prevent the disturbance of a vehicle, building, or place; and
+- (c) the penalty for refusing or failing to comply with the notice.
+
+(3) A non-disturbance notice does not prevent any action—
+
+- (a) to assist an injured person; or
+- (b) to remove a deceased person; or
+- (c) that is essential to make the vehicle, building, or place safe or to prevent an accident or incident; or
+- (d) that is done by, or under the direction of, a constable acting in the execution of the constable’s duties; or
+- (e) for which an inspector or the Director has given permission.
+
+(4) A non-disturbance notice does not apply to the site of any accident or incident being investigated by the Commission.
+
+2015 No 70 [s 109](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977063); 2023 No 10 [s 303](../2023/10-civil-aviation-act-2023.md#LMS407152)
+
+<details><summary>Amendment history</summary>
+
+- Section 72R: inserted, on 19 May 2026, by [section 114](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443685) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+</details>
+
+<a id="LMS1611903"></a>
+
+#### 72S Compliance with non-disturbance notice
+
+(1) A rail participant or rail personnel must not, without reasonable excuse, refuse or fail to comply with a non-disturbance notice issued to them.
+
+(2) A rail participant or rail personnel who breaches subsection (1) commits an offence and is liable on conviction,—
+
+- (a) in the case of an individual, to a fine not exceeding $50,000:
+- (b) in any other case, to a fine not exceeding $250,000.
+
+2015 No 70 [s 110](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977064); 2023 No 10 [s 304](../2023/10-civil-aviation-act-2023.md#LMS407246)
+
+<details><summary>Amendment history</summary>
+
+- Section 72S: inserted, on 19 May 2026, by [section 114](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443685) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+</details>
+
+<a id="LMS1611904"></a>
+
+#### 72T Issue of subsequent non-disturbance notices
+
+(1) If an inspector considers it necessary to do so, the inspector may issue 1 or more subsequent non-disturbance notices to a rail participant or rail personnel, whether before or after the expiry of the previous notice.
+
+(2) A subsequent non-disturbance notice issued under subsection (1) must comply with [sections 72Q](#LMS1611901) and [72R](#LMS1611902).
+
+2015 No 70 [s 111](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977065); 2023 No 10 [s 305](../2023/10-civil-aviation-act-2023.md#LMS407247)
+
+<details><summary>Amendment history</summary>
+
+- Section 72T: inserted, on 19 May 2026, by [section 114](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443685) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+</details>
+
+### General provisions relating to improvement notices and non-disturbance notices
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 19 May 2026, by [section 114](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443685) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+</details>
+
+<a id="LMS1611906"></a>
+
+#### 72U Improvement notices and non-disturbance notices must be in writing and may be addressed in certain way
+
+(1) An improvement notice or a non-disturbance notice must be in writing.
+
+(2) The notice may be addressed to the rail participant or rail personnel under that participant’s or personnel’s legal name or usual business name or style.
+
+2015 No 70 [s 112](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977067); 2023 No 10 [s 306](../2023/10-civil-aviation-act-2023.md#LMS407252)
+
+<details><summary>Amendment history</summary>
+
+- Section 72U: inserted, on 19 May 2026, by [section 114](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443685) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+</details>
+
+<a id="LMS1611907"></a>
+
+#### 72V Inspector may vary or cancel improvement notice or non-disturbance notice
+
+An inspector may vary or cancel an improvement notice or a non-disturbance notice.
+
+2015 No 70 [s 114](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977069); 2023 No 10 [s 308](../2023/10-civil-aviation-act-2023.md#LMS407281)
+
+<details><summary>Amendment history</summary>
+
+- Section 72V: inserted, on 19 May 2026, by [section 114](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443685) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+</details>
+
+<a id="LMS1611908"></a>
+
+#### 72W Formal irregularities or defects in improvement notice or non-disturbance notice
+
+An improvement notice or a non-disturbance notice is not invalid merely because of—
+
+- (a) any defect, irregularity, omission, or want of form in the notice unless it causes or is likely to cause a miscarriage of justice; or
+- (b) a failure to use the correct name of the person to whom the notice is issued if the notice sufficiently identifies the person and is issued to the person in accordance with [section 72U](#LMS1611906).
+
+2015 No 70 [s 115](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977070); 2023 No 10 [s 309](../2023/10-civil-aviation-act-2023.md#LMS407283)
+
+<details><summary>Amendment history</summary>
+
+- Section 72W: inserted, on 19 May 2026, by [section 114](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443685) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+</details>
+
+<a id="LMS1611909"></a>
+
+#### 72X Display of notice by person issued with improvement notice or non-disturbance notice
+
+(1) Unless an inspector permits otherwise, a rail participant or rail personnel to whom an improvement notice or a non-disturbance notice is issued must, as soon as practicable, display a copy of the notice in a prominent position at or near the vehicle, building, or place, or part of a vehicle, building, or place, at which activity is being carried out that is affected by the notice.
+
+(2) If a notice is displayed under subsection (1) and is in force, no person may intentionally—
+
+- (a) remove or destroy the notice; or
+- (b) damage or deface the notice.
+
+(3) A person who breaches subsection (1) or (2) commits an offence and is liable on conviction,—
+
+- (a) in the case of an individual, to a fine not exceeding $5,000:
+- (b) in any other case, to a fine not exceeding $25,000.
+
+2015 No 70 [s 117](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977072); 2023 No 10 [s 311](../2023/10-civil-aviation-act-2023.md#LMS407321)
+
+<details><summary>Amendment history</summary>
+
+- Section 72X: inserted, on 19 May 2026, by [section 114](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443685) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+</details>
+
+<a id="LMS1611910"></a>
+
+#### 72Y Inspector may display improvement notice or non-disturbance notice
+
+An inspector who issues an improvement notice or a non-disturbance notice may, before or after issuing the notice, display a copy of the notice in a prominent place at or near the vehicle, building, or place at which activity is being carried out that is affected by the notice.
+
+2015 No 70 [s 118](../2015/70-health-and-safety-at-work-act-2015.md#DLM6544152); 2023 No 10 [s 312](../2023/10-civil-aviation-act-2023.md#LMS407339)
+
+<details><summary>Amendment history</summary>
+
+- Section 72Y: inserted, on 19 May 2026, by [section 114](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443685) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+</details>
+
+<a id="LMS1611917"></a>
+
+### Subpart 3 Inspectors
+
+<details><summary>Amendment history</summary>
+
+- Subpart 3: inserted, on 19 May 2026, by [section 114](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443685) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+</details>
+
+<a id="LMS1611912"></a>
+
+#### 72Z Appointment of inspectors
+
+(1) The Director may, by notice in writing, appoint any person as an inspector, including—
+
+- (a) an employee of the State services:
+- (b) a statutory officer (including a safety assessor and an enforcement officer):
+- (c) an employee or a contractor of the Agency.
+
+(2) The Director must not appoint a person as an inspector unless the Director is satisfied that the person has appropriate experience, technical competence, and qualifications relevant to the powers proposed to be exercised by an inspector under this Act.
+
+(3) An inspector may exercise the powers of an inspector under this Act that the Director specifies in the notice of the inspector’s appointment.
+
+(4) An inspector's powers are subject to any conditions or limitations specified in the notice of the inspector's appointment.
+
+(5) However, the exercise of the power by an inspector is not invalid merely because it did not comply with the conditions specified in the notice of the inspector's appointment.
+
+2015 No 70 [s 163](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977147); 2023 No 10 [s 331](../2023/10-civil-aviation-act-2023.md#LMS348299)
+
+<details><summary>Amendment history</summary>
+
+- Section 72Z: inserted, on 19 May 2026, by [section 114](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443685) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+</details>
+
+<a id="LMS1611913"></a>
+
+#### 72ZA Identity cards
+
+(1) The Director must give each inspector an identity card that—
+
+- (a) states the person's name and appointment as an inspector; and
+- (b) includes any other matter prescribed by regulations or rules.
+
+(2) An inspector must, when exercising their powers under this Act, produce their identity card for inspection on request.
+
+(3) A person who ceases to be an inspector must as soon as practicable return their identity card to the Director.
+
+2015 No 70 [s 164](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977148); 2023 No 10 [s 333](../2023/10-civil-aviation-act-2023.md#LMS348302)
+
+<details><summary>Amendment history</summary>
+
+- Section 72ZA: inserted, on 19 May 2026, by [section 114](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443685) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+</details>
+
+<a id="LMS1611914"></a>
+
+#### 72ZB Suspension and ending of appointment of inspectors
+
+(1) The Director may suspend or end the appointment of an inspector at any time.
+
+(2) To avoid doubt, a person's appointment as an inspector ends when the person ceases to be eligible for appointment as an inspector.
+
+2015 No 70 [s 165](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977149); 2023 No 10 [s 334](../2023/10-civil-aviation-act-2023.md#LMS348303)
+
+<details><summary>Amendment history</summary>
+
+- Section 72ZB: inserted, on 19 May 2026, by [section 114](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443685) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+</details>
+
+<a id="LMS1611915"></a>
+
+#### 72ZC Inspectors subject to Director’s directions
+
+(1) An inspector (whether or not an employee) is subject to directions from the Director in the exercise of the inspector's powers.
+
+(2) A direction under subsection (1) may be of a general nature or may relate to a specified matter or specified class of matter.
+
+(3) A failure to comply with a direction under subsection (1) does not invalidate the exercise of an inspector's power.
+
+2015 No 70 [s 166](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977150); 2023 No 10 [s 335](../2023/10-civil-aviation-act-2023.md#LMS348304)
+
+<details><summary>Amendment history</summary>
+
+- Section 72ZC: inserted, on 19 May 2026, by [section 114](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443685) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+</details>
+
+<a id="LMS1611916"></a>
+
+#### 72ZD Director has powers of inspector
+
+The Director has all the powers that an inspector has under this Act.
+
+2015 No 70 [s 167](../2015/70-health-and-safety-at-work-act-2015.md#DLM6564106); 2023 No 10 [s 336](../2023/10-civil-aviation-act-2023.md#LMS348305)
+
+<details><summary>Amendment history</summary>
+
+- Section 72ZD: inserted, on 19 May 2026, by [section 114](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443685) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 
 </details>
 
@@ -2728,21 +3507,37 @@ Except to the extent that a deed or agreement provides otherwise, no person has 
 
 - (a) given to that person personally; or
 - (b) sent by post to that person at that person's usual or last known place of business or abode; or
+- (ba) sent to the person’s usual or last known electronic address; or
+- (bb) given by sending an electronic notification to that person that states where they can access the notice electronically (if the person has agreed to that method of electronic notification and access); or
 - (c) given personally to any other person authorised to act on behalf of that person; or
 - (d) sent by post to that other person at that other person's usual or last known place of business or abode; or
 - (e) except in the case of a notice or other document to be given or served in the course of, or for the purpose of, any court proceedings for an offence against this Act or an appeal under this Act, sent by post to that person, or any other person authorised to act on that person's behalf, at that person's or other person's usual or last known place of business or abode.
 
-(2) A notice or other document sent by post is deemed to have been given, served, or received 7 days after the date on which it was posted, unless the person to whom it was posted proves that, otherwise than through that person's fault, the notice or other document was not received.
+(1A) In addition to the methods specified in subsection (1), an improvement notice or non-disturbance notice issued under [section 72M](#LMS1611895) or [72Q](#LMS1611901) may be issued to a rail participant or rail personnel—
 
-(3) To avoid doubt, a notice may be in electronic form.
+- (a) by leaving it for the rail participant or rail personnel at the vehicle, building, or place to which the notice relates with a person who is or appears to be in charge of that vehicle, building, or place; or
+- (b) by leaving it for the rail participant or rail personnel at their usual or last known place of residence or business with a person who appears to be 16 years of age or over and who appears to reside or work there; or
+- (c) if the rail participant holds a licence, by delivering the notice to the rail participant’s address shown in the register under [section 20](#DLM342283).
+
+(2) A notice (including an improvement notice or a non-disturbance notice) or other document sent—
+
+- (a) by post is, unless the contrary is shown, treated as being given, served, or received 7 days after the date on which it was posted:
+- (b) to a person’s electronic address is, unless the contrary is shown, treated as being given, served, or received at the time the electronic communication containing the notice first enters an information system that is outside the control of the person giving or serving the notice or document:
+- (c) in the way described in subsection (1)(bb) is, unless the contrary is shown, treated as being given, served, or received at the time the electronic communication containing the notification of the notice is listed as sent in the information system used to send the electronic communication.
+
+(3) For the purposes of subsection (2)(b) and (c), in proving the sending of an electronic communication, it is sufficient to prove that the electronic communication was properly addressed and sent.
 
 1989 No 74 [s 61](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 94(1)(b): amended, on 30 November 2022, by [section 105(1)](../2022/75-statutes-amendment-act-2022.md#LMS600226) of the Statutes Amendment Act 2022 (2022 No 75).
+- Section 94(1)(ba): inserted, on 19 May 2026, by [section 115(1)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443686) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 94(1)(bb): inserted, on 19 May 2026, by [section 115(1)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443686) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 94(1)(d): amended, on 30 November 2022, by [section 105(1)](../2022/75-statutes-amendment-act-2022.md#LMS600226) of the Statutes Amendment Act 2022 (2022 No 75).
-- Section 94(2): amended, on 30 November 2022, by [section 105(2)](../2022/75-statutes-amendment-act-2022.md#LMS600226) of the Statutes Amendment Act 2022 (2022 No 75).
+- Section 94(1A): inserted, on 19 May 2026, by [section 115(2)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443686) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 94(2): replaced, on 19 May 2026, by [section 115(3)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443686) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 94(3): replaced, on 19 May 2026, by [section 115(3)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443686) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 
 </details>
 
@@ -2824,21 +3619,32 @@ All fees and other money (not being fines, infringement fees, or other penalties
 
 - (a) by delivering it, or a copy of it, personally to that person; or
 - (b) by sending it, or a copy of it, by post addressed to that person at that person's last known place of residence or business or postal address; or
+- (ba) by sending it, or a copy of it, to that person’s usual or last known electronic address; or
+- (bb) by sending an electronic notification to that person that states where they can access the notice, or a copy of it, electronically (if the person has agreed to that method of electronic notification and access); or
 - (c) if that person is a holder of a rail document, by serving it, or a copy of it, by post on that person at that person's last address for service provided with respect to that rail document.
 
-(3) An infringement notice sent to a person by post under subsection (2)(b) or (c) is to be treated as having been served on the person 7 days after the date on which it was posted.
+(3) An infringement notice sent—
 
-(4) *\[Repealed\]*
+- (a) to a person by post under subsection (2)(b) or (c) is, unless the contrary is shown, treated as having been served on the person 7 days after the date on which it was posted:
+- (b) to a person’s electronic address under subsection (2)(ba) is, unless the contrary is shown, treated as having been served on the person at the time the electronic communication containing the infringement notice first enters an information system that is outside the control of the person serving the notice:
+- (c) in the way described in subsection (2)(bb) is, unless the contrary is shown, treated as having been served on the person at the time the electronic communication containing the notification of the infringement notice is listed as sent in the information system used to send the electronic communication.
 
-(5) *\[Repealed\]*
+(4) For the purposes of subsection (3)(b) and (c), in proving the sending of an electronic communication, it is sufficient to prove that the electronic communication was properly addressed and sent.
+
+**Service of reminder notice**
+
+(5) Despite [section 24(1)(e)](../1957/87-summary-proceedings-act-1957.md#DLM311378) of the Summary Proceedings Act 1957, a reminder notice may be served on a person for the purposes of [section 21(2)](../1957/87-summary-proceedings-act-1957.md#DLM311346) of that Act by serving the notice in accordance with subsection (2)(ba) or (bb) in addition to the other modes of service set out in section 24(1) of that Act and without otherwise limiting or affecting the operation of section 24 of that Act.
 
 1998 No 110 [s 139](../1998/110-land-transport-act-1998.md#DLM435155)
 
 <details><summary>Amendment history</summary>
 
-- Section 99(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 99(4): repealed, on 23 July 2011, by [section 4](../2011/45-railways-amendment-act-2011.md#DLM3558009) of the Railways Amendment Act 2011 (2011 No 45).
-- Section 99(5): repealed, on 23 July 2011, by [section 4](../2011/45-railways-amendment-act-2011.md#DLM3558009) of the Railways Amendment Act 2011 (2011 No 45).
+- Section 99(2)(ba): inserted, on 19 May 2026, by [section 116(1)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443687) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 99(2)(bb): inserted, on 19 May 2026, by [section 116(1)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443687) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 99(3): replaced, on 19 May 2026, by [section 116(2)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443687) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 99(4): inserted, on 19 May 2026, by [section 116(2)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443687) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 99(5) heading: inserted, on 19 May 2026, by [section 116(2)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443687) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 99(5): inserted, on 19 May 2026, by [section 116(2)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443687) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 
 </details>
 
@@ -3375,6 +4181,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21): [Part 5](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443688)
+
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
 Statutes Amendment Act 2022 (2022 No 75): [Part 33](../2022/75-statutes-amendment-act-2022.md#LMS600227)
@@ -3396,8 +4204,6 @@ Health and Safety at Work Act 2015 (2015 No 70): [section 232](../2015/70-health
 WorkSafe New Zealand Act 2013 (2013 No 94): [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
-
-[Railways Amendment Act 2011](../2011/45-railways-amendment-act-2011.md#DLM3558004) (2011 No 45)
 
 Infrastructure (Amendments Relating to Utilities Access) Act 2010 (2010 No 99): [section 26](../2010/99-infrastructure-amendments-relating-to-utilities-access-act-2010.md#DLM2924942)
 
