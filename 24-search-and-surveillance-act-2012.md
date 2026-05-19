@@ -9,9 +9,9 @@ assent: "2012-04-05"
 
 # Search and Surveillance Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2025-11-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2026-05-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 November 2025
+**Version as at:** 19 May 2026
 
 **Assent:** 5 April 2012
 
@@ -9714,6 +9714,9 @@ A reference in new [section 79E](#LMS1528019) to an offence that it is suspected
 | [Psychoactive Substances Act 2013](../2013/53-psychoactive-substances-act-2013.md#DLM5042900) |  | [77](../2013/53-psychoactive-substances-act-2013.md#DLM5278446) |  | Constable may enter and search a place (except private premises), vehicle, or other thing without a warrant to search for evidence of offences against [Psychoactive Substances Act 2013](../2013/53-psychoactive-substances-act-2013.md#DLM5042900) |  | All (except [subpart 3](#DLM2136781)) |
 |  |  | [79](../2013/53-psychoactive-substances-act-2013.md#DLM5043112) |  | Enforcement officer or constable may obtain and execute search warrant to search for evidence of offences against [Psychoactive Substances Act 2013](../2013/53-psychoactive-substances-act-2013.md#DLM5042900) |  | All (except [sections 118](#DLM2136813) and [119](#DLM2136815) apply to constables only) |
 | [Radiocommunications Act 1989](../1989/148-radiocommunications-act-1989.md#DLM195575) |  | [120](../1989/148-radiocommunications-act-1989.md#DLM197358) |  | Authorised Ministry of Economic Development employee or constable may obtain warrant to enter and inspect and remove certain documents if issuing officer is satisfied that a person has committed or is committing offence against [Radiocommunications Act 1989](../1989/148-radiocommunications-act-1989.md#DLM195575) or any regulations made under [section 134(1)(g)](../1989/148-radiocommunications-act-1989.md#DLM197395) of that Act |  | All (except [sections 118](#DLM2136813) and [119](#DLM2136815)) |
+| [Railways Act 2005](../2005/37-railways-act-2005.md#DLM341567) |  | [72E](../2005/37-railways-act-2005.md#LMS1611884) |  | Inspector may obtain and execute search warrant to enter home or marae to exercise powers in [section 72D](../2005/37-railways-act-2005.md#LMS1611883) |  | [Subpart 3](#DLM2136781) |
+|  |  | [72G](../2005/37-railways-act-2005.md#LMS1611886) |  | Inspector who has entered a vehicle, building, or place under [section 72D](../2005/37-railways-act-2005.md#LMS1611883) or [72E](../2005/37-railways-act-2005.md#LMS1611884) may take or remove sample of any material, substance, or thing for analysis, or seize and retain any material, substance, or thing for specified purposes |  | [Sections 154](#DLM2136866), [155](#DLM2136867), and [159](#DLM2136872) |
+|  |  | [72H](../2005/37-railways-act-2005.md#LMS1611888) |  | Specified person may obtain and execute search warrant in relation to vehicle, building, or place to search for evidence of contravention of the Railways Act 2005 that is suspected to have caused an accident or incident |  | All (except that [sections 118](#DLM2136813) and [119](#DLM2136815) apply to constables only) |
 | [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) |  | [95(1)](../1977/66-reserves-act-1977.md#DLM444984) |  | Certain wildlife and related things found in possession of person in reserve may be seized by constable, ranger, or employee of administering body, if he or she has good cause to suspect that the person, in obtaining possession of the thing, has committed offence against [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) |  | All (except [subpart 3](#DLM2136781)) |
 |  |  | [95(6)](../1977/66-reserves-act-1977.md#DLM444984) |  | Firearms, traps, nets, or similar objects found illegally in possession of any person in reserve and equipment found in possession of any person that has been used to commit offence in reserve may be seized by constable, ranger, or employee of administering body |  | All (except [subpart 3](#DLM2136781)) |
 |  |  | [100(1)](../1977/66-reserves-act-1977.md#DLM445003) |  | Officer who has good cause to suspect that offence against [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) or regulations made under that Act has been committed, on, from, or in respect of certain boats may stop boat and exercise certain powers of search and seizure |  | All (except [subpart 3](#DLM2136781)) |
@@ -9750,6 +9753,7 @@ A reference in new [section 79E](#LMS1528019) to an offence that it is suspected
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2: amended, on 19 May 2026, by [section 134](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1552442) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Schedule 2: amended, on 28 November 2025, by [section 69](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425896) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 - Schedule 2: amended, on 25 October 2025, by [section 78](../2025/54-hauraki-gulf-tikapa-moana-marine-protection-act-2025.md#LMS882886) of the Hauraki Gulf / Tīkapa Moana Marine Protection Act 2025 (2025 No 54).
 - Schedule 2: amended, on 1 October 2025, by [section 26(3)](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991252) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
@@ -9821,6 +9825,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21): [section 134](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1552442)
 
 Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75): [section 69](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425896)
 
