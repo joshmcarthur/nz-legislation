@@ -10,7 +10,9 @@ gazetted: "2019-02-21"
 
 # Maritime Transport (Infringement Fees for Offences—Hawke’s Bay Regional Council Navigation and Safety Bylaw 2018) Regulations 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/18-maritime-transport-infringement-fees-for-offenceshawkes-bay-regional-council.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/18-maritime-transport-infringement-fees-for-offenceshawkes-bay-regional-council.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/18-maritime-transport-infringement-fees-for-offenceshawkes-bay-regional-council.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/18/en/2019-02-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/18-maritime-transport-infringement-fees-for-offenceshawkes-bay-regional-council.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/18-maritime-transport-infringement-fees-for-offenceshawkes-bay-regional-council.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/18-maritime-transport-infringement-fees-for-offenceshawkes-bay-regional-council.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/18/en/2026-05-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 19 May 2026
 
 Patsy Reddy, Governor-General
 
@@ -19,6 +21,12 @@ Patsy Reddy, Governor-General
 At Wellington this 18th day of February 2019
 
 Present:<br>Her Excellency the Governor-General in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Ministry of Transport.
 
 These regulations are made under [section 33O](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM5689838) of the [Maritime Transport Act 1994](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM334659) on the advice and with the consent of the Executive Council.
 
@@ -217,7 +225,7 @@ For each alleged infringement offence, specify the following, including sufficie
 
 ###### Time for payment of infringement fee(s)
 
-The infringement fee is/fees are\* payable to the enforcement authority within 28 days after \[*date this notice is delivered personally, or served by post*\].
+The infringement fee is/fees are\* payable to the enforcement authority within 28 days after \[*date this notice is served*\].
 
 |  |
 | --- |
@@ -301,26 +309,34 @@ If there is anything in this statement you do not understand, you should consult
 
   **Note**: All queries and correspondence regarding the infringement offence(s) must be directed to the enforcement authority at the address shown on the other side of this notice.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form: amended, on 19 May 2026, by [section 203](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1452093) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+</details>
+
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="LMS140610"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations, but is intended to indicate their general effect.**
-
-These regulations come into force on 21 March 2019.
-
-The regulations specify which breaches of the Hawke’s Bay Regional Council Navigation and Safety Bylaw 2018 (the **bylaw**) are infringement offences under the [Maritime Transport Act 1994](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM334659) (the **Act**).
-
-*[Regulation 4](#LMS140600)* provides that the breaches of the bylaw specified in *[Schedule 1](#LMS140605)* are infringement offences under the Act and that the infringement fees set out in that schedule apply to those breaches.
-
-*[Regulation 5](#LMS140601)* provides that an infringement notice for the infringement offences created by *[regulation 4](#LMS140600)* must be in the form set out in *[Schedule 2](#LMS140607)*.
-
-*[Regulation 6](#LMS140602)* provides for the revocation of the [Local Government (Infringement Fees for Offences: Hawke’s Bay Regional Council Navigation Safety Bylaws) Regulations 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/165-local-government-infringement-fees-for-offences-hawkes-bay-regional-council.md), which are replaced by these regulations.
-
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 21 February 2019.
 
-These regulations are administered by the Ministry of Transport.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Maritime Transport (Infringement Fees for Offences—Hawke’s Bay Regional Council Navigation and Safety Bylaw 2018) Regulations 2019 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21): [section 203](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1452093)
