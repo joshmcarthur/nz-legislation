@@ -9,9 +9,9 @@ assent: "1998-12-08"
 
 # Land Transport Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2026-05-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2026-05-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 May 2026
+**Version as at:** 19 May 2026
 
 **Assent:** 8 December 1998
 
@@ -198,13 +198,19 @@ An Act—
 
 **driver**, in relation to a vehicle, includes the rider of the motorcycle or moped or bicycle; and **drive** has a corresponding meaning
 
-**driver licence** means a licence to drive that is issued or has effect under this Act; and includes an endorsement on a driver licence
+**driver licence** means a licence to drive that is issued or has effect under this Act, and includes—
+
+- (a) an electronic driver licence; and
+- (b) a physical driver licence; and
+- (c) an endorsement on a driver licence
 
 **driver licence stop order** means an order imposed under [section 91E](#DLM5706325)
 
 **elective oral fluid sample** means a sample of oral fluid taken from a person under [section 71DC(2)](#LMS1564044)
 
 **electronic address** includes an email address
+
+**electronic driver licence** means a driver licence in electronic format
 
 **enforcement authority**, in relation to an infringement offence, means (except in relation to [Part 17](#DLM2214226))—
 
@@ -398,7 +404,7 @@ An Act—
 
 - (a) a vehicle that—
   - (i) is designed and constructed (not merely adapted) for use by persons who require mobility assistance due to a physical or neurological impairment; and
-  - (ii) is powered solely by a motor that has a maximum power output not exceeding 1 500 W; or
+  - (ii) is powered solely by a motor that has a maximum continuous power output not exceeding 1 500 W; or
 - (b) a vehicle that the Agency has declared under [section 168A(1)](#DLM435415) to be a mobility device
 
 **moped** means a motor vehicle (other than a power-assisted pedal cycle) that has—
@@ -517,6 +523,8 @@ in which case **owner** means the person who, but for the bailment or letting on
 **passive breath-testing device** means a passive breath-testing device of a kind approved by the Minister of Police, by notice (*see* subsection (6))
 
 **permanent speed limit** means a speed limit that is in force except when a seasonal, variable, minimum, emergency, or temporary speed limit is in force
+
+**physical driver licence** means a driver licence in physical format, whether or not the licence contains an electronic element (such as a chip)
 
 **point-to-point average speed system** means a system that—
 
@@ -903,9 +911,11 @@ used on a road for the purpose of traffic control
 - Section 2(1) **Director** or **Director of Land Transport**: inserted, on 1 April 2021, by [section 24(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286695) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 2(1) **Director**: repealed, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) **doctor’s surgery**: repealed, on 7 November 2018, by [section 4(1)](../2016/77-land-transport-amendment-act-2016.md#DLM6984108) of the Land Transport Amendment Act 2016 (2016 No 77).
+- Section 2(1) **driver licence**: replaced, on 19 May 2026, by [section 7(1)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443483) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 2(1) **driver licence stop order**: inserted, on 1 November 2013, by [section 4](../2011/31-land-transport-amendment-act-2011.md#DLM3556207) of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 2(1) **elective oral fluid sample**: inserted, on 15 December 2025, by [section 4(2)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965605) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
 - Section 2(1) **electronic address**: inserted, on 1 March 2024, by [section 4(1)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832360) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 2(1) **electronic driver licence**: inserted, on 19 May 2026, by [section 7(3)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443483) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 2(1) **enforcement authority**: substituted, on 28 June 2006, by [section 4(1)](../2006/30-land-transport-amendment-act-no-2-2006.md#DLM374384) of the Land Transport Amendment Act (No 2) 2006 (2006 No 30).
 - Section 2(1) **enforcement authority**: amended, on 1 May 2011, by [section 35(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 2(1) **enforcement authority** paragraph (b): replaced, on 1 September 2020, by [section 24(5)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286695) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
@@ -981,6 +991,7 @@ used on a road for the purpose of traffic control
 - Section 2(1) **member**: amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 2(1) **Minister**: substituted, on 1 December 2004, by [section 3(2)](../2004/96-land-transport-amendment-act-2004.md#DLM321259) of the Land Transport Amendment Act 2004 (2004 No 96).
 - Section 2(1) **mobility device**: inserted, on 22 June 2005, by [section 4(4)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) **mobility device** paragraph (a)(ii): amended, on 19 May 2026, by [section 7(2)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443483) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 2(1) **mobility device** paragraph (b): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) **moped**: replaced, on 11 August 2017, by [section 89(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960890) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) **motor vehicle** paragraph (c)(ii): repealed, on 22 June 2005, by [section 4(9)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
@@ -1016,6 +1027,7 @@ used on a road for the purpose of traffic control
 - Section 2(1) **passive breath-testing device**: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) **performance agreement**: repealed, on 1 December 2004, by [section 3(1)](../2004/96-land-transport-amendment-act-2004.md#DLM321259) of the Land Transport Amendment Act 2004 (2004 No 96).
 - Section 2(1) **permanent speed limit**: replaced, on 1 September 2020, by [section 24(12)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286695) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 2(1) **physical driver licence**: inserted, on 19 May 2026, by [section 7(3)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443483) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 2(1) **point-to-point average speed system**: inserted, on 1 March 2024, by [section 4(1)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832360) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 2(1) **positive**: replaced, on 11 March 2023, by [section 4(3)](../2022/5-land-transport-drug-driving-amendment-act-2022.md#LMS378877) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
 - Section 2(1) **positive** paragraph (b): replaced, on 15 December 2025, by [section 4(5)](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965605) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
@@ -1211,15 +1223,22 @@ This Act binds the Crown.
 
 (3) A person operating a motor vehicle that is required to have current evidence of vehicle inspection or a certificate of loading must comply with the provisions in the regulations and the rules concerning such evidence or certificate, and the operation of the vehicle.
 
-(4) Evidence of vehicle inspection must be displayed on the vehicle to which it applies.
+(4) Evidence of vehicle inspection must be—
 
-(5) A certificate of loading must be displayed on the vehicle to which it applies if required by the rules.
+- (a) displayed on the vehicle to which it applies; or
+- (b) electronically available in a manner prescribed by the regulations or rules.
+
+(5) A certificate of loading must, if required by the regulations or rules, be—
+
+- (a) displayed on the vehicle to which it applies; or
+- (b) electronically available in a manner prescribed by the regulations or rules.
 
 1986 No 6 [s 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md)
 
 <details><summary>Amendment history</summary>
 
-- Section 6(5): inserted, on 11 August 2017, by [section 47](../2017/34-land-transport-amendment-act-2017.md#DLM6960804) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 6(4): replaced, on 19 May 2026, by [section 8(1)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443485) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 6(5): replaced, on 19 May 2026, by [section 8(2)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443485) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 
 </details>
 
@@ -1356,7 +1375,7 @@ A person may not drive or attempt to drive a motor vehicle while under the influ
 (4) A person may not—
 
 - (a) remove, obscure, or render indistinguishable a notice affixed to a vehicle under [section 115](#DLM435107), unless current evidence of vehicle inspection has been obtained for the vehicle or (if the notice was given under [section 96(1B)](#DLM435033)) the direction requiring the vehicle not to be driven on a road has been cancelled under [section 102(3)(b)](#DLM435070) or [section 110(3)(a)(ii)](#DLM435089); or
-- (b) drive a vehicle to which a notice given under [section 115](#DLM435107) applies until current evidence of vehicle inspection has been obtained for, and is displayed on, the vehicle.
+- (b) drive a vehicle to which a notice given under [section 115](#DLM435107) applies until current evidence of vehicle inspection has been obtained for, and is displayed on, the vehicle or is electronically available in a manner prescribed by the regulations or rules.
 
 (5) Drivers and other persons must comply with all other lawful requirements, directions, notices, and requests given to, and prohibitions imposed on, them under this Act by an enforcement officer or a dangerous goods enforcement officer.
 
@@ -1374,6 +1393,7 @@ A person may not drive or attempt to drive a motor vehicle while under the influ
 - Section 13(3): amended, on 7 November 2018, by [section 5](../2016/77-land-transport-amendment-act-2016.md#DLM6984117) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 13(3): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 13(4)(a): amended, on 2 May 2003, by [section 4](../2003/11-land-transport-unauthorised-street-and-drag-racing-amendment-act-2003.md#DLM187880) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
+- Section 13(4)(b): amended, on 19 May 2026, by [section 9](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443486) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 
 </details>
 
@@ -1506,46 +1526,67 @@ A person may not, with intent to cause a false record of the distance travelled 
 
 #### 19 Licences of certain persons subject to Mental Health (Compulsory Assessment and Treatment) Act 1992 to be suspended
 
-(1) If a person who holds a driver licence becomes subject to a compulsory treatment order that is an inpatient order or becomes a special patient under the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175),—
+(1) If a person who holds a driver licence (a **holder**) becomes subject to a compulsory treatment order that is an inpatient order or becomes a special patient under the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175),—
 
-- (a) the person in charge of the hospital to which the person is referred or at which the person is detained must notify the Director of Land Transport of the making of an inpatient order or that the person is a special patient (as the case may be); and
-- (b) the licence is suspended while the holder is subject to an inpatient order or is a special patient.
+- (a) the person in charge of the hospital to which the holder is referred, or at which the holder is detained, must notify the Director of Land Transport of the making of the inpatient order or that the holder is a special patient (as the case may be); and
+- (b) the licence is suspended while the holder is subject to the inpatient order or is a special patient.
 
-(2) A person who has possession of the driver licence of a person referred to in subsection (1) must, on the request of the person in charge of the hospital at which the holder is an inpatient, deliver the licence to the person in charge of the hospital; and the person in charge must forward the licence to the Director of Area Mental Health Services.
+**Physical driver licence**
 
-(3) The Director of Area Mental Health Services must retain a driver licence received under this section until it ceases to be subject to this section, and then,—
+(2) If the holder has a physical driver licence, the person who has possession of the holder’s physical driver licence must, on the request of the person in charge of the hospital at which the holder is an inpatient, deliver the physical driver licence to the person in charge of the hospital, and the person in charge must forward the physical driver licence to the Director of Area Mental Health Services.
 
-- (a) in the case of a licence that applies to commercial vehicles, forward the licence to the Director of Land Transport; or
-- (b) in any other case, return the licence to the holder or to the person in possession referred to in subsection (2).
+(3) The Director of Area Mental Health Services must retain the holder’s physical driver licence until the holder ceases to be subject to an inpatient order or to be a special patient and then,—
 
-(4) If a person to whom this section applies ceases to be a person referred to in subsection (1) and his or her responsible clinician considers that person to be unfit to hold a driver licence, the responsible clinician must advise the Director of Area Mental Health Services of that opinion and that Director must give the Director of Land Transport a certificate to that effect and (if it is in his or her possession) return the licence to the Director of Land Transport; and the licence has no effect unless it is returned to the holder under subsection (5).
+- (a) in the case of a physical driver licence that applies to commercial vehicles, forward the physical driver licence to the Director of Land Transport; or
+- (b) in the case of any other physical driver licence, return the physical driver licence to the holder or to the person who had possession of the physical driver licence under subsection (2).
 
-(5) A person referred to in subsection (4) may apply to the Director of Land Transport for the return of his or her driver licence and the Director of Land Transport must return the licence if satisfied the holder is fit to drive.
+(4) In the case of a physical driver licence that applies to commercial vehicles, once the holder ceases to be subject to an inpatient order or to be a special patient, the Director of Land Transport must, as soon as practicable after the Director of Land Transport is satisfied that the holder is eligible to hold the licence, return the licence to the holder or to the person who had possession of the licence under subsection (2).
 
-(6) If—
+**Electronic driver licence**
 
-- (a) a person to whom subsection (1) applies is, under any of [sections 31](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263058), [50](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263431), and [52](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263435) of the Mental Health (Compulsory Assessment and Treatment) Act 1992, permitted to be absent on leave from a hospital under that Act; and
-- (b) a responsible clinician certifies in writing that, in the clinician's opinion, that person is fit to hold a driver licence,—
+(5) If the holder has an electronic driver licence, the Director of Land Transport may do either or both of the following:
 
-subsection (1)(b) does not apply to that person while that person is absent on leave from the hospital, and, if that person's driver licence is held by the Director of Area Mental Health Services, the licence must be returned to the holder.
+- (a) prevent the holder’s access to their electronic driver licence:
+- (b) amend the electronic driver licence.
 
-(7) In any case to which subsection (3)(a) applies, once the holder ceases to be subject to this section, the Director of Land Transport must, as soon as practicable after the Director of Land Transport is satisfied the holder is eligible to hold the licence, return the licence to the holder or to the person previously in possession referred to in subsection (2).
+(6) Once the holder ceases to be subject to an inpatient order or to be a special patient, the Director of Land Transport must restore the holder’s access to their electronic driver licence if access was prevented and remove any amendments made to the electronic driver licence under this section as soon as practicable after the Director of Land Transport is satisfied that—
 
-1986 No 6 [s 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md)
+- (a) the holder is no longer subject to an inpatient order or a special patient; and
+- (b) the holder is eligible to hold the electronic driver licence.
+
+**Ongoing licence restrictions**
+
+(7) If a holder ceases to be subject to an inpatient order or to be a special patient and their responsible clinician considers the holder to be unfit to hold a driver licence,—
+
+- (a) the responsible clinician must advise the Director of Area Mental Health Services of that opinion and the Director of Area Mental Health Services must give the Director of Land Transport a certificate to that effect; and
+- (b) if the holder has a physical driver licence and the Director of Area Mental Health Services has possession of that licence, that Director must return the licence to the Director of Land Transport; and
+- (c) if the holder has an electronic driver licence, the Director of Land Transport may do either or both of the following:
+  - (i) prevent the holder’s access to their electronic driver licence:
+  - (ii) amend the electronic driver licence; and
+- (d) the holder’s driver licence has no effect unless, in accordance with subsection (8),—
+  - (i) in the case of a physical driver licence, the licence is returned:
+  - (ii) in the case of an electronic driver licence, the holder’s access to their licence is restored.
+
+(8) The holder may apply to the Director of Land Transport for the return of their driver licence and the Director of Land Transport must, if satisfied that the holder is fit to hold a driver licence,—
+
+- (a) in respect of a physical driver licence that is held by the Director of Land Transport, return the licence to the holder:
+- (b) in respect of an electronic driver licence, restore the holder’s access to their licence if access was prevented and remove any amendments made to the licence under this section.
+
+**Leave from hospital**
+
+(9) The driver licence of a holder who is subject to an inpatient order or is a special patient is not suspended while that holder is absent on leave from the hospital if—
+
+- (a) that holder is, under any of [sections 31](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263058), [50A](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#LMS802585), and [52](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263435) of the Mental Health (Compulsory Assessment and Treatment) Act 1992, permitted to be absent on leave from a hospital under that Act; and
+- (b) a responsible clinician certifies in writing that, in the clinician’s opinion, that holder is fit to hold a driver licence.
+
+(10) If subsection (9) applies—
+
+- (a) in respect of a physical driver licence, the Director of Area Mental Health Services must, if they hold the holder’s physical driver licence, return the physical driver licence to the holder:
+- (b) in respect of an electronic driver licence, the Director of Land Transport must, as soon as possible after receiving a certificate under subsection (9)(b), restore the holder’s access to their electronic driver licence if access was prevented and remove any amendments made to the licence under this section.
 
 <details><summary>Amendment history</summary>
 
-- Section 19(1)(a): amended, on 1 April 2021, by [section 27(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286698) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
-- Section 19(1)(a): amended, on 1 December 2004, by [section 10](../2004/96-land-transport-amendment-act-2004.md#DLM321275) of the Land Transport Amendment Act 2004 (2004 No 96).
-- Section 19(3)(a): amended, on 1 April 2021, by [section 27(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286698) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
-- Section 19(3)(a): amended, on 1 December 2004, by [section 10](../2004/96-land-transport-amendment-act-2004.md#DLM321275) of the Land Transport Amendment Act 2004 (2004 No 96).
-- Section 19(4): amended, on 1 April 2021, by [section 27(3)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286698) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
-- Section 19(4): amended, on 1 December 2004, by [section 10](../2004/96-land-transport-amendment-act-2004.md#DLM321275) of the Land Transport Amendment Act 2004 (2004 No 96).
-- Section 19(5): amended, on 1 April 2021, by [section 27(4)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286698) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
-- Section 19(5): amended, on 1 December 2004, by [section 10](../2004/96-land-transport-amendment-act-2004.md#DLM321275) of the Land Transport Amendment Act 2004 (2004 No 96).
-- Section 19(7): amended, on 1 April 2021, by [section 27(5)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286698) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
-- Section 19(7): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 19(7): amended, on 1 December 2004, by [section 10](../2004/96-land-transport-amendment-act-2004.md#DLM321275) of the Land Transport Amendment Act 2004 (2004 No 96).
+- Section 19: replaced, on 19 May 2026, by [section 10](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443487) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 
 </details>
 
@@ -1591,8 +1632,10 @@ If an enforcement officer, acting in the course of his or her official duties, b
 
 - (a) the driver's or rider's name and address; and
 - (aa) the driver’s or rider’s electronic address (if the driver or rider has an electronic address); and
+- (ab) the driver’s or rider’s mobile phone number (if the driver or rider has a mobile phone number); and
 - (b) the name and address of the owner of the vehicle; and
 - (ba) the owner’s electronic address (if the owner has an electronic address); and
+- (bb) the owner’s mobile phone number (if the owner has a mobile phone number); and
 - (c) if the vehicle concerned is a motor vehicle, the number or letters or other expression on the registration plates assigned to the vehicle.
 
 (3) If the accident involves an injury to or the death of a person, the driver or rider must report the accident to an enforcement officer as soon as reasonably practicable, and in any case not later than 24 hours after the time of the accident, unless the driver or rider is incapable of doing so by reason of injuries sustained in the accident.
@@ -1601,6 +1644,7 @@ If an enforcement officer, acting in the course of his or her official duties, b
 
 - (a) the driver's or rider's name and address; and
 - (aa) the driver’s or rider’s electronic address (if the driver or rider has an electronic address); and
+- (ab) the driver’s or rider’s mobile phone number (if the driver or rider has a mobile phone number); and
 - (b) the number on the registration plates assigned to the motor vehicle; and
 - (c) the location of the accident.
 
@@ -1617,12 +1661,15 @@ If an enforcement officer, acting in the course of his or her official duties, b
 <details><summary>Amendment history</summary>
 
 - Section 22(2)(aa): inserted, on 1 March 2024, by [section 5(1)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832361) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 22(2)(ab): inserted, on 19 May 2026, by [section 11(1)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443488) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 22(2)(ba): inserted, on 1 March 2024, by [section 5(2)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832361) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 22(2)(bb): inserted, on 19 May 2026, by [section 11(2)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443488) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 22(3): amended, on 1 March 2024, by [section 5(3)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832361) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 22(3): amended, on 1 October 2008, by [section 124(2)](../2008/72-policing-act-2008.md#DLM1102363) of the Policing Act 2008 (2008 No 72).
 - Section 22(4): amended, on 1 March 2024, by [section 5(4)(a)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832361) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 22(4): amended, on 1 March 2024, by [section 5(4)(b)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832361) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 22(4)(aa): inserted, on 1 March 2024, by [section 5(5)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832361) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 22(4)(ab): inserted, on 19 May 2026, by [section 11(3)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443488) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 22(5): amended, on 1 October 2008, by [section 124(3)](../2008/72-policing-act-2008.md#DLM1102363) of the Policing Act 2008 (2008 No 72).
 - Section 22(8): added, on 20 July 2005, by [section 103(3)](../2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
 
@@ -1709,6 +1756,7 @@ If an enforcement officer, acting in the course of his or her official duties, b
   - (v) prescribing the conditions under which any parking place or transport station may be used:
   - (vi) prescribing the charges to be paid to the relevant road controlling authority in connection with the use of any parking place or transport station, as measured by parking meters or in any other manner specified in the bylaws:
   - (vii) providing for the removal of vehicles from parking places or transport stations or roads where those vehicles are using those places or stations in breach of the bylaws, and requiring the payment of the reasonable cost of such removal:
+  - (viii) prescribing an infringement fee for any infringement offence involving parking in breach of a bylaw and in excess of a period fixed by a meter or otherwise:
 
 **Signs and markings**
 
@@ -1771,6 +1819,13 @@ If an enforcement officer, acting in the course of his or her official duties, b
 
 (3B) If, under subsection (3A), a parking place or transport station is limited to vehicles belonging to or used by particular persons or classes of persons or to vehicles used for particular public purposes, no person in charge of any other vehicle may allow the vehicle to stand in the parking place or transport station.
 
+(3C) For the purposes of subsection (1)(o)(viii),—
+
+- (a) the infringement fee must not exceed the relevant fee prescribed by regulations, or must be within the range of fees prescribed if a range is prescribed; but
+- (b) if the road controlling authority has not made a bylaw prescribing an infringement fee, the relevant fee is—
+  - (i) the fee prescribed by regulations, in the case of regulations prescribing a single fee; or
+  - (ii) the minimum fee prescribed by regulations, in the case of regulations prescribing a range of fees.
+
 (4) A copy of every bylaw made under this section by a road controlling authority must, within 1 week after being made, be sent by the road controlling authority to the Minister, who may at any time disallow the bylaw or any part of the bylaw under [section 22AC](#DLM2609707).
 
 (5) Nothing in this section—
@@ -1819,6 +1874,7 @@ If an enforcement officer, acting in the course of his or her official duties, b
 - Section 22AB(1)(n): added, on 10 May 2011, by [section 10(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231153) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 22AB(1)(o): added, on 10 May 2011, by [section 10(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231153) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 22AB(1)(o)(ii): amended, on 30 November 2022, by [section 64](../2022/75-statutes-amendment-act-2022.md#LMS600153) of the Statutes Amendment Act 2022 (2022 No 75).
+- Section 22AB(1)(o)(viii): inserted, on 19 May 2026, by [section 12(1)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443490) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 22AB(1)(p) heading: added, on 10 May 2011, by [section 10(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231153) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 22AB(1)(p): added, on 10 May 2011, by [section 10(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231153) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 22AB(1)(q): added, on 10 May 2011, by [section 10(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231153) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
@@ -1850,6 +1906,7 @@ If an enforcement officer, acting in the course of his or her official duties, b
 - Section 22AB(3A): inserted, on 10 May 2011, by [section 10(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231153) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 22AB(3A): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 22AB(3B): inserted, on 10 May 2011, by [section 10(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231153) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 22AB(3C): inserted, on 19 May 2026, by [section 12(2)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443490) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 22AB(5A): inserted, on 7 May 2026, by [section 23](../2026/15-local-government-auckland-council-transport-governance-amendment-act-2026.md#LMS1444726) of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
 - Section 22AB(6): substituted, on 10 May 2011, by [section 10(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231153) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 22AB(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
@@ -2010,11 +2067,12 @@ If an enforcement officer, acting in the course of his or her official duties, b
 
 (3) A person who uses a traction engine that is required to have current evidence of vehicle inspection, or a certificate, must comply with the regulations and the rules concerning such evidence or certificate, and the use of the traction engine.
 
-(4) Current evidence of vehicle inspection must be displayed on the traction engine to which it applies.
+(4) Current evidence of vehicle inspection must be displayed on the traction engine to which it applies or electronically available in a manner prescribed by the regulations or rules.
 
 <details><summary>Amendment history</summary>
 
 - Section 22C: inserted, on 16 January 2006, by [section 11](../2005/77-land-transport-amendment-act-2005.md#DLM352371) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 22C(4): amended, on 19 May 2026, by [section 13](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443491) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 
 </details>
 
@@ -2033,7 +2091,8 @@ If an enforcement officer, acting in the course of his or her official duties, b
 (3) The Director may—
 
 - (a) issue licences for a period not exceeding 11 years in cases provided for by the rules:
-- (b) extend, in accordance with the rules, the term of a driver licence by 1 further period not exceeding 12 months.
+- (b) extend, in accordance with the rules, the term of a driver licence by 1 further period not exceeding 12 months:
+- (c) extend, in accordance with [section 209B](#LMS1616511), the term of a driver licence (including a driver licence that has been issued in accordance with paragraph (a) or further extended in accordance with paragraph (b)).
 
 (4) All driver licences in force immediately before this subsection comes into force continue in force and expire on a date to be determined in accordance with the rules, even though they may have been valid for more than 10 years when issued.
 
@@ -2043,6 +2102,7 @@ If an enforcement officer, acting in the course of his or her official duties, b
 
 - Section 23(1): amended, on 1 April 2021, by [section 29](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286699) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 23(3): amended, on 1 April 2021, by [section 29](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286699) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 23(3)(c): inserted, on 19 May 2026, by [section 14](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443492) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 
 </details>
 
@@ -2186,7 +2246,7 @@ The Director may suspend or revoke a driver licence in accordance with the regul
 
 #### 28 Photographic driver licence
 
-(1) A driver licence must be in the prescribed form and must have on it—
+(1) A driver licence must, in the prescribed manner, include—
 
 - (a) a photographic image of the holder; and
 - (b) the holder's name and signature; and
@@ -2198,7 +2258,11 @@ The Director may suspend or revoke a driver licence in accordance with the regul
 - (h) the date on which the licence expires; and
 - (i) organ donor information (if applicable); and
 - (j) an indication of any condition the holder must comply with while driving a motor vehicle; and
-- (k) such other features as may be specified in the rules for the purposes of verifying or protecting the integrity of the licence.
+- (k) any other features that may be specified in the regulations or rules—
+  - (i) for the purposes of verifying or protecting the integrity of the driver licence; or
+  - (ii) for the specific format of the driver licence.
+
+(1A) Different prescribed forms may be prescribed for different types of driver licences, including different formats of driver licences.
 
 (2) In addition, a driver licence may show the holder's address if the holder requests that those details be shown.
 
@@ -2229,7 +2293,10 @@ The Director may suspend or revoke a driver licence in accordance with the regul
 
 <details><summary>Amendment history</summary>
 
+- Section 28(1): amended, on 19 May 2026, by [section 15(1)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443493) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 28(1)(g): amended, on 16 January 2006, by [section 14(1)](../2005/77-land-transport-amendment-act-2005.md#DLM352380) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 28(1)(k): replaced, on 19 May 2026, by [section 15(2)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443493) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 28(1A): inserted, on 19 May 2026, by [section 15(3)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443493) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 28(4): amended, on 16 January 2006, by [section 14(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352380) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 28(4A): inserted, on 16 January 2006, by [section 14(3)](../2005/77-land-transport-amendment-act-2005.md#DLM352380) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 28(4B): inserted, on 16 January 2006, by [section 14(3)](../2005/77-land-transport-amendment-act-2005.md#DLM352380) of the Land Transport Amendment Act 2005 (2005 No 77).
@@ -2380,22 +2447,29 @@ Despite [section 28(1)(g) and (4)](#DLM434559), the date of issue of a driver li
 
 <a id="DLM434583"></a>
 
-#### 30 Driver licences are property of Agency and are to be surrendered in certain circumstances
+#### 30 Driver licences are property of Agency and are to be surrendered or access is to be prevented in certain circumstances
 
-(1) Driver licences are the property of the Agency and, except where [section 19](#DLM434536) or subsection (4B) applies, must be surrendered or forwarded to the Agency or the Director in accordance with subsections (2) to (4A).
+(1) Driver licences are the property of the Agency and,—
 
-(2) The holder of a driver licence must, immediately after receiving notice of the suspension or revocation, surrender his or her licence to the Agency or the Director if—
+- (a) in the case of a physical driver licence, must be surrendered or forwarded to the Agency or the Director in accordance with subsections (2) to (4A), unless subsection (4B) or [section 19](#DLM434536) applies:
+- (b) in the case of an electronic driver licence, access to an electronic driver licence may be prevented or the electronic driver licence may be amended in accordance with subsection (4C), unless [section 19](#DLM434536) applies.
+
+**Surrender of physical driver licence**
+
+(1A) Subsections (2) to (4B) apply if a person holds a physical driver licence.
+
+(2) The holder of a physical driver licence must, immediately after receiving notice of the suspension or revocation, surrender his or her licence to the Agency or the Director if—
 
 - (a) the licence is suspended or revoked under any Act; or
 - (b) the suspension or revocation applies to any endorsement or class specified in the licence but not to the whole licence.
 
-(3) If the holder of a driver licence is disqualified by order of a court from holding or obtaining a driver licence, the holder must (whether or not a demand is made on him or her) immediately surrender the licence to the court where the order was made or to a constable or at any office of the Agency.
+(3) If the holder of a physical driver licence is disqualified by order of a court from holding or obtaining a driver licence, the holder must (whether or not a demand is made on him or her) immediately surrender the licence to the court where the order was made or to a constable or at any office of the Agency.
 
-(3A) If an enforcement officer has suspended a person's driver licence in accordance with [section 90(2)](#DLM435012), the person must immediately surrender his or her licence to the officer.
+(3A) If an enforcement officer has suspended a person's driver licence in accordance with [section 90(2)](#DLM435012), the person must immediately surrender the physical driver licence to the officer.
 
-(4) A person who receives a driver licence under subsection (3), (3A), (4A)(b) or (c), or (4B) must immediately forward it to the Agency.
+(4) A person who receives a physical driver licence under subsection (3), (3A), (4A)(b) or (c), or (4B) must immediately forward it to the Agency.
 
-(4A) The holder of a driver licence must, if that licence is superseded by another driver licence, surrender that driver licence to—
+(4A) The holder of a physical driver licence must, if that licence is superseded by another physical driver licence, surrender that physical driver licence to—
 
 - (a) the Agency; or
 - (b) a person appointed by the Agency or the Director; or
@@ -2403,41 +2477,61 @@ Despite [section 28(1)(g) and (4)](#DLM434559), the date of issue of a driver li
 
 (4B) A person on whom a driver licence stop order is imposed must,—
 
-- (a) if the order is served in a way other than that described in [section 91B(1)(a)](#DLM5706322), deliver or post his or her driver licence to an employee or agent of the Ministry of Justice at an office of that Ministry or at the District Court:
-- (b) if the order is served in the way described in [section 91B(1)(a)](#DLM5706322), surrender his or her driver licence to the employee or agent of the Ministry of Justice, or to the enforcement officer, who serves the order.
+- (a) if the order is served in a way other than that described in [section 91B(1)(a)](#DLM5706322), deliver or post the physical driver licence held by the person to an employee or agent of the Ministry of Justice at an office of that Ministry or at the District Court:
+- (b) if the order is served in the way described in [section 91B(1)(a)](#DLM5706322), surrender the physical driver licence held by the person to the employee or agent of the Ministry of Justice, or to the enforcement officer, who serves the order.
+
+**Prevention of electronic driver licence access**
+
+(4C) If any of the circumstances described in subsections (2) to (3A), (4A), and (4B) apply to a person who holds an electronic driver licence, the Director may do either or both of the following:
+
+- (a) prevent the holder’s access to their electronic driver licence:
+- (b) amend the electronic driver licence.
+
+**Issue of new licence**
 
 (5) The Director must, subject to [sections 82A](#DLM3805440), [83](#DLM434889), and [105(6A)](#DLM435080) and as soon as practicable after being satisfied that a person is entitled to apply for and be granted a driver licence,—
 
-- (a) issue a new driver licence to the person when the disqualification or suspension expires or is removed; or
+- (a) issue a new driver licence to the person, or restore access to the electronic driver licence and remove any amendments made to the electronic driver licence under this section, when the disqualification or suspension expires or is removed; or
 - (b) in the case where a court authorises the issue of an alcohol interlock licence, issue an alcohol interlock licence to the person; or
 - (c) in the case where a court authorises the issue of a zero alcohol licence, issue a zero alcohol licence to the person; or
 - (d) in the case where a court authorises the issue of a limited licence, issue a limited licence to the person.
 
 <details><summary>Amendment history</summary>
 
+- Section 30 heading: amended, on 19 May 2026, by [section 16(1)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443494) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 30 heading: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 30 heading: amended, on 22 June 2005, by [section 17(1)](../2005/77-land-transport-amendment-act-2005.md#DLM352387) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 30(1): amended, on 1 April 2021, by [section 38(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286708) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
-- Section 30(1): amended, on 1 November 2013, by [section 5(1)](../2011/31-land-transport-amendment-act-2011.md#DLM3556210) of the Land Transport Amendment Act 2011 (2011 No 31).
-- Section 30(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 30(1): amended, on 22 June 2005, by [section 17(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352387) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 30(1): replaced, on 19 May 2026, by [section 16(2)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443494) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 30(1A) heading: inserted, on 19 May 2026, by [section 16(3)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443494) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 30(1A): inserted, on 19 May 2026, by [section 16(3)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443494) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 30(2): amended, on 19 May 2026, by [section 16(4)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443494) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 30(2): amended, on 1 April 2021, by [section 38(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286708) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 30(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 30(3): amended, on 19 May 2026, by [section 16(5)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443494) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 30(3): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 30(3): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 30(3A): inserted, on 20 September 2007, by [section 5(1)](../2007/66-land-transport-amendment-act-2007.md#DLM968376) of the Land Transport Amendment Act 2007 (2007 No 66).
+- Section 30(3A): amended, on 19 May 2026, by [section 16(6)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443494) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 30(4): amended, on 19 May 2026, by [section 16(7)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443494) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 30(4): amended, on 1 November 2013, by [section 5(2)](../2011/31-land-transport-amendment-act-2011.md#DLM3556210) of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 30(4): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 30(4): amended, on 20 September 2007, by [section 5(2)](../2007/66-land-transport-amendment-act-2007.md#DLM968376) of the Land Transport Amendment Act 2007 (2007 No 66).
 - Section 30(4A): inserted, on 22 June 2005, by [section 17(3)](../2005/77-land-transport-amendment-act-2005.md#DLM352387) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 30(4A): amended, on 19 May 2026, by [section 16(8)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443494) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 30(4A)(b): amended, on 1 April 2021, by [section 38(3)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286708) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 30(4A)(a): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 30(4A)(b): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 30(4A)(c): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 30(4B): inserted, on 1 November 2013, by [section 5(3)](../2011/31-land-transport-amendment-act-2011.md#DLM3556210) of the Land Transport Amendment Act 2011 (2011 No 31).
+- Section 30(4B)(a): amended, on 19 May 2026, by [section 16(9)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443494) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 30(4B)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 30(4B)(b): amended, on 19 May 2026, by [section 16(9)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443494) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 30(4C) heading: inserted, on 19 May 2026, by [section 16(10)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443494) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 30(4C): inserted, on 19 May 2026, by [section 16(10)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443494) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 30(5) heading: inserted, on 19 May 2026, by [section 16(10)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443494) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 30(5): substituted, on 10 May 2011, by [section 14](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231173) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 30(5): amended, on 1 April 2021, by [section 38(4)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286708) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 30(5)(a): amended, on 19 May 2026, by [section 16(11)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443494) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 
 </details>
 
@@ -2792,6 +2886,39 @@ A transport service operator may not carry on (or, in relation to a small passen
 
 </details>
 
+<a id="LMS1614597"></a>
+
+#### 30LA New person in control of licensed transport service must be fit and proper person
+
+(1) This section applies if, after the Director grants a transport service licence to a person (the **licence holder**), another person is proposed to have control of the licensed transport service (a **new person**).
+
+(2) However, this section does not apply if a new person is—
+
+- (a) an elected member of a local authority who is proposed to take control of the service in that capacity; or
+- (b) an officer or employee of any of the following entities who is proposed to take control of the service in that capacity, unless the Director, by notice to the licence holder, requires compliance with this section:
+  - (i) the New Zealand Police:
+  - (ii) a public service agency as defined in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020:
+  - (iii) a Crown entity as defined in [section 7](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004:
+  - (iv) a local authority.
+
+(3) A new person must not have control of the licensed transport service unless approved by the Director.
+
+(4) The licence holder must not permit a new person to have control of the transport service unless approved by the Director.
+
+(5) A new person must apply to the Director to be approved to have control of the transport service.
+
+(6) The Director must not approve an application unless they are satisfied that the new person is a fit and proper person to have control of the transport service.
+
+(7) In determining whether a new person is a fit and proper person, the Director must consider the matters specified in [subpart 2](#DLM434591).
+
+(8) [Subpart 5](#DLM434615) applies to a decision under this section that a new person is not a fit and proper person.
+
+<details><summary>Amendment history</summary>
+
+- Section 30LA: inserted, on 19 May 2026, by [section 17](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443496) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+</details>
+
 <a id="DLM434605"></a>
 
 #### 30M Conditions of goods service licence
@@ -2815,20 +2942,25 @@ Despite [section 30L(1) and (2)](#DLM434604), the Director may grant the licence
 
 <a id="DLM434606"></a>
 
-#### 30N Transfer, assignment, or lease of transport service licence prohibited
+#### 30N Transfer of transport service licence prohibited
 
-(1) A transport service licence may not be transferred, leased, or assigned to any person.
+(1) A transport service licence must not be transferred to any person.
 
 (2) Nothing in subsection (1) prevents the carrying on of a transport service under a transport service licence that was previously held by a deceased person or a person permanently mentally incapacitated, for a period not exceeding 6 months following the death or incapacitation of the person,—
 
 - (a) by the personal representative of the deceased or incapacitated person; or
 - (b) by any other person under an arrangement with the personal representative.
 
+(3) In this section, **transfer** includes to assign, lease, sell, exchange, grant, loan, or confer, whether on a temporary or permanent basis.
+
 1989 No 74 [s 26(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 30N: inserted, on 1 October 2007, by [section 18](../2005/77-land-transport-amendment-act-2005.md#DLM352389) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 30N heading: amended, on 19 May 2026, by [section 18(1)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443498) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 30N(1): replaced, on 19 May 2026, by [section 18(2)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443498) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 30N(3): inserted, on 19 May 2026, by [section 18(3)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443498) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 
 </details>
 
@@ -2938,7 +3070,8 @@ A transport service driver must, when using a vehicle in a transport service,—
 - (a) the holder of the transport service licence is not a fit and proper person to be the holder of a transport service licence; or
 - (b) any person who has control of the transport service is not a fit and proper person to have control of the service; or
 - (c) any representative who lives in New Zealand is not a fit and proper person to be a representative; or
-- (d) any driver is not a fit and proper person.
+- (d) any driver is not a fit and proper person; or
+- (e) a new person has control of the transport service in contravention of [section 30LA](#LMS1614597).
 
 (1A) Subsection (1)(c) does not apply in relation to drivers who are facilitated to connect with passengers under a facilitated cost-sharing arrangement.
 
@@ -2954,6 +3087,7 @@ A transport service driver must, when using a vehicle in a transport service,—
 - Section 30S(1)(b): replaced, on 1 October 2017, by [section 70(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960868) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 30S(1)(c): inserted, on 1 October 2017, by [section 70(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960868) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 30S(1)(d): inserted, on 1 October 2017, by [section 70(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960868) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 30S(1)(e): inserted, on 19 May 2026, by [section 19](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443499) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 30S(1A): inserted, on 1 October 2017, by [section 70(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960868) of the Land Transport Amendment Act 2017 (2017 No 34).
 
 </details>
@@ -2991,11 +3125,11 @@ If the proposed revocation of a licence under [section 30S](#DLM434612) is on th
   - (i) a person with control of the service in New Zealand who lives in New Zealand; or
   - (ii) a representative who lives in New Zealand.
 
-(2) A suspension ceases immediately when the Director is satisfied that subsection (1)(a), (b), or (c) no longer applies.
+(2) A suspension under this section ceases immediately when the Director is satisfied that subsection (1)(a), (b), or (c) no longer applies.
 
 (2A) Any conditions imposed are immediately removed when the Director is satisfied that subsection (1)(a), (b), or (c) no longer applies.
 
-(3) [Subpart 5](#DLM434615) applies to a decision to suspend a transport service licence.
+(3) [Subpart 5](#DLM434615) applies to a decision to suspend a transport service licence under this section.
 
 (4) [Subpart 5](#DLM434615) applies to a decision to impose conditions on a transport service licence as if the licence had been suspended and with any necessary modifications.
 
@@ -3010,10 +3144,49 @@ If the proposed revocation of a licence under [section 30S](#DLM434612) is on th
 - Section 30U(1): amended, on 1 September 2020, by [section 53(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286723) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 30U(1)(b): amended, on 1 September 2020, by [section 53(3)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286723) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 30U(2): replaced, on 1 October 2017, by [section 72](../2017/34-land-transport-amendment-act-2017.md#DLM6960870) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 30U(2): amended, on 19 May 2026, by [section 20(1)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443500) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 30U(2): amended, on 1 April 2021, by [section 175(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 30U(2A): inserted, on 1 September 2020, by [section 53(4)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286723) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 30U(2A): amended, on 1 April 2021, by [section 175(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 30U(3): amended, on 19 May 2026, by [section 20(2)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443500) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 30U(4): inserted, on 1 September 2020, by [section 53(5)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286723) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+
+</details>
+
+<a id="LMS1614714"></a>
+
+#### 30UA Immediate suspension of transport service licence for significant health and safety reasons
+
+(1) The Director may immediately suspend a licence, by notice in writing to the holder of the licence (the **licence holder**), if the Director is satisfied that doing so is necessary for significant health and safety reasons.
+
+(2) In subsection (1), **significant health and safety reasons** may include (but are not limited to) the following:
+
+- (a) an unsafe motor vehicle is operated under the licence:
+- (b) a driver operating a vehicle under the licence fails to comply with—
+  - (i) work time requirements set out in [Part 4B](#DLM434620) or in the rules; or
+  - (ii) requirements in the Act or the rules in respect of loading of vehicles; or
+  - (iii) dimension requirements or mass limits in this Act or the rules:
+- (c) a driver with a significant impairment operates a vehicle under the licence.
+
+(3) A suspension under subsection (1) takes effect either immediately or from a date specified by the Director.
+
+(4) A suspension under subsection (1) immediately ceases if the Director is satisfied that subsection (1) no longer applies.
+
+(5) If the Director suspends a licence under subsection (1), the notice must—
+
+- (a) inform the licence holder of the grounds of the suspension; and
+- (b) advise the licence holder that—
+  - (i) the suspension has effect from the day on which the licence holder receives the notice, or any later date that is specified in the notice; and
+  - (ii) the licence holder may make submissions on the matter to the Director; and
+  - (iii) the licence holder has a right of appeal under [section 106](#DLM435083).
+
+(6) The Director must, as soon as practicable, consider any submissions made by the licence holder and notify the licence holder of the result of the consideration.
+
+(7) [Subpart 5](#DLM434615) does not apply to a decision to immediately suspend a transport service licence under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 30UA: inserted, on 19 May 2026, by [section 21](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443502) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 
 </details>
 
@@ -3035,7 +3208,7 @@ In [sections 30W to 30Y](#DLM434617), unless the context otherwise requires,—
 
 **adverse decision** means any decision of the Director—
 
-- (a) that a person is not a fit and proper person under [subpart 2](#DLM434591); or
+- (a) that a person is not a fit and proper person under [subpart 2](#DLM434591) or [section 30LA](#LMS1614597); or
 - (b) to refuse to grant a transport service licence under [section 30L](#DLM434604); or
 - (c) to grant a licence on conditions under [section 30M](#DLM434605); or
 - (d) to revoke a transport service licence under [section 30S](#DLM434612); or
@@ -3057,6 +3230,7 @@ In [sections 30W to 30Y](#DLM434617), unless the context otherwise requires,—
 - Section 30V: inserted, on 1 October 2007, by [section 18](../2005/77-land-transport-amendment-act-2005.md#DLM352389) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 30V **adverse decision**: replaced, on 1 October 2017, by [section 73(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960871) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 30V **adverse decision**: amended, on 1 April 2021, by [section 175(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 30V **adverse decision** paragraph (a): amended, on 19 May 2026, by [section 22](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443504) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 30V **adverse decision** paragraph (e): amended, on 1 September 2020, by [section 54](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286727) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 30V **affected licence holder**: amended, on 1 October 2017, by [section 73(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960871) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 30V **person on the basis of whose character the adverse decision arises**: amended, on 1 April 2021, by [section 175(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
@@ -3477,7 +3651,7 @@ The Director may, in accordance with the rules, approve or revoke an alternative
   - (ii) without an appropriate driver licence; or
 - (b) drives a motor vehicle contrary to the conditions of his or her driver licence; or
 - (c) is the driver of a motor vehicle and fails to produce his or her driver licence for inspection without delay after being required to do so by an enforcement officer; or
-- (d) fails to surrender or return his or her driver licence to—
+- (d) fails to surrender or return his or her physical driver licence to—
   - (i) the Agency, a person appointed by the Agency, a court, a constable, or an enforcement officer when required to do so by [section 30(2), (3), (3A), or (4A)](#DLM434583):
   - (ii) an employee or agent of the Ministry of Justice, or an enforcement officer, when required to do so by [section 30(4B)(b)](#DLM434583).
 
@@ -3490,6 +3664,7 @@ The Director may, in accordance with the rules, approve or revoke an alternative
 - Section 31 heading: amended, on 14 November 2018, by [section 148(1)](../2018/50-courts-matters-act-2018.md#DLM7371867) of the Courts Matters Act 2018 (2018 No 50).
 - Section 31(1)(a): substituted, on 22 June 2005, by [section 20(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352547) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 31(1)(d): replaced, on 14 November 2018, by [section 148(2)](../2018/50-courts-matters-act-2018.md#DLM7371867) of the Courts Matters Act 2018 (2018 No 50).
+- Section 31(1)(d): amended, on 19 May 2026, by [section 23](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443505) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 
 </details>
 
@@ -3605,12 +3780,18 @@ The Director may, in accordance with the rules, approve or revoke an alternative
 (1) A person commits an offence if the person—
 
 - (a) operates an unsafe motor vehicle on a road; or
-- (b) operates a vehicle on a road without displaying current evidence of vehicle inspection or a certificate of loading or both (as may be required by the regulations or the rules); or
+- (b) operates a vehicle on a road without displaying, or having electronically available (if the regulations or rules allow), current evidence of vehicle inspection or a certificate of loading or both (as may be required by the regulations or the rules); or
 - (c) fails to comply with the provisions of the regulations or the rules concerning evidence of vehicle inspection, certificates of loading, or the operation of a vehicle that is required to have such evidence or certificate or both.
 
 (2) The maximum penalty on conviction for an offence against subsection (1) is a fine not exceeding $2,000.
 
 1962 No 135 [ss 79(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [79B(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md); SR 1976/227 [rr 80](../../../secondary-legislation/pco-drafted/1976/227-traffic-regulations-1976.md#DLM51647), [85](../../../secondary-legislation/pco-drafted/1976/227-traffic-regulations-1976.md#DLM51697)
+
+<details><summary>Amendment history</summary>
+
+- Section 34(1)(b): amended, on 19 May 2026, by [section 24](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443506) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+</details>
 
 <a id="DLM434650"></a>
 
@@ -3766,7 +3947,7 @@ The Director may, in accordance with the rules, approve or revoke an alternative
 
 - (a) uses a traction engine without an appropriate qualification provided for in the regulations or the rules, for the purpose of qualifying the person to safely use the traction engine in a public place; or
 - (b) uses a traction engine in a public place in a manner that, having regard to all the circumstances, is or might be dangerous to the public or to a person; or
-- (c) uses a traction engine in a public place without displaying current evidence of vehicle inspection or any other certificate or both (as may be required by the regulations or the rules); or
+- (c) uses a traction engine in a public place without displaying, or having electronically available (if the regulations or rules allow), current evidence of vehicle inspection or any other certificate or both (as may be required by the regulations or the rules); or
 - (d) fails to comply with the regulations or the rules concerning evidence of vehicle inspection or any other certificate required by the regulations or the rules, or concerning the use of a traction engine that is required to have such evidence or certificate or both.
 
 (2) The maximum penalty on conviction for an offence against subsection (1) is a fine not exceeding $5,000.
@@ -3776,6 +3957,7 @@ The Director may, in accordance with the rules, approve or revoke an alternative
 <details><summary>Amendment history</summary>
 
 - Section 36B: inserted, on 16 January 2006, by [section 24](../2005/77-land-transport-amendment-act-2005.md#DLM352553) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 36B(1)(c): amended, on 19 May 2026, by [section 25](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443507) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 
 </details>
 
@@ -4057,7 +4239,7 @@ A court may impose a fine for an infringement offence, other than an overloading
 
 - (aa) *\[Repealed\]*
 - (a) removes, obscures, or renders indistinguishable a notice affixed to a vehicle under [section 115](#DLM435107), unless new evidence of vehicle inspection has been obtained for the vehicle or (if the notice was given under [section 96(1B)](#DLM435033)) the direction requiring the vehicle not to be driven on a road has been cancelled under [section 102(3)(b)](#DLM435070) or [section 110(3)(a)(ii)](#DLM435089) or, if section 115(2A) applies, the enforcement officer has been notified in writing that the vehicle complies with the regulations and the rules; or
-- (b) drives a vehicle to which a notice under section 115 applies (other than when driving in compliance with a condition imposed under subsection (4) or subsection (5) of that section or under [section 96(1D)](#DLM435033)) before new evidence of vehicle inspection has been obtained for, and is displayed on, the vehicle; or
+- (b) drives a vehicle to which a notice under section 115 applies (other than when driving in compliance with a condition imposed under subsection (4) or subsection (5) of that section or under [section 96(1D)](#DLM435033)) before new evidence of vehicle inspection has been obtained for, and is displayed on, or is electronically available (if the regulations or rules allow) for, the vehicle; or
 - (c) fails or refuses to comply with any lawful requirement, direction, notice, request, or prohibition given to or imposed on him or her under this Act by an enforcement officer or a dangerous goods enforcement officer (except for any described in [section 52A](#DLM7413508)); or
 - (d) whether or not he or she is the person to whom the direction was given, knowingly drives a heavy motor vehicle on a road in breach of a direction given by an enforcement officer under [section 128](#DLM435128).
 
@@ -4085,6 +4267,7 @@ A court may impose a fine for an infringement offence, other than an overloading
 - Section 52(1)(aa): repealed, on 11 August 2017, by [section 40(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960785) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 52(1)(a): amended, on 16 January 2006, by [section 30(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352563) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 52(1)(a): amended, on 2 May 2003, by [section 7(a)](../2003/11-land-transport-unauthorised-street-and-drag-racing-amendment-act-2003.md#DLM187885) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
+- Section 52(1)(b): amended, on 19 May 2026, by [section 26](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443508) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 52(1)(b): amended, on 2 May 2003, by [section 7(b)](../2003/11-land-transport-unauthorised-street-and-drag-racing-amendment-act-2003.md#DLM187885) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
 - Section 52(1)(c): amended, on 11 August 2017, by [section 40(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960785) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 52(3): repealed, on 11 August 2017, by [section 40(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960785) of the Land Transport Amendment Act 2017 (2017 No 34).
@@ -6887,6 +7070,27 @@ A licence holder or person having control of a transport service who notifies th
 
 </details>
 
+<a id="LMS1614725"></a>
+
+#### 79EA Contravention of section 30LA
+
+(1) A person who has control of a transport service in contravention of [section 30LA(3)](#LMS1614597) commits an infringement offence.
+
+(2) A person who permits another person to have control of a transport service in contravention of [section 30LA(4)](#LMS1614597) commits an infringement offence.
+
+(3) A person who commits an infringement offence under subsection (1) or (2) is liable to—
+
+- (a) an infringement fee of the amount prescribed in the regulations; or
+- (b) a fine imposed by a court not exceeding,—
+  - (i) in the case of an individual, $1,500:
+  - (ii) in any other case, $3,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 79EA: inserted, on 19 May 2026, by [section 27](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1446231) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+</details>
+
 <a id="DLM434863"></a>
 
 #### 79F Contravention of section 30M
@@ -6900,6 +7104,23 @@ A licence holder or person having control of a transport service who notifies th
 <details><summary>Amendment history</summary>
 
 - Section 79F: inserted, on 1 October 2007, by [section 38](../2005/77-land-transport-amendment-act-2005.md#DLM352573) of the Land Transport Amendment Act 2005 (2005 No 77).
+
+</details>
+
+<a id="LMS1614728"></a>
+
+#### 79FA Contravention of section 30N
+
+(1) A person commits an offence if the person transfers a transport service licence to another person in contravention of [section 30N](#DLM434606).
+
+(2) A person who commits an offence under subsection (1) is liable on conviction,—
+
+- (a) in the case of an individual, to a fine not exceeding $30,000:
+- (b) in any other case, to a fine not exceeding $100,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 79FA: inserted, on 19 May 2026, by [section 28](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443510) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 
 </details>
 
@@ -7922,7 +8143,8 @@ In this section and in [sections 91C to 91H](#DLM5706323), unless the context ot
 - (b) by an employee or agent of the Ministry of Justice or an enforcement officer leaving it for the defendant, at the defendant’s place of residence, with another person who appears to be of or over the age of 14 years:
 - (c) by an employee or agent of the Ministry of Justice or an enforcement officer leaving it for the defendant, at the defendant’s place of business or place of work, with another person:
 - (d) by the chief executive of the Ministry of Justice sending it to the defendant by prepaid post addressed to the defendant at the defendant's last known place of residence or business or place of work:
-- (e) if the defendant has a known electronic address, by the chief executive of the Ministry of Justice sending it to the defendant at that address in electronic form.
+- (e) if the defendant has a known electronic address, by the chief executive of the Ministry of Justice sending it to the defendant at that address in electronic form:
+- (f) by the chief executive of the Ministry of Justice sending an electronic notification to the defendant that states where the defendant can access the notice, order, or notice of details electronically (if the defendant has agreed to that method of electronic notification and access).
 
 (2) An endorsement on a copy of a warning notice or a driver licence stop order, or notice of details of the fines to which that order relates, or, where applicable, on a printout that records an electronic document, stating the fact, mode, date and time of service and purporting to be signed by an employee or agent of the Ministry of Justice or by an enforcement officer is, in the absence of evidence to the contrary, sufficient proof of service of the notice or order.
 
@@ -7933,7 +8155,10 @@ In this section and in [sections 91C to 91H](#DLM5706323), unless the context ot
 - (a) the notice or order, or notice of details, is served at the time the electronic communication containing the notice or order, or notice of details, first enters an information system outside the control of its originator; and
 - (b) in proving service, it is sufficient to prove that the electronic communication was properly addressed and sent.
 
-(5) *\[Repealed\]*
+(5) If a warning notice or driver licence stop order, or notice of details of the fines to which that order relates, is served in the way described in subsection (1)(f), then, unless the contrary is shown,—
+
+- (a) the notice, order, or notice of details is served at the time the electronic communication containing the notification of the notice, order, or notice of details is listed as sent in the information system used to send the electronic communication; and
+- (b) in proving service, it is sufficient to prove that the electronic communication containing the notification was properly addressed and sent.
 
 <details><summary>Amendment history</summary>
 
@@ -7941,10 +8166,11 @@ In this section and in [sections 91C to 91H](#DLM5706323), unless the context ot
 - Section 91B heading: amended, on 14 November 2018, by [section 149(1)](../2018/50-courts-matters-act-2018.md#DLM7371868) of the Courts Matters Act 2018 (2018 No 50).
 - Section 91B(1): amended, on 14 November 2018, by [section 149(2)](../2018/50-courts-matters-act-2018.md#DLM7371868) of the Courts Matters Act 2018 (2018 No 50).
 - Section 91B(1)(b): amended, on 1 March 2024, by [section 10(1)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832362) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 91B(1)(f): inserted, on 19 May 2026, by [section 29(1)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443511) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 91B(2): amended, on 14 November 2018, by [section 149(3)](../2018/50-courts-matters-act-2018.md#DLM7371868) of the Courts Matters Act 2018 (2018 No 50).
 - Section 91B(3): amended, on 14 November 2018, by [section 149(4)](../2018/50-courts-matters-act-2018.md#DLM7371868) of the Courts Matters Act 2018 (2018 No 50).
 - Section 91B(4): inserted, on 14 November 2018, by [section 149(5)](../2018/50-courts-matters-act-2018.md#DLM7371868) of the Courts Matters Act 2018 (2018 No 50).
-- Section 91B(5): repealed, on 1 March 2024, by [section 10(2)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832362) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 91B(5): inserted, on 19 May 2026, by [section 29(2)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443511) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 
 </details>
 
@@ -7999,8 +8225,8 @@ A defendant who is obliged to pay a traffic fine is liable to the imposition of 
 - (b) that the notice of details of the traffic fine in respect of which the order is imposed and the amount owing on that fine will be served on the defendant either at the same time as the order is served or as soon as practicable after the order is served; and
 - (c) that the order will stay in effect until the defendant's obligation to pay the traffic fine is discharged by payment in full or remission in full, or until it is resolved; and
 - (d) that, immediately after the order takes effect, any driver licence held by the defendant, including any limited licence issued under [section 105](#DLM435080), is suspended until the driver licence stop order is cancelled in accordance with [section 91G](#DLM5706327) or terminated in accordance with [section 91H](#DLM5706328); and
-- (e) that if the order is served personally by an employee or agent of the Ministry of Justice or by an enforcement officer (including at the roadside), the defendant must surrender any driver licence held by the defendant to that employee, agent, or enforcement officer; and
-- (f) that if the order is served, but is not served personally, the defendant must post or deliver any driver licence held by the defendant to an employee or agent of the Ministry of Justice at an office of that Ministry or at the District Court; and
+- (e) that if the order is served personally by an employee or agent of the Ministry of Justice or by an enforcement officer (including at the roadside), the defendant must surrender any physical driver licence held by the defendant to that employee, agent, or enforcement officer; and
+- (f) that if the order is served, but is not served personally, the defendant must post or deliver any physical driver licence held by the defendant to an employee or agent of the Ministry of Justice at an office of that Ministry or at the District Court; and
 - (g) if the defendant does not hold a current driver licence when the order takes effect, that—
   - (i) the defendant is disqualified from holding or obtaining a driver licence (including any limited licence) until the driver licence stop order is cancelled in accordance with [section 91G](#DLM5706327) or terminated in accordance with [section 91H](#DLM5706328); and
   - (ii) if the defendant is authorised to obtain a limited licence, the limited licence may not be issued by the Director until the driver licence stop order is so cancelled or terminated.
@@ -8020,6 +8246,8 @@ A defendant who is obliged to pay a traffic fine is liable to the imposition of 
 - Section 91E(3): amended, on 14 November 2018, by [section 150(2)](../2018/50-courts-matters-act-2018.md#DLM7371870) of the Courts Matters Act 2018 (2018 No 50).
 - Section 91E(3)(b): replaced, on 14 November 2018, by [section 150(3)](../2018/50-courts-matters-act-2018.md#DLM7371870) of the Courts Matters Act 2018 (2018 No 50).
 - Section 91E(3)(e): replaced, on 14 November 2018, by [section 150(4)](../2018/50-courts-matters-act-2018.md#DLM7371870) of the Courts Matters Act 2018 (2018 No 50).
+- Section 91E(3)(e): amended, on 19 May 2026, by [section 30(1)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443512) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 91E(3)(f): amended, on 19 May 2026, by [section 30(2)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443512) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 91E(3)(f): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 91E(3)(g)(ii): amended, on 1 April 2021, by [section 83](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286756) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
@@ -8032,7 +8260,8 @@ A defendant who is obliged to pay a traffic fine is liable to the imposition of 
 (1) A driver licence stop order that is imposed on a defendant takes effect—
 
 - (a) if the order is served personally on the defendant, immediately after the order is so served:
-- (b) if the order is served, but is not served personally, on the defendant and the defendant posts or delivers the driver licence to an employee or agent of the Ministry of Justice, immediately after that employee or agent receives the defendant's driver licence.
+- (b) if the order is served, but is not served personally, on a defendant who holds a physical driver licence and the defendant posts or delivers the physical driver licence to an employee or agent of the Ministry of Justice, immediately after that employee or agent receives the defendant’s physical driver licence:
+- (c) if the order is served, but is not served personally, on a defendant who holds an electronic driver licence, immediately after the Director prevents access to, or amends, the licence in accordance with [section 30(4C)](#DLM434583).
 
 (2) A driver licence stop order that is in effect continues in effect until it is cancelled under [section 91G](#DLM5706327) or terminated under [section 91H](#DLM5706328).
 
@@ -8047,6 +8276,8 @@ A defendant who is obliged to pay a traffic fine is liable to the imposition of 
 <details><summary>Amendment history</summary>
 
 - Section 91F: inserted, on 1 November 2013, by [section 7](../2011/31-land-transport-amendment-act-2011.md#DLM3556212) of the Land Transport Amendment Act 2011 (2011 No 31).
+- Section 91F(1)(b): replaced, on 19 May 2026, by [section 31](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443513) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 91F(1)(c): inserted, on 19 May 2026, by [section 31](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443513) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 91F(4): amended, on 1 April 2021, by [section 84](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286757) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
@@ -8066,15 +8297,19 @@ A defendant who is obliged to pay a traffic fine is liable to the imposition of 
 
 (4) The cancellation takes effect when it is shown on the national register maintained under [section 199](#DLM435603).
 
-(5) When the Director receives notice of the cancellation, the Director must, if the defendant's driver licence was surrendered and forwarded to the Director and the defendant is otherwise eligible to hold a current driver licence, replace the photographic driver licence and send it by ordinary post to the defendant's address recorded on the national register maintained under [section 199](#DLM435603).
+(5) When the Director receives notice of the cancellation,—
 
-(6) The chief executive of the Ministry of Justice must pay the Director the prescribed fee for replacing the photographic driver licence in accordance with subsection (5).
+- (a) in the case of the cancellation of a driver licence stop order relating to a physical driver licence, the Director must, if the defendant’s physical driver licence was surrendered and forwarded to the Director and the defendant is otherwise eligible to hold a current driver licence, replace the physical driver licence and send it by ordinary post to the defendant’s address recorded on the national register maintained under [section 199](#DLM435603); and
+- (b) in the case of the cancellation of a driver licence stop order relating to an electronic driver licence, the Director must follow the process prescribed by the regulations or rules to reverse the stop order.
+
+(6) The chief executive of the Ministry of Justice must pay the Director the prescribed fee for replacing the driver licence in accordance with subsection (5).
 
 <details><summary>Amendment history</summary>
 
 - Section 91G: inserted, on 1 November 2013, by [section 7](../2011/31-land-transport-amendment-act-2011.md#DLM3556212) of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 91G(3): amended, on 1 April 2021, by [section 85(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286758) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
-- Section 91G(5): amended, on 1 April 2021, by [section 85(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286758) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 91G(5): replaced, on 19 May 2026, by [section 32(1)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443514) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 91G(6): amended, on 19 May 2026, by [section 32(2)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443514) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 91G(6): amended, on 1 April 2021, by [section 85(3)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286758) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
@@ -8089,15 +8324,19 @@ A defendant who is obliged to pay a traffic fine is liable to the imposition of 
 
 (3) The termination takes effect when it is shown on the national register maintained under [section 199](#DLM435603).
 
-(4) When the Director receives notice of the termination, the Director must, if the defendant's driver licence was surrendered and forwarded to the Director and the defendant is otherwise eligible to hold a current driver licence, replace the photographic driver licence and send it by ordinary post to the defendant's address recorded on the national register maintained under [section 199](#DLM435603).
+(4) When the Director receives notice of the termination,—
 
-(5) The chief executive of the Ministry of Justice must pay the Director the prescribed fee for replacing the photographic driver licence in accordance with subsection (4).
+- (a) in the case of the termination of a driver licence stop order relating to a physical driver licence, the Director must, if the defendant’s physical driver licence was surrendered and forwarded to the Director and the defendant is otherwise eligible to hold a current driver licence, replace the physical driver licence and send it by ordinary post to the defendant’s address recorded on the national register maintained under [section 199](#DLM435603); and
+- (b) in the case of the termination of a driver licence stop order relating to an electronic driver licence, the Director must follow the process prescribed by the regulations or rules to reverse the stop order.
+
+(5) The chief executive of the Ministry of Justice must pay the Director the prescribed fee for replacing the driver licence in accordance with subsection (4).
 
 <details><summary>Amendment history</summary>
 
 - Section 91H: inserted, on 1 November 2013, by [section 7](../2011/31-land-transport-amendment-act-2011.md#DLM3556212) of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 91H(2): amended, on 1 April 2021, by [section 86(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286759) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
-- Section 91H(4): amended, on 1 April 2021, by [section 86(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286759) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 91H(4): replaced, on 19 May 2026, by [section 33(1)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443515) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 91H(5): amended, on 19 May 2026, by [section 33(2)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443515) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 91H(5): amended, on 1 April 2021, by [section 86(3)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286759) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
@@ -8291,7 +8530,7 @@ A defendant who is obliged to pay a traffic fine is liable to the imposition of 
 
 - (a) be in a form prescribed by regulations made under this Act or in a form to the same effect; and
 - (b) tell the person to whom it is given that the person is suspended from holding or obtaining a driver licence for 28 days; and
-- (c) require the person to immediately surrender any driver licence that the person has to the enforcement officer; and
+- (c) require the person to immediately surrender any physical driver licence that the person has to the enforcement officer; and
 - (d) outline the person's rights of appeal under [sections 101](#DLM435069) and [109](#DLM435088).
 
 (3) A suspension under this section starts immediately after the notice is given to the person to whom it applies.
@@ -8333,6 +8572,7 @@ A defendant who is obliged to pay a traffic fine is liable to the imposition of 
 - Section 95(1A): amended, on 16 January 2006, by [section 49(3)](../2005/77-land-transport-amendment-act-2005.md#DLM352930) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 95(1A)(b): amended, on 16 January 2006, by [section 49(4)](../2005/77-land-transport-amendment-act-2005.md#DLM352930) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 95(2)(b): amended, on 11 August 2017, by [section 92(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960898) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 95(2)(c): amended, on 19 May 2026, by [section 34](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443516) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 95(2)(c): amended, on 11 August 2017, by [section 92(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960898) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 95(6)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 95(8): added, on 29 December 2001, by [section 10(2)](../2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md#DLM128664) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
@@ -8415,6 +8655,7 @@ A defendant who is obliged to pay a traffic fine is liable to the imposition of 
 - (a) complete a notice in the prescribed form, or in a form to the same effect, acknowledging the seizure and impoundment, and setting out (if the particulars are reasonably ascertainable)—
   - (i) the full name and full address of the driver; and
   - (ia) the driver’s electronic address (if the driver has an electronic address); and
+  - (ib) the driver’s mobile phone number (if the driver has a mobile phone number); and
   - (ii) the year and make of the vehicle, and its registration plate details or vehicle identification number; and
   - (iia) if subsection (1A) applies, the date and time of the alleged offence; and
   - (iii) the date and time of the seizure; and
@@ -8426,12 +8667,13 @@ A defendant who is obliged to pay a traffic fine is liable to the imposition of 
 - (da) give or send a copy of the notice to the storage provider who stores the motor vehicle; and
 - (e) retain a copy of the notice for 12 months.
 
-(2AAA) For the purposes of subsection (2)(c), if the registered person is not present at the time of the seizure, the enforcement officer must, as soon as practicable, send a copy of the notice to the registered person—
+(2AAA) For the purposes of subsection (2)(c), if the registered person is not present at the time of the seizure, the enforcement officer must, as soon as practicable, give the notice to the registered person in one of the following ways:
 
-- (a) by post addressed to that person at their last known place of residence or business, their last known postal address, or their address as recorded on the register of motor vehicles or any other register administered by the Agency; or
-- (b) by electronic means addressed to that person at—
+- (a) by sending a copy of the notice to the registered person by post addressed to that person at their last known place of residence or business, their last known postal address, or their address as recorded on the register of motor vehicles or any other register administered by the Agency; or
+- (b) by sending a copy of the notice to the registered person by electronic means to—
   - (i) an electronic address that the person has given to an enforcement authority; or
-  - (ii) otherwise, the person’s last known electronic address.
+  - (ii) if no electronic address is given, the person’s last known electronic address; or
+- (c) by sending an electronic notification to the registered person that states where they can access the notice electronically (if the registered person has agreed to that method of electronic notification and access).
 
 (2A) The driver of a motor vehicle seized or impounded under this section must, if requested to do so by an enforcement officer,—
 
@@ -8441,7 +8683,7 @@ A defendant who is obliged to pay a traffic fine is liable to the imposition of 
   - (iia) electronic address (if the driver has an electronic address); and
   - (iii) date of birth; and
   - (iv) occupation; and
-  - (v) telephone number; and
+  - (v) mobile phone number (if the driver has a mobile phone number) or otherwise another phone number (if the driver has another phone number); and
   - (vi) driver licence number:
 - (b) provide, if known to the driver and the driver is not the registered person, the registered person's—
   - (i) full name; and
@@ -8449,7 +8691,7 @@ A defendant who is obliged to pay a traffic fine is liable to the imposition of 
   - (iia) electronic address (if the person has an electronic address); and
   - (iii) date of birth; and
   - (iv) occupation; and
-  - (v) telephone number.
+  - (v) mobile phone number (if the registered person has a mobile phone number) or otherwise another phone number (if the registered person has another phone number).
 
 (3) The relevant person specified in subsection (6B) has the rights of appeal provided in [sections 102](#DLM435070) and [110](#DLM435089).
 
@@ -8516,14 +8758,17 @@ A defendant who is obliged to pay a traffic fine is liable to the imposition of 
 - Section 96(2): amended, on 1 March 2024, by [section 12(4)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842462) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 96(2)(a)(i): amended, on 1 December 2009, by [section 22(4)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095544) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 96(2)(a)(ia): inserted, on 1 March 2024, by [section 12(5)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842462) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 96(2)(a)(ib): inserted, on 19 May 2026, by [section 35(1)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443517) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 96(2)(a)(iia): inserted, on 2 May 2003 by [section 8(3)](../2003/11-land-transport-unauthorised-street-and-drag-racing-amendment-act-2003.md#DLM187886) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
 - Section 96(2)(c): replaced, on 1 March 2024, by [section 12(6)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842462) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 96(2)(d): replaced, on 1 March 2024, by [section 12(6)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842462) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 96(2)(da): inserted, on 1 March 2024, by [section 12(6)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842462) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
-- Section 96(2AAA): inserted, on 1 March 2024, by [section 12(7)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842462) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 96(2AAA): replaced, on 19 May 2026, by [section 35(2)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443517) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 96(2A): inserted, on 1 December 2009, by [section 22(5)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095544) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 96(2A)(a)(iia): inserted, on 1 March 2024, by [section 12(8)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842462) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 96(2A)(a)(v): replaced, on 19 May 2026, by [section 35(3)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443517) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 96(2A)(b)(iia): inserted, on 1 March 2024, by [section 12(9)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842462) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 96(2A)(b)(v): replaced, on 19 May 2026, by [section 35(4)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443517) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 96(3): amended, on 1 March 2024, by [section 12(10)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842462) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 96(4): substituted, on 1 December 2009, by [section 22(6)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095544) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 96(4): amended, on 1 March 2024, by [section 12(11)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842462) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
@@ -8657,8 +8902,10 @@ A defendant who is obliged to pay a traffic fine is liable to the imposition of 
 - (a) complete a notice in the prescribed form, or in a form to the same effect, acknowledging the seizure and impoundment, and setting out (if the particulars are reasonably ascertainable)—
   - (i) the full name and full address of the driver; and
   - (ia) the driver’s electronic address (if the driver has an electronic address); and
+  - (ib) the driver’s mobile phone number (if the driver has a mobile phone number); and
   - (ii) the full name and full address of the transport service operator, if different from the driver; and
   - (iia) the transport service operator’s electronic address (if the transport service operator is different from the driver and has an electronic address); and
+  - (iib) the transport service operator’s mobile phone number (if the transport service operator has a mobile phone number); and
   - (iii) the year of manufacture and make of the vehicle, and its registration plate details or vehicle identification number; and
   - (iv) the date and time of the seizure; and
   - (v) the place where the vehicle is to be impounded; and
@@ -8669,12 +8916,13 @@ A defendant who is obliged to pay a traffic fine is liable to the imposition of 
 - (da) give or send a copy of the notice to the storage provider who stores the motor vehicle; and
 - (e) retain a copy of the notice for 12 months.
 
-(2AAA) For the purposes of subsection (2)(c), if the registered person is not present at the time of the seizure, the enforcement officer must, as soon as practicable, send a copy of the notice to the registered person—
+(2AAA) For the purposes of subsection (2)(c), if the registered person is not present at the time of the seizure, the enforcement officer must, as soon as practicable, give the notice to the registered person in one of the following ways:
 
-- (a) by post addressed to that person at their last known place of residence or business, their last known postal address, or their address as recorded on the register of motor vehicles or any other register administered by the Agency; or
-- (b) by electronic means addressed to that person at—
+- (a) by sending a copy of the notice to the registered person by post addressed to that person at their last known place of residence or business, their last known postal address, or their address as recorded on the register of motor vehicles or any other register administered by the Agency; or
+- (b) by sending a copy of the notice to the registered person by electronic means to—
   - (i) an electronic address that the person has given to an enforcement authority; or
-  - (ii) otherwise, the person’s last known electronic address.
+  - (ii) if no electronic address is given, the person’s last known electronic address; or
+- (c) by sending an electronic notification to the registered person that states where they can access the notice electronically (if the registered person has agreed to that method of electronic notification and access).
 
 (2A) The driver of a motor vehicle seized or impounded under this section must, if requested to do so by an enforcement officer,—
 
@@ -8684,14 +8932,14 @@ A defendant who is obliged to pay a traffic fine is liable to the imposition of 
   - (iia) electronic address (if the driver has an electronic address); and
   - (iii) date of birth; and
   - (iv) occupation; and
-  - (v) telephone number; and
+  - (v) mobile phone number (if the driver has a mobile phone number) or otherwise another phone number (if the driver has another phone number); and
   - (vi) driver licence number:
 - (b) provide, if known to the driver and different from the driver, the transport service operator’s—
   - (i) full name; and
   - (ii) full address; and
   - (iia) electronic address (if the transport service operator has an electronic address); and
   - (iii) date of birth (if an individual); and
-  - (iv) telephone number.
+  - (iv) mobile phone number (if the transport service operator has a mobile phone number) or otherwise another phone number (if the transport service operator has another phone number).
 
 (3) The relevant person specified in subsection (7) has the rights of appeal provided in [sections 102](#DLM435070) and [110](#DLM435089).
 
@@ -8726,15 +8974,19 @@ A defendant who is obliged to pay a traffic fine is liable to the imposition of 
 - Section 96A: inserted, on 1 October 2007, by [section 51](../2005/77-land-transport-amendment-act-2005.md#DLM352932) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 96A(2)(a)(i): amended, on 1 December 2009, by [section 23(1)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095545) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 96A(2)(a)(ia): inserted, on 1 March 2024, by [section 14(1)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832364) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 96A(2)(a)(ib): inserted, on 19 May 2026, by [section 36(1)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443518) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 96A(2)(a)(ii): amended, on 1 December 2009, by [section 23(2)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095545) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 96A(2)(a)(iia): inserted, on 1 March 2024, by [section 14(2)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832364) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 96A(2)(a)(iib): inserted, on 19 May 2026, by [section 36(2)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443518) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 96A(2)(c): replaced, on 1 March 2024, by [section 14(3)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832364) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 96A(2)(d): replaced, on 1 March 2024, by [section 14(3)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832364) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 96A(2)(da): inserted, on 1 March 2024, by [section 14(3)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832364) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
-- Section 96A(2AAA): inserted, on 1 March 2024, by [section 14(4)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832364) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 96A(2AAA): replaced, on 19 May 2026, by [section 36(3)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443518) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 96A(2A): inserted, on 1 December 2009, by [section 23(3)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095545) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 96A(2A)(a)(iia): inserted, on 1 March 2024, by [section 14(5)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832364) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 96A(2A)(a)(v): replaced, on 19 May 2026, by [section 36(4)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443518) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 96A(2A)(b)(iia): inserted, on 1 March 2024, by [section 14(6)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832364) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 96A(2A)(b)(iv): replaced, on 19 May 2026, by [section 36(5)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443518) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 96A(3): amended, on 1 March 2024, by [section 14(7)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832364) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 96A(4): substituted, on 1 December 2009, by [section 23(4)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095545) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 96A(4): amended, on 1 March 2024, by [section 14(8)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832364) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
@@ -9508,9 +9760,9 @@ In this Part,—
 - (a) is revoked or may not be issued (as the case may be); and
 - (b) may, when a driver licence stop order is cancelled under [section 91G](#DLM5706327) or terminated under [section 91H](#DLM5706328), be reissued or issued (as the case may be) unless the person is otherwise disqualified from holding a limited licence.
 
-(8) A person who holds a limited licence that is revoked under subsection (7) must immediately surrender their photographic driver licence to the court by which the person was convicted, to an enforcement officer, or at an office of the Agency (whether or not demand is made on the person).
+(8) A person who holds a limited licence that is revoked under subsection (7) must immediately surrender any physical driver licence to the court by which the person was convicted, to an enforcement officer, or at an office of the Agency (whether or not demand is made on the person).
 
-(8A) The holder of a limited licence that is revoked under subsection (7A) must immediately, and whether demand is made on the holder or not, surrender his or her photographic driver licence to an employee or agent of the Ministry of Justice or at an office of that Ministry or at the court.
+(8A) The holder of a limited licence that is revoked under subsection (7A) must immediately, and whether demand is made on the holder or not, surrender any physical driver licence to an employee or agent of the Ministry of Justice or at an office of that Ministry or at the court.
 
 (9) Despite [section 104(3)(b)](#DLM435078), the court may not make an order under this section unless the applicant satisfies the court that no more than 20 of the demerit points were accumulated while driving in a passenger service.
 
@@ -9527,7 +9779,9 @@ In this Part,—
 - Section 105(7)(a): amended, on 23 July 2011, by [section 11(2)](../2011/31-land-transport-amendment-act-2011.md#DLM3556237) of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 105(7A): inserted, on 1 November 2013, by [section 11(3)](../2011/31-land-transport-amendment-act-2011.md#DLM3556237) of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 105(8): replaced, on 1 April 2021, by [section 96(3)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286768) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 105(8): amended, on 19 May 2026, by [section 37(1)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443519) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 105(8A): inserted, on 1 November 2013, by [section 11(5)](../2011/31-land-transport-amendment-act-2011.md#DLM3556237) of the Land Transport Amendment Act 2011 (2011 No 31).
+- Section 105(8A): amended, on 19 May 2026, by [section 37(2)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443519) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 105(9): added, on 22 June 2005, by [section 59](../2005/77-land-transport-amendment-act-2005.md#DLM352944) of the Land Transport Amendment Act 2005 (2005 No 77).
 
 </details>
@@ -9549,7 +9803,8 @@ In this Part,—
 (5) Subsection (1) does not apply—
 
 - (a) if a right of appeal to the District Court against the decision concerned is conferred by any other section of this Act:
-- (b) to any decision made in relation to a class exemption, including a decision to grant (or not to grant), to amend, or to revoke a class exemption.
+- (b) to any decision made in relation to a class exemption, including a decision to grant (or not to grant), to amend, or to revoke a class exemption:
+- (c) to any decision made in relation to the extension of a land transport document, or of a class or type of land transport document, under [section 209B](#LMS1616511), including a decision to grant (or not to grant), to amend, to replace, or to revoke an extension.
 
 <details><summary>Amendment history</summary>
 
@@ -9558,6 +9813,7 @@ In this Part,—
 - Section 106(3): amended, on 1 April 2021, by [section 97](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286769) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 106(4): amended, on 1 April 2021, by [section 97](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286769) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 106(5): replaced, on 1 April 2021, by [section 6](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS369781) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+- Section 106(5)(c): inserted, on 19 May 2026, by [section 38](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443520) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 
 </details>
 
@@ -9939,7 +10195,7 @@ An enforceable undertaking takes effect and becomes enforceable when the Directo
 - (a) direct a person on a road (whether or not in charge of a vehicle) to give the person's full name, full address, electronic address (if the person has an electronic address), date of birth, occupation, and telephone number, or such of those particulars as the enforcement officer may specify, and give any other particulars required as to the person's identity, and (unless the person is for the time being detained or under arrest under any enactment) give such information as is within the person's knowledge and as may lead to the identification of the driver or person in charge of a vehicle:
 - (b) inspect, test, and examine—
   - (i) the brakes or any other part of a vehicle on a road or any associated equipment; or
-  - (ii) a land transport document, or a document resembling a land transport document, displayed or carried on the vehicle:
+  - (ii) a land transport document, or a document resembling a land transport document, displayed, electronically available (if the regulations or rules allow), or carried on the vehicle:
 - (c) if the enforcement officer believes on reasonable grounds that a vehicle on a road causes an obstruction in the road or to a vehicle entrance to any property or that the removal of the vehicle is desirable in the interests of road safety or for the convenience or in the interests of the public,—
   - (i) enter, or authorise another person to enter, the vehicle for the purpose of moving it or preparing it for movement; and
   - (ii) move, or authorise another person to move, the vehicle to a place where it does not constitute a traffic hazard:
@@ -9970,6 +10226,7 @@ An enforceable undertaking takes effect and becomes enforceable when the Directo
 - Section 113(1)(a): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 113(2)(a): amended, on 1 March 2024, by [section 19(2)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832365) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 113(2)(a): amended, on 1 December 2009, by [section 29](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095555) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 113(2)(b)(ii): amended, on 19 May 2026, by [section 39](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443521) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 113(2)(f): added, on 1 October 2007, by [section 62](../2005/77-land-transport-amendment-act-2005.md#DLM352950) of the Land Transport Amendment Act 2005 (2005 No 77).
 
 </details>
@@ -10043,7 +10300,7 @@ An enforceable undertaking takes effect and becomes enforceable when the Directo
 
 - (a) has been inspected by a person authorised by the Director; and
 - (b) the person is satisfied that the vehicle has been made to comply with the regulations and the rules or with the particular requirement of the regulations or the rules; and
-- (c) new evidence of vehicle inspection has been issued for the vehicle by a person authorised by the Director and is displayed on that vehicle.
+- (c) new evidence of vehicle inspection has been issued for the vehicle by a person authorised by the Director and is displayed on that vehicle or electronically available (if the regulations or rules allow).
 
 (2A) Despite subsection (2), the enforcement officer may specify that the notice in subsection (1) continues in force until—
 
@@ -10056,7 +10313,7 @@ An enforceable undertaking takes effect and becomes enforceable when the Directo
 - (b) give the driver or owner of the vehicle a notice in a form approved by the Director by notice in the *Gazette* stating that the vehicle must be removed from the road and may not be driven on a road until—
   - (i) it has been inspected by a person authorised by the Director; and
   - (ii) the person is satisfied that the vehicle is in a safe condition for driving on the road; and
-  - (iii) new evidence of vehicle inspection has been issued for the vehicle by a person authorised by the Director and is displayed on that vehicle.
+  - (iii) new evidence of vehicle inspection has been issued for the vehicle by a person authorised by the Director and is displayed on that vehicle or electronically available (if the regulations or rules allow).
 
 (3A) When issuing a notice under subsection (3), an enforcement officer may direct the driver or owner of the vehicle to comply with any applicable requirements with respect to the noise emitted by the vehicle's exhaust system if the enforcement officer believes on reasonable grounds that the vehicle does not comply with those requirements.
 
@@ -10077,11 +10334,13 @@ An enforceable undertaking takes effect and becomes enforceable when the Directo
 - Section 115(1)(b): amended, on 7 August 2011, by [section 68(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231244) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 115(2): substituted, on 16 January 2006, by [section 65](../2005/77-land-transport-amendment-act-2005.md#DLM352954) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 115(2)(a): amended, on 1 April 2021, by [section 103(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286783) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 115(2)(c): amended, on 19 May 2026, by [section 40(1)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443522) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 115(2)(c): amended, on 1 April 2021, by [section 103(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286783) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 115(2A): inserted, on 16 January 2006, by [section 65](../2005/77-land-transport-amendment-act-2005.md#DLM352954) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 115(3)(a): amended, on 7 August 2011, by [section 68(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231244) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 115(3)(b): amended, on 1 April 2021, by [section 103(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286783) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 115(3)(b)(i): amended, on 1 April 2021, by [section 103(3)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286783) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 115(3)(b)(iii): amended, on 19 May 2026, by [section 40(2)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443522) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 115(3)(b)(iii): amended, on 1 April 2021, by [section 103(3)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286783) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 115(3A): inserted, on 1 December 2009, by [section 31](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095557) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 115(3B): inserted, on 1 December 2009, by [section 31](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095557) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
@@ -10140,7 +10399,12 @@ must release the vehicle to that person immediately.
 
 (5) Subsection (4) does not apply if the registered person or hirer has been arrested or detained in relation to the suspected offence.
 
-(6) If the holder of a transport service licence employs any person to drive a vehicle under that licence, the licence holder, on being informed of any offence alleged to have been committed by that person or by a person driving a vehicle being used under the licence, and on being requested to do so by an enforcement officer, must supply in writing the driver’s full name, full address, and electronic address (if the driver has an electronic address).
+(6) If the holder of a transport service licence employs a person to drive a vehicle under that licence, the licence holder, on being informed of any offence alleged to have been committed by that person or by a person driving a vehicle being used under the licence, and on being requested to do so by an enforcement officer, must supply in writing, the driver’s—
+
+- (a) full name; and
+- (b) full address; and
+- (c) electronic address (if the driver has an electronic address); and
+- (d) mobile phone number (if the driver has a mobile phone number).
 
 1962 No 135 [s 67](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md); 1989 No 74 [s 32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
 
@@ -10156,8 +10420,7 @@ must release the vehicle to that person immediately.
 - Section 118(3): amended, on 1 October 2007, by [section 66(2)(b)](../2005/77-land-transport-amendment-act-2005.md#DLM352955) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 118(4): replaced, on 1 March 2024, by [section 21(4)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842472) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 118(5): amended, on 1 March 2024, by [section 21(3)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842472) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
-- Section 118(6): added, on 1 October 2007, by [section 66(3)](../2005/77-land-transport-amendment-act-2005.md#DLM352955) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 118(6): amended, on 1 March 2024, by [section 21(5)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842472) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 118(6): replaced, on 19 May 2026, by [section 41](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443523) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 118 compare note: substituted, on 1 October 2007, by [section 66(4)](../2005/77-land-transport-amendment-act-2005.md#DLM352955) of the Land Transport Amendment Act 2005 (2005 No 77).
 
 </details>
@@ -10574,8 +10837,9 @@ Any enforcement officer who is in uniform or who produces evidence of identity a
 
 - (a) may enforce the provisions of any stationary vehicle offence or special vehicle lane offence:
 - (b) may, in relation to enforcing the provisions of any stationary vehicle offence or special vehicle lane offence, direct any person on any road, and apparently in charge of or in any vehicle, to—
-  - (i) provide the person’s full name and full address and give any other identifying particulars required as to the person’s identity (for example, the person’s date of birth, occupation, and telephone number):
-  - (ii) give any information that is within the person’s knowledge and that may lead to the identification of the driver or person in charge of any vehicle (for example, the other person’s full name, full address, date of birth, occupation, and telephone number):
+  - (i) provide the person’s full name, full address, and electronic address (if the person has an electronic address):
+  - (ii) give any other particulars required as to the person’s identity (for example, the person’s date of birth, occupation, mobile phone number, or any other phone number):
+  - (iii) give any information that the person has that may lead to the identification of the driver or person in charge of any vehicle (for example, the full name, full address, electronic address, date of birth, occupation, mobile phone number, or any other phone number of the driver or person in charge of the vehicle):
 - (c) may direct the driver or person in charge of any vehicle on any road to remove the vehicle from the road or any specified part of any road, if the parking warden believes on reasonable grounds that—
   - (i) the vehicle causes an obstruction in the road or to any vehicle entrance to any property; or
   - (ii) the removal of the vehicle is desirable in the interests of road safety or for the convenience or in the interests of the public:
@@ -10601,6 +10865,9 @@ Any enforcement officer who is in uniform or who produces evidence of identity a
 
 - Section 128E: inserted, on 10 May 2011, by [section 71](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231247) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 128E(1)(b): replaced, on 1 August 2012, by [section 12](../2011/31-land-transport-amendment-act-2011.md#DLM3850900) of the Land Transport Amendment Act 2011 (2011 No 31).
+- Section 128E(1)(b)(i): replaced, on 19 May 2026, by [section 42](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443524) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 128E(1)(b)(ii): replaced, on 19 May 2026, by [section 42](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443524) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 128E(1)(b)(iii): inserted, on 19 May 2026, by [section 42](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443524) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 128E(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 128E(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
@@ -10614,12 +10881,18 @@ Any enforcement officer who is in uniform or who produces evidence of identity a
 
 (2) If a person fails to provide evidence of payment after a direction is given under subsection (1), the enforcement officer may—
 
-- (a) direct the person to provide the person’s full name, full address, telephone number, and date of birth; and
+- (a) direct the person to provide the person’s—
+  - (i) full name; and
+  - (ii) full address; and
+  - (iii) electronic address (if the person has an electronic address); and
+  - (iv) mobile phone number (if the person has a mobile phone number) or otherwise another phone number (if the person has another phone number); and
+  - (v) date of birth; and
 - (b) direct the person not to board, or direct the person to disembark, the public transport service concerned.
 
 <details><summary>Amendment history</summary>
 
 - Section 128F: inserted, on 11 August 2017, by [section 38](../2017/34-land-transport-amendment-act-2017.md#DLM6960780) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 128F(2)(a): replaced, on 19 May 2026, by [section 43](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443525) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 
 </details>
 
@@ -10796,7 +11069,7 @@ whether or not (in the case of a person referred to in paragraph (b) or paragrap
 - (c) the person has given the enforcement authority a statutory declaration—
   - (i) identifying the driver, by giving—
     - (A) the full name and full address of the driver; and
-    - (B) any other identifying particulars, so far as they are within the person’s knowledge, such as the driver’s date of birth, occupation, telephone number, or electronic address; or
+    - (B) any other identifying particulars, so far as they are within the person’s knowledge, such as the driver’s date of birth, occupation, mobile phone number or any other phone number, or electronic address; or
   - (ii) establishing that the person could not identify the driver, after taking all reasonable steps to do so.
 
 (5) In proceedings for a moving vehicle offence or a special vehicle lane offence, a statutory declaration given under subsection (4) is, in the absence of proof to the contrary, sufficient evidence of the matters stated in the declaration; and it is admissible for all purposes of any proceedings under this section.
@@ -10812,6 +11085,7 @@ whether or not (in the case of a person referred to in paragraph (b) or paragrap
 - Section 133(3): amended, on 10 May 2011, by [section 72(5)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231250) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 133(4)(b): amended, on 1 March 2024, by [section 23(1)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842474) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 133(4)(c)(i): replaced, on 1 August 2012, by [section 13](../2011/31-land-transport-amendment-act-2011.md#DLM3556238) of the Land Transport Amendment Act 2011 (2011 No 31).
+- Section 133(4)(c)(i)(B): amended, on 19 May 2026, by [section 44](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1447674) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 133(4)(c)(i)(B): amended, on 1 March 2024, by [section 23(2)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842474) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 133(5): amended, on 10 May 2011, by [section 72(6)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231250) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
@@ -10845,7 +11119,7 @@ whether or not (in the case of a person referred to in paragraph (b) or paragrap
 - (c) he or she has given the enforcement authority a statutory declaration that—
   - (i) identifies another person who was, at the time of the alleged offence, lawfully entitled to possession, or was unlawfully in charge, of the vehicle by providing—
     - (A) the full name and full address of the other person; and
-    - (B) any other identifying particulars of the other person that are known to the person making the declaration (for example, the other person's date of birth, occupation, telephone number, or electronic address); or
+    - (B) any other identifying particulars of the other person that are known to the person making the declaration (for example, the other person's date of birth, occupation, mobile phone number or any other phone number, or electronic address); or
   - (ii) establishes that the person making the declaration was unable to identify the other person after taking all reasonable steps to do so.
 
 (5) In the case of any stationary vehicle offence, any defence available under subsection (3) or (4) is in addition to and not in substitution for any defences available under the enactment creating the offence.
@@ -10858,6 +11132,7 @@ whether or not (in the case of a person referred to in paragraph (b) or paragrap
 - Section 133A(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 133A(4)(a)(i): amended, on 1 March 2024, by [section 24(1)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842475) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 133A(4)(c): replaced, on 1 August 2012, by [section 14](../2011/31-land-transport-amendment-act-2011.md#DLM3850901) of the Land Transport Amendment Act 2011 (2011 No 31).
+- Section 133A(4)(c)(i)(B): amended, on 19 May 2026, by [section 45](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1447681) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 133A(4)(c)(i)(B): amended, on 1 March 2024, by [section 24(2)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842475) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 
 </details>
@@ -10997,18 +11272,23 @@ whether or not (in the case of a person referred to in paragraph (b) or paragrap
 - (a) by attaching it, or a copy of it, to the vehicle to which the notice relates; or
 - (b) by delivering it, or a copy of it, personally to the person who appears to have committed the infringement offence; or
 - (ba) by delivering it, or a copy of it, personally to the person who appears to be in charge of the vehicle to which the notice relates; or
-- (c) by sending it, or a copy of it, to the person who appears to have committed the infringement offence—
-  - (i) by post addressed to the person at their last known place of residence or business or last known postal address; or
-  - (ii) by electronic means addressed to the person at their electronic address; or
-- (d) if the person is the holder of a land transport document, by serving it, or a copy of it, on that person—
-  - (i) by post at the last address the person provided for service for the purposes of that land transport document; or
-  - (ii) by electronic means at their electronic address.
+- (c) by sending to the person who appears to have committed the infringement offence—
+  - (i) the infringement notice (or a copy of it) by post, addressed to the person at their last known place of residence or business or last known postal address; or
+  - (ii) the infringement notice (or a copy of it) to the person’s electronic address; or
+  - (iii) an electronic notification that states where the person can access the infringement notice (or a copy of it) by electronic means (if the person has agreed to that method of electronic notification and access); or
+- (d) if the person is the holder of a land transport document, by sending to the person—
+  - (i) the infringement notice (or a copy of it) by post to the last address the person provided for the purposes of that land transport document; or
+  - (ii) the infringement notice (or a copy of it) to the person’s electronic address; or
+  - (iii) an electronic notification that states where the person can access the infringement notice (or a copy of it) by electronic means (if the person has agreed to that method of electronic notification and access).
 
 (3) An infringement notice that—
 
 - (a) is attached to a vehicle under subsection (2)(a) or personally delivered under subsection (2)(b) or (ba) must be treated as having been served on every person liable in respect of the alleged offence when it is attached to the vehicle or personally delivered:
 - (b) is sent to a person by post under subsection (2)(c)(i) or (d)(i) must be treated as having been served on the person when it would have been delivered in the ordinary course of post:
-- (c) is sent electronically to a person under subsection (2)(c)(ii) or (d)(ii) must, unless the contrary is shown, be treated as having been sent to, or served on, the person at the time the electronic communication containing the notice first enters an information system that is outside the control of the enforcement officer.
+- (c) is sent to an electronic address under subsection (2)(c)(ii) or (d)(ii) must, unless the contrary is shown, be treated as having been sent to, or served on, the person at the time the electronic communication containing the notice first enters an information system that is outside the control of the enforcement officer:
+- (d) is served in the way described in subsection (2)(c)(iii) or (d)(iii) must, unless the contrary is shown, be treated as having been sent to, or served on, the person at the time the electronic communication containing the notification of the infringement notice is listed as sent in the information system used to send the electronic communication.
+
+(4) For the purposes of subsection (3)(c) and (d), in proving the sending of any electronic communication, it is sufficient to prove that the electronic communication was properly addressed and sent.
 
 (4) *\[Repealed\]*
 
@@ -11021,7 +11301,7 @@ whether or not (in the case of a person referred to in paragraph (b) or paragrap
 
 **Service of reminder notice**
 
-(6A) Despite [section 24(1)(e)](../1957/87-summary-proceedings-act-1957.md#DLM311378) of the Summary Proceedings Act 1957, a reminder notice may be served on a person for the purposes of [section 21(2)](../1957/87-summary-proceedings-act-1957.md#DLM311346) of that Act by serving the notice in accordance with subsection (2)(c)(ii) or (d)(ii) in addition to the other modes of service set out in section 24(1) of that Act and without otherwise limiting or affecting the operation of section 24 of that Act.
+(6A) Despite [section 24(1)(e)](../1957/87-summary-proceedings-act-1957.md#DLM311378) of the Summary Proceedings Act 1957, a reminder notice may be served on a person for the purposes of [section 21(2)](../1957/87-summary-proceedings-act-1957.md#DLM311346) of that Act by serving the notice in accordance with subsection (2)(c)(ii) or (iii) or (d)(ii) or (iii) in addition to the other modes of service set out in section 24(1) of that Act and without otherwise limiting or affecting the operation of section 24 of that Act.
 
 (7) *\[Repealed\]*
 
@@ -11053,19 +11333,23 @@ Subsections 139(8) to (13) and the heading above subsection (8) are repealed (by
 <details><summary>Amendment history</summary>
 
 - Section 139(2)(ba): inserted, on 11 August 2017, by [section 96(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960903) of the Land Transport Amendment Act 2017 (2017 No 34).
-- Section 139(2)(c): replaced, on 1 March 2024, by [section 25(1)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842476) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
-- Section 139(2)(d): replaced, on 1 March 2024, by [section 25(1)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842476) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 139(2)(c): replaced, on 19 May 2026, by [section 46(1)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443526) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 139(2)(d): replaced, on 19 May 2026, by [section 46(2)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443526) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 139(3): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 139(3)(a): replaced, on 11 August 2017, by [section 96(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960903) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 139(3)(a): amended, on 1 March 2024, by [section 25(2)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842476) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 139(3)(b): amended, on 1 March 2024, by [section 25(3)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842476) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 139(3)(c): inserted, on 1 March 2024, by [section 25(4)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842476) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 139(3)(c): amended, on 19 May 2026, by [section 46(3)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443526) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 139(3)(d): inserted, on 19 May 2026, by [section 46(4)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443526) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 139(4): inserted, on 19 May 2026, by [section 46(5)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443526) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 139(4): repealed, on 1 August 2012, by [section 15](../2011/31-land-transport-amendment-act-2011.md#DLM3850902) of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 139(5): repealed, on 1 August 2012, by [section 15](../2011/31-land-transport-amendment-act-2011.md#DLM3850902) of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 139(6): added, on 10 May 2011, by [section 75](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231254) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 139(6)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 139(6A) heading: inserted, on 1 March 2024, by [section 25(5)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842476) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 139(6A): inserted, on 1 March 2024, by [section 25(5)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842476) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 139(6A): amended, on 19 May 2026, by [section 46(6)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443526) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 139(7): repealed, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 139(8): inserted, on 1 March 2024, by [section 25(6)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842476) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 139(8) heading: repealed, on 20 October 2022, by section 139(13).
@@ -11893,7 +12177,7 @@ is, in the absence of evidence to the contrary, sufficient evidence of the rule 
 
 (1) Without limiting the general power to make rules under [section 152](#DLM435179), ordinary rules may—
 
-- (a) put in place a system or provide for the licensing of drivers of motor vehicles, including provisions for the issue, endorsement, alteration, replacement, renewal, surrender, suspension, expiry, and revocation of licences:
+- (a) put in place a system or provide for the licensing of drivers of motor vehicles, including provisions for the issue, production, endorsement, alteration, replacement, renewal, surrender, suspension, expiry, and revocation of driver licences:
 - (b) specify different requirements for drivers of different age groups or experience, including requirements concerning the issue and expiry of licences:
 - (c) provide for different classes of driver licences, and for the endorsement of licences for different purposes, and specify their effect:
 - (d) specify the documentary evidence and other information to be submitted with applications concerning driver licences:
@@ -11933,6 +12217,8 @@ is, in the absence of evidence to the contrary, sufficient evidence of the rule 
 
 <details><summary>Amendment history</summary>
 
+- Section 154(1)(a): amended, on 19 May 2026, by [section 47(1)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1446488) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 154(1)(a): amended, on 19 May 2026, by [section 47(2)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1446488) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 154(1)(h): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 154(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
@@ -11951,7 +12237,7 @@ is, in the absence of evidence to the contrary, sufficient evidence of the rule 
   - (ii) empowering persons to direct the recall of vehicles:
   - (iii) specifying the persons who may be directed to recall a vehicle (including the manufacturer, the agent of the manufacturer, the importer of the vehicle, the person or organisation responsible for certifying that a vehicle complies with standards or requirements imposed by the rules, or any other person responsible for the presence of a vehicle on a road):
 - (d) require and provide for vehicle identification numbers to be assigned to motor vehicles being operated in New Zealand:
-- (e) provide for the periodical or other examination of motor vehicles and the issue of evidence of vehicle inspection and certificates of loading:
+- (e) provide for the periodical or other examination of motor vehicles, including the requirement for a vehicle or class of vehicles to present for inspection if a safety issue has been identified, and the issue of evidence of vehicle inspection and certificates of loading:
 - (ea) provide for the periodical or other examination of traction engines and the issue of a certificate of compliance for boilers and other pressure vessels:
 - (f) subject to [Part 17](#DLM2214226),—
   - (i) specify when vehicles are to be registered, deregistered, or re-registered:
@@ -11989,6 +12275,7 @@ is, in the absence of evidence to the contrary, sufficient evidence of the rule 
 
 <details><summary>Amendment history</summary>
 
+- Section 155(1)(e): amended, on 19 May 2026, by [section 48](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443527) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 155(1)(ea): inserted, on 16 January 2006, by [section 75](../2005/77-land-transport-amendment-act-2005.md#DLM352969) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 155(1)(f): amended, on 1 May 2011, by [section 35(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 155(1)(g): inserted, on 23 February 2022, by [section 5](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS604283) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
@@ -12390,9 +12677,11 @@ is, in the absence of evidence to the contrary, sufficient evidence of the rule 
 
 (2) Before making an ordinary rule, the Minister must—
 
-- (a) publish a notice of his or her intention to make the rule; and
-- (b) give interested persons a reasonable time, which must be specified in the notice published under paragraph (a), to make submissions on the proposal; and
-- (c) consult with such persons, representative groups within the land transport system or elsewhere, government departments, and Crown entities as the Minister in each case considers appropriate.
+- (a) publish a notice of their proposal to make the rule, which must specify a reasonable time for interested persons to make submissions on the proposal; and
+- (b) consult any persons that the Minister considers appropriate, which may include—
+  - (i) representative groups within the land transport system or elsewhere; and
+  - (ii) government departments; and
+  - (iii) Crown entities.
 
 (3) *\[Repealed\]*
 
@@ -12402,7 +12691,7 @@ is, in the absence of evidence to the contrary, sufficient evidence of the rule 
 
 <details><summary>Amendment history</summary>
 
-- Section 161(2)(a): substituted, on 10 May 2011, by [section 83(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231267) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 161(2): replaced, on 19 May 2026, by [section 49](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443528) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 161(3): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 161(4): repealed, on 10 May 2011, by [section 83(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231267) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
@@ -12629,20 +12918,21 @@ is, in the absence of evidence to the contrary, sufficient evidence of the rule 
 - (b) specifying infringement offences for the purposes of this Act:
 - (c) setting out defences to offences referred to in paragraph (a) or paragraph (b):
 - (d) setting the maximum penalty for each offence prescribed under paragraph (a), which,—
-  - (i) in the case of an individual, may be a fine not exceeding $10,000; or
+  - (i) in the case of an individual, may be a fine not exceeding $15,000; or
   - (ii) in the case of a body corporate, may be a fine not exceeding $50,000:
-- (e) setting the infringement fee for each offence prescribed under paragraph (b), which,—
-  - (i) in the case of an individual, may not exceed $2,000; or
+- (e) setting the infringement fee for each offence prescribed under paragraph (b) and for infringement offences in this Act, which,—
+  - (i) in the case of an individual, may not exceed $3,000; or
   - (ii) in the case of a body corporate, may not exceed $10,000; or
   - (iii) *\[Repealed\]*
   - (iv) in the case of an overloading or over-dimension offence, may not exceed $15,000:
+- (ea) setting an infringement fee, a maximum infringement fee, or a range of infringement fees, for an infringement offence involving parking in breach of a bylaw and in excess of a period fixed by a meter or otherwise:
 - (f) setting the penalty for each overloading or over-dimension infringement offence against [section 43](#DLM434669):
 - (fa) setting the infringement fee for a toll offence:
 - (g) setting the number of demerit points to be recorded in relation to offences against this Act or any regulations (which offences are in connection with the driving of a motor vehicle), including regulations—
   - (i) providing for a greater number of demerit points to be recorded in respect of a second or subsequent conviction for an offence:
   - (ii) setting a graduated scale of demerit points for speeding offences:
 - (h) creating offences against any regulations made under this Act; and setting the maximum penalty for each offence, which,—
-  - (i) in the case of an individual, may not exceed $10,000; or
+  - (i) in the case of an individual, may not exceed $15,000; or
   - (ii) in the case of a body corporate, may not exceed $50,000:
 - (i) declaring which offences against any secondary legislation (including bylaws) under this Act or the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) are—
   - (i) moving vehicle offences:
@@ -12704,12 +12994,17 @@ is, in the absence of evidence to the contrary, sufficient evidence of the rule 
 
 <details><summary>Amendment history</summary>
 
+- Section 167(1)(d)(i): amended, on 19 May 2026, by [section 50(1)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443529) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 167(1)(e): amended, on 19 May 2026, by [section 50(2)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443529) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 167(1)(e)(i): amended, on 19 May 2026, by [section 50(3)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443529) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 167(1)(e)(iii): repealed, on 1 August 2012, by [section 94](../2012/1-road-user-charges-act-2012.md#DLM3395080) of the Road User Charges Act 2012 (2012 No 1).
 - Section 167(1)(e)(iv): added, on 22 June 2005, by [section 78(1)](../2005/77-land-transport-amendment-act-2005.md#DLM352972) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 167(1)(e)(iv): amended, on 11 August 2017, by [section 60(1)(a)](../2017/34-land-transport-amendment-act-2017.md#DLM6960825) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 167(1)(e)(iv): amended, on 11 August 2017, by [section 60(1)(b)](../2017/34-land-transport-amendment-act-2017.md#DLM6960825) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 167(1)(ea): inserted, on 19 May 2026, by [section 50(4)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443529) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 167(1)(f): amended, on 11 August 2017, by [section 60(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960825) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 167(1)(fa): inserted, on 13 November 2003, by [section 90](../2003/118-land-transport-management-act-2003.md#DLM228040) of the Land Transport Management Act 2003 (2003 No 118).
+- Section 167(1)(h)(i): amended, on 19 May 2026, by [section 50(5)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443529) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 167(1)(i): substituted, on 10 May 2011, by [section 87(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231272) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 167(1)(i): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 167(1)(ia): inserted, on 10 May 2011, by [section 87(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231272) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
@@ -13133,18 +13428,34 @@ All fees and charges (excluding applicable refunds and goods and services tax) i
 
 #### 168A Agency may declare that vehicle is mobility device or is not motor vehicle
 
-(1) If a vehicle or type of vehicle is powered solely by a motor that has a maximum power output not exceeding 1 500 W, the Agency may, by notice, declare that the vehicle or type of vehicle is a mobility device.
+(1) If a vehicle or type of vehicle is powered solely by a motor that has a maximum continuous power output not exceeding 1 500 W, the Agency may, by notice, declare that the vehicle or type of vehicle is a mobility device.
 
-(2) If a vehicle or type of vehicle is propelled by a motor that has a maximum power output not exceeding 300 W, the Agency may, by notice, declare that the vehicle or type of vehicle is not a motor vehicle.
+(2) If a vehicle or type of vehicle is propelled by a motor that has a maximum continuous power output not exceeding 2,000 W, the Agency may, by notice, declare that the vehicle or type of vehicle is not a motor vehicle.
 
-(3) If a vehicle or type of vehicle is propelled by a motor that has a maximum power output greater than 300 W but not exceeding 600 W, the Agency may, by notice, declare that the vehicle or type of vehicle is not a motor vehicle.
+(3) Before making a declaration under subsection (2), the Agency must—
 
-(4) If the Agency makes a declaration under subsection (3), the Agency may—
+- (a) consider how the declaration would contribute to an effective, efficient, and safe land transport system in the public interest; and
+- (b) publish a notice of its proposal to make the declaration, which must specify a reasonable time for interested persons to make submissions on the proposal; and
+- (c) consult any person that the Agency considers appropriate.
+
+(4) If the Agency makes a declaration under subsection (2), the Agency may—
 
 - (a) impose conditions with respect to—
   - (i) the operation of the vehicle or type of vehicle; and
   - (ii) the equipment required on the vehicle or type of vehicle; and
 - (b) specify those conditions in the notice.
+
+(4A) In this section, **maximum continuous power output**, in relation to a motor, means the amount calculated using the following formula:
+
+W = V × A
+
+where—
+
+*W* is the maximum continuous power output of the motor
+
+*V* is the motor’s rated voltage
+
+*A* is the motor’s rated maximum current.
 
 (5) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -13162,13 +13473,14 @@ All fees and charges (excluding applicable refunds and goods and services tax) i
 
 - Section 168A: inserted, on 22 June 2005, by [section 80](../2005/77-land-transport-amendment-act-2005.md#DLM352974) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 168A heading: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 168A(1): amended, on 19 May 2026, by [section 51(1)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443533) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 168A(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 168A(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 168A(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
-- Section 168A(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 168A(3): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
-- Section 168A(3): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 168A(2): replaced, on 19 May 2026, by [section 51(2)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443533) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 168A(3): replaced, on 19 May 2026, by [section 51(2)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443533) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 168A(4): amended, on 19 May 2026, by [section 51(3)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443533) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 168A(4): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 168A(4A): inserted, on 19 May 2026, by [section 51(4)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443533) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 168A(5): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -14599,7 +14911,10 @@ Every person has the same privileges in relation to providing information and do
 
 #### 198 Inspections and audits
 
-(1) The Director may in writing require any person who holds a land transport document that authorises the provision of a service in the land transport system to undergo such inspections and audits as the Director reasonably considers necessary in the interests of land transport safety (including inspections and audits of vehicles operated by such persons).
+(1) The Director may in writing require any of the following persons to undergo any inspections and audits that the Director reasonably considers necessary in the interests of land transport safety (including inspections and audits of vehicles operated by such persons):
+
+- (a) a person who holds a land transport document that authorises the provision of a service in the land transport system:
+- (b) a person who the Director has reasonable grounds to believe is carrying on a transport service specified in [section 30J](#DLM434602) without holding a transport service licence.
 
 (2) The Director may carry out such inspections and audits as the Director reasonably considers necessary in the interests of land transport safety.
 
@@ -14609,7 +14924,7 @@ Every person has the same privileges in relation to providing information and do
 
 <details><summary>Amendment history</summary>
 
-- Section 198(1): amended, on 1 April 2021, by [section 122](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286803) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 198(1): replaced, on 19 May 2026, by [section 52](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443539) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 198(2): amended, on 1 April 2021, by [section 122](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286803) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 198(3): amended, on 1 April 2021, by [section 122](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286803) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
@@ -14623,7 +14938,7 @@ Every person has the same privileges in relation to providing information and do
 
 (2) The national register must show for each driver licence the following information:
 
-- (a) the holder's full name, address, electronic address (if they have an electronic address that is known to the Agency), gender, date of birth, place of birth (if known to the Agency), and signature:
+- (a) the holder's full name, address, electronic address (if they have an electronic address that is known to the Agency), mobile phone number (if they have a mobile phone number that is known to the Agency), gender, date of birth, place of birth (if known to the Agency), and signature:
 - (b) the number of the licence:
 - (c) the original date of issue of the licence and the date of issue of the current licence:
 - (d) the date of expiry of the licence:
@@ -14642,6 +14957,8 @@ Every person has the same privileges in relation to providing information and do
 - (o) photographic images of the holder taken for the purposes of this Act:
 - (p) information about demerit points recorded under this Act or any other enactment against the holder for any offence:
 - (q) organ donor information about the holder.
+
+(2A) The national register may show for each driver licence the format or formats of driver licence that are held by the holder.
 
 (3) The national register must also show information identifying whether a person is disqualified from holding or obtaining a driver licence.
 
@@ -14669,6 +14986,7 @@ Every person has the same privileges in relation to providing information and do
 
 - Section 199 heading: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 199(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 199(2)(a): amended, on 19 May 2026, by [section 53(1)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443540) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 199(2)(a): amended, on 1 March 2024, by [section 31](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS837132) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 199(2)(a): amended, on 10 May 2011, by [section 90(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231276) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 199(2)(a): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
@@ -14678,6 +14996,7 @@ Every person has the same privileges in relation to providing information and do
 - Section 199(2)(l): amended, on 1 October 2007, by [section 82(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352978) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 199(2)(m): amended, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
 - Section 199(2)(na): inserted, on 1 November 2013, by [section 17(2)](../2011/31-land-transport-amendment-act-2011.md#DLM3556241) of the Land Transport Amendment Act 2011 (2011 No 31).
+- Section 199(2A): inserted, on 19 May 2026, by [section 53(2)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443540) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 199(3): amended, on 1 December 2009, by [section 35](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2353706) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 199(4): substituted, on 10 May 2011, by [section 90(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231276) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 199(5): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
@@ -14703,8 +15022,10 @@ Every person has the same privileges in relation to providing information and do
 - (b) if the holder is a natural person, the holder's date of birth:
 - (c) the holder's business or residential address:
 - (ca) the holder’s business or personal electronic address (if they have an electronic address that is known to the Agency):
+- (cb) the holder’s business or personal mobile phone number (if they have a mobile phone number that is known to the Agency):
 - (d) the full name and address of any person in control:
 - (da) the business or personal electronic address of any person in control (if they have an electronic address that is known to the Agency):
+- (db) the business or personal mobile phone number of any person in control (if they have a mobile phone number that is known to the Agency):
 - (e) the number of the licence:
 - (f) the date of issue of the licence:
 - (g) the class or classes of transport services to which the licence applies:
@@ -14736,7 +15057,9 @@ Every person has the same privileges in relation to providing information and do
 - Section 199A: inserted, on 1 October 2007, by [section 83](../2005/77-land-transport-amendment-act-2005.md#DLM352979) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 199A(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 199A(2)(ca): inserted, on 1 March 2024, by [section 32(1)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842477) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 199A(2)(cb): inserted, on 19 May 2026, by [section 54(1)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443541) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 199A(2)(da): inserted, on 1 March 2024, by [section 32(2)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842477) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 199A(2)(db): inserted, on 19 May 2026, by [section 54(2)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443541) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 199A(3): repealed, on 1 October 2017, by [section 88(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960888) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 199A(4): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 199A(4)(b): replaced, on 1 October 2017, by [section 88(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960888) of the Land Transport Amendment Act 2017 (2017 No 34).
@@ -14752,7 +15075,7 @@ Every person has the same privileges in relation to providing information and do
 
 (1A) Subsection (1) is subject to—
 
-- (a) subsections (2), (3), and (4):
+- (a) subsections (2) to (4B):
 - (b) [section 141](../2017/10-intelligence-and-security-act-2017.md#DLM6921164) of the Intelligence and Security Act 2017:
 - (c) [subpart 2](../2020/31-privacy-act-2020.md#LMS23615) of Part 7 of the Privacy Act 2020.
 
@@ -14766,6 +15089,14 @@ Every person has the same privileges in relation to providing information and do
 - (b) only if the person who is seeking access to the photographic image satisfies the Agency that the person is the individual’s next of kin.
 
 (4) A person who is acting in the course of the person’s official duties as an employee of a specified agency may access or use any photographic image stored under [section 28(5)](#DLM434559) to verify the identity of a particular individual for the purpose of law enforcement.
+
+(4A) A person whose photographic image is stored under [section 28(5)](#DLM434559) may access the photographic image when accessing or using the person’s electronic driver licence, including in order to provide the photographic image to a third party for the purposes of identification or verification, or both.
+
+(4B) The Agency may provide a third party with a copy of, or access to, a photographic image stored under [section 28(5)](#DLM434559) for the following purposes:
+
+- (a) creating or maintaining a driver licence, or both:
+- (b) creating or maintaining a driver identification card, or both:
+- (c) maintaining the driver licence register.
 
 (5) For the purposes of this section,—
 
@@ -14784,8 +15115,11 @@ Every person has the same privileges in relation to providing information and do
 - Section 200: replaced, on 22 August 2017, by [section 41](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887942) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
 - Section 200(1): replaced, on 28 September 2017, by [section 282](../2017/10-intelligence-and-security-act-2017.md#DLM6921399) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 200(1A): inserted, on 28 September 2017, by [section 282](../2017/10-intelligence-and-security-act-2017.md#DLM6921399) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 200(1A)(a): amended, on 19 May 2026, by [section 55(1)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443542) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 200(1A)(c): replaced, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 200(3)(a)(i): amended, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
+- Section 200(4A): inserted, on 19 May 2026, by [section 55(2)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443542) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 200(4B): inserted, on 19 May 2026, by [section 55(2)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443542) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 
 </details>
 
@@ -15330,6 +15664,97 @@ OIC
 
 </details>
 
+<a id="LMS1616511"></a>
+
+#### 209B Director may extend term of land transport documents in emergency
+
+(1) Despite this Act and any rules or regulations made under this Act relating to land transport documents, the Director may, in response to an emergency, extend the term of—
+
+- (a) a land transport document; or
+- (b) a class or type of land transport document.
+
+(2) An extension—
+
+- (a) may be granted before or after the expiry of the land transport document or the class or type of land transport document; and
+- (b) must be for a specified period; and
+- (c) may be amended, replaced, or revoked.
+
+(3) The Director must notify an extension granted under this section, and any amendment to, or replacement or revocation of, that extension, by,—
+
+- (a) in the case of a particular land transport document, giving a notice to the holder of that land transport document:
+- (b) in the case of a class or type of land transport document, publishing a notice—
+  - (i) in the *Gazette*; and
+  - (ii) on an Internet site maintained by the Agency.
+
+(4) Any revocation of an extension to a land transport document or a class or type of land transport document must be notified in accordance with subsection (3) at least 5 working days before the revocation takes effect.
+
+(5) The notice must—
+
+- (a) identify the particular land transport document or describe the class or type of land transport document that is extended; and
+- (b) describe the emergency that has given rise to the extension; and
+- (c) state the period of the extension or the amended or replaced period of extension, or that the extension has been revoked (whichever applies).
+
+(6) In this section,—
+
+**class or type of land transport document** includes—
+
+- (a) a land transport document held by a class of persons; and
+- (b) land transport documents of a particular type, including those that share a particular feature
+
+**emergency** means any of the following:
+
+- (a) a state of emergency declared under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md):
+- (b) an outbreak of disease that is the subject of an epidemic notice under the [Epidemic Preparedness Act 2006](../2006/85-epidemic-preparedness-act-2006.md#DLM404458):
+- (c) any other event or circumstance that the Director and the Minister agree in writing may require a land transport document extension
+
+**land transport document**—
+
+- (a) has the meaning given in [section 2(1)](#DLM433619); and
+- (b) includes a driver licence or permit that is held by a person who is deemed to hold a New Zealand driver licence under any rule or regulation.
+
+<details><summary>Amendment history</summary>
+
+- Section 209B: inserted, on 19 May 2026, by [section 56](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443551) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+</details>
+
+<a id="LMS1616522"></a>
+
+#### 209C Effect of extension under section 209B
+
+(1) A land transport document that is extended under [section 209B](#LMS1616511), or that is in a class or of a type of land transport document that is extended under that section, is valid throughout the period of the extension, including any amended or replaced period of extension.
+
+(2) However, subsection (1) does not apply if—
+
+- (a) the land transport document is invalid:
+- (b) the land transport document is revoked, cancelled, superseded, or replaced:
+- (c) the land transport document is suspended:
+- (d) the holder of the land transport document is disqualified from holding that land transport document:
+- (e) the holder of the land transport document is for any other reason prohibited under this Act from performing the actions that the land transport document authorises.
+
+(3) Subsection (1) does not limit or affect—
+
+- (a) any power or enforcement function under this Act, or any other Act, or regulations or rules, in relation to a land transport document; or
+- (b) the liability of the holder of a land transport document to pay any applicable fee, charge, or levy that is otherwise payable under this Act.
+
+(4) In this section,—
+
+**class or type of land transport document** includes—
+
+- (a) a land transport document held by a class of persons; and
+- (b) land transport documents of a particular type, including those that share a particular feature
+
+**land transport document**—
+
+- (a) has the meaning given in [section 2(1)](#DLM433619); and
+- (b) includes a driver licence or permit that is held by a person who is deemed to hold a New Zealand driver licence under any rule or regulation.
+
+<details><summary>Amendment history</summary>
+
+- Section 209C: inserted, on 19 May 2026, by [section 56](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443551) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+</details>
+
 <a id="DLM435644"></a>
 
 #### 210 How notices and requests are given, served, or made
@@ -15347,12 +15772,14 @@ OIC
   - (ii) at the address specified by the person in any application or other document under this Act or the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md); or
 - (c) sending it—
   - (i) by post addressed to the person at the place or address referred to in paragraph (b); or
-  - (ii) by electronic means addressed to the person at their electronic address.
+  - (ii) by electronic means addressed to the person at their electronic address; or
+- (d) sending an electronic notification to the person that states where they can access the notice or request electronically (if the person has agreed to that method of electronic notification and access).
 
-(3) A notice or request that is, in accordance with subsection (2)(c), sent to a person—
+(3) A notice or request that is sent to a person—
 
-- (a) by post must, unless the contrary is shown, be treated as having been given, sent, served, or made when it would have been delivered in the ordinary course of post and, in proving the delivery, it is sufficient to prove that the letter was properly addressed and posted:
-- (b) by electronic means must, unless the contrary is shown, be treated as having been given, sent, served, or made at the time the electronic communication first enters an information system that is outside the control of the person giving or serving the notice or making the request and, in proving the sending, it is sufficient to prove that the electronic communication was properly addressed and sent.
+- (a) by post under subsection (2)(c)(i) must, unless the contrary is shown, be treated as having been given, sent, served, or made when it would have been delivered in the ordinary course of post and, in proving the delivery, it is sufficient to prove that the letter was properly addressed and posted:
+- (b) at that person’s electronic address under subsection (2)(c)(ii) must, unless the contrary is shown, be treated as having been given, sent, served, or made at the time the electronic communication first enters an information system that is outside the control of the person giving or serving the notice or making the request and, in proving the sending, it is sufficient to prove that the electronic communication was properly addressed and sent:
+- (c) in the way described in subsection (2)(d) must, unless the contrary is shown, be treated as having been given, sent, served, or made at the time the electronic communication containing the notification of the notice or request is listed as sent in the information system used to send the electronic communication and, in proving the sending, it is sufficient to prove that the electronic communication was properly addressed and sent.
 
 (4) In this section, unless the context otherwise requires, **electronic address**, in relation to a person, means—
 
@@ -15362,6 +15789,8 @@ OIC
 <details><summary>Amendment history</summary>
 
 - Section 210: replaced, on 1 March 2024, by [section 34](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832369) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 210(2)(d): inserted, on 19 May 2026, by [section 57(1)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443552) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 210(3): replaced, on 19 May 2026, by [section 57(2)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443552) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 
 </details>
 
@@ -15867,6 +16296,7 @@ An application pending under any provision of the [Transport Act 1962](https://g
 - (a) their name:
 - (b) their physical address:
 - (c) an electronic address that the person has given to an enforcement authority (or, otherwise, the person’s last known electronic address):
+- (ca) a mobile phone number that the person has given to an enforcement authority (or, otherwise, the person’s last known mobile phone number):
 - (d) if the person is an individual, their date of birth and driver licence number:
 - (e) any other information about the person that is on the register
 
@@ -15915,6 +16345,7 @@ An application pending under any provision of the [Transport Act 1962](https://g
 - Section 233(1) **motor vehicle (synthetic greenhouse gas) levy**: inserted, on 1 January 2013, by [section 103](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 233(1) **motorcycle**: repealed, on 10 May 2011, by [section 96(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231289) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 233(1) **personal information**: replaced, on 1 March 2024, by [section 35](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842479) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 233(1) **personal information** paragraph (ca): inserted, on 19 May 2026, by [section 58](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443554) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 233(1) **trade plate**: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -16158,7 +16589,9 @@ The purposes of the register are to facilitate—
 
 - (a) is registered and licensed in accordance with this Part; and
 - (b) has affixed to it and displayed in the manner prescribed by regulations made under this Part the registration plates issued for it; and
-- (c) has displayed in the manner prescribed by regulations made under this Part a current licence issued for it and appropriate for its use under [section 244](#DLM3701424).
+- (c) has a current licence issued for it and appropriate for its use under [section 244](#DLM3701424) that is—
+  - (i) displayed in the manner prescribed by regulations or rules made under this Part; or
+  - (ii) electronically available in the manner prescribed by the regulations or rules.
 
 (2) The person registered in respect of a motor vehicle in accordance with this Part must—
 
@@ -16175,7 +16608,7 @@ The purposes of the register are to facilitate—
 
 - Section 242: inserted, on 1 May 2011, by [section 32(5)](../2009/17-land-transport-amendment-act-2009.md#DLM2014957) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 242(1)(b): replaced, on 11 August 2017, by [section 100](../2017/34-land-transport-amendment-act-2017.md#DLM6960906) of the Land Transport Amendment Act 2017 (2017 No 34).
-- Section 242(1)(c): inserted, on 11 August 2017, by [section 100](../2017/34-land-transport-amendment-act-2017.md#DLM6960906) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 242(1)(c): replaced, on 19 May 2026, by [section 59](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443556) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 
 </details>
 
@@ -16342,6 +16775,7 @@ Except as otherwise prescribed by regulations made under this Part, a licence co
 - (b) sets out the following matters (if the particulars are reasonably ascertainable):
   - (i) the name and address of the driver; and
   - (ia) the electronic address of the driver (if the driver has an electronic address); and
+  - (ib) the mobile phone number of the driver (if the driver has a mobile phone number); and
   - (ii) the year and make of the motor vehicle, and the details of its registration plates or vehicle identification number; and
   - (iii) the date and time of the seizure; and
   - (iv) the place where the motor vehicle is, or is to be, impounded; and
@@ -16351,6 +16785,7 @@ Except as otherwise prescribed by regulations made under this Part, a licence co
 
 - Section 249: inserted, on 1 May 2011, by [section 32(7)](../2009/17-land-transport-amendment-act-2009.md#DLM2014957) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 249(2)(b)(ia): inserted, on 1 March 2024, by [section 37](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842481) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 249(2)(b)(ib): inserted, on 19 May 2026, by [section 60](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443557) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 
 </details>
 
@@ -18241,6 +18676,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21): [Part 2](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443558)
 
 Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15): [section 23](../2026/15-local-government-auckland-council-transport-governance-amendment-act-2026.md#LMS1444726)
 
