@@ -9,9 +9,9 @@ assent: "1987-12-16"
 
 # Auckland Airport Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/195-auckland-airport-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/195-auckland-airport-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/195-auckland-airport-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/195/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/195-auckland-airport-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/195-auckland-airport-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/195-auckland-airport-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/195/en/2026-05-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 April 2025
+**Version as at:** 19 May 2026
 
 **Assent:** 16 December 1987
 
@@ -21,7 +21,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Ministry of Transport.
+This Act is administered by the Ministry for Cities, Environment, Regions, and Transport.
 
 An Act to provide for the incorporation of a company to own and operate Auckland International Airport, for the transfer of airport assets and liabilities of the Crown, the Auckland Regional Authority, and certain local authorities to that company, for the payment to the Crown and those local authorities of the existing reserves of the airport, and to amend the Civil Aviation Act 1964 and the Stamp and Cheque Duties Act 1971
 
@@ -54,9 +54,9 @@ In this Act, unless the context otherwise requires,—
 
 **company** means the company formed and registered under [section 4](#DLM125617)
 
-**constituent authority** means a local authority specified in the [Schedule](#DLM125646)
+**constituent authority** means a local authority specified in [Schedule 2](#DLM125646)
 
-**contributing percentage** in relation to a constituent authority, means the percentage specified in relation to that constituent authority in the second column of the [Schedule](#DLM125646)
+**contributing percentage** in relation to a constituent authority, means the percentage specified in relation to that constituent authority in the second column of [Schedule 2](#DLM125646)
 
 **debt security** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978
 
@@ -76,17 +76,32 @@ In this Act, unless the context otherwise requires,—
 
 **Ministers** means the Minister of Finance and the Minister for State-Owned Enterprises acting on behalf of the Crown
 
-**shareholding percentage** in relation to a constituent authority, means the percentage specified in relation to that constituent authority in the first column of the [Schedule](#DLM125646)
+**shareholding percentage** in relation to a constituent authority, means the percentage specified in relation to that constituent authority in the first column of [Schedule 2](#DLM125646)
 
 **vesting day** means the date specified in the first [Order in Council](../../../secondary-legislation/pco-drafted/1988/71-auckland-airport-vesting-order-1988.md#DLM123859) made by the Governor-General under [section 6](#DLM125628).
 
 <details><summary>Amendment history</summary>
 
+- Section 2 **constituent authority**: amended, on 19 May 2026, by [section 121(1)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456845) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 2 **contributing percentage**: inserted, on 28 March 1988, by section 2(1) of the Auckland Airport Amendment Act 1988 (1988 No 18).
+- Section 2 **contributing percentage**: amended, on 19 May 2026, by [section 121(2)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456845) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 2 **local authority**: amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 2 **Ministers**: substituted, on 1 February 1998, by [section 2](../1996/94-auckland-airport-amendment-act-1996.md#DLM403231) of the Auckland Airport Amendment Act 1996 (1996 No 94).
 - Section 2 **shareholding percentage**: inserted, on 28 March 1988, by section 2(2) of the Auckland Airport Amendment Act 1988 (1988 No 18).
+- Section 2 **shareholding percentage**: amended, on 19 May 2026, by [section 121(3)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456845) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 2 **specified percentage**: repealed, on 28 March 1988, by section 2(2) of the Auckland Airport Amendment Act 1988 (1988 No 18).
+
+</details>
+
+<a id="LMS1616498"></a>
+
+#### 2A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1](#LMS1616661) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 2A: inserted, on 19 May 2026, by [section 122](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456846) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 
 </details>
 
@@ -119,13 +134,13 @@ This Act shall bind the Crown.
 
 (6A) Subsection (6) is subject to [clause 39](../2023/10-civil-aviation-act-2023.md#LMS448989) of Schedule 1 of the Civil Aviation Act 2023.
 
-(7) Nothing in section 134 of the Companies Act 1955, [section 3A](../1966/51-airport-authorities-act-1966.md#DLM379886) of the Airport Authorities Act 1966, or [sections 228 to 230](../2023/10-civil-aviation-act-2023.md#LMS826072) of the Civil Aviation Act 2023 applies to the company.
+(7) Nothing in section 134 of the Companies Act 1955 or [section 3A](../1966/51-airport-authorities-act-1966.md#DLM379886) of the Airport Authorities Act 1966 applies to the company.
 
 <details><summary>Amendment history</summary>
 
 - Section 4(5A): inserted, on 12 September 1990, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/128-finance-act-no-2-1988.md) of the Finance Act (No 2) 1988 (1988 No 128).
 - Section 4(6A): inserted, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
-- Section 4(7): amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
+- Section 4(7): amended, on 19 May 2026, by [section 123](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456847) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21)
 
 </details>
 
@@ -416,13 +431,50 @@ except that on the first issue of such equity securities under paragraph (a) the
 
 *Amendment(s) incorporated in the Act(s)*.
 
-<a id="DLM125646"></a>
+<a id="LMS1616661"></a>
 
-## Schedule
+## Schedule 1 Transitional, savings, and related provisions
+
+[s 2A](#LMS1616498)
 
 <details><summary>Amendment history</summary>
 
-- Schedule: substituted, on 28 March 1988, by section 6 of the Auckland Airport Amendment Act 1988 (1988 No 18).
+- Schedule 1: inserted, on 19 May 2026, by [section 124](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1451800) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21)
+
+</details>
+
+<a id="LMS1616664"></a>
+
+## Part 1 Provision relating to Regulatory Systems (Transport) Amendment Act 2026
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1: inserted, on 19 May 2026, by [section 124](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1451800) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21)
+
+</details>
+
+<a id="LMS1616663"></a>
+
+#### 1 Commencement of amendment to section 4(7) by amendment Act
+
+(1) The amendment to [section 4(7)](#DLM125617) of this Act made by [section 123](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456847) of the amendment Act is treated as having come into force on 5 April 2025.
+
+(2) In this clause, **amendment Act** means the [Regulatory Systems (Transport) Amendment Act 2026](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443440).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 1: inserted, on 19 May 2026, by [section 124](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1451800) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21)
+
+</details>
+
+<a id="DLM125646"></a>
+
+## Schedule 2
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2: substituted, on 28 March 1988, by section 6 of the Auckland Airport Amendment Act 1988 (1988 No 18).
+- Schedule 2 schedule number: replaced, on 19 May 2026, by [section 125](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1457672) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21)
 
 </details>
 
@@ -475,6 +527,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21): [sections 121–125](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456845)
 
 Civil Aviation Act 2023 (2023 No 10): [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163)
 
