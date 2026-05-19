@@ -10,7 +10,9 @@ gazetted: "2016-10-27"
 
 # Maritime Transport (Infringement Fees for Offences—Tasman District Council Consolidated Bylaw, Chapter 5: Navigation Safety Bylaw 2015) Regulations 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/246-maritime-transport-infringement-fees-for-offencestasman-district-council.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/246-maritime-transport-infringement-fees-for-offencestasman-district-council.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/246-maritime-transport-infringement-fees-for-offencestasman-district-council.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/246/en/2016-10-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/246-maritime-transport-infringement-fees-for-offencestasman-district-council.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/246-maritime-transport-infringement-fees-for-offencestasman-district-council.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/246-maritime-transport-infringement-fees-for-offencestasman-district-council.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/246/en/2026-05-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 19 May 2026
 
 Patsy Reddy, Governor-General
 
@@ -20,7 +22,13 @@ At Wellington this 25th day of October 2016
 
 Present:<br>Her Excellency the Governor-General in Council
 
-These regulations are made under [section 33O](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM5689838) of the Maritime Transport Act 1994 on the advice and with the consent of the Executive Council.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Ministry of Transport.
+
+These regulations are made under [section 33O](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM5689838) of the [Maritime Transport Act 1994](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM334659) on the advice and with the consent of the Executive Council.
 
 **Regulations**
 
@@ -180,6 +188,8 @@ Address:
 
 Telephone number:
 
+Email address (if known):
+
 Occupation:
 
 Date of birth:
@@ -206,7 +216,7 @@ Vessel description:
 
 ###### Time for payment of infringement fee(s)
 
-The infringement fee is/fees are\* payable within 28 days after \[*date this notice is delivered personally, or served by post*\].
+The infringement fee is/fees are\* payable within 28 days after \[*date this notice is served*\].
 
 |  |
 | --- |
@@ -240,7 +250,7 @@ If there is anything in this statement you do not understand, you should consult
 
 - (1) This notice sets out 1 or more alleged infringement offences. Each offence that is identified by a number is a separate infringement offence. You may decide what to do in respect of each alleged offence individually, and may act in the same way in respect of all alleged offences or in different ways in respect of different alleged offences, as set out below.
 
-  **Note**: If, under [section 21(3A)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) or (3C)(a) of the Summary Proceedings Act 1957, you enter or have entered into a time-to-pay arrangement with an informant in respect of an infringement fee payable by you, paragraphs 4(b) and (c), 5, and 6 do not apply and you are not entitled either to request a hearing to deny liability or to ask the court to consider any submissions (as to penalty or otherwise) in respect of the infringement offence.
+  **Note**: If, under [section 21(3A) or (3C)(a)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957, you enter or have entered into a time-to-pay arrangement with an informant in respect of an infringement fee payable by you, paragraphs 4(b) and (c), 5, and 6 do not apply and you are not entitled either to request a hearing to deny liability or to ask the court to consider any submissions (as to penalty or otherwise) in respect of the infringement offence.
 
 ###### Payment
 
@@ -283,22 +293,37 @@ If there is anything in this statement you do not understand, you should consult
 
   **Note**: All queries and correspondence regarding the infringement offence(s) must be directed to the enforcement authority at the address shown on the front page.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2: amended, on 19 May 2026, by [section 223(1)](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1452255) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Schedule 2: amended, on 19 May 2026, by [section 223(2)](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1452255) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+</details>
+
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="DLM6981340"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 24 November 2016, specify breaches of the Tasman District Council Consolidated Bylaw, Chapter 5: Navigation Safety Bylaw 2015 (the **bylaw**) that are infringement offences under the [Maritime Transport Act 1994](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM334659) (the **Act**).
-
-*[Clause 4](#DLM6981309)* provides that the breaches of the bylaw specified in *[Schedule 1](#DLM6981302)* are infringement offences under the Act and that the infringement fees set out in that schedule apply to those breaches.
-
-*[Clause 5](#DLM6981311)* provides that an infringement notice for the infringement offences created by *[clause 4](#DLM6981309)* must be in the form set out in *[Schedule 2](#DLM6981306)*.
-
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 27 October 2016.
 
 These regulations are administered by the Ministry of Transport.
+
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Maritime Transport (Infringement Fees for Offences—Tasman District Council Consolidated Bylaw, Chapter 5: Navigation Safety Bylaw 2015) Regulations 2016 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21): [section 223](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1452255)
