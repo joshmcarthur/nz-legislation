@@ -9,9 +9,9 @@ assent: "2016-09-14"
 
 # Child Protection (Child Sex Offender Government Agency Registration) Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/42-child-protection-child-sex-offender-government-agency-registration-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/42-child-protection-child-sex-offender-government-agency-registration-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/42-child-protection-child-sex-offender-government-agency-registration-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/42/en/2026-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/42-child-protection-child-sex-offender-government-agency-registration-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/42-child-protection-child-sex-offender-government-agency-registration-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/42-child-protection-child-sex-offender-government-agency-registration-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/42/en/2026-05-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2026
+**Version as at:** 19 May 2026
 
 **Assent:** 14 September 2016
 
@@ -981,8 +981,14 @@ Child Protection (Offenders Registration) Act 2000 s 12C (NSW); Child Sex Offend
 
 (1) If a report is required to be made by attending in person, the person making the report must also—
 
-- (a) present for inspection the registrable offender’s driver licence (if any) or any other form of identification or other document reasonably required by the constable or authorised person receiving the report to verify or support details in the report; and
-- (b) if not the registrable offender, present for inspection their driver licence (if any) or other form of identification reasonably required by the constable or authorised person receiving the report.
+- (a) present for inspection—
+  - (i) the registrable offender’s physical driver licence (if any); or
+  - (ii) the registrable offender’s electronic driver licence in a manner that accords with the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) and any regulations or rules made under that Act; or
+  - (iii) any other document or form of identification reasonably required by the constable or authorised person receiving the report to verify or support details in the report; and
+- (b) if not the registrable offender, present for inspection—
+  - (i) the person’s physical driver licence (if any); or
+  - (ii) the person’s electronic driver licence in a manner that accords with the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) and any regulations or rules made under that Act; or
+  - (iii) any other document or form of identification reasonably required by the constable or authorised person receiving the report.
 
 (2) The constable or authorised person receiving the report may waive any requirements of subsection (1) if the constable or authorised person is otherwise satisfied as to the identity of the person making the report.
 
@@ -1006,7 +1012,8 @@ Child Sex Offenders Registration Act 2006 s 25 (SA)
 
 <details><summary>Amendment history</summary>
 
-- Section 28(1)(b): amended, on 1 May 2026, by [section 44](../2026/1-child-protection-child-sex-offender-government-agency-registration-amendment.md#LMS993969) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2026 (2026 No 1).
+- Section 28(1)(a): replaced, on 19 May 2026, by [section 127](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1457452) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 28(1)(b): replaced, on 19 May 2026, by [section 127](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1457452) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 28(3): replaced, on 1 May 2026, by [section 19(1)](../2026/1-child-protection-child-sex-offender-government-agency-registration-amendment.md#LMS993918) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2026 (2026 No 1).
 - Section 28(5)(a): amended, on 1 May 2026, by [section 19(2)](../2026/1-child-protection-child-sex-offender-government-agency-registration-amendment.md#LMS993918) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2026 (2026 No 1).
 - Section 28(5)(b): amended, on 1 May 2026, by [section 19(2)](../2026/1-child-protection-child-sex-offender-government-agency-registration-amendment.md#LMS993918) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2026 (2026 No 1).
@@ -2706,6 +2713,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21): [section 127](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1457452)
 
 [Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2026](../2026/1-child-protection-child-sex-offender-government-agency-registration-amendment.md#LMS993835) (2026 No 1)
 
