@@ -10,7 +10,9 @@ gazetted: "2015-11-26"
 
 # Maritime Transport (Infringement Fees for Offences—Nelson City Council Navigation Safety Bylaw 2012) Regulations 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/289-maritime-transport-infringement-fees-for-offencesnelson-city-council-navigation.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/289-maritime-transport-infringement-fees-for-offencesnelson-city-council-navigation.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/289-maritime-transport-infringement-fees-for-offencesnelson-city-council-navigation.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/289/en/2015-11-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/289-maritime-transport-infringement-fees-for-offencesnelson-city-council-navigation.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/289-maritime-transport-infringement-fees-for-offencesnelson-city-council-navigation.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/289-maritime-transport-infringement-fees-for-offencesnelson-city-council-navigation.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/289/en/2026-05-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 19 May 2026
 
 Jerry Mateparae, Governor-General
 
@@ -20,7 +22,13 @@ At Wellington this 23rd day of November 2015
 
 Present:<br>His Excellency the Governor-General in Council
 
-Pursuant to [section 33O](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM5689838) of the Maritime Transport Act 1994, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Ministry of Transport.
+
+Pursuant to [section 33O](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM5689838) of the [Maritime Transport Act 1994](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM334659), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -177,6 +185,8 @@ Full name:
 
 Address:
 
+Email address (if known):
+
 Occupation:
 
 Date of birth:
@@ -203,7 +213,7 @@ Vessel description:
 
 ###### Time for payment of infringement fee(s)
 
-The infringement fee(s) is/are\* payable within 28 days after \[*date this notice is delivered personally, or served by post*\].
+The infringement fee(s) is/are\* payable within 28 days after \[*date this notice is served*\].
 
 |  |
 | --- |
@@ -219,7 +229,7 @@ The infringement fee(s) is/are\* payable to \[*specify address of enforcement au
 
 ###### Method of payment
 
-Please present this notice, or a copy of this notice, when making payment.
+Please present this notice or a copy of this notice, or cite the infringement notice number at the top of this notice, when making payment.
 
 Cheques or money orders must be made out to \[*specify enforcement authority*\] and must be crossed and marked not transferable or account payee only.
 
@@ -281,18 +291,36 @@ If there is anything in this statement you do not understand, you should consult
 
   **Note**: All queries and correspondence regarding the infringement offence(s) must be directed to the enforcement authority named in this notice at the address shown.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form: amended, on 19 May 2026, by [section 211(1)](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1452097) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Schedule 2 form: amended, on 19 May 2026, by [section 211(2)](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1452097) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Schedule 2 form: amended, on 19 May 2026, by [section 211(3)](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1452097) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+</details>
+
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="DLM5744415"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 25 December 2015, specify in *[Schedule 1](#DLM5744410)* which breaches of the Nelson City Council Navigation Safety Bylaw 2012 are infringement offences for the purposes of [section 33O](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM5689838) of the Maritime Transport Act 1994. They also prescribe the infringement fees for those infringement offences. An infringement notice must be in the form set out in *[Schedule 2](#DLM5744412)*.
-
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 26 November 2015.
 
-These regulations are administered by the Ministry of Transport.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Maritime Transport (Infringement Fees for Offences—Nelson City Council Navigation Safety Bylaw 2012) Regulations 2015 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21): [section 211](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1452097)
