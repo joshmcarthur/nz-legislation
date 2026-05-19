@@ -10,9 +10,9 @@ gazetted: "1999-04-01"
 
 # Land Transport (Offences and Penalties) Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/99/en/2025-12-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/99/en/2026-05-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 December 2025
+**Version as at:** 19 May 2026
 
 Michael Hardie Boys, Governor-General
 
@@ -129,8 +129,16 @@ For the purposes of the definition of the term overloading offence in [section 2
 
 (2) The infringement fee for an offence referred to in subclause (1) is,—
 
-- (a) in the case of an individual, the infringement fee specified in relation to that offence in the fifth column of [Schedule 1](#DLM280158) or the amount determined by the relevant scale set out in [Schedule 1B](#DLM280197) (as referenced in the third column of Schedule 1):
-- (b) in the case of a body corporate, the infringement fee specified in relation to that offence in the sixth column of [Schedule 1](#DLM280158) or the amount determined by the relevant scale set out in [Schedule 1B](#DLM280197) (as referenced in the fourth column of Schedule 1).
+- (a) in the case of an individual,—
+  - (i) the infringement fee specified in relation to that offence in the fifth column of [Schedule 1](#DLM280158); or
+  - (ii) if [Schedule 1](#DLM280158) directs,—
+    - (A) the amount determined by the relevant scale set out in [Schedule 1B](#DLM280197); or
+    - (B) if a road controlling authority has made a bylaw in accordance with [section 22AB(1)(o)(viii)](../../../act/public/1998/110-land-transport-act-1998.md#DLM2609705) of the Act prescribing an infringement fee for a lesser amount, the lesser amount:
+- (b) in the case of a body corporate,—
+  - (i) the infringement fee specified in relation to that offence in the sixth column of [Schedule 1](#DLM280158); or
+  - (ii) if [Schedule 1](#DLM280158) directs,—
+    - (A) the amount determined by the relevant scale set out in [Schedule 1B](#DLM280197); or
+    - (B) if a road controlling authority has made a bylaw in accordance with [section 22AB(1)(o)(viii)](../../../act/public/1998/110-land-transport-act-1998.md#DLM2609705) of the Act prescribing an infringement fee for a lesser amount, the lesser amount.
 
 (3) An offence against [section 51](../../../act/public/1998/110-land-transport-act-1998.md#DLM434681) of the Act is an infringement offence against the Act for which the infringement fee is $400.
 
@@ -147,8 +155,7 @@ For the purposes of the definition of the term overloading offence in [section 2
 
 <details><summary>Amendment history</summary>
 
-- Regulation 4(2)(a): amended, on 27 February 2005, by [regulation 6(1)](../2004/448-land-transport-offences-and-penalties-amendment-regulations-2004.md#DLM306119) of the Land Transport (Offences and Penalties) Amendment Regulations 2004 (SR 2004/448).
-- Regulation 4(2)(b): amended, on 27 February 2005, by [regulation 6(2)](../2004/448-land-transport-offences-and-penalties-amendment-regulations-2004.md#DLM306119) of the Land Transport (Offences and Penalties) Amendment Regulations 2004 (SR 2004/448).
+- Regulation 4(2): replaced, on 19 May 2026, by [section 171](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1457465) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Regulation 4(4): revoked, on 27 February 2005, by [regulation 6(3)](../2004/448-land-transport-offences-and-penalties-amendment-regulations-2004.md#DLM306119) of the Land Transport (Offences and Penalties) Amendment Regulations 2004 (SR 2004/448).
 - Regulation 4(5): added, on 1 July 2002, by [regulation 4](../2002/140-land-transport-offences-and-penalties-amendment-regulations-no-2-2002.md#DLM127886) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2002 (SR 2002/140).
 - Regulation 4(5): amended, on 27 February 2005, by [regulation 6(4)](../2004/448-land-transport-offences-and-penalties-amendment-regulations-2004.md#DLM306119) of the Land Transport (Offences and Penalties) Amendment Regulations 2004 (SR 2004/448).
@@ -339,8 +346,8 @@ For the purpose of [section 167(1)(i)](../../../act/public/1998/110-land-transpo
 | [31(1)(b)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434636) | Driving contrary to conditions of driver licence | — | — | 400 | — |
 | [31(1)(c)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434636) | Failing to produce driver licence | — | — | 55 | — |
 | [31(1)(c)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434636) | Person fails to produce zero alcohol licence | — | — | 400 | — |
-| [34(1)(b)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434649) | Operating vehicle without displaying current evidence of vehicle inspection or certificate of loading, where the vehicle is a heavy motor vehicle or is used in a transport service | — | — | 600 | — |
-| [34(1)(b)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434649) | Operating vehicle without displaying current evidence of vehicle inspection or certificate of loading, where the vehicle is not a heavy motor vehicle or is not used in a transport service | — | — | 200 | — |
+| [34(1)(b)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434649) | Operating vehicle without displaying or having electronically available current evidence of vehicle inspection or certificate of loading, where the vehicle is a heavy motor vehicle or is used in a transport service | — | — | 600 | — |
+| [34(1)(b)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434649) | Operating vehicle without displaying or having electronically available current evidence of vehicle inspection or certificate of loading, where the vehicle is not a heavy motor vehicle or is not used in a transport service | — | — | 200 | — |
 | [36A(1)(b)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434653) | Without reasonable excuse, intentionally pouring on, placing on, or allowing to spill onto a road any petrol, oil, or diesel fuel, etc | — | — | 600 | — |
 | [42(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434667) | Failing to secure load | — | — | 600 | — |
 | [44(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434673) | Making a false or misleading statutory declaration, etc | — | — | 750 | — |
@@ -368,6 +375,7 @@ For the purpose of [section 167(1)(i)](../../../act/public/1998/110-land-transpo
 | [59(3)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434801) | Failing or refusing to remain at specified place or to accompany enforcement officer without delay | — | — | 400 | — |
 | [60A(1)(a)](../../../act/public/1998/110-land-transport-act-1998.md#LMS1563806) | Failing or refusing to undergo oral fluid screening test without delay | 1000 | — | 400 | — |
 | [60A(1)(b)](../../../act/public/1998/110-land-transport-act-1998.md#LMS1563806) | Failing or refusing to provide oral fluid sample | 1000 | — | 400 | — |
+| [79EA(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#LMS1614725) | Having control, or permitting a person to have control, of a licensed transport service without the approval of the Director of Land Transport | — | — | 500 | 1,000 |
 | [79M(1) or (2)(a)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434870) | Failing to pay passenger service fare or public transport service fare | — | — | 150 | — |
 | [79M(2)(b)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434870) | Failing to provide evidence of having paid public transport service fare (in response to enforcement officer’s direction made in accordance with [section 128F(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM7417194)) | — | — | 150 | — |
 | [79R](../../../act/public/1998/110-land-transport-act-1998.md#DLM434878) | Person produces logbook with 1 to 5 omissions | — | — | 150 | — |
@@ -917,6 +925,9 @@ For the purpose of [section 167(1)(i)](../../../act/public/1998/110-land-transpo
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 19 May 2026, by [section 172(1)](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456922) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Schedule 1: amended, on 19 May 2026, by [section 172(2)](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456922) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Schedule 1: amended, on 19 May 2026, by [section 172(3)](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456922) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Schedule 1: amended, on 15 December 2025, by [section 43(1)](../../../act/public/2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965651) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
 - Schedule 1: amended, on 15 December 2025, by [section 43(2)](../../../act/public/2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965651) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
 - Schedule 1: amended, on 15 December 2025, by [section 43(3)](../../../act/public/2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965651) of the Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12).
@@ -1187,13 +1198,13 @@ The axle mass measured (or, in the case of an offence referred to in table 2, th
 
 | **Infringement offence** |  | **Infringement fee ($)** |
 | --- | --- | --- |
-| 1 | Any parking offence involving parking on a road in breach of a local authority bylaw, in excess of a period fixed by a meter or otherwise, where the excess time is— |  |
-|  | not more than 30 minutes | 20 |
-|  | more than 30 minutes but not more than 1 hour | 25 |
-|  | more than 1 hour but not more than 2 hours | 36 |
-|  | more than 2 hours but not more than 4 hours | 51 |
-|  | more than 4 hours but not more than 6 hours | 71 |
-|  | more than 6 hours | 97 |
+| 1 | Any breach of [rule 6.4(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303600) of the Land Transport (Road User) Rule 2004 involving parking on a road in breach of a local authority bylaw, in excess of a period fixed by a meter or otherwise, where the excess time is— |  |
+|  | not more than 30 minutes | 20 or such lesser amount as is fixed by the local authority |
+|  | more than 30 minutes but not more than 1 hour | 25 or such lesser amount as is fixed by the local authority |
+|  | more than 1 hour but not more than 2 hours | 36 or such lesser amount as is fixed by the local authority |
+|  | more than 2 hours but not more than 4 hours | 51 or such lesser amount as is fixed by the local authority |
+|  | more than 4 hours but not more than 6 hours | 71 or such lesser amount as is fixed by the local authority |
+|  | more than 6 hours | 97 or such lesser amount as is fixed by the local authority |
 | 2 | Parking on or within 6 metres of an intersection | 100 |
 | 3 | Parking on or near a pedestrian crossing | 100 |
 | 4 | Parking on broken yellow lines | 100 |
@@ -1203,6 +1214,12 @@ The axle mass measured (or, in the case of an offence referred to in table 2, th
 | 8 | Parking on a bus-only lane | 100 |
 | 9 | All other parking offences | 70 |
 | **Towage fee**: If expenses are incurred by an enforcement authority in respect of the movement or proposed movement under [section 113(2))c)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435099) or [128E](../../../act/public/1998/110-land-transport-act-1998.md#DLM3812421) of the Act of the vehicle involved in the offence (whether or not the vehicle is in fact moved), the infringement fee is the total of the amount specified above in respect of the offence and the amount of the appropriate towage fee (including any goods and services tax payable in respect of the towage fee). |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1B Part 1 item 1: replaced, on 26 May 2026, by [section 173](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1568336) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+</details>
 
 <a id="DLM2093801"></a>
 
@@ -1557,7 +1574,7 @@ Location:
   - □ (e) you have been convicted of a previous offence against any of [sections 56(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434692), [57A](../../../act/public/1998/110-land-transport-act-1998.md#DLM2507342), [58(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434697), [60(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434802), or [61(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434807) of the Act within the last 4 years, and you have undergone an evidential breath test under the Act and your breath alcohol concentration was found to exceed 400 micrograms of alcohol per litre of breath; or
   - □ (f) you have been convicted of a previous offence against any of sections [56(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434692), [57A](../../../act/public/1998/110-land-transport-act-1998.md#DLM2507342), [58(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434697), [60(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434802), or [61(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434807) of the Act within the last 4 years, and you have undergone an evidential blood test under the Act and your blood alcohol concentration was found to exceed 80 milligrams of alcohol per 100 millilitres of blood; or
   - □ (g) you drove a motor vehicle on a road at a speed exceeding the applicable speed limit by more than 50 km/h (which speed was detected by means other than approved vehicle surveillance equipment).
-- 2 You are required to immediately surrender your driver licence to me. It will be forwarded to the New Zealand Transport Agency or the Director of Land Transport.
+- 2 You are required to immediately surrender your physical driver licence to me. It will be forwarded to the New Zealand Transport Agency or the Director of Land Transport.
 - 2A If a blood sample has been taken, the suspension will cease to have effect when you are notified of the result of the blood test, but only if—
   - the blood test shows that you had a blood alcohol concentration of, or less than, 130 milligrams of alcohol per 100 millilitres of blood or, if you have been convicted of 1 or more previous offences against any of [sections 56(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434692), [57A](../../../act/public/1998/110-land-transport-act-1998.md#DLM2507342), [58(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434697), [60(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434802), or [61(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434807) of the Act in the last 4 years, 80 milligrams of alcohol per 100 millilitres of blood; and
   - the result of the blood test is notified to you before the close of the 28-day suspension period.
@@ -1613,7 +1630,7 @@ An outline of your rights of appeal under [sections 101](../../../act/public/199
 
 ###### Return of licence
 
-- (8) If your appeal is allowed, or if before the suspension of your drivers licence ceases to have effect the Police finally decide not to take proceedings against you, or if proceedings have been taken and you are acquitted, the suspension will immediately cease to have effect. In these circumstances your licence will be returned to you at your last known place of residence or business or postal address, or held at the office of the New Zealand Transport Agency nominated by you in the statutory declaration that must accompany your appeal.
+- (8) If your appeal is allowed, or if before the suspension of your drivers licence ceases to have effect the Police finally decide not to take proceedings against you, or if proceedings have been taken and you are acquitted, the suspension will immediately cease to have effect. In these circumstances your physical driver licence will be returned to you at your last known place of residence or business or postal address, or held at the office of the New Zealand Transport Agency nominated by you in the statutory declaration that must accompany your appeal.
 - (9) If paragraph 8 does not apply you should contact a licensing agent authorised by the New Zealand Transport Agency or the Director of Land Transport after the expiry of the period of suspension of your driver licence.
 
 ###### Where can I get further information?
@@ -1638,12 +1655,13 @@ An outline of your rights of appeal under [sections 101](../../../act/public/199
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3 form: amended, on 19 May 2026, by [section 174(1)](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456923) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Schedule 3 form: amended, on 19 May 2026, by [section 174(2)](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456923) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Schedule 3 form: amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Schedule 3 form: amended, on 10 May 2011, by [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Schedule 3 form: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Schedule 3 form: amended, on 1 August 2008, pursuant to [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Schedule 3 form: amended, on 16 January 2006, by [section 95(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Schedule 3 form: amended, on 1 December 2004, by [section 19(2)](../../../act/public/2004/97-land-transport-management-amendment-act-2004.md#DLM321838) of the Land Transport Management Amendment Act 2004 (2004 No 97).
 - Schedule 3 form: amended, on 29 December 2001, by [section 14(5)](../../../act/public/2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md#DLM128668) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
 
 </details>
@@ -2414,7 +2432,9 @@ The storage provider may apply to an enforcement officer authorised by the Commi
 
 To \[*full name*\]:
 
-Of \[*full address*\]:
+Full address:
+
+Electronic address (if applicable):
 
 \*Date of birth:
 
@@ -2438,7 +2458,9 @@ It is alleged that this offence (*or* these offences) involved the use of the mo
 
 To \[*full name*\]:
 
-Of \[*full address*\]:
+Full address:
+
+Electronic address (if applicable):
 
 \*Date of birth:
 
@@ -2531,6 +2553,8 @@ Every notice appealed against continues in force pending the determination of th
 
 <details><summary>Amendment history</summary>
 
+- Schedule 6 form: amended, on 19 May 2026, by [section 175(1)](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456924) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Schedule 6 form: amended, on 19 May 2026, by [section 175(2)](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456924) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Schedule 6 form: amended, on 1 March 2024, by [section 63(a)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS869840) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Schedule 6 form: amended, on 1 March 2024, by [section 63(b)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS869840) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 
@@ -2551,13 +2575,14 @@ Every notice appealed against continues in force pending the determination of th
 |  |  |
 | --- | --- |
 | **Provision** | **Brief description of offence** |
-| [Section 34(1)(b)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434649) of the Land Transport Act 1998 | Operating motor vehicle without displaying current evidence of vehicle inspection |
+| [Section 34(1)(b)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434649) of the Land Transport Act 1998 | Operating motor vehicle without displaying or having electronically available current evidence of vehicle inspection |
 | [Clause 8.7(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303651) of Land Transport (Road User) Rule 2004 | Failure to display light on parked goods-service vehicle |
 | Clause 2.3(5) of Land Transport Rule: Tyres and Wheels 2001 | Using tyre with worn, damaged, or visible cords |
 | Clause 2.3(13) to (17) of Land Transport Rule: Tyres and Wheels 2001 | Using tyre without adequate tread pattern or depth |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 7: amended, on 19 May 2026, by [section 176](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456925) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Schedule 7: amended, on 1 October 2012, by [regulation 7](../2012/228-land-transport-offences-and-penalties-amendment-regulations-2012.md#DLM4678910) of the Land Transport (Offences and Penalties) Amendment Regulations 2012 (SR 2012/228).
 
 </details>
@@ -2585,6 +2610,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21): [sections 171–176](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1457465)
 
 Land Transport (Drug Driving) Amendment Act 2025 (2025 No 12): [sections 43](../../../act/public/2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965651), [44](../../../act/public/2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965657)
 
@@ -2667,8 +2694,6 @@ Railways Act 2005 (2005 No 37): [section 103(4)](../../../act/public/2005/37-rai
 [Land Transport (Offences and Penalties) Amendment Regulations 2005](../2005/56-land-transport-offences-and-penalties-amendment-regulations-2005.md#DLM317896) (SR 2005/56)
 
 [Land Transport (Offences and Penalties) Amendment Regulations 2004](../2004/448-land-transport-offences-and-penalties-amendment-regulations-2004.md#DLM306109) (SR 2004/448)
-
-Land Transport Management Amendment Act 2004 (2004 No 97): [section 19(2)](../../../act/public/2004/97-land-transport-management-amendment-act-2004.md#DLM321838)
 
 [Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2002](../2002/140-land-transport-offences-and-penalties-amendment-regulations-no-2-2002.md#DLM127878) (SR 2002/140)
 
