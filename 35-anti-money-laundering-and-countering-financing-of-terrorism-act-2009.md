@@ -9,9 +9,9 @@ assent: "2009-10-16"
 
 # Anti-Money Laundering and Countering Financing of Terrorism Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/35/en/2026-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/35/en/2026-05-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2026
+**Version as at:** 19 May 2026
 
 **Assent:** 16 October 2009
 
@@ -156,10 +156,14 @@ This Act is the Anti-Money Laundering and Countering Financing of Terrorism Act 
 - (f) a money order, postal order, or similar order; or
 - (g) any other instrument prescribed by regulations
 
-**beneficial owner** means the individual who—
+**beneficial owner**—
 
-- (a) has effective control of a customer or person on whose behalf a transaction is conducted; or
-- (b) owns a prescribed threshold of the customer or person on whose behalf a transaction is conducted
+- (a) means the individual who—
+  - (i) has effective control of a customer or person on whose behalf a transaction is conducted; or
+  - (ii) owns a prescribed threshold of the customer or person on whose behalf a transaction is conducted; and
+- (b) includes an individual—
+  - (i) with ultimate ownership or control of the customer, whether directly or indirectly; or
+  - (ii) who is a customer of a customer, and on whose behalf the transaction is conducted, but only if the individual meets the requirement set out in subparagraph (i)
 
 **beneficiary institution**, in relation to a wire transfer from an ordering institution, means any person who receives those funds and then makes those funds available to a person (the **payee**) by—
 
@@ -239,13 +243,13 @@ This Act is the Anti-Money Laundering and Countering Financing of Terrorism Act 
   - (i) acting as a formation agent of legal persons or legal arrangements:
   - (ii) acting as, or arranging for a person to act as, a nominee director or nominee shareholder or trustee in relation to legal persons or legal arrangements:
   - (iii) providing a registered office or a business address, a correspondence address, or an administrative address for a company, or a partnership, or for any other legal person or arrangement, unless the office or address is provided solely as an ancillary service to the provision of other services (being services that do not constitute an activity listed in this subparagraph or subparagraphs (i), (ii), and (iv) to (vi)):
-  - (iv) managing client funds (other than sums paid as fees for professional services), accounts, securities, or other assets:
+  - (iv) managing client funds (other than sums paid as fees for professional services provided by the business or profession), accounts, securities, or other assets:
   - (v) providing real estate agency work (within the meaning of [section 4(1)](../2008/66-real-estate-agents-act-2008.md#DLM1151928) of the Real Estate Agents Act 2008) to effect a transaction (within the meaning of section 4(1) of the Real Estate Agents Act 2008):
-  - (vi) engaging in or giving instructions on behalf of a customer to another person for—
+  - (vi) carrying out, preparing to carry out, or giving instructions on behalf of a customer to another person for—
     - (A) any conveyancing (within the meaning of [section 6](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006) to effect a transaction (within the meaning of [section 4(1)](../2008/66-real-estate-agents-act-2008.md#DLM1151928) of the Real Estate Agents Act 2008), namely,—
       - the sale, the purchase, or any other disposal or acquisition of a freehold estate or interest in land:
       - the grant, sale, or purchase or any other disposal or acquisition of a leasehold estate or interest in land (other than a tenancy to which the [Residential Tenancies Act 1986](../1986/120-residential-tenancies-act-1986.md#DLM94277) applies):
-      - the grant, sale, or purchase or any other disposal or acquisition of a licence that is registrable under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md):
+      - the grant, sale, or purchase or any other disposal or acquisition of a licence that is registrable under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002):
       - the grant, sale, or purchase or any other disposal or acquisition of an occupation right agreement within the meaning of [section 5](../2003/112-retirement-villages-act-2003.md#DLM220373) of the Retirement Villages Act 2003:
     - (B) a transaction (within the meaning of [section 4(1)](../2008/66-real-estate-agents-act-2008.md#DLM1151928) of the Real Estate Agents Act 2008); or
     - (C) the transfer of a beneficial interest in land or other real property; or
@@ -402,6 +406,13 @@ This Act is the Anti-Money Laundering and Countering Financing of Terrorism Act 
 
 **money laundering offence** means an offence against [section 243](../1961/43-crimes-act-1961.md#DLM330289) of the Crimes Act 1961 or [section 12B](../1975/116-misuse-of-drugs-act-1975.md#DLM436285) of the Misuse of Drugs Act 1975 or any act committed overseas that, if committed in New Zealand, would be an offence under those sections of those Acts
 
+**money or value transfer service**—
+
+- (a) means a service that—
+  - (i) accepts, or is involved in the acceptance of, funds or value, whether in cash, in other physical forms, or by electronic or other non-physical means; and
+  - (ii) pays, or arranges for the payment of, a corresponding sum in cash, in other physical forms, or by electronic or other non-physical means to a beneficiary by means of a communication, message, or transfer, or through a clearing network to which the operator of the service belongs; and
+- (b) includes transactions that involve 1 or more intermediaries and a final payment to a third party
+
 **non-bank deposit taker** has the meaning given to NBDT by [section 5](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3918989) of the Non-bank Deposit Takers Act 2013
 
 **occasional activity**—
@@ -536,7 +547,10 @@ This Act is the Anti-Money Laundering and Countering Financing of Terrorism Act 
     - (B) the gambling is online casino gambling:
   - (iii) a transaction or class of transactions declared by regulations not to be a transaction for the purposes of this Act
 
-**trust and company service provider** means a person (other than a law firm, a conveyancing practitioner, an incorporated conveyancing firm, an accounting practice, or a real estate agent) who carries out any of the activities described in paragraphs (a)(i) to (vi) of the definition of designated non-financial business or profession
+**trust and company service provider**—
+
+- (a) means a person (other than a law firm, a conveyancing practitioner, an incorporated conveyancing firm, an accounting practice, or a real estate agent) who carries out any of the activities described in paragraphs (a)(i) to (vi) of the definition of designated non-financial business or profession; but
+- (b) excludes a person that is a financial institution if the only activity described in paragraphs (a)(i) to (vi) of the definition of designated non-financial business or profession carried out by the financial institution is managing client funds (other than sums paid as fees for professional services provided by the business or profession), accounts, securities, or other assets
 
 **trustee** has the same meaning as in [section 9](../2019/38-trusts-act-2019.md#DLM7382827) of the Trusts Act 2019
 
@@ -577,12 +591,16 @@ This Act is the Anti-Money Laundering and Countering Financing of Terrorism Act 
 
 - Section 5(1) **accounting practice**: inserted, on 11 August 2017, by [section 5(1)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161216) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) **approved entity**: inserted, on 11 August 2017, by [section 5(1)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161216) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 5(1) **beneficial owner**: replaced, on 19 May 2026, by [section 4(1)](../2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017333) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
 - Section 5(1) **conveyancing practitioner**: inserted, on 11 August 2017, by [section 5(1)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161216) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) **customer** paragraph (b)(ii): amended, on 11 August 2017, by [section 68](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7340644) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) **Customs officer**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 5(1) **designated business group**: replaced, on 11 August 2017, by [section 5(2)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161216) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) **designated business group** paragraph (d)(iii): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 5(1) **designated non-financial business or profession**: inserted, on 11 August 2017, by [section 5(1)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161216) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 5(1) **designated non-financial business or profession** paragraph (a)(iv): amended, on 19 May 2026, by [section 4(2)(a)](../2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017333) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
+- Section 5(1) **designated non-financial business or profession** paragraph (a)(vi): amended, on 19 May 2026, by [section 4(2)(b)](../2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017333) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
+- Section 5(1) **designated non-financial business or profession** paragraph (a)(vi)(A): amended, on 19 May 2026, by [section 4(2)(c)](../2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017333) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
 - Section 5(1) **domestic physical cash transaction**: inserted, on 1 July 2017, by [section 5(1)](../2015/96-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2015.md#DLM6602209) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2015 (2015 No 96).
 - Section 5(1) **existing customer**: replaced, on 11 August 2017, by [section 5(3)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161216) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) **facility** paragraph (b)(ii): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
@@ -604,6 +622,7 @@ This Act is the Anti-Money Laundering and Countering Financing of Terrorism Act 
 - Section 5(1) **lawyer**: inserted, on 11 August 2017, by [section 5(1)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161216) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) **legal arrangement**: inserted, on 11 August 2017, by [section 5(1)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161216) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) **life insurance policy**: inserted, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+- Section 5(1) **money or value transfer service**: inserted, on 19 May 2026, by [section 4(4)](../2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017333) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
 - Section 5(1) **non-bank deposit taker**: inserted, on 11 August 2017, by [section 5(1)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161216) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) **occasional activity**: inserted, on 11 August 2017, by [section 5(1)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161216)of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) **occasional transaction** paragraph (a): amended, on 11 August 2017, by [section 5(6)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161216) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
@@ -631,7 +650,7 @@ This Act is the Anti-Money Laundering and Countering Financing of Terrorism Act 
 - Section 5(1) **transaction** paragraph (c): replaced, on 11 August 2017, by [section 5(10)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161216) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) **transaction** paragraph (c)(i): replaced, on 1 May 2026, by [section 88](../2026/14-online-casino-gambling-act-2026.md#LMS1449338) of the Online Casino Gambling Act 2026 (2026 No 14).
 - Section 5(1) **transaction** paragraph (c)(ii): replaced, on 1 May 2026, by [section 88](../2026/14-online-casino-gambling-act-2026.md#LMS1449338) of the Online Casino Gambling Act 2026 (2026 No 14).
-- Section 5(1) **trust and company service provider**: inserted, on 11 August 2017, by [section 5(1)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161216) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 5(1) **trust and company service provider**: replaced, on 19 May 2026, by [section 4(3)](../2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017333) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
 - Section 5(1) **trustee**: amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
 - Section 5(1) **wire transfer**: replaced, on 11 August 2017, by [section 5(11)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161216) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) **workplace savings scheme**: inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
@@ -678,7 +697,8 @@ This Act is the Anti-Money Laundering and Countering Financing of Terrorism Act 
     - (H) must keep records of any audits under [section 51(1)(b), (2), and (3)](#DLM2140906):
     - (I) must audit its AML/CFT compliance obligations under [section 59A](#DLM7407684) if requested by an AML/CFT supervisor:
 - (da) in the case of an online casino operator, the operator carries out activities that may give rise to a risk of money laundering or financing of terrorism:
-- (e) in the case of a casino, the casino carries out activities that may give rise to a risk of money laundering or financing of terrorism.
+- (e) in the case of a casino, the casino carries out activities that may give rise to a risk of money laundering or financing of terrorism:
+- (f) in the case of a reporting entity specified in paragraphs (a) to (e) that, in the ordinary course of business, carries out an activity (or activities) of another type of reporting entity specified in those paragraphs, it carries out activities of the other type of reporting entity.
 
 (5) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -699,6 +719,7 @@ This Act is the Anti-Money Laundering and Countering Financing of Terrorism Act 
 - Section 6(4)(b): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 - Section 6(4)(b)(i): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 - Section 6(4)(da): inserted, on 1 May 2026, by [section 88](../2026/14-online-casino-gambling-act-2026.md#LMS1449338) of the Online Casino Gambling Act 2026 (2026 No 14).
+- Section 6(4)(f): inserted, on 19 May 2026, by [section 5](../2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017334) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
 - Section 6(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -828,7 +849,7 @@ Verification of identity must be done on—
 (1) A reporting entity must conduct standard customer due diligence in the following circumstances:
 
 - (a) if the reporting entity establishes a business relationship with a new customer:
-- (b) if a customer seeks to conduct an occasional transaction or activity through the reporting entity:
+- (b) if a person seeks to conduct an occasional transaction or activity through the reporting entity:
 - (c) if, in relation to an existing customer, and according to the level of risk involved,—
   - (i) there has been a material change in the nature or purpose of the business relationship; and
   - (ii) the reporting entity considers that it has insufficient information about the customer:
@@ -840,6 +861,7 @@ Verification of identity must be done on—
 
 <details><summary>Amendment history</summary>
 
+- Section 14(1)(b): amended, on 19 May 2026, by [section 6](../2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017335) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
 - Section 14(1)(b): amended, on 11 August 2017, by [section 68](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7340644) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 14(1)(d): replaced, on 11 August 2017, by [section 10(1)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161279) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 14(2): inserted, on 11 August 2017, by [section 10(2)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161279) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
@@ -906,7 +928,7 @@ A reporting entity must also obtain—
 (1) A reporting entity may conduct simplified customer due diligence if—
 
 - (a) it establishes a business relationship with one of the customers specified in subsection (2); or
-- (b) one of the customers specified in subsection (2) conducts an occasional transaction or activity through the reporting entity; or
+- (b) one of the persons specified in subsection (2) conducts an occasional transaction or activity through the reporting entity; or
 - (c) a customer conducts a transaction or obtains a product or service specified in regulations through the reporting entity.
 
 (2) The following are customers for the purposes of subsection (1):
@@ -946,6 +968,7 @@ A reporting entity must also obtain—
 
 <details><summary>Amendment history</summary>
 
+- Section 18(1)(b): amended, on 19 May 2026, by [section 7](../2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017336) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
 - Section 18(1)(b): amended, on 11 August 2017, by [section 68](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7340644) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 18(1)(c): amended, on 5 December 2013, by [section 6](../2013/106-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2013.md#DLM5621510) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2013 (2013 No 106).
 - Section 18(2): replaced, on 11 August 2017, by [section 12(1)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161280) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
@@ -1002,9 +1025,9 @@ In the circumstances described in [section 18(1)(a)](#DLM2333612), a reporting e
   - (i) a trust or another vehicle for holding personal assets:
   - (ii) a non-resident customer from a country that has insufficient anti-money laundering and countering financing of terrorism systems or measures in place:
   - (iii) a company with nominee shareholders or shares in bearer form:
-- (b) if a customer seeks to conduct an occasional transaction or activity through the reporting entity and that customer is—
+- (b) if a person seeks to conduct an occasional transaction or activity through the reporting entity and that person is—
   - (i) a trust or another vehicle for holding personal assets:
-  - (ii) a non-resident customer from a country that has insufficient anti-money laundering and countering financing of terrorism systems or measures in place:
+  - (ii) a non-resident person from a country that has insufficient anti-money laundering and countering financing of terrorism systems or measures in place:
   - (iii) a company with nominee shareholders or shares in bearer form:
 - (c) if a customer seeks to conduct, through the reporting entity, a complex, unusually large transaction or unusual pattern of transactions that have no apparent or visible economic or lawful purpose:
 - (d) when a reporting entity considers that the level of risk involved is such that enhanced due diligence should apply to a particular situation:
@@ -1013,7 +1036,7 @@ In the circumstances described in [section 18(1)(a)](#DLM2333612), a reporting e
 (2) A reporting entity must conduct enhanced customer due diligence in accordance with[section 26](#DLM2353125) if—
 
 - (a) it establishes a business relationship with a customer who it has determined is a politically exposed person; or
-- (b) a customer who it has determined is a politically exposed person seeks to conduct an occasional transaction or activity through the reporting entity.
+- (b) a person who it has determined is a politically exposed person seeks to conduct an occasional transaction or activity through the reporting entity.
 
 (3) A reporting entity must conduct enhanced customer due diligence in accordance with [sections 27](#DLM2140866) and [28](#DLM2140868) if it is an ordering institution, an intermediary institution, or a beneficiary institution in relation to a wire transfer.
 
@@ -1022,15 +1045,19 @@ In the circumstances described in [section 18(1)(a)](#DLM2333612), a reporting e
 (5) A reporting entity must conduct enhanced due diligence in accordance with [section 30](#DLM2140873) if—
 
 - (a) it establishes a business relationship with a customer that involves new or developing technologies, or new or developing products, that might favour anonymity; or
-- (b) a customer seeks to conduct an occasional transaction or activity through the reporting entity that involves new or developing technologies, or new or developing products, that might favour anonymity.
+- (b) a person seeks to conduct an occasional transaction or activity through the reporting entity that involves new or developing technologies, or new or developing products, that might favour anonymity.
 
 (6) Despite subsections (1) to (5), a real estate agent must conduct enhanced customer due diligence at the times, in the circumstances, and with any other modifications specified in regulations.
 
 <details><summary>Amendment history</summary>
 
+- Section 22(1)(b): amended, on 19 May 2026, by [section 8(1)](../2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017337) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
 - Section 22(1)(b): amended, on 11 August 2017, by [section 68](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7340644) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 22(1)(b)(ii): amended, on 19 May 2026, by [section 8(2)](../2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017337) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
 - Section 22(1)(e): amended, on 11 August 2017, by [section 13(1)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161281) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 22(2)(b): amended, on 19 May 2026, by [section 8(3)](../2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017337) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
 - Section 22(2)(b): amended, on 11 August 2017, by [section 68](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7340644) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 22(5)(b): amended, on 19 May 2026, by [section 8(4)](../2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017337) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
 - Section 22(5)(b): amended, on 11 August 2017, by [section 68](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7340644) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 22(6): inserted, on 11 August 2017, by [section 13(2)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161281) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 
@@ -1099,11 +1126,17 @@ In the circumstances described in [section 18(1)(a)](#DLM2333612), a reporting e
 - (b) money laundering and financing of terrorism risks are effectively managed through procedures of transaction limitations and account monitoring or (if the reporting entity is not a financial institution) through other appropriate risk management procedures; and
 - (c) verification of identity is completed as soon as is practicable once the business relationship has been established.
 
+(4) However, a reporting entity is not required to comply with subsection (1)(b) if the customer or person is a trust described in [section 22(1)(a)(i) or (b)(i)](#DLM2333613) and the reporting entity is satisfied that any risks have been mitigated by conducting—
+
+- (a) standard customer due diligence under [sections 15](#DLM2140853) and [16](#DLM2140854); and
+- (b) enhanced customer due diligence under [sections 23](#DLM2140863) and [25](#DLM2353124).
+
 <details><summary>Amendment history</summary>
 
 - Section 24(1)(b): replaced, on 27 November 2025, by [section 11](../2025/74-statutes-amendment-act-2025.md#LMS1026212) of the Statutes Amendment Act 2025 (2025 No 74).
 - Section 24(2): amended, on 11 August 2017, by [section 68](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7340644) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 24(3)(b): amended, on 11 August 2017, by [section 16](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7340623) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 24(4): inserted, on 19 May 2026, by [section 9](../2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017338) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
 
 </details>
 
@@ -1117,18 +1150,21 @@ In the circumstances described in [section 22(1)(a), 22(2)(a), and 22(5)(a)](#DL
 
 #### 26 Politically exposed person
 
-(1) The reporting entity must, as soon as practicable after establishing a business relationship or conducting an occasional transaction or activity, take reasonable steps to determine whether the customer or any beneficial owner is a politically exposed person.
+(1) The reporting entity must, as soon as practicable after establishing a business relationship or conducting an occasional transaction or activity, take reasonable steps according to the level of risk involved to determine whether the customer or any beneficial owner is a politically exposed person.
 
-(2) If a reporting entity determines that a customer or beneficial owner with whom it has established a business relationship is a politically exposed person, then—
+(2) If a reporting entity determines that a customer or beneficial owner with whom it establishes a business relationship is a politically exposed person, then—
 
 - (a) the reporting entity must have senior management approval for continuing the business relationship; and
 - (b) the reporting entity must obtain information about the source of wealth or funds of the customer or beneficial owner and take reasonable steps to verify the source of that wealth or those funds.
 
-(3) If a reporting entity determines that a customer or beneficial owner with whom it has conducted an occasional transaction or activity is a politically exposed person, then the reporting entity must, as soon as practicable after conducting that transaction or other activity, take reasonable steps to obtain information about the source of wealth or funds of the customer or beneficial owner and verify the source of that wealth or those funds.
+(3) If a reporting entity determines that a customer or beneficial owner with whom it conducts an occasional transaction or activity is a politically exposed person, then the reporting entity must, as soon as practicable after conducting that transaction or other activity, take reasonable steps to obtain information about the source of wealth or funds of the customer or beneficial owner and verify the source of that wealth or those funds.
 
 <details><summary>Amendment history</summary>
 
+- Section 26(1): amended, on 19 May 2026, by [section 10(1)](../2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017339) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
 - Section 26(1): amended, on 11 August 2017, by [section 68](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7340644) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 26(2): amended, on 19 May 2026, by [section 10(2)](../2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017339) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
+- Section 26(3): amended, on 19 May 2026, by [section 10(3)](../2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017339) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
 - Section 26(3): amended, on 11 August 2017, by [section 68](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7340644) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 
 </details>
@@ -1213,7 +1249,7 @@ In the circumstances described in [section 22(1)(a), 22(2)(a), and 22(5)(a)](#DL
 
 - (a) gather enough information about the respondent to understand fully the nature of the respondent’s business; and
 - (b) determine from publicly available information the reputation of the respondent and whether and to what extent the respondent is supervised for AML/CFT purposes, including whether the respondent has been subject to a money laundering or financing of terrorism investigation or regulatory action; and
-- (c) assess the respondent’s anti-money laundering and countering financing of terrorism controls to ascertain that those controls are adequate and effective; and
+- (c) assess the respondent’s anti-money laundering and countering financing of terrorism controls to ascertain that those controls are adequate; and
 - (d) have approval from its senior management before establishing a new correspondent banking relationship; and
 - (e) document the respective AML/CFT responsibilities of the correspondent and the respondent; and
 - (f) be satisfied that, in respect of those of the respondent’s customers who have direct access to accounts of the correspondent, the respondent―
@@ -1231,6 +1267,7 @@ In the circumstances described in [section 22(1)(a), 22(2)(a), and 22(5)(a)](#DL
 
 <details><summary>Amendment history</summary>
 
+- Section 29(2)(c): amended, on 19 May 2026, by [section 11](../2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017340) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
 - Section 29(3): amended, on 11 August 2017, by [section 19](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7340626) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 
 </details>
@@ -1397,7 +1434,7 @@ Information obtained by a third party conducting customer due diligence under [s
 
 #### 37 Prohibitions if customer due diligence not conducted
 
-(1) If, in relation to a customer, a reporting entity is unable to conduct customer due diligence in accordance with this subpart, the reporting entity—
+(1) If, in relation to a customer, a reporting entity does not conduct customer due diligence in accordance with this subpart, the reporting entity—
 
 - (a) must not establish a business relationship with the customer; and
 - (b) must terminate any existing business relationship with the customer; and
@@ -1407,12 +1444,16 @@ Information obtained by a third party conducting customer due diligence under [s
 
 (2) A reporting entity is not prohibited by subsection (1)(a) or (b) from establishing or continuing a business relationship with a customer in respect of an activity that is not specified in [section 6(4)](#DLM2353123) in relation to that reporting entity.
 
+(3) An ordering institution must not order an international wire transfer that does not include the information required by [sections 27(1)](#DLM2140866) and [27A(1)](#DLM7407361).
+
 <details><summary>Amendment history</summary>
 
+- Section 37(1): amended, on 19 May 2026, by [section 12(1)](../2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017341) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
 - Section 37(1)(c): amended, on 11 August 2017, by [section 68](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7340644) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 37(1)(d): amended, on 11 August 2017, by [section 24(1)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161288) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 37(1)(e): amended, on 11 August 2017, by [section 24(2)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161288) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 37(2): inserted, on 11 August 2017, by [section 24(3)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161288) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 37(3): inserted, on 19 May 2026, by [section 12(2)](../2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017341) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
 
 </details>
 
@@ -1923,12 +1964,31 @@ An AML/CFT supervisor that has, in the performance and exercise of its functions
 
 #### 52 How records to be kept
 
-Records required by this subpart to be kept by a reporting entity must—
+(1) Records required by this subpart to be kept by a reporting entity must—
 
 - (a) be kept either in written form in the English language, or so as to enable the records to be readily accessible and readily convertible into written form in the English language; and
 - (b) be kept in the manner prescribed by regulations (if any).
 
+(2) If required to produce records on notice under this Act or any other enactment, a reporting entity must produce those records,—
+
+- (a) in a case where subsection (3) applies, as soon as possible after notice is given to the reporting entity; or
+- (b) in any other case,—
+  - (i) by any specified date given in the notice that the person who requires the records considers reasonable in the circumstances; or
+  - (ii) if no specified date is given in the notice, within 20 working days after notice is given to the reporting entity.
+
+(3) If a person requiring records under subsection (2) considers that the production of those records is a matter of urgency, the person—
+
+- (a) may require those records to be produced as soon as possible after notice is given to the reporting entity; and
+- (b) must state in that notice that the records must be produced as soon as possible.
+
 1996 No 9 [s 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 52(2): inserted, on 19 May 2026, by [section 13](../2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017342) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
+- Section 52(3): inserted, on 19 May 2026, by [section 13](../2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017342) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
+
+</details>
 
 <a id="DLM2140908"></a>
 
@@ -1979,9 +2039,9 @@ Nothing in this subpart limits or affects any other enactment that requires any 
 
 (2) A reporting entity must designate an employee as an AML/CFT compliance officer to administer and maintain its AML/CFT programme.
 
-(3) In the case of a reporting entity that does not have employees, the reporting entity must appoint a person to act as its AML/CFT compliance officer.
+(3) In the case of a reporting entity that does not have employees, the reporting entity must appoint an individual to act as its AML/CFT compliance officer.
 
-(4) The AML/CFT compliance officer must report to a senior manager of the reporting entity.
+(4) The AML/CFT compliance officer must be a senior manager or report to a senior manager of the reporting entity.
 
 (5) Despite subsections (2) to (4), if a reporting entity is a partnership,—
 
@@ -1990,6 +2050,8 @@ Nothing in this subpart limits or affects any other enactment that requires any 
 
 <details><summary>Amendment history</summary>
 
+- Section 56(3): amended, on 19 May 2026, by [section 14(1)](../2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017343) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
+- Section 56(4): amended, on 19 May 2026, by [section 14(2)](../2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017343) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
 - Section 56(5): inserted, on 8 September 2018, by [section 6](../2018/27-statutes-amendment-act-2018.md#LMS15910) of the Statutes Amendment Act 2018 (2018 No 27).
 
 </details>
@@ -2055,7 +2117,14 @@ Nothing in this subpart limits or affects any other enactment that requires any 
 
 - (a) identify the risks faced by the reporting entity in the course of its business; and
 - (b) describe how the reporting entity will ensure that the assessment remains current; and
+- (ba) incorporate all relevant risks that are identified by any risk assessments produced under [sections 131](#DLM2141037) and [142](#DLM2141047); and
 - (c) enable the reporting entity to determine the level of risk involved in relation to relevant obligations under this Act and regulations.
+
+<details><summary>Amendment history</summary>
+
+- Section 58(3)(ba): inserted, on 19 May 2026, by [section 15](../2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017344) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
+
+</details>
 
 <a id="DLM2140917"></a>
 
@@ -2299,45 +2368,95 @@ A person who is in trade must not buy or sell any of the following articles by w
 
 <a id="DLM2140932"></a>
 
-### Subpart 6 Cross-border transportation of cash
+### Subpart 6 Cross-border transportation of cash or stored value instrument
+
+<details><summary>Amendment history</summary>
+
+- Subpart 6 heading: amended, on 19 May 2026, by [section 16](../2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017345) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
+
+</details>
+
+<a id="LMS1610889"></a>
+
+#### 67B Meaning of stored value instrument
+
+In this subpart, **stored value instrument**—
+
+- (a) means a portable device (for example, a voucher or a casino chip) that represents or contains monetary value that is not physical currency but that can be redeemed for cash; and
+- (b) includes gold, silver, precious metals, and precious stones; but
+- (c) does not include a debit card or a credit card.
+
+<details><summary>Amendment history</summary>
+
+- Section 67B: inserted, on 19 May 2026, by [section 17](../2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017348) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
+
+</details>
 
 <a id="DLM2140933"></a>
 
-#### 68 Reports about movement of cash into or out of New Zealand
+#### 68 Reports about movement of cash or stored value instruments into or out of New Zealand
 
-(1) A person must not move cash into or out of New Zealand if—
+(1) A person must not move cash or stored value instruments into or out of New Zealand if—
 
-- (a) the total amount of the cash is equal to or above than the applicable threshold value; and
-- (b) the person has not given a report in respect of the movement of that cash in accordance with this subpart; and
-- (c) the movement of that cash is not exempted under this Act or regulations (if any).
+- (a) the total amount of the cash or the stored value instruments is equal to or above than the applicable threshold value; and
+- (b) the person has not given a report in respect of the movement of that cash or those stored value instruments in accordance with this subpart; and
+- (c) the movement of that cash or those stored value instruments is not exempted under this Act or regulations (if any).
 
-(2) For the purposes of this Act, a person moves cash into New Zealand if the person brings or sends the cash into New Zealand.
+(2) For the purposes of this Act, a person moves cash or stored value instruments into New Zealand if the person brings or sends the cash or stored value instruments into New Zealand.
 
-(3) For the purposes of this Act, a person moves cash out of New Zealand if the person takes or sends the cash out of New Zealand.
+(3) For the purposes of this Act, a person moves cash or stored value instruments out of New Zealand if the person takes or sends the cash or stored value instruments out of New Zealand.
+
+(4) For the purposes of this Act, a person is to be treated as having moved cash or stored value instruments out of New Zealand if the person—
+
+- (a) intends to leave New Zealand on an aircraft or a ship; and
+- (b) for the purpose of leaving New Zealand, goes towards an aircraft or a ship through a Customs-controlled area; and
+- (c) either—
+  - (i) takes cash or stored value instruments into the Customs-controlled area; or
+  - (ii) has cash or stored value instruments in their baggage; and
+- (d) has not given a report in respect of the movement of that cash or those stored value instruments in accordance with this subpart.
+
+(5) In this section, **Customs-controlled area** has the same meaning as in [section 5(1)](../2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018.
 
 Anti-Money Laundering and Counter-Terrorism Financing Act 2006 ss 53(3), 57(2), 58 (Aust)
 
 <details><summary>Amendment history</summary>
 
+- Section 68 heading: amended, on 19 May 2026, by [section 18(1)](../2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017350) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
+- Section 68(1): amended, on 19 May 2026, by [section 18(2)](../2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017350) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
+- Section 68(1)(a): amended, on 19 May 2026, by [section 18(3)](../2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017350) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
 - Section 68(1)(a): amended, on 11 August 2017, by [section 30](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161314) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 68(1)(b): amended, on 19 May 2026, by [section 18(4)](../2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017350) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
+- Section 68(1)(c): amended, on 19 May 2026, by [section 18(5)](../2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017350) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
+- Section 68(2): amended, on 19 May 2026, by [section 18(6)](../2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017350) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
+- Section 68(3): amended, on 19 May 2026, by [section 18(7)](../2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017350) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
+- Section 68(4): inserted, on 19 May 2026, by [section 18(8)](../2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017350) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
+- Section 68(5): inserted, on 19 May 2026, by [section 18(8)](../2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017350) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
 
 </details>
 
 <a id="DLM2140934"></a>
 
-#### 69 Reports about receipt of cash from outside New Zealand
+#### 69 Reports about receipt of cash or stored value instruments from outside New Zealand
 
-A person must not receive cash moved to the person from outside New Zealand if—
+(1) A person must not receive cash or stored value instruments moved to the person from outside New Zealand if—
 
-- (a) the total amount of the cash is equal to or above the applicable threshold value; and
-- (b) the person has not given a report in respect of the movement of that cash in accordance with this subpart; and
-- (c) the movement of that cash is not exempted under this Act or regulations (if any).
+- (a) the total amount of the cash or the stored value instruments is equal to or above the applicable threshold value; and
+- (b) the person has not given a report in respect of the movement of that cash or those stored value instruments in accordance with this subpart; and
+- (c) the movement of that cash or those stored value instruments is not exempted under this Act or regulations (if any).
+
+(2) To avoid doubt, subsection (1) does not apply in respect of cash or stored value instruments that were moved into New Zealand by a person who was liable to complete a report in respect of the movement of that cash or those stored value instruments in accordance with this subpart.
 
 Anti-Money Laundering and Counter-Terrorism Financing Act 2006 s 55(3) (Aust)
 
 <details><summary>Amendment history</summary>
 
-- Section 69(a): amended, on 11 August 2017, by [section 31](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161315) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 69 heading: amended, on 19 May 2026, by [section 19(1)](../2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017351) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
+- Section 69(1): amended, on 19 May 2026, by [section 19(2)](../2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017351) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
+- Section 69(1)(a): amended, on 19 May 2026, by [section 19(3)](../2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017351) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
+- Section 69(1)(a): amended, on 11 August 2017, by [section 31](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161315) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 69(1)(b): amended, on 19 May 2026, by [section 19(4)](../2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017351) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
+- Section 69(1)(c): amended, on 19 May 2026, by [section 19(5)](../2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017351) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
+- Section 69(2): inserted, on 19 May 2026, by [section 19(6)](../2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017351) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
 
 </details>
 
@@ -2351,15 +2470,24 @@ A report under this subpart must—
 - (b) contain the prescribed information; and
 - (c) be completed in accordance with regulations (if any); and
 - (d) be provided to a Customs officer or any other prescribed person,—
-  - (i) in the case of accompanied cash, at the time prescribed for the purposes of this subparagraph; and
-  - (ii) in the case of unaccompanied cash, at the time prescribed for the purposes of this subparagraph.
+
+  **Accompanied cash**
+
+  - (i) in the case of accompanied cash or stored value instruments that the person brings into New Zealand, at the same time as the person presents themselves under [section 103(1)(a) or (b)](51-immigration-act-2009.md#DLM1440738) (obligations on persons arriving in New Zealand) of the Immigration Act 2009; or
+  - (ii) in the case of accompanied cash or stored value instruments that the person takes out of New Zealand, at the same time as the person presents themselves under [section 119(1)(a)](51-immigration-act-2009.md#DLM1440767) (obligations of persons leaving New Zealand) of the Immigration Act 2009; or
+
+  **Unaccompanied cash**
+
+  - (iii) in the case of unaccompanied cash or stored value instruments that the person sends from outside New Zealand, at least 72 hours before the cash or stored value instruments are received in New Zealand; or
+  - (iv) in the case of unaccompanied cash or stored value instruments that the person sends out of New Zealand, at least 72 hours before the cash or stored value instruments leave New Zealand; or
+  - (v) in the case of unaccompanied cash or stored value instruments that are sent to the person from outside New Zealand, at least 72 hours before the person receives the cash or stored value instruments in New Zealand.
 
 1996 No 9 [s 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md); Anti-Money Laundering and Counter-Terrorism Financing Act 2006 s 55(5) (Aust)
 
 <details><summary>Amendment history</summary>
 
 - Section 70(a): amended, on 11 August 2017, by [section 32(1)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161316) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
-- Section 70(d): replaced, on 11 August 2017, by [section 32(2)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161316) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 70(d): replaced, on 19 May 2026, by [section 20(2)](../2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017352) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
 
 </details>
 
@@ -2369,7 +2497,7 @@ A report under this subpart must—
 
 (1) If a report is made to a Customs officer under this subpart, that officer must, as soon as practicable, forward the report to the Commissioner.
 
-(2) If, in the course of conducting a search under this Act, a Customs officer discovers any cash in respect of which a report is required to be made under this subpart but has not been made, that officer must, as soon as practicable, report the details of the search, and of the cash, to the Commissioner.
+(2) If, in the course of conducting a search under this Act, a Customs officer discovers any cash or stored value instruments in respect of which a report is required to be made under this subpart but has not been made, that officer must, as soon as practicable, report the details of the search, and of the cash or stored value instruments, to the Commissioner.
 
 (3) Every report made under subsection (2) must be in the form that the Commissioner may determine after consultation with the chief executive of the New Zealand Customs Service.
 
@@ -2382,6 +2510,12 @@ A report under this subpart must—
 - (b) ensure that the record is retained for a period of not less than 1 year after the date on which the cash report is made.
 
 1996 No 9 [s 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 71(2): amended, on 19 May 2026, by [section 21](../2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017353) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
+
+</details>
 
 <a id="DLM2140937"></a>
 
@@ -2472,15 +2606,21 @@ In this Part, a **civil liability act** occurs when a reporting entity fails to 
 - (b) fails to adequately monitor accounts and transactions:
 - (c) enters into or continues a business relationship with a person who does not produce or provide satisfactory evidence of the person’s identity:
 - (d) enters into or continues a correspondent banking relationship with a shell bank:
+- (daa) fails to report activities in accordance with [subpart 2](#DLM2140891) of Part 2:
 - (da) fails to report transactions in accordance with [subpart 2A](#DLM7325022) of Part 2:
 - (e) fails to keep records in accordance with the requirements of [subpart 3](#DLM2140903) of Part 2:
+- (ea) fails to undertake a risk assessment in accordance with the requirements of [section 58](#DLM2140915) or review its risk assessment and AML/CFT programme in accordance with the requirements of [section 59](#DLM2140917):
+- (eb) fails to prepare or provide an annual report in accordance with [section 60](#DLM2140918):
 - (f) fails to establish, implement, or maintain an AML/CFT programme:
 - (g) fails to ensure that its branches and subsidiaries comply with the relevant AML/CFT requirements:
 - (h) enters into cash transactions in relation to certain items in breach of [section 67A](#LMS830134).
 
 <details><summary>Amendment history</summary>
 
+- Section 78(daa): inserted, on 19 May 2026, by [section 22(1)](../2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017354) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
 - Section 78(da): inserted, on 1 July 2017, by [section 11](../2015/96-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2015.md#DLM6602228) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2015 (2015 No 96).
+- Section 78(ea): inserted, on 19 May 2026, by [section 22(2)](../2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017354) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
+- Section 78(eb): inserted, on 19 May 2026, by [section 22(2)](../2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017354) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
 - Section 78(h): inserted, on 5 April 2023, by [section 28](../2023/7-criminal-activity-intervention-legislation-act-2023.md#LMS754082) of the Criminal Activity Intervention Legislation Act 2023 (2023 No 7).
 
 </details>
@@ -2643,6 +2783,18 @@ The powers in [sections 85](#DLM2140962) to [89](#DLM2140966) are in addition to
 - Section 90(3): amended, on 5 April 2023, by [section 29](../2023/7-criminal-activity-intervention-legislation-act-2023.md#LMS754083) of the Criminal Activity Intervention Legislation Act 2023 (2023 No 7).
 - Section 90(3): amended, on 1 July 2017, by [section 12](../2015/96-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2015.md#DLM6602229) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2015 (2015 No 96).
 - Section 90(3)(b): amended, on 8 September 2018, by [section 7(2)](../2018/27-statutes-amendment-act-2018.md#LMS15913) of the Statutes Amendment Act 2018 (2018 No 27).
+
+</details>
+
+<a id="LMS1610924"></a>
+
+#### 90A Court must order that recovery from pecuniary penalty be applied to AML/CFT supervisor’s actual costs
+
+If the court orders that a person pay a pecuniary penalty, the court must also order that the penalty must be applied first to pay the AML/CFT supervisor’s actual costs in bringing the proceedings.
+
+<details><summary>Amendment history</summary>
+
+- Section 90A: inserted, on 19 May 2026, by [section 23](../2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017360) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
 
 </details>
 
@@ -3451,8 +3603,9 @@ The functions of an AML/CFT supervisor are to—
   - (iii) providing feedback on reporting entities' compliance with obligations under this Act and regulations; and
   - (iv) undertaking any other activities necessary for assisting reporting entities to understand their obligations under this Act and regulations, including how best to achieve compliance with those obligations; and
 - (d) co-operate and share information in accordance with [sections 46](#DLM2140899), [48](#DLM2140902), and [137 to 140](#DLM2141041) by communicating or making arrangements to communicate information obtained by the AML/CFT supervisor in the performance of its functions and the exercise of its powers under this Act; and
-- (e) in accordance with this Act and any other enactment, initiate and act on requests from any overseas counterparts; and
-- (f) approve the formation of, and addition of members to, designated business groups.
+- (e) in accordance with this Act and any other enactment, initiate and act on requests from any overseas counterparts, including (but not limited to) conducting inquiries in accordance with this Act on behalf of any overseas counterparts; and
+- (f) approve the formation of, and addition of members to, designated business groups; and
+- (g) recover costs and penalties awarded in proceedings taken under this Act.
 
 (3) An AML/CFT supervisor may only use the powers conferred on it under this Act and regulations for the purposes of this Act.
 
@@ -3461,6 +3614,8 @@ The functions of an AML/CFT supervisor are to—
 <details><summary>Amendment history</summary>
 
 - Section 132(1): amended, on 11 August 2017, by [section 47(1)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7340633) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 132(2)(e): amended, on 19 May 2026, by [section 24(1)](../2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017361) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
+- Section 132(2)(g): inserted, on 19 May 2026, by [section 24(2)](../2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017361) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
 - Section 132(4): inserted, on 11 August 2017, by [section 47(2)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7340633) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 
 </details>
@@ -3562,6 +3717,8 @@ The functions of an AML/CFT supervisor are to—
 
 (7) The Department of Internal Affairs may use any information obtained or held by it in the exercise of its powers or the performance of its functions and duties under this Act as an AML/CFT supervisor for the purpose of exercising its powers or performing its functions and duties under the [Gambling Act 2003](../2003/51-gambling-act-2003.md#DLM207496), the [Online Casino Gambling Act 2026](../2026/14-online-casino-gambling-act-2026.md#LMS1449116), the [Racing Industry Act 2020](../2020/28-racing-industry-act-2020.md#LMS291909), and the [Charities Act 2005](../2005/39-charities-act-2005.md#DLM344367).
 
+(8) Nothing in this section limits the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193) (which permits certain disclosures in addition to those authorised under this section).
+
 <details><summary>Amendment history</summary>
 
 - Section 137(2): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
@@ -3584,6 +3741,7 @@ The functions of an AML/CFT supervisor are to—
 - Section 137(7): amended, on 1 May 2026, by [section 88](../2026/14-online-casino-gambling-act-2026.md#LMS1449338) of the Online Casino Gambling Act 2026 (2026 No 14).
 - Section 137(7): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 - Section 137(7): amended, on 11 August 2017, by [section 49(4)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161328) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 137(8): inserted, on 19 May 2026, by [section 25](../2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017362) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
 
 </details>
 
@@ -4660,6 +4818,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16): [Part 1](../2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017364)
 
 Online Casino Gambling Act 2026 (2026 No 14) [section 88](../2026/14-online-casino-gambling-act-2026.md#LMS1449338)
 
