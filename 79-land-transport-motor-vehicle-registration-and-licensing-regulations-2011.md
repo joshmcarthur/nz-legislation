@@ -10,9 +10,9 @@ gazetted: "2011-03-31"
 
 # Land Transport (Motor Vehicle Registration and Licensing) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/79/en/2026-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/79/en/2026-05-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2026
+**Version as at:** 19 May 2026
 
 Anand Satyanand, Governor-General
 
@@ -74,7 +74,14 @@ In these regulations, unless the context otherwise requires,—
 - (a) under an applicable delegation from the Registrar to the transport operator; and
 - (b) in respect of motor vehicles owned or leased by the transport operator
 
+**electronic licence**, in relation to a motor vehicle, means a licence in electronic format
+
 **exclusive right to personalised plates** means the exclusive right to 1 or more letters or numbers, or a combination of both, allocated under [section 259](../../../act/public/1998/110-land-transport-act-1998.md#DLM3701468) of the Act for use on personalised plates
+
+**licence**, in relation to a motor vehicle, means a licence that is issued for the motor vehicle under [Part 17](../../../act/public/1998/110-land-transport-act-1998.md#DLM2214226) of the Act and includes—
+
+- (a) an electronic licence; and
+- (b) a physical licence
 
 **licence fee** means the fee specified in [Part 2](#DLM2938475) of Schedule 5
 
@@ -98,6 +105,8 @@ In these regulations, unless the context otherwise requires,—
 - (a) by, or on behalf of, the Agency or the Registrar; and
 - (b) for the purpose of enabling persons to make requests for information from the register of motor vehicles
 
+**physical licence**, in relation to a motor vehicle, means a licence in physical format
+
 **register of motor vehicles** means the register continued and maintained by the Registrar under [section 234](../../../act/public/1998/110-land-transport-act-1998.md#DLM3703808) of the Act
 
 **Registrar** has the meaning given in [section 233(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM2214228) of the Act
@@ -119,11 +128,14 @@ In these regulations, unless the context otherwise requires,—
 - Regulation 3 **agent**: inserted, on 1 October 2023, by [regulation 4](../2023/213-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#LMS881186) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2023 (SL 2023/213).
 - Regulation 3 **all-terrain vehicle**: amended, on 1 April 2024, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/12-road-user-charges-light-electric-ruc-vehicles-amendment-act-2024.md) of the Road User Charges (Light Electric RUC Vehicles) Amendment Act 2024 (2024 No 12).
 - Regulation 3 **Direct Connect**: inserted, on 1 October 2023, by [regulation 4](../2023/213-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#LMS881186) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2023 (SL 2023/213).
+- Regulation 3 **electronic licence**: inserted, on 19 May 2026, by [section 156](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1457463) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Regulation 3 **licence**: inserted, on 19 May 2026, by [section 156](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1457463) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Regulation 3 **logging trailer**: inserted, on 1 October 2012, by [regulation 4(3)](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687627) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227).
 - Regulation 3 **logging truck**: inserted, on 1 October 2012, by [regulation 4(3)](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687627) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227).
 - Regulation 3 **mobile machinery**: replaced, on 1 October 2012, by [regulation 4(1)](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687627) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227).
 - Regulation 3 **motor vehicle industry agent**: inserted, on 1 October 2023, by [regulation 4](../2023/213-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#LMS881186) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2023 (SL 2023/213).
 - Regulation 3 **online service**: inserted, on 1 October 2023, by [regulation 4](../2023/213-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#LMS881186) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2023 (SL 2023/213).
+- Regulation 3 **physical licence**: inserted, on 19 May 2026, by [section 156](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1457463) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Regulation 3 **register of motor vehicles**: inserted, on 1 October 2023, by [regulation 4](../2023/213-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#LMS881186) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2023 (SL 2023/213).
 - Regulation 3 **Registrar**: inserted, on 1 October 2023, by [regulation 4](../2023/213-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#LMS881186) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2023 (SL 2023/213).
 - Regulation 3 **vintage motor vehicle** paragraph (b): amended, on 1 October 2012, by [regulation 4(2)](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687627) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227).
@@ -144,12 +156,19 @@ In these regulations, unless the context otherwise requires,—
 - (b) provide the full name of the person to be the registered person; and
 - (c) provide the full address of that person's place of residence, or place of business, within New Zealand; and
 - (d) provide the full postal address within New Zealand of that person (if different from the address given under paragraph (c)); and
+- (da) provide the electronic address of that person (if they have an electronic address); and
 - (e) provide the date of birth of that person (if that person is a natural person); and
 - (f) be accompanied by such information, documents, and evidence related to the motor vehicle or that person (including evidence of identity such as a driver licence or passport) as may be required by the Registrar.
 
 (2) For the purposes of subclause (1)(f), different requirements may be imposed for different cases or for different classes of motor vehicles.
 
 1986 No 6 [s 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4(1)(da): inserted, on 19 May 2026, by [section 157](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456904) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+</details>
 
 <a id="DLM2938323"></a>
 
@@ -269,6 +288,7 @@ The Registrar may cancel a motor vehicle’s registration under [section 255](..
 - (b) provide the full name of the registered person; and
 - (c) provide the full address of the registered person's place of residence, or place of business, within New Zealand; and
 - (d) provide the full postal address within New Zealand of the registered person (if different from the address given under paragraph (c)); and
+- (da) provide the electronic address of the registered person (if they have an electronic address); and
 - (e) be accompanied by any other information, documents, and evidence related to the motor vehicle or that person that may be required by the Registrar (including, but not limited to, evidence of identity such as a driver licence or passport).
 
 (2) In the case of a motor vehicle that is not registered, references in subclause (1) to the registered person are to be read as references to the person who is to be registered in respect of the motor vehicle.
@@ -276,6 +296,12 @@ The Registrar may cancel a motor vehicle’s registration under [section 255](..
 (3) For the purposes of subclause (1)(e), different requirements may be imposed for different cases or for different classes of motor vehicles.
 
 1986 No 6 [s 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11(1)(da): inserted, on 19 May 2026, by [section 158](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456906) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+</details>
 
 <a id="DLM2938335"></a>
 
@@ -332,17 +358,24 @@ The licence for a motor vehicle is to be issued and have effect (unless it is ca
 
 <a id="DLM2938338"></a>
 
-#### 15 Form of licence
+#### 15 Form of physical licence
 
-The licence for a motor vehicle is to be in the form of diagram 1 in [Schedule 1](#DLM2938459), subject to the notes in that schedule.
+A physical licence for a motor vehicle is to be in the form of diagram 1 in [Schedule 1](#DLM2938459), subject to the notes in that schedule.
 
 SR 1995/136 [cl 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/136-transport-vehicle-registration-and-licensing-notice-1995.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 15 heading: amended, on 19 May 2026, by [section 159(1)](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456907) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Regulation 15: amended, on 19 May 2026, by [section 159(2)](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456907) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+</details>
+
 <a id="DLM2938339"></a>
 
-#### 16 Display of licences
+#### 16 Display of physical licences
 
-(1) The licence for a motor vehicle must be displayed as set out in this regulation.
+(1) A physical licence for a motor vehicle must be displayed as set out in this regulation.
 
 (2) In the case of a motorcycle, moped, or trailer, the licence must be affixed to the motorcycle, moped, or trailer immediately below or as close as practicable to the registration plate.
 
@@ -359,6 +392,13 @@ SR 1995/136 [cl 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 SR 1995/136 [cl 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/136-transport-vehicle-registration-and-licensing-notice-1995.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 16 heading: amended, on 19 May 2026, by [section 160(1)](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456908) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Regulation 16(1): amended, on 19 May 2026, by [section 160(2)](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456908) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+</details>
+
 <a id="DLM2938340"></a>
 
 #### 17 Change of use of motor vehicle
@@ -370,7 +410,7 @@ SR 1995/136 [cl 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (2) Before issuing the new licence, the Registrar may require—
 
-- (a) surrender or proof of destruction of the existing licence; and
+- (a) surrender or proof of destruction of an existing physical licence (if any); and
 - (b) provision of the information, documents, and evidence that may be required under [regulation 11](#DLM2938334).
 
 (3) If the motor vehicle had previously been exempt from the requirement to pay registration fees by regulations made under [section 35A(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the Transport (Vehicle and Driver Registration and Licensing) Act 1986, but the exemption does not apply with respect to the purpose for which the motor vehicle is or will be used, the registered person must pay the prescribed registration fee.
@@ -381,11 +421,25 @@ SR 1995/136 [cl 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 1986 No 6 [s 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 17(2)(a): replaced, on 19 May 2026, by [section 161](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456909) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+</details>
+
 <a id="DLM2938341"></a>
 
 #### 18 Change of address
 
-If the address of a registered person changes, the person must, without delay, notify the Registrar of the new address.
+(1) If the address of a registered person changes, the person must, without delay, notify the Registrar of the new address.
+
+(2) An address under subclause (1) includes an electronic address.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 18(2): inserted, on 19 May 2026, by [section 162](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456910) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+</details>
 
 <a id="DLM2938342"></a>
 
@@ -586,10 +640,17 @@ Part 3A revoked
 - (b) provide the full name of the person to whom the plate is to be issued; and
 - (c) provide the full address of that person's place of residence, or place of business, within New Zealand; and
 - (d) provide the full postal address within New Zealand of that person (if different from the address given under paragraph (c)); and
+- (da) provide the electronic address of that person (if they have an electronic address); and
 - (e) specify the purpose for which the plate is to be used; and
 - (f) be accompanied by any other information, documents, and evidence related to the motor vehicle or that person that may be required by the Registrar (including, but not limited to, evidence of identity such as a driver licence or passport).
 
 (2) For the purposes of subclause (1)(f), different requirements may be imposed for different cases or for different classes of motor vehicles.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 24(1)(da): inserted, on 19 May 2026, by [section 163](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456911) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+</details>
 
 <a id="DLM2938351"></a>
 
@@ -643,12 +704,19 @@ As soon as practicable after receiving an application made under [section 262](.
 - (b) provide the full name of the registered person; and
 - (c) provide the full address of the registered person's place of residence, or place of business, within New Zealand; and
 - (d) provide the full postal address within New Zealand of the registered person (if different from the address given under paragraph (c)); and
+- (da) provide the electronic address of the registered person (if they have an electronic address); and
 - (e) provide the unique identifier of the ordinary plate or personalised plate that the supplementary plate is to match; and
 - (f) be accompanied by any other information, documents, and evidence related to the motor vehicle or that person that may be required by the Registrar (including, but not limited to, evidence of identity such as a driver licence or passport).
 
 (2) For the purposes of subclause (1)(f), different requirements may be imposed for different cases or for different classes of motor vehicles.
 
 (3) An application for a supplementary plate must be accompanied by the prescribed fee.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28(1)(da): inserted, on 19 May 2026, by [section 164](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456912) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+</details>
 
 <a id="DLM2938356"></a>
 
@@ -970,13 +1038,29 @@ SR 1995/136 [cl 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 (1) The particulars required to be notified to the Registrar for the purposes of [section 247(1)(a)](../../../act/public/1998/110-land-transport-act-1998.md#DLM3701446) of the Act are—
 
 - (a) the date of the sale of the motor vehicle; and
-- (b) the full name of the person selling the motor vehicle and, at the Registrar's discretion, the full address of that person's place of residence, or place of business, within New Zealand and, if different, the full postal address of that person (in each case, as provided by that person); and
-- (c) the full name of the person to be registered in respect of the motor vehicle and the full address of that person's place of residence, or place of business, within New Zealand and, if different, the full postal address of that person (in each case, as provided by that person); and
+- (b) the full name of the person selling the motor vehicle and—
+  - (i) the electronic address of that person (if they have an electronic address); and
+  - (ii) the mobile phone number of that person (if they have a mobile phone number); and
+  - (iii) at the Registrar’s discretion,—
+    - (A) that person’s full residential or business address within New Zealand (as provided by that person); and
+    - (B) if it differs from the address provided under subsubparagraph (A), the full postal address of that person (as provided by that person); and
+- (c) the full name of the person to be registered in respect of the motor vehicle and—
+  - (i) the electronic address of that person (if they have an electronic address); and
+  - (ii) the mobile phone number of that person (if they have a mobile phone number); and
+  - (iii) that person’s full residential or business address within New Zealand (as provided by that person); and
+  - (iv) if it differs from the address provided under subparagraph (iii), the full postal address of that person (as provided by that person); and
 - (d) any other information, documents, and evidence related to the motor vehicle or those persons that may be required by the Registrar (including, but not limited to, evidence of identity such as a driver licence or passport).
 
 (2) For the purposes of subclause (1)(d), different requirements may be imposed for different cases or for different classes of motor vehicles.
 
 1986 No 6 [s 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 46(1)(b): replaced, on 19 May 2026, by [section 165(1)](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456913) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Regulation 46(1)(c): replaced, on 19 May 2026, by [section 165(2)](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456913) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+</details>
 
 <a id="DLM2938381"></a>
 
@@ -1016,6 +1100,7 @@ SR 1995/136 [cl 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (a) the date of purchase of the motor vehicle (at the Registrar's discretion); and
 - (b) the full name of the person to be registered in respect of the motor vehicle; and
 - (c) the full address of that person's place of residence, or place of business, within New Zealand; and
+- (ca) the electronic address of that person (if they have an electronic address); and
 - (d) the full postal address within New Zealand of that person (if different from the address given under paragraph (c)); and
 - (e) the date of birth of that person (if that person is a natural person); and
 - (f) evidence of the identity of the person to be registered in respect of the motor vehicle (such as a driver licence or a passport) that shows, to the satisfaction of the Registrar, that the person is eligible under [section 243(2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM3705369) of the Act to be the registered person; and
@@ -1027,6 +1112,7 @@ SR 1995/136 [cl 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 <details><summary>Amendment history</summary>
 
+- Regulation 48(1)(ca): inserted, on 19 May 2026, by [section 166](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456914) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Regulation 48(3): replaced, on 1 October 2023, by [regulation 6](../2023/213-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#LMS881188) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2023 (SL 2023/213).
 
 </details>
@@ -1037,13 +1123,22 @@ SR 1995/136 [cl 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (1) On payment of the prescribed fee and receipt of the documents and evidence referred to in [regulation 48](#DLM2938383), the Registrar must—
 
-- (a) record on the register of motor vehicles the full name and full address of the person who is to be registered in respect of the motor vehicle; and
+- (a) record on the register of motor vehicles—
+  - (i) the full name of the person who is to be registered in respect of the motor vehicle; and
+  - (ii) that person’s full address; and
+  - (iii) that person’s electronic address (if they have an electronic address); and
 - (b) if so requested by the person acquiring the motor vehicle, immediately issue an acknowledgment of the change of registered person; and
 - (c) issue a new certificate of registration that specifies the particulars of the new registered person, and forward the new certificate to the new registered person.
 
 (2) However, the Registrar is not required to take any step specified in subclause (1)(c) if the motor vehicle has been reported to the Police as having been stolen.
 
 SR 1995/198 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/198-transport-change-of-ownership-regulations-1995.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 49(1)(a): replaced, on 19 May 2026, by [section 167](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456915) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+</details>
 
 <a id="DLM2938385"></a>
 
@@ -1230,6 +1325,7 @@ The Registrar may make available 1 or more of the following methods for persons 
 - (a) the full name of the registered person; and
 - (b) the full address of the registered person's place of residence, or place of business, within New Zealand; and
 - (c) the full postal address within New Zealand of the registered person (if different from the address given under paragraph (b)); and
+- (ca) the electronic address of the registered person (if they have an electronic address); and
 - (d) any other information, documents, and evidence related to the motor vehicle or the registered person that may be required by the Registrar (including, but not limited to, evidence of identity such as a driver licence or passport).
 
 (2) The application must be accompanied by the prescribed fee.
@@ -1239,6 +1335,12 @@ The Registrar may make available 1 or more of the following methods for persons 
 - (a) produce a statutory declaration by an appropriate person explaining the circumstances in which the certificate, licence, or plate was lost, stolen, damaged, or destroyed:
 - (b) produce evidence that, if a plate has been lost, stolen, or destroyed, the loss, theft, or destruction has been reported to the Police:
 - (c) surrender any damaged certificate, licence, or plate, or the undamaged part of any set of plates.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 60(1)(ca): inserted, on 19 May 2026, by [section 168](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456916) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+</details>
 
 <a id="DLM2938408"></a>
 
@@ -1929,9 +2031,15 @@ The regulations set out in [Schedule 8](#DLM2938494) are amended in the manner s
 
 <a id="DLM2938459"></a>
 
-## Schedule 1 Form of licence
+## Schedule 1 Form of physical licence
 
 [r 15](#DLM2938338)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 heading: amended, on 19 May 2026, by [section 169](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456919) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+</details>
 
 |  |
 | --- |
@@ -2476,6 +2584,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21): [sections 156–169](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1457463)
 
 [Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations (No 2) 2024](../2024/211-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#LMS991656) (SL 2024/211)
 
