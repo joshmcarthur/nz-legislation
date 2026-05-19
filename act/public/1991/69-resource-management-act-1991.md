@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2026-04-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2026-05-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 April 2026
+**Version as at:** 19 May 2026
 
 **Assent:** 22 July 1991
 
@@ -36097,6 +36097,8 @@ Where an esplanade strip is created for public recreational use, the instrument 
 
 [Ngāti Hāua Claims Settlement Act 2026](../2026/2-ngati-haua-claims-settlement-act-2026.md#LMS987702)
 
+[Ngāti Hei Claims Settlement Act 2026](../2026/20-ngati-hei-claims-settlement-act-2026.md#LMS798076)
+
 [Ngāti Hinerangi Claims Settlement Act 2021](../2021/11-ngati-hinerangi-claims-settlement-act-2021.md#LMS252107)
 
 [Ngāti Kahungunu ki Wairarapa Tāmaki nui-a-Rua Claims Settlement Act 2022](../2022/78-ngati-kahungunu-ki-wairarapa-tamaki-nui-a-rua-claims-settlement-act-2022.md#LMS14999)
@@ -36125,6 +36127,8 @@ Where an esplanade strip is created for public recreational use, the instrument 
 
 [Ngāti Pūkenga Claims Settlement Act 2017](../2017/39-ngati-pukenga-claims-settlement-act-2017.md#DLM6745601)
 
+[Ngāti Rāhiri Tumutumu Claims Settlement Act 2026](../2026/18-ngati-rahiri-tumutumu-claims-settlement-act-2026.md#LMS1536484)
+
 [Ngāti Rangi Claims Settlement Act 2019](../2019/40-ngati-rangi-claims-settlement-act-2019.md#LMS47924)
 
 [Ngāti Rangiteaorere Claims Settlement Act 2014](../2014/13-ngati-rangiteaorere-claims-settlement-act-2014.md#DLM5324100)
@@ -36138,6 +36142,8 @@ Where an esplanade strip is created for public recreational use, the instrument 
 [Ngati Tama Claims Settlement Act 2003](../2003/126-ngati-tama-claims-settlement-act-2003.md#DLM233714)
 
 [Ngāti Tamaoho Claims Settlement Act 2018](../2018/19-ngati-tamaoho-claims-settlement-act-2018.md#DLM7311601)
+
+[Ngāti Tara Tokanui Claims Settlement Act 2026](../2026/19-ngati-tara-tokanui-claims-settlement-act-2026.md#LMS773394)
 
 [Ngati Toa Rangatira Claims Settlement Act 2014](../2014/17-ngati-toa-rangatira-claims-settlement-act-2014.md#DLM5953602)
 
@@ -36210,6 +36216,7 @@ Where an esplanade strip is created for public recreational use, the instrument 
 - Schedule 11 Ngāti Awa Claims Settlement Act 2005: inserted, on 25 March 2005, by [section 58](../2005/28-ngati-awa-claims-settlement-act-2005.md#DLM339735) of the Ngāti Awa Claims Settlement Act 2005 (2005 No 28).
 - Schedule 11 Ngāti Hauā Claims Settlement Act 2014: inserted, on 16 December 2014, by [section 43(2)](../2014/75-ngati-haua-claims-settlement-act-2014.md#DLM5658092) of the Ngāti Hauā Claims Settlement Act 2014 (2014 No 75).
 - Schedule 11 Ngāti Hāua Claims Settlement Act 2026: inserted, on 10 February 2026, by [section 46(2)](../2026/2-ngati-haua-claims-settlement-act-2026.md#LMS987906) of the Ngāti Hāua Claims Settlement Act 2026 (2026 No 2).
+- Schedule 11 Ngāti Hei Claims Settlement Act 2026: inserted, on 19 May 2026, by [section 126(2)](../2026/20-ngati-hei-claims-settlement-act-2026.md#LMS798467) of the Ngāti Hei Claims Settlement Act 2026 (2026 No 20).
 - Schedule 11 Ngāti Hinerangi Claims Settlement Act 2021: inserted, on 13 April 2021, by [section 47(2)](../2021/11-ngati-hinerangi-claims-settlement-act-2021.md#LMS252297) of the Ngāti Hinerangi Claims Settlement Act 2021 (2021 No 11).
 - Schedule 11 Ngāti Kahungunu ki Wairarapa Tāmaki nui-a-Rua Claims Settlement Act 2022: inserted, on 17 December 2022, by [section 39(2)](../2022/78-ngati-kahungunu-ki-wairarapa-tamaki-nui-a-rua-claims-settlement-act-2022.md#LMS15158) of the Ngāti Kahungunu ki Wairarapa Tāmaki nui-a-Rua Claims Settlement Act 2022 (2022 No 78).
 - Schedule 11 Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014: inserted, on 23 April 2014, by [section 55](../2014/20-ngati-koata-ngati-rarua-ngati-tama-ki-te-tau-ihu-and-te-atiawa-o-te-waka-a-maui.md#DLM5954900) of the Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014 (2014 No 20).
@@ -36224,6 +36231,7 @@ Where an esplanade strip is created for public recreational use, the instrument 
 - Schedule 11 Ngāti Pāoa Claims Settlement Act 2025: inserted, on 13 November 2025, by [section 114(2)](../2025/61-ngati-paoa-claims-settlement-act-2025.md#LMS797869) of the Ngāti Pāoa Claims Settlement Act 2025 (2025 No 61).
 - Schedule 11 Ngati Porou Claims Settlement Act 2012: inserted, on 6 April 2012, by [section 56](../2012/31-ngati-porou-claims-settlement-act-2012.md#DLM3548996) of the Ngati Porou Claims Settlement Act 2012 (2012 No 31).
 - Schedule 11 Ngāti Pūkenga Claims Settlement Act 2017: inserted, on 15 August 2017, by [section 41(2)](../2017/39-ngati-pukenga-claims-settlement-act-2017.md#DLM6745774) of the Ngāti Pūkenga Claims Settlement Act 2017 (2017 No 39).
+- Schedule 11 Ngāti Rāhiri Tumutumu Claims Settlement Act 2026: inserted, on 19 May 2026, by [section 106(2)](../2026/18-ngati-rahiri-tumutumu-claims-settlement-act-2026.md#LMS1536797) of the Ngāti Rāhiri Tumutumu Claims Settlement Act 2026 (2026 No 18).
 - Schedule 11 Ngāti Rangi Claims Settlement Act 2019: inserted, on 1 August 2019, by [section 39(2)](../2019/40-ngati-rangi-claims-settlement-act-2019.md#LMS48177) of the Ngāti Rangi Claims Settlement Act 2019 (2019 No 40).
 - Schedule 11 Ngāti Rangiteaorere Claims Settlement Act 2014: inserted, on 17 April 2014, by [section 44](../2014/13-ngati-rangiteaorere-claims-settlement-act-2014.md#DLM5324314) of the Ngāti Rangiteaorere Claims Settlement Act 2014 (2014 No 13).
 - Schedule 11 Ngāti Rangitihi Claims Settlement Act 2022: inserted, on 19 March 2022, by [section 40(2)](../2022/7-ngati-rangitihi-claims-settlement-act-2022.md#LMS466321) of the Ngāti Rangitihi Claims Settlement Act 2022 (2022 No 7).
@@ -36231,6 +36239,7 @@ Where an esplanade strip is created for public recreational use, the instrument 
 - Schedule 11 Ngati Ruanui Claims Settlement Act 2003: inserted, on 6 May 2003, by [section 107](../2003/20-ngati-ruanui-claims-settlement-act-2003.md#DLM193390) of the Ngati Ruanui Claims Settlement Act 2003 (2003 No 20).
 - Schedule 11 Ngati Tama Claims Settlement Act 2003: inserted, on 26 November 2003, by [section 71](../2003/126-ngati-tama-claims-settlement-act-2003.md#DLM234287) of the Ngati Tama Claims Settlement Act 2003 (2003 No 126).
 - Schedule 11 Ngāti Tamaoho Claims Settlement Act 2018: inserted, on 11 July 2018, by [section 41(2)](../2018/19-ngati-tamaoho-claims-settlement-act-2018.md#DLM7311774) of the Ngāti Tamaoho Claims Settlement Act 2018 (2018 No 19).
+- Schedule 11 Ngāti Tara Tokanui Claims Settlement Act 2026: inserted, on 19 May 2026, by [section 76(2)](../2026/19-ngati-tara-tokanui-claims-settlement-act-2026.md#LMS773641) of the Ngāti Tara Tokanui Claims Settlement Act 2026 (2026 No 19).
 - Schedule 11 Ngati Toa Rangatira Claims Settlement Act 2014: inserted, on 23 April 2014, by [section 39](../2014/17-ngati-toa-rangatira-claims-settlement-act-2014.md#DLM5953831) of the Ngati Toa Rangatira Claims Settlement Act 2014 (2014 No 17).
 - Schedule 11 Ngāti Tuwharetoa (Bay of Plenty) Claims Settlement Act 2005: inserted, on 24 May 2005, by [section 63](../2005/72-ngati-tuwharetoa-bay-of-plenty-claims-settlement-act-2005.md#DLM350255) of the Ngāti Tuwharetoa (Bay of Plenty) Claims Settlement Act 2005 (2005 No 72).
 - Schedule 11 Ngāti Tūwharetoa Claims Settlement Act 2018: inserted, on 19 December 2018, by [section 47(2)](../2018/55-ngati-tuwharetoa-claims-settlement-act-2018.md#DLM7381917) of the Ngāti Tūwharetoa Claims Settlement Act 2018 (2018 No 55).
@@ -38172,6 +38181,12 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Ngāti Hei Claims Settlement Act 2026 (2026 No 20): [section 126](../2026/20-ngati-hei-claims-settlement-act-2026.md#LMS798467)
+
+Ngāti Tara Tokanui Claims Settlement Act 2026 (2026 No 19): [section 76](../2026/19-ngati-tara-tokanui-claims-settlement-act-2026.md#LMS773641)
+
+Ngāti Rāhiri Tumutumu Claims Settlement Act 2026 (2026 No 18): [section 106](../2026/18-ngati-rahiri-tumutumu-claims-settlement-act-2026.md#LMS1536797)
 
 [Resource Management (Auckland Housing) Amendment Act 2026](../2026/10-resource-management-auckland-housing-amendment-act-2026.md#LMS1585376) (2026 No 10)
 
