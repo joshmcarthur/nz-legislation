@@ -10,9 +10,9 @@ gazetted: "2012-06-07"
 
 # Land Transport (Infringement and Reminder Notices) Regulations 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/111-land-transport-infringement-and-reminder-notices-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/111-land-transport-infringement-and-reminder-notices-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/111-land-transport-infringement-and-reminder-notices-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/111/en/2024-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/111-land-transport-infringement-and-reminder-notices-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/111-land-transport-infringement-and-reminder-notices-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/111-land-transport-infringement-and-reminder-notices-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/111/en/2026-05-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2024
+**Version as at:** 19 May 2026
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -142,7 +142,7 @@ Notice No:
 
 Enforcement authority:
 
-Address for correspondence and payment:
+Address or method for correspondence and payment:
 
 ###### To user of vehicle
 
@@ -150,7 +150,7 @@ Full name: \[*first name(s), family name*\]
 
 Full address:
 
-Electronic address:
+Electronic address (if applicable):
 
 Occupation:
 
@@ -263,10 +263,13 @@ If there is anything in these notes you do not understand, you should consult a 
 
 If you do not request a hearing and you do not pay the infringement fee (including any towage fees) within the 28 days after the service of this notice, a reminder notice will be sent to you. Please note that in some circumstances if you do not receive a reminder notice you may still become liable to pay a fine and court costs.
 
-**Note**: All payments, queries, and correspondence regarding this infringement notice must be directed to the enforcement authority at the address shown on this notice. When writing, please include the date of the alleged infringement offence, the vehicle registration number (if shown on this form), and your address for replies.
+**Note**: All payments, queries, and correspondence regarding this infringement notice must be directed to the enforcement authority at the address shown on this notice. When writing, please include the date of the alleged infringement offence, the vehicle registration number (if shown on this form), and your electronic or physical address for replies.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 19 May 2026, by [section 146(1)](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1457460) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Schedule 1: amended, on 19 May 2026, by [section 146(2)](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1457460) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Schedule 1: amended, on 19 May 2026, by [section 146(3)](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1457460) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Schedule 1: amended, on 1 March 2024, by [section 65(1)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS865298) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Schedule 1: amended, on 1 March 2024, by [section 65(2)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS865298) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Schedule 1: amended, on 11 March 2023, by [regulation 4(1)](../2023/20-land-transport-infringement-and-reminder-notices-amendment-regulations-2023.md#LMS814329) of the Land Transport (Infringement and Reminder Notices) Amendment Regulations 2023 (SL 2023/20).
@@ -298,7 +301,7 @@ Notice No:
 
 Enforcement authority:
 
-Address for correspondence and payment:
+Address or method for correspondence and payment:
 
 ###### To:
 
@@ -306,7 +309,7 @@ Full name: \[*first name(s), family name*\]
 
 Full address:
 
-Electronic address:
+Electronic address (if applicable):
 
 Occupation:
 
@@ -383,10 +386,13 @@ If there is anything in these notes you do not understand, you should consult a 
 
 If you do not request a hearing and you do not pay the infringement fee within the 28 days after the service of this notice, a reminder notice will be sent to you. Please note that in some circumstances if you do not receive a reminder notice you may still become liable to pay a fine and court costs.
 
-**Note**: All payments, queries, and correspondence regarding this infringement notice must be directed to the enforcement authority at the address shown on this notice. When writing, please include the date of the alleged infringement offence and your address for replies.
+**Note**: All payments, queries, and correspondence regarding this infringement notice must be directed to the enforcement authority at the address shown on this notice. When writing, please include the date of the alleged infringement offence and your electronic or physical address for replies.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1A: amended, on 19 May 2026, by [section 147(1)](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456896) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Schedule 1A: amended, on 19 May 2026, by [section 147(2)](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456896) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Schedule 1A: amended, on 19 May 2026, by [section 147(3)](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456896) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Schedule 1A: amended, on 1 March 2024, by [section 66(1)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS865299) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Schedule 1A: amended, on 1 March 2024, by [section 66(2)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS865299) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 
@@ -408,7 +414,7 @@ Notice No:
 
 Enforcement authority:
 
-Address for correspondence and payment:
+Address or method for correspondence and payment:
 
 ICN:
 
@@ -420,7 +426,7 @@ Date of birth:
 
 Full address:
 
-Electronic address:
+Electronic address (if applicable):
 
 Sex:
 
@@ -527,10 +533,13 @@ If there is anything in these notes you do not understand, you should consult a 
 
 If you do not request a hearing and you do not pay the infringement fee (including any towage fees) within 28 days after the service of this notice, a reminder notice will be sent to you. Please note that in some circumstances if you do not receive a reminder notice you may still become liable to pay a fine and court costs.
 
-**Note**: All payments, queries, and correspondence regarding this infringement notice must be directed to the enforcement authority at the address shown on this notice. When writing, please include the date of the alleged infringement offence, the vehicle registration number (if shown on this form), and your address for replies.
+**Note**: All payments, queries, and correspondence regarding this infringement notice must be directed to the enforcement authority at the address shown on this notice. When writing, please include the date of the alleged infringement offence, the vehicle registration number (if shown on this form), and your electronic or physical address for replies.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2: amended, on 19 May 2026, by [section 148(1)](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456897) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Schedule 2: amended, on 19 May 2026, by [section 148(2)](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456897) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Schedule 2: amended, on 19 May 2026, by [section 148(3)](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456897) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Schedule 2: amended, on 1 March 2024, by [section 67(1)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS865300) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Schedule 2: amended, on 1 March 2024, by [section 67(2)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS865300) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Schedule 2: amended, on 1 March 2024, by [section 67(3)(a)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS865300) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
@@ -557,7 +566,7 @@ Notice No:
 
 Enforcement authority:
 
-Address for correspondence and payment:
+Address or method for correspondence and payment:
 
 ###### To heavy motor vehicle user
 
@@ -565,7 +574,7 @@ Full name: \[*first name(s), family name*\]
 
 Full address:
 
-Electronic address:
+Electronic address (if applicable):
 
 Date of birth:
 
@@ -697,10 +706,13 @@ If there is anything in these notes you do not understand, you should consult a 
 
 If you do not request a hearing and you do not pay the infringement fee (including any towage fees) within 28 days after the service of this notice, a reminder notice will be sent to you. Please note that in some circumstances if you do not receive a reminder notice you may still become liable to pay a fine and court costs.
 
-**Note**: All payments, queries, and correspondence regarding this infringement notice must be directed to the enforcement authority at the address shown on this notice. When writing, please include the date of the alleged infringement offence, the vehicle registration number (if shown on this form), and your address for replies.
+**Note**: All payments, queries, and correspondence regarding this infringement notice must be directed to the enforcement authority at the address shown on this notice. When writing, please include the date of the alleged infringement offence, the vehicle registration number (if shown on this form), and your electronic or physical address for replies.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3: amended, on 19 May 2026, by [section 149(1)](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1457461) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Schedule 3: amended, on 19 May 2026, by [section 149(2)](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1457461) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Schedule 3: amended, on 19 May 2026, by [section 149(3)](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1457461) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Schedule 3: amended, on 1 March 2024, by [section 68(1)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS871378) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Schedule 3: amended, on 1 March 2024, by [section 68(2)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS871378) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 
@@ -720,7 +732,7 @@ If you do not request a hearing and you do not pay the infringement fee (includi
 
 Enforcement authority:
 
-Address for correspondence and payment:
+Address or method for correspondence and payment:
 
 **To**: the user or person entitled to possession of, or the person registered under [Part 17](../../../act/public/1998/110-land-transport-act-1998.md#DLM2214226) of the Land Transport Act 1998 in respect of, the vehicle described below
 
@@ -814,10 +826,12 @@ If there is anything in these notes you do not understand, you should consult a 
 
 If you do not request a hearing and do not pay the infringement fee (including any towage fees) within 28 days after the service of this notice, a reminder notice may be sent to you. Please note that, in some circumstances, if you do not receive a reminder notice you may still become liable to pay a fine and court costs.
 
-**Note**: All payments, queries, and correspondence regarding this infringement notice must be directed to the enforcement authority at the address shown on this notice. When writing, please include the date of the alleged infringement offence, the vehicle registration number (if shown on this form), and your address for replies.
+**Note**: All payments, queries, and correspondence regarding this infringement notice must be directed to the enforcement authority at the address shown on this notice. When writing, please include the date of the alleged infringement offence, the vehicle registration number (if shown on this form), and your electronic or physical address for replies.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4: amended, on 19 May 2026, by [section 150(1)](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456898) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Schedule 4: amended, on 19 May 2026, by [section 150(2)](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456898) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Schedule 4: amended, on 18 June 2018, by [regulation 8(1)](../2018/70-land-transport-infringement-and-reminder-notices-amendment-regulations-2018.md#LMS38369) of the Land Transport (Infringement and Reminder Notices) Amendment Regulations 2018 (LI 2018/70).
 - Schedule 4: amended, on 18 June 2018, by [regulation 8(2)](../2018/70-land-transport-infringement-and-reminder-notices-amendment-regulations-2018.md#LMS38369) of the Land Transport (Infringement and Reminder Notices) Amendment Regulations 2018 (LI 2018/70).
 
@@ -841,7 +855,7 @@ CR No:
 
 Enforcement authority:
 
-Address for correspondence and payment:
+Address or method for correspondence and payment:
 
 ICN:
 
@@ -851,7 +865,7 @@ Full name: \[*first name(s), family name*\]
 
 Full address:
 
-Electronic address:
+Electronic address (if applicable):
 
 Date of birth:
 
@@ -910,13 +924,13 @@ Other penalties:
 
 (To be provided for filing in court)
 
-Infringement notice served by attaching to vehicle/personal service/prepaid post/electronically (if permitted)\*.
+Infringement notice served by attaching to vehicle/personal service/prepaid post/electronically\*.
 
 |  |
 | --- |
 | \*Select one. |
 
-Reminder notice served by personal service/prepaid post/electronically (if permitted)\* at \[*full address at which the reminder notice was served*\].
+Reminder notice served by personal service/prepaid post/electronically\* at \[*full address at which the reminder notice was served*\].
 
 |  |
 | --- |
@@ -978,7 +992,7 @@ If there is anything in these notes you do not understand, you should consult a 
     - (ii) another person was driving the vehicle; and
   - (b) you advised the enforcement authority in writing of this immediately after becoming aware of the alleged offence; and
   - (c) you gave to the enforcement authority a statutory declaration—
-    - (i) identifying the driver, by giving the full name and full address of the driver and any other identifying particulars, so far as they are within your knowledge, such as the driver's date of birth, occupation, electronic address, and telephone number; or
+    - (i) identifying the driver, by giving the full name and full address of the driver and any other identifying particulars, so far as they are within your knowledge, such as the driver's date of birth, occupation, electronic address, mobile phone number, and any other phone number; or
     - (ii) establishing that you could not identify the driver, after taking all reasonable steps to do so.
 
 ###### Information relating to stationary vehicle offences
@@ -998,7 +1012,7 @@ If there is anything in these notes you do not understand, you should consult a 
     - (ii) another person was unlawfully in charge of the vehicle; and
   - (b) you advised the enforcement authority in writing of this as soon as practicable after becoming aware of the alleged offence; and
   - (c) you gave the enforcement authority a statutory declaration—
-    - (i) identifying another person who was, at the time of the alleged offence, lawfully entitled to possession, or was unlawfully in charge of the vehicle, by providing the full name and full address and any other identifying particulars of the other person that you know, for example, the other person's date of birth, occupation, electronic address, and telephone number; or
+    - (i) identifying another person who was, at the time of the alleged offence, lawfully entitled to possession, or was unlawfully in charge of the vehicle, by providing the full name and full address and any other identifying particulars of the other person that you know, for example, the other person's date of birth, occupation, electronic address, mobile phone number, and any other phone number; or
     - (ii) establishing that you could not identify the other person after taking all reasonable steps to do so.
 
 <a id="LMS53009"></a>
@@ -1017,10 +1031,16 @@ If there is anything in these notes you do not understand, you should consult a 
 
 If you do not request a hearing and you do not pay the infringement fee or the amount of the infringement fee remaining unpaid (including any towage fees) within 28 days after the service of this notice, you will become liable to pay a fine and court costs.
 
-**Note**: All payments, queries, and correspondence regarding this notice must be directed to the enforcement authority at the address shown on the front of this notice. When writing, please include the date of the alleged infringement offence, the reminder notice number, the vehicle registration number (if shown on the front of this form), and your address for replies.
+**Note**: All payments, queries, and correspondence regarding this notice must be directed to the enforcement authority at the address shown on the front of this notice. When writing, please include the date of the alleged infringement offence, the reminder notice number, the vehicle registration number (if shown on the front of this form), and your electronic or physical address for replies.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 5: amended, on 19 May 2026, by [section 151(1)](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456899) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Schedule 5: amended, on 19 May 2026, by [section 151(2)](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456899) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Schedule 5: amended, on 19 May 2026, by [section 151(3)](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456899) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Schedule 5: amended, on 19 May 2026, by [section 151(4)](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456899) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Schedule 5: amended, on 19 May 2026, by [section 151(5)](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456899) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Schedule 5: amended, on 19 May 2026, by [section 151(6)](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456899) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Schedule 5: amended, on 1 March 2024, by [section 69(1)(a)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS871379) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Schedule 5: amended, on 1 March 2024, by [section 69(1)(b)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS871379) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Schedule 5: amended, on 1 March 2024, by [section 69(1)(c)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS871379) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
@@ -1047,7 +1067,7 @@ If you do not request a hearing and you do not pay the infringement fee or the a
 
 Enforcement authority:
 
-Address for correspondence and payment:
+Address or method for correspondence and payment:
 
 Infringement notice No:
 
@@ -1063,7 +1083,7 @@ Full name: \[*first name(s), family name*\]
 
 Full address:
 
-Electronic address:
+Electronic address (if applicable):
 
 Date of birth:
 
@@ -1116,7 +1136,7 @@ Enforcement officer:
 
 \[*Specify method(s) of payment.*\]
 
-The infringement fee is payable within 28 days after: \[*Earliest date notice delivered personally or posted*\]
+The infringement fee is payable within 28 days after: \[*Earliest date notice delivered personally, by post, or by electronic means*\]
 
 ###### Information
 
@@ -1154,10 +1174,14 @@ If there is anything in these notes you do not understand, you should consult a 
 
 If you do not request a hearing and you do not pay the infringement fee within 28 days after the service of this notice, a reminder notice will be sent to you. Please note that in some circumstances if you do not receive a reminder notice you may still become liable to pay a fine and court costs.
 
-**Note**: All payments, queries, and correspondence regarding this infringement notice must be directed to the enforcement authority at the address shown on this notice. When writing, please include the date of the alleged infringement offence, the vehicle registration number (if shown on this form), and your address for replies.
+**Note**: All payments, queries, and correspondence regarding this infringement notice must be directed to the enforcement authority at the address shown on this notice. When writing, please include the date of the alleged infringement offence, the vehicle registration number (if shown on this form), and your electronic or physical address for replies.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 6: amended, on 19 May 2026, by [section 152(1)](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456900) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Schedule 6: amended, on 19 May 2026, by [section 152(2)](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456900) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Schedule 6: amended, on 19 May 2026, by [section 152(3)](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456900) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Schedule 6: amended, on 19 May 2026, by [section 152(4)](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456900) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Schedule 6: amended, on 1 March 2024, by [section 70(1)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS865554) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Schedule 6: amended, on 1 March 2024, by [section 70(2)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS865554) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 
@@ -1179,7 +1203,7 @@ Toll road: \[*name of toll road*\]
 
 Enforcement authority:
 
-Address for correspondence and payment:
+Address or method for correspondence and payment:
 
 Reminder notice No:
 
@@ -1191,7 +1215,7 @@ Full name: \[*first name(s), family name*\]
 
 Full address:
 
-Electronic address:
+Electronic address (if applicable):
 
 Date of birth:
 
@@ -1230,9 +1254,9 @@ Infringement notice issued by:
 
 \[*To be provided for filing in court*\]
 
-Infringement notice served by personal service/prepaid post/electronically (if permitted)\* on: \[*date of service of infringement notice*\]
+Infringement notice served by personal service/prepaid post/electronically\* on: \[*date of service of infringement notice*\]
 
-Reminder notice served by prepaid post/electronically (if permitted)\* on: \[*date of service of reminder notice*\]
+Reminder notice served by prepaid post/electronically\* on: \[*date of service of reminder notice*\]
 
 At: \[*address*\]
 
@@ -1288,10 +1312,14 @@ If there is anything in these notes you do not understand, you should consult a 
 
 If you do not request a hearing and you do not pay the infringement fee or the amount of the infringement fee remaining unpaid within 28 days after the service of this notice, you will become liable to pay a fine and court costs.
 
-**Note**: All payments, queries, and correspondence regarding this notice must be directed to the enforcement authority at the address shown on the front of this notice. When writing, please include the date of the alleged infringement offence, the reminder notice number, the vehicle registration number (if shown on the front of this form), and your address for replies.
+**Note**: All payments, queries, and correspondence regarding this notice must be directed to the enforcement authority at the address shown on the front of this notice. When writing, please include the date of the alleged infringement offence, the reminder notice number, the vehicle registration number (if shown on the front of this form), and your electronic or physical address for replies.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 7: amended, on 19 May 2026, by [section 153(1)](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456901) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Schedule 7: amended, on 19 May 2026, by [section 153(2)](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456901) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Schedule 7: amended, on 19 May 2026, by [section 153(3)](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456901) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Schedule 7: amended, on 19 May 2026, by [section 153(4)](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456901) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Schedule 7: amended, on 1 March 2024, by [section 71(1)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS865555) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Schedule 7: amended, on 1 March 2024, by [section 71(2)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS865555) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 
@@ -1313,7 +1341,7 @@ Notice No:
 
 Enforcement authority:
 
-Address for correspondence and payment:
+Address or method for correspondence and payment:
 
 ###### To user of vehicle
 
@@ -1321,7 +1349,7 @@ Full name: \[*first name(s), family name*\]
 
 Full address:
 
-Electronic address:
+Electronic address (if applicable):
 
 Occupation:
 
@@ -1422,17 +1450,21 @@ If there is anything in these notes you do not understand, you should consult a 
     - (ii) another person was driving the vehicle; and
   - (b) you advised the enforcement authority in writing of this immediately after becoming aware of the alleged offence; and
   - (c) you gave to the enforcement authority a statutory declaration—
-    - (i) identifying the driver, by giving the full name and full address of the driver and any other identifying particulars, so far as they are within your knowledge, such as the driver's date of birth, occupation, electronic address, and telephone number; or
+    - (i) identifying the driver, by giving the full name and full address of the driver and any other identifying particulars, so far as they are within your knowledge, such as the driver's date of birth, occupation, electronic address, mobile phone number, and any other phone number; or
     - (ii) establishing that you could not identify the driver, after taking all reasonable steps to do so.
 
 ###### Next steps
 
 If you do not request a hearing and you do not pay the infringement fee (including any towage fees) within the 28 days after the service of this notice, a reminder notice will be sent to you. Please note that in some circumstances if you do not receive a reminder notice you may still become liable to pay a fine and court costs.
 
-**Note**: All payments, queries, and correspondence regarding this infringement notice must be directed to the enforcement authority at the address shown on this notice. When writing, please include the date of the alleged infringement offence, the vehicle registration number (if shown on this form), and your address for replies.
+**Note**: All payments, queries, and correspondence regarding this infringement notice must be directed to the enforcement authority at the address shown on this notice. When writing, please include the date of the alleged infringement offence, the vehicle registration number (if shown on this form), and your electronic or physical address for replies.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 8: amended, on 19 May 2026, by [section 154(1)](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456902) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Schedule 8: amended, on 19 May 2026, by [section 154(2)](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456902) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Schedule 8: amended, on 19 May 2026, by [section 154(3)](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456902) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Schedule 8: amended, on 19 May 2026, by [section 154(4)](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456902) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Schedule 8: amended, on 1 March 2024, by [section 72(1)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS865556) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Schedule 8: amended, on 1 March 2024, by [section 72(2)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS865556) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Schedule 8: amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
@@ -1462,6 +1494,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21): [sections 146–154](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1457460)
 
 Land Transport (Road Safety) Amendment Act 2023 (2023 No 62): Part 3 [subpart 2](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS865297)
 
