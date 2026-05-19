@@ -10,9 +10,9 @@ gazetted: "2023-08-31"
 
 # Land Transport (Regulatory Fees) Regulations 2023
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/212-land-transport-regulatory-fees-regulations-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/212-land-transport-regulatory-fees-regulations-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2023/212-land-transport-regulatory-fees-regulations-2023.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/212/en/2024-07-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/212-land-transport-regulatory-fees-regulations-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/212-land-transport-regulatory-fees-regulations-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2023/212-land-transport-regulatory-fees-regulations-2023.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/212/en/2026-05-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 July 2024
+**Version as at:** 19 May 2026
 
 Cindy Kiro, Governor-General
 
@@ -495,7 +495,7 @@ A person who applies for certification of a motor vehicle under section 6 of the
 (2) The following persons must pay the vetting request fee specified in [Schedule 2](../2017/90-policing-cost-recovery-regulations-2017.md#DLM7245907) of the Policing (Cost Recovery) Regulations 2017 for each specified person:
 
 - (a) an applicant under [section 30K](../../../act/public/1998/110-land-transport-act-1998.md#DLM434603) of the Act for a transport service licence:
-- (b) a holder of a transport service licence who has notified the Director of a change under clause 2.4 of the Land Transport Rule: Operator Licensing 2017.
+- (b) if a person is applying to the Director to have control of a licensed transport service under [section 30LA](../../../act/public/1998/110-land-transport-act-1998.md#LMS1614597) of the Act, the holder of the transport service licence.
 
 (3) The Agency may waive, remit, or refund the whole or part of any fee payable under this regulation on any of the following grounds:
 
@@ -507,7 +507,14 @@ A person who applies for certification of a motor vehicle under section 6 of the
 (4) For the purposes of subclause (2), **specified person** means—
 
 - (a) a person specified in an application under [section 30K](../../../act/public/1998/110-land-transport-act-1998.md#DLM434603) of the Act for a transport service licence as having, or being likely to have, control of the transport service:
-- (b) a person who the Director has been notified is now a person having control of the transport service.
+- (b) a person specified in an application under [section 30LA](../../../act/public/1998/110-land-transport-act-1998.md#LMS1614597) of the Act to be approved to have control of a transport service.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17(2)(b): replaced, on 19 May 2026, by [section 178(1)](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1457467) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Regulation 17(4)(b): replaced, on 19 May 2026, by [section 178(2)](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1457467) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+</details>
 
 <a id="LMS882476"></a>
 
@@ -1048,5 +1055,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21): [section 178](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1457467)
 
 [Land Transport (Regulatory Fees) Amendment Regulations 2024](../2024/130-land-transport-regulatory-fees-amendment-regulations-2024.md#LMS969985) (SL 2024/130)
