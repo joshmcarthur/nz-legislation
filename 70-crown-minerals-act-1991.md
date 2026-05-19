@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Crown Minerals Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/70-crown-minerals-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/70-crown-minerals-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/70-crown-minerals-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/70/en/2025-11-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/70-crown-minerals-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/70-crown-minerals-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/70-crown-minerals-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/70/en/2026-05-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 November 2025
+**Version as at:** 19 May 2026
 
 **Assent:** 22 July 1991
 
@@ -1243,7 +1243,10 @@ The Minister must notify every person who made a submission on the draft program
 (6) The Minister must not grant an exploration permit or a mining permit in respect of privately owned minerals, except as provided for by—
 
 - (a) [section 84](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3597400) of the Marine and Coastal Area (Takutai Moana) Act 2011:
-- (b) [section 130](../2025/61-ngati-paoa-claims-settlement-act-2025.md#LMS797949) of the Ngāti Pāoa Claims Settlement Act 2025.
+- (b) [section 130](../2025/61-ngati-paoa-claims-settlement-act-2025.md#LMS797949) of the Ngāti Pāoa Claims Settlement Act 2025:
+- (c) [section 119](../2026/18-ngati-rahiri-tumutumu-claims-settlement-act-2026.md#LMS1536860) of the Ngāti Rāhiri Tumutumu Claims Settlement Act 2026:
+- (d) [section 89](../2026/19-ngati-tara-tokanui-claims-settlement-act-2026.md#LMS773706) of the Ngāti Tara Tokanui Claims Settlement Act 2026:
+- (e) [section 146](../2026/20-ngati-hei-claims-settlement-act-2026.md#LMS798549) of the Ngāti Hei Claims Settlement Act 2026.
 
 (7) If an existing privilege exists, the Minister must not grant a permit in respect of all or part of the land and the mineral to which the privilege relates without the consent of the current holder of the privilege.
 
@@ -1255,6 +1258,9 @@ The Minister must notify every person who made a submission on the draft program
 - Section 25(2A): repealed, on 6 August 2025, by [section 16(1)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993465) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 - Section 25(3)(e): amended, on 25 September 2025, by [section 16(2)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993465) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 - Section 25(6): replaced, on 13 November 2025, by [section 169(2)](../2025/61-ngati-paoa-claims-settlement-act-2025.md#LMS1459602) of the Ngāti Pāoa Claims Settlement Act 2025 (2025 No 61).
+- Section 25(6)(c): inserted, on 19 May 2026, by [section 134(2)](../2026/18-ngati-rahiri-tumutumu-claims-settlement-act-2026.md#LMS1536886) of the Ngāti Rāhiri Tumutumu Claims Settlement Act 2026 (2026 No 18).
+- Section 25(6)(d): inserted, on 19 May 2026, by [section 104(2)](../2026/19-ngati-tara-tokanui-claims-settlement-act-2026.md#LMS773731) of the Ngāti Tara Tokanui Claims Settlement Act 2026 (2026 No 19).
+- Section 25(6)(e): inserted, on 19 May 2026, by [section 162(2)](../2026/20-ngati-hei-claims-settlement-act-2026.md#LMS798578) of the Ngāti Hei Claims Settlement Act 2026 (2026 No 20).
 
 </details>
 
@@ -1620,7 +1626,11 @@ Every permit holder shall be the owner of all minerals lawfully obtained by or o
 
 - (a) customary marine title groups, as provided for in [section 83(2)](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213410) of the Marine and Coastal Area (Takutai Moana) Act 2011 and subject to [section 84](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3597400) of that Act:
 - (b) the persons or body referred to in [section 129(1)(a) to (d)](../2025/61-ngati-paoa-claims-settlement-act-2025.md#LMS797947) of the Ngāti Pāoa Claims Settlement Act 2025, subject to [section 130](../2025/61-ngati-paoa-claims-settlement-act-2025.md#LMS797949) of that Act:
-- (c) in relation to Ruamāhua, the registered owners, subject to [section 130](../2025/61-ngati-paoa-claims-settlement-act-2025.md#LMS797949) of the Ngāti Pāoa Claims Settlement Act 2025, if [section 136](../2025/61-ngati-paoa-claims-settlement-act-2025.md#LMS797960) of that Act applies.
+- (c) in relation to Ruamāhua, the registered owners, subject to [section 130](../2025/61-ngati-paoa-claims-settlement-act-2025.md#LMS797949) of the Ngāti Pāoa Claims Settlement Act 2025, if [section 136](../2025/61-ngati-paoa-claims-settlement-act-2025.md#LMS797960) of that Act applies:
+- (d) the trustees referred to in [section 118(1)](../2026/18-ngati-rahiri-tumutumu-claims-settlement-act-2026.md#LMS1536858) of the Ngāti Rāhiri Tumutumu Claims Settlement Act 2026, subject to [section 119](../2026/18-ngati-rahiri-tumutumu-claims-settlement-act-2026.md#LMS1536860) of that Act:
+- (e) the persons or body referred to in [section 88(1)](../2026/19-ngati-tara-tokanui-claims-settlement-act-2026.md#LMS773704) of the Ngāti Tara Tokanui Claims Settlement Act 2026, subject to [section 89](../2026/19-ngati-tara-tokanui-claims-settlement-act-2026.md#LMS773706) of that Act:
+- (f) the trustees referred to in [section 145(1)(a) and (b)](../2026/20-ngati-hei-claims-settlement-act-2026.md#LMS798547) of the Ngāti Hei Claims Settlement Act 2026, subject to [section 146](../2026/20-ngati-hei-claims-settlement-act-2026.md#LMS798549) of that Act; and
+- (g) in relation to Ruamāhua, the registered owners, subject to [section 146](../2026/20-ngati-hei-claims-settlement-act-2026.md#LMS798549) of the Ngāti Hei Claims Settlement Act 2026, if [section 150](../2026/20-ngati-hei-claims-settlement-act-2026.md#LMS798557) of that Act applies.
 
 (8) A permit that is the subject of an application for a subsequent permit under this section continues in force until the Minister determines the application.
 
@@ -1640,6 +1650,10 @@ Every permit holder shall be the owner of all minerals lawfully obtained by or o
 - Section 32(5A): inserted, on 24 May 2013, by [section 25(4)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756217) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 32(5A): amended, on 2 December 2021, by [section 9](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508562) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
 - Section 32(7): replaced, on 13 November 2025, by [section 169(3)](../2025/61-ngati-paoa-claims-settlement-act-2025.md#LMS1459602) of the Ngāti Pāoa Claims Settlement Act 2025 (2025 No 61).
+- Section 32(7)(d): inserted, on 19 May 2026, by [section 134(3)](../2026/18-ngati-rahiri-tumutumu-claims-settlement-act-2026.md#LMS1536886) of the Ngāti Rāhiri Tumutumu Claims Settlement Act 2026 (2026 No 18).
+- Section 32(7)(e): inserted, on 19 May 2026, by [section 104(3)](../2026/19-ngati-tara-tokanui-claims-settlement-act-2026.md#LMS773731) of the Ngāti Tara Tokanui Claims Settlement Act 2026 (2026 No 19).
+- Section 32(7)(f): inserted, on 19 May 2026, by [section 162(3)](../2026/20-ngati-hei-claims-settlement-act-2026.md#LMS798578) of the Ngāti Hei Claims Settlement Act 2026 (2026 No 20).
+- Section 32(7)(g): inserted, on 19 May 2026, by [section 162(3)](../2026/20-ngati-hei-claims-settlement-act-2026.md#LMS798578) of the Ngāti Hei Claims Settlement Act 2026 (2026 No 20).
 - Section 32(8): inserted, on 24 May 2013, by [section 25(5)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756217) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 32(9): inserted, on 6 August 2025, by [section 22(2)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993473) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 
@@ -3156,11 +3170,19 @@ No right reserved to the Crown, by virtue of any enactment, to enter any land fo
 - (a) comply with [section 49](#DLM246396); and
 - (b) ensure that reasonable efforts have been made to consult the person or body in whom, or to which, the minerals are vested or transferred by or under an Act referred to in subsection (3), as long as the Schedule 6 land concerned continues to be owned by the person or body.
 
-(3) The Act is the [Ngāti Pāoa Claims Settlement Act 2025](../2025/61-ngati-paoa-claims-settlement-act-2025.md#LMS797516).
+(3) The Acts are—
+
+- (a) the [Ngāti Pāoa Claims Settlement Act 2025](../2025/61-ngati-paoa-claims-settlement-act-2025.md#LMS797516); and
+- (b) the [Ngāti Rāhiri Tumutumu Claims Settlement Act 2026](../2026/18-ngati-rahiri-tumutumu-claims-settlement-act-2026.md#LMS1536484); and
+- (c) the [Ngāti Tara Tokanui Claims Settlement Act 2026](../2026/19-ngati-tara-tokanui-claims-settlement-act-2026.md#LMS773394); and
+- (d) the [Ngāti Hei Claims Settlement Act 2026](../2026/20-ngati-hei-claims-settlement-act-2026.md#LMS798076).
 
 <details><summary>Amendment history</summary>
 
 - Section 49A: inserted, on 13 November 2025, by [section 169(6)](../2025/61-ngati-paoa-claims-settlement-act-2025.md#LMS1459602) of the Ngāti Pāoa Claims Settlement Act 2025 (2025 No 61).
+- Section 49A(3): replaced, on 19 May 2026, by [section 134(4)](../2026/18-ngati-rahiri-tumutumu-claims-settlement-act-2026.md#LMS1536886) of the Ngāti Rāhiri Tumutumu Claims Settlement Act 2026 (2026 No 18).
+- Section 49A(3)(c): inserted, on 19 May 2026, by [section 104(4)](../2026/19-ngati-tara-tokanui-claims-settlement-act-2026.md#LMS773731) of the Ngāti Tara Tokanui Claims Settlement Act 2026 (2026 No 19).
+- Section 49A(3)(d): inserted, on 19 May 2026, by [section 162(4)](../2026/20-ngati-hei-claims-settlement-act-2026.md#LMS798578) of the Ngāti Hei Claims Settlement Act 2026 (2026 No 20).
 
 </details>
 
@@ -6159,7 +6181,7 @@ No person may enter into a contract of insurance that indemnifies or purports to
 
 #### 89ZZZC Effects of subparts 2 and 3 on Crown liability
 
-(1) [Subparts 2](#LMS622158) and 3 of this Part (which deal with decommissioning and post-decommissioning obligations) do not require the Crown to undertake or pay for the decommissioning of petroleum infrastructure or wells or post-decommissioning work.
+(1) [Subparts 2](#LMS622158) and [3](#LMS926046) of this Part (which deal with decommissioning and post-decommissioning obligations) do not require the Crown to undertake or pay for the decommissioning of petroleum infrastructure or wells or post-decommissioning work.
 
 (2) Subsection (1) does not extinguish or otherwise affect any liability the Crown may have under any other enactment, rule of law, or agreement.
 
@@ -7586,7 +7608,7 @@ A person may be prosecuted or convicted of any offence referred to in the Act (r
 
 (3) Any regulations made under this section may apply generally throughout New Zealand or within any specified part or parts thereof. All regulations made under this section shall, unless otherwise specified in the regulations, apply generally throughout New Zealand and the continental shelf.
 
-(3A) Regulations made under this section may apply in relation to licences, licence holders, and holders of a participating interest in a licence, or any class of licence or those persons, in so far as the regulations relate to [subparts 2](#LMS622158) and 3 of Part 1B or any other provision of this Act specified in the regulations.
+(3A) Regulations made under this section may apply in relation to licences, licence holders, and holders of a participating interest in a licence, or any class of licence or those persons, in so far as the regulations relate to [subparts 2](#LMS622158) and [3](#LMS926046) of Part 1B or any other provision of this Act specified in the regulations.
 
 (3B) Regulations made under subsection (1)(qb) subsection (1)(qb), (qc), or (qd) (which relates to class exemptions) may only provide for exemptions—
 
@@ -9422,7 +9444,21 @@ In this schedule,—
 
 </details>
 
+The land described in [section 145(1)](../2026/20-ngati-hei-claims-settlement-act-2026.md#LMS798547) of the Ngāti Hei Claims Settlement Act 2026.
+
 The land described in [section 129(1)](../2025/61-ngati-paoa-claims-settlement-act-2025.md#LMS797947) of the Ngāti Pāoa Claims Settlement Act 2025.
+
+The land described in [section 118(1)](../2026/18-ngati-rahiri-tumutumu-claims-settlement-act-2026.md#LMS1536858) of the Ngāti Rāhiri Tumutumu Claims Settlement Act 2026.
+
+The land described in [section 88(1)](../2026/19-ngati-tara-tokanui-claims-settlement-act-2026.md#LMS773704) of the Ngāti Tara Tokanui Claims Settlement Act 2026.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6: amended, on 19 May 2026, by [section 162(5)](../2026/20-ngati-hei-claims-settlement-act-2026.md#LMS798578) of the Ngāti Hei Claims Settlement Act 2026 (2026 No 20).
+- Schedule 6: amended, on 19 May 2026, by [section 104(5)](../2026/19-ngati-tara-tokanui-claims-settlement-act-2026.md#LMS773731) of the Ngāti Tara Tokanui Claims Settlement Act 2026 (2026 No 19).
+- Schedule 6: amended, on 19 May 2026, by [section 134(5)](../2026/18-ngati-rahiri-tumutumu-claims-settlement-act-2026.md#LMS1536886) of the Ngāti Rāhiri Tumutumu Claims Settlement Act 2026 (2026 No 18).
+
+</details>
 
 **Notes**
 
@@ -9441,6 +9477,12 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Ngāti Hei Claims Settlement Act 2026 (2026 No 20): [section 162](../2026/20-ngati-hei-claims-settlement-act-2026.md#LMS798578)
+
+Ngāti Tara Tokanui Claims Settlement Act 2026 (2026 No 19): [section 104](../2026/19-ngati-tara-tokanui-claims-settlement-act-2026.md#LMS773731)
+
+Ngāti Rāhiri Tumutumu Claims Settlement Act 2026 (2026 No 18): [section 134](../2026/18-ngati-rahiri-tumutumu-claims-settlement-act-2026.md#LMS1536886)
 
 Ngāti Pāoa Claims Settlement Act 2025 (2025 No 61): [section 169](../2025/61-ngati-paoa-claims-settlement-act-2025.md#LMS1459602)
 
