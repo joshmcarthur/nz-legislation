@@ -10,9 +10,9 @@ gazetted: "1999-04-01"
 
 # Land Transport (Driver Licensing) Rule 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/100/en/2026-05-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/100/en/2026-05-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 May 2026
+**Version as at:** 19 May 2026
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -501,6 +501,8 @@ A person who applies to obtain, renew, replace, or reinstate a driver licence, a
 
 - (a) the applicant's full name; and
 - (b) the applicant's residential and postal addresses; and
+- (ba) the applicant’s electronic address (if the applicant has an electronic address); and
+- (bb) the applicant’s mobile phone number (if the applicant has a mobile phone number); and
 - (c) the applicant's date of birth; and
 - (d) the applicant's place of birth; and
 - (e) the applicant's gender; and
@@ -514,6 +516,8 @@ A person who applies to obtain, renew, replace, or reinstate a driver licence, a
 <details><summary>Amendment history</summary>
 
 - Clause 10: replaced, on 1 December 2014, by [clause 7](../2014/265-land-transport-driver-licensing-amendment-rule-2014.md#DLM6216912) of the Land Transport (Driver Licensing) Amendment Rule 2014 (LI 2014/265).
+- Clause 10(ba): inserted, on 19 May 2026, by [section 142](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1457457) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Clause 10(bb): inserted, on 19 May 2026, by [section 142](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1457457) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 
 </details>
 
@@ -670,6 +674,18 @@ When applying to obtain, renew, replace, or reinstate a driver licence, an endor
 
 - Clause 14: amended, on 1 October 2011, by [clause 9](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956593) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
 - Clause 14: amended, on 10 May 2011, by [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+
+</details>
+
+<a id="LMS1616849"></a>
+
+#### 14A Change of address
+
+If the residential, postal, or electronic address of a person who holds a licence under [Part 4](#DLM281340) changes, that person must notify the Agency of the new address as soon as practicable.
+
+<details><summary>Amendment history</summary>
+
+- Clause 14A: inserted, on 19 May 2026, by [section 143](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1457458) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 
 </details>
 
@@ -908,6 +924,8 @@ In this Part,—
 (2) The application must include the following information:
 
 - (a) the applicant's full name and address:
+- (aa) the applicant’s electronic address (if the applicant has an electronic address):
+- (ab) the applicant’s mobile phone number (if the applicant has a mobile phone number):
 - (b) the applicant's driver licence number:
 - (c) if the application is to take part as a driver, the name of the applicant's employer during the accelerated licensing process and the employer's transport service licence number:
 - (d) the licence class to which the application relates:
@@ -919,6 +937,8 @@ In this Part,—
 
 - Clause 19C: inserted, on 1 October 2012, by [clause 14](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956511) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
 - Clause 19C(1): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Clause 19C(2)(aa): inserted, on 19 May 2026, by [section 144](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456894) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Clause 19C(2)(ab): inserted, on 19 May 2026, by [section 144](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456894) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Clause 19C(3): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
@@ -4528,7 +4548,9 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Land Transport (Driver Licensing) Amendment Rule 2026 (SL 2026/79): [clauses 5](../2026/79-land-transport-driver-licensing-amendment-rule-2026.md#LMS1584017), [35(1)](../2026/79-land-transport-driver-licensing-amendment-rule-2026.md#LMS1583895), [36](../2026/79-land-transport-driver-licensing-amendment-rule-2026.md#LMS1584204)
+Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21): [sections 142–144](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1457457)
+
+[Land Transport (Driver Licensing) Amendment Rule 2026](../2026/79-land-transport-driver-licensing-amendment-rule-2026.md#LMS1583830) (SL 2026/79)
 
 [Land Transport (Driver Licensing) Amendment Rule 2024](../2024/222-land-transport-driver-licensing-amendment-rule-2024.md#LMS1000131) (SL 2024/222)
 
