@@ -10,9 +10,9 @@ gazetted: "1998-07-23"
 
 # Marine Protection (Offences) Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/205-marine-protection-offences-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/205-marine-protection-offences-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/205-marine-protection-offences-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/205/en/2022-08-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/205-marine-protection-offences-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/205-marine-protection-offences-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/205-marine-protection-offences-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/205/en/2026-05-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 August 2022
+**Version as at:** 19 May 2026
 
 Michael Hardie Boys, Governor-General
 
@@ -385,6 +385,8 @@ Full name: \[*forenames, surname*\]
 
 Full address:
 
+Email address (if known):
+
 Occupation:
 
 Date of birth:
@@ -412,7 +414,7 @@ Flag, port of registry, and official No:
 
 ###### Payment of infringement fee(s)
 
-The infringement fee(s) is/are payable within 28 days after the date this notice is delivered personally, or served by post.
+The infringement fee(s) is/are payable within 28 days after the date this notice is served.
 
 ###### The infringement fee(s) may be paid to:
 
@@ -422,7 +424,7 @@ Maritime New Zealand
 
 ###### Do not detach
 
-Please present both copies of this notice when making payment
+Please present both copies of this notice, or cite the infringement notice number at the top of this notice, when making payment
 
 Cheques or money orders should be made out to Maritime New Zealand and should be crossed and marked “Not transferable” or “Account payee only”.
 
@@ -480,6 +482,9 @@ being a person duly authorised by the Director of Maritime New Zealand
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2: amended, on 19 May 2026, by [section 189(1)](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1451886) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Schedule 2: amended, on 19 May 2026, by [section 189(2)](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1451886) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Schedule 2: amended, on 19 May 2026, by [section 189(3)](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1451886) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Schedule 2: amended, on 10 October 2006, by [regulation 5(a)](../2006/245-marine-protection-offences-amendment-regulations-2006.md#DLM405409) of the Marine Protection (Offences) Amendment Regulations 2006 (SR 2006/245).
 - Schedule 2: amended, on 10 October 2006, by [regulation 5(b)](../2006/245-marine-protection-offences-amendment-regulations-2006.md#DLM405409) of the Marine Protection (Offences) Amendment Regulations 2006 (SR 2006/245).
 - Schedule 2: amended, on 10 October 2006, by [regulation 5(c)](../2006/245-marine-protection-offences-amendment-regulations-2006.md#DLM405409) of the Marine Protection (Offences) Amendment Regulations 2006 (SR 2006/245).
@@ -528,6 +533,8 @@ Full address:
 
 Telephone No:
 
+Email address (if known):
+
 Occupation (*if an individual*):
 
 Date of birth (*if an individual*):
@@ -570,13 +577,13 @@ who is a person duly authorised by \[*specify*\]
 
 ###### Payment of infringement fee
 
-The infringement fee was payable within 28 days after \[*date infringement notice was delivered personally or posted*\].
+The infringement fee was payable within 28 days after \[*date infringement notice was served*\].
 
 The infringement fee remains payable to the informant at the informant’s address shown on the front page.
 
-The last day for payment is 28 days after \[*date reminder notice is delivered personally or posted*\].
+The last day for payment is 28 days after \[*date reminder notice is served*\].
 
-Please show or return this notice when making your payment.
+Please show or return this notice, or cite the reminder notice number at the top of this notice, when making your payment.
 
 Cheques or money orders should be made out to \[*specify*\] and should be crossed and marked “Not transferable” or “Account payee only”.
 
@@ -641,6 +648,14 @@ You have not paid the infringement fee specified on the front page, or asked for
 
 **Note:** You must address all correspondence about the alleged infringement offence to the informant at the informant’s address shown on the front page.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 3: amended, on 19 May 2026, by [section 190(1)](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456868) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Schedule 3: amended, on 19 May 2026, by [section 190(2)(a)](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456868) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Schedule 3: amended, on 19 May 2026, by [section 190(2)(b)](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456868) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+</details>
+
 Marie Shroff,<br>Clerk of the Executive Council.
 
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
@@ -664,6 +679,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21): [sections 189](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1451886), [190](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456868)
 
 [Marine Protection (Offences) Amendment Regulations 2022](../2022/211-marine-protection-offences-amendment-regulations-2022.md#LMS712119) (SL 2022/211)
 
