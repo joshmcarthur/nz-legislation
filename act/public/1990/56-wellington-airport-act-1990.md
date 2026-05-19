@@ -9,9 +9,9 @@ assent: "1990-07-03"
 
 # Wellington Airport Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/56-wellington-airport-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/56-wellington-airport-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/56-wellington-airport-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/56/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/56-wellington-airport-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/56-wellington-airport-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/56-wellington-airport-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/56/en/2026-05-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 April 2025
+**Version as at:** 19 May 2026
 
 **Assent:** 3 July 1990
 
@@ -83,6 +83,18 @@ In this Act, unless the context otherwise requires,—
 
 </details>
 
+<a id="LMS1616736"></a>
+
+#### 2A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1](#LMS1616743) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 2A: inserted, on 19 May 2026, by [section 138](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1451803) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+</details>
+
 <a id="DLM212330"></a>
 
 #### 3 Act to bind the Crown
@@ -114,7 +126,7 @@ This Act shall bind the Crown.
 
 (7A) Subsection (7) is subject to [clause 39](../2023/10-civil-aviation-act-2023.md#LMS448989) of Schedule 1 of the Civil Aviation Act 2023.
 
-(8) Nothing in section 134 of the Companies Act 1955, [section 3A](../1966/51-airport-authorities-act-1966.md#DLM379886) of the Airport Authorities Act 1966, or [sections 228 to 230](../2023/10-civil-aviation-act-2023.md#LMS826072) of the Civil Aviation Act 2023 applies to the company.
+(8) Nothing in section 134 of the Companies Act 1955 or [section 3A](../1966/51-airport-authorities-act-1966.md#DLM379886) of the Airport Authorities Act 1966 applies to the company.
 
 1987 No 195 [s 4](../1987/195-auckland-airport-act-1987.md#DLM125617); 1988 No 128 [s 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/128-finance-act-no-2-1988.md)
 
@@ -122,8 +134,7 @@ This Act shall bind the Crown.
 
 - Section 4(5): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
 - Section 4(7A): inserted, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
-- Section 4(8): editorial change made by the PCO, on 10 July 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(ii)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
-- Section 4(8): amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
+- Section 4(8): amended, on 19 May 2026, by [section 139](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456855) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 
 </details>
 
@@ -289,7 +300,7 @@ except that on the first issue of such equity securities under paragraph (a) the
 
 (5) A certificate, signed by the Chief Surveyor for the land district in which the land is situated, that any land described in the certificate, or described in any document on which the certificate appears, is land to which subsection (4) applies, shall be sufficient evidence, in the absence of proof to the contrary, that that subsection applies to the land.
 
-(6) All land that vests in the company and that is subject to the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585) or the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) shall cease to be subject to the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585) or the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304), as the case may be, from the date on which it vests in the company.
+(6) All land that vests in the company and that is subject to the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585) or the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) shall cease to be subject to the Land Act 1948 or the Reserves Act 1977, as the case may be, from the date on which it vests in the company.
 
 (7) Where by virtue of this Act any land vests in the company the land shall vest in the company for an estate in fee simple subject to all leases, agreements to lease, and easements existing in respect of any part of that land immediately before the land vests in the company but otherwise freed and discharged from all trusts and reservations affecting it.
 
@@ -408,6 +419,42 @@ except that on the first issue of such equity securities under paragraph (a) the
 
 </details>
 
+<a id="LMS1616743"></a>
+
+## Schedule 1 Transitional, savings, and related provisions
+
+[s 2A](#LMS1616736)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: inserted, on 19 May 2026, by [section 140](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456856) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+</details>
+
+<a id="LMS1616746"></a>
+
+## Part 1 Provision relating to Regulatory Systems (Transport) Amendment Act 2026
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1: inserted, on 19 May 2026, by [section 140](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456856) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+</details>
+
+<a id="LMS1616745"></a>
+
+#### 1 Commencement of amendment to section 4(8) by amendment Act
+
+(1) The amendment to [section 4(8)](#DLM212331) of this Act made by [section 139](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456855) of the amendment Act is treated as having come into force on 5 April 2025.
+
+(2) In this clause, **amendment Act** means the [Regulatory Systems (Transport) Amendment Act 2026](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443440).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 1: inserted, on 19 May 2026, by [section 140](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456856) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+
+</details>
+
 **Notes**
 
 ### 1 General
@@ -425,6 +472,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21): [section 138–140](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1451803)
 
 Civil Aviation Act 2023 (2023 No 10): [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163)
 
