@@ -9,9 +9,9 @@ assent: "2003-06-27"
 
 # Prostitution Reform Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/28-prostitution-reform-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/28-prostitution-reform-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/28-prostitution-reform-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/28/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/28-prostitution-reform-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/28-prostitution-reform-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/28-prostitution-reform-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/28/en/2026-05-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 19 May 2026
 
 **Assent:** 27 June 2003
 
@@ -598,13 +598,13 @@ Every person commits an offence, and is liable on conviction to a fine not excee
 - (a) the applicant's full name, date of birth, and gender:
 - (b) any other names by which the applicant is, or ever has been, known:
 - (c) the address to which the applicant wishes any certificate and related correspondence to be sent:
-- (d) a photocopy of any form of official identification that contains a photograph of the applicant, such as a passport or driver licence, that is authenticated in the prescribed manner:
+- (d) a photocopy of any form of official identification that contains a photograph of the applicant, such as a passport or driver licence, that is authenticated in the prescribed manner, or verification of identity by presenting an electronic driver licence in a manner that accords with the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) and any regulations or rules made under that Act:
 - (e) 1 or more recent photographs of the applicant that comply with the prescribed requirements and are authenticated in the prescribed manner:
 - (f) if an order has been made under [section 37](#DLM197894), a copy of the order.
 
 (5) The Registrar must issue a certificate to an applicant if—
 
-- (a) the applicant pays the prescribed fee, supplies a properly completed application form, and attaches the required photocopy and photographs; and
+- (a) the applicant pays the prescribed fee, supplies a properly completed application form, and attaches the required photographs and provides the required photocopy or presents an electronic driver licence; and
 - (b) the applicant is aged 18 years or older; and
 - (c) the applicant is either—
   - (i) not disqualified under [section 36](#DLM197892) from holding a certificate; or
@@ -617,6 +617,8 @@ Every person commits an offence, and is liable on conviction to a fine not excee
 <details><summary>Amendment history</summary>
 
 - Section 35(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 35(4)(d): amended, on 19 May 2026, by [section 132(1)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1457454) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 35(5)(a): amended, on 19 May 2026, by [section 132(2)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1457454) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 
 </details>
 
@@ -962,6 +964,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21): [section 132](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1457454)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
