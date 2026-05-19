@@ -9,9 +9,9 @@ assent: "2003-11-12"
 
 # Land Transport Management Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/118-land-transport-management-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/118-land-transport-management-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/118-land-transport-management-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/118/en/2026-05-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/118-land-transport-management-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/118-land-transport-management-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/118-land-transport-management-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/118/en/2026-05-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 May 2026
+**Version as at:** 19 May 2026
 
 **Assent:** 12 November 2003
 
@@ -328,9 +328,11 @@ In order to recognise and respect the Crown’s responsibility to take appropria
 
 **road**—
 
-- (a) means a road as defined in [section 2(1)](../1989/75-transit-new-zealand-act-1989.md#DLM173374) of the Government Roading Powers Act 1989; and
-- (b) despite the terms of that definition, includes a motorway as defined in that section; and
-- (c) includes toll booths and other toll-related infrastructure on a road
+- (a) means—
+  - (i) any land that is laid out by, or vested in, the Crown as a road:
+  - (ii) a road as defined in [section 2(1)](../1989/75-transit-new-zealand-act-1989.md#DLM173374) of the Government Roading Powers Act 1989:
+  - (iii) a motorway as defined in [section 2(1)](../1989/75-transit-new-zealand-act-1989.md#DLM173374) of the Government Roading Powers Act 1989 (despite the definition of road in that section); and
+- (b) includes toll booths and other toll-related infrastructure on a road
 
 **road controlling authority**, in relation to a road, means the Minister, department of State, Crown entity, State enterprise, or territorial authority that controls the road
 
@@ -500,7 +502,7 @@ In order to recognise and respect the Crown’s responsibility to take appropria
 - Section 5(1) **regional transport committee**: replaced, on 7 May 2026, by [section 23](../2026/15-local-government-auckland-council-transport-governance-amendment-act-2026.md#LMS1444726) of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
 - Section 5(1) **registered owner**: repealed, on 1 May 2011, by [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 5(1) **registered service**: repealed, on 13 June 2013, by [section 6(11)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
-- Section 5(1) **road**: replaced, on 13 June 2013, by [section 6(10)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 5(1) **road**: replaced, on 19 May 2026, by [section 62](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443565) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 5(1) **road controlling authority**: replaced, on 7 May 2026, by [section 23](../2026/15-local-government-auckland-council-transport-governance-amendment-act-2026.md#LMS1444726) of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
 - Section 5(1) **Route K**: inserted, on 13 June 2013, by [section 6(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) **safety administration**: repealed, on 1 December 2004, by [section 3(1)](../2004/97-land-transport-management-amendment-act-2004.md#DLM321299) of the Land Transport Management Amendment Act 2004 (2004 No 97).
@@ -1755,7 +1757,7 @@ The Agency must set the rate of funding assistance from the national land transp
 
 (2) After approving or declining funding for activities or combinations of activities, the Agency must place a copy of the decision, and the reasons for the decision, on its Internet site.
 
-(3) In complying with subsection (2), the Agency may decide to withhold information if the disclosure of that information would be contrary to the interests specified in [section 6](../1982/156-official-information-act-1982.md#DLM65366) or [9(2)(a)](../1982/156-official-information-act-1982.md#DLM65371), (b), (ba), (h), (i), or (j) of the Official Information Act 1982.
+(3) In complying with subsection (2), the Agency may decide to withhold information if the disclosure of that information would be contrary to the interests specified in [section 6](../1982/156-official-information-act-1982.md#DLM65366) or [9(2)(a), (b), (ba), (h), (i), or (j)](../1982/156-official-information-act-1982.md#DLM65371) of the Official Information Act 1982.
 
 (4) If the Agency decides to withhold information under subsection (3), it must provide its reasons for doing so on its Internet site.
 
@@ -2804,18 +2806,23 @@ In preparing any programme or plan under this Part, the Agency, the Commissioner
 
 (3) However, the registered person is not liable under subsection (2) to pay the toll if, within 28 days after being notified of the non-payment of the toll, the registered person supplies to the toll operator, in a sworn statement in writing or a statutory declaration,—
 
-- (a) the name and address of the driver of the vehicle or any other particulars within the knowledge of the registered person that may lead to the identification of the person who was in charge or control of the vehicle at the relevant time; or
+- (a) the driver’s name, address, and electronic address (if the driver has an electronic address); or
+- (aa) any particulars within the knowledge of the registered person that may lead to the identification of the person who was in charge or control of the vehicle at the relevant time; or
 - (b) a statement that the vehicle was a stolen vehicle at the relevant time.
 
 (3A) Notice under subsection (3) may be given by—
 
 - (a) sending it, or a copy of it, by post addressed to the registered person at that person’s last known place of residence or business or postal address; or
-- (b) electronic means of communication delivered to the registered person's electronic address if the toll operator complies with [Part 4](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844429) of the Contract and Commercial Law Act 2017.
+- (b) sending it to the registered person’s electronic address; or
+- (c) sending an electronic notification to the registered person that states where they can access the notice electronically (if the registered person has agreed to that method of electronic notification and access).
 
-(3B) Unless the registered person proves that the registered person did not (through no fault of the registered person) receive the notice given under subsection (3), a notice delivered by—
+(3B) Unless the contrary is shown, a notice given under subsection (3) that is delivered—
 
-- (a) ordinary post is to be treated as having been delivered 5 working days after the date on which it was posted:
-- (b) electronic means of communication is to be treated as having been delivered on the day after the date on which it was delivered to the person's electronic address.
+- (a) by ordinary post under subsection (3A)(a) is treated as having been delivered 5 working days after the date on which it was posted:
+- (b) to an electronic address under subsection (3A)(b) is treated as having been delivered at the time the electronic communication containing the notice first enters an information system that is outside the control of the person sending it:
+- (c) in the way described in subsection (3A)(c) is treated as having been delivered at the time the electronic communication containing the notification of the notice is listed as sent in the information system used to send the electronic communication.
+
+(3C) For the purposes of subsection (3B)(b) and (c), in proving the sending of an electronic communication, it is sufficient to prove that the electronic communication was properly addressed and sent.
 
 (4) Tolls (and the associated enforcement costs) are recoverable in a court of competent jurisdiction as a debt due to the toll operator.
 
@@ -2824,24 +2831,30 @@ In preparing any programme or plan under this Part, the Agency, the Commissioner
 - (a) is an emergency vehicle; or
 - (b) is exempt by virtue of an Order in Council made under [section 46(1)](#DLM227550).
 
-(6) For the purposes of subsection (5), **emergency vehicle** means a vehicle that is used for attendance at emergencies and operated—
+(6) In this section,—
+
+**emergency vehicle** means a vehicle that is used for attendance at emergencies and operated—
 
 - (a) as a Police vehicle:
 - (b) as an ambulance service vehicle:
-- (c) as a vehicle for the delivery of designated services (as defined in [section 6](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678613) of the Fire and Emergency New Zealand Act 2017) by an employee, volunteer, or contractor of Fire and Emergency New Zealand.
+- (c) as a vehicle for the delivery of designated services (as defined in [section 6](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678613) of the Fire and Emergency New Zealand Act 2017) by an employee, volunteer, or contractor of Fire and Emergency New Zealand
+
+**information system** means a system for producing, sending, receiving, storing, displaying, or otherwise processing electronic communications.
 
 <details><summary>Amendment history</summary>
 
 - Section 52(2): amended, on 1 May 2011, by [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 52(3): amended, on 1 May 2011, by [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
-- Section 52(3)(a): amended, on 1 May 2011, by [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 52(3)(a): replaced, on 19 May 2026, by [section 63(1)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443566) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 52(3)(aa): inserted, on 19 May 2026, by [section 63(1)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443566) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 52(3A): inserted, on 13 June 2013, by [section 46(1)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663306) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 52(3A)(a): replaced, on 17 December 2016, by [section 64](../2016/104-statutes-amendment-act-2016.md#DLM6623835) of the Statutes Amendment Act 2016 (2016 No 104).
-- Section 52(3A)(b): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
-- Section 52(3B): inserted, on 13 June 2013, by [section 46(1)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663306) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 52(3A)(b): replaced, on 19 May 2026, by [section 63(2)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443566) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 52(3A)(c): inserted, on 19 May 2026, by [section 63(2)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443566) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 52(3B): replaced, on 19 May 2026, by [section 63(3)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443566) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
+- Section 52(3C): inserted, on 19 May 2026, by [section 63(4)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443566) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 52(5): replaced, on 13 June 2013, by [section 46(2)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663306) of the Land Transport Management Amendment Act 2013 (2013 No 35).
-- Section 52(6): inserted, on 13 June 2013, by [section 46(2)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663306) of the Land Transport Management Amendment Act 2013 (2013 No 35).
-- Section 52(6)(c): replaced, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+- Section 52(6): replaced, on 19 May 2026, by [section 63(5)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443566) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 
 </details>
 
@@ -3045,7 +3058,7 @@ A toll operator may deny a motor vehicle physical access to its toll road, or pa
 - (a) is not a subdivision for the purposes of [section 218](../1991/69-resource-management-act-1991.md#DLM236787) of the Resource Management Act 1991; and
 - (b) is not subject to [sections 40 to 42](../1981/35-public-works-act-1981.md#DLM46055) of the Public Works Act 1981.
 
-(6) For the purposes of the Rating Powers Act 1988 and the [Local Government (Rating) Act 2002](../2002/6-local-government-rating-act-2002.md#DLM131393), land subject to a lease under subsection (1) and formed and used for a road is not rateable property.
+(6) For the purposes of the [Rating Powers Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/97-rating-powers-act-1988.md) and the [Local Government (Rating) Act 2002](../2002/6-local-government-rating-act-2002.md#DLM131393), land subject to a lease under subsection (1) and formed and used for a road is not rateable property.
 
 (7) A licence must not be granted for the purpose referred to in subsection (1).
 
@@ -5099,6 +5112,29 @@ In the course of performing its functions and exercising its powers, the Agency 
 - Section 103(3)(b): amended, on 13 June 2013, by [section 66(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663339) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 103(4): amended, on 13 June 2013, by [section 66(4)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663339) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 103(8): replaced, on 7 May 2026, by [section 23](../2026/15-local-government-auckland-council-transport-governance-amendment-act-2026.md#LMS1444726) of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
+
+</details>
+
+<a id="LMS1611664"></a>
+
+#### 103A Validation of declarations
+
+(1) This section applies to—
+
+- (a) a declaration under [section 103](#DLM228055) that a road is a State highway that was made on or after 1 August 2008 and before the commencement of the [Regulatory Systems (Transport) Amendment Act 2026](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443440); and
+- (b) any action taken to enforce a declaration referred to in paragraph (a).
+
+(2) A declaration, and any action taken to enforce it, is valid and remains in force, despite the road not meeting the definition of road in [section 5(1)](#DLM226238) when the declaration was made.
+
+(3) Subsection (2) applies only to the extent that—
+
+- (a) the Agency was otherwise acting lawfully in making the declaration or taking action to enforce it; and
+- (b) in the case of a declaration, the declaration has not expired or been revoked on the date on which this section comes into force; and
+- (c) in the case of action taken to enforce a declaration, the declaration had not expired or been revoked when the action was taken.
+
+<details><summary>Amendment history</summary>
+
+- Section 103A: inserted, on 19 May 2026, by [section 64](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443569) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 
 </details>
 
@@ -7883,6 +7919,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21): [Part 3](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443571)
+
 Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15): [section 23](../2026/15-local-government-auckland-council-transport-governance-amendment-act-2026.md#LMS1444726)
 
 Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9): [sections 4](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS927429), [5](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS927430)
@@ -7920,10 +7958,6 @@ Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-
 Land Transport Amendment Act 2017 (2017 No 34): [section 110(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960929)
 
 Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
-
-Fire and Emergency New Zealand Act 2017 (2017 No 17): [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752)
-
-Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
 Statutes Amendment Act 2016 (2016 No 104): [Part 17](../2016/104-statutes-amendment-act-2016.md#DLM6623832)
 
