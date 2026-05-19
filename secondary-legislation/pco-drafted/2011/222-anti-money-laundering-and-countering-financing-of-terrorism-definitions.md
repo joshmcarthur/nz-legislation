@@ -10,9 +10,9 @@ gazetted: "2011-06-30"
 
 # Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/222/en/2025-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/222/en/2026-05-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 June 2025
+**Version as at:** 19 May 2026
 
 Anand Satyanand, Governor-General
 
@@ -132,16 +132,13 @@ For the purposes of paragraph (b) of the definition of beneficial owner in [sect
 
 #### 5AA Inclusion: individual with ultimate ownership or control of customer or person
 
-For the purposes of the definition of beneficial owner in [section 5(1)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140727) of the Act, **beneficial owner**—
-
-- (a) includes a person with ultimate ownership or control of the customer, whether directly or indirectly:
-- (b) includes a person on whose behalf the transaction is conducted that is a customer of a customer, but only if the person meets the requirement set out in paragraph (a).
-
 <details><summary>Amendment history</summary>
 
-- Regulation 5AA: inserted, on 31 July 2023, by [regulation 5](../2023/158-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#LMS859363) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations (No 2) 2023 (SL 2023/158).
+- Regulation 5AA: revoked, on 19 May 2026, by [section 30](../../../act/public/2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017371) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
 
 </details>
+
+*\[Revoked\]*
 
 ### Applicable threshold value for wire transfer
 
@@ -997,7 +994,7 @@ For the purposes of paragraph (b)(ii) of the definition of transaction in [secti
 
 <details><summary>Amendment history</summary>
 
-- Heading: replaced, on 31 July 2023, by [regulation 15](../2023/158-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#LMS859406) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations (No 2) 2023 (SL 2023/158).
+- Heading: revoked, on 19 May 2026, by [section 31](../../../act/public/2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017372) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
 
 </details>
 
@@ -1005,20 +1002,13 @@ For the purposes of paragraph (b)(ii) of the definition of transaction in [secti
 
 #### 24A Exclusion: trust and company service provider
 
-(1) If the circumstances in subclause (2) are satisfied, it is declared that a person is not a trust and company service provider for the purposes of the Act.
-
-(2) The circumstances are that—
-
-- (a) the person is a financial institution; and
-- (b) the person’s only DNFBP activity is managing client funds (other than sums paid as fees for professional services), accounts, securities, or other assets.
-
-(3) In this regulation, **DNFBP activity** means an activity described in paragraphs (a)(i) to (vi) of the definition of designated non-financial business or profession in [section 5(1)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140727) of the Act.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 24A: replaced, on 31 July 2023, by [regulation 15](../2023/158-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#LMS859406) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations (No 2) 2023 (SL 2023/158).
+- Regulation 24A: revoked, on 19 May 2026, by [section 31](../../../act/public/2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017372) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
 
 </details>
+
+*\[Revoked\]*
 
 ### Definition of wire transfer
 
@@ -1086,6 +1076,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16): [sections 30](../../../act/public/2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017371), [31](../../../act/public/2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017372)
 
 [Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations (No 2) 2023](../2023/158-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#LMS859346) (SL 2023/158)
 
