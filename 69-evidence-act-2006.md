@@ -9,9 +9,9 @@ assent: "2006-12-04"
 
 # Evidence Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/69-evidence-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/69-evidence-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/69-evidence-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/69/en/2026-02-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/69-evidence-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/69-evidence-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/69-evidence-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/69/en/2026-05-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 February 2026
+**Version as at:** 26 May 2026
 
 **Assent:** 4 December 2006
 
@@ -243,6 +243,8 @@ This Act binds the Crown.
 - (a) means the way in which the complainant is regarded, by others, in sexual matters (including, without limitation, as having a particular sexual disposition or experience); but
 - (b) excludes any witness’s evidence that is derived from the witness’s personal sexual experience with, or personal knowledge of the sexual disposition of, the complainant (evidence of which is subject to [section 44](#DLM393635))
 
+**stalking and harassment** has the same meaning as in [section 216O](../1961/43-crimes-act-1961.md#LMS1616229) of the Crimes Act 1961
+
 **statement** means—
 
 - (a) a spoken or written assertion by a person of any matter; or
@@ -295,6 +297,7 @@ This amends note was missed in the amending Act section 55(4). I am including he
 - Section 4(1) **sexual case**: replaced, on 21 December 2021, by [section 4(2)](../2021/60-sexual-violence-legislation-act-2021.md#LMS268253) of the Sexual Violence Legislation Act 2021 (2021 No 60).
 - Section 4(1) **sexual case complainant or propensity witness**: inserted, on 21 December 2022, by [section 4(3)](../2021/60-sexual-violence-legislation-act-2021.md#LMS268253) of the Sexual Violence Legislation Act 2021 (2021 No 60).
 - Section 4(1) **sexual reputation**: inserted, on 21 December 2021, by [section 4(4)](../2021/60-sexual-violence-legislation-act-2021.md#LMS268253) of the Sexual Violence Legislation Act 2021 (2021 No 60).
+- Section 4(1) **stalking and harassment**: inserted, on 26 May 2026, by [section 9](../2025/72-crimes-legislation-stalking-and-harassment-amendment-act-2025.md#LMS1015369) of the Crimes Legislation (Stalking and Harassment) Amendment Act 2025 (2025 No 72).
 - Section 4(1) **veracity**: inserted, on 8 January 2017, by [section 4(1)](../2016/44-evidence-amendment-act-2016.md#DLM6488715) of the Evidence Amendment Act 2016 (2016 No 44).
 - Section 4(1) **violent case**: inserted, on 8 January 2017, by [section 4(1)](../2016/44-evidence-amendment-act-2016.md#DLM6488715) of the Evidence Amendment Act 2016 (2016 No 44).
 - Section 4(3): repealed, on 1 July 2019, by [section 55(4)](../2018/47-family-violence-amendments-act-2018.md#LMS113557) of the Family Violence (Amendments) Act 2018 (2018 No 47).
@@ -2159,11 +2162,11 @@ In any proceeding, the party who calls a witness may, if the Judge determines th
 
 #### 95 Restrictions on cross-examination by parties in person
 
-(1) A defendant in or a party to a sexual case, or a defendant in or a party to a criminal or civil proceeding concerning family violence or harassment, is not entitled to personally cross-examine—
+(1) A defendant in or a party to a sexual case, or a defendant in or a party to a criminal or civil proceeding concerning family violence, stalking and harassment, or harassment, is not entitled to personally cross-examine—
 
 - (a) a complainant; or
 - (b) any other witness (for example, a propensity witness) who has made an allegation against that defendant or party (as applicable),—
-  - (i) in a criminal proceeding, of an offence of a sexual nature, or of an offence of family violence or harassment; or
+  - (i) in a criminal proceeding, of an offence of a sexual nature, or of an offence of family violence, or of an offence of stalking and harassment; or
   - (ii) in a civil proceeding, of a sexual nature, or of family violence or harassment; or
 - (c) a child who is a witness of a kind not described in paragraph (a) or (b), unless the Judge gives permission.
 
@@ -2200,6 +2203,8 @@ In any proceeding, the party who calls a witness may, if the Judge determines th
 <details><summary>Amendment history</summary>
 
 - Section 95(1): replaced, on 21 December 2021, by [section 10(1)](../2021/60-sexual-violence-legislation-act-2021.md#LMS313532) of the Sexual Violence Legislation Act 2021 (2021 No 60).
+- Section 95(1): amended, on 26 May 2026, by [section 10(1)](../2025/72-crimes-legislation-stalking-and-harassment-amendment-act-2025.md#LMS1015370) of the Crimes Legislation (Stalking and Harassment) Amendment Act 2025 (2026 No 72).
+- Section 95(1)(b)(i): amended, on 26 May 2026, by [section 10(2)](../2025/72-crimes-legislation-stalking-and-harassment-amendment-act-2025.md#LMS1015370) of the Crimes Legislation (Stalking and Harassment) Amendment Act 2025 (2026 No 72).
 - Section 95(5): amended, on 21 December 2021, by [section 10(2)(a)](../2021/60-sexual-violence-legislation-act-2021.md#LMS313532) of the Sexual Violence Legislation Act 2021 (2021 No 60).
 - Section 95(5): amended, on 21 December 2021, by [section 10(2)(b)](../2021/60-sexual-violence-legislation-act-2021.md#LMS313532) of the Sexual Violence Legislation Act 2021 (2021 No 60).
 - Section 95(5)(a): amended, on 21 December 2021, by [section 10(3)](../2021/60-sexual-violence-legislation-act-2021.md#LMS313532) of the Sexual Violence Legislation Act 2021 (2021 No 60).
@@ -5962,6 +5967,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Crimes Legislation (Stalking and Harassment) Amendment Act 2025 (2025 No 72): Part 2 [subpart 2](../2025/72-crimes-legislation-stalking-and-harassment-amendment-act-2025.md#LMS1015371)
 
 Evidence (Giving Family Violence Evidence in Family Court Proceedings) Amendment Act 2025 (2025 No 44): [Part 1](../2025/44-evidence-giving-family-violence-evidence-in-family-court-proceedings-amendment.md#LMS1033212)
 
