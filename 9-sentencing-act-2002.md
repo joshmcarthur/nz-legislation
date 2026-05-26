@@ -9,9 +9,9 @@ assent: "2002-05-05"
 
 # Sentencing Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2025-06-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2026-05-26B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 June 2025
+**Version as at:** 26 May 2026
 
 **Assent:** 5 May 2002
 
@@ -523,6 +523,8 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 - (ca) that the offence was a family violence offence (as defined in [section 123A](#DLM3051159)) committed—
   - (i) while the offender was subject to a protection order (as defined in [section 8](../2018/46-family-violence-act-2018.md#LMS112963) of the Family Violence Act 2018, or that was made under [section 123B](#DLM3051172) of this Act); and
   - (ii) against a person who, in relation to the protection order, was a protected person (as so defined):
+- (cab) that the offence was committed while the offender was subject to a restraining order under the [Harassment Act 1997](../1997/92-harassment-act-1997.md#DLM417077) for the protection of the victim of the offence:
+- (cac) that the offence was connected to, or followed, persistent or repetitive behaviour by the offender towards the victim over a prolonged duration that caused, or was likely to cause, fear or distress to the victim:
 - (cb) that the offender was aged 18 years or over when they actually committed, or were a party to (within the meaning of [section 66(1)(b), (c), or (d) or (2)](../1961/43-crimes-act-1961.md#DLM328506) of the Crimes Act 1961), the offence, and—
   - (i) 1 or more other people also actually committed, or also were a party to (within that meaning), the offence; and
   - (ii) they then were each, or included, a child or a young person (as both those terms are defined in [section 2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Oranga Tamariki Act 1989):
@@ -616,6 +618,10 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 
 - Section 9(1) heading: inserted, on 29 June 2025, by [section 7(1)](../2025/13-sentencing-reform-amendment-act-2025.md#LMS989991) of the Sentencing (Reform) Amendment Act 2025 (2025 No 13).
 - Section 9(1)(ca): inserted, on 1 July 2019, by [section 62](../2018/47-family-violence-amendments-act-2018.md#LMS113572) of the Family Violence (Amendments) Act 2018 (2018 No 47).
+- Section 9(1)(cab): inserted, on 26 May 2026, by [section 25](../2025/72-crimes-legislation-stalking-and-harassment-amendment-act-2025.md#LMS1015389) of the Crimes Legislation (Stalking and Harassment) Amendment Act 2025 (2025 No 72).
+- Section 9(1)(cab): editorial correction made by the PCO, on 16 June 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(iii) and (iv)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 9(1)(cac): inserted, on 26 May 2026, by [section 25](../2025/72-crimes-legislation-stalking-and-harassment-amendment-act-2025.md#LMS1015389) of the Crimes Legislation (Stalking and Harassment) Amendment Act 2025 (2025 No 72).
+- Section 9(1)(cac): editorial correction made by the PCO, on 16 June 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(iii) and (iv)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 9(1)(cb): inserted, on 29 June 2025, by [section 7(2)](../2025/13-sentencing-reform-amendment-act-2025.md#LMS989991) of the Sentencing (Reform) Amendment Act 2025 (2025 No 13).
 - Section 9(1)(cc): inserted, on 29 June 2025, by [section 7(2)](../2025/13-sentencing-reform-amendment-act-2025.md#LMS989991) of the Sentencing (Reform) Amendment Act 2025 (2025 No 13).
 - Section 9(1)(fa): inserted, on 18 September 2012, by [section 5(1)](../2012/74-sentencing-aggravating-factors-amendment-act-2012.md#DLM3251043) of the Sentencing (Aggravating Factors) Amendment Act 2012 (2012 No 74).
@@ -6661,6 +6667,7 @@ The amount of the levy payable under [section 105B](#DLM3051112) is $50 unless r
 <details><summary>Amendment history</summary>
 
 - Section 105D: inserted, on 1 July 2010, by [section 7](../2009/42-sentencing-offender-levy-amendment-act-2009.md#DLM1826716) of the Sentencing (Offender Levy) Amendment Act 2009 (2009 No 42).
+- Section 105D: $100 is the prescribed levy payable under section 105B, on 1 July 2026, by [regulation 3A](../../../secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md#LMS1634925) of the Sentencing Regulations 2002 (SR 2002/178).
 
 </details>
 
@@ -6777,6 +6784,10 @@ The Secretary must ensure that money is paid out of the account, and that the ac
 
 (2A) A court discharging an offender under this section may make a protection order under [section 123B](#DLM3051172).
 
+(2B) A court discharging an offender under this section may make a restraining order under [Part 3](../1997/92-harassment-act-1997.md#DLM417734) of the Harassment Act 1997 in accordance with [section 123I](#LMS1616955).
+
+(2C) A court discharging an offender under this section may make 1 or more orders under [section 19(1)](../2015/63-harmful-digital-communications-act-2015.md#DLM5711853) of the Harmful Digital Communications Act 2015 in accordance with [section 123J](#LMS1616957).
+
 (3) A court discharging an offender under this section may—
 
 - (a) make an order for payment of costs or the restitution of any property; or
@@ -6801,6 +6812,8 @@ The Secretary must ensure that money is paid out of the account, and that the ac
 <details><summary>Amendment history</summary>
 
 - Section 106(2A): inserted, on 29 June 2025, by [section 17](../2025/13-sentencing-reform-amendment-act-2025.md#LMS990021) of the Sentencing (Reform) Amendment Act 2025 (2025 No 13).
+- Section 106(2B): inserted, on 26 May 2026, by [section 26](../2025/72-crimes-legislation-stalking-and-harassment-amendment-act-2025.md#LMS1429067) of the Crimes Legislation (Stalking and Harassment) Amendment Act 2025 (2025 No 72).
+- Section 106(2C): inserted, on 26 May 2026, by [section 26](../2025/72-crimes-legislation-stalking-and-harassment-amendment-act-2025.md#LMS1429067) of the Crimes Legislation (Stalking and Harassment) Amendment Act 2025 (2025 No 72).
 - Section 106(3A): replaced, on 13 February 2012, by [section 12(1)](../2011/47-sentencing-amendment-act-2011.md#DLM3558564) of the Sentencing Amendment Act 2011 (2011 No 47).
 - Section 106(4): repealed, on 13 February 2012, by [section 12(2)](../2011/47-sentencing-amendment-act-2011.md#DLM3558564) of the Sentencing Amendment Act 2011 (2011 No 47).
 - Section 106(5): replaced, on 6 December 2014, by [section 8](../2014/38-sentencing-amendment-act-2014.md#DLM6054312) of the Sentencing Amendment Act 2014 (2014 No 38).
@@ -7446,6 +7459,62 @@ For the purposes of [section 123CA](#LMS220416), the relevant assessors and serv
 
 </details>
 
+### Restraining orders under Harassment Act 1997
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 26 May 2026, by [section 27](../2025/72-crimes-legislation-stalking-and-harassment-amendment-act-2025.md#LMS1015394) of the Crimes Legislation (Stalking and Harassment) Amendment Act 2025 (2025 No 72).
+
+</details>
+
+<a id="LMS1616955"></a>
+
+#### 123I Restraining orders under Harassment Act 1997
+
+(1) This section applies if—
+
+- (a) an offender is—
+  - (i) convicted of an offence against [section 216Q](../1961/43-crimes-act-1961.md#LMS1616236) of the Crimes Act 1961; or
+  - (ii) discharged without conviction under [section 106](#DLM136807) in respect of an offence against that section; and
+- (b) there is not currently in force a restraining order against the offender made under [Part 3](../1997/92-harassment-act-1997.md#DLM417734) of the Harassment Act 1997 for the protection of the victim of the offence.
+
+(2) The court may make a restraining order against the offender under the [Harassment Act 1997](../1997/92-harassment-act-1997.md#DLM417077) if satisfied that the grounds in [section 16(1)](../1997/92-harassment-act-1997.md#DLM417753) of that Act have been met.
+
+(3) The court may make the restraining order in addition to imposing a sentence or making any other order.
+
+<details><summary>Amendment history</summary>
+
+- Section 123I: inserted, on 26 May 2026, by [section 27](../2025/72-crimes-legislation-stalking-and-harassment-amendment-act-2025.md#LMS1015394) of the Crimes Legislation (Stalking and Harassment) Amendment Act 2025 (2025 No 72).
+
+</details>
+
+### Orders under Harmful Digital Communications Act 2015
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 26 May 2026, by [section 27](../2025/72-crimes-legislation-stalking-and-harassment-amendment-act-2025.md#LMS1015394) of the Crimes Legislation (Stalking and Harassment) Amendment Act 2025 (2025 No 72).
+
+</details>
+
+<a id="LMS1616957"></a>
+
+#### 123J Orders under Harmful Digital Communications Act 2015
+
+(1) This section applies if an offender is—
+
+- (a) convicted of an offence against [section 216Q](../1961/43-crimes-act-1961.md#LMS1616236) of the Crimes Act 1961; or
+- (b) discharged without conviction under [section 106](#DLM136807) in respect of an offence against that section.
+
+(2) If the offence involves digital communication (within the meaning of [section 4](../2015/63-harmful-digital-communications-act-2015.md#DLM5711818) of the Harmful Digital Communications Act 2015), the court may make 1 or more orders under [section 19(1)](../2015/63-harmful-digital-communications-act-2015.md#DLM5711853) of the Harmful Digital Communications Act 2015 against the offender for the protection of the victim of the offence after taking into account the matters listed in section 19(5) of that Act.
+
+(3) The court may make the order in addition to imposing a sentence or making any other order.
+
+<details><summary>Amendment history</summary>
+
+- Section 123J: inserted, on 26 May 2026, by [section 27](../2025/72-crimes-legislation-stalking-and-harassment-amendment-act-2025.md#LMS1015394) of the Crimes Legislation (Stalking and Harassment) Amendment Act 2025 (2025 No 72).
+
+</details>
+
 ### Disqualification from driving
 
 <a id="DLM136832"></a>
@@ -7580,7 +7649,7 @@ If an offender is disqualified from holding or obtaining a driver licence by an 
 (1) This section applies if a person is convicted of any of the following offences:
 
 - (a) an offence punishable by imprisonment for a term of more than 12 months, or by imprisonment for life:
-- (b) an offence against any of the provisions of [sections 35(1)(a)](../1998/110-land-transport-act-1998.md#DLM434650), 35(1)(b), [36A(1)(a) or (c)](../1998/110-land-transport-act-1998.md#DLM434653), [38(1)](../1998/110-land-transport-act-1998.md#DLM434659), [39(1)](../1998/110-land-transport-act-1998.md#DLM434662), [52(6)](../1998/110-land-transport-act-1998.md#DLM434682), [52A(1)(c)](../1998/110-land-transport-act-1998.md#DLM7413508), or [56 to 60](../1998/110-land-transport-act-1998.md#DLM434692) of the Land Transport Act 1998 (which relate to driving offences).
+- (b) an offence against any of the provisions of [sections 35(1)(a)](../1998/110-land-transport-act-1998.md#DLM434650), [35(1)(b)](../1998/110-land-transport-act-1998.md#DLM434650), [36A(1)(a) or (c)](../1998/110-land-transport-act-1998.md#DLM434653), [38(1)](../1998/110-land-transport-act-1998.md#DLM434659), [39(1)](../1998/110-land-transport-act-1998.md#DLM434662), [52(6)](../1998/110-land-transport-act-1998.md#DLM434682), [52A(1)(c)](../1998/110-land-transport-act-1998.md#DLM7413508), or [56 to 60](../1998/110-land-transport-act-1998.md#DLM434692) of the Land Transport Act 1998 (which relate to driving offences).
 
 (2) A court may exercise the power in subsection (3) if a person is convicted of an offence referred to in subsection (1) and the court by or before which the offender is convicted is satisfied—
 
@@ -10747,6 +10816,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Crimes Legislation (Stalking and Harassment) Amendment Act 2025 (2025 No 72): Part 2 [subpart 6](../2025/72-crimes-legislation-stalking-and-harassment-amendment-act-2025.md#LMS1015395)
+
 Sentencing (Reform) Amendment Act 2025 (2025 No 13): [Part 1](../2025/13-sentencing-reform-amendment-act-2025.md#LMS990029)
 
 Sentencing (Reinstating Three Strikes) Amendment Act 2024 (2024 No 54): [Part 1](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS970180)
@@ -10884,5 +10955,7 @@ Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No
 Victims' Rights Act 2002 (2002 No 39): [section 53](39-victims-rights-act-2002.md#DLM158562)
 
 Crown Organisations (Criminal Liability) Act 2002 (2002 No 37): [section 28](37-crown-organisations-criminal-liability-act-2002.md#DLM157104)
+
+Sentencing Regulations 2002 (SR 2002/178): [regulation 3A](../../../secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md#LMS1634925)
 
 [Sentencing Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131754) (SR 2002/176)
