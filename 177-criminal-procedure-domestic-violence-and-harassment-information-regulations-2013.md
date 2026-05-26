@@ -10,9 +10,9 @@ gazetted: "2013-05-23"
 
 # Criminal Procedure (Transfer of Information) Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/177-criminal-procedure-domestic-violence-and-harassment-information-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/177-criminal-procedure-domestic-violence-and-harassment-information-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/177-criminal-procedure-domestic-violence-and-harassment-information-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/177/en/2022-08-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/177-criminal-procedure-domestic-violence-and-harassment-information-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/177-criminal-procedure-domestic-violence-and-harassment-information-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/177-criminal-procedure-domestic-violence-and-harassment-information-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/177/en/2026-05-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 August 2022
+**Version as at:** 26 May 2026
 
 **Former title:** Criminal Procedure (Domestic Violence and Harassment Information) Regulations 2013
 
@@ -99,7 +99,7 @@ These regulations come into force on 1 July 2013.
 
 **harassment offence** means an offence against—
 
-- (a) [section 8](../../../act/public/1997/92-harassment-act-1997.md#DLM417733) of the Harassment Act 1997; or
+- (a) [section 216Q](../../../act/public/1961/43-crimes-act-1961.md#LMS1616236) of the Crimes Act 1961; or
 - (b) any other enactment in any case where the offence—
   - (i) is committed by a person against whom a restraining order is in force, or in respect of whom proceedings on an application for a restraining order are pending, at the time the offence is committed; and
   - (ii) is committed against a person for whose protection the restraining order was made or has been applied for, as the case may be; and
@@ -144,6 +144,7 @@ These regulations come into force on 1 July 2013.
 - Regulation 3(1) **family violence**: inserted, on 1 July 2019, by [section 259(2)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 - Regulation 3(1) **family violence offence**: inserted, on 1 July 2019, by [section 259(2)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 - Regulation 3(1) **family violence proceeding**: inserted, on 1 July 2019, by [section 259(2)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+- Regulation 3(1) **harassment offence** paragraph (a): replaced, on 26 May 2026, by [section 29](../../../act/public/2025/72-crimes-legislation-stalking-and-harassment-amendment-act-2025.md#LMS1015398) of the Crimes Legislation (Stalking and Harassment) Amendment Act 2025 (2025 No 72).
 - Regulation 3(1) **non-contact order**: inserted, on 1 January 2015, by [regulation 5(2)](../2014/345-criminal-procedure-transfer-of-information-amendment-regulations-2014.md#DLM6312209) of the Criminal Procedure (Transfer of Information) Amendment Regulations 2014 (LI 2014/345).
 - Regulation 3(1) **protection order**: replaced, on 1 July 2019 (immediately after being amended by [section 259(2)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018), by [regulation 4(3)](../2019/92-criminal-procedure-transfer-of-information-amendment-regulations-2019.md#LMS195240) of the Criminal Procedure (Transfer of Information) Amendment Regulations 2019 (LI 2019/92).
 - Regulation 3(1) **relevant court** paragraph (a): amended, on 1 July 2019, by [regulation 4(4)](../2019/92-criminal-procedure-transfer-of-information-amendment-regulations-2019.md#LMS195240) of the Criminal Procedure (Transfer of Information) Amendment Regulations 2019 (LI 2019/92).
@@ -501,7 +502,9 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Three Strikes Legislation Repeal Act 2022 (2022 No 40): [sections 28–29](../../../act/public/2022/40-three-strikes-legislation-repeal-act-2022.md#LMS560036)
+Crimes Legislation (Stalking and Harassment) Amendment Act 2025 (2025 No 72): Part 2 [subpart 7](../../../act/public/2025/72-crimes-legislation-stalking-and-harassment-amendment-act-2025.md#LMS1015399)
+
+Three Strikes Legislation Repeal Act 2022 (2022 No 40): Part 2 [subpart 2](../../../act/public/2022/40-three-strikes-legislation-repeal-act-2022.md#LMS560045)
 
 [Criminal Procedure (Transfer of Information) Amendment Regulations 2019](../2019/92-criminal-procedure-transfer-of-information-amendment-regulations-2019.md#LMS195224) (LI 2019/92)
 
