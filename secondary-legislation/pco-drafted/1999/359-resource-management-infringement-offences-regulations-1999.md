@@ -10,9 +10,9 @@ gazetted: "1999-10-14"
 
 # Resource Management (Infringement Offences) Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/359-resource-management-infringement-offences-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/359-resource-management-infringement-offences-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/359-resource-management-infringement-offences-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/359/en/2026-05-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/359-resource-management-infringement-offences-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/359-resource-management-infringement-offences-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/359-resource-management-infringement-offences-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/359/en/2026-05-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 May 2026
+**Version as at:** 26 May 2026
 
 Michael Hardie Boys, Governor-General
 
@@ -198,7 +198,8 @@ Every infringement offence reminder notice issued under [section 343C(4)](../../
 
 | **Infringement offence provision** | **General description of offence** | **Infringement fee for offence ($)** |
 | --- | --- | --- |
-| [Regulation 17](../2023/113-resource-management-freshwater-farm-plans-regulations-2023.md#LMS849142) | Failure to submit, within the time frame specified in [regulation 17](../2023/113-resource-management-freshwater-farm-plans-regulations-2023.md#LMS849142), a freshwater farm plan to a certifier | 1,500 |
+| [Regulation 17(1)](../2023/113-resource-management-freshwater-farm-plans-regulations-2023.md#LMS849142) | Failure to submit, within the time frame specified in [regulation 17(1)](../2023/113-resource-management-freshwater-farm-plans-regulations-2023.md#LMS849142), a freshwater farm plan to a certifier | 1,500 |
+| [Regulation 17(2)](../2023/113-resource-management-freshwater-farm-plans-regulations-2023.md#LMS849142) | Failure to submit, within the time frame specified in [regulation 17(2)](../2023/113-resource-management-freshwater-farm-plans-regulations-2023.md#LMS849142), for a farm in the Southland region, a freshwater farm plan to a certifier | 1,500 |
 | [Regulation 27(1)](../2023/113-resource-management-freshwater-farm-plans-regulations-2023.md#LMS849153) | Failure to submit, within 5 years after the last certification, a certified freshwater farm plan to a certifier | 1,500 |
 | [Regulation 27(2)](../2023/113-resource-management-freshwater-farm-plans-regulations-2023.md#LMS849153) | Failure to submit, within 12 months after an event specified in [regulation 27(2)](../2023/113-resource-management-freshwater-farm-plans-regulations-2023.md#LMS849153), a certified freshwater farm plan, or part of a certified freshwater farm plan, to a certifier | 1,500 |
 | [Regulation 30](../2023/113-resource-management-freshwater-farm-plans-regulations-2023.md#LMS849159) | Failure to implement 1 or more actions in the action plan contained in a certified freshwater farm plan within the time frames required under the action plan | 1,500 |
@@ -206,6 +207,12 @@ Every infringement offence reminder notice issued under [section 343C(4)](../../
 | [Regulation 33(1)](../2023/113-resource-management-freshwater-farm-plans-regulations-2023.md#LMS849162) | Failure to arrange, within 12 months after recertification of a certified freshwater farm plan, for an auditor to audit the farm for compliance with the plan | 1,500 |
 | [Regulation 34(1)](../2023/113-resource-management-freshwater-farm-plans-regulations-2023.md#LMS849163) | Failure to arrange, within the time frame specified by the audit grade, for an auditor to audit the farm for compliance with the certified freshwater farm plan | 1,500 |
 | [Regulation 35(1)](../2023/113-resource-management-freshwater-farm-plans-regulations-2023.md#LMS849164) | Failure to arrange, within 12 months after taking over a farm and adopting the previous operator’s certified freshwater farm plan, for an auditor to audit the farm for compliance with the plan | 1,500 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1B Part 2: amended, on 26 May 2026, by [regulation 6](../2026/131-resource-management-freshwater-farm-plans-amendment-regulations-2026.md#LMS1603454) of the Resource Management (Freshwater Farm Plans) Amendment Regulations 2026 (SL 2026/131).
+
+</details>
 
 <a id="DLM300063"></a>
 
@@ -570,6 +577,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Resource Management (Freshwater Farm Plans) Amendment Regulations 2026 (SL 2026/131): [regulation 6](../2026/131-resource-management-freshwater-farm-plans-amendment-regulations-2026.md#LMS1603454)
 
 Resource Management (Stock Exclusion) Amendment Regulations 2026 (SL 2026/78): [regulation 6(2)](../2026/78-resource-management-stock-exclusion-amendment-regulations-2026.md#LMS1583469)
 
