@@ -10,7 +10,9 @@ gazetted: "2023-06-08"
 
 # Resource Management (Freshwater Farm Plans) Regulations 2023
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/113-resource-management-freshwater-farm-plans-regulations-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/113-resource-management-freshwater-farm-plans-regulations-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2023/113-resource-management-freshwater-farm-plans-regulations-2023.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/113/en/2023-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/113-resource-management-freshwater-farm-plans-regulations-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/113-resource-management-freshwater-farm-plans-regulations-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2023/113-resource-management-freshwater-farm-plans-regulations-2023.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/113/en/2026-05-26B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 26 May 2026
 
 Cindy Kiro, Governor-General
 
@@ -19,6 +21,12 @@ Cindy Kiro, Governor-General
 At Wellington this 6th day of June 2023
 
 Present:<br>Her Excellency the Governor-General in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Ministry for Cities, Environment, Regions, and Transport.
 
 These regulations are made under [section 217M](../../../act/public/1991/69-resource-management-act-1991.md#LMS376090) of the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264)—
 
@@ -59,14 +67,14 @@ In these regulations, unless the context otherwise requires,—
   - (ii) a practice (for example, how an activity is undertaken):
   - (iii) a process or procedure (for example, training staff in how to undertake an activity)
 
-**action plan** means the plan set out in a freshwater farm plan under regulation 10
+**action plan** means the plan set out in a freshwater farm plan under [regulation 10](#LMS849133)
 
 **catchment actions**—
 
 - (a) means actions that address risks to freshwater and freshwater ecosystems that directly relate to the catchment context, challenges, and values; but
 - (b) excludes regulated actions
 
-**catchment context, challenges, and values** has the meaning given in regulation 4
+**catchment context, challenges, and values** has the meaning given in [regulation 4](#LMS849126)
 
 **certification requirements** means the requirements in [section 217F](../../../act/public/1991/69-resource-management-act-1991.md#LMS375853) of the Act
 
@@ -161,7 +169,7 @@ This Part provides further requirements for the contents of freshwater farm plan
 
 #### 9 Farm operator must have regard to catchment context, challenges, and values
 
-If information relating to the catchment context, challenges, and values is available from the relevant regional council, a farm operator must have regard to the following when identifying and assessing the risks and actions under regulation 8:
+If information relating to the catchment context, challenges, and values is available from the relevant regional council, a farm operator must have regard to the following when identifying and assessing the risks and actions under [regulation 8](#LMS849131):
 
 - (a) the catchment context, challenges, and values for the local area in which the farm is situated; and
 - (b) the impacts that farming has on the receiving environment.
@@ -192,7 +200,7 @@ If information relating to the catchment context, challenges, and values is avai
 
 **Features related to inherent vulnerabilities**
 
-(1) To support the risk assessment under [regulation 8(1)(a)](#LMS849131) and (b)(i) and the identification of actions under [regulation 8(2)](#LMS849131), a freshwater farm plan must contain maps that show—
+(1) To support the risk assessment under [regulation 8(1)(a) and (b)(i)](#LMS849131) and the identification of actions under [regulation 8(2)](#LMS849131), a freshwater farm plan must contain maps that show—
 
 - (a) farm boundaries, noting on the map any land that is leased or licensed:
 - (b) areas of land use, if the farm is split into distinctly different land uses:
@@ -300,10 +308,21 @@ A certified freshwater farm plan must contain the following information as recei
 
 #### 17 When freshwater farm plan must be submitted to certifier
 
-For the purposes of [section 217G(1)](../../../act/public/1991/69-resource-management-act-1991.md#LMS376078) of the Act, a farm operator must submit a freshwater farm plan for a farm to a certifier within 18 months after the later of—
+(1) For the purposes of [section 217G(1)](../../../act/public/1991/69-resource-management-act-1991.md#LMS376078) of the Act, a farm operator must submit a freshwater farm plan for a farm to a certifier within 18 months after the later of—
 
 - (a) the date specified in an order made under [section 217C](../../../act/public/1991/69-resource-management-act-1991.md#LMS375847) of the Act on which [Part 9A](../../../act/public/1991/69-resource-management-act-1991.md#LMS375840) of the Act applies to the district, region, or part of New Zealand in which the farm is situated; and
 - (b) the date on which the farm meets the land use threshold under [section 217D](../../../act/public/1991/69-resource-management-act-1991.md#LMS375849) of the Act.
+
+(2) However, for the purposes of [section 217G(1)](../../../act/public/1991/69-resource-management-act-1991.md#LMS376078) of the Act, a farm operator must submit a freshwater farm plan for a farm in the Southland region to a certifier by the later of—
+
+- (a) 27 November 2027; and
+- (b) 18 months after the date on which the farm meets the land use threshold under [section 217D](../../../act/public/1991/69-resource-management-act-1991.md#LMS375849) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17(2): inserted, on 26 May 2026, by [regulation 4](../2026/131-resource-management-freshwater-farm-plans-amendment-regulations-2026.md#LMS1603450) of the Resource Management (Freshwater Farm Plans) Amendment Regulations 2026 (SL 2026/131).
+
+</details>
 
 <a id="LMS849143"></a>
 
@@ -323,7 +342,7 @@ For the purposes of [section 217G(1)](../../../act/public/1991/69-resource-manag
 
 (3) A certifier may request further information from the farm operator to determine whether the certification requirements have been met.
 
-(4) The certifier may consider additional matters as required in a specified instrument if the farm operator intends to rely on the certified freshwater farm plan to meet a regulatory requirement in the instrument (*see* regulation 14).
+(4) The certifier may consider additional matters as required in a specified instrument if the farm operator intends to rely on the certified freshwater farm plan to meet a regulatory requirement in the instrument (*see* [regulation 14](#LMS849137)).
 
 <a id="LMS849145"></a>
 
@@ -809,7 +828,7 @@ An auditor must have an understanding of—
 
 (1) A person may apply to a regional council to be a certifier.
 
-(2) The regional council must be satisfied that the applicant meets the criteria set out in clause 4.
+(2) The regional council must be satisfied that the applicant meets the criteria set out in [clause 4](#LMS849200).
 
 (3) If the regional council is of the view that an applicant does not meet the criteria, the council must—
 
@@ -1045,42 +1064,26 @@ An auditor must not audit a certified freshwater farm plan if they have—
 
 Rachel Hayward,<br>Clerk of the Executive Council.
 
-<a id="LMS849226"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations, but is intended to indicate their general effect.**
-
-These regulations, which come into force on 1 August 2023, set out further obligations for the preparation, certification, audit, and enforcement of freshwater farm plans under [Part 9A](../../../act/public/1991/69-resource-management-act-1991.md#LMS375840) of the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) (the **Act**). They are to apply in a district, region, or part of New Zealand set out in 1 or more separate Orders in Council made under [section 217C](../../../act/public/1991/69-resource-management-act-1991.md#LMS375847) of the Act.
-
-*[Part 1](#LMS849129)* contains preliminary provisions.
-
-*[Part 2](#LMS849140)* sets out additional requirements for the contents of freshwater farm plans.
-
-*[Part 3](#LMS849157)* sets out the process and time frames for certification and recertification of freshwater farm plans. *[Part 3](#LMS849157)* also provides for the certifier competencies and appointment process set out in *[Schedule 2](#LMS849216)*.
-
-*[Part 4](#LMS849172)* and *[Schedule 3](#LMS849218)* specify time frames in which a farm operator must arrange audits under [section 217H](../../../act/public/1991/69-resource-management-act-1991.md#LMS376080) of the Act. *[Part 4](#LMS849172)* also provides for the auditor competencies and appointment process set out in *[Schedule 2](#LMS849216)*.
-
-*[Part 5](#LMS849184)* sets out information that farm operators, certifiers, and auditors are required to supply to regional councils. It also sets out information that a regional council must keep in relation to farms in its jurisdiction.
-
-*[Part 6](#LMS849192)* contains consequential amendments to the [Resource Management (Infringement Offences) Regulations 1999](../1999/359-resource-management-infringement-offences-regulations-1999.md#DLM300049). It inserts into those regulations *new Schedule 1B*, which contains infringement offences that are subject to an infringement fee of $1,500. The infringement offences under [Part 9A](../../../act/public/1991/69-resource-management-act-1991.md#LMS375840) of the Act and these regulations relate to—
-
-- failure to have a certified freshwater farm plan as required under the Act:
-- failure to submit a freshwater farm plan for certification or recertification within a specified time frame:
-- failure to arrange an audit of a farm within a specified time frame:
-- failure to implement actions in an action plan contained in a certified freshwater farm plan within the time frames required under the action plan.
-
-**Regulatory impact statement**
-
-The Ministry for the Environment and the Ministry for Primary Industries produced a regulatory impact statement on 10 May 2023 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of this regulatory impact statement can be found at—
-
-- https://environment.govt.nz/what-government-is-doing/cabinet-papers-and-regulatory-impact-statements/proposed-regulations-freshwater-farm-plans/
-- https://treasury.govt.nz/publications/informationreleases/ris
-
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 8 June 2023.
 
-These regulations are administered by the Ministry for the Environment.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Resource Management (Freshwater Farm Plans) Regulations 2023 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Resource Management (Freshwater Farm Plans) Amendment Regulations 2026 (SL 2026/131): [regulation 4](../2026/131-resource-management-freshwater-farm-plans-amendment-regulations-2026.md#LMS1603450)
