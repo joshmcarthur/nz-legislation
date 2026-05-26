@@ -9,9 +9,9 @@ assent: "1997-12-01"
 
 # Harassment Act 1997
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/92-harassment-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/92-harassment-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/92-harassment-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/92/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/92-harassment-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/92-harassment-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/92-harassment-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/92/en/2026-05-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 26 May 2026
 
 **Assent:** 1 December 1997
 
@@ -23,7 +23,13 @@ Note 4 at the end of this version provides a list of the amendments included in 
 
 This Act is administered by the Ministry of Justice.
 
-An Act to provide criminal and civil remedies in respect of harassment
+An Act to provide civil remedies in respect of harassment
+
+<details><summary>Amendment history</summary>
+
+- Long Title: amended, on 26 May 2026, by [section 14](../2025/72-crimes-legislation-stalking-and-harassment-amendment-act-2025.md#LMS1015376) of the Crimes Legislation (Stalking and Harassment) Amendment Act 2025 (2025 No 72).
+
+</details>
 
 <a id="DLM417082"></a>
 
@@ -191,15 +197,17 @@ An act is **done to** a person (**person A**), for the purposes of this Act, if 
 
 (2) This Act aims to achieve its object by—
 
-- (a) making the most serious types of harassment criminal offences:
+- (a) *\[Repealed\]*
 - (b) empowering the court to make orders to protect victims of harassment who are not covered by family violence legislation:
-- (c) providing effective sanctions for breaches of the criminal and civil law relating to harassment.
+- (c) providing effective sanctions for breaches of the civil law relating to harassment.
 
 (3) Any court which, or any person who, exercises any power conferred by or under this Act must be guided in the exercise of that power by the object specified in subsection (1).
 
 <details><summary>Amendment history</summary>
 
+- Section 6(2)(a): repealed, on 26 May 2026, by [section 15(1)](../2025/72-crimes-legislation-stalking-and-harassment-amendment-act-2025.md#LMS1015377) of the Crimes Legislation (Stalking and Harassment) Amendment Act 2025 (2025 No 72).
 - Section 6(2)(b): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+- Section 6(2)(c): amended, on 26 May 2026, by [section 15(2)](../2025/72-crimes-legislation-stalking-and-harassment-amendment-act-2025.md#LMS1015377) of the Crimes Legislation (Stalking and Harassment) Amendment Act 2025 (2025 No 72).
 
 </details>
 
@@ -215,26 +223,23 @@ This Act binds the Crown.
 
 ## Part 2 Criminal harassment
 
+<details><summary>Amendment history</summary>
+
+- Part 2: repealed, on 26 May 2026, by [section 16](../2025/72-crimes-legislation-stalking-and-harassment-amendment-act-2025.md#LMS1015378) of the Crimes Legislation (Stalking and Harassment) Amendment Act 2025 (2025 No 72).
+
+</details>
+
 <a id="DLM417733"></a>
 
 #### 8 Criminal harassment
 
-(1) Every person commits an offence who harasses another person in any case where—
-
-- (a) the first-mentioned person intends that harassment to cause that other person to fear for—
-  - (i) that other person's safety; or
-  - (ii) the safety of any person with whom that other person is in a family relationship; or
-- (b) the first-mentioned person knows that the harassment is likely to cause the other person, given his or her particular circumstances, to reasonably fear for—
-  - (i) that other person's safety; or
-  - (ii) the safety of any person with whom that other person is in a family relationship.
-
-(2) Every person who commits an offence against this section is liable, on conviction, to imprisonment for a term not exceeding 2 years.
-
 <details><summary>Amendment history</summary>
 
-- Section 8(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 8: repealed, on 26 May 2026, by [section 16](../2025/72-crimes-legislation-stalking-and-harassment-amendment-act-2025.md#LMS1015378) of the Crimes Legislation (Stalking and Harassment) Amendment Act 2025 (2025 No 72).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM417734"></a>
 
@@ -581,7 +586,7 @@ as they apply in relation to the making of an application for a restraining orde
 - (a) a complaint is made to a constable alleging that a particular person (in this section referred to as the alleged harasser) is harassing, or has harassed, another person; and
 - (b) the person making the complaint does not know the name, or the address, or both, of the alleged harasser.
 
-(2) It is not necessary, for the purposes of this section, that the harassment to which the complaint relates constitutes an offence against [section 8](#DLM417733).
+(2) *\[Repealed\]*
 
 (3) Where this section applies, and a constable has reasonable ground to suppose that the alleged harasser is harassing, or has harassed, the complainant,—
 
@@ -601,6 +606,7 @@ as they apply in relation to the making of an application for a restraining orde
 <details><summary>Amendment history</summary>
 
 - Section 26(1)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 26(2): repealed, on 26 May 2026, by [section 17](../2025/72-crimes-legislation-stalking-and-harassment-amendment-act-2025.md#LMS1015379) of the Crimes Legislation (Stalking and Harassment) Amendment Act 2025 (2025 No 72).
 - Section 26(3): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 26(3)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 26(3)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
@@ -661,15 +667,27 @@ Every person commits an offence and is liable on conviction to a fine not exceed
 
 #### 29 Standard of proof
 
-Every question of fact arising in any proceedings under this Act (other than criminal proceedings) must be decided on the balance of probabilities.
+Every question of fact arising in any proceedings under this Act must be decided on the balance of probabilities.
 
 1995 No 86 [s 85](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 29: amended, on 26 May 2026, by [section 18](../2025/72-crimes-legislation-stalking-and-harassment-amendment-act-2025.md#LMS1015380) of the Crimes Legislation (Stalking and Harassment) Amendment Act 2025 (2025 No 72).
+
+</details>
 
 <a id="DLM417773"></a>
 
 #### 30 Admission of evidence
 
-In any proceedings under this Act (other than criminal proceedings), and whether by way of hearing in the first instance or by way of appeal, or otherwise, the court may receive any evidence that would not otherwise be admissible in a court of law, if the court is satisfied that the admission of the evidence is required in the interests of justice.
+In any proceedings under this Act, and whether by way of hearing in the first instance or by way of appeal, or otherwise, the court may receive any evidence that would not otherwise be admissible in a court of law, if the court is satisfied that the admission of the evidence is required in the interests of justice.
+
+<details><summary>Amendment history</summary>
+
+- Section 30: amended, on 26 May 2026, by [section 19](../2025/72-crimes-legislation-stalking-and-harassment-amendment-act-2025.md#LMS1015381) of the Crimes Legislation (Stalking and Harassment) Amendment Act 2025 (2025 No 72).
+
+</details>
 
 <a id="DLM417774"></a>
 
@@ -691,11 +709,17 @@ In any proceedings under this Act (other than criminal proceedings), and whether
 
 (3) A court must not make an order under subsection (2) prohibiting a person from commencing proceedings without giving that person an opportunity to be heard.
 
-(4) Nothing in this section applies in respect of criminal proceedings.
+(4) *\[Repealed\]*
 
 (5) Nothing in this section limits any other power of the court to dismiss proceedings.
 
 1980 No 94 [s 163](../1980/94-family-proceedings-act-1980.md#DLM41846)
+
+<details><summary>Amendment history</summary>
+
+- Section 32(4): repealed, on 26 May 2026, by [section 20](../2025/72-crimes-legislation-stalking-and-harassment-amendment-act-2025.md#LMS1015382) of the Crimes Legislation (Stalking and Harassment) Amendment Act 2025 (2025 No 72).
+
+</details>
 
 <a id="DLM417776"></a>
 
@@ -902,7 +926,7 @@ Except where the court making the order appealed from otherwise directs,—
   - (iii) if any order made under the rules is not complied with; or
   - (iv) unless or until any order made under the rules is complied with:
 - (f) provide that Registrars may exercise specified powers of the court or a Judge:
-- (g) provide for information about proceedings under this Act to be transferred between courts (whether the District Court, the Family Court, the High Court, the Court of Appeal, or the Supreme Court), including (without limitation) between different courts, or between different divisions of the same court, or between courts exercising civil jurisdiction and courts exercising criminal jurisdiction, or between courts exercising appellate jurisdiction and courts exercising original jurisdiction:
+- (g) provide for information about proceedings under this Act to be transferred between courts (whether the District Court, the Family Court, the High Court, the Court of Appeal, or the Supreme Court), including (without limitation) between different courts, or between different divisions of the same court, or between courts exercising appellate jurisdiction and courts exercising original jurisdiction:
 - (h) apply, with or without modification, provisions of the [District Court Rules 2014](../../../secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md#DLM6129566).
 
 (3) In the absence of any rules under this section or in any situation not covered by any such rules, the [District Court Rules 2014](../../../secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md#DLM6129566) apply, with all necessary modifications, to proceedings under this Act.
@@ -927,6 +951,7 @@ Except where the court making the order appealed from otherwise directs,—
 
 - Section 42(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 42(1)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 42(2)(g): amended, on 26 May 2026, by [section 21](../2025/72-crimes-legislation-stalking-and-harassment-amendment-act-2025.md#LMS1015383) of the Crimes Legislation (Stalking and Harassment) Amendment Act 2025 (2025 No 72).
 - Section 42(2)(g): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 42(2)(g): amended, on 1 January 2004, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 - Section 42(2)(h): amended, on 17 December 2016, by [section 55(1)](../2016/104-statutes-amendment-act-2016.md#DLM6623820) of the Statutes Amendment Act 2016 (2016 No 104).
@@ -1002,6 +1027,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Crimes Legislation (Stalking and Harassment) Amendment Act 2025 (2025 No 72): Part 2 [subpart 4](../2025/72-crimes-legislation-stalking-and-harassment-amendment-act-2025.md#LMS1015384)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
