@@ -9,9 +9,9 @@ assent: "2018-11-12"
 
 # Family Violence Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/46-family-violence-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/46-family-violence-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/46-family-violence-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/46/en/2024-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/46-family-violence-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/46-family-violence-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/46-family-violence-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/46/en/2026-05-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 June 2024
+**Version as at:** 26 May 2026
 
 **Assent:** 12 November 2018
 
@@ -377,8 +377,9 @@ In this Act, unless the context otherwise requires,—
 (1) Psychological abuse includes—
 
 - (a) threats of physical abuse, of sexual abuse, or of abuse of a kind stated in paragraphs (b) to (f):
-- (b) intimidation or harassment (for example, all or any of the following behaviour that is intimidation or harassment:
+- (b) intimidation, harassment, or stalking (for example, all or any of the following behaviour that is intimidation, harassment, or stalking:
   - (i) watching, loitering near, or preventing or hindering access to or from a person’s place of residence, business, or employment, or educational institution, or any other place that the person visits often:
+  - (ia) doing, in relation to another person, any of the specified acts described in [section 216P](../1961/43-crimes-act-1961.md#LMS1616233) of the Crimes Act 1961:
   - (ii) following the person about or stopping or accosting a person in any place:
   - (iii) if a person is present on or in any land or building, entering or remaining on or in that land or building in circumstances that constitute a trespass):
 - (c) damage to property:
@@ -404,6 +405,13 @@ In this Act, unless the context otherwise requires,—
 (5) This section does not limit [section 9(2)(c)](#LMS112966).
 
 1995 No 86 [s 3(3), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 11(1)(b): amended, on 26 May 2026, by [section 12(1)](../2025/72-crimes-legislation-stalking-and-harassment-amendment-act-2025.md#LMS1015373) of the Crimes Legislation (Stalking and Harassment) Amendment Act 2025 (2025 No 72).
+- Section 11(1)(b)(ia): inserted, on 26 May 2026, by [section 12(2)](../2025/72-crimes-legislation-stalking-and-harassment-amendment-act-2025.md#LMS1015373) of the Crimes Legislation (Stalking and Harassment) Amendment Act 2025 (2025 No 72).
+
+</details>
 
 <a id="LMS112972"></a>
 
@@ -5769,6 +5777,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Crimes Legislation (Stalking and Harassment) Amendment Act 2025 (2025 No 72): Part 2 [subpart 3](../2025/72-crimes-legislation-stalking-and-harassment-amendment-act-2025.md#LMS1015374)
 
 Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5): [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877)
 
