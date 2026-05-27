@@ -9,9 +9,9 @@ assent: "2009-11-16"
 
 # Immigration Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/51-immigration-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/51-immigration-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/51-immigration-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/51/en/2026-02-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/51-immigration-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/51-immigration-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/51-immigration-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/51/en/2026-05-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 February 2026
+**Version as at:** 27 May 2026
 
 **Assent:** 16 November 2009
 
@@ -4573,7 +4573,7 @@ When making a determination under [section 143](#DLM1440823), [145](#DLM1440825)
 
 (1) A person is liable for deportation if—
 
-- (a) the person is convicted of an offence where the identity of the person is established, and that identity is different to the identity under which the person holds a visa; or
+- (a) the person is convicted or found guilty of, or pleads guilty to, an offence where the identity of the person is established, and that identity is different to the identity under which the person holds a visa; or
 - (b) the Minister determines that the person holds a visa under a false identity.
 
 (2) If a person is liable for deportation under this section and the visa is a temporary visa or interim visa,—
@@ -4590,6 +4590,12 @@ When making a determination under [section 143](#DLM1440823), [145](#DLM1440825)
 
 - (a) the date the person arrived in New Zealand, if he or she has held a visa in a false identity since that date; or
 - (b) the day after the date on which a visa granted in the person's actual identity expired, or was cancelled without another visa being granted, if he or she has held a visa in his or her actual identity after arriving in New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Section 156(1)(a): amended, on 27 May 2026, by [section 18](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1505716) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+
+</details>
 
 <a id="DLM1440844"></a>
 
@@ -4626,7 +4632,7 @@ When making a determination under [section 143](#DLM1440823), [145](#DLM1440825)
 
 (1) A residence class visa holder is liable for deportation if—
 
-- (a) the person is convicted of an offence where it is established that—
+- (a) the person is convicted or found guilty of, or pleads guilty to, an offence where it is established that—
   - (i) any of the information provided in relation to the person's application, or purported application, for a residence class visa or entry permission was fraudulent, forged, false, or misleading, or any relevant information was concealed; or
   - (ii) any of the information provided in relation to the person's, or any other person’s, application, or purported application, for a visa on the basis of which the residence class visa was granted was fraudulent, forged, false, or misleading, or any relevant information was concealed; or
 - (b) the Minister determines that—
@@ -4656,6 +4662,7 @@ When making a determination under [section 143](#DLM1440823), [145](#DLM1440825)
 
 - Section 158 heading: amended, on 7 May 2015, by [section 42(1)](../2015/48-immigration-amendment-act-2015.md#DLM5655093) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 158(1): replaced, on 7 May 2015, by [section 42(2)](../2015/48-immigration-amendment-act-2015.md#DLM5655093) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 158(1)(a): amended, on 27 May 2026, by [section 19](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1505718) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 - Section 158(1A): inserted, on 7 May 2015, by [section 42(2)](../2015/48-immigration-amendment-act-2015.md#DLM5655093) of the Immigration Amendment Act 2015 (2015 No 48).
 
 </details>
@@ -4690,17 +4697,17 @@ When making a determination under [section 143](#DLM1440823), [145](#DLM1440825)
 
 <a id="DLM1440849"></a>
 
-#### 161 Deportation liability of residence class visa holder convicted of criminal offence
+#### 161 Deportation liability of residence class visa holder convicted or guilty of criminal offence
 
-(1) A residence class visa holder is liable for deportation if he or she is convicted, in New Zealand or elsewhere,—
+(1) A residence class visa holder is liable for deportation if they are convicted or found guilty of, or plead guilty to, in New Zealand or elsewhere,—
 
-- (a) of an offence for which the court has the power to impose imprisonment for a term of 3 months or more if the offence was committed at any time—
+- (a) an offence for which the court has the power to impose imprisonment for a term of 3 months or more if the offence was committed at any time—
   - (i) when the person was unlawfully in New Zealand; or
   - (ii) when the person held a temporary entry class visa; or
   - (iii) not later than 2 years after the person first held a residence class visa; or
-- (b) of an offence for which the court has the power to impose imprisonment for a term of 2 years or more, if the offence was committed not later than 5 years after the person first held a residence class visa; or
-- (c) of an offence and sentenced to imprisonment for a term of 5 years or more (or for an indeterminate period capable of running for 5 years or more), if the offence was committed not later than 10 years after the person first held a residence class visa; or
-- (d) of an offence against [section 350(1)](#DLM1441157), [351](#DLM1441158), or [351A](#LMS1561374), if the offence was committed not later than 10 years after the person first held a residence class visa, and whether that visa was granted before or after this paragraph comes into force.
+- (b) an offence for which the court has the power to impose imprisonment for a term of 2 years or more, if the offence was committed not later than 5 years after the person first held a residence class visa; or
+- (c) an offence and sentenced to imprisonment for a term of 5 years or more (or for an indeterminate period capable of running for 5 years or more), if the offence was committed not later than 10 years after the person first held a residence class visa; or
+- (d) an offence against [section 350(1)](#DLM1441157), [351](#DLM1441158), or [351A](#LMS1561374), if the offence was committed not later than 10 years after the person first held a residence class visa, and whether that visa was granted before or after this paragraph comes into force.
 
 (2) A person liable for deportation under this section may, not later than 28 days after being served with a deportation liability notice, appeal to the Tribunal—
 
@@ -4736,8 +4743,14 @@ When making a determination under [section 143](#DLM1440823), [145](#DLM1440825)
 
 <details><summary>Amendment history</summary>
 
+- Section 161 heading: amended, on 27 May 2026, by [section 20(1)](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425805) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+- Section 161(1): amended, on 27 May 2026, by [section 20(2)](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425805) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+- Section 161(1)(a): amended, on 27 May 2026, by [section 20(3)](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425805) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+- Section 161(1)(b): amended, on 27 May 2026, by [section 20(3)](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425805) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+- Section 161(1)(c): amended, on 27 May 2026, by [section 20(3)](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425805) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 - Section 161(1)(c): amended, on 7 May 2015, by [section 43(1)](../2015/48-immigration-amendment-act-2015.md#DLM5655094) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 161(1)(d): inserted, on 7 May 2015, by [section 43(2)](../2015/48-immigration-amendment-act-2015.md#DLM5655094) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 161(1)(d): amended, on 27 May 2026, by [section 20(3)](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425805) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 - Section 161(1)(d): amended, on 28 November 2025, by [section 20(4)](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425805) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 - Section 161(3): amended, on 7 May 2015, by [section 43(3)](../2015/48-immigration-amendment-act-2015.md#DLM5655094) of the Immigration Amendment Act 2015 (2015 No 48).
 
@@ -4751,10 +4764,16 @@ When making a determination under [section 143](#DLM1440823), [145](#DLM1440825)
 
 (2) The person may, not later than 28 days after the date of service of a deportation liability notice, appeal to the Tribunal against his or her liability for deportation—
 
-- (a) on humanitarian grounds only, if the person has been convicted of an offence where it is established that he or she acquired recognition as a refugee or a protected person by fraud, forgery, false or misleading representation, or concealment of relevant information; or
+- (a) on humanitarian grounds only, if the person has been convicted or found guilty of, or pleaded guilty to, an offence where it is established that he or she acquired recognition as a refugee or a protected person by fraud, forgery, false or misleading representation, or concealment of relevant information; or
 - (b) on the facts and on humanitarian grounds, in any other case.
 
 1987 No 74 [s 129L(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 162(2)(a): amended, on 27 May 2026, by [section 21](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1505720) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+
+</details>
 
 <a id="DLM1440851"></a>
 
@@ -4944,7 +4963,13 @@ A deportation liability notice must be signed by the Minister or an immigration 
 
 #### 173 Right of victims to make submissions on suspension or cancellation of liability for deportation
 
-(1) In determining whether to cancel or suspend a person’s liability for deportation, the Minister must have regard to any written submissions made by a victim of an offence or offences of which the person who is liable for deportation has been convicted and from which his or her liability for deportation arises.
+(1) In determining whether to cancel or suspend a person’s liability for deportation, the Minister must have regard to any written submissions made by a victim of an offence or offences if—
+
+- (a) the person who is liable for deportation—
+  - (i) has been convicted of the offence or offences; or
+  - (ii) has been found guilty of the offence or offences; or
+  - (iii) has pleaded guilty to the offence or offences; and
+- (b) the person’s liability for deportation arises from that offence or those offences.
 
 (2) The Minister must, on a request for the purpose, make available to a lawyer or agent (if any) who is acting for the person who is liable for deportation a copy of all written submissions made by the victim.
 
@@ -4957,6 +4982,12 @@ A deportation liability notice must be signed by the Minister or an immigration 
 (6) In this section, **victim** means a victim of an offence of a kind referred to in [section 29](../2002/39-victims-rights-act-2002.md#DLM157893) of the Victims’ Rights Act 2002.
 
 1987 No 74 [s 93A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 173(1): replaced, on 27 May 2026, by [section 22](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1505722) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+
+</details>
 
 <a id="LMS272291"></a>
 
@@ -5161,8 +5192,8 @@ A deportation liability notice must be signed by the Minister or an immigration 
 | [Section 156](#DLM1440843) applies (visa granted on basis of false identity) | permanent prohibition |
 | [Section 158](#DLM1440846) applies (fraud, forgery, etc, in relation to an application) | permanent prohibition |
 | [Section 160](#DLM1440848) applies (new information as to character becomes available) | permanent prohibition |
+| [Section 161](#DLM1440849) applies (residence class visa holder convicted or guilty of specified offence) | permanent prohibition |
 | [Section 162](#DLM1440850) applies (refugee or protection status cancelled for fraud, forgery, etc) | permanent prohibition |
-| [Section 161](#DLM1440849) applies (residence class visa holder convicted of specified offence) | permanent prohibition |
 | [Section 163](#DLM1440851) applies (certified as person constituting threat or risk to security) | permanent prohibition |
 
 (2) A person who is liable for deportation is not subject to any period of prohibition on entry if the person—
@@ -5177,6 +5208,8 @@ A deportation liability notice must be signed by the Minister or an immigration 
 
 <details><summary>Amendment history</summary>
 
+- Section 179(1) table: amended, on 27 May 2026, by [section 23(1)](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1505723) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+- Section 179(1) table: amended, on 27 May 2026, by [section 23(2)](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1505723) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 - Section 179(1) table: amended, on 7 May 2015, by [section 51(1)](../2015/48-immigration-amendment-act-2015.md#DLM5655102) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 179(2): replaced, on 7 May 2015, by [section 51(2)](../2015/48-immigration-amendment-act-2015.md#DLM5655102) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 179(3): inserted, on 7 May 2015, by [section 51(2)](../2015/48-immigration-amendment-act-2015.md#DLM5655102) of the Immigration Amendment Act 2015 (2015 No 48).
@@ -5761,8 +5794,14 @@ The Minister must make any decision about a person's immigration status if the T
 (2) The following persons may not appeal to the Tribunal on the facts against their liability for deportation:
 
 - (a) residents or permanent residents whose liability for deportation arises under [section 156(1)(a)](#DLM1440843), [158(1)(a)](#DLM1440846), 158(2), or [161](#DLM1440849):
-- (b) persons whose liability for deportation arises under [section 162(1)](#DLM1440850) and who have been convicted of an offence where it is established that the person acquired recognition as a refugee or a protected person by fraud, forgery, false or misleading representation, or concealment of relevant information:
+- (b) persons whose liability for deportation arises under [section 162(1)](#DLM1440850) and who have been convicted or found guilty of, or pleaded guilty to, an offence where it is established that the person acquired recognition as a refugee or a protected person by fraud, forgery, false or misleading representation, or concealment of relevant information:
 - (c) persons whose liability for deportation arises by way of a deportation order under [section 163](#DLM1440851).
+
+<details><summary>Amendment history</summary>
+
+- Section 201(2)(b): amended, on 27 May 2026, by [section 24](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1505727) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+
+</details>
 
 <a id="DLM1440915"></a>
 
@@ -5891,7 +5930,12 @@ The Tribunal must allow an appeal against liability for deportation on the facts
 
 (1) In determining a humanitarian appeal by a person who becomes liable for deportation under [section 161](#DLM1440849), the Tribunal must have regard to—
 
-- (a) any written submissions made to it by a victim of an offence or offences of which the appellant has been convicted and from which the liability for deportation arose; and
+- (a) any written submissions made to it by a victim of an offence or offences if—
+  - (i) the person who is liable for deportation—
+    - (A) has been convicted of the offence or offences; or
+    - (B) has been found guilty of the offence or offences; or
+    - (C) has pleaded guilty to the offence or offences; and
+  - (ii) the person’s liability for deportation arises from that offence or those offences; and
 - (b) any relevant written submissions made by a victim to the Minister under [section 173](#DLM1440866).
 
 (2) In addition to, or instead of, making written submissions under this section, the victim may, with the leave of the Tribunal, make oral submissions to the Tribunal at the hearing.
@@ -5908,6 +5952,12 @@ The Tribunal must allow an appeal against liability for deportation on the facts
 (6) Despite subsection (1), the Tribunal must not have regard to any part of the victim’s submissions that is withheld under subsection (5).
 
 (7) In this section, **victim** means a victim of an offence of a kind referred to in [section 29](../2002/39-victims-rights-act-2002.md#DLM157893) of the Victims' Rights Act 2002.
+
+<details><summary>Amendment history</summary>
+
+- Section 208(1): replaced, on 27 May 2026, by [section 25](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1505731) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+
+</details>
 
 ### Orders on determination of appeal
 
@@ -12983,7 +13033,7 @@ A person who, immediately before the commencement of [section 404](#DLM1441345) 
 
 <a id="DLM1441381"></a>
 
-#### 431 Deportation liability of residence class visa holder convicted of criminal offence
+#### 431 Deportation liability of residence class visa holder convicted or guilty of criminal offence
 
 (1) Subsection (2) applies to a person if he or she—
 
@@ -12992,6 +13042,12 @@ A person who, immediately before the commencement of [section 404](#DLM1441345) 
 - (c) on or after the commencement of [section 404](#DLM1441345) of this Act is granted a residence class visa following a continuous period of absence from New Zealand of less than 5 years.
 
 (2) For the purposes of [section 161](#DLM1440849) of this Act, the person first holds a residence class visa on the date he or she first entered New Zealand and was exempt from the requirement to hold a permit under [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) of Schedule 1 of the Immigration Regulations 1999.
+
+<details><summary>Amendment history</summary>
+
+- Section 431 heading: amended, on 27 May 2026, by [section 67](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1505734) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+
+</details>
 
 <a id="DLM1441382"></a>
 
