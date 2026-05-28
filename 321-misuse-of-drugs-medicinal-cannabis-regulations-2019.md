@@ -10,9 +10,9 @@ gazetted: "2019-12-19"
 
 # Misuse of Drugs (Medicinal Cannabis) Regulations 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/321-misuse-of-drugs-medicinal-cannabis-regulations-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/321-misuse-of-drugs-medicinal-cannabis-regulations-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/321-misuse-of-drugs-medicinal-cannabis-regulations-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/321/en/2024-07-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/321-misuse-of-drugs-medicinal-cannabis-regulations-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/321-misuse-of-drugs-medicinal-cannabis-regulations-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/321-misuse-of-drugs-medicinal-cannabis-regulations-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/321/en/2026-05-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 July 2024
+**Version as at:** 28 May 2026
 
 Patsy Reddy, Governor-General
 
@@ -133,9 +133,9 @@ In these regulations, unless the context otherwise requires,—
 
 **therapeutic** means intended to prevent, diagnose, monitor, alleviate, treat, cure, or compensate for a disease, ailment, defect, or injury in a person
 
-**type of licensed activity**, for a medicinal cannabis licence, means a type of licensed activity described by [regulation 22](#LMS285313).
+**type of licensed activity**, for a medicinal cannabis licence, means a type of licensed activity described by [regulation 22](#LMS285313)
 
-**United States Pharmacopeia** means the *United States Pharmacopeia*–*National Formulary* 2023 issue 1
+**United States Pharmacopeia** means the *United States Pharmacopeia*–*National Formulary* 2023 issue 1.
 
 <details><summary>Amendment history</summary>
 
@@ -596,16 +596,14 @@ A medicinal cannabis licence authorises the licence holder to carry out 1 or mor
 (1) A **cultivation activity** means any activity listed in subclause (2) that—
 
 - (a) is specified in the licence; and
-- (b) is done for a purpose relating to—
-  - (i) the cultivation of cannabis for therapeutic use; and
-  - (ii) if specified in the licence, the cultivation of only approved cultivars under the [Misuse of Drugs (Industrial Hemp) Regulations 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/163-misuse-of-drugs-industrial-hemp-regulations-2006.md).
+- (b) is done for a purpose relating to the cultivation of cannabis for therapeutic use.
 
 (2) The activities are—
 
 - (a) to cultivate cannabis:
 - (b) to procure the following within New Zealand:
   - (i) any cannabis from the holder of a medicinal cannabis licence that authorises its supply:
-  - (ii) no more than 50 seeds and 20 plants from each holder of a licence issued under the [Misuse of Drugs (Industrial Hemp) Regulations 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/163-misuse-of-drugs-industrial-hemp-regulations-2006.md) that authorises their supply:
+  - (ii) hemp (as defined in [section 2(1)](../1977/37-misuse-of-drugs-regulations-1977.md#DLM54846) of the Misuse of Drugs Regulations 1977):
   - (iii) no more than 50 seeds and 20 plants (from any other source) of a variety of cannabis that is established in New Zealand and that the applicant has declared under [regulation 35](#LMS285337):
 - (c) to procure cannabis by import into New Zealand under a licence to import controlled drugs issued under the [Misuse of Drugs Regulations 1977](../1977/37-misuse-of-drugs-regulations-1977.md#DLM54839):
 - (d) to produce starting material by harvesting or drying cannabis:
@@ -616,6 +614,8 @@ A medicinal cannabis licence authorises the licence holder to carry out 1 or mor
 
 <details><summary>Amendment history</summary>
 
+- Regulation 23(1)(b): replaced, on 28 May 2026, by [regulation 4(1)](../2026/86-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2026.md#LMS1590452) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2026 (SL 2026/86).
+- Regulation 23(2)(b)(ii): replaced, on 28 May 2026, by [regulation 4(2)](../2026/86-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2026.md#LMS1590452) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2026 (SL 2026/86).
 - Regulation 23(2)(d): replaced, on 5 July 2024, by [regulation 18](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969754) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
 - Regulation 23(2)(e): replaced, on 5 July 2024, by [regulation 18](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969754) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
 - Regulation 23(2)(f): replaced, on 5 July 2024, by [regulation 18](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969754) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
@@ -738,7 +738,7 @@ A medicinal cannabis licence authorises the licence holder to carry out 1 or mor
 
 <a id="LMS285325"></a>
 
-#### 28 Licences under other enactments
+#### 28 Licences and permissions under other enactments
 
 (1) A medicinal cannabis licence does not remove any need for its holder to also hold any of the following relevant licences:
 
@@ -749,10 +749,20 @@ A medicinal cannabis licence authorises the licence holder to carry out 1 or mor
 
 - (a) any of those licences; or
 - (b) any other licence issued under the [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md#DLM53789); or
-- (c) any other licence issued under the [Misuse of Drugs Regulations 1977](../1977/37-misuse-of-drugs-regulations-1977.md#DLM54839); or
-- (d) any licence issued under the [Misuse of Drugs (Industrial Hemp) Regulations 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/163-misuse-of-drugs-industrial-hemp-regulations-2006.md).
+- (c) any other licence issued under the [Misuse of Drugs Regulations 1977](../1977/37-misuse-of-drugs-regulations-1977.md#DLM54839).
+- (d) *\[Revoked\]*
+
+(2A) A medicinal cannabis licence is not required for an activity permitted under [regulations 14A](../1977/37-misuse-of-drugs-regulations-1977.md#LMS1617432) and [14B](../1977/37-misuse-of-drugs-regulations-1977.md#LMS1617434) of the Misuse of Drugs Regulations 1977.
 
 (3) This regulation is for the avoidance of doubt.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28 heading: amended, on 28 May 2026, by [regulation 5](../2026/86-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2026.md#LMS1590453) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2026 (SL 2026/86).
+- Regulation 28(2)(d): revoked, on 28 May 2026, by [regulation 5](../2026/86-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2026.md#LMS1590453) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2026 (SL 2026/86).
+- Regulation 28(2A): inserted, on 28 May 2026, by [regulation 5](../2026/86-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2026.md#LMS1590453) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2026 (SL 2026/86).
+
+</details>
 
 ### Eligibility requirements
 
@@ -837,7 +847,7 @@ An individual is eligible to be approved under these regulations as a responsibl
 
 | **Type of licensed activity** | **Additional information** |
 | --- | --- |
-| Cultivation activity | Whether the cannabis to be cultivated is only approved cultivars under the [Misuse of Drugs (Industrial Hemp) Regulations 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/163-misuse-of-drugs-industrial-hemp-regulations-2006.md).<br>Whether the purpose of the activity is to cultivate cannabis for a seed supply, research, possession for manufacture, or supply activity.<br>Evidence to satisfy the Director-General that the applicant—<br>- (a) holds, or has applied for, a licence for a seed supply, possession for manufacture, or supply activity; or<br>- (b) has an agreement to supply cannabis to the holder of a licence for a cultivation, seed supply, possession for manufacture, or supply activity, or a plan to manage the cannabis securely until an agreement is made. |
+| Cultivation activity | Whether the purpose of the activity is to cultivate cannabis for a seed supply, research, possession for manufacture, or supply activity.<br>Evidence to satisfy the Director-General that the applicant—<br>- (a) holds, or has applied for, a licence for a seed supply, possession for manufacture, or supply activity; or<br>- (b) has an agreement to supply cannabis to the holder of a licence for a cultivation, seed supply, possession for manufacture, or supply activity, or a plan to manage the cannabis securely until an agreement is made. |
 | Research activity | A research trial approval issued by the Director-General, or evidence that a research trial approval is not required. |
 | Possession for manufacture activity | Details of the activities described by [regulation 26(2)(b) and (c)](#LMS285321) that are to be carried out. |
 | Supply activity | Details of each cannabis-based ingredient or medicinal cannabis product to be supplied.<br>For each cannabis-based ingredient or medicinal cannabis product to be specified in the licence that is to be supplied in New Zealand, evidence (including the results of all required testing) to satisfy the Director-General that representative samples from each of 3 batches of the ingredient or product comply with the minimum quality standard. Each batch sampled must be at least 10% of the full production scale.<br>The following information for each cannabis-based ingredient or medicinal cannabis product to be specified in the licence:<br>- (a) evidence (if any exists) that approval of, or consent to, its distribution in any country other than New Zealand has been given, or declined, by the appropriate authorities in that country:<br>- (b) its trade name, which—<br>- (i) must be unique (whether proprietary, non-proprietary, or a word or code); and<br>- (ii) must not be misleading about its therapeutic effects, safety, or composition; and<br>- (iii) must not cause confusion with another medicine in New Zealand; and<br>- (iv) must be unique and distinct from the trade name of any cannabis-based ingredient or medicinal cannabis product that is intended for export only:<br>- (c) a full-scale colour image, or (if requested) a physical specimen, of every label or description that will accompany it:<br>- (d) a full statement of its composition, or its formulation (meaning its ingredients and the quantity or proportion of each ingredient):<br>- (e) details of its method of manufacture (including packing and testing):<br>- (f) details of its container closure system:<br>- (g) evidence that the facilities for its manufacture (including packing and testing) are GMP-certified or ISO/IEC 17025:2017 accredited for testing (as defined by [regulation 9](#LMS285293)):<br>- (h) a detailed recall plan:<br>- (i) details of the recommended method of administering, applying, or using it. |
@@ -850,6 +860,7 @@ An individual is eligible to be approved under these regulations as a responsibl
 
 - Regulation 32(3)(c): amended, on 5 July 2024, by [regulation 23(1)](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969764) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
 - Regulation 32(3)(f): replaced, on 5 July 2024, by [regulation 23(2)](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969764) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
+- Regulation 32(3)(f): amended, on 28 May 2026, by [regulation 5](../2026/86-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2026.md#LMS1590453) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2026 (SL 2026/86).
 
 </details>
 
@@ -1072,7 +1083,7 @@ In order to ascertain whether an applicant, any director or partner of an applic
   - (i) stored; and
   - (ii) if applicable, cultivated; and
   - (iii) if applicable, produced, manufactured, or possessed for manufacture:
-- (e) for a licence for a cultivation activity, whether cultivation is restricted to approved cultivars under the [Misuse of Drugs (Industrial Hemp) Regulations 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/163-misuse-of-drugs-industrial-hemp-regulations-2006.md):
+- (e) *\[Revoked\]*
 - (f) for a licence for a supply activity, each cannabis-based ingredient or medicinal cannabis product to which the licence applies, including whether the ingredients or products are for export only:
 - (g) the period for which the licence is in force:
 - (h) any conditions imposed by the Director-General.
@@ -1081,6 +1092,7 @@ In order to ascertain whether an applicant, any director or partner of an applic
 
 <details><summary>Amendment history</summary>
 
+- Regulation 43(1)(e): revoked, on 28 May 2026, by [regulation 5](../2026/86-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2026.md#LMS1590453) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2026 (SL 2026/86).
 - Regulation 43(1)(f): replaced, on 5 July 2024, by [regulation 28](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969771) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
 
 </details>
@@ -1921,6 +1933,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2026](../2026/86-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2026.md#LMS1590446) (SL 2026/86)
 
 [Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969700) (SL 2024/129)
 
