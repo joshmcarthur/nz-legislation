@@ -10,7 +10,9 @@ gazetted: "2024-09-26"
 
 # Digital Identity Services Trust Framework Regulations 2024
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/197-digital-identity-services-trust-framework-regulations-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2024/197-digital-identity-services-trust-framework-regulations-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2024/197-digital-identity-services-trust-framework-regulations-2024.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2024/197/en/2024-09-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/197-digital-identity-services-trust-framework-regulations-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2024/197-digital-identity-services-trust-framework-regulations-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2024/197-digital-identity-services-trust-framework-regulations-2024.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2024/197/en/2026-05-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 28 May 2026
 
 Cindy Kiro, Governor-General
 
@@ -19,6 +21,12 @@ Cindy Kiro, Governor-General
 At Wellington this 23rd day of September 2024
 
 Present:<br>Her Excellency the Governor-General in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Department of Internal Affairs.
 
 These regulations are made under [section 102(1)](../../../act/public/2023/13-digital-identity-services-trust-framework-act-2023.md#LMS459712) of the [Digital Identity Services Trust Framework Act 2023](../../../act/public/2023/13-digital-identity-services-trust-framework-act-2023.md#LMS459581)—
 
@@ -77,6 +85,8 @@ In these regulations, unless the context otherwise requires,—
 - (a) personal or organisational information; and
 - (b) a level of assurance as to the accuracy of that information
 
+**level of assurance**, in relation to personal information or organisational information, means a level of assurance determined in accordance with [Schedule 4](#LMS1617204)
+
 **New Zealand government agency** means any part of the State services as defined in [section 5](../../../act/public/2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020
 
 **New Zealand resident** means—
@@ -89,6 +99,12 @@ In these regulations, unless the context otherwise requires,—
   - (ii) carrying on business in New Zealand
 
 **service** includes a product.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3 **level of assurance**: inserted, on 28 May 2026, by [regulation 4](../2026/89-digital-identity-services-trust-framework-amendment-regulations-2026.md#LMS1590545) of the Digital Identity Services Trust Framework Amendment Regulations 2026 (SL 2026/89).
+
+</details>
 
 <a id="LMS989643"></a>
 
@@ -126,7 +142,7 @@ The following types of digital identity services may be accredited under the Act
   - (i) deliver any service for which accreditation is sought; and
   - (ii) protect personal and organisational information:
 - (f) information about the applicant’s complaints and dispute resolution processes:
-- (g) information about whether the applicant is in receivership, in liquidation, bankrupt, or subject to a no asset procedure under [subpart 4 of Part 5](../../../act/public/2006/55-insolvency-act-2006.md#DLM387707) of the Insolvency Act 2006 (or a similar procedure under a law of an overseas jurisdiction):
+- (g) information about whether the applicant is in receivership, in liquidation, bankrupt, or subject to a no asset procedure under [subpart 4](../../../act/public/2006/55-insolvency-act-2006.md#DLM387707) of Part 5 of the Insolvency Act 2006 (or a similar procedure under a law of an overseas jurisdiction):
 - (h) information showing that the applicant has appropriate policies and processes for ensuring staff recruitment and service contracting are consistent with the TF rules and the regulations and will not pose a risk to—
   - (i) the security, privacy, confidentiality, or safety of the information of any trust framework participants:
   - (ii) the integrity or reputation of the trust framework:
@@ -157,13 +173,48 @@ The following types of digital identity services may be accredited under the Act
 
 (2) *See also* [section 25(1)](../../../act/public/2023/13-digital-identity-services-trust-framework-act-2023.md#LMS501805) of the Act, which requires the applicant to provide additional specified information.
 
+<a id="LMS1617150"></a>
+
+#### 7A Key information required in accreditation renewal applications
+
+(1) This regulation applies to applications to renew the accreditation of—
+
+- (a) a TF provider; or
+- (b) an accredited digital identity service.
+
+(2) A renewal application must include the same key information as an application for accreditation as a TF provider (as specified in [regulation 6](#LMS989651)) or an application for accreditation of a digital identity service (as specified in [regulation 7](#LMS989652)).
+
+(3) However, if subclause (4) applies to a piece of key information, the application may instead include, as key information, a declaration that—
+
+- (a) the key information that the applicant has given the TF authority in that area is up to date; and
+- (b) the applicant is in compliance with their obligation to tell the TF authority about any changes to the key information in that area.
+
+(4) This subclause applies to a piece of key information if 1 or more of the following apply in relation to the key information:
+
+- (a) the key information has not changed since the previous renewal application (or, in the case of an accreditation that has not yet been renewed, the accreditation application):
+- (b) all of the changes to the key information since the application referred to in paragraph (a) have been communicated to the TF authority in accordance with [section 33(1)](../../../act/public/2023/13-digital-identity-services-trust-framework-act-2023.md#LMS481647) of the Act:
+- (c) the key information—
+  - (i) would need to be included in a full independent evaluation in an area prepared for the application; but
+  - (ii) is not included in the application’s independent evaluation in that area because the independent evaluation is a limited evaluation (*see* [regulation 8A](#LMS1617158)).
+
+(5) If a renewal application includes a declaration in accordance with subclause (3), the declaration must also—
+
+- (a) identify the key information to which the declaration relates; and
+- (b) record the basis on which subclause (4) applies to the key information.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7A: inserted, on 28 May 2026, by [regulation 5](../2026/89-digital-identity-services-trust-framework-amendment-regulations-2026.md#LMS1590547) of the Digital Identity Services Trust Framework Amendment Regulations 2026 (SL 2026/89).
+
+</details>
+
 ### Requirement for independent evaluations
 
 <a id="LMS989655"></a>
 
 #### 8 Applicants must obtain independent evaluations
 
-(1) An application for accreditation under the Act must include an evaluation from an independent evaluator in each of the following areas:
+(1) An application for accreditation or renewal of an accreditation under the Act must include an evaluation from an independent evaluator in each of the following areas:
 
 - (a) security:
 - (b) privacy:
@@ -173,27 +224,85 @@ The following types of digital identity services may be accredited under the Act
 
 (3) In this regulation, **independent evaluator**, in relation to an area, means an individual or organisation considered by the TF authority to have the skills, knowledge, and experience necessary to carry out evaluations in that area to a reasonable standard.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 8(1): amended, on 28 May 2026, by [regulation 6](../2026/89-digital-identity-services-trust-framework-amendment-regulations-2026.md#LMS1590548) of the Digital Identity Services Trust Framework Amendment Regulations 2026 (SL 2026/89).
+
+</details>
+
+<a id="LMS1617158"></a>
+
+#### 8A Limited evaluations allowed for some accreditation renewal applications
+
+(1) The independent evaluations included in an application to renew an accreditation (as required by [regulation 8(1)](#LMS989655)) must meet or exceed the requirements set out in subclause (2), (3), or (4) (as applicable).
+
+**Requirements for high-confidence applications**
+
+(2) For a high-confidence application, the evaluation in each of the 3 areas referred to in [regulation 8(1)](#LMS989655) may be limited to things that have changed or occurred in the area since the last evaluation in that area was completed (a **limited evaluation**).
+
+**Requirements for medium-confidence applications**
+
+(3) For a medium-confidence application,—
+
+- (a) the evaluation in the area of security must be a full evaluation; but
+- (b) the evaluation in the area of privacy and the area of identification management may be a limited evaluation.
+
+**Requirements for low-confidence applications**
+
+(4) For a low-confidence application, the evaluation in each of the 3 areas referred to in [regulation 8(1)](#LMS989655) must be a full evaluation.
+
+(5) In this regulation, an application is—
+
+- (a) **high-confidence** if, in the opinion of the TF authority, both of the following apply to the application:
+  - (i) there have been no changes to the TF provider or accredited service since the last accreditation decision or, if there have been changes, those changes are minor:
+  - (ii) there have been no compliance or performance issues during the accreditation or, if there have been compliance or performance issues, those issues are minor:
+- (b) **medium-confidence** if the application is not a low-confidence application and, in the opinion of the TF authority, either of the following apply to the application:
+  - (i) there have been changes to the TF provider or the accredited service since the last accreditation decision that are more than minor:
+  - (ii) there have been compliance or performance issues during the accreditation that are more than minor:
+- (c) **low-confidence** if, in the opinion of the TF authority, any of the following apply to the application:
+  - (i) there have been significant changes to the TF provider or the accredited service since the last accreditation decision:
+  - (ii) there have been significant compliance or performance issues during the accreditation:
+  - (iii) it is not possible to determine whether the application is high-confidence, medium-confidence, or low-confidence (under subparagraph (i) or (ii)) based on the information available to the TF authority.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8A: inserted, on 28 May 2026, by [regulation 7](../2026/89-digital-identity-services-trust-framework-amendment-regulations-2026.md#LMS1590554) of the Digital Identity Services Trust Framework Amendment Regulations 2026 (SL 2026/89).
+
+</details>
+
 ### Assessment of applications
 
 <a id="LMS989657"></a>
 
 #### 9 Assessment criteria for providers
 
-The criteria under [section 26(1)(b)](../../../act/public/2023/13-digital-identity-services-trust-framework-act-2023.md#LMS459657) of the Act for the assessment of an application for accreditation as a TF provider are that the applicant—
+The criteria under [section 26(1)(b)](../../../act/public/2023/13-digital-identity-services-trust-framework-act-2023.md#LMS459657) of the Act for the assessment of an application for accreditation as a TF provider (including an application to renew an accreditation as a TF provider) are that the applicant—
 
 - (a) is a New Zealand resident or a New Zealand government agency; and
 - (b) will not pose a risk to New Zealand’s national security or national interests; and
 - (c) has a complaints process that meets the requirements in [regulations 14 to 17](#LMS989668); and
-- (d) is not in receivership, in liquidation, bankrupt, or subject to a no asset procedure under [subpart 4 of Part 5](../../../act/public/2006/55-insolvency-act-2006.md#DLM387707) of the Insolvency Act 2006 (or a similar procedure under a law of an overseas jurisdiction); and
+- (d) is not in receivership, in liquidation, bankrupt, or subject to a no asset procedure under [subpart 4](../../../act/public/2006/55-insolvency-act-2006.md#DLM387707) of Part 5 of the Insolvency Act 2006 (or a similar procedure under a law of an overseas jurisdiction); and
 - (e) has appropriate policies and processes for ensuring staff recruitment and service contracting are consistent with the TF rules and the regulations and will not pose a risk to—
   - (i) the security, privacy, confidentiality, or safety of the information of any trust framework participants:
   - (ii) the integrity or reputation of the trust framework.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9: amended, on 28 May 2026, by [regulation 8](../2026/89-digital-identity-services-trust-framework-amendment-regulations-2026.md#LMS1590555) of the Digital Identity Services Trust Framework Amendment Regulations 2026 (SL 2026/89).
+
+</details>
 
 <a id="LMS989658"></a>
 
 #### 10 Assessment criterion for digital identity services
 
-The criterion under [section 26(1)(b)](../../../act/public/2023/13-digital-identity-services-trust-framework-act-2023.md#LMS459657) of the Act for the assessment of an application for accreditation of a digital identity service is that the service is a service that the applicant can provide in a way that meets the service standards, and complies with the processes, specified in the TF rules.
+The criterion under [section 26(1)(b)](../../../act/public/2023/13-digital-identity-services-trust-framework-act-2023.md#LMS459657) of the Act for the assessment of an application for accreditation of a digital identity service (including an application to renew the accreditation of a digital identity service) is that the service is a service that the applicant can provide in a way that meets the service standards, and complies with the processes, specified in the TF rules.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10: amended, on 28 May 2026, by [regulation 9](../2026/89-digital-identity-services-trust-framework-amendment-regulations-2026.md#LMS1590556) of the Digital Identity Services Trust Framework Amendment Regulations 2026 (SL 2026/89).
+
+</details>
 
 <a id="LMS989660"></a>
 
@@ -306,9 +415,9 @@ A TF provider must tell complainants that they may complain to the TF authority 
 
 (3) In this regulation,—
 
-**6-month period** means a period of 6 months beginning on 1 January or 1 July
+**6-month period** means a period of 6 months beginning on 1 March or 1 September
 
-**12-month period** means a period of 12 months beginning on 1 January.
+**12-month period** means a period of 12 months beginning on 1 March.
 
 (4) A report required by this regulation must be given to the TF authority—
 
@@ -316,6 +425,13 @@ A TF provider must tell complainants that they may complain to the TF authority 
 - (b) if a later date is agreed by the TF provider and the TF authority, by that date.
 
 (5) Reports under this regulation must be in the form, and be made in the manner, approved by the TF authority.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 19(3) **6-month period**: amended, on 28 May 2026, by [regulation 10(1)](../2026/89-digital-identity-services-trust-framework-amendment-regulations-2026.md#LMS1590559) of the Digital Identity Services Trust Framework Amendment Regulations 2026 (SL 2026/89).
+- Regulation 19(3) **12-month period**: amended, on 28 May 2026, by [regulation 10(2)](../2026/89-digital-identity-services-trust-framework-amendment-regulations-2026.md#LMS1590559) of the Digital Identity Services Trust Framework Amendment Regulations 2026 (SL 2026/89).
+
+</details>
 
 <a id="LMS989680"></a>
 
@@ -371,6 +487,35 @@ A complaint made to the TF authority under [section 69](../../../act/public/2023
 
 There are no transitional, savings, or related provisions in these regulations as made.
 
+<a id="LMS1617181"></a>
+
+## Part 2 Provision relating to Digital Identity Services Trust Framework Amendment Regulations 2026
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2: inserted, on 28 May 2026, by [regulation 11(a)](../2026/89-digital-identity-services-trust-framework-amendment-regulations-2026.md#LMS1590560) of the Digital Identity Services Trust Framework Amendment Regulations 2026 (SL 2026/89).
+
+</details>
+
+<a id="LMS1617180"></a>
+
+#### 1 Transitional arrangements relating to reporting obligations under regulation 19
+
+(1) This clause applies if a TF provider is required to give the TF authority either of the following:
+
+- (a) a report under [regulation 19(1)](#LMS989678) for the 6-month period that begins on 1 March 2026 and ends on 31 August 2026:
+- (b) a report under [regulation 19(2)](#LMS989678) for the 12-month period that begins on 1 March 2026 and ends on 28 February 2027.
+
+(2) The report referred to in subclause (1)(a) must cover a period that begins on 1 January 2026 and ends on 31 August 2026 (instead of a 6-month period beginning on 1 March 2026).
+
+(3) The report referred to in subclause (1)(b) must cover a period that begins on 1 January 2026 and ends on 28 February 2027 (instead of a 12-month period beginning on 1 March 2026).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 1: inserted, on 28 May 2026, by [regulation 11(a)](../2026/89-digital-identity-services-trust-framework-amendment-regulations-2026.md#LMS1590560) of the Digital Identity Services Trust Framework Amendment Regulations 2026 (SL 2026/89).
+
+</details>
+
 <a id="LMS989688"></a>
 
 ## Schedule 2 Profile information about applicant
@@ -407,37 +552,116 @@ Information to be provided about every service for which accreditation is sought
 - details of individuals involved, or proposed to be involved, in the governance of the service:
 - details of individuals involved, or proposed to be involved, in the management, design, or delivery of the service.
 
+<a id="LMS1617204"></a>
+
+## Schedule 4 Levels of assurance
+
+[r 3](#LMS989642)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4: inserted, on 28 May 2026, by [regulation 12](../2026/89-digital-identity-services-trust-framework-amendment-regulations-2026.md#LMS1590561) of the Digital Identity Services Trust Framework Amendment Regulations 2026 (SL 2026/89).
+
+</details>
+
+<a id="LMS1617201"></a>
+
+#### 1 Interpretation
+
+In this schedule, unless the context otherwise requires,—
+
+**authoritative source**, in relation to a piece of personal information or organisational information, means a primary record of the information (for example, the registry of births, deaths, and relationships)
+
+**biometric factor** means biometric information about a person that is used to bind the personal information or organisational information to the person in a way that satisfies the requirements set out in the TF rules
+
+**biometric information**, in relation to a person,—
+
+- (a) means personal information about the person that relates to any of the following:
+  - (i) a physical feature or quality of any part of the person’s body, including their face, fingerprints, palm prints, iris, retina, voice, or vein patterns:
+  - (ii) a combination of any such distinctive attributes, including the way the person sounds when they speak; and
+- (b) includes—
+  - (i) an analogue or digital record of those attributes; and
+  - (ii) a numerical or algorithmic representation extracted from such a record
+
+**direct copy**, in relation to an authoritative source, means a copy of all or part of the authoritative source that is made directly from the authoritative source (for example, a birth certificate issued by the Registrar-General)
+
+**indirect copy**, in relation to an authoritative source, means a copy of all or part of a direct copy of the authoritative source (for example, a photocopy of a birth certificate issued by the Registrar-General)
+
+**knowledge factor** means something that is known to, and can be recalled or reproduced by, a person (for example, a password or personal identification number) that is used to bind the personal information or organisational information to the person in a way that satisfies the requirements set out in the TF rules
+
+**possession factor** means a thing that is in the possession or control of a person that is used to bind the personal information or organisational information to the person in a way that satisfies the requirements set out in the TF rules
+
+**Registrar-General** has the meaning given in [section 4](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273509) of the Births, Deaths, Marriages, and Relationships Registration Act 2021.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 1: inserted, on 28 May 2026, by [regulation 12](../2026/89-digital-identity-services-trust-framework-amendment-regulations-2026.md#LMS1590561) of the Digital Identity Services Trust Framework Amendment Regulations 2026 (SL 2026/89).
+
+</details>
+
+<a id="LMS1617203"></a>
+
+#### 2 Levels of assurance
+
+**Levels of assurance that may apply to information**
+
+(1) The levels of assurance that may apply in relation to personal information or organisational information that is used or relied on to provide an accredited service are as follows:
+
+- (a) basic:
+- (b) standard (including the standard+ subcategory):
+- (c) strong (including the strong+ subcategory):
+- (d) very strong.
+
+**How applicable level of assurance is determined**
+
+(2) A piece of personal information or organisational information has the level of assurance specified in the first column of the table below if the information assurance and binding assurance requirements for the level (specified in the third and fourth columns of the table) are both met or exceeded in relation to the information.
+
+(3) If a piece of personal information or organisational information satisfies the requirements for more than 1 level of assurance, the highest of those levels of assurance is the level of assurance that applies to the information (the lowest level of assurance being basic and the highest level of assurance being very strong).
+
+**When standard+ and strong+ subcategories apply**
+
+(4) A level of assurance subcategory, specified in the second column of the table, applies to a piece of personal information or organisational information if—
+
+- (a) the corresponding level of assurance, specified in the first column of the table, applies to the information; and
+- (b) a biometric factor was used to satisfy the minimum binding assurance requirement for that level of assurance.
+
+(5) The table is as follows:
+
+| **Level of assurance** | **Subcategory** | **Minimum information assurance required** | **Minimum binding assurance required** |
+| --- | --- | --- | --- |
+| Basic | N/A | Information accepted as accurate without verification or verified in a way that does not satisfy the requirements for a higher level of assurance | No binding assurance undertaken |
+| Standard | Standard+<br>(*see* clause 2(4)) | Information verified as an indirect copy of an authoritative source | Information must be bound to the person in one of the following ways:<br>- a possession factor:<br>- a biometric factor:<br>- a knowledge factor<br>Integrity of binding must be protected by security measures that satisfy the security requirements for a standard level of assurance specified in the TF rules |
+| Strong | Strong+<br>(*see* clause 2(4)) | Information verified as a direct copy of an authoritative source | Information must be bound to the person in 2 of the following ways:<br>- a possession factor:<br>- a biometric factor:<br>- a knowledge factor<br>Integrity of binding must be protected by security measures that satisfy the security requirements for a strong level of assurance specified in the TF rules |
+| Very strong | N/A | Information verified in one of the following ways:<br>- as an authoritative source:<br>- as a source that is continuously synchronised with an authoritative source | Information must be bound to the person by a biometric factor and in one of the following ways:<br>- a possession factor:<br>- a knowledge factor<br>Integrity of binding must be protected by security measures that satisfy the security requirements for a very strong level of assurance specified in the TF rules |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 2: inserted, on 28 May 2026, by [regulation 12](../2026/89-digital-identity-services-trust-framework-amendment-regulations-2026.md#LMS1590561) of the Digital Identity Services Trust Framework Amendment Regulations 2026 (SL 2026/89).
+
+</details>
+
 Nicola Purvis,<br>Acting Clerk of the Executive Council.
-
-<a id="LMS989690"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations but is intended to indicate their general effect.**
-
-These regulations, which come into force on 24 October 2024, prescribe the following matters for the purposes of the [Digital Identity Services Trust Framework Act 2023](../../../act/public/2023/13-digital-identity-services-trust-framework-act-2023.md#LMS459581) (the **Act**):
-
-- the types of digital identity services that may be accredited under the Act:
-- key information to be provided by people making accreditation applications:
-- a requirement for providers and services to be independently evaluated before applications to accredit them are made:
-- the criteria that the Trust Framework Authority will use to assess applications for accreditation:
-- the requirements for certification of third party assessors:
-- the duration of an accreditation under the Act:
-- requirements for trust framework providers’ complaints processes:
-- record-keeping and reporting requirements for trust framework providers:
-- requirements for complaints made to the Trust Framework Authority about trust framework providers.
-
-**Regulatory impact statement**
-
-The Department of Internal Affairs produced a regulatory impact statement on 15 December 2023 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of this regulatory impact statement can be found at—
-
-- https://www.dia.govt.nz/diawebsite.nsf/wpg\_URL/Resource-material-Regulatory-Impact-Statements-Index?
-- https://treasury.govt.nz/publications/informationreleases/ris
 
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 26 September 2024.
 
-These regulations are administered by the Department of Internal Affairs.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Digital Identity Services Trust Framework Regulations 2024 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+[Digital Identity Services Trust Framework Amendment Regulations 2026](../2026/89-digital-identity-services-trust-framework-amendment-regulations-2026.md#LMS1590537) (SL 2026/89)
