@@ -10,9 +10,9 @@ gazetted: "1977-03-10"
 
 # Misuse of Drugs Regulations 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1977/37/en/2026-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1977/37/en/2026-05-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 March 2026
+**Version as at:** 28 May 2026
 
 Denis Blundell, Governor-General
 
@@ -90,9 +90,16 @@ Pursuant to the [Misuse of Drugs Act 1975](../../../act/public/1975/116-misuse-o
 
 **exempted drug** means a controlled drug for the time being named or described in [Part 6](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436765) of Schedule 3 of the Act
 
-**hospital** means a hospital care institution within the meaning of [section 58(4)](../../../act/public/2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001
+**hemp** means cannabis plant or fruit with a THC content of not more than 1% of the dry weight of the plant, or seeds harvested from plants of that kind
 
-**industrial hemp** has the same meaning as in the [Misuse of Drugs (Industrial Hemp) Regulations 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/163-misuse-of-drugs-industrial-hemp-regulations-2006.md)
+**hemp product** means—
+
+- (a) a product derived wholly or partly from the stalk or seed of hemp; and
+- (b) a hemp seed food product
+
+**hemp seed food product** means a hemp seed food product declared to be food by regulations made under the [Food Act 2014](../../../act/public/2014/32-food-act-2014.md#DLM2995802)
+
+**hospital** means a hospital care institution within the meaning of [section 58(4)](../../../act/public/2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001
 
 **licence** means a licence granted under these regulations; and **licensed** and **licensee** have corresponding meanings
 
@@ -130,8 +137,11 @@ Pursuant to the [Misuse of Drugs Act 1975](../../../act/public/1975/116-misuse-o
 - Regulation 2(1) **designated prescriber nurse**: replaced, on 1 July 2014, by [regulation 4(2)](../2014/199-misuse-of-drugs-amendment-regulations-2014.md#DLM6156035) of the Misuse of Drugs Amendment Regulations 2014 (LI 2014/199).
 - Regulation 2(1) **designated prescriber nurse**: amended, on 20 September 2016, by [regulation 4(1)](../2016/139-misuse-of-drugs-amendment-regulations-2016.md#DLM6870423) of the Misuse of Drugs Amendment Regulations 2016 (LI 2016/139).
 - Regulation 2(1) **designated prescriber pharmacist**: inserted, on 1 July 2014, by [regulation 4(2)](../2014/199-misuse-of-drugs-amendment-regulations-2014.md#DLM6156035) of the Misuse of Drugs Amendment Regulations 2014 (LI 2014/199).
+- Regulation 2(1) **hemp**: inserted, on 28 May 2026, by [regulation 4(2)](../2026/85-misuse-of-drugs-amendment-regulations-2026.md#LMS1591499) of the Misuse of Drugs Amendment Regulations 2026 (SL 2026/85).
+- Regulation 2(1) **hemp product**: inserted, on 28 May 2026, by [regulation 4(2)](../2026/85-misuse-of-drugs-amendment-regulations-2026.md#LMS1591499) of the Misuse of Drugs Amendment Regulations 2026 (SL 2026/85).
+- Regulation 2(1) **hemp seed food product**: inserted, on 28 May 2026, by [regulation 4(2)](../2026/85-misuse-of-drugs-amendment-regulations-2026.md#LMS1591499) of the Misuse of Drugs Amendment Regulations 2026 (SL 2026/85).
 - Regulation 2(1) **hospital**: replaced, on 1 October 2002, by [section 58(3)](../../../act/public/2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
-- Regulation 2(1) **industrial hemp**: inserted, on 1 August 2006, by [regulation 4](../2006/164-misuse-of-drugs-amendment-regulations-2006.md#DLM390351) of the Misuse of Drugs Amendment Regulations 2006 (SR 2006/164).
+- Regulation 2(1) **industrial hemp**: revoked, on 28 May 2026, by [regulation 4(1)](../2026/85-misuse-of-drugs-amendment-regulations-2026.md#LMS1591499) of the Misuse of Drugs Amendment Regulations 2026 (SL 2026/85).
 - Regulation 2(1) **manager**: inserted, on 1 July 1993, by regulation 2(1) of the Misuse of Drugs Regulations 1977, Amendment No 10 (SR 1993/157).
 - Regulation 2(1) **medical practitioner**: revoked, on 1 July 2014, by [regulation 4(1)(d)](../2014/199-misuse-of-drugs-amendment-regulations-2014.md#DLM6156035) of the Misuse of Drugs Amendment Regulations 2014 (LI 2014/199).
 - Regulation 2(1) **midwife**: revoked, on 1 July 2014, by [regulation 4(1)(e)](../2014/199-misuse-of-drugs-amendment-regulations-2014.md#DLM6156035) of the Misuse of Drugs Amendment Regulations 2014 (LI 2014/199).
@@ -222,18 +232,13 @@ The fees fixed by these regulations are inclusive of goods and services tax unde
 
 #### 3B Application to industrial hemp
 
-(1) No licence under these regulations may be issued in respect of industrial hemp.
-
-(2) Despite subclause (1), a licence may, in accordance with [regulation 7](#DLM55337), be issued to import or export industrial hemp.
-
-(3) Despite subclause (1), a licence may, in accordance with [regulation 9](#DLM55340), be issued to possess industrial hemp.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 3B: inserted, as regulation 3A, on 1 August 2006, by [regulation 5](../2006/164-misuse-of-drugs-amendment-regulations-2006.md#DLM390354) of the Misuse of Drugs Amendment Regulations 2006 (SR 2006/164).
-- Regulation 3B(3): inserted, on 5 July 2024, by [regulation 45](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969796) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
+- Regulation 3B: revoked, on 28 May 2026, by [regulation 5](../2026/85-misuse-of-drugs-amendment-regulations-2026.md#LMS1591500) of the Misuse of Drugs Amendment Regulations 2026 (SL 2026/85).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS332340"></a>
 
@@ -355,11 +360,23 @@ provided that the Director-General may, at his or her discretion, remit the whol
 - (b) the applicant is a medical practitioner whose purpose is to import the controlled drugs to prescribe, supply, or administer them for the treatment of particular patients under their care, and the Minister gives written approval to the grant of the licence; or
 - (c) the applicant is a pharmacist whose purpose is to import the controlled drugs for a prescription to which paragraph (b) applies.
 
+(10) An application for a licence to import, or a licence to export, hemp must be accompanied by—
+
+- (a) the name, address and contact details of the applicant; and
+- (b) the results of a criminal record check that complies with subclause (11) conducted in respect of the applicant; and
+- (c) if the applicant is applying on behalf of a body corporate or partnership, a declaration that—
+  - (i) they are authorised to make the application; and
+  - (ii) they agree to be responsible for activities undertaken pursuant to the licence.
+
+(11) The results of a criminal record check required by subclause (10)(b) must be a record obtained from the Ministry of Justice dated no earlier than 6 months before the date of the application.
+
 <details><summary>Amendment history</summary>
 
 - Regulation 7(2): replaced, on 11 October 2001, by regulation 6 of the Misuse of Drugs Amendment Regulations 2001 (SR 2001/231).
 - Regulation 7(2A): inserted, on 11 October 2001, by regulation 6 of the Misuse of Drugs Amendment Regulations 2001 (SR 2001/231).
 - Regulation 7(9): inserted, on 1 April 2020, by [regulation 88](../2019/321-misuse-of-drugs-medicinal-cannabis-regulations-2019.md#LMS285402) of the Misuse of Drugs (Medicinal Cannabis) Regulations 2019 (LI 2019/321).
+- Regulation 7(10): inserted, on 28 May 2026, by [regulation 6](../2026/85-misuse-of-drugs-amendment-regulations-2026.md#LMS1591501) of the Misuse of Drugs Amendment Regulations 2026 (SL 2026/85).
+- Regulation 7(11): inserted, on 28 May 2026, by [regulation 6](../2026/85-misuse-of-drugs-amendment-regulations-2026.md#LMS1591501) of the Misuse of Drugs Amendment Regulations 2026 (SL 2026/85).
 
 </details>
 
@@ -535,6 +552,28 @@ provided that the Director-General may, at his or her discretion, remit the whol
 
 (2) Any person who is licensed under these regulations to cultivate a prohibited plant may possess the seed and fruit of that plant in the manner and for the purpose expressed or implied in that licence.
 
+<a id="LMS1617432"></a>
+
+#### 14A Permissions relating to hemp
+
+(1) Any person may cultivate, possess, process, procure, sell, or supply hemp for any of the following purposes:
+
+- (a) breeding new cultivars and varieties of hemp:
+- (b) conducting research into the suitability of cultivars and varieties of hemp for the production or manufacture of hemp products:
+- (c) producing or manufacturing hemp products:
+- (d) selling or supplying hemp to a person permitted to possess hemp under these regulations or any other enactment.
+
+(2) However,—
+
+- (a) any person who imports or exports hemp must obtain a licence in accordance with [regulation 7](#DLM55337); and
+- (b) any person who cultivates, or intends to cultivate, hemp must comply with [regulations 22A](#LMS1617437) and [22B](#LMS1617442).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14A: inserted, on 28 May 2026, by [regulation 7](../2026/85-misuse-of-drugs-amendment-regulations-2026.md#LMS1591504) of the Misuse of Drugs Amendment Regulations 2026 (SL 2026/85).
+
+</details>
+
 <a id="DLM7441804"></a>
 
 #### 14A Authority to import CBD products
@@ -546,6 +585,30 @@ provided that the Director-General may, at his or her discretion, remit the whol
 </details>
 
 *\[Revoked\]*
+
+<a id="LMS1617434"></a>
+
+#### 14B Permissions relating to hemp products, etc
+
+(1) Any person may possess, use, and trade in—
+
+- (a) hemp products; and
+- (b) hulled hemp seeds; and
+- (c) stalks of hemp, as long as those stalks are without leaves or fruit.
+
+(2) Any person may import into and export from New Zealand—
+
+- (a) hemp products; and
+- (b) hulled hemp seeds; and
+- (c) stalks of hemp, as long as those stalks are without leaves or fruit.
+
+(3) This regulation does not affect any other restrictions imposed by law.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14B: inserted, on 28 May 2026, by [regulation 7](../2026/85-misuse-of-drugs-amendment-regulations-2026.md#LMS1591504) of the Misuse of Drugs Amendment Regulations 2026 (SL 2026/85).
+
+</details>
 
 <a id="DLM55352"></a>
 
@@ -769,6 +832,54 @@ Without prejudice to any provision of [section 8(1)](../../../act/public/1975/11
 - Regulation 22(2)(c): inserted, on 1 April 2020, by [regulation 89](../2019/321-misuse-of-drugs-medicinal-cannabis-regulations-2019.md#LMS285403) of the Misuse of Drugs (Medicinal Cannabis) Regulations 2019 (LI 2019/321).
 - Regulation 22(2)(c): revoked, on 18 December 2018, by [section 12(4)](../../../act/public/2018/54-misuse-of-drugs-medicinal-cannabis-amendment-act-2018.md#DLM7518730) of the Misuse of Drugs (Medicinal Cannabis) Amendment Act 2018 (2018 No 54).
 - Regulation 22(2)(d): inserted, on 15 December 2022, by [regulation 4](../2022/36-misuse-of-drugs-fentanyl-and-tramadol-amendment-regulations-2022.md#LMS643119) of the Misuse of Drugs (Fentanyl and Tramadol) Amendment Regulations 2022 (SL 2022/36).
+
+</details>
+
+<a id="LMS1617437"></a>
+
+#### 22A Conditions of cultivating hemp
+
+(1) No person may cultivate hemp unless—
+
+- (a) they notify the New Zealand Police in accordance with subclause (2) of their intention to cultivate hemp; and
+- (b) they undertake the cultivation as notified under paragraph (a); and
+- (c) the notification remains valid in accordance with subclause (3).
+
+(2) The notification must include the following:
+
+- (a) identifying details of the person:
+- (b) the address and contact details of the person:
+- (c) the following information about the location or locations to be used for cultivating hemp:
+  - (i) the address:
+  - (ii) a plan or map, if the location is not easily identifiable using an address:
+- (d) a description of the intended nature and scale of the cultivation.
+
+(3) A notification made under this regulation is valid for the purposes of subclause (1)(c) for a period of 1 year from the date that the notification was made.
+
+(4) This regulation does not apply to any person who cultivates hemp pursuant to a licence under the [Misuse of Drugs (Medicinal Cannabis) Regulations 2019](../2019/321-misuse-of-drugs-medicinal-cannabis-regulations-2019.md#LMS285242).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 22A: inserted, on 28 May 2026, by [regulation 8](../2026/85-misuse-of-drugs-amendment-regulations-2026.md#LMS1591507) of the Misuse of Drugs Amendment Regulations 2026 (SL 2026/85).
+
+</details>
+
+<a id="LMS1617442"></a>
+
+#### 22B Notification of hemp cultivation to Ministry for Primary Industries
+
+(1) A person who intends to cultivate hemp must notify the Ministry for Primary Industries of the matters in [regulation 22A(2)(a) and (b)](#LMS1617437).
+
+(2) The notification must be made—
+
+- (a) before the cultivation begins; and
+- (b) no earlier than 1 year before the date on which the cultivation begins.
+
+(3) This regulation does not apply to any person who cultivates hemp pursuant to a licence under the [Misuse of Drugs (Medicinal Cannabis) Regulations 2019](../2019/321-misuse-of-drugs-medicinal-cannabis-regulations-2019.md#LMS285242).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 22B: inserted, on 28 May 2026, by [regulation 8](../2026/85-misuse-of-drugs-amendment-regulations-2026.md#LMS1591507) of the Misuse of Drugs Amendment Regulations 2026 (SL 2026/85).
 
 </details>
 
@@ -1734,6 +1845,42 @@ The requirement in [regulation 25(1)](#DLM55378) for a label to display the appr
 
 </details>
 
+<a id="LMS1617460"></a>
+
+## Part 2 Transitional provisions relating to Misuse of Drugs Amendment Regulations 2026
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AAA Part 2: inserted, on 28 May 2026, by [regulation 9(a)](../2026/85-misuse-of-drugs-amendment-regulations-2026.md#LMS1591508) of the Misuse of Drugs Amendment Regulations 2026 (SL 2026/85).
+
+</details>
+
+<a id="LMS1617458"></a>
+
+#### 2 Transitional arrangement for industrial hemp licence holders
+
+(1) This Part applies in relation to a licence issued under [regulation 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/163-misuse-of-drugs-industrial-hemp-regulations-2006.md) of the Misuse of Drugs (Industrial Hemp) Regulations 2006 that is current immediately before the commencement date of the [Misuse of Drugs Amendment Regulations 2026](../2026/85-misuse-of-drugs-amendment-regulations-2026.md#LMS1591486) (an **industrial hemp licence**).
+
+(2) All industrial hemp licences are revoked on the commencement date of the [Misuse of Drugs Amendment Regulations 2026](../2026/85-misuse-of-drugs-amendment-regulations-2026.md#LMS1591486).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AAA clause 2: inserted, on 28 May 2026, by [regulation 9](../2026/85-misuse-of-drugs-amendment-regulations-2026.md#LMS1591508) of the Misuse of Drugs Amendment Regulations 2026 (SL 2026/85).
+
+</details>
+
+<a id="LMS1617459"></a>
+
+#### 3 When notification required to be made by industrial hemp licence holder
+
+An industrial hemp licence holder who intends to continue cultivating industrial hemp must make the notifications required by [regulations 22A](#LMS1617437) and [22B](#LMS1617442) before the date the licence would have expired (had the licensing regime not been revoked by [clause 2(2)](#LMS1617458)).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AAA clause 3: inserted, on 28 May 2026, by [regulation 9](../2026/85-misuse-of-drugs-amendment-regulations-2026.md#LMS1591508) of the Misuse of Drugs Amendment Regulations 2026 (SL 2026/85).
+
+</details>
+
 <a id="DLM55997"></a>
 
 ## Schedule 1AA Licence fees
@@ -2009,6 +2156,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+[Misuse of Drugs Amendment Regulations 2026](../2026/85-misuse-of-drugs-amendment-regulations-2026.md#LMS1591486) (SL 2026/85)
+
 [Misuse of Drugs (Controlled Drugs—Designated Prescriber Nurses and Designated Prescriber Pharmacists) Amendment Regulations 2026](../2026/18-misuse-of-drugs-controlled-drugsdesignated-prescriber-nurses-and-designated.md#LMS1575283) (SL 2026/18)
 
 Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129): [regulations 45–47](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969796)
@@ -2046,8 +2195,6 @@ Medicines Amendment Regulations 2011 (SR 2011/245): [regulation 30](../2011/245-
 Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349)
 
 [Misuse of Drugs (Fees) Amendment Regulations 2006](../2006/189-misuse-of-drugs-fees-amendment-regulations-2006.md#DLM396681) (SR 2006/189)
-
-[Misuse of Drugs Amendment Regulations 2006](../2006/164-misuse-of-drugs-amendment-regulations-2006.md#DLM390342) (SR 2006/164)
 
 Veterinarians Act 2005 (2005 No 126): [section 95](../../../act/public/2005/126-veterinarians-act-2005.md#DLM364659)
 
