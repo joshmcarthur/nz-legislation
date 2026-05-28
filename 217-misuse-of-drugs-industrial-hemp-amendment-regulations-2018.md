@@ -10,7 +10,9 @@ gazetted: "2018-11-08"
 
 # Misuse of Drugs (Industrial Hemp) Amendment Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/217-misuse-of-drugs-industrial-hemp-amendment-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/217-misuse-of-drugs-industrial-hemp-amendment-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/217-misuse-of-drugs-industrial-hemp-amendment-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/217/en/2018-11-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/217-misuse-of-drugs-industrial-hemp-amendment-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/217-misuse-of-drugs-industrial-hemp-amendment-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/217-misuse-of-drugs-industrial-hemp-amendment-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/217/en/2026-05-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 28 May 2026
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -19,6 +21,18 @@ Rt Hon Dame Sian Elias, Administrator of the Government
 At Wellington this 5th day of November 2018
 
 Present:<br>Her Excellency the Administrator of the Government in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Ministry of Health.
+
+<details><summary>Amendment history</summary>
+
+- Misuse of Drugs (Industrial Hemp) Amendment Regulations 2018: revoked, on 28 May 2026, pursuant to [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2026/87-misuse-of-drugs-industrial-hemp-regulations-revocation-order-2026.md) of the Misuse of Drugs (Industrial Hemp) Regulations Revocation Order 2026 (SL 2026/87).
+
+</details>
 
 These regulations are made under [section 37](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436563) of the [Misuse of Drugs Act 1975](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436100) on the advice and with the consent of the Executive Council.
 
@@ -122,8 +136,26 @@ Rachel Hayward,<br>acting for Clerk of the Executive Council.
 
 These regulations, which come into force on 12 November 2018, amend the [Misuse of Drugs (Industrial Hemp) Regulations 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/163-misuse-of-drugs-industrial-hemp-regulations-2006.md) (the **principal regulations**) to enable New Zealand to adopt Standard 1.4.4—6 to 1.4.4—8 of the Australia New Zealand Food Standards Code and to permit the possession, use, trade, and import and export of low THC hemp seed food products. [Regulation 67](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/163-misuse-of-drugs-industrial-hemp-regulations-2006.md) of the principal regulations is also amended to permit the possession, use, trade, and import and export of hulled hemp seeds. Other minor amendments are made to the regulations to ensure they remain fit for purpose.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 8 November 2018.
 
-These regulations are administered by the Ministry of Health.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Misuse of Drugs (Industrial Hemp) Amendment Regulations 2018 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Misuse of Drugs (Industrial Hemp) Regulations Revocation Order 2026 (SL 2026/87): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2026/87-misuse-of-drugs-industrial-hemp-regulations-revocation-order-2026.md)
