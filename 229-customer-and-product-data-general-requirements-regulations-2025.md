@@ -10,7 +10,9 @@ gazetted: "2025-10-16"
 
 # Customer and Product Data (General Requirements) Regulations 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/229-customer-and-product-data-general-requirements-regulations-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2025/229-customer-and-product-data-general-requirements-regulations-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2025/229-customer-and-product-data-general-requirements-regulations-2025.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/229/en/2025-10-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/229-customer-and-product-data-general-requirements-regulations-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2025/229-customer-and-product-data-general-requirements-regulations-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2025/229-customer-and-product-data-general-requirements-regulations-2025.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/229/en/2026-05-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 29 May 2026
 
 Cindy Kiro, Governor-General
 
@@ -19,6 +21,12 @@ Cindy Kiro, Governor-General
 At Wellington this 13th day of October 2025
 
 Present:<br>Her Excellency the Governor-General in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
 These regulations are made under [section 131](../../../act/public/2025/14-customer-and-product-data-act-2025.md#LMS700339) of the [Customer and Product Data Act 2025](../../../act/public/2025/14-customer-and-product-data-act-2025.md#LMS700094)—
 
@@ -39,7 +47,13 @@ These regulations are the Customer and Product Data (General Requirements) Regul
 
 (1) These regulations come into force on 1 December 2025.
 
-(2) However, [regulation 6](#LMS1519301) comes into force on 1 June 2026.
+(2) However, [regulation 6](#LMS1519301) comes into force on 1 June 2027.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 2(2): amended, on 29 May 2026, by [regulation 4](../2026/151-customer-and-product-data-general-requirements-amendment-regulations-2026.md#LMS1605325) of the Customer and Product Data (General Requirements) Amendment Regulations 2026 (SL 2026/151).
+
+</details>
 
 <a id="LMS1446383"></a>
 
@@ -360,49 +374,36 @@ The following are prescribed for the purposes of [section 128(2)(f)](../../../ac
 
 (2) This clause applies despite [regulation 4](#LMS1446386).
 
-(3) This clause ceases to apply on 1 June 2026.
+(3) This clause ceases to apply on 1 June 2027.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 1(3): amended, on 29 May 2026, by [regulation 5](../2026/151-customer-and-product-data-general-requirements-amendment-regulations-2026.md#LMS1605326) of the Customer and Product Data (General Requirements) Amendment Regulations 2026 (SL 2026/151).
+
+</details>
 
 Rachel Hayward,<br>Clerk of the Executive Council.
-
-<a id="LMS1446407"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations but is intended to indicate their general effect.**
-
-These regulations prescribe various general requirements relating to the [Customer and Product Data Act 2025](../../../act/public/2025/14-customer-and-product-data-act-2025.md#LMS700094) (the **Act**). Most of the regulations come into force on 1 December 2025.
-
-The Act regulates certain data services provided by persons that are designated as data holders. [Section 4](../../../act/public/2025/14-customer-and-product-data-act-2025.md#LMS702296) of that Act sets out an overview of the regime.
-
-The [Customer and Product Data (Designations for Banking and Other Deposit Taking) Regulations 2025](228-customer-and-product-data-designations-for-banking-and-other-deposit-taking.md#LMS1444897) also mostly come into force on 1 December 2025. Those regulations—
-
-- designate certain banks and other deposit takers as data holders; and
-- designate certain data about bank accounts and other accounts as designated customer data; and
-- designate making certain payments as designated actions; and
-- set the classes of accreditation that may be granted in relation to those designation regulations.
-
-These regulations—
-
-- require a data holder to have a system in place to enable a customer to approve an individual (acting alone) to act on the customer’s behalf to give an authorisation under the Act in respect of requests under [section 15](../../../act/public/2025/14-customer-and-product-data-act-2025.md#LMS709487) of the Act; and
-- require a data holder to give an accredited requestor access to its system operated under [section 27](../../../act/public/2025/14-customer-and-product-data-act-2025.md#LMS709498) of the Act; and
-- prohibit data holders from charging for regulated data services (with exceptions); and
-- require an accredited requestor to—
-  - report certain information to the chief executive of the Ministry of Business, Innovation, and Employment (the **chief executive**); and
-  - periodically notify customers about authorisations; and
-- provide matters relating to the accreditation of requestors, including additional criteria that an applicant for accreditation must meet; and
-- allow the chief executive to share information with the Financial Markets Authority and the Registrar of Financial Service Providers under [section 128](../../../act/public/2025/14-customer-and-product-data-act-2025.md#LMS936381) of the Act.
-
-**Regulatory impact statement**
-
-The Ministry of Business, Innovation, and Employment produced a regulatory impact statement on 25 March 2025 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of this regulatory impact statement can be found at—
-
-- https://www.mbie.govt.nz/dmsdocument/30704-regulatory-impact-statement-designating-the-banking-sector-under-the-customer-and-product-data-bill-proactiverelease-pdf
-- https://www.regulation.govt.nz/our-work/regulatory-impact-statements/
 
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 16 October 2025.
 
-These regulations are administered by the Ministry of Business, Innovation, and Employment.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Customer and Product Data (General Requirements) Regulations 2025 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+[Customer and Product Data (General Requirements) Amendment Regulations 2026](../2026/151-customer-and-product-data-general-requirements-amendment-regulations-2026.md#LMS1605319) (SL 2026/151)
