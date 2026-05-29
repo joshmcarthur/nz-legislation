@@ -10,7 +10,9 @@ gazetted: "2025-10-16"
 
 # Customer and Product Data (Designations for Banking and Other Deposit Taking) Regulations 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/228-customer-and-product-data-designations-for-banking-and-other-deposit-taking.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2025/228-customer-and-product-data-designations-for-banking-and-other-deposit-taking.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2025/228-customer-and-product-data-designations-for-banking-and-other-deposit-taking.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/228/en/2025-10-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/228-customer-and-product-data-designations-for-banking-and-other-deposit-taking.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2025/228-customer-and-product-data-designations-for-banking-and-other-deposit-taking.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2025/228-customer-and-product-data-designations-for-banking-and-other-deposit-taking.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/228/en/2026-05-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 29 May 2026
 
 Cindy Kiro, Governor-General
 
@@ -19,6 +21,12 @@ Cindy Kiro, Governor-General
 At Wellington this 13th day of October 2025
 
 Present:<br>Her Excellency the Governor-General in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
 These regulations are made under [section 104](../../../act/public/2025/14-customer-and-product-data-act-2025.md#LMS706931) of the [Customer and Product Data Act 2025](../../../act/public/2025/14-customer-and-product-data-act-2025.md#LMS700094)—
 
@@ -72,7 +80,13 @@ These regulations are the Customer and Product Data (Designations for Banking an
 - (b) a licensed NBDT (as defined in [section 4(1)](../../../act/public/2013/104-non-bank-deposit-takers-act-2013.md#DLM3918922) of the Non-bank Deposit Takers Act 2013):
 - (c) a licensed deposit taker (as defined in [section 6](../../../act/public/2023/35-deposit-takers-act-2023.md#LMS469462) of the Deposit Takers Act 2023)
 
-**electronic facility** means an internet site or a software application provided by or on behalf of a data holder that gives a customer access, by way of the internet, to data in visual form about the customer’s account on a substantially continuous basis
+**electronic facility**—
+
+- (a) means an internet site or a software application provided by or on behalf of a data holder that gives a customer access, by way of the internet, to data in visual form about the customer’s account on a substantially continuous basis; but
+- (b) does not include—
+  - (i) an electronic banking facility that the data holder reasonably believes is predominantly used by large entities (*see* subclause (4)); or
+  - (ii) the electronic banking facility for ASB Bank Limited known as Online Share Trading (**OST**); or
+  - (iii) an electronic banking facility for ASB Bank Limited that replaces OST and is mainly designed to facilitate the buying and selling of financial products
 
 **joint customer** has the meaning set out in [section 21(5)](../../../act/public/2025/14-customer-and-product-data-act-2025.md#LMS791043) of the Act
 
@@ -107,6 +121,15 @@ These regulations are the Customer and Product Data (Designations for Banking an
 A makes a request for data to enable A to provide its own service to a customer. Separately from that service, A provides, with the customer’s consent, the data to another business (**B**) to enable B to also provide a service to the customer. The main reason for the request is A’s own service.
 
 A is not acting as an intermediary in relation to that request.
+
+(4) For the purposes of the definition of electronic facility, an entity is **large** if it is large within the meaning of [section 45](../../../act/public/2013/101-financial-reporting-act-2013.md#DLM5206501) of the Financial Reporting Act 2013 in respect of the most recently completed accounting period.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4(1) **electronic facility**: replaced, on 29 May 2026, by [regulation 4(1)](../2026/150-customer-and-product-data-designations-for-banking-and-other-deposit-taking.md#LMS1605232) of the Customer and Product Data (Designations for Banking and Other Deposit Taking) Amendment Regulations 2026 (SL 2026/150).
+- Regulation 4(4): inserted, on 29 May 2026, by [regulation 4(2)](../2026/150-customer-and-product-data-designations-for-banking-and-other-deposit-taking.md#LMS1605232) of the Customer and Product Data (Designations for Banking and Other Deposit Taking) Amendment Regulations 2026 (SL 2026/150).
+
+</details>
 
 <a id="LMS1444907"></a>
 
@@ -285,7 +308,13 @@ Each of the following is a class of accreditation that may be granted in relatio
 
 (3) This clause applies despite [regulation 4(1)](#LMS1444906).
 
-(4) This clause ceases to apply on 1 June 2026.
+(4) This clause ceases to apply on 1 June 2027.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 2(4): amended, on 29 May 2026, by [regulation 5](../2026/150-customer-and-product-data-designations-for-banking-and-other-deposit-taking.md#LMS1605233) of the Customer and Product Data (Designations for Banking and Other Deposit Taking) Amendment Regulations 2026 (SL 2026/150).
+
+</details>
 
 <a id="LMS1513609"></a>
 
@@ -322,49 +351,26 @@ Each of the following is a class of accreditation that may be granted in relatio
 
 Rachel Hayward,<br>Clerk of the Executive Council.
 
-<a id="LMS1444926"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations but is intended to indicate their general effect.**
-
-These regulations designate certain matters for the purposes of the [Customer and Product Data Act 2025](../../../act/public/2025/14-customer-and-product-data-act-2025.md#LMS700094) (the **Act**). The regulations mainly come into force on 1 December 2025. However, the designation of Kiwibank Limited comes into force on 1 June 2026.
-
-The Act regulates certain data services provided by persons that are designated as data holders. [Section 4](../../../act/public/2025/14-customer-and-product-data-act-2025.md#LMS702296) of that Act sets out an overview of the regime.
-
-These regulations—
-
-- designate certain banks and other deposit takers as data holders; and
-- designate certain data about transactional accounts, basic savings accounts, and credit contract accounts as designated customer data. The data is designated for the purposes of requests made by accredited requestors (but not for the purposes of requests made by customers). The designated data includes—
-  - the customer’s name and contact details; and
-  - data that identifies the account; and
-  - data about the balance of the account; and
-  - particulars of each transaction for the account that occurred during the previous 2 years; and
-  - data contained in any statement for the account that the data holder has sent or made available to the customer during the previous 12 months; and
-  - a copy of the statement; and
-- designate as designated actions the making of certain payments by means of the Bulk Electronic Clearing System operated by Payments NZ Limited. The actions are designated for the purposes of requests made by accredited requestors (but not for the purposes of requests made by customers); and
-- set the classes of accreditation that may be granted in relation to these regulations.
-
-The [Customer and Product Data (General Requirements) Regulations 2025](229-customer-and-product-data-general-requirements-regulations-2025.md#LMS1446378) also come into force on 1 December 2025. Those regulations—
-
-- require a data holder to give an accredited requestor access to its system operated under [section 27](../../../act/public/2025/14-customer-and-product-data-act-2025.md#LMS709498) of the Act; and
-- require an accredited requestor to—
-  - report certain information to the chief executive of the Ministry of Business, Innovation, and Employment (the **chief executive**); and
-  - periodically notify customers about authorisations; and
-- provide matters relating to the accreditation of requestors. This includes additional criteria that an applicant for accreditation must meet; and
-- allow the chief executive to share information with the Financial Markets Authority and the Registrar of Financial Service Providers under [section 128](../../../act/public/2025/14-customer-and-product-data-act-2025.md#LMS936381) of the Act.
-
-**Regulatory impact statement**
-
-The Ministry of Business, Innovation, and Employment produced a regulatory impact statement on 25 March 2025 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of this regulatory impact statement can be found at—
-
-- https://www.mbie.govt.nz/dmsdocument/30704-regulatory-impact-statement-designating-the-banking-sector-under-the-customer-and-product-data-bill-proactiverelease-pdf
-- https://www.regulation.govt.nz/our-work/regulatory-impact-statements/
-
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 16 October 2025.
 
-These regulations are administered by the Ministry of Business, Innovation, and Employment.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Customer and Product Data (Designations for Banking and Other Deposit Taking) Regulations 2025 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+[Customer and Product Data (Designations for Banking and Other Deposit Taking) Amendment Regulations 2026](../2026/150-customer-and-product-data-designations-for-banking-and-other-deposit-taking.md#LMS1605221) (SL 2026/150)
