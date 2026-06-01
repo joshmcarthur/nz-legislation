@@ -10,9 +10,9 @@ gazetted: "2010-08-12"
 
 # Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/2025-11-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/2026-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 November 2025
+**Version as at:** 1 June 2026
 
 Anand Satyanand, Governor-General
 
@@ -2902,7 +2902,7 @@ People who are travelling from Australia to New Zealand on a passport issued by 
 | [9(b)](#DLM3148129) | Notification of expression of interest in applying for residence class visa—Pacific Access Category (first year of notification) | 89 | 86 | 89 |
 | [9(b)](#DLM3148129) | Notification of expression of interest in applying for residence class visa—Pacific Access Category (subsequent year of notification) | 89 | 49 | 89 |
 | *Temporary visa—visitor visa* |  |  |  |  |
-| [10(1) and (2)(f)(i)](#DLM3148131) | Temporary visa application—visitor visa | 300 | 175 | 300 |
+| [10(1) and (2)(f)(i)](#DLM3148131) | Temporary visa application—visitor visa | 300 | 120 | 300 |
 | [10(1) and (2)(f)(i)](#DLM3148131) | Temporary visa application—Retirement Category visitor visa | 7,750 | 4,720 | 7,750 |
 | [10(1) and (2)(f)(i)](#DLM3148131) | Temporary visa application—group visitor visa per person (made offshore only): approved destination status (China) | - | - | 55 |
 | [10(1) and (2)(f)(i)](#DLM3148131) | Temporary visa application—group visitor visa per person: other | 86 | 63 | 86 |
@@ -2959,6 +2959,7 @@ People who are travelling from Australia to New Zealand on a passport issued by 
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4: amended, on 1 June 2026, by [regulation 4(1)](../2026/88-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2026.md#LMS1590847) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2026 (SL 2026/88).
 - Schedule 4: amended, on 24 November 2025, by [regulation 5(1)](../2025/180-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2025.md#LMS1468939) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2025 (SL 2025/180).
 - Schedule 4: amended, on 24 November 2025, by [regulation 5(3)](../2025/180-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2025.md#LMS1468939) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2025 (SL 2025/180).
 - Schedule 4: amended, on 27 October 2025, by [regulation 8](../2025/204-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#LMS1513233) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 2) 2025 (SL 2025/204).
@@ -3182,6 +3183,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2026](../2026/88-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2026.md#LMS1590841) (SL 2026/88)
 
 [Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 2) 2025](../2025/204-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#LMS1513218) (SL 2025/204)
 
