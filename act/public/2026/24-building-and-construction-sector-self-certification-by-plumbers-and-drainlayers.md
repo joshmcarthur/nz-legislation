@@ -9,7 +9,7 @@ assent: "2026-06-02"
 
 # Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md) · [Official version](https://www.legislation.govt.nz/act/public/2026/24/en/2026-06-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md) · [Official version](https://www.legislation.govt.nz/act/public/2026/24/en/2026-06-02B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 2 June 2026
 
@@ -29,7 +29,13 @@ This Act is the Building and Construction Sector (Self-certification by Plumbers
 
 (1) This Act comes into force on 30 June 2026.
 
-(2) However, [sections 16](#LMS1543170), [39(1) and (2)](#LMS1543222), [40 to 42](#LMS1543223), [45](#LMS1543229), and [46](#LMS1543231) and [section 19](#LMS1543201), as it relates to section 87AI of the Plumbers, Gasfitters, and Drainlayers Act 2006, come into force on the day after Royal assent.
+(2) However, [sections 16](#LMS1543170), [39(1) and (2)](#LMS1543222), [40 to 42](#LMS1543223), [45](#LMS1543229), and [46](#LMS1543231) and [section 19](#LMS1543201), as it relates to section 87AI of the Plumbers, Gasfitters, and Drainlayers Act 2006, come into force on 3 June 2026.
+
+<details><summary>Amendment history</summary>
+
+- Section 2: editorial change made by the PCO, on 18 June 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(m)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS1543162"></a>
 
