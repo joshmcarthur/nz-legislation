@@ -9,9 +9,9 @@ assent: "2000-08-19"
 
 # Employment Relations Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2026-04-05B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2026-06-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 April 2026
+**Version as at:** 3 June 2026
 
 **Assent:** 19 August 2000
 
@@ -10178,7 +10178,7 @@ The provisions of [Schedule 3](#DLM61794) have effect in relation to the court a
 - (g) the chief executive; or
 - (h) any other person—
 
-of a statutory power or statutory power of decision (as defined by [section 4](../2016/50-judicial-review-procedure-act-2016.md#DLM6942109) of the Judicial Review Procedure Act 2016) conferred by or under this Act or any of the provisions of [sections 17 to 21](../2020/40-public-service-act-2020.md#LMS356879), [subpart 4 of Part 3](../2020/40-public-service-act-2020.md#LMS219504), [Part 4](../2020/40-public-service-act-2020.md#LMS219476), and [clauses 1 to 5](../2020/40-public-service-act-2020.md#LMS219506) and [7 to 11](../2020/40-public-service-act-2020.md#LMS359132) of Schedule 8 of the Public Service Act 2020 or [subpart 4](../2020/38-education-and-training-act-2020.md#LMS240416) of Part 6 of the Education and Training Act 2020, the provisions of subsections (2) to (4) of this section apply.
+of a statutory power or statutory power of decision (as defined by [section 4](../2016/50-judicial-review-procedure-act-2016.md#DLM6942109) of the Judicial Review Procedure Act 2016) conferred by or under this Act or any of the provisions of [sections 17 to 21](../2020/40-public-service-act-2020.md#LMS356879), [subpart 4 of Part 3](../2020/40-public-service-act-2020.md#LMS219504), [Part 4](../2020/40-public-service-act-2020.md#LMS219476), and [clauses 1 to 5](../2020/40-public-service-act-2020.md#LMS219506) of Schedule 8 of the Public Service Act 2020 or [subpart 4](../2020/38-education-and-training-act-2020.md#LMS240416) of Part 6 of the Education and Training Act 2020, the provisions of subsections (2) to (4) of this section apply.
 
 (2) Despite any other Act or rule of law, but subject to [section 184(1A)](#DLM60977), the court has full and exclusive jurisdiction to hear and determine any application or proceedings of the type referred to in subsection (1) and all such applications or proceedings must be made to or brought in the court.
 
@@ -10190,6 +10190,7 @@ of a statutory power or statutory power of decision (as defined by [section 4](.
 
 <details><summary>Amendment history</summary>
 
+- Section 194(1): amended, on 3 June 2026, by [section 60](../2026/23-public-service-amendment-act-2026.md#LMS1461368) of the Public Service Amendment Act 2026 (2026 No 23).
 - Section 194(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 194(1): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 194(1): amended, on 1 March 2017, by [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157) of the Judicial Review Procedure Act 2016 (2016 No 50).
@@ -15210,6 +15211,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Public Service Amendment Act 2026 (2026 No 23): [section 60](../2026/23-public-service-amendment-act-2026.md#LMS1461368)
 
 [Employment Relations Amendment Act 2026](../2026/4-employment-relations-amendment-act-2026.md#LMS1033479) (2026 No 4)
 
