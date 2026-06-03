@@ -9,9 +9,9 @@ assent: "2022-11-28"
 
 # Security Information in Proceedings Act 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/71-security-information-in-proceedings-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/71-security-information-in-proceedings-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/71-security-information-in-proceedings-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/71/en/2023-05-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/71-security-information-in-proceedings-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/71-security-information-in-proceedings-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/71-security-information-in-proceedings-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/71/en/2026-06-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 May 2023
+**Version as at:** 3 June 2026
 
 **Assent:** 28 November 2022
 
@@ -99,6 +99,7 @@ In this Act, unless the context otherwise requires,—
 **classified security information**, in or in connection with a civil proceeding, has the meaning given by one of the following (whichever is relevant to that proceeding):
 
 - (a) [section 114](../2005/82-overseas-investment-act-2005.md#LMS359060) of the Overseas Investment Act 2005:
+- (aa) clause 5B of Schedule 3 of the Public Service Act 2020:
 - (b) [section 2AA](../1992/92-passports-act-1992.md#LMS924967) of the Passports Act 1992:
 - (c) [section 3A](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#LMS925310) of the Telecommunications (Interception Capability and Security) Act 2013:
 - (d) [section 4A](../2002/34-terrorism-suppression-act-2002.md#LMS925315) of the Terrorism Suppression Act 2002
@@ -192,6 +193,7 @@ In this Act, unless the context otherwise requires,—
 - (a) classified security information, if one of the following applies to the proceeding:
   - (i) [section 113](../2005/82-overseas-investment-act-2005.md#LMS359058) of the Overseas Investment Act 2005:
   - (ii) [section 29AB](../1992/92-passports-act-1992.md#DLM278081) of the Passports Act 1992:
+  - (iia) clause 5B of Schedule 3 of the Public Service Act 2020:
   - (iii) [section 101](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5626118) of the Telecommunications (Interception Capability and Security) Act 2013:
   - (iv) [section 34](../2002/34-terrorism-suppression-act-2002.md#LMS925757) of the Terrorism Suppression Act 2002; and
 - (b) in any other proceeding, national security information
@@ -218,6 +220,8 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Section 4 **classified security information** paragraph (aa): inserted, on 3 June 2026, by [section 68(1)](../2026/23-public-service-amendment-act-2026.md#LMS1461380) of the Public Service Amendment Act 2026 (2026 No 23).
+- Section 4 **security information** or **SI** paragraph (a)(iia): inserted, on 3 June 2026, by [section 68(2)](../2026/23-public-service-amendment-act-2026.md#LMS1461380) of the Public Service Amendment Act 2026 (2026 No 23).
 - Section 4 **security information** or **SI** paragraph (a)(iv): amended, on 10 May 2023, by [section 13](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS811091) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
 
 </details>
@@ -587,12 +591,14 @@ This Part applies in relation to the following civil proceedings:
 - (a) a civil proceeding described in one of the following, in which the Crown proposes to present classified security information:
   - (i) [section 113(1)](../2005/82-overseas-investment-act-2005.md#LMS359058) of the Overseas Investment Act 2005:
   - (ii) [section 29AA(1)](../1992/92-passports-act-1992.md#DLM278078) of the Passports Act 1992:
+  - (iia) clause 5F of Schedule 3 of the Public Service Act 2020:
   - (iii) [section 101(1)](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5626118) of the Telecommunications (Interception Capability and Security) Act 2013:
   - (iv) [section 34(1)](../2002/34-terrorism-suppression-act-2002.md#LMS925757) of the Terrorism Suppression Act 2002:
 - (b) any civil proceeding in which NSI is or may be at issue in the proceeding.
 
 <details><summary>Amendment history</summary>
 
+- Section 29(a)(iia): inserted, on 3 June 2026, by [section 69](../2026/23-public-service-amendment-act-2026.md#LMS1461381) of the Public Service Amendment Act 2026 (2026 No 23).
 - Section 29(a)(iv): editorial change made by the PCO, on 8 May 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(iii) and (iv)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 
 </details>
@@ -880,5 +886,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Public Service Amendment Act 2026 (2026 No 23): [sections 68](../2026/23-public-service-amendment-act-2026.md#LMS1461380), [69](../2026/23-public-service-amendment-act-2026.md#LMS1461381)
 
 Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18): [section 13](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS811091)
