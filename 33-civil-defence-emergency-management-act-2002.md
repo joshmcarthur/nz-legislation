@@ -9,9 +9,9 @@ assent: "2002-10-17"
 
 # Civil Defence Emergency Management Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/33/en/2025-08-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/33/en/2026-06-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 August 2025
+**Version as at:** 3 June 2026
 
 **Assent:** 17 October 2002
 
@@ -1371,18 +1371,14 @@ A civil defence emergency management group plan—
 
 #### 58 Departments and interdepartmental ventures to prepare plans to continue functioning during and after emergency
 
-Every department must—
-
-- (a) ensure that it is able to function to the fullest possible extent, even though this may be at a reduced level, during and after an emergency:
-- (b) make available to the Director in writing, on request, its plan for functioning during and after an emergency.
-
-1983 No 46 [s 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/46-civil-defence-act-1983.md)
-
 <details><summary>Amendment history</summary>
 
+- Section 58: repealed, on 3 June 2026, by [section 51](../2026/23-public-service-amendment-act-2026.md#LMS1461352) of the Public Service Amendment Act 2026 (2026 No 23).
 - Section 58 heading: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM150763"></a>
 
@@ -3772,6 +3768,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Public Service Amendment Act 2026 (2026 No 23): [section 51](../2026/23-public-service-amendment-act-2026.md#LMS1461352)
 
 Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43): [sections 4](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463240), [111(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582)
 
