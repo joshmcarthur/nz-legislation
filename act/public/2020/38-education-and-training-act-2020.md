@@ -9,9 +9,9 @@ assent: "2020-07-31"
 
 # Education and Training Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/38-education-and-training-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/38-education-and-training-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/38-education-and-training-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/38/en/2026-05-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/38-education-and-training-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/38-education-and-training-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/38-education-and-training-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/38/en/2026-06-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 May 2026
+**Version as at:** 3 June 2026
 
 **Assent:** 31 July 2020
 
@@ -14336,22 +14336,24 @@ A member of NZQA may be paid any allowances in respect of child care that NZQA d
 
 - (a) administer reviews, either general or relating to particular matters, of the performance of applicable organisations in relation to the applicable services they provide—
   - (i) when directed by the Minister to do so; or
-  - (ii) on the Chief Review Officer’s own motion (despite [section 52](40-public-service-act-2020.md#LMS179758) of the Public Service Act 2020); and
+  - (ii) on the Chief Review Officer’s own motion (despite section 11A of the Public Service Act 2020); and
 - (b) administer the preparation of reports to the Minister on the undertaking and results of the reviews; and
 - (c) give the Minister any other assistance and advice on the performance of the applicable organisations that the Minister requires.
 
 (2) The Chief Review Officer—
 
 - (a) must administer reviews of professional learning and development services accessed by applicable organisations when directed by the Minister to do so; and
-- (b) may, despite [section 52](40-public-service-act-2020.md#LMS179758) of the Public Service Act 2020, administer reviews of professional learning and development services accessed by applicable organisations on the Chief Review Officer’s own motion; and
+- (b) may, despite section 11A of the Public Service Act 2020, administer reviews of professional learning and development services accessed by applicable organisations on the Chief Review Officer’s own motion; and
 - (c) must administer the preparation of reports to the Minister on the undertaking and results of the reviews.
 
 1989 No 80 [s 325](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <details><summary>Amendment history</summary>
 
+- Section 463(1)(a)(ii): amended, on 3 June 2026, by [section 58](../2026/23-public-service-amendment-act-2026.md#LMS1461365) of the Public Service Amendment Act 2026 (2026 No 23).
 - Section 463(1)(a)(ii): amended, on 7 August 2020, by [section 135](40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 463(2): inserted, on 1 August 2022, by [section 40](../2022/38-education-and-training-amendment-act-2022.md#LMS608046) of the Education and Training Amendment Act 2022 (2022 No 38).
+- Section 463(2)(b): amended, on 3 June 2026, by [section 58](../2026/23-public-service-amendment-act-2026.md#LMS1461365) of the Public Service Amendment Act 2026 (2026 No 23).
 
 </details>
 
@@ -35190,6 +35192,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Public Service Amendment Act 2026 (2026 No 23): [section 58](../2026/23-public-service-amendment-act-2026.md#LMS1461365)
 
 [Education (Free Kindergarten Associations) Order 2026](../../../secondary-legislation/pco-drafted/2026/94-education-free-kindergarten-associations-order-2026.md#LMS1592359) (SL 2026/94)
 
