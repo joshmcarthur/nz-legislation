@@ -9,9 +9,9 @@ assent: "2008-09-16"
 
 # Policing Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/72-policing-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/72-policing-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/72-policing-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/72/en/2026-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/72-policing-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/72-policing-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/72-policing-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/72/en/2026-06-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2026
+**Version as at:** 3 June 2026
 
 **Assent:** 16 September 2008
 
@@ -2128,12 +2128,16 @@ In any proceedings,—
 
 #### 100 Scope of review by Public Service Commissioner
 
-If the Public Service Commissioner is directed or requested under [clause 5](../2020/40-public-service-act-2020.md#LMS170336) of Schedule 3 of the Public Service Act 2020 to carry out, under [section 44(d)(ii)](../2020/40-public-service-act-2020.md#LMS356898) of that Act, a review of the performance of the Police, that review may relate only to the matters referred to in [section 16(1)](#DLM1102195).
+(1) This section applies if the Public Service Commissioner—
+
+- (a) is directed or requested under [clause 5](../2020/40-public-service-act-2020.md#LMS170336) of Schedule 3 of the Public Service Act 2020 to carry out, under [section 44(d)(ii)](../2020/40-public-service-act-2020.md#LMS356898) of that Act, a review of the performance of the Police; or
+- (b) conducts, under clause 5A of Schedule 3 of the Public Service Act 2020, an agency performance improvement review of the Police or a system performance review that includes the Police.
+
+(2) The review may relate only to matters referred to in [section 16(1)](#DLM1102195).
 
 <details><summary>Amendment history</summary>
 
-- Section 100 heading: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
-- Section 100: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 100: replaced, on 3 June 2026, by [section 64](../2026/23-public-service-amendment-act-2026.md#LMS1533004) of the Public Service Amendment Act 2026 (2026 No 23).
 
 </details>
 
@@ -3656,6 +3660,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Public Service Amendment Act 2026 (2026 No 23): [section 64](../2026/23-public-service-amendment-act-2026.md#LMS1533004)
 
 Privacy Amendment Act 2025 (2025 No 53): [section 11](../2025/53-privacy-amendment-act-2025.md#LMS989923)
 
