@@ -9,9 +9,9 @@ assent: "2018-12-20"
 
 # Child Poverty Reduction Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/57-child-poverty-reduction-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/57-child-poverty-reduction-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/57-child-poverty-reduction-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/57/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/57-child-poverty-reduction-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/57-child-poverty-reduction-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/57-child-poverty-reduction-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/57/en/2026-06-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2022
+**Version as at:** 3 June 2026
 
 **Assent:** 20 December 2018
 
@@ -21,7 +21,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Department of the Prime Minister and Cabinet.
+This Act is administered by the Ministry of Social Development.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -491,13 +491,14 @@ The Minister must ensure that each current target is reviewed—
 
 (3) Subsection (2)—
 
-- (a) applies despite [section 52](../2020/40-public-service-act-2020.md#LMS179758) of the Public Service Act 2020 or any other legislation to the contrary; and
+- (a) applies despite [section 11A](../2020/40-public-service-act-2020.md#LMS1621350) of the Public Service Act 2020 or any other legislation to the contrary; and
 - (b) applies to the Statistician, in performing duties or functions under this Act, instead of [section 16](../2022/39-data-and-statistics-act-2022.md#LMS418596) of the Data and Statistics Act 2022.
 
 1975 No 1 [s 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md)
 
 <details><summary>Amendment history</summary>
 
+- Section 33(3)(a): amended, on 3 June 2026, by [section 49](../2026/23-public-service-amendment-act-2026.md#LMS1461349) of the Public Service Amendment Act 2026 (2026 No 23).
 - Section 33(3)(a): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 33(3)(b): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 
@@ -884,6 +885,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Public Service Amendment Act 2026 (2026 No 23): [section 49](../2026/23-public-service-amendment-act-2026.md#LMS1461349)
 
 Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
