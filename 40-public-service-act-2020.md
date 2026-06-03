@@ -9,9 +9,9 @@ assent: "2020-08-06"
 
 # Public Service Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/40-public-service-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/40-public-service-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/40-public-service-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/40/en/2026-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/40-public-service-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/40-public-service-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/40-public-service-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/40/en/2026-06-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2026
+**Version as at:** 3 June 2026
 
 **Assent:** 6 August 2020
 
@@ -77,9 +77,16 @@ The purposes of this Act are—
 - (b) to set out the shared purpose, principles, and values of the public service and the people working in it:
 - (c) to establish organisational forms and ways of working, including across public service agencies, to achieve better outcomes for the public:
 - (d) to extend some provisions of this Act that apply to the public service to other State services and other areas of government:
-- (e) to affirm that the fundamental characteristic of the public service is acting with a spirit of service to the community.
+- (e) to affirm that the public service acts with a spirit of service to the community.
 
 1988 No 20 [s 1A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 3(e): amended, on 3 June 2026, by [section 4(a)](../2026/23-public-service-amendment-act-2026.md#LMS1461234) of the Public Service Amendment Act 2026 (2026 No 23).
+- Section 3(e): amended, on 3 June 2026, by [section 4(b)](../2026/23-public-service-amendment-act-2026.md#LMS1461234) of the Public Service Amendment Act 2026 (2026 No 23).
+
+</details>
 
 <a id="LMS356773"></a>
 
@@ -87,11 +94,11 @@ The purposes of this Act are—
 
 (1) The provisions of this Act apply mainly to the public service, which includes public service agencies and Crown agents (for the latter, this is for the purposes of [subparts 2](#LMS223349) and [4](#LMS223381) of Part 1). Some provisions of this Act also apply to other State services or specified agencies in other State services and some provisions apply to other areas of government. Some provisions apply to Crown agents as part of the public service (*see* [section 10](#LMS223340)) and other provisions apply to Crown agents as part of the State services.
 
-(2) [Part 1](#LMS223358) defines the public service and contains provisions relating to the purpose of the public service, the public service principles, acting with a spirit of service to the community, the Crown’s relationships with Māori, the public service values, minimum standards of integrity and conduct, and the [New Zealand Bill of Rights Act 1990](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224791).
+(2) [Part 1](#LMS223358) defines the public service and contains provisions relating to the purpose of the public service, the principal responsibilities of chief executives, the public service principles, the Crown’s relationships with Māori, the public service values, minimum standards of integrity and conduct, and the [New Zealand Bill of Rights Act 1990](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224791).
 
 (3) [Part 2](#LMS220528) describes the 4 different types of public service agencies. These are departments, departmental agencies, interdepartmental executive boards, and interdepartmental ventures.
 
-(4) [Part 3](#LMS106193) describes the people working in the public service and their roles and functions. These people are the Public Service Commissioner, Deputy Public Service Commissioners, public service chief executives (who include functional chief executives), and employees who make up the public service workforce. Part 3 also includes provisions relating to system leaders, the public service leadership team, the public service leadership strategy, and secondments.
+(4) [Part 3](#LMS106193) describes the people working in the public service and their roles and functions. These people are the Public Service Commissioner, Deputy Public Service Commissioner, public service chief executives (who include functional chief executives), and employees who make up the public service workforce. Part 3 also includes provisions relating to key positions in the public service, system leaders, the public service leadership team, the public service leadership strategy, and secondments.
 
 (5) [Part 4](#LMS219476) relates to the Government’s workforce policy.
 
@@ -103,6 +110,10 @@ The purposes of this Act are—
 
 <details><summary>Amendment history</summary>
 
+- Section 4(2): amended, on 3 June 2026, by [section 5(1)(a)](../2026/23-public-service-amendment-act-2026.md#LMS1461235) of the Public Service Amendment Act 2026 (2026 No 23).
+- Section 4(2): amended, on 3 June 2026, by [section 5(1)(b)](../2026/23-public-service-amendment-act-2026.md#LMS1461235) of the Public Service Amendment Act 2026 (2026 No 23).
+- Section 4(4): amended, on 3 June 2026, by [section 5(2)(a)](../2026/23-public-service-amendment-act-2026.md#LMS1461235) of the Public Service Amendment Act 2026 (2026 No 23).
+- Section 4(4): amended, on 3 June 2026, by [section 5(2)(b)](../2026/23-public-service-amendment-act-2026.md#LMS1461235) of the Public Service Amendment Act 2026 (2026 No 23).
 - Section 4(7): repealed, on 6 February 2021, by [section 133(1)](#LMS356962).
 
 </details>
@@ -147,7 +158,7 @@ In this Act, unless the context otherwise requires,—
 
 **departmental agency** means any of the agencies that are listed in the first column of the table in [Part 2](#LMS207453) of Schedule 2, and that are each part of the corresponding host department stated in the second column of that table
 
-**Deputy Commissioner** means a Deputy Public Service Commissioner appointed under [section 47](#LMS359103)
+**Deputy Commissioner** means the Deputy Public Service Commissioner appointed under [section 47](#LMS359103)
 
 **education service** has the same meaning as in [section 10(7)](38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020
 
@@ -207,10 +218,10 @@ An event that could terminate the events-based agreements of those staff is if M
 
 **public service employee**,—
 
-- (a) for the purposes of [sections 13](#LMS356872) and [22](#LMS356882), means employees who work in public service agencies and Crown agents:
+- (a) for the purposes of [section 22](#LMS356882), means employees who work in public service agencies and Crown agents:
 - (b) for all other purposes in this Act, has the meaning given in [section 65](#LMS261330)
 
-**public service leader** means the Commissioner, a Deputy Commissioner, or a public service chief executive, and **public service leaders** means all people holding those roles at the relevant point in time
+**public service leader** means the Commissioner, the Deputy Commissioner, or a public service chief executive, and **public service leaders** means all people holding those roles at the relevant point in time
 
 **public service leadership team** means the leadership team established under [section 59](#LMS356908)
 
@@ -245,6 +256,14 @@ An event that could terminate the events-based agreements of those staff is if M
 **union** means a union registered under [Part 4](../2000/24-employment-relations-act-2000.md#DLM58631) of the Employment Relations Act 2000.
 
 1988 No 20 [ss 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), [27A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 5 **Deputy Commissioner**: amended, on 3 June 2026, by [section 6(1)](../2026/23-public-service-amendment-act-2026.md#LMS1461239) of the Public Service Amendment Act 2026 (2026 No 23).
+- Section 5 **public service employee** paragraph (a): amended, on 3 June 2026, by [section 6(2)](../2026/23-public-service-amendment-act-2026.md#LMS1461239) of the Public Service Amendment Act 2026 (2026 No 23).
+- Section 5 **public service leader**: amended, on 3 June 2026, by [section 6(3)](../2026/23-public-service-amendment-act-2026.md#LMS1461239) of the Public Service Amendment Act 2026 (2026 No 23).
+
+</details>
 
 <a id="LMS372103"></a>
 
@@ -310,9 +329,21 @@ This Act binds the Crown.
 
 <a id="LMS223349"></a>
 
-### Subpart 2 Public service defined, purpose, public service principles, and spirit of service to community
+### Subpart 2 Public service defined, purpose of the public service, principal responsibilities of chief executives, and public service principles
+
+<details><summary>Amendment history</summary>
+
+- Subpart 2 heading: replaced, on 3 June 2026, by [section 7](../2026/23-public-service-amendment-act-2026.md#LMS1461241) of the Public Service Amendment Act 2026 (2026 No 23).
+
+</details>
 
 ### Public service defined
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 3 June 2026, by [section 8](../2026/23-public-service-amendment-act-2026.md#LMS1461242) of the Public Service Amendment Act 2026 (2026 No 23).
+
+</details>
 
 <a id="LMS223340"></a>
 
@@ -331,13 +362,60 @@ In this Act, the **public service**—
 
 ### Purpose, public service principles, and spirit of service to the community
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 3 June 2026, by [section 9](../2026/23-public-service-amendment-act-2026.md#LMS1461243) of the Public Service Amendment Act 2026 (2026 No 23).
+
+</details>
+
 <a id="LMS223343"></a>
 
-#### 11 Purpose
+#### 11 Purpose of the public service
 
-The public service supports constitutional and democratic government, enables both the current Government and successive governments to develop and implement their policies, delivers high-quality and efficient public services, supports the Government to pursue the long-term public interest, facilitates active citizenship, and acts in accordance with the law.
+The public service—
 
-1988 No 20 [s 1A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
+- (a) supports the Government to develop and implement its policies, deliver high-quality and efficient public services, and meet the needs of New Zealanders; and
+- (b) supports constitutional and democratic government and acts with a spirit of service to the community and in accordance with the law.
+
+<details><summary>Amendment history</summary>
+
+- Section 11: replaced, on 3 June 2026, by [section 10](../2026/23-public-service-amendment-act-2026.md#LMS1461245) of the Public Service Amendment Act 2026 (2026 No 23).
+
+</details>
+
+<a id="LMS1621350"></a>
+
+#### 11A Principal responsibilities of chief executives of departments and departmental agencies
+
+(1) A chief executive of a department or departmental agency is responsible to the appropriate Minister for—
+
+- (a) giving advice to Ministers; and
+- (b) implementing Ministers’ lawful instructions; and
+- (c) the efficient and economical delivery of the goods or services provided by their agency, the performance of the regulatory functions for which their agency is responsible, and how effectively those goods, services, and regulatory functions contribute to intended outcomes; and
+- (d) the performance of the functions and duties and the exercise of the powers of the chief executive or of their agency (whether those functions, duties, or powers are imposed or conferred by an enactment or by the policies of the Government); and
+- (e) the operation of their agency, including in carrying out the purpose of the public service under [section 11](#LMS223343); and
+- (f) the financial stewardship of their agency, including building and maintaining a financially literate workforce; and
+- (g) working to improve inter-operability, co-ordination, and collaboration across public service agencies; and
+- (h) the integrity and conduct of the employees for whom the chief executive is responsible; and
+- (i) their agency’s responsiveness on matters relating to the collective interests of government; and
+- (j) supporting that Minister to act as a good steward of the public interest, including by—
+  - (i) maintaining public institutions, assets, and liabilities; and
+  - (ii) maintaining the currency of any legislation administered by their agency; and
+  - (iii) providing advice on the long-term implications of policies.
+
+(2) The chief executive of a department is not responsible for the performance of functions or duties, or the exercise of powers, of or by that part of the department that is a departmental agency hosted by the department unless expressly provided in this Act or another enactment.
+
+(3) The chief executive of a departmental agency is responsible for the performance of functions and duties, and the exercise of powers, by that part of the department that is the departmental agency only and not any functions, duties, or powers of the host department unless expressly provided in this Act or another enactment.
+
+(4) The chief executive of a servicing department of an interdepartmental executive board is not responsible for the performance of functions or duties, or the exercise of powers, of or by the board unless provided in an enactment or delegated to the department under [section 27](#LMS220509).
+
+(5) However, if the chief executive of a servicing department is also a member of the board, they also have full responsibilities as a member of the board.
+
+<details><summary>Amendment history</summary>
+
+- Section 11A: inserted, on 3 June 2026, by [section 11](../2026/23-public-service-amendment-act-2026.md#LMS1461247) of the Public Service Amendment Act 2026 (2026 No 23).
+
+</details>
 
 <a id="LMS356871"></a>
 
@@ -370,33 +448,41 @@ The public service supports constitutional and democratic government, enables bo
   - (iv) its assets; and
   - (v) the legislation administered by agencies.
 
-(2) Public service chief executives are responsible for—
+(2) Public service chief executives, boards of interdepartmental ventures, and interdepartmental executive boards are responsible for—
 
-- (a) upholding the public service principles when carrying out their responsibilities and functions; and
-- (b) ensuring that the agencies they lead or carry out some functions within also do so.
+- (a) upholding the public service principles when carrying out their responsibilities and performing their functions; and
+- (b) ensuring that any agencies they lead or perform some functions within also uphold the public service principles when carrying out their responsibilities and performing their functions.
 
-(3) Interdepartmental executive boards are responsible for upholding the public service principles when carrying out their responsibilities and functions.
+(3) *\[Repealed\]*
 
-(4) The boards of interdepartmental ventures are responsible for—
+(4) *\[Repealed\]*
 
-- (a) upholding the public service principles when carrying out their responsibilities and functions; and
-- (b) ensuring that the interdepartmental ventures they lead also do so.
-
-(5) A chief executive, an interdepartmental executive board, and a board of an interdepartmental venture are responsible only to the Commissioner for carrying out the responsibility to uphold the public service principles under subsections (2) to (4).
+(5) A chief executive, an interdepartmental executive board, and a board of an interdepartmental venture are responsible only to the Commissioner for carrying out the responsibility to uphold the public service principles under subsection (2).
 
 (6) Boards of Crown agents are responsible for ensuring that the entities they govern uphold the public service principles when carrying out their functions.
 
 (7) The responsibility of a board of a Crown agent under subsection (6) is a collective duty of the board under the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) that is owed only to the responsible Minister in accordance with [section 58](../2004/115-crown-entities-act-2004.md#DLM329989) of that Act.
 
+<details><summary>Amendment history</summary>
+
+- Section 12(2): replaced, on 3 June 2026, by [section 12(1)](../2026/23-public-service-amendment-act-2026.md#LMS1461248) of the Public Service Amendment Act 2026 (2026 No 23).
+- Section 12(3): repealed, on 3 June 2026, by [section 12(2)](../2026/23-public-service-amendment-act-2026.md#LMS1461248) of the Public Service Amendment Act 2026 (2026 No 23).
+- Section 12(4): repealed, on 3 June 2026, by [section 12(2)](../2026/23-public-service-amendment-act-2026.md#LMS1461248) of the Public Service Amendment Act 2026 (2026 No 23).
+- Section 12(5): amended, on 3 June 2026, by [section 12(3)](../2026/23-public-service-amendment-act-2026.md#LMS1461248) of the Public Service Amendment Act 2026 (2026 No 23).
+
+</details>
+
 <a id="LMS356872"></a>
 
 #### 13 Spirit of service to community
 
-(1) The fundamental characteristic of the public service is acting with a spirit of service to the community.
+<details><summary>Amendment history</summary>
 
-(2) Public service leaders, interdepartmental executive boards, boards of interdepartmental ventures, and boards of Crown agents must preserve, protect, and nurture the spirit of service to the community that public service employees bring to their work.
+- Section 13: repealed, on 3 June 2026, by [section 13](../2026/23-public-service-amendment-act-2026.md#LMS1461249) of the Public Service Amendment Act 2026 (2026 No 23).
 
-(3) The responsibility of a board of a Crown agent under subsection (2) is a collective duty of the board under the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) that is owed only to the responsible Minister in accordance with [section 58](../2004/115-crown-entities-act-2004.md#DLM329989) of that Act.
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS223351"></a>
 
@@ -470,12 +556,14 @@ The public service supports constitutional and democratic government, enables bo
 
 <a id="LMS356879"></a>
 
-#### 17 Commissioner may set minimum standards of integrity and conduct
+#### 17 Commissioner must set minimum standards of integrity and conduct
 
-(1) The Commissioner may set minimum standards of integrity and conduct, including standards relating to—
+(1) The Commissioner must set minimum standards of integrity and conduct relating to—
 
-- (a) the public service values:
-- (b) the public service principles.
+- (a) the public service principles; and
+- (b) the public service values.
+
+(1A) The Commissioner may set minimum standards of integrity and conduct relating to other matters consistent with [section 11](#LMS223343).
 
 (2) Those minimum standards may apply in or to—
 
@@ -506,6 +594,14 @@ The public service supports constitutional and democratic government, enables bo
 
 1988 No 20 [s 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 17 heading: amended, on 3 June 2026, by [section 14(1)](../2026/23-public-service-amendment-act-2026.md#LMS1461250) of the Public Service Amendment Act 2026 (2026 No 23).
+- Section 17(1): replaced, on 3 June 2026, by [section 14(2)](../2026/23-public-service-amendment-act-2026.md#LMS1461250) of the Public Service Amendment Act 2026 (2026 No 23).
+- Section 17(1A): inserted, on 3 June 2026, by [section 14(2)](../2026/23-public-service-amendment-act-2026.md#LMS1461250) of the Public Service Amendment Act 2026 (2026 No 23).
+
+</details>
+
 <a id="LMS223614"></a>
 
 #### 18 Agencies must comply with minimum standards unless exception granted
@@ -527,11 +623,17 @@ The public service supports constitutional and democratic government, enables bo
 
 #### 19 Guidance on integrity and conduct
 
-(1) The Commissioner may issue guidance on integrity and conduct for the agencies referred to in [section 17(2)](#LMS356879) and the people who work in them.
+(1) The Commissioner may issue guidance on integrity and conduct for the agencies in the State services (except Crown Research Institutes and their subsidiaries) and the people who work in them.
 
 (2) The guidance may relate to minimum standards set under [section 17](#LMS356879) but is not limited to the subject matter of those standards.
 
 (3) Guidance must be in writing and notified to the agencies in or to which it applies.
+
+<details><summary>Amendment history</summary>
+
+- Section 19(1): amended, on 3 June 2026, by [section 15](../2026/23-public-service-amendment-act-2026.md#LMS1461251) of the Public Service Amendment Act 2026 (2026 No 23).
+
+</details>
 
 <a id="LMS356881"></a>
 
@@ -630,9 +732,15 @@ The public service supports constitutional and democratic government, enables bo
 
 (5) A host department must provide corporate services to a departmental agency, except to the extent that any variation is agreed between the chief executives of both agencies.
 
-(6) *See* [section 52(2) and (3)](#LMS179758), which relates to the responsibilities of the 2 chief executives for the functions, duties, and powers of their respective agencies.
+(6) *See* [section 11A(2) and (3)](#LMS1621350), which relates to the responsibilities of the 2 chief executives for the functions, duties, and powers of their respective agencies.
 
 1988 No 20 [s 27B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 24(6): amended, on 3 June 2026, by [section 16](../2026/23-public-service-amendment-act-2026.md#LMS1461253) of the Public Service Amendment Act 2026 (2026 No 23).
+
+</details>
 
 ### Interdepartmental executive boards
 
@@ -654,14 +762,15 @@ The purposes of interdepartmental executive boards are—
 
 - (a) if an interdepartmental executive board is established or disestablished or if its name is changed, insert an item into, or repeal or amend an item in, [Part 3](#LMS207454) of Schedule 2:
 - (b) if the servicing department, or the name of the servicing department, of a board is changed, amend an item in [Part 3](#LMS207454) of Schedule 2:
-- (c) if the departments in a board’s remit change or the name of a department in the remit is changed, remove or insert the name of a department from or into, or amend an item in, [Part 3](#LMS207454) of Schedule 2.
+- (c) if the departments in a board’s remit change or the name of a department in the remit is changed, remove or insert the name of a department from or into, or amend an item in, [Part 3](#LMS207454) of Schedule 2:
+- (d) if the date on which the board is to be disestablished is changed, amend the date on which the board is to be disestablished and the item in [Part 3](#LMS207454) of Schedule 2 relating to that board is consequentially repealed.
 
 (2) An order relating to the establishment of a board must—
 
 - (a) state the name of the board; and
 - (b) list the departments with responsibilities in the subject matter area in which the board will work (the **board’s remit**); and
 - (c) identify the department that will be the servicing department of the board; and
-- (d) when establishing a board for the first time, delete the words immediately below the table in [Part 3](#LMS207454) of Schedule 2.
+- (d) specify the date on which the board is to be disestablished and the item in [Part 3](#LMS207454) of Schedule 2 relating to that board is consequentially repealed.
 
 (3) In [section 25](#LMS220501) and subsections (1)(c) and (2)(b), **departments** means departments, departmental agencies, the New Zealand Police, and the New Zealand Defence Force.
 
@@ -681,6 +790,8 @@ The purposes of interdepartmental executive boards are—
 
 <details><summary>Amendment history</summary>
 
+- Section 26(1)(d): inserted, on 3 June 2026, by [section 17(1)](../2026/23-public-service-amendment-act-2026.md#LMS1461254) of the Public Service Amendment Act 2026 (2026 No 23).
+- Section 26(2)(d): replaced, on 3 June 2026, by [section 17(2)](../2026/23-public-service-amendment-act-2026.md#LMS1461254) of the Public Service Amendment Act 2026 (2026 No 23).
 - Section 26(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -691,7 +802,7 @@ The purposes of interdepartmental executive boards are—
 
 (1) The following sections apply to an interdepartmental executive board as if it were a chief executive (with any necessary modifications, for example, any reference to a host department must be read as a reference to a servicing department):
 
-- (a) [section 52(1)](#LMS179758) (relating to general responsibilities of chief executives):
+- (a) [section 11A(1)](#LMS1621350) (relating to principal responsibilities of chief executives):
 - (b) [section 54(1)(b) and (2)](#LMS197841) (relating to the duty to act independently in employment matters):
 - (c) [clause 1](#LMS356991) of Schedule 6 (relating to general powers of chief executives):
 - (d) [clauses 2 to 4](#LMS356992) of Schedule 6 (relating to delegation of functions and powers):
@@ -701,13 +812,15 @@ The purposes of interdepartmental executive boards are—
 
 (2) A board may delegate administrative tasks to its servicing department.
 
-(3) *See* [section 52(4) and (5)](#LMS179758), which relates to the responsibilities of the chief executive of the servicing department of an interdepartmental executive board for the performance of functions and duties, and the exercise of powers, of the board.
+(3) *See* [section 11A(4) and (5)](#LMS1621350), which relates to the responsibilities of the chief executive of the servicing department of an interdepartmental executive board for the performance of functions and duties, and the exercise of powers, of the board.
 
 1988 No 20 [ss 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), [29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), [32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), [33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), [34(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), [41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), [42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
 
 <details><summary>Amendment history</summary>
 
+- Section 27(1)(a): amended, on 3 June 2026, by [section 18(1)](../2026/23-public-service-amendment-act-2026.md#LMS1461255) of the Public Service Amendment Act 2026 (2026 No 23).
 - Section 27(2): amended, on 27 November 2025, by [section 129](../2025/74-statutes-amendment-act-2025.md#LMS990792) of the Statutes Amendment Act 2025 (2025 No 74).
+- Section 27(3): amended, on 3 June 2026, by [section 18(2)](../2026/23-public-service-amendment-act-2026.md#LMS1461255) of the Public Service Amendment Act 2026 (2026 No 23).
 
 </details>
 
@@ -806,7 +919,7 @@ The purposes of interdepartmental ventures are—
 
 The following sections apply to a board of an interdepartmental venture as if it were a chief executive (with any necessary modifications):
 
-- (a) [section 52(1)](#LMS179758) (relating to general responsibilities of chief executives):
+- (a) [section 11A(1)](#LMS1621350) (relating to principal responsibilities of chief executives):
 - (b) [section 54(1)(a) and (2)](#LMS197841) (relating to the duty to act independently in employment matters):
 - (c) [clause 1](#LMS356991) of Schedule 6 (relating to general powers of chief executives):
 - (d) [clauses 2 to 4](#LMS356992) of Schedule 6 (relating to delegation of functions and powers):
@@ -815,6 +928,12 @@ The following sections apply to a board of an interdepartmental venture as if it
 - (g) other provisions in this Act that expressly apply.
 
 1988 No 20 [ss 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), [29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), [32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), [33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), [34(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), [41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), [42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 34(a): amended, on 3 June 2026, by [section 19](../2026/23-public-service-amendment-act-2026.md#LMS1461256) of the Public Service Amendment Act 2026 (2026 No 23).
+
+</details>
 
 <a id="LMS220512"></a>
 
@@ -898,7 +1017,13 @@ A joint operational agreement may be terminated—
 
 ### Subpart 1 Public Service Commission leaders and advisory committees
 
-### Public Service Commissioner and Deputy Public Service Commissioners
+### Public Service Commissioner and Deputy Public Service Commissioner
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 3 June 2026, by [section 20](../2026/23-public-service-amendment-act-2026.md#LMS1461258) of the Public Service Amendment Act 2026 (2026 No 23).
+
+</details>
 
 <a id="LMS106181"></a>
 
@@ -928,7 +1053,7 @@ The Commissioner’s general functions are to—
 
 - (a) establish and lead a public service leadership team so that public service agencies work as a system to deliver better services to, and achieve better outcomes for, the public; and
 - (b) promote integrity, accountability, and transparency throughout agencies in the State services, including by setting standards and issuing guidance; and
-- (c) work with public service leaders to develop a highly capable workforce that reflects the diversity of the society it serves and to ensure fair and equitable employment, including by promoting the good employer requirements in this Act; and
+- (c) work with public service leaders to develop a highly capable workforce and to promote the good employer requirements in this Act; and
 - (d) act as the employer of public service chief executives, including by—
   - (i) appointing chief executives and reviewing their performance, including how they carry out their responsibilities and functions under this Act or another enactment; and
   - (ii) to the extent relevant in each case, reviewing the performance of the public service agency that the chief executive leads or carries out some functions within; and
@@ -940,15 +1065,28 @@ The Commissioner’s general functions are to—
 
 1988 No 20 [s 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 44(c): amended, on 3 June 2026, by [section 21](../2026/23-public-service-amendment-act-2026.md#LMS1461259) of the Public Service Amendment Act 2026 (2026 No 23).
+
+</details>
+
 <a id="LMS257990"></a>
 
 #### 45 Duty to act independently when making decisions about public service chief executives
 
-(1) When making decisions about individual chief executives, the Commissioner is not responsible to the Minister and must act independently.
+When making decisions about individual chief executives, the Commissioner is not responsible to the Minister and must act independently, except as provided for in [clauses 3](#LMS173675), [6](#LMS175249), [7](#LMS175250), and [8](#LMS175251) of Schedule 7 (relating to appointment, transfer, conditions of employment, and removal from office of chief executives).
 
-(2) The independence required by subsection (1) does not apply to [clauses 3](#LMS173675), [4](#LMS175247), [6](#LMS175249), [7](#LMS175250), and [8](#LMS175251) of Schedule 7 (relating to appointment, reappointment, transfer, conditions of employment, and removal from office of chief executives).
+(2) *\[Repealed\]*
 
 1988 No 20 [s 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 45(1): replaced, on 3 June 2026, by [section 22](../2026/23-public-service-amendment-act-2026.md#LMS1461260) of the Public Service Amendment Act 2026 (2026 No 23).
+- Section 45(2): repealed, on 3 June 2026, by [section 22](../2026/23-public-service-amendment-act-2026.md#LMS1461260) of the Public Service Amendment Act 2026 (2026 No 23).
+
+</details>
 
 <a id="LMS356899"></a>
 
@@ -958,27 +1096,44 @@ The Commissioner’s general functions are to—
 
 <a id="LMS359103"></a>
 
-#### 47 Deputy Public Service Commissioners
+#### 47 Deputy Public Service Commissioner
 
-(1) Two Deputy Public Service Commissioners must be appointed by the Governor-General on the recommendation of the Prime Minister.
+(1) A Deputy Public Service Commissioner must be appointed by the Governor-General on the recommendation of the Prime Minister.
 
 (2) Before making a recommendation, the Prime Minister must consult with the leader of each political party represented in the House of Representatives.
 
-(3) Subject to the control of the Commissioner, a Deputy Commissioner has and may perform or exercise all the functions, duties, and powers of the Commissioner.
+(3) Subject to the control of the Commissioner, the Deputy Commissioner has and may perform or exercise all the functions, duties, and powers of the Commissioner.
 
-(4) The Commissioner may assign to either or both of the Deputy Commissioners responsibilities to achieve objectives in 1 or more subject matter areas.
+(4) The Commissioner may assign to the Deputy Commissioner responsibilities to achieve objectives in 1 or more subject matter areas.
 
-(5) If the office of Commissioner is vacant or the Commissioner is absent from duty for any reason and no acting Commissioner has been appointed under [clause 2](#LMS170457) of Schedule 4, the Deputy Commissioner who has held the role longer must act as Commissioner.
+(5) If the office of Commissioner is vacant or the Commissioner is absent from duty for any reason and no acting Commissioner has been appointed under [clause 2](#LMS170457) of Schedule 4, the Deputy Commissioner must act as Commissioner.
 
-(6) The fact that a Deputy Commissioner performs or exercises any function, duty, or power of the Commissioner is, in the absence of proof to the contrary, conclusive evidence of their authority to do so.
+(6) The fact that the Deputy Commissioner performs or exercises any function, duty, or power of the Commissioner is, in the absence of proof to the contrary, conclusive evidence of their authority to do so.
 
 1988 No 20 [s 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 47 heading: replaced, on 3 June 2026, by [section 23(1)](../2026/23-public-service-amendment-act-2026.md#LMS1461261) of the Public Service Amendment Act 2026 (2026 No 23).
+- Section 47(1): amended, on 3 June 2026, by [section 23(2)](../2026/23-public-service-amendment-act-2026.md#LMS1461261) of the Public Service Amendment Act 2026 (2026 No 23).
+- Section 47(3): amended, on 3 June 2026, by [section 23(3)](../2026/23-public-service-amendment-act-2026.md#LMS1461261) of the Public Service Amendment Act 2026 (2026 No 23).
+- Section 47(4): amended, on 3 June 2026, by [section 23(4)](../2026/23-public-service-amendment-act-2026.md#LMS1461261) of the Public Service Amendment Act 2026 (2026 No 23).
+- Section 47(5): amended, on 3 June 2026, by [section 23(5)](../2026/23-public-service-amendment-act-2026.md#LMS1461261) of the Public Service Amendment Act 2026 (2026 No 23).
+- Section 47(6): amended, on 3 June 2026, by [section 23(3)](../2026/23-public-service-amendment-act-2026.md#LMS1461261) of the Public Service Amendment Act 2026 (2026 No 23).
+
+</details>
 
 <a id="LMS356900"></a>
 
 #### 48 Other terms and conditions of appointment in Schedule 4
 
-[Schedule 4](#LMS170443) sets out other terms and conditions of appointment of the Commissioner and Deputy Commissioners.
+[Schedule 4](#LMS170443) sets out other terms and conditions of appointment of the Commissioner and Deputy Commissioner.
+
+<details><summary>Amendment history</summary>
+
+- Section 48: amended, on 3 June 2026, by [section 24](../2026/23-public-service-amendment-act-2026.md#LMS1461262) of the Public Service Amendment Act 2026 (2026 No 23).
+
+</details>
 
 ### Chief executive of Public Service Commission
 
@@ -988,13 +1143,20 @@ The Commissioner’s general functions are to—
 
 (1) The Commissioner is the chief executive of the Commission.
 
-(2) The Commissioner may delegate all or part of the chief executive role to a Deputy Commissioner or other person.
+(2) The Commissioner may delegate all or part of the chief executive role to the Deputy Commissioner or other person.
 
-(3) A Deputy Commissioner who has been delegated all or part of the chief executive role retains their office as a Deputy Commissioner.
+(3) The Deputy Commissioner retains their office as Deputy Commissioner despite any delegation of all or part of the chief executive’s role.
 
 (4) [Clauses 2 to 4](#LMS356992) of Schedule 6 apply to a delegation under this section.
 
 1988 No 20 [s 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 49(2): amended, on 3 June 2026, by [section 25(1)](../2026/23-public-service-amendment-act-2026.md#LMS1461263) of the Public Service Amendment Act 2026 (2026 No 23).
+- Section 49(3): replaced, on 3 June 2026, by [section 25(2)](../2026/23-public-service-amendment-act-2026.md#LMS1461263) of the Public Service Amendment Act 2026 (2026 No 23).
+
+</details>
 
 ### Advisory committees
 
@@ -1032,6 +1194,7 @@ The Commissioner’s general functions are to—
 (3) The Governor-General may, by Order in Council,—
 
 - (a) if a functional chief executive role is established or disestablished or if the designation of the role is changed, insert, repeal, or amend an item in [Schedule 5](#LMS247015):
+- (aa) if the date on which the functional chief executive role is to be disestablished is changed, amend the date on which the role is to be disestablished and the item in [Schedule 5](#LMS247015) relating to that role is consequentially repealed:
 - (b) if the host department, or the name of the host department, of a functional chief executive is changed, amend an item in [Schedule 5](#LMS247015).
 
 (4) An order relating to the establishment of a functional chief executive role must—
@@ -1039,7 +1202,7 @@ The Commissioner’s general functions are to—
 - (a) state the designation of the functional chief executive role; and
 - (b) identify the department that will be the host department for the role; and
 - (c) set out the particular functions of the role to be carried out within the host department; and
-- (d) when establishing a functional chief executive role for the first time, delete the words immediately below the table in [Schedule 5](#LMS247015).
+- (d) specify the date on which the functional chief executive role is to be disestablished and the item in [Schedule 5](#LMS247015) relating to that role is consequentially repealed.
 
 (5) If a functional chief executive role is established, the Commissioner must appoint a person to that role.
 
@@ -1061,6 +1224,8 @@ The Commissioner’s general functions are to—
 
 <details><summary>Amendment history</summary>
 
+- Section 51(3)(aa): inserted, on 3 June 2026, by [section 26(1)](../2026/23-public-service-amendment-act-2026.md#LMS1461264) of the Public Service Amendment Act 2026 (2026 No 23).
+- Section 51(4)(d): replaced, on 3 June 2026, by [section 26(2)](../2026/23-public-service-amendment-act-2026.md#LMS1461264) of the Public Service Amendment Act 2026 (2026 No 23).
 - Section 51(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -1069,35 +1234,19 @@ The Commissioner’s general functions are to—
 
 #### 52 General responsibilities of chief executives of departments and departmental agencies
 
-(1) A chief executive of a department or departmental agency is responsible to the appropriate Minister for—
+<details><summary>Amendment history</summary>
 
-- (a) improving ways of working across public service agencies; and
-- (b) their agency’s responsiveness on matters relating to the collective interests of government; and
-- (c) the operation of their agency, including in carrying out the purpose of the public service under [section 11](#LMS223343); and
-- (d) supporting that Minister to act as a good steward of the public interest, including by—
-  - (i) maintaining public institutions, assets, and liabilities; and
-  - (ii) maintaining the currency of any legislation administered by their agency; and
-  - (iii) providing advice on the long-term implications of policies; and
-- (e) the performance of the functions and duties and the exercise of the powers of the chief executive or of their agency (whether those functions, duties, or powers are imposed or conferred by an enactment or by the policies of the Government); and
-- (f) giving advice to Ministers; and
-- (g) the integrity and conduct of the employees for whom the chief executive is responsible; and
-- (h) the efficient and economical delivery of the goods or services provided by the agency and how effectively those goods or services contribute to the intended outcomes.
+- Section 52: repealed, on 3 June 2026, by [section 27](../2026/23-public-service-amendment-act-2026.md#LMS1461265) of the Public Service Amendment Act 2026 (2026 No 23).
 
-(2) The chief executive of a department is not responsible for the performance of functions or duties, or the exercise of powers, of or by that part of the department that is a departmental agency hosted by the department unless expressly provided in this Act or another enactment.
+</details>
 
-(3) The chief executive of a departmental agency is responsible for the performance of functions and duties, and the exercise of powers, by that part of the department that is the departmental agency only and not any functions, duties, or powers of the host department unless expressly provided in this Act or another enactment.
-
-(4) The chief executive of a servicing department of an interdepartmental executive board is not responsible for the performance of functions or duties, or the exercise of powers, of or by the board unless provided in an enactment or delegated to the department under [section 27](#LMS220509).
-
-(5) However, if the chief executive of a servicing department is also a member of the board they also have full responsibilities as a member of the board.
-
-1988 No 20 [s 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
+*\[Repealed\]*
 
 <a id="LMS356903"></a>
 
 #### 53 Functional chief executives
 
-(1) [Section 52(1)](#LMS179758) applies to a functional chief executive (with any necessary modifications).
+(1) [Section 11A(1)](#LMS1621350) applies to a functional chief executive (with any necessary modifications).
 
 (2) However, they are responsible to the appropriate Minister for the responsibilities listed to the extent only that those responsibilities are relevant to their particular functions.
 
@@ -1110,18 +1259,34 @@ The Commissioner’s general functions are to—
 
 1988 No 20 [s 32(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 53(1): amended, on 3 June 2026, by [section 28](../2026/23-public-service-amendment-act-2026.md#LMS1461266) of the Public Service Amendment Act 2026 (2026 No 23).
+
+</details>
+
 <a id="LMS197841"></a>
 
 #### 54 Duty to act independently in employment matters
 
-(1) Despite [section 52(1)](#LMS179758), when making decisions about individual employees (including relating to the appointment, promotion, demotion, transfer, disciplining, or the cessation of the employment of an employee),—
+(1) Despite [section 11A(1)](#LMS1621350), when making decisions about individual employees (including relating to the appointment, promotion, demotion, transfer, disciplining, or the cessation of the employment of an employee),—
 
 - (a) the chief executive of a department is not responsible to the appropriate Minister and must act independently; and
 - (b) the chief executive of a departmental agency is not responsible to the appropriate Minister or to the chief executive of the host department and must act independently.
 
-(2) The independence required by subsection (1) is subject to the requirement in [section 70](#LMS241521) that a chief executive have regard to the wishes of the relevant Minister when making decisions about ministerial staff.
+(2) The independence required by subsection (1) is subject to—
+
+- (a) the requirements in [section 55A(3) to (5)](#LMS1622305) relating to key positions; and
+- (b) the requirement in [section 70(1)](#LMS241521) that a chief executive have regard to the wishes of the relevant Minister when making decisions about ministerial staff.
 
 1988 No 20 [s 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 54(1): amended, on 3 June 2026, by [section 29(1)](../2026/23-public-service-amendment-act-2026.md#LMS1461267) of the Public Service Amendment Act 2026 (2026 No 23).
+- Section 54(2): replaced, on 3 June 2026, by [section 29(2)](../2026/23-public-service-amendment-act-2026.md#LMS1461267) of the Public Service Amendment Act 2026 (2026 No 23).
+
+</details>
 
 <a id="LMS356904"></a>
 
@@ -1130,6 +1295,39 @@ The Commissioner’s general functions are to—
 Working arrangements between a functional chief executive and their host department must be agreed between the 2 chief executives and agreed by the Commissioner.
 
 1988 No 20 [s 27B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
+
+### Key positions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 3 June 2026, by [section 30](../2026/23-public-service-amendment-act-2026.md#LMS1461271) of the Public Service Amendment Act 2026 (2026 No 23).
+
+</details>
+
+<a id="LMS1622305"></a>
+
+#### 55A Key positions in the public service
+
+(1) The Commissioner may, after consulting the chief executive of a department or the board of an interdepartmental venture, designate as a key position a position in the department or interdepartmental venture that meets the criteria in subsection (2).
+
+(2) For the purposes of this section and [section 54(2)(a)](#LMS197841), **key position** means a position in a department or an interdepartmental venture that, in the opinion of the Commissioner, is key—
+
+- (a) because it is critical to the performance of the public service; or
+- (b) because of its potential to develop senior leaders.
+
+(3) The chief executive or the board may appoint an employee to a key position only with the Commissioner’s agreement.
+
+(4) The chief executive or the board must consult the Commissioner on the performance review of any employee appointed to a key position.
+
+(5) The chief executive or the board must notify the Commissioner of any intention to redesign, restructure, or otherwise change a key position.
+
+(6) The Commissioner must publish a list of key positions on an Internet site maintained by or on behalf of the Commission.
+
+<details><summary>Amendment history</summary>
+
+- Section 55A: inserted, on 3 June 2026, by [section 30](../2026/23-public-service-amendment-act-2026.md#LMS1461271) of the Public Service Amendment Act 2026 (2026 No 23).
+
+</details>
 
 ### System leaders
 
@@ -1176,13 +1374,19 @@ Working arrangements between a functional chief executive and their host departm
 The Commissioner must establish a public service leadership team with the following members:
 
 - (a) all chief executives of departments; and
-- (b) the 2 Deputy Commissioners; and
+- (b) the Deputy Commissioner; and
 - (c) 1 or more persons from 1 or more of the following categories, as the Commissioner thinks fit:
   - (i) chief executives of departmental agencies:
   - (ii) functional chief executives:
   - (iii) chief executives of Crown agents:
   - (iv) the Commissioner of Police:
   - (v) the Chief of Defence Force.
+
+<details><summary>Amendment history</summary>
+
+- Section 59(b): amended, on 3 June 2026, by [section 31](../2026/23-public-service-amendment-act-2026.md#LMS1461272) of the Public Service Amendment Act 2026 (2026 No 23).
+
+</details>
 
 <a id="LMS356909"></a>
 
@@ -1282,6 +1486,25 @@ In relation to the functions, duties, and powers of a department, the chief exec
 
 1988 No 20 [s 59(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
 
+<a id="LMS1622100"></a>
+
+#### 66A Public service employees: policy advisory group
+
+(1) In this section, **policy advisory group** means the group of advisers established within the Department of the Prime Minister and Cabinet who provide advice directly to the Prime Minister about specific portfolios across the Government.
+
+(2) The chief executive of the Department of the Prime Minister and Cabinet may appoint employees to the policy advisory group on fixed-term employment agreements.
+
+(3) The following are each deemed to be a genuine reason for appointing employees to the policy advisory group on fixed-term employment agreements for the purposes of [section 66(2)(a)](../2000/24-employment-relations-act-2000.md#DLM59161) of the Employment Relations Act 2000:
+
+- (a) to enable periodic change in the composition of the policy advisory group for the purposes of developing leadership and advice capability in the public service:
+- (b) to ensure that the policy advisory group comprises a complementary mix of advisory skills.
+
+<details><summary>Amendment history</summary>
+
+- Section 66A: inserted, on 3 June 2026, by [section 32](../2026/23-public-service-amendment-act-2026.md#LMS1461275) of the Public Service Amendment Act 2026 (2026 No 23).
+
+</details>
+
 <a id="LMS241519"></a>
 
 #### 67 Public service employees: interdepartmental ventures
@@ -1301,24 +1524,39 @@ In relation to the functions, duties, and powers of an interdepartmental venture
 (1) In relation to employees of a host department who perform the functions or duties or exercise the powers of a departmental agency, the chief executive of the host department is treated as—
 
 - (a) having delegated to the chief executive of the departmental agency the rights, duties, and powers described in the following provisions:
+  - (iaaa) [section 55A(3) to (5)](#LMS1622305) (relating to key positions); and
   - (i) [section 66(a) and (b)](#LMS241518) (power to appoint and remove employees); and
   - (ii) [section 77(a) and (c)](#LMS219489) (personal grievances and certain other employment relationship problems); and
   - (iii) [section 72](#LMS219481) (appointments on merit); and
   - (iv) [section 86](#LMS356921) (power to transfer employees); and
   - (v) [section 88](#LMS356922) (other restrictions of redundancy payments); and
   - (vi) [section 89](#LMS356923) (certain provisions not to apply in relation to transfer or offer of alternative position); and
+  - (via) [section 89A](#LMS1622310) (application of collective agreements to employees following reorganisations); and
+  - (vib) [sections 89B to 89E](#LMS1622312) (application of employee and reorganisation provisions to transfers of functions between public service agencies and Crown entities); and
+  - (vic) [section 94A](#LMS1623367) (notification of misconduct or serious misconduct investigations); and
   - (vii) [clause 1](#LMS219506) of Schedule 8 (obligation to notify vacancies); and
   - (viii) [clause 2](#LMS219507) of Schedule 8 (acting appointments); and
   - (ix) [clause 3](#LMS219508) of Schedule 8 (evidence of appointments); and
   - (x) [clause 4](#LMS356995) of Schedule 8 (obligation to notify appointments); and
   - (xi) [clause 6](#LMS359131) of Schedule 8 (medical examinations); and
-  - (xii) [clause 7](#LMS359132) of Schedule 8 (application of collective agreements to employees following reorganisations); and
-  - (xiii) [clauses 8 to 11](#LMS359134) of Schedule 8 (application of employee provisions to transfers of functions between Crown entities and public service agencies); and
+  - (xii) *\[Repealed\]*
+  - (xiii) *\[Repealed\]*
 - (b) not having those rights, duties, and powers in relation to those employees.
 
 (2) The chief executive of a departmental agency has the rights and duties and may exercise the powers referred to in subsection (1) in the same manner, subject to the same restrictions, and with the same effect as if they had been conferred on that chief executive directly by this Act.
 
 1988 No 20 [s 59(2), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 68(1)(a)(iaaa): inserted, on 3 June 2026, by [section 33(1)](../2026/23-public-service-amendment-act-2026.md#LMS1461276) of the Public Service Amendment Act 2026 (2026 No 23).
+- Section 68(1)(a)(via): inserted, on 3 June 2026, by [section 33(2)](../2026/23-public-service-amendment-act-2026.md#LMS1461276) of the Public Service Amendment Act 2026 (2026 No 23).
+- Section 68(1)(a)(vib): inserted, on 3 June 2026, by [section 33(2)](../2026/23-public-service-amendment-act-2026.md#LMS1461276) of the Public Service Amendment Act 2026 (2026 No 23).
+- Section 68(1)(a)(vic): inserted, on 3 June 2026, by [section 33(2)](../2026/23-public-service-amendment-act-2026.md#LMS1461276) of the Public Service Amendment Act 2026 (2026 No 23).
+- Section 68(1)(a)(xii): repealed, on 3 June 2026, by [section 33(3)](../2026/23-public-service-amendment-act-2026.md#LMS1461276) of the Public Service Amendment Act 2026 (2026 No 23).
+- Section 68(1)(a)(xiii): repealed, on 3 June 2026, by [section 33(3)](../2026/23-public-service-amendment-act-2026.md#LMS1461276) of the Public Service Amendment Act 2026 (2026 No 23).
+
+</details>
 
 <a id="LMS241532"></a>
 
@@ -1371,7 +1609,7 @@ When making an appointment under this Act, a chief executive or board must give 
 - (b) make that policy (including the equal employment opportunities programme) available to its employees; and
 - (c) ensure its compliance with that policy (including its equal employment opportunities programme) and report in its annual report on the extent of its compliance.
 
-(2) *See also* [section 75](#LMS356915) (which relates to promoting diversity and inclusiveness).
+(2) *\[Repealed\]*
 
 (3) In this section, a **good employer** is an employer who operates an employment policy containing provisions generally accepted as necessary for the fair and proper treatment of employees in all aspects of their employment, including for—
 
@@ -1385,9 +1623,9 @@ When making an appointment under this Act, a chief executive or board must give 
 - (e) opportunities for the enhancement of the abilities of individual employees; and
 - (f) recognition of the aims and aspirations, employment requirements, and the cultural differences of ethnic and minority groups; and
 - (g) recognition of the employment requirements of women; and
-- (h) recognition of the employment requirements of people with disabilities; and
-- (i) recognition of the importance of achieving pay equity between female and male employees; and
-- (j) recognition of the importance of decisions about remuneration being free from bias including, but not limited to, gender bias.
+- (h) recognition of the employment requirements of people with disabilities.
+- (i) *\[Repealed\]*
+- (j) *\[Repealed\]*
 
 (4) The chief executive of a departmental agency, or an interdepartmental executive board,—
 
@@ -1395,6 +1633,14 @@ When making an appointment under this Act, a chief executive or board must give 
 - (b) in relation to employees carrying out the functions of the departmental agency or interdepartmental board, has the same duty under this section as the chief executive of a department.
 
 1988 No 20 [s 56(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 73(2): repealed, on 3 June 2026, by [section 34(1)](../2026/23-public-service-amendment-act-2026.md#LMS1461277) of the Public Service Amendment Act 2026 (2026 No 23).
+- Section 73(3)(i): repealed, on 3 June 2026, by [section 34(2)](../2026/23-public-service-amendment-act-2026.md#LMS1461277) of the Public Service Amendment Act 2026 (2026 No 23).
+- Section 73(3)(j): repealed, on 3 June 2026, by [section 34(2)](../2026/23-public-service-amendment-act-2026.md#LMS1461277) of the Public Service Amendment Act 2026 (2026 No 23).
+
+</details>
 
 <a id="LMS219486"></a>
 
@@ -1408,19 +1654,23 @@ When making an appointment under this Act, a chief executive or board must give 
 
 ### Promoting diversity and inclusiveness
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 3 June 2026, by [section 35](../2026/23-public-service-amendment-act-2026.md#LMS1461278) of the Public Service Amendment Act 2026 (2026 No 23).
+
+</details>
+
 <a id="LMS356915"></a>
 
 #### 75 Chief executives and boards to promote diversity and inclusiveness
 
-(1) A chief executive of a department and a board of an interdepartmental venture must—
+<details><summary>Amendment history</summary>
 
-- (a) be guided by the principle that the group comprising all public service employees should reflect the makeup of society; and
-- (b) in employment policies and practices, foster a workplace that is inclusive of all groups.
+- Section 75: repealed, on 3 June 2026, by [section 35](../2026/23-public-service-amendment-act-2026.md#LMS1461278) of the Public Service Amendment Act 2026 (2026 No 23).
 
-(2) A chief executive of a departmental agency, or an interdepartmental executive board,—
+</details>
 
-- (a) is entitled to use policies and practices developed by their host or servicing department (and need not develop their own); but
-- (b) in relation to employees carrying out the functions of the departmental agency or interdepartmental board, has the same duty under this section as the chief executive of a department.
+*\[Repealed\]*
 
 ### Application of Employment Relations Act 2000 to public service
 
@@ -1631,6 +1881,14 @@ When the Commissioner enters into the pay equity bargaining process under [secti
 
 The provisions in [Schedule 8](#LMS219534) have effect according to their terms.
 
+### Transfer of employees between public service agencies and restrictions on redundancy payments
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 3 June 2026, by [section 36](../2026/23-public-service-amendment-act-2026.md#LMS1461280) of the Public Service Amendment Act 2026 (2026 No 23).
+
+</details>
+
 <a id="LMS356921"></a>
 
 #### 86 Power to transfer employees between public service agencies
@@ -1686,6 +1944,122 @@ The provisions in [Schedule 8](#LMS219534) have effect according to their terms.
 #### 89 Certain provisions not to apply in relation to transfer or offer of alternative position
 
 [Section 72](#LMS219481) and [clauses 1 and 5](#LMS219506) of [Schedule 8](#LMS219534) do not apply in relation to the transfer of an employee under [section 86](#LMS356921) or to either position described in [section 88(1)](#LMS356922).
+
+### Application of collective agreements to employees following reorganisations
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 3 June 2026, by [section 37](../2026/23-public-service-amendment-act-2026.md#LMS1461292) of the Public Service Amendment Act 2026 (2026 No 23).
+
+</details>
+
+<a id="LMS1622310"></a>
+
+#### 89A Application of collective agreements to employees following reorganisations
+
+(1) This section limits which employees may be bound by a collective agreement that—
+
+- (a) binds the chief executive or board of a department or an interdepartmental venture (**A**) before a transfer of functions from A to another department or interdepartmental venture (**B**) and that, as a consequence of [clauses 2](#LMS175779) and [3](#LMS175785) of Schedule 9, binds the chief executive or board of B after that transfer of functions (**collective agreement A**); or
+- (b) binds the chief executive or board of B before that transfer of functions (**collective agreement B**).
+
+(2) After that transfer of functions,—
+
+- (a) the only employees of B who are entitled to be bound by or enforce collective agreement A are those employees who are appointed to a position as an employee in B that has been established (whether or not previously existing in A) to enable B to carry out the transferred functions; and
+- (b) the only employees of B who are entitled to be bound by or enforce collective agreement B are those employees who hold, or are appointed to, a position as an employee other than a position referred to in paragraph (a).
+
+(3) Subsection (2) does not bind an employee to a collective agreement, or entitle an employee to be bound by or enforce a collective agreement, if the employee would not otherwise be bound by, or be entitled to be bound by or enforce, that agreement.
+
+(4) This section limits which employees may be bound by collective agreements, and the coverage of those agreements, under [sections 76 to 80](#LMS219488) of this Act and [sections 56(1)](../2000/24-employment-relations-act-2000.md#DLM59118), [57](../2000/24-employment-relations-act-2000.md#DLM59124), [62(3)](../2000/24-employment-relations-act-2000.md#DLM59143), and [243](../2000/24-employment-relations-act-2000.md#DLM61491) of the Employment Relations Act 2000.
+
+(5) This section does not apply to a collective agreement to the extent that the parties to the agreement agree otherwise.
+
+<details><summary>Amendment history</summary>
+
+- Section 89A: inserted, on 3 June 2026, by [section 37](../2026/23-public-service-amendment-act-2026.md#LMS1461292) of the Public Service Amendment Act 2026 (2026 No 23).
+
+</details>
+
+### Application of employee and reorganisation provisions to transfer of functions between public service agencies and Crown entities
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 3 June 2026, by [section 37](../2026/23-public-service-amendment-act-2026.md#LMS1461292) of the Public Service Amendment Act 2026 (2026 No 23).
+
+</details>
+
+<a id="LMS1622312"></a>
+
+#### 89B Application of employee and reorganisation provisions to transfers of functions between public service agencies and Crown entities
+
+This section and [sections 89C to 89E](#LMS1622313) apply to a transfer of functions from a Crown entity to a public service agency and to a transfer of functions from a public service agency to a Crown entity.
+
+<details><summary>Amendment history</summary>
+
+- Section 89B: inserted, on 3 June 2026, by [section 37](../2026/23-public-service-amendment-act-2026.md#LMS1461292) of the Public Service Amendment Act 2026 (2026 No 23).
+
+</details>
+
+<a id="LMS1622313"></a>
+
+#### 89C Restriction of redundancy payments
+
+[Sections 88(1) and (3)](#LMS356922) and [89](#LMS356923) apply—
+
+- (a) as if—
+  - (i) a reference to a public service employee were a reference to an employee of a Crown entity, department, or interdepartmental venture; and
+  - (ii) a reference to the employee’s current department or interdepartmental venture were a reference to the employee’s current Crown entity, department, or interdepartmental venture; and
+- (b) with all other necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Section 89C: inserted, on 3 June 2026, by [section 37](../2026/23-public-service-amendment-act-2026.md#LMS1461292) of the Public Service Amendment Act 2026 (2026 No 23).
+
+</details>
+
+<a id="LMS1622314"></a>
+
+#### 89D Application of reorganisation provisions to collective agreements
+
+(1) The provisions specified in subsections (2) and (3) (relating to reorganisations) apply to the extent that—
+
+- (a) those provisions relate to a collective agreement that binds the chief executive of a Crown entity or department or the board of an interdepartmental venture before the transfer of the functions; and
+- (b) that collective agreement applies to an employee whose position in the Crown entity or department or interdepartmental venture ceases to exist as a result of the transfer of functions.
+
+(2) [Clause 2(3) and (6)](#LMS175779) of Schedule 9 applies—
+
+- (a) as if a reference to the public service agency whose functions have been transferred were a reference to the Crown entity or public service agency whose functions are being transferred; and
+- (b) with all other necessary modifications.
+
+(3) [Clause 3(3)](#LMS175785) of Schedule 9 applies—
+
+- (a) as if a reference to the chief executive of the public service agency whose functions have been transferred were a reference to the board of the Crown entity, or the chief executive or board of the public service agency, whose functions have been transferred; and
+- (b) with all other necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Section 89D: inserted, on 3 June 2026, by [section 37](../2026/23-public-service-amendment-act-2026.md#LMS1461292) of the Public Service Amendment Act 2026 (2026 No 23).
+
+</details>
+
+<a id="LMS1622315"></a>
+
+#### 89E Application of collective agreements to employees following reorganisations
+
+(1) [Section 89A](#LMS1622310) applies to the extent that—
+
+- (a) any collective agreement binds the chief executive of a Crown entity or department or the board of an interdepartmental venture before the transfer of the functions; and
+- (b) that collective agreement applies to an employee whose position in the Crown entity or department or interdepartmental venture ceases to exist as a result of the transfer of functions.
+
+(2) [Section 89A](#LMS1622310) applies in respect of the Crown entity, department, or interdepartmental venture that functions are transferred from—
+
+- (a) as if any reference to department or interdepartmental venture A in that section were a reference to that Crown entity or department or interdepartmental venture; and
+- (b) with all other necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Section 89E: inserted, on 3 June 2026, by [section 37](../2026/23-public-service-amendment-act-2026.md#LMS1461292) of the Public Service Amendment Act 2026 (2026 No 23).
+
+</details>
 
 ### Employment in public service continuous for purpose of certain enactments
 
@@ -1810,6 +2184,50 @@ The provisions in [Schedule 8](#LMS219534) have effect according to their terms.
 
 </details>
 
+### Notifying and reporting on misconduct or serious misconduct investigations
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 3 June 2026, by [section 38](../2026/23-public-service-amendment-act-2026.md#LMS1461298) of the Public Service Amendment Act 2026 (2026 No 23).
+
+</details>
+
+<a id="LMS1623367"></a>
+
+#### 94A Notification of misconduct or serious misconduct investigations
+
+(1) A chief executive of a department or the board of an interdepartmental venture must notify the Commissioner before commencing an investigation into allegations of misconduct or serious misconduct by a senior public service employee.
+
+(2) The Commissioner may provide oversight and advice to the chief executive or the board on the interpretation and application of standards and guidance relating to integrity and conduct.
+
+(3) In this section, **senior public service employee** means a public service employee who reports directly to the chief executive or the board.
+
+<details><summary>Amendment history</summary>
+
+- Section 94A: inserted, on 3 June 2026, by [section 38](../2026/23-public-service-amendment-act-2026.md#LMS1461298) of the Public Service Amendment Act 2026 (2026 No 23).
+
+</details>
+
+<a id="LMS1623369"></a>
+
+#### 94B Reporting on misconduct or serious misconduct investigations
+
+(1) This section applies to the agencies referred to in [section 17(2)](#LMS356879) (excluding school boards).
+
+(2) Each agency must give a report to the Commissioner on the outcome of all investigations into alleged misconduct or serious misconduct by employees of the agency that have ceased or are concluded before the end of a financial year, as soon as practicable after the end of that financial year.
+
+(3) The Commissioner may issue guidance on this reporting, including the format.
+
+(4) The Commissioner must use this information to prepare and publish a report annually on an Internet site maintained by, or on behalf of, the Commission.
+
+(5) In this section, **school board** has the meaning given in [section 7(1)(d)](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004.
+
+<details><summary>Amendment history</summary>
+
+- Section 94B: inserted, on 3 June 2026, by [section 38](../2026/23-public-service-amendment-act-2026.md#LMS1461298) of the Public Service Amendment Act 2026 (2026 No 23).
+
+</details>
+
 <a id="LMS219476"></a>
 
 ## Part 4 Government workforce policy
@@ -1847,7 +2265,7 @@ The Commissioner may draft a government workforce policy and, after consulting t
 - (b) the development and implementation of workforce strategy; and
 - (c) the promotion of more effective management of employment relations generally in the agencies specified in subsection (4); and
 - (d) workforce capacity and composition; and
-- (e) pay equity and workforce diversity and inclusiveness; and
+- (e) *\[Repealed\]*
 - (f) data and information held in the public service about agencies contracted to deliver services.
 
 (3) Government workforce policy may provide for the Commissioner to—
@@ -1864,6 +2282,12 @@ The Commissioner may draft a government workforce policy and, after consulting t
 - (e) the Reserve Bank of New Zealand.
 
 1988 No 20 [s 55B(2)–(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 97(2)(e): repealed, on 3 June 2026, by [section 39](../2026/23-public-service-amendment-act-2026.md#LMS1461300) of the Public Service Amendment Act 2026 (2026 No 23).
+
+</details>
 
 <a id="LMS259603"></a>
 
@@ -1943,10 +2367,16 @@ Nothing in a request for information by the Commissioner made under a Government
 
 (3) In this section, **public service leader** has the meaning given in [section 5](#LMS356868), but—
 
-- (a) includes a Deputy Commissioner only if they are carrying out functions of the Commissioner; and
+- (a) includes the Deputy Commissioner only if they are carrying out functions of the Commissioner; and
 - (b) includes interdepartmental executive boards and the boards of interdepartmental ventures.
 
 1988 No 20 [s 85](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 103(3)(a): amended, on 3 June 2026, by [section 40](../2026/23-public-service-amendment-act-2026.md#LMS1461302) of the Public Service Amendment Act 2026 (2026 No 23).
+
+</details>
 
 ### Immunity from liability
 
@@ -1954,11 +2384,20 @@ Nothing in a request for information by the Commissioner made under a Government
 
 #### 104 Immunity for chief executives and employees
 
-(1) Public service chief executives, Deputy Commissioners, and public service employees are immune from liability in civil proceedings for good-faith actions or omissions when carrying out or intending to carry out their responsibilities or when performing or exercising or intending to perform or exercise their functions, duties, or powers.
+(1) The Commissioner, the Deputy Commissioner, public service chief executives, and public service employees are immune from liability in civil proceedings for good-faith actions or omissions when carrying out or intending to carry out their responsibilities or when performing or exercising or intending to perform or exercise their functions, duties, or powers.
+
+(1A) The immunity in subsection (1) applies to public service chief executives acting in any capacity under this Act or any other Act or otherwise.
 
 (2) *See also* [section 6](../1950/54-crown-proceedings-act-1950.md#DLM261924) of the Crown Proceedings Act 1950.
 
 1988 No 20 [s 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 104(1): amended, on 3 June 2026, by [section 41(1)](../2026/23-public-service-amendment-act-2026.md#LMS1461303) of the Public Service Amendment Act 2026 (2026 No 23).
+- Section 104(1A): inserted, on 3 June 2026, by [section 41(2)](../2026/23-public-service-amendment-act-2026.md#LMS1461303) of the Public Service Amendment Act 2026 (2026 No 23).
+
+</details>
 
 ### Reorganisations within public service
 
@@ -2703,6 +3142,38 @@ see section 133(2): sections 86(4) and 88(2) and 133(2) are repealed when sectio
 
 The amendments to the [State Sector (Ministry for Primary Industries) Order 2012](../../../secondary-legislation/pco-drafted/2012/54-state-sector-ministry-for-primary-industries-order-2012.md#DLM4362109) and the [State Sector (New Zealand Food Safety Authority) Order 2010](../../../secondary-legislation/pco-drafted/2010/93-state-sector-new-zealand-food-safety-authority-order-2010.md#DLM2894849) made in [sections 130](#LMS378763) and [131](#LMS378764) apply between 1 July 2020 and the commencement of those sections as if they were in force during that time.
 
+<a id="LMS1623344"></a>
+
+## Part 2 Provisions relating to Public Service Amendment Act 2026
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2: inserted, on 3 June 2026, by [section 42(a)](../2026/23-public-service-amendment-act-2026.md#LMS1461305) of the Public Service Amendment Act 2026 (2026 No 23).
+
+</details>
+
+<a id="LMS1623343"></a>
+
+#### 18 Transition to single Deputy Commissioner
+
+(1) In this clause,—
+
+**Act** means the [Public Service Amendment Act 2026](../2026/23-public-service-amendment-act-2026.md#LMS1461220)
+
+**commencement date** means the date on which [section 23](../2026/23-public-service-amendment-act-2026.md#LMS1461261) of the Act comes into force.
+
+(2) The person who is the longest-serving Deputy Commissioner immediately before the commencement date is to be treated as the Deputy Commissioner under this Act on and after the commencement date.
+
+(3) The terms and conditions of appointment of that person that applied immediately before the commencement date continue to apply on and after the commencement date unless modified in accordance with the applicable rules and procedures.
+
+(4) The role of the Deputy Commissioner who is not the longest-serving immediately before the commencement date comes to an end at the close of the day before the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 18: inserted, on 3 June 2026, by [section 42(a)](../2026/23-public-service-amendment-act-2026.md#LMS1461305) of the Public Service Amendment Act 2026 (2026 No 23).
+
+</details>
+
 <a id="LMS207451"></a>
 
 ## Schedule 2 Public service agencies
@@ -2903,7 +3374,15 @@ The Commissioner has all the powers that are reasonably necessary or desirable t
 
 (2) The Commissioner may conduct investigations and inquiries, and make and receive reports, that the Commissioner thinks necessary or desirable or that the Minister directs.
 
+(3) The Commissioner may recover from the public service agency or host department the actual and reasonable costs incurred by the Commission in conducting an investigation or inquiry.
+
 1988 No 20 [s 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 2(3): inserted, on 3 June 2026, by [section 43(1)](../2026/23-public-service-amendment-act-2026.md#LMS1461334) of the Public Service Amendment Act 2026 (2026 No 23).
+
+</details>
 
 <a id="LMS356980"></a>
 
@@ -2921,19 +3400,26 @@ The Commissioner has all the powers that are reasonably necessary or desirable t
 
 <a id="LMS170335"></a>
 
-#### 4 Power to enter premises
+#### 4 Power to require information, question employees, and enter premises
 
 (1) For the purposes of carrying out the Commissioner’s functions, the Commissioner, or a person specifically or generally authorised by the Commissioner, may—
 
-- (a) enter the premises of a public service agency; or
+- (a) *\[Repealed\]*
 - (b) require the production of information, documents, or files in the custody of a public service agency or a functional chief executive hosted by a department, and examine that information, those documents, or those files; or
-- (c) require an employee of a public service agency to answer questions to enable the Commissioner to carry out those functions.
+- (c) require an employee of a public service agency to answer questions to enable the Commissioner to carry out those functions; or
+- (d) enter the premises of a public service agency.
 
 (2) An authorisation must be in writing and must contain—
 
 - (a) a reference to this clause; and
 - (b) the full name of the authorised person; and
 - (c) a statement of the powers conferred on the authorised person.
+
+(2A) A person has the same privileges as witnesses in courts of law when—
+
+- (a) producing information, documents, and files; and
+- (b) giving information or particulars; and
+- (c) answering questions.
 
 (3) The power to enter premises is subject to the following conditions:
 
@@ -2947,11 +3433,7 @@ The Commissioner has all the powers that are reasonably necessary or desirable t
   - (iii) evidence of the Minister’s agreement to the entry:
 - (f) the person entering must, on first entering the premises, and, if requested, at a later time, produce to a representative of the public service agency the evidence referred to in paragraph (e).
 
-(4) A person has the same privileges as witnesses in courts of law when—
-
-- (a) producing information, documents, and files; and
-- (b) giving information or particulars; and
-- (c) answering questions.
+(4) *\[Repealed\]*
 
 (5) A person may exercise 1 or more of the powers in subclause (1)(a) to (c) only if they have first given the chief executive or board responsible for the agency, or the functional chief executive, the opportunity of consulting the person about the exercise of those powers.
 
@@ -2961,6 +3443,16 @@ The Commissioner has all the powers that are reasonably necessary or desirable t
 - (b) the production or examination of any information, documents, or files.
 
 1989 No 20 s 10
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 4 heading: amended, on 3 June 2026, by [section 43(2)](../2026/23-public-service-amendment-act-2026.md#LMS1461334) of the Public Service Amendment Act 2026 (2026 No 23).
+- Schedule 3 clause 4(1)(a): repealed, on 3 June 2026, by [section 43(3)](../2026/23-public-service-amendment-act-2026.md#LMS1461334) of the Public Service Amendment Act 2026 (2026 No 23).
+- Schedule 3 clause 4(1)(d): inserted, on 3 June 2026, by [section 43(4)](../2026/23-public-service-amendment-act-2026.md#LMS1461334) of the Public Service Amendment Act 2026 (2026 No 23).
+- Schedule 3 clause 4(2A): inserted, on 3 June 2026, by [section 43(5)](../2026/23-public-service-amendment-act-2026.md#LMS1461334) of the Public Service Amendment Act 2026 (2026 No 23).
+- Schedule 3 clause 4(4): repealed, on 3 June 2026, by [section 43(6)](../2026/23-public-service-amendment-act-2026.md#LMS1461334) of the Public Service Amendment Act 2026 (2026 No 23).
+
+</details>
 
 <a id="LMS170336"></a>
 
@@ -2993,6 +3485,203 @@ The Commissioner has all the powers that are reasonably necessary or desirable t
 
 </details>
 
+### Performance improvement reviews
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 3 June 2026, by [section 43(7)](../2026/23-public-service-amendment-act-2026.md#LMS1461334) of the Public Service Amendment Act 2026 (2026 No 23).
+
+</details>
+
+<a id="LMS1623374"></a>
+
+#### 5A Power to conduct performance improvement review
+
+(1) This clause applies to—
+
+- (a) the public service; and
+- (b) Crown entities named in [Schedule 1](../2004/115-crown-entities-act-2004.md#DLM331113) of the Crown Entities Act 2004; and
+- (c) the New Zealand Police, the New Zealand Defence Force, and the Parliamentary Counsel Office.
+
+(2) The Commissioner may conduct—
+
+- (a) an agency performance improvement review with the agreement of the appropriate or responsible Minister; or
+- (b) a system performance improvement review with the agreement of the Minister.
+
+(3) The Commissioner may recover from the agency or agencies, as applicable, the actual and reasonable costs incurred by the Commissioner in conducting the performance improvement review.
+
+(4) In this clause,—
+
+**agency performance improvement review** means an independent review of the performance of an agency, including the agency’s delivery of government priorities, core functions, and organisational management
+
+**system performance improvement review** means an independent review of the performance of a group of agencies, including how the agencies work together to deliver shared outcomes.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 5A: inserted, on 3 June 2026, by [section 43(7)](../2026/23-public-service-amendment-act-2026.md#LMS1461334) of the Public Service Amendment Act 2026 (2026 No 23).
+
+</details>
+
+### Directions to manage risks to national interest and national security
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 heading: inserted, on 3 June 2026, by [section 43(7)](../2026/23-public-service-amendment-act-2026.md#LMS1461334) of the Public Service Amendment Act 2026 (2026 No 23).
+
+</details>
+
+<a id="LMS1623381"></a>
+
+#### 5B Meaning of classified security information
+
+(1) In this schedule, unless the context otherwise requires, **classified security information** means information held by a specified agency that the head of the specified agency certifies in writing cannot be disclosed under this Act (except as expressly authorised by or under an Act or other rule of law) because—
+
+- (a) the information is information of a kind specified in subclause (2); and
+- (b) disclosure of the information would be disclosure of a kind specified in subclause (3).
+
+(2) Information falls within subclause (1)(a) if it—
+
+- (a) might lead to the identification, or provide details, of the source of the information, the nature, content, or scope of the information, or the nature or type of the assistance or operational methods available to the specified agency; or
+- (b) is about particular operations that have been undertaken, or are being or are proposed to be undertaken, in pursuance of any of the functions of the specified agency; or
+- (c) has been provided to the specified agency by the Government of another country, an agency of the Government of another country, or an international organisation, and is information that the specified agency cannot disclose because the Government, agency, or organisation that has provided the information will not consent to the disclosure.
+
+(3) Disclosure of information falls within subclause (1)(b) if the disclosure would be likely—
+
+- (a) to prejudice the security or defence of New Zealand or the international relations of New Zealand; or
+- (b) to prejudice the entrusting of information to the Government of New Zealand on a basis of confidence by the Government of another country, an agency of the Government of another country, or an international organisation; or
+- (c) to prejudice the maintenance of the law, including the prevention, investigation, and detection of offences, and the right to a fair trial; or
+- (d) to endanger the safety of any person.
+
+(4) In this schedule, in relation to classified security information,—
+
+**head of the specified agency** means, as applicable, the Director-General of Security, the Director-General of the Government Communications Security Bureau, the Secretary of the Department of the Prime Minister and Cabinet, or the Secretary of Foreign Affairs and Trade
+
+**specified agency** means, as applicable, the New Zealand Security Intelligence Service, the Government Communications Security Bureau, the Department of the Prime Minister and Cabinet, or the Ministry of Foreign Affairs and Trade.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 5B: inserted, on 3 June 2026, by [section 43(7)](../2026/23-public-service-amendment-act-2026.md#LMS1461334) of the Public Service Amendment Act 2026 (2026 No 23).
+
+</details>
+
+<a id="LMS1623386"></a>
+
+#### 5C Power to issue direction to manage risks to national security and national interest
+
+(1) The Commissioner may, if the Commissioner considers it necessary to manage risk to national security or the national interest, issue to 1 or more relevant agencies a direction to restrict (including prohibit) the use of a specified vendor, service, or product, or specified class of vendors, services, or products, by or within those agencies.
+
+(2) Classified security information may be relied on in making a decision to issue a direction under subclause (1).
+
+(3) The Commissioner must, before issuing a direction under this clause,—
+
+- (a) seek advice from public service chief executives, including—
+  - (i) the Director-General of Security, the Director-General of the Government Communications Security Bureau, and the Secretary of the Department of the Prime Minister and Cabinet, regarding risk to national security; and
+  - (ii) the Secretary of Foreign Affairs and Trade, regarding New Zealand’s international obligations and relationships; and
+- (b) consult the Minister.
+
+(4) In issuing a direction, the Commissioner must have regard to—
+
+- (a) the nature and extent of the risk to national security and the nature and extent of the risk to the national interest; and
+- (b) the principle that the direction should be proportional to the nature of the risk; and
+- (c) the anticipated benefits to New Zealand from preventing, sufficiently mitigating, or removing the risk; and
+- (d) New Zealand’s international obligations and relationships; and
+- (e) the effect of the direction on the relevant agencies, or on the individuals working within those agencies, as users of the vendor, service, or product, or the class of vendors, services, or products; and
+- (f) the effect that the direction may have on markets and trade; and
+- (g) any other matters the Commissioner considers relevant.
+
+(5) An agency to which a direction issued under this clause applies must comply with the direction.
+
+(6) In this clause,—
+
+**protective security requirements** has the meaning given in [section 4(1)](../2023/42-inspector-general-of-defence-act-2023.md#LMS717617) of the Inspector-General of Defence Act 2023
+
+**relevant agency** means—
+
+- (a) a public service agency:
+- (b) an agency directed to implement the protective security requirements.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 5C: inserted, on 3 June 2026, by [section 43(7)](../2026/23-public-service-amendment-act-2026.md#LMS1461334) of the Public Service Amendment Act 2026 (2026 No 23).
+
+</details>
+
+<a id="LMS1623387"></a>
+
+#### 5D Commissioner may issue guidance to State services
+
+The Commissioner may, if they issue a direction under [clause 5C(1)](#LMS1623386), issue to 1 or more agencies in the State services guidance concerning the use, by or within those agencies, of the relevant specified vendor, service, or product, or specified class of vendors, services, or products.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 5D: inserted, on 3 June 2026, by [section 43(7)](../2026/23-public-service-amendment-act-2026.md#LMS1461334) of the Public Service Amendment Act 2026 (2026 No 23).
+
+</details>
+
+<a id="LMS1623390"></a>
+
+#### 5E Affected person must be notified of direction
+
+(1) In this clause, **affected person** means, in relation to a direction issued under [clause 5C(1)](#LMS1623386), any of the following persons:
+
+- (a) a vendor who is specified in the direction:
+- (b) a provider of a service that is specified in the direction:
+- (c) a manufacturer or a developer of a product that is specified in the direction.
+
+(2) This clause applies if a direction has been issued under [clause 5C(1)](#LMS1623386) and an affected person or a representative of an affected person is in New Zealand.
+
+(3) The Commissioner must, if practicable, give notice (in the prescribed form (if any)) to the affected person or their representative that the direction has been issued.
+
+(4) A notice under subclause (3) must be given as soon as practicable after the direction has been issued.
+
+(5) If the Commissioner relies on classified security information in making a decision to issue the direction, the notice given under subclause (3) must state that—
+
+- (a) the Commissioner relied on that kind of information; and
+- (b) the affected person may request a summary (a **CSI summary**) of the classified security information.
+
+(6) The purpose of the CSI summary is to enable the affected person to have a sufficient understanding of—
+
+- (a) the classified security information the Commissioner relied on in making the decision (without that information being disclosed to the affected person); and
+- (b) the reasons for the decision based on that information.
+
+(7) If the affected person requests a CSI summary,—
+
+- (a) the Commissioner and the head of the specified agency that holds the classified security information must agree on the contents of the summary; and
+- (b) the Commissioner must provide the agreed summary to the affected person within a reasonable time.
+
+(8) However, the Commissioner may refuse to provide a CSI summary if the Commissioner and the head of the specified agency are satisfied that a summary that is sufficient to meet its purpose cannot be provided without disclosing classified security information.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 5E: inserted, on 3 June 2026, by [section 43(7)](../2026/23-public-service-amendment-act-2026.md#LMS1461334) of the Public Service Amendment Act 2026 (2026 No 23).
+
+</details>
+
+<a id="LMS1623396"></a>
+
+#### 5F Proceedings involving classified security information
+
+(1) This section applies to any civil proceedings (including public law and judicial review proceedings) in a court relating to a direction issued under [clause 5C(1)](#LMS1623386).
+
+(2) If the Crown proposes to present classified security information in proceedings, the Attorney-General must—
+
+- (a) make an application to an authorised court under [section 32](../2022/71-security-information-in-proceedings-act-2022.md#LMS417907) of the 2022 Act for a security information order to protect the confidentiality of the information to be given as evidence in the proceedings; and
+- (b) submit to the court the certification described in [clause 5B(1)](#LMS1623381).
+
+(3) If the classified security information is also national security information, the Crown may submit with the application and certification referred to in subclause (2) an NSI certificate under [section 41](../2022/71-security-information-in-proceedings-act-2022.md#LMS460394) of the 2022 Act and seek a security information order as set out in [section 36(3)](../2022/71-security-information-in-proceedings-act-2022.md#LMS498659) of that Act (under which the types of orders available to the court are limited).
+
+(4) In this section,—
+
+**2022 Act** means the [Security Information in Proceedings Act 2022](../2022/71-security-information-in-proceedings-act-2022.md#LMS417784)
+
+**authorised court, national security information, NSI certificate,** and **security information order** have the meanings set out in [section 4](../2022/71-security-information-in-proceedings-act-2022.md#LMS417841) of the 2022 Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 5F: inserted, on 3 June 2026, by [section 43(7)](../2026/23-public-service-amendment-act-2026.md#LMS1461334) of the Public Service Amendment Act 2026 (2026 No 23).
+
+</details>
+
 ### Delegation of functions or powers
 
 <a id="LMS172660"></a>
@@ -3011,7 +3700,8 @@ The Commissioner has all the powers that are reasonably necessary or desirable t
 - (a) the power to delegate under this clause; or
 - (b) the power to select board members or designating the chairperson of an interdepartmental executive board under [section 29](#LMS356889); or
 - (c) the power to designate the chairperson of the board of an interdepartmental venture under [section 36](#LMS356896); or
-- (d) the powers under [clauses 3](#LMS173675) and [4](#LMS175247) of Schedule 7 (relating to the appointment and reappointment of chief executives, respectively); or
+- (d) the powers under [clause 5C](#LMS1623386) (relating to issuing a direction to manage risk to national security and the national interest); or
+- (da) the powers under [clause 3](#LMS173675) of Schedule 7 (relating to the appointment of public service chief executives); or
 - (e) the powers under [clause 8](#LMS175251) of Schedule 7 (relating to the removal of a chief executive from office).
 
 (4) A person to whom a function or power has been delegated may, with the prior approval of the Commissioner, in writing, subdelegate the function or power to another person working in or holding a specified office in the State services.
@@ -3027,6 +3717,13 @@ The Commissioner has all the powers that are reasonably necessary or desirable t
 (9) A delegation or subdelegation does not affect or prevent the performance of a function or the exercise of a power by the Commissioner or affect the Commissioner’s responsibility for the actions of a person acting under the delegation or subdelegation.
 
 1988 No 20 [s 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 6(3)(d): replaced, on 3 June 2026, by [section 43(8)](../2026/23-public-service-amendment-act-2026.md#LMS1461334) of the Public Service Amendment Act 2026 (2026 No 23).
+- Schedule 3 clause 6(3)(da): inserted, on 3 June 2026, by [section 43(8)](../2026/23-public-service-amendment-act-2026.md#LMS1461334) of the Public Service Amendment Act 2026 (2026 No 23).
+
+</details>
 
 <a id="LMS172683"></a>
 
@@ -3197,7 +3894,7 @@ The Commissioner may incorporate the report required under [clause 14](#LMS17040
   - (ii) public service chief executives, public service agencies, and Crown agents are upholding the public service principles:
   - (iii) public service chief executives, public service agencies, and Crown agents are promoting stewardship of the public service, in particular its long-term capability:
   - (iv) people working in the public service are meeting the required standards of integrity and conduct:
-  - (v) public service agencies are achieving workforce diversity and inclusiveness:
+  - (v) *\[Repealed\]*
 - (b) the risks and opportunities that are affecting the context in which the public service operates:
 - (c) any other matter that the Commissioner thinks is relevant.
 
@@ -3206,6 +3903,7 @@ The Commissioner may incorporate the report required under [clause 14](#LMS17040
 <details><summary>Amendment history</summary>
 
 - Schedule 3 clause 16(1): amended, on 27 November 2025, by [section 130(2)](../2025/74-statutes-amendment-act-2025.md#LMS990793) of the Statutes Amendment Act 2025 (2025 No 74).
+- Schedule 3 clause 16(4)(a)(v): repealed, on 3 June 2026, by [section 43(9)](../2026/23-public-service-amendment-act-2026.md#LMS1461334) of the Public Service Amendment Act 2026 (2026 No 23).
 
 </details>
 
@@ -3256,19 +3954,25 @@ A request to the Commissioner under [clause 17](#LMS231164) must contain suffici
 
 <a id="LMS170443"></a>
 
-## Schedule 4 Other terms and conditions of appointment of Commissioner and Deputy Commissioners
+## Schedule 4 Other terms and conditions of appointment of Commissioner and Deputy Commissioner
 
 [s 48](#LMS356900)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 heading: amended, on 3 June 2026, by [section 44(1)](../2026/23-public-service-amendment-act-2026.md#LMS1461335) of the Public Service Amendment Act 2026 (2026 No 23).
+
+</details>
 
 <a id="LMS356990"></a>
 
 #### 1 Term of appointment
 
-(1) The Commissioner and the 2 Deputy Commissioners must each be appointed for a term of up to 5 years.
+(1) The Commissioner and Deputy Commissioner must each be appointed for a term of up to 5 years.
 
-(2) The Commissioner and a Deputy Commissioner may be reappointed for further terms.
+(2) The Commissioner and Deputy Commissioner may be reappointed for further terms.
 
-(3) If a person who is employed in the State services is appointed as Commissioner or a Deputy Commissioner, their term of office must be treated as continuous service in the part of the State services in which they were previously employed for the purposes of—
+(3) If a person who is employed in the State services is appointed as Commissioner or Deputy Commissioner, their term of office must be treated as continuous service in the part of the State services in which they were previously employed for the purposes of—
 
 - (a) the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000); and
 - (b) appointment to a position in the State services on the termination of that person’s service as Commissioner or Deputy Commissioner; and
@@ -3276,26 +3980,41 @@ A request to the Commissioner under [clause 17](#LMS231164) must contain suffici
 
 1988 No 20 [s 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 1(1): amended, on 3 June 2026, by [section 44(2)](../2026/23-public-service-amendment-act-2026.md#LMS1461335) of the Public Service Amendment Act 2026 (2026 No 23).
+- Schedule 4 clause 1(2): amended, on 3 June 2026, by [section 44(3)](../2026/23-public-service-amendment-act-2026.md#LMS1461335) of the Public Service Amendment Act 2026 (2026 No 23).
+- Schedule 4 clause 1(3): amended, on 3 June 2026, by [section 44(3)](../2026/23-public-service-amendment-act-2026.md#LMS1461335) of the Public Service Amendment Act 2026 (2026 No 23).
+
+</details>
+
 <a id="LMS170457"></a>
 
 #### 2 Acting Commissioner or acting Deputy Commissioner
 
-(1) The Governor-General, on the recommendation of the Prime Minister, may appoint an acting Commissioner or acting Deputy Commissioner to act for the Commissioner or a Deputy Commissioner, respectively, in the event of—
+(1) The Governor-General, on the recommendation of the Prime Minister, may appoint an acting Commissioner or acting Deputy Commissioner to act for the Commissioner or Deputy Commissioner, respectively, in the event of—
 
 - (a) their incapacity by reason of illness or absence; or
 - (b) any reasonable cause that requires them to stand down (whether temporarily or for a particular matter).
 
-(2) Subclause (1) also applies when a Deputy Commissioner is performing the functions or duties or exercising the powers of the Commissioner under [section 47(5)](#LMS359103).
+(2) Subclause (1) also applies when the Deputy Commissioner is performing the functions or duties or exercising the powers of the Commissioner under [section 47(5)](#LMS359103).
 
 (3) An appointment of an acting Commissioner or acting Deputy Commissioner and acts done by them cannot be questioned in proceedings on the ground that there was no, or there no longer is a, reason for the appointment.
 
 1988 No 20 [s 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 2(1): amended, on 3 June 2026, by [section 44(3)](../2026/23-public-service-amendment-act-2026.md#LMS1461335) of the Public Service Amendment Act 2026 (2026 No 23).
+- Schedule 4 clause 2(2): amended, on 3 June 2026, by [section 44(4)](../2026/23-public-service-amendment-act-2026.md#LMS1461335) of the Public Service Amendment Act 2026 (2026 No 23).
+
+</details>
+
 <a id="LMS170458"></a>
 
 #### 3 Remuneration and expenses
 
-(1) The Commissioner and Deputy Commissioners must be paid remuneration that is determined in each case by the Remuneration Authority.
+(1) The Commissioner and Deputy Commissioner must be paid remuneration that is determined in each case by the Remuneration Authority.
 
 (2) Subject to the [Remuneration Authority Act 1977](../1977/110-higher-salaries-commission-act-1977.md#DLM15636), a determination may be made to come into force on a date specified in the determination, being the date of the making of the determination, or another date, whether before, on, or after the date of the making of the determination.
 
@@ -3303,13 +4022,19 @@ A request to the Commissioner under [clause 17](#LMS231164) must contain suffici
 
 1988 No 20 [s 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 3(1): amended, on 3 June 2026, by [section 44(5)](../2026/23-public-service-amendment-act-2026.md#LMS1461335) of the Public Service Amendment Act 2026 (2026 No 23).
+
+</details>
+
 <a id="LMS170459"></a>
 
 #### 4 Removal from office
 
-(1) The Commissioner or a Deputy Commissioner may be suspended or removed from office only as provided in this clause.
+(1) The Commissioner or Deputy Commissioner may be suspended or removed from office only as provided in this clause.
 
-(2) The Governor-General may suspend the Commissioner or a Deputy Commissioner from office for misbehaviour or incompetence.
+(2) The Governor-General may suspend the Commissioner or Deputy Commissioner from office for misbehaviour or incompetence.
 
 (3) The Governor-General must present a full statement of the grounds of a suspension to the House of Representatives within 7 sitting days after the date of the suspension.
 
@@ -3324,11 +4049,18 @@ A request to the Commissioner under [clause 17](#LMS231164) must contain suffici
 
 1988 No 20 [s 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 4(1): amended, on 3 June 2026, by [section 44(3)](../2026/23-public-service-amendment-act-2026.md#LMS1461335) of the Public Service Amendment Act 2026 (2026 No 23).
+- Schedule 4 clause 4(2): amended, on 3 June 2026, by [section 44(3)](../2026/23-public-service-amendment-act-2026.md#LMS1461335) of the Public Service Amendment Act 2026 (2026 No 23).
+
+</details>
+
 <a id="LMS170460"></a>
 
 #### 5 Vacation of office
 
-(1) A person who holds office as the Commissioner or a Deputy Commissioner must be treated as having vacated office if,—
+(1) A person who holds office as the Commissioner or Deputy Commissioner must be treated as having vacated office if,—
 
 - (a) without the approval of the Governor-General, they—
   - (i) engage in paid employment or business other than the functions of their office; or
@@ -3337,24 +4069,39 @@ A request to the Commissioner under [clause 17](#LMS231164) must contain suffici
 - (c) they absent themselves from duty except with the authority of the Governor-General:
 - (d) they resign to the Governor-General.
 
-(2) Despite this clause, the Commissioner or a Deputy Commissioner may act temporarily in a position in the State services that is vacant (including the position of chief executive).
+(2) Despite this clause, the Commissioner or Deputy Commissioner may act temporarily in a position in the State services that is vacant (including the position of chief executive).
 
 1988 No 20 [s 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 5(1): amended, on 3 June 2026, by [section 44(3)](../2026/23-public-service-amendment-act-2026.md#LMS1461335) of the Public Service Amendment Act 2026 (2026 No 23).
+- Schedule 4 clause 5(2): amended, on 3 June 2026, by [section 44(3)](../2026/23-public-service-amendment-act-2026.md#LMS1461335) of the Public Service Amendment Act 2026 (2026 No 23).
+
+</details>
 
 <a id="LMS170516"></a>
 
 #### 6 Superannuation
 
-(1) If a person who is a contributor to the Government Superannuation Fund is appointed as Commissioner or a Deputy Commissioner, they are entitled to receive from the fund an annual retiring allowance for the rest of their life computed in the manner prescribed by [Part 2](../1956/47-superannuation-act-1956.md#DLM446395) or [2A](../1956/47-superannuation-act-1956.md#DLM446842) of the Government Superannuation Fund Act 1956, even if they have not attained the age or had the length of service that would entitle them to a retiring allowance under that Act, unless they—
+(1) If a person who is a contributor to the Government Superannuation Fund is appointed as Commissioner or the Deputy Commissioner, they are entitled to receive from the fund an annual retiring allowance for the rest of their life computed in the manner prescribed by [Part 2](../1956/47-superannuation-act-1956.md#DLM446395) or [2A](../1956/47-superannuation-act-1956.md#DLM446842) of the Government Superannuation Fund Act 1956, even if they have not attained the age or had the length of service that would entitle them to a retiring allowance under that Act, unless they—
 
-- (a) are reappointed as Commissioner or a Deputy Commissioner; or
+- (a) are reappointed as Commissioner or the Deputy Commissioner; or
 - (b) are appointed to another office in the Government service (within the meaning of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000)); or
 - (c) have ceased to be a contributor to the Government Superannuation Fund; or
 - (d) are not entitled to a retiring allowance under [clause 4(6)](#LMS170459).
 
-(2) In subclause (1)(a), **reappointed** includes a person who is a Deputy Commissioner becoming the successor to the Commissioner.
+(2) In subclause (1)(a), **reappointed** includes a person who is the Deputy Commissioner becoming the successor to the Commissioner.
 
 1988 No 20 [s 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 6(1): amended, on 3 June 2026, by [section 44(6)](../2026/23-public-service-amendment-act-2026.md#LMS1461335) of the Public Service Amendment Act 2026 (2026 No 23).
+- Schedule 4 clause 6(1)(a): amended, on 3 June 2026, by [section 44(6)](../2026/23-public-service-amendment-act-2026.md#LMS1461335) of the Public Service Amendment Act 2026 (2026 No 23).
+- Schedule 4 clause 6(2): amended, on 3 June 2026, by [section 44(7)](../2026/23-public-service-amendment-act-2026.md#LMS1461335) of the Public Service Amendment Act 2026 (2026 No 23).
+
+</details>
 
 <a id="LMS247015"></a>
 
@@ -3415,7 +4162,10 @@ Chief executives have all the powers that are reasonably necessary to carry out�
 
 - (a) another public service chief executive:
 - (b) a public service employee:
-- (c) an individual working in the public service as a contractor or as a secondee from elsewhere in the State services in relation to a function of the public service:
+- (c) an individual working in the public service as one of the following in relation to a function of the public service:
+  - (i) a secondee from elsewhere in the State services; or
+  - (ii) a contractor; or
+  - (iii) an employee of an employer who has a contract or other arrangement with the chief executive under which the employee performs work for the benefit of the chief executive and the chief executive is the controlling third party within the meaning given to that term in [section 5](../2000/24-employment-relations-act-2000.md#DLM58337) of the Employment Relations Act 2000:
 - (d) the holder of a specified office in the public service.
 
 (5) A chief executive may also delegate a clearly identified function or power to a person outside the public service, but only after—
@@ -3458,6 +4208,12 @@ Chief executives have all the powers that are reasonably necessary to carry out�
 (15) A delegation or subdelegation does not affect or prevent the performance of a function or the exercise of a power by a chief executive or affect their responsibility for the actions of the person acting under the delegation or subdelegation.
 
 1988 No 20 [s 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 2(4)(c): replaced, on 3 June 2026, by [section 45(1)](../2026/23-public-service-amendment-act-2026.md#LMS1461342) of the Public Service Amendment Act 2026 (2026 No 23).
+
+</details>
 
 <a id="LMS247061"></a>
 
@@ -3547,7 +4303,7 @@ The functions, responsibilities, duties, and powers imposed on or given to a chi
 
 #### 8 Long-term insights briefings
 
-(1) A chief executive of a department must give a long-term insights briefing to the appropriate Minister at least once in every 3-year period after 7 August 2020 and must do so independently of Ministers.
+(1) The chief executive of the Department of the Prime Minister and Cabinet must give a long-term insights briefing to the Prime Minister and the Minister at least once in every 3-year period beginning on 1 June 2026 and must do so independently of all Ministers.
 
 (2) The purpose of a briefing is to make available into the public domain—
 
@@ -3556,20 +4312,21 @@ The functions, responsibilities, duties, and powers imposed on or given to a chi
 
 (3) A briefing may set out the strengths and weaknesses of policy options but without indicating a preference for a particular policy option.
 
-(4) The subject matter must be selected by a chief executive taking into account—
+(4) *\[Repealed\]*
 
-- (a) the purpose of the briefing; and
-- (b) the matters in the categories in subclause (2)(a) that the chief executive considers are particularly relevant to the functions of their department.
+(5) *\[Repealed\]*
 
-(5) Two or more chief executives may give a joint briefing that meets the requirements of this clause for each of the departments covered by the briefing.
+(6) Any agency in the State services may contribute to a briefing on subject matter relevant to the operation of their agency.
 
-(6) Any agency in the State services may contribute to a briefing by a department or departments on subject matter relevant to the operation of their agency.
-
-(7) The appropriate Minister must present a copy of a briefing to the House of Representatives as soon as is reasonably practicable after receiving it.
+(7) The Prime appropriate Minister must present a copy of a briefing to the House of Representatives as soon as is reasonably practicable after receiving it.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 6 clause 8(1): amended, on 27 November 2025, by [section 131(1)](../2025/74-statutes-amendment-act-2025.md#LMS990794) of the Statutes Amendment Act 2025 (2025 No 74).
+- Schedule 6 clause 8(1): replaced, on 3 June 2026, by [section 45(2)](../2026/23-public-service-amendment-act-2026.md#LMS1461342) of the Public Service Amendment Act 2026 (2026 No 23).
+- Schedule 6 clause 8(4): repealed, on 3 June 2026, by [section 45(3)](../2026/23-public-service-amendment-act-2026.md#LMS1461342) of the Public Service Amendment Act 2026 (2026 No 23).
+- Schedule 6 clause 8(5): repealed, on 3 June 2026, by [section 45(4)](../2026/23-public-service-amendment-act-2026.md#LMS1461342) of the Public Service Amendment Act 2026 (2026 No 23).
+- Schedule 6 clause 8(6): amended, on 3 June 2026, by [section 45(5)](../2026/23-public-service-amendment-act-2026.md#LMS1461342) of the Public Service Amendment Act 2026 (2026 No 23).
+- Schedule 6 clause 8(7): amended, on 3 June 2026, by [section 45(6)](../2026/23-public-service-amendment-act-2026.md#LMS1461342) of the Public Service Amendment Act 2026 (2026 No 23).
 - Schedule 6 clause 8(7): amended, on 27 November 2025, by [section 131(2)](../2025/74-statutes-amendment-act-2025.md#LMS990794) of the Statutes Amendment Act 2025 (2025 No 74).
 
 </details>
@@ -3578,12 +4335,64 @@ The functions, responsibilities, duties, and powers imposed on or given to a chi
 
 #### 9 Public consultation
 
-(1) A chief executive must undertake public consultation on—
+(1) The chief executive of the Department of the Prime Minister and Cabinet must undertake public consultation on a draft of the long-term insights briefing.
 
-- (a) the subject matter to be included in a long-term insights briefing; and
-- (b) a draft of the briefing.
+(2) The chief executive must take into account any feedback received from public consultation when finalising the briefing.
 
-(2) A chief executive must take into account any feedback received from public consultation when finalising the briefing.
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 9(1): replaced, on 3 June 2026, by [section 45(7)](../2026/23-public-service-amendment-act-2026.md#LMS1461342) of the Public Service Amendment Act 2026 (2026 No 23).
+- Schedule 6 clause 9(2): amended, on 3 June 2026, by [section 45(8)](../2026/23-public-service-amendment-act-2026.md#LMS1461342) of the Public Service Amendment Act 2026 (2026 No 23).
+
+</details>
+
+### Long-term thinking in policy development
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 3 June 2026, by [section 45(9)](../2026/23-public-service-amendment-act-2026.md#LMS1461342) of the Public Service Amendment Act 2026 (2026 No 23).
+
+</details>
+
+<a id="LMS1623679"></a>
+
+#### 10 Long-term thinking in policy development
+
+The chief executive of the Department of the Prime Minister and Cabinet must issue guidance to other chief executives to—
+
+- (a) support long-term thinking in policy development; and
+- (b) increase the capability of the public service to undertake long-term thinking in policy development.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 10: inserted, on 3 June 2026, by [section 45(9)](../2026/23-public-service-amendment-act-2026.md#LMS1461342) of the Public Service Amendment Act 2026 (2026 No 23).
+
+</details>
+
+### Business continuity management
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 3 June 2026, by [section 45(9)](../2026/23-public-service-amendment-act-2026.md#LMS1461342) of the Public Service Amendment Act 2026 (2026 No 23).
+
+</details>
+
+<a id="LMS1623682"></a>
+
+#### 11 Public service agencies must have business continuity management in place
+
+(1) A chief executive of a department or departmental agency, an interdepartmental executive board, or a board of an interdepartmental venture must—
+
+- (a) ensure their agency has business continuity management in place that will enable it to deliver its critical functions and services during and after any disruption (including but not limited to an emergency); and
+- (b) make available to the Commissioner in writing, on request, its plan for functioning during and after a disruption.
+
+(2) For the purposes of this section, **emergency** has the meaning given in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 11: inserted, on 3 June 2026, by [section 45(9)](../2026/23-public-service-amendment-act-2026.md#LMS1461342) of the Public Service Amendment Act 2026 (2026 No 23).
+
+</details>
 
 <a id="LMS173674"></a>
 
@@ -3613,7 +4422,7 @@ The Commissioner has all the rights, powers, and duties of an employer in relati
 
 #### 3 Appointment
 
-(1) Subject to [clauses 4](#LMS175247), [5](#LMS175248), and [11](#LMS197843), a chief executive can be appointed by the Commissioner only in accordance with this clause.
+(1) Subject to [clause 11](#LMS197843), a chief executive can be appointed by the Commissioner only in accordance with this clause.
 
 (2) If there is a vacancy or an impending vacancy for a chief executive position, the Commissioner must—
 
@@ -3624,8 +4433,8 @@ The Commissioner has all the rights, powers, and duties of an employer in relati
 
 (4) For each vacancy, a panel must be established with the following members:
 
-- (a) the Commissioner or a Deputy Commissioner as chairperson; and
-- (b) a Deputy Commissioner or an employee of the Commission; and
+- (a) the Commissioner or Deputy Commissioner as chairperson; and
+- (b) the Commissioner or Deputy Commissioner (whoever is not also the chairperson), or a public service chief executive, or an employee of the Commission; and
 - (c) 1 or more persons appointed by the Commissioner after consultation with the appropriate Minister.
 
 (5) If a vacancy is for the position of chief executive of a departmental agency or a functional chief executive, the panel must also include the chief executive of the host department.
@@ -3636,7 +4445,7 @@ The Commissioner has all the rights, powers, and duties of an employer in relati
 - (b) seek advice from other sources that the panel thinks relevant; and
 - (c) deliberate on which applicant is to be recommended for appointment.
 
-(7) The panel must undertake those functions having regard to the requirements in this Act relating to merit-based appointments and diversity and inclusiveness.
+(7) The panel must undertake those functions having regard to the requirements in this Act relating to merit-based appointments.
 
 (8) After the deliberations of the panel, the chairperson must decide which applicant is to be recommended to the Minister for appointment.
 
@@ -3659,45 +4468,51 @@ The Commissioner has all the rights, powers, and duties of an employer in relati
 
 - (a) the Governor-General may direct the chairperson to appoint a particular person to the position; and
 - (b) the Governor-General is not required to comply with subclauses (1) to (14) when doing so; and
-- (c) the chairperson must appoint the person and publish notice of the appointment in the *Gazette* without delay.
+- (c) the chairperson must appoint the person and publish in the *Gazette* without delay—
+  - (i) notice of the Governor-General’s direction under paragraph (a) to appoint the person; and
+  - (ii) notice of the appointment.
 
 1988 No 20 [s 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 3(1): amended, on 3 June 2026, by [section 46(1)](../2026/23-public-service-amendment-act-2026.md#LMS1461344) of the Public Service Amendment Act 2026 (2026 No 23).
+- Schedule 7 clause 3(4)(a): amended, on 3 June 2026, by [section 46(2)](../2026/23-public-service-amendment-act-2026.md#LMS1461344) of the Public Service Amendment Act 2026 (2026 No 23).
+- Schedule 7 clause 3(4)(b): replaced, on 3 June 2026, by [section 46(3)](../2026/23-public-service-amendment-act-2026.md#LMS1461344) of the Public Service Amendment Act 2026 (2026 No 23).
+- Schedule 7 clause 3(7): amended, on 3 June 2026, by [section 46(4)](../2026/23-public-service-amendment-act-2026.md#LMS1461344) of the Public Service Amendment Act 2026 (2026 No 23).
+- Schedule 7 clause 3(15)(c): replaced, on 3 June 2026, by [section 46(5)](../2026/23-public-service-amendment-act-2026.md#LMS1461344) of the Public Service Amendment Act 2026 (2026 No 23).
+
+</details>
 
 <a id="LMS175247"></a>
 
 #### 4 Reappointment
 
-(1) The Commissioner may—
+<details><summary>Amendment history</summary>
 
-- (a) recommend to the Minister that an existing chief executive be reappointed for further terms:
-- (b) make the recommendation without first notifying the impending vacancy or examining other applicants or establishing a panel.
+- Schedule 7 clause 4: repealed, on 3 June 2026, by [section 46(6)](../2026/23-public-service-amendment-act-2026.md#LMS1461344) of the Public Service Amendment Act 2026 (2026 No 23).
 
-(2) [Clause 3(11) to (14)](#LMS173675) applies to the recommendation (with any necessary modifications) as if it were a recommendation under clause 3(10).
+</details>
 
-1988 No 20 [s 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
+*\[Repealed\]*
 
 <a id="LMS175248"></a>
 
 #### 5 Appointment and reappointment of Government Statistician
 
-(1) The Government Statistician must be appointed by the Commissioner in accordance with this clause.
+<details><summary>Amendment history</summary>
 
-(2) Subject to subclause (4), the Commissioner must appoint the Government Statistician using the process in [clause 3(2) to (9)](#LMS173675) and must publicly announce the appointment.
+- Schedule 7 clause 5: repealed, on 3 June 2026, by [section 46(6)](../2026/23-public-service-amendment-act-2026.md#LMS1461344) of the Public Service Amendment Act 2026 (2026 No 23).
 
-(3) [Clauses 3(10) to (15)](#LMS173675) and [4](#LMS175247) do not apply to the appointment or reappointment of the Government Statistician.
+</details>
 
-(4) The Commissioner—
-
-- (a) may reappoint the Government Statistician for further terms:
-- (b) may reappoint the Government Statistician without first notifying the impending vacancy or examining other applicants.
-
-1988 No 20 [s 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
+*\[Repealed\]*
 
 <a id="LMS175249"></a>
 
 #### 6 Transfer of chief executives
 
-(1) The Commissioner may recommend to the Minister that a chief executive or a Deputy Commissioner be transferred to fill a vacancy or an impending vacancy in a chief executive position.
+(1) The Commissioner may recommend to the Minister that a chief executive or the Deputy Commissioner be transferred to fill a vacancy or an impending vacancy in a chief executive position.
 
 (2) [Clause 3(11) to (14)](#LMS173675) applies to the recommendation (with any necessary modifications) as if it were a recommendation under [clause 3(10)](#LMS173675).
 
@@ -3714,6 +4529,12 @@ The Commissioner has all the rights, powers, and duties of an employer in relati
 (6) The Commissioner may make the recommendation without notifying the vacancy or impending vacancy or examining other applicants or establishing a panel.
 
 1988 No 20 [s 37A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 6(1): amended, on 3 June 2026, by [section 46(7)](../2026/23-public-service-amendment-act-2026.md#LMS1461344) of the Public Service Amendment Act 2026 (2026 No 23).
+
+</details>
 
 <a id="LMS175250"></a>
 
@@ -3748,7 +4569,9 @@ The Commissioner has all the rights, powers, and duties of an employer in relati
 (1) Subclause (2) applies if—
 
 - (a) there is a vacancy in the position of a chief executive; or
-- (b) a chief executive is absent from duty (for whatever reason) and that chief executive is unable to delegate their functions, duties, and powers under this Act to another person under [clause 2](#LMS356992) of Schedule 6.
+- (b) a chief executive is absent from duty (for whatever reason) and—
+  - (i) is unable to delegate their functions, duties, and powers under this Act to another person under [clause 2](#LMS356992) of Schedule 6; or
+  - (ii) agrees that the Commissioner make the appointment.
 
 (2) All or any of the functions, duties, and powers of the chief executive may be performed or exercised by another public service chief executive, or any person, appointed by the Commissioner to perform or exercise them.
 
@@ -3756,7 +4579,7 @@ The Commissioner has all the rights, powers, and duties of an employer in relati
 
 (4) If a new department or departmental agency or a functional chief executive role is to be established on a certain date, the Commissioner may appoint a person to act in the role whom the Commissioner thinks suitable to perform the functions and duties and exercise the powers of the chief executive of that new department or departmental agency or the functional chief executive role.
 
-(5) The appointment of an acting chief executive ceases on the date on which a chief executive of the new department or departmental agency or functional chief executive takes office.
+(5) The appointment of an acting chief executive ceases on the date on which a chief executive of a department or departmental agency, or a functional chief executive, takes office or returns to duty.
 
 (6) An appointment of an acting chief executive and acts done by them cannot be questioned in proceedings on either of the following grounds:
 
@@ -3767,11 +4590,39 @@ The Commissioner has all the rights, powers, and duties of an employer in relati
 
 1988 No 20 [s 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 9(1)(b): replaced, on 3 June 2026, by [section 46(8)](../2026/23-public-service-amendment-act-2026.md#LMS1461344) of the Public Service Amendment Act 2026 (2026 No 23).
+- Schedule 7 clause 9(5): replaced, on 3 June 2026, by [section 46(9)](../2026/23-public-service-amendment-act-2026.md#LMS1461344) of the Public Service Amendment Act 2026 (2026 No 23).
+
+</details>
+
+<a id="LMS1623655"></a>
+
+#### 9A Performance review framework
+
+The Commissioner must—
+
+- (a) develop a framework, including the criteria and process, for conducting performance reviews of chief executives; and
+- (b) consult the Minister on the framework; and
+- (c) publish the framework on an Internet site maintained by, or on behalf of, the Commission.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 9A: inserted, on 3 June 2026, by [section 46(10)](../2026/23-public-service-amendment-act-2026.md#LMS1461344) of the Public Service Amendment Act 2026 (2026 No 23).
+
+</details>
+
 <a id="LMS175253"></a>
 
 #### 10 Performance review
 
 (1) The Commissioner is responsible to the appropriate Minister for reviewing, either generally or for a particular matter, the performance of each chief executive.
+
+(1A) The Commissioner must consult, and have regard to any recommendations of, the appropriate Minister when—
+
+- (a) setting the performance expectations of a chief executive, including the key performance indicators that the chief executive is expected to meet; and
+- (b) reviewing the performance of the chief executive under this clause.
 
 (2) The Commissioner may conduct a performance review of an individual chief executive or of a group of chief executives relating to how they act together collectively (for example, of their performance as an interdepartmental executive board or the board of an interdepartmental venture).
 
@@ -3786,13 +4637,19 @@ The Commissioner has all the rights, powers, and duties of an employer in relati
 
 1988 No 20 [s 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 10(1A): inserted, on 3 June 2026, by [section 46(11)](../2026/23-public-service-amendment-act-2026.md#LMS1461344) of the Public Service Amendment Act 2026 (2026 No 23).
+
+</details>
+
 <a id="LMS197843"></a>
 
 #### 11 Special provisions for certain chief executives
 
-(1) Nothing in [clauses 1](#LMS247062), [2](#LMS180667), [3](#LMS173675), [4](#LMS175247), [6](#LMS175249), [7](#LMS175250), [8](#LMS175251), and [10](#LMS175253) applies to the Commissioner when operating as the chief executive of the Commission.
+(1) Nothing in [clauses 1](#LMS247062), [2](#LMS180667), [3](#LMS173675), [6](#LMS175249), [7](#LMS175250), [8](#LMS175251), and [10](#LMS175253) applies to the Commissioner when operating as the chief executive of the Commission.
 
-(2) Nothing in [clauses 1](#LMS247062), [2](#LMS180667), [3](#LMS173675), [4](#LMS175247), [6](#LMS175249), [7](#LMS175250), and [8](#LMS175251) applies to the Solicitor-General, and a review of the Solicitor-General’s performance under [clause 10](#LMS175253)—
+(2) Nothing in [clauses 1](#LMS247062), [2](#LMS180667), [3](#LMS173675), [6](#LMS175249), [7](#LMS175250), and [8](#LMS175251) applies to the Solicitor-General, and a review of the Solicitor-General’s performance under [clause 10](#LMS175253)—
 
 - (a) must only relate to the Solicitor-General’s responsibilities as the chief executive of the Crown Law Office; and
 - (b) must not relate to the carrying out of the independent and constitutional functions of the Solicitor-General or the performance of persons assisting the Solicitor-General in carrying out those functions.
@@ -3800,6 +4657,13 @@ The Commissioner has all the rights, powers, and duties of an employer in relati
 (3) For the purposes of this Act, the Solicitor-General is the chief executive of the Crown Law Office.
 
 1988 No 20 [s 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 11(1): amended, on 3 June 2026, by [section 46(12)](../2026/23-public-service-amendment-act-2026.md#LMS1461344) of the Public Service Amendment Act 2026 (2026 No 23).
+- Schedule 7 clause 11(2): amended, on 3 June 2026, by [section 46(12)](../2026/23-public-service-amendment-act-2026.md#LMS1461344) of the Public Service Amendment Act 2026 (2026 No 23).
+
+</details>
 
 <a id="LMS219534"></a>
 
@@ -3856,9 +4720,15 @@ The Commissioner has all the rights, powers, and duties of an employer in relati
 
 (1) The chief executive of a department or the board of an interdepartmental venture must notify the employees within the agency of appointments made by the chief executive or board.
 
-(2) This clause does not apply to appointments of acting, temporary, or casual employees or to ministerial staff.
+(2) This clause does not apply to appointments of acting employees or to ministerial staff.
 
 1988 No 20 [ss 64](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), [66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 4(2): amended, on 3 June 2026, by [section 47(1)](../2026/23-public-service-amendment-act-2026.md#LMS1461345) of the Public Service Amendment Act 2026 (2026 No 23).
+
+</details>
 
 <a id="LMS356996"></a>
 
@@ -3866,11 +4736,17 @@ The Commissioner has all the rights, powers, and duties of an employer in relati
 
 (1) The chief executive of each department and the board of each interdepartmental venture must put into place a procedure for reviewing appointments made to the public service within that agency that are the subject of a complaint by an employee in that agency.
 
-(2) The procedure must be approved by the Commissioner and must comply with the guidelines prescribed by the Commissioner.
+(2) The procedure must comply with the guidelines prescribed by the Commissioner.
 
 (3) This clause does not apply to acting appointments or to appointments of ministerial staff.
 
 1988 No 20 [ss 65](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), [66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 5(2): amended, on 3 June 2026, by [section 47(2)](../2026/23-public-service-amendment-act-2026.md#LMS1461345) of the Public Service Amendment Act 2026 (2026 No 23).
+
+</details>
 
 <a id="LMS359131"></a>
 
@@ -3898,87 +4774,79 @@ The Commissioner has all the rights, powers, and duties of an employer in relati
 
 ### Application of collective agreements to employees following reorganisations
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 3 June 2026, by [section 47(3)](../2026/23-public-service-amendment-act-2026.md#LMS1461345) of the Public Service Amendment Act 2026 (2026 No 23).
+
+</details>
+
 <a id="LMS359132"></a>
 
 #### 7 Application of collective agreements to employees following reorganisations
 
-(1) This clause limits which employees may be bound by a collective agreement that—
+<details><summary>Amendment history</summary>
 
-- (a) binds the chief executive or board of a department or an interdepartmental venture (**A**) before a transfer of functions from A to another department or interdepartmental venture (**B**) and that, as a consequence of [clauses 2](#LMS175779) and [3](#LMS175785) of Schedule 9, binds the chief executive or board of B after that transfer of functions (**collective agreement A**); or
-- (b) binds the chief executive or board of B before that transfer of functions (**collective agreement B**).
+- Schedule 8 clause 7: repealed, on 3 June 2026, by [section 47(3)](../2026/23-public-service-amendment-act-2026.md#LMS1461345) of the Public Service Amendment Act 2026 (2026 No 23).
 
-(2) After that transfer of functions,—
+</details>
 
-- (a) the only employees of B who are entitled to be bound by or enforce collective agreement A are those employees who are appointed to a position as an employee in B that has been established (whether or not previously existing in A) to enable B to carry out the transferred functions; and
-- (b) the only employees of B who are entitled to be bound by or enforce collective agreement B are those employees who hold, or are appointed to, a position as an employee other than a position referred to in paragraph (a).
-
-(3) Subclause (2) does not bind an employee to a collective agreement, or entitle an employee to be bound by or enforce a collective agreement, if the employee would not otherwise be bound by, or be entitled to be bound by or enforce, that agreement.
-
-(4) This clause limits which employees may be bound by collective agreements, and the coverage of those agreements, under [sections 76 to 80](#LMS219488) of this Act and [sections 56(1)](../2000/24-employment-relations-act-2000.md#DLM59118), [57](../2000/24-employment-relations-act-2000.md#DLM59124), [62(3)](../2000/24-employment-relations-act-2000.md#DLM59143), and [243](../2000/24-employment-relations-act-2000.md#DLM61491) of the Employment Relations Act 2000.
-
-(5) This clause does not apply to a collective agreement to the extent that the parties to the agreement agree otherwise.
-
-1988 No 20 [s 61D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
+*\[Repealed\]*
 
 ### Application of employee and reorganisation provisions to transfers of functions between public service agencies and Crown entities
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 3 June 2026, by [section 47(3)](../2026/23-public-service-amendment-act-2026.md#LMS1461345) of the Public Service Amendment Act 2026 (2026 No 23).
+
+</details>
 
 <a id="LMS359134"></a>
 
 #### 8 Application of employee and reorganisation provisions to transfers of functions between public service agencies and Crown entities
 
-This clause and [clauses 9 to 11](#LMS359135) apply to a transfer of functions from a Crown entity to a public service agency or to a transfer of functions from a public service agency to a Crown entity.
+<details><summary>Amendment history</summary>
 
-1988 No 20 [s 61B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
+- Schedule 8 clause 8: repealed, on 3 June 2026, by [section 47(3)](../2026/23-public-service-amendment-act-2026.md#LMS1461345) of the Public Service Amendment Act 2026 (2026 No 23).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS359135"></a>
 
 #### 9 Restriction of redundancy payments
 
-[Sections 88(1) and (3)](#LMS356922) and [89](#LMS356923) apply—
+<details><summary>Amendment history</summary>
 
-- (a) as if—
-  - (i) a reference to a public service employee were a reference to an employee of a Crown entity, department, or interdepartmental venture; and
-  - (ii) a reference to the employee’s current department or interdepartmental venture were a reference to the employee’s current Crown entity, department, or interdepartmental venture; and
-- (b) with all other necessary modifications.
+- Schedule 8 clause 9: repealed, on 3 June 2026, by [section 47(3)](../2026/23-public-service-amendment-act-2026.md#LMS1461345) of the Public Service Amendment Act 2026 (2026 No 23).
 
-1988 No 20 [s 61B(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS359136"></a>
 
 #### 10 Application of reorganisation provisions to collective agreements
 
-(1) The provisions specified in subclauses (2) and (3) (relating to reorganisations) apply to the extent that—
+<details><summary>Amendment history</summary>
 
-- (a) those provisions relate to a collective agreement that binds the chief executive of a Crown entity or department or the board of an interdepartmental venture before the transfer of the functions; and
-- (b) that collective agreement applies to an employee whose position in the Crown entity or department or interdepartmental venture ceases to exist as a result of the transfer of functions.
+- Schedule 8 clause 10: repealed, on 3 June 2026, by [section 47(3)](../2026/23-public-service-amendment-act-2026.md#LMS1461345) of the Public Service Amendment Act 2026 (2026 No 23).
 
-(2) [Clause 2(3) and (6)](#LMS175779) of Schedule 9 applies—
+</details>
 
-- (a) as if a reference to the public service agency whose functions have been transferred were a reference to the Crown entity or public service agency whose functions are being transferred; and
-- (b) with all other necessary modifications.
-
-(3) [Clause 3(3)](#LMS175785) of Schedule 9 applies—
-
-- (a) as if a reference to the chief executive of the public service agency whose functions have been transferred were a reference to the board of the Crown entity, or the chief executive or board of the public service agency, whose functions have been transferred; and
-- (b) with all other necessary modifications.
-
-1988 No 20 [s 61B(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
+*\[Repealed\]*
 
 <a id="LMS359137"></a>
 
 #### 11 Application of collective agreements to employees following reorganisations
 
-(1) [Clause 7](#LMS359132) applies to the extent that—
+<details><summary>Amendment history</summary>
 
-- (a) any collective agreement binds the chief executive of a Crown entity or department or the board of an interdepartmental venture before the transfer of the functions; and
-- (b) that collective agreement applies to an employee whose position in the Crown entity or department or interdepartmental venture ceases to exist as a result of the transfer of functions.
+- Schedule 8 clause 11: repealed, on 3 June 2026, by [section 47(3)](../2026/23-public-service-amendment-act-2026.md#LMS1461345) of the Public Service Amendment Act 2026 (2026 No 23).
 
-(2) [Clause 7](#LMS359132) applies in respect of the Crown entity, department, or interdepartmental venture that functions are transferred from—
+</details>
 
-- (a) as if any reference to department or interdepartmental venture A in that clause were a reference to that Crown entity or department or interdepartmental venture; and
-- (b) with all other necessary modifications.
-
-1988 No 20 [s 61B(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
+*\[Repealed\]*
 
 ### Superannuation schemes for employees of State services agencies
 
@@ -4168,6 +5036,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Public Service Amendment Act 2026 (2026 No 23): [Part 1](../2026/23-public-service-amendment-act-2026.md#LMS1461346)
 
 [Public Service (Ministry for Cities, Environment, Regions, and Transport) Order 2026](../../../secondary-legislation/pco-drafted/2026/6-public-service-ministry-for-cities-environment-regions-and-transport-order-2026.md#LMS1571174) (SL 2026/6)
 
