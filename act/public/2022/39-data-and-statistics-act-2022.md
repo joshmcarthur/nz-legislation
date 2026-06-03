@@ -9,11 +9,19 @@ assent: "2022-08-08"
 
 # Data and Statistics Act 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/39-data-and-statistics-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/39-data-and-statistics-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/39-data-and-statistics-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/39/en/2022-08-08B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/39-data-and-statistics-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/39-data-and-statistics-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/39-data-and-statistics-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/39/en/2026-06-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 3 June 2026
 
 **Assent:** 8 August 2022
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by Statistics New Zealand.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -155,7 +163,13 @@ In this Act, unless the context otherwise requires,—
 
 **regulations** means regulations made under this Act
 
-**Statistician** means the Government Statistician referred to in [section 12](#LMS418594).
+**Statistician** means the Government Statistician appointed under [section 12](#LMS418594).
+
+<details><summary>Amendment history</summary>
+
+- Section 6 **Statistician**: replaced, on 3 June 2026, by [section 55](../2026/23-public-service-amendment-act-2026.md#LMS1461361) of the Public Service Amendment Act 2026 (2026 No 23).
+
+</details>
 
 <a id="LMS421289"></a>
 
@@ -219,11 +233,20 @@ The Minister has the following functions and powers under this Act:
 
 #### 12 Government Statistician
 
-(1) There must be an officer appointed under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) to be called the Government Statistician.
+(1) A Government Statistician must be appointed by the Public Service Commissioner in accordance with [clause 3(2) to (9)](../2020/40-public-service-act-2020.md#LMS173675) of Schedule 7 of the Public Service Act 2020.
+
+(1A) [Clause 3(10) to (15)](../2020/40-public-service-act-2020.md#LMS173675) of that schedule does not apply to the appointment of the Government Statistician.
 
 (2) The Government Statistician is also the chief executive of Statistics New Zealand.
 
 1975 No 1 [s 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 12(1): replaced, on 3 June 2026, by [section 56](../2026/23-public-service-amendment-act-2026.md#LMS1461362) of the Public Service Amendment Act 2026 (2026 No 23).
+- Section 12(1A): inserted, on 3 June 2026, by [section 56](../2026/23-public-service-amendment-act-2026.md#LMS1461362) of the Public Service Amendment Act 2026 (2026 No 23).
+
+</details>
 
 <a id="LMS418595"></a>
 
@@ -1949,7 +1972,7 @@ In [section 2(1)](../1991/142-child-support-act-1991.md#DLM253157), definition o
 
 In [section 112(4)(b) and (8)](../1991/142-child-support-act-1991.md#DLM255369), replace “New Zealand Consumer” with “Consumers”.
 
-In [section 236(1)(a)](../1991/142-child-support-act-1991.md#DLM257359), after “combined)”, insert “ or any measure certified by the Government Statistician as being equivalent to that index”.
+In [section 236(1)(a)](../1991/142-child-support-act-1991.md#DLM257359), after “combined)”, insert “or any measure certified by the Government Statistician as being equivalent to that index”.
 
 In [section 236(1)(b) and (2)(b)(ii)](../1991/142-child-support-act-1991.md#DLM257359), replace “the all groups index number of the Consumer” with “the index number of the Consumers”.
 
@@ -2593,20 +2616,22 @@ In [clause 6(a)](../../../secondary-legislation/pco-drafted/2017/51-privacy-info
 
 In [regulation 3](../../../secondary-legislation/pco-drafted/2008/423-public-lending-right-for-new-zealand-authors-regulations-2008.md#DLM1702406), definition of **Statistician**, replace “section 2 of the Statistics Act 1975” with “section 6 of the Data and Statistics Act 2022”.
 
-**Legislative history**
+**Notes**
 
-2021-10-11 Introduction (Bill 81–1)
+### 1 General
 
-2021-11-09 First reading and referral to Governance and Administration Committee
+This is a consolidation of the Data and Statistics Act 2022 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2022-05-09 Reported from Governance and Administration Committee (Bill 81–2)
+### 2 Legal status
 
-2022-05-17 Second reading
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-2022-07-27 Committee of the whole House (Bill 81–3)
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-2022-08-02 Third reading
+### 3 Editorial and format changes
 
-2022-08-08 Royal assent
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-This Act is administered by Statistics New Zealand.
+### 4 Amendments incorporated in this consolidation
+
+Public Service Amendment Act 2026 (2026 No 23): [sections 55](../2026/23-public-service-amendment-act-2026.md#LMS1461361), [56](../2026/23-public-service-amendment-act-2026.md#LMS1461362)
