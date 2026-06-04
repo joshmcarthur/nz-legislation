@@ -10,7 +10,9 @@ gazetted: "2020-07-30"
 
 # Resource Management (National Environmental Standards for Marine Aquaculture) Regulations 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/170-resource-management-national-environmental-standards-for-marine-aquaculture.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/170-resource-management-national-environmental-standards-for-marine-aquaculture.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/170-resource-management-national-environmental-standards-for-marine-aquaculture.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/170/en/2020-07-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/170-resource-management-national-environmental-standards-for-marine-aquaculture.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/170-resource-management-national-environmental-standards-for-marine-aquaculture.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/170-resource-management-national-environmental-standards-for-marine-aquaculture.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/170/en/2026-06-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 4 June 2026
 
 Patsy Reddy, Governor-General
 
@@ -19,6 +21,12 @@ Patsy Reddy, Governor-General
 At Wellington this 27th day of July 2020
 
 Present:<br>The Right Hon Jacinda Ardern presiding in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Ministry for the Environment.
 
 These regulations are made under [sections 43](../../../act/public/1991/69-resource-management-act-1991.md#DLM233303) and [43A](../../../act/public/1991/69-resource-management-act-1991.md#DLM233307) of the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264)—
 
@@ -64,9 +72,7 @@ In these regulations, unless the context otherwise requires,—
 
 - (a) 20 metres around the footprint of the surface structures of an inter-tidal marine farm; or
 - (b) 20 metres from the boundary of the consented area of a sub-tidal marine farm; or
-- (c) an area of effects around the footprint of a marine farm involving fed aquaculture that is defined in a scientific report—
-  - (i) prepared by subject matter experts, using best-practice criteria for ecologically significant effect; and
-  - (ii) endorsed by the regional council
+- (c) an area of effects around the footprint of a marine farm involving fed aquaculture that is an area defined in a scientific report prepared by subject matter experts, using best-practice criteria for ecologically significant effects endorsed by the regional council
 
 **benthic environment** means all biological, physical, and chemical aspects of the foreshore and seabed
 
@@ -107,6 +113,11 @@ In these regulations, unless the context otherwise requires,—
 
 **replacement coastal permit** means a coastal permit to replace a current coastal permit for an existing marine farm in the coastal marine area
 
+**research or trial activity** means an activity undertaken for the purposes of—
+
+- (a) investigating, monitoring, or testing new equipment, species, structures, or farming techniques to improve aquaculture practices (including productivity, sustainability, animal welfare, or reduced environmental impact); or
+- (b) testing the suitability of a site for aquaculture
+
 **significant marine ecological area** means an ecosystem, a vegetation type, or the habitat of an indigenous species that has been identified as significant in—
 
 - (a) a policy statement or plan or proposed policy statement or plan to give effect to a New Zealand coastal policy statement (or identified by a similar term in one of those documents); or
@@ -131,6 +142,13 @@ In these regulations, unless the context otherwise requires,—
 - (b) does not include existing marine farms that involve fed aquaculture
 
 **therapeutants** means additives to a marine farm for the purpose of improving farmed stock health.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3 **area of interest** paragraph (c): replaced, on 4 June 2026, by [regulation 4(1)](../2026/93-resource-management-national-environmental-standards-for-marine-aquaculture.md#LMS1593081) of the Resource Management (National Environmental Standards for Marine Aquaculture) Amendment Regulations 2026 (SL 2026/93).
+- Regulation 3 **research or trial activity**: inserted, on 4 June 2026, by [regulation 4(2)](../2026/93-resource-management-national-environmental-standards-for-marine-aquaculture.md#LMS1593081) of the Resource Management (National Environmental Standards for Marine Aquaculture) Amendment Regulations 2026 (SL 2026/93).
+
+</details>
 
 <a id="LMS377325"></a>
 
@@ -255,12 +273,27 @@ The transitional, savings, and related provisions (if any) set out in [Schedule 
 - (a) replacement coastal permits for existing marine farms within an inappropriate area for existing aquaculture activities:
 - (b) replacement coastal permits for existing marine farms not within an inappropriate area for existing aquaculture activities:
 - (c) replacement coastal permits for existing marine farms that include realignment:
-- (d) replacement coastal permits for existing marine farms, involving a change to, or addition of, species to be farmed.
+- (d) replacement coastal permits for existing marine farms, involving a change to, or addition of, species to be farmed:
+- (e) applications to change or cancel consent conditions related to species, structures, or monitoring of existing coastal permits for aquaculture activities:
+- (f) research or trial activities within existing marine farms:
+- (g) coastal permits for research or trial activities in new locations.
 
-(2) These regulations do not apply—
+(2) Subclause (1)(a) to (d) do not apply—
 
 - (a) in the Tasman district, to Aquaculture Management Areas 1 (Waikato), 2 (Puramakau), and 3 (Te Kumara), or to the Wainui Bay spat catching farms, as defined and mapped in [Part 1](#LMS377409) of Schedule 5:
 - (b) in the Waikato region, to the Wilson Bay Marine Farming Zone as defined and mapped in [Part 2](#LMS377413) of Schedule 5 (other than in the area defined in Part 2 of Schedule 5 by the co-ordinates set out opposite the item relating to Part of Wilson Bay Marine Farming Zone subject to these regulations).
+
+(3) If a coastal permit is granted under [regulation 50](#LMS1619788), [53](#LMS1619791), [56](#LMS1619795), [62](#LMS1619802), or [65](#LMS1619805), the provisions in [Part 2](#LMS377349), [3](#LMS377364), or [4](#LMS377391) do not apply to that permit.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11(1)(e): inserted, on 4 June 2026, by [regulation 5(1)](../2026/93-resource-management-national-environmental-standards-for-marine-aquaculture.md#LMS1593082) of the Resource Management (National Environmental Standards for Marine Aquaculture) Amendment Regulations 2026 (SL 2026/93).
+- Regulation 11(1)(f): inserted, on 4 June 2026, by [regulation 5(1)](../2026/93-resource-management-national-environmental-standards-for-marine-aquaculture.md#LMS1593082) of the Resource Management (National Environmental Standards for Marine Aquaculture) Amendment Regulations 2026 (SL 2026/93).
+- Regulation 11(1)(g): inserted, on 4 June 2026, by [regulation 5(1)](../2026/93-resource-management-national-environmental-standards-for-marine-aquaculture.md#LMS1593082) of the Resource Management (National Environmental Standards for Marine Aquaculture) Amendment Regulations 2026 (SL 2026/93).
+- Regulation 11(2): amended, on 4 June 2026, by [regulation 5(2)](../2026/93-resource-management-national-environmental-standards-for-marine-aquaculture.md#LMS1593082) of the Resource Management (National Environmental Standards for Marine Aquaculture) Amendment Regulations 2026 (SL 2026/93).
+- Regulation 11(3): inserted, on 4 June 2026, by [regulation 5(3)](../2026/93-resource-management-national-environmental-standards-for-marine-aquaculture.md#LMS1593082) of the Resource Management (National Environmental Standards for Marine Aquaculture) Amendment Regulations 2026 (SL 2026/93).
+
+</details>
 
 <a id="LMS377349"></a>
 
@@ -359,6 +392,7 @@ The following are matters over which discretion is restricted for replacement co
   - (i) continued reasonable public access (including recreational access) in the vicinity of the marine farm; and
   - (ii) navigational safety, including the provision of navigation warning devices and signs; and
   - (iii) with respect to colour, the visibility and coherent appearance of marine farm structures:
+  - (iv) Māori access to coastal areas of cultural significance:
 - (e) the integrity and security of the structures, including the anchoring systems:
 - (f) the effects of the activity on matters identified in the report required by [clause 5](#LMS377425) of Schedule 6:
 - (g) the effects of the activity on reefs, biogenic habitat, and regionally significant benthic species within the area of interest:
@@ -369,6 +403,12 @@ The following are matters over which discretion is restricted for replacement co
 - (l) information, monitoring, and reporting requirements:
 - (m) administrative charges, coastal occupation charges, financial contributions:
 - (n) bonds or any alternative measures to recover the cost of repairing or removing abandoned or derelict structures and reinstating the environment.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 18(d)(iv): inserted, on 4 June 2026, by [regulation 6](../2026/93-resource-management-national-environmental-standards-for-marine-aquaculture.md#LMS1593083) of the Resource Management (National Environmental Standards for Marine Aquaculture) Amendment Regulations 2026 (SL 2026/93).
+
+</details>
 
 <a id="LMS377357"></a>
 
@@ -390,7 +430,13 @@ The following are matters over which discretion is restricted for replacement co
 (3) The matters listed in subclause (2) apply in addition to the matters over which discretion is restricted by—
 
 - (a) [regulation 18](#LMS377356); and
-- (b) [regulations 20](#LMS377358), [21](#LMS377359), and [22](#LMS377360), if applicable.
+- (b) [regulations 20](#LMS377358) and [21](#LMS377359) if applicable.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 19(3)(b): amended, on 4 June 2026, by [regulation 7](../2026/93-resource-management-national-environmental-standards-for-marine-aquaculture.md#LMS1593084) of the Resource Management (National Environmental Standards for Marine Aquaculture) Amendment Regulations 2026 (SL 2026/93).
+
+</details>
 
 <a id="LMS377358"></a>
 
@@ -433,7 +479,13 @@ The following are matters over which discretion is restricted for replacement co
 (3) The matters listed in subclause (2) apply in addition to the matters over which discretion is restricted by—
 
 - (a) [regulation 18](#LMS377356); and
-- (b) [regulations 19](#LMS377357) and [20](#LMS377358), if applicable.
+- (b) [regulation 20](#LMS377358), if applicable.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 22(3)(b): amended, on 4 June 2026, by [regulation 8](../2026/93-resource-management-national-environmental-standards-for-marine-aquaculture.md#LMS1593085) of the Resource Management (National Environmental Standards for Marine Aquaculture) Amendment Regulations 2026 (SL 2026/93).
+
+</details>
 
 ### Miscellaneous
 
@@ -447,12 +499,18 @@ A regional council may, in its plan or proposed plan, have a more lenient rule f
 
 #### 24 Notification
 
-(1) Applications for replacement coastal permits under [regulation 14](#LMS377351) must not be publicly notified or given limited notification, unless public or limited notification is required under the Act.
+(1) Applications for replacement coastal permits under [regulation 14](#LMS377351) must not be publicly notified.
 
-(2) Applications described in subclause (1) must not be publicly notified (but limited notification is not precluded) if—
+(2) Applications described in subclause (1) may be given limited notification if—
 
 - (a) the applicant has not undertaken the process outlined in [Schedule 6](#LMS377426) within the previous 12 months; or
 - (b) the application does not include the report required by [clause 5](#LMS377425) of that schedule.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 24: replaced, on 4 June 2026, by [regulation 9](../2026/93-resource-management-national-environmental-standards-for-marine-aquaculture.md#LMS1593087) of the Resource Management (National Environmental Standards for Marine Aquaculture) Amendment Regulations 2026 (SL 2026/93).
+
+</details>
 
 <a id="LMS377391"></a>
 
@@ -462,17 +520,25 @@ A regional council may, in its plan or proposed plan, have a more lenient rule f
 
 #### 25 Application of this Part
 
-(1) This Part applies only to existing marine farms that first obtained a coastal permit before the date on which these regulations come into force.
+(1) *\[Revoked\]*
 
-(2) However, this Part does not apply—
+(2) This Part does not apply—
 
 - (a) to an existing marine farm that is in an inappropriate area for existing aquaculture activities; or
 - (b) if an application proposes—
   - (i) a complete change in consented species, to paua or species that do not involve fed aquaculture, and requires a complete change of all structures:
   - (ii) a complete change in consented species to finfish from a species not involving fed aquaculture:
   - (iii) a complete change in consented species to scampi, rock lobster, or crabs, or the addition of any of those species:
-- (c) to any marine farm consented solely for the purpose of spat catching:
-- (d) to the addition of spat catching to an existing marine farm.
+- (c) to any marine farm consented solely for the purpose of spat catching.
+- (d) *\[Revoked\]*
+
+<details><summary>Amendment history</summary>
+
+- Regulation 25(1): revoked, on 4 June 2026, by [regulation 10(1)](../2026/93-resource-management-national-environmental-standards-for-marine-aquaculture.md#LMS1593088) of the Resource Management (National Environmental Standards for Marine Aquaculture) Amendment Regulations 2026 (SL 2026/93).
+- Regulation 25(2): amended, on 4 June 2026, by [regulation 10(2)](../2026/93-resource-management-national-environmental-standards-for-marine-aquaculture.md#LMS1593088) of the Resource Management (National Environmental Standards for Marine Aquaculture) Amendment Regulations 2026 (SL 2026/93).
+- Regulation 25(2)(d): revoked, on 4 June 2026, by [regulation 10(1)](../2026/93-resource-management-national-environmental-standards-for-marine-aquaculture.md#LMS1593088) of the Resource Management (National Environmental Standards for Marine Aquaculture) Amendment Regulations 2026 (SL 2026/93).
+
+</details>
 
 ### Replacement coastal permits in respect of change in consented species only
 
@@ -530,10 +596,10 @@ A regional council may, in its plan or proposed plan, have a more lenient rule f
 
 (1) The following activities, applied to an existing marine farm, are restricted discretionary activities:
 
-- (a) either—
-  - (i) a complete change in the consented species to be farmed; or
-  - (ii) the addition of 1 or more new species to the existing consented species; and
-- (b) a change to the form of the subsurface structures (but without changing the surface structures, anchors, or any other structures on the seabed).
+- (a) an activity that is both—
+  - (i) a complete change in the consented species to be farmed or the addition of 1 or more new species to the existing consented species; and
+  - (ii) a change to the form of the subsurface structures (but without changing the surface structures, anchors, or any other structures on the seabed):
+- (b) an activity that is a change only to the form of the subsurface structures (but without changing the surface structures, anchors, or any other structures on the seabed) that does not involve a change in species.
 
 (2) Subclause (1) applies if, when an application is made for a replacement coastal permit, all of the following requirements are met:
 
@@ -544,6 +610,12 @@ A regional council may, in its plan or proposed plan, have a more lenient rule f
 
 (3) This regulation does not apply to an application involving the farming of finfish.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 29(1): replaced, on 4 June 2026, by [regulation 11](../2026/93-resource-management-national-environmental-standards-for-marine-aquaculture.md#LMS1593089) of the Resource Management (National Environmental Standards for Marine Aquaculture) Amendment Regulations 2026 (SL 2026/93).
+
+</details>
+
 <a id="LMS377372"></a>
 
 #### 30 Matters over which discretion is restricted for replacement coastal permits under regulation 29
@@ -552,11 +624,19 @@ A regional council may, in its plan or proposed plan, have a more lenient rule f
 
 (2) The matters referred to in subclause (1) are as follows:
 
-- (a) the genetic effects on wild populations of farmed species escaping; and
-- (b) the biosecurity effects arising from the farming of the new species; and
-- (c) hydrodynamic effects.
+- (a) if [regulation 29(1)(a)](#LMS377371) applies, the genetic effects on wild populations of farmed species escaping; and
+- (b) if [regulation 29(1)(a)](#LMS377371) applies, the biosecurity effects arising from the farming of the new species; and
+- (c) if [regulation 29(1)(a) or (b)](#LMS377371) applies, hydrodynamic effects.
 
 (3) The matters listed in subclause (2) apply in addition to the matters over which discretion is restricted by [regulation 18](#LMS377356).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 30(2)(a): amended, on 4 June 2026, by [regulation 12(1)](../2026/93-resource-management-national-environmental-standards-for-marine-aquaculture.md#LMS1593090) of the Resource Management (National Environmental Standards for Marine Aquaculture) Amendment Regulations 2026 (SL 2026/93).
+- Regulation 30(2)(b): amended, on 4 June 2026, by [regulation 12(2)](../2026/93-resource-management-national-environmental-standards-for-marine-aquaculture.md#LMS1593090) of the Resource Management (National Environmental Standards for Marine Aquaculture) Amendment Regulations 2026 (SL 2026/93).
+- Regulation 30(2)(c): amended, on 4 June 2026, by [regulation 12(3)](../2026/93-resource-management-national-environmental-standards-for-marine-aquaculture.md#LMS1593090) of the Resource Management (National Environmental Standards for Marine Aquaculture) Amendment Regulations 2026 (SL 2026/93).
+
+</details>
 
 <a id="LMS377373"></a>
 
@@ -577,12 +657,12 @@ A regional council may, in its plan or proposed plan, have a more lenient rule f
 
 (1) The following activities, applied to an existing marine farm, are restricted discretionary activities:
 
-- (a) either—
-  - (i) a complete change in the consented species to be farmed; or
-  - (ii) a change in the consented species to be farmed by the addition of—
-    - (A) 1 or more species not involving fed aquaculture; or
-    - (B) paua; and
-- (b) a change to any of the marine farm structures.
+- (a) an activity that is both—
+  - (i) either of the following:
+    - (A) a complete change in the consented species to be farmed:
+    - (B) a change in the consented species to be farmed by the addition of 1 or more species not involving fed aquaculture or by the addition of paua; and
+  - (ii) a change to any of the marine farm structures:
+- (b) an activity that is a change to any of the marine farm structures that does not involve a change in species.
 
 (2) Subclause (1) applies if, when an application is made for a replacement coastal permit, all of the following requirements are met:
 
@@ -591,6 +671,12 @@ A regional council may, in its plan or proposed plan, have a more lenient rule f
 - (c) the area to be occupied is the same as, or less than, the area authorised by the current coastal permit.
 
 (3) This regulation does not apply to an application involving the farming of finfish.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 32(1): replaced, on 4 June 2026, by [regulation 13](../2026/93-resource-management-national-environmental-standards-for-marine-aquaculture.md#LMS1593091) of the Resource Management (National Environmental Standards for Marine Aquaculture) Amendment Regulations 2026 (SL 2026/93).
+
+</details>
 
 <a id="LMS377376"></a>
 
@@ -606,6 +692,7 @@ A regional council may, in its plan or proposed plan, have a more lenient rule f
 - (d) the layout, positioning, density, lighting, and marking of marine farm structures within a marine farm for the purpose of ensuring—
   - (i) continued reasonable public access (including recreational access) in the vicinity of the marine farm; and
   - (ii) navigational safety, including the provision of navigation warning devices and signs:
+  - (iii) Māori access to coastal areas of cultural significance:
 - (e) the integrity and security of the structures, including the anchoring systems:
 - (f) the effects of the activity on matters identified in the report required by [clause 5](#LMS377425) of Schedule 6:
 - (g) the effects of the activity on reefs, biogenic habitat, and regionally significant benthic species within the area of interest:
@@ -622,6 +709,12 @@ A regional council may, in its plan or proposed plan, have a more lenient rule f
 - (r) if a change to surface structures is proposed, conditions relating to the effects of the visual appearance of the surface structures in relation to location, density, materials used, colour, and reflectivity:
 - (s) administrative charges, coastal occupation charges, financial contributions:
 - (t) bonds or any alternative measures to recover the cost of repairing or removing abandoned or derelict structures and reinstating the environment.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 33(2)(d)(iii): inserted, on 4 June 2026, by [regulation 14](../2026/93-resource-management-national-environmental-standards-for-marine-aquaculture.md#LMS1593092) of the Resource Management (National Environmental Standards for Marine Aquaculture) Amendment Regulations 2026 (SL 2026/93).
+
+</details>
 
 <a id="LMS377377"></a>
 
@@ -650,6 +743,8 @@ A regional council may, in its plan or proposed plan, have a more lenient rule f
 - (b) a change to any of the marine farm structures; and
 - (c) the realignment of the existing marine farm to an area outside an inappropriate area for existing aquaculture activities.
 
+(1A) An activity that is a realignment of the existing marine farm to an area outside an inappropriate area for existing aquaculture activities that is a change to any of the marine farm structures and does not involve a change in species is a restricted discretionary activity.
+
 (2) Subclause (1) applies if, when application is made for a replacement coastal permit, all of the following requirements are met:
 
 - (a) there is a current coastal permit under the Act for the existing marine farm to occupy the coastal marine area:
@@ -666,6 +761,12 @@ A regional council may, in its plan or proposed plan, have a more lenient rule f
 
 (3) This regulation does not apply to an application involving the farming of finfish.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 35(1A): inserted, on 4 June 2026, by [regulation 15](../2026/93-resource-management-national-environmental-standards-for-marine-aquaculture.md#LMS1593093) of the Resource Management (National Environmental Standards for Marine Aquaculture) Amendment Regulations 2026 (SL 2026/93).
+
+</details>
+
 <a id="LMS377380"></a>
 
 #### 36 Matters over which discretion is restricted for replacement coastal permits under regulation 35
@@ -680,6 +781,7 @@ A regional council may, in its plan or proposed plan, have a more lenient rule f
 - (d) the layout, positioning, density, lighting, and marking of marine farm structures within a marine farm for the purpose of ensuring—
   - (i) continued reasonable public access (including recreational access) in the vicinity of the marine farm; and
   - (ii) navigational safety, including the provision of navigation warning devices and signs:
+  - (iii) Māori access to coastal areas of cultural significance:
 - (e) the integrity and security of the structures, including the anchoring systems:
 - (f) the effects of the activity on matters identified in the report required by [clause 5](#LMS377425) of Schedule 6:
 - (g) the effects of the activity on reefs, biogenic habitat, and regionally significant benthic species within the area of interest:
@@ -701,6 +803,12 @@ A regional council may, in its plan or proposed plan, have a more lenient rule f
 - (w) if a change to surface structures is proposed, conditions relating to the effects of the visual appearance of the surface structures in relation to location, density, materials used, colour, and reflectivity:
 - (x) administrative charges, coastal occupation charges, financial contributions:
 - (y) bonds or any alternative measures to recover the cost of repairing or removing abandoned or derelict structures and reinstating the environment.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 36(2)(d)(iii): inserted, on 4 June 2026, by [regulation 16](../2026/93-resource-management-national-environmental-standards-for-marine-aquaculture.md#LMS1593094) of the Resource Management (National Environmental Standards for Marine Aquaculture) Amendment Regulations 2026 (SL 2026/93).
+
+</details>
 
 <a id="LMS377381"></a>
 
@@ -748,6 +856,7 @@ A regional council may, in its plan or proposed plan, have a more lenient rule f
 - (d) the layout, positioning, density, lighting, and marking of marine farm structures within a marine farm for the purpose of ensuring—
   - (i) continued reasonable public access (including recreational access) in the vicinity of the marine farm; and
   - (ii) navigational safety, including the provision of navigation warning devices and signs:
+  - (iii) Māori access to coastal areas of cultural significance:
 - (e) the integrity and security of the structures, including the anchoring systems:
 - (f) the effects of the activity on matters identified in the report required by [clause 5](#LMS377425) of Schedule 6:
 - (g) the biosecurity effects arising from the farming of the new species:
@@ -769,6 +878,12 @@ A regional council may, in its plan or proposed plan, have a more lenient rule f
 - (w) hydrodynamic effects:
 - (x) administrative charges, coastal occupation charges, financial contributions:
 - (y) bonds, or any alternative mechanisms to recover the cost of the repair or removal of abandoned or derelict structures and reinstatement of the environment.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 39(2)(d)(iii): inserted, on 4 June 2026, by [regulation 17](../2026/93-resource-management-national-environmental-standards-for-marine-aquaculture.md#LMS1593095) of the Resource Management (National Environmental Standards for Marine Aquaculture) Amendment Regulations 2026 (SL 2026/93).
+
+</details>
 
 <a id="LMS377385"></a>
 
@@ -809,12 +924,912 @@ A regional council may, in its plan or proposed plan, adopt a more lenient rule 
 
 #### 44 Notification
 
-(1) Applications for replacement coastal permits under [regulations 26](#LMS377367) and [29](#LMS377371) must not be publicly notified or given limited notification unless public or limited notification is required under the Act.
+(1) Applications for replacement coastal permits under [regulation 26](#LMS377367) or [29](#LMS377371) must not be publicly notified.
 
-(2) Applications described in subclause (1) must not be publicly notified (but limited notification is not precluded) if—
+(2) Applications described in subclause (1) may be given limited notification if—
 
 - (a) the applicant has not undertaken the process outlined in [Schedule 6](#LMS377426) within the previous 12 months; or
 - (b) the application does not include the report required by [clause 5](#LMS377425) of that schedule.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 44: replaced, on 4 June 2026, by [regulation 18](../2026/93-resource-management-national-environmental-standards-for-marine-aquaculture.md#LMS1593097) of the Resource Management (National Environmental Standards for Marine Aquaculture) Amendment Regulations 2026 (SL 2026/93).
+
+</details>
+
+<a id="LMS1619811"></a>
+
+## Part 5 Regulation of research or trial activities
+
+<details><summary>Amendment history</summary>
+
+- Part 5: inserted, on 4 June 2026, by [regulation 19](../2026/93-resource-management-national-environmental-standards-for-marine-aquaculture.md#LMS1593143) of the Resource Management (National Environmental Standards for Marine Aquaculture) Amendment Regulations 2026 (SL 2026/93).
+
+</details>
+
+<a id="LMS1619783"></a>
+
+#### 45 Interpretation
+
+In this Part, **offshore** means a location—
+
+- (a) not within 2 km of mean high-water springs; or
+- (b) not within the harbours and other areas described in [Schedule 3](#LMS377398).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 45: inserted, on 4 June 2026, by [regulation 19](../2026/93-resource-management-national-environmental-standards-for-marine-aquaculture.md#LMS1593143) of the Resource Management (National Environmental Standards for Marine Aquaculture) Amendment Regulations 2026 (SL 2026/93).
+
+</details>
+
+<a id="LMS1619784"></a>
+
+#### 46 Research or trial activities within existing marine farms for up to 12 months and under 20 m<sup>2</sup>: permitted activity
+
+(1) Establishing structures or equipment for research or trial activities within an existing marine farm is a permitted activity.
+
+(2) Subclause (1) applies if all of the following requirements are met:
+
+- (a) the activity is within the consented area of an existing marine farm:
+- (b) the person undertaking the activity must either hold the existing consent for the marine farm or have written permission from the existing consent holder:
+- (c) the activity is solely for research or trial purposes:
+- (d) the activity is not an aquaculture activity:
+- (e) the area occupied by the activity (excluding its associated mooring and anchorage systems (if relevant)) does not exceed 20 m<sup>2</sup>:
+- (f) the maximum height of any surface structures associated with the activity does not exceed 2.5 m:
+- (g) the activity is for a period not exceeding 12 months:
+- (h) during the period starting when the activity commences and ending 6 months after the activity concludes, a new research or trial activity is not undertaken in the same location in accordance with this regulation:
+- (i) before the person undertakes the activity, the person must notify in writing the regional council, Harbourmaster, and tangata whenua of the actual position of the structures, equipment, and any associated mooring and anchorage systems that have been deployed:
+- (j) structures, equipment, and associated mooring and anchorage systems deployed are maintained in good structural condition and in an effective capacity at all times:
+- (k) the structures and equipment are not located in a position that—
+  - (i) is inconsistent with a resource consent condition that applies to the existing marine farm that explicitly prevents structures from being placed or established; or
+  - (ii) will obstruct access by water to any wharf, landing place, boat ramp, slipway, navigational channel, or mooring; or
+  - (iii) will restrict navigation, unless a relevant exemption granted by a regional council applies; or
+  - (iv) causes, or has potential to cause, loss of life or injury to any person; or
+  - (v) causes damage to any vessel or property:
+- (l) the person undertaking the permitted activity must provide notice to the council at least 20 working days, and no more than 60 working days, before the activity is undertaken.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 46: inserted, on 4 June 2026, by [regulation 19](../2026/93-resource-management-national-environmental-standards-for-marine-aquaculture.md#LMS1593143) of the Resource Management (National Environmental Standards for Marine Aquaculture) Amendment Regulations 2026 (SL 2026/93).
+
+</details>
+
+<a id="LMS1619785"></a>
+
+#### 47 Research or trial activities within existing marine farms for up to 3 years and under 2 ha: controlled activity
+
+(1) Establishing structures or equipment for research or trial activities within an existing marine farm is a controlled activity.
+
+(2) Subclause (1) applies if, when an application is made, all of the following requirements are met:
+
+- (a) the activity is within the consented area of an existing marine farm:
+- (b) the person undertaking the activity must either hold the existing consent for the marine farm or have written permission from the existing consent holder:
+- (c) the activity is solely for research or trial purposes:
+- (d) the activity is not an aquaculture activity:
+- (e) the area occupied by the activity (excluding its associated mooring and anchorage systems (if relevant)) does not exceed 2 ha:
+- (f) the maximum height of any surface structures associated with the activity does not exceed—
+  - (i) 2.5 m; or
+  - (ii) if offshore, 5 m:
+- (g) the activity is for a period not exceeding 3 years and is no longer than the term remaining under the consent for the existing marine farm:
+- (h) during the period starting when the activity commences and ending 6 months after the activity concludes, a new research or trial activity is not undertaken in the same location in accordance with this regulation:
+- (i) the structures and equipment are not located in a position that is inconsistent with a resource consent condition that applies to the existing marine farm that explicitly prevents structures from being placed or established.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 47: inserted, on 4 June 2026, by [regulation 19](../2026/93-resource-management-national-environmental-standards-for-marine-aquaculture.md#LMS1593143) of the Resource Management (National Environmental Standards for Marine Aquaculture) Amendment Regulations 2026 (SL 2026/93).
+
+</details>
+
+<a id="LMS1619786"></a>
+
+#### 48 Matters of control
+
+(1) In relation to activities applied for under [regulation 47](#LMS1619785), control is restricted to the matters listed in subclause (2).
+
+(2) The matters referred to in subclause (1) are as follows:
+
+- (a) the duration and lapsing of the coastal permit:
+- (b) review conditions:
+- (c) the layout, positioning, density, lighting, and marking of structures within the consented area for the purpose of ensuring—
+  - (i) continued reasonable public access (including recreational access) in the vicinity of the activity; and
+  - (ii) navigational safety, including the provision of navigation warning devices and signs:
+- (d) the integrity and security of the structures, including the anchoring systems:
+- (e) the effects of the activity on matters identified in the report required by [clause 5](#LMS377425) of Schedule 6:
+- (f) the effects of the activity on reefs, biogenic habitat, and regionally significant benthic species within 20 m from the boundary of the consented area:
+- (g) management practices to minimise adverse interactions between marine mammals or seabirds and the activity, including entanglements, injury, and mortality:
+- (h) the management of biosecurity risks:
+- (i) the management of the effects on the environment of noise, rubbish, and debris:
+- (j) information, monitoring, and reporting requirements:
+- (k) if in an outstanding area, the effects on the values and characteristics that make the area outstanding:
+- (l) if the activity is not offshore, conditions relating to the effects of the visual appearance of the surface structures in relation to location, density, materials used, colour, and reflectivity:
+- (m) administrative charges, coastal occupation charges, and financial contributions:
+- (n) bonds or any alternative measures to recover the cost of repairing or removing abandoned or derelict structures and reinstating the environment.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 48: inserted, on 4 June 2026, by [regulation 19](../2026/93-resource-management-national-environmental-standards-for-marine-aquaculture.md#LMS1593143) of the Resource Management (National Environmental Standards for Marine Aquaculture) Amendment Regulations 2026 (SL 2026/93).
+
+</details>
+
+<a id="LMS1619787"></a>
+
+#### 49 Views of tangata whenua
+
+(1) Subclause (2) applies if an applicant for an activity under [regulation 47](#LMS1619785) has not—
+
+- (a) undertaken the process outlined in [Schedule 6](#LMS377426) within the previous 12 months; or
+- (b) included the report required by [clause 5](#LMS377425) of that schedule.
+
+(2) [Regulation 48(2)(e)](#LMS1619786) applies as if it read “the effects of the activity on tangata whenua values”.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 49: inserted, on 4 June 2026, by [regulation 19](../2026/93-resource-management-national-environmental-standards-for-marine-aquaculture.md#LMS1593143) of the Resource Management (National Environmental Standards for Marine Aquaculture) Amendment Regulations 2026 (SL 2026/93).
+
+</details>
+
+<a id="LMS1619788"></a>
+
+#### 50 Research or trial activities that involve aquaculture activities for up to 7 years and under 4 ha (excluding fed aquaculture): controlled activity
+
+(1) Establishing research or trial activities within an existing marine farm is a controlled activity.
+
+(2) Subclause (1) applies if, when an application is made, all of the following requirements are met:
+
+- (a) the activity is within the consented area of an existing marine farm:
+- (b) the activity does not involve fed aquaculture:
+- (c) the person undertaking the activity must either hold the existing consent for the marine farm or have written permission from the existing consent holder:
+- (d) the activity is solely for research or trial purposes:
+- (e) the area occupied by the activity (excluding its associated mooring and anchorage systems (if relevant)) does not exceed 4 ha:
+- (f) the maximum height of any surface structures associated with the activity does not exceed—
+  - (i) 2.5 m; or
+  - (ii) if offshore, 5 m:
+- (g) the structures and equipment are not located in a position that is inconsistent with a resource consent condition that applies to the existing marine farm that explicitly prevents structures from being placed or established:
+- (h) the activity is for a period not exceeding 7 years and is no longer than the term remaining under the consent for the existing marine farm:
+- (i) during the period starting when the activity commences and ending 6 months after the activity concludes, a new research or trial activity is not undertaken in the same location in accordance with this regulation.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 50: inserted, on 4 June 2026, by [regulation 19](../2026/93-resource-management-national-environmental-standards-for-marine-aquaculture.md#LMS1593143) of the Resource Management (National Environmental Standards for Marine Aquaculture) Amendment Regulations 2026 (SL 2026/93).
+
+</details>
+
+<a id="LMS1619789"></a>
+
+#### 51 Matters of control
+
+(1) In relation to activities applied for under [regulation 50](#LMS1619788), control is restricted to the matters listed in subclause (2).
+
+(2) The matters referred to in subclause (1) are as follows:
+
+- (a) the duration and lapsing of the coastal permit:
+- (b) review conditions:
+- (c) the layout, positioning, density, lighting, and marking of structures within the consented area for the purpose of ensuring—
+  - (i) continued reasonable public access (including recreational access) in the vicinity of the activity; and
+  - (ii) navigational safety, including the provision of navigation warning devices and signs:
+- (d) the integrity and security of the structures, including the anchoring systems:
+- (e) the effects of the activity on matters identified in the report required by [clause 5](#LMS377425) of Schedule 6:
+- (f) the effects of the activity on reefs, biogenic habitat, and regionally significant benthic species within 20 m from the boundary of the consented area:
+- (g) management practices to minimise adverse interactions between marine mammals or seabirds and the activity, including entanglements, injury, and mortality:
+- (h) the management of biosecurity risks:
+- (i) the management of the effects on the environment of noise, rubbish, and debris:
+- (j) the genetic effects on wild populations of farmed species escaping:
+- (k) information, monitoring, and reporting requirements:
+- (l) if in an outstanding area, the effects on the values and characteristics that make the area outstanding:
+- (m) if the activity is not offshore, conditions relating to the effects of the visual appearance of the surface structures in relation to location, density, materials used, colour, and reflectivity:
+- (n) administrative charges, coastal occupation charges, and financial contributions:
+- (o) bonds or any alternative measures to recover the cost of repairing or removing abandoned or derelict structures and reinstating the environment.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 51: inserted, on 4 June 2026, by [regulation 19](../2026/93-resource-management-national-environmental-standards-for-marine-aquaculture.md#LMS1593143) of the Resource Management (National Environmental Standards for Marine Aquaculture) Amendment Regulations 2026 (SL 2026/93).
+
+</details>
+
+<a id="LMS1619790"></a>
+
+#### 52 Views of tangata whenua
+
+(1) Subclause (2) applies if an applicant for an activity under [regulation 50](#LMS1619788) has not—
+
+- (a) undertaken the process outlined in [Schedule 6](#LMS377426) within the previous 12 months; or
+- (b) included the report required by [clause 5](#LMS377425) of that schedule.
+
+(2) [Regulation 51(2)(e)](#LMS1619789) applies as if it read “the effects of the activity on tangata whenua values”.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 52: inserted, on 4 June 2026, by [regulation 19](../2026/93-resource-management-national-environmental-standards-for-marine-aquaculture.md#LMS1593143) of the Resource Management (National Environmental Standards for Marine Aquaculture) Amendment Regulations 2026 (SL 2026/93).
+
+</details>
+
+<a id="LMS1619791"></a>
+
+#### 53 Research or trial activities that involve fed aquaculture activities for up to 7 years and under 4 ha within marine farm already consented for fed aquaculture: controlled activity
+
+(1) Establishing research or trial activities involving fed aquaculture within an existing marine farm already consented for fed aquaculture is a controlled activity.
+
+(2) Subclause (1) applies if, when an application is made, all of the following requirements are met:
+
+- (a) the activity (including associated mooring and anchorage systems) is within the consented area of an existing marine farm authorised for fed aquaculture:
+- (b) the person undertaking the activity must either hold the existing consent for the marine farm or have written permission from the existing consent holder:
+- (c) the activity is solely for research or trial purposes:
+- (d) the area occupied by the activity does not exceed 4 ha (excluding associated mooring and anchorage systems):
+- (e) if the activity is not offshore, the maximum height of any surface structures associated with the activity does not exceed 5 m:
+- (f) the structures and equipment are not located in a position that is inconsistent with a resource consent condition that applies to the existing marine farm that explicitly prevents structures from being placed or established:
+- (g) the activity is for a period not exceeding 7 years and is no longer than the term remaining under the consent for the existing marine farm:
+- (h) during the period starting when the activity commences and ending 6 months after the activity concludes, a new research or trial activity is not undertaken in the same location in accordance with this regulation.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 53: inserted, on 4 June 2026, by [regulation 19](../2026/93-resource-management-national-environmental-standards-for-marine-aquaculture.md#LMS1593143) of the Resource Management (National Environmental Standards for Marine Aquaculture) Amendment Regulations 2026 (SL 2026/93).
+
+</details>
+
+<a id="LMS1619793"></a>
+
+#### 54 Matters of control
+
+(1) In relation to activities applied for under [regulation 53](#LMS1619791), control is restricted to the matters listed in subclause (2).
+
+(2) The matters referred to in subclause (1) are as follows:
+
+- (a) the duration and lapsing of the coastal permit:
+- (b) review conditions:
+- (c) the layout, positioning, density, lighting, and marking of structures within the consented area for the purpose of ensuring—
+  - (i) continued reasonable public access (including recreational access) in the vicinity of the activity; and
+  - (ii) navigational safety, including the provision of navigation warning devices and signs:
+- (d) the integrity and security of the structures, including the anchoring systems:
+- (e) the effects of the activity on matters identified in the report required by [clause 5](#LMS377425) of Schedule 6:
+- (f) the effects of the activity on reefs, biogenic habitat, and regionally significant benthic species within a defined area:
+- (g) management practices to minimise adverse interactions between marine mammals or seabirds and the activity, including entanglements, injury, and mortality:
+- (h) the management of biosecurity risks:
+- (i) the management of the effects on the environment of noise, rubbish, and debris:
+- (j) the genetic effects on wild populations of farmed species escaping:
+- (k) the effects on water quality:
+- (l) information, monitoring, and reporting requirements:
+- (m) if in an outstanding area, the effects on the values and characteristics that make the area outstanding:
+- (n) if the activity is not offshore, conditions relating to the effects of the visual appearance of the surface structures in relation to location, density, materials used, colour, and reflectivity:
+- (o) administrative charges, coastal occupation charges, financial contributions:
+- (p) bonds or any alternative measures to recover the cost of repairing or removing abandoned or derelict structures and reinstating the environment:
+- (q) the use of antibiotics and therapeutants in the activity:
+- (r) the degree of exclusive occupation, if sought:
+- (s) underwater lighting and lighting of structures:
+- (t) management practices to minimise shark interactions with the activity.
+
+(3) In subclause (2)(f), **defined area** means—
+
+- (a) the footprint of the activity; and
+- (b) an area of effects around the footprint of the activity identified in a scientific report prepared by subject matter experts using best-practice criteria for ecologically significant effects endorsed by the regional council.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 54: inserted, on 4 June 2026, by [regulation 19](../2026/93-resource-management-national-environmental-standards-for-marine-aquaculture.md#LMS1593143) of the Resource Management (National Environmental Standards for Marine Aquaculture) Amendment Regulations 2026 (SL 2026/93).
+
+</details>
+
+<a id="LMS1619794"></a>
+
+#### 55 Views of tangata whenua
+
+(1) Subclause (2) applies if an applicant for an activity under [regulation 53](#LMS1619791) has not—
+
+- (a) undertaken the process outlined in [Schedule 6](#LMS377426) within the previous 12 months; or
+- (b) included the report required by [clause 5](#LMS377425) of that schedule.
+
+(2) [Regulation 54(2)(e)](#LMS1619793) applies as if it read “the effects of the activity on tangata whenua values”.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 55: inserted, on 4 June 2026, by [regulation 19](../2026/93-resource-management-national-environmental-standards-for-marine-aquaculture.md#LMS1593143) of the Resource Management (National Environmental Standards for Marine Aquaculture) Amendment Regulations 2026 (SL 2026/93).
+
+</details>
+
+<a id="LMS1619795"></a>
+
+#### 56 Research or trial activities that involve fed aquaculture for up to 7 years and under 4 ha within existing marine farm not consented for fed aquaculture: restricted discretionary activity
+
+(1) Undertaking research or trial activities that involve fed aquaculture within an existing marine farm not consented for fed aquaculture is a restricted discretionary activity.
+
+(2) Subclause (1) applies if, when an application is made, all of the following requirements are met:
+
+- (a) the activity (including associated mooring and anchorage systems) is within the consented area of an existing marine farm:
+- (b) the person undertaking the activity must either hold the existing consent for the marine farm or have written permission from the existing consent holder:
+- (c) the activity is solely for research or trial purposes:
+- (d) the area occupied by the activity does not exceed 4 ha (excluding associated mooring and anchorage systems):
+- (e) the structures and equipment are not located in a position that is inconsistent with a resource consent condition that applies to the existing marine farm that explicitly prevents structures from being placed or established:
+- (f) the activity is for a period not exceeding 7 years and is no longer than the term remaining under the consent for the existing marine farm:
+- (g) during the period starting when the activity commences and ending 6 months after the activity concludes, a new research or trial activity is not undertaken in the same location in accordance with this regulation.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 56: inserted, on 4 June 2026, by [regulation 19](../2026/93-resource-management-national-environmental-standards-for-marine-aquaculture.md#LMS1593143) of the Resource Management (National Environmental Standards for Marine Aquaculture) Amendment Regulations 2026 (SL 2026/93).
+
+</details>
+
+<a id="LMS1619797"></a>
+
+#### 57 Matters of discretion
+
+(1) In relation to activities applied for under [regulation 56](#LMS1619795), discretion is restricted to the matters listed in subclause (2).
+
+(2) The matters referred to in subclause (1) are the following:
+
+- (a) the duration and lapsing of the coastal permit:
+- (b) review conditions:
+- (c) the layout, positioning, density, lighting, and marking of structures within the consented area for the purpose of ensuring—
+  - (i) continued reasonable public access (including recreational access) in the vicinity of the activity; and
+  - (ii) navigational safety, including the provision of navigation warning devices and signs:
+- (d) the integrity and security of the structures, including the anchoring systems:
+- (e) the effects of the activity on matters identified in the report required by [clause 5](#LMS377425) of Schedule 6:
+- (f) the effects of the activity on reefs, biogenic habitat, and regionally significant benthic species within a defined area:
+- (g) management practices to minimise adverse interactions between marine mammals or seabirds and the activity, including entanglements, injury, and mortality:
+- (h) the management of biosecurity risks:
+- (i) the management of the effects on the environment of noise, rubbish, and debris:
+- (j) the genetic effects on wild populations of farmed species escaping:
+- (k) the effects on water quality:
+- (l) information, monitoring, and reporting requirements:
+- (m) if in an outstanding area, the effects on the values and characteristics that make the area outstanding:
+- (n) if the activity is not offshore, conditions relating to the effects of the visual appearance of the surface structures in relation to location, density, materials used, colour, and reflectivity:
+- (o) administrative charges, coastal occupation charges, and financial contributions:
+- (p) bonds or any alternative measures to recover the cost of repairing or removing abandoned or derelict structures and reinstating the environment:
+- (q) the use of antibiotics and therapeutants in the activity:
+- (r) the degree of exclusive occupation, if sought:
+- (s) underwater lighting and lighting of structures:
+- (t) management practices to minimise shark interactions with the activity.
+
+(3) In subclause (2)(f), **defined area** means—
+
+- (a) the footprint of the activity; and
+- (b) an area of effects around the footprint of the activity identified in a scientific report prepared by subject matter experts using best-practice criteria for ecologically significant effects endorsed by the regional council.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 57: inserted, on 4 June 2026, by [regulation 19](../2026/93-resource-management-national-environmental-standards-for-marine-aquaculture.md#LMS1593143) of the Resource Management (National Environmental Standards for Marine Aquaculture) Amendment Regulations 2026 (SL 2026/93).
+
+</details>
+
+<a id="LMS1619798"></a>
+
+#### 58 Views of tangata whenua
+
+(1) Subclause (2) applies if an applicant for an activity under [regulation 56](#LMS1619795) has not—
+
+- (a) undertaken the process outlined in [Schedule 6](#LMS377426) within the previous 12 months; or
+- (b) included the report required by [clause 5](#LMS377425) of that schedule.
+
+(2) [Regulation 57(2)(e)](#LMS1619797) applies as if it read “the effects of the activity on tangata whenua values”.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 58: inserted, on 4 June 2026, by [regulation 19](../2026/93-resource-management-national-environmental-standards-for-marine-aquaculture.md#LMS1593143) of the Resource Management (National Environmental Standards for Marine Aquaculture) Amendment Regulations 2026 (SL 2026/93).
+
+</details>
+
+<a id="LMS1619799"></a>
+
+#### 59 Research or trial activities outside marine farms that involve only structures and equipment: controlled activity
+
+(1) Establishing structures or equipment for research or trial activities outside any marine farm is a controlled activity.
+
+(2) Subclause (1) applies if, when an application is made, all of the following requirements are met:
+
+- (a) the application is for an activity that is solely for research or trial purposes that relate to a current or potentially future aquaculture activity (but is not, in itself, an aquaculture activity):
+- (b) the area occupied by the activity (excluding its associated mooring and anchorage systems (if relevant)) does not exceed—
+  - (i) 0.5 ha; or
+  - (ii) if offshore, 2 ha:
+- (c) the maximum height of any surface structures associated with the activity does not exceed—
+  - (i) 2.5 m; or
+  - (ii) if offshore, 5 m:
+- (d) the activity is for a period not exceeding 3 years:
+- (e) the activity is not located within—
+  - (i) an outstanding area; or
+  - (ii) a significant marine ecological area; or
+  - (iii) a mooring area identified in a plan or proposed plan; or
+  - (iv) a port zone identified in a plan or proposed plan; or
+  - (v) a nationally or regionally significant navigation corridor identified in a plan or proposed plan:
+- (f) during the period starting when the activity commences and ending 6 months after the activity concludes, a new research or trial activity is not undertaken in the same location in accordance with this regulation:
+- (g) if the activity is located within 100 m of mean high water springs, it is proposed to occur adjacent to an existing marine farm and is for the purpose of research or trials related to that farm.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 59: inserted, on 4 June 2026, by [regulation 19](../2026/93-resource-management-national-environmental-standards-for-marine-aquaculture.md#LMS1593143) of the Resource Management (National Environmental Standards for Marine Aquaculture) Amendment Regulations 2026 (SL 2026/93).
+
+</details>
+
+<a id="LMS1619800"></a>
+
+#### 60 Matters of control
+
+(1) In relation to activities applied for under [regulation 59](#LMS1619799), control is restricted to the matters listed in subclause (2).
+
+(2) The matters referred to in subclause (1) are as follows:
+
+- (a) the duration and lapsing of the coastal permit:
+- (b) review conditions:
+- (c) the layout, positioning, density, lighting, and marking of structures within the consented area for the purpose of ensuring—
+  - (i) continued reasonable public access (including recreational access) in the vicinity of the activity; and
+  - (ii) navigational safety, including the provision of navigation warning devices and signs:
+- (d) the integrity and security of the structures, including the anchoring systems:
+- (e) the effects of the activity on matters identified in the report required by [clause 5](#LMS377425) of Schedule 6:
+- (f) the effects of the activity on reefs, biogenic habitat, and regionally significant benthic species within 20 m from the boundary of the consented area:
+- (g) the management of biosecurity risks:
+- (h) the management of the effects on the environment of noise, rubbish, and debris:
+- (i) the effects of the activity on marine mammals and seabirds:
+- (j) information, monitoring, and reporting requirements:
+- (k) the degree of exclusive occupation, if sought.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 60: inserted, on 4 June 2026, by [regulation 19](../2026/93-resource-management-national-environmental-standards-for-marine-aquaculture.md#LMS1593143) of the Resource Management (National Environmental Standards for Marine Aquaculture) Amendment Regulations 2026 (SL 2026/93).
+
+</details>
+
+<a id="LMS1619801"></a>
+
+#### 61 Views of tangata whenua
+
+(1) Subclause (2) applies if an applicant for an activity under [regulation 59](#LMS1619799) has not—
+
+- (a) undertaken the process outlined in [Schedule 6](#LMS377426) within the previous 12 months; or
+- (b) included the report required by [clause 5](#LMS377425) of that schedule.
+
+(2) [Regulation 60(2)(e)](#LMS1619800) applies as if it read “the effects of the activity on tangata whenua values”.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 61: inserted, on 4 June 2026, by [regulation 19](../2026/93-resource-management-national-environmental-standards-for-marine-aquaculture.md#LMS1593143) of the Resource Management (National Environmental Standards for Marine Aquaculture) Amendment Regulations 2026 (SL 2026/93).
+
+</details>
+
+<a id="LMS1619802"></a>
+
+#### 62 Research or trial activities that involve aquaculture activities outside marine farms: restricted discretionary activity
+
+(1) Undertaking research or trial activities that involve aquaculture activities outside any marine farm is a restricted discretionary activity.
+
+(2) Subclause (1) applies if, when an application is made, all of the following requirements are met:
+
+- (a) the activity is solely for aquaculture-related research or trial purposes:
+- (b) the research or trial activity does not involve fed aquaculture:
+- (c) the area occupied by the activity (excluding associated mooring and anchorage systems) does not exceed—
+  - (i) 1 ha; or
+  - (ii) if offshore, 4 ha:
+- (d) the maximum height of any surface structures associated with the activity does not exceed—
+  - (i) 2.5 m; or
+  - (ii) if offshore, 5 m:
+- (e) the activity is for a period not exceeding 7 years:
+- (f) the activity is not located within—
+  - (i) an outstanding area; or
+  - (ii) a significant marine ecological area; or
+  - (iii) a mooring area identified in a plan or proposed plan; or
+  - (iv) a port zone identified in a plan or proposed plan; or
+  - (v) a nationally or regionally significant navigation corridor identified in a plan or proposed plan; or
+  - (vi) an area of effects around the footprint of the activity that is an area defined in a scientific report prepared by subject matter experts, using best-practice criteria for ecologically significant effects endorsed by the regional council.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 62: inserted, on 4 June 2026, by [regulation 19](../2026/93-resource-management-national-environmental-standards-for-marine-aquaculture.md#LMS1593143) of the Resource Management (National Environmental Standards for Marine Aquaculture) Amendment Regulations 2026 (SL 2026/93).
+
+</details>
+
+<a id="LMS1619803"></a>
+
+#### 63 Matters of discretion
+
+(1) In relation to activities applied for under [regulation 62](#LMS1619802), discretion is restricted to the matters listed in subclause (2).
+
+(2) The matters referred to in subclause (1) are the following:
+
+- (a) the duration and lapsing of the coastal permit:
+- (b) review conditions:
+- (c) the layout, positioning, density, lighting, and marking of structures within the consented area for the purpose of ensuring—
+  - (i) continued reasonable public access (including recreational access) in the vicinity of the activity; and
+  - (ii) navigational safety, including the provision of navigation warning devices and signs:
+- (d) the integrity and security of the structures, including the anchoring systems:
+- (e) the effects of the activity on matters identified in the report required by [clause 5](#LMS377425) of Schedule 6:
+- (f) the effects of the activity on reefs, biogenic habitat, and regionally significant benthic species within 20 m from the boundary of the consented area:
+- (g) the management of biosecurity risks:
+- (h) the management of the effects on the environment of noise, rubbish, and debris:
+- (i) the adverse effects of the activity on marine mammals and seabirds:
+- (j) the genetic effects on wild populations of farmed species escaping:
+- (k) information, monitoring, and reporting requirements:
+- (l) the effects of the activity on historic heritage:
+- (m) if the activity is not offshore, conditions relating to the effects of the visual appearance of the surface structures in relation to location, density, materials used, colour, and reflectivity:
+- (n) administrative charges, coastal occupation charges, and financial contributions:
+- (o) bonds or any alternative measures to recover the cost of repairing or removing abandoned or derelict structures and reinstating the environment.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 63: inserted, on 4 June 2026, by [regulation 19](../2026/93-resource-management-national-environmental-standards-for-marine-aquaculture.md#LMS1593143) of the Resource Management (National Environmental Standards for Marine Aquaculture) Amendment Regulations 2026 (SL 2026/93).
+
+</details>
+
+<a id="LMS1619804"></a>
+
+#### 64 Views of tangata whenua
+
+(1) Subclause (2) applies if an applicant for an activity under [regulation 62](#LMS1619802) has not—
+
+- (a) undertaken the process outlined in [Schedule 6](#LMS377426) within the previous 12 months; or
+- (b) included the report required by [clause 5](#LMS377425) of that schedule.
+
+(2) [Regulation 63(2)(e)](#LMS1619803) applies as if it read “the effects of the activity on tangata whenua values”.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 64: inserted, on 4 June 2026, by [regulation 19](../2026/93-resource-management-national-environmental-standards-for-marine-aquaculture.md#LMS1593143) of the Resource Management (National Environmental Standards for Marine Aquaculture) Amendment Regulations 2026 (SL 2026/93).
+
+</details>
+
+<a id="LMS1619805"></a>
+
+#### 65 Research or trial activities that involve fed aquaculture activities outside marine farms: restricted discretionary activity
+
+(1) Undertaking research or trial activities that involve fed aquaculture outside any marine farm is a restricted discretionary activity.
+
+(2) Subclause (1) applies if, when an application is made, all of the following requirements are met:
+
+- (a) the activity is solely for aquaculture-related research or trial purposes:
+- (b) the area occupied by the activity (excluding associated mooring and anchorage systems) does not exceed—
+  - (i) 1 ha; or
+  - (ii) if offshore, 4 ha:
+- (c) If the activity is not offshore, the maximum height of any surface structures associated with the activity does not exceed 5 m:
+- (d) the activity is for a period not exceeding 7 years:
+- (e) the activity is not located within—
+  - (i) an outstanding area; or
+  - (ii) a significant marine ecological area; or
+  - (iii) a mooring area identified in a plan or proposed plan; or
+  - (iv) a port zone identified in a plan or proposed plan; or
+  - (v) a nationally or regionally significant navigation corridor identified in a plan or proposed plan.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 65: inserted, on 4 June 2026, by [regulation 19](../2026/93-resource-management-national-environmental-standards-for-marine-aquaculture.md#LMS1593143) of the Resource Management (National Environmental Standards for Marine Aquaculture) Amendment Regulations 2026 (SL 2026/93).
+
+</details>
+
+<a id="LMS1619807"></a>
+
+#### 66 Matters of discretion
+
+(1) In relation to activities applied for under [regulation 65](#LMS1619805), discretion is restricted to the matters listed in subclause (2).
+
+(2) The matters referred to in subclause (1) are the following:
+
+- (a) the duration and lapsing of the coastal permit:
+- (b) review conditions:
+- (c) the layout, positioning, density, lighting, and marking of structures within the consented area for the purpose of ensuring—
+  - (i) continued reasonable public access (including recreational access) in the vicinity of the activity; and
+  - (ii) navigational safety, including the provision of navigation warning devices and signs:
+- (d) the integrity and security of the structures, including the anchoring systems:
+- (e) the effects of the activity on matters identified in the report required by [clause 5](#LMS377425) of Schedule 6:
+- (f) the effects of the activity on reefs, biogenic habitat, and regionally significant benthic species within a defined area:
+- (g) the management of biosecurity risks:
+- (h) the management of the effects on the environment of noise, rubbish, and debris:
+- (i) the adverse effects of the activity on marine mammals and seabirds:
+- (j) the genetic effects on wild populations of farmed species escaping:
+- (k) the effects of the activity on water quality:
+- (l) information, monitoring, and reporting requirements:
+- (m) the effects of the activity on historic heritage:
+- (n) if the activity is not offshore, conditions relating to the effects of the visual appearance of the surface structures in relation to location, density, materials used, colour, and reflectivity:
+- (o) administrative charges, coastal occupation charges, and financial contributions:
+- (p) bonds or any alternative measures to recover the cost of repairing or removing abandoned or derelict structures and reinstating the environment:
+- (q) the use of antibiotics and therapeutants in the activity:
+- (r) the degree of exclusive occupation, if sought:
+- (s) underwater lighting and lighting of structures:
+- (t) management practices to minimise shark interactions with the activity.
+
+(3) In subclause (2)(f), **defined area** means—
+
+- (a) the footprint of the activity; and
+- (b) an area of effects around the footprint of the activity identified in a scientific report prepared by subject matter experts using best-practice criteria for ecologically significant effects endorsed by the regional council.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 66: inserted, on 4 June 2026, by [regulation 19](../2026/93-resource-management-national-environmental-standards-for-marine-aquaculture.md#LMS1593143) of the Resource Management (National Environmental Standards for Marine Aquaculture) Amendment Regulations 2026 (SL 2026/93).
+
+</details>
+
+<a id="LMS1619808"></a>
+
+#### 67 Views of tangata whenua
+
+(1) Subclause (2) applies if an applicant for an activity under [regulation 65](#LMS1619805) has not—
+
+- (a) undertaken the process outlined in [Schedule 6](#LMS377426) within the previous 12 months; or
+- (b) included the report required by [clause 5](#LMS377425) of that schedule.
+
+(2) [Regulation 66(2)(e)](#LMS1619807) applies as if it read “the effects of the activity on tangata whenua values”.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 67: inserted, on 4 June 2026, by [regulation 19](../2026/93-resource-management-national-environmental-standards-for-marine-aquaculture.md#LMS1593143) of the Resource Management (National Environmental Standards for Marine Aquaculture) Amendment Regulations 2026 (SL 2026/93).
+
+</details>
+
+<a id="LMS1619809"></a>
+
+#### 68 More lenient rules for applications under provisions in this Part
+
+(1) A regional council may, in its plan or proposed plan, have a more lenient rule for an activity under [regulation 56](#LMS1619795), [62](#LMS1619802), or [65](#LMS1619805) than that of a restricted discretionary activity.
+
+(2) A regional council may, in its plan or proposed plan, have a more lenient rule for an activity under [regulation 47](#LMS1619785) or [59](#LMS1619799) than that of a controlled activity.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 68: inserted, on 4 June 2026, by [regulation 19](../2026/93-resource-management-national-environmental-standards-for-marine-aquaculture.md#LMS1593143) of the Resource Management (National Environmental Standards for Marine Aquaculture) Amendment Regulations 2026 (SL 2026/93).
+
+</details>
+
+<a id="LMS1619810"></a>
+
+#### 69 Notification
+
+(1) Applications for an activity under [regulation 47](#LMS1619785), [50](#LMS1619788), [53](#LMS1619791), or [59](#LMS1619799) must not be publicly notified or given limited notification.
+
+(2) Applications for an activity under [regulation 62](#LMS1619802) or [65](#LMS1619805) must not be publicly notified.
+
+(3) Applications for an activity under [regulation 56](#LMS1619795) must not be publicly notified, but may be given limited notification if—
+
+- (a) the applicant has not undertaken the process outlined in [Schedule 6](#LMS377426) within the previous 12 months; or
+- (b) the application does not include the report required by [clause 5](#LMS377425) of that schedule.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 69: inserted, on 4 June 2026, by [regulation 19](../2026/93-resource-management-national-environmental-standards-for-marine-aquaculture.md#LMS1593143) of the Resource Management (National Environmental Standards for Marine Aquaculture) Amendment Regulations 2026 (SL 2026/93).
+
+</details>
+
+<a id="LMS1619875"></a>
+
+## Part 6 Change or cancellation of consent conditions for aquaculture activities
+
+<details><summary>Amendment history</summary>
+
+- Part 6: inserted, on 4 June 2026, by [regulation 19](../2026/93-resource-management-national-environmental-standards-for-marine-aquaculture.md#LMS1593143) of the Resource Management (National Environmental Standards for Marine Aquaculture) Amendment Regulations 2026 (SL 2026/93).
+
+</details>
+
+<a id="LMS1619861"></a>
+
+#### 70 Changes or cancellation of consent conditions relating to consented species: controlled activity
+
+An application to change or cancel consent conditions in relation to any of the following activities must be treated as if it were an application for a controlled activity:
+
+- (a) adding spat catching to an existing marine farm consented for that species:
+- (b) adding indigenous bivalve species and Pacific oysters to a marine farm already consented for bivalves:
+- (c) adding indigenous seaweed species to an existing marine farm:
+- (d) adding finfish to an existing finfish farm.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 70: inserted, on 4 June 2026, by [regulation 19](../2026/93-resource-management-national-environmental-standards-for-marine-aquaculture.md#LMS1593143) of the Resource Management (National Environmental Standards for Marine Aquaculture) Amendment Regulations 2026 (SL 2026/93).
+
+</details>
+
+<a id="LMS1619862"></a>
+
+#### 71 Matters of control
+
+(1) In relation to an application under [regulation 70](#LMS1619861), control is restricted to the matters listed in subclause (2).
+
+(2) The matters referred to in subclause (1) are as follows:
+
+- (a) the effects of the activity on matters identified in the report required by [clause 5](#LMS377425) of Schedule 6:
+- (b) the effects of the activity on reefs, biogenic habitat, and regionally significant benthic species within the area of interest:
+- (c) the management of biosecurity risks:
+- (d) the genetic effects on wild populations of farmed species escaping:
+- (e) information, monitoring, and reporting requirements.
+
+(3) If the application under [regulation 70](#LMS1619861) seeks to add finfish to the consent conditions for an existing finfish farm, the following matters of control apply in addition to those set out in subclause (2):
+
+- (a) the effects on water quality:
+- (b) the use of antibiotics and therapeutants in the marine farm:
+- (c) underwater lighting and lighting of structures.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 71: inserted, on 4 June 2026, by [regulation 19](../2026/93-resource-management-national-environmental-standards-for-marine-aquaculture.md#LMS1593143) of the Resource Management (National Environmental Standards for Marine Aquaculture) Amendment Regulations 2026 (SL 2026/93).
+
+</details>
+
+<a id="LMS1619863"></a>
+
+#### 72 Views of tangata whenua
+
+(1) Subclause (2) applies if an applicant for an activity under [regulation 70](#LMS1619861) has not—
+
+- (a) undertaken the process outlined in [Schedule 6](#LMS377426) within the previous 12 months; or
+- (b) included the report required by [clause 5](#LMS377425) of that schedule.
+
+(2) [Regulation 71(2)(a)](#LMS1619862) applies as if it read “the effects of the activity on tangata whenua values”.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 72: inserted, on 4 June 2026, by [regulation 19](../2026/93-resource-management-national-environmental-standards-for-marine-aquaculture.md#LMS1593143) of the Resource Management (National Environmental Standards for Marine Aquaculture) Amendment Regulations 2026 (SL 2026/93).
+
+</details>
+
+<a id="LMS1619864"></a>
+
+#### 73 Changes or cancellation of consent conditions relating to consented species: restricted discretionary activity
+
+An application to change or cancel consent conditions to add the species *Undaria pinnatifida* to an existing marine farm must be treated as if it were an application for a restricted discretionary activity.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 73: inserted, on 4 June 2026, by [regulation 19](../2026/93-resource-management-national-environmental-standards-for-marine-aquaculture.md#LMS1593143) of the Resource Management (National Environmental Standards for Marine Aquaculture) Amendment Regulations 2026 (SL 2026/93).
+
+</details>
+
+<a id="LMS1619865"></a>
+
+#### 74 Matters of discretion
+
+(1) In relation to activities applied for under [regulation 73](#LMS1619864), discretion is restricted to the matters listed in subclause (2).
+
+(2) The matters referred to in subclause (1) are the following:
+
+- (a) the effects of the activity on matters identified in the report required by [clause 5](#LMS377425) of Schedule 6:
+- (b) the effects of the activity on reefs, biogenic habitat, and regionally significant benthic species within the area of interest:
+- (c) the management of biosecurity risks:
+- (d) the genetic effects on wild populations of farmed species escaping:
+- (e) information, monitoring, and reporting requirements.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 74: inserted, on 4 June 2026, by [regulation 19](../2026/93-resource-management-national-environmental-standards-for-marine-aquaculture.md#LMS1593143) of the Resource Management (National Environmental Standards for Marine Aquaculture) Amendment Regulations 2026 (SL 2026/93).
+
+</details>
+
+<a id="LMS1619866"></a>
+
+#### 75 Views of tangata whenua
+
+(1) Subclause (2) applies if an applicant for an activity under [regulation 73](#LMS1619864) has not—
+
+- (a) undertaken the process outlined in [Schedule 6](#LMS377426) within the previous 12 months; or
+- (b) included the report required by [clause 5](#LMS377425) of that schedule.
+
+(2) [Regulation 74(2)(a)](#LMS1619865) applies as if it read “the effects of the activity on tangata whenua values”.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 75: inserted, on 4 June 2026, by [regulation 19](../2026/93-resource-management-national-environmental-standards-for-marine-aquaculture.md#LMS1593143) of the Resource Management (National Environmental Standards for Marine Aquaculture) Amendment Regulations 2026 (SL 2026/93).
+
+</details>
+
+<a id="LMS1619867"></a>
+
+#### 76 Changes or cancellation of consent conditions relating to consented structures: controlled activity
+
+An application in relation to any of the following activities must be treated as if it were an application for a controlled activity:
+
+- (a) converting longlines to floating shellfish cages or baskets:
+- (b) converting stick and rail to floating longlines or fixed lines:
+- (c) replacing existing mooring systems within the same footprint (for example, from concrete block to screw):
+- (d) converting stick and rail to post and rail/trestle:
+- (e) converting longlines to adjustable longlines or fixed longlines.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 76: inserted, on 4 June 2026, by [regulation 19](../2026/93-resource-management-national-environmental-standards-for-marine-aquaculture.md#LMS1593143) of the Resource Management (National Environmental Standards for Marine Aquaculture) Amendment Regulations 2026 (SL 2026/93).
+
+</details>
+
+<a id="LMS1619868"></a>
+
+#### 77 Matters of control
+
+(1) In relation to activities applied for under [regulation 76](#LMS1619867), control is restricted to the matters listed in subclause (2).
+
+(2) The matters referred to in subclause (1) are as follows:
+
+- (a) review conditions:
+- (b) the layout, positioning, density, lighting, and marking of marine farm structures within a marine farm for the purpose of ensuring—
+  - (i) continued reasonable public access (including recreational access) in the vicinity of the marine farm; and
+  - (ii) navigational safety, including the provision of navigation warning devices and signs:
+- (c) the integrity and security of the structures, including the anchoring systems:
+- (d) the effects of the activity on matters identified in the report required by [clause 5](#LMS377425) of Schedule 6:
+- (e) the effects of the activity on reefs, biogenic habitat, and regionally significant benthic species within the area of interest:
+- (f) management practices to minimise adverse interactions between marine mammals or seabirds and the marine farm, including entanglements, injury, and mortality:
+- (g) the management of the effects on the environment of noise, rubbish, and debris:
+- (h) hydrodynamic effects:
+- (i) if a change to surface structures is proposed, conditions relating to the effects of the visual appearance of the surface structures in relation to location, density, materials used, colour, and reflectivity:
+- (j) underwater lighting and lighting of structures.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 77: inserted, on 4 June 2026, by [regulation 19](../2026/93-resource-management-national-environmental-standards-for-marine-aquaculture.md#LMS1593143) of the Resource Management (National Environmental Standards for Marine Aquaculture) Amendment Regulations 2026 (SL 2026/93).
+
+</details>
+
+<a id="LMS1619869"></a>
+
+#### 78 Views of tangata whenua
+
+(1) Subclause (2) applies if an applicant for an activity under [regulation 76](#LMS1619867) has not—
+
+- (a) undertaken the process outlined in [Schedule 6](#LMS377426) within the previous 12 months; or
+- (b) included the report required by [clause 5](#LMS377425) of that schedule.
+
+(2) [Regulation 77(2)(d)](#LMS1619868) applies as if it read “the effects of the activity on tangata whenua values”.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 78: inserted, on 4 June 2026, by [regulation 19](../2026/93-resource-management-national-environmental-standards-for-marine-aquaculture.md#LMS1593143) of the Resource Management (National Environmental Standards for Marine Aquaculture) Amendment Regulations 2026 (SL 2026/93).
+
+</details>
+
+<a id="LMS1619871"></a>
+
+#### 79 Change or cancellation of consent conditions relating to monitoring: restricted discretionary activity
+
+(1) An application to change or cancel consent conditions relating to the method of monitoring must be treated as if it were an application for a restricted discretionary activity.
+
+(2) In this regulation, the **method of monitoring** includes, but is not limited to, the equipment or techniques used to monitor the activity, location of monitoring sites, parameters measured, frequency of monitoring, or standards used.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 79: inserted, on 4 June 2026, by [regulation 19](../2026/93-resource-management-national-environmental-standards-for-marine-aquaculture.md#LMS1593143) of the Resource Management (National Environmental Standards for Marine Aquaculture) Amendment Regulations 2026 (SL 2026/93).
+
+</details>
+
+<a id="LMS1619872"></a>
+
+#### 80 Matters of discretion
+
+(1) In relation to activities applied for under [regulation 79](#LMS1619871), discretion is restricted to the matters listed in subclause (2).
+
+(2) The matters referred to in subclause (1) are as follows:
+
+- (a) review conditions:
+- (b) the effects of the activity on matters identified in the report required by [clause 5](#LMS377425) of Schedule 6:
+- (c) information, monitoring, and reporting requirements:
+- (d) monitoring methods, frequency, and standards, if these are proposed to be changed:
+- (e) the effects on the environment that are monitored under the existing conditions but would not be monitored under the proposed changes:
+- (f) the effects on the environment as a result of the change in monitoring method.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 80: inserted, on 4 June 2026, by [regulation 19](../2026/93-resource-management-national-environmental-standards-for-marine-aquaculture.md#LMS1593143) of the Resource Management (National Environmental Standards for Marine Aquaculture) Amendment Regulations 2026 (SL 2026/93).
+
+</details>
+
+<a id="LMS1619873"></a>
+
+#### 81 Views of tangata whenua
+
+(1) Subclause (2) applies if an applicant for an activity under [regulation 79](#LMS1619871) has not—
+
+- (a) undertaken the process outlined in [Schedule 6](#LMS377426) within the previous 12 months; or
+- (b) included the report required by [clause 5](#LMS377425) of that schedule.
+
+(2) [Regulation 80(2)(b)](#LMS1619872) applies as if it read “the effects of the activity on tangata whenua values”.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 81: inserted, on 4 June 2026, by [regulation 19](../2026/93-resource-management-national-environmental-standards-for-marine-aquaculture.md#LMS1593143) of the Resource Management (National Environmental Standards for Marine Aquaculture) Amendment Regulations 2026 (SL 2026/93).
+
+</details>
+
+<a id="LMS1619874"></a>
+
+#### 82 Notification
+
+(1) Applications for activities under [regulation 70](#LMS1619861), [76](#LMS1619867), or [79](#LMS1619871) must not be publicly notified.
+
+(2) Applications for activities under [regulation 70](#LMS1619861), [76](#LMS1619867), or [79](#LMS1619871) may be given limited notification if—
+
+- (a) the applicant has not undertaken the process outlined in [Schedule 6](#LMS377426) within the previous 12 months; or
+- (b) the application does not include the report required by [clause 5](#LMS377425) of that schedule.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 82: inserted, on 4 June 2026, by [regulation 19](../2026/93-resource-management-national-environmental-standards-for-marine-aquaculture.md#LMS1593143) of the Resource Management (National Environmental Standards for Marine Aquaculture) Amendment Regulations 2026 (SL 2026/93).
+
+</details>
 
 <a id="LMS377394"></a>
 
@@ -1198,11 +2213,17 @@ There are no transitional, savings, or related provisions relating to these regu
 
 In this schedule,—
 
-**applicant** means a person intending to apply for a replacement coastal permit for an existing marine farm under any of [regulations 14](#LMS377351), [16](#LMS377353), [26](#LMS377367), [29](#LMS377371), [32](#LMS377375), [35](#LMS377379), and [38](#LMS377383)
+**applicant** means a person intending to apply for a replacement coastal permit, or an activity, for an existing marine farm under any of [regulations 14](#LMS377351), [16](#LMS377353), [26](#LMS377367), [29](#LMS377371), [32](#LMS377375), [35](#LMS377379), [38](#LMS377383), [47](#LMS1619785), [50](#LMS1619788), [53](#LMS1619791), [56](#LMS1619795), [59](#LMS1619799), [62](#LMS1619802), [65](#LMS1619805), [70](#LMS1619861), [73](#LMS1619864), [76](#LMS1619867), or [79](#LMS1619871)
 
 **customary marine title group** has the meaning given in [section 9(1)](../../../act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213146) of the [Marine and Coastal Area (Takutai Moana) Act 2011](../../../act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213102)
 
 **protected customary rights group** has the meaning given in [section 9(1)](../../../act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213146) of the [Marine and Coastal Area (Takutai Moana) Act 2011](../../../act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213102).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 1 **applicant**: replaced, on 4 June 2026, by [regulation 20(1)](../2026/93-resource-management-national-environmental-standards-for-marine-aquaculture.md#LMS1593147) of the Resource Management (National Environmental Standards for Marine Aquaculture) Amendment Regulations 2026 (SL 2026/93).
+
+</details>
 
 <a id="LMS377422"></a>
 
@@ -1210,10 +2231,17 @@ In this schedule,—
 
 (1) If an applicant chooses to seek the views of tangata whenua on the draft application, the applicant must provide the following information to the regional council with jurisdiction in the region in which the farm is located:
 
-- (a) a description of the marine farming activity for which a replacement coastal permit is sought; and
-- (b) the co-ordinates of the area within which that marine farming is to be undertaken.
+- (a) a description of the activity for which a coastal permit is sought; and
+- (b) the co-ordinates of the area within which that activity is to be undertaken.
 
 (2) The applicant must provide the required information not later than 40 working days before the date on which the applicant proposes to lodge an application with the regional council.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 2(1)(a): replaced, on 4 June 2026, by [regulation 20(2)](../2026/93-resource-management-national-environmental-standards-for-marine-aquaculture.md#LMS1593147) of the Resource Management (National Environmental Standards for Marine Aquaculture) Amendment Regulations 2026 (SL 2026/93).
+- Schedule 6 clause 2(1)(b): amended, on 4 June 2026, by [regulation 20(3)](../2026/93-resource-management-national-environmental-standards-for-marine-aquaculture.md#LMS1593147) of the Resource Management (National Environmental Standards for Marine Aquaculture) Amendment Regulations 2026 (SL 2026/93).
+
+</details>
 
 <a id="LMS377423"></a>
 
@@ -1228,14 +2256,22 @@ Not later than 10 working days after the regional council receives the informati
 
 #### 4 Informing of intention to make application
 
-Not later than 25 working days before the date on which the applicant proposes to lodge an application for a replacement coastal permit, the applicant must—
+Not later than 25 working days before the date on which the applicant proposes to lodge an application, the applicant must—
 
-- (a) inform in writing the iwi, hapū, customary marine title groups, and protected customary rights groups identified by the regional council under [clause 3](#LMS377423), that the applicant is intending to lodge an application for a replacement coastal permit; and
-- (b) provide those informed with a copy of the proposed application; and
+- (a) inform in writing the iwi, hapū, customary marine title groups, and protected customary rights groups identified by the regional council under [clause 3](#LMS377423), that the applicant is intending to lodge an application for an activity under these regulations; and
+- (b) provide those informed with a copy of the draft application; and
 - (c) request a response within 20 working days from the persons or groups, advising on—
   - (i) the sites or areas that they identify as being of significance; and
   - (ii) the values that make the site or area significant; and
   - (iii) the cultural effects of the translocation of taonga species, if that is proposed as part of an application under [Part 4](#LMS377391).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 4: amended, on 4 June 2026, by [regulation 20(4)](../2026/93-resource-management-national-environmental-standards-for-marine-aquaculture.md#LMS1593147) of the Resource Management (National Environmental Standards for Marine Aquaculture) Amendment Regulations 2026 (SL 2026/93).
+- Schedule 6 clause 4(a): amended, on 4 June 2026, by [regulation 20(5)](../2026/93-resource-management-national-environmental-standards-for-marine-aquaculture.md#LMS1593147) of the Resource Management (National Environmental Standards for Marine Aquaculture) Amendment Regulations 2026 (SL 2026/93).
+- Schedule 6 clause 4(b): amended, on 4 June 2026, by [regulation 20(6)](../2026/93-resource-management-national-environmental-standards-for-marine-aquaculture.md#LMS1593147) of the Resource Management (National Environmental Standards for Marine Aquaculture) Amendment Regulations 2026 (SL 2026/93).
+
+</details>
 
 <a id="LMS377425"></a>
 
@@ -1246,18 +2282,27 @@ Not later than 25 working days before the date on which the applicant proposes t
 - (a) the persons and groups informed by the applicant under [clause 4](#LMS377424); and
 - (b) how and on what date those persons and groups were informed; and
 - (c) the name and contact details of every person or group who responded on the information provided by the applicant; and
-- (d) any sites or areas identified as being of significance to the persons or groups informed under [clause 4](#LMS377424) that may be affected by the marine farm proposal in the application; and
-- (e) any sites or areas identified as being of significance to tangata whenua in a policy statement or plan or proposed policy statement or plan that may be affected by the marine farm proposal in the application; and
-- (f) a description of any adverse effects of the marine farm on the values that make the site or area of significance to tangata whenua; and
+- (d) any sites or areas identified as being of significance to the persons or groups informed under [clause 4](#LMS377424) that may be affected by the activity proposed in the application; and
+- (e) any sites or areas identified as being of significance to tangata whenua in a policy statement or plan or proposed policy statement or plan that may be affected by the activity proposed in the application; and
+- (f) a description of any adverse effects of the activity on the values that make the site or area of significance to tangata whenua; and
 - (g) the cultural effects of the translocation of taonga species, if that is proposed as part of an application to change species under [Part 4](#LMS377391); and
 - (h) proposals to avoid, mitigate, or remedy the adverse effects (if any) identified under paragraphs (f) and (g); and
-- (i) any other information provided to the applicant on the values of tangata whenua in relation to the location of the marine farm; and
+- (i) any other information provided to the applicant on the values of tangata whenua in relation to the location of the activity; and
 - (j) details of any change to the application that the applicant proposes as a result of the discussions (if any) entered into with the persons and groups informed under [clause 4](#LMS377424).
 
 (2) The report required by subclause (1) must be provided, at the same time, to both—
 
 - (a) the regional council as part of the application for a resource consent; and
 - (b) the persons or groups identified under [clause 3](#LMS377423).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 5(1)(d): amended, on 4 June 2026, by [regulation 20(7)](../2026/93-resource-management-national-environmental-standards-for-marine-aquaculture.md#LMS1593147) of the Resource Management (National Environmental Standards for Marine Aquaculture) Amendment Regulations 2026 (SL 2026/93).
+- Schedule 6 clause 5(1)(e): amended, on 4 June 2026, by [regulation 20(7)](../2026/93-resource-management-national-environmental-standards-for-marine-aquaculture.md#LMS1593147) of the Resource Management (National Environmental Standards for Marine Aquaculture) Amendment Regulations 2026 (SL 2026/93).
+- Schedule 6 clause 5(1)(f): amended, on 4 June 2026, by [regulation 20(8)](../2026/93-resource-management-national-environmental-standards-for-marine-aquaculture.md#LMS1593147) of the Resource Management (National Environmental Standards for Marine Aquaculture) Amendment Regulations 2026 (SL 2026/93).
+- Schedule 6 clause 5(1)(i): amended, on 4 June 2026, by [regulation 20(8)](../2026/93-resource-management-national-environmental-standards-for-marine-aquaculture.md#LMS1593147) of the Resource Management (National Environmental Standards for Marine Aquaculture) Amendment Regulations 2026 (SL 2026/93).
+
+</details>
 
 Michael Webster,<br>Clerk of the Executive Council.
 
@@ -1320,8 +2365,26 @@ Copies of these regulatory impact statements can be found at—
 - https://www.mpi.govt.nz/law-and-policy/legal-overviews/regulatory-impact-statements/
 - http://www.treasury.govt.nz/publications/informationreleases/ris
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 30 July 2020.
 
-These regulations are administered by the Ministry for the Environment.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Resource Management (National Environmental Standards for Marine Aquaculture) Regulations 2020 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+[Resource Management (National Environmental Standards for Marine Aquaculture) Amendment Regulations 2026](../2026/93-resource-management-national-environmental-standards-for-marine-aquaculture.md#LMS1593072) (SL 2026/93)
