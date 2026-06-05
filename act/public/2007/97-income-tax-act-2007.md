@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2026-05-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2026-06-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 May 2026
+**Version as at:** 5 June 2026
 
 **Assent:** 1 November 2007
 
@@ -13118,6 +13118,20 @@ air transport from New Zealand, air transport to New Zealand, amount, business, 
 - Section CW 56(3) **air transport from New Zealand** paragraph (b): replaced (with effect on 1 April 2008), on 23 March 2020, by [section 100(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217815) (and see [section 100(5)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217815) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section CW 56(3) **air transport to New Zealand**: inserted (with effect on 1 April 2008), on 23 March 2020, by [section 100(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217815) (and see [section 100(5)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217815) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section CW 56 list of defined terms **air transport to New Zealand**: inserted (with effect on 1 April 2008), on 23 March 2020, by [section 100(4)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217815) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
+</details>
+
+<a id="LMS1623891"></a>
+
+#### CW 56B Non-residents providing use of aircraft in New Zealand
+
+An amount of income derived by a non-resident from providing the use of, or right to use, in New Zealand, an aircraft or parts of an aircraft under a dry lease is exempt income.
+
+amount, dry lease, exempt income, income, New Zealand, non-resident
+
+<details><summary>Amendment history</summary>
+
+- Section CW 56B: inserted (with effect on 1 April 2026), on 5 June 2026, by [section 4](../2026/25-taxation-budget-measures-act-2026.md#LMS1614769) of the Taxation (Budget Measures) Act 2026 (2026 No 25).
 
 </details>
 
@@ -113831,7 +113845,7 @@ amount, amount of tax, ancillary tax, assessment, Commissioner, pay, tax year
 
 (2) For the purposes of subsection (1) the refund amount is—
 
-> AIM payments year to date − AIM year to date.
+AIM payments year to date − AIM year to date.
 
 **Definition of items in formula**
 
@@ -116886,7 +116900,8 @@ In this Act, unless the context requires otherwise,—
   - (iii) providing the use of, or right to use, in New Zealand, any personal property or services of a person other than the non-resident contractor:
 - (b) does not include—
   - (i) the operation of aircraft or ships by a non-resident, except when they load or ship cargo or embark or transport passengers in New Zealand for delivery or disembarkation in New Zealand:
-  - (ii) the provision of software as a service, platform as a service, or infrastructure as a service, except to the extent to which the service involves personnel located in New Zealand other than personnel who satisfy the conditions in [section RD 8(1)(b)(v)](#DLM1519955) (Schedular payments)
+  - (ii) the provision of software as a service, platform as a service, or infrastructure as a service, except to the extent to which the service involves personnel located in New Zealand other than personnel who satisfy the conditions in [section RD 8(1)(b)(v)](#DLM1519955) (Schedular payments):
+  - (iii) providing the use of, or right to use, in New Zealand, an aircraft or parts of an aircraft under a dry lease
 
 **contract of employment** is defined in [section DC 3B(3)](#DLM3683703) (Payments to working owners) for the purposes of that section and the definition of **working owner**
 
@@ -117383,6 +117398,8 @@ In this Act, unless the context requires otherwise,—
 **double tax agreement** is defined in [section BH 1](#DLM1512385) (Double tax agreements)
 
 **DRCD deferral date** is defined in [section RA 6(6)](#DLM1519737) (Withholding and payment obligations for passive income) for the purposes of that section and [sections CD 1](#DLM1512540), [OB 9](#DLM1518716), [OB 30](#DLM1518762), [RA 15](#DLM1519761), [RF 3](#DLM1520316), and [RF 11BB](#LMS837235) (which relate to dividends, imputation credit accounts, and withholding and payment obligations)
+
+**dry lease** means an agreement providing for the use of an aircraft or aircraft parts under which the lessee is responsible for providing crew, maintenance, and insurance
 
 **dwelling**—
 
@@ -122417,6 +122434,7 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **continuity provisions** paragraph (h): repealed, on 1 April 2017, by [section 288(16)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **continuity provisions** paragraph (i): repealed, on 1 July 2012 (applying for income years beginning on or after that date), by [section 132(13)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **contract activity or service**: replaced, on 1 April 2026, by [section 131(8)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1443279) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section YA 1 **contract activity or service** paragraph (b)(iii): inserted (with effect on 1 April 2026), on 5 June 2026, by [section 22(2)](../2026/25-taxation-budget-measures-act-2026.md#LMS1614815) of the Taxation (Budget Measures) Act 2026 (2026 No 25).
 - Section YA 1 **contract of employment**: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 132(8)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **contract payment** paragraph (c): amended, on 1 April 2017, by [section 98(3)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912609) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section YA 1 **contractor labour**: inserted (with effect on 1 April 2019), on 30 March 2021, by [section 135(14)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352689) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
@@ -122555,6 +122573,7 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **dividend treated as interest** paragraph (d): replaced, on 1 April 2017, by [section 288(27)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **donee organisation**: inserted, on 6 January 2010, by [section 557(45)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **DRCD deferral date**: inserted (with effect on 30 August 2022), on 31 March 2023, by [section 114(12)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749816) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section YA 1 **dry lease**: inserted (with effect on 1 April 2026), on 5 June 2026, by [section 22(4)](../2026/25-taxation-budget-measures-act-2026.md#LMS1614815) of the Taxation (Budget Measures) Act 2026 (2026 No 25).
 - Section YA 1 **dwelling**: inserted, on 1 April 2011 (applying for the 2011–12 and later income years), by [section 132(11)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **dwelling** paragraph (a): replaced (with effect on 1 October 2015), on 30 March 2021, by [section 135(22)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352689) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section YA 1 **dwelling** paragraph (ab): inserted (with effect on 1 October 2015), on 30 March 2021, by [section 135(22)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352689) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
@@ -147119,6 +147138,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Taxation (Budget Measures) Act 2026 (2026 No 25): [Part 1](../2026/25-taxation-budget-measures-act-2026.md#LMS1614817)
 
 Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15): [section 23](../2026/15-local-government-auckland-council-transport-governance-amendment-act-2026.md#LMS1444726)
 
