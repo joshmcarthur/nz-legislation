@@ -9,7 +9,7 @@ assent: "2026-06-05"
 
 # Taxation (Budget Measures) Act 2026
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2026/25-taxation-budget-measures-act-2026.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2026/25-taxation-budget-measures-act-2026.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2026/25-taxation-budget-measures-act-2026.md) · [Official version](https://www.legislation.govt.nz/act/public/2026/25/en/2026-06-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2026/25-taxation-budget-measures-act-2026.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2026/25-taxation-budget-measures-act-2026.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2026/25-taxation-budget-measures-act-2026.md) · [Official version](https://www.legislation.govt.nz/act/public/2026/25/en/2026-06-05B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 5 June 2026
 
@@ -31,8 +31,14 @@ This Act is the Taxation (Budget Measures) Act 2026.
 
 (2) However,—
 
-- (a) [sections 5](#LMS1614771) and [22(7)](#LMS1614815) come into force on the day after Royal assent; and
+- (a) [sections 5](#LMS1614771) and [22(7)](#LMS1614815) come into force on 6 June 2026; and
 - (b) [sections 4](#LMS1614769) and [22(2) and (4)](#LMS1614815) come into force on 1 April 2026.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(2)(a): editorial change made by the PCO, on 19 May 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(m)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS1614817"></a>
 
