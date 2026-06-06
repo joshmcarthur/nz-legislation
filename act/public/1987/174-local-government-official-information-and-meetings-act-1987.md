@@ -9,9 +9,9 @@ assent: "1987-07-17"
 
 # Local Government Official Information and Meetings Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/174/en/2026-01-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/174/en/2026-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 January 2026
+**Version as at:** 6 June 2026
 
 **Assent:** 17 July 1987
 
@@ -100,13 +100,6 @@ and, in both cases, includes—
 
 **presiding member** means the Chairman or presiding member of a local authority; and includes the Mayor of a borough; and also includes any person acting as the Chairman or presiding member of a local authority or of any committee or subcommittee of a local authority
 
-**publicly notified** means made known by means of a notice that—
-
-- (a) is made publicly available, until any opportunity for review or appeal in relation to the matter notified has lapsed, on the local authority’s Internet site; and
-- (b) is published in at least—
-  - (i) 1 daily newspaper circulating in the region or district of the local authority; or
-  - (ii) 1 or more other newspapers that have a combined circulation in that region or district at least equivalent to that of a daily newspaper circulating in that region or district
-
 **regional council** has the meaning given in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002
 
 **regulations** means regulations made under [section 55](#DLM123612)
@@ -145,7 +138,7 @@ and, in both cases, includes—
 - Section 2(1) **official information** paragraph (b): amended, on 1 July 1993, by [section 2(1)](../1993/37-local-government-official-information-and-meetings-amendment-act-1993.md#DLM300503) of the Local Government Official Information and Meetings Amendment Act 1993 (1993 No 37).
 - Section 2(1) **official information** paragraph (c): added, on 1 July 1993, by [section 2(2)](../1993/37-local-government-official-information-and-meetings-amendment-act-1993.md#DLM300503) of the Local Government Official Information and Meetings Amendment Act 1993 (1993 No 37).
 - Section 2(1) **official information** paragraph (c): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
-- Section 2(1) **publicly notified**: replaced, on 21 March 2019, by [section 29(2)](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49085) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
+- Section 2(1) **publicly notified**: repealed, on 6 June 2026, by [section 157](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1561508) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 2(1) **regional council**: inserted, on 1 July 2025, by [section 4](../2023/41-local-government-official-information-and-meetings-amendment-act-2023.md#LMS748469) of the Local Government Official Information and Meetings Amendment Act 2023 (2023 No 41).
 - Section 2(1) **regulations**: inserted, on 1 July 2025, by [section 4](../2023/41-local-government-official-information-and-meetings-amendment-act-2023.md#LMS748469) of the Local Government Official Information and Meetings Amendment Act 2023 (2023 No 41).
 - Section 2(1) **territorial authority**: inserted, on 1 July 2025, by [section 4](../2023/41-local-government-official-information-and-meetings-amendment-act-2023.md#LMS748469) of the Local Government Official Information and Meetings Amendment Act 2023 (2023 No 41).
@@ -1046,7 +1039,7 @@ unless a complaint made by that person in respect of that decision has first bee
 
 (2) Before forwarding any such written summary to the appropriate chief executive under subsection (1), the Ombudsman shall send a copy of it in draft form to the local authority concerned for perusal, and shall, as far as practicable, incorporate in the summary any comments made to the Ombudsman by the local authority.
 
-(3) Within 1 week after the report is received by the local authority, the chief executive of that local authority shall, at the expense of the local authority, give public notice in such form and in such newspapers as the Ombudsman shall require of the availability of the report for inspection and of the places where it may be inspected.
+(3) Within 1 week after the report is received by the local authority, the chief executive of that local authority shall, at the expense of the local authority, give public notice in such form as the Ombudsman shall require of the availability of the report for inspection and of the places where it may be inspected.
 
 (4) Every such report shall be made available for a period of 4 weeks from the date of the first publication of the public notice.
 
@@ -1056,6 +1049,7 @@ unless a complaint made by that person in respect of that decision has first bee
 
 - Section 39(1): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 39(2): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 39(3): amended, on 6 June 2026, by [section 158](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1561511) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 39(3): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 
 </details>
@@ -1372,10 +1366,7 @@ The only provisions of this Part that apply to the following local authorities a
 
 (2) Where any meeting of a local authority is to be held on or after the 21st day of any month, the local authority may, instead of causing that meeting to be publicly notified in accordance with subsection (1), cause that meeting to be publicly notified not more than 10 nor less than 5 working days before the day on which the meeting is to be held.
 
-(3) If an extraordinary or emergency meeting of a local authority is called and cannot be publicly notified in the manner required or permitted by subsections (1) and (2), the local authority must cause that meeting and the general nature of business to be transacted at that meeting—
-
-- (a) to be publicly notified as soon as practicable before the meeting is to be held; or
-- (b) if it is not practicable to publish a notice in newspapers before the meeting, to be notified as soon as practicable on the local authority’s Internet site and in any other manner that is reasonable in the circumstances.
+(3) If an extraordinary or emergency meeting of a local authority is called and cannot be publicly notified in the manner required or permitted by subsections (1) and (2), the local authority must give public notice of the meeting and the general nature of business to be transacted at that meeting as soon as practicable before the meeting is held.
 
 (4) *\[Repealed\]*
 
@@ -1399,7 +1390,7 @@ The only provisions of this Part that apply to the following local authorities a
 <details><summary>Amendment history</summary>
 
 - Section 46: substituted, on 1 October 1991, by section 4(1) of the Local Government Official Information and Meetings Amendment Act 1991 (1991 No 54).
-- Section 46(3): replaced, on 21 March 2019, by [section 30](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49086) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
+- Section 46(3): replaced, on 6 June 2026, by [section 159](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1561512) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 46(4): repealed, on 21 March 2019, by [section 30](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49086) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
 - Section 46(7): replaced, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 46(8)(a): substituted, on 13 March 1996, by [section 11](../1996/4-national-parks-amendment-act-1996.md#DLM373634) of the National Parks Amendment Act 1996 (1996 No 4).
@@ -1423,6 +1414,8 @@ The only provisions of this Part that apply to the following local authorities a
   - (ii) a notice specifying the places at which the associated reports may be inspected under subsection (1).
 
 (3) Subject to subsections (6) to (10), the associated reports shall be available for inspection under subsection (1) at the public offices of the local authority.
+
+(3A) For the purposes of subsections (2) and (3), an agenda or associated report may be made available for inspection at the specified locations if access is provided at those locations to an Internet site where the agenda or report is available.
 
 (4) Any member of the public may take notes from any agenda or report inspected by that member of the public under subsection (1).
 
@@ -1453,6 +1446,7 @@ The only provisions of this Part that apply to the following local authorities a
 <details><summary>Amendment history</summary>
 
 - Section 46A: inserted, on 1 October 1991, by section 5(1) of the Local Government Official Information and Meetings Amendment Act 1991 (1991 No 54).
+- Section 46A(3A): inserted, on 6 June 2026, by [section 160](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1560418) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 46A(6): substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 46A(7): amended, on 7 July 2004, by [section 3](../2004/65-local-government-official-information-and-meetings-amendment-act-2004.md#DLM304022) of the Local Government Official Information and Meetings Amendment Act 2004 (2004 No 65).
 - Section 46A(7A): inserted, on 2 September 1996, by section 2(2) of the Local Government Official Information and Meetings Amendment Act 1996 (1996 No 132).
@@ -2263,6 +2257,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26): [Part 17](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1560242)
 
 Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59): [sections 36–38](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1459821)
 
