@@ -9,9 +9,9 @@ assent: "1922-09-28"
 
 # Rotorua Borough Act 1922
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1922/9-rotorua-borough-act-1922.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1922/9-rotorua-borough-act-1922.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1922/9-rotorua-borough-act-1922.md) · [Official version](https://www.legislation.govt.nz/act/public/1922/9/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1922/9-rotorua-borough-act-1922.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1922/9-rotorua-borough-act-1922.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1922/9-rotorua-borough-act-1922.md) · [Official version](https://www.legislation.govt.nz/act/public/1922/9/en/2026-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 6 June 2026
 
 **Assent:** 28 September 1922
 
@@ -137,22 +137,25 @@ In this Act, unless a contrary intention appears,—
 
 #### 9 Governor-General in Council may vest works in the Council
 
-The Governor-General may at any time, by Order in Council, vest in the Corporation of the borough, on such terms and subject to such conditions as he thinks fit, all or any of the works referred to in the last preceding section, and every such Order in Council shall have effect according to its tenor.
+<details><summary>Amendment history</summary>
+
+- Section 9: repealed, on 6 June 2026, by [section 199](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438303) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM195387"></a>
 
 #### 10 Provisions as to payment by Council to Crown in respect of vesting of works
 
-(1) With respect to the vesting of any works in the Corporation of the borough pursuant to the last preceding section, and whether before or after the issue of an Order in Council under that section, the Governor-General in Council shall appoint a Commission, consisting of a Stipendiary Magistrate and four other persons (two of whom shall be elected members of the Council nominated by the Council), to inquire and report—
+<details><summary>Amendment history</summary>
 
-- (a) as to the amount to be paid to the Crown by the Council in respect of the vesting in the Corporation of any such work or works, and as to the mode and terms of such payment; and
-- (b) as to the charges to be made by the Council in respect of supplies of water or of electric light or power derived from any such works as aforesaid and supplied to the Crown for the purposes of the Government sanatorium and bathhouses, and the grounds appurtenant thereto, and of any Government offices or buildings in or in the vicinity of the borough.
+- Section 10: repealed, on 6 June 2026, by [section 200](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438304) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
-(2) A Commission under this section shall have all the powers of a Commission under the [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130).
+</details>
 
-(3) All moneys paid by the Council to the Crown in respect of any works vested in the Corporation under this section shall be paid into the Public Account, and shall form part of the Consolidated Fund.
-
-(4) The Council may, without taking the steps described by sections 8 to 12 of the Local Bodies' Loans Act 1913, borrow, as for a public work within the meaning of that Act, any amount payable to the Crown under this section.
+*\[Repealed\]*
 
 <a id="DLM195388"></a>
 
@@ -270,5 +273,7 @@ This is a consolidation of the Rotorua Borough Act 1922 that incorporates all th
 This consolidation is not an official version of the legislation under [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
 
 ### 3 Amendments incorporated in this consolidation
+
+Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26): [sections 199](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438303), [200](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438304)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
