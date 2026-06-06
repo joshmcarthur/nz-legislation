@@ -9,9 +9,9 @@ assent: "1908-08-04"
 
 # Land Drainage Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/96-land-drainage-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/96-land-drainage-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/96-land-drainage-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/96/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/96-land-drainage-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/96-land-drainage-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/96-land-drainage-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/96/en/2026-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 6 June 2026
 
 **Assent:** 4 August 1908
 
@@ -62,8 +62,6 @@ In this Act, if not inconsistent with the context,—
 
 **drainage works** means drainage works of any sort, including the making of drains for receiving water in its natural flow on or from any hills or other sloping lands, and diverting the same to prevent its overflow on to any other lands on a lower level, as well as drains for carrying off water from any lands
 
-**public notice** or **advertisement** means a public notice or advertisement inserted in a newspaper published in the district to be affected by the matter in such notice or advertisement, or, if none is published therein, then in some newspaper circulating therein
-
 **rateable property** and **rateable value** mean respectively rateable property and rateable value under the Rating Powers Act 1988
 
 **watercourse** includes all rivers, streams, and channels through which water flows.
@@ -71,6 +69,7 @@ In this Act, if not inconsistent with the context,—
 <details><summary>Amendment history</summary>
 
 - Section 2 **owner**: repealed, on 29 June 1988, by section 208 of the Rating Powers Act 1988 (1988 No 97).
+- Section 2 **public notice** or **advertisement**: repealed, on 6 June 2026, by [section 139](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1561553) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 2 **rateable property** and **rateable value**: amended, on 29 June 1988, pursuant to section 208 of the Rating Powers Act 1988 (1988 No 97).
 
 </details>
@@ -327,15 +326,13 @@ The Board shall be a body corporate under the name of “The *\[Name of District
 
 #### 15 United districts
 
-(1) Notwithstanding anything in this Act, the Governor-General may from time to time, by Order in Council gazetted, declare that any 2 or more adjoining districts shall form 1 united district, with such name as is assigned thereto by the Order.
+<details><summary>Amendment history</summary>
 
-(2) On the making of any such Order the Boards of the districts so united shall be dissolved, and all property of any of the districts so united shall be vested in the Board of the united district, and all liabilities and engagements of any district so united shall become liabilities and engagements of the united district, and all proceedings pending by or against the Board of any district so united may be carried on by or against the Board of the united district:
+- Section 15: repealed, on 6 June 2026, by [section 140](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438223) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
-provided that on any such union it shall be lawful for the Boards of the districts so united to agree, as a condition precedent to such union, that all special rates made as security for loans then existing shall continue to be levied only within the area over which they were respectively originally levied, and every such agreement shall be binding on the Board of the united district.
+</details>
 
-(3) Every such united district shall be deemed to be a district constituted under this Act, and the provisions of this Act shall apply thereto accordingly.
-
-(4) No order shall be made under this section except on the petition of the Boards of the districts, or, if such Boards do not agree, then on the recommendation of a Commission appointed under the [Commissions of Inquiry Act 1908](25-commissions-of-inquiry-act-1908.md#DLM139130).
+*\[Repealed\]*
 
 ### Powers of the Board
 
@@ -850,11 +847,12 @@ All money of the Board shall, within 7 days after the same has come into the han
 
 (4) The Chairman shall endorse upon the statement, and the report on it, the fact that it has been considered by the Board and the date of the meeting at which it was so considered.
 
-(5) As soon as possible after the expiration of 2 months after any audited statement has been received by the Board, copies thereof and of the report of the Audit Office shall be made available for inspection at the office of the Board by any ratepayer, or any person holding any security charged upon the property of the Board, during office hours; and the Treasurer shall forthwith give public notice in one or more newspapers circulating in the district that the statement and report are available as aforesaid.
+(5) As soon as possible after the expiration of 2 months after any audited statement has been received by the Board, copies thereof and of the report of the Audit Office shall be made available for inspection at the office of the Board by any ratepayer, or any person holding any security charged upon the property of the Board, during office hours; and the Treasurer shall forthwith give public notice that the statement and report are available as aforesaid.
 
 <details><summary>Amendment history</summary>
 
 - Section 49: replaced, on 9 December 1976, by section 2 of the Land Drainage Amendment Act 1976 (1976 No 97).
+- Section 49(5): amended, on 6 June 2026, by [section 141](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1561554) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
 </details>
 
@@ -1139,24 +1137,13 @@ provided that, where the agreement makes no provision as aforesaid for early pay
 
 #### 65 Governor-General may fix amount to be paid by local authority towards cost of works
 
-(1) The Governor-General may from time to time, with the view of determining—
-
-- (a) whether it is expedient to vest the exclusive care, control, management, and maintenance of any such drain, drainage-works, or watercourses in any local authority; or
-- (b) the proportion in which it would be fair and reasonable to fix and determine the amount to be provided and paid by any local authority or local authorities for or towards the cost of managing, maintaining, repairing, improving, or reconstructing any such drain, drainage-works, or watercourses, and the machinery and appliances used therewith,—
-
-direct any District Court Judge or other person or persons to be a Commission to inquire and report to him upon any matter which he deems necessary to enable him to determine any such question as aforesaid.
-
-(2) Such Commission shall have all the powers of a Commission appointed under the [Commissions of Inquiry Act 1908](25-commissions-of-inquiry-act-1908.md#DLM139130).
-
-(3) Such Commission shall report to the Governor-General, after such inquiry as it deems requisite and reasonable, its opinion as to the matters respecting which it was appointed to report; but it shall not be obligatory upon the Governor-General to act in accordance with any opinion that may be expressed by such Commission, or to give effect to any recommendation that may be contained in its report.
-
-(4) All costs, charges, and expenses attending or incidental to the exercise of the powers conferred upon the Governor-General or upon such Commission shall be a charge upon the revenues of such local authority or local authorities as the Governor-General directs, and may be recovered as a debt due to Her Majesty in any Court of competent jurisdiction.
-
 <details><summary>Amendment history</summary>
 
-- Section 65(1): amended, on 1 April 1980, pursuant to [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 65: repealed, on 6 June 2026, by [section 142](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438224) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM167325"></a>
 
@@ -1329,13 +1316,15 @@ All costs, charges, or expenses reasonably incurred by the adjoining owner in re
 
 #### 80 Provision in case of diversion of outfall
 
-(1) Where any person is desirous of constructing under this Part of this Act any drain by means whereof any natural watercourse will be diverted from its ordinary channel into any other natural watercourse, he shall cause a copy of the notice hereby required to be served on the adjoining owner or occupier to be published by advertisement, once at least in each of 3 successive weeks, in some local newspaper circulating in the district, and to be served on all owners or occupiers of land abutting upon the natural watercourse into which the diversion is to be made, and situate within 6.5 kilometres of the point of junction.
+(1) Where any person is desirous of constructing under this Part of this Act any drain by means whereof any natural watercourse will be diverted from its ordinary channel into any other natural watercourse, he shall cause a copy of the notice hereby required to be served on the adjoining owner or occupier to be publicly notified every week for 3 consecutive weeks, and to be served on all owners or occupiers of land abutting upon the natural watercourse into which the diversion is to be made, and situate within 6.5 kilometres of the point of junction.
 
-(2) Any person being the owner or occupier of land that might be injured by the proposed drain may, within 8 weeks after the first notice of the proposed drain appears in the newspaper, serve notice that he apprehends injury from such drain on the person proposing to make the same, and thereupon such owner or occupier shall be deemed to have dissented, and shall be entitled to the same rights and privileges under this Act as if he were the adjoining owner.
+(2) Any person being the owner or occupier of land that might be injured by the proposed drain may, within 8 weeks after the first notice of the proposed drain is publicly notified, serve notice that he apprehends injury from such drain on the person proposing to make the same, and thereupon such owner or occupier shall be deemed to have dissented, and shall be entitled to the same rights and privileges under this Act as if he were the adjoining owner.
 
 <details><summary>Amendment history</summary>
 
+- Section 80(1): amended, on 6 June 2026, by [section 143(1)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1567847) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 80(1): amended, on 8 November 1974, by section 2(3) of the Land Drainage Amendment Act 1974 (1974 No 93).
+- Section 80(2): amended, on 6 June 2026, by [section 143(2)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1567847) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
 </details>
 
@@ -1469,7 +1458,7 @@ Nothing in this Act shall—
 
 ## Schedule Enactments consolidated
 
-Section [1(2)](#DLM160981)
+[Section 1(2)](#DLM160981)
 
 1894, No 54—The Land Drainage Amendment Act 1894.
 
@@ -1488,6 +1477,8 @@ This is a consolidation of the Land Drainage Act 1908 that incorporates all the 
 This consolidation is not an official version of the legislation under [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
 
 ### 3 Amendments incorporated in this consolidation
+
+Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26): [sections 139–143](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1561553)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
