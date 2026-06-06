@@ -9,9 +9,9 @@ assent: "2011-04-11"
 
 # Legal Services Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/4-legal-services-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/4-legal-services-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/4-legal-services-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/4/en/2025-11-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/4-legal-services-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/4-legal-services-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/4-legal-services-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/4/en/2026-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 November 2025
+**Version as at:** 6 June 2026
 
 **Assent:** 11 April 2011
 
@@ -366,7 +366,7 @@ Legal aid may be granted in respect of the following criminal matters:
 - (e) proceedings under [section 37](../1980/94-family-proceedings-act-1980.md#DLM40295) of the Family Proceedings Act 1980 (which relates to the dissolution of marriage or civil union), or appeals in proceedings under that section:
 - (f) any appeal to the Immigration and Protection Tribunal against a decision concerning a residence class visa under [section 187](../2009/51-immigration-act-2009.md#DLM1440895) of the Immigration Act 2009 (or any appeal to the Residence Appeal Authority under [section 18C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987):
 - (g) any appeal to the Immigration and Protection Tribunal on humanitarian grounds against liability for deportation by a person liable for deportation under [section 154](../2009/51-immigration-act-2009.md#DLM1440841) of the Immigration Act 2009 (or any appeal to the Removal Review Authority under [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987):
-- (h) proceedings before a Commission of Inquiry under the [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130) (other than a Commission of Inquiry established or appointed by or under another enactment but deemed to be a Commission of Inquiry under the Commissions of Inquiry Act 1908).
+- (h) proceedings of an inquiry under the [Inquiries Act 2013](../2013/60-inquiries-act-2013.md#DLM1566100).
 
 (6) *\[Repealed\]*
 
@@ -384,6 +384,7 @@ Legal aid may be granted in respect of the following criminal matters:
 - Section 7(1)(pa): inserted, on 10 June 2019, by [section 69](../2019/21-canterbury-earthquakes-insurance-tribunal-act-2019.md#LMS35775) of the Canterbury Earthquakes Insurance Tribunal Act 2019 (2019 No 21).
 - Section 7(3A): repealed, on 1 July 2020, by [section 9](../2020/17-family-court-supporting-families-in-court-legislation-act-2020.md#LMS344722) of the Family Court (Supporting Families in Court) Legislation Act 2020 (2020 No 17).
 - Section 7(3B): repealed, on 1 July 2020, by [section 9](../2020/17-family-court-supporting-families-in-court-legislation-act-2020.md#LMS344722) of the Family Court (Supporting Families in Court) Legislation Act 2020 (2020 No 17).
+- Section 7(5)(h): replaced, on 6 June 2026, by [section 149](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438233) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 7(6): repealed, on 1 July 2020, by [section 9](../2020/17-family-court-supporting-families-in-court-legislation-act-2020.md#LMS344722) of the Family Court (Supporting Families in Court) Legislation Act 2020 (2020 No 17).
 
 </details>
@@ -4336,6 +4337,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26): [section 149](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438233)
 
 [Legal Services (Distribution of Special Fund) Amendment Act 2025](../2025/76-legal-services-distribution-of-special-fund-amendment-act-2025.md#LMS1441780) (2025 No 76)
 
