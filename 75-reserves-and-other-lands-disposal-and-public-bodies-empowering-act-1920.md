@@ -9,13 +9,13 @@ assent: "1920-11-10"
 
 # Reserves and other Lands Disposal and Public Bodies Empowering Act 1920
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1920/75-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1920.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1920/75-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1920.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1920/75-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1920.md) · [Official version](https://www.legislation.govt.nz/act/public/1920/75/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1920/75-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1920.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1920/75-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1920.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1920/75-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1920.md) · [Official version](https://www.legislation.govt.nz/act/public/1920/75/en/2026-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 6 June 2026
 
 **Assent:** 11 November 1920
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint. See the notes at the end of this reprint for further details.
+Changes authorised by [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
 
 An Act to provide for the Exchange, Sale, Reservation, and other Disposition of certain Reserves, Crown Lands, Endowments, and other Lands, to validate certain Transactions, and to confer certain Powers on certain Public Bodies.
 
@@ -1160,29 +1160,13 @@ As the same are delineated on plan marked L and S 1913/1419, deposited in the He
 
 #### 91 Governor-General may appoint a Commission to report as to the boundaries of certain counties
 
-(1) The Governor-General may appoint a Commission, consisting of a District Court Judge and two other persons, to inquire and report to him as to what alterations (if any) of the boundaries of the counties of Awakino, Waitomo, Kawhia, Taupo West, Taupo East, Waipa, Raglan, and Kaitieke are desirable (or any other matters arising in connection with any such alteration of boundaries), or whether the boundaries of the counties of Taupo West and Taupo East should remain as at present constituted and the Counties Act be brought into operation therein; and whether the road districts in the County of Taupo West should be abolished, or whether any additional road districts should be constituted therein, having regard to such considerations as the Governor-General in Council may direct.
-
-(2) The said Commission shall have all the powers of a Commission under the [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130).
-
-(3) The Governor-General may, by Proclamation, alter the boundaries of all or any of the said counties in such manner as he may deem to be in accordance with the report of the said Commission, or he may do any other things deemed necessary arising out of such report.
-
-(4) A Proclamation made under the authority of this section shall fully describe the alteration of the boundaries of each of the counties affected by it, and the altered boundaries so defined shall, as from the gazetting of the Proclamation, or as from such later date as may be specified in the Proclamation in that behalf, be the boundaries of the counties mentioned therein.
-
-(5) The provisions of sections seventeen and eighteen of the Counties Act 1908, and of section ten of the Counties Amendment Act 1915, shall apply as between any counties the boundaries of which are altered under this section:
-
-Provided that notwithstanding anything in subsection one of section seventeen of the Counties Act 1908, the boundaries of any of the said counties may be altered in such manner as will add to or exclude from any of such counties a part or parts only of a road district.
-
-(6) In any case where a part only of a road district is added as aforesaid to any of the said counties such part shall thereupon be excluded from that road district, and as between the Council of the county to which such part is added and the Road Board of the road district from which it is excluded the provisions of subsection three of section thirty-four of the Counties Amendment Act 1913, shall apply.
-
-(7) Notwithstanding anything to the contrary in paragraph (c) of section sixty-nine of the Counties Act 1908, it shall not be necessary for a fresh election of Councillors to be held in any riding of any of the said counties because of an area of an adjoining county being added thereto pursuant to this section.
-
-(8) The references in this section to the Counties Act 1908, and its amendments shall be deemed to include, so far as may be necessary, references to the corresponding provisions of the Counties Act 1920.
-
 <details><summary>Amendment history</summary>
 
-- The reference to a “District Court Judge” was substituted for a reference to a “Stipendiary Magistrate” pursuant to section [18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) District Courts Amendment Act 1979 (1979 No 125).
+- Section 91: repealed, on 6 June 2026, by [section 194](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438296) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM192947"></a>
 
@@ -1445,25 +1429,13 @@ Whereas the Kiwitea County Council carried out a deviation of a certain road in 
 
 #### 108 Authorizing Governor-General to constitute Palmerston North River District
 
-(1) The Governor-General may, by Proclamation, constitute a river district to be known as the **Palmerston North River District.**
+<details><summary>Amendment history</summary>
 
-(2) The said district shall comprise the Borough of Palmerston North and such other lands forming part of the County of Kairanga adjoining the said borough or separated therefrom by the Manawatu River as the Governor-General thinks fit.
+- Section 108: repealed, on 6 June 2026, by [section 195](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438297) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
-(3) For the purpose of determining the boundaries of the said district the Governor-General may appoint a Commission under the [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130), and may adopt the report of the Commission in its entirety, or may adopt the same with such modifications or alterations of the boundaries mentioned therein as he thinks fit.
+</details>
 
-(4) The said district shall be divided into two subdivisions, one of which shall comprise the Borough of Palmerston North and the other all other parts of the district.
-
-(5) There shall be a River Board for the said district, consisting of such number of members not exceeding nine as the Governor-General may from time to time determine.
-
-(6) The Mayor for the time being of the Borough of Palmerston North shall, by virtue of his office, be a member of the Board, and shall be the Chairman thereof.
-
-(7) The other members of the Board shall be appointed for each subdivision by the Palmerston North Borough Council and the Kairanga County Council respectively, and shall hold office during the pleasure of the Council by which they are appointed.
-
-(8) The said district shall be deemed to be a district constituted under the [River Boards Act 1908](../1908/165-river-boards-act-1908.md#DLM172771) \[*Repealed*\], and, except as herein otherwise expressly provided, the provisions of that Act shall apply to the said district.
-
-(9) Notwithstanding the provisions of section eleven of the Local Bodies Loans Act 1913, a majority of the valid votes recorded at a poll of ratepayers on a proposal by the Board to borrow any moneys under that Act shall suffice to carry the proposal.
-
-(10) Upon the constitution of the said district the Palmerston North - Kairanga River District shall be deemed to be abolished and the Board thereof to be dissolved, and thereupon all property and the control of any land or thing vested in that Board at the time of its dissolution shall be vested in the River Board of the said district, and all liabilities and engagements of that Board, and all proceedings pending by or against that Board, shall be liabilities and engagements of, and proceedings to be carried on by or against, the River Board of the said district.
+*\[Repealed\]*
 
 <a id="DLM192970"></a>
 
@@ -1769,16 +1741,18 @@ Section [101](#DLM192958).
 | --- | --- |
 | Part of Allotments 1 and 2 and Allotments 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, and area of 2 roods 5 perches of Section 37, Town of Hawera, shown as road on Plan No 5046, deposited in the District Lands and Survey Office, New Plymouth, containing an area of 5 acres and 32.8 perches, more or less; as set apart for the purposes of the Workers' Dwellings Act 1910 \[*Repealed*\], by Order in Council published in the *Gazette* of the 29th June, 1916, and described in Schedule thereto. | Allotments 2, 3, 4, 5, 6, 17, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, of Section 37, Town of Hawera. Area: 4 acres 2 roods 33 perches. Set apart as sites for dwellings under the Housing Act 1919. As all of the above in this column are shown on plan marked L and S 6/1/117, and deposited at the Head Office, Department of Lands and Survey, at Wellington. |
 
-**Reprint notes**
+**Consolidation notes**
 
 ### 1 General
 
-This is a reprint of the Reserves and other Lands Disposal and Public Bodies Empowering Act 1920 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Reserves and other Lands Disposal and Public Bodies Empowering Act 1920 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-### 2 About this reprint
+### 2 About this consolidation
 
-This reprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+This consolidation is not an official version of the legislation under [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
 
-### 3 Amendments incorporated in this reprint
+### 3 Amendments incorporated in this consolidation
+
+Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26): [sections 194, 195](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438296)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
