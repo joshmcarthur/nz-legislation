@@ -9,9 +9,9 @@ assent: "2020-08-06"
 
 # Infrastructure Funding and Financing Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/47-infrastructure-funding-and-financing-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/47-infrastructure-funding-and-financing-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/47-infrastructure-funding-and-financing-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/47/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/47-infrastructure-funding-and-financing-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/47-infrastructure-funding-and-financing-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/47-infrastructure-funding-and-financing-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/47/en/2026-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 6 June 2026
 
 **Assent:** 6 August 2020
 
@@ -1038,7 +1038,7 @@ If the monitor is not satisfied that the proposed annual levy resolution complie
 - (a) the responsible levy authority must correct the levy-related information in the rates record for the rating unit or separate rating area as soon as practicable; and
 - (b) [section 41](../2002/6-local-government-rating-act-2002.md#DLM132283) of the Local Government (Rating) Act 2002 applies.
 
-(5) In this section, **public notice** has the same meaning as in [section 5](../2002/6-local-government-rating-act-2002.md#DLM132004) of the Local Government (Rating) Act 2002.
+(5) *\[Repealed\]*
 
 2002 No 6 [s 119](../2002/6-local-government-rating-act-2002.md#DLM133172)
 
@@ -1047,6 +1047,7 @@ If the monitor is not satisfied that the proposed annual levy resolution complie
 - Section 51(1)(b): amended, on 1 July 2021, by [section 56(1)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464714) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
 - Section 51(4): amended, on 1 July 2021, by [section 56(2)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464714) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
 - Section 51(4)(a): amended, on 1 July 2021, by [section 56(2)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464714) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 51(5): repealed, on 6 June 2026, by [section 220](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1572292) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
 </details>
 
@@ -1587,7 +1588,7 @@ The following sections of the [Local Government (Rating) Act 2002](../2002/6-loc
 
 #### 80 Recovery under Local Government (Rating) Act 2002
 
-The responsible levy authority may recover unpaid levy under [sections 61](../2002/6-local-government-rating-act-2002.md#DLM132719), [62](../2002/6-local-government-rating-act-2002.md#DLM132720), 75A, 75B, 83A, 83B, and [84](../2002/6-local-government-rating-act-2002.md#DLM132752) of the Local Government (Rating) Act 2002.
+The responsible levy authority may recover unpaid levy under [sections 61](../2002/6-local-government-rating-act-2002.md#DLM132719), [62](../2002/6-local-government-rating-act-2002.md#DLM132720), [75A](../2002/6-local-government-rating-act-2002.md#LMS391652), [75B](../2002/6-local-government-rating-act-2002.md#LMS391653), [83A](../2002/6-local-government-rating-act-2002.md#LMS391664), [83B](../2002/6-local-government-rating-act-2002.md#LMS391669), and [84](../2002/6-local-government-rating-act-2002.md#DLM132752) of the Local Government (Rating) Act 2002.
 
 <a id="LMS258094"></a>
 
@@ -3200,6 +3201,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26): [section 220](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1572292)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
