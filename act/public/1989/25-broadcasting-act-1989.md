@@ -9,9 +9,9 @@ assent: "1989-05-27"
 
 # Broadcasting Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/25-broadcasting-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/25-broadcasting-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/25-broadcasting-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/25/en/2025-10-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/25-broadcasting-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/25-broadcasting-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/25-broadcasting-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/25/en/2026-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 October 2025
+**Version as at:** 6 June 2026
 
 **Assent:** 27 May 1989
 
@@ -194,7 +194,7 @@ no broadcaster,—
 - (c) in the case of a film to which paragraph (a) applies, shall broadcast that film or any part of that film; or
 - (d) in the case of a film to which paragraph (b) applies, shall broadcast the film, or any part of the film, if the film or, as the case may be, that part includes any part of the film required to be excised,—
 
-except with the consent of the Chief Censor of Film and Literature and subject to any conditions subject to which the Chief Censor has given the consent.
+except with the consent of the Chief Censor and subject to any conditions subject to which the Chief Censor has given the consent.
 
 (3) No broadcaster shall be under any civil liability in respect of any failure to comply with any of the provisions of this section.
 
@@ -204,6 +204,7 @@ except with the consent of the Chief Censor of Film and Literature and subject t
 
 - Section 4(1): amended, on 14 March 2008, by [section 14](../2008/3-broadcasting-amendment-act-2008.md#DLM1123228) of the Broadcasting Amendment Act 2008 (2008 No 3).
 - Section 4(2): substituted, on 1 October 1994, by [section 150(1)](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314425) of the Films, Videos, and Publications Classification Act 1993 (1993 No 94).
+- Section 4(2): amended, on 6 June 2026, by [section 83](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438120) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
 </details>
 
@@ -930,7 +931,7 @@ a × b
 
 where—
 
-- (a) is the broadcaster's total revenue for the financial year of the broadcaster to which the return under [section 30A](#DLM157488)  relates; and
+- (a) is the broadcaster's total revenue for the financial year of the broadcaster to which the return under [section 30A](#DLM157488) relates; and
 - (b) is .00051.
 
 <details><summary>Amendment history</summary>
@@ -3199,6 +3200,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26): [section 83](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438120)
 
 [Broadcasting (Repeal of Advertising Restrictions) Amendment Act 2025](../2025/55-broadcasting-repeal-of-advertising-restrictions-amendment-act-2025.md#LMS1016055) (2025 No 55)
 
