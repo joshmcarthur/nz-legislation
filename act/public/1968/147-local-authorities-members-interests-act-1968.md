@@ -9,9 +9,9 @@ assent: "1968-12-18"
 
 # Local Authorities (Members' Interests) Act 1968
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1968/147-local-authorities-members-interests-act-1968.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1968/147-local-authorities-members-interests-act-1968.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1968/147-local-authorities-members-interests-act-1968.md) · [Official version](https://www.legislation.govt.nz/act/public/1968/147/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1968/147-local-authorities-members-interests-act-1968.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1968/147-local-authorities-members-interests-act-1968.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1968/147-local-authorities-members-interests-act-1968.md) · [Official version](https://www.legislation.govt.nz/act/public/1968/147/en/2026-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 6 June 2026
 
 **Assent:** 18 December 1968
 
@@ -21,7 +21,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Department of Internal Affairs.
+This Act is administered by the Ministry for Cities, Environment, Regions, and Transport.
 
 An Act to consolidate and amend the law relating to the making of contracts between local authorities and the members thereof, and to the restrictions on the actions of such members when matters in which they have a pecuniary interest are under consideration
 
@@ -80,7 +80,7 @@ This Act may be cited as the Local Authorities (Members' Interests) Act 1968.
 
 #### 3 Disqualifying contracts between local authorities and their members
 
-(1) Except as provided in subsection (3), no person shall be capable of being elected as or appointed to be or of being a member of a local authority or of any committee of a local authority, if the total of all payments made or to be made by or on behalf of the local authority in respect of all contracts made by it in which that person is concerned or interested exceeds $25,000 in any financial year.
+(1) Except as provided in subsection (3), no person shall be capable of being elected as or appointed to be or of being a member of a local authority or of any committee of a local authority, if the total of all payments made or to be made by or on behalf of the local authority in respect of all contracts made by it in which that person is concerned or interested exceeds $100,000 (excluding goods and services tax) in any financial year.
 
 (2) For the purposes of subsection (1), a member of a local authority or of a committee thereof shall be deemed to be concerned or interested in a contract made by a local authority with an incorporated company, if—
 
@@ -146,6 +146,7 @@ provided that nothing in this subsection shall apply with respect to the spouse 
 <details><summary>Amendment history</summary>
 
 - Section 3(1): substituted, on 5 November 1982, by section 2(1) of the Local Authorities (Members' Interests) Amendment Act 1982 (1982 No 37).
+- Section 3(1): amended, on 6 June 2026, by [section 151](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438236) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 3(2): substituted, on 26 October 1971, by section 3 of the Local Authorities (Members' Interests) Amendment Act 1971 (1971 No 40).
 - Section 3(2)(a): amended, on 13 October 2007, by [section 4(2)](../2005/3-relationships-statutory-references-act-2005.md#DLM333777) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 3(2)(b): amended, on 13 October 2007, by [section 4(2)](../2005/3-relationships-statutory-references-act-2005.md#DLM333777) of the Relationships (Statutory References) Act 2005 (2005 No 3).
@@ -893,6 +894,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26): [section 151](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438236)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
