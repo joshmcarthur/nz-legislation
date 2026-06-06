@@ -9,9 +9,9 @@ assent: "2003-10-13"
 
 # Credit Contracts and Consumer Finance Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/52/en/2026-01-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/52/en/2026-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 January 2026
+**Version as at:** 6 June 2026
 
 **Assent:** 13 October 2003
 
@@ -5183,7 +5183,7 @@ If the notice requirements under [section 83G](#DLM6501345) or [83V](#DLM6501383
 
 (7) Subsections (5) and (6) do not apply to a complete failure to serve a repossession warning notice on a debtor in accordance with [section 83G](#DLM6501345) or a complete failure to comply with [section 83O(1)](#DLM6501364) (but such a breach is an offence under [section 103](#DLM213185)).
 
-(7A) Every person commits an offence if the person is subject to [section 116AAA](#LMS626623) (requirement for annual return) and the person breaches the requirement.
+(7A) *\[Repealed\]*
 
 (8) A person who commits an offence under this section is liable on conviction,—
 
@@ -5213,7 +5213,7 @@ If the notice requirements under [section 83G](#DLM6501345) or [83V](#DLM6501383
 - Section 102A(4A): inserted, on 13 January 2020, by [section 32](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85594) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Section 102A(4B): inserted, on 13 January 2020, by [section 32](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85594) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Section 102A(4C): inserted, on 1 December 2021, by [section 39(2)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184250) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
-- Section 102A(7A): inserted, on 1 December 2021, by [section 39(3)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184250) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 102A(7A): repealed, on 6 June 2026, by [section 39](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994210) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 - Section 102A(11) **disclosure section**: replaced, on 1 December 2021, by [section 39(4)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184250) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 
 </details>
@@ -5241,7 +5241,7 @@ If the notice requirements under [section 83G](#DLM6501345) or [83V](#DLM6501383
 
 (5) Conduct that constitutes an offence under [section 102A](#DLM6503373) does not constitute an offence under this section.
 
-(6) Every person commits an offence if, with respect to a document required by or for the purposes of [section 116AAA](#LMS626623) or [Part 5A](#LMS502540), the person makes, or authorises the making of, a statement in the document that is false or misleading in a material particular if the person knows it to be false or misleading, and is liable on conviction,—
+(6) Every person commits an offence if, with respect to a document required by or for the purposes of [Part 5A](#LMS502540), the person makes, or authorises the making of, a statement in the document that is false or misleading in a material particular if the person knows it to be false or misleading, and is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $200,000; and
 - (b) in the case of a body corporate, to a fine not exceeding $600,000.
@@ -5254,6 +5254,7 @@ If the notice requirements under [section 83G](#DLM6501345) or [83V](#DLM6501383
 - Section 103(1): amended, on 13 January 2020, by [section 33(1)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85595) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Section 103(1): amended, on 13 January 2020, by [section 33(2)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85595) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Section 103(6): inserted, on 1 June 2021, by [section 40(3)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184251) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 103(6): amended, on 6 June 2026, by [section 40(2)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994211) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
 
@@ -5786,22 +5787,13 @@ Proceedings brought under this Act are in addition to any proceedings brought un
 
 #### 116AAA Requirement for annual return
 
-(1) Every creditor under a consumer credit contract must provide an annual return to the Commission in the prescribed manner.
-
-(2) The prescribed manner may include a requirement to provide statistical information in relation to the creditor’s business (including its loan book).
-
-(3) The annual return must be provided before the prescribed date and relate to the prescribed 12-month period.
-
-(4) Nothing in this section requires the creditor to provide—
-
-- (a) information about an identifiable individual; or
-- (b) information that is neither in the possession or control of the creditor nor reasonably ascertainable from information that is in the possession or control of the creditor.
-
 <details><summary>Amendment history</summary>
 
-- Section 116AAA: inserted, on 1 December 2021, by [section 47](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS258241) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 116AAA: repealed, on 6 June 2026, by [section 44](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS1615728) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS626631"></a>
 
@@ -7403,6 +7395,26 @@ C starts debt collection on or after commencement. Section 132A will apply to th
 
 </details>
 
+### Annual return requirement ceases to apply
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 6 June 2026, by [section 52](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS1615742) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+
+</details>
+
+<a id="LMS1620879"></a>
+
+#### 12A Annual return requirement does not apply to periods starting on or after 1 April 2025
+
+The requirement in [section 116AAA](#LMS626623) ceases to apply to 12-month periods starting on or after 1 April 2025.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 12A: inserted, on 6 June 2026, by [section 52](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS1615742) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+
+</details>
+
 <a id="DLM213543"></a>
 
 ## Schedule 1 Key information concerning consumer credit contract
@@ -7954,6 +7966,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29): [Part 1](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994225)
 
 Statutes Amendment Act 2025 (2025 No 74): [Part 10](../2025/74-statutes-amendment-act-2025.md#LMS990640)
 
