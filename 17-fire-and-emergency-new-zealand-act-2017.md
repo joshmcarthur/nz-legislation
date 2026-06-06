@@ -9,9 +9,9 @@ assent: "2017-05-11"
 
 # Fire and Emergency New Zealand Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/17/en/2025-11-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/17/en/2026-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 November 2025
+**Version as at:** 6 June 2026
 
 **Assent:** 11 May 2017
 
@@ -1770,6 +1770,15 @@ The purpose of this Part is to provide for a levy that is—
   - (ii) any person is insured against third party liability in connection with the use of the vehicle; but
 - (b) does not include a contract of reinsurance within the meaning of [section 6(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478128) of that Act
 
+**dwelling** has the meaning given in [section 81A](#LMS1623506)
+
+**household property**—
+
+- (a) means personal property that—
+  - (i) is located in or on residential property; or
+  - (ii) is usually located in or on residential property but is temporarily removed from the residential property; but
+- (b) does not include property used solely or principally for commercial purposes
+
 **insurance intermediary** has the same meaning as in [section 2(1)](../1994/41-insurance-intermediaries-act-1994.md#DLM331834) of the Insurance Intermediaries Act 1994
 
 **insurer** means a person that carries on insurance business in New Zealand and that is liable as the insurer under a contract of insurance in respect of property
@@ -1812,18 +1821,10 @@ The purpose of this Part is to provide for a levy that is—
 
 **motor vehicle** has the same meaning as in [section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998
 
-**personal property**—
-
-- (a) means property that is located in or on a household unit; and
-- (b) includes property that is usually located in or on a household unit but is temporarily removed from the household unit for any reason; but
-- (c) does not include any property used solely or principally for commercial purposes
-
 **policyholder**, in relation to a contract of insurance,—
 
 - (a) has the same meaning as in [section 6(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478128) of the Insurance (Prudential Supervision) Act 2010; and
 - (b) includes any person who is entitled to any indemnity or benefit under the contract of insurance
-
-**property** means any real or personal property in New Zealand
 
 **relevant court**, in relation to a dispute under [subpart 5](#DLM7073010), means—
 
@@ -1832,22 +1833,18 @@ The purpose of this Part is to provide for a levy that is—
 
 **reinsurance** has the same meaning as in [section 6(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478128) of the Insurance (Prudential Supervision) Act 2010
 
-**residential land** means, in relation to a building or group of buildings that only consists of 1 or more household units, the following property situated within the landholding on which the household unit or units are situated:
+**residential property** means real property that is composed of—
 
-- (a) the land on which any household unit is situated:
-- (b) all land within 8 metres in a horizontal line of any household unit:
-- (c) that part of the land holding that—
-  - (i) is within 60 metres, in a horizontal line, of any household unit; and
-  - (ii) constitutes the main access way or part of the main access way to any household unit from the boundary of the land holding or is land supporting that access way or part:
-- (d) all bridges and culverts situated within any area specified in paragraphs (a) to (c):
-- (e) all retaining walls and their support systems within 60 metres, in a horizontal line, of any household unit that are necessary for the support or protection of any household unit or of any property referred to in any of paragraphs (a) to (c)
-
-**residential property** means—
-
-- (a) a household unit:
-- (b) any residential land
+- (a) 1 or more dwellings; and
+- (b) any other real property or class of real property that is used solely or principally for residential purposes, including the following real properties or classes of real property if used solely or principally for residential purposes:
+  - (i) land:
+  - (ii) a building or part of a building or other immovable structure such as a garage or garden shed:
+  - (iii) a bridge, a culvert, or a retaining wall and its support system:
+  - (iv) service infrastructure.
 
 **respondent** means a person to whom FENZ provides a notice of levy shortfall
+
+**service infrastructure** means a structure or other fixture used to provide water supply, drainage, sewerage, gas, electricity, heating, or telecommunications
 
 **specialised accommodation** means a building that is specified, in regulations made under [section 141](#DLM6888397), as specialised accommodation for the purposes of this Part
 
@@ -1912,10 +1909,93 @@ The sum insured is $800,000.
 - Section 81(1) **contract of marine insurance**: repealed, on 6 April 2023, by [section 6(1)](../2023/15-fire-and-emergency-new-zealand-levy-amendment-act-2023.md#LMS756131) of the Fire and Emergency New Zealand (Levy) Amendment Act 2023 (2023 No 15).
 - Section 81(1) **contract of motor vehicle insurance**: inserted, on 6 April 2023, by [section 6(3)](../2023/15-fire-and-emergency-new-zealand-levy-amendment-act-2023.md#LMS756131) of the Fire and Emergency New Zealand (Levy) Amendment Act 2023 (2023 No 15).
 - Section 81(1) **declared value**: repealed, on 6 April 2023, by [section 6(4)](../2023/15-fire-and-emergency-new-zealand-levy-amendment-act-2023.md#LMS756131) of the Fire and Emergency New Zealand (Levy) Amendment Act 2023 (2023 No 15).
+- Section 81(1) **dwelling**: inserted, on 6 June 2026, by [section 91(3)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438147) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Section 81(1) **household property**: inserted, on 6 June 2026, by [section 91(3)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438147) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 81(1) **levy position** paragraph (c): amended, on 6 April 2023, by [section 6(5)](../2023/15-fire-and-emergency-new-zealand-levy-amendment-act-2023.md#LMS756131) of the Fire and Emergency New Zealand (Levy) Amendment Act 2023 (2023 No 15).
+- Section 81(1) **personal property**: repealed, on 6 June 2026, by [section 91(1)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438147) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Section 81(1) **property**: repealed, on 6 June 2026, by [section 91(1)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438147) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 81(1) **qualified person**: repealed, on 6 April 2023, by [section 6(6)](../2023/15-fire-and-emergency-new-zealand-levy-amendment-act-2023.md#LMS756131) of the Fire and Emergency New Zealand (Levy) Amendment Act 2023 (2023 No 15).
+- Section 81(1) **residential land**: repealed, on 6 June 2026, by [section 91(1)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438147) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Section 81(1) **residential property**: replaced, on 6 June 2026, by [section 91(2)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438147) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Section 81(1) **service infrastructure**: inserted, on 6 June 2026, by [section 91(3)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438147) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 81(1) **sum insured**: inserted, on 6 April 2023, by [section 6(3)](../2023/15-fire-and-emergency-new-zealand-levy-amendment-act-2023.md#LMS756131) of the Fire and Emergency New Zealand (Levy) Amendment Act 2023 (2023 No 15).
 - Section 81(1) **working day** paragraph (a): replaced, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
+
+</details>
+
+<a id="LMS1623506"></a>
+
+#### 81A Meaning of dwelling
+
+(1) A building or part of a building is a **dwelling** if—
+
+- (a) it is self-contained with the facilities necessary for day-to-day living on an indefinite basis (including somewhere to cook, sleep, live, wash, and use a toilet); and
+- (b) 1 or more of the following apply to it:
+  - (i) it is used by 1 or more persons to live in as their home:
+  - (ii) it is used by 1 or more persons as their holiday home:
+  - (iii) it is capable of being, and is intended by its owner to be, used for a purpose set out in subparagraph (i) or (ii).
+
+(2) A building, or part of a building, is also a **dwelling** if it is used to provide long-term accommodation for the elderly.
+
+(3) A building, or part of a building, that meets the criteria in subsection (1) or the criterion in subsection (2) is a dwelling even if it is used some of the time to provide temporary or transient accommodation.
+
+**Some facilities in separate building**
+
+(4) A building, or part of a building, may meet the criteria in subsection (1)(a) even if some of the facilities referred to in that paragraph are in a separate structure, provided that they are for the exclusive use of the owners or other occupants of the dwelling.
+
+**Example**
+
+**Example**
+
+A holiday home whose toilet is in an outhouse may be a dwelling. A holiday home that is a cabin in a campground, where the occupants rely on a toilet in a shared ablution block, would not be a dwelling.
+
+**Dwelling that is not a building**
+
+(5) If a vehicle (including a motor vehicle, trailer, boat, or aircraft) or structure (or part of a vehicle or structure) that is not ordinarily considered to be a building is immovable,—
+
+- (a) it is taken to be a building (or part of a building); and
+- (b) it is a **dwelling** if it meets the criteria in subsection (1).
+
+**Example**
+
+**Example**
+
+A caravan that is permanently fixed to piles, is connected to power, water, and sewerage services, and is being used on an indefinite basis as a person’s home may be a dwelling.
+
+**Large-scale accommodation**
+
+(6) A building, or part of a building, is not a dwelling under subsection (1) (even if it meets the criteria in that subsection) if—
+
+- (a) it is used to provide accommodation on a scale larger than is typical for use as the home of a single household; and
+- (b) it is not intended by the owner to be used as the home of a single household.
+
+**Example**
+
+**Examples**
+
+*Example 1*
+
+A university or boarding school hostel that accommodates 100 people in dormitories with communal living and dining areas is on a scale larger than a typical family home, so is unlikely to be a dwelling.
+
+*Example 2*
+
+A large family home that is the home for a single household is a dwelling even if it has extensive facilities for visitors.
+
+*Example 3*
+
+A house where occupants rent an individual room and share communal facilities is also likely to be a dwelling because it is on the scale of a single household home even though it is not currently being used as such.
+
+**Clarifying uncertainty**
+
+(7) To avoid doubt, a building, or part of a building, is not a home or holiday home (and is therefore not a dwelling under subsection (1)) if—
+
+- (a) it is used to provide temporary or transient accommodation, being accommodation that is ordinarily provided for periods of less than 28 days at a time (such as a hotel or motel); or
+- (b) it provides accommodation for persons who are not living there voluntarily (such as a prison); or
+- (c) it is used primarily for a purpose other than accommodation (such as a hospital or an emergency care facility).
+
+<details><summary>Amendment history</summary>
+
+- Section 81A: inserted, on 6 June 2026, by [section 92](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438155) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
 </details>
 
@@ -2877,15 +2957,15 @@ Interest payable to FENZ under this subpart is payable immediately and without t
 
 - (a) prescribe rates of levy under subsection (2)(b) for the following types of property that differ from the rate of levy prescribed for other property under that subsection:
   - (i) residential property:
-  - (ii) personal property:
+  - (ii) household property:
   - (iii) any other property or class of property:
 - (b) prescribe maximum amounts of levy payable for—
   - (i) residential property:
-  - (ii) personal property:
+  - (ii) household property:
   - (iii) any other property or class of property:
 - (c) provide for the calculation of the levy for a contract of insurance under which the property that is insured comprises 2 or more of the following:
   - (i) residential property:
-  - (ii) personal property:
+  - (ii) household property:
   - (iii) property that is exempt from the levy:
   - (iv) a motor vehicle:
   - (v) any other type of property:
@@ -2929,6 +3009,9 @@ Interest payable to FENZ under this subpart is payable immediately and without t
 - Section 141(1): amended, on 6 April 2023, by [section 13(1)](../2023/15-fire-and-emergency-new-zealand-levy-amendment-act-2023.md#LMS756138) of the Fire and Emergency New Zealand (Levy) Amendment Act 2023 (2023 No 15).
 - Section 141(1): amended, on 8 May 2019, by [section 5(1)](../2019/16-fire-and-emergency-new-zealand-levy-amendment-act-2019.md#LMS116989) of the Fire and Emergency New Zealand (Levy) Amendment Act 2019 (2019 No 16).
 - Section 141(2): replaced, on 6 April 2023, by [section 13(2)](../2023/15-fire-and-emergency-new-zealand-levy-amendment-act-2023.md#LMS756138) of the Fire and Emergency New Zealand (Levy) Amendment Act 2023 (2023 No 15).
+- Section 141(3)(a)(ii): amended, on 6 June 2026, by [section 93](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438156) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Section 141(3)(b)(ii): amended, on 6 June 2026, by [section 93](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438156) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Section 141(3)(c)(ii): amended, on 6 June 2026, by [section 93](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438156) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 141(4A): inserted, on 8 May 2019, by [section 5(2)](../2019/16-fire-and-emergency-new-zealand-levy-amendment-act-2019.md#LMS116989) of the Fire and Emergency New Zealand (Levy) Amendment Act 2019 (2019 No 16).
 - Section 141(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
@@ -5136,6 +5219,37 @@ A person is not associated with another person for the purposes of [sections CB 
 
 (2) Subject to subclause (1), for the purposes of calculating the amount of tax payable, or input tax deductible, on the transfer of an asset described in subclause (1), the transferring entity and FENZ are treated on and after the date of transfer as if they were the same person.
 
+<a id="LMS1623516"></a>
+
+## Part 2 Provision relating to Regulatory Systems (Internal Affairs) Amendment Act 2026
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2: inserted, on 6 June 2026, by [section 94(a)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438160) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
+
+<a id="LMS1623523"></a>
+
+#### 52 Transitional levy arrangement continues to apply to certain contracts entered into before 1 July 2026
+
+(1) Despite [clause 23(b)](#DLM6888522), subpart 3 of Part 1 of this schedule continues to apply in respect of—
+
+- (a) a contract of fire insurance that was entered into on or before 30 June 2026 and is not varied on or after 1 July 2026; and
+- (b) a contract of fire insurance that was entered into on or before 30 June 2026 and is varied on or after 1 July 2026 but only if, at the time of the variation, the contract is intended to terminate on or before 30 June 2027; and
+- (c) a contract of contract works insurance that was entered into on or before 30 June 2026 and is varied on or after 1 July 2026 but only if, at the time of the variation, the contract is intended to terminate on or before 30 June 2031.
+
+(2) In this clause,—
+
+- (a) **contract of contract works insurance** means a contract of fire insurance that relates primarily to property that is being built or altered; and
+- (b) **variation** includes, to avoid doubt, a variation that changes the amount for which the property is insured under the contract.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 52: inserted, on 6 June 2026, by [section 94(a)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438160) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
+
 <a id="DLM6678754"></a>
 
 ## Schedule 2 Consequential amendments
@@ -5612,6 +5726,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26): [sections 91–94](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438147)
 
 Parliament (Repeals and Amendments) Act 2025 (2025 No 63): [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868)
 
