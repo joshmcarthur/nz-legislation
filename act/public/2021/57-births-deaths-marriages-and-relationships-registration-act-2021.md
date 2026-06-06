@@ -9,9 +9,9 @@ assent: "2021-12-15"
 
 # Births, Deaths, Marriages, and Relationships Registration Act 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/57/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/57/en/2026-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 November 2025
+**Version as at:** 6 June 2026
 
 **Assent:** 15 December 2021
 
@@ -1277,12 +1277,24 @@ The Registrar-General may register the information provided under [section 60](#
 
 #### 62 Overseas divorce or dissolution certificate may be provided to Registrar-General
 
-(1) A person may provide a certificate issued outside New Zealand in respect of a divorce or dissolution of a marriage or civil union that occurred outside New Zealand to the Registrar-General if the certificate relates to a New Zealand citizen or a person ordinarily resident in New Zealand.
+(1) A person may provide to the Registrar-General a certificate issued outside New Zealand in respect of a divorce or dissolution of a marriage or civil union if—
+
+- (a) the divorce or dissolution occurred outside New Zealand; and
+- (b) the certificate relates to a New Zealand citizen or a person ordinarily resident in New Zealand.
+
+(1A) The form of the certificate must be a court order of divorce or dissolution, or other equivalent evidence of the divorce or dissolution.
 
 (2) The certificate must—
 
 - (a) be in the English language or accompanied by a translation of the divorce or dissolution certificate in the English language; and
 - (b) be accompanied by the prescribed fee.
+
+<details><summary>Amendment history</summary>
+
+- Section 62(1): replaced, on 6 June 2026, by [section 4](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1437994) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Section 62(1A): inserted, on 6 June 2026, by [section 4](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1437994) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
 
 <a id="DLM7341105"></a>
 
@@ -1398,7 +1410,7 @@ The Registrar-General must register any information received under [section 65](
 
 (2) The eligible person—
 
-- (a) must declare in the statement provided under subsection (1)(a) that, if the application is approved, the eligible person intends to adopt the proposed name and to abandon the eligible person’s registered name; and
+- (a) must declare in the statement provided under subsection (1)(a) that, on the date on which the eligible person is notified that their application has been approved, the eligible person intends to adopt the proposed name and to abandon the eligible person’s registered name; and
 - (b) may declare, if applicable, that the eligible person has already used the proposed name instead of the eligible person’s registered name.
 
 (3) An eligible person whose birth is not registered under this Act must also provide—
@@ -1411,6 +1423,12 @@ The Registrar-General must register any information received under [section 65](
 (5) The Registrar-General must, at the request of the eligible person, return or destroy the certificate or evidence provided under subsection (3) or (4).
 
 1995 No 16 [s 21A(1)–(3), (4)–(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 69(2)(a): amended, on 6 June 2026, by [section 5](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1437995) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
 
 <a id="DLM7273645"></a>
 
@@ -1425,7 +1443,7 @@ The Registrar-General must register any information received under [section 65](
 
 (2) The guardian of an eligible child—
 
-- (a) must declare in the statement provided under subsection (1)(a) that, if the application is approved, the guardian intends to adopt the proposed name for the eligible child and to abandon the child’s registered name; and
+- (a) must declare in the statement provided under subsection (1)(a) that, on the date on which the guardian is notified that the eligible child’s application has been approved, the guardian intends to adopt the proposed name for the eligible child and to abandon the child’s registered name; and
 - (b) may declare, if applicable, that the eligible child has already used the proposed name instead of the eligible child’s registered name.
 
 (3) The guardian must also provide—
@@ -1440,6 +1458,12 @@ The Registrar-General must register any information received under [section 65](
 (5) The Registrar-General must, at the request of the guardian of the eligible child, return or destroy the certificate or evidence provided under subsection (3) or (4).
 
 1995 No 16 [s 21A(1)–(3), (4)–(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 70(2)(a): amended, on 6 June 2026, by [section 6](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1568237) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
 
 ### Registration of name change in birth record or name-change record
 
@@ -1572,6 +1596,26 @@ The Registrar-General must, if a request is made to register a name change in a 
 
 (2) The request must be made in accordance with [section 91](#DLM7316510).
 
+<a id="LMS1621388"></a>
+
+#### 78A Subject of information may request certificate with registered information omitted
+
+(1) This section applies if any of the following persons requests a certificate under [section 78](#DLM7340336):
+
+- (a) an individual who would be the subject of the certificate:
+- (b) a personal representative of the individual who would be the subject of the certificate.
+
+(2) The Registrar-General may, if requested by a person referred to in subsection (1), omit registered information from the certificate if the Registrar-General reasonably believes that inclusion of the information in the certificate would prejudice the personal safety or well-being of—
+
+- (a) the individual who would be the subject of the certificate; or
+- (b) the family of the individual who would be the subject of the certificate.
+
+<details><summary>Amendment history</summary>
+
+- Section 78A: inserted, on 6 June 2026, by [section 7](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1568305) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
+
 <a id="LMS613219"></a>
 
 #### 79 Certificates as evidence
@@ -1603,10 +1647,17 @@ The Registrar-General must, if a request is made to register a name change in a 
 (3) This section is subject to the following sections:
 
 - (a) [section 27](#LMS613216) (which relates to the contents of a person’s birth certificate after registration of the person’s nominated sex):
+- (aa) [section 78A](#LMS1621388) (which provides for registered information to be omitted from a birth certificate):
 - (b) [section 81](#LMS518837) (which relates to the contents of a person’s birth certificate issued after a correction of information in the person’s birth record):
 - (c) [section 83](#DLM7357053) (which relates to the contents of an adopted person’s birth certificate).
 
 1995 No 16 [s 67](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 80(3)(aa): inserted, on 6 June 2026, by [section 8](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1437996) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
 
 <a id="LMS518837"></a>
 
@@ -1636,7 +1687,15 @@ The Registrar-General must, if a request is made to register a name change in a 
 
 (6) [Section 27](#LMS613216) applies instead of subsections (3) to (5) if the person’s registered sex at the time the birth certificate is issued is a nominated sex registered under [section 26](#LMS520219).
 
+(7) This section is subject to [section 78A](#LMS1621388) (which provides for registered information to be omitted from a birth certificate).
+
 1995 No 16 [s 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 81(7): inserted, on 6 June 2026, by [section 9](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1437997) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
 
 <a id="DLM7273708"></a>
 
@@ -1666,6 +1725,8 @@ A request made under [section 78](#DLM7340336) for an adopted person’s birth c
   - (i) the wishes of the adoptive parents referred to in [section 31(d)](#DLM7273649):
   - (ii) an indication requested by the adopted person or the adoptive parents in an application under [section 34](#DLM7341101).
 
+(3A) Subsection (3) is subject to [section 78A](#LMS1621388) (which provides for registered information to be omitted from a birth certificate).
+
 (4) The certificate must not contain any other information (other than any indication required by [section 80(2)(b) or (c)](#DLM7273717)).
 
 (5) In this section, **adoptive parents** means the adoptive parents who most recently adopted the adopted person (other than under an adoption order that has been discharged).
@@ -1674,18 +1735,32 @@ A request made under [section 78](#DLM7340336) for an adopted person’s birth c
 
 1995 No 16 [s 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 83(3A): inserted, on 6 June 2026, by [section 10](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1437998) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
+
 ### Other certificates
 
 <a id="DLM7273719"></a>
 
 #### 84 Contents of death certificate
 
-A death certificate in respect of a person must contain all of the information that—
+(1) A death certificate in respect of a person must contain all of the information that—
 
 - (a) is recorded in the registry in relation to the person; and
 - (b) is required by regulations to be contained in a death certificate.
 
+(2) This section is subject to [section 78A](#LMS1621388) (which provides for registered information to be omitted from a death certificate).
+
 1995 No 16 [s 69](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 84(2): inserted, on 6 June 2026, by [section 11](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1437999) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
 
 <a id="DLM7273720"></a>
 
@@ -1703,7 +1778,15 @@ A death certificate in respect of a person must contain all of the information t
 
 (3) If the Registrar-General has recorded the receipt of a certificate or information relating to a divorce or dissolution of the marriage or civil union outside New Zealand under [section 63](#DLM7341105), the Registrar-General must also indicate on the marriage certificate or civil union certificate that the Registrar-General has received a certificate or information relating to the divorce or dissolution.
 
+(4) This section is subject to [section 78A](#LMS1621388) (which provides for registered information to be omitted from a marriage certificate or a civil union certificate).
+
 1995 No 16 [ss 70](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [70A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 85(4): inserted, on 6 June 2026, by [section 12](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438000) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
 
 <a id="DLM7273722"></a>
 
@@ -1716,7 +1799,15 @@ A death certificate in respect of a person must contain all of the information t
 
 (2) A name-change certificate may be issued in respect of a person only if the person’s birth is not registered under this Act.
 
+(3) Subsection (1) is subject to [section 78A](#LMS1621388) (which provides for registered information to be omitted from a name-change certificate).
+
 1995 No 16 [s 70B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 86(3): inserted, on 6 June 2026, by [section 13](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438001) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
 
 <a id="DLM7316500"></a>
 
@@ -1863,6 +1954,20 @@ The Registrar-General may make any or all of the following historical informatio
   - (v) the registration number.
 
 1995 No 16 [s 78H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md)
+
+<a id="LMS1621430"></a>
+
+#### 90A Registrar-General may supply historical information in bulk
+
+(1) The Registrar-General may enter into an agreement with an organisation to supply any of the historical information specified in [section 90](#DLM7316551) in bulk to that organisation.
+
+(2) The agreement may authorise the organisation to make the information supplied under the agreement available to search on an Internet site maintained by or on behalf of that organisation.
+
+<details><summary>Amendment history</summary>
+
+- Section 90A: inserted, on 6 June 2026, by [section 14](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438003) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
 
 ### Named person searches
 
@@ -2270,11 +2375,17 @@ The Registrar-General may provide access to restricted information on the order 
 
 (1) All entries in any register made under section 25 of the Births and Deaths Registration Act 1924 or the corresponding provision of a former Act are deemed to be expunged and deleted.
 
-(2) The Registrar-General must ensure that any reference to the word “illegitimate” (or any equivalent expression) is deleted from any information or printout provided or made available under [section 92](#DLM7326370) or [97(3)](#DLM7326385).
+(2) Despite subsection (1), the Registrar-General may provide or make available information or printouts under [section 92](#DLM7326370) or [97(3)](#DLM7326385) that include a notation that is deemed to be expunged and deleted under subsection (1).
 
 (3) This section is subject to [section 94](#DLM7326369) (which permits electronic access to pre-1998 registers containing original historical information).
 
 1995 No 16 [s 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 110(2): replaced, on 6 June 2026, by [section 15](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438007) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
 
 <a id="DLM7326383"></a>
 
@@ -2502,12 +2613,18 @@ Nothing in this Act limits access to information that is recorded under this Act
 
 (4) The Registrar-General may impose any conditions on the holding, use, publication, and disposal of information provided under this section that the Registrar-General considers appropriate to prevent or minimise any effect on individual privacy.
 
-(5) Before exercising any powers under this section for the purposes of subsection (2)(b)(ii), the Registrar-General must—
+(5) Before exercising any powers under this section for the purposes of subsection (2)(c), the Registrar-General must—
 
 - (a) consult, and invite comments from, the Privacy Commissioner; and
 - (b) take those comments into account.
 
 1995 No 16 [s 75G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 120(5): amended, on 6 June 2026, by [section 16](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438008) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
 
 <a id="DLM7316550"></a>
 
@@ -2671,6 +2788,20 @@ This Act does not limit the provision of information under the [Data and Statist
 
 1995 No 16 [s 82A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md)
 
+<a id="LMS1621480"></a>
+
+#### 128A Registrar-General’s other powers of inquiry in relation to information provided for notices of marriage
+
+(1) The Registrar-General may require a person who verifies information by appearing personally before the Registrar under [section 23(2A)(b)](../1955/92-marriage-act-1955.md#DLM292308) of the Marriage Act 1955 to make a statutory declaration in support of the information.
+
+(2) The Registrar-General may require a person who verifies information by giving notice to the Registrar under [section 23(3)](../1955/92-marriage-act-1955.md#DLM292308) of the Marriage Act 1955 to make a statutory declaration in support of the information.
+
+<details><summary>Amendment history</summary>
+
+- Section 128A: inserted, on 6 June 2026, by [section 17](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438010) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
+
 <a id="DLM7357057"></a>
 
 #### 129 Registrar-General’s powers of inquiry in relation to statutory declarations
@@ -2825,7 +2956,9 @@ The Registrar-General must, after making any inquiries under [section 127](#DLM7
 - (a) knowingly makes, or causes to be made, any statement that is false in relation to any matter required to be notified or registered under this Act for the purpose of the registration of any information:
 - (b) verifies a statement under [section 69](#LMS53760) or [70](#DLM7273645) that the person knows to be false and intends to be misleading:
 - (c) makes a written or an oral statement, knowing that it is false or being reckless as to whether it is false, for the purpose of obtaining a source document, or a copy of a source document, or information recorded under this Act:
-- (d) knowingly makes, or causes to be made, any statement that the person knows to be false and intends to be misleading in connection with a request for a non-disclosure direction under [section 102](#DLM7326378):
+- (d) knowingly makes, or causes to be made, any statement that the person knows to be false and intends to be misleading in connection with—
+  - (i) a request to omit registered information from a certificate under [section 78A](#LMS1621388); or
+  - (ii) a request for a non-disclosure direction under [section 102](#DLM7326378):
 - (e) for a purpose contemplated by this Act, provides any means of identification knowing that it is false or having reason to suspect that it has been forged or falsified.
 
 (2) A person who commits an offence against subsection (1)(a) is liable on conviction to imprisonment for a term not exceeding 5 years.
@@ -2839,6 +2972,12 @@ The Registrar-General must, after making any inquiries under [section 127](#DLM7
 - (c) both.
 
 1995 No 16 [s 89(1)(a), (g), (h), (i), (2)–(2B)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 138(1)(d): replaced, on 6 June 2026, by [section 18](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1567838) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
 
 <a id="DLM7273802"></a>
 
@@ -3835,6 +3974,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26): [Part 1](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438011)
 
 Statutes Amendment Act 2025 (2025 No 74): [Part 4](../2025/74-statutes-amendment-act-2025.md#LMS990604)
 
