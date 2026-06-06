@@ -10,9 +10,9 @@ gazetted: "2004-08-12"
 
 # Credit Contracts and Consumer Finance Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/240/en/2024-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/240/en/2026-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2024
+**Version as at:** 6 June 2026
 
 Silvia Cartwright, Governor-General
 
@@ -2293,7 +2293,7 @@ A person (**C**) is exempt from the certification requirement under [section 131
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 December 2021, by [regulation 9](../2021/279-credit-contracts-and-consumer-finance-exemptions-annual-returns-and-other.md#LMS550340) of the Credit Contracts and Consumer Finance (Exemptions, Annual Returns, and Other Matters) Amendment Regulations 2021 (LI 2021/279).
+- Heading: revoked, on 6 June 2026, by [section 78(3)](../../../act/public/2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994259) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
 
@@ -2301,25 +2301,13 @@ A person (**C**) is exempt from the certification requirement under [section 131
 
 #### 29 Requirements in relation to annual returns
 
-(1) This regulation prescribes requirements in relation to annual returns for the purposes of [section 116AAA](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS626623) of the Act.
-
-(2) The date by which the annual return must be provided is 30 June in each year.
-
-(3) The 12-month period to which an annual return must relate is the preceding 1 April to 31 March.
-
-(4) An annual return must contain the following information:
-
-- (a) the number of high-cost consumer credit contracts and related consumer credit contracts entered into; and
-- (b) the number of other credit contracts entered into that are consumer credit contracts or contracts that the creditor has treated as consumer credit contracts; and
-- (c) the number of material changes (within the meaning of [section 9C(8)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6501318) of the Act) to credit contracts that are consumer credit contracts or contracts that the creditor has treated as consumer credit contracts; and
-- (d) for each type of credit contract entered into, or material change to a credit contract, that is described in paragraphs (a) to (c), the total dollar amount to be advanced, or total credit limit, as applicable.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 29: inserted, on 1 December 2021, by [regulation 9](../2021/279-credit-contracts-and-consumer-finance-exemptions-annual-returns-and-other.md#LMS550340) of the Credit Contracts and Consumer Finance (Exemptions, Annual Returns, and Other Matters) Amendment Regulations 2021 (LI 2021/279).
-- Regulation 29(4)(d): replaced, on 31 July 2024, by [regulation 8](../2024/120-credit-contracts-and-consumer-finance-amendment-regulations-no-2-2024.md#LMS964145) of the Credit Contracts and Consumer Finance Amendment Regulations (No 2) 2024 (SL 2024/120).
+- Regulation 29: revoked, on 6 June 2026, by [section 78(3)](../../../act/public/2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994259) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS627859"></a>
 
@@ -2534,6 +2522,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29): [section 78](../../../act/public/2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994259)
 
 [Credit Contracts and Consumer Finance (Buy Now, Pay Later Exemptions) Amendment Regulations 2024](../2024/225-credit-contracts-and-consumer-finance-buy-now-pay-later-exemptions-amendment.md#LMS1000450) (SL 2024/225)
 
