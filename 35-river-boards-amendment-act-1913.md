@@ -9,11 +9,15 @@ assent: "1913-12-04"
 
 # River Boards Amendment Act 1913
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1913/35-river-boards-amendment-act-1913.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1913/35-river-boards-amendment-act-1913.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1913/35-river-boards-amendment-act-1913.md) · [Official version](https://www.legislation.govt.nz/act/public/1913/35/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1913/35-river-boards-amendment-act-1913.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1913/35-river-boards-amendment-act-1913.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1913/35-river-boards-amendment-act-1913.md) · [Official version](https://www.legislation.govt.nz/act/public/1913/35/en/2026-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 6 June 2026
 
 **Assent:** 4 December 1913
 
-This Act is administered in the Department of Internal Affairs.
+Changes authorised by [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
+
+This Act is administered by the Department of Internal Affairs.
 
 An Act to amend the River Boards Act 1908
 
@@ -45,7 +49,7 @@ This Act may be cited as the River Boards Amendment Act 1913, and shall form par
 
 (2) The Governor-General may in like manner, on a petition signed by a majority of the ratepayers of a district, abolish the district.
 
-(3) This section is in substitution for subsection [(1)](../1908/165-river-boards-act-1908.md#DLM173244) of section 14 of the principal Act, and that subsection and also so much of the Schedule to the [River Boards Amendment Act 1910](../1910/23-river-boards-amendment-act-1910.md#DLM176937) as relates to the said section [14](../1908/165-river-boards-act-1908.md#DLM173244) are hereby accordingly repealed.
+(3) This section is in substitution for subsection (1) of [section 14](../1908/165-river-boards-act-1908.md#DLM173244) of the principal Act, and that subsection and also so much of the Schedule to the [River Boards Amendment Act 1910](../1910/23-river-boards-amendment-act-1910.md#DLM176937) as relates to the said section 14 are hereby accordingly repealed.
 
 <a id="DLM180322"></a>
 
@@ -57,13 +61,19 @@ This Act may be cited as the River Boards Amendment Act 1913, and shall form par
 
 (3) On presentation to the Governor-General of such petition by the Board, the Governor-General may, if he thinks fit, direct a Commission, consisting of the Commissioner of Crown Lands, the officer in charge of the valuation district in which the lands proposed to be included are situated, and some third person whom the Governor-General deems qualified for the purpose, to inquire and report to him as to whether the lands defined in the petition or any part thereof have derived or may derive substantial benefit from the operations carried out or proposed to be carried out by the Board, and whether such lands or part thereof should be included in the district, and accordingly become liable to levy of rates thereafter to be made by the Board, and to what extent (if any) such lands ought to become liable for the future levy of rates already made by the Board.
 
-(4) Such Commission shall have all the powers, authorities, and functions of a Commission under the [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130).
+(4) Such Commission shall have all the powers, authorities, and functions of an inquiry under the [Inquiries Act 2013](../2013/60-inquiries-act-2013.md#DLM1566100).
 
 (5) If the Commission reports to the Governor-General that such lands or any part thereof ought to be included in the district, the Governor-General may, by Order in Council, alter the boundaries of the district by including therein such lands or any part thereof. All lands so included shall, as from the date of the Order in Council, be liable to the levy of all rates thereafter made by the Board.
 
 (6) If the Commission reports to the Governor-General that such lands or any part thereof ought to become liable for the future levy of rates theretofore made by the Board, the Governor-General may, by the same Order in Council, direct that such lands or part thereof shall be so liable, and the same shall be so liable for all levies of such rates after the date of the Order in Council.
 
 (7) The powers conferred by this section are exclusive of and in addition to, and not in substitution for, the power conferred on the Governor-General by the principal Act to alter the boundaries of a district.
+
+<details><summary>Amendment history</summary>
+
+- Section 4(4): amended, on 6 June 2026, by [section 197](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438300) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
 
 <a id="DLM180323"></a>
 
@@ -143,3 +153,17 @@ This Act may be cited as the River Boards Amendment Act 1913, and shall form par
 #### 12 Governor-General may confer on River Board the powers of a Drainage Board
 
 The Governor-General may, subject to such restrictions, modifications, and conditions as he thinks fit, from time to time, by Order in Council, confer upon any specified River Board such of the powers of a Drainage Board as he thinks fit; and thereupon the said River Board shall have and may exercise the said powers accordingly, pursuant to the tenor of the said Order in Council.
+
+**Consolidation notes**
+
+### 1 General
+
+This is a consolidation of the River Boards Amendment Act 1913 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this consolidation
+
+This consolidation is not an official version of the legislation under [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
+
+### 3 Amendments incorporated in this consolidation
+
+Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26): [section 197](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438300)
