@@ -10,9 +10,9 @@ gazetted: "1995-09-07"
 
 # Marriage (Prescribed Information and Forms) Regulations 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/184-marriage-forms-regulations-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/184-marriage-forms-regulations-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/184-marriage-forms-regulations-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/184/en/2023-06-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/184-marriage-forms-regulations-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/184-marriage-forms-regulations-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/184-marriage-forms-regulations-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/184/en/2026-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 June 2023
+**Version as at:** 6 June 2026
 
 **Former title:** Marriage (Forms) Regulations 1995
 
@@ -81,7 +81,7 @@ There are hereby prescribed—
 - (c) for a marriage licence under [section 24(1)](../../../act/public/1955/92-marriage-act-1955.md#DLM292310) of the Act, [form 3](#DLM204722):
 - (d) subject to paragraph (da), for a form to be issued under [section 24(1)(b)](../../../act/public/1955/92-marriage-act-1955.md#DLM292310) of the Act by a Registrar for the purpose of returning (under [section 53](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273691) or [54](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7376403) of the Births, Deaths, Marriages, and Relationships Registration Act 2021) information relating to marriages solemnised by marriage celebrants, exempt religious bodies, or under [section 32](../../../act/public/1955/92-marriage-act-1955.md#DLM292333) of the Act, [form 4](#DLM204724):
 - (da) for a form to be issued under [section 24(1)(b)](../../../act/public/1955/92-marriage-act-1955.md#DLM292310) of the Act by a Registrar for the purpose of returning (under [section 53](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273691) or [54](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7376403) of the Births, Deaths, Marriages, and Relationships Registration Act 2021) information relating to marriages solemnised by marriage celebrants, exempt religious bodies, or under [section 32](../../../act/public/1955/92-marriage-act-1955.md#DLM292333) of the Act, which are a change in the form of relationship from civil union, [form 4A](#DLM204727):
-- (e) for an application under [section 41](../../../act/public/1955/92-marriage-act-1955.md#DLM292372) by a person who intends to marry outside New Zealand for a certificate of no impediment, [form 5](#DLM204730):
+- (e) *\[Revoked\]*
 - (f) *\[Revoked\]*
 - (g) *\[Revoked\]*
 - (h) for a certificate issued by a Registrar under subsection (5) of [section 42](../../../act/public/1955/92-marriage-act-1955.md#DLM292373) of the Act that notice of an intended marriage has been given under subsection (1) of that section, [form 8](#DLM204738):
@@ -96,7 +96,7 @@ There are hereby prescribed—
 - Regulation 3(d): amended, on 15 June 2023, by [section 147](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Regulation 3(da): inserted, on 26 April 2005, by [regulation 3(3)](../2005/84-marriage-forms-amendment-regulations-2005.md#DLM322486) of the Marriage (Forms) Amendment Regulations 2005 (SR 2005/84).
 - Regulation 3(da): amended, on 15 June 2023, by [section 147](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
-- Regulation 3(e): replaced, on 25 February 2012, by [section 5(2)](../../../act/public/2012/13-marriage-amendment-act-2012.md#DLM4014509) of the Marriage Amendment Act 2012 (2012 No 13).
+- Regulation 3(e): revoked, on 6 June 2026, by [section 166](../../../act/public/2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438251) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Regulation 3(f): revoked, on 25 February 2012, by [section 5(3)](../../../act/public/2012/13-marriage-amendment-act-2012.md#DLM4014509) of the Marriage Amendment Act 2012 (2012 No 13).
 - Regulation 3(g): revoked, on 26 October 2018, by [regulation 6](../2018/208-marriage-prescribed-information-and-forms-amendment-regulations-2018.md#LMS104890) of the Marriage (Prescribed Information and Forms) Amendment Regulations 2018 (LI 2018/208).
 
@@ -124,6 +124,18 @@ There are hereby prescribed—
 <details><summary>Amendment history</summary>
 
 - Regulation 4: replaced, on 26 October 2018, by [regulation 7](../2018/208-marriage-prescribed-information-and-forms-amendment-regulations-2018.md#LMS104892) of the Marriage (Prescribed Information and Forms) Amendment Regulations 2018 (LI 2018/208).
+
+</details>
+
+<a id="LMS1622541"></a>
+
+#### 5 Information required for application for certificate of no impediment
+
+For the purposes of [section 41(2)(b)](../../../act/public/1955/92-marriage-act-1955.md#DLM292372) of the Act, the prescribed information for an application for a certificate of no impediment is specified in [Schedule 3](#LMS1622545).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5: inserted, on 6 June 2026, by [section 167](../../../act/public/2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438253) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
 </details>
 
@@ -355,83 +367,9 @@ r 3(da)
 
 [r 3(e)](#DLM204703)
 
-[Section 41](../../../act/public/1955/92-marriage-act-1955.md#DLM292372), Marriage Act 1955
-
-To the Registrar-General
-
-- (1) I, \[*full name*\], at present residing at \[*place*\], intend to marry \[*full name*\], a national or citizen of \[*country of nationality of partner*\], in \[*country of intended marriage*\].
-- (2) I apply for a certificate of no impediment to my intended marriage.
-- (3) My details are—
-
-  Name at birth (if different from above):
-
-  Date of birth:
-
-  Place of birth:
-
-  Full name of mother/father\*:
-
-  Mother's/father's\* full name at birth:
-
-  Full name of mother/father/other parent\*:
-
-  Mother's/father's/other parent's\* full name at birth:
-
-  |  |
-  | --- |
-  | \*Select one. |
-
-###### Select any of paragraphs 4 to 6 that apply.
-
-- (4) I have previously been married—
-
-  Date of previous marriage:
-
-  Place of previous marriage:
-
-  How marriage ended:
-
-  Date and place of dissolution/divorce (if applicable):
-
-- (5) I have previously been in a civil union—
-
-  Date of previous civil union:
-
-  Place of previous civil union:
-
-  How civil union ended:
-
-  Date and place of dissolution (if applicable):
-
-- (6) *For this paragraph select the statement that applies*.
-
-  *Statement A*
-
-  My mother/father/parents\* live in New Zealand.
-
-  My mother's/father's/parents'\* address is:
-
-  |  |
-  | --- |
-  | \*Select one. |
-
-  *Statement B*
-
-  Neither of my parents lives in New Zealand.
-
-  The name and address of a relative/friend\* in New Zealand who has known me over a period of time is:
-
-  |  |
-  | --- |
-  | \*Select one. |
-
-Date:
-
-Signature of applicant:
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form 5: replaced, on 16 August 2013, by [regulation 5](../2013/294-marriage-forms-amendment-regulations-2013.md#DLM5349709) of the Marriage (Forms) Amendment Regulations 2013 (SR 2013/294).
+- Schedule 1 form 5: revoked, on 6 June 2026, by [section 168](../../../act/public/2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438254) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
 </details>
 
@@ -584,6 +522,70 @@ In relation to each of the parties to the intended marriage,—
 - (k) full names of all parents; and
 - (l) full name at birth of any parent specified, if different from current name.
 
+<a id="LMS1622545"></a>
+
+## Schedule 3 Information required for certificate of no impediment application
+
+[r 5](#LMS1622541)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3: inserted, on 6 June 2026, by [section 169](../../../act/public/2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438255) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
+
+### Details of applicant
+
+<a id="LMS1622547"></a>
+
+#### 1
+
+In relation to the applicant,—
+
+- (a) full name; and
+- (b) full name at birth (if different from current name); and
+- (c) date of birth; and
+- (d) place of birth; and
+- (e) if the applicant was not born in New Zealand, the year of their arrival in New Zealand; and
+- (f) usual residential address (including flat number (if applicable); street number; street name; suburb or rural locality; town, city, or district; and country, if not New Zealand); and
+- (g) contact details; and
+- (h) the reason for the application; and
+- (i) in relation to the applicant’s parents,—
+  - (i) the full name of each parent; and
+  - (ii) the full name at birth of each parent (if different from current name); and
+  - (iii) whether each parent is living or deceased; and
+- (j) in relation to a referee supporting the application,—
+  - (i) the referee’s full name; and
+  - (ii) the referee’s usual residential address (including flat number (if applicable); street number; street name; suburb or rural locality; town, city, or district; and country, if not New Zealand); and
+  - (iii) the referee’s contact details; and
+- (k) if previously in a civil union or previously married,—
+  - (i) the date and place of each civil union or marriage; and
+  - (ii) the date on which each civil union or marriage ended; and
+  - (iii) how each civil union or marriage ended (for example, by dissolution, divorce, or death of former spouse or partner); and
+- (l) signature; and
+- (m) date of signature.
+
+### Details of applicant’s intended partner
+
+<a id="LMS1622549"></a>
+
+#### 2
+
+In relation to the applicant’s intended partner,—
+
+- (a) full name; and
+- (b) nationality; and
+- (c) date of birth; and
+- (d) place of birth.
+
+### Details of intended marriage
+
+<a id="LMS1622551"></a>
+
+#### 3
+
+Place of intended marriage.
+
 Marie Shroff,<br>Clerk of the Executive Council.
 
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
@@ -607,6 +609,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26): [sections 166–169](../../../act/public/2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438251)
 
 Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57): [section 147](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401)
 
