@@ -9,9 +9,9 @@ assent: "2005-04-20"
 
 # Charities Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/39-charities-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/39-charities-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/39-charities-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/39/en/2026-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/39-charities-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/39-charities-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/39-charities-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/39/en/2026-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 April 2026
+**Version as at:** 6 June 2026
 
 **Assent:** 20 April 2005
 
@@ -265,12 +265,15 @@ This Act binds the Crown.
 
 (6) The chief executive must supply all secretarial and administrative services required to enable the Board to perform or exercise its functions, duties, and powers.
 
+(6A) The functions, duties, and powers of the Board are not affected by any vacancy in the membership of the Board.
+
 (7) [Schedule 2](#DLM4572443) applies to the Board and to the members and chairperson of the Board.
 
 <details><summary>Amendment history</summary>
 
 - Section 8: replaced, on 1 July 2012, by [section 7](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484630) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
 - Section 8(1): amended, on 6 July 2023, by [section 5](../2023/34-charities-amendment-act-2023.md#LMS757433) of the Charities Amendment Act 2023 (2023 No 34).
+- Section 8(6A): inserted, on 6 June 2026, by [section 24](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1558493) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
 </details>
 
@@ -826,18 +829,14 @@ The chief executive may, at any time, make any amendments to the register that a
 
 #### 27 Search of register
 
-(1) A person may search the register in accordance with this Act or regulations.
+(1) A person may search the register in accordance with any regulations relating to access to the register.
 
-(2) The register may be searched only by reference to the following criteria:
-
-- (a) the name of the charitable entity:
-- (b) the registration number of the charitable entity:
-- (c) the name of an officer of the charitable entity:
-- (d) any other criteria prescribed by regulations.
+(2) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
-- Section 27(2)(d): amended, on 25 February 2012, by [section 8](../2012/4-charities-amendment-act-2012.md#DLM4013613) of the Charities Amendment Act 2012 (2012 No 4).
+- Section 27(1): amended, on 6 June 2026, by [section 25(1)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438022) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Section 27(2): repealed, on 6 June 2026, by [section 25(2)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438022) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
 </details>
 
@@ -845,23 +844,23 @@ The chief executive may, at any time, make any amendments to the register that a
 
 #### 28 Search purposes
 
-A search of the register may be carried out only by the following persons for the following purposes:
+<details><summary>Amendment history</summary>
 
-- (a) an individual, or a person with the consent of the individual, for the purpose of searching for information about that individual:
-- (b) a person for the purpose of determining whether an entity is registered as a charitable entity under this Act:
-- (c) a person for the purpose of obtaining information concerning the nature, activities, and purposes of a charitable entity:
-- (d) a person for the purpose of knowing how to contact a charitable entity:
-- (e) a person for the purpose of assisting the person in the exercise of the person's powers under this Act or any other enactment:
-- (f) a person for the purpose of assisting the person in the performance of the person's functions under this Act or any other enactment.
+- Section 28: repealed, on 6 June 2026, by [section 26](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1568787) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM345044"></a>
 
 #### 29 When search constitutes interference with privacy of individual
 
-A search of the register for personal information that has not been carried out in accordance with [sections 27](#DLM345042) and [28](#DLM345043) constitutes an action that is an interference with the privacy of an individual under [section 69](../2020/31-privacy-act-2020.md#LMS23442) of the Privacy Act 2020.
+A search of the register for personal information that has not been carried out in accordance with [section 27](#DLM345042) constitutes an action that is an interference with the privacy of an individual under [section 69](../2020/31-privacy-act-2020.md#LMS23442) of the Privacy Act 2020.
 
 <details><summary>Amendment history</summary>
 
+- Section 29: amended, on 6 June 2026, by [section 27](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1558492) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 29: amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
@@ -2494,6 +2493,22 @@ The Authority must notify the Attorney-General promptly of the bringing of any a
 
 </details>
 
+<a id="LMS1621676"></a>
+
+#### 58VA Online publication of information about procedures, time frames, and progress of decisions
+
+The following information must be published on an Internet site maintained by or on behalf of the chief executive of the Ministry of Justice:
+
+- (a) information about the purpose of the Authority and how to commence a proceeding:
+- (b) any requirements that must be met to bring a proceeding:
+- (c) guidelines on how and when parties may obtain information on the progress of their case and when a decision may be expected.
+
+<details><summary>Amendment history</summary>
+
+- Section 58VA: inserted, on 6 June 2026, by [section 28](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438025) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
+
 ### Appeals to High Court
 
 <details><summary>Amendment history</summary>
@@ -3579,6 +3594,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26): [sections 24–28](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1558493)
 
 Charities Amendment Act 2023 (2023 No 34): [Part 1](../2023/34-charities-amendment-act-2023.md#LMS757513)
 
