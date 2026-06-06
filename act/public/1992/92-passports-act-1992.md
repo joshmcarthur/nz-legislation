@@ -9,9 +9,9 @@ assent: "1992-10-13"
 
 # Passports Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/92-passports-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/92-passports-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/92-passports-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/92/en/2023-11-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/92-passports-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/92-passports-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/92-passports-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/92/en/2026-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 November 2023
+**Version as at:** 6 June 2026
 
 **Assent:** 13 October 1992
 
@@ -357,9 +357,19 @@ Except as provided in this Act, every New Zealand citizen is entitled as of righ
 
 (1AA) The Minister may, under [section 27GA](#DLM7208367), recall a New Zealand passport, and cancel it or retain possession of it.
 
-(1A) The Minister may cancel a New Zealand passport if the holder of the passport states, in a declaration that is made in a manner approved by the Secretary, that the passport has been lost or stolen.
+(1A) A holder of a New Zealand passport may apply to the Minister to cancel that passport.
 
-(2) Subject to [sections 3](#DLM277481) and [4](#DLM277482), where the Minister retains or cancels a passport under subsection (1) or (1A), the Minister shall, on the application of the holder of that passport, issue, as soon as practicable, another New Zealand passport to replace that passport.
+(1B) An application under subsection (1A)—
+
+- (a) must be made in a declaration in a manner approved by the Secretary; and
+- (b) must—
+  - (i) state that the passport has been lost, stolen, damaged, or defaced; or
+  - (ii) state that the information contained in the passport has been stolen or otherwise compromised; or
+  - (iii) otherwise request that the passport be cancelled.
+
+(1C) If a holder of a New Zealand passport makes a declaration under subsection (1B), the Minister may cancel that passport.
+
+(2) Subject to [sections 3](#DLM277481) and [4](#DLM277482), where the Minister retains or cancels a passport under subsection (1) or (1C), the Minister shall, on the application of the holder of that passport, issue, as soon as practicable, another New Zealand passport to replace that passport.
 
 (3) This section is subject to [section 27I](#DLM6673356).
 
@@ -369,7 +379,10 @@ Except as provided in this Act, every New Zealand citizen is entitled as of righ
 - Section 9(1)(d): amended, on 21 April 2005, by [section 12](../2005/44-passports-amendment-act-2005.md#DLM347008) of the Passports Amendment Act 2005 (2005 No 44).
 - Section 9(1)(e): amended, on 30 November 2015, by [section 12(2)](../2015/89-passports-amendment-act-2015.md#DLM6506230) of the Passports Amendment Act 2015 (2015 No 89).
 - Section 9(1AA): inserted, on 1 April 2017, by [section 288(1)](../2017/10-intelligence-and-security-act-2017.md#DLM6921410) of the Intelligence and Security Act 2017 (2017 No 10).
-- Section 9(1A): inserted, on 30 November 2015, by [section 12(3)](../2015/89-passports-amendment-act-2015.md#DLM6506230) of the Passports Amendment Act 2015 (2015 No 89).
+- Section 9(1A): replaced, on 6 June 2026, by [section 171(1)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438258) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Section 9(1B): inserted, on 6 June 2026, by [section 171(1)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438258) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Section 9(1C): inserted, on 6 June 2026, by [section 171(1)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438258) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Section 9(2): amended, on 6 June 2026, by [section 171(2)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438258) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 9(2): amended, on 1 April 2017, by [section 288(2)](../2017/10-intelligence-and-security-act-2017.md#DLM6921410) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 9(3): inserted, on 30 November 2015, by [section 12(4)](../2015/89-passports-amendment-act-2015.md#DLM6506230) of the Passports Amendment Act 2015 (2015 No 89).
 
@@ -665,6 +678,11 @@ A certificate of identity shall be valid for 2 years or such shorter time as the
 - (a) who wishes to travel immediately; but
 - (b) in respect of whom an order under [section 32A](#DLM278312) is in force.
 
+(2A) The Minister may, on application to the Minister in the form provided by the Secretary, issue an emergency travel document to a person—
+
+- (a) who wishes to travel immediately; but
+- (b) to whom a New Zealand passport is unable to be issued under this Act because of a failure or malfunction relating to the production of the passport.
+
 (3) The Minister must issue a journey-specific emergency travel document to a person outside New Zealand if—
 
 - (a) the person has under [section 27GA](#DLM7208367) been refused a passport, or under that section has had his or her passport or emergency travel document cancelled; and
@@ -675,6 +693,7 @@ A certificate of identity shall be valid for 2 years or such shorter time as the
 
 - Section 23(1)(b)(ia): inserted, on 21 April 2005, by [section 17(1)](../2005/44-passports-amendment-act-2005.md#DLM347014) of the Passports Amendment Act 2005 (2005 No 44).
 - Section 23(2): added, on 18 June 2002, by [section 8](../2002/24-passports-amendment-act-2002.md#DLM146278) of the Passports Amendment Act 2002 (2002 No 24).
+- Section 23(2A): inserted, on 6 June 2026, by [section 172](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438259) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 23(3): added, on 21 April 2005, by [section 17(2)](../2005/44-passports-amendment-act-2005.md#DLM347014) of the Passports Amendment Act 2005 (2005 No 44).
 - Section 23(3)(a): replaced, on 1 April 2017, by [section 294](../2017/10-intelligence-and-security-act-2017.md#DLM6921416) of the Intelligence and Security Act 2017 (2017 No 10).
 
@@ -2173,6 +2192,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26): [Part 19](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438260)
 
 Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72): [sections 38–45](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782121)
 
