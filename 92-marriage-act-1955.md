@@ -9,9 +9,9 @@ assent: "1955-10-26"
 
 # Marriage Act 1955
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/92-marriage-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/92-marriage-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/92-marriage-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/92/en/2023-10-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/92-marriage-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/92-marriage-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/92-marriage-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/92/en/2026-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 October 2023
+**Version as at:** 6 June 2026
 
 **Assent:** 27 October 1955
 
@@ -324,40 +324,71 @@ the Minister may, by notice in the *Gazette*, cancel the approval of that organi
 
 #### 12 Renewal of list
 
-Where it is desired that any person shall continue to act as a marriage celebrant, his or her name shall, in December in each year, be sent to the Registrar-General, and the provisions of this Part shall apply in any such case as if it were an application for the original entry of the name of the person concerned in the list.
+If a person’s name is contained in the list and that person intends to continue to act as a marriage celebrant in the following year,—
 
-1908 No 113 s 12
+- (a) the person must apply to the Registrar-General by the time determined by the Registrar-General for their name to be re-entered in the list; and
+- (b) [sections 8](#DLM292065), [10](#DLM292079), and [11](#DLM292082), as appropriate, apply as if that application was for the original entry of the person’s name in the list.
 
 <details><summary>Amendment history</summary>
 
-- Section 12: amended, on 1 January 1977, by [section 2(1)](../1976/8-marriage-amendment-act-1976.md#DLM437925) of the Marriage Amendment Act 1976 (1976 No 8).
+- Section 12: replaced, on 6 June 2026, by [section 162](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438246) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
 </details>
 
 <a id="DLM292086"></a>
 
-#### 13 Removal of names from list
+#### 13 Ceasing to be marriage celebrant
 
-(1) Where the Registrar-General is satisfied that—
+(1) A person ceases to be a marriage celebrant if—
 
-- (a) a marriage celebrant has died; or
-- (b) a marriage celebrant no longer wishes to be a marriage celebrant; or
-- (c) the organisation or religious body which submitted the name of a marriage celebrant no longer wishes him or her to be a marriage celebrant; or
-- (d) the organisation which submitted the name of a marriage celebrant is no longer an approved organisation,—
+- (a) the person fails to apply to the Registrar-General in accordance with [section 12](#DLM292085); or
+- (b) the person resigns in writing to the Registrar-General; or
+- (c) the Registrar-General cancels the person’s entitlement to act as a marriage celebrant under [section 13A](#LMS1622573).
 
-he or she shall remove the name of the marriage celebrant from the list and shall publish in the *Gazette* a correction to that effect.
+(2) If subsection (1)(a) applies, the person’s entitlement to act as a marriage celebrant ceases on the date that the renewed list comes into force (*see* [section 7(3)](#DLM292064)).
 
-(2) If the Minister is satisfied—
+(3) If subsection (1)(b) applies,—
 
-- (a) that a marriage celebrant has wilfully failed or persistently neglected to register the particulars of any marriages or to forward or return to a Registrar or to the Registrar-General any documents required so to be forwarded or returned by this Act; or
-- (b) that a marriage celebrant whose name has been entered in the list pursuant to [section 11](#DLM292082) should not continue to be a marriage celebrant—
+- (a) the Registrar-General must remove the person’s name from the list and publish a correction to the list to that effect in the *Gazette*; and
+- (b) the person’s entitlement to act as a marriage celebrant ceases on the date that the correction is published under paragraph (a).
 
-he or she may direct the Registrar-General to remove the name of that marriage celebrant from the list, and the Registrar-General shall remove the name from the list and shall publish in the *Gazette* a correction to that effect.
+(4) If subsection (1)(c) applies,—
+
+- (a) the Registrar-General must remove the person’s name from the list and publish a correction to the list to that effect in the *Gazette* on the date specified in [section 13A(4)](#LMS1622573); and
+- (b) the person’s entitlement to act as a marriage celebrant ceases on that date.
 
 <details><summary>Amendment history</summary>
 
-- Section 13: replaced, on 1 January 1977, by [section 4](../1976/8-marriage-amendment-act-1976.md#DLM437928) of the Marriage Amendment Act 1976 (1976 No 8).
-- Section 13(2): amended, on 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 13: replaced, on 6 June 2026, by [section 162](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438246) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
+
+<a id="LMS1622573"></a>
+
+#### 13A Registrar-General may cancel entitlement to act as marriage celebrant
+
+(1) The Registrar-General may cancel a person’s entitlement to act as a marriage celebrant if the Registrar-General is not satisfied that—
+
+- (a) the person is of good character; or
+- (b) the person will conscientiously perform the duties of a marriage celebrant under this Act and under the [Births, Deaths, Marriages, and Relationships Registration Act 2021](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273500); or
+- (c) it is in the interests of the public generally or of a particular community (whether defined by geography, interest, belief, or some other factor) that the person is a marriage celebrant.
+
+(2) The Registrar-General may not cancel a person’s entitlement to act as a marriage celebrant under subsection (1) without first—
+
+- (a) giving the person notice that the Registrar-General is proposing to cancel the entitlement; and
+- (b) giving the person reasonable time to make a submission on the proposal; and
+- (c) considering any submission made by the person within that time.
+
+(3) The Registrar-General must give notice in writing of the following decisions to the person to whom the decision relates:
+
+- (a) a decision to cancel a person’s entitlement to act as a marriage celebrant:
+- (b) a decision not to proceed with a proposed cancellation of a person’s entitlement to act as a marriage celebrant.
+
+(4) A notice under subsection (3)(a) must specify the date on which the cancellation takes effect, which must be a date that is at least 5 days after the date on which the notice is sent to the person.
+
+<details><summary>Amendment history</summary>
+
+- Section 13A: inserted, on 6 June 2026, by [section 162](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438246) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
 </details>
 
@@ -578,12 +609,9 @@ The grounds on which a marriage is void *ab initio* are set out in [section 31](
 (2A) The information in subsection (2) may be verified—
 
 - (a) electronically in a manner specified by the Registrar-General (*see also* [section 128](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7246300) of the Births, Deaths, Marriages, and Relationships Registration Act 2021); or
-- (b) by the person giving notice appearing personally before the Registrar and making a statutory declaration.
+- (b) by the person giving notice appearing personally before the Registrar in a manner specified by the Registrar-General (*see also* [section 128A](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#LMS1621480) of the Births, Deaths, Marriages, and Relationships Registration Act 2021).
 
-(3) However, if the 2 parties to an intended marriage are ordinarily resident outside New Zealand, the requirements of subsection (1) and (2A)(b) are satisfied if—
-
-- (a) one of the parties gives notice to the Registrar in a manner specified by the Registrar-General; and
-- (b) the Registrar is satisfied that one of the parties has made a statutory declaration as to the matters in subsection (2)(a) to (c).
+(3) However, if the 2 parties to an intended marriage are ordinarily resident outside New Zealand, the requirements of subsections (1) and (2A)(b) are satisfied if one of the parties gives notice to the Registrar in a manner specified by the Registrar-General (*see also* [section 128A](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#LMS1621480) of the Births, Deaths, Marriages, and Relationships Registration Act 2021).
 
 1908 No 113 s 17
 
@@ -593,7 +621,8 @@ The grounds on which a marriage is void *ab initio* are set out in [section 31](
 - Section 23(2): replaced, on 16 December 2017, by [section 21(2)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962143) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 23(2A): inserted, on 16 December 2017, by [section 21(2)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962143) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 23(2A)(a): amended, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
-- Section 23(3): replaced, on 16 December 2017, by [section 21(2)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962143) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 23(2A)(b): amended, on 6 June 2026, by [section 163(1)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438247) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Section 23(3): replaced, on 6 June 2026, by [section 163(2)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438247) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
 </details>
 
@@ -1104,7 +1133,7 @@ provided also that this section shall not affect any estate, right, or interest 
 
 (2) An application must—
 
-- (a) be made in the prescribed form; and
+- (a) *\[Repealed\]*
 - (b) contain the prescribed information; and
 - (c) be accompanied by the prescribed fee.
 
@@ -1120,6 +1149,7 @@ provided also that this section shall not affect any estate, right, or interest 
 <details><summary>Amendment history</summary>
 
 - Section 41: replaced, on 25 February 2012, by [section 4](../2012/13-marriage-amendment-act-2012.md#DLM4014507) of the Marriage Amendment Act 2012 (2012 No 13).
+- Section 41(2)(a): repealed, on 6 June 2026, by [section 164](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438248) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
 </details>
 
@@ -1864,6 +1894,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26): [sections 162–164](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438246)
 
 Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25): Part 2 [subpart 7](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716112)
 
