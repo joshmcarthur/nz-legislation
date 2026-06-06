@@ -9,9 +9,9 @@ assent: "2013-09-13"
 
 # Patents Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/68-patents-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/68-patents-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/68-patents-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/68/en/2023-01-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/68-patents-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/68-patents-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/68-patents-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/68/en/2026-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 January 2023
+**Version as at:** 6 June 2026
 
 **Assent:** 13 September 2013
 
@@ -2636,10 +2636,16 @@ It is not an infringement of a patent for a person to make, use, import, sell, h
 
 (5) This section applies in respect of a patent only if—
 
-- (a) the relevant patent application was made under this Act on or after the commencement of [Part 3](#DLM1419255) (and [section 258](#DLM5516613) did not apply); or
+- (a) the relevant patent application was made under this Act on or after the commencement of [Part 3](#DLM1419255) (and [sections 258](#DLM5516613) and [258A](#LMS1620702) did not apply); or
 - (b) this Act applies to the relevant patent application under [section 256](#DLM1419631), [257](#DLM1419632), or [259(4)](#DLM1419634).
 
 Patents Act 1990 s 119 (Aust)
+
+<details><summary>Amendment history</summary>
+
+- Section 146(5)(a): amended, on 6 June 2026, by [section 4](../2026/31-patents-amendment-act-2026.md#LMS1439288) of the Patents Amendment Act 2026 (2026 No 31).
+
+</details>
 
 ### Counterclaim for revocation of patent
 
@@ -4444,12 +4450,41 @@ Section 2(3): comes into force on the first anniversary of the date on which thi
 - (a) the patent retains its original date of filing of the patent application, patent date (that is the date of filing of the complete specification), priority date or dates, date of the publication of the accepted complete specification, date that the patent was granted, and date that the next renewal fee was due under the [Patents Act 1953](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md); and
 - (b) the patent retains its existing term; and
 - (c) the next renewal fee (after this section comes into force) must be paid when due in accordance with the [Patents Act 1953](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) but, after that due date, renewal fees become due in accordance with this Act; and
-- (d) on a re-examination of the patent application and the complete specification under [section 95](#DLM1419338), the grounds that a person may specify in a request for re-examination, and that the Commissioner may consider and report on, are the grounds in [section 41(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) of the Patents Act 1953 (rather than the grounds in [section 114](#DLM1419360) of this Act); and
-- (e) the Commissioner or the court may revoke the patent under this Act only on the grounds set out in [section 41(1) or (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) of the Patents Act 1953, and those grounds are available as grounds of defence in a proceeding for the infringement of the patent (rather than the grounds in [section 114](#DLM1419360) of this Act); and
+- (d) on a re-examination of the patent application and the complete specification under [section 95](#DLM1419338), the grounds that a person may specify in a request for re-examination, and that the Commissioner may consider and report on, are the grounds in [section 41(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) of the Patents Act 1953 (rather than the grounds in [section 114](#DLM1419360) of this Act) unless subsection (4) applies; and
+- (e) the Commissioner or the court may revoke the patent under this Act only on the grounds set out in [section 41(1) or (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) of the Patents Act 1953, and those grounds are available as grounds of defence in a proceeding for the infringement of the patent (rather than the grounds in [section 114](#DLM1419360) of this Act) unless subsection (5) applies; and
 - (f) [section 146](#DLM2843024) of this Act does not apply; and
 - (g) in relation to any existing endorsement of the patent under [section 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) of the Patents Act 1953,—
   - (i) the repeals in [section 247](#DLM1419623) do not affect the endorsement; and
   - (ii) [sections 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) and [45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) of the Patents Act 1953 continue to apply to the patent for the purposes of the endorsement, as if [sections 247 to 249](#DLM1419623) were not in force (and accordingly, renewal fees remain at one-half of the fees otherwise payable under this Act while the patent is so endorsed).
+
+(3) Subsections (4) and (5) apply to a patent granted in respect of a fresh patent application to which [section 258A](#LMS1620702) applies.
+
+(4) On a re-examination of the patent application and the complete specification under [section 95](#DLM1419338), the grounds that a person may specify in a request for re-examination, and that the Commissioner may consider and report on, are 1 or more of the following grounds:
+
+- (a) a ground in [section 41(1)(b) to (d), (g), (h), or (j) to (m)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) of the Patents Act 1953:
+- (b) that the invention, so far as claimed in a claim, when compared with the prior art base is not novel:
+- (c) that the invention, so far as claimed in a claim, when compared with the prior art base does not involve an inventive step:
+- (d) that the scope of any claim of the complete specification is not sufficiently and clearly defined or that any claim of the complete specification is not supported by the matter disclosed in the specification.
+
+(5) The Commissioner or the court may revoke the patent under this Act only on 1 or more of the following grounds, and those grounds are available as grounds of defence in a proceeding for the infringement of the patent:
+
+- (a) a ground in [section 41(1)(b) to (d), (g), (h), (j) to (m), or (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) of the Patents Act 1953:
+- (b) that the invention, so far as claimed in a claim, when compared with the prior art base is not novel:
+- (c) that the invention, so far as claimed in a claim, when compared with the prior art base does not involve an inventive step:
+- (d) that the scope of any claim of the complete specification is not sufficiently and clearly defined or that any claim of the complete specification is not supported by the matter disclosed in the specification.
+
+(6) In subsections (4) and (5), **novel**, **inventive step**, and **prior art base** have the meanings set out in [sections 6 to 8](#DLM1419206) of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 254(2)(d): amended, on 6 June 2026, by [section 5(1)](../2026/31-patents-amendment-act-2026.md#LMS1439292) of the Patents Amendment Act 2026 (2026 No 31).
+- Section 254(2)(e): amended, on 6 June 2026, by [section 5(2)](../2026/31-patents-amendment-act-2026.md#LMS1439292) of the Patents Amendment Act 2026 (2026 No 31).
+- Section 254(3): inserted, on 6 June 2026, by [section 5(3)](../2026/31-patents-amendment-act-2026.md#LMS1439292) of the Patents Amendment Act 2026 (2026 No 31).
+- Section 254(4): inserted, on 6 June 2026, by [section 5(3)](../2026/31-patents-amendment-act-2026.md#LMS1439292) of the Patents Amendment Act 2026 (2026 No 31).
+- Section 254(5): inserted, on 6 June 2026, by [section 5(3)](../2026/31-patents-amendment-act-2026.md#LMS1439292) of the Patents Amendment Act 2026 (2026 No 31).
+- Section 254(6): inserted, on 6 June 2026, by [section 5(3)](../2026/31-patents-amendment-act-2026.md#LMS1439292) of the Patents Amendment Act 2026 (2026 No 31).
+
+</details>
 
 <a id="DLM1419630"></a>
 
@@ -4491,14 +4526,61 @@ If a patent application made under the [Patents Act 1953](https://github.com/jos
 
 <a id="DLM5516613"></a>
 
-#### 258 Patents Act 1953 applies to divisional applications dated before commencement
+#### 258 Patents Act 1953 applies to certain divisional applications dated before commencement
 
-(1) This section applies to a fresh patent application that is made on or after the commencement of [Part 3](#DLM1419255) of this Act (and any complete specification that is filed at the same time) if—
+(1) This section applies to a fresh patent application (and any complete specification that is filed at the same time) if—
 
 - (a) the fresh patent application is made for any part of the subject matter of a patent application to which the [Patents Act 1953](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) applies under [section 255](#DLM1419630) or [259](#DLM1419634); and
-- (b) the fresh patent application is given a date before that commencement.
+- (b) the fresh patent application is made on or after 13 September 2014; and
+- (c) the date on which the fresh patent application is actually filed is before the date on which the [Patents Amendment Act 2026](../2026/31-patents-amendment-act-2026.md#LMS1439277) comes into force; and
+- (d) the fresh patent application is given a date before 13 September 2014.
 
 (2) The fresh patent application must be treated as a patent application made under the [Patents Act 1953](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) (and [section 255](#DLM1419630) applies to it) and the complete specification must be treated as having been filed on the date given to the fresh patent application.
+
+<details><summary>Amendment history</summary>
+
+- Section 258 heading: amended, on 6 June 2026, by [section 6(1)](../2026/31-patents-amendment-act-2026.md#LMS1439293) of the Patents Amendment Act 2026 (2026 No 31).
+- Section 258(1): replaced, on 6 June 2026, by [section 6(2)](../2026/31-patents-amendment-act-2026.md#LMS1439293) of the Patents Amendment Act 2026 (2026 No 31).
+
+</details>
+
+<a id="LMS1620702"></a>
+
+#### 258A Transitional provisions for divisional applications filed after Patents Amendment Act 2026 comes into force
+
+(1) This section applies to a fresh patent application (and any complete specification that is filed at the same time) if—
+
+- (a) the fresh patent application is made for any part of the subject matter of a patent application to which the [Patents Act 1953](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) applies under [section 255](#DLM1419630) or [259](#DLM1419634); and
+- (b) the date on which the fresh patent application is actually filed is on or after the date on which the [Patents Amendment Act 2026](../2026/31-patents-amendment-act-2026.md#LMS1439277) comes into force; and
+- (c) the fresh patent application is given a date before 13 September 2014.
+
+(2) The fresh patent application must be treated as a patent application made under the [Patents Act 1953](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) (and [section 255](#DLM1419630) applies to it) and the complete specification must be treated as having been filed on the date given to the fresh patent application.
+
+(3) However,—
+
+- (a) before accepting a complete specification under [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) of the Patents Act 1953, the Commissioner must be satisfied, on the balance of probabilities, that—
+  - (i) the invention, so far as claimed in a claim, when compared with the prior art base is novel; and
+  - (ii) the invention, so far as claimed in a claim, when compared with the prior art base involves an inventive step; and
+  - (iii) the claim or claims of the complete specification are supported by the matter disclosed in the specification (rather than being fairly based on the matter disclosed in the specification as required by [section 10(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) of the Patents Act 1953); and
+- (b) [sections 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) and [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) of the Patents Act 1953 do not apply; and
+- (c) a person may oppose the grant of a patent by a notice given under [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) of the Patents Act 1953, but only on 1 or more of the following grounds:
+  - (i) a ground specified in [section 21(1)(a), or (f) to (k)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) of the Patents Act 1953:
+  - (ii) that the invention, so far as claimed in a claim, when compared with the prior art base is not novel (rather than the grounds in [section 21(1)(b) and (c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) of the Patents Act 1953):
+  - (iii) that the invention, so far as claimed in a claim, when compared with the prior art base does not involve an inventive step (rather than the ground in [section 21(1)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) of the Patents Act 1953):
+  - (iv) that the claim or claims of the complete specification are not supported by the matter disclosed in the specification; and
+- (d) if a person gives a notice under [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) of the Patents Act 1953, the following apply (rather than section 21(3) of the Patents Act 1953):
+  - (i) the Commissioner must give the applicant and the opponent a reasonable opportunity to be heard before deciding the case; and
+  - (ii) the Commissioner must consider whether any ground set out in paragraph (c) that is relied upon by the opponent is established on the balance of probabilities; and
+  - (iii) the Commissioner may also consider whether the ground set out in paragraph (c)(ii) is established on the balance of probabilities, even if it is not relied upon by the opponent; and
+  - (iv) the Commissioner must otherwise decide and deal with the case in the prescribed manner.
+
+(4) In this section, **novel**, **inventive step**, and **prior art base** have the meanings set out in [sections 6 to 8](#DLM1419206) of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 258A: inserted, on 6 June 2026, by [section 7](../2026/31-patents-amendment-act-2026.md#LMS1439299) of the Patents Amendment Act 2026 (2026 No 31).
+
+</details>
 
 <a id="DLM1419634"></a>
 
@@ -5752,6 +5834,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Patents Amendment Act 2026](../2026/31-patents-amendment-act-2026.md#LMS1439277) (2026 No 31)
 
 Plant Variety Rights Act 2022 (2022 No 61): [section 159](../2022/61-plant-variety-rights-act-2022.md#LMS352274)
 
