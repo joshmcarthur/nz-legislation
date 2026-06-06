@@ -9,9 +9,9 @@ assent: "2001-05-29"
 
 # Local Electoral Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/35-local-electoral-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/35-local-electoral-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/35-local-electoral-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/35/en/2025-10-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/35-local-electoral-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/35-local-electoral-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/35-local-electoral-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/35/en/2026-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 October 2025
+**Version as at:** 6 June 2026
 
 **Assent:** 29 May 2001
 
@@ -566,6 +566,14 @@ Despite [section 10](#DLM93441), if a general election of any local authority, l
 
 (2) An electoral officer, deputy electoral officer, or other electoral official must not exercise any powers or carry out any duties under this Act or any regulations made under this Act unless he or she has made a declaration containing the prescribed details and the declaration is current.
 
+(2A) A declaration made under subsection (2) must be witnessed as follows:
+
+- (a) in the case of a declaration by an electoral officer or a deputy electoral officer, by a person authorised under [section 9](../1957/88-oaths-and-declarations-act-1957.md#DLM314584) or [11](../1957/88-oaths-and-declarations-act-1957.md#DLM316109) of the Oaths and Declarations Act 1957 to take declarations:
+- (b) in the case of a declaration by an electoral official, by any of the following:
+  - (i) an electoral officer:
+  - (ii) a deputy electoral officer:
+  - (iii) a person authorised under [section 9](../1957/88-oaths-and-declarations-act-1957.md#DLM314584) or [11](../1957/88-oaths-and-declarations-act-1957.md#DLM316109) of the Oaths and Declarations Act 1957 to take declarations.
+
 (3) For the purposes of subsection (2), a declaration is current until,—
 
 - (a) in the case of a declaration made on or after 1 February in the year in which a triennial general election is to be held, the close of 31 January in the third year after the year in which the declaration is made:
@@ -583,6 +591,7 @@ Despite [section 10](#DLM93441), if a general election of any local authority, l
 <details><summary>Amendment history</summary>
 
 - Section 14(1): amended, on 8 August 2014, by [section 76](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707313) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 14(2A): inserted, on 6 June 2026, by [section 153](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1560243) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 14(4)(b): amended, on 8 August 2014, by [section 76](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707313) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 14(5): amended, on 25 December 2002, by [section 5](../2002/85-local-electoral-amendment-act-2002.md#DLM181419) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
@@ -880,7 +889,7 @@ Every governing body of a regional council is to consist of not fewer than 6 mem
 - (a) be members of, and must be appointed by, the territorial authority for the district in respect of which the community is constituted; and
 - (b) if the territorial authority is divided into wards, also be members of the territorial authority representing a ward in which the community is situated.
 
-1974 No 66[s 101ZQ(1), (2), (5)](../1974/66-local-government-act-1974.md#DLM417913)
+1974 No 66 [s 101ZQ(1), (2), (5)](../1974/66-local-government-act-1974.md#DLM417913)
 
 <details><summary>Amendment history</summary>
 
@@ -6168,7 +6177,7 @@ In this Part, unless the context otherwise requires,—
 (4) This clause—
 
 - (a) is subject to [clauses 2(5)](#DLM95361) and [4(4)](#DLM95367) of Schedule 1A (as if this clause were in [Part 1A](#DLM93461) of this Act); and
-- (b) does not apply to Bay of Plenty Regional Council (*see*  the [Bay of Plenty Regional Council (Maori Constituency Empowering) Act 2001](../../local/2001/1-bay-of-plenty-regional-council-maori-constituency-empowering-act-2001.md#DLM85359)).
+- (b) does not apply to Bay of Plenty Regional Council (*see* the [Bay of Plenty Regional Council (Maori Constituency Empowering) Act 2001](../../local/2001/1-bay-of-plenty-regional-council-maori-constituency-empowering-act-2001.md#DLM85359)).
 
 (5) In this clause, **associated election** has the same meaning as in [section 19Z](#DLM93915).
 
@@ -7664,6 +7673,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26): [section 153](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1560243)
 
 Local Government (Electoral Legislation and Māori Wards and Māori Constituencies) Amendment Act 2024 (2024 No 28): [Part 1](../2024/28-local-government-electoral-legislation-and-maori-wards-and-maori-constituencies.md#LMS962339)
 
