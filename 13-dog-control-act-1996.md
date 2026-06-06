@@ -9,9 +9,9 @@ assent: "1996-05-02"
 
 # Dog Control Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/13-dog-control-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/13-dog-control-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/13-dog-control-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/13/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/13-dog-control-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/13-dog-control-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/13-dog-control-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/13/en/2026-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 April 2025
+**Version as at:** 6 June 2026
 
 **Assent:** 2 May 1996
 
@@ -403,8 +403,8 @@ All money received and retained by a territorial authority under this Act shall 
 
 (3) The territorial authority must—
 
-- (a) give public notice, as defined in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002, of the report; and
-- (b) make the report publicly available, as described in [section 5(3)](../2002/84-local-government-act-2002.md#DLM170881) of that Act.
+- (a) give public notice of the report; and
+- (b) make the report publicly available, as described in [section 5(3)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002.
 
 (4) *\[Repealed\]*
 
@@ -412,6 +412,8 @@ All money received and retained by a territorial authority under this Act shall 
 
 - Section 10A: inserted, on 1 December 2003, by [section 6](../2003/119-dog-control-amendment-act-2003.md#DLM229337) of the Dog Control Amendment Act 2003 (2003 No 119).
 - Section 10A(3): replaced, on 21 March 2019, by [section 5](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49035) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
+- Section 10A(3)(a): amended, on 6 June 2026, by [section 204(1)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1572264) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Section 10A(3)(b): amended, on 6 June 2026, by [section 204(2)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1572264) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 10A(4): repealed, on 21 March 2019, by [section 5](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49035) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
 
 </details>
@@ -1682,7 +1684,7 @@ requests, for any lawful purpose, the name and address of the registered owner o
 
 (5) Where any 2 or more territorial authorities have formed a joint standing or joint special committee in accordance with [section 7](#DLM374489), the resolution of that committee under subsection (1) may fix different fees in respect of dogs kept in the different districts, having regard to the costs of registration and dog control in the districts concerned.
 
-(6) The territorial authority shall, at least once during the month preceding the start of every registration year, publicly notify in a newspaper circulating in its district the dog control fees fixed for the registration year.
+(6) The territorial authority shall, at least once during the month preceding the start of every registration year, publicly notify the dog control fees fixed for the registration year.
 
 (7) Failure by the territorial authority to give the public notice required by subsection (6), or the occurrence of any error or misdescription in such public notice, shall not affect the liability of any person to comply with this Act or to pay any fee that is prescribed by the territorial authority under subsection (1).
 
@@ -1691,6 +1693,12 @@ requests, for any lawful purpose, the name and address of the registered owner o
 (9) This section shall come into force on the day on which this Act receives the Royal assent.
 
 1982 No 42 s 49; 1990 No 27 s 44
+
+<details><summary>Amendment history</summary>
+
+- Section 37(6): amended, on 6 June 2026, by [section 205](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1572265) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
 
 <a id="DLM375164"></a>
 
@@ -2475,7 +2483,7 @@ Every territorial authority, either singly or jointly with any 1 or more other t
 - (b) the sustenance of any dog impounded under this Act:
 - (c) the destruction of any dog impounded under this Act.
 
-(2) The amount of any fee referred to in subsection (1) shall be such as may from time to time be fixed by resolution of the territorial authority, which resolution shall be publicly notified, at least 14 days before the resolution comes into effect, in a newspaper circulating in the district of the territorial authority.
+(2) The amount of any fee referred to in subsection (1) shall be such as may from time to time be fixed by resolution of the territorial authority, which resolution shall be publicly notified at least 14 days before the resolution comes into effect.
 
 (3) In setting poundage fees under subsection (1), the territorial authority may—
 
@@ -2485,6 +2493,12 @@ Every territorial authority, either singly or jointly with any 1 or more other t
 (4) Any fee fixed under this section shall, if so required by the territorial authority, be paid before the dog is released from the pound.
 
 1982 No 42 s 65
+
+<details><summary>Amendment history</summary>
+
+- Section 68(2): amended, on 6 June 2026, by [section 206](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1572266) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
 
 <a id="DLM375442"></a>
 
@@ -3301,6 +3315,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26): Part 26 [subpart 1](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1572267)
 
 [Dog Control (Schedule 5) Order 2024](../../../secondary-legislation/pco-drafted/2024/236-dog-control-schedule-5-order-2024.md#LMS1003474) (SL 2024/236)
 
