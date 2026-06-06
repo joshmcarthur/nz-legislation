@@ -10,7 +10,9 @@ gazetted: "2024-12-12"
 
 # Fire and Emergency New Zealand (Levy) Regulations 2024
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/255-fire-and-emergency-new-zealand-levy-regulations-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2024/255-fire-and-emergency-new-zealand-levy-regulations-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2024/255-fire-and-emergency-new-zealand-levy-regulations-2024.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2024/255/en/2024-12-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/255-fire-and-emergency-new-zealand-levy-regulations-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2024/255-fire-and-emergency-new-zealand-levy-regulations-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2024/255-fire-and-emergency-new-zealand-levy-regulations-2024.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2024/255/en/2026-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 6 June 2026
 
 Cindy Kiro, Governor-General
 
@@ -19,6 +21,12 @@ Cindy Kiro, Governor-General
 At Wellington this 9th day of December 2024
 
 Present:<br>Her Excellency the Governor-General in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Department of Internal Affairs.
 
 These regulations are made under [section 141](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6888397) of the [Fire and Emergency New Zealand Act 2017](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6712700)—
 
@@ -61,8 +69,17 @@ In these regulations, unless the context otherwise requires,—
 
 **mixed-use property** means real property that is—
 
-- (a) composed of both 1 or more household units and any other class or classes of real property; and
-- (b) insured under 1 sum insured.
+- (a) composed of both residential property and any other class or classes of real property; and
+- (b) insured under 1 sum insured
+
+**residential percentage** has the meaning given in [regulation 13(2)](#LMS1002786).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3 **mixed-use property** paragraph (a): amended, on 6 June 2026, by [section 96(1)](../../../act/public/2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438166) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Regulation 3 **residential percentage**: inserted, on 6 June 2026, by [section 96(2)](../../../act/public/2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438166) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
 
 <a id="LMS1000930"></a>
 
@@ -94,17 +111,34 @@ For the purposes of [section 84(2)](../../../act/public/2017/17-fire-and-emergen
 
 #### 7 Rate of levy payable for residential property
 
-(1) The annual rate of levy payable in respect of a residential property is 10.74 cents for each $100 of the sum insured.
+(1) The annual rate of levy payable in respect of residential property is 10.74 cents for each $100 of the sum insured.
 
-(2) The maximum amount of levy payable per year for a residential property is $107.40.
+(2) The maximum amount of levy payable per year for residential property is $107.40 per dwelling.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7(1): amended, on 6 June 2026, by [section 97(1)](../../../act/public/2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438167) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Regulation 7(2): amended, on 6 June 2026, by [section 97(1)](../../../act/public/2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438167) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Regulation 7(2): amended, on 6 June 2026, by [section 97(2)](../../../act/public/2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438167) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
 
 <a id="LMS1000934"></a>
 
-#### 8 Rate of levy payable for personal property
+#### 8 Rate of levy payable for household property
 
-(1) The annual rate of levy payable in respect of personal property is 10.74 cents for each $100 of the sum insured.
+(1) The annual rate of levy payable in respect of household property is 10.74 cents for each $100 of the sum insured.
 
-(2) The maximum amount of levy payable per year for personal property is $21.48.
+(2) The maximum amount of levy payable per year for household property is $21.48 per dwelling in or on which the household property is, or is usually, located.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8 heading: amended, on 6 June 2026, by [section 98(1)](../../../act/public/2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438168) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Regulation 8(1): amended, on 6 June 2026, by [section 98(2)](../../../act/public/2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438168) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Regulation 8(2): amended, on 6 June 2026, by [section 98(2)](../../../act/public/2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438168) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Regulation 8(2): amended, on 6 June 2026, by [section 98(3)](../../../act/public/2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438168) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
 
 <a id="LMS1000936"></a>
 
@@ -146,18 +180,57 @@ The annual rate of levy payable in respect of livestock is 1.94 cents for each $
 
 #### 13 Rate of levy payable for mixed-use property
 
-The annual rate of levy payable in respect of a mixed-use property is,—
+(1) The annual rate of levy payable in respect of a mixed-use property is,—
 
-- (a) if 50% or more of the total area of the property is taken up by a household unit or households units, the amount that results from—
-  - (i) determining, in accordance with [regulation 7](#LMS1000933), the amount of levy payable in respect of each household unit; and
+- (a) if the residential percentage of the property is 50% or more, the amount that results from—
+  - (i) determining, in accordance with [regulation 7](#LMS1000933), the amount of levy payable in respect of each dwelling; and
   - (ii) adding those amounts together; or
-- (b) subject to [regulations 14](#LMS1002785) and [15](#LMS1009382), if less than 50% of the total area of the property is taken up by a household unit or household units, 7.76 cents for each $100 of the sum insured.
+- (b) subject to [regulations 14](#LMS1002785) and [15](#LMS1009382), if the residential percentage of the property is less than 50%, 7.76 cents for each $100 of the sum insured.
+
+(2) The **residential percentage** is calculated as follows:
+
+r = \[(d + a) ÷ b\] × 100
+
+where—
+
+*r* is the residential percentage
+
+*d* is the total floor area of the dwelling or dwellings of the mixed-use property
+
+*a* is the total floor area of any ancillary residential property of the mixed-use property
+
+*b* is the total floor area of each building or structure of the mixed-use property, excluding any mixed-use common property.
+
+(3) For the purposes of subclause (2),—
+
+**ancillary residential property** means a building or another immovable structure, or part of a building or another immovable structure, of a mixed-use property—
+
+- (a) that is not part of a dwelling; and
+- (b) that is available for use by the owner or occupant of a dwelling, either exclusively or in common with owners or occupants of any other dwelling in the mixed-use property,—
+  - (i) for residential purposes such as parking, storage, or to house service infrastructure; or
+  - (ii) for access to the dwelling or dwellings; and
+- (c) that is not mixed-use common property
+
+**mixed-use common property** means, in relation to a building or structure of a mixed-use property, the parts of the building or structure that are available for the common use of—
+
+- (a) an owner or occupant of a dwelling of which the mixed-use property is composed; and
+- (b) an owner or occupant of any other class of property of which the mixed-use property is composed.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 13(1)(a): amended, on 6 June 2026, by [section 99(1)](../../../act/public/2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438171) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Regulation 13(1)(a)(i): amended, on 6 June 2026, by [section 99(2)](../../../act/public/2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438171) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Regulation 13(1)(b): amended, on 6 June 2026, by [section 99(3)](../../../act/public/2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438171) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Regulation 13(2): inserted, on 6 June 2026, by [section 99(4)](../../../act/public/2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438171) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Regulation 13(3): inserted, on 6 June 2026, by [section 99(4)](../../../act/public/2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438171) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
 
 <a id="LMS1002785"></a>
 
 #### 14 Sum for which mixed-use property is insured may be apportioned
 
-(1) This regulation applies in relation to a mixed-use property if less than 50% of the total area of that property is taken up by a household unit or household units.
+(1) This regulation applies in relation to a mixed-use property if the residential percentage of the property is less than 50%.
 
 (2) A policyholder may provide the insurer with a valuation of the mixed-use property for the purpose of apportioning the sum insured between—
 
@@ -171,18 +244,31 @@ The annual rate of levy payable in respect of a mixed-use property is,—
 
 (4) If a policyholder provides an insurer with a valuation, the insurer must apportion the sum insured between the residential part or parts of the property and the non-residential part or parts of the property in the same way as the property value is apportioned between those parts in the valuation.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 14(1): replaced, on 6 June 2026, by [section 100](../../../act/public/2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438172) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
+
 <a id="LMS1009382"></a>
 
 #### 15 Rate of levy payable for mixed-use property if sum for which property is insured is apportioned
 
-(1) This regulation applies in relation to a mixed-use property if less than 50% of the total area of that property is taken up by a household unit or household units and the policyholder provides the insurer with a valuation under [regulation 14](#LMS1002785).
+(1) This regulation applies in relation to a mixed-use property if the residential percentage of the property is less than 50% and the policyholder provides the insurer with a valuation under [regulation 14](#LMS1002785).
 
 (2) The annual levy payable in respect of the property is the lesser of—
 
 - (a) the total of the following 2 amounts:
-  - (i) 10.74 cents for each $100 of the sum insured that is apportioned to the residential part or parts of the property in accordance with [regulation 14(4)](#LMS1002785):
+  - (i) 10.74 cents for each $100 of the sum insured that is apportioned to the residential part or parts of the property in accordance with [regulation 14(4)](#LMS1002785), subject to a maximum of $107.40 per dwelling:
   - (ii) 7.76 cents for each $100 of the sum insured that is apportioned to the non-residential part or parts of the property in accordance with [regulation 14(4)](#LMS1002785); and
 - (b) 7.76 cents for each $100 of the sum insured.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15(1): replaced, on 6 June 2026, by [section 101(1)](../../../act/public/2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438173) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Regulation 15(2)(a)(i): amended, on 6 June 2026, by [section 101(2)](../../../act/public/2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438173) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
 
 ### Rate of levy payable for other property insured under contract of fire insurance
 
@@ -534,3 +620,23 @@ Issued under the authority of the [Legislation Act 2019](../../../act/public/201
 Date of notification in *Gazette*: 12 December 2024.
 
 These regulations are administered by the Department of Internal Affairs.
+
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Fire and Emergency New Zealand (Levy) Regulations 2024 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26): [sections 96–101](../../../act/public/2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438166)
