@@ -9,9 +9,9 @@ assent: "1993-08-26"
 
 # Films, Videos, and Publications Classification Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/94/en/2025-11-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/94/en/2026-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 November 2025
+**Version as at:** 6 June 2026
 
 **Assent:** 26 August 1993
 
@@ -73,8 +73,6 @@ In this Act, unless the context otherwise requires,—
 - (a) the person who appears to the Classification Office to be lawfully entitled to distribute the publication in New Zealand; or
 - (b) where there is no such person, the owner of the publication
 
-**Board of Review** or **Board** means the Film and Literature Board of Review established by [section 91](#DLM313874)
-
 **book**—
 
 - (a) means any book, magazine, or periodical, whether in manuscript or final form; but
@@ -84,11 +82,11 @@ In this Act, unless the context otherwise requires,—
 
 **cassette**, in relation to a video recording, means any case in which the video recording is kept and from which the video recording need not be removed in order for the video recording to be viewed
 
-**Chief Censor** means the Chief Censor of Film and Literature appointed under [section 80(1)](#DLM313851)
+**Chief Censor** means the Chief Censor appointed under [section 80(1)](#DLM313851)
 
 **classification** means the classification given to a publication under [section 23](#DLM313453) or [section 55](#DLM313812) or [section 56](#DLM313814)
 
-**Classification Office** means the Office of Film and Literature Classification established under [section 76](#DLM313843)
+**Classification Office** means the Classification Office established under [section 76](#DLM313843)
 
 **classification officer** means a person appointed as a classification officer pursuant to [section 80(2)](#DLM313851)
 
@@ -111,7 +109,7 @@ A short film made available to a person who has been given access to a catalogue
 
 **complaints officer** means a person designated under [clause 3](#DLM314486) of Schedule 1 as a complaints officer
 
-**Deputy Chief Censor** means the Deputy Chief Censor of Film and Literature appointed under [section 80(1)](#DLM313851)
+**Deputy Chief Censor** means the Deputy Chief Censor appointed under [section 80(1)](#DLM313851)
 
 **description** means the description of the contents of a film assigned to it under this Act
 
@@ -158,7 +156,7 @@ and **public exhibition** has a corresponding meaning
 
 **label** means a label issued in respect of a film or other publication under this Act
 
-**labelling body** means the body for the time being approved by the Minister under [section 72](#DLM313837)
+**labelling body** means the body for the time being appointed by the Minister under [section 72](#DLM313837)
 
 **Minister** means the Minister of Internal Affairs
 
@@ -167,6 +165,8 @@ and **public exhibition** has a corresponding meaning
 **objectionable** has the meaning given to it in [section 3](#DLM313407)
 
 **online content host** has the meaning given in [section 119A](#LMS637513) as qualified by [section 119B](#LMS637515)
+
+**overseas authority** means an overseas agency, body, or person
 
 **package** includes anything in which goods may be cased, covered, enclosed, contained, or packed
 
@@ -202,6 +202,8 @@ whether self-contained or not
 **register** means the register of classification decisions established and maintained under [section 39](#DLM313482)
 
 **restricted publication** means a publication that is classified under [section 23(2)(c)](#DLM313453)
+
+**Review Board** or **Board** means the Classification Review Board established by [section 91](#DLM313874)
 
 **search warrant** means a warrant issued under [section 109](#DLM313896) or [section 109A](#DLM313899) or [section 109B](#DLM314101)
 
@@ -251,19 +253,26 @@ and **public supply** has a corresponding meaning
 <details><summary>Amendment history</summary>
 
 - Section 2 **approved self-rating system**: inserted, on 10 August 2020, by [section 4(1)](../2020/49-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS294269) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
+- Section 2 **Board of Review** or **Board**: repealed, on 6 June 2026, by [section 48(1)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438064) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Section 2 **Chief Censor**: amended, on 6 June 2026, by [section 48(2)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438064) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Section 2 **Classification Office**: amended, on 6 June 2026, by [section 48(3)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438064) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 2 **commercial video on-demand content**: inserted, on 10 August 2020, by [section 4(1)](../2020/49-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS294269) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
+- Section 2 **Deputy Chief Censor**: amended, on 6 June 2026, by [section 48(4)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438064) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 2 **film**: replaced, on 1 August 2021, by [section 4(2)](../2020/49-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS294269) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
 - Section 2 **film poster**: replaced, on 1 August 2021, by [section 4(3)](../2020/49-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS294269) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
 - Section 2 **Inspector**: replaced, on 1 February 2022, by [section 4(1)](../2021/43-films-videos-and-publications-classification-urgent-interim-classification-of.md#LMS294564) of the Films, Videos, and Publications Classification (Urgent Interim Classification of Publications and Prevention of Online Harm) Amendment Act 2021 (2021 No 43).
 - Section 2 **label**: amended, on 21 May 2005, by [section 3(1)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333258) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 2 **labelling body**: amended, on 6 June 2026, by [section 48(5)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438064) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 2 **newspaper**: substituted, on 27 April 1995, by [section 3](../1995/13-newspapers-and-printers-act-repeal-act-1995.md#DLM359360) of the Newspapers and Printers Act Repeal Act 1995 (1995 No 13).
 - Section 2 **online content host**: inserted, on 1 February 2022, by [section 4(4)](../2021/43-films-videos-and-publications-classification-urgent-interim-classification-of.md#LMS294564) of the Films, Videos, and Publications Classification (Urgent Interim Classification of Publications and Prevention of Online Harm) Amendment Act 2021 (2021 No 43).
+- Section 2 **overseas authority**: inserted, on 6 June 2026, by [section 48(6)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438064) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 2 **printed matter**: substituted, on 27 April 1995, by [section 4(1)](../1995/13-newspapers-and-printers-act-repeal-act-1995.md#DLM359363) of the Newspapers and Printers Act Repeal Act 1995 (1995 No 13).
 - Section 2 **publication** paragraph (c): substituted, on 22 February 2005, by [section 3(2)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333258) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 - Section 2 **publication** paragraph (d): added, on 22 February 2005, by [section 3(2)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333258) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 - Section 2 **publication** paragraph (d): amended, on 1 February 2022, by [section 4(2)](../2021/43-films-videos-and-publications-classification-urgent-interim-classification-of.md#LMS294564) of the Films, Videos, and Publications Classification (Urgent Interim Classification of Publications and Prevention of Online Harm) Amendment Act 2021 (2021 No 43).
 - Section 2 **publication** paragraph (e): inserted, on 1 February 2022, by [section 4(3)](../2021/43-films-videos-and-publications-classification-urgent-interim-classification-of.md#LMS294564) of the Films, Videos, and Publications Classification (Urgent Interim Classification of Publications and Prevention of Online Harm) Amendment Act 2021 (2021 No 43).
 - Section 2 **register**: amended, on 1 October 2012, by [section 4](../2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444207) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+- Section 2 **Review Board** or **Board**: inserted, on 6 June 2026, by [section 48(6)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438064) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 2 **search warrant**: amended, on 22 February 2005, by [section 23(2)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333288) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 - Section 2 **specified CVoD provider**: inserted, on 10 August 2020, by [section 4(1)](../2020/49-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS294269) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
 - Section 2 **video on-demand content**: inserted, on 10 August 2020, by [section 4(1)](../2020/49-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS294269) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
@@ -557,7 +566,7 @@ This Act binds the Crown.
 (3) Subject to subsection (4), every application under subsection (1) shall be accompanied by—
 
 - (a) a copy of the film in respect of which the application is made; and
-- (b) the fee set by the labelling body for such an application.
+- (b) the fee prescribed in regulations made under [section 149](#DLM314419) (if any).
 
 (4) The labelling body may, in accordance with regulations made under this Act, exempt any applicant from the requirements of subsection (3)(a).
 
@@ -567,6 +576,7 @@ This Act binds the Crown.
 
 - Section 9(1)(c): inserted, on 1 August 2021, by [section 12(1)](../2020/49-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS294288) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
 - Section 9(2): replaced, on 1 August 2021, by [section 12(2)](../2020/49-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS294288) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
+- Section 9(3)(b): replaced, on 6 June 2026, by [section 49](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1564139) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
 </details>
 
@@ -1368,18 +1378,39 @@ the Classification Office may include, as part of the terms of that order, such 
 - (c) the date of entry of the decision in the register; and
 - (d) such other information as may be prescribed in regulations made under [section 149](#DLM314419).
 
-(4) The information specified in subsection (3) must be entered in the register,—
+(4) The Chief Censor must enter the decision information in the register,—
 
-- (a) in the case of a publication examined by the Classification Office, within 5 working days after the date on which, under [section 38(1)](#DLM313479), the Classification Office gives notice of its decision:
-- (b) in the case of a publication examined by the Board, within 5 working days after the date on which, under [section 55(1)(c)](#DLM313812), the Board gives notice of its decision.
+- (a) in the case of a decision notified by the Classification Office under [section 38(1)](#DLM313479) or by the Board under [section 55(1)(c)](#DLM313812), within 5 working days after the notification:
+- (b) in the case of a decision by the Classification Office in respect of a film for which a direction is given under [section 36(1) or (1A)](#DLM313473), as soon as is reasonably practicable after the direction is given:
+- (c) in any other case, as soon as is reasonably practicable after the decision is made.
+
+(4A) Subsection (4B) applies if,—
+
+- (a) in respect of a film submitted or referred to the Classification Office under [section 12](#DLM313434) or [46E(3)](#LMS528800), the Classification Office or the Board examined the film; and
+- (b) the classification applicant has requested, in writing, to the Chief Censor that registration of the decision information be delayed until a date specified in their request (the **specified date**).
+
+(4B) Despite subsection (4), the Chief Censor must not enter the decision information in the register before the specified date, unless they are satisfied that entry earlier than the specified date is necessary in the public interest.
 
 (5) The Chief Censor must take all reasonable steps to ensure that the information contained in the register is available at all reasonable times for inspection by the public.
 
 (6) The Chief Censor must supply to any person a paper or an electronic copy of all or part of the register on request and on payment of a reasonable charge for the production of the copy.
 
+(7) In this section,—
+
+**classification applicant** means,—
+
+- (a) in relation to a film submitted to the Classification Office under [section 12](#DLM313434), the person who applied to the labelling body under [section 9(1)](#DLM313429) in respect of that film; or
+- (b) in relation to commercial video on-demand content referred to the Classification Office under [section 46E(3)](#LMS528800), the specified CVoD provider that referred that content under that provision
+
+**decision information** means the information specified in subsection (3).
+
 <details><summary>Amendment history</summary>
 
 - Section 39: replaced, on 1 October 2012, by [section 10](../2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444216) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+- Section 39(4): replaced, on 6 June 2026, by [section 50(1)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438069) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Section 39(4A): inserted, on 6 June 2026, by [section 50(1)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438069) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Section 39(4B): inserted, on 6 June 2026, by [section 50(1)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438069) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Section 39(7): inserted, on 6 June 2026, by [section 50(2)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438069) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
 </details>
 
@@ -1797,12 +1828,9 @@ This Act, and any regulations made under it, apply in respect of commercial vide
 - (d) in all cases, the owner, maker, publisher, or authorised distributor of the publication:
 - (e) with the leave of the Secretary, any other person.
 
-(3) Every application for the leave of the Secretary under subsection (2)(e) must—
+(3) An application for the leave of the Secretary under subsection (2)(e) must be made in the prescribed manner.
 
-- (a) be made in the prescribed manner; and
-- (b) be lodged with the Secretary before the deadline specified in subsection (3A).
-
-(3A) The deadline referred to in subsection (3)(b) is the end of ordinary office hours on the 20th working day after the day on which the relevant decision of the Classification Office is entered in the register in accordance with [section 39](#DLM313482).
+(3A) The Secretary must grant an application for leave under subsection (2)(e) unless the Secretary is satisfied that doing so would not be in the public interest.
 
 (4) For the purposes of this section, a decision of the Classification Office under [section 27](#DLM313459) to impose any condition on the public display of any restricted publication, or any advertising poster or film poster relating to a restricted publication, or both, or a refusal or failure to impose any such condition, or any particular such condition, under that section, shall be deemed to be a decision with respect to the classification of that publication.
 
@@ -1810,9 +1838,8 @@ This Act, and any regulations made under it, apply in respect of commercial vide
 
 <details><summary>Amendment history</summary>
 
-- Section 47(3): substituted, on 22 February 2005, by [section 17(1)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333281) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
-- Section 47(3A): inserted, on 22 February 2005, by [section 17(1)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333281) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
-- Section 47(3A): amended, on 1 October 2012, by [section 14](../2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444226) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+- Section 47(3): replaced, on 6 June 2026, by [section 51](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438070) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Section 47(3A): replaced, on 6 June 2026, by [section 51](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438070) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
 </details>
 
@@ -2304,45 +2331,52 @@ The functions of the labelling body are as follows:
 
 <a id="DLM313837"></a>
 
-#### 72 Approval of labelling body
+#### 72 Appointment of labelling body
 
-(1) Subject to this section, the Minister may from time to time, on application made to the Minister in accordance with [section 73](#DLM313838), approve any body or organisation to act as the labelling body for the purposes of this Act.
+(1) The Minister may, by notice in the *Gazette*, appoint a body or an organisation to act as the labelling body for the purposes of this Act.
 
-(2) An approval under this section shall—
+(2) An appointment under this section—
 
-- (a) be made by notice published in the *Gazette*, and shall take effect from the date of such notice or such later date as may be specified in the notice; and
-- (b) continue in force until it is revoked under [section 75](#DLM313841).
+- (a) takes effect—
+  - (i) on the date on which the relevant notice is published in the *Gazette*; or
+  - (ii) if a later date is specified in the notice, that later date; and
+- (b) continues to have effect until it is revoked under [section 75](#DLM313841).
 
-(3) The Minister may grant an approval under this section subject to such conditions as the Minister thinks fit.
+(3) The Minister may appoint a body or an organisation under this section subject to such conditions as the Minister thinks fit.
 
-(4) The Minister shall not approve a body or organisation under this section unless the Minister is satisfied that—
+(4) The Minister may not appoint a body or an organisation under this section unless the Minister is satisfied that—
 
-- (a) the body or organisation is representative of the following persons:
-  - (i) persons engaged in the distribution or public supply of films in New Zealand; and
-  - (ii) persons engaged in the production of films in New Zealand; and
-  - (iii) persons engaged in the public exhibition of films in New Zealand; and
+- (a) the body or organisation has given, in writing, its consent to the appointment; and
 - (b) the body or organisation is capable of implementing a system to assign a rating and description to any film referred to it for the issue of a label; and
 - (c) the body or organisation will take all reasonable steps to ensure that notice of the rating and description assigned to any such film is disseminated to persons engaged in the production, distribution, public exhibition, or public supply of films.
 
-(5) The Minister shall not decline an application for approval under this section without first giving the applicant—
-
-- (a) a copy of any information on which the Minister relies in proposing to decline the application; and
-- (b) a reasonable opportunity to make written submissions to the Minister in relation to that information.
+(5) *\[Repealed\]*
 
 1987 No 85 s 7
+
+<details><summary>Amendment history</summary>
+
+- Section 72 heading: amended, on 6 June 2026, by [section 52(1)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1563498) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Section 72(1): amended, on 6 June 2026, by [section 52(2)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1563498) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Section 72(2): replaced, on 6 June 2026, by [section 52(3)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1563498) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Section 72(3): amended, on 6 June 2026, by [section 52(4)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1563498) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Section 72(4): amended, on 6 June 2026, by [section 52(5)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1563498) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Section 72(4)(a): replaced, on 6 June 2026, by [section 52(6)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1563498) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Section 72(5): repealed, on 6 June 2026, by [section 52(7)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1563498) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
 
 <a id="DLM313838"></a>
 
 #### 73 Application for approval as labelling body
 
-(1) An application for approval as the labelling body under [section 72](#DLM313837) shall specify—
+<details><summary>Amendment history</summary>
 
-- (a) the constitution and rules of the body or organisation seeking approval; and
-- (b) the procedure by which that body or organisation proposes to carry out the functions of the labelling body under this Act.
+- Section 73: repealed, on 6 June 2026, by [section 53](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1563499) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
-(2) In addition to the particulars required under subsection (1), the Minister may, for the purposes of deciding whether or not to grant an approval under [section 72](#DLM313837), require any body or organisation that applies for an approval to furnish to the Minister such further information as the Minister requires relating to any of the matters specified in paragraphs (a) to (c) of section 72(4).
+</details>
 
-1987 No 85 s 9
+*\[Repealed\]*
 
 <a id="DLM313839"></a>
 
@@ -2352,12 +2386,12 @@ The functions of the labelling body are as follows:
 
 (2) The Minister must make an appointment under subsection (1)—
 
-- (a) on approving any body or organisation as the labelling body under [section 72](#DLM313837); and
+- (a) on appointing a body or an organisation as the labelling body under [section 72](#DLM313837); and
 - (b) whenever in the Minister's opinion an appointment is necessary to achieve the purpose stated in subsection (1).
 
 (3) An appointment under subsection (1) may be made only on the recommendation of the Minister of Consumer Affairs, which recommendation may be made only after consultation by that Minister with the Minister of Women's Affairs.
 
-(4) A person appointed under subsection (1) shall continue to hold office under that subsection until that person dies, or resigns by notice in writing to the Minister, or that person's appointment is revoked under subsection (5), or the approval of the body or organisation as the labelling body is revoked under [section 75](#DLM313841).
+(4) A person appointed under subsection (1) shall continue to hold office under that subsection until that person dies, or resigns by notice in writing to the Minister, or that person's appointment is revoked under subsection (5), or the appointment of the body or organisation as the labelling body is revoked under [section 75](#DLM313841).
 
 (5) The Minister may at any time, by notice in the *Gazette*, revoke the appointment of any person under subsection (1), and that person shall, on the day of the publication of the notice, cease to hold office under that subsection.
 
@@ -2370,38 +2404,51 @@ The functions of the labelling body are as follows:
 <details><summary>Amendment history</summary>
 
 - Section 74(2): substituted, on 3 June 1998, by [section 2](../1998/45-films-videos-and-publications-classification-amendment-act-1998.md#DLM426607) of the Films, Videos, and Publications Classification Amendment Act 1998 (1998 No 45).
+- Section 74(2)(a): amended, on 6 June 2026, by [section 54(1)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1563500) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Section 74(4): amended, on 6 June 2026, by [section 54(2)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1563500) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
 </details>
 
 <a id="DLM313841"></a>
 
-#### 75 Revocation of approval
+#### 75 Revocation of appointment of labelling body
 
-(1) Subject to subsection (2), the Minister may at any time, by notice in writing published in the *Gazette*, revoke an approval given under [section 72](#DLM313837) if the Minister is satisfied that the labelling body—
+(1) The Minister may, at any time, by notice in the *Gazette*, revoke the appointment of a body or an organisation as the labelling body.
 
-- (a) no longer meets all of the requirements for approval specified in paragraphs (a) to (c) of [section 72(4)](#DLM313837); or
-- (b) has failed to comply with any condition imposed by the Minister on that body's approval; or
-- (c) has failed to comply with any obligation imposed on the labelling body by or under this Act.
+(2) The notice must specify the date on which the revocation takes effect, which must be at least 6 months after the date on which the notice is published in the *Gazette*.
 
-(2) The Minister shall not revoke any approval pursuant to subsection (1) unless the labelling body has first been given an opportunity to be heard.
+(3) Before making a notice, the Minister must give the labelling body an opportunity to be heard.
 
-1987 No 85 s 8
+<details><summary>Amendment history</summary>
 
-### Office of Film and Literature Classification
+- Section 75: replaced, on 6 June 2026, by [section 55](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1563501) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
+
+### Classification Office
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 6 June 2026, by [section 56](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438073) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
 
 <a id="DLM313843"></a>
 
-#### 76 Office of Film and Literature Classification
+#### 76 Classification Office
 
-(1) There shall be an office called the Office of Film and Literature Classification.
+(1) There shall be an office called the Classification Office.
 
-(2) The Office of Film and Literature Classification is a Crown entity for the purposes of [section 7](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004.
+(2) The Classification Office is a Crown entity for the purposes of [section 7](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004.
 
 (3) The [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) applies except to the extent that this Act expressly provides otherwise.
 
 <details><summary>Amendment history</summary>
 
+- Section 76 heading: replaced, on 6 June 2026, by [section 57(1)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438074) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Section 76(1): amended, on 6 June 2026, by [section 57(2)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438074) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 76(2): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 76(2): amended, on 6 June 2026, by [section 57(2)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438074) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 76(3): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
@@ -2498,7 +2545,7 @@ The functions of the labelling body are as follows:
 
 #### 81 Term of office
 
-(1) A person appointed under [section 80](#DLM313851) may be appointed for any period not exceeding 3 years, and may from time to time be reappointed for any period not exceeding 3 years.
+(1) A person appointed under [section 80(1)](#DLM313851) may be appointed for any period not exceeding 3 years, and may from time to time be reappointed for any period not exceeding 3 years.
 
 (2) Subsection (1) applies despite [section 32(1)(b)](../2004/115-crown-entities-act-2004.md#DLM329959) of the Crown Entities Act 2004.
 
@@ -2507,6 +2554,7 @@ The functions of the labelling body are as follows:
 <details><summary>Amendment history</summary>
 
 - Section 81: substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 81(1): amended, on 6 June 2026, by [section 58](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438076) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
 </details>
 
@@ -2587,19 +2635,63 @@ The functions of the labelling body are as follows:
 
 <a id="DLM313868"></a>
 
-#### 87 Chief Censor may delegate powers
+#### 87 Chief Censor may delegate powers and functions
 
-(1) The Chief Censor may, from time to time, delegate any of his or her powers and functions under this Act (other than this power of delegation) to the Deputy Chief Censor.
+(1) The Chief Censor may delegate any of their powers and functions under this Act to—
 
-(2) Any such delegation may be made subject to such restrictions and conditions as the Chief Censor thinks fit, and may be made either generally or in relation to any particular case or class of cases.
+- (a) the Deputy Chief Censor, except this power of delegation (but *see* [section 87A](#LMS1622887)); and
+- (b) a classification officer, except the powers and functions under the following provisions:
+  - (i) [section 13(3)](#DLM313436):
+  - (ii) [section 22A](#LMS637449):
+  - (iii) [section 46G](#LMS528802):
+  - (iv) [section 46H](#LMS528803):
+  - (v) [section 46I](#LMS528804):
+  - (vi) [section 85](#DLM313864):
+  - (vii) this section:
+  - (viii) [section 150A](#LMS408239):
+  - (ix) [clause 2](#DLM314481) of Schedule 1.
 
-(3) Subject to any restrictions or conditions imposed by the Chief Censor, the Deputy Chief Censor may exercise or perform the delegated powers in the same manner and with the same effect as if they had been conferred by this section and not by delegation.
+(2) The delegation—
 
-(4) Where the Deputy Chief Censor purports to act pursuant to any such delegation, he or she shall be presumed to be acting in accordance with the terms of the delegation in the absence of proof to the contrary.
+- (a) must be in writing; and
+- (b) may be made either generally or in relation to a particular case or class of cases.
 
-(5) Any delegation under this section may be revoked at any time, and no delegation of any power or function shall prevent the exercise of that power or function by the Chief Censor.
+(3) The Chief Censor may impose restrictions or conditions on the delegation.
 
-(6) Until any such delegation is revoked, it shall continue in force according to its tenor. In the event of the Chief Censor ceasing to hold office, it shall continue to have effect as if made by the Chief Censor's successor in office.
+(4) Subject to any restrictions or conditions that the Chief Censor imposes, the person to whom any powers or functions are delegated under this section may exercise those powers or perform those functions in the same manner, subject to the same restrictions, and with the same effect as if they had been directly conferred on them by this Act and not by delegation.
+
+(5) A person acting under delegation under this section must, in the absence of proof to the contrary, be presumed to be acting within the terms of the delegation.
+
+(6) The Chief Censor may revoke or amend a delegation made under this section at any time.
+
+(7) A delegation made under this section—
+
+- (a) continues in force until it is revoked; and
+- (b) does not affect or prevent the exercise of a power or performance of a function by the Chief Censor.
+
+(8) If the Chief Censor ceases to hold office, the delegation continues to have effect as if made by the Chief Censor’s successor in office.
+
+<details><summary>Amendment history</summary>
+
+- Section 87: replaced, on 6 June 2026, by [section 59](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438080) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
+
+<a id="LMS1622887"></a>
+
+#### 87A Deputy Chief Censor may subdelegate powers and functions
+
+(1) The Deputy Chief Censor may, with the prior approval of the Chief Censor, subdelegate specified powers and functions to a classification officer.
+
+(2) [Section 87(2) to (8)](#DLM313868) applies, with any necessary modifications, to a subdelegation made under this section as if the subdelegation were a delegation under section 87.
+
+(3) In this section, **specified powers and functions** means powers and functions delegated to the Deputy Chief Censor under [section 87(1)(a)](#DLM313868), but not the powers and functions specified in section 87(1)(b).
+
+<details><summary>Amendment history</summary>
+
+- Section 87A: inserted, on 6 June 2026, by [section 59](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438080) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
 
 <a id="DLM313869"></a>
 
@@ -2633,13 +2725,26 @@ The functions of the labelling body are as follows:
 
 The provisions set out in [Schedule 1](#DLM314478) shall have effect in relation to the Classification Office.
 
-### Film and Literature Board of Review
+### Classification Review Board
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 6 June 2026, by [section 60](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438082) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
 
 <a id="DLM313874"></a>
 
-#### 91 Film and Literature Board of Review
+#### 91 Classification Review Board
 
-There is hereby established a Board called the Film and Literature Board of Review.
+There is hereby established a Board called the Classification Review Board.
+
+<details><summary>Amendment history</summary>
+
+- Section 91 heading: replaced, on 6 June 2026, by [section 61(1)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438083) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Section 91: amended, on 6 June 2026, by [section 61(2)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438083) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
 
 <a id="DLM313875"></a>
 
@@ -2750,13 +2855,19 @@ No person shall be deemed to be employed in the service of the Crown for the pur
 
 #### 100 Meetings of Board
 
-(1) The Board of Review shall meet for the conduct of its business at such times and places as it considers necessary.
+(1) The Review Board shall meet for the conduct of its business at such times and places as it considers necessary.
 
 (2) Subject to [section 101](#DLM313886), every review shall be conducted by the President and at least 4 other members of the Board.
 
 (3) Every question before a meeting of the Board as constituted under subsection (2) or under [section 101](#DLM313886) shall be determined by the opinion of the majority of members at the meeting, and when the members are equally divided in their opinions, that of the person who is presiding at the meeting shall prevail.
 
 (4) Subject to the provisions of this Act, the Board shall determine its own procedure.
+
+<details><summary>Amendment history</summary>
+
+- Section 100(1): amended, on 6 June 2026, by [section 62](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438085) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
 
 <a id="DLM313886"></a>
 
@@ -3139,7 +3250,7 @@ An application under [section 109](#DLM313896) or [section 109A](#DLM313899) or 
 
 #### 117 Appeal against order for destruction
 
-(1) Any person aggrieved by an order made under [section 116(1)](#DLM314114)  for the destruction of any publication may (whatever the amount involved) appeal from that order in the manner provided by the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902), and until such appeal is determined or abandoned the order shall be suspended and shall not be carried into effect.
+(1) Any person aggrieved by an order made under [section 116(1)](#DLM314114) for the destruction of any publication may (whatever the amount involved) appeal from that order in the manner provided by the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902), and until such appeal is determined or abandoned the order shall be suspended and shall not be carried into effect.
 
 (2) Nothing in subsection (1) confers on any person any right to appeal to the High Court, other than under [section 58](#DLM313818), against any decision of the Classification Office or the Board in respect of any publication.
 
@@ -4234,10 +4345,16 @@ No private prosecution (as defined in [section 5](../2011/81-criminal-procedure-
 
 (1) In this section and [sections 145B](#DLM314404) and [145C](#DLM314406),—
 
-**child pornography** means—
+**child sexual abuse material** means—
 
 - (a) a representation, by any means, of a person who is or appears to be under 18 years of age engaged in real or simulated explicit sexual activities; or
 - (b) a representation of the sexual parts of a person of that kind for primarily sexual purposes
+
+**Example**
+
+**Guidance note**
+
+The definition of child sexual abuse material is based on the definition of child pornography in Article 2(c) of the Optional Protocol.
 
 **Optional Protocol** means the Optional Protocol to the Convention on the Rights of the Child on the Sale of Children, Child Prostitution and Child Pornography, adopted by the General Assembly of the United Nations at New York on 25 May 2000
 
@@ -4249,7 +4366,7 @@ No private prosecution (as defined in [section 5](../2011/81-criminal-procedure-
 - (d) [section 131A(1)](#DLM314171); or
 - (e) [section 390](../2018/4-customs-and-excise-act-2018.md#DLM7039859) of the Customs and Excise Act 2018.
 
-(2) Even if the acts or omissions alleged to constitute the offence occurred wholly outside New Zealand, proceedings may be brought for a relevant offence that involves child pornography if the person to be charged—
+(2) Even if the acts or omissions alleged to constitute the offence occurred wholly outside New Zealand, proceedings may be brought for a relevant offence that involves child sexual abuse material if the person to be charged—
 
 - (a) has been found in New Zealand; and
 - (b) has not been extradited on the grounds that he or she is a New Zealand citizen.
@@ -4264,7 +4381,10 @@ No private prosecution (as defined in [section 5](../2011/81-criminal-procedure-
 <details><summary>Amendment history</summary>
 
 - Section 145A: inserted, on 22 February 2005, by [section 34(1)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333724) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 145A(1) **child sexual abuse material** (previously **child pornography**): amended, on 6 June 2026, by [section 63(1)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438089) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Section 145A(1) **child sexual abuse material** guidance note: inserted, on 6 June 2026, by [section 63(2)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438089) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 145A(1) **relevant offence** paragraph (e): replaced, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 145A(2): amended, on 6 June 2026, by [section 63(3)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438089) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
 </details>
 
@@ -4286,7 +4406,7 @@ No private prosecution (as defined in [section 5](../2011/81-criminal-procedure-
 
 #### 145C Offences deemed to be included in extradition treaties
 
-(1) For the purposes of the [Extradition Act 1999](../1999/55-extradition-act-1999.md#DLM25627) and any Order in Council in force under [section 15](../1999/55-extradition-act-1999.md#DLM26205) or [section 104](../1999/55-extradition-act-1999.md#DLM27321) of that Act, every relevant offence that involves child pornography is deemed to be an offence described in any extradition treaty—
+(1) For the purposes of the [Extradition Act 1999](../1999/55-extradition-act-1999.md#DLM25627) and any Order in Council in force under [section 15](../1999/55-extradition-act-1999.md#DLM26205) or [section 104](../1999/55-extradition-act-1999.md#DLM27321) of that Act, every relevant offence that involves child sexual abuse material is deemed to be an offence described in any extradition treaty—
 
 - (a) concluded before the commencement of [section 34](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333724) of the Films, Videos, and Publications Classification Amendment Act 2005; and
 - (b) for the time being in force between New Zealand and any foreign country that is a party to the Optional Protocol.
@@ -4297,7 +4417,7 @@ No private prosecution (as defined in [section 5](../2011/81-criminal-procedure-
 
 (4) A certificate given and signed by the Minister of Foreign Affairs and Trade that a foreign country is a party to the Optional Protocol is, in the absence of proof to the contrary, sufficient evidence of that fact.
 
-(5) For the purposes of this section, **child pornography**, **Optional Protocol**, and **relevant offence** have the meanings given to them by [section 145A(1)](#DLM314196), and **foreign country** includes a territory—
+(5) For the purposes of this section, **child sexual abuse material**, **Optional Protocol**, and **relevant offence** have the meanings given to them by [section 145A(1)](#DLM314196), and **foreign country** includes a territory—
 
 - (a) for whose international relations the Government of a foreign country is responsible; and
 - (b) to which the extradition treaty and the Optional Protocol extend.
@@ -4305,6 +4425,109 @@ No private prosecution (as defined in [section 5](../2011/81-criminal-procedure-
 <details><summary>Amendment history</summary>
 
 - Section 145C: inserted, on 22 February 2005, by [section 34(1)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333724) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 145C(1): amended, on 6 June 2026, by [section 64(1)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438092) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Section 145C(5): amended, on 6 June 2026, by [section 64(2)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438092) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
+
+### Disclosure of information by Department of Internal Affairs
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 6 June 2026, by [section 65](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438101) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
+
+<a id="LMS1622936"></a>
+
+#### 145D Disclosure of information to overseas authority for enforcement purposes
+
+(1) The purpose of this section is to facilitate the disclosure of information by the Secretary to an overseas authority for the purpose of assisting the authority to carry out its functions relating to, or involving, the prevention, detection, investigation, prosecution, or punishment of offences.
+
+(2) The Secretary may, for the purpose of this section, disclose any information to an overseas authority—
+
+- (a) in accordance with a written agreement entered into between the Secretary and the overseas authority that complies with subsection (4); or
+- (b) in accordance with subsection (5).
+
+(3) Before entering into a written agreement under this section or varying any such agreement, the Secretary must consult the Privacy Commissioner.
+
+(4) For the purposes of subsection (2)(a), a written agreement must specify—
+
+- (a) the particular type or class of information to be disclosed; and
+- (b) how the information is to be used by the overseas authority to assist with the carrying out of its functions; and
+- (c) the form in which the information is to be disclosed; and
+- (d) the safeguards that are to be applied for protecting personal information or commercially sensitive information that is disclosed; and
+- (e) the requirements relating to storage and disposal of the information; and
+- (f) the circumstances (if any) in which the information may be disclosed by the overseas authority to another specified agency and how that disclosure may be made.
+
+(5) The Secretary may disclose information to an overseas authority without a written agreement if—
+
+- (a) the functions of the overseas authority include the prevention, detection, investigation, prosecution, or punishment of offences that are, or if committed in New Zealand would be,—
+  - (i) relevant offences as defined in [section 145A(1)](#DLM314196); or
+  - (ii) other offences under this Act punishable by imprisonment; and
+- (b) the information is disclosed subject to conditions stating—
+  - (i) the use that the overseas authority may make of the information; and
+  - (ii) either—
+    - (A) that the overseas authority must not disclose the information to any other agency, body, or person; or
+    - (B) that the overseas authority may disclose the information, or part of it, to a specified agency, body, or person subject to certain conditions; and
+- (c) the Secretary makes and keeps a record of—
+  - (i) the information that was disclosed; and
+  - (ii) the overseas authority or authorities to which it was disclosed; and
+  - (iii) the conditions subject to which it was disclosed.
+
+(6) The Privacy Commissioner may, at intervals of not less than 12 months, require the Secretary to undertake a review of 1 or both of the following:
+
+- (a) an agreement entered into under this section and the arrangements for disclosure under that agreement:
+- (b) the disclosure of information under subsection (5) during a period specified by the Privacy Commissioner.
+
+(7) The Secretary must undertake a review required by the Privacy Commissioner under subsection (6) and, as soon as practicable after concluding that review, report the findings of the review to the Privacy Commissioner.
+
+(8) This section does not limit the general powers of the Secretary to enter into agreements not related to the disclosure of information with any overseas authority.
+
+(9) In this section,—
+
+**information** means information held by the Department of Internal Affairs for the purposes of this Act
+
+**personal information** means information about an identifiable person.
+
+<details><summary>Amendment history</summary>
+
+- Section 145D: inserted, on 6 June 2026, by [section 65](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438101) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
+
+<a id="LMS1622937"></a>
+
+#### 145E Publication of agreement entered into under section 145D
+
+(1) An agreement entered into under [section 145D](#LMS1622936), and all variations of it, must be published on an Internet site maintained by, or on behalf of, the Department of Internal Affairs.
+
+(2) However, subsection (1) does not apply to—
+
+- (a) an agreement or a variation of an agreement that may be withheld on a request under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784):
+- (b) a provision of an agreement or a variation of an agreement that may be withheld on a request under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784).
+
+(3) If, in reliance on subsection (2)(a), the agreement or a variation of the agreement is not published, a summary of the agreement or variation of the agreement must be published on an Internet site maintained by, or on behalf of, the Department of Internal Affairs.
+
+<details><summary>Amendment history</summary>
+
+- Section 145E: inserted, on 6 June 2026, by [section 65](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438101) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
+
+<a id="LMS1622938"></a>
+
+#### 145F Relationship between section 145D and other legislation, instruments, etc
+
+Nothing in [section 145D](#LMS1622936) limits or prevents the disclosure of information that is—
+
+- (a) authorised or required under any treaty, agreement, or arrangement concluded by the Government of New Zealand; or
+- (b) authorised or required under any other enactment; or
+- (c) permitted under any other enactment.
+
+<details><summary>Amendment history</summary>
+
+- Section 145F: inserted, on 6 June 2026, by [section 65](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438101) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
 </details>
 
@@ -4357,7 +4580,7 @@ the submission of that film to the Classification Office shall be deemed to have
 - (a) any book bearing the name of the publisher, if the name and address of the publisher have been notified by the wholesale distributor to the chief executive of the responsible department as those of a publisher of books imported by the distributor:
 - (b) any magazine, newspaper, or periodical the title of which has been notified by the wholesale distributor to the chief executive of the responsible department as the title of a magazine, newspaper, or periodical imported by the distributor.
 
-(4) The Minister of Justice may from time to time grant exemptions from compliance with the provisions of subsection (1) or subsection (2) in respect of any printed matter or class of printed matter specified or described in the exemption, and may from time to time in like manner amend or revoke any such exemption.
+(4) The Minister may from time to time grant exemptions from compliance with the provisions of subsection (1) or subsection (2) in respect of any printed matter or class of printed matter specified or described in the exemption, and may from time to time in like manner amend or revoke any such exemption.
 
 (5) Every person commits an offence and is liable on conviction to a fine not exceeding $500 who acts in contravention of, or fails to comply with, any provision of this section.
 
@@ -4380,6 +4603,7 @@ the submission of that film to the Classification Office shall be deemed to have
 - Section 147(3)(a): amended, on 1 July 1995, pursuant to [section 3(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 - Section 147(3)(b): amended, on 1 July 1995, pursuant to [section 3(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 - Section 147(3)(b): amended, on 27 April 1995, by [section 4(4)](../1995/13-newspapers-and-printers-act-repeal-act-1995.md#DLM359363) of the Newspapers and Printers Act Repeal Act 1995 (1995 No 13).
+- Section 147(4): amended, on 6 June 2026, by [section 66](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438102) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 147(4): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 147(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 147(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
@@ -5197,6 +5421,78 @@ For the purposes of [clauses 3](#LMS408244) and [4](#LMS408245), the labelling r
 
 </details>
 
+<a id="LMS1622987"></a>
+
+## Part 2 Provisions relating to Regulatory Systems (Internal Affairs) Amendment Act 2026
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 2: inserted, on 6 June 2026, by [section 67(a)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1564140) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
+
+<a id="LMS1622983"></a>
+
+#### 5 Interpretation
+
+In this Part,—
+
+**amendment Act** means the [Regulatory Systems (Internal Affairs) Amendment Act 2026](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1437961)
+
+**commencement date** means the date on which the amendment Act comes into force under [section 2(1)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1437992) of that Act
+
+**existing labelling body** means the body or organisation approved as the labelling body under old [section 72](#DLM313837) immediately before the commencement date
+
+**new section** means the specified section as amended by the amendment Act
+
+**old section** means the specified section as in force immediately before being amended by the amendment Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 5: inserted, on 6 June 2026, by [section 67(a)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1564140) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
+
+<a id="LMS1622984"></a>
+
+#### 6 Existing labelling body continues as labelling body
+
+The existing labelling body continues to be the labelling body on and after the commencement date as if it had been appointed under new [section 72](#DLM313837).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 6: inserted, on 6 June 2026, by [section 67(a)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1564140) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
+
+<a id="LMS1622985"></a>
+
+#### 7 Revocation of appointment of existing labelling body
+
+(1) This clause applies in respect of a revocation of the appointment of the existing labelling body.
+
+(2) Despite new [section 75(2)](#DLM313841), the date on which the revocation takes effect may be the date on which, or any date after the date on which, the notice is published in the *Gazette*.
+
+(3) New [section 75(3)](#DLM313841) does not apply.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 7: inserted, on 6 June 2026, by [section 67(a)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1564140) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
+
+<a id="LMS1622986"></a>
+
+#### 8 Fee for applications for issue of label continues to be set by labelling body until regulations in force
+
+The fee set by the labelling body under old [section 9(3)(b)](#DLM313429) immediately before the commencement date continues to apply until regulations prescribing the fee for an application for the issue of a label in respect of a film come into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 8: inserted, on 6 June 2026, by [section 67(a)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1564140) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
+
 <a id="DLM314478"></a>
 
 ## Schedule 1 Provisions applying in respect of Classification Office
@@ -5686,6 +5982,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26): [sections 48–67](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438064)
+
 Parliament (Repeals and Amendments) Act 2025 (2025 No 63): [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868)
 
 Coroners Amendment Act 2023 (2023 No 8): [section 36](../2023/8-coroners-amendment-act-2023.md#LMS737324)
@@ -5722,7 +6020,7 @@ Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (20
 
 [Films, Videos, and Publications Classification Amendment Act 2012](../2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444202) (2012 No 62)
 
-Search and Surveillance Act 2012 (2012 No 24):[sections 242–244](../2012/24-search-and-surveillance-act-2012.md#DLM2136976)
+Search and Surveillance Act 2012 (2012 No 24): [sections 242–244](../2012/24-search-and-surveillance-act-2012.md#DLM2136976)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
