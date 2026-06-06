@@ -9,9 +9,9 @@ assent: "2009-09-22"
 
 # Local Government (Auckland Council) Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/32-local-government-auckland-council-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/32/en/2026-05-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/32-local-government-auckland-council-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/32/en/2026-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 May 2026
+**Version as at:** 6 June 2026
 
 **Assent:** 22 September 2009
 
@@ -596,7 +596,7 @@ No person may be a member of more than 1 local board at the same time.
 
 - (a) the decision making of the Auckland Council in relation to the non-regulatory activities of the Auckland Council that are allocated to the local board in accordance with [section 17](#DLM2322323); and
 - (b) identifying and communicating the interests and preferences of the people in its local board area in relation to the content of the strategies, policies, plans, and bylaws of the Auckland Council; and
-- (c) identifying and developing bylaws specifically for its local board area, and proposing them to the governing body under [section 24](#DLM2322337); and
+- (c) identifying and developing bylaws specifically for its local board area, and proposing them to the governing body under [section 150B](../2002/84-local-government-act-2002.md#DLM6239539) of the Local Government Act 2002; and
 - (d) the agreement reached with the governing body (as set out in the local board agreement) in respect of local activities for its local board area; and
 - (e) the decision making of the Auckland Council in relation to the matters conferred on local boards under [sections 47A to 47D](#LMS1604555).
 
@@ -606,6 +606,7 @@ No person may be a member of more than 1 local board at the same time.
 
 <details><summary>Amendment history</summary>
 
+- Section 16(1)(c): amended, on 6 June 2026, by [section 155](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438239) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 16(1)(e): inserted, on 7 May 2026, by [section 11](../2026/15-local-government-auckland-council-transport-governance-amendment-act-2026.md#LMS1449005) of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
 - Section 16(3): added, on 1 November 2010, by [section 17](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016052) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
 
@@ -5597,6 +5598,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26): [section 155](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438239)
 
 [Local Government (Auckland Council) (Transport Governance) Amendment Act 2026](../2026/15-local-government-auckland-council-transport-governance-amendment-act-2026.md#LMS1444634) (2026 No 15)
 
