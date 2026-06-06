@@ -9,9 +9,9 @@ assent: "2003-09-18"
 
 # Gambling Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/51-gambling-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/51-gambling-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/51-gambling-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/51/en/2026-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/51-gambling-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/51-gambling-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/51-gambling-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/51/en/2026-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2026
+**Version as at:** 6 June 2026
 
 **Assent:** 18 September 2003
 
@@ -120,11 +120,6 @@ The purpose of this Act is to—
 **apply**, in relation to the application by a corporate society of net proceeds from class 4 gambling to an authorised purpose, means spending the net proceeds directly on the corporate society’s own authorised purpose
 
 **approved evidence of age document** has the meaning given by [section 5(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339341) of the Sale and Supply of Alcohol Act 2012
-
-**approved surety**—
-
-- (a) means a person or entity declared by the Secretary, by notice in the *Gazette*, to be an approved surety for the purpose of [section 195](#DLM209378); and
-- (b) includes a registered bank
 
 **associated person** means a person who is approved as an associated person for a particular casino by the Secretary or the Gambling Commission, as the case may be
 
@@ -243,8 +238,6 @@ The purpose of this Act is to—
 
 **existing gaming machine licence** means a licence authorising a society to conduct gambling by way of gaming machines granted under section 8 of the Gaming and Lotteries Act 1977
 
-**existing licensed promoter’s licence** means a licensed promoter’s licence granted under section 47 of the Gaming and Lotteries Act 1977
-
 **gambling**—
 
 - (a) means paying or staking consideration, directly or indirectly, on the outcome of something seeking to win money when the outcome depends wholly or partly on chance; and
@@ -349,17 +342,8 @@ The purpose of this Act is to—
   - (ivb) a person who has the ability, directly or indirectly, to exert a significant degree of influence over the management or operations of a venue operator, except for the following persons holding office, elected, or appointed under the [Sale and Supply of Alcohol Act 2012](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339302):
     - (A) a member of a licensing trust elected in accordance with [sections 308 to 314](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339841) of that Act or appointed under [section 315](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339848) of that Act; or
     - (B) a trustee of a community trust holding office under [section 369](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339922) of that Act or elected in accordance with [sections 370 to 373](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339923) of that Act or appointed under [section 374](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339927) of that Act; and
-  - (v) a person who services gambling equipment at a class 4 venue; and
-- (c) in relation to a licensed promoter’s licence, a person who—
-  - (i) is a director of, or holds office in, a company that is an applicant for, or holder of, a licensed promoter’s licence:
-  - (ii) is the chief executive (or performs that function) of a company that is the applicant for, or holder of, a licensed promoter’s licence:
-  - (iii) exercises significant influence in relation to a natural person who is the applicant for, or holder of, a licensed promoter’s licence
-
-**licensed promoter** means a person who is granted a licence under [section 201](#DLM209385) to promote a class 3 gambling activity on behalf of a society
-
-**licensed promoter’s agreement** means the agreement between a society and a licensed promoter referred to in [section 188(3)](#DLM209369)
-
-**licensed promoter’s licence** means a licence granted under [section 201](#DLM209385)
+  - (v) a person who services gambling equipment at a class 4 venue
+- (c) *\[Repealed\]*
 
 **local authority** has the same meaning as in the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)
 
@@ -575,12 +559,14 @@ The purpose of this Act is to—
 - Section 4(1) **allocation**: repealed, on 3 March 2015, by [section 5(1)](../2015/3-gambling-amendment-act-2015.md#DLM1170609) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 4(1) **apply**: inserted, on 3 March 2015, by [section 5(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170609) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 4(1) **approved evidence of age document**: inserted, on 18 December 2013, by [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
+- Section 4(1) **approved surety**: repealed, on 6 June 2026, by [section 103(1)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438183) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 4(1) **authorised purpose** paragraph (a)(iii): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 - Section 4(1) **bookmaking** paragraph (b)(i): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 - Section 4(1) **class 4 venue**: amended, on 3 March 2015, by [section 5(3)](../2015/3-gambling-amendment-act-2015.md#DLM1170609) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 4(1) **corporate society** paragraph (a): amended, on 5 April 2026, by [section 270(1)](../2022/12-incorporated-societies-act-2022.md#LMS101190) of the Incorporated Societies Act 2022 (2022 No 12).
 - Section 4(1) **distribute**: inserted, on 3 March 2015, by [section 5(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170609) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 4(1) **EFTPOS device**: inserted, on 3 March 2015, by [section 5(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170609) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 4(1) **existing licensed promoter’s licence**: repealed, on 6 June 2026, by [section 103(1)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438183) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 4(1) **gambling assets**: inserted, on 3 March 2015, by [section 5(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170609) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 4(1) **gaming machine** paragraph (a): replaced, on 3 March 2015, by [section 5(4)](../2015/3-gambling-amendment-act-2015.md#DLM1170609) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 4(1) **gaming machine** paragraph (d)(iiia): inserted, on 3 March 2015, by [section 5(5)](../2015/3-gambling-amendment-act-2015.md#DLM1170609) of the Gambling Amendment Act 2015 (2015 No 3).
@@ -598,6 +584,10 @@ The purpose of this Act is to—
 - Section 4(1) **key person** paragraph (b)(iva): replaced, on 21 October 2015, by [section 4(2)](../2015/90-gambling-amendment-act-no-2-2015.md#DLM6117621) of the Gambling Amendment Act (No 2) 2015 (2015 No 90).
 - Section 4(1) **key person** paragraph (b)(ivb): inserted, on 21 October 2015, by [section 4(2)](../2015/90-gambling-amendment-act-no-2-2015.md#DLM6117621) of the Gambling Amendment Act (No 2) 2015 (2015 No 90).
 - Section 4(1) **key person** paragraph (b)(v): amended, on 3 March 2015, by [section 5(9)](../2015/3-gambling-amendment-act-2015.md#DLM1170609) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 4(1) **key person** paragraph (c): repealed, on 6 June 2026, by [section 103(2)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438183) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Section 4(1) **licensed promoter**: repealed, on 6 June 2026, by [section 103(1)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438183) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Section 4(1) **licensed promoter’s agreement**: repealed, on 6 June 2026, by [section 103(1)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438183) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Section 4(1) **licensed promoter’s licence**: repealed, on 6 June 2026, by [section 103(1)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438183) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 4(1) **management services provider**: inserted, on 21 October 2015, by [section 4(3)](../2015/90-gambling-amendment-act-no-2-2015.md#DLM6117621) of the Gambling Amendment Act (No 2) 2015 (2015 No 90).
 - Section 4(1) **net proceeds**: replaced, on 21 October 2015, by [section 4(4)](../2015/90-gambling-amendment-act-no-2-2015.md#DLM6117621) of the Gambling Amendment Act (No 2) 2015 (2015 No 90).
 - Section 4(1) **New Zealand lottery** paragraph (a): amended, on 3 March 2015, by [section 5(11)](../2015/3-gambling-amendment-act-2015.md#DLM1170609) of the Gambling Amendment Act 2015 (2015 No 3).
@@ -1268,11 +1258,13 @@ Class 4 gambling may be conducted only by a corporate society that holds—
 
 #### 32 Existing gaming machine licences and site approvals
 
-(1) Despite [section 375](#DLM210736), an existing gaming machine licence held on the commencement of this section becomes, and must be treated as if it were, a class 4 operator’s licence.
+<details><summary>Amendment history</summary>
 
-(2) A site approval held on the commencement of this section becomes, and must be treated as if it were, a class 4 venue licence (and expires on the same date as the relevant operator’s licence).
+- Section 32: repealed, on 6 June 2026, by [section 104](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438184) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
-(3) For the purposes of [sections 56](#DLM208604), [57](#DLM208605), [72](#DLM208625), and [73](#DLM208626), the Secretary may treat a corporate society as the holder of a class 4 operator’s licence or class 4 venue licence if the Secretary is satisfied that it is the same, or substantially the same, entity as the society that held an existing gaming machine licence on the commencement of this section.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM208271"></a>
 
@@ -1347,7 +1339,7 @@ In this Act, **casino gambling**—
 
 - (a) if requested by the Secretary, a copy of the applicant’s governing document; and
 - (b) details of the authorised purposes to or for which net proceeds from the class 3 gambling will be applied or distributed; and
-- (c) a copy of an agreement that satisfies regulations made under [section 219(a)](#DLM209708) if the class 3 gambling is conducted by a licensed promoter; and
+- (c) *\[Repealed\]*
 - (d) any other relevant document requested by the Secretary.
 
 (3) An application must include the following information:
@@ -1362,6 +1354,12 @@ In this Act, **casino gambling**—
 - (h) any other information requested by the Secretary.
 
 (4) The Secretary may return an incomplete application, and the accompanying documents and any fee, to an applicant.
+
+<details><summary>Amendment history</summary>
+
+- Section 35(2)(c): repealed, on 6 June 2026, by [section 105](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438185) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
 
 <a id="DLM208276"></a>
 
@@ -1830,7 +1828,7 @@ A class 3 operator’s licence is not transferable.
 
 - (a) whether the applicant or a key person has, within the last 7 years,—
   - (i) been convicted of a relevant offence:
-  - (ii) held, or been a key person in relation to a class 3 or class 4 operator’s licence, a class 4 venue licence, a casino licence, or a licensed promoter’s licence under this Act or any licence under previous gaming Acts that has been cancelled, suspended, or for which an application for renewal has been refused:
+  - (ii) held, or been a key person in relation to a class 3 or class 4 operator’s licence, a class 4 venue licence, or a casino licence under this Act or any licence under previous gaming Acts that has been cancelled, suspended, or for which an application for renewal has been refused:
   - (iii) been placed in receivership, gone into liquidation, or been adjudged bankrupt:
   - (iv) been a director of a company that has been placed in receivership or put into liquidation, and been involved in the events leading to the company being placed in receivership or put into liquidation:
   - (v) been prohibited or disqualified from acting as a director or promoter of, or in any way, whether directly or indirectly, being concerned or taking part in the management of, a company under [section 382](../1993/105-companies-act-1993.md#DLM323249), [383](../1993/105-companies-act-1993.md#DLM323252), or [385](../1993/105-companies-act-1993.md#DLM323259) of the Companies Act 1993:
@@ -1857,6 +1855,7 @@ A class 3 operator’s licence is not transferable.
 - Section 52(1)(g): amended, on 3 March 2015, by [section 28(1)](../2015/3-gambling-amendment-act-2015.md#DLM1170666) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 52(1)(j): amended, on 3 March 2015, by [section 28(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170666) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 52(4)(a): amended, on 3 March 2015, by [section 28(3)](../2015/3-gambling-amendment-act-2015.md#DLM1170666) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 52(4)(a)(ii): amended, on 6 June 2026, by [section 106](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438186) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 52(4)(a)(iii): amended, on 3 March 2015, by [section 28(4)](../2015/3-gambling-amendment-act-2015.md#DLM1170666) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 52(4)(a)(iv): inserted, on 3 March 2015, by [section 28(4)](../2015/3-gambling-amendment-act-2015.md#DLM1170666) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 52(4)(a)(v): inserted, on 3 March 2015, by [section 28(4)](../2015/3-gambling-amendment-act-2015.md#DLM1170666) of the Gambling Amendment Act 2015 (2015 No 3).
@@ -2375,7 +2374,7 @@ A class 4 operator’s licence is not transferable.
 
 - (a) whether he, she, or it has, within the last 7 years,—
   - (i) been convicted of a relevant offence:
-  - (ii) held, or been a key person in relation to, a class 3 or class 4 operator’s licence, a class 4 venue licence, a casino licence, or a licensed promoter’s licence under this Act or any licence under previous gaming Acts that has been cancelled, suspended, or for which an application for renewal has been refused:
+  - (ii) held, or been a key person in relation to, a class 3 or class 4 operator’s licence, a class 4 venue licence, or a casino licence under this Act or any licence under previous gaming Acts that has been cancelled, suspended, or for which an application for renewal has been refused:
   - (iii) been placed in receivership, gone into liquidation, or been adjudged bankrupt:
   - (iv) been a director of a company that has been placed in receivership or put into liquidation, and been involved in the events leading to the company being placed in receivership or put into liquidation:
   - (v) been prohibited or disqualified from acting as a director or promoter of, or in any way, whether directly or indirectly, being concerned or taking part in the management of, a company under [section 382](../1993/105-companies-act-1993.md#DLM323249), [383](../1993/105-companies-act-1993.md#DLM323252), or [385](../1993/105-companies-act-1993.md#DLM323259) of the Companies Act 1993:
@@ -2394,6 +2393,7 @@ A class 4 operator’s licence is not transferable.
 <details><summary>Amendment history</summary>
 
 - Section 68(1)(a): amended, on 3 March 2015, by [section 39(a)](../2015/3-gambling-amendment-act-2015.md#DLM1170674) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 68(1)(a)(ii): amended, on 6 June 2026, by [section 107](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438187) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 68(1)(a)(iv): inserted, on 3 March 2015, by [section 39(b)](../2015/3-gambling-amendment-act-2015.md#DLM1170674) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 68(1)(a)(v): inserted, on 3 March 2015, by [section 39(b)](../2015/3-gambling-amendment-act-2015.md#DLM1170674) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 68(1)(a)(vi): inserted, on 3 March 2015, by [section 39(b)](../2015/3-gambling-amendment-act-2015.md#DLM1170674) of the Gambling Amendment Act 2015 (2015 No 3).
@@ -2907,7 +2907,9 @@ A class 4 venue licence is not transferable.
 
 (1) The holder of a class 4 operator’s licence must connect the following gambling equipment to an electronic monitoring system specified by the Secretary in a notice to the holder:
 
-- (a) all gaming machines under the holder’s control; and
+- (a) all gaming machines—
+  - (i) under the holder’s control; and
+  - (ii) in a class 4 venue; and
 - (b) any other gambling equipment, or classes of gambling equipment, specified by the Secretary by notice.
 
 (2) The holder of a class 4 operator’s licence—
@@ -2939,6 +2941,7 @@ A class 4 venue licence is not transferable.
 <details><summary>Amendment history</summary>
 
 - Section 86(1): replaced, on 3 March 2015, by [section 50(1)](../2015/3-gambling-amendment-act-2015.md#DLM1170681) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 86(1)(a): replaced, on 6 June 2026, by [section 108](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438188) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 86(1)(b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 86(3)(a): replaced, on 3 March 2015, by [section 50(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170681) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 86(4): repealed, on 3 March 2015, by [section 50(3)](../2015/3-gambling-amendment-act-2015.md#DLM1170681) of the Gambling Amendment Act 2015 (2015 No 3).
@@ -3033,7 +3036,7 @@ No compensation is payable by the Crown or a territorial authority to any person
 
 (2) A corporate society must not operate more than 18 gaming machines at a class 4 venue.
 
-(3) The number of gaming machines notified to the Secretary under [section 89(1)](#DLM208646), and the models and serial numbers of the gaming machines, must be treated as a condition of the class 4 venue licence and the corporate society must not change the gaming machines, or operate more than that number of gaming machines at the venue, unless—
+(3) The number of gaming machines notified to the Secretary under [section 89(1)](#DLM208646) must be treated as a condition of the class 4 venue licence and the corporate society must not change the gaming machines, or operate more than that number of gaming machines at the venue, unless—
 
 - (a) a new class 4 venue licence is obtained that allows the change; or
 - (b) the licence is amended to allow the change.
@@ -3043,6 +3046,7 @@ No compensation is payable by the Crown or a territorial authority to any person
 <details><summary>Amendment history</summary>
 
 - Section 92(2): amended, on 3 March 2015, by [section 52](../2015/3-gambling-amendment-act-2015.md#DLM1170683) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 92(3): amended, on 6 June 2026, by [section 109](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438189) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 92(3): amended, on 3 March 2015, by [section 52](../2015/3-gambling-amendment-act-2015.md#DLM1170683) of the Gambling Amendment Act 2015 (2015 No 3).
 
 </details>
@@ -3068,7 +3072,7 @@ No compensation is payable by the Crown or a territorial authority to any person
 
 (7) *\[Repealed\]*
 
-(8) The number of gaming machines notified to the Secretary under [section 89(1)](#DLM208646), and the models and serial numbers of the gaming machines, must be treated as a condition of the class 4 venue licence and the corporate society must not change the gaming machines, or operate more than that number of gaming machines at the venue, unless—
+(8) The number of gaming machines notified to the Secretary under [section 89(1)](#DLM208646) must be treated as a condition of the class 4 venue licence and the corporate society must not change the gaming machines, or operate more than that number of gaming machines at the venue, unless—
 
 - (a) a new class 4 venue licence is obtained that allows the change; or
 - (b) the licence is amended to allow the change.
@@ -3083,6 +3087,7 @@ No compensation is payable by the Crown or a territorial authority to any person
 - Section 93(5): repealed, on 3 March 2015, by [section 53(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170684) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 93(6): repealed, on 3 March 2015, by [section 53(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170684) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 93(7): repealed, on 3 March 2015, by [section 53(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170684) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 93(8): amended, on 6 June 2026, by [section 110](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438190) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 93(8): amended, on 3 March 2015, by [section 53(3)](../2015/3-gambling-amendment-act-2015.md#DLM1170684) of the Gambling Amendment Act 2015 (2015 No 3).
 
 </details>
@@ -3113,12 +3118,14 @@ No compensation is payable by the Crown or a territorial authority to any person
 - (b) can each demonstrate a significant history of—
   - (i) operating as clubs for club purposes; and
   - (ii) operating the number of machines specified in any class 4 venue licences held immediately before making an application to the Minister under subsection (2); and
-- (c) can each demonstrate that they intend to merge into a single club operating at a single class 4 venue; and
+- (c) can each demonstrate that they intend to merge into a single club operating at—
+  - (i) a single class 4 venue; and
+  - (ii) if applicable, 1 or more other venues that are not class 4 venues; and
 - (d) can demonstrate to the Minister’s satisfaction that the proposed class 4 venue is not a commercial premises; and
 - (e) can demonstrate to the Minister’s satisfaction that the merged club will have a substantial active membership; and
-- (f) have obtained a territorial authority consent for the venue, either without a condition on numbers of gaming machines or with a condition on numbers that is consistent with the number of gaming machines that it is proposed to operate at the venue.
+- (f) have obtained a territorial authority consent for the proposed class 4 venue, either without a condition on numbers of gaming machines or with a condition on numbers that is consistent with the number of gaming machines that it is proposed to operate at that venue.
 
-(2) The corporate societies may apply jointly to the Minister for approval to operate up to the number of gaming machines consented to by the territorial authority at the proposed venue.
+(2) The corporate societies may apply jointly to the Minister for approval to operate up to the number of gaming machines consented to by the territorial authority at the proposed class 4 venue.
 
 (3) The Minister may approve an application under subsection (2) as the Minister sees fit.
 
@@ -3129,7 +3136,7 @@ No compensation is payable by the Crown or a territorial authority to any person
   - (i) 30; or
   - (ii) the sum of the number of gaming machines specified in all of the corporate societies’ class 4 venue licences at the time of the application.
 
-(5) The corporate societies may then apply jointly to the Secretary for a class 4 venue licence for the proposed venue in accordance with [section 65](#DLM208616), but the Secretary must not issue a class 4 venue licence until the corporate societies have—
+(5) The corporate societies may then apply jointly to the Secretary for a class 4 venue licence for the proposed class 4 venue in accordance with [section 65](#DLM208616), but the Secretary must not issue a class 4 venue licence until the corporate societies have—
 
 - (a) merged; and
 - (b) obtained a class 4 operator’s licence.
@@ -3143,8 +3150,12 @@ No compensation is payable by the Crown or a territorial authority to any person
 
 <details><summary>Amendment history</summary>
 
-- Section 95(1)(c): amended, on 3 March 2015, by [section 54(1)](../2015/3-gambling-amendment-act-2015.md#DLM1170685) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 95(1)(c): replaced, on 6 June 2026, by [section 111(1)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438191) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Section 95(1)(f): amended, on 6 June 2026, by [section 111(2)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438191) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Section 95(1)(f): amended, on 6 June 2026, by [section 111(3)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438191) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Section 95(2): amended, on 6 June 2026, by [section 111(4)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438191) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 95(3): replaced, on 3 March 2015, by [section 54(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170685) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 95(5): amended, on 6 June 2026, by [section 111(4)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438191) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 95(6)(a): amended, on 3 March 2015, by [section 54(3)(a)](../2015/3-gambling-amendment-act-2015.md#DLM1170685) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 95(6)(b): replaced, on 3 March 2015, by [section 54(3)(b)](../2015/3-gambling-amendment-act-2015.md#DLM1170685) of the Gambling Amendment Act 2015 (2015 No 3).
 
@@ -3337,7 +3348,7 @@ A territorial authority consent is required in the following circumstances:
 
 (3) Subsection (1)(b) does not affect the ability of a territorial authority to take similar action in respect of any other population group.
 
-(4) A territorial authority must, as soon as practicable after adopting, amending, or replacing a policy, provide a copy of the policy to the Secretary.
+(4) After adopting, amending, or replacing a policy, a territorial authority must, as soon as practicable, publish it on an Internet site maintained by or on behalf of that territorial authority.
 
 (5) A territorial authority must complete a review of a policy within 3 years after the policy is adopted and then within 3 years after that review and each subsequent review is completed.
 
@@ -3350,6 +3361,7 @@ A territorial authority consent is required in the following circumstances:
 <details><summary>Amendment history</summary>
 
 - Section 102(1)(a): amended, on 3 March 2015, by [section 58](../2015/3-gambling-amendment-act-2015.md#DLM1170690) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 102(4): replaced, on 6 June 2026, by [section 112](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438192) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 102(5A): inserted, on 14 September 2013, by [section 11](../2013/71-gambling-gambling-harm-reduction-amendment-act-2013.md#DLM5282212) of the Gambling (Gambling Harm Reduction) Amendment Act 2013 (2013 No 71).
 - Section 102(5B): inserted, on 14 September 2013, by [section 11](../2013/71-gambling-gambling-harm-reduction-amendment-act-2013.md#DLM5282212) of the Gambling (Gambling Harm Reduction) Amendment Act 2013 (2013 No 71).
 
@@ -5306,379 +5318,257 @@ Despite the [Sale and Supply of Alcohol Act 2012](../2012/120-sale-and-supply-of
 
 ### Subpart 6 Licensed promoters of class 3 gambling
 
+<details><summary>Amendment history</summary>
+
+- Subpart 6: repealed, on 6 June 2026, by [section 113](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438193) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
+
 <a id="DLM209369"></a>
 
 #### 188 Society may engage licensed promoter
 
-(1) A society may engage a licensed promoter, for reward, to promote licensed class 3 gambling, which is not conducted regularly, on its behalf.
+<details><summary>Amendment history</summary>
 
-(2) Reward paid to a licensed promoter under subsection (1) may be by way of remuneration, commission, or otherwise, but must not exceed the lesser of—
+- Section 188: repealed, on 6 June 2026, by [section 113](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438193) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
-- (a) the amount applied to authorised purposes from the promotion; or
-- (b) the amount prescribed by regulations made under [section 219](#DLM209708).
+</details>
 
-(3) A society must not engage a licensed promoter unless their relationship is covered by an agreement that satisfies any regulation made under [section 219](#DLM209708).
-
-(4) In this section, **conducted regularly** has the same meaning as in [section 28(4)](#DLM208263).
-
-1977 No 84 s 37
+*\[Repealed\]*
 
 <a id="DLM209370"></a>
 
 #### 189 Licensed promoter may only promote licensed class 3 gambling activity
 
-(1) A licensed promoter must not promote a class 3 gambling activity on behalf of a society unless the promoter believes on reasonable grounds that the society has obtained a class 3 operator’s licence to conduct the gambling activity under [section 37](#DLM208278).
-
-(2) A person who contravenes subsection (1) commits an offence and is liable on conviction to a fine not exceeding $5,000.
-
-(3) In addition to any penalty that may be imposed under subsection (2), a court may order that the licensed promoter forfeit to the Crown all reward paid to the licensed promoter by the society for promoting the class 3 gambling activity.
-
-1977 No 84 s 38
-
 <details><summary>Amendment history</summary>
 
-- Section 189(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 189: repealed, on 6 June 2026, by [section 113](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438193) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM209371"></a>
 
 #### 190 Existing licensed promoter licences
 
-Despite [section 375](#DLM210736), an existing licensed promoter’s licence held on the commencement of this section continues on its current terms as if it were a licence granted under [section 201](#DLM209385).
+<details><summary>Amendment history</summary>
+
+- Section 190: repealed, on 6 June 2026, by [section 113](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438193) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
+
+*\[Repealed\]*
 
 ### Applications for licensed promoter’s licence
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 6 June 2026, by [section 113](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438193) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
 
 <a id="DLM209373"></a>
 
 #### 191 Eligibility for licensed promoter’s licence
 
-(1) Subject to subsection (2), the following persons may apply for, and obtain, a licensed promoter’s licence:
-
-- (a) a natural person who is over the age of 18 years:
-- (b) a company.
-
-(2) A person may not apply for, or obtain, a licensed promoter’s licence if,—
-
-- (a) in the case of a natural person,—
-  - (i) the person is an undischarged bankrupt; or
-  - (ii) the person is a bankrupt whose order of discharge is suspended for a term that has not yet expired or is subject to conditions not yet fulfilled; or
-- (b) the person has previously held a licensed promoter’s licence that was cancelled, or for which a renewal was refused, at any time within the period of 5 years immediately before the date of application.
-
-(3) A person must not apply for, or obtain, a licensed promoter’s licence knowing that the person is not eligible to do so.
-
-(4) A person who contravenes subsection (3) commits an offence and is liable on conviction to a fine not exceeding $2,000.
-
-1977 No 84 s 39(1), (2), (4)
-
 <details><summary>Amendment history</summary>
 
-- Section 191(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 191: repealed, on 6 June 2026, by [section 113](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438193) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM209374"></a>
 
 #### 192 Application for licensed promoter’s licence
 
-(1) An application for a licensed promoter’s licence must be made to the Secretary on the relevant standard form and be accompanied by a bond that satisfies [section 195](#DLM209378).
+<details><summary>Amendment history</summary>
 
-(2) The Secretary may return an incomplete application, and the accompanying bond and any fee, to an applicant.
+- Section 192: repealed, on 6 June 2026, by [section 113](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438193) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
-1977 No 84 s 40
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM209375"></a>
 
 #### 193 Notice of licence application
 
-An applicant for a licensed promoter’s licence must, after lodging the application with the Secretary,—
-
-- (a) send a copy of the application to a senior constable,—
-  - (i) in the case of an applicant who is a natural person, in the district in which the applicant resides:
-  - (ii) in the case of an applicant that is a company, in the district in which the company’s registered office is situated:
-- (b) publish a notice of the application twice, at intervals of not more than 14 days, in a newspaper or newspapers approved for the purpose by the Secretary.
-
-1977 No 84 s 43
-
 <details><summary>Amendment history</summary>
 
-- Section 193(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 193: repealed, on 6 June 2026, by [section 113](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438193) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM209376"></a>
 
 #### 194 Objections
 
-(1) The Police or any other person may object to an application for a licensed promoter’s licence.
+<details><summary>Amendment history</summary>
 
-(2) The Police must lodge an objection to an application within 1 month after a copy of the application has been received by the Police.
+- Section 194: repealed, on 6 June 2026, by [section 113](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438193) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
-(3) A person, other than the Police, must lodge an objection to an application within 1 month after notice of the application is first published.
+</details>
 
-(4) Objections must—
-
-- (a) be lodged with the Secretary; and
-- (b) relate to the suitability of the applicant, or a key person of the applicant, in terms of the matters specified in [section 201(2) and (3)](#DLM209385); and
-- (c) state the grounds of objection.
-
-(5) The Secretary must send a copy of the objection to the applicant within 7 days after the objection is lodged with the Secretary.
-
-1977 No 84 ss 44, 45
+*\[Repealed\]*
 
 ### Bond
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 6 June 2026, by [section 113](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438193) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
 
 <a id="DLM209378"></a>
 
 #### 195 Applicant must provide bond given by approved surety
 
-(1) An application for a licensed promoter’s licence must be accompanied by a bond given by a person who is nominated to the Secretary as a surety.
+<details><summary>Amendment history</summary>
 
-(2) The bond must—
+- Section 195: repealed, on 6 June 2026, by [section 113](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438193) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
-- (a) be for the amount of—
-  - (i) $50,000, until the date that is 3 years after the date on which this Act receives the Royal assent:
-  - (ii) $200,000, on and from the date that is 3 years after the date on which this Act receives the Royal assent; and
-- (b) bind the surety, unconditionally, to pay the bond to the Secretary on demand if the licensed promoter does 1 or more of the things specified in [section 196(1)](#DLM209379).
+</details>
 
-(3) As soon as practicable after receiving the application, the Secretary must approve the person nominated as the surety, or refuse to approve the person.
-
-(4) In considering whether or not to approve a person as an approved surety, the Secretary must have regard to the person’s ability to pay the bond on demand.
-
-(5) To avoid doubt, in the case of a licensed promoter’s licence that was granted before the date specified in subsection (2)(a)(ii) and that is renewed after that date, the bond given by the approved surety must be increased to $200,000 at the time an application for a renewal of the licence is made.
-
-1977 No 84 s 41(1), (3)
+*\[Repealed\]*
 
 <a id="DLM209379"></a>
 
 #### 196 When bond must be paid to Secretary
 
-(1) The Secretary may demand immediate payment of the bond, and the approved surety must satisfy that demand, if the licensed promoter does 1 or more of the following:
+<details><summary>Amendment history</summary>
 
-- (a) fails to meet a financial commitment to the society that engaged the licensed promoter:
-- (b) fails to pay prizes to winners of class 3 gambling promoted by the licensed promoter:
-- (c) breaches the obligations of a licensed promoter under this Act or the licensed promoter’s licence.
+- Section 196: repealed, on 6 June 2026, by [section 113](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438193) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
-(2) A copy of the demand must be sent to the licensed promoter.
+</details>
 
-(3) The Secretary must pay the bond received under subsection (1) into a bank account established to administer bonds.
+*\[Repealed\]*
 
 <a id="DLM209380"></a>
 
 #### 197 Secretary may appoint administrator
 
-The Secretary may appoint an administrator—
+<details><summary>Amendment history</summary>
 
-- (a) to administer bonds paid by approved sureties to the Secretary; and
-- (b) to consider, negotiate, and pay compensation claims against a licensed promoter lodged under [section 198](#DLM209381).
+- Section 197: repealed, on 6 June 2026, by [section 113](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438193) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM209381"></a>
 
 #### 198 Compensation claims
 
-(1) The administrator may apply the bond received from an approved surety to compensate a society or participants in the class 3 gambling activity who have suffered loss or damage in the circumstances set out in [section 196(1)](#DLM209379) as a result of the acts or omissions of the licensed promoter.
+<details><summary>Amendment history</summary>
 
-(2) If subsection (1) applies, the administrator must publish a notice twice, at intervals of not more than 14 days in a newspaper or newspapers that the administrator considers sufficient, inviting people to lodge claims with the administrator.
+- Section 198: repealed, on 6 June 2026, by [section 113](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438193) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
-(3) A person who wishes to lodge a claim must do so within 6 months of the first date on which the notice is published.
+</details>
 
-1977 No 84 s 41(4), (6)
+*\[Repealed\]*
 
 <a id="DLM209382"></a>
 
 #### 199 Consideration and payment of claims
 
-(1) The administrator must—
+<details><summary>Amendment history</summary>
 
-- (a) investigate whether a claim made under [section 198(3)](#DLM209381) is justified; and
-- (b) negotiate the amount of a claim with the claimant; and
-- (c) negotiate any claims for interest and, if interest is payable, the rate of interest.
+- Section 199: repealed, on 6 June 2026, by [section 113](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438193) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
-(2) The administrator’s decision on whether or not to accept a claim, and the amount of the claim, is final.
+</details>
 
-(3) The administrator must apply the bond as follows:
-
-- (a) first, to pay the administrator’s fees and expenses incurred in administering the bond:
-- (b) second, to pay compensation to persons whose claims have been accepted by the administrator under subsection (2):
-- (c) third, to pay to the approved surety any surplus after the amounts specified in paragraphs (a) and (b) have been satisfied.
-
-(4) If the total claims accepted by an administrator exceed the bond amount paid by an approved surety, the administrator must (after deducting the administrator’s fees and expenses) pay each person whose claim has been accepted the proportion of the bond amount that the person’s claim bears to the total claims accepted.
-
-(5) The administrator must not pay a claim until 6 months after the second notice required under [section 198](#DLM209381) is given.
-
-1977 No 84 s 41(7)–(9)
+*\[Repealed\]*
 
 ### Grant of licensed promoter’s licence
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 6 June 2026, by [section 113](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438193) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
 
 <a id="DLM209384"></a>
 
 #### 200 Secretary must investigate applicant for licensed promoter’s licence
 
-(1) The Secretary must undertake any investigations the Secretary considers necessary to determine whether an application for a licensed promoter’s licence may be granted.
+<details><summary>Amendment history</summary>
 
-(2) In undertaking investigations, the Secretary may—
+- Section 200: repealed, on 6 June 2026, by [section 113](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438193) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
-- (a) require the applicant to provide further information relating to the application:
-- (b) require the Police to provide any relevant information that the Police may hold about the applicant or any key person:
-- (c) refer to the Police a copy of the application and any supporting information provided by the applicant.
+</details>
 
-(3) Subsection (2) does not limit subsection (1).
-
-(4) A person required to provide information under subsection (2) must provide the information as promptly as is reasonable in the circumstances.
+*\[Repealed\]*
 
 <a id="DLM209385"></a>
 
 #### 201 Grounds for granting licensed promoter’s licence
 
-(1) The Secretary must refuse to grant a licensed promoter’s licence unless the Secretary is satisfied that the applicant is suitable and will comply with all relevant requirements of this Act.
-
-(2) In determining whether an applicant is suitable for a licensed promoter's licence, the Secretary may investigate and take into account the following things:
-
-- (a) whether the applicant or a key person has, within the last 7 years,—
-  - (i) been convicted of a relevant offence:
-  - (ii) held, or been a key person in relation to, a licence under this Act or previous gaming Acts that has been cancelled, or suspended, or for which an application for renewal has been refused:
-  - (iii) been placed in receivership, gone into liquidation, or been adjudged bankrupt:
-  - (iv) been a director of a company that has been placed in receivership or put into liquidation, and been involved in the events leading to the company being placed in receivership or put into liquidation:
-  - (v) been prohibited or disqualified from acting as a director or promoter of, or in any way, whether directly or indirectly, being concerned or taking part in the management of, a company under [section 382](../1993/105-companies-act-1993.md#DLM323249), [383](../1993/105-companies-act-1993.md#DLM323252), or [385](../1993/105-companies-act-1993.md#DLM323259) of the Companies Act 1993:
-  - (vi) been prohibited from acting as a director or directly or indirectly being concerned, or taking part, in the management of a company under [section 299](../2006/55-insolvency-act-2006.md#DLM387531) of the Insolvency Act 2006:
-- (b) the profile of past compliance by the applicant and each key person with—
-  - (i) this Act, minimum standards, game rules, *Gazette* notices, and licence conditions; and
-  - (ii) the [Racing Industry Act 2020](../2020/28-racing-industry-act-2020.md#LMS291909) or the previous racing Acts (and any rules of racing made under any of those Acts); and
-  - (iii) previous gaming Acts, and regulations made under previous gaming Acts; and
-  - (iv) a licence or a site approval issued under a previous gaming Act; and
-- (c) the financial position and credit history of the applicant and each key person.
-
-(3) The Secretary may take into account matters of a similar nature to those listed in subsection (2) that occurred outside New Zealand.
-
-(4) The Secretary must refuse to grant an application for a licensed promoter’s licence if—
-
-- (a) the Secretary refuses to approve a person nominated as a surety under [section 195(3)](#DLM209378); or
-- (b) the applicant refuses to provide the information required by the Secretary under [section 200(2)(a)](#DLM209384).
-
-(5) If the Secretary decides to refuse to grant a licensed promoter’s licence, the Secretary must notify the applicant of—
-
-- (a) the reason for the decision; and
-- (b) the right to appeal the decision; and
-- (c) the process to be followed for an appeal under [section 209](#DLM209396).
-
 <details><summary>Amendment history</summary>
 
-- Section 201(1): amended, on 3 March 2015, by [section 83(1)](../2015/3-gambling-amendment-act-2015.md#DLM1170716) of the Gambling Amendment Act 2015 (2015 No 3).
-- Section 201(2): replaced, on 3 March 2015, by [section 83(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170716) of the Gambling Amendment Act 2015 (2015 No 3).
-- Section 201(2)(b)(ii): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
+- Section 201: repealed, on 6 June 2026, by [section 113](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438193) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM209386"></a>
 
 #### 202 Secretary must notify Police if licence granted
 
-(1) The Secretary must, after granting a licence, notify the Police of—
-
-- (a) the full name and address of the licensed promoter and any key person; and
-- (b) the number of the licence; and
-- (c) the date on which the licence was granted; and
-- (d) the registered office of the licensed promoter, and any other place of business specified in the licence.
-
-(2) The Secretary must also notify the Police if the Secretary takes any other action in respect of the licence.
-
-(3) Notice required under this section must be given to a senior constable,—
-
-- (a) in the case of a holder of a licence who is a natural person, in the district in which the person resides:
-- (b) in the case of a holder of a licence that is a company, in the district where the company’s registered office is situated.
-
-1977 No 84 s 51
-
 <details><summary>Amendment history</summary>
 
-- Section 202(3): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 202: repealed, on 6 June 2026, by [section 113](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438193) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM209387"></a>
 
 #### 203 Content and conditions of licensed promoter’s licence
 
-(1) A licensed promoter’s licence must include the following information:
-
-- (a) the name and business address of the licensed promoter and any key person; and
-- (b) the commencement date and expiry date of the licence; and
-- (c) the name and business address of the approved surety.
-
-(2) A licensed promoter’s licence is subject to the following conditions:
-
-- (a) the licence will be suspended until another bond is provided to the Secretary if—
-  - (i) the bond provided by the approved surety under [section 195](#DLM209378) is withdrawn; or
-  - (ii) the approved surety is required to pay the bond to the Secretary under [section 196](#DLM209379):
-- (b) the licensed promoter must not be associated directly or indirectly with providing ancillary services or prizes in a promotion, unless those services or prizes are provided free of charge:
-- (c) the licensed promoter must not, during the period of the licence, be employed by a society to conduct class 3 gambling, except in the capacity as a licensed promoter:
-- (d) any other conditions added by the Secretary.
-
-(3) The conditions that the Secretary may add to a licensed promoter’s licence include—
-
-- (a) conditions relating to the investigation and audit of the licensed promoter by the Secretary:
-- (b) any other conditions consistent with this Act that the Secretary considers will promote or ensure compliance with this Act.
-
-(4) The Secretary may, after consultation with the licensed promoter,—
-
-- (a) amend or revoke a condition of a licensed promoter’s licence; or
-- (b) add new conditions to a licensed promoter’s licence.
-
-(5) If the Secretary decides to amend or revoke a condition or add a new condition to a licence, the Secretary must notify the licensed promoter of—
-
-- (a) the right to appeal the decision; and
-- (b) the process to be followed for an appeal under [section 209](#DLM209396).
-
-(6) A licensed promoter who contravenes subsection (2)(c) commits an offence and is liable on conviction to a fine not exceeding $1,000.
-
-1977 No 84 s 58
-
 <details><summary>Amendment history</summary>
 
-- Section 203(5): amended, on 15 December 2005, by [section 9](../2005/104-gambling-amendment-act-no-2-2005.md#DLM361758) of the Gambling Amendment Act (No 2) 2005 (2005 No 104).
-- Section 203(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 203: repealed, on 6 June 2026, by [section 113](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438193) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM6400089"></a>
 
 #### 203A Significant changes in relation to licensed promoter’s licence must be notified
 
-(1) A licensed promoter must notify the Secretary and provide details of significant changes to the information supplied in, or accompanying, an application for a licence or an amendment to or renewal of a licence.
-
-(2) Notification must occur before, or as soon as practicable after, the changes occur.
-
-(3) The powers and obligations in [section 200](#DLM209384) apply to a notification of changes as if the notification were an application for a licensed promoter’s licence.
-
-(4) The Secretary may require the licensed promoter to apply for an amendment to the licence under [section 205A](#DLM6400097) or may invoke the suspension or cancellation provisions under [section 206](#DLM209393) or [207](#DLM209394) as a result of the notification of changes.
-
 <details><summary>Amendment history</summary>
 
-- Section 203A: inserted, on 3 March 2015, by [section 84](../2015/3-gambling-amendment-act-2015.md#DLM1170717) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 203A: repealed, on 6 June 2026, by [section 113](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438193) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM209389"></a>
 
 #### 204 Secretary must keep register of licensed promoters
 
-(1) The Secretary must keep and maintain a register that records the name and contact details of licensed promoters.
-
-(2) The register may be kept and maintained in written or electronic form, or both.
-
-(3) The register must be made available for inspection to constables and the public.
-
 <details><summary>Amendment history</summary>
 
-- Section 204(3): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 204: repealed, on 6 June 2026, by [section 113](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438193) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
 </details>
+
+*\[Repealed\]*
 
 ### Renewal or amendment of licensed promoter’s licence
 
 <details><summary>Amendment history</summary>
 
-- Heading: amended, on 3 March 2015, by [section 85](../2015/3-gambling-amendment-act-2015.md#DLM1170719) of the Gambling Amendment Act 2015 (2015 No 3).
+- Heading: repealed, on 6 June 2026, by [section 113](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438193) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
 </details>
 
@@ -5686,355 +5576,217 @@ The Secretary may appoint an administrator—
 
 #### 205 Renewal of licensed promoter’s licence
 
-(1) A licensed promoter may apply to the Secretary for a renewal of his, her, or its licensed promoter’s licence before the expiry of the licence.
-
-(2) An application must be made on the relevant standard form and be accompanied by—
-
-- (a) a bond that satisfies [section 195](#DLM209378); or
-- (b) if the Secretary thinks fit, a statement by the existing approved surety that the surety is willing to continue to act as a surety for the licensed promoter and the prescribed bond amount.
-
-(3) [Sections 193](#DLM209375), [200](#DLM209384), and [201](#DLM209385) apply to an application for renewal as if it were an application for a licensed promoter’s licence.
-
-(4) The Secretary must not renew a licence unless the bond or statement required under subsection (2)(a) or (b) has been lodged or given, as the case may be.
-
-(5) A licensed promoter’s licence continues in force after its expiry date if—
-
-- (a) the licensed promoter has applied for renewal of the licence before the expiry date; and
-- (b) the application has not been refused.
-
 <details><summary>Amendment history</summary>
 
-- Section 205(3): amended, on 3 March 2015, by [section 86](../2015/3-gambling-amendment-act-2015.md#DLM1170720) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 205: repealed, on 6 June 2026, by [section 113](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438193) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM6400097"></a>
 
 #### 205A Amending licensed promoter’s licence
 
-(1) A licensed promoter must apply to the Secretary to amend that licensed promoter’s licence if he, she, or it proposes to make any change that impacts on the licensed promoter’s ability to continue to comply with this Act or the licence.
-
-(2) An application must be on the relevant standard form.
-
-(3) The Secretary may return an incomplete application, and the accompanying documents and any fee, to an applicant.
-
-(4) [Sections 200](#DLM209384) and [201](#DLM209385) apply to an application for amendment as if it were an application for a licensed promoter’s licence.
-
-(5) The Secretary must refuse to amend a licensed promoter’s licence if any investigations carried out by the Secretary cause the Secretary not to be satisfied about any of the matters specified in [section 201](#DLM209385).
-
 <details><summary>Amendment history</summary>
 
-- Section 205A: inserted, on 3 March 2015, by [section 87](../2015/3-gambling-amendment-act-2015.md#DLM1170721) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 205A: repealed, on 6 June 2026, by [section 113](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438193) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
 </details>
 
+*\[Repealed\]*
+
 ### Suspension, cancellation, or refusal to renew licensed promoter’s licence
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 6 June 2026, by [section 113](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438193) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
 
 <a id="DLM209393"></a>
 
 #### 206 Suspension or cancellation of licensed promoter’s licence
 
-(1) The Secretary may suspend for up to 6 months, or cancel, a licensed promoter’s licence if the Secretary is satisfied that—
+<details><summary>Amendment history</summary>
 
-- (a) the licensed promoter is no longer suitable to hold the licence, in terms of [section 201(2) or (3)](#DLM209385):
-- (b) the licensed promoter is failing, or has failed, to comply with—
-  - (i) this Act; or
-  - (ii) the licence; or
-  - (iii) the licensed promoter’s agreement.
+- Section 206: repealed, on 6 June 2026, by [section 113](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438193) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
-(2) In deciding whether to suspend or cancel a licensed promoter’s licence, the Secretary must take into account the matters in [section 201](#DLM209385).
+</details>
 
-1977 No 84 s 64
+*\[Repealed\]*
 
 <a id="DLM209394"></a>
 
 #### 207 Procedure for suspending, cancelling, or refusing to renew licensed promoter’s licence
 
-(1) If the Secretary proposes to suspend, cancel, or refuse to renew a licensed promoter’s licence, the Secretary must notify the licensed promoter of—
+<details><summary>Amendment history</summary>
 
-- (a) the proposal to suspend, cancel, or refuse to renew the licence; and
-- (b) the reason for the proposed suspension, cancellation, or refusal; and
-- (c) the licensed promoter’s rights, and the procedure to be followed,—
-  - (i) before the suspension or cancellation takes effect; or
-  - (ii) as a result of the refusal to renew the licence.
+- Section 207: repealed, on 6 June 2026, by [section 113](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438193) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
-(2) A licensed promoter may make written submissions to the Secretary concerning the proposed suspension, cancellation, or refusal to renew within—
+</details>
 
-- (a) 20 working days after the date of the notice under subsection (1); or
-- (b) any longer period that the Secretary allows if an application for an extension is made within the time period specified in paragraph (a).
-
-(3) The Secretary must consider any submissions made by the licensed promoter.
-
-(4) If the Secretary decides to suspend a licensed promoter’s licence, the Secretary must notify the licensed promoter of—
-
-- (a) the date that the suspension takes effect, being the date of the notice or a specified date after the date of the notice; and
-- (b) the suspension period (up to 6 months); and
-- (c) the reason for the suspension; and
-- (d) the matters to be dealt with in order for the Secretary to consider withdrawing the suspension before the end of the suspension period; and
-- (e) the consequences of not dealing with the matters identified.
-
-(5) If the Secretary decides to cancel or refuse to renew a licensed promoter’s licence, the Secretary must notify the licensed promoter of,—
-
-- (a) for a cancellation, the date on which it takes effect and the reason for the cancellation:
-- (b) for a refusal to renew, the reason for the refusal.
-
-(6) If subsection (4) or subsection (5) applies, the Secretary must also notify the licensed promoter of—
-
-- (a) the right to appeal the decision; and
-- (b) the process to be followed for an appeal under [section 209](#DLM209396).
+*\[Repealed\]*
 
 <a id="DLM209395"></a>
 
 #### 208 Consequences of suspension, cancellation, or refusal to renew licensed promoter’s licence
 
-(1) The suspension or cancellation of, or refusal to renew, a licensed promoter’s licence does not affect—
+<details><summary>Amendment history</summary>
 
-- (a) the obligations of an approved surety to pay the bond amount on demand under [section 196](#DLM209379):
-- (b) the obligations of the licensed promoter to operate a trust account as required by [section 211](#DLM209399).
+- Section 208: repealed, on 6 June 2026, by [section 113](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438193) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
-(2) The Secretary may decide to withdraw a suspension before the end of the suspension period if the reasons for the suspension are resolved to the satisfaction of the Secretary.
+</details>
 
-(3) The Secretary may decide to cancel a suspended licence at the end of the suspension period if the reasons for the suspension are not resolved to the satisfaction of the Secretary.
-
-(4) [Section 207(5) and (6)](#DLM209394) apply to the cancellation of a suspended licence.
-
-(5) A licensed promoter is not entitled to a refund of fees paid in relation to its licensed promoter’s licence if the Secretary suspends, cancels, or refuses to amend or renew its licensed promoter’s licence.
+*\[Repealed\]*
 
 <a id="DLM209396"></a>
 
 #### 209 Appeal to Gambling Commission regarding licensed promoter’s licence
 
-(1) An applicant for a licensed promoter’s licence or a licensed promoter may appeal to the Gambling Commission against a decision of the Secretary to—
+<details><summary>Amendment history</summary>
 
-- (a) refuse to grant a licensed promoter’s licence to the applicant; or
-- (b) amend or revoke a condition of the licence, or add a new condition to it; or
-- (c) refuse an application by the licensed promoter for the renewal of the licensed promoter’s licence held by the licensed promoter; or
-- (d) suspend or cancel a licence.
+- Section 209: repealed, on 6 June 2026, by [section 113](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438193) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
-(2) An appeal must be in writing and must be made within—
+</details>
 
-- (a) 15 working days after the date of the notice of the Secretary’s decision; or
-- (b) any longer period that the Gambling Commission allows if an application for an extension is made within the time period specified in paragraph (a).
-
-(3) The Gambling Commission—
-
-- (a) may request any information from the applicant, licensed promoter, or Secretary; and
-- (b) is not bound to follow any formal procedure; and
-- (c) does not need to hold a hearing; and
-- (d) must consider any information provided by the applicant, licensed promoter, or Secretary.
-
-(4) The Gambling Commission may then—
-
-- (a) confirm, vary, or reverse the decision of the Secretary; or
-- (b) refer the matter back to the Secretary with directions to reconsider the decision.
-
-(5) The Gambling Commission must give notice of its decision, with reasons, to both the applicant or licensed promoter and to the Secretary.
+*\[Repealed\]*
 
 <a id="DLM209397"></a>
 
 #### 210 Consequences of appeal regarding licensed promoter’s licence
 
-(1) The conditions of a licensed promoter’s licence remain unchanged pending the outcome of an appeal if the appellant appeals an amendment or revocation of a condition or the addition of a new condition under [section 209(1)(b)](#DLM209396).
+<details><summary>Amendment history</summary>
 
-(2) A licensed promoter’s licence remains in force until—
+- Section 210: repealed, on 6 June 2026, by [section 113](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438193) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
-- (a) the expiry of the period for an appeal under [section 209(2)](#DLM209396); or
-- (b) the outcome of an appeal if the appellant—
-  - (i) appeals a decision to amend or revoke a condition of a licence, or to add a new condition to a licence under [section 209(1)(b)](#DLM209396); or
-  - (ii) appeals a refusal to renew the licence under [section 209(1)(c)](#DLM209396); or
-  - (iii) appeals a decision to suspend or cancel the licence under [section 209(1)(d)](#DLM209396).
+</details>
+
+*\[Repealed\]*
 
 ### Trust account
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 6 June 2026, by [section 113](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438193) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
 
 <a id="DLM209399"></a>
 
 #### 211 Licensed promoter must have trust account
 
-(1) This section applies to all money raised by, or paid to, a licensed promoter (including interest)—
-
-- (a) to meet the expenses incurred by the licensed promoter on the society’s behalf; or
-- (b) to be held by the licensed promoter on the society’s behalf.
-
-(2) A licensed promoter must pay the money into a trust account, at a registered bank, operated either—
-
-- (a) for the activities of the society or the licensed promoter generally; or
-- (b) for a particular promotion.
-
-(3) No person may withdraw money paid into the trust account except—
-
-- (a) to pay it to the society on whose behalf it was received or, at the direction in writing of the society, to a person other than the licensed promoter; or
-- (b) for the purpose of paying an account rendered in accordance with [section 213](#DLM209701).
-
-(4) Money paid into a licensed promoter’s trust account must not—
-
-- (a) be used to pay debts of the licensed promoter, or of a key person of the licensed promoter:
-- (b) be attached or taken in execution under an order or process of a court:
-- (c) pass to the Official Assignee if the licensed promoter or a key person of the licensed promoter is adjudged bankrupt.
-
-(5) A person who knowingly contravenes subsection (3) or subsection (4) commits an offence and is liable on conviction to a fine not exceeding $2,000.
-
-(6) This section does not prevent money raised by, or paid to, a licensed promoter being paid into the society’s bank account if the payment is permitted by the licensed promoter’s agreement with the society.
-
-1977 No 84 s 55
-
 <details><summary>Amendment history</summary>
 
-- Section 211(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 211: repealed, on 6 June 2026, by [section 113](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438193) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM209700"></a>
 
 #### 212 Trust account must be audited
 
-A licensed promoter’s trust account must be audited by a qualified auditor (within the meaning of [section 35](../2013/101-financial-reporting-act-2013.md#DLM4632944) of the Financial Reporting Act 2013) at the times and in the manner prescribed by regulations made under [section 219](#DLM209708).
-
-1977 No 84 s 56
-
 <details><summary>Amendment history</summary>
 
-- Section 212: amended, on 1 July 2015, by [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335) of the Financial Reporting Amendment Act 2014 (2014 No 64).
+- Section 212: repealed, on 6 June 2026, by [section 113](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438193) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM209701"></a>
 
 #### 213 Licensed promoter must render account to society
 
-(1) A licensed promoter must render an account to the society that sets out, in full, particulars of—
-
-- (a) the money that has been received by the licensed promoter on behalf of the society; and
-- (b) how the money has been applied; and
-- (c) any outstanding amounts that remain to be applied.
-
-(2) The account must be rendered—
-
-- (a) within 7 days of a request from the society to do so; or
-- (b) if no request has been made, within 28 days if the licensed promoter has ceased to act for the society.
-
-(3) A licensed promoter who has rendered an account to a society that satisfies subsection (1) may appropriate money from the trust account to satisfy the account if the appropriation is permitted by the licensed promoter’s agreement with the society and by this Act.
-
-(4) A licensed promoter must pay all money held in the trust account on behalf of the society to the society—
-
-- (a) within 7 days of a request from the society to do so; or
-- (b) if no request has been made, within 28 days if the licensed promoter has ceased to act for the society.
-
-(5) A person who knowingly contravenes this section commits an offence and is liable on conviction to a fine not exceeding $2,000.
-
-1977 No 84 s 57
-
 <details><summary>Amendment history</summary>
 
-- Section 213(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 213: repealed, on 6 June 2026, by [section 113](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438193) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
 </details>
 
+*\[Repealed\]*
+
 ### Other matters
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 6 June 2026, by [section 113](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438193) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
 
 <a id="DLM209703"></a>
 
 #### 214 Surrender of licensed promoter’s licence
 
-(1) A licensed promoter may surrender a licensed promoter’s licence to the Secretary at any time.
+<details><summary>Amendment history</summary>
 
-(2) The surrender of a licence by a licensed promoter does not affect—
+- Section 214: repealed, on 6 June 2026, by [section 113](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438193) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
-- (a) the obligations of the licensed promoter under this Act or the licence:
-- (b) the obligations of an approved surety under this Act.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM209704"></a>
 
 #### 215 Temporary licence
 
-(1) The Secretary may, on the application of a person specified in subsection (2), authorise the applicant or any other person to carry on the business of a licensed promoter for a period of up to 3 months.
+<details><summary>Amendment history</summary>
 
-(2) The persons are—
+- Section 215: repealed, on 6 June 2026, by [section 113](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438193) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
-- (a) the manager of the licensed promoter’s estate, if the licensed promoter becomes subject to a property order under the [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527):
-- (b) the licensed promoter’s personal representative, if the licensed promoter dies:
-- (c) the official assignee, if the licensed promoter is adjudged bankrupt:
-- (d) a liquidator, receiver, or statutory manager, if the licensed promoter is a company and is put into liquidation, placed in receivership, or declared to be subject to statutory management, as the case may be.
+</details>
 
-(3) An applicant must, after lodging the application with the Secretary, send a copy of it to the Police.
-
-(4) If the application is granted, the person who is authorised to carry on the business of the licensed promoter must be treated as if the person were the licensed promoter.
-
-(5) The Secretary must, after granting a licence under this section, notify the Police in accordance with [section 202](#DLM209386).
-
-1977 No 84 s 53(1)–(3)
+*\[Repealed\]*
 
 <a id="DLM209705"></a>
 
 #### 216 Revocation of temporary licence
 
-(1) The Police may apply to the Secretary for an authorisation under [section 215(1)](#DLM209704) to be revoked if there are grounds to believe that—
+<details><summary>Amendment history</summary>
 
-- (a) it is not in the public interest for the business to be carried on; or
-- (b) the person who is authorised to carry on the business has been convicted of a relevant offence.
+- Section 216: repealed, on 6 June 2026, by [section 113](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438193) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
-(2) The Secretary may revoke the authorisation if the Secretary has good reason to believe that one or both of the grounds in subsection (1) have been established.
+</details>
 
-(3) In determining whether the grounds in subsection (1) have been established, the Secretary may take into account matters that occurred outside New Zealand.
-
-(4) The revocation does not take effect until the Secretary has notified the person concerned.
-
-1977 No 84 s 53(4), (6)
+*\[Repealed\]*
 
 <a id="DLM209706"></a>
 
 #### 217 Incomplete promotions
 
-(1) This section applies if a licensed promoter is unable or unwilling to complete the promotion of a class 3 gambling activity.
+<details><summary>Amendment history</summary>
 
-(2) If subsection (1) applies, the society on whose behalf the promotion was undertaken may ask the Secretary to—
+- Section 217: repealed, on 6 June 2026, by [section 113](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438193) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
-- (a) authorise the society to wind up the promotion; or
-- (b) authorise the society to proceed on its own behalf with the promotion; or
-- (c) authorise the society to appoint another licensed promoter to take over and complete the promotion.
+</details>
 
-1977 No 84 s 54(1), (2)
+*\[Repealed\]*
 
 <a id="DLM209707"></a>
 
 #### 218 Licensed promoter’s licence not transferable
 
-(1) A licensed promoter’s licence is not transferable.
+<details><summary>Amendment history</summary>
 
-(2) This section is subject to [sections 215](#DLM209704) and [217](#DLM209706).
+- Section 218: repealed, on 6 June 2026, by [section 113](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438193) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM209708"></a>
 
 #### 219 Regulations relating to licensed promoters
 
-(1) The Governor-General may, by Order in Council, make regulations for all or any of the following purposes:
-
-- (a) prescribing the content of a licensed promoter’s agreement:
-- (b) providing for the manner and timing of the audit of a licensed promoter’s trust account:
-- (c) prescribing the maximum, expressed in any appropriate way including a specific amount or a percentage, that may be deducted by a licensed promoter for expenses incurred in promoting class 3 gambling:
-- (d) prescribing the maximum reward, expressed in any appropriate way including a specific amount or a percentage, that may be paid to a licensed promoter for promoting class 3 gambling:
-- (e) providing for the maximum number of class 3 gambling activities that may be conducted or promoted by a licensed promoter during the period of a licence:
-- (f) providing for the supervision of class 3 gambling activities promoted by licensed promoters by the Police and gambling inspectors:
-- (g) providing for any other matters that are contemplated by, or necessary for, giving full effect to this subpart and its due administration.
-
-(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
-
-1977 No 84 s 66
-
-**Example**
-
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
-
 <details><summary>Amendment history</summary>
 
-- Section 219(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 219: repealed, on 6 June 2026, by [section 113](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438193) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM209709"></a>
 
@@ -6140,10 +5892,7 @@ A Gambling Commission is established.
   - (ii) amendments to casino venue agreements:
 - (f) specify the conditions for inclusion in casino licences or vary or revoke the conditions of casino licences:
 - (g) consider and decide appeals against decisions of the Secretary to specify, vary, or revoke, or to refuse to specify, vary, or revoke, the minimum operating standards included in a casino licence:
-- (h) consider and decide appeals on—
-  - (i) unsuccessful applications for a licensed promoter’s licence; and
-  - (ii) a decision by the Secretary to cancel, suspend, or refuse to renew a licensed promoter’s licence; and
-  - (iii) a decision by the Secretary to amend or revoke a condition of, or add a new condition to, a licensed promoter’s licence:
+- (h) *\[Repealed\]*
 - (i) consider and decide appeals on—
   - (i) unsuccessful applications for a class 3 operator’s licence, class 4 operator’s licence, or class 4 venue licence; and
   - (ii) a decision by the Secretary to cancel or suspend or refuse to renew or amend a class 3 operator’s licence, class 4 operator’s licence, or class 4 venue licence; and
@@ -6160,6 +5909,12 @@ A Gambling Commission is established.
 - (q) exercise any other functions that are given to the Gambling Commission by this Act or by another enactment.
 
 (2) The Gambling Commission must make decisions independently of the Minister and the Secretary.
+
+<details><summary>Amendment history</summary>
+
+- Section 224(1)(h): repealed, on 6 June 2026, by [section 114](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438194) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
 
 <a id="DLM209716"></a>
 
@@ -7017,11 +6772,23 @@ The Lotteries Commission is exempt from the payment of income tax.
 
 ### Transitional provision
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 6 June 2026, by [section 115](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438195) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
+
 <a id="DLM209788"></a>
 
 #### 271 Members of Lotteries Commission continue in office
 
-The persons who were members or alternate members of the Lotteries Commission immediately before the commencement of this subpart are deemed to have been appointed as members or alternate members of the board of the Lotteries Commission, and continue in office as such for the remainder of the terms for which they were appointed as members or alternate members of the Lotteries Commission.
+<details><summary>Amendment history</summary>
+
+- Section 271: repealed, on 6 June 2026, by [section 115](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438195) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM209789"></a>
 
@@ -7456,11 +7223,23 @@ The Board is, for the purposes of [subpart 2](../1989/44-public-finance-act-1989
 
 ### Transitional provision
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 6 June 2026, by [section 116](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438196) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
+
 <a id="DLM210225"></a>
 
 #### 296 Transitional provision
 
-Despite [sections 277](#DLM209796), [278](#DLM209798), [376](#DLM210737), and [377](#DLM210738), any application for assistance made under section 116Q of the Gaming and Lotteries Act 1977 before the commencement of this section may be determined by a distribution committee or by the Minister as if this Act had not been passed.
+<details><summary>Amendment history</summary>
+
+- Section 296: repealed, on 6 June 2026, by [section 116](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438196) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM210226"></a>
 
@@ -7919,6 +7698,7 @@ Every holder of a class 4 venue licence or casino operator’s licence must,—
   - (ii) the availability of automatic teller machines at a venue:
   - (iia) the availability of EFTPOS devices in close proximity to gambling equipment at a venue:
   - (iii) the disabling of a bank note acceptor device associated with a gaming machine at a venue:
+- (ia) prescribing the use of pre-commitment, player tracking, or other harm-minimisation devices, technology, or systems in or associated with gambling equipment:
 - (j) providing for any other matters related to harm prevention or minimisation that are contemplated by, or necessary for giving full effect to, this Act and its due administration.
 
 (2) Regulations made under subsection (1) may apply—
@@ -7950,6 +7730,7 @@ Every holder of a class 4 venue licence or casino operator’s licence must,—
 - Section 313(1)(g): replaced, on 3 March 2015, by [section 104(6)](../2015/3-gambling-amendment-act-2015.md#DLM1170745) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 313(1)(ha): inserted, on 3 March 2015, by [section 104(7)](../2015/3-gambling-amendment-act-2015.md#DLM1170745) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 313(1)(i)(iia): inserted, on 3 March 2015, by [section 104(8)](../2015/3-gambling-amendment-act-2015.md#DLM1170745) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 313(1)(ia): amended, on 6 June 2026, by [section 118](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438198) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 313(2)(d): replaced, on 3 March 2015, by [section 104(9)](../2015/3-gambling-amendment-act-2015.md#DLM1170745) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 313(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
@@ -7968,7 +7749,7 @@ Every holder of a class 4 venue licence or casino operator’s licence must,—
 - (e) prescribing the maximum prize that may be won from a single play of a gaming machine:
 - (f) prescribing the minimum or maximum payout ratio or average rate of return to a player:
 - (g) prescribing requirements relating to the electronic monitoring of gaming machines:
-- (ga) prescribing the use of pre-commitment, player tracking, or other harm-minimisation devices, technology, or systems in or associated with gaming machines:
+- (ga) *\[Repealed\]*
 - (h) providing for any other matters that are contemplated by, or necessary for giving full effect to, this Act and its due administration.
 
 (2) Regulations made under subsection (1) may apply—
@@ -7991,7 +7772,7 @@ Every holder of a class 4 venue licence or casino operator’s licence must,—
 
 <details><summary>Amendment history</summary>
 
-- Section 314(1)(ga): inserted, on 14 September 2013, by [section 13](../2013/71-gambling-gambling-harm-reduction-amendment-act-2013.md#DLM5282214) of the Gambling (Gambling Harm Reduction) Amendment Act 2013 (2013 No 71).
+- Section 314(1)(ga): repealed, on 6 June 2026, by [section 119](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438199) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 314(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -8546,7 +8327,7 @@ A gambling inspector must ensure, to the extent that is reasonably practicable, 
 (1) A gambling inspector may, for the purpose of carrying out his or her functions, enter, at all reasonable times, and remain at a place (not being a private residence)—
 
 - (a) to which a venue licence applies, or at which a gambling inspector has reasonable grounds to believe that gambling has been, or is being, conducted; or
-- (b) where the holder, or the former holder, of an operator’s licence or a licensed promoter’s licence has a registered office or keeps records that relate to the conduct of gambling by the holder, or former holder, of the licence.
+- (b) where the holder, or the former holder, of an operator’s licence has a registered office or keeps records that relate to the conduct of gambling by the holder, or former holder, of the licence.
 
 (2) A gambling inspector must not enter a place under subsection (1) at any time that the place is not open to the public unless—
 
@@ -8571,6 +8352,7 @@ A gambling inspector must ensure, to the extent that is reasonably practicable, 
 
 <details><summary>Amendment history</summary>
 
+- Section 334(1)(b): amended, on 6 June 2026, by [section 120](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438200) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 334(1)(b): amended, on 3 March 2015, by [section 114(1)](../2015/3-gambling-amendment-act-2015.md#DLM1170755) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 334(3)(a): amended, on 3 March 2015, by [section 114(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170755) of the Gambling Amendment Act 2015 (2015 No 3).
 
@@ -8863,11 +8645,23 @@ A constable who is executing, or assisting in the execution of, a search warrant
 
 ### Transitional provision
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 6 June 2026, by [section 121](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438201) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
+
 <a id="DLM210703"></a>
 
 #### 350 Transitional provision relating to gambling inspectors
 
-Every person who, immediately before the commencement of this section, held office as an inspector under the Gaming and Lotteries Act 1977 or the Casino Control Act 1990 must be treated as having been appointed as a gambling inspector under [section 330](#DLM210278).
+<details><summary>Amendment history</summary>
+
+- Section 350: repealed, on 6 June 2026, by [section 121](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438201) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM210704"></a>
 
@@ -9159,7 +8953,7 @@ To avoid doubt, this Part does not prevent the Secretary from exercising his or 
 - (c) transmitted by fax addressed to the person for whom it is intended at the person’s fax number; or
 - (d) sent or transmitted by any other means (including electronic means) acceptable to the person for whom it is intended.
 
-(2) For a notice referred to in any of [sections 44(1)](#DLM208287), [46(2)](#DLM208289), [59(1)](#DLM208608), [61(2)](#DLM208610), [75(1)](#DLM208629), [77(2)](#DLM208631), [140(2)](#DLM209313), [142(2)](#DLM209315), [143(2)](#DLM209316), [145(2)](#DLM209319), [150(2)](#DLM209325), [162(2)](#DLM209340), [166(6)](#DLM209344), [171(2)](#DLM209349), [207(1)](#DLM209394), [209(2)](#DLM209396), [333(1)](#DLM210281), or [337(1)](#DLM210286),—
+(2) For a notice referred to in any of [sections 44(1)](#DLM208287), [46(2)](#DLM208289), [59(1)](#DLM208608), [61(2)](#DLM208610), [75(1)](#DLM208629), [77(2)](#DLM208631), [140(2)](#DLM209313), [142(2)](#DLM209315), [143(2)](#DLM209316), [145(2)](#DLM209319), [150(2)](#DLM209325), [162(2)](#DLM209340), [166(6)](#DLM209344), [171(2)](#DLM209349), [333(1)](#DLM210281), or [337(1)](#DLM210286),—
 
 - (a) the date of the notice must be the date on which it is given, posted, or transmitted; and
 - (b) the notice is presumed to be given, posted, or transmitted on the date of the notice unless the person for whom it is intended raises evidence to the contrary.
@@ -9171,6 +8965,12 @@ To avoid doubt, this Part does not prevent the Secretary from exercising his or 
 - (c) a notification to the Secretary under [section 89(1)](#DLM208646); or
 - (d) the issuing of an infringement notice under [section 357](#DLM210713); or
 - (e) notification of a public meeting under [clause 2(4)](#DLM210743) of Schedule 3.
+
+<details><summary>Amendment history</summary>
+
+- Section 364(2): amended, on 6 June 2026, by [section 122](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438202) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
 
 <a id="DLM210725"></a>
 
@@ -9449,7 +9249,7 @@ The Secretary may issue standard forms for the purposes of this Act and must mak
 
 #### 372 Consultation before regulation
 
-(1) This section applies to regulations proposed to be made under [sections 17](#DLM208241), [21](#DLM208247), [86](#DLM208642), [114](#DLM208681), [116](#DLM208683), [172](#DLM209351), [219](#DLM209708), [301](#DLM210235), [313 to 316](#DLM210250), [327](#DLM210273), [360](#DLM210717), [367](#DLM210727), [368](#DLM210729), [370](#DLM210731), [370A](#DLM6401032), and [371](#DLM210732).
+(1) This section applies to regulations proposed to be made under [sections 17](#DLM208241), [21](#DLM208247), [86](#DLM208642), [114](#DLM208681), [116](#DLM208683), [172](#DLM209351), [301](#DLM210235), [313 to 316](#DLM210250), [327](#DLM210273), [360](#DLM210717), [367](#DLM210727), [368](#DLM210729), [370](#DLM210731), [370A](#DLM6401032), and [371](#DLM210732).
 
 (2) Before making regulations under those sections, the Minister must consult, or be satisfied that the Secretary has consulted, in accordance with subsections (3) and (4).
 
@@ -9465,6 +9265,7 @@ The Secretary may issue standard forms for the purposes of this Act and must mak
 
 <details><summary>Amendment history</summary>
 
+- Section 372(1): amended, on 6 June 2026, by [section 123](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438203) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 372(1): amended, on 3 March 2015, by [section 124(a)](../2015/3-gambling-amendment-act-2015.md#DLM1170765) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 372(1): amended, on 3 March 2015, by [section 124(b)](../2015/3-gambling-amendment-act-2015.md#DLM1170765) of the Gambling Amendment Act 2015 (2015 No 3).
 
@@ -9527,17 +9328,13 @@ OIC
 
 #### 377 Decisions during transitional period
 
-(1) This section applies to applications made under the previous gaming Acts to the Minister, the Secretary, the Casino Control Authority, or a court.
+<details><summary>Amendment history</summary>
 
-(2) An application that is decided in the period from the date on which this Act receives the Royal assent until the date of repeal of the previous gaming Acts must be based on both the previous gaming Acts and any relevant parts of this Act currently in force.
+- Section 377: repealed, on 6 June 2026, by [section 124](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438204) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
-(3) An application that is received but not decided before the repeal of the previous gaming Acts (except an application concerning class 4 gambling) must be based solely on this Act.
+</details>
 
-(4) An application concerning class 4 gambling that is decided in the period from the date of repeal of the previous gaming Acts and until the date on which all of [subpart 4](#DLM208294) of Part 2 of this Act comes into force must be based on the previous gaming Acts and the relevant parts of this Act then in force.
-
-(5) An application concerning class 4 gambling that is not decided before all of [subpart 4](#DLM208294) of Part 2 comes into force must be decided solely on the basis of this Act.
-
-(6) For the purposes of subsections (2) and (4), if there is any inconsistency between the provisions of this Act and any provisions of the previous gaming Acts, this Act prevails.
+*\[Repealed\]*
 
 <a id="DLM6634254"></a>
 
@@ -10684,8 +10481,6 @@ The powers of a distribution committee are not affected by any vacancy in its me
 | [s 176](#DLM209355) | Failure to provide training for employees | $2,500 |
 | [s 179](#DLM209358) | Obligation to provide information on disposal of gaming machine | $2,500 |
 | [s 180](#DLM209359) | Prohibition on certain gaming machines in casino venue | $5,000 |
-| [s 203(6)](#DLM209387) | Licensed promoter may only be employed by society as licensed promoter | $500 |
-| [s 213](#DLM209701) | Requirement of licensed promoter to render an account to a society | $1,000 |
 | [s 251(2)](#DLM209755) | Person other than broadcaster who publishes or broadcasts announced result of New Zealand lottery | $100 |
 | [s 267(2)](#DLM209780) | Protection of name of Lotteries Commission | $2,500 |
 | [s 268(1)](#DLM209781) | Protection of product names of Lotteries Commission | $2,500 |
@@ -10697,6 +10492,7 @@ The powers of a distribution committee are not affected by any vacancy in its me
 
 <details><summary>Amendment history</summary>
 
+- Schedule 6: amended, on 6 June 2026, by [section 126(1)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438205) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Schedule 6: amended, on 3 March 2015, by [section 127(1)](../2015/3-gambling-amendment-act-2015.md#DLM1170769) of the Gambling Amendment Act 2015 (2015 No 3).
 - Schedule 6: amended, on 3 March 2015, by [section 127(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170769) of the Gambling Amendment Act 2015 (2015 No 3).
 - Schedule 6: amended, on 3 March 2015, by [section 127(3)](../2015/3-gambling-amendment-act-2015.md#DLM1170769) of the Gambling Amendment Act 2015 (2015 No 3).
@@ -10943,6 +10739,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26): [Part 8](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438208)
 
 Online Casino Gambling Act 2026 (2026 No 14): [section 88](../2026/14-online-casino-gambling-act-2026.md#LMS1449338)
 
