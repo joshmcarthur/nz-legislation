@@ -10,9 +10,9 @@ gazetted: "1994-09-01"
 
 # Films, Videos, and Publications Classification Regulations 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/189-films-videos-and-publications-classification-regulations-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1994/189-films-videos-and-publications-classification-regulations-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1994/189-films-videos-and-publications-classification-regulations-1994.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1994/189/en/2021-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/189-films-videos-and-publications-classification-regulations-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1994/189-films-videos-and-publications-classification-regulations-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1994/189-films-videos-and-publications-classification-regulations-1994.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1994/189/en/2026-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2021
+**Version as at:** 6 June 2026
 
 Catherine A Tizard, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 29th day of August 1994
 
 Present:<br>The Hon Doug Kidd presiding in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Department of Internal Affairs.
 
@@ -305,7 +305,7 @@ the labelling body is satisfied that if that film were submitted to the Classifi
 
 #### 11A Steps referred to in regulation 11(3)
 
-(1) One step referred to in [regulation 11(3)](#DLM194178) is for the labelling body to identify the rating it proposes to assign to the main feature or, if the film is one to which [regulation 15(2)(b)](#DLM194191) applies, the classification given by the Classification Office or the Board of Review to the main feature on the film.
+(1) One step referred to in [regulation 11(3)](#DLM194178) is for the labelling body to identify the rating it proposes to assign to the main feature or, if the film is one to which [regulation 15(2)(b)](#DLM194191) applies, the classification given by the Classification Office or the Review Board to the main feature on the film.
 
 (2) The other step referred to in [regulation 11(3)](#DLM194178) is for the labelling body—
 
@@ -319,6 +319,7 @@ the labelling body is satisfied that if that film were submitted to the Classifi
 <details><summary>Amendment history</summary>
 
 - Regulation 11A: inserted, on 7 April 2005, by [regulation 5(1)](../2005/46-films-videos-and-publications-classification-amendment-regulations-2005.md#DLM314908) of the Films, Videos, and Publications Classification Amendment Regulations 2005 (SR 2005/46).
+- Regulation 11A(1): amended, on 6 June 2026, by [section 69](../../../act/public/2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438105) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
 </details>
 
@@ -349,7 +350,7 @@ The table referred to in [regulation 11(3)](#DLM194178) is as follows:
 
 (2) The symbol “R” in [regulation 11B](#DLM194182) represents—
 
-- (a) every kind of classification as a restricted publication (regardless of the restriction that has been or would be imposed by the Classification Office or the Board of Review); and
+- (a) every kind of classification as a restricted publication (regardless of the restriction that has been or would be imposed by the Classification Office or the Review Board); and
 - (b) any rating under [regulation 15A(2)(d) to (f)](#LMS529099) (which are ratings that indicate that commercial video on-demand content is unsuitable for audiences under a specified age).
 
 (2A) The symbol “R” in [regulation 11B](#DLM194182) applies regardless of—
@@ -364,6 +365,7 @@ The table referred to in [regulation 11(3)](#DLM194178) is as follows:
 - Regulation 11C(1): amended, on 1 August 2021, by [regulation 8(2)](../2021/127-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS495055) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Regulations 2021 (LI 2021/127).
 - Regulation 11C(1): amended, on 1 August 2021, by [regulation 8(3)](../2021/127-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS495055) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Regulations 2021 (LI 2021/127).
 - Regulation 11C(2): replaced, on 1 August 2021, by [regulation 8(4)](../2021/127-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS495055) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Regulations 2021 (LI 2021/127).
+- Regulation 11C(2)(a): amended, on 6 June 2026, by [section 70](../../../act/public/2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438106) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Regulation 11C(2A): inserted, on 1 August 2021, by [regulation 8(4)](../2021/127-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS495055) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Regulations 2021 (LI 2021/127).
 
 </details>
@@ -588,24 +590,24 @@ The rating and description assigned to commercial video on-demand content by a s
 
 <a id="DLM194195"></a>
 
-#### 17 Labels issued at direction of Classification Office or Board of Review
+#### 17 Labels issued at direction of Classification Office or Review Board
 
 (1) Where, under [section 36](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313473) of the Act, the Classification Office directs the labelling body to issue a label in respect of a film (other than commercial video on-demand content), the labelling body shall issue in respect of that film a label containing,—
 
-- (a) where the Classification Office or the Board of Review has classified the film as unrestricted,—
+- (a) where the Classification Office or the Review Board has classified the film as unrestricted,—
   - (i) the rating that the Classification Office has directed the labelling body to assign to that film; and
   - (ii) the rating symbol for that rating; and
   - (iii) the description (if any) that the Classification Office has directed the labelling body to assign to that film:
-- (b) where the Classification Office or the Board of Review has classified the film as a restricted publication,—
-  - (i) the classification given by the Classification Office or the Board of Review to that film; and
+- (b) where the Classification Office or the Review Board has classified the film as a restricted publication,—
+  - (i) the classification given by the Classification Office or the Review Board to that film; and
   - (ii) the description (if any) that the Classification Office has directed the labelling body to assign to that film.
 
 (2) Every label issued under subclause (1)(a) shall be in the form of, and coloured the same as, whichever of [diagrams A to C](#DLM194692) in Schedule 1 fits the case, which shall be determined by the rating assigned to the film in respect of which the label is issued.
 
 (3) Every label issued under subclause (1)(b) shall,—
 
-- (a) in the case of a label issued in respect of a film that the Classification Office or the Board of Review has classified as objectionable except if the availability of the film is restricted to persons who have attained a specified age, be in the form of, and coloured the same as, diagram D in Schedule 1:
-- (b) in the case of a film that the Classification Office or the Board of Review has classified as—
+- (a) in the case of a label issued in respect of a film that the Classification Office or the Review Board has classified as objectionable except if the availability of the film is restricted to persons who have attained a specified age, be in the form of, and coloured the same as, diagram D in Schedule 1:
+- (b) in the case of a film that the Classification Office or the Review Board has classified as—
   - (i) objectionable except if the availability of the film is restricted to specified persons or classes of persons; or
   - (ii) objectionable except if the film is used for 1 or more specified purposes; or
   - (iii) objectionable except in 2 or more of the circumstances specified in [section 23(2)(c)](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313453) of the Act,—
@@ -614,7 +616,13 @@ The rating and description assigned to commercial video on-demand content by a s
 
 <details><summary>Amendment history</summary>
 
+- Regulation 17 heading: amended, on 6 June 2026, by [section 71(1)](../../../act/public/2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438107) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Regulation 17(1): amended, on 1 August 2021, by [regulation 16](../2021/127-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS495070) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Regulations 2021 (LI 2021/127).
+- Regulation 17(1)(a): amended, on 6 June 2026, by [section 71(2)](../../../act/public/2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438107) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Regulation 17(1)(b): amended, on 6 June 2026, by [section 71(2)](../../../act/public/2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438107) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Regulation 17(1)(b)(i): amended, on 6 June 2026, by [section 71(2)](../../../act/public/2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438107) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Regulation 17(3)(a): amended, on 6 June 2026, by [section 71(2)](../../../act/public/2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438107) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Regulation 17(3)(b): amended, on 6 June 2026, by [section 71(2)](../../../act/public/2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438107) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
 </details>
 
@@ -744,7 +752,7 @@ The rating and description assigned to commercial video on-demand content by a s
 
 (1) The following symbols must be used for labels issued in respect of commercial video on-demand content that is classified as a restricted publication:
 
-- (a) in the case of content that the Classification Office or the Board of Review has classified as objectionable except if the availability of the content is restricted to persons who have attained a specified age,—
+- (a) in the case of content that the Classification Office or the Review Board has classified as objectionable except if the availability of the content is restricted to persons who have attained a specified age,—
   - (i) the numeral representing that age preceded by the symbol “R” in black inside a red square; or
   - (ii) the numeral representing that age in black inside a red square, preceded by the symbol “R” in clearly legible text; or
   - (iii) the numeral representing that age in black inside a red square, accompanied by the word “RESTRICTED” in prominent and clearly legible text:
@@ -757,6 +765,7 @@ The rating and description assigned to commercial video on-demand content by a s
 <details><summary>Amendment history</summary>
 
 - Regulation 18AAE: inserted, on 1 August 2021, by [regulation 18](../2021/127-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS495081) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Regulations 2021 (LI 2021/127).
+- Regulation 18AAE(1)(a): amended, on 6 June 2026, by [section 72](../../../act/public/2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438108) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
 </details>
 
@@ -782,13 +791,13 @@ Where, under [section 36](../../../act/public/1993/94-films-videos-and-publicati
 
 <a id="DLM194601"></a>
 
-#### 18A Labels issued at direction of Classification Office or Board of Review under section 36A(2) of Act
+#### 18A Labels issued at direction of Classification Office or Review Board under section 36A(2) of Act
 
-(1) Where, under [section 36A(2)](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313474) of the Act, the Classification Office directs the labelling body to issue a label in respect of a publication (other than a film), the labelling body must issue in respect of the publication a label that specifies the classification given by the Classification Office or the Board of Review to the publication.
+(1) Where, under [section 36A(2)](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313474) of the Act, the Classification Office directs the labelling body to issue a label in respect of a publication (other than a film), the labelling body must issue in respect of the publication a label that specifies the classification given by the Classification Office or the Review Board to the publication.
 
-(2) A label issued under subclause (1) must be in the form of, and coloured the same as, diagram A in [Schedule 1A](#DLM195105) if it is issued in respect of a publication that the Classification Office or the Board of Review has classified as objectionable except if the availability of the publication is restricted to persons who have attained a specified age.
+(2) A label issued under subclause (1) must be in the form of, and coloured the same as, diagram A in [Schedule 1A](#DLM195105) if it is issued in respect of a publication that the Classification Office or the Review Board has classified as objectionable except if the availability of the publication is restricted to persons who have attained a specified age.
 
-(3) A label issued under subclause (1) must be in the form of, and coloured the same as, diagram B in [Schedule 1A](#DLM195105) if it is issued in respect of a publication that the Classification Office or the Board of Review has classified as one of the following:
+(3) A label issued under subclause (1) must be in the form of, and coloured the same as, diagram B in [Schedule 1A](#DLM195105) if it is issued in respect of a publication that the Classification Office or the Review Board has classified as one of the following:
 
 - (a) objectionable except if the availability of the film is restricted to specified persons or classes of persons; or
 - (b) objectionable except if the film is used for 1 or more specified purposes; or
@@ -797,6 +806,10 @@ Where, under [section 36](../../../act/public/1993/94-films-videos-and-publicati
 <details><summary>Amendment history</summary>
 
 - Regulation 18A: inserted, on 22 May 2005, by [regulation 8](../2005/46-films-videos-and-publications-classification-amendment-regulations-2005.md#DLM314917) of the Films, Videos, and Publications Classification Amendment Regulations 2005 (SR 2005/46).
+- Regulation 18A heading: amended, on 6 June 2026, by [section 73(1)](../../../act/public/2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438109) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Regulation 18A(1): amended, on 6 June 2026, by [section 73(2)](../../../act/public/2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438109) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Regulation 18A(2): amended, on 6 June 2026, by [section 73(2)](../../../act/public/2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438109) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Regulation 18A(3): amended, on 6 June 2026, by [section 73(2)](../../../act/public/2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438109) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
 </details>
 
@@ -983,8 +996,8 @@ the label issued under the Act in respect of that film must be displayed on that
 
 (1) A label issued in respect of a publication under [regulation 18A](#DLM194601) or [regulation 18B](#DLM194603) must, when the publication is on public display, be—
 
-- (a) displayed on the publication in the manner specified in the relevant condition imposed by the Classification Office or the Board of Review pursuant to [section 27(4)(a)](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313459) of the Act; or
-- (b) brought in some other, more practical or convenient way to the attention of persons to whom the publication is displayed in the manner specified by the Classification Office or the Board of Review in the relevant condition imposed pursuant to [section 27(4)(a)](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313459) of the Act.
+- (a) displayed on the publication in the manner specified in the relevant condition imposed by the Classification Office or the Review Board pursuant to [section 27(4)(a)](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313459) of the Act; or
+- (b) brought in some other, more practical or convenient way to the attention of persons to whom the publication is displayed in the manner specified by the Classification Office or the Review Board in the relevant condition imposed pursuant to [section 27(4)(a)](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313459) of the Act.
 
 (2) Every label required to be displayed on a publication, or brought to the attention of persons to whom the publication is displayed, as provided in subclause (1), must be of the following size:
 
@@ -996,6 +1009,8 @@ the label issued under the Act in respect of that film must be displayed on that
 - Regulation 20A: inserted, on 22 May 2005, by [regulation 10](../2005/46-films-videos-and-publications-classification-amendment-regulations-2005.md#DLM314923) of the Films, Videos, and Publications Classification Amendment Regulations 2005 (SR 2005/46).
 - Regulation 20A heading: amended, on 1 October 2012, by [section 27](../../../act/public/2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444239) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
 - Regulation 20A(1)(a): replaced, on 1 October 2012, by [section 27](../../../act/public/2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444239) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+- Regulation 20A(1)(a): amended, on 6 June 2026, by [section 74](../../../act/public/2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438110) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Regulation 20A(1)(b): amended, on 6 June 2026, by [section 74](../../../act/public/2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438110) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Regulation 20A(2): amended, on 1 October 2012, by [section 27](../../../act/public/2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444239) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
 
 </details>
@@ -1230,9 +1245,9 @@ the Classification Office shall give the person who submitted the film poster to
 
 #### 35 Register of Classification Decisions
 
-(1) The Register of Classification Decisions established and maintained under [section 39](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313482) of the Act shall contain the following information with respect to each publication examined by the Classification Office or the Board of Review:
+(1) The Register of Classification Decisions established and maintained under [section 39](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313482) of the Act shall contain the following information with respect to each publication examined by the Classification Office or the Review Board:
 
-- (a) the name of the person or court submitting or referring the publication to the Classification Office for examination or, as the case may be, to the Board of Review for review:
+- (a) the name of the person or court submitting or referring the publication to the Classification Office for examination or, as the case may be, to the Review Board for review:
 - (b) where the publication is a film submitted to the Classification Office pursuant to [section 12](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313434) of the Act, the name of the person who applied to the labelling body for the issue of a label in respect of the film:
 - (ba) where the publication is commercial video on-demand content referred to the Classification Office under [section 46E(3)](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#LMS528800) of the Act, the name of the person who referred that content to the Classification Office for classification:
 - (c) the number of the submission:
@@ -1243,17 +1258,21 @@ the Classification Office shall give the person who submitted the film poster to
   - (ii) every trailer included on the film:
 - (g) in the case of a film, the film's format:
 - (h) *\[Revoked\]*
-- (i) where the Act requires that the Classification Office or the Board of Review give its reasons for the decision, a summary of the reasons for the decision:
-- (j) where, pursuant to [section 27](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313459) of the Act, the Classification Office or the Board of Review has imposed conditions on the public display of the publication, or any advertising poster or film poster relating to the publication, or both, those conditions:
+- (i) where the Act requires that the Classification Office or the Review Board give its reasons for the decision, a summary of the reasons for the decision:
+- (j) where, pursuant to [section 27](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313459) of the Act, the Classification Office or the Review Board has imposed conditions on the public display of the publication, or any advertising poster or film poster relating to the publication, or both, those conditions:
 - (k) such other information as the Classification Office considers necessary or desirable.
 
 (2) The information required by subclause (1) to be entered in the register in respect of a publication are in addition to the matters required by section 39(3)(a) to (c) of the Act to be entered in respect of that publication.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 35(1): amended, on 6 June 2026, by [section 75](../../../act/public/2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438111) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Regulation 35(1): amended, on 1 October 2012, by [section 27](../../../act/public/2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444239) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+- Regulation 35(1)(a): amended, on 6 June 2026, by [section 75](../../../act/public/2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438111) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Regulation 35(1)(ba): inserted, on 1 August 2021, by [regulation 21](../2021/127-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS495089) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Regulations 2021 (LI 2021/127).
 - Regulation 35(1)(h): revoked, on 1 October 2012, by [section 27](../../../act/public/2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444239) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+- Regulation 35(1)(i): amended, on 6 June 2026, by [section 75](../../../act/public/2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438111) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Regulation 35(1)(j): amended, on 6 June 2026, by [section 75](../../../act/public/2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438111) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Regulation 35(1)(k): amended, on 1 October 2012, by [section 27](../../../act/public/2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444239) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
 - Regulation 35(2): amended, on 1 October 2012, by [section 27](../../../act/public/2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444239) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
 
@@ -1276,13 +1295,17 @@ the Classification Office shall give the person who submitted the film poster to
 - (i) the name of the person or agency that first issued the label:
 - (j) the content of any previous label issued in respect of the film that is deemed to have been cancelled under [regulation 12(2C)](#DLM194188) or [section 36(5)](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313473) of the Act, and the person or agency that issued the label and the date on which it was issued.
 
-(2) The Classification Office must add or update the details in the database of films as soon as is reasonably practicable after receiving a notice under [regulation 16(3)](#DLM194194), [18AA(3)](#LMS529233), or [18AAD(2)](#LMS529297) or issuing a direction under [section 36](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313473) of the Act.
+(2) The Classification Office must add details to or update the details in the database of films,—
+
+- (a) if [section 39(4B)](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313482) of the Act applies, as soon as is reasonably practicable after the Chief Censor enters the decision information in the register under that provision:
+- (b) in any other case, as soon as is reasonably practicable after receiving a notice under [regulation 16(3)](#DLM194194), [18AA(3)](#LMS529233), or [18AAD(2)](#LMS529297) or issuing a direction under [section 36](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313473) of the Act.
 
 (3) The Chief Censor may, in terms and conditions set under [section 46G(4)](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#LMS528802) of the Act, specify how a specified CVoD provider who uses an approved self-rating system must comply with the requirements to provide information for inclusion in the film database set out in [regulations 18AA(3)](#LMS529233) and [18AAD(2)](#LMS529297).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 35A: inserted, on 1 August 2021, by [regulation 22](../2021/127-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS495093) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Regulations 2021 (LI 2021/127).
+- Regulation 35A(2): replaced, on 6 June 2026, by [section 76](../../../act/public/2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438112) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
 </details>
 
@@ -1526,18 +1549,20 @@ the provisions of those paragraphs shall, in addition to requiring the rating sy
 
 - (a) shall be in the form provided for that purpose by the Secretary; and
 - (b) shall include the following matters:
-  - (i) particulars sufficient to identify the publication in respect of which a review by the Board of Review is sought; and
+  - (i) particulars sufficient to identify the publication in respect of which a review by the Review Board is sought; and
   - (ii) the date on which the Classification Office gave notice of its decision under [section 38(1)](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313479) of the Act; and
   - (iii) the date of entry of the decision in the register; and
 - (c) the applicant's interest in the publication; and
-- (d) the reasons why the applicant considers that the publication to which the application relates should be reviewed by the Board of Review.
+- (d) the reasons why the applicant considers that the publication to which the application relates should be reviewed by the Review Board.
 
 (2) As soon as practicable after receiving an application for leave under [section 47(2)(e)](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313496) of the Act, the Secretary shall decide whether or not to grant leave to the applicant, and shall notify the applicant in writing of his or her decision and, where leave is refused, of the reasons for that refusal.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 43(1)(b)(i): amended, on 6 June 2026, by [section 77](../../../act/public/2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438113) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Regulation 43(1)(b)(ii): replaced, on 1 October 2012, by [section 27](../../../act/public/2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444239) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
 - Regulation 43(1)(b)(iii): inserted, on 1 October 2012, by [section 27](../../../act/public/2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444239) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+- Regulation 43(1)(d): amended, on 6 June 2026, by [section 77](../../../act/public/2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438113) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
 </details>
 
@@ -1838,7 +1863,7 @@ The table referred to in [regulation 61(4)](#DLM194671) is as follows:
 
 (2) The symbol “R” in [regulation 61B](#DLM194675) represents—
 
-- (a) every kind of classification as a restricted publication (regardless of the restriction that has been or would be imposed by the Classification Office or the Board of Review); and
+- (a) every kind of classification as a restricted publication (regardless of the restriction that has been or would be imposed by the Classification Office or the Review Board); and
 - (b) any rating under [regulation 15A(2)(d), (e), or (f)](#LMS529099) (which is a rating that indicates that commercial video on-demand content is unsuitable for audiences under a specified age).
 
 (2A) The symbol “R” in [regulation 61B](#DLM194675) applies regardless of—
@@ -1853,6 +1878,7 @@ The table referred to in [regulation 61(4)](#DLM194671) is as follows:
 - Regulation 61C(1): amended, on 1 August 2021, by [regulation 28(2)](../2021/127-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS495099) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Regulations 2021 (LI 2021/127).
 - Regulation 61C(1): amended, on 1 August 2021, by [regulation 28(3)](../2021/127-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS495099) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Regulations 2021 (LI 2021/127).
 - Regulation 61C(2): replaced, on 1 August 2021, by [regulation 28(4)](../2021/127-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS495099) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Regulations 2021 (LI 2021/127).
+- Regulation 61C(2)(a): amended, on 6 June 2026, by [section 78](../../../act/public/2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438114) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Regulation 61C(2A): inserted, on 1 August 2021, by [regulation 28(4)](../2021/127-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS495099) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Regulations 2021 (LI 2021/127).
 
 </details>
@@ -1967,8 +1993,16 @@ Where the labelling body issues a label in respect of a film to which this Part 
 
 ###### Notes to Schedule 1
 
-- (1.) Insert any description assigned to the film by the labelling body or the Office of Film and Literature Classification.
-- (2.) Insert the restriction imposed by the Office of Film and Literature Classification or the Film and Literature Board of Review.
+- (1.) Insert any description assigned to the film by the labelling body or the Classification Office.
+- (2.) Insert the restriction imposed by the Classification Office or the Classification Review Board.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 note 1: amended, on 6 June 2026, by [section 79(a)](../../../act/public/2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438115) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Schedule 1 note 2: amended, on 6 June 2026, by [section 79(a)](../../../act/public/2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438115) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Schedule 1 note 2: amended, on 6 June 2026, by [section 79(b)](../../../act/public/2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438115) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
 
 <a id="DLM195105"></a>
 
@@ -1994,7 +2028,14 @@ Where the labelling body issues a label in respect of a film to which this Part 
 
 ###### Note
 
-- (1) Insert the restriction imposed by the Office of Film and Literature Classification or the Film and Literature Board of Review
+- (1) Insert the restriction imposed by the Classification Office or the Classification Review Board
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A note 1: amended, on 6 June 2026, by [section 80(a)](../../../act/public/2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438116) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Schedule 1A note 1: amended, on 6 June 2026, by [section 80(b)](../../../act/public/2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438116) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
 
 <a id="LMS530589"></a>
 
@@ -2066,7 +2107,7 @@ Violence
 
 <a id="DLM195109"></a>
 
-### 1 Application for review by Film and Literature Board of Review
+### 1 Application for review by Classification Review Board
 
 [r 44](#DLM194646)
 
@@ -2082,7 +2123,7 @@ Wellington
 
 \_\_\_\_
 
-- (1) Pursuant to [section 47](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313496) of the Films, Videos, and Publications Classification Act 1993, I hereby apply for a review, by the Film and Literature Board of Review, of the publication specified in paragraph 2 of this application.
+- (1) Pursuant to [section 47](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313496) of the Films, Videos, and Publications Classification Act 1993, I hereby apply for a review, by the Classification Review Board, of the publication specified in paragraph 2 of this application.
 - I am making this application pursuant to paragraph (a) (*or* (b) *or* (c) *or* (d) *or* (e)) of [section 47(2)](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313496) of the Films, Videos, and Publications Classification Act 1993.
 - The decision of the Classification Office in respect of the publication was entered in the register of classification decisions on \[*date*\].
 - (2) The particulars of the publication are: \[*insert particulars sufficient to identify the publication*\].
@@ -2100,6 +2141,8 @@ Date:
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 form 1 heading: amended, on 6 June 2026, by [section 81](../../../act/public/2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438117) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Schedule 2 form 1: amended, on 6 June 2026, by [section 81](../../../act/public/2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438117) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Schedule 2 form 1: amended, on 1 October 2012, by [section 27](../../../act/public/2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444239) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
 
 </details>
@@ -2181,25 +2224,29 @@ Date:
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 1 September 1994.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Films, Videos, and Publications Classification Regulations 1994 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Films, Videos, and Publications Classification Regulations 1994 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this reprint
+
+Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26): [sections 69–81](../../../act/public/2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438105)
 
 [Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Regulations 2021](../2021/127-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS495029) (LI 2021/127)
 
