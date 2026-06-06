@@ -9,9 +9,9 @@ assent: "2004-11-21"
 
 # Human Assisted Reproductive Technology Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/92-human-assisted-reproductive-technology-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/92-human-assisted-reproductive-technology-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/92-human-assisted-reproductive-technology-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/92/en/2025-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/92-human-assisted-reproductive-technology-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/92-human-assisted-reproductive-technology-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/92-human-assisted-reproductive-technology-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/92/en/2026-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2025
+**Version as at:** 6 June 2026
 
 **Assent:** 21 November 2004
 
@@ -73,6 +73,11 @@ All persons exercising powers or performing functions under this Act must be gui
 #### 5 Interpretation
 
 In this Act, unless the context otherwise requires,—
+
+**address** means—
+
+- (a) the full street address of the place where a person usually lives; or
+- (b) the person’s electronic address
 
 **advisory committee** means the committee established under [section 32](#DLM319345)
 
@@ -163,6 +168,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Section 5 **address**: inserted, on 6 June 2026, by [section 132](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1558837) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 5 **Customs officer**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 5 **Registrar-General**: amended, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Section 5 **still-born child**: amended, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
@@ -1158,7 +1164,24 @@ The provisions of this Part apply to information only if the information is requ
   - (iv) the donor's siblings (if any):
 - (j) the donor's reasons for donating.
 
-(2) The provider must accept any information that is offered by a donor that updates or corrects any of the information about the donor obtained under subsection (1).
+(2) The provider must accept information that the donor or the donor’s personal representative supplies if—
+
+- (a) the provider is satisfied that the information—
+  - (i) updates or corrects information about the donor obtained under subsection (1); and
+  - (ii) is accurate; and
+- (b) the provider is satisfied about the identity of the person supplying the information.
+
+(3) For the purposes of subsection (2), a **donor’s personal representative** includes,—
+
+- (a) if the donor has married or entered into a civil union or de facto relationship, a person acting on behalf of the donor under a power of attorney or another written authority:
+- (b) if the donor has died, the executor, administrator, or trustee of the donor’s estate.
+
+<details><summary>Amendment history</summary>
+
+- Section 47(2): replaced, on 6 June 2026, by [section 133](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438215) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Section 47(3): inserted, on 6 June 2026, by [section 133](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438215) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
 
 <a id="DLM319369"></a>
 
@@ -1224,7 +1247,15 @@ A provider or the Registrar-General must not allow any person access to informat
 
 #### 52 Providers must keep track of donor offspring births
 
-A provider must ensure that, at all times, there is in place an effective system for being notified of, or otherwise becoming aware of, the births of donor offspring.
+(1) A provider must ensure that, at all times, there is in place an effective system for being notified of, or otherwise becoming aware of, the births of donor offspring.
+
+(2) The Registrar-General may tell a provider the total number of donor offspring births recorded for a donor if asked to do so by the provider.
+
+<details><summary>Amendment history</summary>
+
+- Section 52(2): inserted, on 6 June 2026, by [section 134](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438216) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
 
 <a id="DLM319376"></a>
 
@@ -2013,6 +2044,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26): [Part 10](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438217)
 
 Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34): [section 25](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002891)
 
