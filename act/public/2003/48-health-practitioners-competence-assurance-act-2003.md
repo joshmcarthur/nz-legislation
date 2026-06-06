@@ -9,9 +9,9 @@ assent: "2003-09-18"
 
 # Health Practitioners Competence Assurance Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/48/en/2023-06-15B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/48/en/2026-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 June 2023
+**Version as at:** 6 June 2026
 
 **Assent:** 18 September 2003
 
@@ -1323,7 +1323,7 @@ The purpose of [sections 54 to 63](#DLM203852) is to encourage effective quality
 
 **investigation** means any of the following:
 
-- (a) the proceedings of a Royal Commission or a commission of inquiry appointed by an Order in Council made under the [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130):
+- (a) *\[Repealed\]*
 - (aa) an inquiry to which [section 6](../2013/60-inquiries-act-2013.md#DLM1566136) of the Inquiries Act 2013 applies:
 - (b) the proceedings of an inquiry board appointed under the [Pae Ora (Healthy Futures) Act 2022](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399):
 - (c) an inquiry required by the Director of Mental Health under [section 95](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263841) of the Mental Health (Compulsory Assessment and Treatment) Act 1992:
@@ -1362,6 +1362,7 @@ The purpose of [sections 54 to 63](#DLM203852) is to encourage effective quality
 
 <details><summary>Amendment history</summary>
 
+- Section 53(1) **investigation** paragraph (a): repealed, on 6 June 2026, by [section 129](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438211) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 53(1) **investigation** paragraph (aa): inserted, on 27 August 2013, by [section 39](../2013/60-inquiries-act-2013.md#DLM1566190) of the Inquiries Act 2013 (2013 No 60).
 - Section 53(1) **investigation** paragraph (b): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
@@ -1802,7 +1803,7 @@ A quality assurance activity ceases to be a protected quality assurance activity
 (1) If the Minister is satisfied, in respect of any information to which [section 59](#DLM203860) applies, that the information relates to conduct (whenever occurring) that constitutes or may constitute a serious offence, the Minister may, by notice in writing signed by the Minister, authorise the disclosure of that information, in any manner and on any conditions that are specified in the notice, for any 1 or more of the following purposes:
 
 - (a) for the purposes of the investigation and prosecution of offences:
-- (b) for the purposes of a Royal Commission, or a commission of inquiry appointed by an Order in Council made under the [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130), or an inquiry board appointed under the [Pae Ora (Healthy Futures) Act 2022](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399):
+- (b) for the purposes of an inquiry board appointed under the [Pae Ora (Healthy Futures) Act 2022](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399):
 - (c) for the purposes of an inquiry to which [section 6](../2013/60-inquiries-act-2013.md#DLM1566136) of the Inquiries Act 2013 applies.
 
 (2) Subsection (1) does not authorise the Minister to authorise the disclosure of information of a non-factual nature (such as expressions of opinion) unless the information consists only of matter contained in a report prepared by a person who engaged in the protected quality assurance activity.
@@ -1821,6 +1822,7 @@ A quality assurance activity ceases to be a protected quality assurance activity
 
 <details><summary>Amendment history</summary>
 
+- Section 61(1)(b): amended, on 6 June 2026, by [section 130](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438212) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 61(1)(b): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 61(1)(c): inserted, on 27 August 2013, by [section 39](../2013/60-inquiries-act-2013.md#DLM1566190) of the Inquiries Act 2013 (2013 No 60).
 
@@ -6818,6 +6820,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26): [sections 129](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438211), [130](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438212)
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
