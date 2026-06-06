@@ -9,9 +9,9 @@ assent: "2005-04-20"
 
 # Public Records Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/40-public-records-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/40-public-records-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/40-public-records-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/40/en/2025-10-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/40-public-records-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/40-public-records-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/40-public-records-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/40/en/2026-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 October 2025
+**Version as at:** 6 June 2026
 
 **Assent:** 20 April 2005
 
@@ -390,6 +390,7 @@ This Act binds the Crown.
   - (i) to control and administer public archives; and
   - (ii) to ensure the preservation of public archives; and
   - (iii) to facilitate public access to, and promote the use of, public archives; and
+  - (iv) to authorise the destruction of public archives that pose a risk to the physical health and safety of any person under [section 20A](#LMS1623235); and
 - (d) in relation to local authority records,—
   - (i) to protect certain local authority records for the purposes of this Act and to control the disposal of those records; and
   - (ii) to issue standards relating to the creation, maintenance, control, management, or appraisal for disposal of, or access to, local authority records, and to review, amend, or revoke those standards; and
@@ -404,11 +405,17 @@ This Act binds the Crown.
 
 (3) For the purposes of performing any of the Chief Archivist’s functions referred to in subsection (1), the Chief Archivist must ensure that processes are in place for consulting with Māori.
 
+<details><summary>Amendment history</summary>
+
+- Section 11(1)(c)(iv): inserted, on 6 June 2026, by [section 174](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438262) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
+
 <a id="DLM345721"></a>
 
 #### 12 Chief Archivist to act independently
 
-In relation to the performance of his or her functions and duties and to the exercise of his or her powers under [sections 11(1)(b) and (d)](#DLM345720), [20(1)](#DLM345735), and [30](#DLM345751), the Chief Archivist—
+In relation to the performance of his or her functions and duties and to the exercise of his or her powers under [sections 11(1)(b) and (d)](#DLM345720), [20(1)](#DLM345735), [20A(1) and (4)](#LMS1623235), [26A(2)](#LMS1623258), and [30](#DLM345751), the Chief Archivist—
 
 - (a) must act independently in exercising his or her professional judgement; and
 - (b) is not subject to direction from either the Minister or the chief executive.
@@ -416,6 +423,7 @@ In relation to the performance of his or her functions and duties and to the exe
 <details><summary>Amendment history</summary>
 
 - Section 12: substituted, on 1 February 2011, by [section 7](../2010/133-public-records-amendment-act-no-2-2010.md#DLM3431123) of the Public Records Amendment Act (No 2) 2010 (2010 No 133).
+- Section 12: amended, on 6 June 2026, by [section 175](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438263) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
 </details>
 
@@ -427,7 +435,8 @@ In relation to the performance of his or her functions and duties and to the exe
 
 - (a) the power to authorise the disposal of—
   - (i) public records; or
-  - (ii) protected records; and
+  - (ii) protected records; or
+  - (iii) public archives that pose a risk to the physical health and safety of any person by destruction under [section 20A](#LMS1623235); and
 - (b) the power to delegate.
 
 (2) A delegation—
@@ -444,6 +453,8 @@ In relation to the performance of his or her functions and duties and to the exe
 <details><summary>Amendment history</summary>
 
 - Section 13(1): amended, on 1 February 2011, by [section 8](../2010/133-public-records-amendment-act-no-2-2010.md#DLM3431125) of the Public Records Amendment Act (No 2) 2010 (2010 No 133).
+- Section 13(1)(a)(ii): replaced, on 6 June 2026, by [section 176](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438264) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Section 13(1)(a)(iii): inserted, on 6 June 2026, by [section 176](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438264) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
 </details>
 
@@ -483,6 +494,7 @@ In relation to the performance of his or her functions and duties and to the exe
   - (i) recordkeeping and archive matters in which tikanga Māori is relevant:
   - (ii) the Orders in Council that may be made under [section 5](#DLM345711):
   - (iii) authorisations to dispose of public records under [section 20(3)](#DLM345735):
+  - (iiia) the destruction of public archives that pose a risk to the physical health and safety of any person under [section 20A](#LMS1623235):
   - (iv) the approval of repositories under [section 26](#DLM345745):
   - (v) appropriate criteria for the independent audit of the recordkeeping practices of the Chief Archivist conducted under [section 34](#DLM345755):
 - (b) recommendations under [section 55](#DLM345788) on appeals to the Minister.
@@ -495,6 +507,7 @@ In relation to the performance of his or her functions and duties and to the exe
 
 <details><summary>Amendment history</summary>
 
+- Section 15(1)(a)(iiia): inserted, on 6 June 2026, by [section 177](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438265) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 15(1)(a)(v): amended, on 1 February 2011, by [section 9](../2010/133-public-records-amendment-act-no-2-2010.md#DLM3431126) of the Public Records Amendment Act (No 2) 2010 (2010 No 133).
 
 </details>
@@ -556,6 +569,8 @@ In relation to the performance of his or her functions and duties and to the exe
 
 (1) The Chief Archivist must keep the following registers:
 
+- (aaa) a register of public records sold under [section 20(1)(d)](#DLM345735); and
+- (aab) a register of public archives destroyed under [section 20A](#LMS1623235), together with the reasons for the destruction; and
 - (a) a register of all transfers deferred under [section 22](#DLM345739); and
 - (b) a register of public records discharged under [section 25](#DLM345743); and
 - (c) a register of all records prescribed under [section 38](#DLM345762); and
@@ -569,6 +584,8 @@ In relation to the performance of his or her functions and duties and to the exe
 
 <details><summary>Amendment history</summary>
 
+- Section 19(1)(aaa): inserted, on 6 June 2026, by [section 178](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1559888) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Section 19(1)(aab): inserted, on 6 June 2026, by [section 178](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1559888) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 19(2): amended, on 1 February 2011, by [section 11](../2010/133-public-records-amendment-act-no-2-2010.md#DLM3431128) of the Public Records Amendment Act (No 2) 2010 (2010 No 133).
 
 </details>
@@ -592,14 +609,76 @@ In relation to the performance of his or her functions and duties and to the exe
 - (a) the intention to dispose of the public record, with a general description of the public record concerned; and
 - (b) the place where additional information may be obtained on the public record concerned and the person to whom any comments may be sent.
 
+(2A) Before authorising the sale of a public record under subsection (1)(d), the Chief Archivist may require the public office that proposes to sell the record to first provide a copy of that record to the Chief Archivist.
+
 (3) The Chief Archivist must not, without the Minister’s written authorisation, dispose of a public record created or received by the Chief Archivist in relation to his or her functions, duties, and powers under this Act (except if [section 21](#DLM345737) or [section 23](#DLM345740) applies).
 
 (4) The Minister may, on the advice of the Archives Council given on the recommendation of the Chief Archivist, authorise in writing the disposal of a public record referred to in subsection (3).
 
+(5) A public record sold under subsection (1)(d) must be noted in the register of public records sold, in accordance with [section 19(1)(aaa)](#DLM345733).
+
 <details><summary>Amendment history</summary>
 
+- Section 20(2A): inserted, on 6 June 2026, by [section 179(1)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438266) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 20(3): amended, on 1 February 2011, by [section 12(1)](../2010/133-public-records-amendment-act-no-2-2010.md#DLM3431129) of the Public Records Amendment Act (No 2) 2010 (2010 No 133).
 - Section 20(4): amended, on 1 February 2011, by [section 12(2)](../2010/133-public-records-amendment-act-no-2-2010.md#DLM3431129) of the Public Records Amendment Act (No 2) 2010 (2010 No 133).
+- Section 20(5): inserted, on 6 June 2026, by [section 179(2)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438266) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
+
+<a id="LMS1623235"></a>
+
+#### 20A Authority to destroy public archives
+
+(1) The Chief Archivist may authorise in writing the destruction of a public archive only if—
+
+- (a) the public archive poses a risk to the physical health and safety of any person; and
+- (b) the Chief Archivist considers that there is no reasonable way to mitigate the risk.
+
+(2) Before authorising the destruction of a public archive under subsection (1), the Chief Archivist must—
+
+- (a) obtain the Minister’s written approval; and
+- (b) give not less than 30 days’ notice, in the manner the Chief Archivist considers appropriate, of—
+  - (i) the intention to destroy the public archive, with a general description of the public archive concerned; and
+  - (ii) the place where additional information may be obtained on the public archive concerned and the person to whom any comments may be sent.
+
+(3) The Minister may, on the advice of the Archives Council given on the recommendation of the Chief Archivist, approve under subsection (2)(a) the destruction of a public archive.
+
+(4) The Chief Archivist may authorise the immediate destruction of a public archive under subsection (1) without complying with subsection (2) if there is imminent danger to the physical health and safety of any person.
+
+(5) If the Chief Archivist authorises the immediate destruction of a public archive in accordance with subsection (4), the Chief Archivist must, as soon as practicable, notify—
+
+- (a) the Minister; and
+- (b) the Archives Council.
+
+(6) A public archive destroyed under this section must be noted in the register of destroyed public archives, in accordance with [section 19(1)(aab)](#DLM345733).
+
+<details><summary>Amendment history</summary>
+
+- Section 20A: inserted, on 6 June 2026, by [section 180](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438270) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
+
+### Sale
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 6 June 2026, by [section 180](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438270) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
+
+<a id="LMS1623238"></a>
+
+#### 20B Sale of public records
+
+A public record that is sold under [section 20(1)(d)](#DLM345735)—
+
+- (a) becomes the property of the person to whom it is sold; and
+- (b) ceases to have status as a public record or to be subject to this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 20B: inserted, on 6 June 2026, by [section 180](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438270) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
 </details>
 
@@ -689,10 +768,21 @@ In relation to the performance of his or her functions and duties and to the exe
 
 #### 24 Temporary return of public archives to controlling public office
 
-If the administrative head of a controlling public office satisfies the Chief Archivist that the public archive is required for administrative use, the Chief Archivist—
+(1) If the administrative head of a controlling public office satisfies the Chief Archivist that the public archive is required for administrative use, the Chief Archivist—
 
 - (a) must return the public archive to the possession of that public office for an agreed period of time; and
 - (b) may impose conditions to ensure the safe custody and preservation of the public archive during the time that it is in the possession of the public office.
+
+(2) The Chief Archivist may elect, at the Chief Archivist’s sole discretion, to return a public archive to a public office in electronic form only.
+
+(3) The Chief Archivist may direct a public office to return or delete a public archive provided under subsection (2).
+
+<details><summary>Amendment history</summary>
+
+- Section 24(2): inserted, on 6 June 2026, by [section 181](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438271) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Section 24(3): inserted, on 6 June 2026, by [section 181](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438271) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
 
 ### Discharge
 
@@ -752,6 +842,33 @@ If the administrative head of a controlling public office satisfies the Chief Ar
   - (ii) the public archives are properly maintained:
   - (iii) appropriate public access to the public archives is maintained:
 - (d) direct an approved repository to transfer public archives to the possession of Archives New Zealand, another approved repository, or the controlling public office.
+
+### Amendment of public archive
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 6 June 2026, by [section 182](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438274) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
+
+<a id="LMS1623258"></a>
+
+#### 26A Authority to amend public archive
+
+(1) No person may amend a public archive except in accordance with subsection (2).
+
+(2) The Chief Archivist may authorise the amendment of a public archive by way of notation or addition of new material by providing express approval in writing, subject to such conditions and limitations as the Chief Archivist thinks fit.
+
+(3) A person making an amendment in accordance with an authorisation given under subsection (2) must mark the amendment with—
+
+- (a) the date of the amendment; and
+- (b) the person’s signature, full name, and designation.
+
+<details><summary>Amendment history</summary>
+
+- Section 26A: inserted, on 6 June 2026, by [section 182](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438274) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
 
 <a id="DLM345746"></a>
 
@@ -1478,7 +1595,7 @@ Every person commits an offence who wilfully or negligently—
   - (i) as if it authorised the disposal of public records; and
   - (ii) as if it were given under [section 20(1)(c)](#DLM345735) of this Act; and
   - (iii) until the authorised disposals are completed:
-- (e) an approval given or deposit made under section 19(1) of the Archives Act 1957, as if the approval were given and the deposit made under [section 26](#DLM345745) of this Act:
+- (e) an approval given or deposit made under section 19(1) of the Archives Act 1957, as if the approval were given and the deposit were made under [section 26](#DLM345745) of this Act, but so that all records subject to the approval or deposit are treated as public records, not public archives, for the purposes of this Act:
 - (f) a deposit made by the Registrar of Deeds under section 19(2) of the Archives Act 1957, as if consent were given under [section 26](#DLM345745) of this Act:
 - (g) in the case of a public archive in the possession of Archives New Zealand, restrictions on inspection imposed under section 20(1)(b), (c), or (ca) of the Archives Act 1957, as if the public archive had been classified under [section 43(1)(b)](#DLM345771) as a restricted access record in accordance with [section 44(3)](#DLM345772):
 - (h) in the case of a public archive in the possession of Archives New Zealand, conditions referred to in subsection (3) as to public access, as if the public archive had been classified under [section 43(1)(b)](#DLM345771) as a restricted access record in accordance with [section 44(3)](#DLM345772).
@@ -1492,6 +1609,7 @@ Every person commits an offence who wilfully or negligently—
 <details><summary>Amendment history</summary>
 
 - Section 65(2)(b): amended, on 7 July 2010, by [section 5](../2010/79-public-records-amendment-act-2010.md#DLM3043606) of the Public Records Amendment Act 2010 (2010 No 79).
+- Section 65(2)(e): replaced, on 6 June 2026, by [section 183](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438281) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
 </details>
 
@@ -1739,6 +1857,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26): [Part 20](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438282)
 
 Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57): [Part 4](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005973)
 
