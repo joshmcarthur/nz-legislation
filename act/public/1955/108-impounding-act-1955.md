@@ -9,9 +9,9 @@ assent: "1955-10-27"
 
 # Impounding Act 1955
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/108-impounding-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/108-impounding-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/108-impounding-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/108/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/108-impounding-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/108-impounding-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/108-impounding-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/108/en/2026-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 6 June 2026
 
 **Assent:** 28 October 1955
 
@@ -21,7 +21,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Department of Internal Affairs.
+This Act is administered by the Ministry for Cities, Environment, Regions, and Transport.
 
 An Act to consolidate and amend the law relating to the establishment and management of public pounds, trespassing and wandering stock, and the impounding of stock
 
@@ -65,8 +65,6 @@ An Act to consolidate and amend the law relating to the establishment and manage
 
 **poundkeeper** means the person for the time being in the authorized charge of any pound
 
-**public notice** and **publicly notify** mean the insertion of a notice in 1 or more newspapers having general circulation in the district affected by the matter of the notice
-
 **ranger** means any person appointed by the local authority to keep roads clear of straying or wandering stock
 
 **road**—
@@ -97,6 +95,7 @@ provided that no power shall be exercised by a local authority in respect of any
 - Section 2(1) **fence** and **fenced land**: replaced, on 1 April 1981, by section 2(2) of the Impounding Amendment Act 1980 (1980 No 59).
 - Section 2(1) **local authority**: replaced, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) **ordinary general fund**: repealed, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 2(1) **public notice** and **publicly notify**: repealed, on 6 June 2026, by [section 210](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1572275) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 2(1) **road**: replaced, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) **stock**: replaced, on 1 April 1981, by section 2(5) of the Impounding Amendment Act 1980 (1980 No 59).
 - Section 2(3): replaced, on 25 November 1968, by section 2(2) of the Impounding Amendment Act 1968 (1968 No 32).
@@ -728,9 +727,16 @@ The person by whom or by whose order any stock is delivered to a pound shall spe
 
 (1) As soon as possible after any stock has been impounded in a pound the local authority shall, if the owner is known or the stock is branded or marked with any registered brand or mark, cause to be delivered at or posted to the address of the owner or, as the case may be, the person in whose name the brands or marks are registered, a notice in the prescribed form that the stock has been impounded and unless claimed by the owner will be sold under the provisions of this Act.
 
-(2) If the owner of the stock is not known, or cannot be identified from the brands or earmarks on the stock, or if following the delivery or posting of a notice as required in subsection (1) the stock is not claimed within 48 hours, the local authority shall insert a notice in the prescribed form in 1 or more newspapers circulating in the district that the stock has been impounded and unless claimed by the owner will be sold under the provisions of this Act at the time and place specified in the notice, being not less than 7 days after the date of the first publication of the notice in a newspaper.
+(2) If the owner of the stock is not known, or cannot be identified from the brands or earmarks on the stock, or if following the delivery or posting of a notice as required in subsection (1) the stock is not claimed within 48 hours, the local authority must give public notice that the stock has been impounded and unless claimed by the owner will be sold under the provisions of this Act at the time and place specified in the notice, being not less than 7 days after the date on which public notice was given.
 
 1908 No 79 ss 36, 37, 38
+
+<details><summary>Amendment history</summary>
+
+- Section 46(2): amended, on 6 June 2026, by [section 211(1)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1572276) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Section 46(2): amended, on 6 June 2026, by [section 211(2)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1572276) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
 
 <a id="DLM294212"></a>
 
@@ -1175,6 +1181,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26): Part 26 [subpart 3](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1572277)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
