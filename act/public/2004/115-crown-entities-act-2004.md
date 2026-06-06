@@ -9,9 +9,9 @@ assent: "2004-12-21"
 
 # Crown Entities Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/115-crown-entities-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/115-crown-entities-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/115-crown-entities-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/115/en/2026-03-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/115-crown-entities-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/115-crown-entities-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/115-crown-entities-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/115/en/2026-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 March 2026
+**Version as at:** 6 June 2026
 
 **Assent:** 21 December 2004
 
@@ -4445,6 +4445,7 @@ Note: A tick alongside the name of a statutory entity means that the statutory e
 | --- | --- | --- | --- | --- | --- |
 | Broadcasting Standards Authority |  |  |  |  |  |
 | Children’s Commissioner |  |  |  |  |  |
+| Classification Office |  |  |  |  |  |
 | Climate Change Commission |  |  |  |  |  |
 | Commerce Commission |  |  |  |  |  |
 | Criminal Cases Review Commission |  |  |  |  |  |
@@ -4459,7 +4460,6 @@ Note: A tick alongside the name of a statutory entity means that the statutory e
 | Integrity Sport and Recreation Commission |  |  |  |  |  |
 | Law Commission |  |  |  |  |  |
 | Mental Health and Wellbeing Commission |  |  |  |  |  |
-| Office of Film and Literature Classification |  |  |  |  |  |
 | Privacy Commissioner |  |  |  |  |  |
 | Takeovers Panel |  |  |  |  |  |
 | Transport Accident Investigation Commission |  |  |  |  |  |
@@ -4470,6 +4470,7 @@ Note: A tick alongside the name of a statutory entity means that the statutory e
 - Schedule 1 Part 3 Accounting Standards Review Board: repealed, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
 - Schedule 1 Part 3 Children and Young People’s Commission: repealed, on 1 August 2025, by [section 25](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002891) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
 - Schedule 1 Part 3 Children’s Commissioner: inserted, on 1 August 2025, by [section 25](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002891) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+- Schedule 1 Part 3 Classification Office: inserted, on 6 June 2026, by [section 85](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438123) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Schedule 1 Part 3 Climate Change Commission: inserted, on 14 November 2019, by [section 12](../2019/61-climate-change-response-zero-carbon-amendment-act-2019.md#LMS183854) of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
 - Schedule 1 Part 3 Criminal Cases Review Commission: inserted, on 3 April 2020, by [section 54](../2019/66-criminal-cases-review-commission-act-2019.md#LMS90680) of the Criminal Cases Review Commission Act 2019 (2019 No 66).
 - Schedule 1 Part 3 Drug Free Sport New Zealand: repealed, on 1 July 2024, by [section 71](../2023/48-integrity-sport-and-recreation-act-2023.md#LMS787154) of the Integrity Sport and Recreation Act 2023 (2023 No 48).
@@ -4484,6 +4485,7 @@ Note: A tick alongside the name of a statutory entity means that the statutory e
 - Schedule 1 Part 3 Mental Health and Wellbeing Commission: inserted, on 9 February 2021, by [section 18](../2020/32-mental-health-and-wellbeing-commission-act-2020.md#LMS281195) of the Mental Health and Wellbeing Commission Act 2020 (2020 No 32).
 - Schedule 1 Part 3 New Zealand Productivity Commission: repealed, on 29 February 2024, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/1-new-zealand-productivity-commission-act-repeal-act-2024.md) of the New Zealand Productivity Commission Act Repeal Act 2024 (2024 No 1).
 - Schedule 1 Part 3 New Zealand Sports Drug Agency: repealed, on 1 July 2007, by [section 61](../2006/58-sports-anti-doping-act-2006.md#DLM390404) of the Sports Anti-Doping Act 2006 (2006 No 58).
+- Schedule 1 Part 3 Office of Film and Literature Classification: repealed, on 6 June 2026, by [section 85](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438123) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Schedule 1 Part 3 Police Complaints Authority: repealed, on 29 November 2007, by [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
 - Schedule 1 Part 3 Securities Commission: repealed, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 
@@ -5314,6 +5316,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26): [section 85](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438123)
 
 [Crown Entities (New Zealand Institute for Advanced Technology Limited) Order 2026](../../../secondary-legislation/pco-drafted/2026/13-crown-entities-new-zealand-institute-for-advanced-technology-limited-order-2026.md#LMS1571009) (SL 2026/13)
 
