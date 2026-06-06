@@ -9,9 +9,9 @@ assent: "2011-08-29"
 
 # Freedom Camping Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/61-freedom-camping-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/61-freedom-camping-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/61-freedom-camping-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/61/en/2026-05-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/61-freedom-camping-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/61-freedom-camping-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/61-freedom-camping-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/61/en/2026-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 May 2026
+**Version as at:** 6 June 2026
 
 **Assent:** 29 August 2011
 
@@ -511,13 +511,12 @@ This Act binds the Crown.
 
 - (a) in the case of a bylaw made under [section 10A](#LMS854408), an area of NZTA land declared to be a local authority area:
 - (b) in the case of a bylaw made under [section 11](#DLM3742864), an area where freedom camping is restricted or prohibited:
-- (c) in the case of a bylaw made under [section 11A](#LMS854514), an area where camping in a motor vehicle that is not self-contained is permitted
-
-**publicly notified**, in relation to a resolution, means a resolution given in accordance with the requirements of the definition of public notice in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002.
+- (c) in the case of a bylaw made under [section 11A](#LMS854514), an area where camping in a motor vehicle that is not self-contained is permitted.
 
 <details><summary>Amendment history</summary>
 
 - Section 11B: inserted, on 7 June 2023, by [section 12](../2023/24-self-contained-motor-vehicles-legislation-act-2023.md#LMS737517) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
+- Section 11B **publicly notified**: repealed, on 6 June 2026, by [section 208](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1572270) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
 </details>
 
@@ -2455,6 +2454,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26): [section 208](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1572270)
 
 Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15): [section 23](../2026/15-local-government-auckland-council-transport-governance-amendment-act-2026.md#LMS1444726)
 
