@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2026-06-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2026-06-06B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 June 2026
+**Version as at:** 6 June 2026
 
 **Assent:** 1 November 2007
 
@@ -2962,7 +2962,7 @@ collection agency, income, resale royalty
 
 **Income**
 
-(2) The amount is not income of the collection agency except to the extent of the amount that the collection agency is entitled to retain under [section 20](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1008420) of that Act.
+(2) The amount is not income of the collection agency except to the extent of the amount that the collection agency is entitled to retain under [section 20](../2023/59-resale-right-for-visual-artists-act-2023.md#LMS817093) of that Act.
 
 collection agency, income, resale royalty
 
@@ -42676,6 +42676,17 @@ financial arrangement
 
 (9) A party to a financial arrangement must calculate a base price adjustment as at the date on which a party to the arrangement is discharged from making all remaining payments under the arrangement without fully adequate consideration.
 
+**Treated as discharged if company removed from register**
+
+(9B) For the purposes of this subpart, a person who is a party to a financial arrangement with a removed company at the time the company is removed from the register of companies (the **removal date**) is treated as having been discharged from making all remaining payments under the arrangement without fully adequate consideration on the date that is 6 months after the removal date if, on the removal date, the person is—
+
+- (a) a shareholder or director of the company; or
+- (b) an associated person under [section YB 4](#DLM1523005) (Two relatives) of a person referred to in paragraph (a).
+
+**Meaning of removed company**
+
+(9C) For the purposes of this section, a **removed company** is a company that is removed from the register of companies under [section 317](../1993/105-companies-act-1993.md#DLM322826) of the Companies Act 1993, other than for the ground specified in [section 318(1)(a)](../1993/105-companies-act-1993.md#DLM322827) of that Act.
+
 **Operation of law**
 
 (10) A party to a financial arrangement must calculate a base price adjustment as at the date on which a party to the arrangement is released from making all remaining payments under the arrangement under the [Insolvency Act 2006](../2006/55-insolvency-act-2006.md#DLM385298) or the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) or the laws of a country or territory other than New Zealand.
@@ -42699,7 +42710,7 @@ financial arrangement
 
 (14) A person that is party to a financial arrangement in their capacity as owner or partner of a look-through company or a partnership must calculate a base price adjustment as at the date of disposal of the financial arrangement under [section HB 4(3) or (6)](#DLM3676684) or [HG 4](#DLM1185062) (which relate to cessation of LTCs and dissolution of partnerships) if they are also a party in a capacity other than as owner or partner (**private capacity**). They calculate the base price adjustment under this subsection in their private capacity.
 
-amount, associated person, business, consideration, creditor workout, fair value method, financial arrangement, fixed establishment, legal defeasance, look-through company, maturity, New Zealand, New Zealand resident, partner, partnership, pay
+amount, associated person, business, company, consideration, creditor workout, director, fair value method, financial arrangement, fixed establishment, legal defeasance, look-through company, maturity, New Zealand, New Zealand resident, partner, partnership, pay, removed company, shareholder
 
 2004 No 35 s [EW 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -42707,16 +42718,24 @@ amount, associated person, business, consideration, creditor workout, fair value
 
 - Section EW 29(8) heading: amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 242(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391965) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EW 29(8): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 242(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391965) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EW 29(9B) heading: inserted, on 6 June 2026, by [section 5(1)](../2026/25-taxation-budget-measures-act-2026.md#LMS1614771) (and see [section 5(3)](../2026/25-taxation-budget-measures-act-2026.md#LMS1614771) for application) of the Taxation (Budget Measures) Act 2026 (2026 No 25).
+- Section EW 29(9B): inserted, on 6 June 2026, by [section 5(1)](../2026/25-taxation-budget-measures-act-2026.md#LMS1614771) (and see [section 5(3)](../2026/25-taxation-budget-measures-act-2026.md#LMS1614771) for application) of the Taxation (Budget Measures) Act 2026 (2026 No 25).
+- Section EW 29(9C) heading: inserted, on 6 June 2026, by [section 5(1)](../2026/25-taxation-budget-measures-act-2026.md#LMS1614771) (and see [section 5(3)](../2026/25-taxation-budget-measures-act-2026.md#LMS1614771) for application) of the Taxation (Budget Measures) Act 2026 (2026 No 25).
+- Section EW 29(9C): inserted, on 6 June 2026, by [section 5(1)](../2026/25-taxation-budget-measures-act-2026.md#LMS1614771) (and see [section 5(3)](../2026/25-taxation-budget-measures-act-2026.md#LMS1614771) for application) of the Taxation (Budget Measures) Act 2026 (2026 No 25).
 - Section EW 29(13) heading: added, on 1 April 2008, by [section 378(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172494) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EW 29(13): amended (with effect on 1 April 2008), on 29 August 2011, by [section 33](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388822) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section EW 29(13): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 146(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2266301) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 29(14) heading: inserted, on 29 March 2018 (with effect on 1 April 2011 and applying for income years beginning on or after that date), by [section 79(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12298) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section EW 29(14): inserted, on 29 March 2018 (with effect on 1 April 2011 and applying for income years beginning on or after that date), by [section 79(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12298) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section EW 29 list of defined terms **company**: inserted, on 6 June 2026, by [section 5(2)](../2026/25-taxation-budget-measures-act-2026.md#LMS1614771) of the Taxation (Budget Measures) Act 2026 (2026 No 25).
 - Section EW 29 list of defined terms **creditor workout**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 146(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2266301) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 29 list of defined terms **director**: inserted, on 6 June 2026, by [section 5(2)](../2026/25-taxation-budget-measures-act-2026.md#LMS1614771) of the Taxation (Budget Measures) Act 2026 (2026 No 25).
 - Section EW 29 list of defined terms **fair value method**: inserted, on 1 April 2008, by [section 378(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172494) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EW 29 list of defined terms **look-through company**: inserted, on 29 March 2018 (with effect on 1 April 2011), by [section 79(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12298) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section EW 29 list of defined terms **partner**: inserted, on 29 March 2018 (with effect on 1 April 2011), by [section 79(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12298) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section EW 29 list of defined terms **partnership**: inserted, on 29 March 2018 (with effect on 1 April 2011), by [section 79(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12298) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section EW 29 list of defined terms **removed company**: inserted, on 6 June 2026, by [section 5(2)](../2026/25-taxation-budget-measures-act-2026.md#LMS1614771) of the Taxation (Budget Measures) Act 2026 (2026 No 25).
+- Section EW 29 list of defined terms **shareholder**: inserted, on 6 June 2026, by [section 5(2)](../2026/25-taxation-budget-measures-act-2026.md#LMS1614771) of the Taxation (Budget Measures) Act 2026 (2026 No 25).
 
 </details>
 
@@ -120847,6 +120866,8 @@ In this Act, unless the context requires otherwise,—
 
 **removal or restoration operations**
 
+**removed company** is defined in [section EW 29(9C)](#DLM1515300) (When calculation of base price adjustment required) for the purposes of that section
+
 **rent** is defined in [section GC 5(5)](#DLM1517081) (Leases for inadequate rent) for the purposes of that section
 
 **repairs**, in [sections CC 2](#DLM1512509) (Non-compliance with covenant for repair) and [DB 21](#DLM1513620) (Amounts paid for non-compliance with covenant for repair), includes painting and general maintenance
@@ -123501,6 +123522,7 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **relative** paragraph (bb): inserted, on 2 November 2012 (applying for income years beginning on or after the date on which the [Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985802) receives the Royal assent), by [section 154(35)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 **relative** paragraph (c): repealed, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section YA 1 **removal or restoration operations**: repealed, on 1 April 2018, by [section 243(63)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) (and see [section 243(90)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section YA 1 **removed company**: inserted, on 6 June 2026, by [section 22(7)](../2026/25-taxation-budget-measures-act-2026.md#LMS1614815) of the Taxation (Budget Measures) Act 2026 (2026 No 25).
 - Section YA 1 **replacement cost**: inserted, on 1 April 2025, by [section 134(50)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS963810) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section YA 1 **replacement employee share scheme**: inserted, on 29 September 2018, by [section 243(64)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **replacement ETS unit**: repealed (with effect on 1 January 2009), on 6 October 2009, by [section 557(181)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
