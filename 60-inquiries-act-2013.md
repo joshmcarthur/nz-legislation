@@ -9,9 +9,9 @@ assent: "2013-08-26"
 
 # Inquiries Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/60-inquiries-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/60-inquiries-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/60-inquiries-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/60/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/60-inquiries-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/60-inquiries-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/60-inquiries-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/60/en/2026-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 November 2025
+**Version as at:** 6 June 2026
 
 **Assent:** 26 August 2013
 
@@ -263,7 +263,22 @@ In exercising its powers and performing its duties under this Act, an inquiry an
 - (a) the findings of the inquiry; and
 - (b) any recommendations of the inquiry.
 
-(3) The final report of a public inquiry must be presented by the appropriate Minister to the House of Representatives as soon as practicable after the inquiry has reported under subsection (1).
+(3) Subject to subsections (4) and (5), the final report of a public inquiry must be presented by the appropriate Minister to the House of Representatives as soon as practicable after the inquiry has reported under subsection (1).
+
+(4) If the appropriate Minister considers that presentation of the final report of a public inquiry in accordance with subsection (3) would interfere with the administration of justice, including a person’s right to a fair trial, the Minister may—
+
+- (a) present a report that excludes the information that would interfere with the administration of justice; or
+- (b) delay presentation of the report.
+
+(5) The Minister must present the complete final report to the House of Representatives as soon as practicable after the Minister considers that presentation of the report will no longer interfere with the administration of justice.
+
+<details><summary>Amendment history</summary>
+
+- Section 12(3): amended, on 6 June 2026, by [section 136(1)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438219) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Section 12(4): inserted, on 6 June 2026, by [section 136(2)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438219) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Section 12(5): inserted, on 6 June 2026, by [section 136(2)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438219) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
 
 ### Counsel assisting
 
@@ -751,12 +766,10 @@ The Acts specified in [Schedule 2](#DLM1566193) are amended in the manner indica
 | Independent Police Conduct Authority Act 1988 | [s 23](../1988/2-police-complaints-authority-act-1988.md#DLM126296) |
 | Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003 | [s 101](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM225939) |
 | Judicial Conduct Commissioner and Judicial Conduct Panel Act 2004 | [s 26](../2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md#DLM293709) |
-| Land Drainage Act 1908 | [ss 15](../1908/96-land-drainage-act-1908.md#DLM166857), [65](../1908/96-land-drainage-act-1908.md#DLM167323) |
 | Land Drainage Amendment Act 1913 | [s 6](../1913/31-land-drainage-amendment-act-1913.md#DLM180306) |
 | Land Drainage Amendment Act 1922 | [s 2](../1922/5-land-drainage-amendment-act-1922.md#DLM195323) |
 | Land Valuation Proceedings Act 1948 | [s 19](../1948/50-land-valuation-court-act-1948.md#DLM249284) |
 | Lawyers and Conveyancers Act 2006 | [s 47(d)](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM365764) |
-| Legal Services Act 2011 | [s 7](../2011/4-legal-services-act-2011.md#DLM3142817) |
 | Maori Reserved Land Act 1955 | [s 74](../1955/38-maori-reserved-land-act-1955.md#DLM290438) |
 | Maritime Transport Act 1994 | [ss 58](../1994/104-maritime-transport-act-1994.md#DLM335738), [235](../1994/104-maritime-transport-act-1994.md#DLM337295), 246E, 246F, and [cl 10](../1994/104-maritime-transport-act-1994.md#DLM339541) of Schedule 2 |
 | Mental Health (Compulsory Assessment and Treatment) Act 1992 | [ss 95](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263841), [104](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263870) |
@@ -765,16 +778,10 @@ The Acts specified in [Schedule 2](#DLM1566193) are amended in the manner indica
 | Plumbers, Gasfitters, and Drainlayers Act 2006 | [s 118](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397720) |
 | Private Security Personnel and Private Investigators Act 2010 | [s 93](../2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594624) |
 | Remuneration Authority Act 1977 | [s 25](../1977/110-higher-salaries-commission-act-1977.md#DLM16199) |
-| Reserves and Other Lands Disposal and Public Bodies Empowering Act 1915 | [s 38](../1915/68-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1915.md#DLM186190) |
-| Reserves and Other Lands Disposal and Public Bodies Empowering Act 1917 | [ss 110](../1917/26-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1917.md#DLM190016), [129](../1917/26-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1917.md#DLM190051) |
-| Reserves and Other Lands Disposal and Public Bodies Empowering Act 1920 | [ss 91](../1920/75-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1920.md#DLM192945), [108](../1920/75-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1920.md#DLM192969) |
 | Resource Management Act 1991 | [s 41](../1991/69-resource-management-act-1991.md#DLM233079) |
-| River Boards Amendment Act 1913 | [s 4](../1913/35-river-boards-amendment-act-1913.md#DLM180322) |
-| Rotorua Borough Act 1922 | [s 10](../1922/9-rotorua-borough-act-1922.md#DLM195387) |
 | Sale and Supply of Alcohol Act 2012 | [s 201](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339692) |
 | Sale of Liquor Act 1989 | [s 110](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) |
 | Secondhand Dealers and Pawnbrokers Act 2004 | [s 27](../2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305193) |
-| Shipping Act 1987 | [s 5](../1987/183-shipping-act-1987.md#DLM125326) |
 | Social Security Act 2018 | Schedule 8, [clause 12](../2018/32-social-security-act-2018.md#DLM6784961) |
 | Soil Conservation and Rivers Control Act 1941 | [s 33A](../1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM231045) |
 | Soil Conservation and Rivers Control Amendment Act 1946 | [s 9](../1946/29-soil-conservation-and-rivers-control-amendment-act-1946.md#DLM240839) |
@@ -788,6 +795,14 @@ The Acts specified in [Schedule 2](#DLM1566193) are amended in the manner indica
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 6 June 2026, by [section 137(a)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438220) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Schedule 1: amended, on 6 June 2026, by [section 137(b)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438220) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Schedule 1: amended, on 6 June 2026, by [section 137(c)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438220) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Schedule 1: amended, on 6 June 2026, by [section 137(d)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438220) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Schedule 1: amended, on 6 June 2026, by [section 137(e)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438220) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Schedule 1: amended, on 6 June 2026, by [section 137(f)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438220) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Schedule 1: amended, on 6 June 2026, by [section 137(g)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438220) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Schedule 1: amended, on 6 June 2026, by [section 137(h)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438220) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Schedule 1: editorial change made by the PCO, on 30 July 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(o)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Schedule 1: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Schedule 1: amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
@@ -931,6 +946,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26): [Part 11](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438221)
 
 Statutes Amendment Act 2025 (2025 No 74): [Part 21](../2025/74-statutes-amendment-act-2025.md#LMS990721)
 
