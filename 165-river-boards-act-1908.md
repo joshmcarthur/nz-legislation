@@ -9,9 +9,9 @@ assent: "1908-08-04"
 
 # River Boards Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/165-river-boards-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/165-river-boards-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/165-river-boards-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/165/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/165-river-boards-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/165-river-boards-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/165-river-boards-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/165/en/2026-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 6 June 2026
 
 **Assent:** 4 August 1908
 
@@ -42,31 +42,11 @@ In this Act, if not inconsistent with the context,—
 
 **Clerk**
 
-<details><summary>Amendment history</summary>
-
-- Clerk: this definition was repealed, as from 22 October 1952, by [section 2(1)](../1952/48-river-boards-amendment-act-1952.md#DLM267009) River Boards Amendment Act 1952 (1952 No 48).
-
-</details>
-
 **Country lands** means all lands other than town lands as herein defined
 
 **local authority** means a territorial authority within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)
 
-<details><summary>Amendment history</summary>
-
-- Local authority: this definition was substituted, as from 1 April 1980, by [section 8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) Local Government Amendment Act 1979 (1979 No 59).
-- local authority: this definition was substituted, as from 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* [sections 273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
-
-</details>
-
 **ratepayer** means the ratepayer for the property within the district liable to be rated under the [Local Government (Rating) Act 2002](../2002/6-local-government-rating-act-2002.md#DLM131393) for the purposes of this Act
-
-<details><summary>Amendment history</summary>
-
-- Ratepayer: this definition was substituted, as from 28 June 1988, by section 208(1) Rating Powers Act 1988 (1988 No 97).
-- Ratepayer: this definition was substituted, as from 1 July 2003, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) Local Government (Rating) Act 2002 (2002 No 6). *See* [section 137(2)](../2002/6-local-government-rating-act-2002.md#DLM133500) of that Act as to the savings provision that provides that the changes apply for the purpose of rating in a financial year that begins on or after 1 July 2003.
-
-</details>
 
 **River Board** or **Board** means a River Board constituted under this Act
 
@@ -74,28 +54,27 @@ In this Act, if not inconsistent with the context,—
 
 **Secretary** means the Secretary of a River Board
 
-<details><summary>Amendment history</summary>
-
-- Secretary: this definition was inserted, as from 22 October 1952, by [section 2(2)](../1952/48-river-boards-amendment-act-1952.md#DLM267009) River Boards Amendment Act 1952 (1952 No 48).
-
-</details>
-
 **Tidal lands** means such parts of the bed, shore, or banks of a tidal water as are covered and uncovered by the flow and ebb of the tide at ordinary spring tides
 
 **Tidal water** means any part of the sea or of a river within the ebb and flow of the tide at ordinary spring tides
 
 **Town lands** means all lands within a borough or town district or in that part of the district of a territorial authority that immediately before the constitution of the district was or formed part of a borough or town district.
 
+1884 No 49 s 3
+
 <details><summary>Amendment history</summary>
 
+- Clerk: this definition was repealed, as from 22 October 1952, by [section 2(1)](../1952/48-river-boards-amendment-act-1952.md#DLM267009) River Boards Amendment Act 1952 (1952 No 48).
+- Local authority: this definition was substituted, as from 1 April 1980, by [section 8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) Local Government Amendment Act 1979 (1979 No 59).
+- Local Authority: this definition was substituted, as from 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* [sections 273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+- Ratepayer: this definition was substituted, as from 28 June 1988, by section 208(1) Rating Powers Act 1988 (1988 No 97).
+- Ratepayer: this definition was substituted, as from 1 July 2003, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) Local Government (Rating) Act 2002 (2002 No 6). *See* [section 137(2)](../2002/6-local-government-rating-act-2002.md#DLM133500) of that Act as to the savings provision that provides that the changes apply for the purpose of rating in a financial year that begins on or after 1 July 2003.
+- Secretary: this definition was inserted, as from 22 October 1952, by [section 2(2)](../1952/48-river-boards-amendment-act-1952.md#DLM267009) River Boards Amendment Act 1952 (1952 No 48).
 - Town lands: this definition was substituted, as from 1 April 1980, by [section 8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) Local Government Amendment Act 1979 (1979 No 59).
 - Town lands: this definition was amended, as from 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84) by substituting the words “territorial authority” for the words “district council”. *See* [sections 273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+- Section 2 paragraph relating to **published**, and **publicly notified**, and **public notice**: repealed, on 6 June 2026, by [section 222](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1572296) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
 </details>
-
-When anything is required to be **published**, or **publicly notified**, or **public notice** of anything is to be given, it is meant that a notice thereof shall be published in some newspaper circulating in the county or river district; or, where there is no such newspaper, then that printed placards containing the notice shall be affixed to public places in the county or river district.
-
-1884 No 49 s 3
 
 <a id="DLM173208"></a>
 
@@ -637,7 +616,7 @@ During any vacancy in the Board the continuing members thereof shall have power 
 
 #### 36 Acting when disqualified
 
-Any person who acts as a member of the Board without being duly qualified, or after he has become disqualified or while on leave of absence pursuant to subsection (2) or subsection (3) of section 29 of this Act, shall incur a penalty not exceeding $100 for every such offence, to be recovered by any person, with costs of suit, in any Court of competent jurisdiction; and in any proceeding for the recovery of such penalty the burden of proving his qualification shall be on the person against whom such proceeding is taken.
+Any person who acts as a member of the Board without being duly qualified, or after he has become disqualified or while on leave of absence pursuant to subsection (2) or subsection (3) of [section 29](#DLM173277) of this Act, shall incur a penalty not exceeding $100 for every such offence, to be recovered by any person, with costs of suit, in any Court of competent jurisdiction; and in any proceeding for the recovery of such penalty the burden of proving his qualification shall be on the person against whom such proceeding is taken.
 
 1884 No 49 s 37
 
@@ -1750,12 +1729,13 @@ The Board may require from the Secretary, at any time and from time to time, a f
 
 (4) The Chairman shall endorse upon the statement, and the report on it, the fact that it has been considered by the Board and the date of the meeting at which it was so considered.
 
-(5) As soon as possible after the expiration of 2 months after any audited statement has been received by the Board, copies thereof and of the report of the Audit Office shall be made available for inspection at the office of the Board by any ratepayer, or any person holding any security charged upon the property of the Board, during office hours; and the Secretary shall forthwith give public notice in one or more newspapers circulating in the district that the statement and report are available as aforesaid.
+(5) As soon as possible after the expiration of 2 months after any audited statement has been received by the Board, copies thereof and of the report of the Audit Office shall be made available for inspection at the office of the Board by any ratepayer, or any person holding any security charged upon the property of the Board, during office hours; and the Secretary shall forthwith give public notice that the statement and report are available as aforesaid.
 
 <details><summary>Amendment history</summary>
 
 - Section 114 was substituted, as from 9 December 1976, by section 2(1) River Boards Amendment Act 1976 (1976 No 118).
 - The original subsection (3) was inserted, as from 2 November 1910, by [section 4](../1910/23-river-boards-amendment-act-1910.md#DLM176946) River Boards Amendment Act 1910 (1910 No 23).
+- Section 114(5): amended, on 6 June 2026, by [section 223](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1572297) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
 </details>
 
@@ -2037,6 +2017,8 @@ This is a consolidation of the River Boards Act 1908 that incorporates all the a
 This consolidation is not an official version of the legislation under [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
 
 ### 3 Amendments incorporated in this consolidation
+
+Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26): Part 26 [subpart 6](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1572298)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
