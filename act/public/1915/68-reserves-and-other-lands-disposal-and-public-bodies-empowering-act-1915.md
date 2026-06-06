@@ -9,9 +9,9 @@ assent: "1915-10-11"
 
 # Reserves and Other Lands Disposal and Public Bodies Empowering Act 1915
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1915/68-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1915.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1915/68-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1915.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1915/68-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1915.md) · [Official version](https://www.legislation.govt.nz/act/public/1915/68/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1915/68-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1915.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1915/68-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1915.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1915/68-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1915.md) · [Official version](https://www.legislation.govt.nz/act/public/1915/68/en/2026-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 6 June 2026
 
 **Assent:** 12 October 1915
 
@@ -313,7 +313,7 @@ Whereas Sections 162 and 163, Parish of Takapuna, in the Auckland Land District,
 
 <details><summary>Amendment history</summary>
 
-- Section 25 was repealed, as from 1 April 1925, by section 48(1) North Shore Boroughs (Auckland) Water-supply Act 1924 (1924 No 17(L)).
+- Section 25 was repealed, as from 1 April 1925, by section 48(1) North Shore Boroughs (Auckland) Water-supply Act 1924 (1924 No 17 (L)).
 
 </details>
 
@@ -323,7 +323,7 @@ Whereas Sections 162 and 163, Parish of Takapuna, in the Auckland Land District,
 
 #### 26 Section 26 of Reserves and other Lands Disposal and Public Bodies Empowering Act 1914, amended
 
-Subsection (4) of section 26 of the [Reserves and other Lands Disposal and Public Bodies Empowering Act 1914](../1914/70-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1914.md#DLM180921), is hereby amended by inserting, after the words “other land,” the words “or invested on first mortgage on freehold property or in New Zealand Government or municipal debentures or stock, such other land or investments.”
+Subsection (4) of [section 26](../1914/70-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1914.md#DLM180968) of the Reserves and other Lands Disposal and Public Bodies Empowering Act 1914, is hereby amended by inserting, after the words “other land,” the words “or invested on first mortgage on freehold property or in New Zealand Government or municipal debentures or stock, such other land or investments.”
 
 <a id="DLM186175"></a>
 
@@ -387,7 +387,7 @@ The Whakatane County Council and the Opotiki County Council, or either of them, 
 
 - Section 31 was amended, as from 6 November 1924, by [section 81(a)](../1924/55-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1924.md#DLM198767) Reserves and other Lands Disposal and Public Bodies Empowering Act 1924 (1924 No 55) by omitting from the preamble the words “under the Land Act”.
 - Subsection (1) was amended, as from 6 November 1924, by [section 81(b)](../1924/55-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1924.md#DLM198767) Reserves and other Lands Disposal and Public Bodies Empowering Act 1924 (1924 No 55) by inserting after the words “the Land Act 1908” the words “or under the Discharged Soldiers Settlement Act 1915”.
-- Section 31 was repealed, as from 1 October 1946, by section 18(1) Wairoa Harbour Act 1946 (1946 No 11(L)). *See* also section 18(2) of that Act which made provision, notwithstanding the repeal of section 31, for the continuation of payment of revenues, after deduction of expenses, from the land described by [section 31(2)](#DLM186179) to the Wairoa Harbour Account until the liquidation of the Board's indebtedness.
+- Section 31 was repealed, as from 1 October 1946, by section 18(1) Wairoa Harbour Act 1946 (1946 No 11 (L)). *See* also section 18(2) of that Act which made provision, notwithstanding the repeal of section 31, for the continuation of payment of revenues, after deduction of expenses, from the land described by [section 31(2)](#DLM186179) to the Wairoa Harbour Account until the liquidation of the Board's indebtedness.
 
 </details>
 
@@ -469,37 +469,13 @@ The portion of the block numbered 16 on the Government plan of the Waipukurau Di
 
 #### 38 Modifying agreements in Schedule to Port Ahuriri-Westshore Road and Railway Act 1914
 
-(1) Notwithstanding anything in the [Port Ahuriri-Westshore Road and Railway Act 1914](../../local/1914/22-port-ahuriri-westshore-road-and-railway-act-1914.md#DLM39592), or in any agreement set forth in the Schedule to that Act, or in any plan or specification referred to in any such agreement, the embankment and approaches referred to in Agreement No 1 set forth in the said Schedule may be constructed by the Napier Harbour Board on the site and in the manner indicated on the plans, conditions, and specifications marked PWD 37924A, and such last-mentioned plans and specifications shall be deemed substituted for the plans and specifications referred to in the said Agreement No 1.
-
-(2) Any additional cost incurred arising out of this modification of the said agreement, including the cost of land required for and the cost of the construction of the line between the points A-B and C-D as shown on the said plan, and including also the cost of lengthening the road-bridge over the Tutaekuri River on the Napier-Taradale Road to such extent as may be required to allow the full waterway required for the diversion of the said river as also shown on the said plan (such latter work to be done to the satisfaction of the local authority having control of the said road), shall be borne exclusively by the Napier Harbour Board.
-
-(3) On completion of the railway-line hereinbefore mentioned any land now occupied by the railway between the said points A and C which will not then be required shall be vested by the Governor in the Board for an estate in fee-simple.
-
-(4) *\[Repealed\]*
-
-(5) The Agreement No 2 referred to in the said Act shall, *mutatis mutandis*, apply to the works to be erected and constructed on the site agreed on pursuant to subsection (1) hereof as if they were erected and constructed on the site originally intended as set out in the said agreement.
-
-(6) The Hawke's Bay County Council, without taking the steps described in section 119 of the Public Works Act 1908, and without any other authority than this Act, shall be entitled to claim contribution towards the sum to be paid by the said Hawke's Bay County Council in respect of the cost of the works mentioned in the said Agreement No 2, and the maintenance of the surface of the road and footway mentioned in clause 4 of the said Agreement No 2, from such other local authorities other than the Napier Harbour Board, and in such proportions as such other local authorities are found in accordance with the next succeeding subsection to benefit by the execution of the said work.
-
-(7)
-
-- (a) The Minister of Public Works shall, on the application of the Hawke's Bay County Council, appoint some fit person or persons to inquire into and report to him what local authorities (if any) other than the said Hawke's Bay County Council will benefit by the construction of the works mentioned in the said Agreement No 2, and in what proportions and to what extent such other local authorities should contribute to the amount to be paid by the Hawke's Bay County Council in consideration of the execution of the said works and the maintenance charges mentioned in the last preceding subsection.
-- (b) The persons so appointed shall have and may exercise all the powers conferred on a Commission by the [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130).
-- (c) On receipt of the report of the Commission so appointed the Minister shall, by notice in the *Gazette*, declare what local authorities (other than the Napier Harbour Board) shall contribute to the amount to be paid by the Hawke's Bay County Council in respect of the said works, and the extent and proportion in which such amount and the aforesaid maintenance charges shall be borne by those local authorities in accordance with such report.
-
-(8) At any time after the completion of the said work the Hawke's Bay County Council may demand the amount of the contribution declared to be payable by each local authority, and if any such local authority does not, within one month from the date of such demand, satisfy the same, the Hawke's Bay County Council may recover the amount, or as much thereof as may be found to be payable, in any Court of competent jurisdiction, but the proportion to be paid as stated in the *Gazette* in pursuance of subsection (7) hereof shall be conclusive and binding on such Court.
-
-(9) For the purpose of providing the amount necessary to enable the Hawke's Bay County Council or any local authority to provide its contribution or to comply with any demand made under the last preceding subsection, such local authority may, by special order, raise a loan for the said amount for the whole or any specified part of its district in terms of section 16 of the Local Bodies Loans Act 1913, without taking any poll of the ratepayers thereon, and for that purpose and for the purpose of paying the interest on such loan and repaying the principal thereon such local authority shall have and may exercise all the powers of the Local Bodies Loans Act 1913, and all the provisions of that Act, where not inconsistent herewith, shall apply to such loan.
-
-(10) The Minister is empowered to make any further agreements with the Napier Harbour Board and the Hawke's Bay County Council which may be rendered necessary by modifications or variations in the works which may be required as their construction proceeds.
-
-(11) Subsection (2) of section four of the Port Ahuriri-Westshore Road and Railway Act 1914, is hereby repealed.
-
 <details><summary>Amendment history</summary>
 
-- Subsection (4) was repealed, as from 31 October 1917, by [section 45(5)](../1917/26-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1917.md#DLM189491) Reserves and other Lands Disposal and Public Bodies Empowering Act 1917 (1917 No 26).
+- Section 38: repealed, on 6 June 2026, by [section 185](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438284) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM186192"></a>
 
@@ -595,7 +571,7 @@ All that area in Block I, Mahoe Survey District, in the Taranaki Land District, 
 
 <details><summary>Amendment history</summary>
 
-- Section 46 was repealed, as from 1 April 1941, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1940/6-waitara-harbour-act-1940.md) Waitara Harbour Act 1940 (1940 No 6(L)).
+- Section 46 was repealed, as from 1 April 1941, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1940/6-waitara-harbour-act-1940.md) Waitara Harbour Act 1940 (1940 No 6 (L)).
 
 </details>
 
@@ -607,7 +583,7 @@ All that area in Block I, Mahoe Survey District, in the Taranaki Land District, 
 
 <details><summary>Amendment history</summary>
 
-- Section 47 was repealed, as from 1 October 1938, by [section 15](../../local/1938/9-opunake-harbour-act-1938.md#DLM50360) Opunake Harbour Act 1938 (1938 No 9(L)).
+- Section 47 was repealed, as from 1 October 1938, by [section 15](../../local/1938/9-opunake-harbour-act-1938.md#DLM50360) Opunake Harbour Act 1938 (1938 No 9 (L)).
 
 </details>
 
@@ -1404,7 +1380,7 @@ All that area in the Borough of New Plymouth, containing by admeasurement 3 rood
 
 <details><summary>Amendment history</summary>
 
-- Section 112 was repealed, as from 1 October 1940, by section 11(1) Mokau Harbour Act 1940 (1940 No 5(L)).
+- Section 112 was repealed, as from 1 October 1940, by section 11(1) Mokau Harbour Act 1940 (1940 No 5 (L)).
 
 </details>
 
@@ -1868,6 +1844,8 @@ This is a consolidation of the Reserves and Other Lands Disposal and Public Bodi
 This consolidation is not an official version of the legislation under [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
 
 ### 3 Amendments incorporated in this consolidation
+
+Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26): [section 185](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438284)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
