@@ -9,9 +9,9 @@ assent: "1974-11-08"
 
 # Local Government Act 1974
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/66-local-government-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/66-local-government-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/66-local-government-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/66/en/2025-08-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/66-local-government-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/66-local-government-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/66-local-government-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/66/en/2026-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 August 2025
+**Version as at:** 6 June 2026
 
 **Assent:** 8 November 1974
 
@@ -166,12 +166,7 @@ An Act to consolidate and amend the law relating to the reorganisation of the di
 
 **property** includes all real estate, and all personal estate, chattels, and effects, and all money and rates, whether in possession or reversion or recoverable by action or other legal proceeding, and the benefit of any contract or engagement, and every matter or thing the subject of property
 
-**public notice** means—
-
-- (a) a notice published in a newspaper circulating generally in the district to which the subject matter of the notice relates; or
-- (b) where there is no newspaper circulating generally in any district, a notice published on placards affixed to public places in the district to which the subject matter of the notice relates;—
-
-and **published** and **publicly notified** have corresponding meanings. A public notice setting forth the object, purport, or general effect of a document shall in any case be sufficient notice of that document
+**public notice** has the meaning given to it by [section 13](../2019/58-legislation-act-2019.md#DLM7298197) of the Legislation Act 2019
 
 **public office** or **office** means, in relation to any local authority, its principal or only public office
 
@@ -321,7 +316,7 @@ and **published** and **publicly notified** have corresponding meanings. A publi
 - Section 2(1) **principal local authority**: inserted, on 1 November 1989, by [section 2(10)](../1989/29-local-government-amendment-act-no-2-1989.md#DLM159208) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
 - Section 2(1) **principal officer**: repealed, on 19 January 1981, by [section 2(1)](../1980/82-local-government-amendment-act-1980.md#DLM38582) of the Local Government Amendment Act 1980 (1980 No 82).
 - Section 2(1) **property**: inserted, on 1 April 1978, by [section 7(2)](../1977/122-local-government-amendment-act-no-3-1977.md#DLM18559) of the Local Government Amendment Act (No 3) 1977 (1977 No 122).
-- Section 2(1) **public notice**: replaced, on 1 July 1992, by [section 2(5)](../1992/42-local-government-amendment-act-1992.md#DLM261633) of the Local Government Amendment Act 1992 (1992 No 42).
+- Section 2(1) **public notice**: replaced, on 6 June 2026, by [section 213](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1572284) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 2(1) **public office** or **office**: replaced, on 1 November 1989, by [section 2(11)](../1989/29-local-government-amendment-act-no-2-1989.md#DLM159208) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
 - Section 2(1) **public work**: inserted, on 1 April 1978, by [section 7(2)](../1977/122-local-government-amendment-act-no-3-1977.md#DLM18559) of the Local Government Amendment Act (No 3) 1977 (1977 No 122).
 - Section 2(1) **public work**: amended, on 1 February 1982, pursuant to [section 248(1)](../1981/35-public-works-act-1981.md#DLM48604) of the Public Works Act 1981 (1981 No 35).
@@ -7393,7 +7388,7 @@ provided that if the population of any component district is 7 500 or more, its 
 
 On the making of any alteration to the scale of tax to be levied in any tax area, the principal administrative officer of the distribution authority shall forthwith—
 
-- (a) give public notice, which shall be published in newspapers circulating in the tax area, in the form set out in [Schedule 8](#DLM425586), of the alteration of the tax, of the date on which it becomes effective, and of the tax area to which it applies; and
+- (a) give public notice in the form set out in [Schedule 8](#DLM425586), of the alteration of the tax, of the date on which it becomes effective, and of the tax area to which it applies; and
 - (b) send to every wholesale distributor at his head office for New Zealand a notice to the same effect; and
 - (c) send to the Secretary of Trade and Industry a notice to the same effect.
 
@@ -7403,6 +7398,7 @@ On the making of any alteration to the scale of tax to be levied in any tax area
 
 - Section 187: replaced, on 1 April 1978, by [section 2](../1977/122-local-government-amendment-act-no-3-1977.md#DLM18549) of the Local Government Amendment Act (No 3) 1977 (1977 No 122).
 - Section 187: amended, on 19 January 1981, pursuant to [section 2(2)](../1980/82-local-government-amendment-act-1980.md#DLM38582) of the Local Government Amendment Act 1980 (1980 No 82).
+- Section 187(a): amended, on 6 June 2026, by [section 214](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1572285) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
 </details>
 
@@ -15579,7 +15575,7 @@ applies to, or in respect of, any right to which subsection (1) applies.
 
 #### 517ZG Transfer of land
 
-(1) Nothing in [sections 40 to 42](../1981/35-public-works-act-1981.md#DLM46055) of the Public Works Act 1981 applies to the transfer by the local authority of any land or interest in land under this Part so long as the land or interest in land continues to be used for the purposes of a land drainage scheme or water race scheme, but, if all or any part of the land or interest in land is no longer required for such purposes, sections 40 and 41 of that Act apply to the land or interest no longer so required as if the owner of the land or interest were the local authority and the land or interest had not been transferred under this Part.
+(1) Nothing in [sections 40 to 42](../1981/35-public-works-act-1981.md#DLM46055) of the Public Works Act 1981 applies to the transfer by the local authority of any land or interest in land under this Part so long as the land or interest in land continues to be used for the purposes of a land drainage scheme or water race scheme, but, if all or any part of the land or interest in land is no longer required for such purposes, [sections 40](../1981/35-public-works-act-1981.md#DLM46055) and [41](../1981/35-public-works-act-1981.md#DLM46068) of that Act apply to the land or interest no longer so required as if the owner of the land or interest were the local authority and the land or interest had not been transferred under this Part.
 
 (2) The Registrar-General of Land must endorse on every record of title transferred to any person or group of persons under this Part, the effect of subsection (1).
 
@@ -23280,7 +23276,13 @@ Where it appears to the council that owing to climatic conditions the continued 
 
 #### 14
 
-Where a road is closed under [clause 13](#DLM425723), an appropriate notice shall be posted at every entry to the road affected, and shall also be published in a newspaper circulating in the district.
+Where a road is closed under [clause 13](#DLM425723), an appropriate notice shall be posted at every entry to the road affected, and shall also be publicly notified.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 10 clause 14: amended, on 6 June 2026, by [section 215](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1568737) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
 
 <a id="DLM425725"></a>
 
@@ -23378,7 +23380,13 @@ Given under my hand: \[*date*\]
 
 #### 1
 
-The council shall publish in the district a notice of its intention to fix the level, describing therein the road by name and situation, and the proposed level thereof, by reference to plans to be open for inspection at a place named in the notice.
+The council shall give public notice of its intention to fix the level, describing therein the road by name and situation, and the proposed level thereof, by reference to plans to be open for inspection at a place named in the notice.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 13 clause 1: amended, on 6 June 2026, by [section 216](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1568738) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
 
 <a id="DLM425741"></a>
 
@@ -23695,6 +23703,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26): Part 26 [subpart 4](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1572286)
 
 Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43): [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775)
 
