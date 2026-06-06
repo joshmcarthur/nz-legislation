@@ -9,9 +9,9 @@ assent: "2012-12-18"
 
 # Electronic Identity Verification Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/123-electronic-identity-verification-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/123-electronic-identity-verification-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/123-electronic-identity-verification-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/123/en/2023-06-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/123-electronic-identity-verification-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/123-electronic-identity-verification-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/123-electronic-identity-verification-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/123/en/2026-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 June 2023
+**Version as at:** 6 June 2026
 
 **Assent:** 18 December 2012
 
@@ -139,6 +139,18 @@ Sections 67 to 72 come into force 12 months after date of assent or earlier by O
 
 (6) This section is only a guide to the general scheme and effect of this Act.
 
+<a id="LMS1620823"></a>
+
+#### 5A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS1621218) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 5A: inserted, on 6 June 2026, by [section 36](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438038) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
+
 <a id="DLM1777811"></a>
 
 #### 6 Act binds the Crown
@@ -216,7 +228,7 @@ In this Act, unless the context otherwise requires,—
 - (c) a government department named in [Part 1](../1975/9-ombudsmen-act-1975.md#DLM431205) of Schedule 1 of the Ombudsmen Act 1975; and
 - (d) a Crown entity as defined in [section 10(1)](../2004/115-crown-entities-act-2004.md#DLM329649) of the Crown Entities Act 2004
 
-**participating agency** means a body, office, or officer declared by the Governor-General, by regulations made under [section 67](#DLM1777916), to be a participating agency for the purposes of this Act
+**participating agency** means a body, office, or officer declared by the Governor-General, by regulations made under [section 67](#DLM1777916) or by the chief executive under [section 52A](#LMS1620851), to be a participating agency for the purposes of this Act
 
 **personal information** has the meaning given to it by [section 7(1)](../2020/31-privacy-act-2020.md#LMS23312) of the Privacy Act 2020
 
@@ -271,6 +283,7 @@ In this Act, unless the context otherwise requires,—
 - Section 7 **electronic identity photograph**: inserted, on 16 December 2017, by [section 28(1)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962153) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 7 **identity-related information** paragraph (a)(i): amended, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Section 7 **organisation** paragraph (a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 7 **participating agency**: amended, on 6 June 2026, by [section 37](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438040) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 7 **personal information**: amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 7 **Privacy Commissioner**: amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 7 **record of usage history**: amended, on 16 December 2017, by [section 28(2)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962153) of the Electronic Interactions Reform Act 2017 (2017 No 50).
@@ -824,7 +837,9 @@ An application to the chief executive may be made for an electronic identity cre
 (1) This section applies if—
 
 - (a) an individual is under investigation for a specified offence; or
-- (b) the chief executive has reasonable grounds to believe that an individual is liable to prosecution, or is the subject of a charge, in respect of a specified offence.
+- (b) the chief executive has reasonable grounds to believe that an individual is liable to prosecution, or is the subject of a charge, in respect of a specified offence; or
+- (c) the department makes an error in processing an application; or
+- (d) the department requires more information in order to process an application.
 
 (2) The chief executive may suspend—
 
@@ -836,6 +851,13 @@ An application to the chief executive may be made for an electronic identity cre
 (4) An individual whose electronic identity credential is suspended may not apply for the credential to be renewed or for a further credential to be issued during the period of the suspension.
 
 (5) The suspension of an electronic identity credential does not affect its expiry.
+
+<details><summary>Amendment history</summary>
+
+- Section 34(1)(c): inserted, on 6 June 2026, by [section 38](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438041) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Section 34(1)(d): inserted, on 6 June 2026, by [section 38](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438041) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
 
 <a id="DLM1777887"></a>
 
@@ -1232,6 +1254,51 @@ The functions of the chief executive under this Act are the following:
 
 (2) For the purposes of the [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983) and the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784), a person or third party to whom this section applies is to be treated as part of the department when performing the chief executive's functions and duties, or exercising the chief executive's powers, under this Act.
 
+<a id="LMS1620851"></a>
+
+#### 52A Participating agencies
+
+(1) The chief executive may, on the application of a body, office, or officer, declare any of the following to be a participating agency for the purposes of this Act:
+
+- (a) a government department named in [Part 1](../1975/9-ombudsmen-act-1975.md#DLM431205) of Schedule 1 of the Ombudsmen Act 1975:
+- (b) an organisation named in [Part 2](../1975/9-ombudsmen-act-1975.md#DLM431296) of Schedule 1 of the Ombudsmen Act 1975:
+- (c) a local organisation named in [Part 3](../1975/9-ombudsmen-act-1975.md#DLM431685) of Schedule 1 of the Ombudsmen Act 1975:
+- (d) a court or tribunal specified in an order made under [section 6](../2016/52-electronic-courts-and-tribunals-act-2016.md#DLM6943528) of the Electronic Courts and Tribunals Act 2016:
+- (e) any other organisation, whether part of the State services or not:
+- (f) a statutory office or statutory officer established or appointed by or under an Act administered by a body referred to in paragraphs (a) to (e).
+
+(2) The chief executive may, by declaration,—
+
+- (a) on the application of a replacement body, office, or officer, replace a participating agency with another participating agency:
+- (b) replace the name of a participating agency and substitute another name in recognition of a change in the participating agency’s name:
+- (c) revoke a participating agency’s status as a participating agency.
+
+(3) The chief executive may make a declaration under subsection (1) or (2)(a) if satisfied it is appropriate to do so after having regard to the following:
+
+- (a) the nature of the proposed participating agency’s undertaking or activity and whether the proposed participating agency has a genuine need to become a participating agency in carrying out that undertaking or activity:
+- (b) the proposed participating agency’s policies and practices in relation to—
+  - (i) the security of information; and
+  - (ii) the privacy of individuals:
+- (c) any other matter that the chief executive considers to be relevant.
+
+(4) The chief executive may make a declaration under subsection (2)(c) if satisfied it is appropriate to do so, for any reason, including if—
+
+- (a) the agency has persistently failed to comply with—
+  - (i) the standards and specifications set by the chief executive under [section 47](#DLM1798208):
+  - (ii) a reporting requirement under [section 48](#DLM1798209); or
+- (b) the agency’s use of electronic identity credentials or electronic identity photographs has been suspended by the chief executive for an indefinite period under [section 49](#DLM1798210).
+
+(5) The chief executive must—
+
+- (a) maintain a list of participating agencies, including classes of bodies, offices, or officers that have been declared to be participating agencies under [section 67](#DLM1777916); and
+- (b) publish that list on an Internet site that is under the chief executive’s control in an electronic form that is publicly accessible (at all reasonable times) and free of charge.
+
+<details><summary>Amendment history</summary>
+
+- Section 52A: inserted, on 6 June 2026, by [section 39](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438043) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
+
 ### Reconsideration of decisions
 
 <a id="DLM3967942"></a>
@@ -1576,7 +1643,7 @@ The following provisions apply to the relationship between this Act and the [Off
 
 #### 67 Regulations relating to participating agencies
 
-(1) The Governor-General may, by Order in Council, make regulations declaring any of the following to be a participating agency for the purposes of this Act:
+(1) The Governor-General may, by Order in Council, make regulations declaring members of a class of any of the following to be participating agencies for the purposes of this Act:
 
 - (a) a government department named in [Part 1](../1975/9-ombudsmen-act-1975.md#DLM431205) of Schedule 1 of the Ombudsmen Act 1975:
 - (b) an organisation named in [Part 2](../1975/9-ombudsmen-act-1975.md#DLM431296) of Schedule 1 of the Ombudsmen Act 1975:
@@ -1585,16 +1652,11 @@ The following provisions apply to the relationship between this Act and the [Off
 - (d) any other organisation, whether part of the State services or not:
 - (e) a statutory office or statutory officer established or appointed by or under an Act administered by a body referred to in paragraphs (a) to (d).
 
-(2) The Governor-General may, by Order in Council, make regulations amending any regulations made under subsection (1) to—
+(2) *\[Repealed\]*
 
-- (a) add the name of a body, office, or officer declared to be a participating agency under that subsection:
-- (b) omit the name of a participating agency and substitute the name of another participating agency:
-- (c) omit the name of a participating agency and substitute another name in recognition of a change in the participating agency's name:
-- (d) omit the name of a participating agency.
+(3) *\[Repealed\]*
 
-(3) Regulations made under subsection (1) may specify a particular body, office, or officer or a class or classes of bodies, offices, or officers.
-
-(4) Regulations under subsection (2)(d) may be made only on the recommendation of the Minister made in accordance with [section 68](#DLM1777917).
+(4) *\[Repealed\]*
 
 (5) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -1610,7 +1672,11 @@ The following provisions apply to the relationship between this Act and the [Off
 
 <details><summary>Amendment history</summary>
 
+- Section 67(1): amended, on 6 June 2026, by [section 40(1)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438044) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 67(1)(ca): inserted, on 1 March 2017, by [section 34(2)](../2016/52-electronic-courts-and-tribunals-act-2016.md#DLM6943561) of the Electronic Courts and Tribunals Act 2016 (2016 No 52).
+- Section 67(2): repealed, on 6 June 2026, by [section 40(2)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438044) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Section 67(3): repealed, on 6 June 2026, by [section 40(2)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438044) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Section 67(4): repealed, on 6 June 2026, by [section 40(2)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438044) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 67(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -1619,18 +1685,13 @@ The following provisions apply to the relationship between this Act and the [Off
 
 #### 68 When Minister may recommend certain regulations relating to participating agencies
 
-The Minister may recommend the making of regulations under [section 67(2)(d)](#DLM1777916) to omit the name of a participating agency if, among other things,—
-
-- (a) the agency has persistently failed to comply with—
-  - (i) the standards and specifications set by the chief executive under [section 47](#DLM1798208):
-  - (ii) a reporting requirement under [section 48](#DLM1798209); or
-- (b) the agency's use of electronic identity credentials or electronic identity photographs has been suspended by the chief executive for an indefinite period under [section 49](#DLM1798210).
-
 <details><summary>Amendment history</summary>
 
-- Section 68(b): amended, on 16 December 2017, by [section 41](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962173) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 68: repealed, on 6 June 2026, by [section 41](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438045) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM3967946"></a>
 
@@ -1803,47 +1864,47 @@ The Minister may recommend the making of regulations under [section 67(2)(d)](#D
 
 ### Transitional provisions
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 6 June 2026, by [section 42](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438046) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
+
 <a id="DLM1777921"></a>
 
 #### 73 Pre-commencement electronic identity credential
 
-(1) This section applies to an electronic identity credential (a **pre-commencement electronic identity credential**) that—
+<details><summary>Amendment history</summary>
 
-- (a) was issued before the date of commencement of this section under an agreement between the department and any individual; and
-- (b) is current or suspended as at that date.
+- Section 73: repealed, on 6 June 2026, by [section 42](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438046) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
-(2) On and from the commencement of this section, a pre-commencement electronic identity credential must be treated as if it were an electronic identity credential that had been issued under this Act and, subject to subsection (3), the provisions of this Act apply accordingly with all necessary modifications.
+</details>
 
-(3) A pre-commencement electronic identity credential expires at the time at which it would have expired if this Act had not been enacted.
-
-(4) Without limiting subsection (2), a pre-commencement electronic identity credential may be renewed, amended, cancelled, suspended, revoked, or otherwise dealt with in accordance with this Act.
+*\[Repealed\]*
 
 <a id="DLM1777923"></a>
 
 #### 74 Existing application for pre-commencement electronic identity credential
 
-(1) This section applies to an application for a pre-commencement electronic identity credential to be issued that—
+<details><summary>Amendment history</summary>
 
-- (a) had been received by the Service before the date of commencement of this section; and
-- (b) had not been granted, refused, or withdrawn before that date.
+- Section 74: repealed, on 6 June 2026, by [section 42](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438046) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
-(2) On and from the commencement of this section, the application must be dealt with as if it were an application for an electronic identity credential to be issued under [section 28](#DLM1777881).
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM3967947"></a>
 
 #### 75 Pre-commencement third-party agreement
 
-(1) This section applies to an agreement (a **pre-commencement third-party agreement**)—
+<details><summary>Amendment history</summary>
 
-- (a) between the chief executive and a third party for the third party to perform the chief executive's functions and duties, or exercise the chief executive's powers, under this Act; and
-- (b) that was entered into before the date of commencement of this section; and
-- (c) that is in force as at that date.
+- Section 75: repealed, on 6 June 2026, by [section 42](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438046) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
-(2) On and from the commencement of this section,—
+</details>
 
-- (a) the pre-commencement third-party agreement must be treated as if it were an agreement entered into under [section 51(1)(b)](#DLM3967939) (except that section 51(2) does not apply); and
-- (b) a reference in this Act to an agreement entered into under that section must be taken to include a reference to the pre-commencement third-party agreement; and
-- (c) a reference in this Act to a third party must be taken to include the third party that entered into the pre-commencement third-party agreement.
+*\[Repealed\]*
 
 ### Consequential amendments
 
@@ -1856,6 +1917,73 @@ The enactments specified in [Schedule 2](#DLM3967954) are consequentially amende
 OIC SR 2013/8 2013-04-02
 
 [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902) [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) [Search and Surveillance Act 2012](24-search-and-surveillance-act-2012.md#DLM2136500) [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) [Customs and Excise Regulations 1996](../../../secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md#DLM220030)
+
+<a id="LMS1621218"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[s 5A](#LMS1620823)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 6 June 2026, by [section 43](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438047) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
+
+<a id="LMS1621217"></a>
+
+## Part 1 Provisions relating to Regulatory Systems (Internal Affairs) Amendment Act 2026
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 1: inserted, on 6 June 2026, by [section 43](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438047) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
+
+<a id="LMS1621214"></a>
+
+#### 1 Interpretation
+
+In this Part,—
+
+**amendment Act** means the [Regulatory Systems (Internal Affairs) Amendment Act 2026](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1437961)
+
+**commencement date** means the date on which the amendment Act comes into force under [section 2(1)](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1437992) of that Act
+
+**regulations** means the [Electronic Identity Verification Regulations 2013](../../../secondary-legislation/pco-drafted/2013/9-electronic-identity-verification-regulations-2013.md#DLM5025539).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 1: inserted, on 6 June 2026, by [section 43](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438047) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
+
+<a id="LMS1621215"></a>
+
+#### 2 Participating agencies
+
+Despite the revocation of [Schedule 1](../../../secondary-legislation/pco-drafted/2013/9-electronic-identity-verification-regulations-2013.md#DLM5025513) of the regulations by [section 46](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438051) of the amendment Act, the bodies, offices, and officers listed in that schedule immediately before its revocation must be treated as having been declared by the chief executive to be participating agencies under [section 52A(1)](#LMS1620851).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 2: inserted, on 6 June 2026, by [section 43](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438047) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
+
+<a id="LMS1621216"></a>
+
+#### 3 List of agencies published under section 52A
+
+The chief executive must publish the list of participating agencies required by [section 52A(5)](#LMS1620851) within 10 working days after the commencement date, and that list must include—
+
+- (a) the classes of bodies, offices, and officers declared to be participating agencies in [regulation 4](../../../secondary-legislation/pco-drafted/2013/9-electronic-identity-verification-regulations-2013.md#DLM5025524) of the regulations; and
+- (b) the bodies, offices, and officers listed in [Schedule 1](../../../secondary-legislation/pco-drafted/2013/9-electronic-identity-verification-regulations-2013.md#DLM5025513) of the regulations.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 3: inserted, on 6 June 2026, by [section 43](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438047) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+
+</details>
 
 <a id="DLM3967949"></a>
 
@@ -2128,6 +2256,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26): [Part 5](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438052)
 
 Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57): [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401)
 
