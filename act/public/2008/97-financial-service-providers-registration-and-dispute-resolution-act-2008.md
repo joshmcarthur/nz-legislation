@@ -9,9 +9,9 @@ assent: "2008-09-29"
 
 # Financial Service Providers (Registration and Dispute Resolution) Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/97/en/2025-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/97/en/2026-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 March 2025
+**Version as at:** 6 June 2026
 
 **Assent:** 29 September 2008
 
@@ -2199,6 +2199,7 @@ The purpose of this Part is to promote confidence in financial service providers
 - (a) whether the scheme has an appropriate purpose:
 - (b) whether the applicant has undertaken reasonable consultation on the scheme with members or potential members of the scheme, and persons (or their representatives) likely to be substantially affected by the scheme:
 - (c) whether the applicant has adequate funding to enable it to operate the scheme according to the scheme’s purpose and in accordance with the rules about the scheme:
+- (ca) whether the requirements prescribed under [section 79(1)(caa)](#DLM1109605) (if any) are complied with:
 - (d) whether the applicant’s directors and senior managers are competent to manage a dispute resolution scheme:
 - (da) whether the scheme will accept all types of financial service providers as members and, if not, whether there are other approved dispute resolution schemes that cover all types of financial service providers:
 - (e) whether the scheme is capable of resolving disputes about the types of financial services provided by the members or potential members of the scheme:
@@ -2223,6 +2224,7 @@ The purpose of this Part is to promote confidence in financial service providers
 
 <details><summary>Amendment history</summary>
 
+- Section 52(1)(ca): inserted, on 6 June 2026, by [section 4](../2026/30-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#LMS1012422) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2026 (2026 No 30).
 - Section 52(1)(da): inserted, on 1 July 2014, by [section 32](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109855) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 
 </details>
@@ -2263,7 +2265,7 @@ An applicant whose application has been rejected may at any time reapply under [
 
 (1) The Minister may withdraw the approval of an approved dispute resolution scheme after a notice period in accordance with [sections 57](#DLM1109570) and [58](#DLM1109571) for any or all of the following reasons:
 
-- (a) there has been a breach of a prescribed requirement:
+- (a) there has been a breach of a prescribed requirement (for example, a requirement under [section 79(1)(caa)](#DLM1109605)):
 - (b) there has been a failure to comply with the rules about the scheme:
 - (ba) the rules about the scheme do not, or no longer, comply with the requirements of [section 63](#DLM1109578):
 - (c) the person responsible for the scheme has not maintained or published a list of current members as required by [section 62](#DLM1109576):
@@ -2271,9 +2273,9 @@ An applicant whose application has been rejected may at any time reapply under [
 - (e) the person responsible for the scheme has not supplied the Minister with any of the following:
   - (i) an annual report as required by [section 68](#DLM1109583):
   - (ii) any further information requested by the Minister under [section 69](#DLM1585430):
-  - (iii) an independent review as required by the rule described in [section 63(1)(q)](#DLM1109578):
+  - (iii) *\[Repealed\]*
 - (f) the person responsible for the scheme has not notified the Minister in accordance with [section 65](#DLM1109580) before changing the rules about the scheme:
-- (g) the person responsible for the scheme has not complied with [section 67](#DLM1585429):
+- (g) the person responsible for the scheme has not complied with [section 67](#DLM1585429), [67D(1)](#LMS1620599), [67F](#LMS1620601), or [70](#DLM1109585):
 - (h) the scheme no longer satisfies the principles in [section 52(2)](#DLM1109563).
 
 (2) When considering whether to withdraw an approval, the Minister must have regard to the considerations referred to in [section 52(1)(a) to (g)](#DLM1109563) in light of the principles listed in section 52(2).
@@ -2291,8 +2293,10 @@ An applicant whose application has been rejected may at any time reapply under [
 
 <details><summary>Amendment history</summary>
 
+- Section 56(1)(a): amended, on 6 June 2026, by [section 5(1)](../2026/30-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#LMS997395) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2026 (2026 No 30).
 - Section 56(1)(ba): inserted, on 1 July 2014, by [section 33(1)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109856) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
-- Section 56(1)(e)(iii): amended, on 1 July 2014, by [section 33(2)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109856) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 56(1)(e)(iii): repealed, on 6 June 2026, by [section 5(2)](../2026/30-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#LMS997395) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2026 (2026 No 30).
+- Section 56(1)(g): amended, on 6 June 2026, by [section 5(3)](../2026/30-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#LMS997395) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2026 (2026 No 30).
 - Section 56(3A): inserted, on 1 July 2014, by [section 33(3)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109856) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 
 </details>
@@ -2418,7 +2422,7 @@ The person responsible for an approved dispute resolution scheme must maintain a
 - (n) that a resolution of a complaint about a member of the scheme is binding on the complainant concerned, if the complainant accepts the resolution:
 - (o) that the complainant may take alternative court action against the member at any time, including if the complainant rejects the resolution:
 - (p) that the scheme may cease investigating and resolving a complaint if the complainant takes alternative court action against the member:
-- (q) that an independent review of the scheme must occur at least once every 5 years after the date of the scheme’s approval and must be supplied to the Minister within 3 months of completion:
+- (q) *\[Repealed\]*
 - (r) that the person responsible for the scheme and the scheme’s members must inform the people referred to in paragraph (c) about the scheme:
 - (s) any other prescribed matters.
 
@@ -2435,6 +2439,7 @@ The person responsible for an approved dispute resolution scheme must maintain a
 - Section 63(1)(ba): inserted, on 1 July 2014, by [section 36(3)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109860) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 63(1)(g): replaced, on 1 July 2014, by [section 36(4)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109860) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 63(1)(k): repealed, on 1 July 2014, by [section 36(5)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109860) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 63(1)(q): repealed, on 6 June 2026, by [section 6](../2026/30-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#LMS997396) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2026 (2026 No 30).
 - Section 63(1)(s): inserted, on 1 July 2014, by [section 36(6)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109860) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 63(2): inserted, on 1 July 2014, by [section 36(7)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109860) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 63(3): inserted, on 1 July 2014, by [section 36(7)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109860) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
@@ -2528,13 +2533,121 @@ The person responsible for an approved dispute resolution scheme must notify the
 
 </details>
 
+### Independent review
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 6 June 2026, by [section 7](../2026/30-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#LMS997406) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2026 (2026 No 30).
+
+</details>
+
+<a id="LMS1620597"></a>
+
+#### 67B Independent reviews of schemes
+
+(1) The Minister may require that an independent review of 1 or more approved dispute resolution schemes be carried out by giving a written notice to the persons responsible for those schemes.
+
+(2) The notice may provide for the manner in which the review must be carried out, including providing for any of the following matters:
+
+- (a) when and how the review must be carried out:
+- (b) the reviewer:
+- (c) the terms of reference for the review:
+- (d) requirements for the form and content of the report on the review and for when the report must be given to the Minister:
+- (e) requirements for the persons responsible for the schemes to pay fees and expenses to the reviewer (including providing for how those fees and expenses are to be ascertained and for the share of each of those persons).
+
+(3) The Minister may appoint as the reviewer any person who, in the Minister’s opinion, has the appropriate knowledge, skills, and experience to carry out the review.
+
+(4) The appointment must be made by written notice to the reviewer.
+
+(5) The Minister must ensure that each approved dispute resolution scheme is reviewed under this section at least once every 5 years.
+
+(6) In this section and [sections 67D](#LMS1620599) and [67E](#LMS1620600), **reviewer** means the person appointed under subsection (3).
+
+<details><summary>Amendment history</summary>
+
+- Section 67B: inserted, on 6 June 2026, by [section 7](../2026/30-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#LMS997406) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2026 (2026 No 30).
+
+</details>
+
+<a id="LMS1620598"></a>
+
+#### 67C Minister must consult person responsible for scheme
+
+The Minister must consult the person responsible for a scheme before giving them a notice under [section 67B](#LMS1620597).
+
+<details><summary>Amendment history</summary>
+
+- Section 67C: inserted, on 6 June 2026, by [section 7](../2026/30-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#LMS997406) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2026 (2026 No 30).
+
+</details>
+
+<a id="LMS1620599"></a>
+
+#### 67D Reasonable assistance and payment of fees and expenses
+
+(1) The person responsible for a scheme—
+
+- (a) must give all reasonable assistance to the reviewer to enable the review to be carried out; and
+- (b) must not hinder, obstruct, or delay the reviewer in carrying out the review.
+
+(2) The person responsible for a scheme must pay any fee or expense in accordance with a requirement under [section 67B(2)(e)](#LMS1620597).
+
+(3) Any amount of a fee or an expense payable to a reviewer is recoverable in any court of competent jurisdiction as a debt due to the reviewer.
+
+<details><summary>Amendment history</summary>
+
+- Section 67D: inserted, on 6 June 2026, by [section 7](../2026/30-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#LMS997406) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2026 (2026 No 30).
+
+</details>
+
+<a id="LMS1620600"></a>
+
+#### 67E Report on review
+
+The reviewer must, as soon as practicable after completing a report on a review, give a copy of the report to the Minister and to each person responsible for a scheme to which the review relates.
+
+<details><summary>Amendment history</summary>
+
+- Section 67E: inserted, on 6 June 2026, by [section 7](../2026/30-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#LMS997406) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2026 (2026 No 30).
+
+</details>
+
+<a id="LMS1620601"></a>
+
+#### 67F Person responsible for scheme must respond to report
+
+(1) The person responsible for a scheme must, within 3 months after receiving a copy of the report under [section 67E](#LMS1620600), give a written notice to the Minister setting out how they have addressed, or intend to address, the recommendations contained in the report (including reasons for that response).
+
+(2) The person responsible for a scheme must, within 5 working days after giving the notice to the Minister, publish the following on an Internet site that is publicly available (at all reasonable times):
+
+- (a) the notice; and
+- (b) the report received under [section 67E](#LMS1620600).
+
+<details><summary>Amendment history</summary>
+
+- Section 67F: inserted, on 6 June 2026, by [section 7](../2026/30-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#LMS997406) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2026 (2026 No 30).
+
+</details>
+
 ### Annual reports and information requests by Minister
 
 <a id="DLM1109583"></a>
 
 #### 68 Annual report
 
-The person responsible for an approved dispute resolution scheme must supply to the Minister, within 3 months after the end of the financial year applying to the scheme, an annual report containing prescribed information about the scheme in relation to that financial year.
+(1) The person responsible for an approved dispute resolution scheme must supply to the Minister, within 3 months after the end of the financial year applying to the scheme, an annual report about the scheme’s operation in relation to that financial year.
+
+(2) The report must include—
+
+- (a) information about complaints received during the financial year; and
+- (b) information about any independent review under [section 67B](#LMS1620597) if a report on the review was received under [section 67E](#LMS1620600) during the financial year; and
+- (c) the information about the scheme that is prescribed by the regulations (if any).
+
+<details><summary>Amendment history</summary>
+
+- Section 68: replaced, on 6 June 2026, by [section 8](../2026/30-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#LMS1023500) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2026 (2026 No 30).
+
+</details>
 
 <a id="DLM1585430"></a>
 
@@ -2543,24 +2656,35 @@ The person responsible for an approved dispute resolution scheme must supply to 
 (1) The person responsible for an approved dispute resolution scheme must supply to the Minister—
 
 - (a) any further information requested by the Minister about the information that is required by regulations to be in an annual report; and
-- (b) any information requested by the Minister about the scheme's compliance with the principles listed in [section 52(2)](#DLM1109563).
+- (b) any information requested by the Minister about the scheme's compliance with the principles listed in [section 52(2)](#DLM1109563); and
+- (c) any further information requested by the Minister in connection with a notice given under [section 67F](#LMS1620601).
+
+(1A) The person responsible for an approved dispute resolution scheme must supply the requested information within the time and in the manner specified by the Minister.
 
 (2) In supplying the information to the Minister, the person must disclose personal information in accordance with the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193) and protect information that is subject to an obligation of confidentiality.
 
 <details><summary>Amendment history</summary>
 
+- Section 69(1)(c): inserted, on 6 June 2026, by [section 9(1)](../2026/30-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#LMS1012410) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2026 (2026 No 30).
+- Section 69(1A): inserted, on 6 June 2026, by [section 9(2)](../2026/30-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#LMS1012410) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2026 (2026 No 30).
 - Section 69(2): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
 <a id="DLM1109585"></a>
 
-#### 70 Annual report and information requested by Minister to be publicly available
+#### 70 Annual report to be publicly available
 
 The person responsible for an approved dispute resolution scheme must make copies of its annual report available for inspection by the public, free of charge,—
 
 - (a) at the scheme’s head office (during ordinary office hours); and
 - (b) on an Internet site in an electronic form that is publicly available (at all reasonable times).
+
+<details><summary>Amendment history</summary>
+
+- Section 70 heading: amended, on 6 June 2026, by [section 10](../2026/30-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#LMS1012412) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2026 (2026 No 30).
+
+</details>
 
 <a id="DLM1109586"></a>
 
@@ -2747,13 +2871,15 @@ The person responsible for an approved dispute resolution scheme must make copie
 - (aa) providing rules for an interim dispute resolution scheme:
 - (b) prescribing the information or documents to be supplied to the Minister as part of an application under this Part:
 - (c) prescribing processes for applications for the approval of dispute resolution schemes:
+- (caa) prescribing requirements for the membership of the board or other governing body of the person responsible for an approved dispute resolution scheme, for its chairperson, and for any deputy or acting chairperson, including prescribing any of the following:
+  - (i) requirements for the knowledge, skills, and experience of members (*see* subsection (1BA)):
+  - (ii) grounds for disqualifying a person from being a member (*see* subsection (1BA)):
+  - (iii) requirements to ensure that the board or other governing body is reasonably independent of any financial service provider or group of financial service providers (for example, limits on the number or proportion of members of the board or governing body who may represent, or promote the interests or views of, any industry participants):
 - (ca) prescribing matters for the purposes of [section 63(1)(g)(ii) and (s)](#DLM1109578):
 - (cb) prescribing provisions to be implied into rules about approved dispute resolution schemes:
 - (d) prescribing rules for a class of approved dispute resolution scheme or for all approved dispute resolution schemes in the event that approval of those schemes is withdrawn:
 - (da) prescribing matters for the purposes of [section 67(1)(f)](#DLM1585429), including the circumstances in which information must be provided under that paragraph, the information that must be provided, and to whom and the manner in which it must be provided:
-- (e) prescribing the information that must be included in every annual report supplied in accordance with [section 68](#DLM1109583), which must include—
-  - (i) information about any independent review that occurred within the previous 12 months; and
-  - (ii) information about a scheme’s operation (including complaints received):
+- (e) *\[Repealed\]*
 - (f) prescribing fees payable in respect of any matter under this Part or the manner in which fees may be calculated:
 - (g) providing for any other matters contemplated by this Part, necessary for its administration, or necessary for giving it full effect.
 
@@ -2771,7 +2897,9 @@ The person responsible for an approved dispute resolution scheme must make copie
   - (iv) the rules of the interim dispute resolution scheme will comply with [section 63](#DLM1109578); and
 - (b) has consulted the FMA and any other persons that the Minister considers are likely to be substantially affected by the establishment of an interim dispute resolution scheme.
 
-(1C) The Minister must not recommend the making of regulations under subsection (1)(ca) or (cb) unless the Minister has consulted the FMA and any other persons that the Minister considers are likely to be substantially affected by the regulations.
+(1BA) The matters referred to in subsection (1)(caa)(i) and (ii) may be specified for 1 or more members or for the board or other governing body as a group.
+
+(1C) The Minister must not recommend the making of regulations under subsection (1)(caa), (ca), or (cb) unless the Minister has consulted the FMA and any other persons that the Minister considers are likely to be substantially affected by the regulations.
 
 (1D) However, a failure to consult with the persons referred to in subsection (1B)(b) or (1C) does not affect the validity of the regulations.
 
@@ -2817,15 +2945,37 @@ The person responsible for an approved dispute resolution scheme must make copie
 - Section 79(1)(a): replaced, on 1 July 2010, by [section 35(2)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053689) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 79(1)(a): amended, on 7 June 2014, by [section 43(1)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109868) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 79(1)(aa): inserted, on 7 June 2014, by [section 43(2)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109868) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 79(1)(caa): inserted, on 6 June 2026, by [section 11(1)](../2026/30-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#LMS1012420) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2026 (2026 No 30).
 - Section 79(1)(ca): inserted, on 7 June 2014, by [section 43(3)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109868) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 79(1)(cb): inserted, on 7 June 2014, by [section 43(3)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109868) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 79(1)(da): inserted, on 9 April 2019, by [section 94](../2019/8-financial-services-legislation-amendment-act-2019.md#LMS50860) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 79(1)(e): repealed, on 6 June 2026, by [section 11(2)](../2026/30-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#LMS1012420) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2026 (2026 No 30).
 - Section 79(1A): inserted, on 1 July 2010, by [section 35(3)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053689) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 79(1B): inserted, on 7 June 2014, by [section 43(4)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109868) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 79(1BA): inserted, on 6 June 2026, by [section 11(3)](../2026/30-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#LMS1012420) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2026 (2026 No 30).
 - Section 79(1C): inserted, on 7 June 2014, by [section 43(4)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109868) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 79(1C): amended, on 6 June 2026, by [section 11(4)](../2026/30-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#LMS1012420) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2026 (2026 No 30).
 - Section 79(1D): inserted, on 7 June 2014, by [section 43(4)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109868) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 79(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 79(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
+<a id="LMS1620629"></a>
+
+#### 79AAA Validity of appointments and acts not affected by failure to comply with regulations
+
+(1) The validity of the following is not affected by any failure to comply with a requirement prescribed under [section 79(1)(caa)](#DLM1109605):
+
+- (a) the appointment of a person as a member, chairperson, or deputy or acting chairperson of a board:
+- (b) the acts of a board:
+- (c) the acts of a person as a member, chairperson, or deputy or acting chairperson of a board.
+
+(2) In this section, **board** means the board or other governing body of the person responsible for an approved dispute resolution scheme.
+
+<details><summary>Amendment history</summary>
+
+- Section 79AAA: inserted, on 6 June 2026, by [section 12](../2026/30-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#LMS1018134) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2026 (2026 No 30).
 
 </details>
 
@@ -3069,6 +3219,31 @@ The enactment specified in [Schedule 1](#DLM1109607) is amended in the manner in
 
 </details>
 
+<a id="LMS1620635"></a>
+
+## Part 3 Provision relating to Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2026
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 3: inserted, on 6 June 2026, by [section 13(a)](../2026/30-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#LMS997408) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2026 (2026 No 30).
+
+</details>
+
+<a id="LMS1620634"></a>
+
+#### 5 Changes to remove rules about independent reviews do not need to be notified or considered
+
+[Sections 65](#DLM1109580) and [66](#DLM1109581) do not apply to any of the following changes to the rules about a dispute resolution scheme:
+
+- (a) a change to remove rules that provide for, or set out, matters for the purposes of [section 63(1)(q)](#DLM1109578) (as in force before its repeal):
+- (b) a change that is consequential on a change referred to in paragraph (a).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 5: inserted, on 6 June 2026, by [section 13(a)](../2026/30-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#LMS997408) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2026 (2026 No 30).
+
+</details>
+
 <a id="DLM1109607"></a>
 
 ## Schedule 1 Consequential amendment
@@ -3139,6 +3314,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2026](../2026/30-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#LMS997387) (2026 No 30)
 
 Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11): [Part 11](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS563313)
 
