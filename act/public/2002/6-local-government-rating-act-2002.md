@@ -9,9 +9,9 @@ assent: "2002-03-30"
 
 # Local Government (Rating) Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/6-local-government-rating-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/6-local-government-rating-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/6-local-government-rating-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/6/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/6-local-government-rating-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/6-local-government-rating-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/6-local-government-rating-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/6/en/2026-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 November 2025
+**Version as at:** 6 June 2026
 
 **Assent:** 30 March 2002
 
@@ -187,11 +187,6 @@ In this Act, unless the context otherwise requires,—
 
 **postponement policy** means a policy under [section 110](84-local-government-act-2002.md#DLM172374) of the Local Government Act 2002
 
-**public notice** means—
-
-- (a) a notice published in a newspaper circulating generally in the district; or
-- (b) if there is no newspaper in general circulation in a district, a notice exhibited on placards that are affixed in public places in the district to which the subject matter of the notice relates
-
 **Public Trust** has the same meaning as in the [Public Trust Act 2001](../2001/100-public-trust-act-2001.md#DLM122998)
 
 **rate**—
@@ -262,6 +257,7 @@ In this Act, unless the context otherwise requires,—
 - Section 5 **person actually using land**: repealed, on 1 July 2021, pursuant to [section 45(2)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS290570) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
 - Section 5 **person actually using land** or **person actually using a rating unit**: inserted, on 1 July 2021, by [section 6(1)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS291581) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
 - Section 5 **postponement policy**: substituted, on 1 July 2003, by [section 262](84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 5 **public notice**: repealed, on 6 June 2026, by [section 218](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1572289) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Section 5 **rate** paragraph (b): amended, on 28 June 2006, by [section 4(2)](../2006/28-local-government-rating-amendment-act-2006.md#DLM374303) of the Local Government (Rating) Amendment Act 2006 (2006 No 28).
 - Section 5 **rate** paragraph (c): added, on 28 June 2006, by [section 4(2)](../2006/28-local-government-rating-amendment-act-2006.md#DLM374303) of the Local Government (Rating) Amendment Act 2006 (2006 No 28).
 - Section 5 **rates assessment**: amended, on 1 July 2021, by [section 6(2)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS291581) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
@@ -5843,6 +5839,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26): [section 218](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1572289)
 
 Statutes Amendment Act 2025 (2025 No 74): [Part 25](../2025/74-statutes-amendment-act-2025.md#LMS990743)
 
