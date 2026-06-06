@@ -9,9 +9,9 @@ assent: "1975-06-26"
 
 # Ombudsmen Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2026-05-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2026-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 May 2026
+**Version as at:** 6 June 2026
 
 **Assent:** 26 June 1975
 
@@ -1408,6 +1408,8 @@ Children’s Commissioner
 
 Civil Aviation Authority of New Zealand
 
+Classification Office
+
 Climate Change Commission
 
 Code administrator appointed under [subpart 7](../2020/38-education-and-training-act-2020.md#LMS267266) of Part 5 of the Education and Training Act 2020
@@ -1584,8 +1586,6 @@ New Zealand Transport Agency
 
 New Zealand Walking Access Commission
 
-Office of Film and Literature Classification
-
 Pacific Islands Polynesian Education Foundation Board
 
 Parliamentary Service
@@ -1724,6 +1724,7 @@ WorkSafe New Zealand
 - Schedule 1 Part 2 Children’s Commissioner: inserted, on 1 August 2025, by [section 25](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002891) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
 - Schedule 1 Part 2 Children's Health Camps Board: repealed, on 1 April 2000, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/141-childrens-health-camps-board-dissolution-act-1999.md) of the Children's Health Camps Board Dissolution Act 1999 (1999 No 141).
 - Schedule 1 Part 2 Civil Aviation Authority of New Zealand: inserted, on 10 August 1992, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Schedule 1 Part 2 Classification Office: inserted, on 6 June 2026, by [section 87](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438126) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Schedule 1 Part 2 Climate Change Commission: inserted, on 14 November 2019, by [section 12](../2019/61-climate-change-response-zero-carbon-amendment-act-2019.md#LMS183854) of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
 - Schedule 1 Part 2 Coal Corporation of New Zealand Limited: repealed, on 24 October 1997, by [clause 3](../../../secondary-legislation/pco-drafted/1997/277-state-owned-enterprises-solid-energy-new-zealand-limited-order-1997.md#DLM239992) of the State-Owned Enterprises (Solid Energy New Zealand Limited) Order 1997 (SR 1997/277).
 - Schedule 1 Part 2 Code administrator appointed under subpart 7 of Part 5 of the Education and Training Act 2020: inserted, on 1 August 2022, by [section 78](../2022/38-education-and-training-amendment-act-2022.md#LMS608113) of the Education and Training Amendment Act 2022 (2022 No 38).
@@ -1917,7 +1918,7 @@ WorkSafe New Zealand
 - Schedule 1 Part 2 New Zealand Transport Agency: inserted, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Schedule 1 Part 2 New Zealand Venture Investment Fund Limited: repealed, on 27 November 2025, by [section 49](../2025/74-statutes-amendment-act-2025.md#LMS990656) of the Statutes Amendment Act 2025 (2025 No 74).
 - Schedule 1 Part 2 New Zealand Walking Access Commission: inserted, on 30 September 2008, by [section 82](../2008/101-walking-access-act-2008.md#DLM1244216) of the Walking Access Act 2008 (2008 No 101).
-- Schedule 1 Part 2 Office of Film and Literature Classification: inserted, on 1 October 1994, by [section 150(1)](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314425) of the Films, Videos, and Publications Classification Act 1993 (1993 No 94).
+- Schedule 1 Part 2 Office of Film and Literature Classification: repealed, on 6 June 2026, by [section 87](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438126) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Schedule 1 Part 2 Parent Advocacy Council: repealed, on 1 January 2003, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171048) of the Ombudsmen (Schedule 1) Order 2002 (SR 2002/385).
 - Schedule 1 Part 2 Parliamentary Service: inserted, on 1 July 2000, by [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/17-parliamentary-service-act-2000.md) of the Parliamentary Service Act 2000 (2000 No 17).
 - Schedule 1 Part 2 Parliamentary Service Commission: repealed, on 1 July 2000, by [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/17-parliamentary-service-act-2000.md) of the Parliamentary Service Act 2000 (2000 No 17).
@@ -2338,6 +2339,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26): [section 87](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438126)
 
 Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15): [section 23](../2026/15-local-government-auckland-council-transport-governance-amendment-act-2026.md#LMS1444726)
 
