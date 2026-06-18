@@ -10,9 +10,9 @@ gazetted: "1995-09-07"
 
 # Births, Deaths, Marriages, and Relationships Registration (Fees) Regulations 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/185-births-deaths-and-marriages-registration-fees-regulations-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/185-births-deaths-and-marriages-registration-fees-regulations-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/185-births-deaths-and-marriages-registration-fees-regulations-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/185/en/2023-07-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/185-births-deaths-and-marriages-registration-fees-regulations-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/185-births-deaths-and-marriages-registration-fees-regulations-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/185-births-deaths-and-marriages-registration-fees-regulations-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/185/en/2026-06-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 July 2023
+**Version as at:** 18 June 2026
 
 **Former title:** Births, Deaths, and Marriages Registration (Fees) Regulations 1995
 
@@ -77,7 +77,13 @@ There shall be paid to the Registrar-General or, as the case requires, to a Regi
 
 #### 3 Amount of goods and services tax included
 
-The fees prescribed by these regulations are inclusive of goods and services tax under the [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md#DLM81034).
+The fees prescribed by these regulations are exclusive of goods and services tax under the [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md#DLM81034).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3: amended, on 18 June 2026, by [regulation 4](../2026/128-births-deaths-marriages-and-relationships-registration-fees-amendment.md#LMS1603264) of the Births, Deaths, Marriages, and Relationships Registration (Fees) Amendment Regulations 2026 (SL 2026/128).
+
+</details>
 
 <a id="DLM204755"></a>
 
@@ -87,101 +93,93 @@ The Births and Deaths Registration (Fees) Regulations 1989 (SR 1989/319) and Bir
 
 <a id="DLM204757"></a>
 
-## Schedule Fees to be paid under Births, Deaths, Marriages, and Relationships Registration Act 2021 (inclusive of GST)
+## Schedule 1 Fees
 
 [r 2](#DLM204753)
 
 <details><summary>Amendment history</summary>
 
-- Schedule: substituted, on 3 October 2001, by [regulation 3](../2001/297-births-deaths-and-marriages-registration-fees-amendment-regulations-2001.md#DLM86282) of the Births, Deaths, and Marriages Registration (Fees) Amendment Regulations 2001 (SR 2001/297).
-- Schedule heading: amended, on 15 June 2023, by [section 147](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
-- Schedule heading: amended, on 24 January 2009, by [section 49(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Schedule 1: replaced, on 18 June 2026, by [regulation 5](../2026/128-births-deaths-marriages-and-relationships-registration-fees-amendment.md#LMS1603265) of the Births, Deaths, Marriages, and Relationships Registration (Fees) Amendment Regulations 2026 (SL 2026/128).
 
 </details>
 
-| **No** | **Matter** | **Fee**<br>**($)** |
+<a id="LMS1624285"></a>
+
+#### Table 1 Fees payable for various matters on or after 18 June 2026 and before close of 15 June 2027
+
+| **No** | **Matter** | **Fee ($)** |
 | --- | --- | --- |
-| 1 | Search in respect of event under 1 name for a given year (plus year either side) | 25.00 |
-| 2 | Continuation of search at the same time for each event under 1 name for each additional year | 1.00 |
-| 3 | Inspection of any document | 25.00 |
-| 4 | Copy of any document | 25.00 |
-| 5 | Electronic printout of any document | 25.00 |
-| 6 | Certificate other than a decorative certificate | 33.00 |
-| 6A | Decorative certificate (if available) | 35.00 |
-| 6B | Certificate and decorative certificate (if available) for the same birth, death, marriage, or civil union if both certificates are requested in the same application | 55.00 |
-| 7 | Certified copy of deed poll | 25.00 |
-| 8 | *\[Revoked\]* |  |
-| 9 | Change of child's name within 2 years of birth | 55.00 |
-| 10 | Change of name | 170.00 |
-| 11 | *\[Revoked\]* |  |
-| 12 | Change of name in relation to marriage or civil union | 55.00 |
-| 13 | Registering nominated sex | 55.00 |
-| 14 | Verification of death of adopted person, adoptive parents, or adopted person's natural parents | 55.00 |
-| 15 | *\[Revoked\]* |  |
-| 16 | Deposit of overseas death certificate | 55.00 |
-| 17 | Statement of recorded information about an overseas death | 25.00 |
-| 18 | Verification when correct year given of information contained in an entry | 25.00 |
-| 18A | Deposit of overseas divorce or dissolution certificate | 55.00 |
-| 18B | Request for statement whether certificate or information received in relation to overseas divorce or dissolution | 25.00 |
-| 19 | *\[Revoked\]* |  |
-| 20 | *\[Revoked\]* |  |
-| 21 | *\[Revoked\]* |  |
-| 22 | *\[Revoked\]* |  |
-| 23 | *\[Revoked\]* |  |
-| 24 | *\[Revoked\]* |  |
-| 24A | *\[Revoked\]* |  |
-| 25 | *\[Revoked\]* |  |
-| 26 | *\[Revoked\]* |  |
-| 27 | *\[Revoked\]* |  |
-| 28 | *\[Revoked\]* |  |
-| 29 | *\[Revoked\]* |  |
-| 30 | *\[Revoked\]* |  |
-| 31 | *\[Revoked\]* |  |
+| 1 | Search in respect of event under 1 name for a given year (plus year either side) | 22.61 |
+| 2 | Continuation of search at the same time for each event under 1 name for each additional year | 0.87 |
+| 3 | Inspection of any document | 22.61 |
+| 4 | Copy of any document | 22.61 |
+| 5 | Electronic printout of any document | 22.61 |
+| 6 | Certificate other than a decorative certificate | 30.43 |
+| 7 | Decorative certificate (if available) | 32.17 |
+| 8 | Certificate and decorative certificate (if available) for the same birth, death, marriage, or civil union if both certificates are requested in the same application | 50.43 |
+| 9 | Certified copy of deed poll | 22.61 |
+| 10 | Change of child’s name within 2 years of birth | 50.43 |
+| 11 | Change of name | 156.52 |
+| 12 | Change of name in relation to marriage or civil union | 50.43 |
+| 13 | Registering nominated sex | 50.43 |
+| 14 | Verification of death of adopted persons, adoptive parents, or adopted person’s natural parents | 50.43 |
+| 15 | Deposit of overseas death certificate | 50.43 |
+| 16 | Statement of recorded information about an overseas death | 22.61 |
+| 17 | Verification when correct year given of information contained in an entry | 22.61 |
+| 18 | Deposit of overseas divorce or dissolution certificate | 50.43 |
+| 19 | Request for statement whether certificate or information received in relation to overseas divorce or dissolution | 22.61 |
 
-<details><summary>Amendment history</summary>
+<a id="LMS1624287"></a>
 
-- Schedule item 1: amended, on 22 May 2017, by [regulation 4(a)](../2017/78-births-deaths-marriages-and-relationships-registration-fees-amendment.md#DLM7209508) of the Births, Deaths, Marriages, and Relationships Registration (Fees) Amendment Regulations 2017 (LI 2017/78).
-- Schedule item 1: amended, on 24 January 2009, by [section 49(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Schedule item 3: amended, on 22 May 2017, by [regulation 4(b)](../2017/78-births-deaths-marriages-and-relationships-registration-fees-amendment.md#DLM7209508) of the Births, Deaths, Marriages, and Relationships Registration (Fees) Amendment Regulations 2017 (LI 2017/78).
-- Schedule item 4: amended, on 22 May 2017, by [regulation 4(c)](../2017/78-births-deaths-marriages-and-relationships-registration-fees-amendment.md#DLM7209508) of the Births, Deaths, Marriages, and Relationships Registration (Fees) Amendment Regulations 2017 (LI 2017/78).
-- Schedule item 5: replaced, on 22 May 2017, by [regulation 4(d)](../2017/78-births-deaths-marriages-and-relationships-registration-fees-amendment.md#DLM7209508) of the Births, Deaths, Marriages, and Relationships Registration (Fees) Amendment Regulations 2017 (LI 2017/78).
-- Schedule item 6: substituted, on 16 November 2006, by [regulation 5](../2006/329-births-deaths-and-marriages-registration-fees-amendment-regulations-2006.md#DLM413899) of the Births, Deaths, and Marriages Registration (Fees) Amendment Regulations 2006 (SR 2006/329).
-- Schedule item 6: amended, on 22 May 2017, by [regulation 4(e)](../2017/78-births-deaths-marriages-and-relationships-registration-fees-amendment.md#DLM7209508) of the Births, Deaths, Marriages, and Relationships Registration (Fees) Amendment Regulations 2017 (LI 2017/78).
-- Schedule item 6A: inserted, on 16 November 2006, by [regulation 5](../2006/329-births-deaths-and-marriages-registration-fees-amendment-regulations-2006.md#DLM413899) of the Births, Deaths, and Marriages Registration (Fees) Amendment Regulations 2006 (SR 2006/329).
-- Schedule item 6A: amended, on 22 May 2017, by [regulation 4(f)](../2017/78-births-deaths-marriages-and-relationships-registration-fees-amendment.md#DLM7209508) of the Births, Deaths, Marriages, and Relationships Registration (Fees) Amendment Regulations 2017 (LI 2017/78).
-- Schedule item 6B: inserted, on 16 November 2006, by [regulation 5](../2006/329-births-deaths-and-marriages-registration-fees-amendment-regulations-2006.md#DLM413899) of the Births, Deaths, and Marriages Registration (Fees) Amendment Regulations 2006 (SR 2006/329).
-- Schedule item 6B: amended, on 22 May 2017, by [regulation 4(g)](../2017/78-births-deaths-marriages-and-relationships-registration-fees-amendment.md#DLM7209508) of the Births, Deaths, Marriages, and Relationships Registration (Fees) Amendment Regulations 2017 (LI 2017/78).
-- Schedule item 7: amended, on 22 May 2017, by [regulation 4(h)](../2017/78-births-deaths-marriages-and-relationships-registration-fees-amendment.md#DLM7209508) of the Births, Deaths, Marriages, and Relationships Registration (Fees) Amendment Regulations 2017 (LI 2017/78).
-- Schedule item 8: revoked, on 24 January 2009, by [section 49(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Schedule item 9: amended, on 22 May 2017, by [regulation 4(i)](../2017/78-births-deaths-marriages-and-relationships-registration-fees-amendment.md#DLM7209508) of the Births, Deaths, Marriages, and Relationships Registration (Fees) Amendment Regulations 2017 (LI 2017/78).
-- Schedule item 10: amended, on 22 May 2017, by [regulation 4(j)](../2017/78-births-deaths-marriages-and-relationships-registration-fees-amendment.md#DLM7209508) of the Births, Deaths, Marriages, and Relationships Registration (Fees) Amendment Regulations 2017 (LI 2017/78).
-- Schedule item 11: revoked, on 24 January 2009, by [section 49(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Schedule item 12: amended, on 22 May 2017, by [regulation 4(k)](../2017/78-births-deaths-marriages-and-relationships-registration-fees-amendment.md#DLM7209508) of the Births, Deaths, Marriages, and Relationships Registration (Fees) Amendment Regulations 2017 (LI 2017/78).
-- Schedule item 12: amended, on 26 April 2005, by [regulation 3(1)](../2005/83-births-deaths-and-marriages-registration-fees-amendment-regulations-2005.md#DLM322475) of the Births, Deaths, and Marriages Registration (Fees) Amendment Regulations 2005 (SR 2005/83).
-- Schedule item 13: replaced, on 15 June 2023, by [section 147](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
-- Schedule item 14: amended, on 22 May 2017, by [regulation 4(m)](../2017/78-births-deaths-marriages-and-relationships-registration-fees-amendment.md#DLM7209508) of the Births, Deaths, Marriages, and Relationships Registration (Fees) Amendment Regulations 2017 (LI 2017/78).
-- Schedule item 15: revoked, on 24 January 2009, by [section 49(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Schedule item 16: amended, on 22 May 2017, by [regulation 4(n)](../2017/78-births-deaths-marriages-and-relationships-registration-fees-amendment.md#DLM7209508) of the Births, Deaths, Marriages, and Relationships Registration (Fees) Amendment Regulations 2017 (LI 2017/78).
-- Schedule item 17: amended, on 22 May 2017, by [regulation 4(o)](../2017/78-births-deaths-marriages-and-relationships-registration-fees-amendment.md#DLM7209508) of the Births, Deaths, Marriages, and Relationships Registration (Fees) Amendment Regulations 2017 (LI 2017/78).
-- Schedule item 18: amended, on 22 May 2017, by [regulation 4(p)](../2017/78-births-deaths-marriages-and-relationships-registration-fees-amendment.md#DLM7209508) of the Births, Deaths, Marriages, and Relationships Registration (Fees) Amendment Regulations 2017 (LI 2017/78).
-- Schedule item 18A: inserted, on 13 July 2023, by [regulation 4](../2023/137-births-deaths-marriages-and-relationships-registration-fees-amendment.md#LMS851830) of the Births, Deaths, Marriages, and Relationships Registration (Fees) Amendment Regulations 2023 (SL 2023/137).
-- Schedule item 18B: inserted, on 13 July 2023, by [regulation 4](../2023/137-births-deaths-marriages-and-relationships-registration-fees-amendment.md#LMS851830) of the Births, Deaths, Marriages, and Relationships Registration (Fees) Amendment Regulations 2023 (SL 2023/137).
-- Schedule item 19: revoked, on 24 January 2009, by [section 49(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Schedule item 20: revoked, on 24 January 2009, by [section 49(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Schedule item 21: revoked, on 24 January 2009, by [section 49(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Schedule item 22: revoked, on 24 January 2009, by [section 49(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Schedule item 23: revoked, on 24 January 2009, by [section 49(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Schedule item 24: revoked, on 24 January 2009, by [section 49(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Schedule item 24A: revoked, on 24 January 2009, by [section 49(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Schedule item 25: revoked, on 24 January 2009, by [section 49(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Schedule item 26: revoked, on 24 January 2009, by [section 49(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Schedule item 27: revoked, on 24 January 2009, by [section 49(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Schedule item 28: revoked, on 24 January 2009, by [section 49(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Schedule item 29: revoked, on 24 January 2009, by [section 49(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Schedule item 30: revoked, on 24 January 2009, by [section 49(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Schedule item 31: revoked, on 24 January 2009, by [section 49(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+#### Table 2 Fees payable for various matters on or after 16 June 2027 and before close of 15 June 2028
 
-</details>
+| **No** | **Matter** | **Fee ($)** |
+| --- | --- | --- |
+| 1 | Search in respect of event under 1 name for a given year (plus year either side) | 24.35 |
+| 2 | Continuation of search at the same time for each event under 1 name for each additional year | 0.87 |
+| 3 | Inspection of any document | 24.35 |
+| 4 | Copy of any document | 24.35 |
+| 5 | Electronic printout of any document | 24.35 |
+| 6 | Certificate other than a decorative certificate | 32.17 |
+| 7 | Decorative certificate (if available) | 33.91 |
+| 8 | Certificate and decorative certificate (if available) for the same birth, death, marriage, or civil union if both certificates are requested in the same application | 53.04 |
+| 9 | Certified copy of deed poll | 24.35 |
+| 10 | Change of child’s name within 2 years of birth | 53.04 |
+| 11 | Change of name | 165.22 |
+| 12 | Change of name in relation to marriage or civil union | 53.04 |
+| 13 | Registering nominated sex | 53.04 |
+| 14 | Verification of death of adopted persons, adoptive parents, or adopted person’s natural parents | 53.04 |
+| 15 | Deposit of overseas death certificate | 53.04 |
+| 16 | Statement of recorded information about an overseas death | 24.35 |
+| 17 | Verification when correct year given of information contained in an entry | 24.35 |
+| 18 | Deposit of overseas divorce or dissolution certificate | 53.04 |
+| 19 | Request for statement whether certificate or information received in relation to overseas divorce or dissolution | 24.35 |
+
+<a id="LMS1624289"></a>
+
+#### Table 3 Fees payable for various matters on or after 16 June 2028
+
+| **No** | **Matter** | **Fee ($)** |
+| --- | --- | --- |
+| 1 | Search in respect of event under 1 name for a given year (plus year either side) | 25.22 |
+| 2 | Continuation of search at the same time for each event under 1 name for each additional year | 0.87 |
+| 3 | Inspection of any document | 25.22 |
+| 4 | Copy of any document | 25.22 |
+| 5 | Electronic printout of any document | 25.22 |
+| 6 | Certificate other than a decorative certificate | 33.91 |
+| 7 | Decorative certificate (if available) | 35.65 |
+| 8 | Certificate and decorative certificate (if available) for the same birth, death, marriage, or civil union if both certificates are requested in the same application | 56.52 |
+| 9 | Certified copy of deed poll | 25.22 |
+| 10 | Change of child’s name within 2 years of birth | 56.52 |
+| 11 | Change of name | 173.91 |
+| 12 | Change of name in relation to marriage or civil union | 56.52 |
+| 13 | Registering nominated sex | 56.52 |
+| 14 | Verification of death of adopted persons, adoptive parents, or adopted person’s natural parents | 56.52 |
+| 15 | Deposit of overseas death certificate | 56.52 |
+| 16 | Statement of recorded information about an overseas death | 25.22 |
+| 17 | Verification when correct year given of information contained in an entry | 25.22 |
+| 18 | Deposit of overseas divorce or dissolution certificate | 56.52 |
+| 19 | Request for statement whether certificate or information received in relation to overseas divorce or dissolution | 25.22 |
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
@@ -207,18 +205,10 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-[Births, Deaths, Marriages, and Relationships Registration (Fees) Amendment Regulations 2023](../2023/137-births-deaths-marriages-and-relationships-registration-fees-amendment.md#LMS851823) (SL 2023/137)
-
-Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57): [section 147](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401)
-
-[Births, Deaths, Marriages, and Relationships Registration (Fees) Amendment Regulations 2017](../2017/78-births-deaths-marriages-and-relationships-registration-fees-amendment.md#DLM7209500) (LI 2017/78)
+[Births, Deaths, Marriages, and Relationships Registration (Fees) Amendment Regulations 2026](../2026/128-births-deaths-marriages-and-relationships-registration-fees-amendment.md#LMS1603258) (SL 2026/128)
 
 [Births, Deaths, Marriages, and Relationships Registration (Fees) Amendment Regulations 2008](../2008/413-births-deaths-marriages-and-relationships-registration-fees-amendment.md#DLM1689500) (SR 2008/413)
 
 Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md)
 
 [Births, Deaths, and Marriages Registration (Fees) Amendment Regulations 2006](../2006/329-births-deaths-and-marriages-registration-fees-amendment-regulations-2006.md#DLM413887) (SR 2006/329)
-
-[Births, Deaths, and Marriages Registration (Fees) Amendment Regulations 2005](../2005/83-births-deaths-and-marriages-registration-fees-amendment-regulations-2005.md#DLM322468) (SR 2005/83)
-
-[Births, Deaths, and Marriages Registration (Fees) Amendment Regulations 2001](../2001/297-births-deaths-and-marriages-registration-fees-amendment-regulations-2001.md#DLM86275) (SR 2001/297)
