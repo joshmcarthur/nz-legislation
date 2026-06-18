@@ -10,9 +10,9 @@ gazetted: "1995-09-07"
 
 # Marriage (Fees) Regulations 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/186-marriage-fees-regulations-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/186-marriage-fees-regulations-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/186-marriage-fees-regulations-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/186/en/2017-05-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/186-marriage-fees-regulations-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/186-marriage-fees-regulations-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/186-marriage-fees-regulations-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/186/en/2026-06-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 May 2017
+**Version as at:** 18 June 2026
 
 Catherine A Tizard, Governor-General
 
@@ -22,13 +22,13 @@ At Wellington this 4th day of September 1995
 
 Present:<br>Her Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Justice.
 
-Pursuant to [section 64](../../../act/public/1955/92-marriage-act-1955.md#DLM292625) of the Marriage Act 1955, Her Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
+Pursuant to [section 64](../../../act/public/1955/92-marriage-act-1955.md#DLM292625) of the [Marriage Act 1955](../../../act/public/1955/92-marriage-act-1955.md#DLM292027), Her Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
 **Regulations**
 
@@ -60,9 +60,16 @@ There shall be paid to the Registrar-General or, as the case requires, to a regi
 
 <a id="DLM204780"></a>
 
-#### 5 Goods and services tax included
+#### 5 GST excluded
 
-The fees specified in the [Schedule](#DLM204782) are inclusive of goods and services tax under the [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md#DLM81034).
+The fees specified in the [Schedule](#DLM204782) are exclusive of goods and services tax under the [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md#DLM81034).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5 heading: replaced, on 18 June 2026, by [regulation 4(1)](../2026/129-marriage-fees-amendment-regulations-2026.md#LMS1603288) of the Marriage (Fees) Amendment Regulations 2026 (SL 2026/129).
+- Regulation 5: amended, on 18 June 2026, by [regulation 4(2)](../2026/129-marriage-fees-amendment-regulations-2026.md#LMS1603288) of the Marriage (Fees) Amendment Regulations 2026 (SL 2026/129).
+
+</details>
 
 <a id="DLM204781"></a>
 
@@ -75,64 +82,86 @@ The following regulations are hereby consequentially revoked:
 
 <a id="DLM204782"></a>
 
-## Schedule Fees to be paid to Registrar-General and registrars under Marriage Act 1955
+## Schedule Fees
 
 [r 4](#DLM204779)
 
 <details><summary>Amendment history</summary>
 
-- Schedule: substituted, on 1 September 2003, by [regulation 3](../2003/159-marriage-fees-amendment-regulations-2003.md#DLM197710) of the Marriage (Fees) Amendment Regulations 2003 (SR 2003/159).
+- Schedule: replaced, on 18 June 2026, by [regulation 5](../2026/129-marriage-fees-amendment-regulations-2026.md#LMS1603289) of the Marriage (Fees) Amendment Regulations 2026 (SL 2026/129).
 
 </details>
 
-| **No** | **Matter** | **Fee** |
+<a id="LMS1624303"></a>
+
+#### Table 1 Fees payable for various matters on or after 18 June 2026 and before close of 15 June 2027
+
+| **No** | **Matter** | **Fee ($)** |
 | --- | --- | --- |
-| 1 | For every notice of a marriage (intended to be solemnised by a marriage celebrant) | 150 |
-| 2 | Applying for a certificate of no impediment to marry | 170 |
-| 3 | For every notice of a marriage and solemnisation of marriage by a registrar | 240 |
-| 4 | Additional fee in respect of a marriage celebrated by a registrar outside normal hours | 55 |
-| 5 | Lodgement of caveat | 55 |
-| 6 | Application for name to be entered on list of marriage celebrants as an independent celebrant (unless a fee has already been paid for an application for appointment as a civil union celebrant) | 220 |
-| 7 | Application for name to be entered on list of marriage celebrants as a celebrant nominated by an approved organisation (unless a fee has already been paid for an application for appointment as a civil union celebrant) | 150 |
-| 8 | Application for an independent celebrant to continue to act as a marriage celebrant (unless a fee has already been paid for an application for reappointment as a civil union celebrant) | 60 |
-| 9 | Application for a celebrant nominated by an approved organisation to continue to act as a marriage celebrant (unless a fee has already been paid for an application for reappointment as a civil union celebrant) | 30 |
+| 1 | For every notice of a marriage (intended to be solemnised by a marriage celebrant) | 137.39 |
+| 2 | Applying for a certificate of no impediment to marry | 156.52 |
+| 3 | For every notice of a marriage and solemnisation of marriage by a registrar | 289.57 |
+| 4 | Additional fee in respect of a marriage celebrated by a registrar outside normal hours | 50.43 |
+| 5 | Lodgement of caveat | 50.43 |
+| 6 | Application for name to be entered on list of marriage celebrants as an independent celebrant (unless a fee has already been paid for an application for appointment as a civil union celebrant) | 201.74 |
+| 7 | Application for name to be entered on list of marriage celebrants as a celebrant nominated by an approved organisation (unless a fee has already been paid for an application for appointment as a civil union celebrant) | 137.39 |
+| 8 | Application for an independent celebrant to continue to act as a marriage celebrant (unless a fee has already been paid for an application for reappointment as a civil union celebrant) | 54.78 |
+| 9 | Application for a celebrant nominated by an approved organisation to continue to act as a marriage celebrant (unless a fee has already been paid for an application for reappointment as a civil union celebrant) | 27.83 |
 
-<details><summary>Amendment history</summary>
+<a id="LMS1624305"></a>
 
-- Schedule item 1: amended, on 22 May 2017, by [regulation 4(1)](../2017/69-marriage-fees-amendment-regulations-2017.md#DLM7209408) of the Marriage (Fees) Amendment Regulations 2017 (LI 2017/69).
-- Schedule item 2: replaced, on 22 May 2017, by [regulation 4(2)](../2017/69-marriage-fees-amendment-regulations-2017.md#DLM7209408) of the Marriage (Fees) Amendment Regulations 2017 (LI 2017/69).
-- Schedule item 3: amended, on 22 May 2017, by [regulation 4(3)](../2017/69-marriage-fees-amendment-regulations-2017.md#DLM7209408) of the Marriage (Fees) Amendment Regulations 2017 (LI 2017/69).
-- Schedule item 4: amended, on 22 May 2017, by [regulation 4(4)](../2017/69-marriage-fees-amendment-regulations-2017.md#DLM7209408) of the Marriage (Fees) Amendment Regulations 2017 (LI 2017/69).
-- Schedule item 5: amended, on 22 May 2017, by [regulation 4(5)](../2017/69-marriage-fees-amendment-regulations-2017.md#DLM7209408) of the Marriage (Fees) Amendment Regulations 2017 (LI 2017/69).
-- Schedule item 6: inserted, on 22 May 2017, by [regulation 4(6)](../2017/69-marriage-fees-amendment-regulations-2017.md#DLM7209408) of the Marriage (Fees) Amendment Regulations 2017 (LI 2017/69).
-- Schedule item 7: inserted, on 22 May 2017, by [regulation 4(6)](../2017/69-marriage-fees-amendment-regulations-2017.md#DLM7209408) of the Marriage (Fees) Amendment Regulations 2017 (LI 2017/69).
-- Schedule item 8: inserted, on 22 May 2017, by [regulation 4(6)](../2017/69-marriage-fees-amendment-regulations-2017.md#DLM7209408) of the Marriage (Fees) Amendment Regulations 2017 (LI 2017/69).
-- Schedule item 9: inserted, on 22 May 2017, by [regulation 4(6)](../2017/69-marriage-fees-amendment-regulations-2017.md#DLM7209408) of the Marriage (Fees) Amendment Regulations 2017 (LI 2017/69).
+#### Table 2 Fees payable for various matters on or after 16 June 2027 and before close of 15 June 2028
 
-</details>
+| **No** | **Matter** | **Fee ($)** |
+| --- | --- | --- |
+| 1 | For every notice of a marriage (intended to be solemnised by a marriage celebrant) | 145.22 |
+| 2 | Applying for a certificate of no impediment to marry | 165.22 |
+| 3 | For every notice of a marriage and solemnisation of marriage by a registrar | 297.39 |
+| 4 | Additional fee in respect of a marriage celebrated by a registrar outside normal hours | 53.04 |
+| 5 | Lodgement of caveat | 53.04 |
+| 6 | Application for name to be entered on list of marriage celebrants as an independent celebrant (unless a fee has already been paid for an application for appointment as a civil union celebrant) | 213.04 |
+| 7 | Application for name to be entered on list of marriage celebrants as a celebrant nominated by an approved organisation (unless a fee has already been paid for an application for appointment as a civil union celebrant) | 145.22 |
+| 8 | Application for an independent celebrant to continue to act as a marriage celebrant (unless a fee has already been paid for an application for reappointment as a civil union celebrant) | 58.26 |
+| 9 | Application for a celebrant nominated by an approved organisation to continue to act as a marriage celebrant (unless a fee has already been paid for an application for reappointment as a civil union celebrant) | 28.70 |
+
+<a id="LMS1624307"></a>
+
+#### Table 3 Fees payable for various matters on or after 16 June 2028
+
+| **No** | **Matter** | **Fee ($)** |
+| --- | --- | --- |
+| 1 | For every notice of a marriage (intended to be solemnised by a marriage celebrant) | 153.91 |
+| 2 | Applying for a certificate of no impediment to marry | 173.91 |
+| 3 | For every notice of a marriage and solemnisation of marriage by a registrar | 306.09 |
+| 4 | Additional fee in respect of a marriage celebrated by a registrar outside normal hours | 56.52 |
+| 5 | Lodgement of caveat | 56.52 |
+| 6 | Application for name to be entered on list of marriage celebrants as an independent celebrant (unless a fee has already been paid for an application for appointment as a civil union celebrant) | 225.22 |
+| 7 | Application for name to be entered on list of marriage celebrants as a celebrant nominated by an approved organisation (unless a fee has already been paid for an application for appointment as a civil union celebrant) | 153.91 |
+| 8 | Application for an independent celebrant to continue to act as a marriage celebrant (unless a fee has already been paid for an application for reappointment as a civil union celebrant) | 61.74 |
+| 9 | Application for a celebrant nominated by an approved organisation to continue to act as a marriage celebrant (unless a fee has already been paid for an application for reappointment as a civil union celebrant) | 30.43 |
 
 Marie Shroff,<br>Clerk of the Executive Council
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 7 September 1995.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Marriage (Fees) Regulations 1995 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Marriage (Fees) Regulations 1995 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
 
-[Marriage (Fees) Amendment Regulations 2017](../2017/69-marriage-fees-amendment-regulations-2017.md#DLM7209400) (LI 2017/69)
-
-[Marriage (Fees) Amendment Regulations 2003](../2003/159-marriage-fees-amendment-regulations-2003.md#DLM197703) (SR 2003/159)
+[Marriage (Fees) Amendment Regulations 2026](../2026/129-marriage-fees-amendment-regulations-2026.md#LMS1603282) (SL 2026/129)
