@@ -10,9 +10,9 @@ gazetted: "2005-04-07"
 
 # Civil Union (Prescribed Information, Fees, and Forms) Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/81-civil-union-prescribed-information-fees-and-forms-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/81-civil-union-prescribed-information-fees-and-forms-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/81-civil-union-prescribed-information-fees-and-forms-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/81/en/2023-06-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/81-civil-union-prescribed-information-fees-and-forms-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/81-civil-union-prescribed-information-fees-and-forms-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/81-civil-union-prescribed-information-fees-and-forms-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/81/en/2026-06-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 June 2023
+**Version as at:** 18 June 2026
 
 Silvia Cartwright, Governor-General
 
@@ -78,7 +78,13 @@ An application form for a certificate of no impediment under [section 25](../../
 
 (2) The fees must be paid to the Registrar-General or, as required, a Registrar.
 
-(3) The fees include goods and services tax.
+(3) The fees exclude goods and services tax.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5(3): amended, on 18 June 2026, by [regulation 4](../2026/130-civil-union-prescribed-information-fees-and-forms-amendment-regulations-2026.md#LMS1603779) of the Civil Union (Prescribed Information, Fees, and Forms) Amendment Regulations 2026 (SL 2026/130).
+
+</details>
 
 <a id="DLM322410"></a>
 
@@ -125,31 +131,57 @@ The forms set out in [Schedule 2](#DLM322413) are prescribed for the following p
 
 <a id="DLM322411"></a>
 
-## Schedule 1 Fees to be paid to Registrar-General and Registrars under Civil Union Act 2004
+## Schedule 1 Fees
 
-[r 5](#DLM322409)
-
-| **No** | **Matter** | **Fee**<br>**($)** |
-| --- | --- | --- |
-| 1 | Giving notice of intended civil union (including change of form of relationship from marriage) to be solemnised by celebrant or exempt body | 150 |
-| 2 | Giving notice of intended civil union (including change of form of relationship from marriage) and solemnisation of civil union by Registrar | 240 |
-| 3 | Applying for certificate of no impediment to civil union | 170 |
-| 4 | Additional fee for a Registry Office civil union solemnised outside normal office hours | 55 |
-| 5 | Lodging notice of objection to proposed civil union (including a notice lodged together with a caveat against the marriage of the same person) | 55 |
-| 6 | Application for appointment as a civil union celebrant (unless a fee has already been paid for an application for name to be entered on list of marriage celebrants, whether independent celebrant or nominated by approved organisation) | 220 |
-| 7 | Application for reappointment as a civil union celebrant (unless a fee has already been paid for an application to continue to act as a marriage celebrant, whether independent celebrant or nominated by approved organisation) | 60 |
+[r 5(1)](#DLM322409)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 item 1: amended, on 22 May 2017, by [regulation 4(1)(a)](../2017/70-civil-union-prescribed-information-fees-and-forms-amendment-regulations-2017.md#DLM7209308) of the Civil Union (Prescribed Information, Fees, and Forms) Amendment Regulations 2017 (LI 2017/70).
-- Schedule 1 item 2: amended, on 22 May 2017, by [regulation 4(1)(b)](../2017/70-civil-union-prescribed-information-fees-and-forms-amendment-regulations-2017.md#DLM7209308) of the Civil Union (Prescribed Information, Fees, and Forms) Amendment Regulations 2017 (LI 2017/70).
-- Schedule 1 item 3: amended, on 22 May 2017, by [regulation 4(1)(c)](../2017/70-civil-union-prescribed-information-fees-and-forms-amendment-regulations-2017.md#DLM7209308) of the Civil Union (Prescribed Information, Fees, and Forms) Amendment Regulations 2017 (LI 2017/70).
-- Schedule 1 item 4: amended, on 22 May 2017, by [regulation 4(1)(d)](../2017/70-civil-union-prescribed-information-fees-and-forms-amendment-regulations-2017.md#DLM7209308) of the Civil Union (Prescribed Information, Fees, and Forms) Amendment Regulations 2017 (LI 2017/70).
-- Schedule 1 item 5: amended, on 22 May 2017, by [regulation 4(1)(e)](../2017/70-civil-union-prescribed-information-fees-and-forms-amendment-regulations-2017.md#DLM7209308) of the Civil Union (Prescribed Information, Fees, and Forms) Amendment Regulations 2017 (LI 2017/70).
-- Schedule 1 item 6: inserted, on 22 May 2017, by [regulation 4(2)](../2017/70-civil-union-prescribed-information-fees-and-forms-amendment-regulations-2017.md#DLM7209308) of the Civil Union (Prescribed Information, Fees, and Forms) Amendment Regulations 2017 (LI 2017/70).
-- Schedule 1 item 7: inserted, on 22 May 2017, by [regulation 4(2)](../2017/70-civil-union-prescribed-information-fees-and-forms-amendment-regulations-2017.md#DLM7209308) of the Civil Union (Prescribed Information, Fees, and Forms) Amendment Regulations 2017 (LI 2017/70).
+- Schedule 1: replaced, on 18 June 2026, by [regulation 5](../2026/130-civil-union-prescribed-information-fees-and-forms-amendment-regulations-2026.md#LMS1603780) of the Civil Union (Prescribed Information, Fees, and Forms) Amendment Regulations 2026 (SL 2026/130).
 
 </details>
+
+<a id="LMS1624410"></a>
+
+#### Table 1 Fees payable for various matters on or after 18 June 2026 and before close of 15 June 2027
+
+| **No** | **Matter** | **Fee ($)** |
+| --- | --- | --- |
+| 1 | Giving notice of intended civil union (including change of form of relationship from marriage) to be solemnised by celebrant or exempt body | 137.39 |
+| 2 | Giving notice of intended civil union (including change of form of relationship from marriage) and solemnisation of civil union by Registrar | 289.57 |
+| 3 | Applying for certificate of no impediment to civil union | 156.52 |
+| 4 | Additional fee for a Registry Office civil union solemnised outside normal office hours | 50.43 |
+| 5 | Lodging notice of objection to proposed civil union (including a notice lodged together with a caveat against the marriage of the same person) | 50.43 |
+| 6 | Application for appointment as a civil union celebrant (unless a fee has already been paid for an application for name to be entered on list of marriage celebrants, whether independent celebrant or nominated by approved organisation) | 201.74 |
+| 7 | Application for reappointment as a civil union celebrant (unless a fee has already been paid for an application to continue to act as a marriage celebrant, whether independent celebrant or nominated by approved organisation) | 54.78 |
+
+<a id="LMS1624412"></a>
+
+#### Table 2 Fees payable for various matters on or after 16 June 2027 and before close of 15 June 2028
+
+| **No** | **Matter** | **Fee ($)** |
+| --- | --- | --- |
+| 1 | Giving notice of intended civil union (including change of form of relationship from marriage) to be solemnised by celebrant or exempt body | 145.22 |
+| 2 | Giving notice of intended civil union (including change of form of relationship from marriage) and solemnisation of civil union by Registrar | 297.39 |
+| 3 | Applying for certificate of no impediment to civil union | 165.22 |
+| 4 | Additional fee for a Registry Office civil union solemnised outside normal office hours | 53.04 |
+| 5 | Lodging notice of objection to proposed civil union (including a notice lodged together with a caveat against the marriage of the same person) | 53.04 |
+| 6 | Application for appointment as a civil union celebrant (unless a fee has already been paid for an application for name to be entered on list of marriage celebrants, whether independent celebrant or nominated by approved organisation) | 213.04 |
+| 7 | Application for reappointment as a civil union celebrant (unless a fee has already been paid for an application to continue to act as a marriage celebrant, whether independent celebrant or nominated by approved organisation) | 58.26 |
+
+<a id="LMS1624414"></a>
+
+#### Table 3 Fees payable for various matters on or after 16 June 2028
+
+| **No** | **Matter** | **Fee ($)** |
+| --- | --- | --- |
+| 1 | Giving notice of intended civil union (including change of form of relationship from marriage) to be solemnised by celebrant or exempt body | 153.91 |
+| 2 | Giving notice of intended civil union (including change of form of relationship from marriage) and solemnisation of civil union by Registrar | 306.09 |
+| 3 | Applying for certificate of no impediment to civil union | 173.91 |
+| 4 | Additional fee for a Registry Office civil union solemnised outside normal office hours | 56.52 |
+| 5 | Lodging notice of objection to proposed civil union (including a notice lodged together with a caveat against the marriage of the same person) | 56.52 |
+| 6 | Application for appointment as a civil union celebrant (unless a fee has already been paid for an application for name to be entered on list of marriage celebrants, whether independent celebrant or nominated by approved organisation) | 225.22 |
+| 7 | Application for reappointment as a civil union celebrant (unless a fee has already been paid for an application to continue to act as a marriage celebrant, whether independent celebrant or nominated by approved organisation) | 61.74 |
 
 <a id="DLM322413"></a>
 
@@ -314,10 +346,10 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+[Civil Union (Prescribed Information, Fees, and Forms) Amendment Regulations 2026](../2026/130-civil-union-prescribed-information-fees-and-forms-amendment-regulations-2026.md#LMS1603773) (SL 2026/130)
+
 Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57): [section 147](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401)
 
 [Civil Union (Prescribed Information, Fees, and Forms) Amendment Regulations 2018](../2018/209-civil-union-prescribed-information-fees-and-forms-amendment-regulations-2018.md#LMS104988) (LI 2018/209)
-
-[Civil Union (Prescribed Information, Fees, and Forms) Amendment Regulations 2017](../2017/70-civil-union-prescribed-information-fees-and-forms-amendment-regulations-2017.md#DLM7209300) (LI 2017/70)
 
 [Civil Union (Prescribed Information, Fees, and Forms) Amendment Regulations 2013](../2013/293-civil-union-prescribed-information-fees-and-forms-amendment-regulations-2013.md#DLM5303900) (SR 2013/293)
