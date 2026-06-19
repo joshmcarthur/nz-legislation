@@ -10,9 +10,9 @@ gazetted: "2013-02-21"
 
 # Electronic Identity Verification Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/9-electronic-identity-verification-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/9-electronic-identity-verification-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/9-electronic-identity-verification-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/9/en/2025-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/9-electronic-identity-verification-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/9-electronic-identity-verification-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/9-electronic-identity-verification-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/9/en/2026-06-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 September 2025
+**Version as at:** 19 June 2026
 
 Jerry Mateparae, Governor-General
 
@@ -86,8 +86,8 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS
 - (m) every incorporated conveyancing firm within the meaning of [section 6](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006:
 - (n) every law firm within the meaning of [section 5(1)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140727) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009:
 - (o) every accounting practice within the meaning of [section 5(1)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140727) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 at least 1 director or senior manager of which is a specified accountant:
-- (p) every agent within the meaning of [section 4(1)](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1151928) of the Real Estate Agents Act 2008:
-- (q) each of the bodies listed in [Schedule 1](#DLM5025513).
+- (p) every agent within the meaning of [section 4(1)](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1151928) of the Real Estate Agents Act 2008.
+- (q) *\[Revoked\]*
 
 (2) For the purposes of subclause (1)(o),—
 
@@ -128,7 +128,7 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS
 - Regulation 4(1)(n): inserted, on 26 October 2018, by [regulation 4(1)](../2018/207-electronic-identity-verification-amendment-regulations-2018.md#LMS104945) of the Electronic Identity Verification Amendment Regulations 2018 (LI 2018/207).
 - Regulation 4(1)(o): inserted, on 26 October 2018, by [regulation 4(1)](../2018/207-electronic-identity-verification-amendment-regulations-2018.md#LMS104945) of the Electronic Identity Verification Amendment Regulations 2018 (LI 2018/207).
 - Regulation 4(1)(p): inserted, on 26 October 2018, by [regulation 4(1)](../2018/207-electronic-identity-verification-amendment-regulations-2018.md#LMS104945) of the Electronic Identity Verification Amendment Regulations 2018 (LI 2018/207).
-- Regulation 4(1)(q): inserted, on 26 October 2018, by [regulation 4(1)](../2018/207-electronic-identity-verification-amendment-regulations-2018.md#LMS104945) of the Electronic Identity Verification Amendment Regulations 2018 (LI 2018/207).
+- Regulation 4(1)(q): revoked, on 19 June 2026, by [section 45](../../../act/public/2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438050) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Regulation 4(2): inserted, on 26 October 2018, by [regulation 4(2)](../2018/207-electronic-identity-verification-amendment-regulations-2018.md#LMS104945) of the Electronic Identity Verification Amendment Regulations 2018 (LI 2018/207).
 
 </details>
@@ -229,156 +229,7 @@ The following are declared to be agencies for the purposes of [Schedule 1](../..
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1: replaced, on 28 March 2014, by [regulation 6](../2014/62-electronic-identity-verification-amendment-regulations-2014.md#DLM5932909) of the Electronic Identity Verification Amendment Regulations 2014 (LI 2014/62).
-- Schedule 1 heading: amended, on 30 September 2016, by [regulation 5](../2016/221-electronic-identity-verification-amendment-regulations-2016.md#DLM6962819) of the Electronic Identity Verification Amendment Regulations 2016 (LI 2016/221).
-
-</details>
-
-Aspire2 Group Limited
-
-Auckland District Law Society Incorporated
-
-Catalex Limited
-
-Computershare Investor Services Limited
-
-Consumer Financial Distribution Limited
-
-CV Check (NZ) Limited
-
-Cybertalk Limited
-
-Cypha Limited
-
-Datacom Payment Manager Limited
-
-Early Childhood Council Incorporated
-
-Emma Stanley Law Limited
-
-Employrite Co Limited
-
-Enigma Solutions Limited
-
-European Financial Services Limited
-
-Ezsy Limited
-
-First Credit Union
-
-GE Finance and Insurance
-
-GroU Money Limited
-
-Hospitality New Zealand Incorporated
-
-Insurance Quotes Limited
-
-Kawe Trading Limited
-
-Kiwi-Coin Limited
-
-KlickEx Corporation Limited
-
-Laidlaw College Incorporated
-
-Medi-map Limited
-
-MyMahi Limited
-
-Nest Kids and Co Limited
-
-New Zealand Law Society, within the meaning of [section 6](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006
-
-Ngāti Whātua Ōrākei Whai Maia Limited
-
-NZ Tax Refunds Limited
-
-NZFA Capital Limited
-
-NZForex Limited
-
-OM Financial Limited
-
-Online Realty International Limited
-
-Partners Life Limited
-
-Personal Information Management Limited
-
-Plej Limited
-
-Private Box Limited
-
-Progressive Enterprises Limited
-
-Prometheus Finance Limited
-
-PropertyNZ Limited
-
-Quickmove Limited
-
-Real Estate Institute of New Zealand Incorporated
-
-Real Finance Limited
-
-Remitly NZ Limited
-
-Royal New Zealand Foundation of the Blind Incorporated
-
-RPM Capital Limited
-
-SafeKiwi (New Zealand) Limited
-
-Secured Signing Limited
-
-SkyCity Entertainment Group Limited
-
-Snapper Services Limited
-
-Spark Foundation
-
-Staffchecks Limited
-
-TAB NZ
-
-Talentwire Limited
-
-Te Pou Limited
-
-The Carbon Trading Company Limited
-
-The Independent Mortgage Company Limited
-
-The Tenancy Practice Service Limited
-
-Trade Me Limited
-
-Trustworks New Zealand Limited
-
-VeriBoss Limited
-
-Volunteering New Zealand Incorporated
-
-Waka Online Limited
-
-Web 3 Limited
-
-Youchooze IT Limited
-
-<details><summary>Amendment history</summary>
-
-- Schedule 1: amended, on 4 September 2025, by [regulation 4](../2025/164-electronic-identity-verification-amendment-regulations-2025.md#LMS1459804) of the Electronic Identity Verification Amendment Regulations 2025 (SL 2025/164).
-- Schedule 1: amended, on 12 September 2024, by [regulation 4](../2024/166-electronic-identity-verification-amendment-regulations-2024.md#LMS982041) of the Electronic Identity Verification Amendment Regulations 2024 (SL 2024/166).
-- Schedule 1: amended, on 5 January 2023, by [regulation 7](../2022/321-electronic-identity-verification-amendment-regulations-2022.md#LMS785543) of the Electronic Identity Verification Amendment Regulations 2022 (SL 2022/321).
-- Schedule 1: amended, on 1 August 2020, by [section 129](../../../act/public/2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
-- Schedule 1: amended, on 1 July 2019, by [section 25(2)](../../../act/public/2019/32-racing-reform-act-2019.md#LMS201275) of the Racing Reform Act 2019 (2019 No 32).
-- Schedule 1: amended, on 26 October 2018, by [regulation 5](../2018/207-electronic-identity-verification-amendment-regulations-2018.md#LMS104946) of the Electronic Identity Verification Amendment Regulations 2018 (LI 2018/207).
-- Schedule 1: amended, on 17 March 2017, by [regulation 4](../2017/45-electronic-identity-verification-amendment-regulations-2017.md#DLM7128808) of the Electronic Identity Verification Amendment Regulations 2017 (LI 2017/45).
-- Schedule 1: amended, on 30 September 2016, by [regulation 6](../2016/221-electronic-identity-verification-amendment-regulations-2016.md#DLM6962805) of the Electronic Identity Verification Amendment Regulations 2016 (LI 2016/221).
-- Schedule 1: amended, on 28 August 2015, by [regulation 4](../2015/203-electronic-identity-verification-amendment-regulations-no-2-2015.md#DLM6557308) of the Electronic Identity Verification Amendment Regulations (No 2) 2015 (LI 2015/203).
-- Schedule 1: amended, on 2 April 2015, by [regulation 4](../2015/44-electronic-identity-verification-amendment-regulations-2015.md#DLM6387908) of the Electronic Identity Verification Amendment Regulations 2015 (LI 2015/44).
-- Schedule 1: amended, on 24 July 2014, by [regulation 5](../2014/211-electronic-identity-verification-amendment-regulations-no-2-2014.md#DLM6151106) of the Electronic Identity Verification Amendment Regulations (No 2) 2014 (LI 2014/211).
+- Schedule 1: revoked, on 19 June 2026, by [section 46](../../../act/public/2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438051) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
 </details>
 
@@ -426,9 +277,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-[Electronic Identity Verification Amendment Regulations 2025](../2025/164-electronic-identity-verification-amendment-regulations-2025.md#LMS1459798) (SL 2025/164)
-
-[Electronic Identity Verification Amendment Regulations 2024](../2024/166-electronic-identity-verification-amendment-regulations-2024.md#LMS982035) (SL 2024/166)
+Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26): [sections 45](../../../act/public/2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438050), [46](../../../act/public/2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438051)
 
 [Electronic Identity Verification Amendment Regulations 2022](../2022/321-electronic-identity-verification-amendment-regulations-2022.md#LMS785533) (SL 2022/321)
 
@@ -438,21 +287,11 @@ Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(2)](../../../act
 
 Education and Training Act 2020 (2020 No 38): [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713)
 
-Racing Industry Act 2020 (2020 No 28): [section 129](../../../act/public/2020/28-racing-industry-act-2020.md#LMS292230)
-
 Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1): [section 78(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md)
-
-Racing Reform Act 2019 (2019 No 32): [section 25(2)](../../../act/public/2019/32-racing-reform-act-2019.md#LMS201275)
 
 [Electronic Identity Verification Amendment Regulations 2018](../2018/207-electronic-identity-verification-amendment-regulations-2018.md#LMS104930) (LI 2018/207)
 
-[Electronic Identity Verification Amendment Regulations 2017](../2017/45-electronic-identity-verification-amendment-regulations-2017.md#DLM7128800) (LI 2017/45)
-
 [Electronic Identity Verification Amendment Regulations 2016](../2016/221-electronic-identity-verification-amendment-regulations-2016.md#DLM6962810) (LI 2016/221)
-
-[Electronic Identity Verification Amendment Regulations (No 2) 2015](../2015/203-electronic-identity-verification-amendment-regulations-no-2-2015.md#DLM6557300) (LI 2015/203)
-
-[Electronic Identity Verification Amendment Regulations 2015](../2015/44-electronic-identity-verification-amendment-regulations-2015.md#DLM6387900) (LI 2015/44)
 
 [Electronic Identity Verification Amendment Regulations (No 2) 2014](../2014/211-electronic-identity-verification-amendment-regulations-no-2-2014.md#DLM6151112) (LI 2014/211)
 
