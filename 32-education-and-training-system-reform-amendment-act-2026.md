@@ -9,7 +9,7 @@ assent: "2026-06-25"
 
 # Education and Training (System Reform) Amendment Act 2026
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2026/32-education-and-training-system-reform-amendment-act-2026.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2026/32-education-and-training-system-reform-amendment-act-2026.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2026/32-education-and-training-system-reform-amendment-act-2026.md) · [Official version](https://www.legislation.govt.nz/act/public/2026/32/en/2026-06-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2026/32-education-and-training-system-reform-amendment-act-2026.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2026/32-education-and-training-system-reform-amendment-act-2026.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2026/32-education-and-training-system-reform-amendment-act-2026.md) · [Official version](https://www.legislation.govt.nz/act/public/2026/32/en/2026-06-25B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 25 June 2026
 
@@ -52,6 +52,16 @@ This Act is the Education and Training (System Reform) Amendment Act 2026.
   - (i) [sections 17](#LMS1600656) and [18](#LMS1609129) (which relate to limits on use of physical restraint in licensed hostels):
   - (ii) [section 77](#LMS1546762), but only for the purpose of giving effect to the item in [Part 2 of Schedule 2](#LMS1546764) relating to the revocation of the definitions of licensed hostel and owner in the Education (Hostels) Regulations 2005.
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Provisions commenced by Order in Council** |  |  |
+| **Provisions** | **Commencement date** | **Order in Council** |
+| [Sections 6 to 10](#LMS1569472); [sections 62 to 65](#LMS1546736); [section 67(1)](#LMS1546749), but only for the purpose of giving effect to subparts 4 and 5 of Part 10 of Schedule 1 of the [Education and Training Act 2020](../2020/38-education-and-training-act-2020.md#LMS170674); [section 70](#LMS1546752); [section 77](#LMS1546762), but only for the purpose of giving effect to the item in [Part 2](#LMS1546764) of Schedule 2 relating to the [Education (Hostels) Regulations 2005](../../../secondary-legislation/pco-drafted/2005/332-education-hostels-regulations-2005.md#DLM362024), other than the item referred to in section 2(2)(d)(ii). | 1 September 2026 | [Clause 2](../../../secondary-legislation/pco-drafted/2026/212-education-and-training-system-reform-amendment-act-2026-commencement-order-2026.md#LMS1638863) of the Education and Training (System Reform) Amendment Act 2026 Commencement Order 2026 |
+| [Section 4](#LMS1546595); [sections 20 to 22](#LMS1546644); [section 40](#LMS1546671); [section 57](#LMS1546715); [section 59](#LMS1546717); [section 66](#LMS1546742); [section 67(1)](#LMS1546749), but only for the purpose of giving effect to subpart 6 of Part 10 of Schedule 1 of the [Education and Training Act 2020](../2020/38-education-and-training-act-2020.md#LMS170674); [sections 73 to 76](#LMS1546756); and [section 78](#LMS1546763). | 1 October 2026 | [Clause 2](../../../secondary-legislation/pco-drafted/2026/254-education-and-training-system-reform-amendment-act-2026-commencement-order-no-2.md#LMS1657576) of the Education and Training (System Reform) Amendment Act 2026 Commencement Order (No 2) 2026 |
+| *This note is not part of the Act.* |  |  |
+
 (3) If the provisions referred to in subsection (2)(a) or (b) have not come into force by 1 November 2026, they come into force then.
 
 (4) An Order in Council made under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
@@ -84,11 +94,11 @@ OIC SL 2026/212 2026-09-01
 
 see section 2(2)(a); SL 2026/212 brings into force sections 6 to 10 and sections 62 to 65, 67(1) only for giving effect to subparts 4 and 5 of Part 10 of Schedule 1 of the Education and Training Act 2020, section 70
 
-2026-11-01
+OIC SL 2026/254 2026-10-01
 
 [Education and Training Act 2020](../2020/38-education-and-training-act-2020.md#LMS170674)
 
-see section 2(2)(b) OIC. refer to section 2(3): if the provisions referred to in subsection 2(b) have not come into force by 1 November 2026, they come into force then.
+see section 2(2)(b); SL 2026/254 brings provisions referenced in subsection 2(b) into force.
 
 2027-01-01
 
@@ -1862,7 +1872,7 @@ In [Schedule 11A](../2020/38-education-and-training-act-2020.md#LMS1538606), aft
 
 [Section 74](../2020/38-education-and-training-act-2020.md#LMS171422) amends the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
 
-2026-11-01
+OIC SL 2026/254 2026-10-01
 
 [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630)
 
@@ -1884,7 +1894,7 @@ In [Schedule 1](../2004/115-crown-entities-act-2004.md#DLM331113), Part 1, table
 
 [Section 76](#LMS1546760) amends the [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983).
 
-2026-11-01
+OIC SL 2026/254 2026-10-01
 
 [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983)
 
@@ -1928,7 +1938,7 @@ see section 2(2)(d)(ii), relating to revocation of licensed hostel and owner onl
 
 The [Public Service (Chief Executive for School Property) Order 2024](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/226-public-service-chief-executive-for-school-property-order-2024.md) (SL 2024/226) is revoked.
 
-2026-11-01
+OIC SL 2026/254 2026-10-01
 
 [Public Service (Chief Executive for School Property) Order 2024](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/226-public-service-chief-executive-for-school-property-order-2024.md)
 
