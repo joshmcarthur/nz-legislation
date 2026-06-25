@@ -9,9 +9,9 @@ assent: "1953-10-30"
 
 # Wildlife Act 1953
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/31-wildlife-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/31-wildlife-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/31-wildlife-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/31/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/31-wildlife-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/31-wildlife-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/31-wildlife-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/31/en/2026-06-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 November 2025
+**Version as at:** 25 June 2026
 
 **Assent:** 31 October 1953
 
@@ -4402,6 +4402,7 @@ Silvereye (*Zosterops lateralis*)
 **Hawke’s Bay Fish and Game Region**
 
 - (e) Whanawhana (Hawke’s Bay): 758 ha, more or less, being Lots 2 and 3 DP 24970:
+- (ea) Te Konini (Hawke’s Bay): 286 ha, more or less, being Lot 1 DP 1246, Lots 1 and 2 DP 1265, Lots 2 and 3 DP 12520, and Lot 1 DP 24648 Hawke’s Bay Land District:
 - (f) Tuna Nui Station (Hawke’s Bay): 927 ha, more or less, being Lot 1 DP 11019, Lots 5 and 8 DP 24213, Pt Lot 1 DP 7979, Lot 2 DP 350254, Lots 1 and 2 DP 460372, Lots 2–4 DP 24212, Lot 2 DP 307838, and Lot 1 DP 365103:
 - (g) Ngamatea Station (Waiouru): 1257 ha, more or less, being the area encompassed within a 2,000 m radius of the point of latitude 39°25′08.76″S and longitude 176°08′53.82″E:
 - (h) Wharehunga (Waipukurau): 487 ha, more or less, being Lots 2 and 3 DP 339686, and Section 13 Block VIII Takapau SD:
@@ -4438,6 +4439,7 @@ Silvereye (*Zosterops lateralis*)
 
 - Schedule 3 Part 2 paragraph (aaa) heading: inserted, on 3 May 2025, by [clause 5(1)](../../../secondary-legislation/pco-drafted/2025/22-wildlife-order-2025.md#LMS1025521) of the Wildlife Order 2025 (SL 2025/22).
 - Schedule 3 Part 2 paragraph (aaa): inserted, on 3 May 2025, by [clause 5(1)](../../../secondary-legislation/pco-drafted/2025/22-wildlife-order-2025.md#LMS1025521) of the Wildlife Order 2025 (SL 2025/22).
+- Schedule 3 Part 2 paragraph (ea): inserted, on 25 June 2026, by [clause 4](../../../secondary-legislation/pco-drafted/2026/148-wildlife-order-2026.md#LMS1605508) of the Wildlife Order 2026 (SL 2026/148).
 - Schedule 3 Part 2 paragraph (ha): inserted, on 6 May 2022, by [clause 5(1)](../../../secondary-legislation/pco-drafted/2022/122-wildlife-order-2022.md#LMS675894) of the Wildlife Order 2022 (SL 2022/122).
 - Schedule 3 Part 2 paragraph (hb): inserted, on 6 May 2022, by [clause 5(1)](../../../secondary-legislation/pco-drafted/2022/122-wildlife-order-2022.md#LMS675894) of the Wildlife Order 2022 (SL 2022/122).
 - Schedule 3 Part 2 paragraph (ja): inserted, on 3 May 2025, by [clause 5(2)](../../../secondary-legislation/pco-drafted/2025/22-wildlife-order-2025.md#LMS1025521) of the Wildlife Order 2025 (SL 2025/22).
@@ -5115,6 +5117,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Wildlife Order 2026](../../../secondary-legislation/pco-drafted/2026/148-wildlife-order-2026.md#LMS1605502) (SL 2026/148)
 
 Statutes Amendment Act 2025 (2025 No 74): [Part 41](../2025/74-statutes-amendment-act-2025.md#LMS990852)
 
