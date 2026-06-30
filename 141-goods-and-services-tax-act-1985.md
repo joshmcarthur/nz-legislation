@@ -9,9 +9,9 @@ assent: "1985-12-03"
 
 # Goods and Services Tax Act 1985
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2026-05-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2026-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 May 2026
+**Version as at:** 30 June 2026
 
 **Assent:** 3 December 1985
 
@@ -593,7 +593,7 @@ where—
 - Section 2(1) **listed services**: inserted, on 1 April 2024, by [section 121(4)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749830) (and see [section 121(9)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749830) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 2(1) **listing intermediary**: inserted (with effect on 1 April 2024), on 29 March 2025, by [section 203(6)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979222) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 2(1) **local authority**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
-- Section 2(1)**local authority** paragraph (b)(vii): replaced, on 7 May 2026, by [section 23](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
+- Section 2(1)**local authority** paragraph (b)(vii): replaced, on 7 May 2026, by [section 23](../2026/15-local-government-auckland-council-transport-governance-amendment-act-2026.md#LMS1444726) of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
 - Section 2(1) **local authority** paragraph (b)(viii): repealed, on 7 May 2026, by [section 23](../2026/15-local-government-auckland-council-transport-governance-amendment-act-2026.md#LMS1444726) of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
 - Section 2(1) **local authority** paragraph (b)(ix): inserted (with effect on 1 November 2010), on 2 November 2012, by [section 207(3)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986013) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 2(1) **local authority** paragraph (b)(x): inserted (with effect on 1 April 2024), on 29 March 2025, by [section 203(7)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979222) (and see [section 203(14)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979222) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
@@ -1098,24 +1098,17 @@ provided that a supply of services shall, in respect of any such contract, be de
 
 (6) For the purposes of this Act, every public authority is deemed to supply goods and services where, within the meaning of the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808), any amount is brought to charge by the public authority as revenue from the Crown for the supply of outputs.
 
-(6AA) For the purposes of this Act, a levy that is paid under the [Climate Change Response Act 2002](../2002/40-climate-change-response-act-2002.md#DLM158583) is treated as if it were consideration for a supply of services in furtherance of a taxable activity carried on by—
+(6AA) *\[Repealed\]*
 
-- (a) the New Zealand Transport Agency, if the levy is paid under [section 228](../2002/40-climate-change-response-act-2002.md#DLM4973779) of that Act; or
-- (b) the Environmental Protection Authority established by [section 7](../2011/14-environmental-protection-authority-act-2011.md#DLM3366850) of the Environmental Protection Authority Act 2011, if the levy is recovered under [section 230](../2002/40-climate-change-response-act-2002.md#DLM4973781) of that Act.
+(6AAB) *\[Repealed\]*
 
-(6AAB) For the purposes of this Act, a fee or charge paid to a person pursuant to regulations made under [section 167(1)(j)](../1998/110-land-transport-act-1998.md#DLM435407) of the Land Transport Act 1998 is treated as being consideration for a supply of services in the course or furtherance of a taxable activity carried on by the person.
+(6A) *\[Repealed\]*
 
-(6A) For the purposes of this Act, any registration fee paid pursuant to [section 243(1)(b)(i)](../1998/110-land-transport-act-1998.md#DLM3705369) of the Land Transport Act 1998 and any licence fees paid pursuant to [section 244(2)](../1998/110-land-transport-act-1998.md#DLM3701424) of that Act are deemed to be consideration for a supply of services in the course or furtherance of a taxable activity carried on by the New Zealand Transport Agency.
+(6AB) *\[Repealed\]*
 
-(6AB) For the purposes of this Act, a levy that is paid to Fire and Emergency New Zealand under [subpart 2](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6888332) of Part 3 of the Fire and Emergency New Zealand Act 2017 and is not a shortfall penalty (within the meaning of that Act) or interest payable under that Act is treated as being consideration for a supply of services to the levy payer or policyholder in the course or furtherance of a taxable activity carried on by Fire and Emergency New Zealand.
+(6AC) *\[Repealed\]*
 
-(6AC) For the purposes of this Act, a levy that is paid under the [Waste Minimisation Act 2008](../2008/89-waste-minimisation-act-2008.md#DLM999800) is treated as being consideration for a supply of services in the course or furtherance of a taxable activity. For the purposes of this subsection, the payment of the levy includes, and is for, the following transactions:
-
-- (a) a payment made by a waste disposal facility user to a waste disposal facility operator; and
-- (b) a payment made by a waste disposal facility operator to the Secretary for the Ministry for the Environment; and
-- (c) a payment made by the Secretary to a funding recipient or territorial authority to fund waste minimisation activities in the community as described in [section 30](../2008/89-waste-minimisation-act-2008.md#DLM1154598) of the Waste Minimisation Act 2008.
-
-(6B) For the purposes of this Act, any amount of road user charges paid pursuant to the [Road User Charges Act 2012](../2012/1-road-user-charges-act-2012.md#DLM3394800) is deemed to be a consideration for a supply of services in the course or furtherance of a taxable activity carried on by the New Zealand Transport Agency.
+(6B) *\[Repealed\]*
 
 (6BB) *\[Repealed\]*
 
@@ -1184,7 +1177,7 @@ For the purposes of [section 5(6ED) and (6EE](#DLM81877)), an example of a charg
 
 (7E) *\[Repealed\]*
 
-(7F) For the purposes of this Act, when a person is liable to pay a levy set under [section 40](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS247219) of the Infrastructure Funding and Financing Act 2020 by a responsible SPV, as defined in [section 7](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS235113) of that Act, the levy is treated as being consideration for a supply of goods and services to the person by the responsible SPV.
+(7F) *\[Repealed\]*
 
 (8A) For the purposes of this Act, a levy or other amount paid to a unit title body corporate by a member of the body corporate, other than as reimbursement for a payment by the body corporate of an amount that would, if not charged to the body corporate, be payable by the member for an exempt supply to the member, is treated as being consideration received for services supplied by the body corporate to the member.
 
@@ -1417,14 +1410,12 @@ the amount recovered is deemed to be consideration received for a supply of serv
 - Section 5(5)(b): amended, on 17 June 2014, by [section 41(2)](../2013/143-fair-trading-amendment-act-2013.md#DLM3673107) of the Fair Trading Amendment Act 2013 (2013 No 143).
 - Section 5(5)(b)(i): amended, on 17 June 2014, by [section 41(2)](../2013/143-fair-trading-amendment-act-2013.md#DLM3673107) of the Fair Trading Amendment Act 2013 (2013 No 143).
 - Section 5(6): substituted, on 10 April 1995, by section 3(1) of the Goods and Services Tax Amendment Act 1995 (1995 No 22).
-- Section 5(6AA): inserted, on 1 January 2013, by [section 103](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
-- Section 5(6AAB): inserted, on 1 July 2020, by [section 16(2)](../2020/33-land-transport-rail-legislation-act-2020.md#LMS328704) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
-- Section 5(6A): substituted, on 1 May 2011, by [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
-- Section 5(6AB): inserted (with effect on 1 October 1986), on 21 June 2005, by [section 155](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356092) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
-- Section 5(6AB): amended (with effect on 1 July 2017), on 30 March 2022, by [section 8(1)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS543993) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
-- Section 5(6AB): amended, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
-- Section 5(6AC): inserted (with effect on 1 July 2009), on 8 December 2009, by [section 147](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226671) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section 5(6B): replaced, on 1 August 2012, by [section 94](../2012/1-road-user-charges-act-2012.md#DLM3395080) of the Road User Charges Act 2012 (2012 No 1).
+- Section 5(6AA): repealed, on 30 June 2026, by [section 124(1)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749832) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 5(6AAB): repealed, on 30 June 2026, by [section 124(1)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749832) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 5(6A): repealed, on 30 June 2026, by [section 124(1)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749832) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 5(6AB): repealed, on 30 June 2026, by [section 124(1)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749832) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 5(6AC): repealed, on 30 June 2026, by [section 124(1)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749832) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 5(6B): repealed, on 30 June 2026, by [section 124(1)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749832) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 5(6BB): repealed, on 1 July 2025, by [section 14](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS934111) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 - Section 5(6C): substituted, on 28 February 2002, by [section 102(1)](../2002/1-electoral-amendment-act-2002.md#DLM131139) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 5(6CA): inserted, on 28 February 2002, by [section 102(1)](../2002/1-electoral-amendment-act-2002.md#DLM131139) of the Electoral Amendment Act 2002 (2002 No 1).
@@ -1455,7 +1446,7 @@ the amount recovered is deemed to be consideration received for a supply of serv
 - Section 5(7C)(c): inserted, on 27 August 2025, by [section 29(6)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463382) (and see [section 29(7)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463382) for application) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 5(7D): repealed, on 6 August 2010, by [section 5(2)](../2010/101-affordable-housing-enabling-territorial-authorities-act-repeal-act-2010.md#DLM2925109) of the Affordable Housing: Enabling Territorial Authorities Act Repeal Act 2010 (2010 No 101).
 - Section 5(7E): repealed, on 6 August 2010, by [section 5(2)](../2010/101-affordable-housing-enabling-territorial-authorities-act-repeal-act-2010.md#DLM2925109) of the Affordable Housing: Enabling Territorial Authorities Act Repeal Act 2010 (2010 No 101).
-- Section 5(7F): inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
+- Section 5(7F): repealed, on 30 June 2026, by [section 124(1)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749832) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 5(8A): inserted (with effect on 1 October 1986), on 24 February 2016, by [section 274(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6392011) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 5(8A): amended, on 30 March 2022, by [section 8(3)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS543993) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 5(8AB): inserted (with effect on 26 February 2015), on 24 February 2016, by [section 274(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6392011) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
@@ -8926,28 +8917,13 @@ provided that the time when that supply is made shall be determined solely by re
 
 #### 90 Transitional regulation-making power: legislative charges
 
-(1) For the purposes of [section 5(6ED)(a)](#DLM81877), the Governor-General may, by Order in Council made on the recommendation of the Minister of Revenue, add a charge or class of charges to [schedule 1](#LMS853210).
-
-(2) Before making a recommendation referred to in subsection (1), the Minister must be satisfied that the charge should be non-taxable, having regard to whether making the charge non-taxable is consistent with the approach taken for other charges with similar characteristics.
-
-(3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
-
-**Example**
-
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
-
 <details><summary>Amendment history</summary>
 
-- Section 90: inserted, on 1 April 2023, by [section 158(1)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749877) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
-- Section 90(1): amended (with effect on 30 March 2025), on 30 March 2026, by [section 174](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1443287) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Section 90: repealed, on 30 June 2026, by [section 158(2)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749877) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS853193"></a>
 
@@ -10049,11 +10025,7 @@ Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matt
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
-Infrastructure Funding and Financing Act 2020 (2020 No 47): [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471)
-
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
-
-Land Transport (Rail) Legislation Act 2020 (2020 No 33): [section 16](../2020/33-land-transport-rail-legislation-act-2020.md#LMS328704)
 
 Racing Industry Act 2020 (2020 No 28): [section 129](../2020/28-racing-industry-act-2020.md#LMS292230)
 
@@ -10105,8 +10077,6 @@ Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012
 
 Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88): [Part 4](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986011)
 
-Road User Charges Act 2012 (2012 No 1): [section 94](../2012/1-road-user-charges-act-2012.md#DLM3395080)
-
 Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63): [sections 234–244](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819780)
 
 Taxation (GST and Remedial Matters) Act 2010 (2010 No 130): [sections 4–24](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123418), [189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614)
@@ -10124,8 +10094,6 @@ Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 6
 Tariff Amendment Act 2009 (2009 No 62): [section 9(6)](../2009/62-tariff-amendment-act-2009.md#DLM2584133)
 
 Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): [sections 704–712](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401698)
-
-Land Transport Amendment Act 2009 (2009 No 17): [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063)
 
 Māori Trustee Amendment Act 2009 (2009 No 12): [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888)
 
