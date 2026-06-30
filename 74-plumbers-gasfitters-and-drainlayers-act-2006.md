@@ -9,9 +9,9 @@ assent: "2006-12-04"
 
 # Plumbers, Gasfitters, and Drainlayers Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/74/en/2026-06-03B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/74/en/2026-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 June 2026
+**Version as at:** 30 June 2026
 
 **Assent:** 4 December 2006
 
@@ -129,6 +129,8 @@ In this Act, unless the context otherwise requires,—
 
 **employer licence** means an employer licence issued under [section 62](#DLM397151)
 
+**endorsement** means an endorsement that a person is a self-certification endorsed plumber or drainlayer under [section 51D](#LMS1627216)
+
 **fittings**, when that word is used in connection with gas, has the same meaning as in [section 2(1)](../1992/124-gas-act-1992.md#DLM285420) of the Gas Act 1992
 
 **fixing** includes installing, connecting, repairing, and altering; and **unfixing** includes removing and disconnecting
@@ -188,7 +190,7 @@ In this Act, unless the context otherwise requires,—
 
 **provisional licence** means a provisional licence issued under [section 38](#DLM397120)
 
-**register** means the register kept under [subpart 3](#DLM397161) of Part 2 or, as the context requires, the register kept under [subpart 3](#LMS926512) of Part 2A
+**register** means the register kept under [subpart 3](#DLM397161) of Part 2 or, as the context requires, the register kept under [Part 2AA](#LMS1621065) or [subpart 3](#LMS926512) of Part 2A
 
 **registered person** means a person who, for the time being,—
 
@@ -210,6 +212,12 @@ In this Act, unless the context otherwise requires,—
 - (b) includes a bath, a shower, a sink, a basin, a toilet pan, a bidet, a urinal, and a laundry tub
 
 **sanitary plumbing** has the meaning set out in [section 6](#DLM397072)
+
+**self-certifiable drainlaying** has the meaning given in regulations made under [section 172](#DLM397783)
+
+**self-certifiable plumbing** has the meaning given in regulations made under [section 172](#DLM397783)
+
+**self-certification endorsed plumber or drainlayer** means a person endorsed as a self-certification endorsed plumber or drainlayer under [section 51D](#LMS1627216)
 
 **self-containment certification authority** means a person appointed as a self-containment certification authority under [section 87C](#LMS926467)
 
@@ -235,12 +243,17 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Section 4 **endorsement**: inserted, on 30 June 2026, by [section 15(1)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543169) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
 - Section 4 **Minister**: replaced, on 6 December 2023, by [section 45(2)](../2023/24-self-contained-motor-vehicles-legislation-act-2023.md#LMS737589) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
 - Section 4 **motor vehicle**: inserted, on 6 December 2023, by [section 45(1)](../2023/24-self-contained-motor-vehicles-legislation-act-2023.md#LMS737589) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
 - Section 4 **non-consented small stand-alone dwelling**: inserted, on 25 October 2025, by [section 40](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442231) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
 - Section 4 **owner**: inserted, on 6 December 2023, by [section 45(1)](../2023/24-self-contained-motor-vehicles-legislation-act-2023.md#LMS737589) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
 - Section 4 **prescribed sanitary plumbing or drainlaying**: inserted, on 25 October 2025, by [section 40](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442231) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
 - Section 4 **register**: replaced, on 6 December 2023, by [section 45(3)](../2023/24-self-contained-motor-vehicles-legislation-act-2023.md#LMS737589) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
+- Section 4 **register**: amended, on 30 June 2026, by [section 15(2)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543169) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 4 **self-certifiable drainlaying**: inserted, on 30 June 2026, by [section 15(1)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543169) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 4 **self-certifiable plumbing**: inserted, on 30 June 2026, by [section 15(1)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543169) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 4 **self-certification endorsed plumber or drainlayer**: inserted, on 30 June 2026, by [section 15(1)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543169) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
 - Section 4 **self-containment certification authority**: inserted, on 6 December 2023, by [section 45(1)](../2023/24-self-contained-motor-vehicles-legislation-act-2023.md#LMS737589) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
 - Section 4 **serious harm** paragraph (d): replaced, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 4 **vehicle**: inserted, on 6 December 2023, by [section 45(1)](../2023/24-self-contained-motor-vehicles-legislation-act-2023.md#LMS737589) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
@@ -1203,6 +1216,196 @@ A registered person is entitled to be issued with a practising licence under thi
 
 </details>
 
+### Obtaining endorsement for self-certification
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 June 2026, by [section 17](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543181) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+
+</details>
+
+<a id="LMS1627213"></a>
+
+#### 51A Requirements for self-certification endorsement
+
+A registered person may be endorsed as a self-certification endorsed plumber or drainlayer if the person satisfies the Board that they—
+
+- (a) hold a current practising licence as required by the Board; and
+- (b) have complied with the application requirements in [section 51B](#LMS1627214); and
+- (c) meet the minimum standards for endorsement (*see* [section 30(1)(da)](#DLM397111)); and
+- (d) are not precluded from holding an endorsement because of any action taken by the Board under [section 106](#DLM397707); and
+- (e) have paid the prescribed fee (if any).
+
+<details><summary>Amendment history</summary>
+
+- Section 51A: inserted, on 30 June 2026, by [section 17](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543181) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+
+</details>
+
+<a id="LMS1627214"></a>
+
+#### 51B Applications for self-certification endorsement
+
+(1) An application for an endorsement must—
+
+- (a) be sent or delivered to the Registrar; and
+- (b) be in the form required by the Board; and
+- (c) contain, or be accompanied by, the information and documentation required by the Board; and
+- (d) be accompanied by the prescribed fee (if any).
+
+(2) The Registrar must refer any application received by the Registrar under this section to the Board for consideration under [section 51C](#LMS1627215).
+
+<details><summary>Amendment history</summary>
+
+- Section 51B: inserted, on 30 June 2026, by [section 17](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543181) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+
+</details>
+
+<a id="LMS1627215"></a>
+
+#### 51C Board to consider application
+
+(1) The Board must consider each application for an endorsement as soon as practicable after receiving it.
+
+(2) In considering an application for an endorsement, the Board must,—
+
+- (a) if the applicant has previously had their endorsement cancelled or suspended, have regard to the reasons for that cancellation or suspension; and
+- (b) observe the rules of natural justice; and
+- (c) without limiting those rules, give the applicant—
+  - (i) notice of any matter that might result in the application being declined; and
+  - (ii) a reasonable opportunity to make submissions to the Board on the matter.
+
+<details><summary>Amendment history</summary>
+
+- Section 51C: inserted, on 30 June 2026, by [section 17](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543181) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+
+</details>
+
+<a id="LMS1627216"></a>
+
+#### 51D Board may endorse practising licence or decline application
+
+(1) If the Board is satisfied that the applicant may be endorsed under [section 51A](#LMS1627213), the Board may endorse the applicant’s practising licence and must then—
+
+- (a) notify the applicant in writing of the endorsement; and
+- (b) notify the applicant in writing of any terms and conditions of the endorsement under [section 51E](#LMS1627217); and
+- (c) direct the Registrar to enter details of the endorsement on the applicant’s practising licence in the register.
+
+(2) If the Board declines to grant an endorsement to the applicant, the Board must notify the applicant in writing of—
+
+- (a) the Board’s decision; and
+- (b) the Board’s reasons for declining the application; and
+- (c) the applicant’s right of appeal to the District Court against the decision.
+
+(3) As soon as practicable after receiving the Board’s direction under subsection (1), the Registrar must enter details of the applicant’s endorsement in the register.
+
+(4) Despite subsection (1), if any fee or other money payable to the Board under this Act by the applicant has not been paid, the Board may refuse to grant their endorsement until that fee or other money is paid.
+
+<details><summary>Amendment history</summary>
+
+- Section 51D: inserted, on 30 June 2026, by [section 17](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543181) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+
+</details>
+
+<a id="LMS1627217"></a>
+
+#### 51E Endorsement subject to terms and conditions
+
+(1) An endorsement is subject to any terms and conditions that the Board thinks fit.
+
+(2) The terms and conditions may include, for example,—
+
+- (a) terms and conditions of the kind referred to in [section 30](#DLM397111):
+- (b) a condition that imposes limits on the circumstances in which a particular self-certification endorsed plumber or drainlayer may do, assist in doing, or supervise work:
+- (c) a condition that imposes limits on the work that a particular self-certification endorsed plumber or drainlayer may do, or assist in doing, or supervise under the endorsement.
+
+(3) The conditions referred to in subsection (2)(b) and (c) may be in addition to, or instead of, any other limits that would apply in respect of an endorsement.
+
+(4) The Board may, by written notice to a self-certification endorsed plumber or drainlayer, revoke, amend, or add to any term or condition imposed under subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 51E: inserted, on 30 June 2026, by [section 17](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543181) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+
+</details>
+
+### Duration and renewal of self-certification endorsement
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 June 2026, by [section 17](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543181) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+
+</details>
+
+<a id="LMS1627219"></a>
+
+#### 51F Duration of self-certification endorsement
+
+(1) An endorsement must specify the date on which it expires.
+
+(2) The date of expiry must not be later than 3 years after the date on which an endorsement was granted or renewed.
+
+(3) An endorsement continues in force until the date of its expiry unless sooner suspended or cancelled.
+
+<details><summary>Amendment history</summary>
+
+- Section 51F: inserted, on 30 June 2026, by [section 17](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543181) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+
+</details>
+
+<a id="LMS1627220"></a>
+
+#### 51G Applications for renewal of self-certification endorsement
+
+(1) An application for the renewal of an endorsement—
+
+- (a) must not be made earlier than 3 months before the endorsement expires; and
+- (b) must be sent or delivered to the Registrar; and
+- (c) must be in the form required by the Board; and
+- (d) must contain, or be accompanied by, the information and documentation required by the Board; and
+- (e) must be accompanied by the prescribed fee (if any).
+
+(2) The Registrar must refer the application to the Board for consideration under [section 51H](#LMS1627221).
+
+(3) If the application is made before the endorsement’s date of expiry but the endorsement has not been renewed before that date of expiry, the endorsement continues in force until the application is determined.
+
+<details><summary>Amendment history</summary>
+
+- Section 51G: inserted, on 30 June 2026, by [section 17](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543181) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+
+</details>
+
+<a id="LMS1627221"></a>
+
+#### 51H Renewal of self-certification endorsement
+
+(1) The Board may renew a self-certification endorsed plumber’s or drainlayer’s endorsement if the Board is satisfied that—
+
+- (a) the applicant has complied with the application requirements in [section 51G](#LMS1627220); and
+- (b) the applicant meets the current minimum standards for endorsement prescribed under [section 30(1)(da)](#DLM397111); and
+- (c) there is no reason to believe that the applicant has breached any term or condition of the endorsement during the period before the endorsement is renewed; and
+- (d) the applicant is not precluded from having their endorsement renewed because of any action taken by the Board under [section 106](#DLM397707).
+
+(2) If the Board renews a person’s endorsement, the Board must direct the Registrar to—
+
+- (a) record the renewal of the applicant’s endorsement for the period (not exceeding 3 years) that the Board thinks fit; and
+- (b) notify the applicant in writing of the Board’s decision; and
+- (c) notify the applicant in writing of any terms and conditions on the endorsement; and
+- (d) enter details of the renewal of the endorsement in the register.
+
+(3) If the Board does not renew a person’s endorsement, the Board must notify the applicant of—
+
+- (a) the Board’s decision; and
+- (b) the applicant’s right of appeal to the District Court against the decision.
+
+(4) Despite subsection (1), if any fee or other money payable to the Board under this Act by the applicant has not been paid, the Board may refuse to renew their endorsement until that fee or other money is paid.
+
+<details><summary>Amendment history</summary>
+
+- Section 51H: inserted, on 30 June 2026, by [section 17](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543181) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+
+</details>
+
 ### Exemptions from registration and licensing requirements and conditions
 
 <a id="DLM397137"></a>
@@ -1253,6 +1456,22 @@ A registered person is entitled to be issued with a practising licence under thi
 - (b) whether, in the Board’s opinion, there is any reason to believe that the registered person may endanger the health or safety of members of the public; and
 - (c) whether, in the Board’s opinion, the registered person has carried out, or caused to be carried out, sanitary plumbing, gasfitting, or drainlaying work to the standard reasonably to be expected of a registered person of the same class of registration as the registered person concerned.
 
+(3) The Board may, at any time, review the competence of a self-certification endorsed plumber or drainlayer to do, assist in doing, or supervise self-certifiable plumbing or self-certifiable drainlaying work, whether or not there is reason to believe that the person’s competence may be deficient.
+
+(4) In conducting a review under subsection (3), the Board must consider the following matters:
+
+- (a) whether, in the Board’s opinion, the self-certification endorsed plumber or drainlayer meets the current applicable minimum standards for endorsement; and
+- (b) whether, in the Board’s opinion, there is any reason to believe that the self-certification endorsed plumber or drainlayer may endanger the health or safety of members of the public; and
+- (c) whether, in the Board’s opinion, the self-certification endorsed plumber or drainlayer has done, assisted in doing, or supervised self-certifiable plumbing work or self-certifiable drainlaying work to the standard reasonably to be expected of a self-certification endorsed plumber or drainlayer; and
+- (d) whether, in the Board’s opinion, the self-certification endorsed plumber or drainlayer has issued any certificate of compliance under [section 87AD](#LMS1627281) in accordance with the standard reasonably to be expected of a self-certification endorsed plumber or drainlayer issuing a certificate of compliance.
+
+<details><summary>Amendment history</summary>
+
+- Section 53(3): inserted, on 30 June 2026, by [section 20](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543203) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 53(4): inserted, on 30 June 2026, by [section 20](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543203) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+
+</details>
+
 <a id="DLM397140"></a>
 
 #### 54 Procedure on review of competence
@@ -1267,11 +1486,17 @@ A registered person is entitled to be issued with a practising licence under thi
 (3) If, after conducting a review under [section 53](#DLM397139), the Board has reason to believe that the competence of a registered person is deficient, the Board may make either or both of the following orders:
 
 - (a) that the registered person undertake a competence programme:
-- (b) that 1 or more conditions be placed on the registered person’s practising licence.
+- (b) that 1 or more conditions be placed on the registered person’s practising licence or endorsement.
 
 (4) The Registrar must ensure that, within 5 working days of the making of an order under subsection (3), a copy of the order is given to the person concerned.
 
 (5) An order made under subsection (3) takes effect from the day on which a copy of the order is given to the person concerned or from any date that is specified in the order, whichever is the later.
+
+<details><summary>Amendment history</summary>
+
+- Section 54(3)(b): amended, on 30 June 2026, by [section 21](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543204) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+
+</details>
 
 <a id="DLM397141"></a>
 
@@ -1279,16 +1504,16 @@ A registered person is entitled to be issued with a practising licence under thi
 
 (1) For the purpose of examining or improving the competence of persons who do, or assist in doing, sanitary plumbing, gasfitting, or drainlaying work, the Board may set or recognise competence programmes in respect of persons who—
 
-- (a) apply for practising licences or provisional licences; or
-- (b) hold practising licences or provisional licences; or
-- (c) apply for renewals of practising licences or provisional licences.
+- (a) apply for practising licences, provisional licences, or endorsements; or
+- (b) hold practising licences, provisional licences, or endorsements; or
+- (c) apply for renewals of practising licences, provisional licences, or endorsements.
 
 (2) Any competence programme may be made to apply generally in respect of all of those persons, or in respect of a specified person, or in respect of any specified class of those persons.
 
 (3) However, a registered person may be required by the Board to complete a competence programme only if 1 or more of the following applies:
 
-- (a) the registration of the person or the practising licence held by the person is subject to a condition imposed by a notice published under [section 30](#DLM397111) that requires the person to complete a competence programme; or
-- (b) the person is required to complete a competence programme in accordance with an applicable minimum standard for registration; or
+- (a) the registration of the person or the practising licence or endorsement held by the person is subject to a condition imposed by a notice published under [section 30](#DLM397111) that requires the person to complete a competence programme; or
+- (b) the person is required to complete a competence programme in accordance with an applicable minimum standard for registration or endorsement; or
 - (c) the person is required to complete a competence programme in accordance with a requirement imposed by a notice published under [section 30(1)(e)](#DLM397111); or
 - (d) the person is required to complete a competence programme under [section 54](#DLM397140) (which relates to a review of a person’s competence) or [Part 3](#DLM397181) (which relates to discipline).
 
@@ -1321,6 +1546,11 @@ A registered person is entitled to be issued with a practising licence under thi
 
 <details><summary>Amendment history</summary>
 
+- Section 55(1)(a): amended, on 30 June 2026, by [section 22(1)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543205) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 55(1)(b): amended, on 30 June 2026, by [section 22(1)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543205) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 55(1)(c): amended, on 30 June 2026, by [section 22(1)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543205) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 55(3)(a): amended, on 30 June 2026, by [section 22(2)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543205) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 55(3)(b): amended, on 30 June 2026, by [section 22(3)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543205) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
 - Section 55(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -1331,13 +1561,13 @@ A registered person is entitled to be issued with a practising licence under thi
 
 (1) If any person who is required to complete a competence programme does not satisfy the requirements of the programme, the Board may make 1 or more of the following orders:
 
-- (a) that the person’s practising licence or provisional licence be subject to any condition that the Board considers appropriate:
-- (b) that the person’s practising licence or provisional licence be suspended:
-- (c) that the person’s application for a renewal of a practising licence or provisional licence be declined.
+- (a) that the person’s practising licence, provisional licence, or endorsement be subject to any condition that the Board considers appropriate:
+- (b) that the person’s practising licence, provisional licence, or endorsement be suspended:
+- (c) that the person’s application for a renewal of a practising licence, provisional licence, or endorsement be declined.
 
-(2) The Board may not suspend a licence under subsection (1) unless it has first—
+(2) The Board may not suspend a licence or endorsement under subsection (1) unless it has first—
 
-- (a) informed the person concerned why it may suspend the licence of that person; and
+- (a) informed the person concerned why it may suspend the licence or endorsement of that person; and
 - (b) given the person a reasonable opportunity to make written submissions and be heard on the question, either personally or by his or her representative.
 
 (3) The Registrar must ensure that a copy of the order made under subsection (1) is given to the person concerned.
@@ -1346,22 +1576,69 @@ A registered person is entitled to be issued with a practising licence under thi
 
 (5) Any order made under subsection (1)(a) or (b) remains in effect until the time that the person concerned has satisfied all the requirements of the competence programme, and for that purpose the Board may extend the period within which the person is required to satisfy those requirements.
 
+<details><summary>Amendment history</summary>
+
+- Section 56(1)(a): amended, on 30 June 2026, by [section 23(1)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543206) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 56(1)(b): amended, on 30 June 2026, by [section 23(1)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543206) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 56(1)(c): amended, on 30 June 2026, by [section 23(1)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543206) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 56(2): amended, on 30 June 2026, by [section 23(2)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543206) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 56(2)(a): amended, on 30 June 2026, by [section 23(2)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543206) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+
+</details>
+
+### Audit of self-certification endorsed plumbers and drainlayers
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 June 2026, by [section 18](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1576546) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+
+</details>
+
+<a id="LMS1627248"></a>
+
+#### 56A Board may audit self-certification endorsed plumbers and drainlayers
+
+(1) The Board may audit a self-certification endorsed plumber or drainlayer at any time.
+
+(2) The audit must be for 1 or more of the following purposes:
+
+- (a) to establish that the self-certification endorsed plumber or drainlayer meets the minimum standards for endorsement, as prescribed under [section 30(1)(da)](#DLM397111):
+- (b) to establish that the self-certification endorsed plumber or drainlayer is complying with any terms and conditions prescribed under [section 30(1)(ca)](#DLM397111) or imposed on their endorsement under [section 51E](#LMS1627217):
+- (c) in relation to any certificate of compliance issued by the self-certification endorsed plumber or drainlayer, to establish that the plumber or drainlayer—
+  - (i) made an assessment that the self-certifiable plumbing or self-certifiable drainlaying work was carried out in accordance with the relevant building consent; and
+  - (ii) that assessment was made in accordance with the standard reasonably to be expected of a self-certification endorsed plumber or drainlayer.
+
+(3) For the purpose of conducting the audit, the Board may, by written notice served on the self-certification endorsed plumber or drainlayer, require the plumber or drainlayer to—
+
+- (a) produce for inspection, within any reasonable period that the Board may specify, any document or class of document in the possession or under the control of the plumber or drainlayer:
+- (b) provide, within any reasonable period that the Board may specify, any information or class of information that the Board may require.
+
+(4) The Board may take copies of, or extracts from, any of the documents referred to in subsection (3).
+
+(5) Every person who is required to supply information or documents to the Board has the same privileges in relation to the supply of the information or documents as witnesses have in any court.
+
+<details><summary>Amendment history</summary>
+
+- Section 56A: inserted, on 30 June 2026, by [section 18](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1576546) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+
+</details>
+
 ### Cancellation and suspension
 
 <a id="DLM397144"></a>
 
 #### 57 Cancellation and suspension generally
 
-(1) The Board may cancel a person’s registration, practising licence, or provisional licence—
+(1) The Board may cancel a person’s registration, practising licence, provisional licence, or endorsement—
 
 - (a) if the person, by written notice, requests that the Board do so; or
 - (b) if the Board believes on reasonable grounds that the person has died; or
-- (c) in accordance with [section 59](#DLM397146) (which concerns the cancellation of registration or of a licence if the registration or licence was obtained wrongfully); or
+- (c) in accordance with [section 59](#DLM397146) (which concerns the cancellation of registration or of a licence or an endorsement if the registration, licence, or endorsement was obtained wrongfully); or
 - (d) in accordance with [section 60](#DLM397147) (which concerns the cancellation or suspension of an overseas qualification, certificate, registration, or licence); or
 - (e) in accordance with [section 78](#DLM397171) (which concerns the revision of the register); or
 - (f) in accordance with [Part 3](#DLM397181) (which concerns disciplinary proceedings).
 
-(2) If a person’s registration is cancelled, the practising licence held by the person for the class of registration concerned (if any) is also cancelled.
+(2) If a person’s registration is cancelled, the practising licence held by the person for the class of registration concerned and any endorsement the person holds (if any) are also cancelled.
 
 (3) The Board may suspend—
 
@@ -1371,11 +1648,26 @@ A registered person is entitled to be issued with a practising licence under thi
 - (b) a person’s practising licence or provisional licence—
   - (i) in accordance with [section 56](#DLM397142) (which concerns competence); or
   - (ii) in accordance with [section 60](#DLM397147) (which concerns the cancellation or suspension of an overseas qualification, certificate, registration, or licence); or
-  - (iii) in accordance with [Part 3](#DLM397181) (which concerns disciplinary proceedings).
+  - (iii) in accordance with [Part 3](#DLM397181) (which concerns disciplinary proceedings):
+- (c) a person’s endorsement—
+  - (i) in accordance with [section 56](#DLM397142) (which concerns competence); or
+  - (ii) in accordance with [Part 3](#DLM397181) (which concerns disciplinary proceedings).
 
-(4) The cancellation or suspension of the registration, practising licence, or provisional licence of a person under this Act does not affect that person’s liability for any act or default occurring before the cancellation or suspension.
+(4) The cancellation or suspension of the registration, practising licence, provisional licence, or endorsement of a person under this Act does not affect that person’s liability for any act or default occurring before the cancellation or suspension.
 
-(5) If a person is registered under this Part in respect of more than 1 class of registration, the Board may exercise its powers to cancel or suspend registration or a practising licence under this Act in respect of each of those classes or 1 or more of those classes as the Board thinks fit.
+(5) If a person is registered under this Part in respect of more than 1 class of registration, the Board may exercise its powers to cancel or suspend registration, practising licence, or endorsement under this Act in respect of each of those classes or 1 or more of those classes as the Board thinks fit.
+
+<details><summary>Amendment history</summary>
+
+- Section 57(1): amended, on 30 June 2026, by [section 24(1)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543207) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 57(1)(c): amended, on 30 June 2026, by [section 24(2)(a)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543207) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 57(1)(c): amended, on 30 June 2026, by [section 24(2)(b)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543207) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 57(2): amended, on 30 June 2026, by [section 24(3)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543207) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 57(3)(c): inserted, on 30 June 2026, by [section 24(4)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543207) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 57(4): amended, on 30 June 2026, by [section 24(5)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543207) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 57(5): amended, on 30 June 2026, by [section 24(6)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543207) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+
+</details>
 
 <a id="DLM397145"></a>
 
@@ -1396,20 +1688,34 @@ A registered person is entitled to be issued with a practising licence under thi
 - (a) is not a provisional licence holder for the period during which the licence is suspended; and
 - (b) is not authorised to do, or assist in doing, work under that licence for the period during which the licence is suspended.
 
-(4) At the end of the period of suspension, the person’s registration, practising licence, or provisional licence is immediately revived (unless there is some other ground to suspend or cancel the registration or licence).
+(3A) If a person’s endorsement is suspended, the person—
+
+- (a) is not a self-certification endorsed plumber or drainlayer for the period during which the endorsement is suspended; and
+- (b) is not authorised to issue a certificate of compliance in relation to any work that they did, assisted in doing, or supervised during that period; but
+- (c) continues to be registered and hold any licence they held at the time their endorsement was suspended (unless their registration or licence is also suspended).
+
+(4) At the end of the period of suspension, the person’s registration, practising licence, provisional licence, or endorsement is immediately revived (unless there is some other ground to suspend or cancel the registration, licence, or endorsement).
 
 (5) Subsections (1) and (2) do not prevent the Registrar from including information in the register in relation to the person under [section 74(1)](#DLM397166).
 
 (6) Subsection (3) does not prevent the Registrar from including information in the register in relation to the person under [section 74(2)](#DLM397166).
 
+<details><summary>Amendment history</summary>
+
+- Section 58(3A): inserted, on 30 June 2026, by [section 25(1)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543208) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 58(4): amended, on 30 June 2026, by [section 25(2)(a)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543208) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 58(4): amended, on 30 June 2026, by [section 25(2)(b)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543208) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+
+</details>
+
 <a id="DLM397146"></a>
 
-#### 59 Board may cancel registration or licence if obtained wrongfully
+#### 59 Board may cancel registration, licence, or endorsement if obtained wrongfully
 
-(1) The Board may order the cancellation of a person’s registration, practising licence, or provisional licence if it is satisfied that he or she—
+(1) The Board may order the cancellation of a person’s registration, practising licence, provisional licence, or endorsement if it is satisfied that he or she—
 
-- (a) obtained registration or obtained the licence by making a false or misleading representation or declaration (whether oral or written); or
-- (b) was not entitled to be registered or issued with the licence.
+- (a) obtained registration or obtained the licence or endorsement by making a false or misleading representation or declaration (whether oral or written); or
+- (b) was not entitled to be registered, issued with the licence, or endorsed.
 
 (2) The Board may not act under subsection (1) unless it has first—
 
@@ -1419,6 +1725,15 @@ A registered person is entitled to be issued with a practising licence under thi
 (3) The Registrar must ensure that a copy of the order made under this section is given to the person concerned.
 
 (4) An order made under this section takes effect from the day on which a copy of the order is given to the person concerned or from any date that is specified in the order, whichever is the later.
+
+<details><summary>Amendment history</summary>
+
+- Section 59 heading: amended, on 30 June 2026, by [section 26(1)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543209) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 59(1): amended, on 30 June 2026, by [section 26(2)(a)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543209) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 59(1)(a): amended, on 30 June 2026, by [section 26(2)(b)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543209) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 59(1)(b): amended, on 30 June 2026, by [section 26(2)(c)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543209) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+
+</details>
 
 <a id="DLM397147"></a>
 
@@ -1671,14 +1986,23 @@ The Registrar must—
 (1) The purpose of the register is—
 
 - (a) to enable members of the public to—
-  - (i) determine whether a person is a registered person or holds a practising licence, provisional licence, or employer licence issued under this Part and, if so, the status and relevant history of the person’s registration or licence; and
+  - (i) determine whether a person is a registered person or holds a practising licence, provisional licence, employer licence, or endorsement issued under this Part and, if so, the status and relevant history of the person’s registration, licence, or endorsement; and
   - (ii) choose a suitable person to do sanitary plumbing, gasfitting, or drainlaying work; and
   - (iii) know how to contact a registered person or a provisional licence holder or an employer licence holder; and
   - (iv) obtain information concerning which persons have been disciplined under this Act or the former Act within the last 3 years; and
-- (b) to enable members of the public to obtain information concerning whether or not a person has previously been registered under this Part or the former Act or held a licence under this Part or the former Act and, if so, the relevant history of the person’s registration or licence; and
+- (b) to enable members of the public to obtain information concerning whether or not a person has previously been registered under this Part or the former Act or held a licence or endorsement under this Part or the former Act and, if so, the relevant history of the person’s registration, licence, or endorsement; and
 - (c) to facilitate the administrative, disciplinary, and other functions of the Board, the Electrical Workers Registration Board, any investigator, and the Registrar under this Act.
 
 (2) This section is subject to [section 83](#DLM397176) (which allows the Registrar to restrict public access to certain information or documentation in certain circumstances).
+
+<details><summary>Amendment history</summary>
+
+- Section 72(1)(a)(i): amended, on 30 June 2026, by [section 27(1)(a)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543210) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 72(1)(a)(i): amended, on 30 June 2026, by [section 27(1)(b)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543210) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 72(1)(b): amended, on 30 June 2026, by [section 27(2)(a)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543210) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 72(1)(b): amended, on 30 June 2026, by [section 27(2)(b)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543210) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+
+</details>
 
 <a id="DLM397165"></a>
 
@@ -1712,11 +2036,13 @@ The Registrar must—
   - (iii) whether, in respect of each of those classes, the person holds a current practising licence; and
   - (iv) the date on which the person was first issued with a practising licence for a particular class of registration; and
   - (v) the expiry date of each practising licence held by the person; and
+  - (va) whether the person holds an endorsement; and
+  - (vb) the expiry date of any endorsement; and
   - (vi) a statement of the limitations subject to which the person is registered or a practising licence has been issued (if any); and
-  - (vii) any conditions placed on the registration or practising licence of the person; and
+  - (vii) any conditions placed on the registration, practising licence, or endorsement of the person; and
   - (viii) any action taken under [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/69-plumbers-gasfitters-and-drainlayers-act-1976.md) of the former Act (as in force immediately before the commencement of this section) or [section 106](#DLM397707) on a disciplinary matter in respect of the person in the last 3 years; and
   - (ix) any current suspension, the ground under this Act for the suspension, its period, and any conditions for its termination; and
-- (d) information about any cancellation of the registration of the person or of any licence held by the person under this Act or the former Act, including the ground for the cancellation.
+- (d) information about any cancellation of the registration of the person or of any licence held by the person under this Act or the former Act, or endorsement held by the person under this Act, including the ground for the cancellation.
 
 (2) The register must contain all of the following information, to the extent that the information is relevant, for each provisional licence holder and each employer licence holder:
 
@@ -1744,6 +2070,15 @@ The Registrar must—
 (4) The register may contain any other information or documentation that the Registrar considers necessary or desirable for the purposes of the register.
 
 (5) For the purposes of this section, **disciplinary matter** means an inquiry into, or complaint about, the conduct of a person, or a decision on that inquiry or complaint.
+
+<details><summary>Amendment history</summary>
+
+- Section 74(1)(c)(va): inserted, on 30 June 2026, by [section 28(1)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543211) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 74(1)(c)(vb): inserted, on 30 June 2026, by [section 28(1)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543211) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 74(1)(c)(vii): amended, on 30 June 2026, by [section 28(2)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543211) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 74(1)(d): amended, on 30 June 2026, by [section 28(3)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543211) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+
+</details>
 
 <a id="DLM397168"></a>
 
@@ -1797,32 +2132,54 @@ The Registrar must—
 (1) The Registrar may at any time, and must if the Board directs, ask whether—
 
 - (a) a registered person wishes to have that person’s registration or practising licence cancelled; or
-- (b) a provisional licence holder or an employer licence holder wishes to have that person’s licence cancelled.
+- (b) a provisional licence holder or an employer licence holder wishes to have that person’s licence cancelled; or
+- (c) a person who holds an endorsement wishes to have that endorsement cancelled.
 
-(2) The Registrar must ask by letter addressed to the registered person, provisional licence holder, or employer licence holder at that person’s last known street address.
+(2) The Registrar must ask by letter addressed to the registered person, provisional licence holder, employer licence holder, or person who holds an endorsement at that person’s last known street address.
 
-(3) If the registered person tells the Registrar in writing that the person wishes to have the person’s registration or practising licence cancelled, the Board may order that the registration or practising licence be cancelled.
+(3) If the registered person or person who holds an endorsement tells the Registrar in writing that the person wishes to have the person’s registration, practising licence, or endorsement cancelled, the Board may order that the registration, practising licence, or endorsement be cancelled.
 
 (4) If the provisional licence holder or employer licence holder tells the Registrar in writing that the person wishes to have the person’s licence cancelled, the Board may order that the licence be cancelled.
 
-(5) If the Registrar does not receive a reply to the letter within 3 months after it was posted, or if the letter is returned to the Registrar undelivered, the Registrar may give the registered person or provisional licence holder or employer licence holder notice in writing at that person’s last known street address that the registration or practising licence (or both) of the registered person, or the licence of the provisional licence holder or employer licence holder, may be cancelled if that person does not respond within 20 working days after the date of the notice.
+(5) If the Registrar does not receive a reply to the letter within 3 months after it was posted, or if the letter is returned to the Registrar undelivered, the Registrar may give the registered person or provisional licence holder or employer licence holder or person who holds an endorsement notice in writing at that person’s last known street address that their registration, licence, or endorsement (as relevant) may be cancelled if that person does not respond within 20 working days after the date of the notice.
 
 (6) If the Registrar does not receive a reply within 20 working days after the date of the notice, the Board may order that—
 
-- (a) the registered person’s registration or practising licence (or both) be cancelled; or
+- (a) the registered person’s registration, practising licence, or endorsement (as relevant) be cancelled; or
 - (b) the licence of the provisional licence holder or employer licence holder be cancelled.
+
+<details><summary>Amendment history</summary>
+
+- Section 78(1)(c): inserted, on 30 June 2026, by [section 29(1)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543212) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 78(2): amended, on 30 June 2026, by [section 29(2)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543212) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 78(3): amended, on 30 June 2026, by [section 29(3)(a)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543212) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 78(3): amended, on 30 June 2026, by [section 29(3)(b)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543212) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 78(5): amended, on 30 June 2026, by [section 29(4)(a)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543212) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 78(5): amended, on 30 June 2026, by [section 29(4)(b)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543212) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 78(6)(a): replaced, on 30 June 2026, by [section 29(5)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543212) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+
+</details>
 
 <a id="DLM397172"></a>
 
-#### 79 Restoration of registration or licence
+#### 79 Restoration of registration, licence, or endorsement
 
-(1) This section applies to a person if the person’s registration or licence has been cancelled under [section 57(1)(b)](#DLM397144) or [78](#DLM397171).
+(1) This section applies to a person if the person’s registration, licence, or endorsement has been cancelled under [section 57(1)(b)](#DLM397144) or [78](#DLM397171).
 
-(2) On the written application of a person to whom this section applies, the Registrar must restore the entry in the register relating to the person’s registration or licence unless—
+(2) On the written application of a person to whom this section applies, the Registrar must restore the entry in the register relating to the person’s registration, licence, or endorsement unless—
 
-- (a) the person is not entitled to be registered or issued with the licence; or
+- (a) the person is not entitled to be registered or issued with the licence, or have their licence endorsed as a self-certification endorsed plumber or drainlayer; or
 - (b) the person is subject to pending disciplinary proceedings under [Part 3](#DLM397181); or
 - (c) the person is subject to an order under [section 66(2)(a)](#DLM397156) or [106(1)(a)](#DLM397707).
+
+<details><summary>Amendment history</summary>
+
+- Section 79 heading: amended, on 30 June 2026, by [section 30(1)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543213) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 79(1): amended, on 30 June 2026, by [section 30(2)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543213) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 79(2): amended, on 30 June 2026, by [section 30(3)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543213) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 79(2)(a): amended, on 30 June 2026, by [section 30(4)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543213) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+
+</details>
 
 <a id="DLM397173"></a>
 
@@ -1830,9 +2187,16 @@ The Registrar must—
 
 The Board may direct the Registrar to enter in the register information relating to—
 
-- (a) a cancellation of registration or of a licence; or
-- (b) a suspension of registration or of a licence; or
+- (a) a cancellation of registration, of a licence, or of an endorsement; or
+- (b) a suspension of registration, of a licence, or of an endorsement; or
 - (c) any decision, direction, or order made under [section 66](#DLM397156) or [Part 3](#DLM397181).
+
+<details><summary>Amendment history</summary>
+
+- Section 80(a): amended, on 30 June 2026, by [section 31](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543214) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 80(b): amended, on 30 June 2026, by [section 31](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543214) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+
+</details>
 
 <a id="DLM397174"></a>
 
@@ -1906,7 +2270,150 @@ A search of the register for personal information that has not been carried out 
 
 <details><summary>Amendment history</summary>
 
-- Part 2AA heading: inserted, on 3 June 2026, pursuant to [section 19](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543201) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Part 2AA: inserted, on 30 June 2026, by [section 19](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543201) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+
+</details>
+
+<a id="LMS1627269"></a>
+
+#### 87AA Purpose of this Part
+
+The purpose of this Part is to regulate the activities of self-certification endorsed plumbers and drainlayers in order to ensure the purposes of this Act are achieved.
+
+<details><summary>Amendment history</summary>
+
+- Section 87AA: inserted, on 30 June 2026, by [section 19](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543201) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+
+</details>
+
+<a id="LMS1627277"></a>
+
+#### 87AB Interpretation of this Part
+
+In this Part, unless the context otherwise requires, **perform**, in relation to self-certifiable plumbing or self-certifiable drainlaying work, means to do, assist in doing, or supervise that work.
+
+<details><summary>Amendment history</summary>
+
+- Section 87AB: inserted, on 30 June 2026, by [section 19](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543201) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+
+</details>
+
+<a id="LMS1627278"></a>
+
+#### 87AC Self-certification endorsement required
+
+A registered person may issue a certificate of compliance for any self-certifiable plumbing or self-certifiable drainlaying work only if—
+
+- (a) they are a self-certification endorsed plumber or drainlayer; and
+- (b) they performed the work while being a self-certification endorsed plumber or drainlayer.
+
+<details><summary>Amendment history</summary>
+
+- Section 87AC: inserted, on 30 June 2026, by [section 19](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543201) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+
+</details>
+
+### Issuing of certificate of compliance
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 June 2026, by [section 19](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543201) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+
+</details>
+
+<a id="LMS1627281"></a>
+
+#### 87AD Issuing of certificate of compliance
+
+(1) A self-certification endorsed plumber or drainlayer must issue a certificate of compliance for any work that they wish to certify.
+
+(2) A self-certification endorsed plumber or drainlayer may issue a certificate of compliance only if the plumbing or drainlaying work was carried out in accordance with the applicable building consent.
+
+(3) For the purposes of this section, **building consent** has the same meaning as given in [section 7(1)](../2004/72-building-act-2004.md#DLM306054) of the Building Act 2004.
+
+<details><summary>Amendment history</summary>
+
+- Section 87AD: inserted, on 30 June 2026, by [section 19](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543201) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+
+</details>
+
+<a id="LMS1627282"></a>
+
+#### 87AE Content of certificate of compliance
+
+A certificate of compliance issued under [section 87AD](#LMS1627281) must—
+
+- (a) be in the form required by the Board; and
+- (b) contain the information prescribed in regulations made under [section 172(1)(fb)](#DLM397783).
+
+<details><summary>Amendment history</summary>
+
+- Section 87AE: inserted, on 30 June 2026, by [section 19](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543201) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+
+</details>
+
+<a id="LMS1627283"></a>
+
+#### 87AF Provision of certificate of compliance
+
+(1) A self-certification endorsed plumber or drainlayer must lodge every certificate of compliance they issue with the Board.
+
+(2) That certificate of compliance must be accompanied by any supporting documents—
+
+- (a) that include any information prescribed by regulations made under [section 172(1)(fb)](#DLM397783); and
+- (b) that contain any particulars prescribed by the Board; and
+- (c) in the form prescribed by the Board.
+
+(3) The self-certification endorsed plumber or drainlayer must also provide the certificate of compliance and any accompanying supporting documents to the owner.
+
+(4) This section must be complied with within 10 working days after the plumbing or drainlaying work is completed.
+
+<details><summary>Amendment history</summary>
+
+- Section 87AF: inserted, on 30 June 2026, by [section 19](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543201) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+
+</details>
+
+### Public register of information relating to certificates of compliance
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 June 2026, by [section 19](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543201) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+
+</details>
+
+<a id="LMS1627285"></a>
+
+#### 87AG Board to establish public register
+
+(1) The Board must ensure that a register of information relating to certificates of compliance and supporting documents lodged with the Board under [section 87AF(1)](#LMS1627283) is established.
+
+(2) The register must include information relating to certificates of compliance and supporting documents as prescribed by the Board.
+
+(3) The register must be kept by, or as directed by, the Registrar.
+
+(4) The register must be available to be searched by the public free of charge.
+
+<details><summary>Amendment history</summary>
+
+- Section 87AG: inserted, on 30 June 2026, by [section 19](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543201) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+
+</details>
+
+<a id="LMS1627286"></a>
+
+#### 87AH Application of certain sections about register of plumbers, gasfitters, and drainlayers
+
+(1) [Sections 73](#DLM397165) and [81 to 87](#DLM397174) apply, with any necessary modifications, as if the register referred to in those sections were the register of information relating to certificates of compliance established under [section 87AG](#LMS1627285).
+
+(2) In applying [section 81](#DLM397174),—
+
+- (a) the reference to the information specified in [section 74](#DLM397166) must be read as a reference to the information relating to certificates of compliance and supporting documents prescribed by the Board under [section 87AG(2)](#LMS1627285); and
+- (b) the reference to the Registrar making any amendment to the register should be read as a reference to the Registrar amending the register or directing it to be amended.
+
+<details><summary>Amendment history</summary>
+
+- Section 87AH: inserted, on 30 June 2026, by [section 19](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543201) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
 
 </details>
 
@@ -1914,7 +2421,7 @@ A search of the register for personal information that has not been carried out 
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 3 June 2026, pursuant to [section 19](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543201) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Heading: inserted, on 30 June 2026, by [section 19](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543201) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
 
 </details>
 
@@ -1924,10 +2431,10 @@ A search of the register for personal information that has not been carried out 
 
 (1) The chief executive may—
 
-- (a) develop, establish, and manage the register established under section 87AG in collaboration with the Board; and
+- (a) develop, establish, and manage the register established under [section 87AG](#LMS1627285) in collaboration with the Board; and
 - (b) support the Board in making any changes to the register established under [section 70](#DLM397162) that are necessary to ensure that [sections 72](#DLM397164) and [74](#DLM397166) as they relate to endorsements are complied with; and
-- (c) provide operational advice and support to the Board in relation to the Board’s duties under sections 51A to 51H and to anything incidental that is necessary for carrying out, or giving full effect to, those sections; and
-- (d) support the Board in taking any steps necessary to educate those who may apply for an endorsement under section 51B or the general public on matters set out in sections 51A to 51H, [Part 2AA](#LMS1621065), or [section 49(1A)](../2004/72-building-act-2004.md#DLM306385) of the Building Act 2004.
+- (c) provide operational advice and support to the Board in relation to the Board’s duties under [sections 51A to 51H](#LMS1627213) and to anything incidental that is necessary for carrying out, or giving full effect to, those sections; and
+- (d) support the Board in taking any steps necessary to educate those who may apply for an endorsement under [section 51B](#LMS1627214) or the general public on matters set out in [sections 51A to 51H](#LMS1627213), [Part 2AA](#LMS1621065), or [section 49(1A)](../2004/72-building-act-2004.md#DLM306385) of the Building Act 2004.
 
 (2) The chief executive must monitor the establishment and continued operation of this Part by the Board and the impact of this Part on the performance of the building sector under the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035).
 
@@ -1938,6 +2445,33 @@ A search of the register for personal information that has not been carried out 
 <details><summary>Amendment history</summary>
 
 - Section 87AI: inserted, on 3 June 2026, by [section 19](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543201) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+
+</details>
+
+### Audit of certificate of compliance
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 June 2026, by [section 19](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543201) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+
+</details>
+
+<a id="LMS1627321"></a>
+
+#### 87AJ Board may audit certificates of compliance
+
+(1) The Board may conduct an audit of any certificate of compliance and supporting documents lodged with the Board under [section 87AF](#LMS1627283).
+
+(2) The Board may conduct an audit to establish that—
+
+- (a) the person who issued the certificate of compliance was a self-certification endorsed plumber or drainlayer at the time the certificate was issued:
+- (b) the certificate of compliance was issued in relation to work that was self-certifiable plumbing or self-certifiable drainlaying work:
+- (c) the certificate of compliance was issued in relation to work that complies with the building code as defined in [section 7(1)](../2004/72-building-act-2004.md#DLM306054) of the Building Act 2004:
+- (d) any work that was performed for which a certificate of compliance has been issued was carried out in compliance with the relevant building consent issued under [section 49](../2004/72-building-act-2004.md#DLM306385) of the Building Act 2004.
+
+<details><summary>Amendment history</summary>
+
+- Section 87AJ: inserted, on 30 June 2026, by [section 19](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543201) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
 
 </details>
 
@@ -2834,12 +3368,13 @@ For the purposes of this subpart, a person to whom this subpart applies is guilt
 - (b) to have intentionally or negligently created a risk of serious harm to any person, or significant property damage, through—
   - (i) having used or caused to be used faulty or improper appliances, pipes, drains, sanitary fixtures, or fittings; or
   - (ii) having carried out or caused to be carried out any sanitary plumbing, gasfitting, or drainlaying work; or
-- (c) to have failed to have complied with a term or condition of the person’s registration or licence; or
+- (c) to have failed to have complied with a term or condition of the person’s registration, licence, or endorsement; or
 - (d) to have done sanitary plumbing, gasfitting, or drainlaying work that, under the terms of any restriction or limitation that applies to the work that the person may do, the person is not authorised to do; or
 - (e) to have intentionally deceived or attempted to deceive any registered person who is authorised to test and certify sanitary plumbing, gasfitting, or drainlaying work by—
   - (i) purposely concealing inferior work or inferior appliances, pipes, drains, sanitary fixtures, or fittings used; or
   - (ii) making any false or misleading statement (whether in writing or not) to that person; or
 - (f) to have failed to provide any return required under any enactment relating to sanitary plumbing, gasfitting, or drainlaying work or to have provided a false or misleading return; or
+- (fa) to have failed to have complied with [section 87AF](#LMS1627283) (relating to certificates of compliance); or
 - (fa) to have failed to provide, without good reason, in respect of the prescribed sanitary plumbing or drainlaying that they have carried out or supervised, a record of work in the prescribed form (if any) on the completion of that work to the owner of the dwelling, in accordance with [section 27A](#LMS1539614); or
 - (g) to have employed, directed, or permitted any unauthorised person to do any sanitary plumbing, gasfitting, or drainlaying work; or
 - (h) to have been convicted of an offence relating to sanitary plumbing, gasfitting, or drainlaying against this Act or the former Act or the [Health Act 1956](../1956/65-health-act-1956.md#DLM305839), or against any regulations made under this Act or either of those Acts or under the [Gas Act 1992](../1992/124-gas-act-1992.md#DLM285411); or
@@ -2847,7 +3382,9 @@ For the purposes of this subpart, a person to whom this subpart applies is guilt
 
 <details><summary>Amendment history</summary>
 
+- Section 89(c): amended, on 30 June 2026, by [section 32(1)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543215) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
 - Section 89(fa): inserted, on 25 October 2025, by [section 44](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442237) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
+- Section 89(fa): inserted, on 30 June 2026, by [section 32(2)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543215) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
 
 </details>
 
@@ -3106,13 +3643,13 @@ Any notice given by an investigator under [section 93(1)(b)](#DLM397191) is suff
 (1) If the Board, after conducting a hearing, is satisfied that a person to whom this subpart applies is guilty of a disciplinary offence, the Board may—
 
 - (a) do 1 or more of the following things:
-  - (i) order that the person’s registration or practising licence (or both) be cancelled:
+  - (i) order that the person’s registration, practising licence, or endorsement (or any combination of those) be cancelled:
   - (ii) order that the person’s provisional licence be cancelled:
-  - (iii) order that the person may not apply to be re-registered or re-licensed before the expiry of a specified period:
-- (b) order that the person’s registration or practising licence (or both), or the person’s provisional licence, be suspended—
+  - (iii) order that the person may not apply to be re-registered, re-licensed, or re-endorsed before the expiry of a specified period:
+- (b) order that the person’s registration, practising licence, or endorsement (or any combination of those), or the person’s provisional licence, be suspended—
   - (i) for any period that the Board thinks fit; or
   - (ii) until that person does 1 or more of the things specified in subsection (2):
-- (c) order that the person’s registration or practising licence (or both), or the person’s provisional licence, be restricted for any period that the Board thinks fit, in either or both of the following ways:
+- (c) order that the person’s registration, practising licence, or endorsement (or any combination of those), or the person’s provisional licence, be restricted for any period that the Board thinks fit, in either or both of the following ways:
   - (i) by limiting the person to the work that the Board may specify:
   - (ii) by limiting the person to doing, or assisting in doing, work in certain circumstances (for example, by limiting the person to work only on approved premises or only in the employ of an approved employer):
 - (d) order that the person be disqualified from doing or assisting in doing sanitary plumbing, gasfitting, or drainlaying work that the person would otherwise be authorised to do in that person’s capacity as a person to whom this subpart applies—
@@ -3127,7 +3664,8 @@ Any notice given by an investigator under [section 93(1)(b)](#DLM397191) is suff
 
 - (a) pass any specified examination:
 - (b) complete any competence programme or specified period of training:
-- (c) attend any specified course of instruction.
+- (c) attend any specified course of instruction:
+- (d) file any specified return.
 
 (3) The Board may take only one type of action in subsection (1) in relation to a case, except that it may impose a fine under subsection (1)(f) in addition to taking the action under subsection (1)(b), (c), (e), or (g).
 
@@ -3139,6 +3677,16 @@ Any notice given by an investigator under [section 93(1)(b)](#DLM397191) is suff
 (5) The Board must not exercise any authority conferred by this section in respect of any offence committed by any person before the date of that person’s registration or, as the case may be, the date on which that person’s provisional licence was issued if at that date the Board was aware of that person’s conviction in respect of that offence.
 
 (6) If a person is registered under [Part 2](#DLM397105) in respect of more than 1 class of registration, the Board may exercise its powers under subsection (1)(a) to (e) in respect of each of those classes or 1 or more of those classes as the Board thinks fit.
+
+<details><summary>Amendment history</summary>
+
+- Section 106(1)(a)(i): amended, on 30 June 2026, by [section 33(1)(a)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543216) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 106(1)(a)(iii): amended, on 30 June 2026, by [section 33(1)(b)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543216) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 106(1)(b): amended, on 30 June 2026, by [section 33(2)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543216) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 106(1)(c): amended, on 30 June 2026, by [section 33(2)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543216) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 106(2)(d): inserted, on 30 June 2026, by [section 33(3)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543216) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+
+</details>
 
 <a id="DLM397708"></a>
 
@@ -3178,10 +3726,10 @@ Every fine imposed under [section 106](#DLM397707), and any sum payable to the B
 
 (1) If the Board makes an order under [section 106(1)(e)](#DLM397707) and the person concerned fails to comply with the order, the Board may make either or both of the following orders:
 
-- (a) that the person’s registration, practising licence, or provisional licence be subject to any condition that the Board considers appropriate:
-- (b) that the person’s registration, practising licence, or provisional licence be suspended.
+- (a) that the person’s registration, practising licence, provisional licence, or endorsement be subject to any condition that the Board considers appropriate:
+- (b) that the person’s registration, practising licence, provisional licence, or endorsement be suspended.
 
-(2) The Board may not suspend registration or a licence under subsection (1) unless it has first—
+(2) The Board may not suspend registration, a licence, or an endorsement under subsection (1) unless it has first—
 
 - (a) informed the person concerned why it may act in that manner; and
 - (b) given that person a reasonable opportunity to make written submissions and be heard on the question, either personally or by his or her representative.
@@ -3191,6 +3739,14 @@ Every fine imposed under [section 106](#DLM397707), and any sum payable to the B
 (4) An order made under subsection (1) takes effect from the day on which a copy of the order is given to the person concerned or from any date that is specified in the order, whichever is the later.
 
 (5) Any order made under subsection (1) remains in effect until the time that the person concerned has complied with the order under [section 106(1)(e)](#DLM397707), and for that purpose the Board may extend the period within which the person is required to comply with the order.
+
+<details><summary>Amendment history</summary>
+
+- Section 111(1)(a): amended, on 30 June 2026, by [section 34(1)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543217) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 111(1)(b): amended, on 30 June 2026, by [section 34(1)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543217) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 111(2): amended, on 30 June 2026, by [section 34(2)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543217) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+
+</details>
 
 ### Procedure and miscellaneous matters
 
@@ -3329,7 +3885,7 @@ In all proceedings under this subpart, the Board may, subject to [section 112](#
 
 #### 121 False declarations and representations
 
-Every person commits an offence and is liable on conviction to a fine not exceeding $10,000 who, for the purpose of obtaining any registration, licence, renewal of a licence, or certificate under this Act, either on the person’s own behalf or on behalf of any other person,—
+Every person commits an offence and is liable on conviction to a fine not exceeding $20,000 who, for the purpose of obtaining any registration, licence, renewal of a licence, endorsement, renewal of endorsement, or certificate under this Act, either on the person’s own behalf or on behalf of any other person,—
 
 - (a) either orally or in writing, makes any declaration or representation that, to the person’s knowledge, is false or misleading in any material particular; or
 - (b) provides to the Registrar, the Board, or the Electrical Workers Registration Board, any document knowing that the document—
@@ -3341,27 +3897,38 @@ Every person commits an offence and is liable on conviction to a fine not exceed
 
 <details><summary>Amendment history</summary>
 
+- Section 121: amended, on 30 June 2026, by [section 35(a)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543218) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 121: amended, on 30 June 2026, by [section 35(b)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543218) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
 - Section 121: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
 <a id="DLM397725"></a>
 
-#### 122 Unlicensed or unregistered person must not claim to be licensed or registered
+#### 122 Unlicensed, unregistered, or unendorsed person must not claim to be licensed, registered, or endorsed
 
-Every person commits an offence and is liable on conviction to a fine not exceeding $10,000 who,—
+Every person commits an offence and is liable on conviction to a fine not exceeding $20,000 who,—
 
-- (a) not being registered or licensed under [Part 2](#DLM397105) in respect of a particular class of sanitary plumbing, gasfitting, or drainlaying work,—
-  - (i) does any act that is intended to cause or may reasonably cause any other person to believe that the person is so registered or licensed; or
-  - (ii) uses, or causes or permits to be used, in connection with any business, trade, or calling any written words, titles, or initials, or any abbreviation of any words, titles, or initials, that are intended to cause or may reasonably cause any other person to believe that the person using them is so registered or licensed; or
-  - (iii) in any way holds himself or herself or itself out as being so registered or licensed; or
-- (b) knowing that some other person is not registered or licensed under [Part 2](#DLM397105) in respect of a particular class of sanitary plumbing, gasfitting, or drainlaying work, and with intent to deceive, makes any statement or does any act calculated to suggest that the other person is so registered or licensed; or
-- (c) with intent to deceive, makes use of any certificate of registration or licence issued to that person or any other person under [Part 2](#DLM397105); or
+- (a) not being registered or licensed under [Part 2](#DLM397105) in respect of a particular class of sanitary plumbing, gasfitting, or drainlaying work or not being endorsed under Part 2 to self-certify self-certifiable plumbing or self-certifiable drainlaying work,—
+  - (i) does any act that is intended to cause or may reasonably cause any other person to believe that the person is so registered, licensed, or endorsed; or
+  - (ii) uses, or causes or permits to be used, in connection with any business, trade, or calling any written words, titles, or initials, or any abbreviation of any words, titles, or initials, that are intended to cause or may reasonably cause any other person to believe that the person using them is so registered, licensed, or endorsed; or
+  - (iii) in any way holds himself or herself or itself out as being so registered, licensed, or endorsed; or
+- (b) knowing that some other person is not registered or licensed under [Part 2](#DLM397105) in respect of a particular class of sanitary plumbing, gasfitting, or drainlaying work or not being endorsed under Part 2 to self-certify self-certifiable plumbing or self-certifiable drainlaying work, and with intent to deceive, makes any statement or does any act calculated to suggest that the other person is so registered, licensed, or endorsed; or
+- (c) with intent to deceive, makes use of any certificate of registration, licence, or endorsement issued to that person or any other person under [Part 2](#DLM397105); or
 - (d) allows a certificate of registration or a licence to be used by any other person for the purpose of enabling that other person to do any sanitary plumbing, gasfitting, or drainlaying in breach of [Part 1](#DLM396783).
 
 <details><summary>Amendment history</summary>
 
+- Section 122 heading: replaced, on 30 June 2026, by [section 36(1)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543219) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 122: amended, on 30 June 2026, by [section 36(2)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543219) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
 - Section 122: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 122(a): amended, on 30 June 2026, by [section 36(3)(a)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543219) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 122(a)(i): amended, on 30 June 2026, by [section 36(3)(b)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543219) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 122(a)(ii): amended, on 30 June 2026, by [section 36(3)(b)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543219) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 122(a)(iii): amended, on 30 June 2026, by [section 36(3)(b)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543219) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 122(b): amended, on 30 June 2026, by [section 36(4)(a)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543219) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 122(b): amended, on 30 June 2026, by [section 36(4)(b)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543219) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 122(c): amended, on 30 June 2026, by [section 36(5)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543219) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
 
 </details>
 
@@ -3419,7 +3986,7 @@ Every person who, being the holder of an employer licence, fails to comply with 
 - (c) being a person registered or licensed or authorised in accordance with this Act, does any gasfitting that the person is not entitled to do under this Act; or
 - (d) intentionally hinders or obstructs any authorised person in the exercise of any powers conferred by or under [section 69](#DLM397159) or [93](#DLM397191) or any regulations in relation to any gasfitting.
 
-(3) Every person commits an offence and is liable on conviction to a fine not exceeding $10,000 who, being in possession of any limited certificate issued under [Part 1](#DLM396783) or any certificate of registration or licence issued under [Part 2](#DLM397105), fails or refuses to surrender it to the Board within 10 working days of a written demand to do so by the Registrar.
+(3) Every person commits an offence and is liable on conviction to a fine not exceeding $10,000 who, being in possession of any limited certificate issued or endorsement granted under [Part 1](#DLM396783) or any certificate of registration or licence issued under [Part 2](#DLM397105), fails or refuses to surrender it to the Board within 10 working days of a written demand to do so by the Registrar.
 
 (4) A charging document must not be filed under subsection (1)(b) or (2)(b) by any person other than the Registrar or a person authorised in writing in that behalf by the Board.
 
@@ -3428,6 +3995,7 @@ Every person who, being the holder of an employer licence, fails to comply with 
 - Section 125 heading: replaced, on 6 December 2023, by [section 49](../2023/24-self-contained-motor-vehicles-legislation-act-2023.md#LMS737655) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
 - Section 125(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 125(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 125(3): amended, on 30 June 2026, by [section 37](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543220) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
 - Section 125(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 125(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
@@ -3464,10 +4032,17 @@ Every person who, being the holder of an employer licence, fails to comply with 
 
 (2) The matters are—
 
-- (a) that, at any time or during any period specified in the certificate, any person was or was not a registered person or a holder of a particular class of licence:
+- (a) that, at any time or during any period specified in the certificate, any person was or was not a registered person or a holder of a particular class of licence or endorsement:
 - (b) that any entry in the register is as stated in the certificate or that any entry is absent from the register:
-- (c) that any person has failed or refused to surrender any certificate or licence within 10 working days of a written demand by the Registrar to do so:
+- (c) that any person has failed or refused to surrender any certificate, licence, or endorsement within 10 working days of a written demand by the Registrar to do so:
 - (d) any matter relating to any act or proceeding of the Board or an investigator.
+
+<details><summary>Amendment history</summary>
+
+- Section 126(2)(a): amended, on 30 June 2026, by [section 38(1)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543221) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 126(2)(c): amended, on 30 June 2026, by [section 38(2)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543221) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+
+</details>
 
 <a id="DLM397730"></a>
 
@@ -3672,16 +4247,18 @@ The functions of the Board are—
 - (c) to prescribe the minimum standards for registration for each of those classes that persons must meet in order to be registered as registered persons and to be issued with practising licences:
 - (d) to prescribe the terms and conditions subject to which persons are registered and licences are issued and endorsements are granted:
 - (da) to prescribe the minimum standards that a person must meet in order to be eligible for endorsement as a self-certification endorsed plumber or drainlayer:
-- (db) to assist the chief executive (as defined in [section 7(1)](../2004/72-building-act-2004.md#DLM306054) of the Building Act 2004) in their monitoring of the impact of [Part 2AA](#LMS1621065) on the performance of the building sector under the Building Act 2004:
+- (db) to assist the chief executive (as defined in [section 7(1)](../2004/72-building-act-2004.md#DLM306054) of the Building Act 2004) in their monitoring of the impact of [Part 2AA](#LMS1621065) on the performance of the building sector under the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035):
 - (e) to prescribe standards or requirements relating to competent and safe work practices and the testing of those practices:
 - (f) to recognise appropriate overseas qualifications, certificates, registration, or licences for the purposes of registering persons and issuing licences under [Part 2](#DLM397105):
-- (g) to consider applications for registration and licences under [Part 2](#DLM397105), and to register persons and issue licences in proper cases:
+- (g) to consider applications for registration, licences, and endorsements under [Part 2](#DLM397105), and to register persons, issue licences, and grant endorsements in proper cases:
 - (h) to establish criteria for granting, and to grant, exemptions from registration and licensing requirements to persons and classes of persons:
 - (i) to authorise persons to do certain things in accordance with [Part 1](#DLM396783) and to issue limited certificates in proper cases under that Part:
-- (j) to renew licences for subsequent terms in proper cases:
+- (j) to renew licences and endorsements for subsequent terms in proper cases:
 - (k) to promote, monitor, and review—
-  - (i) the ongoing competency and safe work practices of registered persons, provisional licence holders, and employer licence holders; and
+  - (i) the ongoing competency and safe work practices of registered persons, provisional licence holders, employer licence holders, and persons holding endorsements; and
   - (ii) the ongoing competency and performance of certification authorities:
+- (ka) to audit self-certification endorsed plumbers and drainlayers under [section 56A](#LMS1627248):
+- (kb) to audit certificates of compliance issued under [Part 2AA](#LMS1621065):
 - (l) to make arrangements for the examination of persons practising or intending to practise the sanitary plumbing or gasfitting or drainlaying trades:
 - (m) to present or issue, either independently or in conjunction with any other examining body, diplomas or certificates to persons in recognition of their proficiency in any of those trades:
 - (n) to make recommendations to any person or body concerned with the education or training of any person wishing to enter the sanitary plumbing, gasfitting, or drainlaying trades, or with regard to any other matter affecting those trades:
@@ -3702,8 +4279,14 @@ The functions of the Board are—
 
 - Section 137(d): amended, on 3 June 2026, by [section 39(1)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543222) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
 - Section 137(da): inserted, on 3 June 2026, by [section 39(2)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543222) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
-- Section 137(db): inserted, on 3 June 2026, by [section 39(2)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543222) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2023 No 24).
+- Section 137(db): inserted, on 3 June 2026, by [section 39(2)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543222) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 137(g): amended, on 30 June 2026, by [section 39(3)(a)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543222) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 137(g): amended, on 30 June 2026, by [section 39(3)(b)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543222) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 137(j): amended, on 30 June 2026, by [section 39(4)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543222) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
 - Section 137(k): replaced, on 6 December 2023, by [section 51(1)](../2023/24-self-contained-motor-vehicles-legislation-act-2023.md#LMS737659) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
+- Section 137(k)(i): amended, on 30 June 2026, by [section 39(5)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543222) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 137(ka): inserted, on 30 June 2026, by [section 39(6)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543222) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 137(kb): inserted, on 30 June 2026, by [section 39(6)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543222) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
 - Section 137(na): inserted, on 6 December 2023, by [section 51(2)](../2023/24-self-contained-motor-vehicles-legislation-act-2023.md#LMS737659) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
 - Section 137(o): replaced, on 6 December 2023, by [section 51(2)](../2023/24-self-contained-motor-vehicles-legislation-act-2023.md#LMS737659) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
 - Section 137(oa): inserted, on 6 December 2023, by [section 51(2)](../2023/24-self-contained-motor-vehicles-legislation-act-2023.md#LMS737659) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
@@ -3858,7 +4441,7 @@ The Board has all of the powers that are reasonably necessary or expedient to en
 
 #### 143A Levy relating to endorsement
 
-(1) The Board may, by notice, impose on every self-certification endorsed plumber or drainlayer an endorsement levy of any amount it thinks fit for the purpose of funding the costs arising out of auditing self-certification endorsed plumbers and drainlayers under section 56A and certificates of compliance under section 87AJ.
+(1) The Board may, by notice, impose on every self-certification endorsed plumber or drainlayer an endorsement levy of any amount it thinks fit for the purpose of funding the costs arising out of auditing self-certification endorsed plumbers and drainlayers under [section 56A](#LMS1627248) and certificates of compliance under [section 87AJ](#LMS1627321).
 
 (2) Any notice imposing any levy under this section may exempt from liability to pay the levy any class or classes of registered person, and may provide for the waiver or refund of any levy.
 
@@ -3993,10 +4576,15 @@ The Board is a public entity as defined in [section 4](../2001/10-public-audit-a
   - (iv) the number of persons who applied for registration under [Part 2](#DLM397105) during the period:
   - (v) the number of persons who applied for practising licences, provisional licences, or employer licences under [Part 2](#DLM397105) during the period:
   - (vi) the number of persons who were registered or issued with a licence under [Part 2](#DLM397105) during the period:
-  - (vii) the number of persons whose registration or licence was cancelled or suspended under this Act during the period:
+  - (via) the number of persons who hold an endorsement as at the end of the period:
+  - (vib) the number of persons who applied for endorsement under [Part 2](#DLM397105) during the period:
+  - (vic) the number of persons who were granted an endorsement under [Part 2](#DLM397105) during that period:
+  - (vii) the number of persons whose registration, licence, or endorsement was cancelled or suspended under this Act during the period:
+  - (viia) the number of certificates of compliance lodged with the Board under [section 87AF](#LMS1627283) during that period:
+  - (viib) the number of and outcome of audits conducted under [sections 56A](#LMS1627248) and [87AJ](#LMS1627321) during that period:
   - (viii) the number and type of complaints made under [Part 3](#DLM397181) during the period:
   - (ix) the number of persons against whom the Board made an order under [Part 3](#DLM397181) during the period:
-  - (x) the amount of the fees payable in relation to registration or the issue of licences under this Act during the period:
+  - (x) the amount of the fees payable in relation to registration, the issuing of licences, or the granting of endorsements under this Act during the period:
   - (xi) the number of persons who applied for entry for any examination prescribed by the Board and the number of persons sitting the examination who achieved a passing grade during the period:
   - (xii) the number and outcome of all prosecutions against any person for any breach of this Act during the period:
   - (xiii) a brief description of the type of breaches referred to in subparagraph (xii):
@@ -4007,6 +4595,18 @@ The Board is a public entity as defined in [section 4](../2001/10-public-audit-a
 - (d) the Auditor-General’s report under [section 159](#DLM397767).
 
 (2) An annual report must be in writing, dated, and signed on behalf of the Board by 2 members.
+
+<details><summary>Amendment history</summary>
+
+- Section 151(1)(a)(via): inserted, on 30 June 2026, by [section 43(a)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543227) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 151(1)(a)(vib): inserted, on 30 June 2026, by [section 43(a)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543227) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 151(1)(a)(vic): inserted, on 30 June 2026, by [section 43(a)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543227) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 151(1)(a)(vii): amended, on 30 June 2026, by [section 43(b)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543227) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 151(1)(a)(viia): inserted, on 30 June 2026, by [section 43(c)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543227) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 151(1)(a)(viib): inserted, on 30 June 2026, by [section 43(c)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543227) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 151(1)(a)(x): amended, on 30 June 2026, by [section 43(d)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543227) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+
+</details>
 
 <a id="DLM397758"></a>
 
@@ -4157,10 +4757,11 @@ The provisions set out in [Schedule 1](#DLM398202) apply to the Board, its membe
 (1) A person who is dissatisfied with the whole or any part of any of the following decisions, directions, or orders may appeal to the District Court against the decision, direction, or order:
 
 - (a) any decision of the Board to decline to register the person or to decline to issue a licence to the person or to decline to renew the licence of the person:
+- (aa) any decision of the Board to decline to endorse the person as a self-certification endorsed plumber or drainlayer or to decline to renew the endorsement of the person:
 - (b) any decision of the Board to decline to issue a limited certificate under [section 14](#DLM397087) to the person or to decline to renew the limited certificate of the person:
 - (c) any decision of the Registrar to decline to issue a provisional licence to the person or to decline to renew the provisional licence:
-- (d) any decision of the Board or Registrar to suspend or cancel the person’s registration or licence:
-- (e) any decision of the Board or Registrar to impose any term or condition in relation to the person’s limited certificate, registration, or licence or to vary any of those terms or conditions:
+- (d) any decision of the Board or Registrar to suspend or cancel the person’s registration, licence, or endorsement:
+- (e) any decision of the Board or Registrar to impose any term or condition in relation to the person’s limited certificate, registration, licence, or endorsement or to vary any of those terms or conditions:
 - (f) any decision, direction, or order under any of [sections 53 to 56](#DLM397139), [66](#DLM397156), [79](#DLM397172), [83](#DLM397176), and [178](#DLM397790) or [subpart 1](#DLM397182) of Part 3 (except [section 96](#DLM397194)).
 
 (2) For the purposes of this Part, any decision of the Electrical Workers Registration Board acting under [Part 2](#DLM397105) must be treated as a decision of the Board.
@@ -4170,6 +4771,9 @@ The provisions set out in [Schedule 1](#DLM398202) apply to the Board, its membe
 <details><summary>Amendment history</summary>
 
 - Section 162(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 162(1)(aa): inserted, on 30 June 2026, by [section 44(1)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543228) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 162(1)(d): amended, on 30 June 2026, by [section 44(2)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543228) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 162(1)(e): amended, on 30 June 2026, by [section 44(3)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543228) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
 
 </details>
 
@@ -4382,7 +4986,7 @@ Subject to any order of the court, every decision, direction, or order of the Bo
 - (fa) defining the following terms for the purposes of [Part 2AA](#LMS1621065):
   - (i) self-certifiable drainlaying:
   - (ii) self-certifiable plumbing:
-- (fb) prescribing the information that must be included in a certificate of compliance under section 87AE or in the accompanying supporting documents under section 87AF:
+- (fb) prescribing the information that must be included in a certificate of compliance under [section 87AE](#LMS1627282) or in the accompanying supporting documents under [section 87AF](#LMS1627283):
 - (g) prohibiting or restricting persons (whether or not they are registered persons), or any specified class of persons, or persons not possessing specified qualifications or not belonging to a specified class, from performing any specified kinds of sanitary plumbing, gasfitting, or drainlaying work:
 - (ga) prescribing sanitary plumbing and drainlaying for which a registered person or provisional licence holder must provide a record of work under [section 27A](#LMS1539614):
 - (gb) prescribing 1 or more forms for a record of work under [section 27A](#LMS1539614):
@@ -4922,7 +5526,7 @@ During the transitional period, a certifying plumber is deemed to be—
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1AA Part 2: inserted, on 3 June 2026, by [section 46(a)](../2023/24-self-contained-motor-vehicles-legislation-act-2023.md#LMS821084) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Schedule 1AA Part 2: inserted, on 3 June 2026, by [section 46(a)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543231) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
 
 </details>
 
@@ -4942,7 +5546,7 @@ In this Part,—
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1AA clause 4: inserted, on 3 June 2026, by [section 46(a)](../2023/24-self-contained-motor-vehicles-legislation-act-2023.md#LMS821084) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Schedule 1AA clause 4: inserted, on 3 June 2026, by [section 46(a)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543231) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
 
 </details>
 
@@ -4950,11 +5554,11 @@ In this Part,—
 
 #### 5 Application of sections 87AA to 87AF
 
-Sections 87AA to 87AF (as inserted by the 2026 amendment Act) only apply to self-certifiable plumbing and self-certifiable drainlaying work for which a building consent was applied for under [section 45](../2004/72-building-act-2004.md#DLM306381) of the Building Act 2004 after the later of the second commencement date or the date that the first notice referred to in [clause 7(2)](#LMS1621005) comes into force.
+[Sections 87AA to 87AF](#LMS1627269) (as inserted by the 2026 amendment Act) only apply to self-certifiable plumbing and self-certifiable drainlaying work for which a building consent was applied for under [section 45](../2004/72-building-act-2004.md#DLM306381) of the Building Act 2004 after the later of the second commencement date or the date that the first notice referred to in [clause 7(2)](#LMS1621005) comes into force.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1AA clause 5: inserted, on 3 June 2026, by [section 46(a)](../2023/24-self-contained-motor-vehicles-legislation-act-2023.md#LMS821084) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Schedule 1AA clause 5: inserted, on 3 June 2026, by [section 46(a)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543231) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
 
 </details>
 
@@ -4966,7 +5570,7 @@ Any section referred to in [section 87AI](#LMS1621062) as a section in relation 
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1AA clause 6: inserted, on 3 June 2026, by [section 46(a)](../2023/24-self-contained-motor-vehicles-legislation-act-2023.md#LMS821084) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Schedule 1AA clause 6: inserted, on 3 June 2026, by [section 46(a)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543231) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
 
 </details>
 
@@ -4976,11 +5580,11 @@ Any section referred to in [section 87AI](#LMS1621062) as a section in relation 
 
 (1) Despite [section 145(1AAA)](#DLM397751), the first notices issued by the Board under each of [sections 142(1)(ba) and (bb)](#DLM397748) and [143A](#LMS1620762) after the first commencement date may come into force at any specified time after each notice is published.
 
-(2) Despite [section 145(1)](#DLM397751), the first notice published under [section 144](#DLM397750) prescribing the form of an application for an endorsement under section 51B after the first commencement date may come into force at any specified time after the notice is published.
+(2) Despite [section 145(1)](#DLM397751), the first notice published under [section 144](#DLM397750) prescribing the form of an application for an endorsement under [section 51B](#LMS1627214) after the first commencement date may come into force at any specified time after the notice is published.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1AA clause 7: inserted, on 3 June 2026, by [section 46(a)](../2023/24-self-contained-motor-vehicles-legislation-act-2023.md#LMS821084) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Schedule 1AA clause 7: inserted, on 3 June 2026, by [section 46(a)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543231) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
 
 </details>
 
@@ -4992,7 +5596,7 @@ Any money held, or invested, by the Board under [section 146](#DLM397752) immedi
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1AA clause 8: inserted, on 3 June 2026, by [section 46(a)](../2023/24-self-contained-motor-vehicles-legislation-act-2023.md#LMS821084) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Schedule 1AA clause 8: inserted, on 3 June 2026, by [section 46(a)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543231) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
 
 </details>
 
