@@ -10,9 +10,9 @@ gazetted: "2024-08-01"
 
 # Resale Right for Visual Artists (Reciprocating Countries) Order 2024
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/156-resale-right-for-visual-artists-reciprocating-countries-order-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2024/156-resale-right-for-visual-artists-reciprocating-countries-order-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2024/156-resale-right-for-visual-artists-reciprocating-countries-order-2024.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2024/156/en/2026-01-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/156-resale-right-for-visual-artists-reciprocating-countries-order-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2024/156-resale-right-for-visual-artists-reciprocating-countries-order-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2024/156-resale-right-for-visual-artists-reciprocating-countries-order-2024.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2024/156/en/2026-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 January 2026
+**Version as at:** 30 June 2026
 
 Rt Hon Dame Helen Winkelmann, Administrator of the Government
 
@@ -87,13 +87,27 @@ Czechia
 
 Denmark
 
+Estonia
+
 France
 
 Germany
 
+Hungary
+
+Ireland
+
 Italy
 
+Latvia
+
 Lithuania
+
+Poland
+
+Portugal
+
+Romania
 
 Spain
 
@@ -104,6 +118,18 @@ The Netherlands
 United Kingdom of Great Britain and Northern Ireland
 
 Uruguay
+
+<details><summary>Amendment history</summary>
+
+- Schedule Estonia: inserted, on 30 June 2026, by [clause 6(1)](../2025/305-resale-right-for-visual-artists-reciprocating-countries-amendment-order-2025.md#LMS1545041) of the Resale Right for Visual Artists (Reciprocating Countries) Amendment Order 2025 (SL 2025/305).
+- Schedule Hungary: inserted, on 30 June 2026, by [clause 6(1)](../2025/305-resale-right-for-visual-artists-reciprocating-countries-amendment-order-2025.md#LMS1545041) of the Resale Right for Visual Artists (Reciprocating Countries) Amendment Order 2025 (SL 2025/305).
+- Schedule Ireland: inserted, on 30 June 2026, by [clause 6(1)](../2025/305-resale-right-for-visual-artists-reciprocating-countries-amendment-order-2025.md#LMS1545041) of the Resale Right for Visual Artists (Reciprocating Countries) Amendment Order 2025 (SL 2025/305).
+- Schedule Latvia: inserted, on 30 June 2026, by [clause 6(1)](../2025/305-resale-right-for-visual-artists-reciprocating-countries-amendment-order-2025.md#LMS1545041) of the Resale Right for Visual Artists (Reciprocating Countries) Amendment Order 2025 (SL 2025/305).
+- Schedule Poland: inserted, on 30 June 2026, by [clause 6(1)](../2025/305-resale-right-for-visual-artists-reciprocating-countries-amendment-order-2025.md#LMS1545041) of the Resale Right for Visual Artists (Reciprocating Countries) Amendment Order 2025 (SL 2025/305).
+- Schedule Portugal: inserted, on 30 June 2026, by [clause 6(1)](../2025/305-resale-right-for-visual-artists-reciprocating-countries-amendment-order-2025.md#LMS1545041) of the Resale Right for Visual Artists (Reciprocating Countries) Amendment Order 2025 (SL 2025/305).
+- Schedule Romania: inserted, on 30 June 2026, by [clause 6(1)](../2025/305-resale-right-for-visual-artists-reciprocating-countries-amendment-order-2025.md#LMS1545041) of the Resale Right for Visual Artists (Reciprocating Countries) Amendment Order 2025 (SL 2025/305).
+
+</details>
 
 Rachel Hayward,<br>Clerk of the Executive Council.
 
