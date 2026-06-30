@@ -9,9 +9,9 @@ assent: "2020-06-30"
 
 # Racing Industry Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/28-racing-industry-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/28-racing-industry-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/28-racing-industry-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/28/en/2026-04-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/28-racing-industry-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/28-racing-industry-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/28-racing-industry-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/28/en/2026-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 April 2026
+**Version as at:** 30 June 2026
 
 **Assent:** 30 June 2020
 
@@ -2913,16 +2913,20 @@ TAB NZ must pay a problem gambling levy in accordance with [sections 317 to 324]
 
 - (a) establishes a scheme for betting information use charges that requires offshore betting operators to—
   - (i) obtain permission from the relevant racing code, the relevant New Zealand national sporting organisation, or Sport and Recreation New Zealand (or a relevant nominee) before using New Zealand racing and sporting information for taking bets on racing events and sporting events taking place in New Zealand; and
-  - (ii) enter into an agreement that sets out the terms and conditions on which that permission is granted, including the offshore betting operator’s agreement to pay charges for using the information in the operator’s betting operations:
-- (b) establishes a scheme for consumption charges that requires offshore betting operators to pay charges to the designated authority in respect of bets that they take on racing events and sporting events from persons resident in New Zealand, whether those events are held in or outside New Zealand:
-- (c) provides for the designated authority (or its delegate) to—
+  - (ii) enter into an agreement that sets out the terms and conditions on which that permission is granted, including the offshore betting operator’s agreement to pay betting information use charges for using the information in the operator’s betting operations; and
+- (b) provides for the designated authority (or its delegate) to—
   - (i) enforce the scheme for betting information use charges; and
-  - (ii) administer the scheme for consumption charges, including by collecting the charges; and
-  - (iii) apply the money received by the designated authority to purposes relating to racing and sports in New Zealand.
+  - (ii) apply the money received by the designated authority to purposes relating to racing and sports in New Zealand.
 
 (3) Subsection (2) is only a guide to the general scheme and effect of this subpart.
 
 2003 No 3 [s 65AA(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 103(2): replaced, on 30 June 2026, by [section 19](../2025/32-racing-industry-amendment-act-2025.md#LMS1013001) of the Racing Industry Amendment Act 2025 (2025 No 32).
+
+</details>
 
 <a id="LMS292175"></a>
 
@@ -2946,8 +2950,6 @@ In this subpart, unless the context otherwise requires,—
 
 **betting operations** means racing betting or sports betting conducted by an offshore betting operator
 
-**consumption charges** means charges payable by an offshore betting operator under [section 113](#LMS292208)
-
 **designated authority** means the Department or, if the Department has delegated its functions or powers to another entity under [section 109](#LMS342252), then, in relation to those functions or powers, that delegate
 
 **New Zealand racing and sporting information** means information relating to any New Zealand racing event or New Zealand sporting event on which betting may occur
@@ -2956,7 +2958,7 @@ In this subpart, unless the context otherwise requires,—
 
 **New Zealand sporting event** means an event declared to be a New Zealand sporting event under [section 106](#LMS329489)
 
-**offshore betting charges** or **charges** means betting information use charges or consumption charges
+**offshore betting charges** or **charges** means betting information use charges
 
 **offshore betting operator** means a person that is located outside New Zealand and that—
 
@@ -2967,11 +2969,17 @@ In this subpart, unless the context otherwise requires,—
 
 **relevant nominee** means a person nominated by the relevant racing code, relevant New Zealand national sporting organisation, or Sport and Recreation New Zealand (as the case may be) for the purposes of a betting information use agreement
 
-**scheme for betting information use charges** means the scheme described in [section 103(2)(a)](#LMS292174)
-
-**scheme for consumption charges** means the scheme described in [section 103(2)(b)](#LMS292174).
+**scheme for betting information use charges** means the scheme described in [section 103(2)(a)](#LMS292174).
 
 2003 No 3 [s 65AC](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 105 **consumption charges**: repealed, on 30 June 2026, by [section 19](../2025/32-racing-industry-amendment-act-2025.md#LMS1013001) of the Racing Industry Amendment Act 2025 (2025 No 32).
+- Section 105 **offshore betting charges** or **charges**: amended, on 30 June 2026, by [section 19](../2025/32-racing-industry-amendment-act-2025.md#LMS1013001) of the Racing Industry Amendment Act 2025 (2025 No 32).
+- Section 105 **scheme for consumption charges**: repealed, on 30 June 2026, by [section 19](../2025/32-racing-industry-amendment-act-2025.md#LMS1013001) of the Racing Industry Amendment Act 2025 (2025 No 32).
+
+</details>
 
 <a id="LMS329489"></a>
 
@@ -2993,11 +3001,18 @@ In this subpart, unless the context otherwise requires,—
 
 <a id="LMS329498"></a>
 
-#### 107 Designated authority for each scheme
+#### 107 Designated authority
 
-The Department is the designated authority for the scheme for betting information use charges and the scheme for consumption charges.
+The Department is the designated authority for the scheme for betting information use charges.
 
 2003 No 3 [s 65AD(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 107 heading: amended, on 30 June 2026, by [section 19](../2025/32-racing-industry-amendment-act-2025.md#LMS1013001) of the Racing Industry Amendment Act 2025 (2025 No 32).
+- Section 107: amended, on 30 June 2026, by [section 19](../2025/32-racing-industry-amendment-act-2025.md#LMS1013001) of the Racing Industry Amendment Act 2025 (2025 No 32).
+
+</details>
 
 <a id="LMS329497"></a>
 
@@ -3008,21 +3023,24 @@ The Department is the designated authority for the scheme for betting informatio
 - (a) issuing penalty notices in respect of a failure to comply with the requirements of the scheme; and
 - (b) applying the money received from those penalties in accordance with this subpart.
 
-(2) The function of the designated authority in relation to the scheme for consumption charges is to implement the scheme, including by—
+(2) *\[Repealed\]*
 
-- (a) collecting the charges; and
-- (b) issuing penalty notices in respect of a failure to pay the charges or to comply with the other requirements of the scheme; and
-- (c) applying the money received from those charges and penalties in accordance with this subpart.
-
-(3) The designated authority has the powers specified in, or prescribed under, this subpart.
+(2) The designated authority has the powers specified in, or prescribed under, this subpart.
 
 2003 No 3 [s 65AD(2), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 108(2): repealed, on 30 June 2026, by [section 19](../2025/32-racing-industry-amendment-act-2025.md#LMS1013001) of the Racing Industry Amendment Act 2025 (2025 No 32).
+- Section 108(2) subsection number: replaced, on 30 June 2026, by [section 19](../2025/32-racing-industry-amendment-act-2025.md#LMS1013001) of the Racing Industry Amendment Act 2025 (2025 No 32).
+
+</details>
 
 <a id="LMS342252"></a>
 
 #### 109 Delegation
 
-(1) The chief executive of the Department may delegate in writing any 1 or more of the Department’s functions or powers as the designated authority under this subpart to—
+(1) The chief executive of the Department may, in writing, delegate any 1 or more of the Department’s functions or powers as the designated authority under this subpart to—
 
 - (a) TAB NZ:
 - (b) a racing code:
@@ -3038,7 +3056,7 @@ The Department is the designated authority for the scheme for betting informatio
 (3) A delegation must not include—
 
 - (a) the power to delegate under this section:
-- (b) the power to review a decision to issue a penalty notice under [section 112(4)(b)](#LMS326488) or [116(4)(b)](#LMS329501).
+- (b) the power to review a decision to issue a penalty notice under [section 112(4)(b)](#LMS326488).
 
 (4) A person or entity to whom any functions or powers have been delegated may perform or exercise them in the same manner and with the same effect as if they had been conferred on the person or entity directly by this Act and not by delegation.
 
@@ -3051,6 +3069,13 @@ The Department is the designated authority for the scheme for betting informatio
 - (c) does not prevent the Department from performing the function or exercising the power.
 
 2003 No 3 [s 65AE](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 109(1): amended, on 30 June 2026, by [section 19](../2025/32-racing-industry-amendment-act-2025.md#LMS1013001) of the Racing Industry Amendment Act 2025 (2025 No 32).
+- Section 109(3)(b): amended, on 30 June 2026, by [section 19](../2025/32-racing-industry-amendment-act-2025.md#LMS1013001) of the Racing Industry Amendment Act 2025 (2025 No 32).
+
+</details>
 
 ### Betting information use charges
 
@@ -3119,148 +3144,108 @@ The terms and conditions of a betting information use agreement must—
 
 ### Consumption charges
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 30 June 2026, by [section 17](../2025/32-racing-industry-amendment-act-2025.md#LMS1013000) of the Racing Industry Amendment Act 2025 (2025 No 32).
+
+</details>
+
 <a id="LMS292208"></a>
 
 #### 113 Requirement to pay consumption charges
 
-(1) An offshore betting operator must pay consumption charges to the designated authority in respect of bets that it takes on racing and sporting events, held in or outside New Zealand, from persons resident in New Zealand.
+<details><summary>Amendment history</summary>
 
-(2) [Section 8B](../1985/141-goods-and-services-tax-act-1985.md#DLM6977053) of the Goods and Services Tax Act 1985 applies for the purpose of determining whether a person referred to in subsection (1) is resident in New Zealand as if the offshore betting operator were a supplier of remote services under that Act.
+- Section 113: repealed, on 30 June 2026, by [section 17](../2025/32-racing-industry-amendment-act-2025.md#LMS1013000) of the Racing Industry Amendment Act 2025 (2025 No 32).
 
-(3) The designated authority must—
+</details>
 
-- (a) maintain a list of sports held in or outside New Zealand in respect of which consumption charges are payable under this subpart; and
-- (b) publish the list on an Internet site maintained by or on behalf of the designated authority.
-
-2003 No 3 [s 65AJ](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md)
+*\[Repealed\]*
 
 <a id="LMS292209"></a>
 
 #### 114 Minister must set rates of consumption charges
 
-(1) The Minister must set the rates of the consumption charges that offshore betting operators must pay—
-
-- (a) based on the prescribed percentage of the operator’s gross betting revenue; and
-- (b) in the prescribed manner.
-
-(2) The Minister may set the rates by way of specified figures or methods of calculation.
-
-(3) The Minister—
-
-- (a) must, at least once every 5 years, review the rates of consumption charges set under subsection (1); and
-- (b) may, if necessary, adjust those rates.
-
-(4) Before setting or adjusting rates under this section, the Minister must consult the following:
-
-- (a) offshore betting operators liable to pay the charges:
-- (b) TAB NZ:
-- (c) each racing code:
-- (d) Sport and Recreation New Zealand:
-- (e) relevant New Zealand national sporting organisations (as applicable).
-
-(5) An instrument setting rates under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
-
-2003 No 3 [ss 65AK](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md), [65AN](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md)
-
-**Example**
-
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | It is not required to be published | LA19 [s 73(2)](../2019/58-legislation-act-2019.md#LMS260120) |
-| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
-
 <details><summary>Amendment history</summary>
 
-- Section 114(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 114: repealed, on 30 June 2026, by [section 17](../2025/32-racing-industry-amendment-act-2025.md#LMS1013000) of the Racing Industry Amendment Act 2025 (2025 No 32).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS292210"></a>
 
 #### 115 Information to be provided relating to consumption charges
 
-(1) An offshore betting operator who is required to pay consumption charges must provide the prescribed information to the designated authority for the purpose of enabling the authority to monitor the amounts due as consumption charges.
+<details><summary>Amendment history</summary>
 
-(2) The information must be provided in the prescribed manner.
+- Section 115: repealed, on 30 June 2026, by [section 17](../2025/32-racing-industry-amendment-act-2025.md#LMS1013000) of the Racing Industry Amendment Act 2025 (2025 No 32).
 
-2003 No 3 [s 65AL](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md)
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS329501"></a>
 
 #### 116 Penalties relating to consumption charges
 
-(1) The designated authority may issue a penalty notice to an offshore betting operator if it is satisfied that the operator has—
+<details><summary>Amendment history</summary>
 
-- (a) failed to pay an amount of consumption charge on or before the date on which the charge was due and payable in accordance with regulations made under [section 123](#LMS292223); or
-- (b) failed to provide any prescribed information required under [section 115](#LMS292210); or
-- (c) provided false or misleading information to the designated authority for the purpose of calculating the amount of a consumption charge that the operator is required to pay.
+- Section 116: repealed, on 30 June 2026, by [section 17](../2025/32-racing-industry-amendment-act-2025.md#LMS1013000) of the Racing Industry Amendment Act 2025 (2025 No 32).
 
-(2) The penalty notice may require the offshore betting operator to—
+</details>
 
-- (a) pay to the designated authority as a penalty, and in addition to the amount of outstanding consumption charges, the amount referred to in subsection (3); and
-- (b) pay the amount by the date specified in the notice.
-
-(3) The amount stated in the notice must be the amount specified in, or calculated in accordance with, regulations made under [section 123](#LMS292223).
-
-(4) An offshore betting operator who is issued with a penalty notice under this section—
-
-- (a) must pay the penalty:
-- (b) may request the designated authority to review the decision to issue the notice.
-
-(5) A penalty notice under this section must be in the prescribed form (if any) and be issued in the prescribed manner.
-
-(6) As soon as practicable after issuing a penalty notice under this section, the designated authority must publish a copy of the notice on an Internet site maintained by or on behalf of the designated authority.
-
-2003 No 3 [s 65AS](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md)
+*\[Repealed\]*
 
 <a id="LMS331892"></a>
 
 #### 117 Certain offshore betting operators not liable for consumption charges
 
-An offshore betting operator is not liable to pay consumption charges in respect of a financial year if the operator’s revenue from taking bets on racing and sporting events from persons located in New Zealand (whether the events are held in or outside New Zealand) is less than the amount specified in [section 51(1)(a)](../1985/141-goods-and-services-tax-act-1985.md#DLM84824) of the Goods and Services Tax Act 1985 for the operator to become a registered person under that Act.
+<details><summary>Amendment history</summary>
 
-2003 No 3 [s 65AO](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md)
+- Section 117: repealed, on 30 June 2026, by [section 17](../2025/32-racing-industry-amendment-act-2025.md#LMS1013000) of the Racing Industry Amendment Act 2025 (2025 No 32).
+
+</details>
+
+*\[Repealed\]*
 
 ### General provisions
 
 <a id="LMS292215"></a>
 
-#### 118 Application of money received from consumption charges and penalties
+#### 118 Application of money received from penalties
 
-(1) The designated authority must apply the money received from—
+The designated authority must apply the money received from penalties under [section 112](#LMS326488) towards paying the costs of administering the scheme for betting information use charges.
 
-- (a) consumption charges under [section 113](#LMS292208) towards the following purposes:
-  - (i) paying the cost of administering the scheme for consumption charges:
-  - (ii) funding measures to prevent and minimise harm from gambling:
-  - (iii) identifying and addressing risks to the integrity of racing betting and sports betting:
-  - (iv) promoting the long-term viability of New Zealand racing and sport:
-- (b) penalties under [section 112](#LMS326488) or [116](#LMS329501) towards paying the costs of administering the schemes for betting information use charges and consumption charges.
+<details><summary>Amendment history</summary>
 
-(2) The designated authority must distribute the money received from consumption charges to any 1 or more of the persons specified in, and in the amount determined in accordance with, regulations made under [section 123](#LMS292223).
+- Section 118: replaced, on 30 June 2026, by [section 19](../2025/32-racing-industry-amendment-act-2025.md#LMS1013001) of the Racing Industry Amendment Act 2025 (2025 No 32).
 
-(3) To avoid doubt, the designated authority may make a single payment to a person that relates to any 2 or more of the purposes specified in subsection (1)(a)(ii) to (iv).
-
-2003 No 3 [s 65AP](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md)
+</details>
 
 <a id="LMS292219"></a>
 
 #### 119 Maximum amount of penalties
 
-The amount payable as a penalty under either of [section 112](#LMS326488) or [section 116](#LMS329501) must not exceed—
+The amount payable as a penalty under [section 112](#LMS326488) must not exceed—
 
 - (a) NZ$20,000, for an offshore betting operator who is an individual:
 - (b) NZ$50,000, for an offshore betting operator that is a body corporate.
 
 2003 No 3 [s 65AT](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 119: amended, on 30 June 2026, by [section 19](../2025/32-racing-industry-amendment-act-2025.md#LMS1013001) of the Racing Industry Amendment Act 2025 (2025 No 32).
+
+</details>
+
 <a id="LMS292220"></a>
 
 #### 120 Recovery of outstanding charges and penalties
 
-(1) Outstanding consumption charges and penalties payable by an offshore betting operator under [section 112](#LMS326488) or [116](#LMS329501) constitute a debt due to the designated authority, and the designated authority may issue legal proceedings for recovery of the debt from the offshore betting operator.
+(1) Outstanding penalties payable by an offshore betting operator under [section 112](#LMS326488) constitute a debt due to the designated authority, and the designated authority may issue legal proceedings for recovery of the debt from the offshore betting operator.
 
 (2) The applicable law in respect of recovery of the debt is New Zealand law.
 
@@ -3268,13 +3253,19 @@ The amount payable as a penalty under either of [section 112](#LMS326488) or [se
 
 2003 No 3 [s 65AU](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 120(1): amended, on 30 June 2026, by [section 19](../2025/32-racing-industry-amendment-act-2025.md#LMS1013001) of the Racing Industry Amendment Act 2025 (2025 No 32).
+
+</details>
+
 <a id="LMS292221"></a>
 
 #### 121 Obligation to pay penalty not suspended by review or legal proceedings
 
 (1) An offshore betting operator’s obligation to pay, and the designated authority’s right to receive and recover, a penalty imposed is not suspended by—
 
-- (a) a request for review under [section 112(4)(b)](#LMS326488) or [116(4)(b)](#LMS329501); or
+- (a) a request for review under [section 112(4)(b)](#LMS326488); or
 - (b) any legal proceedings relating to the penalty.
 
 (2) Subsection (3) applies if an offshore betting operator pays a penalty amount, and, on review or in legal proceedings, it is found that the betting operator was not liable for the penalty or any part of the penalty.
@@ -3283,15 +3274,27 @@ The amount payable as a penalty under either of [section 112](#LMS326488) or [se
 
 2003 No 3 [s 65AV](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 121(1)(a): amended, on 30 June 2026, by [section 19](../2025/32-racing-industry-amendment-act-2025.md#LMS1013001) of the Racing Industry Amendment Act 2025 (2025 No 32).
+
+</details>
+
 <a id="LMS292222"></a>
 
 #### 122 Appeal to District Court
 
-(1) An offshore betting operator may appeal to the District Court against a decision of the designated authority to issue a penalty notice under [section 112](#LMS326488) or [116](#LMS329501).
+(1) An offshore betting operator may appeal to the District Court against a decision of the designated authority to issue a penalty notice under [section 112](#LMS326488).
 
 (2) If an appeal is made, the District Court must determine whether the decision to issue the notice is appropriate.
 
 2003 No 3 [s 65AW](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 122(1): amended, on 30 June 2026, by [section 19](../2025/32-racing-industry-amendment-act-2025.md#LMS1013001) of the Racing Industry Amendment Act 2025 (2025 No 32).
+
+</details>
 
 ### Regulations
 
@@ -3304,20 +3307,17 @@ The amount payable as a penalty under either of [section 112](#LMS326488) or [se
 **Betting information use charges**
 
 - (a) prescribing information that an offshore betting operator must provide under [section 111(b), (c), (d), or (e)](#LMS292204), the manner in which that information is to be provided (including how the information must be presented, calculated, or prepared), and when the information must be provided:
-
-**Consumption charges**
-
-- (b) prescribing, for the purposes of [section 114(1)(a)](#LMS292209), the percentage of an offshore betting operator’s gross betting revenue to be used as the basis on which consumption charges may be set:
-- (c) prescribing the financial or other relevant information that an offshore betting operator must provide to the designated authority under [section 115](#LMS292210), the manner in which that information is to be provided (including how the information must be presented, calculated, or prepared), and when the information must be provided:
+- (b) *\[Repealed\]*
+- (c) *\[Repealed\]*
 
 **Penalties**
 
 - (d) adjusting either or both of the multiplier figures set out in [section 112(2)(a) and (6)](#LMS326488):
-- (e) specifying penalty amounts or the method by which penalty amounts must be calculated for the purposes of [section 116(3)](#LMS329501):
+- (e) *\[Repealed\]*
 
 **Penalty notices**
 
-- (f) prescribing the form of penalty notices for the purposes of [section 112(5)](#LMS326488) and [116(5)](#LMS329501) and the manner in which penalty notices must be issued:
+- (f) prescribing the form of penalty notices for the purposes of [section 112(5)](#LMS326488) and the manner in which penalty notices must be issued:
 
 **Application of money from offshore betting charges**
 
@@ -3351,6 +3351,11 @@ The amount payable as a penalty under either of [section 112](#LMS326488) or [se
 
 <details><summary>Amendment history</summary>
 
+- Section 123(1)(b) heading: repealed, on 30 June 2026, by [section 19](../2025/32-racing-industry-amendment-act-2025.md#LMS1013001) of the Racing Industry Amendment Act 2025 (2025 No 32).
+- Section 123(1)(b): repealed, on 30 June 2026, by [section 19](../2025/32-racing-industry-amendment-act-2025.md#LMS1013001) of the Racing Industry Amendment Act 2025 (2025 No 32).
+- Section 123(1)(c): repealed, on 30 June 2026, by [section 19](../2025/32-racing-industry-amendment-act-2025.md#LMS1013001) of the Racing Industry Amendment Act 2025 (2025 No 32).
+- Section 123(1)(e): repealed, on 30 June 2026, by [section 19](../2025/32-racing-industry-amendment-act-2025.md#LMS1013001) of the Racing Industry Amendment Act 2025 (2025 No 32).
+- Section 123(1)(f): amended, on 30 June 2026, by [section 19](../2025/32-racing-industry-amendment-act-2025.md#LMS1013001) of the Racing Industry Amendment Act 2025 (2025 No 32).
 - Section 123(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
