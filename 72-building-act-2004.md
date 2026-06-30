@@ -9,9 +9,9 @@ assent: "2004-08-24"
 
 # Building Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2026-01-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2026-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 January 2026
+**Version as at:** 30 June 2026
 
 **Assent:** 24 August 2004
 
@@ -322,6 +322,8 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 - (b) does not include a lift that carries people or goods between the floors of a building
 
 **certificate of acceptance** means a certificate issued under [section 96](#DLM306854)
+
+**certificate of compliance** means a certificate of compliance issued under [section 87AD](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#LMS1627281) of the Plumbers, Gasfitters, and Drainlayers Act 2006
 
 **certified MCM** means a person who has been certified as a modular component manufacturer under [section 272U](#LMS753361) and whose certification is not suspended and has not been revoked
 
@@ -670,6 +672,12 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 - (a) means the building work required to ensure that the building or part is no longer earthquake-prone; and
 - (b) may include the demolition of a building or part of a building
 
+**self-certifiable drainlaying** has the meaning given in [section 4](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM396786) of the Plumbers, Gasfitters, and Drainlayers Act 2006
+
+**self-certifiable plumbing** has the meaning given in [section 4](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM396786) of the Plumbers, Gasfitters, and Drainlayers Act 2006
+
+**self-certification endorsed plumber or drainlayer** has the meaning given in [section 4](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM396786) of the Plumbers, Gasfitters, and Drainlayers Act 2006
+
 **sitework** means work on a building site, including earthworks, preparatory to, or associated with, the construction, alteration, demolition, or removal of a building
 
 **small heated pool** means a heated pool (such as a spa pool or a hot tub) that—
@@ -765,6 +773,7 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 - Section 7(1) **building work** paragraph (d): inserted, on 14 April 2005, by [section 3(1)](../2005/31-building-amendment-act-2005.md#DLM340844) of the Building Amendment Act 2005 (2005 No 31).
 - Section 7(1) **building work** paragraph (d): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 7(1) **building work** paragraph (f): inserted, on 7 September 2022, by [section 6(4)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS307751) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
+- Section 7(1) **certificate of compliance**: inserted, on 30 June 2026, by [section 4](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543150) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
 - Section 7(1) **certified MCM**: inserted, on 7 September 2022, by [section 6(2)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS307751) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 - Section 7(1) **classifiable dam**: inserted, on 28 November 2013, by [section 4(6)](../2013/100-building-amendment-act-2013.md#DLM3957243) of the Building Amendment Act 2013 (2013 No 100).
 - Section 7(1) **compliance document**: repealed, on 28 November 2013 (but any compliance document so defined and in force immediately before this date continues in force according to its terms as an acceptable solution or a verification method or both, as the case may be), by [section 4(3)(a)](../2013/100-building-amendment-act-2013.md#DLM3957243) of the Building Amendment Act 2013 (2013 No 100).
@@ -847,6 +856,9 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 - Section 7(1) **rules**: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 7(1) **scaffolding used in the course of the construction process**: amended, on 7 September 2022, by [section 6(9)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS307751) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 - Section 7(1) **seismic work**: replaced, on 26 November 2024, by [section 4(2)](../2024/49-building-earthquake-prone-building-deadlines-and-other-matters-amendment-act.md#LMS982077) of the Building (Earthquake-prone Building Deadlines and Other Matters) Amendment Act 2024 (2024 No 49).
+- Section 7(1) **self-certifiable drainlaying**: inserted, on 30 June 2026, by [section 4](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543150) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 7(1) **self-certifiable plumbing**: inserted, on 30 June 2026, by [section 4](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543150) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 7(1) **self-certification endorsed plumber or drainlayer**: inserted, on 30 June 2026, by [section 4](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543150) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
 - Section 7(1) **small heated pool**: inserted, on 1 January 2017, by [section 5](../2016/71-building-pools-amendment-act-2016.md#DLM6581319) of the Building (Pools) Amendment Act 2016 (2016 No 71).
 - Section 7(1) **small stand-alone dwelling**: inserted, on 25 October 2025, by [section 4(1)](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442182) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
 - Section 7(1) **specialised accommodation**: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
@@ -2601,6 +2613,9 @@ If a project information memorandum contains information previously supplied to 
 
   be accompanied by a current manufacturer’s certificate for the component; and
 
+- (bd) if the building work includes self-certifiable plumbing or self-certifiable drainlaying work (whether or not the building work includes other sanitary plumbing or drainlaying) and the applicant wishes to rely on [section 94(2)(aa)](#DLM306851),—
+  - (i) state that the applicant wishes to rely on [section 94(2)(aa)](#DLM306851); and
+  - (ii) state the name of each self-certification endorsed plumber or drainlayer who will do, assist in doing, or supervise the self-certifiable plumbing or self-certifiable drainlaying work that is the subject of the application (if they are engaged at the time of the application); and
 - (c) contain or be accompanied by any other information that the building consent authority reasonably requires; and
 - (d) be accompanied by any fees and charges imposed by the building consent authority under [section 219](#DLM307862) or [240](#DLM307894) (as applicable); and
 - (e) in the case of an application for a building consent that relates to restricted building work, state the name of each licensed building practitioner who, as far as the applicant is aware at the time the application is made, will be involved in carrying out or supervising the restricted building work that is the subject of the application; and
@@ -2647,6 +2662,7 @@ If a project information memorandum contains information previously supplied to 
 - Section 45(1)(ba): inserted, on 1 February 2010, by [section 15(1)](../2009/25-building-amendment-act-2009.md#DLM1524745) of the Building Amendment Act 2009 (2009 No 25).
 - Section 45(1)(bb): inserted, on 7 September 2022, by [section 22](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS307890) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 - Section 45(1)(bc): inserted, on 7 September 2022, by [section 22](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS307890) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
+- Section 45(1)(bd): inserted, on 30 June 2026, by [section 5](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543151) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
 - Section 45(1)(d): replaced, on 13 March 2012, by [section 18(2)](../2012/23-building-amendment-act-2012.md#DLM3841812) of the Building Amendment Act 2012 (2012 No 23).
 - Section 45(1)(d): amended, on 1 July 2017, by [section 8](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM6571925) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
 - Section 45(2): replaced, on 1 February 2010, by [section 15(2)](../2009/25-building-amendment-act-2009.md#DLM1524745) of the Building Amendment Act 2009 (2009 No 25).
@@ -2831,6 +2847,11 @@ If a project information memorandum contains information previously supplied to 
 
 (1) A building consent authority must grant a building consent if it is satisfied on reasonable grounds that the provisions of the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576) would be met if the building work were properly completed in accordance with the plans and specifications that accompanied the application.
 
+(1A) A building consent authority may only grant a building consent in relation to plumbing or drainlaying work for which the application is made in reliance on [section 94(2)(aa)](#DLM306851) if—
+
+- (a) a self-certification endorsed plumber or drainlayer will do, assist in doing, or supervise the work; and
+- (b) the building consent authority is satisfied on reasonable grounds that the work is self-certifiable plumbing or self-certifiable drainlaying work.
+
 (2) However, a building consent authority is not required to grant a building consent until it receives—
 
 - (a) any charge or fee fixed by it in relation to the consent; and
@@ -2841,6 +2862,7 @@ If a project information memorandum contains information previously supplied to 
 
 <details><summary>Amendment history</summary>
 
+- Section 49(1A): inserted, on 30 June 2026, by [section 6](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543152) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
 - Section 49(2)(a): amended, on 13 March 2012, by [section 19](../2012/23-building-amendment-act-2012.md#DLM4330805) of the Building Amendment Act 2012 (2012 No 23).
 - Section 49(2)(b): amended, on 6 August 2010, by [section 4(2)(a)](../2010/101-affordable-housing-enabling-territorial-authorities-act-repeal-act-2010.md#DLM2925108) of the Affordable Housing: Enabling Territorial Authorities Act Repeal Act 2010 (2010 No 101).
 - Section 49(2)(c): repealed, on 6 August 2010, by [section 4(2)(b)](../2010/101-affordable-housing-enabling-territorial-authorities-act-repeal-act-2010.md#DLM2925108) of the Affordable Housing: Enabling Territorial Authorities Act Repeal Act 2010 (2010 No 101).
@@ -3782,6 +3804,32 @@ All restricted building work must be carried out or supervised by a licensed bui
 - (b) state how the building work does not so comply; and
 - (c) be given as soon as practicable after the licensed building practitioner forms that view.
 
+<a id="LMS1627914"></a>
+
+#### 89A Owner must notify names of self-certification endorsed plumbers or drainlayers engaged in building work
+
+(1) The owner must, as soon as practicable, give the building consent authority written notice of the name of every self-certification endorsed plumber or drainlayer who—
+
+- (a) will issue a certificate of compliance in relation to the plumbing or drainlaying work; and
+- (b) was not stated in the application for the building consent under [section 45(1)(bd)](#DLM306381).
+
+(2) After any self-certifiable plumbing or self-certifiable drainlaying work commences under a building consent, the owner must give the building consent authority a written notice if—
+
+- (a) a self-certification endorsed plumber or drainlayer who was included in the application for a building consent under [section 45(1)(bd)](#DLM306381) ceases to be engaged in relation to the self-certifiable plumbing or self-certifiable drainlaying work under the building consent; or
+- (b) another self-certification endorsed plumber or drainlayer is engaged to do, assist in doing, or supervise the self-certifiable plumbing or self-certifiable drainlaying work and will issue a certificate of compliance in relation to that building work.
+
+(3) The notice under subsection (2) must—
+
+- (a) state whether either or both of the circumstances specified in subsection (2)(a) and (b) apply; and
+- (b) be given as soon as practicable; and
+- (c) name the other self-certification endorsed plumbers or drainlayers concerned (if any).
+
+<details><summary>Amendment history</summary>
+
+- Section 89A: inserted, on 30 June 2026, by [section 7](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543154) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+
+</details>
+
 <a id="DLM306844"></a>
 
 #### 90 Inspections by building consent authorities
@@ -3931,6 +3979,8 @@ the application under subsection (1) must be accompanied by a current manufactur
 
 the application under subsection (1) must be accompanied by a current manufacturer’s certificate for that component.
 
+(3B) The application under subsection (1) must be accompanied by a certificate of compliance issued by a self-certification endorsed plumber or drainlayer, and any prescribed supporting documents, if the application for the applicable building consent relied on [section 45(1)(bd)](#DLM306381).
+
 (3) *\[Repealed\]*
 
 (4) If the building work comprises or includes energy work in respect of which a building consent has been granted, the owner must also include with the application any energy work certificate that relates to the energy work.
@@ -3941,8 +3991,9 @@ the application under subsection (1) must be accompanied by a current manufactur
 
 - Section 92(2A): replaced, on 28 November 2013, by [section 21(1)](../2013/100-building-amendment-act-2013.md#DLM4818923) of the Building Amendment Act 2013 (2013 No 100).
 - Section 92(3): inserted, on 7 September 2022, by [section 30](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS307916) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
-- Section 92(3A): inserted, on 7 September 2022, by [section 30](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS307916) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 - Section 92(3): repealed, on 28 November 2013, by [section 21(2)](../2013/100-building-amendment-act-2013.md#DLM4818923) of the Building Amendment Act 2013 (2013 No 100).
+- Section 92(3A): inserted, on 7 September 2022, by [section 30](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS307916) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
+- Section 92(3B): inserted, on 30 June 2026, by [section 8](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543155) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
 
 </details>
 
@@ -3980,9 +4031,14 @@ the application under subsection (1) must be accompanied by a current manufactur
 (2) In deciding whether to issue a code compliance certificate, a building consent authority—
 
 - (a) must accept a current manufacturer’s certificate for a modular component accompanying the application under [section 92(3) or (3A)](#DLM306849) as establishing that the building work to which the certificate applies complies with the building consent; and
+- (aa) must accept a certificate of compliance issued by a self-certification endorsed plumber or drainlayer in relation to self-certifiable plumbing or self-certifiable drainlaying work as establishing that the work to which the certificate applies complies with the building consent; and
 - (b) must have regard to whether a building product or building method in relation to which a warning or ban under [section 26(2)](#DLM306354) is in force has, or may have, been used or applied in the building work to which the certificate would relate.
 
 (3) If the owner fails to provide to a building consent authority an energy work certificate in relation to energy work in respect of which a building consent has been granted, the failure is a sufficient reason for the building consent authority to refuse to issue a code compliance certificate in respect of the energy work.
+
+(3A) If the owner fails to provide a building consent authority with a certificate of compliance in relation to self-certifiable plumbing or self-certifiable drainlaying work for which a building consent has been granted under [section 49(1A)](#DLM306385), the failure is a sufficient reason for the building consent authority to refuse to issue a code compliance certificate in respect of the self-certifiable plumbing or self-certifiable drainlaying work.
+
+(3B) If a building consent application under [section 45](#DLM306381) did not rely upon subsection (2)(aa), the building consent authority may not rely on subsection (2)(aa) when deciding whether to issue a code compliance certificate.
 
 (4) If a development contribution has been required to be paid or made under [section 198](../2002/84-local-government-act-2002.md#DLM173823) of the Local Government Act 2002, a building consent authority that is other than the territorial authority that made the requirement must refuse to issue a code compliance certificate in respect of the relevant building work until the building consent authority has received—
 
@@ -3996,6 +4052,9 @@ the application under subsection (1) must be accompanied by a current manufactur
 <details><summary>Amendment history</summary>
 
 - Section 94(2): replaced, on 7 September 2022, by [section 31](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS307918) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
+- Section 94(2)(aa): inserted, on 30 June 2026, by [section 9(1)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543156) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 94(3A): inserted, on 30 June 2026, by [section 9(2)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543156) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+- Section 94(3B): inserted, on 30 June 2026, by [section 9(2)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543156) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
 
 </details>
 
@@ -9985,6 +10044,7 @@ A territorial authority must, for the purpose of ensuring that it complies with 
   - (iv) code compliance certificates:
   - (iva) records of work and certificates of work provided by licensed building practitioners under [section 45(2)](#DLM306381) or [88](#DLM306841):
   - (ivb) statutory declarations provided by owner-builders:
+  - (ivc) certificates of compliance:
   - (ivc) *\[Repealed\]*
   - (v) compliance schedules:
   - (vi) building warrants of fitness:
@@ -10016,6 +10076,7 @@ A territorial authority must, for the purpose of ensuring that it complies with 
 - Section 216(2)(b)(iva): amended, on 15 January 2026, by [section 20(1)](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442204) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
 - Section 216(2)(b)(iva): amended, on 13 March 2012, by [section 57(1)](../2012/23-building-amendment-act-2012.md#DLM3387888) of the Building Amendment Act 2012 (2012 No 23).
 - Section 216(2)(b)(ivb): inserted, on 13 March 2012, by [section 57(2)](../2012/23-building-amendment-act-2012.md#DLM3387888) of the Building Amendment Act 2012 (2012 No 23).
+- Section 216(2)(b)(ivc): inserted, on 30 June 2026, by [section 10](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543159) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
 - Section 216(2)(b)(ivc): repealed, on 1 July 2017, by [section 31](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5719551) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
 - Section 216(2)(ba): inserted, on 15 January 2026, by [section 20(2)](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442204) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
 
@@ -10495,6 +10556,7 @@ This subpart applies to a stand-alone building consent authority.
   - (ii) records of work and certificates of work provided by licensed building practitioners under [section 45(2)](#DLM306381) or [88(1)(a)](#DLM306841):
   - (iii) energy work certificates:
   - (iv) the compliance schedules (where relevant):
+  - (v) certificates of compliance (where relevant):
 - (d) any additional relevant information received by the building consent authority between the decision to issue a building consent and the decision to issue a code compliance certificate.
 
 (4) The information required to be provided to the territorial authority for the relevant district under [section 238(1)(c)(iv)](#DLM307892) within the time set out in that subparagraph is—
@@ -10510,6 +10572,7 @@ This subpart applies to a stand-alone building consent authority.
 <details><summary>Amendment history</summary>
 
 - Section 238A: inserted, on 26 November 2024, by [section 26](../2024/49-building-earthquake-prone-building-deadlines-and-other-matters-amendment-act.md#LMS982120) of the Building (Earthquake-prone Building Deadlines and Other Matters) Amendment Act 2024 (2024 No 49).
+- Section 238A(3)(c)(v): inserted, on 30 June 2026, by [section 11](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1614695) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
 
 </details>
 
@@ -16093,6 +16156,7 @@ Any civil proceedings against a building consent authority in respect of the per
 - (c) a current registered product certificate:
 - (caa) a current manufacturer’s certificate for a modular component:
 - (ca) a current national multiple-use approval issued under [section 30F](#DLM2719422) (including, in any particular case, any minor customisations permitted by regulations made under [section 402(1)(kc)](#DLM309069)):
+- (cb) a certificate of compliance issued by a self-certification endorsed plumber or drainlayer under [section 87AD](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#LMS1627281) of the Plumbers, Gasfitters, and Drainlayers Act 2006:
 - (d) a code compliance certificate issued under [section 95](#DLM306852):
 - (da) a recognition by the chief executive under [section 272HA](#LMS1467524):
 - (e) a certificate issued under any regulations made under the [Electricity Act 1992](../1992/122-electricity-act-1992.md#DLM281857) or the [Gas Act 1992](../1992/124-gas-act-1992.md#DLM285411).
@@ -16128,6 +16192,7 @@ Any civil proceedings against a building consent authority in respect of the per
 - Section 392(1)(c): replaced, on 7 September 2022, by [section 92](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308283) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 - Section 392(1)(caa): inserted, on 7 September 2022, by [section 92](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308283) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 - Section 392(1)(ca): inserted, on 1 February 2010, by [section 29](../2009/25-building-amendment-act-2009.md#DLM1524761) of the Building Amendment Act 2009 (2009 No 25).
+- Section 392(1)(cb): inserted, on 30 June 2026, by [section 12](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543160) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
 - Section 392(1)(da): inserted, on 8 August 2025, by [section 15(3)](../2025/19-building-overseas-building-products-standards-and-certification-schemes.md#LMS986794) of the Building (Overseas Building Products, Standards, and Certification Schemes) Amendment Act 2025 (2025 No 19).
 - Section 392(2)(b): amended, on 14 April 2005, by [section 16(2)(q)](../2005/31-building-amendment-act-2005.md#DLM340868) of the Building Amendment Act 2005 (2005 No 31).
 - Section 392(2)(c): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
@@ -16539,8 +16604,8 @@ No civil proceedings may be brought against a territorial authority or any membe
   - (i) the criteria and standards for certification of a building product or building method for the purposes of [section 269](#DLM308249) (which must include, without limitation, criteria and standards about the effects on human health of the building product or building methods):
   - (ii) in relation to reviews under [section 270](#DLM308250), matters that a registered PCB must take into account, and requirements that a registered PCB must comply with, in carrying out an audit:
 - (uaa) prescribing the criteria—
-  - (i) to be applied by the chief executive under section 272HA(2); or
-  - (ii) to be applied by the Minister under section 272HB(2) or (3):
+  - (i) to be applied by the chief executive under [section 272HA(2)](#LMS1467524); or
+  - (ii) to be applied by the Minister under [section 272HB(2) or (3)](#LMS1467526):
 - (ua) prescribing the kinds of building products that are modular components for the purposes of the definition of modular component in [section 7](#DLM306054):
 - (ub) prescribing, in relation to modular component manufacturer certification bodies,—
   - (i) for the purposes of [section 272J(1)](#LMS753318),—
@@ -17880,6 +17945,44 @@ A territorial authority must not impose a fee for issuing any notice under [sect
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA clause 17: inserted, on 26 November 2024, by [section 29(a)](../2024/49-building-earthquake-prone-building-deadlines-and-other-matters-amendment-act.md#LMS982125) of the Building (Earthquake-prone Building Deadlines and Other Matters) Amendment Act 2024 (2024 No 49).
+
+</details>
+
+<a id="LMS1627934"></a>
+
+## Part 6 Provisions relating to Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 6: inserted, on 30 June 2026, by [section 13(a)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543161) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+
+</details>
+
+<a id="LMS1627932"></a>
+
+#### 18 Interpretation
+
+In this Part,—
+
+**2026 amendment Act** means the [Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543127)
+
+**commencement date** means the commencement date under [section 2(1)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543140) of the 2026 amendment Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 18: inserted, on 30 June 2026, by [section 13(a)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543161) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
+
+</details>
+
+<a id="LMS1627933"></a>
+
+#### 19 Application of sections 49(1A) and 89A
+
+[Sections 49(1A)](#DLM306385) and [89A](#LMS1627914) (as inserted by the 2026 amendment Act) only apply to building consents applied for after the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 19: inserted, on 30 June 2026, by [section 13(a)](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543161) of the Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24).
 
 </details>
 
@@ -19747,6 +19850,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24): [Part 1](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543162)
 
 Statutes Amendment Act 2025 (2025 No 74): [Part 5](../2025/74-statutes-amendment-act-2025.md#LMS990608)
 
