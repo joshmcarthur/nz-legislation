@@ -10,9 +10,9 @@ gazetted: "1998-06-30"
 
 # Biosecurity (National Bovine Tuberculosis Pest Management Plan) Order 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/179-biosecurity-national-bovine-tuberculosis-pest-management-strategy-order-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/179-biosecurity-national-bovine-tuberculosis-pest-management-strategy-order-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/179-biosecurity-national-bovine-tuberculosis-pest-management-strategy-order-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/179/en/2016-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/179-biosecurity-national-bovine-tuberculosis-pest-management-strategy-order-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/179-biosecurity-national-bovine-tuberculosis-pest-management-strategy-order-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/179-biosecurity-national-bovine-tuberculosis-pest-management-strategy-order-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/179/en/2026-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2016
+**Version as at:** 30 June 2026
 
 **Former title:** Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Order 1998
 
@@ -24,9 +24,9 @@ At Wellington this 29th day of June 1998
 
 Present:<br>The Right Hon Jenny Shipley presiding in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This order is administered by the Ministry for Primary Industries.
 
@@ -36,7 +36,7 @@ This order is administered by the Ministry for Primary Industries.
 
 </details>
 
-Pursuant to [section 68](../../../act/public/1993/95-biosecurity-act-1993.md#DLM315704) of the Biosecurity Act 1993, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, and on the recommendation of the Minister of Agriculture, makes the following order.
+Pursuant to [section 68](../../../act/public/1993/95-biosecurity-act-1993.md#DLM315704) of the [Biosecurity Act 1993](../../../act/public/1993/95-biosecurity-act-1993.md#DLM314622), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, and on the recommendation of the Minister of Agriculture, makes the following order.
 
 **Order**
 
@@ -64,6 +64,12 @@ Pursuant to [section 68](../../../act/public/1993/95-biosecurity-act-1993.md#DLM
 
 **Act** means the [Biosecurity Act 1993](../../../act/public/1993/95-biosecurity-act-1993.md#DLM314622)
 
+**animal export requirement** means a requirement that a person must comply with in order to do any of the following:
+
+- (a) export an animal or germplasm from New Zealand:
+- (b) import an animal or germplasm into another country:
+- (c) anything that is necessary to carry out paragraph (a) or (b)
+
 **approved**,—
 
 - (a) in relation to a test for bovine tuberculosis, means approved by a chief technical officer:
@@ -88,6 +94,8 @@ Pursuant to [section 68](../../../act/public/1993/95-biosecurity-act-1993.md#DLM
 - (c) eradicating bovine tuberculosis from domesticated animals or farmed animals
 
 **financial year** means the year ending 30 June
+
+**germplasm** means an embryo, oocyte, ovum, or semen
 
 **herd** means a group of cattle or deer, or cattle and deer that is—
 
@@ -134,6 +142,7 @@ and, in respect of that herd, the information available from the subsequent test
 
 <details><summary>Amendment history</summary>
 
+- Clause 2(1) **animal export requirement**: inserted, on 30 June 2026, by [clause 4](../2026/152-biosecurity-national-bovine-tuberculosis-pest-management-plan-amendment-order.md#LMS1607860) of the Biosecurity (National Bovine Tuberculosis Pest Management Plan) Amendment Order 2026 (SL 2026/152).
 - Clause 2(1) **authorised person**: amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Clause 2(1) **Board**: revoked, on 1 July 2013, by [clause 4(1)](../2013/203-biosecurity-national-bovine-tuberculosis-pest-management-plan-amendment-order.md#DLM5201140) of the Biosecurity (National Bovine Tuberculosis Pest Management Plan) Amendment Order 2013 (SR 2013/203).
 - Clause 2(1) **breakdown**: inserted, on 30 September 2004, by [clause 3(1)](../2004/271-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM283061) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2004 (SR 2004/271).
@@ -141,6 +150,7 @@ and, in respect of that herd, the information available from the subsequent test
 - Clause 2(1) **common costs**: amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Clause 2(1) **Deer Industry New Zealand**: inserted, on 1 July 2016, by [clause 4(2)](../2016/112-biosecurity-national-bovine-tuberculosis-pest-management-plan-amendment-order.md#DLM6839735) of the Biosecurity (National Bovine Tuberculosis Pest Management Plan) Amendment Order 2016 (LI 2016/112).
 - Clause 2(1) **financial year**: inserted, on 1 July 2016, by [clause 4(2)](../2016/112-biosecurity-national-bovine-tuberculosis-pest-management-plan-amendment-order.md#DLM6839735) of the Biosecurity (National Bovine Tuberculosis Pest Management Plan) Amendment Order 2016 (LI 2016/112).
+- Clause 2(1) **germplasm**: inserted, on 30 June 2026, by [clause 4](../2026/152-biosecurity-national-bovine-tuberculosis-pest-management-plan-amendment-order.md#LMS1607860) of the Biosecurity (National Bovine Tuberculosis Pest Management Plan) Amendment Order 2026 (SL 2026/152).
 - Clause 2(1) **herd**: substituted, on 30 September 2004, by [clause 3(2)](../2004/271-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM283061) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2004 (SR 2004/271).
 - Clause 2(1) **herd of origin**: inserted, on 30 September 2004, by [clause 3(2)](../2004/271-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM283061) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2004 (SR 2004/271).
 - Clause 2(1) **identification system**: inserted, on 1 July 2011, by [clause 4](../2011/150-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM3765120) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2011 (SR 2011/150).
@@ -508,19 +518,30 @@ The plan remains in force until 30 June 2055.
 - (c) medicate an animal for bovine tuberculosis, either therapeutically or prophylactically:
 - (d) medicate or otherwise treat or vaccinate a cattle beast or deer for the purpose of enhancing, repressing, or altering an animal’s response to bovine tuberculosis or to a test.
 
-(2) Only an inspector, authorised person, or accredited person may apply a test to a cattle beast or deer.
+(2) Only the following persons may apply a test to a cattle beast or deer:
 
-(3) Subclause (2) does not apply to—
+- (a) an inspector:
+- (b) an authorised person:
+- (c) an accredited person:
+- (d) a person conducting a test on any blood, serum, or tissue in an approved diagnostic laboratory:
+- (e) a person undergoing veterinary training and acting under the supervision of an authorised person, accredited person, or veterinarian:
+- (f) a veterinarian—
+  - (i) supervising a person undergoing veterinary training:
+  - (ii) acting in the ordinary course of their profession when diagnosing the cause of illness in an animal:
+  - (iii) who is requested to apply a test that is necessary for a person to comply with an animal export requirement.
 
-- (a) a veterinarian acting in the ordinary course of his or her profession when diagnosing the cause of illness in an animal; or
-- (b) a person who is being taught veterinary science at undergraduate level, when acting under the supervision of an authorised person or an accredited person; or
-- (c) a person conducting a test on any blood, serum, or tissue in an approved diagnostic laboratory.
+(3) A veterinarian must provide to TBfree New Zealand the results of a test applied under subclause (2)(f)(iii)—
+
+- (a) in the form required by TBfree New Zealand; and
+- (b) as soon as is practicable after the test is applied.
 
 (4) A breach of this rule is an offence under [section 154N(18)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM4759461) of the Act.
 
 <details><summary>Amendment history</summary>
 
 - Clause 13: substituted, on 30 September 2004, by [clause 11](../2004/271-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM283091) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2004 (SR 2004/271).
+- Clause 13(2): replaced, on 30 June 2026, by [clause 5](../2026/152-biosecurity-national-bovine-tuberculosis-pest-management-plan-amendment-order.md#LMS1607861) of the Biosecurity (National Bovine Tuberculosis Pest Management Plan) Amendment Order 2026 (SL 2026/152).
+- Clause 13(3): replaced, on 30 June 2026, by [clause 5](../2026/152-biosecurity-national-bovine-tuberculosis-pest-management-plan-amendment-order.md#LMS1607861) of the Biosecurity (National Bovine Tuberculosis Pest Management Plan) Amendment Order 2026 (SL 2026/152).
 - Clause 13(4): amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 
 </details>
@@ -944,25 +965,29 @@ To calculate the beef funding, dairy funding, and deer funding for a financial y
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in the *Gazette*: 30 June 1998.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Biosecurity (National Bovine Tuberculosis Pest Management Plan) Order 1998 that incorporates all the amendments to that order as at the date of the last amendment to it.
+This is a consolidation of the Biosecurity (National Bovine Tuberculosis Pest Management Plan) Order 1998 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this reprint
+
+[Biosecurity (National Bovine Tuberculosis Pest Management Plan) Amendment Order 2026](../2026/152-biosecurity-national-bovine-tuberculosis-pest-management-plan-amendment-order.md#LMS1607851) (SL 2026/152)
 
 [Biosecurity (National Bovine Tuberculosis Pest Management Plan) Amendment Order 2016](../2016/112-biosecurity-national-bovine-tuberculosis-pest-management-plan-amendment-order.md#DLM6839727) (LI 2016/112)
 
