@@ -9,9 +9,9 @@ assent: "2011-04-18"
 
 # Financial Markets Authority Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/5-financial-markets-authority-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/5-financial-markets-authority-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/5-financial-markets-authority-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/5/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/5-financial-markets-authority-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/5-financial-markets-authority-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/5-financial-markets-authority-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/5/en/2026-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 November 2025
+**Version as at:** 1 July 2026
 
 **Assent:** 18 April 2011
 
@@ -85,6 +85,7 @@ The purpose of this Act is to—
   - (iiic) a Lloyd’s managing agent (within the meaning of [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013):
   - (iv) an FMC reporting entity (within the meaning of [section 451](../2013/69-financial-markets-conduct-act-2013.md#DLM4702241) of the Financial Markets Conduct Act 2013); and
   - (v) a climate reporting entity (within the meaning of [section 461O](../2013/69-financial-markets-conduct-act-2013.md#LMS775093) of the Financial Markets Conduct Act 2013); and
+  - (vi) a creditor under a consumer credit contract, a creditor’s agent, a debt collector, a repossession agent, a repossession employee, a lessor under a consumer lease, a transferee under a buy-back transaction, a buy-back promoter, or a mobile trader (within the meaning of those terms in the [Credit Contracts and Consumer Finance Act 2003](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211511)) and any person who is treated as being one of those persons for the purposes of 1 or more provisions of that Act; and
 - (c) also includes any of the following:
   - (i) a body corporate that is related to a person referred to in paragraph (a) or (b) (within the meaning of [section 12(2)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090933) of the Financial Markets Conduct Act 2013); or
   - (ii) a director or senior manager of a person referred to in paragraph (a) or (b) (within the meaning of those terms in [section 4](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109434) of the Financial Service Providers (Registration and Dispute Resolution) Act 2008 but applied even if the person referred to in those paragraphs is not a financial service provider); or
@@ -93,7 +94,10 @@ The purpose of this Act is to—
 
 **financial products** has the same meaning as in [section 7](../2013/69-financial-markets-conduct-act-2013.md#DLM4090909) of the Financial Markets Conduct Act 2013
 
-**financial service** has the same meaning as in [section 5](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109499) of the Financial Service Providers (Registration and Dispute Resolution) Act 2008
+**financial service**—
+
+- (a) has the same meaning as in [section 5](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109499) of the Financial Service Providers (Registration and Dispute Resolution) Act 2008; and
+- (b) includes a financial service within the meaning of [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013
 
 **FMA** means the Financial Markets Authority established by [Part 2](#DLM3231062)
 
@@ -110,7 +114,8 @@ The purpose of this Act is to—
 - (e) the Registrar of Companies:
 - (f) the Registrar of Financial Service Providers:
 - (g) the Reserve Bank of New Zealand:
-- (h) the Takeovers Panel
+- (h) the Takeovers Panel:
+- (ha) the public service agency (as defined in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020) that, with the authority of the Prime Minister, is for the time being responsible for the supervision of reporting entities under the [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700):
 - (i) an accredited body (within the meaning of [section 6(1)](21-auditor-regulation-act-2011.md#DLM3230581) of the Auditor Regulation Act 2011)
 
 **member**—
@@ -156,11 +161,14 @@ The purpose of this Act is to—
 - Section 4(1) **financial markets participant** paragraph (b)(iiic): inserted, on 31 March 2025, by [section 25](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS659244) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
 - Section 4(1) **financial markets participant** paragraph (b)(iv): replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 4(1) **financial markets participant** paragraph (b)(v): inserted, on 27 October 2022, by [section 55(2)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479816) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+- Section 4(1) **financial markets participant** paragraph (b)(vi): inserted, on 1 July 2026, by [section 69(1)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994246) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 - Section 4(1) **financial markets participant** paragraph (c)(i): replaced, on 1 December 2014, by [section 63(4)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561285) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) **financial markets participant** paragraph (d): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 4(1) **financial products**: inserted, on 1 December 2014, by [section 63(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561285) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) **financial service**: replaced, on 1 July 2026, by [section 69(2)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994246) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 - Section 4(1) **involved in a contravention**: inserted, on 1 December 2014, by [section 63(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561285) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) **issuer**: inserted, on 1 December 2014, by [section 63(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561285) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) **law enforcement or regulatory agency** paragraph (ha): inserted, on 1 July 2026, by [section 38](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454956) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 4(1) **law enforcement or regulatory agency** paragraph (i): inserted, on 1 July 2012, by [section 82](21-auditor-regulation-act-2011.md#DLM3231525) of the Auditor Regulation Act 2011 (2011 No 21).
 - Section 4(1) **offeror**: inserted, on 1 December 2014, by [section 63(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561285) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) **product holder**: inserted, on 1 December 2014, by [section 63(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561285) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
@@ -1845,6 +1853,8 @@ The enactments specified in [Schedule 3](#DLM3232289) are amended in the manner 
 
 [Auditor Regulation Act 2011](21-auditor-regulation-act-2011.md#DLM3230554)
 
+[Credit Contracts and Consumer Finance Act 2003](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211511)
+
 [Financial Market Infrastructures Act 2021](../2021/13-financial-market-infrastructures-act-2021.md#LMS102904)
 
 [Financial Markets Authority Act 2011](#DLM3231004)
@@ -1862,16 +1872,15 @@ The enactments specified in [Schedule 3](#DLM3232289) are amended in the manner 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 Part 1: replaced, on 1 December 2014, by [section 72(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561326) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Schedule 1 Part 1: amended, on 11 May 2021, by [section 162](../2021/13-financial-market-infrastructures-act-2021.md#LMS464809) of the Financial Market Infrastructures Act 2021 (2021 No 13).
-- Schedule 1 Part 1: amended, on 15 March 2021, by [section 98](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386624) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Schedule 1 Part 1 Credit Contracts and Consumer Finance Act 2003: inserted, on 1 July 2026, by [section 70](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994247) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+- Schedule 1 Part 1 Financial Advisers Act 2008: repealed, on 15 March 2021, by [section 98](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386624) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Schedule 1 Part 1 Financial Market Infrastructures Act 2021: inserted, on 11 May 2021, by [section 162](../2021/13-financial-market-infrastructures-act-2021.md#LMS464809) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 
 </details>
 
 <a id="DLM3232237"></a>
 
 ##### Part 2
-
-[Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700)
 
 [Building Societies Act 1965](../1965/22-building-societies-act-1965.md#DLM367767)
 
@@ -1901,11 +1910,13 @@ The enactments specified in [Schedule 3](#DLM3232289) are amended in the manner 
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 Part 2: amended, on 1 March 2024, by [section 163(1)](../2021/13-financial-market-infrastructures-act-2021.md#LMS103180) of the Financial Market Infrastructures Act 2021 (2021 No 13).
-- Schedule 1 Part 2: amended, on 30 January 2021, by [section 180](../2019/38-trusts-act-2019.md#DLM7383134) of the Trusts Act 2019 (2019 No 38).
-- Schedule 1 Part 2: amended, on 30 May 2017, by [section 45](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971703) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
-- Schedule 1 Part 2: amended, on 1 December 2014, by [section 72(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561326) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Schedule 1 Part 2: amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Schedule 1 Part 2 Anti-Money Laundering and Countering Financing of Terrorism Act 2009: repealed, on 1 July 2026, by [section 38](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454956) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Schedule 1 Part 2 Banking (Prudential Supervision) Act 1989: repealed, on 1 March 2024, by [section 163(1)](../2021/13-financial-market-infrastructures-act-2021.md#LMS103180) of the Financial Market Infrastructures Act 2021 (2021 No 13).
+- Schedule 1 Part 2 Financial Reporting Act 1993: repealed, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Schedule 1 Part 2 Financial Reporting Act 2013: inserted, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Schedule 1 Part 2 Secret Commissions Act 1910: inserted, on 30 May 2017, by [section 45](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971703) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Schedule 1 Part 2 Trustee Companies Management Act 1975: inserted, on 1 December 2014, by [section 72(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561326) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Schedule 1 Part 2 Trusts Act 2019: inserted, on 30 January 2021, by [section 180](../2019/38-trusts-act-2019.md#DLM7383134) of the Trusts Act 2019 (2019 No 38).
 
 </details>
 
@@ -3941,6 +3952,10 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29): Part 3 [subpart 1](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS1022821)
+
+Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17): [section 38](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454956)
 
 Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71): [section 17](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003105)
 
