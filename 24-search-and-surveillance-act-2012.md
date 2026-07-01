@@ -9,9 +9,9 @@ assent: "2012-04-05"
 
 # Search and Surveillance Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2026-05-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2026-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 May 2026
+**Version as at:** 1 July 2026
 
 **Assent:** 5 April 2012
 
@@ -1741,8 +1741,6 @@ A law enforcement agency must ensure that any raw surveillance data, excerpts fr
 - Section 64A: inserted, on 31 July 2025, by [section 10](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991083) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
 
 </details>
-
-###
 
 ### Declaratory orders
 
@@ -9533,7 +9531,6 @@ A reference in new [section 79E](#LMS1528019) to an offence that it is suspected
 | [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) |  | [40(1) and (5)](../1987/65-conservation-act-1987.md#DLM106658) |  | Warranted officer may seize various things held in contravention of [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) and exercise other powers; constable or warranted officer may seize thing in respect of which it is believed offence is being committed under Conservation Act 1987 |  | All (except [subpart 3](#DLM2136781)) |
 | [Construction Contracts Act 2002](../2002/46-construction-contracts-act-2002.md#DLM163058) |  | [18P](../2002/46-construction-contracts-act-2002.md#LMS915766) |  | Power to enter premises to investigate offences |  | All (except [sections 118](#DLM2136813) and [119](#DLM2136815)) |
 | [Coroners Act 2006](../2006/38-coroners-act-2006.md#DLM377056) |  | [122](../2006/38-coroners-act-2006.md#DLM377876) |  | Members of the Police may search specified place, craft, or vehicle if warrant issued |  | [Section 110](#DLM2136804) |
-| [Credit Contracts and Consumer Finance Act 2003](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211511) |  | [113(d)](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213500) |  | Powers of Commerce Commission to search and seize under [sections 98A](../1986/5-commerce-act-1986.md#DLM89919) and [98G](../1986/5-commerce-act-1986.md#DLM89932) of Commerce Act 1986 are applied to [Credit Contracts and Consumer Finance Act 2003](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211511) (with any necessary modifications) |  | All (except [sections 118](#DLM2136813) and [119](#DLM2136815)) |
 | [Criminal Proceeds (Recovery) Act 2009](../2009/8-criminal-proceeds-recovery-act-2009.md#BILL-SCDRAFT-7242) |  | [59](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451196) |  | Court may declare nature, extent, and value of person's interest in property specified in civil forfeiture order, and give directions |  | All (except [subpart 6](#DLM2136860)) |
 |  |  | [71](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451211) |  | Court may declare nature, extent, and value of person's interest in property specified in instrument forfeiture order, and give directions |  | All (except [subpart 6](#DLM2136860)) |
 |  |  | [101(1)](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451289) |  | Member of Police may obtain and execute warrant to search any place or thing for instrument of crime or evidence of nature of person's interest in or control over instrument of crime |  | [Subpart 3](#DLM2136781) |
@@ -9753,6 +9750,7 @@ A reference in new [section 79E](#LMS1528019) to an offence that it is suspected
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2: amended, on 1 July 2026, by [section 78(1)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994259) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 - Schedule 2: amended, on 19 May 2026, by [section 134](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1552442) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Schedule 2: amended, on 28 November 2025, by [section 69](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425896) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 - Schedule 2: amended, on 25 October 2025, by [section 78](../2025/54-hauraki-gulf-tikapa-moana-marine-protection-act-2025.md#LMS882886) of the Hauraki Gulf / Tīkapa Moana Marine Protection Act 2025 (2025 No 54).
@@ -9825,6 +9823,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29): [section 78(1)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994259)
 
 Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21): [section 134](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1552442)
 
