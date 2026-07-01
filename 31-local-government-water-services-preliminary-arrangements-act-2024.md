@@ -9,9 +9,9 @@ assent: "2024-09-02"
 
 # Local Government (Water Services Preliminary Arrangements) Act 2024
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/31-local-government-water-services-preliminary-arrangements-act-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2024/31-local-government-water-services-preliminary-arrangements-act-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2024/31-local-government-water-services-preliminary-arrangements-act-2024.md) · [Official version](https://www.legislation.govt.nz/act/public/2024/31/en/2025-08-27B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/31-local-government-water-services-preliminary-arrangements-act-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2024/31-local-government-water-services-preliminary-arrangements-act-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2024/31-local-government-water-services-preliminary-arrangements-act-2024.md) · [Official version](https://www.legislation.govt.nz/act/public/2024/31/en/2026-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 August 2025
+**Version as at:** 1 July 2026
 
 **Assent:** 2 September 2024
 
@@ -21,7 +21,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Department of Internal Affairs.
+This Act is administered by the Ministry for Cities, Environment, Regions, and Transport.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -909,462 +909,307 @@ A territorial authority or a group of territorial authorities to which a ministe
 
 ### Subpart 3 Foundational information disclosure requirements
 
+<details><summary>Amendment history</summary>
+
+- Subpart 3: repealed, on 1 July 2026, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+</details>
+
 <a id="LMS964489"></a>
 
 #### 38 Purposes of this subpart
 
-(1) The purposes of this subpart are—
+<details><summary>Amendment history</summary>
 
-- (a) to promote the long-term benefit of consumers of water services; and
-- (b) to ensure that sufficient information is readily available to interested persons to assess whether the purpose in paragraph (a) is being met.
+- Section 38: repealed, on 1 July 2026, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 
-(2) This subpart achieves the purpose in subsection (1)(a) by promoting outcomes that are consistent with outcomes produced in competitive markets such that providers of water services—
+</details>
 
-- (a) have incentives to—
-  - (i) innovate and to invest in water services, including in replacement, upgraded, and new assets; and
-  - (ii) improve efficiency in providing water services; and
-  - (iii) provide water services at a quality that reflects consumer demands; and
-- (b) share with consumers the benefits of efficiency gains in supplying water services, including through lower prices; and
-- (c) are limited in their ability to extract excessive profits.
-
-(3) This subpart—
-
-- (a) relates only to delivering the purpose of this Act under [section 3(1) and (2)(c)](#LMS964384); and
-- (b) applies in relation to delivering water services only in circumstances where there is—
-  - (i) little or no competition in delivering those water services; and
-  - (ii) little or no likelihood of a substantial increase in the level of competition.
+*\[Repealed\]*
 
 <a id="LMS964490"></a>
 
 #### 39 Application of this subpart
 
-(1) This subpart applies to 1 or more of the following entities that have been specified by the Governor-General by Order in Council made on the recommendation of the Minister and the Minister of Commerce and Consumer Affairs:
+<details><summary>Amendment history</summary>
 
-- (a) a territorial authority that delivers water services:
-- (b) the Wellington Regional Council:
-- (c) a council-controlled organisation that delivers water services:
-- (d) a subsidiary of a council-controlled organisation that delivers water services.
+- Section 39: repealed, on 1 July 2026, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 
-(2) Despite subsection (1)(c), an Order in Council must not specify that Watercare is a specified entity.
+</details>
 
-(3) Before making a recommendation under subsection (1), the Minister and the Minister of Commerce and Consumer Affairs must—
-
-- (a) consider advice from the Secretary and the Commission; and
-- (b) having considered that advice, believe that the entity to be specified in the Order in Council holds, can prepare, or can produce information that, if disclosed, would enable an interested person to assess whether the purpose of this subpart is being met.
-
-(4) An Order in Council made under this section must include the following information:
-
-- (a) the name of the entity:
-- (b) the water services to which a determination made under [section 42](#LMS964494) may apply.
-
-(5) An Order in Council made under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104) for publication requirements).
-
-**Example**
-
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+*\[Repealed\]*
 
 <a id="LMS973029"></a>
 
 #### 40 Commission may consult at any time
 
-(1) For the purposes of this subpart, the Commission may consult any interested parties.
+<details><summary>Amendment history</summary>
 
-(2) Subsection (1) applies whether or not an Order in Council has been made under [section 39](#LMS964490).
+- Section 40: repealed, on 1 July 2026, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS964492"></a>
 
 #### 41 Meaning of specified entity
 
-In this subpart, **specified entity** means an entity that is specified in an Order in Council made under [section 39](#LMS964490).
+<details><summary>Amendment history</summary>
+
+- Section 41: repealed, on 1 July 2026, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+</details>
+
+*\[Repealed\]*
 
 ### Determinations
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 July 2026, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+</details>
 
 <a id="LMS964494"></a>
 
 #### 42 Commission may make determination
 
-(1) The Commission may make a determination setting out the information that a specified entity must publicly disclose and must disclose to the Commission (*see* [section 43](#LMS964495)).
+<details><summary>Amendment history</summary>
 
-(2) The Commission must consult interested parties before making a determination.
+- Section 42: repealed, on 1 July 2026, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 
-(3) A determination may relate to all specified entities or to 1 or more specified entities.
+</details>
 
-(4) It is not necessary for a single determination to address all matters relating to all water services and different parts of any determination may come into effect at different times.
-
-(5) A determination may require a specified entity to comply with the requirements set out in any other determination that has been made under this section.
-
-(6) The Commission may amend a determination in a material way only after the Commission has consulted interested parties, but may amend a determination in a non-material way without prior consultation.
-
-(7) As soon as practicable after making or amending a determination, the Commission must give to each specified entity to whom the determination relates notice of the determination or the amendment (as applicable) and where it is available.
-
-(8) A determination made under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104) for publication requirements).
-
-2023 No 54 [s 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/54-water-services-economic-efficiency-and-consumer-protection-act-2023.md)
-
-**Example**
-
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228) | LA19 [s 74(1)(aa)](../2019/58-legislation-act-2019.md#LMS260122) |
-| **Presentation** | It is not required to be presented to the House of Representatives because an exemption applies under Schedule 3 of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
-| **Disallowance** | It is not disallowable because an exemption applies under Schedule 3 of the Legislation Act 2019 | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+*\[Repealed\]*
 
 <a id="LMS964495"></a>
 
 #### 43 Effect of determination
 
-(1) A specified entity to which a determination made under [section 42](#LMS964494) applies must—
+<details><summary>Amendment history</summary>
 
-- (a) publicly disclose information in accordance with the requirements set out in the determination; and
-- (b) supply to the Commission a copy of all information disclosed in accordance with the determination within 5 working days after the specified entity first publicly discloses the information.
+- Section 43: repealed, on 1 July 2026, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 
-(2) The Commission—
+</details>
 
-- (a) may monitor and analyse all information disclosed in accordance with this subpart; and
-- (b) must, as soon as practicable after any information is publicly disclosed, publish (on an internet site operated by or on behalf of the Commission) a summary and an analysis of that information for the purpose of promoting greater understanding of the performance of individual specified entities, their relative performance, and changes in their performance over time.
-
-(3) The Commission may, as part of a summary and an analysis, include an analysis of how effective the information disclosure requirements imposed on specified entities are in promoting the purposes in [section 38](#LMS964489).
-
-(4) In complying with subsection (2)(b), the Commission must ensure that satisfactory provision exists to protect the confidentiality of any information that may reasonably be regarded as confidential or commercially sensitive.
-
-2023 No 54 [s 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/54-water-services-economic-efficiency-and-consumer-protection-act-2023.md)
+*\[Repealed\]*
 
 <a id="LMS964496"></a>
 
 #### 44 Contents of determination
 
-(1) A determination made under [section 42](#LMS964494) must specify the following:
+<details><summary>Amendment history</summary>
 
-- (a) the specified entity to which it applies:
-- (b) the water services to which it applies:
-- (c) any time frames that must be complied with or that apply:
-- (d) the information that the specified entity must disclose:
-- (e) the manner in which the information must be disclosed:
-- (f) the form of disclosure:
-- (g) when, and for how long, the specified entity must disclose the information:
-- (h) any methodologies that the specified entity must apply in preparing or compiling the information.
+- Section 44: repealed, on 1 July 2026, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 
-(2) In making a determination under [section 42](#LMS964494), the Commission may have regard to the scale, complexity, and risk profile of each specified entity (or class of specified entity), or the type of water services being provided by each specified entity (or class of specified entity), to which the determination will apply (for example, by requiring more or less information to be disclosed).
+</details>
 
-(3) A determination may require a specified entity to disclose information that includes, without limitation, 1 or more of the following:
-
-- (a) financial statements (including projected financial statements):
-- (b) asset values and valuation reports:
-- (c) prices, terms and conditions relating to prices, and pricing methodologies:
-- (d) contracts:
-- (e) transactions with related parties:
-- (f) financial and non-financial performance measures:
-- (g) plans and forecasts, including (without limitation) plans and forecasts about demand, investments, prices, revenues, quality and service levels, capacity and spare capacity, and efficiency improvements:
-- (h) asset management plans:
-- (i) quality performance measures and statistics:
-- (j) assumptions, policies, and methodologies used or applied in the delivery of water services:
-- (k) consolidated information that includes information about goods or services that are not incidental to, or related to, water services, in which case [section 45](#LMS964498) applies:
-- (l) information about the financing of territorial authorities (or regional councils, if the specified entity is the Wellington Regional Council) and water services council-controlled organisations that includes information about goods or services that are not incidental to, or related to, water services, in which case [section 45](#LMS964498) applies.
-
-(4) In addition, a determination may require a specified entity to disclose information about how the entity is supporting and enabling planning processes, growth, and housing and urban development and, in particular, the entity’s level of responsiveness in relation to those issues.
-
-(5) A determination may do 1 or more of the following:
-
-- (a) require disclosed information, or information from which disclosed information is derived (in whole or in part), to be verified by statutory declaration:
-- (b) require independent audits of disclosed information:
-- (c) require the retention of data on which disclosed information is based, and associated documentation:
-- (d) exempt any specified entity or class of specified entity, or provide for exemptions, from any requirements of the determination, and provide for the revocation of exemptions:
-- (e) provide for transitional provisions:
-- (f) impose any other requirements that the Commission considers necessary or desirable to promote the purpose of this subpart.
-
-(6) If a determination authorises a person to grant an exemption under subsection (5)(d),—
-
-- (a) an instrument granting or revoking an exemption is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104) for publication requirements), unless it applies only to 1 or more named persons; and
-- (b) the determination must contain a statement to that effect.
-
-**Example**
-
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228) | LA19 [s 74(1)(aa)](../2019/58-legislation-act-2019.md#LMS260122) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
-
-2023 No 54 [s 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/54-water-services-economic-efficiency-and-consumer-protection-act-2023.md)
+*\[Repealed\]*
 
 <a id="LMS964498"></a>
 
 #### 45 Determination may require specified entity to provide additional information
 
-(1) The purpose of this section is to enable the Commission to monitor—
+<details><summary>Amendment history</summary>
 
-- (a) compliance with requirements to disclose information under this subpart in relation to delivering water services; and
-- (b) the ongoing capability of a specified entity to raise finance with respect to its delivery of water services by assessing the specified entity’s overall financial position.
+- Section 45: repealed, on 1 July 2026, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 
-(2) A determination made under [section 42](#LMS964494) may require a specified entity to disclose information referred to in subsection (3) only to the extent required to enable the Commission to monitor 1 or both of the matters referred to in subsection (1).
+</details>
 
-(3) If a specified entity provides goods or services that are not incidental to or related to delivering water services (**other goods or services**), a determination may require the entity to disclose—
-
-- (a) consolidated financial statements, and any other information referred to in [section 44](#LMS964496), for all activities (including those related to the supply of other goods or services) undertaken by that entity; and
-- (b) consolidated financial statements, and any other information referred to in [section 44](#LMS964496), for the supply of all other goods or services in aggregate; and
-- (c) reconciliation of information provided under paragraphs (a) and (b) with information disclosed in accordance with information disclosure requirements applying to delivering water services; and
-- (d) information about the financing of all activities (including those related to the supply of other goods or services) undertaken by that entity.
-
-2023 No 54 [s 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/54-water-services-economic-efficiency-and-consumer-protection-act-2023.md)
+*\[Repealed\]*
 
 <a id="LMS973098"></a>
 
 #### 46 Commission may exempt disclosure of commercially sensitive information
 
-(1) The Commission may, on application, exempt a specified entity or class of specified entity, in respect of any information or class of information that the Commission considers to be commercially sensitive, from any obligation to publicly disclose that information as part of the requirement to disclose information under this subpart.
+<details><summary>Amendment history</summary>
 
-(2) The Commission may grant the exemption on any terms and conditions that it thinks fit.
+- Section 46: repealed, on 1 July 2026, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 
-(3) The Commission may vary or revoke any exemption.
+</details>
 
-(4) The Commission must keep a list of all current exemptions made by it under this section available for public inspection free of charge during normal office hours of the Commission at the offices of the Commission.
-
-(5) An exemption, and any variation or revocation of it, made under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104) for publication requirements).
-
-**Example**
-
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228) | LA19 [s 74(1)(aa)](../2019/58-legislation-act-2019.md#LMS260122) |
-| **Presentation** | It is not required to be presented to the House of Representatives because an exemption applies under Schedule 3 of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
-| **Disallowance** | It is not disallowable because an exemption applies under Schedule 3 of the Legislation Act 2019 | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+*\[Repealed\]*
 
 <a id="LMS964499"></a>
 
 #### 47 Charge for providing copies to public
 
-(1) A specified entity that is required, by a determination made under [section 42](#LMS964494), to provide copies of statements and information to the public on request may charge for providing those copies.
+<details><summary>Amendment history</summary>
 
-(2) The charge must be no more than is reasonably required to recover the costs of providing those copies.
+- Section 47: repealed, on 1 July 2026, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 
-1986 No 5 [s 53E](../1986/5-commerce-act-1986.md#DLM1685607); 2023 No 54 [s 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/54-water-services-economic-efficiency-and-consumer-protection-act-2023.md)
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS964500"></a>
 
 #### 48 Additional monitoring and investigation powers based on subpart 8 of Part 4 of Commerce Act 1986
 
-(1) For the purpose of carrying out its functions and exercising its powers under this Part, the Commission may do any of the following:
+<details><summary>Amendment history</summary>
 
-- (a) consult any person the Commission considers may assist it:
-- (b) investigate any of the following:
-  - (i) how effectively and efficiently a provider of water services is delivering water services:
-  - (ii) how any conditions relating to the quality of water services may be, or are being, fulfilled:
-- (c) examine, consider, or investigate any activity, cost, revenue, transfer, asset valuation, circumstance, or event that is occurring or that has occurred during the previous 7 years:
-- (d) by notice in writing, require any provider of water services—
-  - (i) to prepare and produce forecasts, forward plans, or other information; and
-  - (ii) to apply any methodology specified by the Commission in the preparation of forecasts, forward plans, or other information:
-- (e) by notice in writing, require any provider of water services or any previous provider of water services to do either or both of the following:
-  - (i) produce or supply to the Commission documents and information in relation to water services or the prices or operations of the provider in respect of water services:
-  - (ii) answer any questions about any matter that the Commission has reason to believe may be relevant:
-- (f) by notice in writing, require any provider of water services, at the time and place specified in the notice, to produce or supply to the Commission an expert opinion from an appropriately qualified person, or from a member of a class of appropriately qualified persons, as determined by the Commission in relation to the matters in paragraph (b), (c), (d), or (e)(i).
+- Section 48: repealed, on 1 July 2026, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 
-(2) The Commission’s powers under subsection (1) are in addition to its powers under the rest of this Act and under [section 98](../1986/5-commerce-act-1986.md#DLM89917) of the Commerce Act 1986.
+</details>
 
-2023 No 54 [s 138(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/54-water-services-economic-efficiency-and-consumer-protection-act-2023.md)
+*\[Repealed\]*
 
 ### Levy
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 July 2026, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+</details>
 
 <a id="LMS973087"></a>
 
 #### 49 Levy
 
-(1) Every person who provides water services must pay to the Minister the levy determined in accordance with regulations made under subsection (2).
+<details><summary>Amendment history</summary>
 
-(2) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations—
+- Section 49: repealed, on 1 July 2026, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 
-- (a) specifying the amount of levies, or method of calculating or ascertaining the amount of levies, on the basis that the estimated costs for an appropriation period of performing or exercising the Commission’s functions, duties, and powers under this subpart, and of collecting the levy money, should be met fully out of levies:
-- (b) including in levies, or providing for the inclusion in levies of, any shortfall in recovering those actual costs:
-- (c) refunding, or providing for refunds of, any over-recovery of those actual costs:
-- (d) providing different levies for different classes of providers of water services:
-- (e) specifying the appropriation period or part appropriation period to which those levies apply, and applying to that appropriation period or part appropriation period and each subsequent appropriation period until revoked or replaced:
-- (f) providing for the payment and collection of those levies:
-- (g) for the first appropriation period to which the levy applies to a provider of water services or class of provider of water services, including in the levy amount or method any costs incurred by the Commission in connection with preparing itself to perform or exercise, and performing or exercising, its functions, duties, and powers under this subpart, irrespective of the fact—
-  - (i) that the regulations are made and come into effect after that period; or
-  - (ii) that the water services become regulated after the costs were incurred:
-- (h) requiring payment of a levy for an appropriation period or a part appropriation period, irrespective of the fact that the regulations may be made after that appropriation period has commenced:
-- (i) exempting, or providing for exemptions from, and providing for waivers of, the whole or any part of the levy for any case or class of cases.
+</details>
 
-(3) In subsection (2), **appropriation period**, in relation to any estimated costs, means—
-
-- (a) a financial year; or
-- (b) if the estimated costs will be incurred under the authority of a multi-year appropriation or of a multi-year appropriation proposed in any Estimates, the financial years to which the multi-year appropriation applies.
-
-(4) In subsection (3),—
-
-**Estimates**—
-
-- (a) has the meaning given in [section 2(1)](../1989/44-public-finance-act-1989.md#LMS6169) of the Public Finance Act 1989; and
-- (b) includes Supplementary Estimates as defined in [section 2(1)](../1989/44-public-finance-act-1989.md#LMS6169) of that Act
-
-**multi-year appropriation** means an appropriation authorised to apply for more than 1 financial year (*see* [section 10](../1989/44-public-finance-act-1989.md#DLM161293) of the Public Finance Act 1989).
-
-(5) The Crown may recover any unpaid levy as a debt to the Crown.
-
-(6) The Minister must consult with providers of water services before making a recommendation for the purposes of subsection (2).
-
-(7) Regulations made under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104) for publication requirements).
-
-**Example**
-
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+*\[Repealed\]*
 
 ### Sharing of information
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 July 2026, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+</details>
 
 <a id="LMS964502"></a>
 
 #### 50 Sharing of information and documents between Commission and department
 
-(1) The Commission and the department may share information with each other if the Commission or the department (whichever is the provider of the information) believes that sharing the information is for either or both of the following purposes:
+<details><summary>Amendment history</summary>
 
-- (a) understanding the Wellington Regional Council’s or a territorial authority’s intention and commitment to deliver water services in a way that is consistent with the purpose of a water services delivery plan (*see* [section 8](#LMS964454)):
-- (b) ensuring that sufficient information is available to interested persons to assess whether the purposes of this subpart are being met.
+- Section 50: repealed, on 1 July 2026, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 
-(2) Any information received by the department or the Commission under this Act may only be used in connection with,—
+</details>
 
-- (a) in the case of the department, the performance or exercise of its functions, duties, or powers under this Act; or
-- (b) in the case of the Commission,—
-  - (i) the performance or exercise of its functions, duties, or powers under this Act or under the [Commerce Act 1986](../1986/5-commerce-act-1986.md#DLM87622); or
-  - (ii) the development of a long-term economic regulation regime for the delivery of water services.
-
-(3) The department or the Commission may share information under this section whether or not a request has been made.
-
-(4) The department and the Commission must ensure that appropriate protections are or will be in place to maintain the confidentiality of information shared under this section.
-
-(5) The department and the Commission may share commercially sensitive information under this section.
-
-(6) This section applies despite anything to the contrary in any contract, deed, or document.
-
-(7) The department or the Commission may share the information subject to any conditions they think are appropriate.
+*\[Repealed\]*
 
 ### Pecuniary penalty orders
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 July 2026, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+</details>
 
 <a id="LMS964505"></a>
 
 #### 51 When High Court may make pecuniary penalty order
 
-(1) The High Court may, on the application of the Commission, order a person to pay to the Crown a pecuniary penalty if the court is satisfied that the person has—
+<details><summary>Amendment history</summary>
 
-- (a) contravened an obligation to disclose information under this subpart; or
-- (b) contravened an obligation to disclose information in the form or within the time required; or
-- (c) disclosed information under this subpart that is false or misleading; or
-- (d) attempted to contravene an obligation to disclose information under this subpart; or
-- (e) been involved in a contravention of an obligation to disclose information under this subpart.
+- Section 51: repealed, on 1 July 2026, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 
-(2) In subsection (1)(e), a person has been **involved in a contravention** if the person—
+</details>
 
-- (a) has aided, abetted, counselled, or procured the contravention; or
-- (b) has induced the contravention, or attempted to induce it, whether by threats or promises or otherwise; or
-- (c) has been in any way, directly or indirectly, knowingly concerned in, or party to, the contravention; or
-- (d) has conspired with others to effect the contravention.
-
-(3) Proceedings under this section may be commenced at any time within 3 years after the contravention occurred.
-
-2023 No 54 [ss 83(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/54-water-services-economic-efficiency-and-consumer-protection-act-2023.md), [126](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/54-water-services-economic-efficiency-and-consumer-protection-act-2023.md)
+*\[Repealed\]*
 
 <a id="LMS964506"></a>
 
 #### 52 Maximum amount of pecuniary penalty
 
-(1) The maximum amount of a pecuniary penalty imposed under [section 51](#LMS964505) is, in respect of each act or omission,—
+<details><summary>Amendment history</summary>
 
-- (a) $500,000, in the case of an individual; or
-- (b) $5 million, in any other case.
+- Section 52: repealed, on 1 July 2026, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 
-(2) In determining the amount of pecuniary penalty, the court must have regard to all relevant matters, including—
+</details>
 
-- (a) the nature and extent of the contravention; and
-- (b) the circumstances in which the contravention took place (including whether the contravention was intentional, inadvertent, or caused by negligence); and
-- (c) whether the person has previously been found by the court in proceedings under this subpart to have engaged in similar conduct.
-
-(3) A person may not be liable to more than 1 pecuniary penalty in respect of the same conduct.
-
-2023 No 54 [s 84(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/54-water-services-economic-efficiency-and-consumer-protection-act-2023.md)
+*\[Repealed\]*
 
 ### Orders about information disclosure
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 July 2026, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+</details>
 
 <a id="LMS964508"></a>
 
 #### 53 Order requiring information disclosure requirement to be complied with
 
-(1) The High Court may, on application by the Commission, order a specified entity to comply with an obligation that applies to the entity to disclose information under this subpart.
+<details><summary>Amendment history</summary>
 
-(2) An order under this section must specify the date by which, or period within which, the specified entity must comply with the requirement.
+- Section 53: repealed, on 1 July 2026, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 
-2023 No 54 [s 92](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/54-water-services-economic-efficiency-and-consumer-protection-act-2023.md)
+</details>
+
+*\[Repealed\]*
 
 ### Offence
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 July 2026, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+</details>
 
 <a id="LMS964510"></a>
 
 #### 54 Offence relating to requirement to disclose information
 
-(1) A person commits an offence if—
+<details><summary>Amendment history</summary>
 
-- (a) the person, knowing that water services are subject to an obligation to disclose information under this subpart, intentionally contravenes any requirement in relation to that obligation; or
-- (b) the person is subject to an order under [section 53](#LMS964508) and fails to comply with the order by the date, or within the period, specified.
+- Section 54: repealed, on 1 July 2026, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 
-(2) A person who commits an offence under subsection (1) is liable on conviction to a fine not exceeding $200,000, in the case of an individual, or $1 million, in any other case.
+</details>
 
-2023 No 54 [s 98](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/54-water-services-economic-efficiency-and-consumer-protection-act-2023.md)
+*\[Repealed\]*
 
 ### Miscellaneous provisions
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 July 2026, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+</details>
 
 <a id="LMS964512"></a>
 
 #### 55 Application of Part 7 of Commerce Act 1986 (Miscellaneous provisions)
 
-For the purposes of this subpart, the following provisions of the [Commerce Act 1986](../1986/5-commerce-act-1986.md#DLM87622) apply with any necessary modifications:
+<details><summary>Amendment history</summary>
 
-**Powers relating to evidence**
+- Section 55: repealed, on 1 July 2026, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 
-- (a) [section 98](../1986/5-commerce-act-1986.md#DLM89917) (Commission may require person to supply information or documents or give evidence):
-- (b) [section 98A](../1986/5-commerce-act-1986.md#DLM89919) (power to search) as if the reference to regulation under [Part 4](../1986/5-commerce-act-1986.md#DLM88433) of the Commerce Act 1986 were a reference to secondary legislation made under this Act:
-- (c) [section 98G](../1986/5-commerce-act-1986.md#DLM89932) (Commission may exercise powers notwithstanding other proceedings):
-- (d) [section 99](../1986/5-commerce-act-1986.md#DLM89937) (powers of Commission to take evidence):
+</details>
 
-**Offences and administrative provisions**
-
-- (e) [section 100](../1986/5-commerce-act-1986.md#DLM89944) (powers of Commission to prohibit disclosure of information, documents, and evidence):
-- (f) [section 100A](../1986/5-commerce-act-1986.md#DLM89946) (Commission may state case for opinion of High Court):
-- (g) [section 103](../1986/5-commerce-act-1986.md#DLM89951) (offences):
-- (h) [section 104](../1986/5-commerce-act-1986.md#DLM89955) (determinations of Commission):
-- (i) [section 106](../1986/5-commerce-act-1986.md#DLM89961) (proceedings privileged):
-- (j) [section 106A](../1986/5-commerce-act-1986.md#DLM89967) (judicial notice):
-- (k) [section 109](../1986/5-commerce-act-1986.md#DLM89981) (Commission may prescribe forms).
+*\[Repealed\]*
 
 <a id="LMS973459"></a>
 
 #### 56 Proceedings for pecuniary penalties
 
-(1) Any proceedings for a pecuniary penalty under this subpart are civil proceedings.
+<details><summary>Amendment history</summary>
 
-(2) The usual rules of court and rules of evidence and procedure for civil proceedings apply (including the standard of proof).
+- Section 56: repealed, on 1 July 2026, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS973460"></a>
 
 #### 57 No pecuniary penalty and fine for same conduct
 
-A person cannot be ordered to pay a pecuniary penalty and be liable for a fine under this Act for the same conduct.
+<details><summary>Amendment history</summary>
 
-[2013 No 69 s 507](../2013/69-financial-markets-conduct-act-2013.md#DLM4091732)
+- Section 57: repealed, on 1 July 2026, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS964535"></a>
 
