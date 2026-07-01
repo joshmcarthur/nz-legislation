@@ -10,9 +10,9 @@ gazetted: "2003-11-20"
 
 # Motor Vehicle Sales Regulations 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/327-motor-vehicle-sales-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/327-motor-vehicle-sales-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/327-motor-vehicle-sales-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/327/en/2025-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/327-motor-vehicle-sales-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/327-motor-vehicle-sales-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/327-motor-vehicle-sales-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/327/en/2026-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2025
+**Version as at:** 1 July 2026
 
 Silvia Cartwright, Governor-General
 
@@ -219,14 +219,14 @@ Without limiting [section 73](../../../act/public/2003/12-motor-vehicle-sales-ac
 - (d) for a company applying for renewal of registration as a motor vehicle trader under [section 39](../../../act/public/2003/12-motor-vehicle-sales-act-2003.md#DLM188592) of the Act, $802:
 - (e) for a certified copy of information contained in the register, $22.22 per document:
 - (f) for a manual search of the register, $8.89:
-- (g) for applying to commence proceedings before a Motor Vehicle Disputes Tribunal under [clause 4](../../../act/public/2003/12-motor-vehicle-sales-act-2003.md#DLM188982) of Schedule 1 of the Act, $75.65.
+- (g) for applying to commence proceedings before a Motor Vehicle Disputes Tribunal under [clause 4](../../../act/public/2003/12-motor-vehicle-sales-act-2003.md#DLM188982) of Schedule 1 of the Act, $77.39.
 
 (2) The fees prescribed by subclause (1) are exclusive of goods and services tax.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 13: replaced, on 1 August 2022, by [regulation 5](../2022/189-motor-vehicle-sales-amendment-regulations-2022.md#LMS697045) of the Motor Vehicle Sales Amendment Regulations 2022 (SL 2022/189).
-- Regulation 13(1)(g): amended, on 1 July 2025, by [regulation 4](../2025/106-motor-vehicle-sales-amendment-regulations-2025.md#LMS1437078) of the Motor Vehicle Sales Amendment Regulations 2025 (SL 2025/106).
+- Regulation 13(1)(g): amended, on 1 July 2026, by [regulation 4](../2026/115-motor-vehicle-sales-amendment-regulations-2026.md#LMS1599884) of the Motor Vehicle Sales Amendment Regulations 2026 (SL 2026/115).
 
 </details>
 
@@ -537,7 +537,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-[Motor Vehicle Sales Amendment Regulations 2025](../2025/106-motor-vehicle-sales-amendment-regulations-2025.md#LMS1437072) (SL 2025/106)
+[Motor Vehicle Sales Amendment Regulations 2026](../2026/115-motor-vehicle-sales-amendment-regulations-2026.md#LMS1599878) (SL 2026/115)
 
 [Motor Vehicle Sales Amendment Regulations 2022](../2022/189-motor-vehicle-sales-amendment-regulations-2022.md#LMS697037) (SL 2022/189)
 
