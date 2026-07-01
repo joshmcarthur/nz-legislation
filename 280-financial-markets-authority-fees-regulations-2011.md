@@ -10,9 +10,9 @@ gazetted: "2011-08-25"
 
 # Financial Markets Authority (Fees) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/280-financial-markets-authority-fees-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/280-financial-markets-authority-fees-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/280-financial-markets-authority-fees-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/280/en/2015-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/280-financial-markets-authority-fees-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/280-financial-markets-authority-fees-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/280-financial-markets-authority-fees-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/280/en/2026-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 December 2015
+**Version as at:** 1 July 2026
 
 Anand Satyanand, Governor-General
 
@@ -22,13 +22,13 @@ At Wellington this 22nd day of August 2011
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Financial Markets Authority.
 
-Pursuant to [section 67(1)](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3637804) of the Financial Markets Authority Act 2011, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to [section 67(1)](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3637804) of the [Financial Markets Authority Act 2011](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231004), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -80,7 +80,7 @@ These regulations come into force on 1 October 2011.
 
 (2) To avoid doubt, this fee is also payable on an application for a new licence in advance of, or in the event of, the expiry of a licence.
 
-(3) For the purposes of this regulation and [regulations 4](#DLM3939308) and [5](#DLM3939309), individuals working for the FMA as contractors or secondees must be treated as if they are employees of the FMA.
+(3) For the purposes of this regulation and [regulations 4](#DLM3939308), [5](#DLM3939309), and [5A](#LMS1633663), individuals working for the FMA as contractors or secondees must be treated as if they are employees of the FMA.
 
 <details><summary>Amendment history</summary>
 
@@ -90,6 +90,7 @@ These regulations come into force on 1 October 2011.
 - Regulation 3(1A): inserted, on 1 April 2014, by [regulation 6(2)](../2014/111-financial-markets-conduct-changes-to-financial-markets-authority-fees.md#DLM5999750) of the Financial Markets Conduct (Changes to Financial Markets Authority Fees) Regulations 2014 (LI 2014/111).
 - Regulation 3(1B): inserted, on 1 April 2014, by [regulation 6(2)](../2014/111-financial-markets-conduct-changes-to-financial-markets-authority-fees.md#DLM5999750) of the Financial Markets Conduct (Changes to Financial Markets Authority Fees) Regulations 2014 (LI 2014/111).
 - Regulation 3(3): inserted, on 17 December 2015, by [regulation 5(3)](../2015/283-financial-markets-authority-fees-amendment-regulations-2015.md#DLM6643309) of the Financial Markets Authority (Fees) Amendment Regulations 2015 (LI 2015/283).
+- Regulation 3(3): amended, on 1 July 2026, by [regulation 4](../2026/177-financial-markets-authority-fees-amendment-regulations-2026.md#LMS1622215) of the Financial Markets Authority (Fees) Amendment Regulations 2026 (SL 2026/177).
 
 </details>
 
@@ -148,6 +149,37 @@ These regulations come into force on 1 October 2011.
 
 </details>
 
+### Fees payable in respect of Credit Contracts and Consumer Finance Act 2003
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2026, by [regulation 5](../2026/177-financial-markets-authority-fees-amendment-regulations-2026.md#LMS1622218) of the Financial Markets Authority (Fees) Amendment Regulations 2026 (SL 2026/177).
+
+</details>
+
+<a id="LMS1633663"></a>
+
+#### 5A Fee payable on application for exemption or declaration
+
+(1) This regulation applies to the following applications:
+
+- (a) an application for the FMA to make a declaration under [section 138A](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS1639891) of the Credit Contracts and Consumer Finance Act 2003:
+- (b) an application for the FMA to grant an exemption under [section 138F](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS1639897) of that Act.
+
+(2) The fee payable on an application is $115 plus a fee calculated at the hourly rates set out in the table in [regulation 3(1A)(c)](#DLM3939307) for each hour or, on a proportional basis, part-hour of work carried out in connection with the application by the persons referred to in that table.
+
+(3) The fee in this regulation—
+
+- (a) is payable by the person who makes the application to the FMA; and
+- (b) as to the amount of $115, must accompany the application; and
+- (c) as to the fee calculated at the hourly rates set out in the table in [regulation 3(1A)(c)](#DLM3939307), is payable on an invoice issued by, or on behalf of, the FMA and within the time frame specified in that invoice.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5A: inserted, on 1 July 2026, by [regulation 5](../2026/177-financial-markets-authority-fees-amendment-regulations-2026.md#LMS1622218) of the Financial Markets Authority (Fees) Amendment Regulations 2026 (SL 2026/177).
+
+</details>
+
 ### GST
 
 <details><summary>Amendment history</summary>
@@ -170,25 +202,29 @@ The fees prescribed by these regulations are inclusive of goods and services tax
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 25 August 2011.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Financial Markets Authority (Fees) Regulations 2011 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Financial Markets Authority (Fees) Regulations 2011 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+[Financial Markets Authority (Fees) Amendment Regulations 2026](../2026/177-financial-markets-authority-fees-amendment-regulations-2026.md#LMS1622209) (SL 2026/177)
 
 [Financial Markets Authority (Fees) Amendment Regulations 2015](../2015/283-financial-markets-authority-fees-amendment-regulations-2015.md#DLM6643300) (LI 2015/283)
 
