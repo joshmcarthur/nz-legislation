@@ -10,9 +10,9 @@ gazetted: "2003-12-04"
 
 # Prostitution (Operator Certificate) Regulations 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/340-prostitution-operator-certificate-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/340-prostitution-operator-certificate-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/340-prostitution-operator-certificate-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/340/en/2026-05-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/340-prostitution-operator-certificate-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/340-prostitution-operator-certificate-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/340-prostitution-operator-certificate-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/340/en/2026-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 May 2026
+**Version as at:** 1 July 2026
 
 Silvia Cartwright, Governor-General
 
@@ -318,13 +318,13 @@ The certificate that I am applying for is the certificate that must be held by e
 
 | **$** |  |  |
 | --- | --- | --- |
-| 1 | On an application, under [section 35](../../../act/public/2003/28-prostitution-reform-act-2003.md#DLM197891) of the Act, for the issue of an operator certificate | 337 |
-| 2 | On an application, under [section 38(4)](../../../act/public/2003/28-prostitution-reform-act-2003.md#DLM197895) of the Act, for the issue of a replacement certificate | 40 |
+| 1 | On an application, under [section 35](../../../act/public/2003/28-prostitution-reform-act-2003.md#DLM197891) of the Act, for the issue of an operator certificate | 345 |
+| 2 | On an application, under [section 38(4)](../../../act/public/2003/28-prostitution-reform-act-2003.md#DLM197895) of the Act, for the issue of a replacement certificate | 41 |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 item 1: amended, on 1 July 2025, by [regulation 4(1)](../2025/107-prostitution-operator-certificate-amendment-regulations-2025.md#LMS1437122) of the Prostitution (Operator Certificate) Amendment Regulations 2025 (SL 2025/107).
-- Schedule 2 item 2: amended, on 1 July 2025, by [regulation 4(2)](../2025/107-prostitution-operator-certificate-amendment-regulations-2025.md#LMS1437122) of the Prostitution (Operator Certificate) Amendment Regulations 2025 (SL 2025/107).
+- Schedule 2 item 1: amended, on 1 July 2026, by [regulation 4(1)](../2026/108-prostitution-operator-certificate-amendment-regulations-2026.md#LMS1600264) of the Prostitution (Operator Certificate) Amendment Regulations 2026 (SL 2026/108).
+- Schedule 2 item 2: amended, on 1 July 2026, by [regulation 4(2)](../2026/108-prostitution-operator-certificate-amendment-regulations-2026.md#LMS1600264) of the Prostitution (Operator Certificate) Amendment Regulations 2026 (SL 2026/108).
 
 </details>
 
@@ -352,8 +352,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21): [section 231](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1457489)
+[Prostitution (Operator Certificate) Amendment Regulations 2026](../2026/108-prostitution-operator-certificate-amendment-regulations-2026.md#LMS1600258) (SL 2026/108)
 
-[Prostitution (Operator Certificate) Amendment Regulations 2025](../2025/107-prostitution-operator-certificate-amendment-regulations-2025.md#LMS1437116) (SL 2025/107)
+Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21): [section 231](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1457489)
 
 Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349)
