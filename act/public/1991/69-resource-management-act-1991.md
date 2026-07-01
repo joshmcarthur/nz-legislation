@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2026-05-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2026-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 May 2026
+**Version as at:** 1 July 2026
 
 **Assent:** 22 July 1991
 
@@ -21,7 +21,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Ministry for the Environment.
+This Act is administered by the Ministry for Cities, Environment, Regions, and Transport.
 
 An Act to restate and reform the law relating to the use of land, air, and water
 
@@ -6956,7 +6956,7 @@ A local authority may make a rule specifying the activities for which the consen
 
 In this section, [sections 77G to 77T](#LMS633608), and [Schedule 3A](#LMS634505),—
 
-**national planning standards** means the national planning standards published by the Ministry for the Environment in November 2019 and available on an Internet site maintained by that ministry
+**national planning standards** means the national planning standards published by the Ministry for the Environment in November 2019 and available on an Internet site maintained by the department, departmental agency, or interdepartmental venture (as named in [Part 1](../2020/40-public-service-act-2020.md#LMS207452), [2](../2020/40-public-service-act-2020.md#LMS207453), or [4](../2020/40-public-service-act-2020.md#LMS207455) of Schedule 2 of the Public Service Act 2020) that, with the authority of the Prime Minister, is responsible for administering this Act
 
 **urban environment** means any area of land (regardless of size, and irrespective of territorial authority or statistical boundaries) that—
 
@@ -6968,6 +6968,7 @@ In this section, [sections 77G to 77T](#LMS633608), and [Schedule 3A](#LMS634505
 <details><summary>Amendment history</summary>
 
 - Section 77F: inserted, on 21 December 2021, by [section 9](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566131) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+- Section 77F **national planning standards**: amended, on 1 July 2026, by [section 18](../2026/22-environment-disestablishment-of-ministry-for-the-environment-amendment-act-2026.md#LMS1573413) of the Environment (Disestablishment of Ministry for the Environment) Amendment Act 2026 (2026 No 22).
 
 </details>
 
@@ -27517,11 +27518,12 @@ As soon as practicable after regulations are made under [section 360A(1)](#DLM41
 
 (3) The Minister must consider any response by the local authority under subsection (2) when deciding whether to recommend that regulations be made under [section 360I(1)](#LMS1495162).
 
-(4) Within 10 working days after providing the report to the local authority, the Minister must publish the report on an Internet site maintained by the Ministry for the Environment.
+(4) Within 10 working days after providing the report to the local authority, the Minister must publish the report on an Internet site maintained by the Ministry.
 
 <details><summary>Amendment history</summary>
 
 - Section 360K: inserted, on 21 August 2025, by [section 86](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1460645) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+- Section 360K(4): amended, on 1 July 2026, by [section 18](../2026/22-environment-disestablishment-of-ministry-for-the-environment-amendment-act-2026.md#LMS1573413) of the Environment (Disestablishment of Ministry for the Environment) Amendment Act 2026 (2026 No 22).
 
 </details>
 
@@ -33644,7 +33646,7 @@ Nothing in this Part limits or affects any right of judicial review a person may
 
 (1) A copy of material incorporated by reference in a national environmental standard, national policy statement, or New Zealand coastal policy statement including any amendment to, or replacement of, the material (**material**), must be—
 
-- (a) certified as a correct copy of the material by the chief executive of the Ministry for the Environment; and
+- (a) certified as a correct copy of the material by the chief executive of the Ministry; and
 - (b) retained by the Ministry.
 
 (2) The production in proceedings of a certified copy of the material is, in the absence of evidence to the contrary, sufficient evidence of the incorporation of the material in the national environmental standard, national policy statement, or New Zealand coastal policy statement.
@@ -33652,6 +33654,7 @@ Nothing in this Part limits or affects any right of judicial review a person may
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA clause 3: inserted, on 10 August 2005, by [section 130](../2005/87-resource-management-amendment-act-2005.md#DLM360637) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Schedule 1AA clause 3(1)(a): amended, on 1 July 2026, by [section 18](../2026/22-environment-disestablishment-of-ministry-for-the-environment-amendment-act-2026.md#LMS1573413) of the Environment (Disestablishment of Ministry for the Environment) Amendment Act 2026 (2026 No 22).
 
 </details>
 
@@ -33692,7 +33695,7 @@ Nothing in this Part limits or affects any right of judicial review a person may
 
 #### 5 Access to material incorporated by reference
 
-(1) The Ministry for the Environment—
+(1) The Ministry—
 
 - (a) must make the material referred to in subclause (2) (**material**) available for inspection during working hours at the offices of the Ministry; and
 - (b) must make copies of the material available for purchase at the offices of the Ministry; and
@@ -33712,6 +33715,7 @@ Nothing in this Part limits or affects any right of judicial review a person may
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA clause 5: inserted, on 10 August 2005, by [section 130](../2005/87-resource-management-amendment-act-2005.md#DLM360637) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Schedule 1AA clause 5(1): amended, on 1 July 2026, by [section 18](../2026/22-environment-disestablishment-of-ministry-for-the-environment-amendment-act-2026.md#LMS1573413) of the Environment (Disestablishment of Ministry for the Environment) Amendment Act 2026 (2026 No 22).
 
 </details>
 
@@ -38181,6 +38185,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Environment (Disestablishment of Ministry for the Environment) Amendment Act 2026 (2026 No 22): [section 18](../2026/22-environment-disestablishment-of-ministry-for-the-environment-amendment-act-2026.md#LMS1573413)
 
 Ngāti Hei Claims Settlement Act 2026 (2026 No 20): [section 126](../2026/20-ngati-hei-claims-settlement-act-2026.md#LMS798467)
 
