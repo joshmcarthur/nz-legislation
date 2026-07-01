@@ -10,9 +10,9 @@ gazetted: "2018-10-18"
 
 # Social Security Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2026-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2026-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 April 2026
+**Version as at:** 1 July 2026
 
 Patsy Reddy, Governor-General
 
@@ -1260,7 +1260,7 @@ A funeral grant under [section 90](../../../act/public/2018/32-social-security-a
 
 <details><summary>Amendment history</summary>
 
-- Regulation 55: amended, on 1 April 2026, by [regulation 4](../2025/10-social-security-amendment-regulations-2025.md#LMS1025918) of the Social Security Amendment Regulations 2026 (SL 2026/37).
+- Regulation 55: amended, on 1 April 2026, by [regulation 4](../2026/37-social-security-amendment-regulations-2026.md#LMS1573956) of the Social Security Amendment Regulations 2026 (SL 2026/37).
 
 </details>
 
@@ -1383,7 +1383,7 @@ SR 2005/334 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 <details><summary>Amendment history</summary>
 
-- Regulation 57 **accommodation costs**: revoked, on 2 March 2026, by [regulation 4(1)](../2023/208-social-security-temporary-additional-supportnorth-island-weather-events-taa.md#LMS882108) of the Social Security Amendment Regulations (No 3) 2025 (SL 2025/306).
+- Regulation 57 **accommodation costs**: revoked, on 2 March 2026, by [regulation 4(1)](../2025/306-social-security-amendment-regulations-no-3-2025.md#LMS1554613) of the Social Security Amendment Regulations (No 3) 2025 (SL 2025/306).
 - Regulation 57 **Canterbury earthquake**: revoked, on 4 September 2023, by [regulation 4(1)](../2023/208-social-security-temporary-additional-supportnorth-island-weather-events-taa.md#LMS882108) of the Social Security (Temporary Additional Support—North Island Weather Events TAA Programme) Amendment Regulations 2023 (SL 2023/208).
 - Regulation 57 **Canterbury earthquake-related temporary accommodation costs**: revoked, on 4 September 2023, by [regulation 4(1)](../2023/208-social-security-temporary-additional-supportnorth-island-weather-events-taa.md#LMS882108) of the Social Security (Temporary Additional Support—North Island Weather Events TAA Programme) Amendment Regulations 2023 (SL 2023/208).
 - Regulation 57 **Canterbury Earthquake TAA Programme**: revoked, on 4 September 2023, by [regulation 4(1)](../2023/208-social-security-temporary-additional-supportnorth-island-weather-events-taa.md#LMS882108) of the Social Security (Temporary Additional Support—North Island Weather Events TAA Programme) Amendment Regulations 2023 (SL 2023/208).
@@ -1396,7 +1396,7 @@ SR 2005/334 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - Regulation 57 **severe weather events-related temporary accommodation costs**: inserted, on 25 September 2023, by [regulation 4(2)](../2023/255-social-security-temporary-additional-supportsevere-weather-events-taa-programme.md#LMS904687) of the Social Security (Temporary Additional Support—Severe Weather Events TAA Programme) Amendment Regulations 2023 (SL 2023/255).
 - Regulation 57 **Severe Weather Events TAA Programme**: inserted, on 25 September 2023, by [regulation 4(2)](../2023/255-social-security-temporary-additional-supportsevere-weather-events-taa-programme.md#LMS904687) of the Social Security (Temporary Additional Support—Severe Weather Events TAA Programme) Amendment Regulations 2023 (SL 2023/255).
 - Regulation 57 **temporary accommodation costs**: replaced, on 1 April 2024, by [regulation 4(3)](../2024/26-social-security-temporary-additional-supportsevere-weather-events-taa-programme.md#LMS945647) of the Social Security (Temporary Additional Support—Severe Weather Events TAA Programme) Amendment Regulations 2024 (SL 2024/26).
-- Regulation 57 **weekly qualifying accommodation costs**: inserted, on 2 March 2026, by [regulation 4(2)](../2023/208-social-security-temporary-additional-supportnorth-island-weather-events-taa.md#LMS882108) of the Social Security Amendment Regulations (No 3) 2025 (SL 2025/306).
+- Regulation 57 **weekly qualifying accommodation costs**: inserted, on 2 March 2026, by [regulation 4(2)](../2025/306-social-security-amendment-regulations-no-3-2025.md#LMS1554613) of the Social Security Amendment Regulations (No 3) 2025 (SL 2025/306).
 
 </details>
 
@@ -1990,12 +1990,12 @@ SR 2005/334 [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/gui
 
 <details><summary>Amendment history</summary>
 
-- Regulation 71(3)(a): amended, on 1 April 2026, by [regulation 5(1)](../2025/10-social-security-amendment-regulations-2025.md#LMS1025918) of the Social Security Amendment Regulations 2026 (SL 2026/37).
+- Regulation 71(3)(a): amended, on 1 April 2026, by [regulation 5(1)](../2026/37-social-security-amendment-regulations-2026.md#LMS1573958) of the Social Security Amendment Regulations 2026 (SL 2026/37).
 - Regulation 71(3)(a): amended, on 2 March 2026, by [regulation 6(1)](../2025/306-social-security-amendment-regulations-no-3-2025.md#LMS1554615) of the Social Security Amendment Regulations (No 3) 2025 (SL 2025/306).
-- Regulation 71(3)(b) table: replaced, on 1 April 2026, by [regulation 5(2)](../2025/10-social-security-amendment-regulations-2025.md#LMS1025918) of the Social Security Amendment Regulations 2026 (SL 2026/37).
-- Regulation 71(3)(d): amended, on 1 April 2026, by [regulation 5(3)](../2025/10-social-security-amendment-regulations-2025.md#LMS1025918) of the Social Security Amendment Regulations 2026 (SL 2026/37).
-- Regulation 71(3)(h): amended, on 1 April 2026, by [regulation 5(4)](../2025/10-social-security-amendment-regulations-2025.md#LMS1025918) of the Social Security Amendment Regulations 2026 (SL 2026/37).
-- Regulation 71(3)(i): amended, on 1 April 2026, by [regulation 5(4)](../2025/10-social-security-amendment-regulations-2025.md#LMS1025918) of the Social Security Amendment Regulations 2026 (SL 2026/37).
+- Regulation 71(3)(b) table: replaced, on 1 April 2026, by [regulation 5(2)](../2026/37-social-security-amendment-regulations-2026.md#LMS1573958) of the Social Security Amendment Regulations 2026 (SL 2026/37).
+- Regulation 71(3)(d): amended, on 1 April 2026, by [regulation 5(3)](../2026/37-social-security-amendment-regulations-2026.md#LMS1573958) of the Social Security Amendment Regulations 2026 (SL 2026/37).
+- Regulation 71(3)(h): amended, on 1 April 2026, by [regulation 5(4)](../2026/37-social-security-amendment-regulations-2026.md#LMS1573958) of the Social Security Amendment Regulations 2026 (SL 2026/37).
+- Regulation 71(3)(i): amended, on 1 April 2026, by [regulation 5(4)](../2026/37-social-security-amendment-regulations-2026.md#LMS1573958) of the Social Security Amendment Regulations 2026 (SL 2026/37).
 - Regulation 71(3)(n): inserted, on 1 July 2023, by [section 53](../../../act/public/2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825435) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Regulation 71(5): amended, on 2 March 2026, by [regulation 6(2)](../2025/306-social-security-amendment-regulations-no-3-2025.md#LMS1554615) of the Social Security Amendment Regulations (No 3) 2025 (SL 2025/306).
 - Regulation 71(5)(a)(ii): replaced, on 4 September 2023, by [regulation 6](../2023/208-social-security-temporary-additional-supportnorth-island-weather-events-taa.md#LMS882110) of the Social Security (Temporary Additional Support—North Island Weather Events TAA Programme) Amendment Regulations 2023 (SL 2023/208).
@@ -2006,8 +2006,8 @@ SR 2005/334 [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/gui
 - Regulation 71(5)(b)(iv): inserted, on 1 April 2024, by [regulation 5](../2024/26-social-security-temporary-additional-supportsevere-weather-events-taa-programme.md#LMS945648) of the Social Security (Temporary Additional Support—Severe Weather Events TAA Programme) Amendment Regulations 2024 (SL 2024/26).
 - Regulation 71(5)(c): inserted, on 30 March 2020, by [regulation 5](../2020/20-social-security-emergency-housing-and-transitional-housing-amendment.md#LMS311275) of the Social Security (Emergency Housing and Transitional Housing) Amendment Regulations 2020 (LI 2020/20).
 - Regulation 71(5)(d): inserted, on 30 March 2020, by [regulation 5](../2020/20-social-security-emergency-housing-and-transitional-housing-amendment.md#LMS311275) of the Social Security (Emergency Housing and Transitional Housing) Amendment Regulations 2020 (LI 2020/20).
-- Regulation 71(9): amended, on 1 April 2026, by [regulation 5(3)](../2025/10-social-security-amendment-regulations-2025.md#LMS1025918) of the Social Security Amendment Regulations 2026 (SL 2026/37).
-- Regulation 71(10): amended, on 1 April 2026, by [regulation 5(3)](../2025/10-social-security-amendment-regulations-2025.md#LMS1025918) of the Social Security Amendment Regulations 2026 (SL 2026/37).
+- Regulation 71(9): amended, on 1 April 2026, by [regulation 5(3)](../2026/37-social-security-amendment-regulations-2026.md#LMS1573958) of the Social Security Amendment Regulations 2026 (SL 2026/37).
+- Regulation 71(10): amended, on 1 April 2026, by [regulation 5(3)](../2026/37-social-security-amendment-regulations-2026.md#LMS1573958) of the Social Security Amendment Regulations 2026 (SL 2026/37).
 
 </details>
 
@@ -3908,7 +3908,7 @@ SR 2013/253, [rr 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide
 [Part 6](#LMS96864) deals with various topics as follows:
 
 - (a) [subpart 1](#LMS96692) ([regulations 166 to 176](#LMS96673)) deals with the application process for benefits, including an applicant’s or beneficiary’s travelling expenses and allowances:
-- (aa) [subpart 1A](#LMS1577476) ([regulations 176A](#LMS1577474) and [176B](#LMS1577475)) deals with mandatory reviews:
+- (aa) [subpart 1A](#LMS1577476) ([regulations 176A to 176I](#LMS1577474)) deals with mandatory reviews by MSD of a beneficiary’s past or current entitlement to a specified benefit or rate of specified benefit:
 - (b) [subpart 2](#LMS96723) ([regulations 177 to 185](#LMS96694)) deals with exemptions from, and the period of, stand down:
 - (c) [subpart 3](#LMS96730) ([regulations 186 to 190P](#LMS96724)) deals with expiry and regrant of benefits:
 - (d) [subpart 4](#LMS96734) ([regulations 191](#LMS96732) and [192](#LMS96733)) deals with apportionment and payments on the death of a beneficiary:
@@ -3926,7 +3926,7 @@ SR 2013/253, [rr 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide
 
 <details><summary>Amendment history</summary>
 
-- Regulation 165(aa): inserted, on 2 March 2026, by [regulation 4](../2025/250-social-security-mandatory-reviews-amendment-regulations-2025.md#LMS1524904) of the Social Security (Mandatory Reviews) Amendment Regulations 2025 (SL 2025/250).
+- Regulation 165(aa): replaced, on 1 July 2026, by [section 58](../../../act/public/2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612738) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 - Regulation 165(c): amended, on 1 July 2025, by [section 68](../../../act/public/2025/25-social-security-amendment-act-2025.md#LMS1014421) of the Social Security Amendment Act 2025 (2025 No 25).
 - Regulation 165(da): inserted, on 26 May 2025, by [section 69](../../../act/public/2025/25-social-security-amendment-act-2025.md#LMS1014422) of the Social Security Amendment Act 2025 (2025 No 25).
 - Regulation 165(e): amended, on 26 May 2025, by [section 75](../../../act/public/2025/25-social-security-amendment-act-2025.md#LMS1014455) of the Social Security Amendment Act 2025 (2025 No 25).
@@ -4142,11 +4142,19 @@ SR 2007/229 [r 7(5), (6)](https://github.com/joshmcarthur/nz-legislation/blob/gu
 
 <a id="LMS1577476"></a>
 
-### Subpart 1A Mandatory reviews
+### Subpart 1A Mandatory review of entitlement to, or rate of, specified benefit granted
 
 <details><summary>Amendment history</summary>
 
-- Subpart 1A: inserted, on 2 March 2026, by [regulation 5](../2025/250-social-security-mandatory-reviews-amendment-regulations-2025.md#LMS1524908) of the Social Security (Mandatory Reviews) Amendment Regulations 2025 (SL 2025/250).
+- Subpart 1A: replaced, on 1 July 2026, by [section 59](../../../act/public/2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612757) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
+
+### Specified benefits
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2026, by [section 59](../../../act/public/2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612757) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 
 </details>
 
@@ -4156,66 +4164,459 @@ SR 2007/229 [r 7(5), (6)](https://github.com/joshmcarthur/nz-legislation/blob/gu
 
 **What this regulation does**
 
-(1) This regulation designates the benefits or kinds of benefits that are a specified benefit or specified benefits for the purposes of [subpart 3A](../../../act/public/2018/32-social-security-act-2018.md#LMS867964) of Part 6 of the Act (*see* the definition of specified benefit in [section 310A](../../../act/public/2018/32-social-security-act-2018.md#LMS1577258) of the Act).
+(1) This regulation designates the kinds of benefits that are a specified benefit for the purposes of [subpart 3A](../../../act/public/2018/32-social-security-act-2018.md#LMS1577256) of Part 6 of the Act (*see* the definition of specified benefit in [section 310D](../../../act/public/2018/32-social-security-act-2018.md#LMS1577265) of the Act).
 
-**Benefits or kinds of benefits designated**
+**Kinds of benefits designated (including prescribed conditions for designation)**
 
-(2) This regulation designates each of the following benefits or kinds of benefits:
+(2) Each of the following subclauses sets out—
 
-- (a) a supported living payment, whether that benefit or kind of benefit is granted—
+- (a) a kind of benefit designated by this regulation; and
+- (b) any prescribed conditions for designation.
+
+**Supported living payment**
+
+(3) This subclause designates a supported living payment—
+
+- (a) granted—
   - (i) under [section 34](../../../act/public/2018/32-social-security-act-2018.md#DLM6783175) of the Act on the ground of restricted work capacity or total blindness; or
-  - (ii) under [section 40](../../../act/public/2018/32-social-security-act-2018.md#DLM6783188) of the Act on the ground of caring for another person:
-- (b) an emergency benefit, whether that benefit or kind of benefit is granted—
+  - (ii) under [section 40](../../../act/public/2018/32-social-security-act-2018.md#DLM6783188) of the Act on the ground of caring for another person; and
+- (b) payable to a beneficiary who is ordinarily resident in New Zealand.
+
+**Supported living payment—overseas**
+
+(4) This subclause designates a supported living payment—
+
+- (a) granted—
+  - (i) under [section 34](../../../act/public/2018/32-social-security-act-2018.md#DLM6783175) of the Act on the ground of restricted work capacity or total blindness; or
+  - (ii) under [section 40](../../../act/public/2018/32-social-security-act-2018.md#DLM6783188) of the Act on the ground of caring for another person; and
+- (b) payable to a beneficiary who is ordinarily resident in a country other than any of the following:
+  - (i) New Zealand:
+  - (ii) Australia:
+  - (iii) the United Kingdom of Great Britain and Northern Ireland; and
+- (c) payable as provided in a reciprocity agreement—
+  - (i) with the Government of the country in which the beneficiary is ordinarily resident; and
+  - (ii) adopted by an order made under [section 380](../../../act/public/2018/32-social-security-act-2018.md#DLM6783894) of the Act.
+
+**Orphan’s benefit**
+
+(5) This subclause designates an orphan’s benefit payable to a beneficiary who is ordinarily resident in New Zealand.
+
+**Orphan’s benefit—overseas**
+
+(6) This subclause designates an orphan’s benefit—
+
+- (a) payable to a beneficiary who is ordinarily resident in a country other than New Zealand; and
+- (b) payable as provided in a reciprocity agreement—
+  - (i) with the Government of the country in which the beneficiary is ordinarily resident; and
+  - (ii) adopted by an order made under [section 380](../../../act/public/2018/32-social-security-act-2018.md#DLM6783894) of the Act.
+
+**Unsupported child’s benefit**
+
+(7) This subclause designates an unsupported child’s benefit payable to a beneficiary who is ordinarily resident in New Zealand.
+
+**Emergency benefit**
+
+(8) This subclause designates an emergency benefit—
+
+- (a) granted—
   - (i) under [section 63](../../../act/public/2018/32-social-security-act-2018.md#DLM6783236) of the Act (discretionary grant on ground of hardship); or
-  - (ii) under [section 64](../../../act/public/2018/32-social-security-act-2018.md#DLM6783240) of the Act (grant during epidemic in New Zealand):
-- (c) an accommodation supplement granted under [section 65](../../../act/public/2018/32-social-security-act-2018.md#DLM6783242) of the Act:
-- (d) a disability allowance granted under [section 85](../../../act/public/2018/32-social-security-act-2018.md#DLM6783280) of the Act:
-- (e) New Zealand superannuation.
+  - (ii) under [section 64](../../../act/public/2018/32-social-security-act-2018.md#DLM6783240) of the Act (grant during epidemic in New Zealand); and
+- (b) granted with no expiry date, or with an expiry date that is later than 52 weeks after the commencement of the benefit; and
+- (c) payable to a beneficiary who is ordinarily resident in New Zealand.
+
+**Accommodation supplement**
+
+(9) This subclause designates an accommodation supplement—
+
+- (a) granted under [section 65](../../../act/public/2018/32-social-security-act-2018.md#DLM6783242) of the Act; and
+- (b) not received by a person who is receiving—
+  - (i) a youth payment; or
+  - (ii) a young parent payment; and
+- (c) payable to a beneficiary who is ordinarily resident in New Zealand.
+
+**Childcare assistance (childcare subsidy or OSCAR subsidy)**
+
+(10) This subclause designates childcare assistance (a childcare subsidy, an out-of-school care and recreation subsidy (OSCAR subsidy), or both)—
+
+- (a) payable under [subpart 6](#LMS96331) of Part 2 of these regulations; and
+- (b) payable to a beneficiary who is ordinarily resident in New Zealand.
+
+**Disability allowance**
+
+(11) This subclause designates a disability allowance—
+
+- (a) granted under [section 85](#LMS96470) of the Act; and
+- (b) not received by—
+  - (i) a person to whom subclause (12) applies; or
+  - (ii) a person who is receiving—
+    - (A) a youth payment; or
+    - (B) a young parent payment; and
+- (c) payable to a beneficiary who is ordinarily resident in New Zealand.
+
+(12) This subclause applies to a person who—
+
+- (a) is receiving jobseeker support or sole parent support; and
+- (b) has been notified or advised under [section 335](../../../act/public/2018/32-social-security-act-2018.md#DLM6783818) of the Act that their entitlement to that benefit will cease unless they reapply for that benefit and it is regranted; and
+- (c) has informed MSD, in the 44 weeks before the date of the notification or advice mentioned in paragraph (b), of the person’s additional expenses of an ongoing kind arising from the person’s disability (for the purposes of [section 85(2)(d)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783280) of the Act).
+
+**Special benefit**
+
+(13) This subclause designates a special benefit—
+
+- (a) continued under [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (as that section is saved by [clause 19](../../../act/public/2018/32-social-security-act-2018.md#DLM6784319) of Schedule 1 of the Act); and
+- (b) payable to a beneficiary who is ordinarily resident in New Zealand.
+
+**Widow’s benefit—overseas**
+
+(14) This subclause applies to widow’s benefit—
+
+- (a) granted or continued under [clause 55](../../../act/public/2018/32-social-security-act-2018.md#DLM6784359) of Schedule 1, and [Part 10](../../../act/public/2018/32-social-security-act-2018.md#DLM6784882) of Schedule 4, of the Act; and
+- (b) payable to a beneficiary who is ordinarily resident in a country other than any of the following:
+  - (i) New Zealand:
+  - (ii) the United Kingdom of Great Britain and Northern Ireland; and
+- (c) payable as provided in a reciprocity agreement—
+  - (i) with the Government of the country in which the beneficiary is ordinarily resident; and
+  - (ii) adopted by an order made under [section 380](../../../act/public/2018/32-social-security-act-2018.md#DLM6783894) of the Act.
+
+**New Zealand superannuation**
+
+(15) This subclause designates New Zealand superannuation—
+
+- (a) payable at a non-standard couple rate under [Part 3](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#LMS424482) (*see* [clauses 4](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#LMS424461) and [7 to 10](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#LMS424472)) of Schedule 1AA of the New Zealand Superannuation and Retirement Income Act 2001; and
+- (b) payable to a beneficiary who is not absent from New Zealand; or
+- (c) payable—
+  - (i) to a beneficiary who is absent from New Zealand; and
+  - (ii) as provided in any of [sections 22 to 25](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM114252) of the New Zealand Superannuation and Retirement Income Act 2001.
+
+**New Zealand superannuation—overseas**
+
+(16) This subclause designates New Zealand superannuation—
+
+- (a) payable at any rate under the [New Zealand Superannuation and Retirement Income Act 2001](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM113923); and
+- (b) payable to a beneficiary who is absent from New Zealand, and as provided in—
+  - (i) [sections 26 to 35](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM114259) of the New Zealand Superannuation and Retirement Income Act 2001; or
+  - (ii) a reciprocity agreement adopted under [section 380](../../../act/public/2018/32-social-security-act-2018.md#DLM6783894) of the Act; and
+- (c) not payable to a beneficiary who is ordinarily resident in—
+  - (i) Australia; or
+  - (ii) the United Kingdom of Great Britain and Northern Ireland.
+
+**Veteran’s pension—overseas**
+
+(17) This subclause designates a veteran’s pension—
+
+- (a) payable to a beneficiary who is—
+  - (i) absent from New Zealand; and
+  - (ii) not ordinarily resident in Australia; and
+- (b) payable as provided in—
+  - (i) [sections 181 to 196](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537700) of the Veterans’ Support Act 2014; or
+  - (ii) a reciprocity agreement adopted under [section 380](../../../act/public/2018/32-social-security-act-2018.md#DLM6783894) of the Act; and
+- (c) not payable to a beneficiary who is ordinarily resident in—
+  - (i) Australia; or
+  - (ii) the United Kingdom of Great Britain and Northern Ireland.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 176A: inserted, on 2 March 2026, by [regulation 5](../2025/250-social-security-mandatory-reviews-amendment-regulations-2025.md#LMS1524908) of the Social Security (Mandatory Reviews) Amendment Regulations 2025 (SL 2025/250).
+- Regulation 176A: replaced, on 1 July 2026, by [section 59](../../../act/public/2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612757) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
+
+### Review with, or apart from, other specified benefits
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2026, by [section 59](../../../act/public/2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612757) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 
 </details>
 
 <a id="LMS1577475"></a>
 
-#### 176B Circumstances prescribed for exception from requirement for MSD to undertake mandatory review
+#### 176B Universal review benefit or independent review benefit
 
 **What this regulation does**
 
-(1) This regulation prescribes circumstances for the exception under [section 310E(1)](../../../act/public/2018/32-social-security-act-2018.md#LMS1577270) of the Act from the requirement for MSD to undertake a mandatory review under [section 310B(1)](../../../act/public/2018/32-social-security-act-2018.md#LMS1577261) of the Act (*see* [section 310E(1)(b)(ii)](../../../act/public/2018/32-social-security-act-2018.md#LMS1577270), and the definition of prescribed circumstances in [section 310E(2)](../../../act/public/2018/32-social-security-act-2018.md#LMS1577270), of the Act).
+(1) This regulation states whether a specified benefit is a universal review benefit or an independent review benefit for the purposes of [subpart 3A](../../../act/public/2018/32-social-security-act-2018.md#LMS1577256) of Part 6 of the Act (*see* the definitions of those terms in [section 310D](../../../act/public/2018/32-social-security-act-2018.md#LMS1577265) of the Act).
+
+**Universal review benefit**
+
+(2) Each of the following specified benefits is a universal review benefit:
+
+- (a) supported living payment (*see* [regulation 176A(3)](#LMS1577474)):
+- (b) emergency benefit (*see* [regulation 176A(8)](#LMS1577474)):
+- (c) accommodation supplement (*see* [regulation 176A(9)](#LMS1577474)):
+- (d) disability allowance (*see* [regulation 176A(11)](#LMS1577474)):
+- (e) New Zealand superannuation (*see* [regulation 176A(15)](#LMS1577474)).
+
+**Independent review benefit**
+
+(3) Each of the following specified benefits is an independent review benefit:
+
+- (a) supported living payment—overseas (*see* [regulation 176A(4)](#LMS1577474)):
+- (b) orphan’s benefit (*see* [regulation 176A(5)](#LMS1577474)):
+- (c) orphan’s benefit—overseas (*see* [regulation 176A(6)](#LMS1577474)):
+- (d) unsupported child’s benefit (*see* [regulation 176A(7)](#LMS1577474)):
+- (e) childcare assistance (*see* [regulation 176A(10)](#LMS1577474)):
+- (f) special benefit (*see* [regulation 176A(13)](#LMS1577474)):
+- (g) widow’s benefit—overseas (*see* [regulation 176A(14)](#LMS1577474)):
+- (h) New Zealand superannuation—overseas (*see* [regulation 176A(16)](#LMS1577474)):
+- (i) veteran’s pension—overseas (*see* [regulation 176A(17)](#LMS1577474)).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 176B: replaced, on 1 July 2026, by [section 59](../../../act/public/2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612757) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
+
+### Review start deadlines stated
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2026, by [section 59](../../../act/public/2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612757) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
+
+<a id="LMS1637763"></a>
+
+#### 176C Review start deadline: universal review benefit
+
+**Deadline: 52 weeks after last review date**
+
+(1) The review start deadline for a review under [section 310A](../../../act/public/2018/32-social-security-act-2018.md#LMS1577258) of the Act of a universal review benefit is 52 weeks after the last review date.
+
+**Last review date: if any universal review benefit is main benefit**
+
+(2) If a universal review benefit granted to, or in respect of, the beneficiary is a main benefit, the last review date is whichever is the last to occur of the following dates:
+
+- (a) the date on which that main benefit commenced:
+- (b) the date on which that main benefit was last reviewed under [section 304](../../../act/public/2018/32-social-security-act-2018.md#DLM6783774) or [310A](../../../act/public/2018/32-social-security-act-2018.md#LMS1577258) of the Act.
+
+**Last review date: if universal review benefit is supplementary benefit**
+
+(3) If no universal review benefit granted to, or in respect of the beneficiary, is a main benefit, the last review date is whichever is the last to occur of the following dates:
+
+- (a) the earliest of the dates on which the beneficiary’s 1 or more specified benefits that are supplementary benefits commenced:
+- (b) the last of the dates on which the beneficiary’s 1 or more specified benefits that are supplementary benefits was or were last reviewed under [section 310A](../../../act/public/2018/32-social-security-act-2018.md#LMS1577258) of the Act.
+
+(4) In subclause (3), a **supplementary benefit** means—
+
+- (a) an accommodation supplement; or
+- (b) a disability allowance.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 176C: inserted, on 1 July 2026, by [section 59](../../../act/public/2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612757) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
+
+<a id="LMS1637764"></a>
+
+#### 176D Review start deadline: independent review benefit
+
+**Deadline: general rule: 52 weeks after last review date**
+
+(1) The review start deadline for a review under [section 310A](../../../act/public/2018/32-social-security-act-2018.md#LMS1577258) of the Act of any of the following is 52 weeks after the last review date:
+
+- (a) supported living payment—overseas (*see* [regulation 176A(4)](#LMS1577474)):
+- (b) orphan’s benefit (*see* [regulation 176A(5)](#LMS1577474)):
+- (c) orphan’s benefit—overseas (*see* [regulation 176A(6)](#LMS1577474)):
+- (d) unsupported child’s benefit (*see* [regulation 176A(7)](#LMS1577474)):
+- (e) childcare assistance (*see* [regulation 176A(10)](#LMS1577474)):
+- (f) widow’s benefit—overseas (*see* [regulation 176A(14)](#LMS1577474)):
+- (g) New Zealand superannuation—overseas (*see* [regulation 176A(16)](#LMS1577474)):
+- (h) veteran’s pension—overseas (*see* [regulation 176A(17)](#LMS1577474)).
+
+**Last review date: general**
+
+(2) The last review date of the benefit mentioned in any of paragraphs (a) to (f) of subclause (1) is whichever is the last to occur of the following dates:
+
+- (a) the date on which that benefit commenced:
+- (b) the date on which that benefit was last reviewed under [section 310A](../../../act/public/2018/32-social-security-act-2018.md#LMS1577258) of the Act:
+- (c) if that benefit is either of the following, the date on which MSD last confirmed whether the information MSD holds regarding the beneficiary’s circumstances is correct:
+  - (i) orphan’s benefit (*see* [regulation 176A(5)](#LMS1577474)):
+  - (ii) unsupported child’s benefit (*see* [regulation 176A(7)](#LMS1577474)).
+
+**Last review date: New Zealand superannuation—overseas, and veteran’s pension—overseas**
+
+(3) The last review date of the benefit mentioned in either of paragraphs (g) and (h) of subclause (1) is whichever is the last to occur of the following dates:
+
+- (a) the date on which that benefit commenced to be payable to a beneficiary who is absent from New Zealand, and as provided in—
+  - (i) [sections 26 to 35](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM114259) of the New Zealand Superannuation and Retirement Income Act 2001; or
+  - (ii) [sections 181 to 196](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537700) of the Veterans’ Support Act 2014; or
+  - (iii) a reciprocity agreement adopted under [section 380](../../../act/public/2018/32-social-security-act-2018.md#DLM6783894) of the Act; or
+- (b) the date on which that benefit was last reviewed under [section 310A](../../../act/public/2018/32-social-security-act-2018.md#LMS1577258) of the Act.
+
+**Exception: deadline: special benefit**
+
+(4) The review start deadline for a review under [section 310A](../../../act/public/2018/32-social-security-act-2018.md#LMS1577258) of the Act of a special benefit (*see* [regulation 176A(13)](#LMS1577474)) is—
+
+- (a) 13 weeks after the last review date (if it is the last review date in subclause (5)(a) or (6)(a)); or
+- (b) 26 weeks after the last review date (if it is the last review date in subclause (5)(b) or (6)(b), (c), or (d)).
+
+(5) The last review date of the benefit mentioned in subclause (4), if it commenced at or after the start of 30 November 2026 (which is the time that [subpart 3A](../../../act/public/2018/32-social-security-act-2018.md#LMS1577256) of Part 6 of the Act started to apply to special benefit), is whichever is the last to occur of the following dates:
+
+- (a) the date on which that benefit commenced:
+- (b) the date (on which that benefit was last required to be reviewed under [section 310A](../../../act/public/2018/32-social-security-act-2018.md#LMS1577258) of the Act, regardless of whether and, if so, when it was so reviewed, and) that is 26 weeks after the end of—
+  - (i) the 13-week period in subclause (4)(a); or
+  - (ii) the last 26-week period in subclause (4)(b).
+
+(6) The last review date of the benefit mentioned in subclause (4), if it commenced before the start of 30 November 2026 (which is the time that [subpart 3A](../../../act/public/2018/32-social-security-act-2018.md#LMS1577256) of Part 6 of the Act started to apply to a special benefit), is whichever is the last to occur of the following dates:
+
+- (a) the date on which that benefit commenced:
+- (b) the date on which that benefit was last reviewed (as a periodic review) under [section 304](../../../act/public/2018/32-social-security-act-2018.md#DLM6783774) of the Act—
+  - (i) before the start of 30 November 2026; and
+  - (ii) at, or about 13 weeks after, the time that benefit commenced; or
+- (c) the date on which that benefit was last reviewed under [section 304](../../../act/public/2018/32-social-security-act-2018.md#DLM6783774) of the Act—
+  - (i) before the start of 30 November 2026; and
+  - (ii) at, or about 26 weeks after, the last previous periodic review of that benefit under [section 304](../../../act/public/2018/32-social-security-act-2018.md#DLM6783774) of the Act; or
+- (d) the date (on which that benefit was last required to be reviewed under [section 310A](../../../act/public/2018/32-social-security-act-2018.md#LMS1577258) of the Act, regardless of whether and, if so, when it was so reviewed) that is 26 weeks after the end of—
+  - (i) the 13-week period in subclause (4)(a); or
+  - (ii) the last 26-week period in subclause (4)(b).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 176D: inserted, on 1 July 2026, by [section 59](../../../act/public/2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612757) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
+
+### Duty to consider requiring further information or answers
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2026, by [section 59](../../../act/public/2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612757) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
+
+<a id="LMS1637766"></a>
+
+#### 176E 3-year rule benefits
+
+**What this regulation does**
+
+(1) This regulation states whether a specified benefit is a 3-year rule benefit for the purposes of [subpart 3A](../../../act/public/2018/32-social-security-act-2018.md#LMS1577256) of Part 6 of the Act (*see* the definition of that term in [section 310D](../../../act/public/2018/32-social-security-act-2018.md#LMS1577265) of the Act).
+
+**3-year rule benefits**
+
+(2) Each of the following specified benefits is a 3-year rule benefit:
+
+- (a) supported living payment (*see* [regulation 176A(3)](#LMS1577474)):
+- (b) supported living payment—overseas (*see* [regulation 176A(4)](#LMS1577474)):
+- (c) emergency benefit (*see* [regulation 176A(8)](#LMS1577474)):
+- (d) accommodation supplement (*see* [regulation 176A(9)](#LMS1577474)):
+- (e) childcare assistance (*see* [regulation 176A(10)](#LMS1577474)):
+- (f) disability allowance (*see* [regulation 176A(11)](#LMS1577474)):
+- (g) special benefit (*see* [regulation 176A(13)](#LMS1577474)):
+- (h) widow’s benefit—overseas (*see* [regulation 176A(14)](#LMS1577474)):
+- (i) New Zealand superannuation (*see* [regulation 176A(15)](#LMS1577474)).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 176E: inserted, on 1 July 2026, by [section 59](../../../act/public/2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612757) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
+
+<a id="LMS1637767"></a>
+
+#### 176F Benefits to which supplementary benefit rule applies
+
+A specified benefit is one to which [section 310P](../../../act/public/2018/32-social-security-act-2018.md#LMS1629805) of the Act applies (*see* section 310P(1)(a) of the Act) if it is any of the following:
+
+- (a) accommodation supplement (*see* [regulation 176A(9)](#LMS1577474)):
+- (b) childcare assistance (*see* [regulation 176A(10)](#LMS1577474)):
+- (c) disability allowance (*see* [regulation 176A(11)](#LMS1577474)):
+- (d) special benefit (*see* [regulation 176A(13)](#LMS1577474)).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 176F: inserted, on 1 July 2026, by [section 59](../../../act/public/2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612757) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
+
+### Exceptions to review
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2026, by [section 59](../../../act/public/2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612757) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
+
+<a id="LMS1637769"></a>
+
+#### 176G Circumstances prescribed for exception to review
+
+**What this regulation does**
+
+(1) This regulation prescribes circumstances (within or outside New Zealand) for the exception under [section 310G(3)](../../../act/public/2018/32-social-security-act-2018.md#LMS1577272) of the Act from the requirement for MSD to undertake and complete a review under [section 310A](../../../act/public/2018/32-social-security-act-2018.md#LMS1577258) of the Act (*see* the definition of prescribed circumstances in section 310G(4) of the Act).
 
 **Circumstances prescribed**
 
 (2) This regulation prescribes each of the following circumstances:
 
-- (a) the beneficiary’s specified benefit is a supported living payment (whether granted under [section 34](../../../act/public/2018/32-social-security-act-2018.md#DLM6783175) of the Act on the ground of restricted work capacity or total blindness, or under [section 40](../../../act/public/2018/32-social-security-act-2018.md#DLM6783188) of the Act on the ground of caring for another person), and is payable—
-  - (i) to a beneficiary who is ordinarily resident in a country other than New Zealand; and
-  - (ii) as provided in a reciprocity agreement—
-    - (A) with the Government of the country in which the beneficiary is ordinarily resident; and
-    - (B) adopted by an order made under [section 380](../../../act/public/2018/32-social-security-act-2018.md#DLM6783894) of the Act:
-- (b) the beneficiary’s specified benefit is an emergency benefit granted—
-  - (i) under [section 63](../../../act/public/2018/32-social-security-act-2018.md#DLM6783236) of the Act (discretionary grant on ground of hardship) or [section 64](../../../act/public/2018/32-social-security-act-2018.md#DLM6783240) of the Act (grant during epidemic in New Zealand); and
-  - (ii) with an expiry date that is earlier than, or is exactly, 52 weeks after the commencement of the benefit:
-- (c) the beneficiary’s specified benefit is an accommodation supplement granted under [section 65](../../../act/public/2018/32-social-security-act-2018.md#DLM6783242) of the Act, and is received by a person who is receiving—
-  - (i) a youth payment; or
-  - (ii) a young parent payment:
-- (d) the beneficiary’s specified benefit is a disability allowance granted under [section 85](../../../act/public/2018/32-social-security-act-2018.md#DLM6783280) of the Act, and is received by a person who—
-  - (i) is receiving jobseeker support or sole parent support; and
-  - (ii) has been notified or advised under [section 335](../../../act/public/2018/32-social-security-act-2018.md#DLM6783818) of the Act that their entitlement to that benefit will cease unless they reapply for that benefit and it is regranted; and
-  - (iii) has informed MSD, in the 44 weeks before the date of the notification or advice mentioned in subparagraph (ii), of the person’s additional expenses of an ongoing kind arising from the person’s disability (for the purposes of [section 85(2)(d)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783280) of the Act):
-- (e) the beneficiary’s specified benefit is New Zealand superannuation, and is payable at a rate other than a non-standard couple rate under [Part 3](#LMS96507) (*see* [clauses 4](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#LMS424461) and [7 to 10](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#LMS424472)) of [Schedule 1AA](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#LMS153483) of the New Zealand Superannuation and Retirement Income Act 2001, and to a beneficiary who is, or is not, absent from New Zealand (so this paragraph does not apply if the beneficiary’s specified benefit is New Zealand superannuation that is payable at that non-standard couple rate, for example, that is payable at that rate to a beneficiary who is absent from New Zealand, and as provided in any of [sections 22 to 25](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM114252) of that Act):
-- (f) the beneficiary—
+- (a) the beneficiary—
   - (i) is a patient in hospital care within the meaning of [section 4(1)](../../../act/public/2001/93-health-and-disability-services-safety-act-2001.md#DLM119982) of the Health and Disability Services (Safety) Act 2001; and
   - (ii) has been in hospital for a period of more than 13 weeks:
-- (g) the beneficiary is in residential disability care or rest home care within the meaning of [section 4(1)](../../../act/public/2001/93-health-and-disability-services-safety-act-2001.md#DLM119982) of the Health and Disability Services (Safety) Act 2001:
-- (h) the beneficiary resides in, or is present in and cannot reasonably leave, an area in respect of which a state of local emergency or state of national emergency is in force under [Part 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002:
-- (i) the beneficiary resides in, or is present in and cannot reasonably leave, an area that is or may be affected by an outbreak of a quarantinable disease in respect of which an epidemic notice has been given, and is in force, under [section 5(1)](../../../act/public/2006/85-epidemic-preparedness-act-2006.md#DLM404483) of the Epidemic Preparedness Act 2006.
+- (b) the beneficiary is in residential disability care or rest home care within the meaning of [section 4(1)](../../../act/public/2001/93-health-and-disability-services-safety-act-2001.md#DLM119982) of the Health and Disability Services (Safety) Act 2001:
+- (c) the beneficiary resides in, or is present in and cannot reasonably leave, an area in respect of which a state of local emergency or state of national emergency is in force under [Part 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002:
+- (d) the beneficiary resides in, or is present in and cannot reasonably leave, an area outside New Zealand in respect of which a broadly equivalent foreign local or national state of emergency is in force:
+- (e) the beneficiary resides in, or is present in and cannot reasonably leave, an area that is or may be affected by an outbreak of a quarantinable disease in respect of which an epidemic notice has been given, and is in force, under [section 5(1)](../../../act/public/2006/85-epidemic-preparedness-act-2006.md#DLM404483) of the Epidemic Preparedness Act 2006:
+- (f) the beneficiary resides in, or is present in and cannot reasonably leave, an area outside New Zealand in respect of which broadly equivalent foreign legislative measures, or administrative measures, for a quarantinable disease are in force or in operation.
+
+**Prescribed circumstances do not apply to 1 or more specified benefits**
+
+(3) Circumstances prescribed by subclause (2)(a) and (b) do not apply to a beneficiary for the purposes of [section 310G(3)](../../../act/public/2018/32-social-security-act-2018.md#LMS1577272) of the Act if the beneficiary is being paid, or was paid, a specified benefit that is either of the following:
+
+- (a) an orphan’s benefit (*see* [regulation 176A(5)](#LMS1577474)):
+- (b) an unsupported child’s benefit (*see* [regulation 176A(7)](#LMS1577474)).
+
+(4) Circumstances prescribed by subclause (2)(a) to (f) do not apply to a beneficiary for the purposes of [section 310G(3)](../../../act/public/2018/32-social-security-act-2018.md#LMS1577272) of the Act if the beneficiary is being paid, or was paid, a specified benefit that is either of the following:
+
+- (a) childcare assistance (*see* [regulation 176A(10)](#LMS1577474)):
+- (b) a special benefit (*see* [regulation 176A(13)](#LMS1577474)).
 
 <details><summary>Amendment history</summary>
 
-- Regulation 176B: inserted, on 2 March 2026, by [regulation 5](../2025/250-social-security-mandatory-reviews-amendment-regulations-2025.md#LMS1524904) of the Social Security (Mandatory Reviews) Amendment Regulations 2025 (SL 2025/250).
+- Regulation 176G: inserted, on 1 July 2026, by [section 59](../../../act/public/2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612757) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
+
+### Exclusions from exemptions to review
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2026, by [section 59](../../../act/public/2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612757) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
+
+<a id="LMS1637771"></a>
+
+#### 176H Specified benefits excluded from exemptions
+
+Each of the following specified benefits is excluded from an exemption under [section 310H](../../../act/public/2018/32-social-security-act-2018.md#LMS1577273) of the Act (*see* section 310H(2)(b) of the Act):
+
+- (a) childcare assistance (*see* [regulation 176A(10)](#LMS1577474)):
+- (b) a special benefit (*see* [regulation 176A(13)](#LMS1577474)).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 176H: inserted, on 1 July 2026, by [section 59](../../../act/public/2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612757) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
+
+### Extensions to deadline for providing notified information or answers
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2026, by [section 59](../../../act/public/2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612757) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
+
+<a id="LMS1637773"></a>
+
+#### 176I Specified benefit excluded from extensions
+
+A specified benefit is excluded from an extension under [section 310K(4)](../../../act/public/2018/32-social-security-act-2018.md#LMS1629796) of the Act (*see* section 310K(4)(b) of the Act) if that specified benefit is a special benefit (*see* [regulation 176A(13)](#LMS1577474)).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 176I: inserted, on 1 July 2026, by [section 59](../../../act/public/2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612757) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 
 </details>
 
@@ -8225,6 +8626,123 @@ In this Part, **amendment regulations** means the [Social Security Amendment Reg
 
 </details>
 
+<a id="LMS1637755"></a>
+
+## Part 16 Provisions relating to Social Security (Modernisation) Amendment Act 2026
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 16: inserted, on 1 July 2026, by [section 65(a)](../../../act/public/2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612766) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
+
+<a id="LMS1637751"></a>
+
+#### 30 Definitions for this Part
+
+In this Part, unless the context otherwise requires,—
+
+**amendment Act** means the [Social Security (Modernisation) Amendment Act 2026](../../../act/public/2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612367)
+
+**new provision** means a provision of these regulations as that provision is amended, inserted, or replaced, at the start of 1 July 2026, by a provision—
+
+- (a) of the amendment Act; and
+- (b) that commences under [section 2(1)](../../../act/public/2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612406) of the amendment Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 30: inserted, on 1 July 2026, by [section 65(a)](../../../act/public/2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612766) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
+
+<a id="LMS1637752"></a>
+
+#### 31 Application of new provisions: general
+
+**General rule**
+
+(1) A new provision applies, on and after commencement, only to—
+
+- (a) a benefit, or other assistance, granted before commencement; and
+- (b) a benefit, or other assistance, granted at or after commencement.
+
+**Exceptions**
+
+(2) This clause is subject to the exceptions in [clauses 32](#LMS1637753) and [33](#LMS1637754).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 31: inserted, on 1 July 2026, by [section 65(a)](../../../act/public/2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612766) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
+
+<a id="LMS1637753"></a>
+
+#### 32 Application of new provisions that are mandatory review provisions
+
+**Clause applies only to new provisions that are mandatory review provisions**
+
+(1) This clause applies only to new provisions that relate to mandatory reviews under [subpart 3A](../../../act/public/2018/32-social-security-act-2018.md#LMS1577256) of Part 6 (as inserted by the amendment Act).
+
+**Specified benefits affected only on and after 1 July 2026**
+
+(2) The new provisions apply only on and after 1 July 2026 to the following:
+
+- (a) an orphan’s benefit (*see* [regulation 176A(5)](#LMS1577474)):
+- (b) an unsupported child’s benefit (*see* [regulation 176A(7)](#LMS1577474)).
+
+**Specified benefits affected only on and after 1 October 2026**
+
+(3) The new provisions apply only on and after 1 October 2026 to any specified benefit (see [regulation 176A](#LMS1577474)) that is not—
+
+- (a) a specified benefit to which subclause (2) applies; or
+- (b) a specified benefit to which subclause (4) applies; or
+- (c) a specified benefit to which subclause (5) applies.
+
+**Specified benefits affected only on and after 30 November 2026**
+
+(4) The new provisions apply only on and after 30 November 2026 to a special benefit (*see* [regulation 176A(13)](#LMS1577474)).
+
+**Specified benefits affected only on and after 6 September 2027**
+
+(5) The new provisions apply only on and after 6 September 2027 to childcare assistance (*see* [regulation 176A(10)](#LMS1577474)).
+
+**References to these regulations**
+
+(6) Subclauses (2) to (5) apply only to provisions of these regulations as those provisions are inserted by the amendment Act.
+
+**Position before specified benefits affected by amendments**
+
+(7) Until the new provisions apply under this clause to specified benefits, those specified benefits continue to be subject to provisions of these regulations as in force immediately before 1 July 2026 that are related to the following provisions as in force immediately before 1 July 2026:
+
+- (a) [subpart 3A](../../../act/public/2018/32-social-security-act-2018.md#LMS1577256) of Part 6 of the Act:
+- (b) related provisions of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 32: inserted, on 1 July 2026, by [section 65(a)](../../../act/public/2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612766) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
+
+<a id="LMS1637754"></a>
+
+#### 33 Special first review start deadline for certain independent review benefits that commence before new provisions start to apply to them
+
+(1) This clause applies to a specified benefit—
+
+- (a) of a kind specified in [regulation 176D(1)(a), (c), and (e) to (h)](#LMS1637764); and
+- (b) that commences before [regulation 176D(1)](#LMS1637764) starts to apply under [clause 32](#LMS1637753) to a specified benefit of that kind.
+
+(2) The first review start deadline for a review under [section 310A](../../../act/public/2018/32-social-security-act-2018.md#LMS1577258) of the Act of a specified benefit to which this clause applies is a date determined by MSD that is no later than 52 weeks after the specified benefit commences.
+
+(3) After the review mentioned in subclause (2) is completed, the date on which it was completed becomes the last review date under [regulation 176D(2)(b) or (3)(b)](#LMS1637764) of a specified benefit to which this clause applies.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 33: inserted, on 1 July 2026, by [section 65(a)](../../../act/public/2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612766) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
+
 <a id="LMS96977"></a>
 
 ## Schedule 2 Rates of childcare and OSCAR subsidies
@@ -8233,7 +8751,7 @@ In this Part, **amendment regulations** means the [Social Security Amendment Reg
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2: replaced, on 1 April 2026, by [regulation 6](../2025/10-social-security-amendment-regulations-2025.md#LMS1025918) of the Social Security Amendment Regulations 2026 (SL 2026/37).
+- Schedule 2: replaced, on 1 April 2026, by [regulation 6](../2026/37-social-security-amendment-regulations-2026.md#LMS1573959) of the Social Security Amendment Regulations 2026 (SL 2026/37).
 
 </details>
 
@@ -8990,7 +9508,7 @@ In this Part, unless the context otherwise requires,—
 - Schedule 8 clause 18(2)(a)(xiii): inserted, on 1 April 2023, by [regulation 7](../2023/37-social-security-amendment-regulations-2023.md#LMS821717) of the Social Security Amendment Regulations 2023 (SL 2023/37).
 - Schedule 8 clause 18(2)(a)(xiv): inserted, on 1 April 2024, by [regulation 7](../2024/10-social-security-amendment-regulations-2024.md#LMS937614) of the Social Security Amendment Regulations 2024 (SL 2024/10).
 - Schedule 8 clause 18(2)(a)(xv): inserted, on 1 April 2025, by [regulation 7](../2025/10-social-security-amendment-regulations-2025.md#LMS1025922) of the Social Security Amendment Regulations 2025 (SL 2025/10).
-- Schedule 8 clause 18(2)(a)(xvi): inserted, on 1 April 2026, by [regulation 7](../2025/10-social-security-amendment-regulations-2025.md#LMS1025918) of the Social Security Amendment Regulations 2026 (SL 2026/37).
+- Schedule 8 clause 18(2)(a)(xvi): inserted, on 1 April 2026, by [regulation 7](../2026/37-social-security-amendment-regulations-2026.md#LMS1573960) of the Social Security Amendment Regulations 2026 (SL 2026/37).
 
 </details>
 
@@ -9992,11 +10510,11 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-[Social Security Amendment Regulations 2026](../2025/306-social-security-amendment-regulations-no-3-2025.md#LMS1554604) (SL 2026/37)
+Social Security (Modernisation) Amendment Act 2026 (2026 No 27): Part 1 [subpart 2](../../../act/public/2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612758), Part 2 [subpart 2](../../../act/public/2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612767)
+
+[Social Security Amendment Regulations 2026](../2026/37-social-security-amendment-regulations-2026.md#LMS1573950) (SL 2026/37)
 
 [Social Security Amendment Regulations (No 3) 2025](../2025/306-social-security-amendment-regulations-no-3-2025.md#LMS1554604) (SL 2025/306)
-
-[Social Security (Mandatory Reviews) Amendment Regulations 2025](../2025/250-social-security-mandatory-reviews-amendment-regulations-2025.md#LMS1524898) (SL 2025/250)
 
 [Social Security (Youth Money Management) Amendment Regulations 2025](../2025/223-social-security-youth-money-management-amendment-regulations-2025.md#LMS1525833) (SL 2025/223)
 
