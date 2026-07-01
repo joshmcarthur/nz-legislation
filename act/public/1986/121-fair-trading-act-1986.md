@@ -9,9 +9,9 @@ assent: "1986-12-17"
 
 # Fair Trading Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/121-fair-trading-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/121-fair-trading-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/121-fair-trading-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/121/en/2026-03-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/121-fair-trading-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/121-fair-trading-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/121-fair-trading-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/121/en/2026-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 March 2026
+**Version as at:** 1 July 2026
 
 **Assent:** 17 December 1986
 
@@ -2948,7 +2948,7 @@ Any bid at an auction may be withdrawn before the end of the auction.
 - (d) applications for orders under [section 46B](#DLM5838503) to enforce an undertaking involving a sum that, in total, exceeds $350,000 or, if greater, the amount specified in [section 74](../2016/49-district-court-act-2016.md#DLM6942370) of the District Court Act 2016:
 - (e) appeals from any order of the District Court under [section 46B](#DLM5838503):
 - (f) appeals from any order or decision of the District Court under [section 46C](#DLM5838505) or [46G](#DLM5838509):
-- (g) applications  for a declaration under [section 46I](#DLM6410738).
+- (g) applications for a declaration under [section 46I](#DLM6410738).
 
 (2) *See also* [section 100A](5-commerce-act-1986.md#DLM89946) of the Commerce Act 1986, under which the Commission may state a case for the opinion of the High Court on any question of law arising in any matter before it under this Act.
 
@@ -2979,7 +2979,7 @@ Any bid at an auction may be withdrawn before the end of the auction.
 - (b) applications for orders under [sections 40A](#DLM96996), [42](#DLM97302), and [43](#DLM97304):
 - (c) applications for orders under [section 46B](#DLM5838503) to enforce an undertaking involving a sum that, in total, does not exceed $350,000 or, if greater, the amount specified in [section 74](../2016/49-district-court-act-2016.md#DLM6942370) of the District Court Act 2016:
 - (d) applications under [sections 46C](#DLM5838505) and [46G](#DLM5838509):
-- (e) applications  for a declaration under [section 46I](#DLM6410738).
+- (e) applications for a declaration under [section 46I](#DLM6410738).
 
 (2) This section is subject to [section 43B](#DLM5837788).
 
@@ -4510,14 +4510,15 @@ Nothing in [sections 48B to 48L](#DLM4854605) or any co-operation arrangement pr
 **financial service**—
 
 - (a) has the same meaning as in [section 5](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109499) of the Financial Service Providers (Registration and Dispute Resolution) Act 2008; and
-- (b) includes a market service within the meaning of [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013; but
+- (b) includes a financial service within the meaning of [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013; but
 - (c) does not include, in relation to any provision of [sections 9 to 13](#DLM96903), any class or classes of services declared by regulations made under [section 548(1)(d)(ii)](../2013/69-financial-markets-conduct-act-2013.md#DLM4091810) of the Financial Markets Conduct Act 2013 not to be financial services for the purposes of the provision of [Part 2](../2013/69-financial-markets-conduct-act-2013.md#DLM4090947) of that Act that corresponds to that provision of this Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 48P: inserted, on 1 April 2014, by [section 8](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561123) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 48P(6) **financial product** paragraph (b): replaced, on 14 March 2021, by [section 52](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS200828) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 - Section 48P(6) **financial service**: replaced, on 30 May 2017, by [section 41](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971692) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
-- Section 48P(6) **financial service** paragraph (b): replaced, on 14 March 2021, by [section 52](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS200828) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+- Section 48P(6) **financial service** paragraph (b): replaced, on 1 July 2026, by [section 78(1)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994259) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
 
@@ -4929,6 +4930,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29): [section 78(1)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994259)
 
 Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71): [section 17](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003105)
 
