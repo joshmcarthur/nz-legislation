@@ -10,9 +10,9 @@ gazetted: "2010-07-29"
 
 # Climate Change (Emissions Rulings: Fees and Charges) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/213-climate-change-emissions-rulings-fees-and-charges-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/213-climate-change-emissions-rulings-fees-and-charges-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/213-climate-change-emissions-rulings-fees-and-charges-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/213/en/2023-01-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/213-climate-change-emissions-rulings-fees-and-charges-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/213-climate-change-emissions-rulings-fees-and-charges-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/213-climate-change-emissions-rulings-fees-and-charges-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/213/en/2026-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 January 2023
+**Version as at:** 1 July 2026
 
 Anand Satyanand, Governor-General
 
@@ -26,7 +26,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-These regulations are administered by the Ministry for the Environment.
+These regulations are administered by the Ministry for Cities, Environment, Regions and Transport.
 
 Pursuant to [section 167](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662744) of the [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM158583), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -54,19 +54,36 @@ In these regulations,—
 
 **charge** means a charge prescribed by these regulations
 
-**fee** means a fee prescribed by these regulations.
+**fee** means a fee prescribed by these regulations
+
+**forestry matter** means—
+
+- (a) a forestry activity, a proposed forestry activity, or forest land; or
+- (b) a matter directly related to a forestry activity, a proposed forestry activity, or forest land.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3 **forestry matter**: inserted, on 1 July 2026, by [regulation 4](../2026/159-climate-change-emissions-rulings-fees-and-charges-amendment-regulations-2026.md#LMS1612941) of the Climate Change (Emissions Rulings: Fees and Charges) Amendment Regulations 2026 (SL 2026/159).
+
+</details>
 
 <a id="DLM3087518"></a>
 
 #### 4 Fee and charge for application
 
-(1) The fee payable for an application is $495.00.
+(1) The fee payable for an application is—
 
-(2) The charge payable for the application is $165.00 for each hour or part of an hour spent in processing the application after the first 4 hours.
+- (a) $535.32 if the application relates only to forestry matters:
+- (b) $495.00 in any other case.
+
+(2) The charge payable for the application is,—
+
+- (a) if the application relates only to forestry matters, $133.83 for each hour or part of an hour spent in processing the application after the first 4 hours:
+- (b) in any other case, $165.00 for each hour or part of an hour spent in processing the application after the first 4 hours.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 4: replaced, on 12 January 2023, by [regulation 4](../2022/337-climate-change-emissions-rulings-fees-and-charges-amendment-regulations-2022.md#LMS791777) of the Climate Change (Emissions Rulings: Fees and Charges) Amendment Regulations 2022 (SL 2022/337).
+- Regulation 4: replaced, on 1 July 2026, by [regulation 5](../2026/159-climate-change-emissions-rulings-fees-and-charges-amendment-regulations-2026.md#LMS1612943) of the Climate Change (Emissions Rulings: Fees and Charges) Amendment Regulations 2026 (SL 2026/159).
 
 </details>
 
@@ -220,6 +237,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Climate Change (Emissions Rulings: Fees and Charges) Amendment Regulations 2026](../2026/159-climate-change-emissions-rulings-fees-and-charges-amendment-regulations-2026.md#LMS1612933) (SL 2026/159)
 
 [Climate Change (Emissions Rulings: Fees and Charges) Amendment Regulations 2022](../2022/337-climate-change-emissions-rulings-fees-and-charges-amendment-regulations-2022.md#LMS791770) (SL 2022/337)
 
