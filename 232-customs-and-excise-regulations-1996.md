@@ -10,9 +10,9 @@ gazetted: "1996-08-22"
 
 # Customs and Excise Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2026-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2026-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2026
+**Version as at:** 1 July 2026
 
 Michael Hardie Boys, Governor General
 
@@ -5463,7 +5463,7 @@ A person **acts professionally** in relation to the person’s use of a register
 
 - (a) be in a form approved by the chief executive of the Ministry of Justice after consultation with all Customs Appeal Authorities and contain the particulars specified in that form; and
 - (b) be filed in an office of the Tribunals Division of the Ministry of Justice; and
-- (c) be accompanied by a fee of $552.
+- (c) be accompanied by a fee of $564.
 
 (2) The fee prescribed by subclause (1)(c) is inclusive of goods and services tax under the [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md#DLM81034).
 
@@ -5471,7 +5471,7 @@ A person **acts professionally** in relation to the person’s use of a register
 
 - Regulation 81(1)(a): amended, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Regulation 81(1)(b): amended, on 1 October 2003, pursuant to [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
-- Regulation 81(1)(c): amended, on 1 July 2025, by [regulation 4](../2025/95-customs-and-excise-amendment-regulations-2025.md#LMS1442096) of the Customs and Excise Amendment Regulations 2025 (SL 2025/95).
+- Regulation 81(1)(c): amended, on 1 July 2026, by [regulation 4](../2026/117-customs-and-excise-amendment-regulations-2026.md#LMS1600694) of the Customs and Excise Amendment Regulations 2026 (SL 2026/117).
 
 </details>
 
@@ -6883,13 +6883,13 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+[Customs and Excise Amendment Regulations 2026](../2026/117-customs-and-excise-amendment-regulations-2026.md#LMS1600688) (SL 2026/117)
+
 [Customs and Excise (Postal Articles) Amendment Regulations 2025](../2025/273-customs-and-excise-postal-articles-amendment-regulations-2025.md#LMS1545503) (SL 2025/273)
 
 Customs and Excise (Goods Management Levies) Order 2025 (SL 2025/272): [Part 5](../2025/272-customs-and-excise-goods-management-levies-order-2025.md#LMS1545484)
 
 United Arab Emirates Comprehensive Economic Partnership Agreement Legislation Amendment Act 2025 (2025 No 37): Part 2 [subpart 3](../../../act/public/2025/37-united-arab-emirates-comprehensive-economic-partnership-agreement-legislation.md#LMS1028188)
-
-[Customs and Excise Amendment Regulations 2025](../2025/95-customs-and-excise-amendment-regulations-2025.md#LMS1442090) (SL 2025/95)
 
 [Customs and Excise (AANZFTA) Amendment Regulations 2025](../2025/42-customs-and-excise-aanzfta-amendment-regulations-2025.md#LMS1030174) (SL 2025/42)
 
